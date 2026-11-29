@@ -1,0 +1,38 @@
+public_id: 132639
+name: bouba/kiki effect
+names:
+  - lang: fr
+    role: translation
+    text: effet bouba/kiki
+  - lang: de
+    role: translation
+    text: Bouba-Kiki-Effekt
+  - lang: it
+    role: translation
+    text: effetto bouba/kiki
+  - lang: es
+    role: translation
+    text: Efecto bouba/kiki
+  - lang: ja
+    role: translation
+    text: ブーバ/キキ効果
+  - lang: zh
+    role: translation
+    text: Bouba/Kiki 效应
+  - lang: ko
+    role: translation
+    text: 부바/키키 효과
+category: other
+definition: non-arbitrary attachment of sounds to object shapes
+wikidata_id: Q3274052
+metadata:
+  sources: [Wikidata Q3274052 (retrieved 2026-11-28)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Booba-Kiki.svg/1280px-Booba-Kiki.svg.png
+    source_url: https://commons.wikimedia.org/wiki/File:Booba-Kiki.svg
+    license: CC BY-SA 3.0
+    credit: Monochrome version 1 June 2007 by Bendž Vectorized with Inkscape --Qef (talk) 21:21, 23 June 2008 (UTC)
+sources:
+  definition:
+    - accessed: 2026-11-28
+      wikidata: Q3274052
