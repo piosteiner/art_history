@@ -4,6 +4,19 @@ Format: date — what — why — how to revert.
 
 ## 2026-11-29
 
+### Content: glossary translations, second pass — 401 names for 143 terms (en/de/fr/it/es), each cited
+- **What:** (audit source `script`) for the 194 terms still without a translation: English renderings of Japanese and
+  Korean terms (JAANUS — new source `jaanus`, the entry as URL —, Mason 144 and Portal 2713 with pages, en.wikipedia:
+  kondō "golden hall", haiden "worship hall", ashide "reed writing" …) and the German, French, Italian, Spanish terms
+  (mostly the Wikipedias: Goldene Halle, Gebetshalle, Seladon, Tuschmalerei, Kammkeramik, Kontrapost, Aufglasurfarben …;
+  a few Wikidata labels of the matching item). Every name cited (`citations.name_id`). Left out: the same word in another
+  language (German "Honden"), names equal to the entry's, and the doubtful ones (underglaze blue de, tsuke-shoin, black
+  basalt, hemp textile, katsura wood, plaster fr/it/es — gypsum —, shōhekiga, cup — handle —, Satsuma ware fr/es
+  "porcelain"). 15 terms have no sourced translation, 42 no German one (mostly Japanese/Korean terms German keeps).
+  SQL in `/home/ubuntu/folklore-import/glossary-translations.sql`.
+- **Why:** owner 2026-11-29 ("try to give the entries translations especially german and english").
+- **Revert:** the terms' history pages.
+
 ### Data: works without an artist, first part — Greek works, Rietberg, swords, tombs (owner decides one by one)
 - **What:** (audit source `sql`, user 1) 21 of 113 works without a maker, each as the owner chose, cited:
   Moschophoros → "Attic workshop" as the Acropolis Museum says (+ c. 570 BCE, Ακρ. 624, museum page; new source
