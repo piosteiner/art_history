@@ -55,7 +55,8 @@ Format: date — what — why — how to revert.
   Kannagi, Marie Laveau, Milarepa, Songtsän Gampo, Geser, Ravana, Naga, Nüwa, Pangu, Yu the Great, Dangun, Supay,
   Ulgen, Umay, Erlik, the Maharal, Lalibela, Thánh Gióng, Sơn Tinh, Lạc Long Quân, Âu Cơ, Trưng sisters, Bà Triệu,
   Mae Nak, Nang Tani, Herne); Mulan, Walumbe, Kintu only in the Grimoire (thin sources). Grimoire: 43 more names "Not
-  for games" (83 in all) — the 39 plus Māui, Ahriman, Hunahpu, Xbalanque by the owner's choice (DB backup in the session).
+  for games" (83 in all) — the 39 plus Māui, Ahriman, Hunahpu, Xbalanque by the owner's choice (DB backup in the session). Then 4 of the 8 unclear by the owner's yes (Bes, Sedna, Night Marchers, Ungnyeo → 87 in all); Anansi,
+  Lamed Vav, Jamshid, Blodeuwedd stay for games. No glossary sentence for these — no source states present-day worship.
 - **Why:** owner 2026-11-29 ("split them and link between them"; "check all entries that are uncertain").
 - **Revert:** history pages; Grimoire from the backup.
 
