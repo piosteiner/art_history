@@ -13,7 +13,17 @@ Format: date — what — why — how to revert.
   Mycenaean" (13th–12th century BCE); six Rietberg photographs → new artist **Antoin Sevruguin** (Q382319, 1851–1933)
   with the museum's dates and records as web pages; the Tibetan gazelle RTI 1 "Anonymous, Tibetan"; Kōya-gire "three
   anonymous scribes (traditionally attributed to Ki no Tsurayuki)" (ja.wikipedia 高野切); Inariyama sword, Takamatsuzuka
-  and Kitora tombs "Anonymous, Japanese"; Tōdaijiyama sword "Anonymous, Chinese". The 92 buildings are being researched.
+  and Kitora tombs "Anonymous, Japanese"; Tōdaijiyama sword "Anonymous, Chinese".
+  Buildings (register 解説 texts, ja.wikipedia): 11 with named builders — new artists by name with their Japanese name and
+  the work's date as active period (Nakano Sōzan 1881–1940 from the Takaoka Daibutsu's site; Nakai Masazumi + two
+  assistant carpenters, Hase-dera 1650; Hayashi Masakiyo/Masanobu + carvers Ishihara Ginpachirō, Sekiguchi Bunjirō,
+  Kangi-in Shōden-dō, now dated 1735–1760; Louis Théodore Furet + Bernard Petitjean + Koyama Hidenoshin, Ōura Church;
+  Hirai Kin'emon, Nigatsu-dō — redated 1669, the rebuilding, was "8th century"; Kōra Sōga + Kimura Manbei, Zenkō-ji;
+  Yamagami Zen'emon Yoshihiro and Zenjun, Zuiryū-ji; Bastien, Tomioka; Futa Yasunosuke + Uichi, Tsūjun Bridge; Petitjean,
+  Bastien, Futa from Wikidata); co-creators with their role. Jo-an "traditionally attributed to Oda Urakusai", Ninomaru
+  Palace "possibly Nakai Masakiyo", Kōfuku-ji Agyō/Ungyō "Kei school (possibly Jōkei)", Matsue Castle, Shizutani School
+  and Nishina Shinmei-gū (3) "Anonymous, Japanese" with the names in the note; open case 18 (Nishina's ridge tags).
+  73 buildings left as they are (no builder in any source read; owner: leave them).
 - **Revert:** the works' history pages; delete artist `antoin-sevruguin`.
 
 ### Data: the artist "anonymous" removed (unknown makers are a label, not an artist)
