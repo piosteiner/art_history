@@ -2,6 +2,53 @@
 
 Format: date — what — why — how to revert.
 
+## 2026-11-29
+
+### Data: works without an artist, first part — Greek works, Rietberg, swords, tombs (owner decides one by one)
+- **What:** (audit source `sql`, user 1) 21 of 113 works without a maker, each as the owner chose, cited:
+  Moschophoros → "Attic workshop" as the Acropolis Museum says (+ c. 570 BCE, Ακρ. 624, museum page; new source
+  `acropolis-museum-calf-bearer`); Piraeus Apollo, Derveni krater, Sphinx of Naxos, Jockey of Artemision → "Anonymous,
+  Greek" (Piraeus Apollo dated 2nd–1st century BCE, Fuchs 1999 via en.wikipedia); Pitsa panels "Anonymous, Corinthian"
+  (550–500 BCE); Varvakeion Athena "after Phidias (Roman copy of the Athena Parthenos)"; Warrior Vase "Anonymous,
+  Mycenaean" (13th–12th century BCE); six Rietberg photographs → new artist **Antoin Sevruguin** (Q382319, 1851–1933)
+  with the museum's dates and records as web pages; the Tibetan gazelle RTI 1 "Anonymous, Tibetan"; Kōya-gire "three
+  anonymous scribes (traditionally attributed to Ki no Tsurayuki)" (ja.wikipedia 高野切); Inariyama sword, Takamatsuzuka
+  and Kitora tombs "Anonymous, Japanese"; Tōdaijiyama sword "Anonymous, Chinese". The 92 buildings are being researched.
+- **Revert:** the works' history pages; delete artist `antoin-sevruguin`.
+
+### Data: the artist "anonymous" removed (unknown makers are a label, not an artist)
+- **What:** the Rietberg import (2026-11-24) had created an artist "anonymous" (Wikidata Q59755918) for 12 works; they now
+  have no artist and the attribution "Anonymous" like the other 441 works of unknown makers, their Wikidata citations
+  moved from `creator` to `attribution_label`; the artist and its `auto_created` row deleted.
+- **Why:** owner 2026-11-29 ("is it sensible to have 'anonymous' as an artist?"). **Revert:** history pages.
+
+### Data: dates for every artist on the Quality page "no dates" (26 → 0)
+- **What:** (audit source `sql`) Aristion of Paros active 540–525 BCE (de.wikipedia, the owner's link); 24 more from read
+  sources, each cited with a quote — dates of life for Théodule Ribot (1823–1891, Cleveland) and Watanabe Shikō
+  (1683–1755, Kotobank); active periods with the source's precision for the Greek sculptors (Critius, Callimachus,
+  Paeonius, Dipylon Master), Caterino Veneziano 1362–1382 (Cleveland), Jacques de Baerze 1384–1399 (active before 1384,
+  died after 1399), Jan Crocq 1486–1510, Alessandro Cesati 1538–1564 (NGA open data), the Japanese and Chinese makers
+  (Kotobank: Kanehira, Kuniyuki, Zenshun, Yintuoluo, Zhi Weng, Imasuri, Ehito, Sukezane …; e国宝 for Yasutsuna);
+  Shikibu Terutada "16th century" (Cleveland: "active mid-1500s"). Wrong values removed: Luke the Evangelist's death "84"
+  (his age at death), the Master of the Münster Death of Saint Nicholas' death "1490" (end of his active period).
+  Hasegawa Yasumasa and Luke acknowledged ("checked: no dates …"). New sources per page (kotobank-…, cleveland-…,
+  `nga-opendata-constituents`, wikipedia-…). Open case 17: Sanjō Munechika — tradition c. 987–989 vs. his blade's
+  12th-century date (cited only to Wikidata).
+- **Why:** owner 2026-11-29. **Revert:** the artists' history pages.
+
+### Content: folklore texts split; sacred marks checked
+- **What:** (audit source `script`/`sql`) 71 texts the list's groups shared → 135 entries got their own text (opening
+  with their figure, only checked sentences, partners linked at first mention, only the works showing them; 21 unchanged;
+  `/home/ubuntu/folklore-import/split.sql`). Present-day worship researched for 60 figures (`sacred/checked.json` in the
+  session): 36 glossary terms/people got "**Held sacred today:** …" with a footnote to the source and "religion" as a
+  further category (Bastet, Thoth, Ma'at — Kemetism; Perun, Dazhbog — Rodnovery; Väinämöinen, Ilmarinen; Hina, Taniwha,
+  Kannagi, Marie Laveau, Milarepa, Songtsän Gampo, Geser, Ravana, Naga, Nüwa, Pangu, Yu the Great, Dangun, Supay,
+  Ulgen, Umay, Erlik, the Maharal, Lalibela, Thánh Gióng, Sơn Tinh, Lạc Long Quân, Âu Cơ, Trưng sisters, Bà Triệu,
+  Mae Nak, Nang Tani, Herne); Mulan, Walumbe, Kintu only in the Grimoire (thin sources). Grimoire: 43 more names "Not
+  for games" (83 in all) — the 39 plus Māui, Ahriman, Hunahpu, Xbalanque by the owner's choice (DB backup in the session).
+- **Why:** owner 2026-11-29 ("split them and link between them"; "check all entries that are uncertain").
+- **Revert:** history pages; Grimoire from the backup.
+
 ## 2026-11-26
 
 ### Content (data, audited, source 'script'): Louvre records, the Nike, glossary translations, an edition, Yasukuni
