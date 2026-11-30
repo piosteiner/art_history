@@ -18,8 +18,9 @@ Format: date — what — why — how to revert.
   323–30 BCE; Italian Renaissance painting 1300–1600; Marcinelle school 1940s–1960s; Orientalism 19th century;
   Pleinairisme 1850s–1920s (Kotobank 外光派: France 1850s–60s, Japan from the 1890s to the Taishō era); Severe style
   c. 490–450 BCE (en.wikipedia); naïve art and Sanjō school text only, no period (case 17). Northern Low Countries
-  still open: its Wikidata item links to "North Netherlands", a modern NUTS region; Bosch's nationality (Wikidata P27)
-  points to it — owner to decide.
+  pointed to by Bosch's nationality (Wikidata P27) but linked to "North Netherlands", a modern NUTS region — owner
+  chose: Bosch's nationality now Burgundian Netherlands (c. 1450 – 5 April 1482) and Habsburg Netherlands (1482–1516),
+  cited as the owner's assumption with the reasoning ('s-Hertogenbosch, Duchy of Brabant); the polity deleted.
 - **Why:** owner 2026-11-30. **Revert:** history pages; delete term `mukoyoshi`.
 
 ### Feature: family trees on person and artist pages; kinds of family tie (migration 261)
