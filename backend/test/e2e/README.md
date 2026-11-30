@@ -37,6 +37,7 @@ npx playwright show-trace test/e2e/.results/<…>/trace.zip   # what the browser
 | `network` | shortest path, holders in a window, shared hands with depth and current holders (088) |
 | `colbase` | ColBase on Enrich: the work's record (not a photograph of it) gives web page, heritage designation (relationship, cited) and CC BY image (166) |
 | `spatial` | travel distance, encounters (same place / within km), clusters by zoom; prices: exclusion constraint, null value, currency codes (090/091) |
+| `family` | kind of family tie in the relationship form (only the chosen type's kinds, "Ended" for marriages), refused on the wrong type (composite FK / CHECK), entry label "adopted heir of", `/v1/family` people, generations, gaps (261) |
 | `sound-alike` | names that sound alike as possible duplicates, candidate pairs, live check, quality page (092/093) |
 | `editor-scopes` | row-level security: a scoped account writes only its collection's artworks and their provenance, admin message (094) |
 | `live` | presence, drafts of new entries, co-editing convergence, publish, offline merge across a restart, discard, rebase |

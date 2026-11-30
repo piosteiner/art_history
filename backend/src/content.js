@@ -95,7 +95,7 @@ const BY_FOLDER = Object.fromEntries(TYPES.map((t) => [t.folder, t]));
 
 // YAML key → column where they differ.
 const REF_COLUMNS = { place: 'place_id', creator: 'creator_id', institution: 'current_institution_id', edition_of: 'edition_of' };  // edition_of: a source → a literary work (193)
-const REL_KEYS = new Set(['type', 'to', 'period', 'period_label', 'label', 'certainty', 'notes_md', 'sources', 'metadata']);
+const REL_KEYS = new Set(['type', 'to', 'period', 'period_label', 'label', 'certainty', 'kinship', 'ended_by', 'notes_md', 'sources', 'metadata']);  // kinship, ended_by: family ties (261)
 const IMAGE_KEYS = ['url', 'source_url', 'license', 'credit', 'caption'];
 // A further number of an artwork in YAML (migration 048): whose it is — an institution or a catalogue (source) slug — or a label.
 const NUMBER_KEYS = ['number', 'institution', 'source', 'label', 'sources'];
@@ -445,7 +445,7 @@ async function readDocs(db, t, where = 'true', params = []) {
 async function readRelationships(db, type, id) {
   const { rows } = await db.query(`
     SELECT r.id, r.relationship_type AS type, o.type::text || '/' || o.slug AS "to", o.name AS to_name,
-           r.period::text AS period, r.period_label, r.label, r.certainty::text AS certainty, r.notes_md, r.metadata,
+           r.period::text AS period, r.period_label, r.label, r.certainty::text AS certainty, r.kinship, r.ended_by, r.notes_md, r.metadata,
            citation_docs(r.id, NULL) AS sources
     FROM relationships r JOIN entity_index o ON o.type = r.object_type AND o.id = r.object_id
     JOIN relationship_types rt ON rt.code = r.relationship_type
@@ -458,6 +458,8 @@ async function readRelationships(db, type, id) {
     if (d.label !== null) rel.period_label = d.label;
     if (r.label !== null) rel.label = r.label;
     if (r.certainty !== 'attested') rel.certainty = r.certainty;
+    if (r.kinship !== null) rel.kinship = r.kinship;
+    if (r.ended_by !== null) rel.ended_by = r.ended_by;
     if (r.notes_md !== null) rel.notes_md = r.notes_md;
     // its sources are citations (050): free text as lines, the others as {source, locator …} / {wikidata, property …}
     if (r.sources) rel.sources = r.sources;

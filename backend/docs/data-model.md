@@ -86,6 +86,17 @@ with optional `period`, `period_label`, `label`, `certainty` (attested/probable/
 **All** entity-to-place links (born in, lived in, created in, inspired by …) are relationships, not columns —
 an artist can have any number of them, each with its own dates.
 
+### Family ties (migration 261)
+`relationships.kinship` says what kind of family tie a `child_of`, `married_to` or `sibling_of` is — adopted, born
+outside marriage, legitimised, adopted heir (Japanese yōshi), adopted son-in-law (mukoyōshi), step, foster, claimed
+descent (a descent a family or tradition claims, unproven); marriage, morganatic, secondary consort, partnership; full,
+half, step, adoptive siblings. The kinds are rows of `kinship_kinds` (with the words the site shows and how the tree
+draws the line); a **composite foreign key** `(relationship_type, kinship) → kinship_kinds` lets each kind only on its
+own type. NULL = not stated. `relationships.ended_by` (death, divorce, annulment, separation) only on `married_to`
+(CHECK). `family_tree(type, id, up, down)` returns who belongs in a tree around one person (recursive CTE up and one
+down, `CYCLE … SET … USING` against loops, spouses, siblings) — read by `/v1/family`, drawn on person and artist
+pages (`frontend/src/views/family-tree.ts`, layout `src/family-layout.ts`).
+
 ### Vocabulary (`relationship_types`, seeded in migration 002)
 Each type declares which entity types it may connect, its inverse label, and two flags:
 

@@ -728,6 +728,20 @@ subject_types, object_types, description, derived`. `category` is meant for map/
 of that artwork's map (above); unknown slugs are left out. For pages that draw many provenances at once (the start
 map's overview): one request instead of one per artwork.
 
+## Family tree (261)
+`GET /v1/family/<people|artists>/:slug?up=2&down=2` (also by public number) — the family around a person or artist:
+`family_tree()` (recursive CTE with `CYCLE`) walks `up` generations of parents and `down` of children (0–8 each), adds
+the spouses of everyone on those lines and the centre's siblings (a shared parent or `sibling_of`).
+→ `{root, up, down, truncated, people: [{id, type, slug, public_id, name, generation, born, died, active, parents,
+more_up, more_down}], links: [{id, type, from, to, kinship, certainty, note, period, ended_by}]}` — `generation` −1 =
+parents, +1 = children; `parents` = recorded parents in all (0 → the site shows "parents not recorded");
+`more_up`/`more_down` = recorded parents/children outside the tree (the site offers ▲/▼). Links are `child_of`
+(from the child to the parent), `married_to`, `sibling_of`, `relative_of` between people in the tree; `kinship` =
+`{code, tag, label, inverse_label, description, line}` from `kinship_kinds` or null (not stated); `ended_by` (marriages)
+death/divorce/annulment/separation. At most 400 people.
+An entry's `relationships` carry `kinship: {code, tag, description}` and `ended_by` too, and `label` reads with the
+kind ("adopted heir of", "adoptive parent of").
+
 ## Graph
 `GET /v1/graph/<type>/:slug?depth=2&types=influenced_by,student_of` — the network around an entity, following
 links both ways up to `depth` (1–4) hops. Default `types`: everything except place links (those are map material).

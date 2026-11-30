@@ -390,7 +390,11 @@ const RELATIONSHIPS_SQL = `
   SELECT rt.code AS type,
          CASE WHEN rt.is_symmetric THEN 'mutual'
               WHEN r.subject_type = $1 AND r.subject_id = $2 THEN 'outgoing' ELSE 'incoming' END AS direction,
-         CASE WHEN r.subject_type = $1 AND r.subject_id = $2 OR rt.is_symmetric THEN rt.label ELSE rt.inverse_label END AS label,
+         -- a family tie's kind (261) reads better than the type: "adopted child of", "adoptive parent of"
+         CASE WHEN r.subject_type = $1 AND r.subject_id = $2 OR rt.is_symmetric THEN coalesce(kk.label, rt.label)
+              ELSE coalesce(kk.inverse_label, rt.inverse_label) END AS label,
+         CASE WHEN kk.code IS NOT NULL THEN jsonb_build_object('code', kk.code, 'tag', kk.tag, 'description', kk.description) END AS kinship,
+         rr.ended_by,
          ${edgeCategory('r', 'rt')} AS category, rt.is_physical_presence,
          jsonb_build_object('type', o.type, 'slug', o.slug, 'public_id', o.public_id, 'name', o.name,
                             'period', range_json(o.period, o.period_label),
@@ -411,6 +415,8 @@ const RELATIONSHIPS_SQL = `
          r.source AS _source
   FROM graph_links r  -- the edges view stored (088), kept up to date per change (126): indexed both ways
   JOIN relationship_types rt ON rt.code = r.relationship_type
+  LEFT JOIN relationships rr ON r.source = 'relationship' AND rr.id = r.relationship_id   -- its family tie (261)
+  LEFT JOIN kinship_kinds kk ON (kk.relationship_type, kk.code) = (rr.relationship_type, rr.kinship)
   -- the "other" end: object for outgoing edges, subject for incoming ones
   JOIN entity_index o ON (o.type, o.id) = (
          CASE WHEN r.subject_type = $1 AND r.subject_id = $2 THEN r.object_type ELSE r.subject_type END,

@@ -177,22 +177,21 @@ async function main() {
 
         const params = [e.type, subjectId, rel.type, objectType, objectId, period && period.range,
           rel.period_label ?? (period && period.label), rel.label ?? null, rel.certainty ?? 'attested',
-          rel.notes_md ?? null, JSON.stringify(metadata)];
+          rel.notes_md ?? null, JSON.stringify(metadata), rel.kinship ?? null, rel.ended_by ?? null];
         try {
           await client.query('SAVEPOINT rel');
           // The unique key (subject, type, object, period) is the edge's identity; everything else is updatable.
           // Symmetric edges are flipped into canonical order by the BEFORE trigger, before the conflict check.
           const { rows } = await client.query(`
             INSERT INTO relationships AS r (subject_type, subject_id, relationship_type, object_type, object_id, period,
-                                            period_label, label, certainty, notes_md, metadata)
-            VALUES ($1, $2, $3, $4, $5, $6::daterange, $7, $8, $9, $10, $11::jsonb)
+                                            period_label, label, certainty, notes_md, metadata, kinship, ended_by)
+            VALUES ($1, $2, $3, $4, $5, $6::daterange, $7, $8, $9, $10, $11::jsonb, $12, $13)
             ON CONFLICT (subject_type, subject_id, relationship_type, object_type, object_id, period) DO UPDATE
               SET period_label = EXCLUDED.period_label, label = EXCLUDED.label, certainty = EXCLUDED.certainty,
-                  notes_md = EXCLUDED.notes_md, metadata = EXCLUDED.metadata
-              WHERE (r.period_label, r.label, r.certainty, r.notes_md, r.metadata)
-                    IS DISTINCT FROM (EXCLUDED.period_label, EXCLUDED.label, EXCLUDED.certainty, EXCLUDED.notes_md, EXCLUDED.metadata)
+                  notes_md = EXCLUDED.notes_md, metadata = EXCLUDED.metadata, kinship = EXCLUDED.kinship, ended_by = EXCLUDED.ended_by
+              WHERE (r.period_label, r.label, r.certainty, r.notes_md, r.metadata, r.kinship, r.ended_by)
+                    IS DISTINCT FROM (EXCLUDED.period_label, EXCLUDED.label, EXCLUDED.certainty, EXCLUDED.notes_md, EXCLUDED.metadata, EXCLUDED.kinship, EXCLUDED.ended_by)
             RETURNING id, (xmax = 0) AS inserted`, params);
-          await client.query('RELEASE SAVEPOINT rel');
           let relId = rows.length ? rows[0].id : null;
           if (rows.length) {
             keep.add(rows[0].id);
@@ -209,6 +208,9 @@ async function main() {
             count('relationships unchanged');
           }
           if (relId && rel.sources !== undefined) await importCitations(client, { relationship: relId }, rel.sources);
+          // released only now: a failing lookup or citation rolls back to it too (released earlier, the rollback below
+          // failed with "savepoint does not exist" and hid the real error)
+          await client.query('RELEASE SAVEPOINT rel');
         } catch (err) {
           await client.query('ROLLBACK TO SAVEPOINT rel');
           fail(e.file, `${where} (${rel.type} → ${rel.to}): ${err.message}`);

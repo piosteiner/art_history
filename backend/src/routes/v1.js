@@ -5,6 +5,7 @@ const { apiPool } = require('../db');
 const { router: entities, ENTITIES } = require('./entities');
 const map = require('./map');
 const graph = require('./graph');
+const family = require('./family');
 const network = require('./network');
 const periods = require('./periods');
 const thumbs = require('./thumbs');
@@ -545,6 +546,7 @@ router.use((req, res, next) => {
 
 router.use('/map', map);
 router.use('/graph', graph);
+router.use('/family', family);   // family trees around a person or artist (261)
 router.use('/network', network);
 router.use('/periods', periods);
 router.use('/thumb', thumbs.router);  // small WebPs of museum-hosted images (thumbs.js)

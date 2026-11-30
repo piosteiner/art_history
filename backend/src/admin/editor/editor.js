@@ -29,6 +29,7 @@ import { initDims } from './dims';
 import { initSourceForm } from './sourceform';
 import { initPrivateImages } from './privateimages';
 import { initRelevance } from './relevance';
+import { wireKinship } from './kinship';
 import { initLiveSearch } from './livesearch';
 import { initInfinite } from './infinite';
 import { initDuplicates } from './duplicates';
@@ -620,6 +621,7 @@ initDims();
 initSourceForm();
 initPrivateImages();
 initRelevance();
+wireKinship();   // the relationship form's kind of family tie (261)
 initHints();
 initFillChips();
 // Ctrl+S / Cmd+S in an entry form: Create, Save or Publish — the button below the form (owner 2026-11-04: fill in

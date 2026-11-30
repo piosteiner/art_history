@@ -4,6 +4,26 @@ Format: date — what — why — how to revert.
 
 ## 2026-11-30
 
+### Feature: family trees on person and artist pages; kinds of family tie (migration 261)
+- **What:** `kinship_kinds` (the kinds per relationship type, with the words shown and the tree's line style) and
+  `relationships.kinship` → it by a composite foreign key `(relationship_type, kinship)`: child_of — by birth, born
+  outside marriage, legitimised, adopted, adopted heir (yōshi), adopted son-in-law (mukoyōshi), stepchild, foster child,
+  claimed descent (unproven); married_to — marriage, morganatic, secondary consort, partnership; sibling_of — full,
+  half, step, by adoption. `relationships.ended_by` (death/divorce/annulment/separation, CHECK: marriages only).
+  `family_tree(type, id, up, down)` (recursive CTEs with `CYCLE`); API `GET /v1/family/<people|artists>/:slug?up&down`
+  (people with generation, recorded parents, more_up/more_down; links with kinship); entry `relationships` carry
+  `kinship`/`ended_by` and read "adopted heir of". CMS: "Kind of tie" per type in the relationship form
+  (`editor/kinship.js`), "Ended" for marriages, shown in the relationship tables; YAML `kinship`/`ended_by`. Site:
+  "Family tree" section (`frontend/src/views/family-tree.ts`, layout `src/family-layout.ts`): 2 generations up and
+  down, ▲/▼ to open further (up to 8), "parents not recorded" gaps on the centre's line, dashed/dotted lines for
+  adoption/step/claimed ties, tags with explanations. Also fixed `scripts/import.js`: a relationship's savepoint was
+  released before its citations were imported, so a failure there was reported as "savepoint rel does not exist".
+  Tests: `test/e2e/family.spec.js`, site test "family tree".
+- **Why:** owner 2026-11-30 ("family trees on the persons site … children outside of the marriage, adopted etc.";
+  Japanese adoptions for succession; the claimed, unproven continuity of the imperial line).
+- **Revert:** drop function `family_tree`, columns `kinship`/`ended_by`, table `kinship_kinds`; remove the route and
+  the site section (git revert of the commit).
+
 ### Data: auto-created entries, batch 1 (of ~4,500, owner: "check all … in batches of 10"); Wildenstein numbers explained
 - **What:** (audit source `sql`, user 1) the 4 "error" people and the 6 auto-created series wholes checked and filled in,
   then acknowledged with what was checked: Haystacks (1890–1891, 25 canvases W1266–1290, en.wikipedia) + the Kunsthaus's

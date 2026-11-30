@@ -373,9 +373,16 @@ async function relFromForm(db, body, entity, keepMetadata = {}, { reverse = fals
   const sources = String(body.sources || '').split('\n').map((s) => s.trim()).filter(Boolean);
   const { sources: _old, ...rest } = keepMetadata;
   const certainty = ['attested', 'probable', 'possible', 'disputed'].includes(body.certainty) ? body.certainty : 'attested';
+  // the kind of family tie (261): only one of this type's kinds — the foreign key would refuse any other, this says why
+  let kinship = opt(`kinship_${code}`) ?? opt('kinship');
+  if (kinship) {
+    const ok = (await db.query('SELECT 1 FROM kinship_kinds WHERE relationship_type = $1 AND code = $2', [code, kinship])).rows.length;
+    if (!ok) kinship = null;
+  }
+  const endedBy = code === 'married_to' && ['death', 'divorce', 'annulment', 'separation'].includes(body.ended_by) ? body.ended_by : null;
   // the "Sources" lines are free-text citations now (050), not metadata: returned beside the column values
   return Object.assign([subject.type, subject.id, code, objectType, objectId, period && period.range,
-    opt('period_label') ?? (period && period.label), opt('label'), certainty, opt('notes_md'), JSON.stringify(rest)], { sources });
+    opt('period_label') ?? (period && period.label), opt('label'), certainty, opt('notes_md'), JSON.stringify(rest), kinship, endedBy], { sources });
 }
 
 // The relationship picker: the types with the same label in the same direction are one choice — "depicts" (a person,
@@ -399,7 +406,29 @@ function pickerOptions(types, current) {
   return merged.sort((a, b) => a.label.localeCompare(b.label, 'en'));
 }
 
-function relForm({ action, types, entities, rel = {}, submit, entityType = 'entity' }) {
+// The kinds of family tie (261), per relationship type: a menu each, shown only while its type is chosen
+// (editor/kinship.js); without script all of them show, labelled by their type.
+const KINSHIP_TYPES = ['child_of', 'married_to', 'sibling_of'];
+const ENDED_BY = { death: 'by death', divorce: 'by divorce', annulment: 'annulled', separation: 'separated' };
+function kinshipFields(kinds, rel, types) {
+  const current = String(rel.type || '').replace(/^~/, '');
+  const label = (code) => (types.find((t) => t.code === code || t.code === `~${code}`) || {}).label || code;
+  return html`<div class="row kinship-fields">
+    ${KINSHIP_TYPES.filter((code) => kinds.some((k) => k.relationship_type === code)).map((code) => html`<div class="field" data-kinship-for="${code}">
+      <label for="r-kin-${code}">Kind of tie <span class="muted">(${label(code)})</span></label>
+      <select id="r-kin-${code}" name="kinship_${code}"><option value="">not stated</option>
+        ${kinds.filter((k) => k.relationship_type === code).map((k) => html`<option value="${k.code}" title="${k.description}"${current === code && rel.kinship === k.code ? ' selected' : ''}>${k.tag}</option>`)}
+      </select></div>`)}
+    <div class="field" data-kinship-for="married_to"><label for="r-ended">Ended</label><select id="r-ended" name="ended_by"><option value="">—</option>
+      ${Object.entries(ENDED_BY).map(([k, l]) => html`<option value="${k}"${rel.ended_by === k ? ' selected' : ''}>${l}</option>`)}</select></div>
+  </div>
+  <div class="hint">For family links: the kind of tie (adopted, born outside marriage, adopted heir — yōshi, morganatic …; hover an option for its meaning) and how a marriage ended. "Claimed descent" = a descent a family or tradition claims but no source proves.</div>`;
+}
+
+// the vocabulary of family ties (261) for the relationship form
+const kinshipKinds = async (db) => (await db.query('SELECT relationship_type, code, tag, description FROM kinship_kinds ORDER BY relationship_type, sort_order')).rows;
+
+function relForm({ action, types, entities, rel = {}, submit, entityType = 'entity', kinds = [] }) {
   const v = (k) => rel[k] ?? '';
   return html`<form method="post" action="${action}" class="form">
     <div class="row">
@@ -423,6 +452,7 @@ function relForm({ action, types, entities, rel = {}, submit, entityType = 'enti
       <div class="field"><label for="r-cert">Certainty</label><select id="r-cert" name="certainty">
         ${['attested', 'probable', 'possible', 'disputed'].map((c) => html`<option${c === (rel.certainty || 'attested') ? ' selected' : ''}>${c}</option>`)}</select></div>
     </div>
+    ${kinds.length && types.some((t) => KINSHIP_TYPES.includes(t.code.replace(/^~/, ''))) ? kinshipFields(kinds, rel, types) : ''}
     <div class="field"><label for="r-notes">Notes</label><textarea class="md" id="r-notes" name="notes_md" rows="2">${v('notes_md')}</textarea><div class="hint">${HINTS.md}</div></div>
     <div class="field"><label for="r-src">Sources</label><textarea id="r-src" name="sources" rows="2">${(rel.sources || []).filter((s) => typeof s === 'string').join('\n')}</textarea><div class="hint">In words, one per line. Sources of the bibliography: the marker next to the relationship on the entry's page.</div></div>
     <div class="actions"><button>${submit}</button></div>
@@ -590,6 +620,7 @@ module.exports = {
   allEntities,
   relFromForm,
   relForm,
+  kinshipKinds,
   anOf,
   typeWarning,
   CONVERTIBLE,

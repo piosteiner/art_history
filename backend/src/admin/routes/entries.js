@@ -50,7 +50,7 @@ const { thumbUrl } = require('../images');
 const collab = require('../collab');
 const { THRESHOLD, likeParam, scoreSql, altSql, fieldSearchSql } = require('../match');
 const { docToForm, formToDoc, entityForm, humanize, fieldLabel } = require('../forms');
-const { PAGE, an, send, draftBanner, unpublishedBanner, unpublishedFields, restoredBanner, withTx, UserError, RULES, friendly, pager, pageParam, relationshipTypes, allEntities, relFromForm, relForm, anOf, typeWarning, CONVERTIBLE, stepFromBody, notFoundPage, formContext, findEntity, pluralParam } = require('../core');
+const { PAGE, an, send, draftBanner, unpublishedBanner, unpublishedFields, restoredBanner, withTx, UserError, RULES, friendly, pager, pageParam, relationshipTypes, allEntities, relFromForm, relForm, kinshipKinds, anOf, typeWarning, CONVERTIBLE, stepFromBody, notFoundPage, formContext, findEntity, pluralParam } = require('../core');
 const { fillCredit } = require('../commons-credit');
 
 const router = express.Router();
@@ -608,8 +608,10 @@ router.get('/:plural/:slug', async (req, res) => {
     adminPool.query(`
       SELECT r.relationship_id AS id, r.source, r.provenance_id, s.type::text AS type, s.slug, s.name,
              CASE WHEN (r.object_type, r.object_id) = ($1::entity_type, $2) THEN rt.inverse_label ELSE rt.label END AS inverse_label,
-             r.period_label, r.label, r.end_basis
+             r.period_label, r.label, r.end_basis, kk.tag AS kinship
       FROM graph_links r JOIN relationship_types rt ON rt.code = r.relationship_type
+      LEFT JOIN relationships rr ON r.source = 'relationship' AND rr.id = r.relationship_id   -- its family tie (261)
+      LEFT JOIN kinship_kinds kk ON (kk.relationship_type, kk.code) = (rr.relationship_type, rr.kinship)
       JOIN entity_index s ON (s.type, s.id) = (CASE WHEN (r.object_type, r.object_id) = ($1::entity_type, $2) THEN r.subject_type ELSE r.object_type END,
                                                CASE WHEN (r.object_type, r.object_id) = ($1::entity_type, $2) THEN r.subject_id ELSE r.object_id END)
       WHERE (r.object_type = $1 AND r.object_id = $2 AND NOT (r.source = 'phase' AND $1::entity_type = 'artwork'))  -- (its Building history shows them)
@@ -760,13 +762,13 @@ router.get('/:plural/:slug', async (req, res) => {
         return html`<tr><td>${labels[rel.type] || rel.type}</td>
           <td><a href="/${BY_TYPE[type].folder}/${slug}">${toName}</a> <span class="tag">${type}</span></td>
           <td>${rel.period_label || (rel.period ? parseFuzzyDate(String(rel.period), { openEnd: true }).label : '')}</td>
-          <td class="muted">${[rel.label, rel.certainty].filter(Boolean).join(' · ')}</td>
+          <td class="muted">${[rel.kinship && rel.kinship.replace(/_/g, ' '), rel.ended_by && `ended: ${rel.ended_by}`, rel.label, rel.certainty].filter(Boolean).join(' · ')}</td>
           <td>${citations.marker(relCites[id], { relationship: id, label: `“${labels[rel.type] || rel.type} ${toName}”` }, `${here}#relationships`, { recent })}</td>
           <td><a href="/relationships/${id}/edit">edit</a></td></tr>`;
       })}</tbody></table></div>` : html`<p class="muted">None yet.</p>`}
       ${incoming.rows.length ? html`<h3>Linked from</h3><div class="table-wrap"><table><tbody>${incoming.rows.map((r) => html`<tr>
           <td>${r.inverse_label}</td><td><a href="/${BY_TYPE[r.type].folder}/${r.slug}">${r.name}</a> <span class="tag">${r.type}</span></td>
-          <td>${r.period_label || ''}${r.end_basis === 'implied' ? html` <span class="tag implied">end implied</span>` : ''}</td><td class="muted">${r.label || ''}</td>
+          <td>${r.period_label || ''}${r.end_basis === 'implied' ? html` <span class="tag implied">end implied</span>` : ''}</td><td class="muted">${[r.kinship, r.label].filter(Boolean).join(' · ')}</td>
           <td>${r.source === 'relationship' ? citations.marker(relCites[r.id], { relationship: r.id, label: `“${r.inverse_label} ${r.name}”` }, `${here}#relationships`, { recent }) : ''}</td>
           <td>${r.source === 'phase' ? html`<a href="/artworks/${r.type === 'artwork' ? r.slug : e.slug}#building-history" title="from the building history">building history</a>`
             : r.source === 'provenance' ? html`<a href="/provenance/${r.provenance_id}/edit" title="from the provenance">provenance</a>`
@@ -774,7 +776,7 @@ router.get('/:plural/:slug', async (req, res) => {
             : html`<a href="/relationships/${r.id}/edit">edit</a>`}</td></tr>`)}</tbody></table></div>` : ''}`;
       })()}
       <details><summary><b>+ Add relationship</b></summary>
-        ${types.length ? relForm({ action: `/${t.folder}/${e.slug}/relationships`, types, entities, submit: 'Add', entityType: t.type })
+        ${types.length ? relForm({ action: `/${t.folder}/${e.slug}/relationships`, types, entities, submit: 'Add', entityType: t.type, kinds: await kinshipKinds(adminPool) })
           : html`<p class="muted">No relationship types start from ${an(t.type)}; link to it from the other entity.</p>`}
       </details>`,
   });
@@ -788,7 +790,7 @@ router.post('/:plural/:slug/relationships', async (req, res) => {
     await withTx(req.user, async (db) => {
       const p = await relFromForm(db, req.body, { type: t.type, id: e.id }, {}, { reverse: true, userId: req.user.id });
       const { rows } = await db.query(`INSERT INTO relationships (subject_type, subject_id, relationship_type, object_type, object_id, period,
-        period_label, label, certainty, notes_md, metadata) VALUES ($1, $2, $3, $4, $5, $6::daterange, $7, $8, $9, $10, $11::jsonb) RETURNING id`, [...p]);
+        period_label, label, certainty, notes_md, metadata, kinship, ended_by) VALUES ($1, $2, $3, $4, $5, $6::daterange, $7, $8, $9, $10, $11::jsonb, $12, $13) RETURNING id`, [...p]);
       await citations.syncText(db, { relationship: rows[0].id }, p.sources);
     });
   } catch (err) {
@@ -796,7 +798,7 @@ router.post('/:plural/:slug/relationships', async (req, res) => {
     return send(req, res, {
       title: 'Add relationship', status: 422, flash: { kind: 'error', text: friendly(err) },
       body: html`<h1>Add relationship</h1><p><a href="/${t.folder}/${e.slug}">← ${e.name}</a></p>
-        ${relForm({ action: `/${t.folder}/${e.slug}/relationships`, types, entities, rel: { ...req.body, sources: String(req.body.sources || '').split('\n') }, submit: 'Add', entityType: t.type })}`,
+        ${relForm({ action: `/${t.folder}/${e.slug}/relationships`, types, entities, rel: { ...req.body, sources: String(req.body.sources || '').split('\n') }, submit: 'Add', entityType: t.type, kinds: await kinshipKinds(adminPool) })}`,
     });
   }
   res.redirect(303, `/${t.folder}/${e.slug}?done=rel-added#${req.query.from === 'creators' ? 'creators' : 'relationships'}`);  // back to where it was added

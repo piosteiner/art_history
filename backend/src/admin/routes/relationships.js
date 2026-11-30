@@ -7,7 +7,7 @@ const { html } = require('../html');
 const images = require('../images');
 const citations = require('../citations');
 const { thumbUrl } = require('../images');
-const { send, withTx, friendly, relationshipTypes, allEntities, relFromForm, relForm, notFoundPage } = require('../core');
+const { send, withTx, friendly, relationshipTypes, allEntities, relFromForm, relForm, kinshipKinds, notFoundPage } = require('../core');
 const { fillCredit } = require('../commons-credit');
 
 const router = express.Router();
@@ -22,7 +22,7 @@ router.get('/relationships/:id/edit', async (req, res) => {
   send(req, res, {
     title: 'Edit relationship',
     body: html`<h1>Edit relationship</h1><p><a href="${found.subjectUrl}">← ${found.subject.name}</a></p>
-      ${relForm({ action: `/relationships/${found.id}`, types, entities, rel: found.rel, submit: 'Save' })}
+      ${relForm({ action: `/relationships/${found.id}`, types, entities, rel: found.rel, submit: 'Save', kinds: await kinshipKinds(adminPool) })}
       <form method="post" action="/relationships/${found.id}/delete" class="actions" style="margin-top:1.5rem">
         <button class="danger">Delete this relationship</button></form>`,
   });
@@ -47,8 +47,8 @@ router.post('/relationships/:id', async (req, res) => {
     await withTx(req.user, async (db) => {
       const p = await relFromForm(db, req.body, found.subject, found.metadata, { userId: req.user.id });
       await db.query(`UPDATE relationships SET relationship_type = $3, object_type = $4, object_id = $5, period = $6::daterange,
-        period_label = $7, label = $8, certainty = $9, notes_md = $10, metadata = $11::jsonb
-        WHERE id = $12 AND subject_type = $1 AND subject_id = $2`, [...p, found.id]);
+        period_label = $7, label = $8, certainty = $9, notes_md = $10, metadata = $11::jsonb, kinship = $12, ended_by = $13
+        WHERE id = $14 AND subject_type = $1 AND subject_id = $2`, [...p, found.id]);
       await citations.syncText(db, { relationship: found.id }, p.sources);
     });
   } catch (err) {
@@ -56,7 +56,7 @@ router.post('/relationships/:id', async (req, res) => {
     return send(req, res, {
       title: 'Edit relationship', status: 422, flash: { kind: 'error', text: friendly(err) },
       body: html`<h1>Edit relationship</h1><p><a href="${found.subjectUrl}">← ${found.subject.name}</a></p>
-        ${relForm({ action: `/relationships/${found.id}`, types, entities, rel: { ...req.body, sources: String(req.body.sources || '').split('\n') }, submit: 'Save' })}`,
+        ${relForm({ action: `/relationships/${found.id}`, types, entities, rel: { ...req.body, kinship: req.body[`kinship_${String(req.body.type || '').replace(/^~/, '')}`], sources: String(req.body.sources || '').split('\n') }, submit: 'Save', kinds: await kinshipKinds(adminPool) })}`,
     });
   }
   res.redirect(303, `${found.subjectUrl}?done=rel-saved#relationships`);
