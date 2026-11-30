@@ -4,7 +4,7 @@ Format: date — what — why — how to revert.
 
 ## 2026-11-30
 
-### Data: auto-created artists — cited biographies, dates compared (batches A–F, 60 of 127)
+### Data: auto-created artists — cited biographies, dates compared (all 127, batches A–L)
 - **What:** (audit source `sql`) every artist from the art imports of 2026-11-23/24 (Wikidata item from the work's
   creator statement) checked against English (or Italian) Wikipedia via the fetch agent — verbatim quotes only — and
   given a cited biography; where Wikipedia's dates differ from the stored (Wikidata) ones the text names both, the
@@ -14,6 +14,15 @@ Format: date — what — why — how to revert.
   "14th century"), Coorte c. 1665 – after 1707, Master of Città di Castello active 1290–1320, Bonino da Campione
   active 1350–1390. Altobello Averoldi converted artist → person (a sitter, Bishop of Pula). Jan de Bray child_of
   Salomon de Bray (by birth, cited). New sources wikipedia-en-…/wikipedia-it-… per article.
+  Batches G–L: further date differences named in the texts (Filippo Lippi, Carrier-Belleuse, Caffieri, Huizong,
+  Michikaze, Lépicié, Liss, Andrea del Sarto, Mino da Fiesole, Gossaert, Moroni, Sánchez Cotán, Le Sueur, Antonis Mor;
+  baptism/burial: Valentin, Largillière, van Santvoort, Adriaen van de Velde, van Ostade, Pourbus, Manfredi). Fixed
+  from the sources, cited: Jiao Bingzhen active 1689–1726 (were stored as birth/death), Master of the Krainburg Altar
+  active c. 1500–1510, Shūgetsu Tōkan born c. 1427 (de.wikipedia). Kotobank biographies for the Japanese smiths and
+  makers without an English article (Takashina Takakane, Zenshun, Ehito, Imasuri, Zhi Weng, Yasutsuna, Munechika,
+  Kanehira, Sukezane, Kuniyuki, Yoshifusa). New links, cited: Filippino Lippi child_of Filippo Lippi (kinship
+  outside_marriage) and student_of him, Pesellino student_of Filippo Lippi, Kanō Naganobu sibling_of Kanō Eitoku,
+  Kanō Naonobu sibling_of and student_of Kanō Tan'yū, Kusumi Morikage student_of Tan'yū, Eakins student_of Bonnat.
 - **Why:** owner 2026-11-30 ("check all and add any infos you can find"). **Revert:** history pages.
 
 ### Data: auto-created glossary terms (35), movements (4), events (3) — all checked
