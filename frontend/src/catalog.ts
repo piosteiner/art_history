@@ -112,7 +112,7 @@ export interface Match {
   meta: Html;
   /** The hidden fields that explain the match, highlighted; empty when name or meta already show it. */
   why: Html | null;
-  /** For ranking across types: 3 = the name starts with the query, 2 = name contains it, 1 = elsewhere. */
+  /** For ranking across types: 3 = the name starts with the query, 2 = name or another name contains it, 1 = elsewhere. */
   score: number;
   /** The labels of the hidden fields that matched ("Provenance" — the list links into the entry's provenance) */
   via: string[];
@@ -143,13 +143,17 @@ export function explain(entry: Entry, query: string, shown = ''): Match {
   const reasons = entry.fields.filter((f) => !f.shown && hidden.some((w) => fold(f.match ?? f.text).includes(w)));
   const name = fold(entry.name);
   const q = words.join(' ');
+  // another name of the entry ("Wildenstein number" for the catalogue raisonné, a translation, an original title)
+  // ranks like the name itself contains the query — after names that start with it (owner 2026-11-30)
+  const others = (entry.fields.find((f) => f.label === 'Other names')?.text ?? '').split(' · ').map(fold);
+  const byOther = others.some((o) => o && words.every((w) => o.includes(w)));
   return {
     name: highlight(entry.name, words),
     meta: highlight(entry.meta, words),
     why: reasons.length
       ? html`${reasons.map((f, i) => html`${i ? ' · ' : ''}${f.label}: ${highlight(matchingItems(f.text, hidden), words)}`)}`
       : null,
-    score: name.startsWith(q) ? 3 : words.every((w) => name.includes(w)) ? 2 : 1,
+    score: name.startsWith(q) ? 3 : words.every((w) => name.includes(w)) || byOther ? 2 : 1,
     via: reasons.map((f) => f.label),
     hidden,
   };

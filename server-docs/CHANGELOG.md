@@ -4,6 +4,15 @@ Format: date — what — why — how to revert.
 
 ## 2026-11-30
 
+### Site search: another name ranks like the name; catalogue raisonné named "Wildenstein number"
+- **What:** `frontend/src/catalog.ts` `explain()` — a hit whose other name (names[] → "Other names") contains the
+  query scores 2 like a name that contains it (3 = name starts with it, 1 = elsewhere); test in `tests/site.spec.ts`.
+  Glossary "catalogue raisonné" got the names "Wildenstein number" and "Wildenstein Index Number" (cited, en.wikipedia
+  "Wildenstein Index Number") and the German "Werkverzeichnis" — the header search for "wildenstein" lists it third
+  (was tenth). Shared 1908 photo of Nathan and Georges Wildenstein captioned on both images.
+- **Why:** owner, 2026-11-30.
+- **Revert:** revert the frontend commit; remove the names in the CMS.
+
 ### Data: auto-created institutions — checked in batches of 10 (1–70 of 183)
 - **What:** (audit source `sql`) institutions created automatically by the imports, each checked against Wikipedia
   (fetch agent, verbatim quotes), Kotobank for Japanese temples without an article, Wikidata/GND where no article

@@ -253,6 +253,19 @@ test('header search finds fields and typos', async ({ page }) => {
   await expect(page).toHaveURL(/\/(artists|artworks)\//);
 });
 
+test('header search: an entry found by another of its names ranks with the names, not with the texts', async ({ page }) => {
+  // "Wildenstein number" is another name of the catalogue raisonné (owner 2026-11-30): it comes before the entries that
+  // only mention Wildenstein somewhere in a field
+  await page.goto('/?all');
+  await page.locator('.search-form input').fill('wildenstein');
+  const hits = page.locator('.search-results a');
+  await expect(hits.filter({ hasText: 'catalogue raisonné' })).toBeVisible();
+  const names = await hits.allTextContents();
+  const at = names.findIndex((t) => t.includes('catalogue raisonné'));
+  expect(at).toBeGreaterThanOrEqual(0);
+  expect(at).toBeLessThan(8);
+});
+
 test('back from an entry returns to the search it was opened from: search page, list, header', async ({ page }) => {
   await page.goto('/search');
   await page.fill('.search-page-form input', 'gauguin');
