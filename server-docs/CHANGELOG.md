@@ -13,7 +13,7 @@ Format: date — what — why — how to revert.
 - **Why:** owner, 2026-11-30.
 - **Revert:** revert the frontend commit; remove the names in the CMS.
 
-### Data: auto-created institutions — checked in batches of 10 (1–70 of 183)
+### Data: auto-created institutions — all 183 checked in batches of 10
 - **What:** (audit source `sql`) institutions created automatically by the imports, each checked against Wikipedia
   (fetch agent, verbatim quotes), Kotobank for Japanese temples without an article, Wikidata/GND where no article
   exists; cited description (`description_md` with a footnote), kind/place/founded/address filled and cited where
@@ -26,6 +26,19 @@ Format: date — what — why — how to revert.
   "Museum of the American Indian" → "…, Heye Foundation". New places Andernach, Bergheim, Wechselburg, Göttingen
   (Wikidata). Links: Pierre Loeb founded Galerie Pierre; succeeded_by SNK → DRVK → RBK → ICN. Each checked entry
   acknowledged in `quality_acks` ("checked: …").
+  Batches 8–19 (71–183): mostly Japanese temples and shrines (en.wikipedia; ja.wikipedia or Kotobank where there is no
+  English article), dealers, museums, ministries. Corrected, cited: Katakura Industries founded 23 March 1920 (1943 =
+  renaming), Ministry of the Army April 1872 – November 1945, Konjiki-in's place Hiraizumi (was "Japan"), Seiryō-ji
+  founded 1015, Musée des Beaux-Arts de Dijon 30 November 1787, Yonezawa Uesugi Museum 29 September 2001; the 1961
+  Murat sale moved from the Palais Galliera museum to "Vente Galliera". Merged: "Arthur J. Sulley and Co." → "Arthur J.
+  Sulley & Co.". Provenance: Dewa Shrine and Yudonosan Shrine added as co-owners of the Haguro pagoda (Agency for
+  Cultural Affairs: 月山神社 出羽神社 湯殿山神社); the Hell Scroll's 1950 purchase by the National Commission for the
+  Protection of Cultural Properties added before the Tokyo National Museum (ja.wikipedia 安住院). Links: Heim Gallery
+  part_of Galerie Heim, Tōdai-ji Museum part_of Tōdai-ji, American Art Galleries part_of the American Art Association,
+  RBK founded 1984 / ended 1997. Kingdom of Prussia and Ryukyu Kingdom kept as institutions (the state as an owner in
+  provenance), linked to the polity where one exists. Differing dates named in the texts (Imperial House 660 BCE as the
+  mythical date, Zenkō-ji 644, Sanbutsu-ji 706, Oka-dera 663, Stendahl 1911, Anderson 1887, MAM Paris 1935, SAAM 1829,
+  Kintetsu 1944, Meitetsu 1921 …).
 - **Why:** owner, 2026-11-30: check every auto-created entry and add what can be found, batches of 10.
 - **Revert:** History page per entry (audit_log); merges via the history of the kept entry.
 
