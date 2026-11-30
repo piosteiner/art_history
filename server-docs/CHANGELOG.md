@@ -2,6 +2,14 @@
 
 Format: date — what — why — how to revert.
 
+## 2026-11-30
+
+### Site changelog draft for 2026-11-29; documentation: JAANUS and Kotobank in "Recherche-Portale"
+- **What:** (audit source `sql`) unpublished changelog entry 2026-11-29 with 6 bullets (anonymous, artists' dates,
+  works without an artist, translations, folklore texts split, held sacred today) for the owner to check and publish;
+  two rows in the documentation's table "Ostasien" (JAANUS, Kotobank — both used on 2026-11-29).
+- **Why:** owner 2026-11-30 ("are we up to date there?"). **Revert:** delete the draft in CMS /changelog; the page's history.
+
 ## 2026-11-29
 
 ### Content: glossary translations, second pass — 401 names for 143 terms (en/de/fr/it/es), each cited
