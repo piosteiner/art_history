@@ -4,6 +4,34 @@ names:
   - lang: ja
     role: original
     text: "{志野焼|しのやき}"
+  - lang: de
+    role: translation
+    text: Shino-Keramik
+    sources:
+      - note: Shino-Keramik (jap. 志野焼, Shino-yaki)
+        source: wikipedia-de-shino-keramik
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: céramique Shino
+    sources:
+      - note: La céramique Shino (志野焼, Shino-yaki)
+        source: wikipedia-fr-ceramique-shino
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: ceramica Shino
+    sources:
+      - note: La ceramica Shino (志野焼?, Shino-yaki)
+        source: wikipedia-it-ceramica-shino
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: cerámica Shino
+    sources:
+      - note: La Cerámica Shino (志野焼, Shino-yaki?)
+        source: wikipedia-es-ceramica-shino
+        accessed: 2026-11-29
 category: material
 parent: stoneware
 definition: Mino stoneware of the Momoyama and early Edo periods covered with a thick, crackled white feldspathic glaze, often over designs in iron brown (E Shino); the most distinctive of the new tea ceramics.

@@ -1,4 +1,26 @@
 public_id: 116816
 name: photomontage
+names:
+  - lang: de
+    role: translation
+    text: Fotomontage
+    sources:
+      - note: Die Fotomontage ist eine spezielle fotografische Technik
+        source: wikipedia-de-fotomontage
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: fotomontaggio
+    sources:
+      - note: Il fotomontaggio è la tecnica
+        source: wikipedia-it-fotomontaggio
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: fotomontaje
+    sources:
+      - note: El fotomontaje (también llamado montaje fotográfico o simplemente montaje)
+        source: wikipedia-es-fotomontaje
+        accessed: 2026-11-29
 category: technique
 definition: A picture assembled from cut and combined photographs, often reproduced in print.

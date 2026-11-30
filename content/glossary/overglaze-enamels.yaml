@@ -4,6 +4,34 @@ names:
   - lang: ja
     role: original
     text: "{上絵|うわえ}"
+  - lang: en
+    role: translation
+    text: overglaze enamelling
+    sources:
+      - note: Overglaze decoration, overglaze enamelling, or on-glaze decoration, is a method of decorating pottery
+        source: wikipedia-en-overglaze-decoration
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Aufglasurfarben
+    sources:
+      - note: Aufglasurfarben oder Muffelfarben sind Farben zur Bemalung von Keramik
+        source: wikipedia-de-aufglasurfarben
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Muffelfarben
+    sources:
+      - note: Aufglasurfarben oder Muffelfarben sind Farben zur Bemalung von Keramik
+        source: wikipedia-de-aufglasurfarben
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: émail sur glaçure
+    sources:
+      - note: Le décor sur glaçure, également appelé émail sur glaçure ou encore décor sur couverte
+        source: wikipedia-fr-decor-sur-glacure
+        accessed: 2026-11-29
 category: technique
 definition: Lead-fluxed coloured enamels painted over the fired glaze and fixed in a second, lower firing; in Japan first mastered at Arita in the mid-seventeenth century.
 sources:

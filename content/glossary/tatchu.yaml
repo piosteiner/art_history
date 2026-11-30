@@ -4,6 +4,36 @@ names:
   - lang: ja
     role: original
     text: "{塔頭|たっちゅう}"
+  - lang: en
+    role: translation
+    text: subtemple
+    sources:
+      - note: vate subtem ples. or tatchi l. built to accommodate religious
+        source: history-of-japanese-art
+        locator: pp. 212–213
+        accessed: 2026-11-29
+  - lang: en
+    role: translation
+    text: subsidiary temple
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/t/tatchuu.htm
+        note: it developed into a subsidiary temple for retired priests
+        source: jaanus
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Untertempel
+    sources:
+      - note: Untertempeln (塔頭, tatchū)
+        source: wikipedia-de-kennin-ji
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Nebentempel
+    sources:
+      - note: die Nebentempel (Tatchū)
+        source: wikipedia-de-zuigan-ji
+        accessed: 2026-11-29
 category: architecture
 definition: A subtemple within a Zen temple precinct, founded for a retired abbot or a lay patron.
 sources:

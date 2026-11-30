@@ -1,6 +1,6 @@
 public_id: 124898
 title: Stele
-creator: anonymous
+attribution_label: Anonymous
 created: 28 June 810 – 900
 materials: [limestone]
 dimensions: [135, 46]
@@ -55,10 +55,6 @@ sources:
     - accessed: 2026-11-24
       property: P571
       wikidata: Q126911353
-  creator:
-    - accessed: 2026-11-24
-      property: P170
-      wikidata: Q126911353
   materials:
     - accessed: 2026-11-24
       property: P186
@@ -74,4 +70,8 @@ sources:
   inventory_number:
     - accessed: 2026-11-24
       property: P217
+      wikidata: Q126911353
+  attribution_label:
+    - accessed: 2026-11-24
+      property: P170
       wikidata: Q126911353

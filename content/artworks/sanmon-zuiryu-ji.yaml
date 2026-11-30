@@ -13,6 +13,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q107020332
+creator: yamagami-zenemon-zenjun
 created: 1820
 institution: zuiryu-ji-takaoka
 location: [137.0115, 36.73555]
@@ -43,6 +44,10 @@ provenance:
         source: wikipedia-ja-zuiryu-ji-takaoka
         accessed: 2026-11-24
 sources:
+  creator:
+    - note: 山上善右衛門善順を棟梁として文化11年（1814年）建設着手
+      source: wikipedia-ja-zuiryuji-takaoka
+      accessed: 2026-11-29
   location:
     - accessed: 2026-11-24
       property: P625

@@ -1,3 +1,25 @@
 public_id: 124833
 name: basalt
+names:
+  - lang: fr
+    role: translation
+    text: basalte
+    sources:
+      - note: Le basalte est une roche magmatique volcanique
+        source: wikipedia-fr-basalte
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: basalto
+    sources:
+      - note: Il basalto è una roccia effusiva di origine vulcanica
+        source: wikipedia-it-basalto
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: basalto
+    sources:
+      - note: El basalto es una roca ígnea extrusiva de color oscuro
+        source: wikipedia-es-basalto
+        accessed: 2026-11-29
 category: material

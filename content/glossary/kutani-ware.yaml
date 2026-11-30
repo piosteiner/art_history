@@ -4,6 +4,27 @@ names:
   - lang: ja
     role: original
     text: "{九谷焼|くたにやき}"
+  - lang: de
+    role: translation
+    text: Kutani-Keramik
+    sources:
+      - note: Kutani-Keramik (japanisch 九谷焼, Kutani-yaki)
+        source: wikipedia-de-kutani-keramik
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: céramique de Kutani
+    sources:
+      - note: La Céramique de Kutani (九谷焼, Kutani-yaki)
+        source: wikipedia-fr-ceramique-de-kutani
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: porcelana de Kutani
+    sources:
+      - note: La porcelana de Kutani (九谷焼
+        source: wikipedia-es-porcelana-de-kutani
+        accessed: 2026-11-29
 category: material
 parent: porcelain
 definition: Porcelain with bold overglaze enamels; Ko (Old) Kutani from the kilns opened in the late 1650s at Kutani in the Daishōji fief (Ishikawa) — many pieces once called Ko Kutani are now thought to be Arita wares.

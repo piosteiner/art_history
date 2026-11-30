@@ -4,6 +4,13 @@ names:
   - lang: ja
     role: original
     text: "{木心乾漆|もくしんかんしつ}"
+  - lang: en
+    role: translation
+    text: wood-core
+    sources:
+      - note: The Chinese craft distinguishes hollow-core and wood-core construction.
+        source: wikipedia-en-dry-lacquer
+        accessed: 2026-11-29
 category: technique
 parent: dry-lacquer
 definition: Dry lacquer over a roughly carved wooden core that stays inside the finished figure; simpler than the hollow technique, common from the late eighth century.

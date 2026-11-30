@@ -4,6 +4,20 @@ names:
   - lang: ja
     role: original
     text: "{三門|さんもん}"
+  - lang: de
+    role: translation
+    text: Haupttor
+    sources:
+      - note: Neben dem Haupttor (jap. 山門/三門, sanmon)
+        source: wikipedia-de-buddhistischer-tempel
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: porte de la montagne
+    sources:
+      - note: « porte de la montagne »
+        source: wikipedia-fr-sanmon
+        accessed: 2026-11-29
 category: architecture
 definition: "The “mountain gate” of a Zen temple: two storeys, three entrance doors below, an upper floor reached by covered stairs that holds images of Shaka and the sixteen rakan."
 sources:

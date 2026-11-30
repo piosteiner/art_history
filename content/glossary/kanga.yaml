@@ -4,6 +4,14 @@ names:
   - lang: ja
     role: original
     text: "{漢画|かんが}"
+  - lang: en
+    role: translation
+    text: Chinese painting
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/k/kanga.htm
+        note: Lit. Chinese painting.
+        source: jaanus
+        accessed: 2026-11-29
 category: art style
 definition: Chinese-style painting from the Muromachi period on — the later name for kara-e.
 sources:

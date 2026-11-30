@@ -4,6 +4,13 @@ names:
   - lang: ja
     role: original
     text: "{한복|한복}"
+  - lang: de
+    role: translation
+    text: koreanische Tracht
+    sources:
+      - note: Die traditionelle koreanische Tracht wird in Südkorea Hanbok
+        source: wikipedia-de-koreanische-tracht
+        accessed: 2026-11-29
 category: object type
 definition: "Traditional Korean dress: for women a full skirt (ch’ima) and short jacket (chŏgori), for men trousers and jacket."
 sources:

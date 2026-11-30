@@ -1,5 +1,34 @@
 public_id: 106303
 name: stone circle
+names:
+  - lang: de
+    role: translation
+    text: Steinkreis
+    sources:
+      - note: Ein Steinkreis (auch -ring oder -tanz)
+        source: wikipedia-de-steinkreis
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: cercle de pierres levées
+    sources:
+      - note: Un cercle de pierres levées est un ensemble de menhirs disposés en cercle.
+        source: wikipedia-fr-cercle-de-pierres-levees
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: cerchio di pietre
+    sources:
+      - note: Un cerchio di pietre è un antico monumento.
+        source: wikipedia-it-cerchio-di-pietre
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: crómlech
+    sources:
+      - note: Un crómlech,
+        source: wikipedia-es-cromlech
+        accessed: 2026-11-29
 category: architecture
 definition: Stones set in a ring on the ground, a place for rituals or burials.
 sources:

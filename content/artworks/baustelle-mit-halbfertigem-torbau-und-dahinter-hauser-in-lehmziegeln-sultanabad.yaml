@@ -1,6 +1,6 @@
 public_id: 124909
 title: Baustelle mit halbfertigem Torbau und dahinter Häuser in Lehmziegeln, Sultanabad (?)
-creator: anonymous
+attribution_label: Anonymous
 created: 1880/1896
 created_label: c. 19th century
 created_span: uncertain
@@ -77,10 +77,6 @@ sources:
     - accessed: 2026-11-24
       property: P571
       wikidata: Q128940441
-  creator:
-    - accessed: 2026-11-24
-      property: P170
-      wikidata: Q128940441
   materials:
     - accessed: 2026-11-24
       property: P186
@@ -96,4 +92,8 @@ sources:
   inventory_number:
     - accessed: 2026-11-24
       property: P217
+      wikidata: Q128940441
+  attribution_label:
+    - accessed: 2026-11-24
+      property: P170
       wikidata: Q128940441

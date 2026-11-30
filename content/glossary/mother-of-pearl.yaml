@@ -4,6 +4,34 @@ names:
   - lang: ja
     role: original
     text: "{螺鈿|らでん}"
+  - lang: de
+    role: translation
+    text: Perlmutt
+    sources:
+      - note: Perlmutt, auch Perlmutter
+        source: wikipedia-de-perlmutt
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: nacre
+    sources:
+      - note: La nacre est le revêtement intérieur
+        source: wikipedia-fr-nacre
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: madreperla
+    sources:
+      - note: La madreperla è un materiale di pregio
+        source: wikipedia-it-madreperla
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: nácar
+    sources:
+      - note: El nácar, también llamado madreperla
+        source: wikipedia-es-nacar
+        accessed: 2026-11-29
 category: material
 definition: The iridescent inner layer of shells, cut into pieces and inlaid in lacquer or wood.
 sources:

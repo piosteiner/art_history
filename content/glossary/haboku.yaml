@@ -4,6 +4,14 @@ names:
   - lang: ja
     role: original
     text: "{破墨|はぼく}"
+  - lang: en
+    role: translation
+    text: broken ink
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/h/haboku.htm
+        note: The characters for haboku literally mean "broken ink"
+        source: jaanus
+        accessed: 2026-11-29
 category: technique
 parent: suibokuga
 definition: "“Broken ink”: a very free and rapid ink painting in which the ink seems to have been splashed onto the paper."

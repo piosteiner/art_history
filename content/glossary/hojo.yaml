@@ -4,6 +4,21 @@ names:
   - lang: ja
     role: original
     text: "{方丈|ほうじょう}"
+  - lang: en
+    role: translation
+    text: abbot's residence
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/h/houjou.htm
+        note: The name given to the type of residence that had evolved by the end of the 14c for the abbot
+        source: jaanus
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Abtresidenz
+    sources:
+      - note: der Hōjō (3) – die Abtresidenz
+        source: wikipedia-de-daishin-in
+        accessed: 2026-11-29
 category: architecture
 definition: The abbot’s residence and chief reception building of a Zen temple.
 sources:

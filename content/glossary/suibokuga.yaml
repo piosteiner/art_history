@@ -4,6 +4,49 @@ names:
   - lang: ja
     role: original
     text: "{水墨画|すいぼくが}"
+  - lang: en
+    role: translation
+    text: ink wash painting
+    sources:
+      - note: "Ink wash painting (simplified Chinese: 水墨画; traditional Chinese: 水墨畫; pinyin: shuǐmòhuà)"
+        source: wikipedia-en-ink-wash-painting
+        accessed: 2026-11-29
+  - lang: en
+    role: translation
+    text: water-ink painting
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/s/suibokuga.htm
+        note: Lit. water-ink painting.
+        source: jaanus
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Tuschmalerei
+    sources:
+      - note: Tuschmalerei (水墨画 suibokuga)
+        source: wikipedia-de-shubun
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: sumi-e
+    sources:
+      - note: Le sumi-e (墨絵, signifiant « peinture à l’encre »)
+        source: wikipedia-fr-sumi-e
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: pittura a inchiostro e acqua
+    sources:
+      - note: "Con pittura a inchiostro e acqua (cinese: 水墨畫T"
+        source: wikipedia-it-pittura-a-inchiostro-e-acqua
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: sumi-e
+    sources:
+      - note: Sumi-e (墨絵; también "水墨画;", Sumi-e?) es una técnica de dibujo monocromático en tinta negra
+        source: wikipedia-es-sumi-e
+        accessed: 2026-11-29
 category: technique
 definition: Painting in black ink (sumi) alone, made from the soot of burning pine and resin, rubbed with water on an inkstone; the painting of the Zen monks.
 sources:

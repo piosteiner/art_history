@@ -2,6 +2,7 @@ public_id: 123939
 name: Jacques de Baerze
 given_name: Jacques
 family_name: de Baerze
+active: 1384/1399
 wikidata_id: Q1864311
 relationships:
   - type: nationality
@@ -20,3 +21,8 @@ identifiers:
   rkd: "134537"
   ulan: "500030095"
   viaf: "95867375"
+sources:
+  active:
+    - note: Jacques de Baerze (active before 1384, died after 1399) was a Flemish sculptor in wood
+      source: wikipedia-en-jacques-de-baerze
+      accessed: 2026-11-29

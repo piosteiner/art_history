@@ -1,3 +1,32 @@
 public_id: 124329
 name: amber
+names:
+  - lang: de
+    role: translation
+    text: Bernstein
+    sources:
+      - note: Bernstein bezeichnet einen seit Jahrtausenden bekannten
+        source: wikipedia-de-bernstein
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: ambre
+    sources:
+      - note: L’ambre est une résine fossile
+        source: wikipedia-fr-ambre
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: ambra
+    sources:
+      - note: Ambra, in senso lato, è il nome
+        source: wikipedia-it-ambra-resina
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: ámbar
+    sources:
+      - note: El ámbar, árabe o succino
+        source: wikipedia-es-ambar
+        accessed: 2026-11-29
 category: material

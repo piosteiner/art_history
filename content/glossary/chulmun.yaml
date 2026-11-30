@@ -4,6 +4,42 @@ names:
   - lang: ja
     role: original
     text: "{즐문토기|즐문토기}"
+  - lang: en
+    role: translation
+    text: comb-patterned pottery
+    sources:
+      - note: Pottery vessels with combed patterns (chulmun)
+        source: portal-2000
+        locator: pp. 33–34
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Kammkeramik
+    sources:
+      - note: Der Name Chŭlmun bedeutet „Kammkeramik“
+        source: wikipedia-de-geschichte-koreas
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: poterie au peigne
+    sources:
+      - note: "Chŭlmun d'après la romanisation McCune-Reischauer : « poterie au peigne »"
+        source: wikipedia-fr-periode-de-la-ceramique-jeulmun
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: ceramica a pettine
+    sources:
+      - note: ChŭlmunMR; ceramica a pettine
+        source: wikipedia-it-periodo-della-ceramica-jeulmun
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: cerámica al peine
+    sources:
+      - note: «cerámica al peine»
+        source: wikipedia-es-periodo-de-la-ceramica-chulmun
+        accessed: 2026-11-29
 category: technique
 definition: "Comb-pattern pottery of the Korean Neolithic, from about 5000 BCE: pointed-based pots incised with herringbone and other comb patterns."
 sources:

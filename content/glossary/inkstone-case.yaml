@@ -4,6 +4,13 @@ names:
   - lang: ja
     role: original
     text: "{硯箱|すずりばこ}"
+  - lang: en
+    role: translation
+    text: inkstone box
+    sources:
+      - note: Suzuri-bako (硯箱; "inkstone box") are a type of Japanese writing box.
+        source: wikipedia-en-suzuri-bako
+        accessed: 2026-11-29
 category: object type
 definition: "Suzuribako: a lacquered box for the writer’s tools — inkstone, water dropper, ink stick and brushes."
 sources:

@@ -13,6 +13,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q137053357
+attribution_label: Anonymous, Tibetan
 created: 18th century
 created_span: uncertain
 materials: [bronze, gilding]
@@ -85,3 +86,7 @@ sources:
     - accessed: 2026-11-24
       property: P217
       wikidata: Q137053357
+  attribution_label:
+    - note: '"Urheber*in unbekannt" — "Herstellungsort: Asien, Tibet" — "Datierung: 1700–1799"'
+      source: rietberg-rti-1
+      accessed: 2026-11-29

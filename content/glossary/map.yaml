@@ -1,4 +1,33 @@
 public_id: 108605
 name: map
+names:
+  - lang: de
+    role: translation
+    text: Karte
+    sources:
+      - note: Eine Karte (aus carte „steifes Blatt Papier“
+        source: wikipedia-de-karte-kartografie
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: carte géographique
+    sources:
+      - note: Une carte géographique est une représentation
+        source: wikipedia-fr-carte-geographique
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: mappa
+    sources:
+      - note: Una mappa è una rappresentazione
+        source: wikipedia-it-mappa
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: mapa
+    sources:
+      - note: Un mapa es una representación gráfica
+        source: wikipedia-es-mapa
+        accessed: 2026-11-29
 category: object type
 definition: A drawing of a region of the earth.

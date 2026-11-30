@@ -1,12 +1,13 @@
 public_id: 124903
 title: Unsere "Källah" = Schloss in Sultanabad 1892
-created: 1892/1896
-created_label: c. 19th century
+creator: antoin-sevruguin
+created: 1892
 created_span: uncertain
 materials: [paper, albumen print]
 dimensions: [17, 22.5]
 institution: museum-rietberg
 inventory_number: 2023.10.33
+web_url: https://rietberg.ch/sammlungen/2023-10-33
 wikidata_id: Q128940823
 metadata:
   sources: [Wikidata Q128940823 (retrieved 2026-11-24)]
@@ -86,6 +87,13 @@ sources:
     - accessed: 2026-11-24
       property: P571
       wikidata: Q128940823
+    - note: '"Urheber*in: Antoin Sevruguin (1851–1933)" — "Datierung: um 1880–1896, datiert 1892"'
+      source: rietberg-2023-10-33
+      accessed: 2026-11-29
+  creator:
+    - note: '"Urheber*in: Antoin Sevruguin (1851–1933)" — "Datierung: um 1880–1896, datiert 1892"'
+      source: rietberg-2023-10-33
+      accessed: 2026-11-29
   materials:
     - accessed: 2026-11-24
       property: P186

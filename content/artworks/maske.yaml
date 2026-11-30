@@ -1,6 +1,6 @@
 public_id: 124842
 title: Maske
-creator: anonymous
+attribution_label: Anonymous
 created: 100/600
 materials: [stone]
 dimensions: [14, 15]
@@ -83,10 +83,6 @@ sources:
     - accessed: 2026-11-24
       property: P571
       wikidata: Q126911290
-  creator:
-    - accessed: 2026-11-24
-      property: P170
-      wikidata: Q126911290
   materials:
     - accessed: 2026-11-24
       property: P186
@@ -102,4 +98,8 @@ sources:
   inventory_number:
     - accessed: 2026-11-24
       property: P217
+      wikidata: Q126911290
+  attribution_label:
+    - accessed: 2026-11-24
+      property: P170
       wikidata: Q126911290

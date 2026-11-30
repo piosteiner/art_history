@@ -4,6 +4,13 @@ names:
   - lang: ja
     role: original
     text: "{詩画軸|しがじく}"
+  - lang: en
+    role: translation
+    text: poem-and-painting scroll
+    sources:
+      - note: 'Shigajiku (Japanese: 詩画軸, "poem-and-painting scrolls")'
+        source: wikipedia-en-shigajiku
+        accessed: 2026-11-29
 category: format
 definition: "A hanging scroll joining poetry and painting: a monochrome imaginary landscape with poems, often composed and copied by several priests."
 sources:

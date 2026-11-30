@@ -1,11 +1,12 @@
 public_id: 122798
 name: Master of the Münster Death of Saint Nicholas
-death: 1490
+active: c. 1460–c. 1490
 wikidata_id: Q21403093
 metadata:
   sources: [Wikidata Q21403093 (retrieved 2026-11-23)]
 sources:
-  death:
-    - accessed: 2026-11-23
-      property: P570
-      wikidata: Q21403093
+  active:
+    - url: https://github.com/NationalGalleryOfArt/opendata/blob/main/data/constituents.csv
+      note: Master of the Death of Saint Nicholas of Münster … "German, active c. 1460 - 1490"
+      source: nga-opendata-constituents
+      accessed: 2026-11-29

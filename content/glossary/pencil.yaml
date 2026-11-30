@@ -1,5 +1,34 @@
 public_id: 101412
 name: pencil
+names:
+  - lang: de
+    role: translation
+    text: Bleistift
+    sources:
+      - note: Ein Bleistift ist ein Schreibgerät
+        source: wikipedia-de-bleistift
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: crayon
+    sources:
+      - note: Un crayon est un outil pour dessiner et écrire.
+        source: wikipedia-fr-crayon
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: matita
+    sources:
+      - note: La matita (o lapis)
+        source: wikipedia-it-matita
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: lápiz
+    sources:
+      - note: El lápiz​ es un utensilio
+        source: wikipedia-es-lapiz
+        accessed: 2026-11-29
 category: material
 definition: A drawing and writing implement whose solid core — usually graphite mixed with clay — is held in a casing, most often of wood.
 description_md: |-

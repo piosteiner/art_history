@@ -4,6 +4,21 @@ names:
   - lang: ja
     role: original
     text: "{탱화|탱화}"
+  - lang: en
+    role: translation
+    text: hanging painting
+    sources:
+      - note: "T'aenghwa (Hangul: 탱화, translation: \"hanging-painting\""
+        source: wikipedia-en-taenghwa
+        accessed: 2026-11-29
+  - lang: en
+    role: translation
+    text: banner
+    sources:
+      - note: Buddhist paintings of the Choson dynasty largely took the form of banners or taenghwa.
+        source: portal-2000
+        locator: pp. 123–124
+        accessed: 2026-11-29
 category: format
 definition: A Buddhist banner painting of the Chosŏn period, on hemp, cotton or silk, hung in a temple hall or, very large, outdoors at festivals.
 sources:

@@ -33,6 +33,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q25221697
+attribution_label: after Phidias (Roman copy of the Athena Parthenos)
 materials: [marble, Pentelic marble]
 dimensions: [105]
 institution: national-archaeological-museum-of-athens
@@ -89,3 +90,7 @@ sources:
     - accessed: 2026-11-24
       property: P195
       wikidata: Q25221697
+  attribution_label:
+    - note: '"a Roman-era statue of Athena Parthenos … generally considered to be the most faithful reproduction of the chryselephantine statue made by Phidias and his assistants"'
+      source: wikipedia-en-varvakeion-athena
+      accessed: 2026-11-29

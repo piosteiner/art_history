@@ -1,4 +1,33 @@
 public_id: 108201
 name: steel
+names:
+  - lang: de
+    role: translation
+    text: Stahl
+    sources:
+      - note: Stahl ist ein Werkstoff
+        source: wikipedia-de-stahl
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: acier
+    sources:
+      - note: Un acier est un alliage métallique
+        source: wikipedia-fr-acier
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: acciaio
+    sources:
+      - note: L'acciaio è una lega ferrosa
+        source: wikipedia-it-acciaio
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: acero
+    sources:
+      - note: El acero es una aleación
+        source: wikipedia-es-acero
+        accessed: 2026-11-29
 category: material
 definition: An alloy of iron and carbon, strong in tension.

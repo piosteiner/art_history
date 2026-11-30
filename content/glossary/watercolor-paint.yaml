@@ -1,5 +1,41 @@
 public_id: 101398
 name: watercolor paint
+names:
+  - lang: en
+    role: translation
+    text: watercolour
+    sources:
+      - note: Watercolor (American English) or watercolour (Commonwealth English
+        source: wikipedia-en-watercolor-painting
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Aquarellfarben
+    sources:
+      - note: Die Aquarellfarben bestehen aus sehr feinen Pigmenten
+        source: wikipedia-de-aquarell
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: aquarelle
+    sources:
+      - note: Le même mot s'emploie pour la matière et pour l'ouvrage peint.
+        source: wikipedia-fr-aquarelle
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: acquerello
+    sources:
+      - note: L'acquerello o acquarello è una tecnica pittorica
+        source: wikipedia-it-acquerello
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: acuarela
+    sources:
+      - note: También es el nombre de la técnica empleada en este tipo de pintura y de los colores
+        source: wikipedia-es-acuarela
+        accessed: 2026-11-29
 category: material
 parent: paint
 definition: Paint of pigment suspended in water with a water-soluble binder, traditionally gum arabic; laid on thinly and transparently, usually on paper.

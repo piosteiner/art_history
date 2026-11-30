@@ -1,3 +1,32 @@
 public_id: 124847
 name: slip
+names:
+  - lang: de
+    role: translation
+    text: Engobe
+    sources:
+      - note: Die Engobe [ɑ̃ˈɡoːbə] (auch als Begussmasse oder Angussmasse bezeichnet)
+        source: wikipedia-de-engobe
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Schlicker
+    sources:
+      - note: Mit Schlicker wird das flüssige, breiige bis zähflüssige Wasser-Mineralgemisch
+        source: wikipedia-de-schlicker
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: barbotine
+    sources:
+      - note: la barbotine est de la pâte d'argile délayée dans de l'eau
+        source: wikipedia-fr-barbotine-argile
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: barbottina
+    sources:
+      - note: la barbottina è un legante liquido
+        source: wikipedia-it-barbottina
+        accessed: 2026-11-29
 category: material

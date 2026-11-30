@@ -1,5 +1,20 @@
 public_id: 102164
 name: clear glass
+names:
+  - lang: de
+    role: translation
+    text: Klarglas
+    sources:
+      - note: "label (de): Klarglas"
+        accessed: 2026-11-29
+        wikidata: Q28869937
+  - lang: fr
+    role: translation
+    text: verre transparent
+    sources:
+      - note: "label (fr): verre transparent"
+        accessed: 2026-11-29
+        wikidata: Q28869937
 category: material
 parent: glass
 definition: Colourless, transparent glass — in stained-glass windows the base that is coloured with metal oxides or flashed with a coloured layer, and used plain for light.

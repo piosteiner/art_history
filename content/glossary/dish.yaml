@@ -1,5 +1,13 @@
 public_id: 107651
 name: dish
+names:
+  - lang: de
+    role: translation
+    text: Schale
+    sources:
+      - note: Eine Schale ist ein offenes Gefäß für verschiedene Zwecke und relativ zum Umfang meist flacher als eine Schüssel und tiefer als ein Teller.
+        source: wikipedia-de-schale-gefa
+        accessed: 2026-11-29
 category: object type
 parent: vessel
 definition: A shallow vessel for serving food.

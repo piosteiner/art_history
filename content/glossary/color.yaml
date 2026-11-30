@@ -1,3 +1,32 @@
 public_id: 124168
 name: color
+names:
+  - lang: en
+    role: translation
+    text: colour
+    sources:
+      - note: Color (or colour in Commonwealth English)
+        source: wikipedia-en-color
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Farbe
+    sources:
+      - note: Farbe (über mittelhochdeutsch varwe
+        source: wikipedia-de-farbe
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: couleur
+    sources:
+      - note: La couleur est une perception humaine visuelle
+        source: wikipedia-fr-couleur
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: colore
+    sources:
+      - note: Il colore è la percezione visiva
+        source: wikipedia-it-colore
+        accessed: 2026-11-29
 category: material

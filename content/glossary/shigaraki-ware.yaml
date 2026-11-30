@@ -4,6 +4,27 @@ names:
   - lang: ja
     role: original
     text: "{信楽焼|しがらきやき}"
+  - lang: de
+    role: translation
+    text: Shigaraki-Keramik
+    sources:
+      - note: Shigaraki-Keramik (japanisch 信楽焼, Shigaraki-yaki)
+        source: wikipedia-de-shigaraki-keramik
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: céramique de Shigaraki
+    sources:
+      - note: La Céramique de Shigaraki (信楽焼, Shigaraki yaki)
+        source: wikipedia-fr-ceramique-de-shigaraki
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: cerámica Shigaraki
+    sources:
+      - note: Cerámica Shigaraki es la cerámica y gres
+        source: wikipedia-es-shigaraki-yaki
+        accessed: 2026-11-29
 category: material
 parent: stoneware
 definition: "Stoneware from Shigaraki (Shiga prefecture), one of the six old kilns: coil-built, of a clay rich in iron that fires brick-coloured, with a natural ash glaze."

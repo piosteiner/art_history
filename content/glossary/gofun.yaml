@@ -4,6 +4,13 @@ names:
   - lang: ja
     role: original
     text: "{胡粉|ごふん}"
+  - lang: de
+    role: translation
+    text: Muschelweiß
+    sources:
+      - note: das Pigment Muschelweiß (Gofun Shirayuki)
+        source: wikipedia-de-weipigmente
+        accessed: 2026-11-29
 category: material
 definition: A white pigment of ground shells, used as a ground and for white in painting and on sculpture.
 sources:

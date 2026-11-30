@@ -1,4 +1,33 @@
 public_id: 106640
 name: box
+names:
+  - lang: de
+    role: translation
+    text: Kasten
+    sources:
+      - note: Als Kasten bezeichnet man in Deutschland im Allgemeinen einen stabilen, zumeist rechteckigen Behälter mit oder ohne Deckel
+        source: wikipedia-de-kasten-behalter
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: boîte
+    sources:
+      - note: Une boîte (ou boite selon les rectifications orthographiques
+        source: wikipedia-fr-boite-objet
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: scatola
+    sources:
+      - note: La scatola è un contenitore
+        source: wikipedia-it-scatola
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: caja
+    sources:
+      - note: Una caja es un objeto
+        source: wikipedia-es-caja
+        accessed: 2026-11-29
 category: object type
 definition: A container with a lid.

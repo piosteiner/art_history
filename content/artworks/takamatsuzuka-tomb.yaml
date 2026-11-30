@@ -33,6 +33,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q1039675
+attribution_label: Anonymous, Japanese
 created: 694/710
 materials: [tuff]
 institution: government-of-japan
@@ -128,3 +129,7 @@ sources:
     - accessed: 2026-11-24
       property: P186
       wikidata: Q1039675
+  attribution_label:
+    - note: No painter or builder named.
+      source: wikipedia-en-takamatsuzuka-tomb
+      accessed: 2026-11-29

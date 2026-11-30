@@ -13,6 +13,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q3342145
+attribution_label: Anonymous, Japanese
 institution: nishina-shinmei-shrine
 location: [137.87903, 36.44994]
 wikidata_id: Q3342145
@@ -47,3 +48,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q3342145
+  attribution_label:
+    - note: Built by the hereditary shrine carpenters "宮大工金原" (Ichishi 1937, quoted); no carpenter named — see the open case.
+      source: wikipedia-ja-nishina-shinmei-gu
+      accessed: 2026-11-29

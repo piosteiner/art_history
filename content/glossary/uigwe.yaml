@@ -4,6 +4,13 @@ names:
   - lang: ja
     role: original
     text: "{의궤|의궤}"
+  - lang: es
+    role: translation
+    text: Protocolo Real de la Dinastía Joseon
+    sources:
+      - note: Protocolo Real de la Dinastía Joseon o Joseon Wangjo Uigwe
+        source: wikipedia-es-protocolo-real-de-joseon
+        accessed: 2026-11-29
 category: format
 definition: Royal records of rituals and ceremonies of the Chosŏn court, often with painted illustrations (ŭigwe-do), kept in the Kyujanggak and other archives.
 sources:

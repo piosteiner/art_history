@@ -4,6 +4,20 @@ names:
   - lang: ja
     role: original
     text: "{鍋島焼|なべしまやき}"
+  - lang: de
+    role: translation
+    text: Nabeshima-Porzellan
+    sources:
+      - note: Nabeshima-Porzellan (japanisch 鍋島焼, Nabeshima-yaki)
+        source: wikipedia-de-nabeshima-porzellan
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: porcelaine de Nabeshima
+    sources:
+      - note: La porcelaine de Nabeshima (鍋島焼, Nabeshima-yaki)
+        source: wikipedia-fr-porcelaine-de-nabeshima
+        accessed: 2026-11-29
 category: material
 parent: porcelain
 definition: "Porcelain made at Arita from 1625 for the Nabeshima daimyo, as gifts to the shogun and for their own use: shallow dishes on a high foot, moulded, outlined in underglaze blue and filled with overglaze enamels."

@@ -1,6 +1,6 @@
 public_id: 124843
 title: Gefäss in Gestalt eines Kopfes
-creator: anonymous
+attribution_label: Anonymous
 materials: [ceramic]
 dimensions: [19.5, 15.6]
 institution: museum-rietberg
@@ -78,10 +78,6 @@ provenance:
         source: rietberg-rma-36
         accessed: 2026-11-24
 sources:
-  creator:
-    - accessed: 2026-11-24
-      property: P170
-      wikidata: Q126911291
   materials:
     - accessed: 2026-11-24
       property: P186
@@ -97,4 +93,8 @@ sources:
   inventory_number:
     - accessed: 2026-11-24
       property: P217
+      wikidata: Q126911291
+  attribution_label:
+    - accessed: 2026-11-24
+      property: P170
       wikidata: Q126911291

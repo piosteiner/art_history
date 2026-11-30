@@ -7,6 +7,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q107020341
+creator: kora-soga
 created: 1705/1707
 institution: zenko-ji
 location: [138.1876, 36.66155]
@@ -16,6 +17,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/nagano
+  - type: co_creator
+    to: artist/kimura-manbei
+    label: master carpenter (棟梁), Sōga's pupil
+    sources:
+      - note: 設計は幕府の棟梁甲良宗賀であり、棟梁は弟子木村万兵衛であった
+        source: kunishitei-102-907
+        accessed: 2026-11-29
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Main_Hall_of_Zenk%C5%8D-ji_1.jpg/1280px-Main_Hall_of_Zenk%C5%8D-ji_1.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Main_Hall_of_Zenk%C5%8D-ji_1.jpg
@@ -37,6 +45,10 @@ provenance:
         source: jawiki-zenko-ji
         accessed: 2026-11-24
 sources:
+  creator:
+    - note: 設計は幕府の棟梁甲良宗賀であり、棟梁は弟子木村万兵衛であった
+      source: kunishitei-102-907
+      accessed: 2026-11-29
   location:
     - accessed: 2026-11-24
       property: P625

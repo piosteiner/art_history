@@ -1,4 +1,33 @@
 public_id: 108586
 name: armour
+names:
+  - lang: de
+    role: translation
+    text: Rüstung
+    sources:
+      - note: Als Rüstung bezeichnet man eine historische Schutzbekleidung
+        source: wikipedia-de-rustung-schutzkleidung
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: armure
+    sources:
+      - note: Une armure est un équipement
+        source: wikipedia-fr-armure-equipement
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: armatura
+    sources:
+      - note: Un'armatura (s.f., dal latino armatura
+        source: wikipedia-it-armatura
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: armadura
+    sources:
+      - note: La armadura es una vestidura
+        source: wikipedia-es-armadura-combate
+        accessed: 2026-11-29
 category: object type
 definition: Protective covering for a warrior or his horse.

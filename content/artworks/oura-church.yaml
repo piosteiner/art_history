@@ -59,6 +59,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q430626
+creator: louis-theodore-furet
 created: 1864
 institution: roman-catholic-archdiocese-of-nagasaki
 location: [129.87028, 32.73417]
@@ -69,6 +70,20 @@ relationships:
   - type: created_in
     to: place/nagasaki
     period: 1863
+  - type: co_creator
+    to: artist/bernard-petitjean
+    label: co-designer, ran the building works
+    sources:
+      - note: フュレー（Furet）によって文久二年（一八六二）に創始され … 創建の時から始終工事に奔走したのは仏人プディジャン（Petitjean）
+        source: kunishitei-102-3522
+        accessed: 2026-11-29
+  - type: co_creator
+    to: artist/koyama-hidenoshin
+    label: master carpenter (大工棟梁)
+    sources:
+      - note: master carpenter (大工棟梁)
+        source: wikipedia-ja-oura-tenshudo
+        accessed: 2026-11-29
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Oura_Cathedral_20180623.jpg/1280px-Oura_Cathedral_20180623.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Oura_Cathedral_20180623.jpg
@@ -107,6 +122,10 @@ sources:
   created:
     - note: "Register: 年代/西暦 1864"
       source: kunishitei-102-3522
+  creator:
+    - note: フュレー（Furet）によって文久二年（一八六二）に創始され … 創建の時から始終工事に奔走したのは仏人プディジャン（Petitjean）
+      source: kunishitei-102-3522
+      accessed: 2026-11-29
   location:
     - accessed: 2026-11-24
       property: P625

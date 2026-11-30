@@ -4,6 +4,14 @@ names:
   - lang: ja
     role: original
     text: "{古墳|こふん}"
+  - lang: en
+    role: translation
+    text: burial mound
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/k/kofun.htm
+        note: Burial mound. Also called takatsuka
+        source: jaanus
+        accessed: 2026-11-29
 category: architecture
 definition: An earth burial mound of the 3rd to 7th century in Japan, the largest keyhole-shaped and surrounded by moats; the burial chamber inside, haniwa on the slopes.
 sources:

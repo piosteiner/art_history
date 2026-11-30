@@ -1,3 +1,25 @@
 public_id: 130192
 name: puddled iron
+names:
+  - lang: en
+    role: translation
+    text: wrought iron
+    sources:
+      - note: Puddling is the process of converting pig iron to bar (wrought) iron
+        source: wikipedia-en-puddling-metallurgy
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: fer puddlé
+    sources:
+      - note: pour obtenir du fer puddlé
+        source: wikipedia-fr-puddlage
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Puddeleisen
+    sources:
+      - note: in Schmiedeeisen (dann auch Puddeleisen genannt)
+        source: wikipedia-de-puddelverfahren
+        accessed: 2026-11-29
 category: material

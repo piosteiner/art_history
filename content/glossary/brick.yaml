@@ -1,4 +1,40 @@
 public_id: 108588
 name: brick
+names:
+  - lang: de
+    role: translation
+    text: Ziegel
+    sources:
+      - note: Der Mauerziegel, in der Fachsprache kurz Ziegel
+        source: wikipedia-de-mauerziegel
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Backstein
+    sources:
+      - note: sinnverwandt Backstein und Ziegelstein genannt
+        source: wikipedia-de-mauerziegel
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: brique
+    sources:
+      - note: Une brique est un élément de construction
+        source: wikipedia-fr-brique-materiau
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: mattone
+    sources:
+      - note: Il mattone è un prodotto
+        source: wikipedia-it-mattone
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: ladrillo
+    sources:
+      - note: Un ladrillo es un material de construcción
+        source: wikipedia-es-ladrillo
+        accessed: 2026-11-29
 category: material
 definition: Fired clay blocks for building.

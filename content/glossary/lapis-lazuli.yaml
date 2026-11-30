@@ -1,5 +1,27 @@
 public_id: 117125
 name: lapis lazuli
+names:
+  - lang: de
+    role: translation
+    text: Lapislazuli
+    sources:
+      - note: Lapislazuli, auch Lapis Lazuli (lateinisch Lapis lazuli) und Lasurstein genannt
+        source: wikipedia-de-lapislazuli
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: lapislazzuli
+    sources:
+      - note: Il lapislazzuli (meno comune lapislazuli
+        source: wikipedia-it-lapislazzuli
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: lapislázuli
+    sources:
+      - note: El lapislázuli (del latín lapis
+        source: wikipedia-es-lapislazuli
+        accessed: 2026-11-29
 category: material
 parent: semiprecious-stone
 definition: A deep-blue rock, chiefly of the mineral lazurite, mined in Badakhshan (Afghanistan) since antiquity; ground and purified, it gives the pigment ultramarine.

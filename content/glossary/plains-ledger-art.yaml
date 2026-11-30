@@ -1,6 +1,15 @@
 public_id: 132527
 name: Plains ledger art
-names: [ledger art, Fort Marion]
+names:
+  - ledger art
+  - Fort Marion
+  - lang: en
+    role: translation
+    text: ledger art
+    sources:
+      - note: Ledger art is narrative drawing or painting on paper or cloth, predominantly practiced by Plains Indians
+        source: wikipedia-en-ledger-art
+        accessed: 2026-11-29
 category: art style
 definition: Drawings by Plains artists of the late nineteenth century on the pages of accounting ledger books, after the destruction of the buffalo ended painting on hides.
 description_md: |-

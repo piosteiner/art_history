@@ -4,6 +4,21 @@ names:
   - lang: ja
     role: original
     text: "{天守|てんしゅ}"
+  - lang: en
+    role: translation
+    text: keep
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/t/tenshu.htm
+        note: Corresponds to the keep or donjon of a western European castle.
+        source: jaanus
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: donjon
+    sources:
+      - note: est la tour centrale ou le donjon principal d'un château japonais
+        source: wikipedia-fr-tenshu
+        accessed: 2026-11-29
 category: architecture
 definition: "The keep of a Japanese castle: a tower of several storeys on a tall stone base, residence and refuge of last resort."
 sources:

@@ -29,6 +29,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q847290
+attribution_label: Anonymous, Japanese
 created: 1673
 location: [134.21948, 34.79795]
 wikidata_id: Q847290
@@ -95,3 +96,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q847290
+  attribution_label:
+    - note: 'No carpenter named: "池田光政は津田永忠に閑谷学校の建設を命じた" — Tsuda Nagatada, a domain official, directed the building.'
+      source: wikipedia-ja-shizutani-gakko
+      accessed: 2026-11-29

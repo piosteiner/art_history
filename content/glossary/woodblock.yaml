@@ -1,5 +1,20 @@
 public_id: 108623
 name: woodblock
+names:
+  - lang: de
+    role: translation
+    text: Druckstock
+    sources:
+      - note: Der Druckstock wird manuell von Formschneidern in Holz
+        source: wikipedia-de-druckstock
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Druckplatte
+    sources:
+      - note: "|Hangi |{{lang|ja|版木}} |Druckplatte"
+        source: wikipedia-de-liste-von-fachbegriffen-des-japanischen-holzschnitts
+        accessed: 2026-11-29
 category: object type
 definition: A block of wood carved in relief for printing text or images.
 description_md: |-

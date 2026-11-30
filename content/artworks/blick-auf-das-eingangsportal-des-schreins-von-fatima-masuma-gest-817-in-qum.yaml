@@ -1,12 +1,13 @@
 public_id: 124908
 title: Blick auf das Eingangsportal des Schreins von Fatima Masuma (gest. 817) in Qum
-created: 1880/1896
-created_label: c. 19th century
+creator: antoin-sevruguin
+created: c. 1880–1896
 created_span: uncertain
 materials: [paper, albumen print]
 dimensions: [17.6, 27.4]
 institution: museum-rietberg
 inventory_number: 2023.10.47
+web_url: https://rietberg.ch/sammlungen/2023-10-47
 wikidata_id: Q128940869
 metadata:
   sources: [Wikidata Q128940869 (retrieved 2026-11-24)]
@@ -86,6 +87,13 @@ sources:
     - accessed: 2026-11-24
       property: P571
       wikidata: Q128940869
+    - note: '"Urheber*in: Antoin Sevruguin (1851–1933)" — "Datierung: um 1880–1896"'
+      source: rietberg-2023-10-47
+      accessed: 2026-11-29
+  creator:
+    - note: '"Urheber*in: Antoin Sevruguin (1851–1933)" — "Datierung: um 1880–1896"'
+      source: rietberg-2023-10-47
+      accessed: 2026-11-29
   materials:
     - accessed: 2026-11-24
       property: P186

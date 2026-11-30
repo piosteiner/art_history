@@ -4,6 +4,14 @@ names:
   - lang: ja
     role: original
     text: "{根来|ねごろ}"
+  - lang: en
+    role: translation
+    text: negoro ware
+    sources:
+      - note: lacquer to this day, and are known as negoro wares.
+        source: history-of-japanese-art
+        locator: pp. 106–107
+        accessed: 2026-11-29
 category: technique
 parent: lacquer
 definition: Lacquer ware finished in red over black, so that the black shows through where the red wears off with use; red and black were the standard colours of Japanese lacquer.

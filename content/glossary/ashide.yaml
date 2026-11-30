@@ -4,6 +4,22 @@ names:
   - lang: ja
     role: original
     text: "{葦手|あしで}"
+  - lang: en
+    role: translation
+    text: reed writing
+    sources:
+      - note: is called ashide, or reed writ ing
+        source: history-of-japanese-art
+        locator: pp. 160–161
+        accessed: 2026-11-29
+  - lang: en
+    role: translation
+    text: reed-hand script
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/a/ashide.htm
+        note: Lit. reed-hand script.
+        source: jaanus
+        accessed: 2026-11-29
 category: technique
 definition: "“Reed writing”: characters hidden in the reeds, rocks and water of a painting so that the picture also carries a line of poetry."
 sources:

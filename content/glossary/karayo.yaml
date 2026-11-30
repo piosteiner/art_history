@@ -4,6 +4,27 @@ names:
   - lang: ja
     role: original
     text: "{唐様|からよう}"
+  - lang: en
+    role: translation
+    text: Zen style
+    sources:
+      - note: Zenshūyō' (禅宗様; "Zen style")
+        source: wikipedia-en-zenshuyo
+        accessed: 2026-11-29
+  - lang: en
+    role: translation
+    text: Chinese style
+    sources:
+      - note: Until World War II, this style was called karayō (唐様, Chinese style)
+        source: wikipedia-en-zenshuyo
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Zen-Stil
+    sources:
+      - note: den „Zen-Stil“ (禅宗様 Zenshūyō)
+        source: wikipedia-de-japanische-tempelarchitektur
+        accessed: 2026-11-29
 category: architecture
 definition: "The Chinese (Zen) style of temple building: bell-shaped windows, transoms with wooden grilles, complicated bracketing, fanned rafters, pillars narrowing towards the top on stone bases, stone-tiled floors."
 sources:

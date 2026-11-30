@@ -1,0 +1,38 @@
+public_id: 132694
+name: Futa Yasunosuke
+names:
+  - lang: ja
+    role: original
+    text: 布田保之助
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q8050056
+  - text: Yasunosuke Futa
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q8050056
+  - text: Futa Koreteru
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q8050056
+birth: 1801-12-31
+death: 1873-04-03
+wikidata_id: Q8050056
+metadata:
+  sources: [Wikidata Q8050056 (retrieved 2026-11-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/44/%22Ts%C5%ABjunky%C5%8D%22_%28Ts%C5%ABjun_Bridge%29_and_Yasunosuke_Futa_%28Planner_of_%22Ts%C5%ABjunky%C5%8D%22%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:%22Ts%C5%ABjunky%C5%8D%22_(Ts%C5%ABjun_Bridge)_and_Yasunosuke_Futa_(Planner_of_%22Ts%C5%ABjunky%C5%8D%22).jpg
+    license: CC BY-SA 4.0
+    credit: Yamabato
+identifiers:
+  viaf: "254168986"
+sources:
+  birth:
+    - accessed: 2026-11-29
+      property: P569
+      wikidata: Q8050056
+  death:
+    - accessed: 2026-11-29
+      property: P570
+      wikidata: Q8050056

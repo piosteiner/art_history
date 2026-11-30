@@ -1,5 +1,27 @@
 public_id: 101136
 name: panel
+names:
+  - lang: it
+    role: translation
+    text: tavola
+    sources:
+      - note: La tavola è stato il principale supporto delle opere pittoriche europee
+        source: wikipedia-it-pittura-su-tavola
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: tabla
+    sources:
+      - note: La pintura sobre tabla o simplemente tabla es aquella obra que utiliza la madera como soporte pictórico
+        source: wikipedia-es-pintura-sobre-tabla
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Malbrett
+    sources:
+      - note: als Bild auf einem Malbrett (dem Tafelbild im eigentlichen Sinne, Bild „auf Holz“, bzw. Holztafelbild)
+        source: wikipedia-de-tafelbild-malerei
+        accessed: 2026-11-29
 category: material
 parent: wood
 definition: A flat support of wood, in one piece or of several boards joined, prepared with glue, linen and gesso for painting; the usual painting support in Europe until canvas spread in the 16th century.

@@ -15,6 +15,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q11673015
+attribution_label: three anonymous scribes (traditionally attributed to Ki no Tsurayuki)
 created: 11th century
 created_span: uncertain
 materials: [hemp paper]
@@ -80,3 +81,7 @@ sources:
     - accessed: 2026-11-24
       property: P186
       wikidata: Q11673015
+  attribution_label:
+    - note: '"高野切の筆者は古来紀貫之（882年 - 946年）と伝承されてきたが、実際は貫之の時代より1世紀ほど後の11世紀中期の書写である。" — three hands ("第一種", "第二種", "第三種"); "小松茂美は第二種の筆者を源兼行（1023-1074頃活動）と推定した。"'
+      source: wikipedia-ja-koya-gire
+      accessed: 2026-11-29

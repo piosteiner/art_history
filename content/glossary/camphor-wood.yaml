@@ -4,6 +4,48 @@ names:
   - lang: ja
     role: original
     text: "{楠|くすのき}"
+  - lang: en
+    role: translation
+    text: camphor tree
+    sources:
+      - note: Camphora officinarum is a species of evergreen tree
+        source: wikipedia-en-camphora-officinarum
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Holz des Kampferbaums
+    sources:
+      - note: Das schöne, mittelschwere Holz des Kampferbaums
+        source: wikipedia-de-kampferbaum
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Kampferbaum
+    sources:
+      - note: Der Kampferbaum (Cinnamomum camphora
+        source: wikipedia-de-kampferbaum
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: camphrier
+    sources:
+      - note: Le camphrier, aussi connu sous les divers noms vernaculaires de arbre à camphre
+        source: wikipedia-fr-camphrier
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: canforo
+    sources:
+      - note: L'albero della canfora o canforo
+        source: wikipedia-it-cinnamomum-camphora
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: alcanforero
+    sources:
+      - note: Cinnamomum camphora, alcanforero o canforeira
+        source: wikipedia-es-cinnamomum-camphora
+        accessed: 2026-11-29
 category: material
 parent: wood
 definition: The wood of the camphor tree, used for many early Japanese sculptures.

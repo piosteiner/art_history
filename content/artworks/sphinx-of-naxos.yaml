@@ -49,6 +49,7 @@ names:
     sources:
       - accessed: 2026-11-23
         wikidata: Q781243
+attribution_label: Anonymous, Greek
 created: -560
 materials: [Naxian marble]
 dimensions: [292]
@@ -148,3 +149,7 @@ sources:
     - accessed: 2026-11-23
       property: P217
       wikidata: Q781243
+  attribution_label:
+    - note: No sculptor named; a dedication of the Naxians (Wikidata Q781243 without a creator).
+      source: wikipedia-en-sphinx-of-naxos
+      accessed: 2026-11-29

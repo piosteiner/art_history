@@ -4,6 +4,27 @@ names:
   - lang: ja
     role: original
     text: "{民藝|みんげい}"
+  - lang: en
+    role: translation
+    text: folk craft
+    sources:
+      - note: variously translated into English as "folk craft", "folk art" or "popular art"
+        source: wikipedia-en-mingei
+        accessed: 2026-11-29
+  - lang: en
+    role: translation
+    text: folk art
+    sources:
+      - note: variously translated into English as "folk craft", "folk art" or "popular art"
+        source: wikipedia-en-mingei
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Volkskunst
+    sources:
+      - note: beschäftigte YANAGI sich mit der Volkskunst, für die er den Begriff Mingei (民芸) prägte
+        source: wikipedia-de-yanagi-muneyoshi
+        accessed: 2026-11-29
 category: art style
 also_in: [aesthetics]
 definition: "“Folk craft”: the movement led from the 1920s by Yanagi Sōetsu, for whom true beauty lay in functional objects of natural materials made by anonymous craftspeople — wabi and sabi in modern terms."

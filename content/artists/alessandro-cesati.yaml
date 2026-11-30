@@ -2,6 +2,7 @@ public_id: 122927
 name: Alessandro Cesati
 given_name: Alessandro
 family_name: Cesati
+active: 1538/1564
 wikidata_id: Q3609923
 relationships:
   - type: nationality
@@ -19,3 +20,9 @@ identifiers:
   gnd: "124411592"
   ulan: "500068265"
   viaf: "96154468"
+sources:
+  active:
+    - url: https://github.com/NationalGalleryOfArt/opendata/blob/main/data/constituents.csv
+      note: Alessandro Cesati, called Il Grechetto … "Roman, active 1538/1564"
+      source: nga-opendata-constituents
+      accessed: 2026-11-29

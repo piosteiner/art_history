@@ -4,6 +4,13 @@ names:
   - lang: ja
     role: original
     text: "{男絵|おとこえ}"
+  - lang: en
+    role: translation
+    text: men's painting
+    sources:
+      - note: called otoko-e ("men's painting")
+        source: wikipedia-en-emakimono
+        accessed: 2026-11-29
 category: art style
 definition: "“Men’s pictures”: narrative painting that tells its story in lively ink lines, the figures in motion and lightly coloured, as in the Shigisan engi and the Chōjū giga."
 sources:

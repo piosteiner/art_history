@@ -4,6 +4,14 @@ names:
   - lang: ja
     role: original
     text: "{截金|きりかね}"
+  - lang: en
+    role: translation
+    text: cut-gold
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/k/kirikane.htm
+        note: Lit. cut-gold.
+        source: jaanus
+        accessed: 2026-11-29
 category: technique
 definition: Gold (or silver) foil cut into fine lines and small shapes and laid onto a painting or sculpture to make textile patterns and haloes.
 sources:

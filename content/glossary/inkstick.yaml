@@ -1,5 +1,41 @@
 public_id: 106390
 name: inkstick
+names:
+  - lang: de
+    role: translation
+    text: Stangentusche
+    sources:
+      - note: Die Stangentusche (chinesisch 墨條 / 墨条
+        source: wikipedia-de-stangentusche
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Blocktusche
+    sources:
+      - note: auch Blocktusche (墨錠 / 墨锭
+        source: wikipedia-de-stangentusche
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: bâton d'encre
+    sources:
+      - note: "Un bâton d'encre (chinois : 墨"
+        source: wikipedia-fr-baton-d-encre
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: bastone d'inchiostro
+    sources:
+      - note: Il bastone d'inchiostro (in cinese 墨S
+        source: wikipedia-it-bastone-d-inchiostro
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: barra de tinta
+    sources:
+      - note: La barra de tinta o torta de tinta
+        source: wikipedia-es-barra-de-tinta
+        accessed: 2026-11-29
 category: material
 parent: india-ink
 definition: "Solid East Asian ink: soot (of pine or oil) kneaded with animal glue and pressed into a stick or cake, ground with water on an inkstone before use."

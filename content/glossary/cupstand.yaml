@@ -1,4 +1,13 @@
 public_id: 108595
 name: cupstand
+names:
+  - lang: en
+    role: translation
+    text: tenmoku stand
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/t/tenmokudai.htm
+        note: A stand for a * tenmoku jawan 天目茶碗. Tenmoku 天目 stands were imported from China
+        source: jaanus
+        accessed: 2026-11-29
 category: object type
 definition: A stand on which a cup is set.

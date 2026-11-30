@@ -1,5 +1,47 @@
 public_id: 123166
 name: Aristion of Paros
+names:
+  - lang: fr
+    role: translation
+    text: Aristion de Paros
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q665931
+  - lang: de
+    role: translation
+    text: Aristion von Paros
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q665931
+  - lang: it
+    role: translation
+    text: Aristione di Paros
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q665931
+  - lang: es
+    role: translation
+    text: Aristión de Paros
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q665931
+active: -540/-525
 wikidata_id: Q665931
 metadata:
   sources: [Wikidata Q665931 (retrieved 2026-11-24)]
+relationships:
+  - type: born_in
+    to: place/paros
+    sources:
+      - accessed: 2026-11-29
+        property: P19
+        wikidata: Q665931
+identifiers:
+  gnd: "1153086832"
+  ulan: "500082561"
+  viaf: "96273906"
+sources:
+  active:
+    - note: '"wirkte im 6. Jahrhundert v. Chr. Die ihm zugeschriebenen Werke werden von 540 bis 525 v. Chr. datiert."'
+      source: wikipedia-de-aristion-von-paros
+      accessed: 2026-11-29

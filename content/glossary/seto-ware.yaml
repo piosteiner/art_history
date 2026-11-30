@@ -4,6 +4,27 @@ names:
   - lang: ja
     role: original
     text: "{瀬戸焼|せとやき}"
+  - lang: de
+    role: translation
+    text: Seto-Keramik
+    sources:
+      - note: Seto-Keramik (japanisch 瀬戸焼, Seto-yaki)
+        source: wikipedia-de-seto-keramik
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: céramique de Seto
+    sources:
+      - note: La céramique de Seto (瀬戸焼, Seto-yaki)
+        source: wikipedia-fr-ceramique-de-seto
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: cerámica de Seto
+    sources:
+      - note: Cerámica de Seto (瀬戸焼, Seto-yaki?)
+        source: wikipedia-es-seto-yaki
+        accessed: 2026-11-29
 category: material
 parent: stoneware
 definition: "Stoneware from the kilns around Seto (Aichi prefecture), the most important of the six old kilns: from the late thirteenth century Ko Seto, Old Seto, with glazes imitating Chinese celadon and Jian ware — the source of setomono, a general word for ceramics."

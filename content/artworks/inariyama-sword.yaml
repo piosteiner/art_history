@@ -35,6 +35,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q856395
+attribution_label: Anonymous, Japanese
 created: 471
 materials: [iron]
 dimensions: [73.5]
@@ -112,3 +113,7 @@ sources:
     - accessed: 2026-11-24
       property: P195
       wikidata: Q856395
+  attribution_label:
+    - note: 'No smith named; the inscription names the man who had it made. Rust analysis: iron from China, "imported from the continent and forged into a sword in Japan".'
+      source: wikipedia-en-inariyama-sword
+      accessed: 2026-11-29

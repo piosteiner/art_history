@@ -37,6 +37,9 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q7197669
+attribution_label: Anonymous, Greek
+created: 2nd century BCE–1st century BCE
+created_span: uncertain
 materials: [bronze]
 dimensions: [192]
 institution: archaeological-museum-of-piraeus
@@ -76,6 +79,10 @@ provenance:
         source: wikipedia-el-apollon-tou-peiraia
         accessed: 2026-11-24
 sources:
+  created:
+    - note: No sculptor named. "an ancient Greek bronze sculpture in the archaic style from the 2nd or 1st century BC (or possibly an earlier work …)" — "long thought to be a product of the late archaic period (530–480 BC)".
+      source: wikipedia-en-piraeus-apollo
+      accessed: 2026-11-29
   materials:
     - accessed: 2026-11-24
       property: P186
@@ -88,3 +95,7 @@ sources:
     - accessed: 2026-11-24
       property: P195
       wikidata: Q7197669
+  attribution_label:
+    - note: No sculptor named. "an ancient Greek bronze sculpture in the archaic style from the 2nd or 1st century BC (or possibly an earlier work …)" — "long thought to be a product of the late archaic period (530–480 BC)".
+      source: wikipedia-en-piraeus-apollo
+      accessed: 2026-11-29

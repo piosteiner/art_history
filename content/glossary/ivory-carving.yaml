@@ -1,3 +1,25 @@
 public_id: 122905
 name: ivory carving
+names:
+  - lang: de
+    role: translation
+    text: Elfenbeinschnitzerei
+    sources:
+      - note: Elfenbeinschnitzerei ist die Kunst
+        source: wikipedia-de-elfenbeinschnitzerei
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: ivoire
+    sources:
+      - note: on appelle « ivoires » les sculptures ou petits objets réalisés en ivoire
+        source: wikipedia-fr-ivoire-sculpture
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: eboraria
+    sources:
+      - note: La eboraria es el arte específico de tallar el marfil.
+        source: wikipedia-es-eboraria
+        accessed: 2026-11-29
 category: object type

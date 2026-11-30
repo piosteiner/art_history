@@ -1,6 +1,15 @@
 public_id: 132522
 name: Northwest Coast formline art
-names: [totem poles, formline]
+names:
+  - totem poles
+  - formline
+  - lang: en
+    role: translation
+    text: formline art
+    sources:
+      - note: Formline art is a feature in the Indigenous art of the Northwest Coast of North America
+        source: wikipedia-en-formline-art
+        accessed: 2026-11-29
 category: art style
 definition: "The art of the Pacific Northwest coast nations: formline, a design system of flowing black and red lines, ovoids and U-shapes, and carved cedar poles showing family and clan crests."
 description_md: |-

@@ -4,6 +4,28 @@ names:
   - lang: ja
     role: original
     text: "{拝殿|はいでん}"
+  - lang: en
+    role: translation
+    text: hall of worship
+    sources:
+      - note: the haiden (拝殿) is the hall of worship or oratory
+        source: wikipedia-en-haiden-shinto
+        accessed: 2026-11-29
+  - lang: en
+    role: translation
+    text: worship hall
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/h/haiden.htm
+        note: A worship hall at a Shinto shrine
+        source: jaanus
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Gebetshalle
+    sources:
+      - note: die „Gebetshalle“
+        source: wikipedia-de-yasukuni-schrein
+        accessed: 2026-11-29
 category: architecture
 definition: The worship hall of a Shinto shrine, in front of the honden.
 sources:

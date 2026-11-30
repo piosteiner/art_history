@@ -1,3 +1,25 @@
 public_id: 123132
 name: Naxian marble
+names:
+  - lang: de
+    role: translation
+    text: Naxos-Marmor
+    sources:
+      - note: Der Naxos-Marmor oder naxische Marmor
+        source: wikipedia-de-naxos-marmor
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: naxischer Marmor
+    sources:
+      - note: Der Naxos-Marmor oder naxische Marmor
+        source: wikipedia-de-naxos-marmor
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: marbre de Naxos
+    sources:
+      - note: Le marbre de Naxos est un marbre blanc
+        source: wikipedia-fr-marbre-de-naxos
+        accessed: 2026-11-29
 category: material

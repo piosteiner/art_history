@@ -6,6 +6,8 @@ names:
   - lang: ja
     role: original
     text: 歓喜院聖天堂
+creator: hayashi-masakiyo
+created: 1735/1760
 institution: kangi-in-temple
 location: [139.3746, 36.22588]
 wikidata_id: Q107020328
@@ -14,6 +16,27 @@ metadata:
 relationships:
   - type: created_in
     to: place/kumagaya
+  - type: co_creator
+    to: artist/hayashi-masanobu
+    label: master carpenter of the Haiden and Chūden (1755–1760), son of Masakiyo
+    sources:
+      - note: 地元の大工林兵庫正清が再建を志し … 正清の子の林兵庫正信が中心となって拝殿の造営が再開され
+        source: kunishitei-102-463
+        accessed: 2026-11-29
+  - type: co_creator
+    to: artist/ishihara-ginpachiro
+    label: master carver (彫刻棟梁)
+    sources:
+      - note: master carver (彫刻棟梁)
+        source: wikipedia-ja-kangiin-kumagaya
+        accessed: 2026-11-29
+  - type: co_creator
+    to: artist/sekiguchi-bunjiro
+    label: master carver (彫刻棟梁)
+    sources:
+      - note: master carver (彫刻棟梁)
+        source: wikipedia-ja-kangiin-kumagaya
+        accessed: 2026-11-29
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Menuma_Shouden_Kangi-in_01.JPG/1280px-Menuma_Shouden_Kangi-in_01.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Menuma_Shouden_Kangi-in_01.JPG
@@ -31,6 +54,14 @@ provenance:
         source: kunishitei-102-463
         accessed: 2026-11-24
 sources:
+  created:
+    - note: 奥殿 1735–1744, 拝殿・中殿 1755–1760 (the register's dating of the Shōden-dō)
+      source: kunishitei-102-463
+      accessed: 2026-11-29
+  creator:
+    - note: 地元の大工林兵庫正清が再建を志し … 正清の子の林兵庫正信が中心となって拝殿の造営が再開され
+      source: kunishitei-102-463
+      accessed: 2026-11-29
   location:
     - accessed: 2026-11-24
       property: P625

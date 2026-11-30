@@ -1,5 +1,13 @@
 public_id: 106296
 name: gilt bronze
+names:
+  - lang: es
+    role: translation
+    text: bronce dorado
+    sources:
+      - note: "label (es): Bronce dorado"
+        accessed: 2026-11-29
+        wikidata: Q132303977
 category: material
 parent: bronze
 definition: Bronze covered with a thin layer of gold.

@@ -1,6 +1,14 @@
 public_id: 116473
 name: ganpi paper
-names: [gampi paper]
+names:
+  - gampi paper
+  - lang: fr
+    role: translation
+    text: papier ganpi
+    sources:
+      - note: ganpishi (雁皮紙) (papier ganpi)
+        source: wikipedia-fr-ganpi
+        accessed: 2026-11-29
 category: material
 parent: japan-paper
 definition: "Japan paper of ganpi (gampi): translucently thin, with a silky feel. Tsuruya Kōkei prints his actor portraits on ganpi paper from Kōchi Prefecture, unlike most contemporary woodblock printmakers."

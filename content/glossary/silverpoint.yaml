@@ -1,5 +1,27 @@
 public_id: 101402
 name: silverpoint
+names:
+  - lang: de
+    role: translation
+    text: Silberstift
+    sources:
+      - note: Der Silberstift ist ein Zeichenstift mit einer Spitze aus Silber
+        source: wikipedia-de-silberstift
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: pointe d'argent
+    sources:
+      - note: La pointe d'argent est un outil de dessin
+        source: wikipedia-fr-pointe-d-argent
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: punta d'argento
+    sources:
+      - note: La punta d'argento (o più genericamente definita punta di metallo)
+        source: wikipedia-it-punta-d-argento
+        accessed: 2026-11-29
 category: material
 definition: "Drawing with a stylus of silver on a prepared ground: the metal leaves a fine line that resists erasure; favoured in fifteenth-century Florence and Flanders."
 description_md: |-

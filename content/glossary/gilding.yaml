@@ -1,3 +1,32 @@
 public_id: 124864
 name: gilding
+names:
+  - lang: de
+    role: translation
+    text: Vergolden
+    sources:
+      - note: Als Vergolden bezeichnet man das Überziehen
+        source: wikipedia-de-vergolden
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: dorure
+    sources:
+      - note: La dorure est une technique
+        source: wikipedia-fr-dorure
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: doratura
+    sources:
+      - note: La doratura è un processo di decorazione
+        source: wikipedia-it-doratura
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: dorado
+    sources:
+      - note: El dorado a la hoja es la técnica
+        source: wikipedia-es-dorado-pan-de-oro
+        accessed: 2026-11-29
 category: material

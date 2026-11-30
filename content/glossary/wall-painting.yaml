@@ -1,4 +1,54 @@
 public_id: 106306
 name: wall painting
+names:
+  - lang: en
+    role: translation
+    text: mural
+    sources:
+      - note: A mural is any piece of graphic artwork that is painted or applied directly to a wall
+        source: wikipedia-en-mural
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Wandmalerei
+    sources:
+      - note: Wandmalerei, auch als Mural bezeichnet, ist eine Form der Malkunst
+        source: wikipedia-de-wandmalerei
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: peinture murale
+    sources:
+      - note: La peinture murale est une peinture monumentale
+        source: wikipedia-fr-peinture-murale
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: murale
+    sources:
+      - note: Un murale (o impropriamente murales
+        source: wikipedia-it-murale
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: pintura mural
+    sources:
+      - note: Un mural o pintura mural es una técnica artística
+        source: wikipedia-es-mural
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Wandbild
+    sources:
+      - note: "label (de): Wandbild"
+        accessed: 2026-11-29
+        wikidata: Q99516640
+  - lang: it
+    role: translation
+    text: dipinto murale
+    sources:
+      - note: "label (it): dipinto murale"
+        accessed: 2026-11-29
+        wikidata: Q99516640
 category: object type
 definition: A painting made on a wall or on the stones or plaster of a chamber.

@@ -4,6 +4,29 @@ names:
   - lang: ja
     role: original
     text: "{中門|ちゅうもん}"
+  - lang: en
+    role: translation
+    text: middle gate
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/c/chuumon.htm
+        note: 1 Middle gate.
+        source: jaanus
+        accessed: 2026-11-29
+  - lang: en
+    role: translation
+    text: central gate
+    sources:
+      - note: 68 ChOmon (central gate). Hory Oji.
+        source: history-of-japanese-art
+        locator: pp. 62–63
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Mitteltor
+    sources:
+      - note: kann ein Mitteltor (jap. 中門, chūmon) in den inneren Tempelbereich führen
+        source: wikipedia-de-buddhistischer-tempel
+        accessed: 2026-11-29
 category: architecture
 definition: The central gate of a Buddhist temple, set in the roofed cloister around the main compound; often guarded by a pair of Niō.
 sources:

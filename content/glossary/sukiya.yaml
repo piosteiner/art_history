@@ -4,6 +4,13 @@ names:
   - lang: ja
     role: original
     text: "{数寄屋|すきや}"
+  - lang: de
+    role: translation
+    text: Sukiya-Stil
+    sources:
+      - note: Sukiya-Stil (jap. 数寄屋造り, sukiya zukuri) ist ein Architektur-Stil im historischen Japan.
+        source: wikipedia-de-sukiya-stil
+        accessed: 2026-11-29
 category: architecture
 definition: A subdued, unostentatious style of residential architecture derived from the teahouse, with painstaking attention to detail — the style of the Katsura villa.
 sources:

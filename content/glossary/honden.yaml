@@ -4,6 +4,28 @@ names:
   - lang: ja
     role: original
     text: "{本殿|ほんでん}"
+  - lang: en
+    role: translation
+    text: main hall
+    sources:
+      - note: the honden (本殿, main hall)
+        source: wikipedia-en-honden
+        accessed: 2026-11-29
+  - lang: en
+    role: translation
+    text: sanctuary
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/h/honden.htm
+        note: The sanctuary of a Shinto shrine
+        source: jaanus
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Haupthalle
+    sources:
+      - note: im Honden (Haupthalle)
+        source: wikipedia-de-yasukuni-schrein
+        accessed: 2026-11-29
 category: architecture
 definition: The main hall of a Shinto shrine, which holds the object in which the kami resides; closed to worshippers.
 sources:

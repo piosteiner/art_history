@@ -41,6 +41,8 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q1236852
+attribution_label: Anonymous, Corinthian
+created: -550/-500
 materials: [wood]
 institution: national-archaeological-museum-of-athens
 wikidata_id: Q1236852
@@ -102,6 +104,10 @@ provenance:
         source: ancient-greece-org-nam-172
         accessed: 2026-11-24
 sources:
+  created:
+    - note: '"They can be stylistically dated to 550–500 BC"'
+      source: wikipedia-en-pitsa-panels
+      accessed: 2026-11-29
   materials:
     - accessed: 2026-11-24
       property: P186
@@ -110,3 +116,7 @@ sources:
     - accessed: 2026-11-24
       property: P195
       wikidata: Q1236852
+  attribution_label:
+    - note: '"Differences in styles suggest that different artists may have produced them, but perhaps from the same workshop." An inscription "contains the adjective \"Corinthian\". This is presumed to refer to the donor, or possibly the painter."'
+      source: wikipedia-en-pitsa-panels
+      accessed: 2026-11-29

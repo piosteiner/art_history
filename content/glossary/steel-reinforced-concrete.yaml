@@ -1,3 +1,46 @@
 public_id: 130219
 name: steel reinforced concrete
+names:
+  - lang: en
+    role: translation
+    text: reinforced concrete
+    sources:
+      - note: Reinforced concrete, also called ferroconcrete or ferro-concrete
+        source: wikipedia-en-reinforced-concrete
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Stahlbeton
+    sources:
+      - note: Stahlbeton, ehemals Eisenbeton
+        source: wikipedia-de-stahlbeton
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: béton armé
+    sources:
+      - note: Le béton armé est un matériau composite
+        source: wikipedia-fr-beton-arme
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: calcestruzzo armato
+    sources:
+      - note: Il calcestruzzo armato (comunemente chiamato cemento armato)
+        source: wikipedia-it-calcestruzzo-armato
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: cemento armato
+    sources:
+      - note: comunemente chiamato cemento armato
+        source: wikipedia-it-calcestruzzo-armato
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: hormigón armado
+    sources:
+      - note: La técnica constructiva del hormigón armado o concreto armado
+        source: wikipedia-es-concreto-armado
+        accessed: 2026-11-29
 category: material

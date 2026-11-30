@@ -4,6 +4,41 @@ names:
   - lang: ja
     role: original
     text: "{柿右衛門|かきえもん}"
+  - lang: en
+    role: translation
+    text: Kakiemon
+    sources:
+      - note: "Kakiemon (Japanese: 柿右衛門様式, Hepburn: Kakiemon yōshiki) is a style of Japanese porcelain"
+        source: wikipedia-en-kakiemon
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Kakiemon-Porzellan
+    sources:
+      - note: Als Kakiemon (japanisch 柿右衛門様式, Kakiemon yōshiki, dt. „Kakiemon-Stil“) bezeichnet man bestimmte japanische Porzellane
+        source: wikipedia-de-kakiemon-porzellan
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: porcelaines Kakiémon
+    sources:
+      - note: "Les porcelaines Kakiémon (en japonais : 柿右衛門)"
+        source: wikipedia-fr-kakiemon
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: porcellana Kakiemon
+    sources:
+      - note: Gli oggetti in porcellana in stile Kakiemon
+        source: wikipedia-it-porcellana-kakiemon
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: estilo Kakiemon
+    sources:
+      - note: este estilo se llama estilo Kakiemon
+        source: wikipedia-es-kakiemon
+        accessed: 2026-11-29
 category: material
 parent: porcelain
 definition: Arita porcelain with bright overglaze enamels — above all an orange-red — on a milky white body, after the potter Sakaida Kakiemon (1596–1666).

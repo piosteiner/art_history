@@ -1,4 +1,33 @@
 public_id: 106663
 name: silver
+names:
+  - lang: de
+    role: translation
+    text: Silber
+    sources:
+      - note: Silber (in der Pharmazie auch lateinisch Argentum)
+        source: wikipedia-de-silber
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: argent
+    sources:
+      - note: L'argent est l'élément chimique
+        source: wikipedia-fr-argent
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: argento
+    sources:
+      - note: L'argento è l'elemento chimico
+        source: wikipedia-it-argento
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: plata
+    sources:
+      - note: La plata es un elemento químico
+        source: wikipedia-es-plata
+        accessed: 2026-11-29
 category: material
 definition: A white, soft precious metal.

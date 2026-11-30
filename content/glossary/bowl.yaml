@@ -1,5 +1,34 @@
 public_id: 107905
 name: bowl
+names:
+  - lang: de
+    role: translation
+    text: Schüssel
+    sources:
+      - note: Eine Schüssel ist ein meist flaches bis tiefes, rundbauchiges
+        source: wikipedia-de-schussel
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: bol
+    sources:
+      - note: Le bol est un élément de vaisselle
+        source: wikipedia-fr-bol-vaisselle
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: ciotola
+    sources:
+      - note: Ciotola è il nome generico di contenitori per il cibo di forma semisferica
+        source: wikipedia-it-ciotola
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: cuenco
+    sources:
+      - note: Un cuenco o bol
+        source: wikipedia-es-cuenco
+        accessed: 2026-11-29
 category: object type
 parent: vessel
 definition: A deep, round open vessel.

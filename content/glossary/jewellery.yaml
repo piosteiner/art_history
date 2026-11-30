@@ -1,4 +1,33 @@
 public_id: 106298
 name: jewellery
+names:
+  - lang: de
+    role: translation
+    text: Schmuck
+    sources:
+      - note: Schmuck ist ein Ziergegenstand
+        source: wikipedia-de-schmuck
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: joaillerie
+    sources:
+      - note: La joaillerie est l'artisanat consistant à fabriquer des objets de parure
+        source: wikipedia-fr-joaillerie
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: gioielleria
+    sources:
+      - note: Con gioielleria si indica sia l'insieme delle tecniche
+        source: wikipedia-it-gioielleria
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: joyería
+    sources:
+      - note: El término joyería puede referirse
+        source: wikipedia-es-joyeria
+        accessed: 2026-11-29
 category: object type
 definition: "Ornaments worn on the body: earrings, necklaces, beads, crowns."

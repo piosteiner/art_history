@@ -1,4 +1,33 @@
 public_id: 116819
 name: magazine cover
+names:
+  - lang: de
+    role: translation
+    text: Titelblatt
+    sources:
+      - note: "label (de): Titelblatt"
+        accessed: 2026-11-29
+        wikidata: Q44532723
+  - lang: fr
+    role: translation
+    text: couverture de magazine
+    sources:
+      - note: "label (fr): couverture de magazine"
+        accessed: 2026-11-29
+        wikidata: Q44532723
+  - lang: it
+    role: translation
+    text: copertina
+    sources:
+      - note: "label (it): copertina"
+        accessed: 2026-11-29
+        wikidata: Q44532723
+  - lang: es
+    role: translation
+    text: portada
+    sources:
+      - note: "label (es): portada"
+        accessed: 2026-11-29
+        wikidata: Q44532723
 category: object type
 definition: The designed front page of a magazine issue.

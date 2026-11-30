@@ -4,6 +4,20 @@ names:
   - lang: ja
     role: original
     text: "{大仏様|だいぶつよう}"
+  - lang: en
+    role: translation
+    text: Great Buddha style
+    sources:
+      - note: Daibutsuyō (大仏様; lit. 'great Buddha style')
+        source: wikipedia-en-daibutsuyo
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Daibutsu-Stil
+    sources:
+      - note: den „Daibutsu-Stil“ (大仏様 Daibutsuyō)
+        source: wikipedia-de-japanische-tempelarchitektur
+        accessed: 2026-11-29
 category: architecture
 definition: "The “Great Buddha style” of the rebuilt Tōdaiji, learned by Chōgen in China: large bracket arms set directly into the pillars; little used after him."
 sources:

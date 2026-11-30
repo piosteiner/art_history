@@ -1,0 +1,31 @@
+public_id: 132693
+name: Edmond Auguste Bastien
+given_name: Edmond Auguste
+family_name: Bastien
+names:
+  - lang: ja
+    role: translation
+    text: エドモン・オーギュスト・バスチャン
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q17217830
+  - lang: zh
+    role: translation
+    text: 艾德蒙·奧古斯都·巴斯提恩
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q17217830
+birth: 1839-06-27
+death: 1888-09-09
+wikidata_id: Q17217830
+metadata:
+  sources: [Wikidata Q17217830 (retrieved 2026-11-29)]
+sources:
+  birth:
+    - accessed: 2026-11-29
+      property: P569
+      wikidata: Q17217830
+  death:
+    - accessed: 2026-11-29
+      property: P570
+      wikidata: Q17217830

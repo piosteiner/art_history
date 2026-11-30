@@ -1,0 +1,55 @@
+public_id: 132692
+name: Bernard Petitjean
+given_name: Bernard
+family_name: Petitjean
+names:
+  - text: Bernard-Thadée Petitjean
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q3435636
+  - text: Bernard-Thadee Petitjean
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q3435636
+  - lang: ja
+    role: translation
+    text: ベルナール・プティジャン
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q3435636
+  - lang: zh
+    role: translation
+    text: 贝尔纳-达蒂·珀蒂让
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q3435636
+  - lang: ru
+    role: translation
+    text: Бернар Петижан
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q3435636
+birth: 1829-06-14
+death: 1884-10-07
+wikidata_id: Q3435636
+metadata:
+  sources: [Wikidata Q3435636 (retrieved 2026-11-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f3/Mgr_Petitjean_first_Vicar_Apostolic_of_Japan.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Mgr_Petitjean_first_Vicar_Apostolic_of_Japan.jpg
+    license: CC BY-SA 3.0
+    credit: PHGCOM
+identifiers:
+  bnf: 10662570g
+  idref: "223948349"
+  lc: no2012156741
+  viaf: "46751837"
+sources:
+  birth:
+    - accessed: 2026-11-29
+      property: P569
+      wikidata: Q3435636
+  death:
+    - accessed: 2026-11-29
+      property: P570
+      wikidata: Q3435636

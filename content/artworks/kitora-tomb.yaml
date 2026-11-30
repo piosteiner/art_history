@@ -33,6 +33,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q846393
+attribution_label: Anonymous, Japanese
 created: late 7th century
 created_span: uncertain
 institution: government-of-japan
@@ -101,3 +102,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q846393
+  attribution_label:
+    - note: No painter or builder named.
+      source: wikipedia-en-kitora-tomb
+      accessed: 2026-11-29

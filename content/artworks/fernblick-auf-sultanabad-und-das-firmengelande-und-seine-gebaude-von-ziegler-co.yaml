@@ -1,11 +1,12 @@
 public_id: 124911
 title: Fernblick auf Sultanabad und das Firmengelände und seine Gebäude von Ziegler & Co.
+creator: antoin-sevruguin
 created: 1892/1893
-created_label: c. 1890s
 created_span: uncertain
 materials: [paper, albumen print]
 institution: museum-rietberg
 inventory_number: 2022.428.147
+web_url: https://rietberg.ch/sammlungen/2022-428-147
 wikidata_id: Q128940322
 metadata:
   sources: [Wikidata Q128940322 (retrieved 2026-11-24)]
@@ -75,6 +76,13 @@ sources:
     - accessed: 2026-11-24
       property: P571
       wikidata: Q128940322
+    - note: '"Urheber*in: Antoin Sevruguin (1851–1933)" — "Datierung: 1892–1893"'
+      source: rietberg-2022-428-147
+      accessed: 2026-11-29
+  creator:
+    - note: '"Urheber*in: Antoin Sevruguin (1851–1933)" — "Datierung: 1892–1893"'
+      source: rietberg-2022-428-147
+      accessed: 2026-11-29
   materials:
     - accessed: 2026-11-24
       property: P186

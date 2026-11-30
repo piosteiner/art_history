@@ -49,6 +49,7 @@ names:
     sources:
       - accessed: 2026-11-23
         wikidata: Q2066005
+attribution_label: Anonymous, Greek
 created: -150
 materials: [bronze]
 dimensions: [210]
@@ -116,3 +117,7 @@ sources:
     - accessed: 2026-11-23
       property: P195
       wikidata: Q2066005
+  attribution_label:
+    - note: '"The original artist and the circumstances under which the work was created are unknown."'
+      source: wikipedia-en-jockey-of-artemision
+      accessed: 2026-11-29

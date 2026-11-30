@@ -4,6 +4,34 @@ names:
   - lang: ja
     role: original
     text: "{磁器|じき}"
+  - lang: de
+    role: translation
+    text: Porzellan
+    sources:
+      - note: Porzellan (italienisch porcellana
+        source: wikipedia-de-porzellan
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: porcelaine
+    sources:
+      - note: La porcelaine est une céramique fine et translucide
+        source: wikipedia-fr-porcelaine
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: porcellana
+    sources:
+      - note: La porcellana è un particolare tipo di ceramica
+        source: wikipedia-it-porcellana
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: porcelana
+    sources:
+      - note: La porcelana es un material cerámico
+        source: wikipedia-es-porcelana
+        accessed: 2026-11-29
 category: material
 definition: A white, translucent ceramic of kaolin clay fired at a very high temperature; made in China for centuries, in Japan from about 1616 at Arita in Kyūshū, where Korean potters found the clay.
 sources:

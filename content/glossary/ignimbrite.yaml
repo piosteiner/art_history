@@ -1,3 +1,18 @@
 public_id: 124296
 name: ignimbrite
+names:
+  - lang: de
+    role: translation
+    text: Ignimbrit
+    sources:
+      - note: Ignimbrit (lat. ignis – Feuer, imber – Regen)
+        source: wikipedia-de-ignimbrit
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: ignimbrita
+    sources:
+      - note: La ignimbrita es una roca ígnea
+        source: wikipedia-es-ignimbrita
+        accessed: 2026-11-29
 category: material

@@ -1,4 +1,33 @@
 public_id: 108195
 name: neon tube
+names:
+  - lang: en
+    role: translation
+    text: neon lighting
+    sources:
+      - note: Neon lighting consists of brightly glowing, electrified glass tubes or bulbs
+        source: wikipedia-en-neon-lighting
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: tubo de neón
+    sources:
+      - note: Un tubo de neón
+        source: wikipedia-es-luz-de-neon
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Neonröhre
+    sources:
+      - note: Die roten Neonröhren waren die ersten praktisch einsetzbaren Leuchtröhren
+        source: wikipedia-de-leuchtrohre
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Leuchtröhre
+    sources:
+      - note: Leuchtröhren oder Kaltkathoden-Fluoreszenzlampen
+        source: wikipedia-de-leuchtrohre
+        accessed: 2026-11-29
 category: material
 definition: Glass tubes filled with neon gas that glow when electricity passes through them.

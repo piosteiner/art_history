@@ -1,3 +1,25 @@
 public_id: 122582
 name: Bronzeguss
+names:
+  - lang: en
+    role: translation
+    text: bronze casting
+    sources:
+      - note: "label (en): bronze casting"
+        accessed: 2026-11-29
+        wikidata: Q928402
+  - lang: fr
+    role: translation
+    text: fonte du bronze
+    sources:
+      - note: "label (fr): fonte du bronze"
+        accessed: 2026-11-29
+        wikidata: Q928402
+  - lang: es
+    role: translation
+    text: fundición de bronce
+    sources:
+      - note: "label (es): fundición de bronce"
+        accessed: 2026-11-29
+        wikidata: Q928402
 category: object type

@@ -17,6 +17,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q122562967
+attribution_label: Anonymous, Chinese
 created: 180s
 created_span: uncertain
 institution: tokyo-national-museum
@@ -118,3 +119,7 @@ sources:
     - accessed: 2026-11-24
       property: P217
       wikidata: Q122562967
+  attribution_label:
+    - note: '"The sword was forged in China in the 2nd century" — no smith named.'
+      source: wikipedia-en-todaijiyama-sword
+      accessed: 2026-11-29

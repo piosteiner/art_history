@@ -1,5 +1,11 @@
 public_id: 123181
 name: Callimachus
+active: second half of the 5th century BCE
 wikidata_id: Q553631
 metadata:
   sources: [Wikidata Q553631 (retrieved 2026-11-24)]
+sources:
+  active:
+    - note: an architect and sculptor working in the second half of the 5th century BC
+      source: wikipedia-en-callimachus-sculptor
+      accessed: 2026-11-29

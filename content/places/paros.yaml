@@ -1,0 +1,16 @@
+public_id: 132640
+name: Paros
+kind: natural
+location: [25.18333, 37.05]
+wikidata_id: Q201272
+metadata:
+  sources: [Wikidata Q201272 (retrieved 2026-11-29)]
+sources:
+  kind:
+    - accessed: 2026-11-29
+      property: P31
+      wikidata: Q201272
+  location:
+    - accessed: 2026-11-29
+      property: P625
+      wikidata: Q201272

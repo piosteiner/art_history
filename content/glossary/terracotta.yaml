@@ -1,3 +1,25 @@
 public_id: 122841
 name: terracotta
+names:
+  - lang: de
+    role: translation
+    text: Terrakotta
+    sources:
+      - note: Terrakotta oder Terracotta (nach italienisch terra cotta
+        source: wikipedia-de-terrakotta
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: terre cuite
+    sources:
+      - note: La terre cuite est un matériau céramique
+        source: wikipedia-fr-terre-cuite
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: terracota
+    sources:
+      - note: Terracota o tierra cocida
+        source: wikipedia-es-terracota
+        accessed: 2026-11-29
 category: material

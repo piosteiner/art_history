@@ -1,6 +1,6 @@
 public_id: 124848
 title: Okarina in Gestalt einer Frau
-creator: anonymous
+attribution_label: Anonymous
 created: 600/900
 materials: [ceramic, slip]
 dimensions: [25, 19.5]
@@ -83,10 +83,6 @@ sources:
     - accessed: 2026-11-24
       property: P571
       wikidata: Q126911344
-  creator:
-    - accessed: 2026-11-24
-      property: P170
-      wikidata: Q126911344
   materials:
     - accessed: 2026-11-24
       property: P186
@@ -102,4 +98,8 @@ sources:
   inventory_number:
     - accessed: 2026-11-24
       property: P217
+      wikidata: Q126911344
+  attribution_label:
+    - accessed: 2026-11-24
+      property: P170
       wikidata: Q126911344

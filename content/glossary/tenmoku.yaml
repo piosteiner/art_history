@@ -4,6 +4,14 @@ names:
   - lang: ja
     role: original
     text: "{天目|てんもく}"
+  - lang: en
+    role: translation
+    text: tenmoku tea bowl
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/t/tenmokujawan.htm
+        note: Chinese Tianmu tea bowls. Black-glazed stoneware bowls
+        source: jaanus
+        accessed: 2026-11-29
 category: technique
 definition: Tea bowls with dark iron glazes — black, brown, streaked, silvery or with “star” spots — named after Mount Tianmu in China, whose Chan monasteries used Jian ware; imitated in Seto.
 sources:

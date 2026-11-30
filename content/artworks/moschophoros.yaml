@@ -53,9 +53,14 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q1722117
+attribution_label: Attic workshop
+created: c. 570 BCE
+created_span: uncertain
 materials: [Hymettian marble]
 dimensions: [162]
 institution: acropolis-museum
+inventory_number: Ακρ. 624
+web_url: https://www.theacropolismuseum.gr/en/male-statue-its-base-calf-bearer
 location: [23.7285, 37.96844]
 wikidata_id: Q1722117
 metadata:
@@ -119,6 +124,10 @@ provenance:
 identifiers:
   gnd: 7845297-1
 sources:
+  created:
+    - note: '"Archaic Period", "Around 570 BC"'
+      source: acropolis-museum-calf-bearer
+      accessed: 2026-11-29
   location:
     - accessed: 2026-11-24
       property: P625
@@ -135,3 +144,7 @@ sources:
     - accessed: 2026-11-24
       property: P195
       wikidata: Q1722117
+  attribution_label:
+    - note: '"Attic workshop" — "Conventional term used to describe the origin of objects that were produced during antiquity in workshops in Attica, which is the wider region around the city of Athens."'
+      source: acropolis-museum-calf-bearer
+      accessed: 2026-11-29

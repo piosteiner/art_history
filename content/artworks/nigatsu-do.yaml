@@ -21,7 +21,8 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q3341341
-created: 8th century
+creator: hirai-kinemon
+created: 1669
 created_span: uncertain
 institution: todai-ji
 location: [135.84428, 34.68928]
@@ -54,9 +55,13 @@ provenance:
         accessed: 2026-11-24
 sources:
   created:
-    - accessed: 2026-11-24
-      property: P571
-      wikidata: Q3341341
+    - note: 寛文七年（一六六七）二月 … 焼失し、同九年十二月に … 再建された
+      source: kunishitei-102-2457
+      accessed: 2026-11-29
+  creator:
+    - note: 大工は法隆寺住の平井金右衛門ほか三名が知られる
+      source: kunishitei-102-2457
+      accessed: 2026-11-29
   location:
     - accessed: 2026-11-24
       property: P625

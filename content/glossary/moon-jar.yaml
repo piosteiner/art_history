@@ -4,6 +4,20 @@ names:
   - lang: ja
     role: original
     text: "{달항아리|달항아리}"
+  - lang: de
+    role: translation
+    text: Mondkrug
+    sources:
+      - note: "Der Mondkrug (koreanisch: 달항아리) ist ein traditionelles koreanisches Gefäß."
+        source: wikipedia-de-mondkrug
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: jarre de lune
+    sources:
+      - note: Une jarre de lune ou Dal hangari est une poterie traditionnelle coréenne
+        source: wikipedia-fr-jarre-de-lune
+        accessed: 2026-11-29
 category: object type
 parent: jar
 definition: A large, round white porcelain jar of the Chosŏn period, made of two hemispheres joined at the middle.

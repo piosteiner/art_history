@@ -1,4 +1,26 @@
 public_id: 107183
 name: saddle
+names:
+  - lang: de
+    role: translation
+    text: Sattel
+    sources:
+      - note: Ein Reitsattel wird bei Reittieren verwendet
+        source: wikipedia-de-reitsattel
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: selle
+    sources:
+      - note: La selle est un objet
+        source: wikipedia-fr-selle-equitation
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: silla de montar
+    sources:
+      - note: La silla de montar, silla vaquera o montura
+        source: wikipedia-es-silla-de-montar
+        accessed: 2026-11-29
 category: object type
 definition: A seat strapped to a horse’s back for its rider; in Japan often lacquered and decorated for ceremonial use.

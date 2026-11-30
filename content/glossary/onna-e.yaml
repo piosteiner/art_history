@@ -4,6 +4,21 @@ names:
   - lang: ja
     role: original
     text: "{女絵|おんなえ}"
+  - lang: en
+    role: translation
+    text: feminine painting
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/o/onnae.htm
+        note: Onna-e (feminine painting) is a most maligned term
+        source: jaanus
+        accessed: 2026-11-29
+  - lang: en
+    role: translation
+    text: women's painting
+    sources:
+      - note: onna-e ("women's painting") and otoko-e ("men's painting")
+        source: wikipedia-en-emakimono
+        accessed: 2026-11-29
 category: art style
 definition: "“Women’s pictures”: the court painting of romances such as the Tale of Genji, built up in thick layers of colour (tsukuri-e) with still, stylized figures."
 sources:

@@ -1,4 +1,33 @@
 public_id: 107488
 name: garden
+names:
+  - lang: de
+    role: translation
+    text: Garten
+    sources:
+      - note: Ein Garten ist ein abgegrenztes Stück Land
+        source: wikipedia-de-garten
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: jardin
+    sources:
+      - note: Un jardin est un lieu durablement
+        source: wikipedia-fr-jardin
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: giardino
+    sources:
+      - note: Il giardino è uno spazio progettato
+        source: wikipedia-it-giardino
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: jardín
+    sources:
+      - note: Un jardín (del francés jardin, huerto)
+        source: wikipedia-es-jardin
+        accessed: 2026-11-29
 category: object type
 definition: A planned outdoor space of plants, stones and water — as a work of art, in Japan often made to be seen from a building.

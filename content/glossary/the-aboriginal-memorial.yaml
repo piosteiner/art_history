@@ -1,6 +1,24 @@
 public_id: 132560
 name: The Aboriginal Memorial
-names: [dupun, Djon Mundine, David Malangi, George Milpurrurru]
+names:
+  - dupun
+  - Djon Mundine
+  - David Malangi
+  - George Milpurrurru
+  - lang: fr
+    role: translation
+    text: Mémorial aborigène
+    sources:
+      - note: "Le Mémorial aborigène (en anglais : Aboriginal Memorial)"
+        source: wikipedia-fr-memorial-aborigene
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: Monumento conmemorativo aborigen
+    sources:
+      - note: El Monumento conmemorativo aborigen (en inglés Aboriginal Memorial)
+        source: wikipedia-es-monumento-conmemorativo-aborigen
+        accessed: 2026-11-29
 category: art style
 definition: An installation of 200 painted hollow log coffins by 43 artists from Ramingining (1987–1988), commemorating the Aboriginal people who died defending their land since 1788.
 description_md: |-

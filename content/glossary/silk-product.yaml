@@ -1,3 +1,32 @@
 public_id: 124159
 name: silk product
+names:
+  - lang: de
+    role: translation
+    text: Seide
+    sources:
+      - note: "label (de): Seide"
+        accessed: 2026-11-29
+        wikidata: Q10475001
+  - lang: fr
+    role: translation
+    text: soie
+    sources:
+      - note: "label (fr): soie"
+        accessed: 2026-11-29
+        wikidata: Q10475001
+  - lang: it
+    role: translation
+    text: seta
+    sources:
+      - note: "label (it): seta"
+        accessed: 2026-11-29
+        wikidata: Q10475001
+  - lang: es
+    role: translation
+    text: seda
+    sources:
+      - note: "label (es): seda"
+        accessed: 2026-11-29
+        wikidata: Q10475001
 category: material

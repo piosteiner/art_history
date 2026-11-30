@@ -4,6 +4,20 @@ names:
   - lang: ja
     role: original
     text: "{和様|わよう}"
+  - lang: en
+    role: translation
+    text: Japanese style
+    sources:
+      - note: Wayō (和様; lit. 'Japanese style') is a Buddhist architectural style
+        source: wikipedia-en-wayo
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Japanischer Stil
+    sources:
+      - note: den „Japanischen Stil“ (和様 Wayō)
+        source: wikipedia-de-japanische-tempelarchitektur
+        accessed: 2026-11-29
 category: architecture
 definition: The traditional Japanese style of temple building, as against karayō.
 sources:

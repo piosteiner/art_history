@@ -4,6 +4,14 @@ names:
   - lang: ja
     role: original
     text: "{母屋|もや}"
+  - lang: en
+    role: translation
+    text: core
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/m/moya.htm
+        note: 1 The core of a building.
+        source: jaanus
+        accessed: 2026-11-29
 category: architecture
 definition: The core of a Japanese hall, the space within the main pillars; surrounded by the corridors (hisashi).
 sources:

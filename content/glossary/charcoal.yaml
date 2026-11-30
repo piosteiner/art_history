@@ -1,5 +1,34 @@
 public_id: 101944
 name: charcoal
+names:
+  - lang: de
+    role: translation
+    text: Zeichenkohle
+    sources:
+      - note: Die Zeichenkohle besteht aus verkohlten Holzstäbchen
+        source: wikipedia-de-zeichenkohle
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: fusain
+    sources:
+      - note: Le fusain est une branche de saule
+        source: wikipedia-fr-fusain
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: carboncino
+    sources:
+      - note: Il carboncino è un materiale molto tenero
+        source: wikipedia-it-carboncino
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: carboncillo
+    sources:
+      - note: el carboncillo es el «palillo de brezo
+        source: wikipedia-es-carboncillo
+        accessed: 2026-11-29
 category: material
 definition: Charred wood — vine or willow sticks burned without air, or compressed powder with a binder — used as a dry drawing medium that is easily blended and erased.
 description_md: |-

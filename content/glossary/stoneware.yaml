@@ -1,4 +1,26 @@
 public_id: 107514
 name: stoneware
+names:
+  - lang: de
+    role: translation
+    text: Steinzeug
+    sources:
+      - note: Steinzeug ist die Bezeichnung für keramische Massen
+        source: wikipedia-de-steinzeug
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: grès
+    sources:
+      - note: Le grès ou grès cérame est, en poterie, un matériau céramique
+        source: wikipedia-fr-gres-ceramique
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: gres
+    sources:
+      - note: El gres (del francés grès ‘arenisca’)​ es una pasta cerámica
+        source: wikipedia-es-gres
+        accessed: 2026-11-29
 category: material
 definition: Ceramic fired at a high temperature until dense and watertight, glazed or unglazed.

@@ -1,4 +1,33 @@
 public_id: 107495
 name: iron
+names:
+  - lang: de
+    role: translation
+    text: Eisen
+    sources:
+      - note: Eisen ist ein chemisches Element
+        source: wikipedia-de-eisen
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: fer
+    sources:
+      - note: Le fer est l'élément chimique
+        source: wikipedia-fr-fer
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: ferro
+    sources:
+      - note: Il ferro è l'elemento chimico
+        source: wikipedia-it-ferro
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: hierro
+    sources:
+      - note: El hierro​​ es un elemento químico
+        source: wikipedia-es-hierro
+        accessed: 2026-11-29
 category: material
 definition: A strong grey metal, forged for blades and armour.

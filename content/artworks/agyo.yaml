@@ -13,6 +13,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q61726930
+attribution_label: Kei school (possibly Jōkei)
 created: 13th century
 created_span: uncertain
 materials: [wood, paint, rock crystal]
@@ -59,3 +60,7 @@ sources:
     - accessed: 2026-11-24
       property: P186
       wikidata: Q61726930
+  attribution_label:
+    - note: '"鎌倉時代の作。定慶作とする説もある"; the Japan Tourism Agency (R1-00236): "a sculptor of the Kei school".'
+      source: wikipedia-ja-kofukuji
+      accessed: 2026-11-29

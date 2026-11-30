@@ -13,6 +13,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q107020333
+creator: yamagami-zenemon-yoshihiro
 created: 1659
 institution: zuiryu-ji-takaoka
 location: [137.0108, 36.73559]
@@ -43,6 +44,10 @@ provenance:
         source: wikipedia-ja-zuiryu-ji-takaoka
         accessed: 2026-11-24
 sources:
+  creator:
+    - note: 大工頭・山上善右衛門嘉広 … が棟梁となって進められた
+      source: wikipedia-ja-zuiryuji-takaoka
+      accessed: 2026-11-29
   location:
     - accessed: 2026-11-24
       property: P625

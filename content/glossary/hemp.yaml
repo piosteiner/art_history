@@ -1,4 +1,26 @@
 public_id: 108601
 name: hemp
+names:
+  - lang: de
+    role: translation
+    text: Hanf
+    sources:
+      - note: Nutzhanf oder Industriehanf umfasst alle Sorten des Hanfs
+        source: wikipedia-de-nutzhanf
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: chanvre
+    sources:
+      - note: Le Chanvre industriel, textile ou agricole
+        source: wikipedia-fr-chanvre
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: cáñamo
+    sources:
+      - note: El cáñamo industrial
+        source: wikipedia-es-canamo
+        accessed: 2026-11-29
 category: material
 definition: Fibre of the hemp plant, woven into coarse cloth.

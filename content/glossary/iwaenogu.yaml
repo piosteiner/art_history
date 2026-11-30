@@ -4,6 +4,14 @@ names:
   - lang: ja
     role: original
     text: "{岩絵具|いわえのぐ}"
+  - lang: en
+    role: translation
+    text: mineral pigments
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/i/iwaenogu.htm
+        note: Mineral pigments are insoluble in water
+        source: jaanus
+        accessed: 2026-11-29
 category: material
 definition: Granular pigments made mainly by crushing minerals, graded by particle size and bound with animal glue (nikawa) — the traditional colours of Japanese painting.
 description_md: |-

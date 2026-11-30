@@ -1,5 +1,13 @@
 public_id: 101527
 name: plaster
+names:
+  - lang: de
+    role: translation
+    text: Putz
+    sources:
+      - note: Als Putz oder Verputz wird im Bauwesen
+        source: wikipedia-de-putz-bauteil
+        accessed: 2026-11-29
 category: material
 definition: A paste of gypsum, lime or cement mixed with water that sets hard — the ground of wall paintings and the material of sculptors' models and casts.
 description_md: |-

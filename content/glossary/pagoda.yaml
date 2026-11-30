@@ -4,6 +4,20 @@ names:
   - lang: ja
     role: original
     text: "{塔|とう}"
+  - lang: de
+    role: translation
+    text: Pagode
+    sources:
+      - note: Eine Pagode ist ein markantes, mehrgeschossiges, turmartiges Bauwerk
+        source: wikipedia-de-pagode
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: pagode
+    sources:
+      - note: La pagode est un bâtiment qui abrite une ou des reliques bouddhiques
+        source: wikipedia-fr-pagode
+        accessed: 2026-11-29
 category: architecture
 definition: "A tower of several storeys in a Buddhist temple, the East Asian form of the Indian stupa: a reliquary built around a central pillar that rises from a foundation stone holding relics to the finial on the roof."
 sources:

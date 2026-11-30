@@ -4,6 +4,21 @@ names:
   - lang: ja
     role: original
     text: "{舎利殿|しゃりでん}"
+  - lang: en
+    role: translation
+    text: reliquary hall
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/s/shariden.htm
+        note: A square reliquary hall, used to enshrine the relics of Buddha
+        source: jaanus
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Reliquienhalle
+    sources:
+      - note: Shariden (舎利殿, „Reliquienhalle“)
+        source: wikipedia-de-kinkaku-ji
+        accessed: 2026-11-29
 category: architecture
 definition: A relic hall, in which a relic of the Buddha is kept.
 sources:

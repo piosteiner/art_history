@@ -4,6 +4,20 @@ names:
   - lang: ja
     role: original
     text: "{乾漆|かんしつ}"
+  - lang: de
+    role: translation
+    text: Trockenlacktechnik
+    sources:
+      - note: Die Trockenlacktechnik (chinesisch 夾紵 / 夹纻
+        source: wikipedia-de-trockenlacktechnik
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Trockenlack
+    sources:
+      - note: 乾漆, kanshitsu, dt. „Trockenlack“
+        source: wikipedia-de-trockenlacktechnik
+        accessed: 2026-11-29
 category: technique
 definition: Sculpture built up from layers of hemp or linen cloth soaked in lacquer, modelled over a core; light and durable. Introduced from China in the seventh century.
 sources:

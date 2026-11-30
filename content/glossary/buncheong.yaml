@@ -4,6 +4,41 @@ names:
   - lang: ja
     role: original
     text: "{분청사기|분청사기}"
+  - lang: en
+    role: translation
+    text: buncheong
+    sources:
+      - note: "Buncheong (Korean: 분청), or punch'ong, ware is a traditional form of Korean stoneware"
+        source: wikipedia-en-buncheong
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Buncheong
+    sources:
+      - note: Buncheong oder Punch'ong ist eine traditionelle Form koreanischen Steinzeugs
+        source: wikipedia-de-buncheong
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: buncheong
+    sources:
+      - note: Le buncheong, ou punch'ong est une forme de céramique coréenne
+        source: wikipedia-fr-buncheong
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: buncheong
+    sources:
+      - note: Il buncheong, o punch'ong
+        source: wikipedia-it-buncheong
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: buncheong
+    sources:
+      - note: Buncheong, o Punch'ong Ware, es una forma de gres
+        source: wikipedia-es-buncheong
+        accessed: 2026-11-29
 category: material
 parent: stoneware
 definition: "“Powder-green” stoneware of the early Chosŏn period: a grey body covered with white slip, decorated by inlay, stamping, sgraffito, incising, iron painting, brushing or dipping; prized by the Japanese for the tea ceremony."

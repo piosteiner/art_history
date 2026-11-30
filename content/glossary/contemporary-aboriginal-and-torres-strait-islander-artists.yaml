@@ -1,6 +1,40 @@
 public_id: 132562
 name: Contemporary Aboriginal and Torres Strait Islander artists
-names: [Gordon Bennett, Tracey Moffatt, Rover Thomas, Ken Thaiday Sr, Archie Moore, dhari]
+names:
+  - Gordon Bennett
+  - Tracey Moffatt
+  - Rover Thomas
+  - Ken Thaiday Sr
+  - Archie Moore
+  - dhari
+  - lang: en
+    role: translation
+    text: contemporary Indigenous Australian art
+    sources:
+      - note: Contemporary Indigenous Australian art is the modern art work produced by Indigenous Australians
+        source: wikipedia-en-contemporary-indigenous-australian-art
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: art aborigène australien contemporain
+    sources:
+      - note: L'art aborigène australien contemporain désigne
+        source: wikipedia-fr-art-autochtone-australien-contemporain
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: arte contemporanea aborigena australiana
+    sources:
+      - note: L'arte contemporanea aborigena australiana è l'arte moderna
+        source: wikipedia-it-arte-contemporanea-aborigena-australiana
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: arte indígena australiano contemporáneo
+    sources:
+      - note: El arte indígena australiano contemporáneo es la obra de arte moderno
+        source: wikipedia-es-arte-indigena-australiano-contemporaneo
+        accessed: 2026-11-29
 category: art style
 definition: Important contemporary artists such as Gordon Bennett, Tracey Moffatt, Rover Thomas, Ken Thaiday Sr and Archie Moore, winner of the Golden Lion at the 2024 Venice Biennale.
 description_md: |-

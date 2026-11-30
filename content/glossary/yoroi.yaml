@@ -4,6 +4,20 @@ names:
   - lang: ja
     role: original
     text: "{大鎧|おおよろい}"
+  - lang: en
+    role: translation
+    text: great armour
+    sources:
+      - note: The term ō-yoroi means "great armor".
+        source: wikipedia-en-o-yoroi
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Großrüstung
+    sources:
+      - note: dt. „Großrüstung“
+        source: wikipedia-de-oyoroi
+        accessed: 2026-11-29
 category: object type
 definition: "The great armour of the mounted samurai: a cuirass of small lacquered iron and leather scales laced together with silk, with a broad skirt, shoulder guards and a helmet."
 sources:

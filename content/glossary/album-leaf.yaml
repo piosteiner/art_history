@@ -1,4 +1,33 @@
 public_id: 107902
 name: album leaf
+names:
+  - lang: de
+    role: translation
+    text: Albumblatt
+    sources:
+      - note: "label (de): Albumblatt"
+        accessed: 2026-11-29
+        wikidata: Q28104579
+  - lang: fr
+    role: translation
+    text: feuille d'album
+    sources:
+      - note: "label (fr): feuille d'album"
+        accessed: 2026-11-29
+        wikidata: Q28104579
+  - lang: it
+    role: translation
+    text: foglio d'album
+    sources:
+      - note: "label (it): foglio d'album"
+        accessed: 2026-11-29
+        wikidata: Q28104579
+  - lang: es
+    role: translation
+    text: folio de álbum
+    sources:
+      - note: "label (es): folio de álbum"
+        accessed: 2026-11-29
+        wikidata: Q28104579
 category: format
 definition: A single leaf of an album of paintings or calligraphy.

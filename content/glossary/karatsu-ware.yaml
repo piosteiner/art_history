@@ -4,6 +4,27 @@ names:
   - lang: ja
     role: original
     text: "{唐津焼|からつやき}"
+  - lang: de
+    role: translation
+    text: Karatsu-Keramik
+    sources:
+      - note: Karatsu-Keramik (japanisch 唐津焼, Karatsu-yaki)
+        source: wikipedia-de-karatsu-keramik
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: céramique de Karatsu
+    sources:
+      - note: La céramique de Karatsu (唐津焼, Karatsu-yaki)
+        source: wikipedia-fr-ceramique-de-karatsu
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: cerámica de Karatsu
+    sources:
+      - note: La cerámica de Karatsu (唐津焼
+        source: wikipedia-es-ceramica-de-karatsu
+        accessed: 2026-11-29
 category: material
 definition: High-fired glazed ceramics of northern Kyūshū, made by Korean potters, many brought to Japan during Hideyoshi’s invasions of 1592 and 1597; simple painted decoration, warm yellow-brown.
 sources:

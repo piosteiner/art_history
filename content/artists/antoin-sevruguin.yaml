@@ -1,0 +1,86 @@
+public_id: 132671
+name: Antoin Sevruguin
+given_name: Antoin
+family_name: Sevruguin
+names:
+  - text: A. Sevrugyan
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q382319
+  - text: A. Sewrugean
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q382319
+  - text: Antoine Sevruguin
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q382319
+  - text: A. Sevrukian
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q382319
+  - text: Antoine-Khan Sevruiguin
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q382319
+  - text: A. Sewrugian
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q382319
+  - text: Sevri︠u︡gin
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q382319
+  - text: A. Sevrugian
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q382319
+  - text: Āntān Sivrūgīn
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q382319
+  - lang: ja
+    role: translation
+    text: アントワン・セヴルギン
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q382319
+  - lang: zh
+    role: translation
+    text: 安妥英·薩夫魯秦
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q382319
+  - lang: ru
+    role: translation
+    text: Севрюгин, Антон Васильевич
+    sources:
+      - accessed: 2026-11-29
+        wikidata: Q382319
+birth: 1851
+death: 1933
+wikidata_id: Q382319
+metadata:
+  sources: [Wikidata Q382319 (retrieved 2026-11-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/fb/Antoin_Sevruguin_sev3.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Antoin_Sevruguin_sev3.jpg
+    license: Public domain
+    credit: Antoin Sevruguin
+identifiers:
+  bnf: "149328206"
+  gnd: "122124146"
+  idref: "060806230"
+  lc: n99037799
+  rkd: "221940"
+  ulan: "500014950"
+  viaf: "74726769"
+sources:
+  birth:
+    - accessed: 2026-11-29
+      property: P569
+      wikidata: Q382319
+  death:
+    - accessed: 2026-11-29
+      property: P570
+      wikidata: Q382319

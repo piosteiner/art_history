@@ -1,5 +1,13 @@
 public_id: 117161
 name: gilt paint
+names:
+  - lang: en
+    role: translation
+    text: shell gold
+    sources:
+      - note: shell gold is gold paint given its colour by very small pieces of real gold
+        source: wikipedia-en-shell-gold
+        accessed: 2026-11-29
 category: material
 definition: Gold ground to a fine powder and mixed with a binder such as gum arabic, applied with a brush like any paint (also called shell gold).
 description_md: |-

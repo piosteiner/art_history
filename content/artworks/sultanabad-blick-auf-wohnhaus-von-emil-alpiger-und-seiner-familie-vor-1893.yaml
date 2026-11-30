@@ -1,12 +1,13 @@
 public_id: 124901
 title: Sultanabad, Blick auf Wohnhaus von Emil Alpiger und seiner Familie vor 1893
-created: 1880/1896
-created_label: c. 19th century
+creator: antoin-sevruguin
+created: c. 1880–1896
 created_span: uncertain
 materials: [paper, albumen print]
 dimensions: [17.2, 22.9]
 institution: museum-rietberg
 inventory_number: 2023.10.17
+web_url: https://rietberg.ch/sammlungen/2023-10-17
 wikidata_id: Q128940768
 metadata:
   sources: [Wikidata Q128940768 (retrieved 2026-11-24)]
@@ -86,6 +87,13 @@ sources:
     - accessed: 2026-11-24
       property: P571
       wikidata: Q128940768
+    - note: '"Urheber*in: Antoin Sevruguin (1851–1933)" — "Datierung: um 1880–1896"'
+      source: rietberg-2023-10-17
+      accessed: 2026-11-29
+  creator:
+    - note: '"Urheber*in: Antoin Sevruguin (1851–1933)" — "Datierung: um 1880–1896"'
+      source: rietberg-2023-10-17
+      accessed: 2026-11-29
   materials:
     - accessed: 2026-11-24
       property: P186

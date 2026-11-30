@@ -1,6 +1,6 @@
 public_id: 124840
 title: Votiv Joch (Ballspiel)
-creator: anonymous
+attribution_label: Anonymous
 created: 500/900
 materials: [stone]
 dimensions: [37.7, 13]
@@ -88,10 +88,6 @@ sources:
     - accessed: 2026-11-24
       property: P571
       wikidata: Q126915339
-  creator:
-    - accessed: 2026-11-24
-      property: P170
-      wikidata: Q126915339
   materials:
     - accessed: 2026-11-24
       property: P186
@@ -107,4 +103,8 @@ sources:
   inventory_number:
     - accessed: 2026-11-24
       property: P217
+      wikidata: Q126915339
+  attribution_label:
+    - accessed: 2026-11-24
+      property: P170
       wikidata: Q126915339

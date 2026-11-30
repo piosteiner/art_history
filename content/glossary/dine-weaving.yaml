@@ -1,6 +1,24 @@
 public_id: 132532
 name: Diné weaving
-names: [Navajo weaving, chief's blankets, Two Grey Hills, Ganado]
+names:
+  - Navajo weaving
+  - chief's blankets
+  - Two Grey Hills
+  - Ganado
+  - lang: en
+    role: translation
+    text: Navajo weaving
+    sources:
+      - note: "Navajo weaving (Navajo: diyogí) are textiles produced by Navajo people"
+        source: wikipedia-en-navajo-weaving
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: tissage navajo
+    sources:
+      - note: Dans le tissage navajo, la technique de tissage fendu courante dans les kilims n'est pas utilisée
+        source: wikipedia-fr-tissage-navajo
+        accessed: 2026-11-29
 category: art style
 definition: Wool rugs and blankets woven on upright looms by Diné women; some patterns are named after the trading posts where they were sold.
 description_md: |-

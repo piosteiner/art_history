@@ -1,6 +1,6 @@
 public_id: 124895
 title: Zeremonialsitz in Gestalt eines Kojoten
-creator: anonymous
+attribution_label: Anonymous
 created: 1350/1500
 materials: [stone]
 dimensions: [48, 94]
@@ -61,10 +61,6 @@ sources:
     - accessed: 2026-11-24
       property: P571
       wikidata: Q126911289
-  creator:
-    - accessed: 2026-11-24
-      property: P170
-      wikidata: Q126911289
   materials:
     - accessed: 2026-11-24
       property: P186
@@ -80,4 +76,8 @@ sources:
   inventory_number:
     - accessed: 2026-11-24
       property: P217
+      wikidata: Q126911289
+  attribution_label:
+    - accessed: 2026-11-24
+      property: P170
       wikidata: Q126911289

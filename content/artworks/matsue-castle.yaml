@@ -47,6 +47,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q151776
+attribution_label: Anonymous, Japanese
 created: 1607
 materials: [wood]
 location: [133.05056, 35.47498]
@@ -178,3 +179,7 @@ sources:
     - accessed: 2026-11-24
       property: P186
       wikidata: Q151776
+  attribution_label:
+    - note: No builder named. The article says "軍学者の小瀬甫庵、土木職人の稲葉覚之丞らが設計に携わった" (the castle's layout) — without a reference; to be checked in a book.
+      source: wikipedia-ja-matsuejo
+      accessed: 2026-11-29

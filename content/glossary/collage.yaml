@@ -1,4 +1,12 @@
 public_id: 116815
 name: collage
+names:
+  - lang: es
+    role: translation
+    text: colaje
+    sources:
+      - note: El collage o colaje,
+        source: wikipedia-es-collage
+        accessed: 2026-11-29
 category: technique
 definition: A picture made by gluing paper, cuttings or other materials onto a support.

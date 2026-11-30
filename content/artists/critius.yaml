@@ -1,5 +1,11 @@
 public_id: 123125
 name: Critius
+active: -495/-450
 wikidata_id: Q1186159
 metadata:
   sources: [Wikidata Q1186159 (retrieved 2026-11-23)]
+sources:
+  active:
+    - note: Er war zwischen 495 und 450 v. Chr. in Athen tätig
+      source: wikipedia-de-kritios
+      accessed: 2026-11-29

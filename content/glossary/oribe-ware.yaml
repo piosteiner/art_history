@@ -4,6 +4,27 @@ names:
   - lang: ja
     role: original
     text: "{織部焼|おりべやき}"
+  - lang: de
+    role: translation
+    text: Oribe-Keramik
+    sources:
+      - note: Die Oribe-Keramik (jap. 織部焼, Oribe-yaki)
+        source: wikipedia-de-oribe-keramik
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: céramique Oribe
+    sources:
+      - note: La céramique Oribe (織部焼, Oribe-yaki)
+        source: wikipedia-fr-ceramique-oribe
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: cerámica Oribe
+    sources:
+      - note: La cerámica Oribe (también conocida como 織部焼 Oribe-yaki)
+        source: wikipedia-es-ceramica-oribe
+        accessed: 2026-11-29
 category: material
 parent: stoneware
 definition: "Colourful Mino stoneware named after the tea master Furuta Oribe (1544–1615): moulded shapes, bright copper-green glaze and designs in brown on white."

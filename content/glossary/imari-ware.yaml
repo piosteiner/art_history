@@ -4,6 +4,34 @@ names:
   - lang: ja
     role: original
     text: "{伊万里焼|いまりやき}"
+  - lang: de
+    role: translation
+    text: Imari-Porzellan
+    sources:
+      - note: Imari-Porzellan (japanisch 伊万里焼, Imari-yaki
+        source: wikipedia-de-imari-porzellan
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: porcelaine d'Imari
+    sources:
+      - note: La porcelaine d'Imari (伊万里焼, Imari-yaki)
+        source: wikipedia-fr-porcelaine-d-imari
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: porcellana di Imari
+    sources:
+      - note: La porcellana di Imari è il nome
+        source: wikipedia-it-porcellana-di-imari
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: porcelana de Imari
+    sources:
+      - note: La porcelana de Imari es el nombre occidental
+        source: wikipedia-es-porcelana-de-imari
+        accessed: 2026-11-29
 category: material
 parent: porcelain
 definition: The porcelain of the Arita kilns, named after the port of Imari from which it was shipped; Ko (Old) Imari for the early wares of about 1620–1670. From the mid-seventeenth century it was exported to Europe by the Dutch.

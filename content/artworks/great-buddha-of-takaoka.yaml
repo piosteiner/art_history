@@ -23,6 +23,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q11669490
+creator: nakano-sozan
 created: 1907/1933
 materials: [copper]
 dimensions: [1585]
@@ -77,6 +78,10 @@ provenance:
         source: ja-wikipedia-takaoka-daibutsu
         accessed: 2026-11-24
 sources:
+  creator:
+    - note: 「原型師 中野双山」の銘
+      source: takaokadaibutsu-about-story
+      accessed: 2026-11-29
   location:
     - accessed: 2026-11-24
       property: P625

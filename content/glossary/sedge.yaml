@@ -1,4 +1,40 @@
 public_id: 108615
 name: sedge
+names:
+  - lang: de
+    role: translation
+    text: Sauergrasgewächse
+    sources:
+      - note: Sauergrasgewächse (Cyperaceae), auch Riedgrasgewächse oder Riedgräser genannt
+        source: wikipedia-de-sauergrasgewachse
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Riedgräser
+    sources:
+      - note: auch Riedgrasgewächse oder Riedgräser genannt
+        source: wikipedia-de-sauergrasgewachse
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: Cypéracées
+    sources:
+      - note: Les Cyperaceae (Cypéracées)
+        source: wikipedia-fr-cyperaceae
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: Ciperacee
+    sources:
+      - note: Le Ciperacee (Cyperaceae Juss., 1789)
+        source: wikipedia-it-cyperaceae
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: ciperáceas
+    sources:
+      - note: Las ciperáceas (Cyperaceae)
+        source: wikipedia-es-cyperaceae
+        accessed: 2026-11-29
 category: material
 definition: Grass-like plants woven into mats.

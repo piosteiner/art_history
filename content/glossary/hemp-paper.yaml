@@ -1,3 +1,11 @@
 public_id: 124517
 name: hemp paper
+names:
+  - lang: de
+    role: translation
+    text: Hanfpapier
+    sources:
+      - note: Als Hanfpapier werden Papiersorten bezeichnet
+        source: wikipedia-de-hanfpapier
+        accessed: 2026-11-29
 category: material

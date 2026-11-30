@@ -1,5 +1,34 @@
 public_id: 106388
 name: verdigris
+names:
+  - lang: de
+    role: translation
+    text: Grünspan
+    sources:
+      - note: (basisches) Kupfer(II)-acetat, ein grünes Farbpigment
+        source: wikipedia-de-grunspan
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: vert-de-gris
+    sources:
+      - note: Les verts-de-gris (ou vert de gris) sont des pigments verts
+        source: wikipedia-fr-vert-de-gris
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: verderame
+    sources:
+      - note: Verdigris o verderame è il nome comune per un pigmento verde
+        source: wikipedia-it-verderame-pigmento
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: cardenillo
+    sources:
+      - note: El cardenillo, verdín,​ verdete o verdigrís
+        source: wikipedia-es-cardenillo
+        accessed: 2026-11-29
 category: material
 definition: A green to bluish-green copper acetate, formed on copper by acetic acid; a pigment used from antiquity to the 19th century, prone to darken.
 description_md: |-

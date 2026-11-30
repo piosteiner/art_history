@@ -4,6 +4,34 @@ names:
   - lang: ja
     role: original
     text: "{染付|そめつけ}"
+  - lang: en
+    role: translation
+    text: blue and white
+    sources:
+      - note: decorated under the glaze with a blue pigment, generally cobalt oxide
+        source: wikipedia-en-blue-and-white-pottery
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: bleu et blanc
+    sources:
+      - note: La céramique bleu et blanc
+        source: wikipedia-fr-ceramique-bleu-et-blanc
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: bianco e blu
+    sources:
+      - note: porcellana bianca e blu si intende quel genere di vasellame in porcellana decorato con un pigmento blu
+        source: wikipedia-it-porcellana-bianca-e-blu
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: azul y blanca
+    sources:
+      - note: se refiere a una amplia gama de cerámica y porcelana de color blanco decorado bajo cubierta con un pigmento azul
+        source: wikipedia-es-ceramica-azul-y-blanca
+        accessed: 2026-11-29
 category: technique
 definition: Cobalt painted on the unfired body under a transparent glaze — the blue-and-white of Chinese and Japanese porcelain.
 sources:

@@ -4,6 +4,14 @@ names:
   - lang: ja
     role: original
     text: "{礼堂|らいどう}"
+  - lang: en
+    role: translation
+    text: worship hall
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/r/raidou.htm
+        note: Also called raihaidou 礼拝堂. A worship hall.
+        source: jaanus
+        accessed: 2026-11-29
 category: architecture
 definition: A worship hall or porch added in front of a Buddhist hall for the worshippers.
 sources:

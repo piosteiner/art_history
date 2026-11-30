@@ -1,5 +1,41 @@
 public_id: 106645
 name: gilt silver
+names:
+  - lang: en
+    role: translation
+    text: silver-gilt
+    sources:
+      - note: Silver-gilt or gilded/gilt silver, sometimes known in American English by the French term vermeil
+        source: wikipedia-en-silver-gilt
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Silbervergoldung
+    sources:
+      - note: Silbervergoldung (französisch Vermeil
+        source: wikipedia-de-silbervergoldung
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: vermeil
+    sources:
+      - note: Le vermeil est un matériau utilisé en bijouterie
+        source: wikipedia-fr-vermeil
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: argento dorato
+    sources:
+      - note: indica una speciale varietà di argento dorato
+        source: wikipedia-it-vermeil
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: plata dorada
+    sources:
+      - note: La plata dorada, a veces conocida con el término francés vermeil
+        source: wikipedia-es-plata-dorada
+        accessed: 2026-11-29
 category: material
 parent: silver
 definition: Silver covered with a thin layer of gold.

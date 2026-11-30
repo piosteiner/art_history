@@ -29,6 +29,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q3077059
+creator: futa-yasunosuke
 created: 1854
 location: [130.99361, 32.68167]
 wikidata_id: Q3077059
@@ -38,6 +39,13 @@ relationships:
   - type: created_in
     to: place/yamato
     period: 1854
+  - type: co_creator
+    to: artist/uichi-taneyama
+    label: head stonemason (石工頭), Taneyama masons
+    sources:
+      - note: 惣庄屋であった布田保之助が中心となって計画を立案 … 石工頭は種山石工の宇一
+        source: wikipedia-ja-tsujunkyo
+        accessed: 2026-11-29
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Tsujyunkyo.jpg/1280px-Tsujyunkyo.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Tsujyunkyo.jpg
@@ -76,6 +84,10 @@ sources:
     - accessed: 2026-11-24
       property: P571
       wikidata: Q3077059
+  creator:
+    - note: 惣庄屋であった布田保之助が中心となって計画を立案 … 石工頭は種山石工の宇一
+      source: wikipedia-ja-tsujunkyo
+      accessed: 2026-11-29
   location:
     - accessed: 2026-11-24
       property: P625

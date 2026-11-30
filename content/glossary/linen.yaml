@@ -1,5 +1,34 @@
 public_id: 117123
 name: linen
+names:
+  - lang: de
+    role: translation
+    text: Leinen
+    sources:
+      - note: Als Leinen (wie mittelhochdeutsch līnīin
+        source: wikipedia-de-flachsfaser
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: toile de lin
+    sources:
+      - note: Le textile de lin, ou toile de lin
+        source: wikipedia-fr-lin-textile
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: lino
+    sources:
+      - note: Il lino è una fibra
+        source: wikipedia-it-lino-fibra
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: lino
+    sources:
+      - note: El lino textil es la fibra de la planta de lino
+        source: wikipedia-es-lino-textil
+        accessed: 2026-11-29
 category: material
 definition: A textile woven from the bast fibres of flax — in art the ground of embroideries, the cloth laid over wooden panels and carvings under the gesso, and a canvas for painting.
 description_md: |-

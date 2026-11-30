@@ -1,5 +1,41 @@
 public_id: 117090
 name: vitreous enamel
+names:
+  - lang: de
+    role: translation
+    text: Email
+    sources:
+      - note: Das Email ([eˈmaɪ̯] oder [eˈmaːj]
+        source: wikipedia-de-email
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Emaille
+    sources:
+      - note: oder (häufiger) die Emaille
+        source: wikipedia-de-email
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: émail
+    sources:
+      - note: L'émail est une matière fondante
+        source: wikipedia-fr-email-verre
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: smalto
+    sources:
+      - note: Lo smalto è un rivestimento inorganico fusibile
+        source: wikipedia-it-smalto
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: esmalte
+    sources:
+      - note: Esmalte y esmaltado, como técnica del esmalte vidriado
+        source: wikipedia-es-esmalte
+        accessed: 2026-11-29
 category: material
 parent: glass
 definition: Powdered glass fused to metal (or another base) by firing, as a hard coloured coating — the material of cloisonné and champlevé enamels.

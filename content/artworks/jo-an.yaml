@@ -17,6 +17,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q4924573
+attribution_label: traditionally attributed to Oda Urakusai
 created: 1618
 institution: nagoya-railroad
 location: [136.94235, 35.38799]
@@ -105,3 +106,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q4924573
+  attribution_label:
+    - note: the register links the tea house to Oda Urakusai (織田有楽斎); his design is tradition only
+      source: kunishitei-102-1240
+      accessed: 2026-11-29

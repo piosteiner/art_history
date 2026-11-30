@@ -4,6 +4,14 @@ names:
   - lang: ja
     role: original
     text: "{茶入|ちゃいれ}"
+  - lang: en
+    role: translation
+    text: tea caddy
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/c/chaire.htm
+        note: A tea caddy, usually ceramic, used to hold strong tea at a tea ceremony.
+        source: jaanus
+        accessed: 2026-11-29
 category: object type
 parent: vessel
 definition: A small lidded container for powdered tea in the tea ceremony (natsume, chaire).

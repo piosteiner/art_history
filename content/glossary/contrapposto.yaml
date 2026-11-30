@@ -1,5 +1,27 @@
 public_id: 100069
 name: contrapposto
+names:
+  - lang: de
+    role: translation
+    text: Kontrapost
+    sources:
+      - note: Der Kontrapost (von ital. contrapposto „Gegensatz, -stück“) ist ein Gestaltungsmittel in der Bildhauerei.
+        source: wikipedia-de-kontrapost
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: hanchement
+    sources:
+      - note: aussi appelé chiasme ou hanchement
+        source: wikipedia-fr-contrapposto
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: chiasmo
+    sources:
+      - note: Il chiasmo (o chiasma) è una formula compositiva usata in scultura
+        source: wikipedia-it-chiasmo-scultura
+        accessed: 2026-11-29
 category: technique
 definition: artistic disposition of human figure with weight shifted to one foot
 wikidata_id: Q514847

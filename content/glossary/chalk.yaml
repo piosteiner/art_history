@@ -1,5 +1,27 @@
 public_id: 101416
 name: chalk
+names:
+  - lang: de
+    role: translation
+    text: Kreide
+    sources:
+      - note: Als Kreide (von lateinisch [terra] creta „gesiebte Erde“
+        source: wikipedia-de-kreide-gestein
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: craie
+    sources:
+      - note: La craie est une roche sédimentaire calcaire
+        source: wikipedia-fr-craie
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: creta
+    sources:
+      - note: La creta o caliza de Creta es una roca sedimentaria
+        source: wikipedia-es-creta-roca
+        accessed: 2026-11-29
 category: material
 definition: A soft, white, porous limestone of calcite formed from marine plankton; ground with glue into gesso; also the name of the black and red drawing chalks.
 description_md: |-

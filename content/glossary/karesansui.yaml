@@ -4,6 +4,42 @@ names:
   - lang: ja
     role: original
     text: "{枯山水|かれさんすい}"
+  - lang: en
+    role: translation
+    text: dry landscape
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/k/karesansui.htm
+        note: Lit. dry landscape.
+        source: jaanus
+        accessed: 2026-11-29
+  - lang: en
+    role: translation
+    text: Japanese dry garden
+    sources:
+      - note: The Japanese dry garden (枯山水, karesansui) or Japanese rock garden
+        source: wikipedia-en-japanese-dry-garden
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: jardin sec
+    sources:
+      - note: Un jardin sec (枯山水, karesansui) est un jardin japonais
+        source: wikipedia-fr-jardin-sec
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: giardino secco
+    sources:
+      - note: In lingua italiana è indicato anche come giardino secco
+        source: wikipedia-it-karesansui
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: jardín seco japonés
+    sources:
+      - note: El jardín seco japonés, o karesansui (枯山水)
+        source: wikipedia-es-karesansui
+        accessed: 2026-11-29
 category: architecture
 definition: A dry landscape garden of stones, raked pebbles and moss, without water, made as an aid to meditation.
 sources:

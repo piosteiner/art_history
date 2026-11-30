@@ -59,6 +59,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q7818931
+creator: edmond-auguste-bastien
 created: 1872
 materials: [brick]
 location: [138.88767, 36.25533]
@@ -178,6 +179,10 @@ sources:
     - accessed: 2026-11-24
       property: P571
       wikidata: Q7818931
+  creator:
+    - note: エドモン・オーギュスト・バスチャンに依頼し、設計図を作成させた
+      source: wikipedia-ja-tomioka-silk-mill
+      accessed: 2026-11-29
   location:
     - accessed: 2026-11-24
       property: P625

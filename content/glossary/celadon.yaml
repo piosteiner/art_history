@@ -4,6 +4,13 @@ names:
   - lang: ja
     role: original
     text: "{青磁|せいじ}"
+  - lang: de
+    role: translation
+    text: Seladon
+    sources:
+      - note: Seladon, auch Seladon-Keramik und Celadon, ist ein nach seiner „seladongrünen“ (graugrünen) Glasur benanntes chinesisches Steinzeug
+        source: wikipedia-de-seladon
+        accessed: 2026-11-29
 category: technique
 definition: A jade-like green glaze, coloured by a little iron and fired in a reducing kiln; above all Chinese and Korean.
 sources:

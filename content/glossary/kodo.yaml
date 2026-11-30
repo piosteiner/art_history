@@ -4,6 +4,21 @@ names:
   - lang: ja
     role: original
     text: "{講堂|こうどう}"
+  - lang: en
+    role: translation
+    text: lecture hall
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/k/koudou.htm
+        note: 1 Lecture hall in a Buddhist temple.
+        source: jaanus
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Lehrhalle
+    sources:
+      - note: Lehrhalle (jap. 講堂, kōdō)
+        source: wikipedia-de-buddhistischer-tempel
+        accessed: 2026-11-29
 category: architecture
 definition: The lecture hall of a Buddhist temple, where the monks gathered for teaching.
 sources:

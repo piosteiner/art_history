@@ -1,6 +1,6 @@
 public_id: 124845
 title: Dreifussschale
-creator: anonymous
+attribution_label: Anonymous
 created: 550/950
 materials: [ceramic]
 dimensions: [30, 30]
@@ -89,10 +89,6 @@ sources:
     - accessed: 2026-11-24
       property: P571
       wikidata: Q126911346
-  creator:
-    - accessed: 2026-11-24
-      property: P170
-      wikidata: Q126911346
   materials:
     - accessed: 2026-11-24
       property: P186
@@ -108,4 +104,8 @@ sources:
   inventory_number:
     - accessed: 2026-11-24
       property: P217
+      wikidata: Q126911346
+  attribution_label:
+    - accessed: 2026-11-24
+      property: P170
       wikidata: Q126911346

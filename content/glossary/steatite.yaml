@@ -1,5 +1,27 @@
 public_id: 106302
 name: steatite
+names:
+  - lang: de
+    role: translation
+    text: Speckstein
+    sources:
+      - note: Speckstein (Steatit, Lavezstein
+        source: wikipedia-de-speckstein
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Steatit
+    sources:
+      - note: Speckstein (Steatit, Lavezstein
+        source: wikipedia-de-speckstein
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: esteatita
+    sources:
+      - note: La esteatita, también conocida como piedra o roca de jabón
+        source: wikipedia-es-esteatita
+        accessed: 2026-11-29
 category: material
 parent: stone
 definition: "Soapstone: a soft stone, easily carved and polished."

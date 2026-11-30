@@ -4,6 +4,36 @@ names:
   - lang: ja
     role: original
     text: "{本丸|ほんまる}"
+  - lang: en
+    role: translation
+    text: main circle
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/h/honmaru.htm
+        note: Lit. main circle. The principal compound in a castle complex
+        source: jaanus
+        accessed: 2026-11-29
+  - lang: en
+    role: translation
+    text: inner compound
+    sources:
+      - url: https://www.aisf.or.jp/~jaanus/deta/t/tenshu.htm
+        note: the honmaru (main circle or inner compound)
+        source: jaanus
+        accessed: 2026-11-29
+  - lang: en
+    role: translation
+    text: most central bailey
+    sources:
+      - note: The "most central bailey", containing the keep, was called honmaru (本丸)
+        source: wikipedia-en-japanese-castle
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Hauptring
+    sources:
+      - note: Honmaru (本丸 ‚Hauptring‘)
+        source: wikipedia-de-edo-jo
+        accessed: 2026-11-29
 category: architecture
 definition: The central enclosure of a Japanese castle, in which the keep stands.
 sources:

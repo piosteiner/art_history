@@ -4,6 +4,34 @@ names:
   - lang: ja
     role: original
     text: "{玉眼|ぎょくがん}"
+  - lang: de
+    role: translation
+    text: Bergkristall
+    sources:
+      - note: als Bergkristall (lateinisch früher Cristallus) bezeichnet
+        source: wikipedia-de-quarz
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: cristal de roche
+    sources:
+      - note: "label (fr): cristal de roche"
+        accessed: 2026-11-29
+        wikidata: Q2050687
+  - lang: it
+    role: translation
+    text: cristallo di rocca
+    sources:
+      - note: "label (it): cristallo di rocca"
+        accessed: 2026-11-29
+        wikidata: Q2050687
+  - lang: es
+    role: translation
+    text: cristal de roca
+    sources:
+      - note: "label (es): cristal de roca"
+        accessed: 2026-11-29
+        wikidata: Q2050687
 category: material
 definition: Clear quartz; in Japanese sculpture from the late twelfth century set into the eye sockets from inside to make the eyes shine.
 sources:

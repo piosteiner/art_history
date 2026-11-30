@@ -1,3 +1,32 @@
 public_id: 123161
 name: fresco
+names:
+  - lang: de
+    role: translation
+    text: Fresko
+    sources:
+      - note: Die Freskomalerei (italienisch a fresco, al fresco, verkürzt zu affresco
+        source: wikipedia-de-fresko
+        accessed: 2026-11-29
+  - lang: de
+    role: translation
+    text: Freskomalerei
+    sources:
+      - note: Die Freskomalerei (italienisch a fresco
+        source: wikipedia-de-fresko
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: fresque
+    sources:
+      - note: La fresque est une technique particulière de peinture murale
+        source: wikipedia-fr-fresque
+        accessed: 2026-11-29
+  - lang: it
+    role: translation
+    text: affresco
+    sources:
+      - note: L'affresco è una tecnica di pittura murale
+        source: wikipedia-it-affresco
+        accessed: 2026-11-29
 category: material

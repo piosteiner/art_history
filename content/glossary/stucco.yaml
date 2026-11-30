@@ -1,5 +1,27 @@
 public_id: 117215
 name: stucco
+names:
+  - lang: de
+    role: translation
+    text: Stuck
+    sources:
+      - note: Als Stuck (von italienisch stucco
+        source: wikipedia-de-stuck
+        accessed: 2026-11-29
+  - lang: fr
+    role: translation
+    text: stuc
+    sources:
+      - note: Le stuc, dont la technique remonte à l'Antiquité
+        source: wikipedia-fr-stuc
+        accessed: 2026-11-29
+  - lang: es
+    role: translation
+    text: estuco
+    sources:
+      - note: El estuco es una pasta de grano fino
+        source: wikipedia-es-estuco
+        accessed: 2026-11-29
 category: material
 parent: plaster
 definition: A plaster of lime, sand and water, sometimes with gypsum, applied wet and hardened — used for wall cladding and modelled into ornament, reliefs and figures.

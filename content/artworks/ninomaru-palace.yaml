@@ -21,6 +21,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q10343958
+attribution_label: possibly Nakai Masakiyo
 created: 1603
 wikidata_id: Q10343958
 metadata:
@@ -124,3 +125,8 @@ provenance:
         note: 1939年 (昭和14年) 宮内省が二条離宮を京都市に下賜。 1940年 (昭和15年) 2月11日恩賜元離宮二条城として 一般公開をはじめる。
         source: nijo-castle-nenpyo
         accessed: 2026-11-24
+sources:
+  attribution_label:
+    - note: 中井正清 named as master carpenter of the castle's construction (1601); the palace is mostly of the enlargement of 1624–26
+      source: wikipedia-ja-nijojo
+      accessed: 2026-11-29

@@ -1,3 +1,11 @@
 public_id: 124109
 name: mica
+names:
+  - lang: de
+    role: translation
+    text: Glimmer
+    sources:
+      - note: Als Glimmergruppe (kurz Glimmer; englisch Mica)
+        source: wikipedia-de-glimmergruppe
+        accessed: 2026-11-29
 category: material
