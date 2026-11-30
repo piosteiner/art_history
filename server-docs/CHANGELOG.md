@@ -4,6 +4,16 @@ Format: date — what — why — how to revert.
 
 ## 2026-11-30
 
+### Data: auto-created entries, batches 4–8 — every auto-created place checked (48)
+- **What:** (audit source `sql`) country code and parent for each (as on the hand-made places), the kind where "site"
+  was a guess (states, provinces, municipalities, districts → region; Tehran, Qom → settlement; towers/pavilions →
+  building); Lithuania's location from Wikidata P625; new countries Lebanon (Q822) and Syria (Q858) from Wikidata as
+  parents of Beirut and Damascus. Kept apart on purpose: Chōfu (Tokyo, Q210667) ≠ chofu (Q11652977); Constantinople
+  (Q16869) ≠ Istanbul (Q406); Yasnaya Polyana village (Q23885154) ≠ Tolstoy's estate (Q749556); the place Grand Duchy
+  of Finland (Lönnrot's residence, P551) beside the polity. Jerusalem without a parent (status disputed); Vatican City
+  a country without parent. Acknowledged with what was set.
+- **Why:** owner 2026-11-30 ("check all … in batches of 10"). **Revert:** the places' history pages.
+
 ### Content: glossary term mukoyōshi; auto-created entries, batch 2
 - **What:** (audit source `sql`) glossary `mukoyoshi` (category society; names 婿養子 / "adopted son-in-law", cited):
   Kotobank (Heibonsha *Sekai daihyakka jiten*, Shōgakukan *Nihon daihyakka zensho*) for the institution, Mason pp. 110
