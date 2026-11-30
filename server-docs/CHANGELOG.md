@@ -4,6 +4,20 @@ Format: date — what — why — how to revert.
 
 ## 2026-11-30
 
+### Data: the last 73 works without an artist — "Anonymous, Japanese" / "Ryukyuan", patrons in the building history
+- **What:** (audit source `sql`, user 1) the 73 buildings left on 2026-11-29 (no builder in the register text or
+  ja.wikipedia, research of that day) got the attribution "Anonymous, Japanese" (71) or "Anonymous, Ryukyuan" (Shuri
+  Castle, Tamaudun), each cited to the page read; 8 new sources (kunishitei 401/1591, 911/44; ja.wikipedia 賀茂別雷神社,
+  賀茂御祖神社, 八坂神社, 豊国神社 (京都市), 宇治上神社, 玉陵). Building-history phases with the patron where a quote names
+  one (13 works → derived `commissioned`): Toyotomi Hideyori (Hōgon-ji Kara-mon 1603, Tsukubusuma main shrine 1602 —
+  Katagiri Katsumoto as bugyō), Ishikawa Kazumasa/Yasunaga (Matsumoto Castle + keep buildings), Ōuchi Morimi
+  (Rurikō-ji pagoda), Tokugawa Ietsuna (Yasaka honden 1654), Ii Naokatsu/Naotaka (Hikone), Shō Shin (Tamaudun). New
+  people from Wikidata: toyotomi-hideyori, tokugawa-ietsuna, ii-naotaka, katagiri-katsumoto, ouchi-moriakira
+  (Wikidata's reading of 大内盛見). Left out (quote names no patron, or temple tradition only): Aoi Aso, Konpon Chūdō,
+  Sōfuku-ji, Shiramizu, Haguro-san, the Matsumoto turrets. Quality "artwork without creator": 0. Site changelog draft
+  2026-11-30 (unpublished).
+- **Why:** owner 2026-11-30. **Revert:** the works' history pages; delete the phases and the five people.
+
 ### Site changelog draft for 2026-11-29; documentation: JAANUS and Kotobank in "Recherche-Portale"
 - **What:** (audit source `sql`) unpublished changelog entry 2026-11-29 with 6 bullets (anonymous, artists' dates,
   works without an artist, translations, folklore texts split, held sacred today) for the owner to check and publish;
