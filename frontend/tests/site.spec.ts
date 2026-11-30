@@ -4090,3 +4090,23 @@ test('network views (2026-11-23): rings, outline, timeline and matrix beside the
   await page.locator('.seg button[data-depth="1"]').click();
   await expect(page).toHaveURL(/view=timeline/);
 });
+
+test('family tree: generations around Ferdinando II de\' Medici, opened further; a gap where no parents are recorded', async ({ page }) => {
+  const errors = noErrors(page);
+  await page.goto('/people/ferdinando-ii-de-medici');
+  const tree = page.locator('#family-tree');
+  await expect(tree.locator('h2')).toHaveText('Family tree');
+  await expect(tree.locator('.family-root')).toContainText('Ferdinando II');
+  await expect(tree.locator('.family-box a', { hasText: 'Cosimo II' }).first()).toBeVisible();   // his father, a row above
+  expect(await tree.locator('.family-box').count()).toBeGreaterThan(4);
+  // a generation more: the API is asked for it and the tree is drawn again
+  const up = tree.locator('button[data-more="up"]');
+  if (await up.isEnabled()) {
+    await Promise.all([page.waitForResponse(/\/v1\/family\/people\/ferdinando-ii-de-medici\?.*up=3/), up.click()]);
+    await expect(tree.locator('button[data-more="reset"]')).toBeVisible();
+  }
+  // Vincent van Gogh: no parents recorded on the site (yet) — the tree says so above him
+  await page.goto('/artists/vincent-van-gogh');
+  await expect(page.locator('#family-tree .family-gap').first()).toContainText('parents not recorded');
+  expect(errors).toEqual([]);
+});

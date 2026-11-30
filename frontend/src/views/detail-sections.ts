@@ -36,6 +36,9 @@ const CATEGORY_LABEL: Record<string, string> = {
   concerns: 'What it concerns',
 };
 
+// how a marriage ended (API 261)
+const ENDED_BY: Record<string, string> = { death: 'ended by death', divorce: 'divorced', annulment: 'annulled', separation: 'separated' };
+
 export const uncertain = (certainty: string | null | undefined) => (certainty && certainty !== 'attested' ? html`<span class="tag">${certainty}</span>` : '');
 
 const METHOD_LABEL: Record<string, string> = { forced_sale: 'forced sale', forced_gift: 'forced gift', theft: 'stolen', find: 'found', partage: 'partage of finds', spoils_of_war: 'spoils of war', in_lieu: 'in lieu of tax' };
@@ -341,7 +344,8 @@ export function relationshipSections(rels: Relationship[], pageType?: string, bi
     <ul class="rel-list">${groups.get(cat)!.sort(byDate).map((r) => html`<li>
       ${cat === r.type || (pageType === 'event' && cat === 'depiction') ? '' : html`<span class="rel-label">${r.label}</span>`}
       ${link(r.entity.type, r.entity.slug, r.entity.name)}${r.entity.qualifier ? html` <span class="muted">(${r.entity.qualifier})</span>` : ''}${thenNote(r)}${role(r) ? html` <span class="rel-role">(${r.note})</span>` : ''}
-      ${r.period ? html`<span class="muted">${r.period.label}</span>` : ''}${impliedEnd(r.end_basis)}
+      ${r.period ? html`<span class="muted">${r.period.label}</span>` : ''}${impliedEnd(r.end_basis)}${r.ended_by ? html` <span class="muted">(${ENDED_BY[r.ended_by] ?? r.ended_by})</span>` : ''}
+      ${r.kinship && r.kinship.code !== 'biological' ? html` <span class="explained small" title="${r.kinship.description}">ⓘ</span>` : ''}
       ${uncertain(r.certainty)}${cite(r.sources, bibliography)}
       ${r.note && !role(r) ? html`<div class="rel-note">${r.note}</div>` : ''}
       ${r.notes_html ? html`<div class="rel-note">${trusted(r.notes_html)}</div>` : ''}

@@ -67,7 +67,25 @@ export interface Relationship {
   end_basis?: EndBasis | null;
   /** Where this link comes from (migration 049). */
   sources?: Citation[];
+  /** A family tie's kind (API 261): adopted, born outside marriage, morganatic … — `label` already reads with it. */
+  kinship?: { code: string; tag: string; description: string } | null;
+  /** How a marriage ended (261): death, divorce, annulment, separation. */
+  ended_by?: string | null;
 }
+
+/** The kind of a family tie (API 261, table kinship_kinds); `line` = how the tree draws it. */
+export interface Kinship { code: string; tag: string; label: string; inverse_label: string; description: string; line: 'solid' | 'dashed' | 'dotted' }
+/** Someone in a family tree (API /v1/family): generation −1 = parents, +1 = children; `parents` = recorded parents in all. */
+export interface FamilyPerson {
+  id: string; type: 'person' | 'artist'; slug: string; public_id?: number | null; name: string; generation: number;
+  born: string | null; died: string | null; active: string | null; parents: number; more_up: boolean; more_down: boolean;
+}
+/** A family link in the tree: child_of goes from the child to the parent; married_to, sibling_of either way. */
+export interface FamilyLink {
+  id: number; type: 'child_of' | 'married_to' | 'sibling_of' | 'relative_of'; from: string; to: string;
+  kinship: Kinship | null; certainty: string; note: string | null; period: DateRange | null; ended_by: string | null;
+}
+export interface FamilyTree { root: string; up: number; down: number; people: FamilyPerson[]; links: FamilyLink[]; truncated: boolean }
 
 /**
  * Where a fact comes from (migrations 049/050): an entry of the bibliography (`source`), a Wikidata statement, or a note

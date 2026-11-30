@@ -1,7 +1,7 @@
 // The only module that talks to the backend. Everything else calls these functions, never fetch().
 import { fold } from './fold';
 import type {
-  AsOfDetail, DateRange, DetailByPlural, EntryHint, EntityMap, EntityType, FeaturedView, Graph, History, NetworkHands, NetworkPath, ProvenanceNumberHit,
+  AsOfDetail, DateRange, FamilyTree, DetailByPlural, EntryHint, EntityMap, EntityType, FeaturedView, Graph, History, NetworkHands, NetworkPath, ProvenanceNumberHit,
   ClustersMap, EncounterRow, ItemByPlural, List, PlacesMap, Plural, SharedHands, TextHit,
   EventsMap, PresenceMap, ProvenanceMap, RelationshipType, SearchHit, SitesMap, Periods,
 } from './types';
@@ -258,6 +258,10 @@ export const getSites = () => get<SitesMap>('/map/sites');
 
 export const getGraph = (plural: Plural, slug: string, depth = 1, types?: string[]) =>
   get<Graph>(`/graph/${plural}/${encodeURIComponent(slug)}`, { depth, types: types?.join(',') });
+
+/** The family tree around a person or artist (API 261): `up` generations of ancestors, `down` of descendants. */
+export const getFamily = (plural: 'people' | 'artists', slug: string, up = 2, down = 2) =>
+  get<FamilyTree>(`/family/${plural}/${encodeURIComponent(slug)}`, { up, down });
 
 /** Previews of any entries ("artist/paul-gauguin", "term/contrapposto" …; at most 100 per call); missing ones are left out. */
 export const getPreviews = (refs: string[]) =>

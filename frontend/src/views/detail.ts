@@ -19,6 +19,7 @@ import { cite, resetCitations, wireCitations } from '../cite';
 import { accessedNote, factsFor, otherWebPage, webPage, webPageLink, withSources } from './detail-facts';
 import { wireWorkPictures } from './work-pictures';
 import { backlinks, crossedPaths, holdingsSections, relationshipSections, shownElsewhere } from './detail-sections';
+import { familyTree } from './family-tree';
 import { ownThumbsReady, privateImages, privateImagesSection } from '../account';
 
 /** `key`: a slug or a public number (API 085); the page then moves to the entry's canonical address (`path`). */
@@ -92,6 +93,8 @@ export function detail(main: HTMLElement, plural: Plural, key: string) {
             <div id="crossed-anchor"></div><section id="crossed" class="crossed" hidden></section>
             ${e.type === 'artwork' ? html`<section id="shared-hands" class="shared" hidden></section>` : ''}
             ${holdings?.html ?? ''}
+            ${(e.type === 'person' || e.type === 'artist') && e.relationships.some((r) => r.category === 'family')
+              ? html`<section id="family-tree" class="family-tree" hidden></section>` : ''}
             ${relationshipSections(holdings?.rest ?? listed, e.type, e.bibliography)}
             ${e.type === 'source'
               ? backlinks('Cited in', 'Entries whose texts cite this source.', e.mentioned_in)
@@ -135,6 +138,9 @@ export function detail(main: HTMLElement, plural: Plural, key: string) {
       // network questions and versions (API 088/089)
       if (e.type === 'artwork') sharedHandsSection(main.querySelector<HTMLElement>('#shared-hands')!, e, current);
       connectSection(main.querySelector<HTMLElement>('#connect')!, e, current);
+      // the family tree (API 261): only where the entry has family links
+      const tree = main.querySelector<HTMLElement>('#family-tree');
+      if (tree) familyTree(tree, e.type === 'artist' ? 'artists' : 'people', e.slug, current);
       addToSetButton(main.querySelector<HTMLElement>('.set-slot'), e.type, e.slug, v.title);   // logged in: keep it in a study set
       citeSection(main.querySelector<HTMLElement>('#cite-version')!, plural, e, v.title, current);
       // a search hit (src/views/search.ts): its provenance step, else the Provenance section, with the matched words
