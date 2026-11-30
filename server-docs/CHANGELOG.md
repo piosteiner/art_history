@@ -4,6 +4,18 @@ Format: date — what — why — how to revert.
 
 ## 2026-11-30
 
+### Data: auto-created artists — cited biographies, dates compared (batches A–F, 60 of 127)
+- **What:** (audit source `sql`) every artist from the art imports of 2026-11-23/24 (Wikidata item from the work's
+  creator statement) checked against English (or Italian) Wikipedia via the fetch agent — verbatim quotes only — and
+  given a cited biography; where Wikipedia's dates differ from the stored (Wikidata) ones the text names both, the
+  stored value is not changed silently (Holbein, Algardi, Perugino, Francia, Procaccini, Castagno, de Predis, Tullio
+  Lombardo, Reni, Sansovino, Gerard David, Signorelli, Filippino Lippi, Cossa, della Vecchia, Jan de Bray; Watteau's
+  and Hanneman's dates are baptism/burial). Set from the sources, cited: Puccio di Simone active 1346–1358 (birth label
+  "14th century"), Coorte c. 1665 – after 1707, Master of Città di Castello active 1290–1320, Bonino da Campione
+  active 1350–1390. Altobello Averoldi converted artist → person (a sitter, Bishop of Pula). Jan de Bray child_of
+  Salomon de Bray (by birth, cited). New sources wikipedia-en-…/wikipedia-it-… per article.
+- **Why:** owner 2026-11-30 ("check all and add any infos you can find"). **Revert:** history pages.
+
 ### Data: auto-created glossary terms (35), movements (4), events (3) — all checked
 - **What:** (audit source `sql`) duplicates merged by fixing the works' material/kind names (the trigger relinks):
   tempera painting → tempera, silk product → silk, Iwaenogu → iwa-enogu; "Fake" removed from Shuri Castle's materials
