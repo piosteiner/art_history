@@ -4,6 +4,17 @@ Format: date — what — why — how to revert.
 
 ## 2026-11-30
 
+### Content: glossary term mukoyōshi; auto-created entries, batch 2
+- **What:** (audit source `sql`) glossary `mukoyoshi` (category society; names 婿養子 / "adopted son-in-law", cited):
+  Kotobank (Heibonsha *Sekai daihyakka jiten*, Shōgakukan *Nihon daihyakka zensho*) for the institution, Mason pp. 110
+  (the *Pillow Book*), 190 (Kaikei adopted by Kōkei), 258 (Sanraku adopted by Eitoku), Kotobank for Kanō Sansetsu as
+  Sanraku's mukoyōshi. Batch 2 (9 acknowledged after filling in): Genkei active 1183–1226 + text + student_of Unkei
+  (probable), Kotobank; Jan Crocq = Wikidata Q16545331 (Cleveland: "active at the court of René II … 1486 to 1510";
+  fr.wikipedia: born Bar-le-Duc — both readings in the text); Southern Netherlands 1556–1794; Byzantine art
+  4th century–1453; En school 11th–13th century (Kotobank); Hamburger Kunsthalle source publisher; Luke, Hasegawa
+  Yasumasa, Bauer/Haug 2024 checked as they are. Northern Low Countries left open (Wikipedia refused the page).
+- **Why:** owner 2026-11-30. **Revert:** history pages; delete term `mukoyoshi`.
+
 ### Feature: family trees on person and artist pages; kinds of family tie (migration 261)
 - **What:** `kinship_kinds` (the kinds per relationship type, with the words shown and the tree's line style) and
   `relationships.kinship` → it by a composite foreign key `(relationship_type, kinship)`: child_of — by birth, born
