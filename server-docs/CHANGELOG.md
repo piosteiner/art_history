@@ -4,6 +4,22 @@ Format: date — what — why — how to revert.
 
 ## 2026-11-30
 
+### Data: auto-created glossary terms (35), movements (4), events (3) — all checked
+- **What:** (audit source `sql`) duplicates merged by fixing the works' material/kind names (the trigger relinks):
+  tempera painting → tempera, silk product → silk, Iwaenogu → iwa-enogu; "Fake" removed from Shuri Castle's materials
+  (a Wikidata P186 error); the casket's kind enamel → box, enamel recategorised as a material; the emptied terms
+  deleted. Bronzeguss → "bronze casting" (German kept as a name). 31 terms got definition + cited text (en.wikipedia
+  via the fetch agent, verbatim quotes only; Kotobank for Ryukyuan limestone; the Acropolis Museum for Hymettian marble)
+  and broader terms (marble › Hymettian/Naxian/Pentelic; limestone › travertine; stone › basalt › black basalt;
+  stone › tuff › ignimbrite; ceramic › terracotta, slip; iron › wrought iron › puddled iron; concrete › reinforced;
+  paper › hemp paper); "architectural element" a usage note. Movements with only Wikidata's start year got periods:
+  Neoclassical painting c. 1760–19th century, Late Classical 4th century BCE, Archaic Greek sculpture c. 650–c. 480
+  BCE, Cretan school 15th–17th century. Events: Civil Code in force 21 March 1804; "House of Cornaro" (a family,
+  Wikidata P180 on the NGA painting whose three Cornaro are already depicted persons) deleted; "1795–1820 in Western
+  fashion" converted to a glossary term (arts and customs) — its depicts link from David's Napoleon dropped (an
+  artwork can't depict a term).
+- **Why:** owner 2026-11-30. **Revert:** history pages.
+
 ### Data: auto-created entries, batches 4–8 — every auto-created place checked (48)
 - **What:** (audit source `sql`) country code and parent for each (as on the hand-made places), the kind where "site"
   was a guess (states, provinces, municipalities, districts → region; Tehran, Qom → settlement; towers/pavilions →
