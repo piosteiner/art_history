@@ -4,6 +4,22 @@ Format: date — what — why — how to revert.
 
 ## 2026-11-30
 
+### Data: auto-created institutions — checked in batches of 10 (1–70 of 183)
+- **What:** (audit source `sql`) institutions created automatically by the imports, each checked against Wikipedia
+  (fetch agent, verbatim quotes), Kotobank for Japanese temples without an article, Wikidata/GND where no article
+  exists; cited description (`description_md` with a footnote), kind/place/founded/address filled and cited where
+  missing, Wikidata items added where the entry had none (Gerresheim, Andernach, St. Georg Köln, Thorr, Wechselburg,
+  St. Jacobi Göttingen, Guildhall Library, Gimpel Fils); differing dates named in the texts, stored values kept
+  (Olympia 1882, Bernheimer 1864, Ehrich 1903, ICN 1996/2010, Aoi Aso 806, Valentine 1924/1926). Corrected, cited:
+  Mōri Museum founded January 1966 (1916 = the residence), Royal Museums of Fine Arts of Belgium 1 September 1801,
+  Bonhams' Wikidata item (Q104011680 was an encyclopedia article → Q892447). Merged (`merge_entries`): Chartres
+  Cathedral → Notre-Dame de Chartres; "Bernheimer" (NGA: "Bernheimer, Munich", 2000) → Bernheimer Fine Old Masters;
+  "Museum of the American Indian" → "…, Heye Foundation". New places Andernach, Bergheim, Wechselburg, Göttingen
+  (Wikidata). Links: Pierre Loeb founded Galerie Pierre; succeeded_by SNK → DRVK → RBK → ICN. Each checked entry
+  acknowledged in `quality_acks` ("checked: …").
+- **Why:** owner, 2026-11-30: check every auto-created entry and add what can be found, batches of 10.
+- **Revert:** History page per entry (audit_log); merges via the history of the kept entry.
+
 ### Data: auto-created artists — cited biographies, dates compared (all 127, batches A–L)
 - **What:** (audit source `sql`) every artist from the art imports of 2026-11-23/24 (Wikidata item from the work's
   creator statement) checked against English (or Italian) Wikipedia via the fetch agent — verbatim quotes only — and
