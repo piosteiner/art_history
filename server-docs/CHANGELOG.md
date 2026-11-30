@@ -4,6 +4,21 @@ Format: date — what — why — how to revert.
 
 ## 2026-11-30
 
+### Data: auto-created entries, batch 1 (of ~4,500, owner: "check all … in batches of 10"); Wildenstein numbers explained
+- **What:** (audit source `sql`, user 1) the 4 "error" people and the 6 auto-created series wholes checked and filled in,
+  then acknowledged with what was checked: Haystacks (1890–1891, 25 canvases W1266–1290, en.wikipedia) + the Kunsthaus's
+  *Meule au soleil* as a part (dated 1891, W III.502.1288 — Kunsthaus record); Waterloo Bridge (1899–1904, 41 paintings)
+  + the Kunsthaus's two (W1581, W1593); Jardins publics (1894, 9 panels, Cleveland); Béatitudes (1650, 8 panels, Art
+  Institute of Chicago); True Cross cycle (painters from the Gallerie dell'Accademia); Deeds of the Zen Masters (late
+  Yuan). People: Bernhard Koehler jr. (Q94839745, child_of his father), Sir John Frecheville Ramsden 6th Bt (Q75311537,
+  child_of John William Ramsden), Jan Carel Elias van Lynden and Heinrich Escher zum Wollenhof (texts from the Kunsthaus).
+  Wildenstein (owner's question): glossary term `catalogue-raisonne` with a section "Wildenstein numbers"; texts for
+  Wildenstein & Co., Nathan, Georges and new person Daniel Wildenstein (Q723358); child_of Daniel → Georges, Alec →
+  Daniel; sources: en.wikipedia (Wildenstein & Company, Georges/Daniel Wildenstein, Catalogue raisonné, Wildenstein
+  Index Number), WPI (About; What is a catalogue raisonné). Proveana and Vanity Fair refuse automated reading.
+  Earlier in the day a bulk acknowledgement of 850 "complete by rule" was proposed; the owner chose to check every entry.
+- **Why:** owner 2026-11-30. **Revert:** history pages; delete the term and daniel-wildenstein.
+
 ### Data: the last 73 works without an artist — "Anonymous, Japanese" / "Ryukyuan", patrons in the building history
 - **What:** (audit source `sql`, user 1) the 73 buildings left on 2026-11-29 (no builder in the register text or
   ja.wikipedia, research of that day) got the attribution "Anonymous, Japanese" (71) or "Anonymous, Ryukyuan" (Shuri
