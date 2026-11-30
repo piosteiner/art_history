@@ -13,6 +13,13 @@ Format: date — what — why — how to revert.
   fr.wikipedia: born Bar-le-Duc — both readings in the text); Southern Netherlands 1556–1794; Byzantine art
   4th century–1453; En school 11th–13th century (Kotobank); Hamburger Kunsthalle source publisher; Luke, Hasegawa
   Yasumasa, Bauer/Haug 2024 checked as they are. Northern Low Countries left open (Wikipedia refused the page).
+  Batch 3 (9 movements, periods cited): Geometrische Kunst → **Geometric art** (slug geometric-art; its Wikidata item
+  Q19970066 was a disambiguation page → Q852337), c. 900–700 BCE; Gothic painting c. 1200–16th century; Hellenistic art
+  323–30 BCE; Italian Renaissance painting 1300–1600; Marcinelle school 1940s–1960s; Orientalism 19th century;
+  Pleinairisme 1850s–1920s (Kotobank 外光派: France 1850s–60s, Japan from the 1890s to the Taishō era); Severe style
+  c. 490–450 BCE (en.wikipedia); naïve art and Sanjō school text only, no period (case 17). Northern Low Countries
+  still open: its Wikidata item links to "North Netherlands", a modern NUTS region; Bosch's nationality (Wikidata P27)
+  points to it — owner to decide.
 - **Why:** owner 2026-11-30. **Revert:** history pages; delete term `mukoyoshi`.
 
 ### Feature: family trees on person and artist pages; kinds of family tie (migration 261)
