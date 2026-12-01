@@ -4,7 +4,12 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-01
 
-### Data: auto-created people — all checked in batches of 10 (737 warnings + ~60 that the new family links raised; Tutankhamun open)
+### Data: auto-created people — all checked in batches of 10 (737 warnings + ~60 that the new family links raised; Tutankhamun's dates added after)
+- **Tutankhamun (10931), 2026-12-01:** c. 1343 – c. 1324 BCE (±5 years, as other ancient dates) from the new source
+  `hawass-2010-ancestry-pathology-tutankhamun` (JAMA 303/7, 2010: reign c. 1333–1324 BC, died in year 9 aged 19 — birth
+  worked out from that, said so in the citation); Wikipedia's c. 1342–1323 named in a "**Dates.**" paragraph
+  (`wikipedia-en-tutankhamun`). Revert: `UPDATE people SET birth=NULL, birth_label=NULL, death=NULL, death_label=NULL`,
+  remove the paragraph, delete the two citations and the quality_acks row `auto:person:10931`.
 - **What:** (audit source `sql`) people created automatically by the imports (mostly provenance owners from the Kunsthaus
   Zürich, NGA and Cleveland records): identity checked against Wikipedia (fetch agent, verbatim quotes) or Wikidata by
   dates before linking an item; cited description; birth/death places and dates filled and cited where missing; family
