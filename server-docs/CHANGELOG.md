@@ -4,6 +4,22 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-01
 
+### Data: auto-created entries at "info" level — in batches of 10 (started; 100 people of ~1,780 done)
+- **What:** (audit source `sql`) the auto-created people and institutions that the Quality page lists as info (rule 252:
+  no Wikidata item, no relationship), now worked through like the warnings before: identity checked by dates before a
+  Wikidata item is linked (`wikidata_id`); a description citing the museum record and, where one exists, Wikipedia or
+  Wikidata (fetched with the API, quoted); dates and birth/death places cited — a cited exact date replaces a stored bare
+  year it falls in, and stored years without any source are named in the ack note; family links from the records'
+  footnotes ("Sohn des Obengenannten", "Witwe", "Neffe", "Nichte") or Wikipedia (Rose von Döhlau, Gachet, Mendelssohn,
+  Reinach/Cahen d'Anvers, Jöhr, Tschudi, Kandinsky, Pissarro, Algarotti, Rothschild, Natanson, Giustiniani, Ullmann,
+  Ruckstuhl, Alba). Where sources disagree the text says so (Natanson d. 1936 not 1938; Salamanca d. 1883, not the NGA's
+  1866; Paul Bottenwieser d. 12 March 1942 per Wikidata, the stored unsourced 1943 replaced). Each entry acknowledged in
+  `quality_acks` (`auto_created`, note "checked: …"). Batch files in the session scratchpad (`info.py` generator).
+- **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
+  rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
+- **Why:** owner's request (2026-12-01) to go on with the 1,849 info items after the warnings.
+- **Revert:** per entry from the History page (audit_log, source `sql`, 2026-12-01); acks by `note LIKE 'checked:%(2026-12-01)'`.
+
 ### Data: auto-created people — all checked in batches of 10 (737 warnings + ~60 that the new family links raised; Tutankhamun's dates added after)
 - **Satake Yoshizumi (10679), 2026-12-01:** renamed from "Satake Yoshimoto" (slug too; `slug_history` redirects) — 佐竹義処
   is read よしずみ (Wikidata Q8514497, en/ja Wikipedia). The wrong reading was guessed by the import script of 2026-11-24
