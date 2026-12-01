@@ -57,7 +57,7 @@ Format: date — what — why — how to revert.
 - **Revert:** convert back with `convert_entry('institution', id, 'person')`; the deleted steps from the History page
   (audit_log, `provenance` ids 11283 and 18326).
 
-### Data: auto-created entries at "info" level — in batches of 10 (in progress; 500 people of ~1,780 done)
+### Data: auto-created entries at "info" level — in batches of 10 (in progress; 600 people of ~1,780 done)
 - **What:** (audit source `sql`) the auto-created people and institutions that the Quality page lists as info (rule 252:
   no Wikidata item, no relationship), now worked through like the warnings before: identity checked by dates before a
   Wikidata item is linked (`wikidata_id`); a description citing the museum record and, where one exists, Wikipedia or
@@ -96,6 +96,19 @@ Format: date — what — why — how to revert.
   Identity left open where only the name matched: Christopher Norris, Alexander Walker (Troon; the whisky distiller has the
   same years), Fritz Steinmeyer (Kunsthaus 1880–1959 vs. Wikidata's art dealer 1896–1961), Rudolf Frank.
   Conflicts named: Pauline Kowarzik d. 1930 (Kunsthaus) / 1929 (Wikidata); Francis Matthiesen b. 1897 / 1898.
+- **Batches 51–60:** open case on *Innenansicht einer barocken Kirche* (de Witte): the Kunsthaus names Cornelis Hofstede
+  de Groot (1863–1930) as buyer at the 1776 Amsterdam sale — step 14778 deleted, chain renumbered, case with the
+  places to look. Merges: alfred-meyer (6181) → alfred-meyer-braam (6101); ferdinand-raphael-bischoffsheim (6199) →
+  ferdinand-bischoffsheim (531); hugo-moser (6259) and hugo-moses-auch-moser-genannt (7382) → hugo-moses (6071, now named
+  Hugo Moser, Q118322543). Steps re-pointed: the "Julius Böhler" Ruisdael step (14824) → kunsthandlung-julius-bohler
+  (2635), the NGA Fra Angelico step (24652) → julius-wilhelm-bohler (5184), entry 6178 deleted; 14 Henry Fuseli
+  "artist line" steps from person johann-heinrich-fussli (7117) → artist henry-fuseli (2338) — 7117 is now Hans Heinrich
+  Füssli (1745–1832, Q1529619), commissioner of Kauffmann's Winckelmann. Converted to institutions: robert-haberling
+  (Berlin storage firm), frank-t-sabin (London dealers), fonderie-valsuani (foundry), jean-dufresne → Galerie Jean
+  Dufresne, furstliches-haus-anhalt-dessau (noble house). henry-potter-russell renamed Helen Crocker Russell
+  (slug helen-crocker-russell; the record means Mrs. Henry Potter Russell). Not linked where only names matched:
+  Franz Kleinberger (Kunsthaus 1858–1937 vs. Wikidata 1848/50–1936), Andrew Fountaine of Narford, Charles Butler,
+  Ursula Ratjen, August Weidmann. André Schoeller: Kunsthaus/Wikidata 1879–1955 vs. the CMA's 1898–1991 (named).
 - **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
   rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
 - **Why:** owner's request (2026-12-01) to go on with the 1,849 info items after the warnings.
