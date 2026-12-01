@@ -2,6 +2,23 @@
 
 Format: date — what — why — how to revert.
 
+## 2026-12-01
+
+### Data: auto-created people — checked in batches of 10 (1–100 of 737)
+- **What:** (audit source `sql`) people created automatically by the imports (mostly provenance owners from the Kunsthaus
+  Zürich, NGA and Cleveland records): identity checked against Wikipedia (fetch agent, verbatim quotes) or Wikidata by
+  dates before linking an item; cited description; birth/death places and dates filled and cited where missing; family
+  links with sources (marriages, children, siblings: Cahen d'Anvers, Nathan, Wittgenstein, Moll, Mendelssohn-Bartholdy,
+  Bienert/Palucca, Esche, Neumann, Sommerguth, Welti, Vuillard/Salomon, Liebermann/Riezler …). People without an article
+  are described from the provenance records that name them. Where sources differ the text names both (Hugo Nathan
+  1921/1922, John Strange's places, Sommerguth 1950/1954, Richard Neumann's death, Thannhauser 1892/1894). Merged: "Greta
+  Moll" → Marg Moll, "Paul Mendelssohn-Bartholdy" → Paul von Mendelssohn-Bartholdy; "Bernheim Jeune" (a person entry)
+  removed, its co-ownership moved to the gallery. Items not linked where identity could not be confirmed (Koetser,
+  Henzi, Schneider-Christ, Fürstenberg-Cassirer). NB 2026-11-30 23:42–23:44 a second session (window closed by the
+  owner) wrote people batches 2–3 in parallel; nothing was overwritten (descriptions are only filled when empty).
+- **Why:** owner, 2026-11-30: check every auto-created entry, batches of 10.
+- **Revert:** History page per entry (audit_log).
+
 ## 2026-11-30
 
 ### Site search: another name ranks like the name; catalogue raisonné named "Wildenstein number"
