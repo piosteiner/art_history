@@ -7,7 +7,9 @@ const cleanup = () => sql(`DELETE FROM relationships WHERE subject_type = 'liter
   DELETE FROM bibliography WHERE slug = 'test-lit-tyler-2001';
   DELETE FROM literary_works WHERE parent_id IS NOT NULL AND slug LIKE 'test-lit-%'; DELETE FROM literary_works WHERE slug LIKE 'test-lit-%';
   DELETE FROM people WHERE slug = 'test-lit-murasaki'; DELETE FROM artworks WHERE slug = 'test-lit-scroll';
-  DELETE FROM glossary WHERE slug = 'test-lit-heroic-epic'; DELETE FROM glossary WHERE slug = 'test-lit-epic-poem'`);
+  DELETE FROM glossary WHERE slug = 'test-lit-heroic-epic'; DELETE FROM glossary WHERE slug = 'test-lit-epic-poem';
+  DELETE FROM relationships WHERE subject_type = 'term' AND subject_id IN (SELECT id FROM glossary WHERE slug LIKE 'test-lit-char-%');
+  DELETE FROM glossary WHERE slug LIKE 'test-lit-char-%'`);
 test.beforeAll(cleanup);
 test.afterAll(cleanup);
 
@@ -137,4 +139,28 @@ test('a poem\'s text: original with furigana, romanization, translation — kept
   expect(w.text_original_html).toContain('<ruby>古池<rp>(</rp><rt>ふるいけ</rt><rp>)</rp></ruby>や\n');
   // the date and the text take sources
   expect(sql("SELECT string_agg(field, ',' ORDER BY position) FROM citable_fields WHERE entity_type = 'literature'")).toBe('kind,written,text,translation');
+});
+
+// 262: a character of a literary work is a glossary term linked "character in" the work — both pages show it
+test('a character in a literary work (262): added on the term\'s page, "has character" on the work\'s', async ({ userA, request }) => {
+  sql(`INSERT INTO literary_works (slug, name, kind) VALUES ('test-lit-play', 'Test Play', 'play') ON CONFLICT DO NOTHING;
+       INSERT INTO glossary (slug, name, category) VALUES ('test-lit-char-lady', 'Test Lady', 'mythology and legend'), ('test-lit-char-lord', 'Test Lord', 'mythology and legend')`);
+  await userA.goto('/glossary/test-lit-char-lady');
+  await userA.click('summary:has-text("+ Add relationship")');
+  await userA.selectOption('#r-type', 'character_in');
+  await userA.fill('#r-to', 'literature/test-lit-play');
+  await Promise.all([userA.waitForNavigation(), userA.click('form[action$="/relationships"] button:has-text("Add")')]);
+  await expect(userA).toHaveURL(/done=rel-added/);
+  // between characters: related to, with the tie as its label
+  sql(`INSERT INTO relationships (subject_type, subject_id, relationship_type, object_type, object_id, label)
+       VALUES ('term', entity_id('term', 'test-lit-char-lady'), 'related_term', 'term', entity_id('term', 'test-lit-char-lord'), 'married to')`);
+  await settled();
+  const play = await api(request, '/literary-works/test-lit-play');
+  expect(play.relationships.find((r) => r.type === 'character_in')).toMatchObject({ label: 'has character', entity: { slug: 'test-lit-char-lady' } });
+  const lady = await api(request, '/glossary/test-lit-char-lady');
+  // label = the type's wording, note = the relationship's own ("married to")
+  expect(lady.relationships.map((r) => [r.type, r.label, r.entity.slug])).toEqual(expect.arrayContaining([
+    ['character_in', 'character in', 'test-lit-play'], ['related_term', 'related to', 'test-lit-char-lord']]));
+  expect(lady.relationships.find((r) => r.type === 'related_term').note).toBe('married to');
+  sql(`DELETE FROM literary_works WHERE slug = 'test-lit-play'`);
 });

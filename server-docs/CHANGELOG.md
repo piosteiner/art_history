@@ -4,6 +4,14 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-01
 
+### Migration 262: characters of a literary work
+- **What:** relationship type `character_in` (glossary term → literary work, "character in" / "has character",
+  category literature). Characters stay glossary terms (category "mythology and legend"); between them `related_term`
+  with the tie as the relationship's note ("married to"). Test in `test/e2e/literature.spec.js`.
+- **Why:** owner (Macbeth): the play should link its characters and the characters the play — a figure belongs to the
+  work, not to another figure, and is no narrower term ("is a kind of") of anything.
+- **Revert:** `DELETE FROM relationships WHERE relationship_type = 'character_in'; DELETE FROM relationship_types WHERE code = 'character_in';`
+
 ### Site: "Show on the map and timeline" shows the entry and what is linked to it; numbers centred in their bubbles
 - **What:** the detail page's button links `/?focus=<plural>/<slug>`; the start map resolves it (`focusQuery()` in
   `frontend/src/views/explore.ts`) from the network's links one step out (`/v1/graph/…?depth=1`, i.e. `graph_links`):
