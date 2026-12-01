@@ -1,3 +1,20 @@
 public_id: 126195
 name: Bonhams
-wikidata_id: Q104011680
+kind: auction house
+founded: 1793
+place: london
+description_md: London auction house, set up in 1793 when the print dealer Thomas Dodd joined the book specialist Walter Bonham; its headquarters are at 101 New Bond Street, with a saleroom in Knightsbridge. In 2002 it bought Butterfields, a Californian auction house founded in 1865 ([[institution/bonhams-butterfields]]).[[source/wikipedia-en-bonhams]]
+wikidata_id: Q892447
+sources:
+  kind:
+    - note: auction house
+      source: wikipedia-en-bonhams
+      accessed: 2026-11-30
+  place:
+    - note: headquarters "101 New Bond Street"
+      source: wikipedia-en-bonhams
+      accessed: 2026-11-30
+  founded:
+    - note: '"Bonhams was set up in 1793 when Thomas Dodd, an antique print dealer, joined with the book specialist Walter Bonham."'
+      source: wikipedia-en-bonhams
+      accessed: 2026-11-30

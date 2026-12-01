@@ -2,3 +2,23 @@ public_id: 114955
 name: Helene Wittgenstein
 given_name: Helene
 family_name: Wittgenstein
+birth: 1879
+death: 1956
+description_md: Sister of the pianist [[person/paul-wittgenstein]] and of [[person/hermine-wittgenstein]]. In 1939 the German Reichsbank transferred Paul's assets to his sisters Hermine and Helene, who made an agreement with the National Socialists ([[artwork/la-vanita]]).[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q96090160
+relationships:
+  - type: born_in
+    to: place/vienna
+    sources:
+      - note: Helene Wittgenstein (born 1879 in Vienna; died 1956)
+        source: wikipedia-en-wittgenstein-family
+        accessed: 2026-11-30
+sources:
+  birth:
+    - note: '"Helene Wittgenstein (born 1879 in Vienna; died 1956)"'
+      source: wikipedia-en-wittgenstein-family
+      accessed: 2026-11-30
+  death:
+    - note: '"Helene Wittgenstein (born 1879 in Vienna; died 1956)"'
+      source: wikipedia-en-wittgenstein-family
+      accessed: 2026-11-30

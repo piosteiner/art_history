@@ -1,6 +1,8 @@
 public_id: 122813
 name: Place du Carrousel
 kind: street
+parent: paris
+country_code: FR
 location: [2.33412, 48.86144]
 wikidata_id: Q2723969
 metadata:

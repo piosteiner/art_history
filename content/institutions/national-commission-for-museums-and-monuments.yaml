@@ -1,6 +1,9 @@
 public_id: 125726
 name: National Commission for Museums and Monuments
+kind: government agency
+founded: 1979-09-28
 location: [7.50098, 9.05917]
+description_md: Nigeria's federal body for its museums and monuments, founded by the Federal Government with Decree 77 of 1979 (28 September 1979; since 1990 the NCMM Act, CAP 242), with its headquarters in Abuja. It collects, documents, conserves and presents the national cultural property and manages 52 national museums, 10 libraries and 65 monuments.[[source/wikipedia-en-national-commission-for-museums-and-monuments]]
 wikidata_id: Q25041160
 metadata:
   sources: [Wikidata Q25041160 (retrieved 2026-11-24)]
@@ -10,6 +13,14 @@ identifiers:
   lc: n86006997
   viaf: "149676248"
 sources:
+  kind:
+    - note: '"Founded in 1979 by the Federal Government of Nigeria"'
+      source: wikipedia-en-national-commission-for-museums-and-monuments
+      accessed: 2026-11-30
+  founded:
+    - note: '"Founded in 1979 by the Federal Government of Nigeria with decree 77 of 1979"; Formation September 28, 1979'
+      source: wikipedia-en-national-commission-for-museums-and-monuments
+      accessed: 2026-11-30
   location:
     - accessed: 2026-11-24
       property: P625

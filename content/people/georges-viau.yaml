@@ -4,7 +4,15 @@ given_name: Georges
 family_name: Viau
 birth: 1855
 death: 1939
+description_md: "French dentist and collector (Nancy 1855 – Paris 1939) of Impressionist painting, whose collection was built up and sold off more than once: the sale of 1907 included works by Boudin, Cassatt, Cézanne and others; more than 200 of his paintings went to Wilhelm Hansen and became the basis of the Ordrupgaard museum; his estate was auctioned at the Hôtel Drouot after his death.[[source/wikipedia-en-george-viau]]"
+wikidata_id: Q3103601
 relationships:
+  - type: born_in
+    to: place/nancy
+    sources:
+      - note: '"born 28 March 1855 in Nancy, France"'
+        source: wikipedia-en-george-viau
+        accessed: 2026-11-30
   - type: died_in
     to: place/paris
     sources:

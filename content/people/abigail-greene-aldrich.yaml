@@ -34,6 +34,14 @@ relationships:
       - accessed: 2026-10-09
         property: P112
         wikidata: Q188740
+  - type: married_to
+    to: person/john-d-rockefeller-jr
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: "infobox spouses: Abigail Greene Aldrich (m. 1901; died 1948)"
+        source: wikipedia-en-john-d-rockefeller-jr
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/8/8e/Abigail_Rockefeller.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Abigail_Rockefeller.jpg

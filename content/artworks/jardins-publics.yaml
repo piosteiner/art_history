@@ -1,11 +1,18 @@
 public_id: 124693
 title: Jardins publics
+parts_count: 9
 creator: edouard-vuillard
+created: 1894
 kind: series
+description_md: A decorative series of nine panels showing children playing in two of the largest parks of Paris, the Tuileries Gardens and the Bois de Boulogne; Vuillard set the scenes out in bands of colourful patterns, so that they look like tapestries.[[source/cma-1953-212]]
 wikidata_id: Q136092132
 metadata:
   sources: [Wikidata Q136092132 (retrieved 2026-11-24)]
 sources:
+  created:
+    - note: '"This painting is from a nine-panel decorative series" — dated 1894'
+      source: cma-1953-212
+      accessed: 2026-11-30
   creator:
     - accessed: 2026-11-25
       property: P170

@@ -1,6 +1,13 @@
 public_id: 103325
 name: DH.NRW
+kind: association
+description_md: Digitale Hochschule NRW, a cooperative body of 41 universities and colleges in North Rhine-Westphalia working together on digital teaching, research and administration; its office is at the Ruhr-Universität Bochum. The [[institution/kunstakademie-dusseldorf]] is one of its members.[[source/dh-nrw-ueber-uns]]
 website_url: https://www.dh.nrw/
 wikidata_id: Q105770388
 metadata:
   sources: [Wikidata Q105770388 (retrieved 2026-10-28)]
+sources:
+  kind:
+    - note: '"Die Digitale Hochschule NRW ist eine Kooperationsgemeinschaft von 41 Hochschulen"'
+      source: dh-nrw-ueber-uns
+      accessed: 2026-11-30

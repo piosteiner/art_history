@@ -5,9 +5,23 @@ family_name: de Pastoret
 kind: person
 birth: 1765-03-09
 death: 1843-09-26
+description_md: French philanthropist (Marseille 1765 – Paris 1843), née Piscatory, known for founding the salles d'asile (infant schools); wife of Emmanuel de Pastoret and mother of [[person/amedee-david-de-pastoret]]. Jacques-Louis David painted her portrait ([[artwork/portrait-of-madame-adelaide-pastoret]]). (French Wikipedia gives both 1765 and 1766 for her birth.)[[source/wikipedia-fr-adelaide-de-pastoret]]
 wikidata_id: Q15615032
 metadata:
   sources: [Wikidata Q15615032 (retrieved 2026-11-24)]
+relationships:
+  - type: born_in
+    to: place/marseille
+    sources:
+      - note: « née en 1766 à Marseille »
+        source: wikipedia-fr-adelaide-de-pastoret
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: « morte le 26 septembre 1843 à Paris »
+        source: wikipedia-fr-adelaide-de-pastoret
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-24

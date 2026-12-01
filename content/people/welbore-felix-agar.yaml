@@ -2,3 +2,18 @@ public_id: 126332
 name: Welbore Felix Agar
 given_name: Welbore Felix
 family_name: Agar
+description_md: One of the two illegitimate sons of the collector [[person/welbore-ellis-agar-2]] (died 1836), who with his brother [[person/emmanuel-felix-agar]] inherited his pictures and sold the Agar collection to Robert Grosvenor in 1806.[[source/nga-1937-1-62]]
+relationships:
+  - type: child_of
+    to: person/welbore-ellis-agar-2
+    kinship: outside_marriage
+    sources:
+      - note: '"by inheritance to his illegitimate sons, Welbore Felix Agar [d. 1836] and Emmanuel Felix Agar"'
+        source: nga-1937-1-62
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/emmanuel-felix-agar
+    sources:
+      - note: '"his illegitimate sons, Welbore Felix Agar [d. 1836] and Emmanuel Felix Agar"'
+        source: nga-1937-1-62
+        accessed: 2026-12-01

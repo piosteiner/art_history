@@ -4,4 +4,12 @@ given_name: Adolphe
 family_name: de Rothschild
 birth: 1823
 death: 1900
+description_md: Banker (21 May 1823, Frankfurt – 7 February 1900), Baron Adolph Carl von Rothschild, third son of Carl Mayer von Rothschild of the Naples house, where he began to collect art; he built the château de Pregny to house his paintings and in 1850 married Julie von Rothschild. He bought Ter Borch's [[artwork/the-suitor-s-visit]] at auction in 1867.[[source/wikipedia-en-adolph-carl-von-rothschild]]
 wikidata_id: Q2824737
+relationships:
+  - type: born_in
+    to: place/frankfurt
+    sources:
+      - note: '"He was born in Frankfurt, the third son of Carl Mayer von Rothschild"'
+        source: wikipedia-en-adolph-carl-von-rothschild
+        accessed: 2026-12-01

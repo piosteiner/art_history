@@ -4,4 +4,12 @@ given_name: Anson Conger
 family_name: Goodyear
 birth: 1877
 death: 1964
+description_md: American manufacturer, businessman, author and philanthropist (20 June 1877, Buffalo – 24 April 1964, Old Westbury, New York), one of the founders and the first president of the Museum of Modern Art in New York. In 1929 he bought Seurat's [[artwork/study-for-bathers-at-asnieres]] from [[person/felix-feneon]].[[source/wikipedia-en-anson-goodyear]]
 wikidata_id: Q4770723
+relationships:
+  - type: born_in
+    to: place/buffalo
+    sources:
+      - note: "infobox: born Buffalo, New York"
+        source: wikipedia-en-anson-goodyear
+        accessed: 2026-12-01

@@ -13,6 +13,7 @@ names:
 kind: person
 birth: 1853-02-19
 death: 1929-10-30
+description_md: French fashion designer and art collector (1853, Paris – 1929, Paris), whose collection at his death included Post-Impressionist and Cubist paintings, Picasso's *Les Demoiselles d'Avignon* among them; his art library, given to the University of Paris in 1917, became the core of its Institut d'Art et d'Archéologie. He owned Daumier's [[artwork/the-print-collector]] by 1912.[[source/wikipedia-en-jacques-doucet-fashion-designer]]
 wikidata_id: Q1259209
 metadata:
   sources: [Wikidata Q1259209 (retrieved 2026-11-24)]
@@ -23,6 +24,12 @@ relationships:
       - accessed: 2026-11-24
         property: P27
         wikidata: Q1259209
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: '"born in Paris in 1853"'
+        source: wikipedia-en-jacques-doucet-fashion-designer
+        accessed: 2026-12-01
   - type: died_in
     to: place/paris
     sources:

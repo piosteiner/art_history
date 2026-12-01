@@ -1,6 +1,8 @@
 public_id: 124902
 name: Arak
 kind: settlement
+parent: iran
+country_code: IR
 location: [49.69806, 34.095]
 wikidata_id: Q212628
 metadata:

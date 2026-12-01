@@ -4,6 +4,7 @@ given_name: Alberto
 family_name: Rathgeb
 birth: 1841
 death: 1898
+description_md: Collector (1841–1898), who died in Bergamo, owner of Mattia Preti's *Orfeo nell'Ade* ([[artwork/orfeo-nell-ade]]).[[source/kunsthaus-zurich-sammlung-online]]
 relationships:
   - type: died_in
     to: place/bergamo

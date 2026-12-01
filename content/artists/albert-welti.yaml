@@ -59,6 +59,20 @@ relationships:
       - accessed: 2026-10-18
         property: P135
         wikidata: Q690693
+  - type: child_of
+    to: person/albert-welti-furrer
+    kinship: biological
+    sources:
+      - note: «Die Eltern des Künstlers» (Albert Welti), owned by Barbara and Albert Welti-Furrer
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/barbara-welti-furrer
+    kinship: biological
+    sources:
+      - note: «Die Eltern des Künstlers» (Albert Welti), owned by Barbara and Albert Welti-Furrer
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/7/73/Albert_Welti_%281862%E2%80%931912%29_Portr%C3%A4t_von_1902.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Albert_Welti_(1862%E2%80%931912)_Portr%C3%A4t_von_1902.jpg

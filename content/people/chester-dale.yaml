@@ -4,4 +4,19 @@ given_name: Chester
 family_name: Dale
 birth: 1883
 death: 1962
+description_md: American banker and collector (New York 1883 – 1962), who married the painter and critic [[person/maud-dale]] in 1910; she introduced him to collecting modern art. Major works from their collection went to the [[institution/national-gallery-of-art]] in 1941 and by bequest in 1963 — over two hundred paintings and seven sculptures.[[source/wikipedia-en-chester-dale]]
 wikidata_id: Q5093537
+relationships:
+  - type: born_in
+    to: place/new-york-city
+    sources:
+      - note: Born New York City, May 3, 1883
+        source: wikipedia-en-chester-dale
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/maud-dale
+    kinship: marriage
+    sources:
+      - note: '"In 1910, Dale married Maud Murray, a painter and art critic"'
+        source: wikipedia-en-chester-dale
+        accessed: 2026-12-01

@@ -64,8 +64,16 @@ provenance:
         note: 旧蔵者にちなみ「安住院本」ともいう。
         source: wikipedia-ja-jigoku-zoshi
         accessed: 2026-11-24
+  - owner: institution/national-commission-for-the-protection-of-cultural-properties
+    acquired: 1950
+    method: purchase
+    sources:
+      - note: 「1950年に文化財保護委員会買い上げとなり、その後東京国立博物館所蔵となった。」
+        source: wikipedia-ja-anjuin
+        accessed: 2026-11-30
   - owner: institution/tokyo-national-museum
     acquired: 1950
+    method: transfer
     place: tokyo
     label: entered the museum's collection in Shōwa 25; National Treasure since 28 June 1956
     sources:
@@ -77,6 +85,9 @@ provenance:
         note: 国宝指定年月日 ： 1956.06.28(昭和31.06.28) … 所有者名 ： 独立行政法人国立文化財機構
         source: kunishitei-201-129
         accessed: 2026-11-24
+      - note: 「その後東京国立博物館所蔵となった」
+        source: wikipedia-ja-anjuin
+        accessed: 2026-11-30
 sources:
   location:
     - accessed: 2026-11-24

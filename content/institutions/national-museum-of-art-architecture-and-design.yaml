@@ -2,6 +2,8 @@ public_id: 130206
 name: National Museum of Art, Architecture and Design
 kind: museum
 founded: 2003-04-28
+place: oslo
+description_md: The National Museum of Norway (Nasjonalmuseet) in Oslo, holding the Norwegian state's public collection of art, architecture and design — over 400,000 works, among them the first version of Edvard Munch's *Scream* of 1893. It was established in 2003 by merging the Museum of Architecture, the Museum of Decorative Arts and Design, the Museum of Contemporary Art and the National Gallery of Norway; its new building at Vestbanehallen by Kleihues + Schuwerk opened in June 2022.[[source/wikipedia-en-national-museum-of-art-architecture-and-design]]
 wikidata_id: Q1132918
 metadata:
   sources: [Wikidata Q1132918 (retrieved 2026-11-24)]
@@ -10,6 +12,10 @@ sources:
     - accessed: 2026-11-24
       property: P31
       wikidata: Q1132918
+  place:
+    - note: '"a museum in Oslo, Norway"'
+      source: wikipedia-en-national-museum-of-art-architecture-and-design
+      accessed: 2026-11-30
   founded:
     - accessed: 2026-11-24
       property: P571

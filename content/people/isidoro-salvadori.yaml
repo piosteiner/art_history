@@ -2,3 +2,11 @@ public_id: 127558
 name: Isidoro Salvadori
 given_name: Isidoro
 family_name: Salvadori
+description_md: Baron of Trento, who with his brother [[person/valentino-salvadori]] owned Moroni's [[artwork/portrait-of-ludovico-madruzzo]] and two other Madruzzo portraits by 1833, as Benedetto Giovanelli's manuscript of that year records.[[source/aic-1929-912]]
+relationships:
+  - type: sibling_of
+    to: person/valentino-salvadori
+    sources:
+      - note: '"to the brothers Barons Isidoro and Valentino Salvadori, Trent, by 1833"'
+        source: aic-1929-912
+        accessed: 2026-12-01

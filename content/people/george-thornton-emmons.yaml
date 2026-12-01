@@ -4,4 +4,12 @@ given_name: George Thornton
 family_name: Emmons
 birth: 1852
 death: 1945
+description_md: American ethnographic photographer and US Navy lieutenant (Baltimore 1852 – Victoria, British Columbia, 1945), who while stationed in Alaska began to record information and collect artefacts of the Alaska Natives; the [[institution/american-museum-of-natural-history]] bought his first two collections in the 1890s. He took Tlingit masks — among them from a shaman's grave house near Sitka — now in the [[institution/museum-rietberg]].[[source/wikipedia-en-george-t-emmons]]
 wikidata_id: Q5545032
+relationships:
+  - type: born_in
+    to: place/baltimore
+    sources:
+      - note: Born Baltimore, Maryland, June 6, 1852
+        source: wikipedia-en-george-t-emmons
+        accessed: 2026-12-01

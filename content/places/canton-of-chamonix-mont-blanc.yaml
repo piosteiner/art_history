@@ -1,6 +1,8 @@
 public_id: 122341
 name: canton of Chamonix-Mont-Blanc
-kind: site
+kind: region
+parent: france
+country_code: FR
 location: [6.84022, 45.94353]
 wikidata_id: Q1724864
 metadata:

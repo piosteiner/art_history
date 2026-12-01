@@ -4,4 +4,12 @@ given_name: Michael
 family_name: Bryan
 birth: 1757
 death: 1821
+description_md: English art historian, dealer and connoisseur (Newcastle upon Tyne 1757 – London 1821), who took part in buying and reselling the Orléans collection — its Italian part for a syndicate of the Duke of Bridgewater, the Marquess of Stafford and the Earl of Carlisle for £43,500; Rubens's *Diana and her Nymphs* and Poussin's *Saint John on Patmos* passed through his hands.[[source/wikipedia-en-michael-bryan-art-historian]]
 wikidata_id: Q804835
+relationships:
+  - type: died_in
+    to: place/london
+    sources:
+      - note: died at Portman Square, London, on 21 March 1821
+        source: wikipedia-en-michael-bryan-art-historian
+        accessed: 2026-12-01

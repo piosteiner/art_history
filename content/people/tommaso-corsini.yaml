@@ -4,4 +4,18 @@ given_name: Tommaso
 family_name: Corsini
 birth: 1767
 death: 1856
+description_md: Italian politician (7 November 1767, Florence – 6 June 1856, Rome), senator of the French Empire under Napoleon and Senator of Rome under Pius IX, owner of the Palazzo alla Lungara and its art collection; probably the Tommaso, 4th prince of Sismano, whose son [[person/andrea-corsini]] succeeded in 1856. He inherited Botticelli's [[artwork/madonna-and-child-botticelli]].[[source/wikipedia-it-tommaso-corsini-1767-1856]]
 wikidata_id: Q3531256
+relationships:
+  - type: born_in
+    to: place/florence
+    sources:
+      - note: '"(Firenze, 7 novembre 1767 – Roma, 6 giugno 1856)"'
+        source: wikipedia-it-tommaso-corsini-1767-1856
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/rome
+    sources:
+      - note: '"(Firenze, 7 novembre 1767 – Roma, 6 giugno 1856)"'
+        source: wikipedia-it-tommaso-corsini-1767-1856
+        accessed: 2026-12-01

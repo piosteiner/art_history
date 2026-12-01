@@ -4,6 +4,7 @@ given_name: Edoardo
 family_name: Almagià
 kind: person
 birth: 1928
+description_md: Italian antiquities dealer of Rome (born 1928), son of [[person/roberto-almagia]], who inherited Valentin de Boulogne's [[artwork/samson]] in 1947 and sold it to the Cleveland Museum of Art.[[source/cma-1972-50]]
 wikidata_id: Q117841867
 metadata:
   sources: [Wikidata Q117841867 (retrieved 2026-11-24)]
@@ -20,6 +21,13 @@ relationships:
       - accessed: 2026-11-24
         property: P27
         wikidata: Q117841867
+  - type: child_of
+    to: person/roberto-almagia
+    kinship: biological
+    sources:
+      - note: '"Probably Roberto Almagià [1883-1947], by descent to his son, Edoardo Almagià"'
+        source: cma-1972-50
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-24

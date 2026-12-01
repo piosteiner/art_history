@@ -4,6 +4,7 @@ kind: gallery
 founded: 1926-02-08
 place: new-york-city
 address: 43 East 57th Street NY
+description_md: New York art gallery, active from 1924 to 1948, founded by [[person/f-valentine-dudensing]] at 43 East 57th Street. Wikidata gives two founding dates, 1924 and 8 February 1926; the latter is stored here.[[source/wikidata-q72882472]]
 wikidata_id: Q72882472
 metadata:
   sources: [Wikidata Q72882472 (retrieved 2026-11-24)]
@@ -23,6 +24,9 @@ sources:
       wikidata: Q72882472
   address:
     - accessed: 2026-11-24
+      property: P6375
+      wikidata: Q72882472
+    - accessed: 2026-11-30
       property: P6375
       wikidata: Q72882472
   founded:

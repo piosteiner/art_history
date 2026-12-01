@@ -4,4 +4,18 @@ given_name: Robert H.
 family_name: Ellsworth
 birth: 1929
 death: 2014
+description_md: Manhattan-based American dealer, collector and scholar of Asian art, chiefly Chinese art (New York 1929 – New York 2014), known in Chinese as An Siyuan; he also dealt in and collected modern Chinese painting and calligraphy.[[source/wikipedia-en-robert-h-ellsworth]]
 wikidata_id: Q19975833
+relationships:
+  - type: born_in
+    to: place/new-york-city
+    sources:
+      - note: Born New York (infobox)
+        source: wikipedia-en-robert-h-ellsworth
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/new-york-city
+    sources:
+      - note: Died New York (infobox)
+        source: wikipedia-en-robert-h-ellsworth
+        accessed: 2026-12-01

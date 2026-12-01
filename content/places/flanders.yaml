@@ -1,6 +1,7 @@
 public_id: 121631
 name: Flanders
-kind: site
+kind: region
+parent: belgium
 country_code: BE
 location: [4.5, 51]
 wikidata_id: Q234

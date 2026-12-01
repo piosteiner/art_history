@@ -115,7 +115,6 @@ provenance:
         note: "Sotheby’s, provenance: “Acquired from the above on 4 June 1956 by the present owner”"
         source: sothebys-n12368-lot-12
         accessed: 2026-10-31
-    check_after: 2026-11-18
     records:
       - kind: exhibition
         date: "1962"

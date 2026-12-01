@@ -4,6 +4,8 @@ given_name: Bonino
 family_name: da Campione
 birth: 1325
 death: 1397
+active: 1350/1390
+biography_md: "Italian Gothic sculptor, born in — or into a family from — Campione d'Italia, active between 1350 and 1390 in Lombardy: the tomb of Bishop Balduino Lambertini in Brescia (1349), the monument to Folchino de' Schizzi in Cremona (1357), the *Madonna Litta* (1370–75) in the Castello Sforzesco. Wikipedia gives no dates of life (1325–1397 here come from Wikidata).[[source/wikipedia-en-bonino-da-campione]]"
 wikidata_id: Q892601
 metadata:
   sources: [Wikidata Q892601 (retrieved 2026-11-23)]
@@ -16,3 +18,7 @@ sources:
     - accessed: 2026-11-23
       property: P570
       wikidata: Q892601
+  active:
+    - note: '"active between 1350 and 1390"'
+      source: wikipedia-en-bonino-da-campione
+      accessed: 2026-11-30

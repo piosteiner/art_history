@@ -1,6 +1,8 @@
 public_id: 123187
 name: Byzantine art
 kind: movement
+period: 4th century–1453
+description_md: 'The art of the Byzantine Empire and of the states that inherited its culture. Its start is imprecise: the Edict of Milan (313) allowed public Christian worship and led to a monumental Christian art, and the dedication of Constantinople in 330 created a new, Christian artistic centre in the east of the empire; it ends as Byzantine art with the conquest of Constantinople in 1453. Orthodox Christians in the Ottoman Empire and the Orthodox states of Eastern Europe carried it on as "post-Byzantine" art.[[source/wikipedia-en-byzantine-art]]'
 wikidata_id: Q211884
 metadata:
   sources: [Wikidata Q211884 (retrieved 2026-11-24)]
@@ -9,3 +11,7 @@ sources:
     - accessed: 2026-11-24
       property: P31
       wikidata: Q211884
+  period:
+    - note: "start imprecise: Edict of Milan 313, dedication of Constantinople 330; end: the conquest of Constantinople in 1453"
+      source: wikipedia-en-byzantine-art
+      accessed: 2026-11-30

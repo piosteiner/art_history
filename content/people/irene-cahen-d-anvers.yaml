@@ -9,6 +9,21 @@ description_md: French girl painted by Renoir, family killed by Nazis because of
 wikidata_id: Q109293376
 metadata:
   sources: [Wikidata Q109293376 (retrieved 2026-10-16)]
+relationships:
+  - type: child_of
+    to: person/louis-cahen-d-anvers
+    kinship: biological
+    sources:
+      - note: '"A third daughter, Irène (1872–1963), was the subject of a Renoir painting entitled Little Irène in 1880."'
+        source: wikipedia-en-louis-cahen-d-anvers
+        accessed: 2026-11-30
+  - type: child_of
+    to: person/louise-cahen-d-anvers
+    kinship: biological
+    sources:
+      - note: '"A third daughter, Irène (1872–1963), was the subject of a Renoir painting entitled Little Irène in 1880."'
+        source: wikipedia-en-louis-cahen-d-anvers
+        accessed: 2026-11-30
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pierre-Auguste_Renoir%2C_1880%2C_Portrait_of_Mademoiselle_Ir%C3%A8ne_Cahen_d%27Anvers%2C_Sammlung_E.G._B%C3%BChrle.jpg/1280px-Pierre-Auguste_Renoir%2C_1880%2C_Portrait_of_Mademoiselle_Ir%C3%A8ne_Cahen_d%27Anvers%2C_Sammlung_E.G._B%C3%BChrle.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir,_1880,_Portrait_of_Mademoiselle_Ir%C3%A8ne_Cahen_d%27Anvers,_Sammlung_E.G._B%C3%BChrle.jpg

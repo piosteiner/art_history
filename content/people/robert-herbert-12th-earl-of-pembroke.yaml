@@ -2,4 +2,20 @@ public_id: 126579
 name: Robert Herbert, 12th Earl of Pembroke
 birth: 1791
 death: 1862
+description_md: English peer (1791–1862), 12th Earl of Pembroke of Wilton House, Robert Henry Herbert, son of [[person/george-herbert-11th-earl-of-pembroke]]; he owned Mantegna's *Judith and Holofernes* ([[artwork/judith-and-holofernes]]), which descended through the earls of Pembroke from 1625 to 1917.[[source/nga-1942-9-42]]
 wikidata_id: Q7345451
+relationships:
+  - type: child_of
+    to: person/george-herbert-11th-earl-of-pembroke
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Robert Henry Herbert, 12th earl of Pembroke"'
+        source: nga-1942-9-42
+        accessed: 2026-12-01
+  - type: relative_of
+    to: person/george-herbert-13th-earl-of-pembroke
+    label: nephew
+    sources:
+      - note: '"by inheritance to his nephew, George Robert Charles Herbert"'
+        source: nga-1942-9-42
+        accessed: 2026-12-01

@@ -2,3 +2,13 @@ public_id: 115553
 name: Jean Baer
 given_name: Jean
 family_name: Baer
+description_md: Berlin commercial judge and collector (died 1930), husband of [[person/ida-baer]], with whom he owned Albert von Keller's *Akt am Strand, Abend* ([[artwork/akt-am-strand-abend]]) from 1919.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q135236758
+relationships:
+  - type: married_to
+    to: person/ida-baer
+    kinship: marriage
+    sources:
+      - accessed: 2026-11-30
+        property: P26
+        wikidata: Q135236766

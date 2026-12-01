@@ -4,6 +4,7 @@ given_name: Hans Schneider
 family_name: Christ
 birth: 1883
 death: 1953
+description_md: Dr. Hans Schneider-Christ (1883–1953), who told the dealer Willi Raeber about the Caspar Wolf paintings in the panelling of Keukenhof Castle near Lisse, bought by the Douwes brothers' gallery during the war; he owned Wolf's *Felshöhle mit Wasserfall* ([[artwork/felshohle-mit-wasserfall]]).[[source/kunsthaus-zurich-sammlung-online]]
 relationships:
   - type: born_in
     to: place/basel

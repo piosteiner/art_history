@@ -2,4 +2,18 @@ public_id: 126244
 name: Philip Herbert, 4th Earl of Pembroke
 birth: 1584
 death: 1649/1650
+description_md: English courtier, nobleman and politician (Wilton House 1584 – Palace of Whitehall 1650), 4th Earl of Pembroke and 1st Earl of Montgomery, who amassed a large art collection and was a patron of Van Dyck; younger brother and heir of [[person/william-herbert-3rd-earl-of-pembroke]].[[source/wikipedia-en-philip-herbert-4th-earl-of-pembroke]]
 wikidata_id: Q1620547
+relationships:
+  - type: born_in
+    to: place/wilton
+    sources:
+      - note: Born Wilton House, Wiltshire
+        source: wikipedia-en-philip-herbert-4th-earl-of-pembroke
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: Died Palace of Whitehall, London
+        source: wikipedia-en-philip-herbert-4th-earl-of-pembroke
+        accessed: 2026-12-01

@@ -1,0 +1,53 @@
+public_id: 133028
+name: Ii Naotaka
+names:
+  - lang: ja
+    role: original
+    text: 井伊直孝
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q877175
+  - lang: ko
+    role: translation
+    text: 이이 나오타카
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q877175
+  - lang: ru
+    role: translation
+    text: Наотака Ии
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q877175
+kind: person
+occupations: [samurai]
+birth: 1590-03-16
+death: 1659-08-16
+wikidata_id: Q877175
+metadata:
+  sources: [Wikidata Q877175 (retrieved 2026-11-30)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/12/Naotaka_Ii.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Naotaka_Ii.jpg
+    license: Public domain
+    credit: Unknown author
+identifiers:
+  lc: nr2001009015
+  viaf: "31921938"
+sources:
+  kind:
+    - accessed: 2026-11-30
+      property: P31
+      wikidata: Q877175
+  birth:
+    - accessed: 2026-11-30
+      property: P569
+      wikidata: Q877175
+  death:
+    - accessed: 2026-11-30
+      property: P570
+      wikidata: Q877175
+  occupations:
+    - accessed: 2026-11-30
+      property: P106
+      wikidata: Q877175

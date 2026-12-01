@@ -4,4 +4,26 @@ given_name: Booth
 family_name: Tarkington
 birth: 1869
 death: 1946
+description_md: American novelist and dramatist (29 July 1869, Indianapolis – 19 May 1946, Indianapolis), Newton Booth Tarkington; in 1912 he married [[person/susannah-robinson-tarkington]], who survived him by over twenty years. He owned Gilbert Stuart's [[artwork/robert-liston]], which his widow kept.[[source/wikipedia-en-booth-tarkington]]
 wikidata_id: Q893138
+relationships:
+  - type: born_in
+    to: place/indianapolis
+    sources:
+      - note: "infobox: born Indianapolis, Indiana"
+        source: wikipedia-en-booth-tarkington
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/indianapolis
+    sources:
+      - note: '"in his home in Indianapolis"'
+        source: wikipedia-en-booth-tarkington
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/susannah-robinson-tarkington
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"Tarkingtons second marriage was to Susanah Keifer Robinson in 1912."'
+        source: wikipedia-en-booth-tarkington
+        accessed: 2026-12-01

@@ -1,7 +1,9 @@
 public_id: 115085
 name: Kunsthandel J. R. Bier
 kind: gallery
+place: haarlem
 address: Groot Heiligland 66
+description_md: Art dealership in Haarlem, at Groot Heiligland 66.[[source/gnd-5179081-6]]
 wikidata_id: Q115518116
 metadata:
   sources: [Wikidata Q115518116 (retrieved 2026-11-13)]
@@ -13,6 +15,10 @@ sources:
     - accessed: 2026-11-13
       property: P31
       wikidata: Q115518116
+  place:
+    - note: "Ort: Haarlem (Geschäftssitz)"
+      source: gnd-5179081-6
+      accessed: 2026-11-30
   address:
     - accessed: 2026-11-13
       property: P6375

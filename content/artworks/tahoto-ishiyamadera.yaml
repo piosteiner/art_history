@@ -13,6 +13,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q107020361
+attribution_label: Anonymous, Japanese
 created: 1194
 institution: ishiyama-dera-temple
 location: [135.9059, 34.96096]
@@ -52,3 +53,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q107020361
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: kunishitei-102-1316
+      accessed: 2026-11-29

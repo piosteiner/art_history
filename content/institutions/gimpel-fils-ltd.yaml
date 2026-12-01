@@ -1,2 +1,26 @@
 public_id: 121350
-name: Gimpel Fils Ltd.
+name: Gimpel Fils
+kind: gallery
+founded: 1946-11
+place: city-of-westminster
+location: [-0.1477, 51.5117]
+address: 30 Davies Street
+description_md: London art gallery founded in November 1946 by Charles and Peter Gimpel, sons of the Paris art dealer [[person/rene-gimpel]]; it moved to 30 Davies Street in Westminster, near Grosvenor Square, in 1972.[[source/wikipedia-en-gimpel-fils]]
+wikidata_id: Q3106676
+sources:
+  kind:
+    - note: '"Gimpel Fils is a London art gallery"'
+      source: wikipedia-en-gimpel-fils
+      accessed: 2026-11-30
+  place:
+    - note: '"formerly located at 30 Davies Street in Westminster, near Grosvenor Square"'
+      source: wikipedia-en-gimpel-fils
+      accessed: 2026-11-30
+  address:
+    - note: '"It relocated to its present premises at 30 Davies Street in 1972."'
+      source: wikipedia-en-gimpel-fils
+      accessed: 2026-11-30
+  founded:
+    - note: '"Gimpel Fils was founded in November 1946."'
+      source: wikipedia-en-gimpel-fils
+      accessed: 2026-11-30

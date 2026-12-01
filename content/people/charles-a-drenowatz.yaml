@@ -4,4 +4,12 @@ given_name: Charles A.
 family_name: Drenowatz
 birth: 1908
 death: 1979
+description_md: Swiss businessman and collector (born Karl Alexander Drenowatz, Zürich 1908 – 1979), known for his collection of traditional Chinese landscape painting, one of the most important in Europe; after his death it came as a gift to the [[institution/museum-rietberg]].[[source/wikipedia-de-charles-drenowatz]]
 wikidata_id: Q116966140
+relationships:
+  - type: born_in
+    to: place/zurich
+    sources:
+      - note: «* 1908 in Zürich»
+        source: wikipedia-de-charles-drenowatz
+        accessed: 2026-12-01

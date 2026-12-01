@@ -43,9 +43,10 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q907052
+attribution_label: Anonymous, Ryukyuan
 created: 14th century
 created_span: uncertain
-materials: [Ryukyuan limestone, Fake]
+materials: [Ryukyuan limestone]
 institution: government-of-japan
 location: [127.71948, 26.21703]
 wikidata_id: Q907052
@@ -190,3 +191,7 @@ sources:
     - accessed: 2026-11-24
       property: P186
       wikidata: Q907052
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: kunishitei-911-42
+      accessed: 2026-11-29

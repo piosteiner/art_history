@@ -4,4 +4,26 @@ given_name: Sybil
 family_name: Sassoon
 birth: 1894
 death: 1989
+description_md: British socialite and patron of the arts (30 January 1894, London – 26 December 1989, King's Lynn), Sybil Cholmondeley, Marchioness of Cholmondeley, daughter of [[person/edward-sassoon]] and [[person/aline-de-rothschild-sassoon]]; on 6 August 1913 she married George Cholmondeley, later 5th Marquess of Cholmondeley, and restored his family estate, Houghton Hall. She inherited Rembrandt's [[artwork/the-herdsman]].[[source/wikipedia-en-sybil-cholmondeley-marchioness-of-cholmondeley]]
 wikidata_id: Q2373505
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: "infobox: born London, England"
+        source: wikipedia-en-sybil-cholmondeley-marchioness-of-cholmondeley
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/aline-de-rothschild-sassoon
+    kinship: biological
+    sources:
+      - note: '"daughter of Sir Edward Sassoon (1856–1912), 2nd Bt., and Baroness Aline Caroline de Rothschild (1865–1909)"'
+        source: wikipedia-en-sybil-cholmondeley-marchioness-of-cholmondeley
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/edward-sassoon
+    kinship: biological
+    sources:
+      - note: '"daughter of Sir Edward Sassoon (1856–1912), 2nd Bt., and Baroness Aline Caroline de Rothschild (1865–1909)"'
+        source: wikipedia-en-sybil-cholmondeley-marchioness-of-cholmondeley
+        accessed: 2026-12-01

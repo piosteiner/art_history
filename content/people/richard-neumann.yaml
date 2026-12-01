@@ -2,3 +2,12 @@ public_id: 115375
 name: Richard Neumann
 given_name: Richard
 family_name: Neumann
+description_md: 'Austrian industrialist and collector (born in Vienna 1879), who with his wife [[person/alice-neumann]] owned a collection of more than 250 objects. After the Anschluss of 1938 his villa in Vienna was "aryanised" and he fled with Alice to Paris and later to Cuba, where he became an honorary professor at the University of Havana; many works fell into the hands of the Nazi authorities, and parts were restituted to his heirs in 2010 and 2013. (German Wikipedia: born 17 December 1879, died 1961 in New York; Wikidata: 5 December 1879 – 1955.)[[source/wikipedia-de-richard-neumann-sammler]]'
+wikidata_id: Q15428550
+relationships:
+  - type: born_in
+    to: place/vienna
+    sources:
+      - note: geboren 17. Dezember 1879 in Wien
+        source: wikipedia-de-richard-neumann-sammler
+        accessed: 2026-11-30

@@ -1,6 +1,8 @@
 public_id: 130185
 name: Kanazawa-chō
-kind: site
+kind: district
+parent: yokohama
+country_code: JP
 location: [139.62927, 35.34322]
 wikidata_id: Q97189250
 metadata:

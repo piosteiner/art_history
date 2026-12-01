@@ -4,4 +4,13 @@ given_name: Walter Randolph
 family_name: Farquhar
 birth: 1842
 death: 1901
+description_md: English baronet (1842–1901), Sir Walter Randolph Farquhar of London, son of [[person/walter-rockcliffe-farquhar]], from whom he inherited Van Dyck's [[artwork/the-prefect-raffaele-raggi]].[[source/nga-1942-9-90]]
 wikidata_id: Q75335467
+relationships:
+  - type: child_of
+    to: person/walter-rockcliffe-farquhar
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Sir Walter Randolph Farquhar [1842-1901], London"'
+        source: nga-1942-9-90
+        accessed: 2026-12-01

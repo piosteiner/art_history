@@ -1,8 +1,10 @@
 public_id: 127448
 name: Dewa Shrine
+kind: shrine
 place: tsuruoka
 location: [139.98135, 38.70255]
 address: 山形県鶴岡市羽黒町手向字羽黒山
+description_md: Shinto shrine at the summit of Mount Haguro (414 m), the lowest of the Three Mountains of Dewa in Yamagata Prefecture and the only one accessible all year; also called Hagurosan Shrine, its Sanjingōsaiden venerates the spirits of all three mountains. With [[institution/gassan-shrine]] and [[institution/yudonosan-shrine]] it owns the Five-storied Pagoda of Mount Haguro ([[artwork/five-storied-pagoda-haguro-san]]).[[source/wikipedia-en-dewa-shrine]]
 website_url: http://www.dewasanzan.jp/publics/index/55/
 wikidata_id: Q11395802
 metadata:
@@ -15,6 +17,10 @@ images:
 identifiers:
   viaf: "255113277"
 sources:
+  kind:
+    - note: '"Dewa Shrine, also called Hagurosan Shrine"'
+      source: wikipedia-en-dewa-shrine
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

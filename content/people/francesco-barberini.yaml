@@ -4,4 +4,18 @@ given_name: Francesco
 family_name: Barberini
 birth: 1597
 death: 1679
+description_md: Italian cardinal (Florence 1597 – Rome 1679) whose interest in literature and the arts made him a highly significant patron and collector; in December 1630 he commissioned Valentin de Boulogne's *Samson* ([[artwork/samson]]).[[source/wikipedia-en-francesco-barberini-15971679]]
 wikidata_id: Q534683
+relationships:
+  - type: born_in
+    to: place/florence
+    sources:
+      - note: Born Florence, Grand Duchy of Tuscany (infobox)
+        source: wikipedia-en-francesco-barberini-15971679
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/rome
+    sources:
+      - note: Died Rome, Papal States (infobox)
+        source: wikipedia-en-francesco-barberini-15971679
+        accessed: 2026-12-01

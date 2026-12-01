@@ -2,3 +2,30 @@ public_id: 115003
 name: Edmund Leopold de Rothschild
 given_name: Edmund Leopold
 family_name: de Rothschild
+birth: 1916-01-02
+death: 2009-01-17
+description_md: English financier (2 January 1916, Westminster, London – 17 January 2009), Major Edmund Leopold de Rothschild, first son of [[person/lionel-nathan-de-rothschild]] and Marie Louise Eugénie Beer; from his father he inherited Exbury Gardens in Hampshire and, in 1942, Canova's [[artwork/terpsichore-lyran-muse-of-lyric-poetry]], which he sold to Wildenstein & Co. in 1963. He also inherited Hobbema's [[artwork/bauernhauser-unter-baumen]].[[source/wikipedia-en-edmund-leopold-de-rothschild]]
+wikidata_id: Q2920247
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: '"Born in Westminster, London"'
+        source: wikipedia-en-edmund-leopold-de-rothschild
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/lionel-nathan-de-rothschild
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his first son, Edmund Leopold de Rothschild, 1942"'
+        source: cma-1968-212
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Major Edmund Leopold de Rothschild CBE, TD (2 January 1916 – 17 January 2009)"'
+      source: wikipedia-en-edmund-leopold-de-rothschild
+      accessed: 2026-12-01
+  death:
+    - note: '"Major Edmund Leopold de Rothschild CBE, TD (2 January 1916 – 17 January 2009)"'
+      source: wikipedia-en-edmund-leopold-de-rothschild
+      accessed: 2026-12-01

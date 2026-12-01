@@ -4,9 +4,17 @@ given_name: Kusumi
 family_name: Morikage
 birth: 1620
 death: 1690
+biography_md: Japanese painter of the Edo period (c. 1620–1690) from Kaga Province; he fell out with his teacher Kanō Tan'yū and became the official painter of the Maeda clan. Best known for *Family Enjoying the Evening Cool* (a National Treasure) and the screens of farming in the four seasons; his daughter Kiyohara Yukinobu was also a painter.[[source/wikipedia-en-kusumi-morikage]]
 wikidata_id: Q3200664
 metadata:
   sources: [Wikidata Q3200664 (retrieved 2026-11-24)]
+relationships:
+  - type: student_of
+    to: artist/kano-tanyu
+    sources:
+      - note: "\"He fell afoul of his teacher, Kanō Tan'yū\""
+        source: wikipedia-en-kusumi-morikage
+        accessed: 2026-11-30
 sources:
   birth:
     - accessed: 2026-11-24

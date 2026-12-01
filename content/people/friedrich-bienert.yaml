@@ -2,3 +2,24 @@ public_id: 120616
 name: Friedrich Bienert
 given_name: Friedrich
 family_name: Bienert
+birth: 1891-11-21
+death: 1969-02-15
+description_md: German industrialist, collector and patron (Plauen near Dresden 1891 – West Berlin 1969), son of the collector Ida Bienert, who formed his own collection of paintings in Dresden. He was married to the dancer [[person/gret-palucca]] from 1924 to 1931 and later to the pianist Branka Musulin; after 1950 he sold paintings from the Bienert collection to live.[[source/wikipedia-de-friedrich-bienert]]
+wikidata_id: Q27955968
+relationships:
+  - type: married_to
+    to: person/gret-palucca
+    kinship: marriage
+    sources:
+      - note: '"In 1924, she married Friedrich Bienert"'
+        source: wikipedia-en-gret-palucca
+        accessed: 2026-11-30
+sources:
+  birth:
+    - note: geboren 21. November 1891 in Plauen bei Dresden
+      source: wikipedia-de-friedrich-bienert
+      accessed: 2026-12-01
+  death:
+    - note: gestorben 15. Februar 1969 in West-Berlin
+      source: wikipedia-de-friedrich-bienert
+      accessed: 2026-12-01

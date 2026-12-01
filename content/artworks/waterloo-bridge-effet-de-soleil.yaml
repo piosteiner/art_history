@@ -20,6 +20,7 @@ names:
         note: title on the museum's page (German site)
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-04
+parent: waterloo-bridge-series
 creator: claude-monet
 created: 1899/1901
 kind: oil painting
@@ -187,6 +188,10 @@ sources:
     - url: https://collection.kunsthaus.ch/de/collection/item/586960/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-03
+  parent:
+    - note: the series = Monet's 41 paintings of the bridge, 1900–1904; this one is Wildenstein 1593 (Kunsthaus record)
+      source: wikipedia-en-waterloo-bridge-monet-series
+      accessed: 2026-11-30
   created:
     - url: https://collection.kunsthaus.ch/de/collection/item/586960/
       source: kunsthaus-zurich-sammlung-online

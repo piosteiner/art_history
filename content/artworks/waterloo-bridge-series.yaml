@@ -1,11 +1,22 @@
 public_id: 125248
 title: Waterloo Bridge series
+parts_count: 41
 creator: claude-monet
+created: 1899/1904
 kind: series
+description_md: Forty-one paintings of Waterloo Bridge in London, part of Monet's London series beside *Charing Cross Bridge* and the *Houses of Parliament*.[[source/wikipedia-en-waterloo-bridge-monet-series]] Monet painted them from his suite at the Savoy Hotel in the autumn of 1899 and the two following winters, often changing to another canvas after a few minutes as the effect of the fog changed;[[source/kunsthaus-zurich-sammlung-online]] he finished many of them in his studio at Giverny.[[source/wikipedia-en-waterloo-bridge-monet-series]]
 wikidata_id: Q3795196
 metadata:
   sources: [Wikidata Q3795196 (retrieved 2026-11-24)]
 sources:
+  created:
+    - note: '"produced between 1900 and 1904"'
+      source: wikipedia-en-waterloo-bridge-monet-series
+      accessed: 2026-11-30
+    - url: https://collection.kunsthaus.ch/de/collection/item/2433/
+      note: '"Im Herbst 1899 und in den beiden folgenden Wintern kehrte er zurück …" (the Kunsthaus dates its effet de soleil 1899/1901)'
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-11-30
   creator:
     - accessed: 2026-11-25
       property: P170

@@ -2,3 +2,25 @@ public_id: 127603
 name: Marion Deering McCormick
 given_name: Marion Deering
 family_name: McCormick
+description_md: American heiress (1887–1965), daughter of [[person/charles-deering]]; on 6 July 1914 she married [[person/chauncey-mccormick]] in Paris against her father's wishes. With her sister [[person/barbara-deering-danielson]] she inherited Zurbarán's [[artwork/saint-romanus-of-antioch-and-saint-barulas]]; "Mr. and Mrs. Chauncey McCormick" of Chicago owned Gauguin's [[artwork/merahi-metua-no-tehamana]] by 1955.[[source/wikipedia-en-charles-deering]]
+relationships:
+  - type: child_of
+    to: person/charles-deering
+    kinship: biological
+    sources:
+      - note: '"by descent to his daughters, Mrs. Chauncey McCormick (née Marion Deering) and Mrs. Richard Ely Danielson (née Barbara Deering)"'
+        source: aic-1947-793
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/barbara-deering-danielson
+    sources:
+      - note: '"The Deerings had three children: Roger, Marion, and Barbara (later Mrs. Richard Ely Danielson)."'
+        source: wikipedia-en-charles-deering
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/chauncey-mccormick
+    kinship: marriage
+    sources:
+      - note: '"On July 6, 1914, Deerings daughter Marion (1887–1965) married Chauncey McCormick in Paris over his objections."'
+        source: wikipedia-en-charles-deering
+        accessed: 2026-12-01

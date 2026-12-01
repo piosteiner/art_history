@@ -4,4 +4,18 @@ given_name: James
 family_name: de Rothschild
 birth: 1792
 death: 1868
+description_md: German-born banker, founder of the French branch of the Rothschild family (15 May 1792, Frankfurt – 15 November 1868, Paris), born Jakob Mayer Rothschild, youngest son of Mayer Amschel Rothschild; in 1824 he married his niece Betty. Father of [[person/gustave-de-rothschild]]. Rembrandt's [[artwork/the-herdsman]] was bought for him on 11 May 1858.[[source/wikipedia-en-james-mayer-de-rothschild]]
 wikidata_id: Q922667
+relationships:
+  - type: born_in
+    to: place/frankfurt
+    sources:
+      - note: "infobox: born Frankfurt"
+        source: wikipedia-en-james-mayer-de-rothschild
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: "infobox: died Paris, French Empire"
+        source: wikipedia-en-james-mayer-de-rothschild
+        accessed: 2026-12-01

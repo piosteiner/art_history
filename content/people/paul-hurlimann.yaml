@@ -4,6 +4,7 @@ given_name: Paul
 family_name: Hürlimann
 birth: 1878
 death: 1944
+description_md: "Zürich collector (1878–1944) of works by Henry Fuseli and Hans Asper; after his death the [[institution/kunsthaus-zurich]] bought pictures from his collection in 1946–1947 (minutes of the collection committee, 11 July 1947: «die beiden Bilder, die aus der Sammlung Paul Hürlimann stammen»).[[source/kunsthaus-zurich-sammlung-online]]"
 relationships:
   - type: died_in
     to: place/zurich

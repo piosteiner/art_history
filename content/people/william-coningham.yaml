@@ -4,4 +4,12 @@ given_name: William
 family_name: Coningham
 birth: 1815
 death: 1884
+description_md: British Liberal politician and art collector (26 June 1815, Penzance – 20 December 1884, Brighton), son of the Rev. Robert Coningham; in 1840 he married Elizabeth Meyrick; MP for Brighton 1857–1864. He gathered a large collection, chiefly of Italian Old Masters, in which Fra Angelico's [[artwork/the-adoration-of-the-magi-angelico]] was.[[source/wikipedia-en-william-coningham]]
 wikidata_id: Q15452825
+relationships:
+  - type: died_in
+    to: place/brighton
+    sources:
+      - note: '"He died at his Brighton residence in 1884, aged 69"'
+        source: wikipedia-en-william-coningham
+        accessed: 2026-12-01

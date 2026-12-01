@@ -2,4 +2,13 @@ public_id: 126223
 name: William Cavendish, 7th Duke of Devonshire
 birth: 1808
 death: 1891
+description_md: English aristocrat, landowner, industrialist, benefactor and politician (1808 – Holker Hall 1891), styled Earl of Burlington until 1858; he had Holker Hall rebuilt after the fire of 1871. Claude's *Rest on the Flight into Egypt* passed to him by inheritance and on to his grandson [[person/lord-richard-frederick-cavendish]].[[source/wikipedia-en-william-cavendish-7th-duke-of-devonshire]]
 wikidata_id: Q337626
+relationships:
+  - type: relative_of
+    to: person/lord-richard-frederick-cavendish
+    label: grandson
+    sources:
+      - note: '"the second of three sons of Lord Edward Cavendish (1838–1891), third son of the 7th Duke of Devonshire"'
+        source: wikipedia-en-lord-richard-cavendish-18711946
+        accessed: 2026-12-01

@@ -2,4 +2,13 @@ public_id: 126189
 name: George Spencer-Churchill, 5th Duke of Marlborough
 birth: 1766
 death: 1840
+description_md: British nobleman, politician and collector of antiquities and books (1766 – Blenheim Palace 1840), famous for his extravagant collecting at Whiteknights Park from 1798; son of [[person/george-spencer-4th-duke-of-marlborough]] and father of [[person/george-spencer-churchill-6th-duke-of-marlborough]].[[source/wikipedia-en-george-spencer-churchill-5th-duke-of-marlborough]]
 wikidata_id: Q333347
+relationships:
+  - type: child_of
+    to: person/george-spencer-4th-duke-of-marlborough
+    kinship: biological
+    sources:
+      - note: '"George Spencer-Churchill, 5th Duke of Marlborough (1766–1840)" (children)'
+        source: wikipedia-en-george-spencer-4th-duke-of-marlborough
+        accessed: 2026-12-01

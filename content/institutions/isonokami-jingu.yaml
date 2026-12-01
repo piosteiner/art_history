@@ -1,8 +1,10 @@
 public_id: 124439
 name: Isonokami Jingū
+kind: shrine
 place: tenri
 location: [135.85167, 34.59788]
 address: 奈良県天理市布留町
+description_md: One of the oldest Shinto shrines in Japan, at Furu-chō in Tenri, Nara Prefecture. Tradition dates it to the seventh year of Emperor Sujin's reign (91 BC), which is deemed legendary; it more likely goes back to the 2nd or 3rd century. The Mononobe clan patronised it for many generations. It keeps the [[artwork/seven-branched-sword]], given to the Yamato king by the crown prince of Baekje and kept at the shrine since ancient times, perhaps from the 4th century; rediscovered in 1873, it is not shown to the public.[[source/wikipedia-en-isonokami-shrine]]
 website_url: https://www.isonokami.jp/
 wikidata_id: Q708859
 metadata:
@@ -16,6 +18,10 @@ identifiers:
   lc: n85227308
   viaf: "127912742"
 sources:
+  kind:
+    - note: '"one of the oldest extant Shinto shrines in Japan"'
+      source: wikipedia-en-isonokami-shrine
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

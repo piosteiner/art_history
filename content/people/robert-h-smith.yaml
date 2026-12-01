@@ -2,3 +2,13 @@ public_id: 128001
 name: Robert H. Smith
 given_name: Robert H.
 family_name: Smith
+description_md: American collector of Washington, D.C., husband of the painter [[person/clarice-smith]]; together they bought Teniers's [[artwork/tavern-scene]] in October 1972.[[source/nga-1975-77-1]]
+relationships:
+  - type: married_to
+    to: person/clarice-smith
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: "infobox spouse: Robert H. Smith"
+        source: wikipedia-en-clarice-smith
+        accessed: 2026-12-01

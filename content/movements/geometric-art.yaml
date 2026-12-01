@@ -1,0 +1,17 @@
+public_id: 123151
+name: Geometric art
+kind: movement
+period: c. 900–700 BCE
+description_md: A style of ancient Greek pottery, painted with stylised geometric motifs. It was centred in Athens, from where it spread to the trading cities of the Aegean; after the Protogeometric style (1025–900 BCE) come the Early (900–850), Middle (850–760) and Late Geometric (750–700/650 BCE).[[source/wikipedia-en-geometric-art]]
+wikidata_id: Q852337
+metadata:
+  sources: [Wikidata Q19970066 (retrieved 2026-11-24)]
+sources:
+  kind:
+    - accessed: 2026-11-24
+      property: P31
+      wikidata: Q19970066
+  period:
+    - note: '"a style of Ancient Greek pottery which flourished c. 900–700 BC"'
+      source: wikipedia-en-geometric-art
+      accessed: 2026-11-30

@@ -5,9 +5,18 @@ family_name: Yoshiakira
 kind: person
 birth: 1330-07-12
 death: 1368-01-05
+description_md: Second shōgun of the Ashikaga shogunate, from 1358 to 1367, son of its founder [[person/ashikaga-takauji]]. Wikipedia gives 4 July 1330 – 28 December 1367 (Julian); the dates stored here are the Gregorian equivalents (12 July 1330 – 5 January 1368). He has been proposed as the sitter of the Jingo-ji portrait traditionally called Fujiwara no Mitsuyoshi.[[source/wikipedia-en-ashikaga-yoshiakira]]
 wikidata_id: Q466321
 metadata:
   sources: [Wikidata Q466321 (retrieved 2026-11-24)]
+relationships:
+  - type: child_of
+    to: person/ashikaga-takauji
+    kinship: biological
+    sources:
+      - note: '"Yoshiakira was the son of the founder and first shōgun of the Muromachi shogunate, Ashikaga Takauji."'
+        source: wikipedia-en-ashikaga-yoshiakira
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-24

@@ -1,6 +1,9 @@
 public_id: 126653
 name: Ministry of the Imperial Household
+kind: ministry
 dissolved: 1947-05-03
+place: tokyo
+description_md: The Japanese government office for the affairs of the imperial household (Kunai-shō), first set up, according to Wikipedia, in 645 to collect taxes on imperial land, given its form in the Taihō Code of 701–702, and reorganised in the Meiji period (1870, 1889). In 1947 it became the Imperial Household Office under the prime minister, in 1949 the Imperial Household Agency.[[source/wikipedia-en-ministry-of-the-imperial-household]]
 wikidata_id: Q8193428
 metadata:
   sources: [Wikidata Q8193428 (retrieved 2026-11-24)]
@@ -12,6 +15,10 @@ images:
 identifiers:
   viaf: "259907331"
 sources:
+  kind:
+    - note: '"The Ministry of the Imperial Household (宮内省, Kunai-shō)"'
+      source: wikipedia-en-ministry-of-the-imperial-household
+      accessed: 2026-11-30
   dissolved:
     - accessed: 2026-11-24
       property: P576

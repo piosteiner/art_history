@@ -4,4 +4,12 @@ given_name: Karl Eduard
 family_name: von Liphart
 birth: 1808
 death: 1891
+description_md: Estonian art expert and collector (Kambja, Livonia, 1808 – Florence 1891), who moved to Florence in 1862, amassed a collection of paintings there and became an acknowledged expert on art history, supported by [[person/maria-nikolaevna]]; he recognised the Uffizi *Annunciation* as Leonardo's in 1867. Around 1870 he received Desiderio da Settignano's *Saint Jerome in the Desert* as a gift.[[source/wikipedia-en-karl-eduard-von-liphart]]
 wikidata_id: Q1730824
+relationships:
+  - type: died_in
+    to: place/florence
+    sources:
+      - note: Died Florence, 15 February 1891
+        source: wikipedia-en-karl-eduard-von-liphart
+        accessed: 2026-12-01

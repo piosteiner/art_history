@@ -1,7 +1,9 @@
 public_id: 130075
 name: Nagoya Railroad
+kind: company
 founded: 1921-06-13
-place: japan
+place: nagoya
+description_md: Japanese railway company (Meitetsu) headquartered in Nagoya, the core company of the Meitetsu Group, founded on 25 June 1894 as the Aichi Basha Tetsudō (Aichi Horsecar Company); the 13 June 1921 stored here is the company's second founding date in Wikipedia's infobox. It owns the tea house [[artwork/jo-an]].[[source/wikipedia-en-nagoya-railroad]]
 website_url: https://top.meitetsu.co.jp/
 wikidata_id: Q30850
 metadata:
@@ -18,6 +20,9 @@ sources:
     - accessed: 2026-11-24
       property: P131
       wikidata: Q30850
+    - note: '"Meitetsu, headquartered in Nagoya"'
+      source: wikipedia-en-nagoya-railroad
+      accessed: 2026-11-30
   founded:
     - accessed: 2026-11-24
       property: P571

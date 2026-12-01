@@ -4,4 +4,18 @@ given_name: Paul
 family_name: Eger
 birth: 1881
 death: 1947
+description_md: Austrian-Swiss writer, stage director and theatre manager (Vienna 1881 – Lucerne 1947), director of the Stadttheater Luzern from 1942. The catalogue raisonné names a "Dr. Paul Eger" of Basel as a former owner of Waldmüller's *Countess Széchenyi* ([[artwork/countess-szechenyi]]) before 1940; whether this is the same man is not certain.[[source/wikipedia-de-paul-eger]]
 wikidata_id: Q41711685
+relationships:
+  - type: born_in
+    to: place/vienna
+    sources:
+      - note: geboren 23. Januar 1881 in Wien
+        source: wikipedia-de-paul-eger
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/lucerne
+    sources:
+      - note: gestorben 9. April 1947 in Luzern
+        source: wikipedia-de-paul-eger
+        accessed: 2026-12-01

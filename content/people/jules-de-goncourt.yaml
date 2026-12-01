@@ -4,4 +4,12 @@ given_name: Jules
 family_name: de Goncourt
 birth: 1830
 death: 1870
+description_md: French writer (Paris 1830 – Auteuil 1870), who published books together with his brother [[person/edmond-de-goncourt]]; the two shared a love of 18th-century art and assembled a large and esteemed collection of fine and decorative art of the period.[[source/wikipedia-en-jules-de-goncourt]]
 wikidata_id: Q1234248
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: Born Paris, 17 December 1830
+        source: wikipedia-en-jules-de-goncourt
+        accessed: 2026-12-01

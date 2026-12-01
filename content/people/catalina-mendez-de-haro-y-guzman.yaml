@@ -2,4 +2,13 @@ public_id: 128733
 name: Catalina Méndez de Haro y Guzmán
 birth: 1672
 death: 1733
+description_md: Spanish noblewoman (1672–1733), daughter of [[person/gaspar-mendez-de-haro]], who married Francisco Álvarez de Toledo, 10th Duke of Alba, taking much of her father's art collection into the Alba collection — among it Raphael's [[artwork/alba-madonna]], named after the family.[[source/wikipedia-en-gaspar-mendez-de-haro-7th-marquess-of-carpio]]
 wikidata_id: Q66288013
+relationships:
+  - type: child_of
+    to: person/gaspar-mendez-de-haro
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his daughter, Catalina Méndez de Haro y Guzmán, later Duquesa de Alba"'
+        source: nga-1937-1-24
+        accessed: 2026-12-01

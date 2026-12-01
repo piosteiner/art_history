@@ -4,4 +4,18 @@ given_name: Georg
 family_name: Reinhart
 birth: 1877
 death: 1955
+description_md: Swiss businessman, collector and patron (Winterthur 1877 – Winterthur 1955); his collection is now in the Kunst Museum Winterthur, the Kunstmuseum Basel and the [[institution/museum-rietberg]]. In 1927 he bought Nō masks from the estate of [[person/ernst-grosse]].[[source/wikipedia-de-georg-reinhart]]
 wikidata_id: Q50143175
+relationships:
+  - type: born_in
+    to: place/winterthur
+    sources:
+      - note: geboren 10. Januar 1877 in Winterthur
+        source: wikipedia-de-georg-reinhart
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/winterthur
+    sources:
+      - note: gestorben 29. Juli 1955 in Winterthur
+        source: wikipedia-de-georg-reinhart
+        accessed: 2026-12-01

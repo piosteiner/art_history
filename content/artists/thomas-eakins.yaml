@@ -4,10 +4,17 @@ given_name: Thomas
 family_name: Eakins
 birth: 1844-07-25
 death: 1916-06-25
+biography_md: American realist painter, photographer, sculptor and teacher, born and died in Philadelphia; after the Pennsylvania Academy he studied in Paris from 1866 to 1870 with Jean-Léon Gérôme and in Léon Bonnat's studio. He painted several hundred portraits and works such as *The Gross Clinic* (1875) and *The Swimming Hole* (1884–85).[[source/wikipedia-en-thomas-eakins]]
 wikidata_id: Q214905
 metadata:
   sources: [Wikidata Q214905 (retrieved 2026-11-24)]
 relationships:
+  - type: student_of
+    to: artist/leon-bonnat
+    sources:
+      - note: '"Eakins then studied art in Europe from 1866 to 1870, including with Jean-Léon Gérôme in Paris"; also the atelier of Léon Bonnat'
+        source: wikipedia-en-thomas-eakins
+        accessed: 2026-11-30
   - type: participated_in
     to: event/centennial-exhibition
     label: exhibited

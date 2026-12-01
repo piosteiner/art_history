@@ -2,4 +2,25 @@ public_id: 125934
 name: Henry Labouchere, 1st Baron Taunton
 birth: 1798
 death: 1869
+description_md: British Whig and Liberal politician of the mid-19th century (Marylebone 1798 – Belgrave Square, London, 1869); his daughter Mary Dorothy married [[person/edward-james-stanley]], who inherited the terracotta bust of Lorenzo de' Medici ([[artwork/lorenzo-de-medici]]) from him.[[source/wikipedia-en-henry-labouchere-1st-baron-taunton]]
 wikidata_id: Q320768
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: Born Marylebone, London (infobox)
+        source: wikipedia-en-henry-labouchere-1st-baron-taunton
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: Died Belgrave Square, London (infobox)
+        source: wikipedia-en-henry-labouchere-1st-baron-taunton
+        accessed: 2026-12-01
+  - type: relative_of
+    to: person/edward-james-stanley
+    label: son-in-law
+    sources:
+      - note: '"Mary Dorothy who married Edward James Stanley MP"'
+        source: wikipedia-en-henry-labouchere-1st-baron-taunton
+        accessed: 2026-12-01

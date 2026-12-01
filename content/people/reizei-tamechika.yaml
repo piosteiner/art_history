@@ -4,4 +4,12 @@ given_name: Reizei
 family_name: Tamechika
 birth: 1823
 death: 1864
+description_md: Japanese painter of the late Edo period (20 October 1823, Kyoto – 8 June 1864, Yamato), also Okada Tamechika, third son of the painter Kanō Eitai, who helped revive the classical Yamato-e style; he was murdered by assassins of the Chōshū clan. He owned [[artwork/the-story-of-fukutomi]].[[source/wikipedia-en-reizei-tamechika]]
 wikidata_id: Q11395355
+relationships:
+  - type: born_in
+    to: place/kyoto
+    sources:
+      - note: '"He was born in Kyoto"'
+        source: wikipedia-en-reizei-tamechika
+        accessed: 2026-12-01

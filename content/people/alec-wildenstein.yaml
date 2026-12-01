@@ -2,3 +2,35 @@ public_id: 115134
 name: Alec Wildenstein
 given_name: Alec
 family_name: Wildenstein
+birth: 1940-08-05
+death: 2008-02-18
+description_md: French-American art dealer, racehorse owner and breeder (Marseille 1940 – Paris 2008), son of [[person/daniel-wildenstein]], on whose death in 2001 he inherited half of the family business, which included what was believed to be the world's largest private collection of major works of art.[[source/wikipedia-en-alec-n-wildenstein]]
+wikidata_id: Q18745022
+relationships:
+  - type: born_in
+    to: place/marseille
+    sources:
+      - note: Born 5 August 1940, Marseille
+        source: wikipedia-en-alec-n-wildenstein
+        accessed: 2026-11-30
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: Died 18 February 2008, Paris
+        source: wikipedia-en-alec-n-wildenstein
+        accessed: 2026-11-30
+  - type: child_of
+    to: person/daniel-wildenstein
+    sources:
+      - note: '"His son, Alec, has published a catalogue for Odilon Redon."'
+        source: wikipedia-en-wildenstein-index-number
+        accessed: 2026-11-30
+sources:
+  birth:
+    - note: 5 August 1940, Marseille
+      source: wikipedia-en-alec-n-wildenstein
+      accessed: 2026-11-30
+  death:
+    - note: 18 February 2008, Paris
+      source: wikipedia-en-alec-n-wildenstein
+      accessed: 2026-11-30

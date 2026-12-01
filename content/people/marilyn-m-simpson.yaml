@@ -4,3 +4,20 @@ given_name: Marilyn M.
 family_name: Simpson
 birth: 1931
 death: 1980
+description_md: American (1931–1980), Marilyn Ellen Milton, granddaughter of John D. Rockefeller Jr., daughter of [[person/abby-rockefeller-mauze]] and wife of the Egyptologist [[person/william-kelly-simpson]]; she inherited Kanō Naonobu's [[artwork/winter-scene-with-plum-trees-and-pheasants]] from her mother, and it passed to her husband.[[source/wikipedia-en-william-kelly-simpson]]
+relationships:
+  - type: child_of
+    to: person/abby-rockefeller-mauze
+    kinship: biological
+    sources:
+      - note: '"by descent to her daughter, Marilyn M. Simpson [1931–1980]"'
+        source: cma-2006-142
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/william-kelly-simpson
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"He married Marilyn Ellen Milton (1931-1980), a granddaughter of philanthropists John Rockefeller Jr."'
+        source: wikipedia-en-william-kelly-simpson
+        accessed: 2026-12-01

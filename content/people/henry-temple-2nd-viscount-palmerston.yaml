@@ -2,4 +2,12 @@ public_id: 127022
 name: Henry Temple, 2nd Viscount Palmerston
 birth: 1739
 death: 1802
+description_md: British politician (4 December 1739 – 17 April 1802, Hanover Square, Westminster), Henry Temple, 2nd Viscount Palmerston, a collector who bought antiquities and paintings from Gavin Hamilton, antiquities from Piranesi, paintings from Angelica Kauffman, cameos from Giovanni Pichler and sculpture from Nollekens. In the 1790s he acquired three of Bellotto's views of Königstein, among them [[artwork/the-fortress-of-konigstein]].[[source/wikipedia-en-henry-temple-2nd-viscount-palmerston]]
 wikidata_id: Q5729064
+relationships:
+  - type: died_in
+    to: place/london
+    sources:
+      - note: '"He died on 17 April 1802 at his house in Hanover Square, Westminster"'
+        source: wikipedia-en-henry-temple-2nd-viscount-palmerston
+        accessed: 2026-12-01

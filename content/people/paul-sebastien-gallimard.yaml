@@ -4,7 +4,15 @@ given_name: Paul Sébastien
 family_name: Gallimard
 birth: 1850
 death: 1929
+description_md: French collector, bibliophile and translator (Suresnes 1850 – Paris 1929), friend of Renoir, Carrière and Manet, who owned about a hundred paintings and lived at 79 rue Saint-Lazare; Renoir painted his wife Lucie Duché. He was the father of the publisher Gaston Gallimard.[[source/wikipedia-fr-paul-gallimard]]
+wikidata_id: Q15449831
 relationships:
+  - type: born_in
+    to: place/suresnes
+    sources:
+      - note: né le 20 juillet 1850 à Suresnes
+        source: wikipedia-fr-paul-gallimard
+        accessed: 2026-11-30
   - type: died_in
     to: place/paris
     sources:

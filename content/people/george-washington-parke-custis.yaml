@@ -5,9 +5,32 @@ family_name: Custis
 kind: person
 birth: 1781-04-30
 death: 1857-10-10
+description_md: "American antiquarian, author and playwright (Mount Airy, Maryland, 1781 – Arlington House, Virginia, 1857), grandson of [[person/martha-washington]] and step-grandson of [[person/george-washington]]: after his father John Parke Custis died, he and his sister Nelly were taken in by George and Martha Washington and grew up at Mount Vernon. He built Arlington House (1803–1818) as a shrine to Washington.[[source/wikipedia-en-george-washington-parke-custis]]"
 wikidata_id: Q1508559
 metadata:
   sources: [Wikidata Q1508559 (retrieved 2026-11-23)]
+relationships:
+  - type: child_of
+    to: person/george-washington
+    kinship: foster
+    sources:
+      - note: "\"Following John Parke Custis's death, Custis and his sister, Nelly, were taken in by George and Martha Washington and grew up at Mount Vernon.\" (Martha is also his grandmother by blood.)"
+        source: wikipedia-en-george-washington-parke-custis
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/martha-washington
+    kinship: foster
+    sources:
+      - note: "\"Following John Parke Custis's death, Custis and his sister, Nelly, were taken in by George and Martha Washington and grew up at Mount Vernon.\" (Martha is also his grandmother by blood.)"
+        source: wikipedia-en-george-washington-parke-custis
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/eleanor-parke-custis-lewis
+    kinship: full
+    sources:
+      - note: '"Nelly and her brother... were placed under the guardianship of the Washingtons"'
+        source: wikipedia-en-eleanor-parke-custis-lewis
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-23

@@ -4,4 +4,18 @@ given_name: Robert, III
 family_name: Hoe
 birth: 1839
 death: 1909
+description_md: American businessman and maker of printing presses (10 March 1839, New York – 22 September 1909, London), first president of the Grolier Club; a collector of rare books, manuscripts, silver and miniatures, whose collections were sold in 1911–12, nearly half to Henry E. Huntington. He owned Botticelli's [[artwork/virgin-and-child-with-the-young-saint-john-the-baptist]], held by his estate after his death.[[source/wikipedia-en-robert-hoe-iii]]
 wikidata_id: Q3663034
+relationships:
+  - type: born_in
+    to: place/new-york
+    sources:
+      - note: '"(10 March 1839, in New York City – 22 September 1909, in London)"'
+        source: wikipedia-en-robert-hoe-iii
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: '"(10 March 1839, in New York City – 22 September 1909, in London)"'
+        source: wikipedia-en-robert-hoe-iii
+        accessed: 2026-12-01

@@ -4,4 +4,12 @@ given_name: Dominique Vivant
 family_name: Denon
 birth: 1747
 death: 1825
+description_md: French artist, writer, diplomat and archaeologist (4 January 1747, Chalon-sur-Saône – 27 April 1825, Paris), Dominique Vivant, Baron Denon, from 1802 director-general of museums and head of the Musée Napoléon (the Louvre) until 1814. He owned Botticelli's [[artwork/the-adoration-of-the-magi-botticelli]] in Paris.[[source/wikipedia-en-vivant-denon]]
 wikidata_id: Q468618
+relationships:
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"He died in Paris"'
+        source: wikipedia-en-vivant-denon
+        accessed: 2026-12-01

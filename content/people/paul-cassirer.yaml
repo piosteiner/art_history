@@ -4,6 +4,8 @@ given_name: Paul
 family_name: Cassirer
 birth: 1871
 death: 1926
+description_md: German art dealer and publisher (Görlitz 1871 – Berlin 1926), who did much to promote the artists of the Berlin Secession and the French Impressionists in Germany.[[source/wikipedia-en-paul-cassirer]]
+wikidata_id: Q65351
 relationships:
   - type: died_in
     to: place/berlin

@@ -2,3 +2,11 @@ public_id: 125858
 name: Gustav Hirschfeld
 given_name: Gustav
 family_name: Hirschfeld
+description_md: German classical archaeologist (Pyritz 1847 – Wiesbaden 1895), who from 1875 to 1877 led the German excavations at Olympia, which found the [[artwork/hermes-and-the-infant-dionysus]] and the [[artwork/nike-of-paionios]].[[source/wikipedia-en-gustav-hirschfeld]]
+relationships:
+  - type: died_in
+    to: place/wiesbaden
+    sources:
+      - note: '"10 April 1895, Wiesbaden"'
+        source: wikipedia-en-gustav-hirschfeld
+        accessed: 2026-12-01

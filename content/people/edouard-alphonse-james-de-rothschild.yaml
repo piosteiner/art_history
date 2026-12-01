@@ -33,6 +33,13 @@ relationships:
       - accessed: 2026-11-23
         property: P40
         wikidata: Q2494198
+  - type: married_to
+    to: person/germaine-de-rothschild
+    kinship: marriage
+    sources:
+      - accessed: 2026-12-01
+        property: P26
+        wikidata: Q15060088
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/8/8a/%C3%89douard-Alphonse-James_de_Rothschild.jpg
     source_url: https://commons.wikimedia.org/wiki/File:%C3%89douard-Alphonse-James_de_Rothschild.jpg

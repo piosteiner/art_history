@@ -1,6 +1,8 @@
 public_id: 126947
 name: Galerie Cazeau-Béraudière
 kind: gallery
+place: paris
+description_md: Paris art gallery.[[source/wikidata-q45329158]] It supplied documentation on the provenance of Vuillard's *Luncheon* ([[artwork/luncheon-annette-and-her-grandmother]]), now in Cleveland.
 wikidata_id: Q45329158
 metadata:
   sources: [Wikidata Q45329158 (retrieved 2026-11-24)]
@@ -12,3 +14,7 @@ sources:
     - accessed: 2026-11-24
       property: P31
       wikidata: Q45329158
+  place:
+    - note: '"Galerie Cazeau-Béraudière, Paris, France [before 2002]"'
+      source: cma-2020-118
+      accessed: 2026-11-30

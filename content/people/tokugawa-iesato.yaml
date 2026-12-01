@@ -4,4 +4,18 @@ given_name: Tokugawa
 family_name: Iesato
 birth: 1863
 death: 1940
+description_md: Japanese aristocrat and politician (24 August 1863, Edo – 5 June 1940, Sendagaya, Tokyo), Prince Tokugawa Iesato, sixteenth head of the Tokugawa house, son of Tokugawa Yoshiyori and adopted heir of the shogun Tokugawa Iemochi. He owned the sword [[artwork/mikazuki-munechika]] in 1929.[[source/wikipedia-en-tokugawa-iesato]]
 wikidata_id: Q672741
+relationships:
+  - type: born_in
+    to: place/tokyo
+    sources:
+      - note: "infobox: born Edo, Musashi"
+        source: wikipedia-en-tokugawa-iesato
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/tokyo
+    sources:
+      - note: "infobox: died Sendagaya, Tokyo City"
+        source: wikipedia-en-tokugawa-iesato
+        accessed: 2026-12-01

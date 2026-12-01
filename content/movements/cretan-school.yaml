@@ -1,7 +1,8 @@
 public_id: 123188
 name: Cretan school
 kind: movement
-period: 1201/1300
+period: 15th–17th century
+description_md: Icon painting that flourished on Crete under Venetian rule from the late Middle Ages and was the leading force in Greek painting in the 15th, 16th and 17th centuries. It reached its peak after the fall of Constantinople in 1453 — between 1454 and 1526 Crete was full of painting workshops — and the 17th century was its final period; under Ottoman rule, from 1700 to 1820, some fifty Greek painters were still active on the island.[[source/wikipedia-en-cretan-school]]
 wikidata_id: Q1378978
 metadata:
   sources: [Wikidata Q1378978 (retrieved 2026-11-24)]
@@ -14,3 +15,6 @@ sources:
     - accessed: 2026-11-24
       property: P580
       wikidata: Q1378978
+    - note: '"becoming the central force in Greek painting during the 15th, 16th, and 17th centuries"; "The 1600s were characterized as the final period"'
+      source: wikipedia-en-cretan-school
+      accessed: 2026-11-30

@@ -5,9 +5,18 @@ family_name: Washington
 kind: person
 birth: 1732-02-22
 death: 1799-12-14
+description_md: Founding Father of the United States and its first president, from 1789 to 1797 (1732–1799), husband of [[person/martha-washington]].[[source/wikipedia-en-george-washington]]
 wikidata_id: Q23
 metadata:
   sources: [Wikidata Q23 (retrieved 2026-11-23)]
+relationships:
+  - type: married_to
+    to: person/martha-washington
+    kinship: marriage
+    sources:
+      - note: '"Martha Washington ... was the wife of George Washington" — married January 1759'
+        source: wikipedia-en-martha-washington
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-23

@@ -1,6 +1,8 @@
 public_id: 108841
 name: Gabriele and Werner Merzbacher Collection
 kind: collection
+place: zurich
+description_md: The collection of the fur trader Werner Merzbacher (born Öhringen 1928, died Zürich 2024) and his wife Gabriele. Since the autumn of 2021, 65 of its works have been on permanent loan to the [[institution/kunsthaus-zurich]], shown in its extension building.[[source/wikipedia-de-werner-merzbacher]]
 wikidata_id: Q124257858
 metadata:
   sources: [Wikidata Q124257858 (retrieved 2026-11-02)]
@@ -9,3 +11,7 @@ sources:
     - accessed: 2026-11-02
       property: P31
       wikidata: Q124257858
+  place:
+    - note: '"seit dem Herbst 2021 sind im Erweiterungsbau des Kunsthauses Zürich 65 Werke … als Dauerleihgabe zu sehen"'
+      source: wikipedia-de-werner-merzbacher
+      accessed: 2026-11-30

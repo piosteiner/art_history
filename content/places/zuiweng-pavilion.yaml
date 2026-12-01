@@ -1,6 +1,8 @@
 public_id: 124248
 name: Zuiweng Pavilion
-kind: site
+kind: building
+parent: people-s-republic-of-china
+country_code: CN
 location: [118.28814, 32.28342]
 wikidata_id: Q8075073
 metadata:

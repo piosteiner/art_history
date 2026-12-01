@@ -1,9 +1,10 @@
 public_id: 128280
 name: Anderson Galleries
-kind: gallery
+kind: auction house
 founded: 1887
 dissolved: 1934
 place: new-york-city
+description_md: New York auction house, founded by John Anderson Jr. in 1900 and later renamed Anderson Galleries; from 1917 it sold antiques and art at Park Avenue and 59th Street. Cortlandt Field Bishop, owner of the American Art Association, bought it in 1927, and in 1929 the two merged as the American Art Association-Anderson Galleries, Inc. at 30 East 57th Street. (Wikidata's 1887–1934, stored here, differs from Wikipedia's 1900.)[[source/wikipedia-en-anderson-galleries]]
 wikidata_id: Q72940895
 metadata:
   sources: [Wikidata Q72940895 (retrieved 2026-11-24)]
@@ -15,16 +16,12 @@ identifiers:
   viaf: "144788178"
 sources:
   kind:
-    - accessed: 2026-11-24
-      property: P31
-      wikidata: Q72940895
+    - note: auction house
+      source: wikipedia-en-anderson-galleries
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131
-      wikidata: Q72940895
-  founded:
-    - accessed: 2026-11-24
-      property: P571
       wikidata: Q72940895
   dissolved:
     - accessed: 2026-11-24

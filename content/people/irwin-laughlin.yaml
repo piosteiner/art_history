@@ -4,4 +4,12 @@ given_name: Irwin
 family_name: Laughlin
 birth: 1871
 death: 1941
+description_md: American diplomat (26 April 1871, Pittsburgh – 18 April 1941, Washington, D.C.), Irwin Boyle Laughlin. In 1919 he built Meridian House in Washington and filled it with his collection of eighteenth-century French drawings and East Asian porcelain and screens; he owned Prud'hon's [[artwork/mme-dufresne]], probably until his death.[[source/wikipedia-en-irwin-b-laughlin]]
 wikidata_id: Q6074987
+relationships:
+  - type: born_in
+    to: place/pittsburgh
+    sources:
+      - note: "infobox: born April 26, 1871, Pittsburgh, Pennsylvania"
+        source: wikipedia-en-irwin-b-laughlin
+        accessed: 2026-12-01

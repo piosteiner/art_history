@@ -4,3 +4,11 @@ given_name: Francesco
 family_name: Guicciardini
 birth: 1776
 death: 1838
+description_md: Florentine count (1776–1838), Francesco Guicciardini, who in 1803 with his brother [[person/ferdinando-guicciardini]] inherited Fra Angelico's [[artwork/the-adoration-of-the-magi-angelico]] from their father.[[source/nga-1952-2-2]]
+relationships:
+  - type: sibling_of
+    to: person/ferdinando-guicciardini
+    sources:
+      - note: '"by inheritance to his sons, Count Francesco [1776-1838] and Colonel Ferdinando [1782-1833] Guicciardini"'
+        source: nga-1952-2-2
+        accessed: 2026-12-01

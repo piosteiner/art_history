@@ -1,2 +1,16 @@
 public_id: 117264
 name: St. Georg (Köln)
+kind: church
+place: cologne
+location: [6.956867, 50.931836]
+description_md: "One of the twelve great Romanesque basilicas in the old town of Cologne, the former collegiate church of St. George: building began in 1059 and it was presumably consecrated in 1067, when Archbishop Anno II gave the chapter an arm relic of St George. The original of the Georgskreuz of 1067 ([[artwork/kreuz-aus-st-georg-koln]]) is kept as a torso in the [[institution/museum-schnutgen]]; a copy hangs in the choir.[[source/wikipedia-de-st-georg-koln]] The church still has its fork crucifix ([[artwork/gabelkreuz-st-georg-koln]])."
+wikidata_id: Q316362
+sources:
+  kind:
+    - note: '"eine der zwölf großen romanischen Basiliken in der Altstadt Kölns"; "Mit dem Bau der ehemaligen Stiftskirche wurde 1059 begonnen."'
+      source: wikipedia-de-st-georg-koln
+      accessed: 2026-11-30
+  place:
+    - note: '"eine der zwölf großen romanischen Basiliken in der Altstadt Kölns"'
+      source: wikipedia-de-st-georg-koln
+      accessed: 2026-11-30

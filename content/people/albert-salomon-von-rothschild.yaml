@@ -4,4 +4,25 @@ given_name: Albert Salomon
 family_name: von Rothschild
 birth: 1844
 death: 1911
+description_md: Banker in Austria-Hungary (Vienna 1844 – Vienna 1911), son of [[person/anselm-von-rothschild]], who ran the family's Viennese bank and in 1905 inherited the Palais Nathaniel Rothschild with its large art collection from his brother [[person/nathaniel-de-rothschild]]; father of [[person/alphonse-von-rothschild]] and [[person/louis-de-rothschild]].[[source/wikipedia-en-albert-salomon-von-rothschild]]
 wikidata_id: Q2638701
+relationships:
+  - type: born_in
+    to: place/vienna
+    sources:
+      - note: Born Vienna, 29 October 1844
+        source: wikipedia-en-albert-salomon-von-rothschild
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/vienna
+    sources:
+      - note: died Vienna, 11 February 1911
+        source: wikipedia-en-albert-salomon-von-rothschild
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/anselm-von-rothschild
+    kinship: biological
+    sources:
+      - note: "\"Albert Salomon (1844–1911), took over the running of the family's Viennese bank\" (sons of Anselm)"
+        source: wikipedia-en-anselm-von-rothschild
+        accessed: 2026-12-01

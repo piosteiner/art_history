@@ -5,5 +5,30 @@ family_name: Havemeyer
 kind: person
 birth: 1855
 death: 1929
+description_md: American art collector, feminist and philanthropist (28 July 1855, New York – 6 January 1929, New York), Louisine Waldron Elder Havemeyer; on 22 August 1883 she married [[person/h-o-havemeyer]]. In 1913 she founded the National Woman's Party with Alice Paul, and in 1912 and 1915 organised exhibitions to raise money for the suffrage movement. Her bequest to the Metropolitan Museum of Art, completed by her children, comprised nearly two thousand works. She owned an impression of Hokusai's [[artwork/the-great-wave-off-kanagawa]].[[source/wikipedia-en-louisine-havemeyer]]
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+relationships:
+  - type: born_in
+    to: place/new-york
+    sources:
+      - note: '"born in New York City on July 28, 1855"'
+        source: wikipedia-en-louisine-havemeyer
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/new-york
+    sources:
+      - note: "infobox: died New York, New York"
+        source: wikipedia-en-louisine-havemeyer
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/h-o-havemeyer
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: "infobox spouse: Louisine W. Elder"
+        source: wikipedia-en-henry-osborne-havemeyer
+        accessed: 2026-12-01
+      - note: "\"On August 22, 1883, a decade after her father's death, Louisine married Henry O. Havemeyer\""
+        source: wikipedia-en-louisine-havemeyer
+        accessed: 2026-12-01

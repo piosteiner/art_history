@@ -2,3 +2,12 @@ public_id: 121013
 name: Aurélien Lugné-Poe
 given_name: Aurélien
 family_name: Lugné-Poe
+description_md: French actor, theatre director and stage designer (born Aurélien Marie Lugné, Paris 1869 – Villeneuve-lès-Avignon 1940), founder of the Théâtre de l'Œuvre, which staged experimental work by Symbolist writers and painters; he befriended and publicised the Nabis. With [[person/suzanne-despres]] he owned Vuillard's *Annette et Jacques Roussel faisant leur devoir* ([[artwork/annette-et-jacques-roussel-faisant-leur-devoir]]), painted on the back of a portrait of her.[[source/wikipedia-en-lugne-poe]]
+wikidata_id: Q1206754
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: Born Aurélien Marie Lugné, 27 December 1869 in Paris
+        source: wikipedia-en-lugne-poe
+        accessed: 2026-12-01

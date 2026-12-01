@@ -4,4 +4,12 @@ given_name: Asano
 family_name: Nagayoshi
 birth: 1816
 death: 1880
+description_md: Japanese shogunal retainer (hatamoto), book collector, calligrapher-painter and connoisseur (3 July 1816, Iidamachi, Edo – 17 February 1880), known by his art name Baidō, son of the hatamoto Asano Nagayasu; a leading expert on Chinese painting and calligraphy, he owned some 50,000 volumes. He owned En'i's [[artwork/illustrated-biography-of-priest-ippen-vol-7]].[[source/wikipedia-ja-asano-nagayoshi]]
 wikidata_id: Q6527386
+relationships:
+  - type: born_in
+    to: place/tokyo
+    sources:
+      - note: 「江戸飯田町（現・千代田区）で旗本浅野長泰（号は金谷）の子として生まれる」
+        source: wikipedia-ja-asano-nagayoshi
+        accessed: 2026-12-01

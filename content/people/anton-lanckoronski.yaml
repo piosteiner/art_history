@@ -4,4 +4,25 @@ given_name: Anton
 family_name: Lanckoroński
 birth: 1893
 death: 1965
+description_md: Polish landowner and social activist (8 August 1893, Vienna – 8 February 1965, Vienna), Count Antoni (Anton) Lanckoroński, son of [[person/karol-lanckoronski]] and half-brother of Karolina Lanckorońska, with whom and their sister Adelajda he set up a fund in their father's name; he was childless. He owned Hans Thoma's [[artwork/apollo-and-marsyas]] in Vienna, probably from 1933 and definitely by 1938, and from 1948 at Schloss Hohenems.[[source/wikipedia-pl-antoni-lanckoronski]]
 wikidata_id: Q57264682
+relationships:
+  - type: born_in
+    to: place/vienna
+    sources:
+      - note: '"ur. 8 sierpnia 1893 w Wiedniu"'
+        source: wikipedia-pl-antoni-lanckoronski
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/vienna
+    sources:
+      - note: '"zm. 8 lutego 1965 tamże"'
+        source: wikipedia-pl-antoni-lanckoronski
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/karol-lanckoronski
+    kinship: biological
+    sources:
+      - note: „syn Karola Lanckorońskiego (1848-1933) i Franciszki Attems-Gilleis”
+        source: wikipedia-pl-antoni-lanckoronski
+        accessed: 2026-12-01

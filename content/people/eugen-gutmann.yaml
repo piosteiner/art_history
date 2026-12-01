@@ -4,8 +4,21 @@ given_name: Eugen
 family_name: Gutmann
 birth: 1840
 death: 1925
+description_md: "German banker, philanthropist and collector (Dresden 1840 – Munich 1925), known above all for founding the [[institution/dresdner-bank]]: in 1872 he advised the Kaskel family to turn their family bank into a stock corporation. He collected mainly silverware, part of which was sold to J. P. Morgan; his collection was catalogued in 1912.[[source/wikipedia-en-eugen-gutmann]]"
 wikidata_id: Q1372556
 relationships:
+  - type: born_in
+    to: place/dresden
+    sources:
+      - note: Born Dresden, Saxony, 24 June 1840
+        source: wikipedia-en-eugen-gutmann
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/munich
+    sources:
+      - note: Died Munich, Bavaria, 21 August 1925
+        source: wikipedia-en-eugen-gutmann
+        accessed: 2026-12-01
   - type: founded
     to: institution/dresdner-bank
     sources:

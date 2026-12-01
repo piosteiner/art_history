@@ -2,3 +2,12 @@ public_id: 112247
 name: Théodore Willy Paul Leuner
 given_name: Théodore Willy Paul
 family_name: Leuner
+description_md: Picture restorer, remembered by the older inhabitants of Chaumercenne, and husband of [[person/liselotte-leuner]]; he owned the *Crucifixion with the Three Marys and St John* ([[artwork/il-crocifisso-con-le-tre-marie-e-s-giovanni]]).[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: married_to
+    to: person/liselotte-leuner
+    kinship: marriage
+    sources:
+      - note: «Liselotte war die Ehefrau von Théodore Willy Paul Leuner»
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-11-30

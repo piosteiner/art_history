@@ -2,4 +2,13 @@ public_id: 126187
 name: Lord Charles Spencer
 birth: 1740
 death: 1820
+description_md: British courtier and politician (1740–1820), member of parliament from 1761 to 1801, younger brother of [[person/george-spencer-4th-duke-of-marlborough]]; on 2 October 1762 he married [[person/lady-mary-beauclerc]], daughter of Vere Beauclerk, 1st Baron Vere.[[source/wikipedia-en-lord-charles-spencer]]
 wikidata_id: Q6679058
+relationships:
+  - type: sibling_of
+    to: person/george-spencer-4th-duke-of-marlborough
+    kinship: full
+    sources:
+      - note: '"George Spencer, 4th Duke of Marlborough, was his elder brother."'
+        source: wikipedia-en-lord-charles-spencer
+        accessed: 2026-12-01

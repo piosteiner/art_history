@@ -1,0 +1,81 @@
+public_id: 133042
+name: Daniel Wildenstein
+given_name: Daniel
+family_name: Wildenstein
+names:
+  - text: Daniel Léopold Wildenstein
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q723358
+  - text: M. Daniel Wildenstein
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q723358
+  - text: Daniel Leopold Wildenstein
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q723358
+  - lang: ja
+    role: translation
+    text: ダニエル・ウィルデンシュタイン
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q723358
+  - lang: zh
+    role: translation
+    text: 韋登斯坦家族
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q723358
+  - lang: ko
+    role: translation
+    text: 다니엘 빌덴슈타인
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q723358
+  - lang: ru
+    role: translation
+    text: Даниэль Вильденштейн
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q723358
+kind: person
+occupations: [art collector, art historian, businessperson, art dealer]
+birth: 1917-09-11
+death: 2001-10-23
+description_md: "French art dealer and art historian, son of [[person/georges-wildenstein]] and the third member of the family to head [[institution/wildenstein-co]]: he went to New York in 1940 to work for the firm, ran its Paris and New York branches from 1959 and those in London and Buenos Aires from 1963. He revised and enlarged his father's catalogues and set up the Wildenstein Institute to publish catalogues raisonnés, which became the authority for authenticating the works of major French artists — among them his Monet catalogue (see [[catalogue-raisonne|Wildenstein numbers]]). He edited the *Gazette des Beaux-Arts* from 1963 and was elected to the Académie des Beaux-Arts in 1971.[[source/wikipedia-en-daniel-wildenstein]]"
+wikidata_id: Q723358
+metadata:
+  sources: [Wikidata Q723358 (retrieved 2026-11-30)]
+relationships:
+  - type: child_of
+    to: person/georges-wildenstein
+    sources:
+      - note: '"His son, Daniel Wildenstein, took over as head of the gallery"'
+        source: wikipedia-en-georges-wildenstein
+        accessed: 2026-11-30
+identifiers:
+  bnf: "119291926"
+  gnd: "121316637"
+  idref: "027197026"
+  lc: n50019272
+  rkd: "444972"
+  ulan: "500348192"
+  viaf: "46768610"
+sources:
+  kind:
+    - accessed: 2026-11-30
+      property: P31
+      wikidata: Q723358
+  birth:
+    - accessed: 2026-11-30
+      property: P569
+      wikidata: Q723358
+  death:
+    - accessed: 2026-11-30
+      property: P570
+      wikidata: Q723358
+  occupations:
+    - accessed: 2026-11-30
+      property: P106
+      wikidata: Q723358

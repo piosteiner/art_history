@@ -3,9 +3,17 @@ name: Francis, Duke of Anjou
 kind: person
 birth: 1555-03-28
 death: 1584-06-19
+description_md: Youngest son of King Henry II of France and Catherine de' Medici (Fontainebleau 1555 – Château-Thierry 1584). Wikipedia gives 18 March 1555 – 10 June 1584 in the Julian calendar; the dates stored here are the Gregorian equivalents (28 March, 19 June).[[source/wikipedia-en-francis-duke-of-anjou]]
 wikidata_id: Q318380
 metadata:
   sources: [Wikidata Q318380 (retrieved 2026-11-23)]
+relationships:
+  - type: born_in
+    to: place/fontainebleau
+    sources:
+      - note: Born Château de Fontainebleau (infobox)
+        source: wikipedia-en-francis-duke-of-anjou
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-23

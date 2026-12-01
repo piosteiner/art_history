@@ -1,8 +1,11 @@
 public_id: 127519
 name: Ōsasahara Shrine
+kind: shrine
+founded: 986
 place: yasu
 location: [136.06585, 35.07649]
 address: 滋賀県野洲市大篠原2375
+description_md: Shinto shrine in Yasu, Shiga Prefecture, dedicated to Susanoo and Kushinadahime, built in 986 by the local warlord Echi Morozane. Its main hall ([[artwork/osasahara-shrine-honden]]) was rebuilt in 1414 by Mabuchi Sadanobu, castellan of Iwakura Castle, and designated a National Treasure in 1961.[[source/wikipedia-en-osasahara-shrine]]
 wikidata_id: Q11438451
 metadata:
   sources: [Wikidata Q11438451 (retrieved 2026-11-24)]
@@ -14,6 +17,10 @@ images:
 identifiers:
   viaf: "256972742"
 sources:
+  kind:
+    - note: Shinto shrine in Yasu
+      source: wikipedia-en-osasahara-shrine
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131
@@ -22,6 +29,10 @@ sources:
     - accessed: 2026-11-24
       property: P6375
       wikidata: Q11438451
+  founded:
+    - note: '"Ōsasahara Shrine was constructed in the year 986 by Echi Morozane, a local warlord."'
+      source: wikipedia-en-osasahara-shrine
+      accessed: 2026-11-30
   location:
     - accessed: 2026-11-24
       property: P625

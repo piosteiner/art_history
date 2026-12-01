@@ -4,4 +4,18 @@ given_name: Otto H.
 family_name: Kahn
 birth: 1867
 death: 1934
+description_md: German-born American investment banker, collector, philanthropist and patron of the arts (21 February 1867, Mannheim – 29 March 1934, New York), partner of Kuhn, Loeb & Co. and chairman of the Metropolitan Opera; in 1896 he married Addie Wolff. He bought [[artwork/prince-hercule-francois-duc-d-alencon]] in November 1925.[[source/wikipedia-en-otto-hermann-kahn]]
 wikidata_id: Q215006
+relationships:
+  - type: born_in
+    to: place/mannheim
+    sources:
+      - note: "infobox: born Mannheim, Grand Duchy of Baden"
+        source: wikipedia-en-otto-hermann-kahn
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/new-york
+    sources:
+      - note: "infobox: died New York City"
+        source: wikipedia-en-otto-hermann-kahn
+        accessed: 2026-12-01

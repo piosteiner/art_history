@@ -7,6 +7,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q107020410
+attribution_label: Anonymous, Japanese
 created: 1346/1369
 institution: kanshin-ji-temple
 location: [135.5985, 34.43737]
@@ -45,3 +46,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q107020410
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: kunishitei-102-2185
+      accessed: 2026-11-29

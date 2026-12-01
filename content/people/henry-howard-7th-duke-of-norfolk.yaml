@@ -2,4 +2,20 @@ public_id: 126182
 name: Henry Howard, 7th Duke of Norfolk
 birth: 1655
 death: 1701
+description_md: English nobleman, politician and soldier (1655 – Norfolk House, London, 1701), son of Henry Howard, 6th Duke of Norfolk, and grandson of [[person/henry-frederick-howard-22nd-earl-of-arundel]]; he married [[person/mary-mordaunt]] and divorced her in 1700 for her adultery with [[person/sir-john-germain]].[[source/wikipedia-en-henry-howard-7th-duke-of-norfolk]]
 wikidata_id: Q3784946
+relationships:
+  - type: died_in
+    to: place/london
+    sources:
+      - note: Died Norfolk House, London, 2 April 1701
+        source: wikipedia-en-henry-howard-7th-duke-of-norfolk
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/mary-mordaunt
+    kinship: marriage
+    ended_by: divorce
+    sources:
+      - note: '"He married Mary Mordaunt" — "He divorced her for her adultery with Sir John Germain in 1700."'
+        source: wikipedia-en-henry-howard-7th-duke-of-norfolk
+        accessed: 2026-12-01

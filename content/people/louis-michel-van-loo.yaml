@@ -4,4 +4,12 @@ given_name: Louis-Michel
 family_name: van Loo
 birth: 1707
 death: 1771
+description_md: French painter (Toulon 1707 – Paris 1771), from 1736 court painter to Philip V of Spain in Madrid, who owned Veronese's *Finding of Moses* in Paris.[[source/wikipedia-en-louis-michel-van-loo]]
 wikidata_id: Q381299
+relationships:
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: Died Paris, 20 March 1771
+        source: wikipedia-en-louis-michel-van-loo
+        accessed: 2026-12-01

@@ -4,9 +4,17 @@ kind: gallery
 founded: 1966-06
 dissolved: 1989
 place: london
+description_md: The London branch of the French Heim gallery ([[institution/galerie-heim]]) in Jermyn Street, opened in 1965 with the art historian Andrew Ciechanowiecki (1924–2015) as co-organiser and co-owner; he gradually bought out his partners and sold the gallery in 1991. (The years 1966 and 1989 stored here come from Wikidata.)[[source/wikipedia-en-count-andrew-ciechanowiecki]]
 wikidata_id: Q47484047
 metadata:
   sources: [Wikidata Q47484047 (retrieved 2026-11-24)]
+relationships:
+  - type: part_of
+    to: institution/galerie-heim
+    sources:
+      - note: '"invited to be co-organiser and co-owner of the newly opened London branch in Jermyn Street of the French Heim Gallery"'
+        source: wikipedia-en-count-andrew-ciechanowiecki
+        accessed: 2026-11-30
 identifiers:
   bnf: 12898235t
   idref: "084094184"

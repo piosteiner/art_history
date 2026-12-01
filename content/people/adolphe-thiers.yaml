@@ -4,4 +4,18 @@ given_name: Adolphe
 family_name: Thiers
 birth: 1797
 death: 1877
+description_md: French statesman and historian (Marseille 1797 – Saint-Germain-en-Laye 1877), President of France from 1871 to 1873, the first of the Third Republic, who also wrote on art. He possibly owned Fetti's *Veil of Veronica* ([[artwork/the-veil-of-veronica]]), according to a 1925 exhibition catalogue.[[source/wikipedia-en-adolphe-thiers]]
 wikidata_id: Q5738
+relationships:
+  - type: born_in
+    to: place/marseille
+    sources:
+      - note: Born Marseille, 15 April 1797
+        source: wikipedia-en-adolphe-thiers
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/saint-germain-en-laye
+    sources:
+      - note: Died Saint-Germain-en-Laye, 3 September 1877
+        source: wikipedia-en-adolphe-thiers
+        accessed: 2026-12-01

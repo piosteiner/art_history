@@ -1,8 +1,10 @@
 public_id: 127449
 name: Yudonosan Shrine
+kind: shrine
 place: tsuruoka
 location: [139.98609, 38.54156]
 address: 山形県鶴岡市田麦俣字六十里山7
+description_md: "Shinto shrine on Mount Yudono, in a valley between Mount Yudono and Shinakurasan, one of the Three Mountains of Dewa in Yamagata Prefecture. It has no main building: the mountain itself, or a rock, is the seat of the deity. With [[institution/gassan-shrine]] and [[institution/dewa-shrine]] it owns the Five-storied Pagoda of Mount Haguro ([[artwork/five-storied-pagoda-haguro-san]]).[[source/wikipedia-en-yudonosan-shrine]]"
 website_url: http://www.dewasanzan.jp/publics/index/52/
 wikidata_id: Q11563607
 metadata:
@@ -15,6 +17,10 @@ images:
 identifiers:
   viaf: "13146707092200790988"
 sources:
+  kind:
+    - note: '"an important Beppyo shrine and one of the Three Mountains of Dewa"'
+      source: wikipedia-en-yudonosan-shrine
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

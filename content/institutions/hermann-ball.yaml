@@ -1,6 +1,13 @@
 public_id: 115312
 name: Hermann Ball
+place: berlin
+description_md: The Berlin art firm of the dealer Hermann Ball (born 1857 in Preetz), which held auctions together with [[institution/paul-graupe]]; the *Madonna Seligmann* was sold at the Ball/Graupe auction of 28 April 1930 as lot 137.[[source/wikidata-q56753122]][[source/kunsthaus-zurich-sammlung-online]] The Wikidata item describes the dealer himself, not the firm.
 wikidata_id: Q56753122
 identifiers:
   gnd: "1055386599"
   viaf: "217539548"
+sources:
+  place:
+    - note: "Hermann Ball, German art dealer (1857–1924): work location Berlin (P937)"
+      source: wikidata-q56753122
+      accessed: 2026-11-30

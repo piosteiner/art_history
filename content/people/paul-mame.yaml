@@ -4,4 +4,13 @@ given_name: Paul
 family_name: Mame
 birth: 1833
 death: 1903
+description_md: French publisher (1833–1903) of Tours, son of [[person/alfred-mame]], whose firm he took over; father and son owned Chardin's [[artwork/still-life-with-herrings]], sold at the Mame sale, Galerie Georges Petit, Paris, 26–29 April 1904.[[source/cma-1974-1]]
 wikidata_id: Q59624886
+relationships:
+  - type: child_of
+    to: person/alfred-mame
+    kinship: biological
+    sources:
+      - note: '"Alfred and Paul Mame were father and son."'
+        source: cma-1974-1
+        accessed: 2026-12-01

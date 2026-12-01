@@ -7,6 +7,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q107020408
+attribution_label: Anonymous, Japanese
 institution: hogon-ji-temple
 location: [136.1435, 35.42063]
 wikidata_id: Q107020408
@@ -59,8 +60,22 @@ provenance:
         note: 1874年（明治7年）に「寺」と「神社」の境界が決まると、当寺の本堂であった建物は都久夫須麻神社の本殿となった。所有財産は寺と神社それぞれに分けた1883年（明治16年）以降、今日までそれぞれの管理下にある。
         source: wikipedia-ja-111552333
         accessed: 2026-11-24
+phases:
+  - kind: other
+    title: Moved here
+    period: "1603"
+    notes_md: Moved here from elsewhere, together with the Kannon Hall, by Toyotomi Hideyori, with Katagiri Katsumoto as the official in charge (bugyō).[[source/kunishitei-102-1521]]
+    people:
+      - who: person/toyotomi-hideyori
+        patron: true
+      - who: person/katagiri-katsumoto
+        role: bugyō (official in charge)
 sources:
   location:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q107020408
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: kunishitei-102-1521
+      accessed: 2026-11-29

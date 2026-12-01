@@ -4,4 +4,18 @@ given_name: Alexander Sergeyevich
 family_name: Stroganov
 birth: 1733
 death: 1811
+description_md: Russian aristocrat and collector (3 January 1733, Saint Petersburg – 27 September 1811, Saint Petersburg), Count Alexander Sergeyevich Stroganov, son of Baron Sergey Grigoryevich Stroganov; president of the Imperial Academy of Arts and director of the Imperial Public Library from 1800 until his death. He owned the [[artwork/mercury]] in Rome.[[source/wikipedia-en-alexander-sergeyevich-stroganov]]
 wikidata_id: Q2618353
+relationships:
+  - type: born_in
+    to: place/saint-petersburg
+    sources:
+      - note: '"born on 3 January 1733 in Saint Petersburg"'
+        source: wikipedia-en-alexander-sergeyevich-stroganov
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/saint-petersburg
+    sources:
+      - note: '"He died on 27 September 1811 in Saint Petersburg"'
+        source: wikipedia-en-alexander-sergeyevich-stroganov
+        accessed: 2026-12-01

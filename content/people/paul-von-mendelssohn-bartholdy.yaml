@@ -2,6 +2,7 @@ public_id: 100463
 name: Paul von Mendelssohn-Bartholdy
 given_name: Paul
 family_name: von Mendelssohn-Bartholdy
+names: [Paul Mendelssohn-Bartholdy]
 kind: person
 birth: 1875-11-14
 death: 1935-05-10
@@ -54,6 +55,14 @@ relationships:
       - accessed: 2026-11-23
         property: P26
         wikidata: Q2063433
+  - type: married_to
+    to: person/lotte-mendelssohn-bartholdy
+    kinship: marriage
+    ended_by: divorce
+    sources:
+      - note: '"he married Charlotte (Lotte) Reichenheim" (m. 1902; div.)'
+        source: wikipedia-en-paul-von-mendelssohn-bartholdy
+        accessed: 2026-11-30
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Paul_v_Mendelssohn-Bartholdy_1909_M.L..jpg/1280px-Paul_v_Mendelssohn-Bartholdy_1909_M.L..jpg
     source_url: https://commons.wikimedia.org/wiki/File:Paul_v_Mendelssohn-Bartholdy_1909_M.L..jpg

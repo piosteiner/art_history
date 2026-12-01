@@ -1,8 +1,10 @@
 public_id: 126652
 name: Ministry of the Army
-founded: 1872
-dissolved: 1945
+kind: ministry
+founded: 1872-04
+dissolved: 1945-11
 place: tokyo
+description_md: The cabinet ministry of the Empire of Japan for the administrative affairs of the Imperial Japanese Army, created in April 1872 with the Navy Ministry to replace the Ministry of War (Hyōbushō), and abolished with the army by the Allied occupation authorities in November 1945. Its minister answered directly to the emperor.[[source/wikipedia-en-army-ministry]]
 wikidata_id: Q702383
 metadata:
   sources: [Wikidata Q702383 (retrieved 2026-11-24)]
@@ -15,15 +17,19 @@ identifiers:
   lc: nr2002023000
   viaf: "252079185"
 sources:
+  kind:
+    - note: '"the cabinet-level ministry in the Empire of Japan"'
+      source: wikipedia-en-army-ministry
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131
       wikidata: Q702383
   founded:
-    - accessed: 2026-11-24
-      property: P571
-      wikidata: Q702383
+    - note: '"The Army Ministry was created in April 1872, along with the Navy Ministry"'
+      source: wikipedia-en-army-ministry
+      accessed: 2026-11-30
   dissolved:
-    - accessed: 2026-11-24
-      property: P576
-      wikidata: Q702383
+    - note: '"abolished together with the Imperial Japanese Army by the Allied occupation authorities in November 1945"'
+      source: wikipedia-en-army-ministry
+      accessed: 2026-11-30

@@ -2,3 +2,36 @@ public_id: 114954
 name: Paul Wittgenstein
 given_name: Paul
 family_name: Wittgenstein
+birth: 1887-11-05
+death: 1961-03-03
+description_md: Austrian-American concert pianist (Vienna 1887 – New York 1961), brother of [[person/hermine-wittgenstein]], [[person/helene-wittgenstein]] and the philosopher Ludwig Wittgenstein. He collected works of the Vienna Secession, above all Klimt, several works by Rudolf von Alt and a Monet. No longer allowed to perform under the Nazis, he moved to the United States in 1938; the family's assets were surrendered to the Nazis in return for protection for his two sisters.[[source/wikipedia-en-paul-wittgenstein]]
+wikidata_id: Q170348
+relationships:
+  - type: born_in
+    to: place/vienna
+    sources:
+      - note: Born November 5, 1887, Vienna, Austria-Hungary
+        source: wikipedia-en-paul-wittgenstein
+        accessed: 2026-11-30
+  - type: died_in
+    to: place/new-york-city
+    sources:
+      - note: Died March 3, 1961, New York City
+        source: wikipedia-en-paul-wittgenstein
+        accessed: 2026-11-30
+  - type: sibling_of
+    to: person/helene-wittgenstein
+    kinship: full
+    sources:
+      - note: "Kunsthaus Zürich, La Vanità: «Die Deutsche Reichsbank überschrieb Pauls Vermögen an seine Schwestern Hermine und Helene Wittgenstein.»"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-11-30
+sources:
+  birth:
+    - note: November 5, 1887, Vienna
+      source: wikipedia-en-paul-wittgenstein
+      accessed: 2026-11-30
+  death:
+    - note: March 3, 1961, New York City
+      source: wikipedia-en-paul-wittgenstein
+      accessed: 2026-11-30

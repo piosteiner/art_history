@@ -2,4 +2,13 @@ public_id: 126998
 name: Harry Primrose, 6th Earl of Rosebery
 birth: 1882
 death: 1974
+description_md: British Liberal politician (8 January 1882, Dalmeny House near Edinburgh – May 1974, Mentmore Towers), Albert Edward Harry Meyer Archibald Primrose, 6th Earl of Rosebery, briefly Secretary of State for Scotland in 1945, son of [[person/archibald-primrose-5th-earl-of-rosebery]] and Hannah de Rothschild. He inherited David's [[artwork/the-emperor-napoleon-in-his-study-at-the-tuileries]]. The article gives his death as 31 May 1974 in its lead and 30 May in its text.[[source/wikipedia-en-harry-primrose-6th-earl-of-rosebery]]
 wikidata_id: Q5671733
+relationships:
+  - type: child_of
+    to: person/archibald-primrose-5th-earl-of-rosebery
+    kinship: biological
+    sources:
+      - note: '"his son, Albert Edward Harry Mayer Archibald Primrose, 6th earl of Rosebery"'
+        source: nga-1961-9-15
+        accessed: 2026-12-01

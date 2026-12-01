@@ -4,4 +4,12 @@ given_name: Charles-Alexandre
 family_name: de Calonne
 birth: 1734
 death: 1802
+description_md: French statesman (20 January 1734, Douai – 30 October 1802, Paris), Louis XVI's Controller-General of Finances from 3 November 1783 in the years before the Revolution. He owned Adriaen van Ostade's [[artwork/merrymakers-in-an-inn]] in Paris and London.[[source/wikipedia-en-charles-alexandre-de-calonne]]
 wikidata_id: Q437832
+relationships:
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: "infobox: died Paris, Seine"
+        source: wikipedia-en-charles-alexandre-de-calonne
+        accessed: 2026-12-01

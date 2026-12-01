@@ -4,4 +4,12 @@ given_name: Jean-Baptiste
 family_name: Dubarry
 birth: 1723
 death: 1794
+description_md: French nobleman (Lévignac 1723 – Toulouse 1794), executed in Toulouse on 17 January 1794; until 1774 he owned Joseph-Marie Vien's *Sweet Melancholy* ([[artwork/sweet-melancholy]]).[[source/wikipedia-en-jean-baptiste-du-barry]]
 wikidata_id: Q3164035
+relationships:
+  - type: died_in
+    to: place/toulouse
+    sources:
+      - note: 17 January 1794 in place de la Liberté … in Toulouse
+        source: wikipedia-en-jean-baptiste-du-barry
+        accessed: 2026-12-01

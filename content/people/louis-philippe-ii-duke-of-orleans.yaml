@@ -2,4 +2,19 @@ public_id: 127455
 name: Louis Philippe II, Duke of Orléans
 birth: 1747
 death: 1793
+description_md: French prince of the blood who supported the Revolution (13 April 1747, Saint-Cloud – 6 November 1793, Paris), son of [[person/louis-philippe-i-duke-of-orleans]]; in 1792 he took the name Philippe Égalité. He inherited Teniers's [[artwork/game-of-backgammon]] in 1785 and held it until 1792.[[source/wikipedia-en-louis-philippe-ii-duke-of-orleans]]
 wikidata_id: Q311637
+relationships:
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: "infobox: died Paris, French First Republic"
+        source: wikipedia-en-louis-philippe-ii-duke-of-orleans
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/louis-philippe-i-duke-of-orleans
+    kinship: biological
+    sources:
+      - note: "infobox: Father Louis Philippe I, Duke of Orléans; Mother Louise Henriette de Bourbon"
+        source: wikipedia-en-louis-philippe-ii-duke-of-orleans
+        accessed: 2026-12-01

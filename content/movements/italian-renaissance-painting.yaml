@@ -1,6 +1,8 @@
 public_id: 117150
 name: Italian Renaissance painting
 kind: movement
+period: 1300/1600
+description_md: The painting of the Italian peninsula from the late 13th century, flourishing from the early 15th to the late 16th. It is usually divided into four periods — the Proto-Renaissance (1300–1425), the Early Renaissance (1425–1495), the High Renaissance (1495–1527) and Mannerism (1527–1600) — dates that give the overall trend and do not fit every painter.[[source/wikipedia-en-italian-renaissance-painting]]
 wikidata_id: Q2914470
 metadata:
   sources: [Wikidata Q2914470 (retrieved 2026-11-09)]
@@ -9,3 +11,7 @@ sources:
     - accessed: 2026-11-09
       property: P31
       wikidata: Q2914470
+  period:
+    - note: '"most often divided into four periods: the Proto-Renaissance (1300–1425) … Mannerism (1527–1600)"'
+      source: wikipedia-en-italian-renaissance-painting
+      accessed: 2026-11-30

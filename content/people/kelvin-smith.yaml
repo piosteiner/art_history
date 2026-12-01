@@ -2,3 +2,24 @@ public_id: 128216
 name: Kelvin Smith
 given_name: Kelvin
 family_name: Smith
+birth: 1899
+death: 1984
+description_md: American industrialist and collector of Cleveland, Ohio (1899–1984), husband of [[person/eleanor-armstrong-smith]]; his Kelvin Smith Collection of Japanese art came to the Cleveland Museum of Art through his widow in 1985 — [[artwork/playing-the-hand-game]], [[artwork/portrait-of-kinokuniya-bunzaemon]], [[artwork/beauty-in-a-boat-on-sumida-river]], [[artwork/lover-s-visit]] (bought 1976) — and [[artwork/beauty-with-fireflies]] (bought 1971) went to their granddaughter Ellen Stirn Mavec.[[source/cma-2015-85]]
+relationships:
+  - type: married_to
+    to: person/eleanor-armstrong-smith
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"given by Mrs. Kelvin [Eleanor Armstrong] Smith [1899–1998]"'
+        source: cma-1985-254
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Kelvin [1899–1984] and Eleanor Armstrong Smith [1899–1998], Cleveland, OH"'
+      source: cma-2015-85
+      accessed: 2026-12-01
+  death:
+    - note: '"Kelvin [1899–1984] and Eleanor Armstrong Smith [1899–1998], Cleveland, OH"'
+      source: cma-2015-85
+      accessed: 2026-12-01

@@ -2,4 +2,12 @@ public_id: 128265
 name: Alfonso V of Aragon
 birth: 1396
 death: 1458
+description_md: King of Aragon and Sicily from 1416 and of Naples from 1442 (1396, Medina del Campo – 27 June 1458, Castel dell'Ovo, Naples), "the Magnanimous", son of Ferdinand I of Aragon and Eleanor of Alburquerque; in 1415 he married Maria of Castile. He received Filippo Lippi's triptych, with the [[artwork/pair-of-panels-from-a-triptych-the-archangel-michael-and-st-anthony-abbot]], from [[person/giovanni-di-cosimo-de-medici]] by 1458.[[source/wikipedia-en-alfonso-v-of-aragon]]
 wikidata_id: Q312304
+relationships:
+  - type: died_in
+    to: place/naples
+    sources:
+      - note: "infobox: died Castel dell'Ovo, Naples"
+        source: wikipedia-en-alfonso-v-of-aragon
+        accessed: 2026-12-01

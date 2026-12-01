@@ -4,4 +4,18 @@ given_name: Gustave
 family_name: Dreyfus
 birth: 1837
 death: 1914
+description_md: French art collector (21 March 1837, Paris – 29 September 1914, Paris), Gustave Louis Dreyfus; from 1861 to 1864 secretary to the chief engineer of the Suez Canal. He gathered an important collection of Italian Renaissance marbles and bronzes, the best known piece the "Dreyfus Madonna" from the collection of Louis Charles Timbal; his heirs sold it to Joseph Duveen in 1930. In 1872 he bought a whole collection with Fra Carnevale's [[artwork/the-annunciation-carnevale]], and he owned [[artwork/giulia-orsini]].[[source/wikipedia-fr-gustave-dreyfus]]
 wikidata_id: Q3121169
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: '"né à Paris le 21 mars 1837"'
+        source: wikipedia-fr-gustave-dreyfus
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"mort dans la même ville le 29 septembre 1914"'
+        source: wikipedia-fr-gustave-dreyfus
+        accessed: 2026-12-01

@@ -1,6 +1,8 @@
 public_id: 117458
 name: Marcinelle school
 kind: movement
+period: 1940s–1960s
+description_md: A group of Belgian comics artists formed by Joseph Gillain (Jijé) after the Second World War, named after the town of Marcinelle, where the offices of the magazine *Spirou* were in the 1940s. Its style mixes the cartoonish and the realistic; its artists are counted in generations of the 1940s, 1950s and 1960s.[[source/wikipedia-en-marcinelle-school]]
 wikidata_id: Q273470
 metadata:
   sources: [Wikidata Q273470 (retrieved 2026-11-10)]
@@ -9,3 +11,7 @@ sources:
     - accessed: 2026-11-10
       property: P31
       wikidata: Q273470
+  period:
+    - note: formed by Jijé "following World War II"; generations listed as "40s", "50s", "60s"
+      source: wikipedia-en-marcinelle-school
+      accessed: 2026-11-30

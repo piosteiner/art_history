@@ -4,4 +4,25 @@ given_name: Maria
 family_name: Nikolaevna
 birth: 1819
 death: 1876
+description_md: Grand Duchess of Russia and Duchess of Leuchtenberg (Krasnoye Selo 1819 – Saint Petersburg 1876), daughter of [[person/nicholas-i-of-russia]] and sister of Alexander II; an avid art collector, she succeeded her husband as President of the Imperial Academy of Arts. Around 1870 she bought Desiderio da Settignano's *Saint Jerome in the Desert*.[[source/wikipedia-en-grand-duchess-maria-nikolaevna-of-russia-18191876]]
 wikidata_id: Q234052
+relationships:
+  - type: born_in
+    to: place/saint-petersburg
+    sources:
+      - note: Born Krasnoye Selo, Saint Petersburg
+        source: wikipedia-en-grand-duchess-maria-nikolaevna-of-russia-18191876
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/saint-petersburg
+    sources:
+      - note: Died Saint Petersburg, 21 February 1876
+        source: wikipedia-en-grand-duchess-maria-nikolaevna-of-russia-18191876
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/nicholas-i-of-russia
+    kinship: biological
+    sources:
+      - note: '"was the daughter of Emperor Nicholas I of Russia, and sister of Alexander II"'
+        source: wikipedia-en-grand-duchess-maria-nikolaevna-of-russia-18191876
+        accessed: 2026-12-01

@@ -4,6 +4,8 @@ kind: association
 founded: 1658
 place: paris
 location: [2.32278, 48.85194]
+address: 128 rue du Bac
+description_md: Catholic missionary society, established 1658–1663 — formally founded by the Compagnie du Saint-Sacrement in 1658, its seminary created in March 1663, recognised in 1664 — with its seat at 128 rue du Bac in Paris. Its priests built [[artwork/oura-church]] in Nagasaki.[[source/wikipedia-en-paris-foreign-missions-society]]
 website_url: https://missionsetrangeres.com/
 wikidata_id: Q482622
 metadata:
@@ -28,6 +30,10 @@ sources:
     - accessed: 2026-11-24
       property: P131
       wikidata: Q482622
+  address:
+    - note: Headquarters 128 Rue du Bac, 75007, Paris
+      source: wikipedia-en-paris-foreign-missions-society
+      accessed: 2026-11-30
   founded:
     - accessed: 2026-11-24
       property: P571

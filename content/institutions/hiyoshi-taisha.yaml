@@ -1,8 +1,10 @@
 public_id: 127913
 name: Hiyoshi Taisha
+kind: shrine
 place: otsu
 location: [135.86222, 35.07152]
 address: 滋賀県大津市坂本
+description_md: Shinto shrine at the foot of Mount Hiei in Ōtsu, Shiga Prefecture, older than the Nara period; by tradition the kami Ōyamakui was moved here in the seventh year of Emperor Sujin. When Oda Nobunaga had Enryaku-ji razed in 1571 the shrine was destroyed with it; it was rebuilt under Toyotomi Hideyoshi, the Nishi Hongū ([[artwork/main-shrine-nishi-hongu-hiyoshi-taisha]]) in 1586 and the Higashi Hongū ([[artwork/main-shrine-higashi-hongu-hiyoshi-taisha]]) in 1595, both National Treasures.[[source/wikipedia-en-hiyoshi-taisha]]
 website_url: https://hiyoshitaisha.jp/
 wikidata_id: Q656451
 metadata:
@@ -15,6 +17,10 @@ images:
 identifiers:
   viaf: "256609042"
 sources:
+  kind:
+    - note: a Shinto shrine located in the city of Ōtsu
+      source: wikipedia-en-hiyoshi-taisha
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

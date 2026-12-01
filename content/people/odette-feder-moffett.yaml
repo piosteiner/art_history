@@ -2,3 +2,12 @@ public_id: 127954
 name: Odette Feder Moffett
 given_name: Odette Feder
 family_name: Moffett
+description_md: American heiress (died 1956), Mrs. George Monroe Moffett, born Odette Feder, earlier Countess du Bourg de Bozas and Mrs. J. R. McCrindle; daughter of [[person/joseph-fuller-feder]] and mother of [[person/joseph-f-mccrindle]]. She inherited Jan de Bray's [[artwork/portrait-of-the-artist-s-parents-salomon-de-bray-and-anna-westerbaen]] from her father.[[source/nga-2001-86-1]]
+relationships:
+  - type: child_of
+    to: person/joseph-fuller-feder
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his daughter, Mrs. George Monroe Moffett [d. 1956, née Odette Feder"'
+        source: nga-2001-86-1
+        accessed: 2026-12-01

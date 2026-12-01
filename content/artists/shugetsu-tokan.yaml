@@ -1,7 +1,8 @@
 public_id: 124753
 name: Shūgetsu Tōkan
-birth: 1401/1500
+birth: c. 1427
 death: c. 1510
+biography_md: Japanese monk-painter, born about 1427 in Satsuma Province, a pupil of Sesshū, whom he visited in Suō and who gave him a portrait in 1490; in 1496 he painted *West Lake* in Beijing (now Ishikawa Prefectural Museum of Art). He died around 1510 — the article also says he died aged 70 after his return to Japan, which does not agree.[[source/wikipedia-de-shugetsu-tokan]]
 wikidata_id: Q16145957
 metadata:
   sources: [Wikidata Q16145957 (retrieved 2026-11-24)]
@@ -10,6 +11,9 @@ sources:
     - accessed: 2026-11-24
       property: P569
       wikidata: Q16145957
+    - note: '"geboren circa 1427 in der Provinz Satsuma"'
+      source: wikipedia-de-shugetsu-tokan
+      accessed: 2026-11-30
   death:
     - accessed: 2026-11-24
       property: P570

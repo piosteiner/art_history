@@ -3,6 +3,7 @@ name: Chōnen
 kind: person
 birth: 938-03-02
 death: 1016-05-01
+description_md: "Japanese Buddhist monk and traveller of the Tōdai-ji (938 – 1016; Wikipedia: 25 February 938 – 25 April 1016 in the Julian calendar, stored here as 2 March and 1 May Gregorian), son of Fujiwara no Masatsura. In Song China he had the sculptors Zhang Yanjiao and Zhang Yanxi copy the famous Śākyamuni image in 985 — the [[artwork/standing-shaka-nyorai-of-seiryo-ji]] — and brought it to Kyoto in 986, where it was received with enthusiasm; it became the main image of the Seiryō-ji.[[source/wikipedia-en-chonen]]"
 wikidata_id: Q11271981
 metadata:
   sources: [Wikidata Q11271981 (retrieved 2026-11-24)]
@@ -13,6 +14,12 @@ relationships:
       - accessed: 2026-11-24
         property: P27
         wikidata: Q11271981
+  - type: born_in
+    to: place/kyoto
+    sources:
+      - note: '"born in the erstwhile capital of Japan, Kyoto"'
+        source: wikipedia-en-chonen
+        accessed: 2026-12-01
 identifiers:
   lc: n78064651
   viaf: "70190208"

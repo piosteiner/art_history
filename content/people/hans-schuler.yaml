@@ -4,6 +4,7 @@ given_name: Hans
 family_name: Schuler
 birth: 1869
 death: 1920
+description_md: Zürich collector (1869–1920) of French painting, who owned works by Cézanne, Renoir, Van Gogh (*Chaumières à Chaponval*, bought 1908), Bonnard, Vuillard, Manguin and Marquet that are now in the [[institution/kunsthaus-zurich]].[[source/kunsthaus-zurich-sammlung-online]]
 relationships:
   - type: died_in
     to: place/zurich

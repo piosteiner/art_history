@@ -252,7 +252,6 @@ provenance:
         note: "Sotheby’s, provenance: “Acquired from the above in 1975 by the present owners”"
         source: sothebys-n12368-lot-9
         accessed: 2026-10-31
-    check_after: 2026-11-18
   - owner: institution/sotheby-s
     role: agent
     acquired: 2026-11-18

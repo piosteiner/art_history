@@ -5,6 +5,7 @@ founded: 1880
 place: ottawa
 location: [-75.69891, 45.42954]
 address: 380 Sussex Drive, Ottawa, ON, Canada K1N 9N4
+description_md: Canada's national art museum at 380 Sussex Drive in Ottawa, formed in 1880 by the Governor General, the Marquess of Lorne (later 9th Duke of Argyll). Its present building by Moshe Safdie was begun in 1985 and opened in May 1988.[[source/wikipedia-en-national-gallery-of-canada]]
 website_url: https://www.gallery.ca/
 collection_url: https://www.gallery.ca/collection/search-the-collection
 wikidata_id: Q1068063
@@ -35,6 +36,9 @@ sources:
     - accessed: 2026-11-24
       property: P6375
       wikidata: Q1068063
+    - note: 380 Sussex Drive, Ottawa, Ontario
+      source: wikipedia-en-national-gallery-of-canada
+      accessed: 2026-11-30
   founded:
     - accessed: 2026-11-24
       property: P571

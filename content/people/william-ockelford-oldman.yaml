@@ -4,4 +4,12 @@ given_name: William Ockelford
 family_name: Oldman
 birth: 1879
 death: 1949
+description_md: British collector and dealer of ethnographic art and European arms and armour (London 1879 – 1949), who bought collections from many sources, including items considered surplus by small British museums; in 1911 he owned a war-canoe prow now in the [[institution/museum-rietberg]].[[source/wikipedia-en-william-ockelford-oldman]]
 wikidata_id: Q8016309
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: Born London, 24 August 1879
+        source: wikipedia-en-william-ockelford-oldman
+        accessed: 2026-12-01

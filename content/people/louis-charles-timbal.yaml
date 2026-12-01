@@ -4,4 +4,18 @@ given_name: Louis-Charles
 family_name: Timbal
 birth: 1821
 death: 1880
+description_md: French painter, art collector and critic (26 February 1821, Paris – 20 November 1880, Paris), pupil of Drolling, who owned a Crucifixion by Fra Angelico, the "Dreyfus Madonna" and a Mino da Fiesole Virgin and Child; he sold his first collection after the Commune and formed a second, which the Louvre bought in 1882. He owned Fra Carnevale's [[artwork/the-annunciation-carnevale]] before 1872.[[source/wikipedia-fr-louis-charles-timbal]]
 wikidata_id: Q19629469
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: '"né le 26 février 1821 à Paris"'
+        source: wikipedia-fr-louis-charles-timbal
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"mort le 20 novembre 1880 dans le 6e arrondissement de Paris"'
+        source: wikipedia-fr-louis-charles-timbal
+        accessed: 2026-12-01

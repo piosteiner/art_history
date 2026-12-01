@@ -2,4 +2,12 @@ public_id: 128958
 name: Charles Manners, 4th Duke of Rutland
 birth: 1754
 death: 1787
+description_md: British politician (15 March 1754 – 24 October 1787, Viceregal Lodge, Dublin), Charles Manners, 4th Duke of Rutland, eldest legitimate son of John Manners, Marquess of Granby; Lord Lieutenant of Ireland from 1784 until his death; in 1775 he married Lady Mary Isabella Somerset. He collected for Belvoir Castle and in 1785 bought Poussin's [[artwork/the-baptism-of-christ-poussin]].[[source/wikipedia-en-charles-manners-4th-duke-of-rutland]]
 wikidata_id: Q961831
+relationships:
+  - type: died_in
+    to: place/dublin
+    sources:
+      - note: "infobox: died Dublin, Ireland"
+        source: wikipedia-en-charles-manners-4th-duke-of-rutland
+        accessed: 2026-12-01

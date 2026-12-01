@@ -2,8 +2,10 @@ public_id: 122854
 name: Puccio di Simone
 given_name: Puccio
 family_name: di Simone
-birth: 1301/1400
+birth: 14th century
 death: 1362
+active: 1346/1358
+biography_md: "Italian Gothic painter in Florence, a pupil of Bernardo Daddi, documented between 1346 and 1358 (the text: mentioned between 1348 and 1357); also known as the Master of the Fabriano Altarpiece, after his St Anthony altarpiece of 1353 in Fabriano, where he seems to have worked with Allegretto Nuzi.[[source/wikipedia-en-puccio-di-simone]]"
 wikidata_id: Q3410504
 metadata:
   sources: [Wikidata Q3410504 (retrieved 2026-11-23)]
@@ -16,3 +18,7 @@ sources:
     - accessed: 2026-11-23
       property: P570
       wikidata: Q3410504
+  active:
+    - note: '"fl. 1346–1358" (the text: mentioned between 1348 and 1357)'
+      source: wikipedia-en-puccio-di-simone
+      accessed: 2026-11-30

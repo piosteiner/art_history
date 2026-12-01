@@ -18,6 +18,20 @@ death: 1839-12-05
 wikidata_id: Q18671414
 metadata:
   sources: [Wikidata Q18671414 (retrieved 2026-10-20)]
+relationships:
+  - type: child_of
+    to: person/john-hope
+    kinship: biological
+    sources:
+      - note: '"John Hopes estate, which was left to his three sons--Thomas [1769-1831], Adrian Elias [1772-1834] and Henry Philip [1774-1839]"'
+        source: nga-1942-9-88
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/thomas-hope
+    sources:
+      - note: '"left to his three sons--Thomas [1769-1831], Adrian Elias [1772-1834] and Henry Philip [1774-1839]"'
+        source: nga-1942-9-88
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/5e/Hope%2C_Henry_Philip.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Hope,_Henry_Philip.jpg

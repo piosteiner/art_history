@@ -2,4 +2,13 @@ public_id: 126576
 name: Henry Herbert, 9th Earl of Pembroke
 birth: 1693
 death: 1750
+description_md: English peer (1693–1750), 9th Earl of Pembroke of Wilton House, son of [[person/thomas-herbert-8th-earl-of-pembroke]]; the painting is first recorded at Wilton in his time (Gambarini, 1731); he owned Mantegna's *Judith and Holofernes* ([[artwork/judith-and-holofernes]]), which descended through the earls of Pembroke from 1625 to 1917.[[source/nga-1942-9-42]]
 wikidata_id: Q4018406
+relationships:
+  - type: child_of
+    to: person/thomas-herbert-8th-earl-of-pembroke
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Henry Herbert, 9th earl of Pembroke"'
+        source: nga-1942-9-42
+        accessed: 2026-12-01

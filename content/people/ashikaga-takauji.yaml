@@ -5,9 +5,17 @@ family_name: Takauji
 kind: person
 birth: 1305
 death: 1358-06-15
+description_md: Japanese samurai and daimyō (1305 – Kyoto 1358), also known as Minamoto no Takauji, founder and first shōgun of the Ashikaga shogunate; son of Ashikaga Sadauji and Uesugi Kiyoko, elder brother of [[person/ashikaga-tadayoshi]]. Wikipedia gives 18 August 1305 – 7 June 1358 (Julian); the death date stored here, 15 June, is the Gregorian equivalent.[[source/wikipedia-en-ashikaga-takauji]]
 wikidata_id: Q297107
 metadata:
   sources: [Wikidata Q297107 (retrieved 2026-11-24)]
+relationships:
+  - type: died_in
+    to: place/kyoto
+    sources:
+      - note: "Died: Masuya-chō, Kamigyō-ku, Kyoto, June 7, 1358 (infobox)"
+        source: wikipedia-en-ashikaga-takauji
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-24

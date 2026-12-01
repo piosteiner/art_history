@@ -1,0 +1,53 @@
+public_id: 133029
+name: Katagiri Katsumoto
+names:
+  - lang: ja
+    role: original
+    text: 片桐且元
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q1882775
+  - lang: ko
+    role: translation
+    text: 가타기리 가쓰모토
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q1882775
+  - lang: ru
+    role: translation
+    text: Кацумото Катагири
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q1882775
+kind: person
+occupations: [samurai]
+birth: 1556
+death: 1615-06-24
+wikidata_id: Q1882775
+metadata:
+  sources: [Wikidata Q1882775 (retrieved 2026-11-30)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/95/%E7%89%87%E6%A1%90%E4%B8%94%E5%85%83%E5%83%8F.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:%E7%89%87%E6%A1%90%E4%B8%94%E5%85%83%E5%83%8F.jpg
+    license: Public domain
+    credit: Unknown author
+identifiers:
+  lc: no2001037313
+  viaf: "4577675"
+sources:
+  kind:
+    - accessed: 2026-11-30
+      property: P31
+      wikidata: Q1882775
+  birth:
+    - accessed: 2026-11-30
+      property: P569
+      wikidata: Q1882775
+  death:
+    - accessed: 2026-11-30
+      property: P570
+      wikidata: Q1882775
+  occupations:
+    - accessed: 2026-11-30
+      property: P106
+      wikidata: Q1882775

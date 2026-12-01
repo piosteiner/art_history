@@ -4,4 +4,12 @@ given_name: Ludovico Chigi Albani
 family_name: della Rovere
 birth: 1866
 death: 1951
+description_md: Italian prince (10 July 1866, Ariccia – 14 November 1951, Rome), Ludovico Chigi della Rovere-Albani, Grand Master of the Sovereign Military Order of Malta from 1931 to 1951, son of Prince Mario Chigi; in 1893 he married Anna Aldobrandini. He inherited Bartolomeo Manfredi's [[artwork/cupid-chastised]] at the Palazzo Chigi, Rome, where it was until at least 1917.[[source/wikipedia-en-ludovico-chigi-albani-della-rovere]]
 wikidata_id: Q1379650
+relationships:
+  - type: died_in
+    to: place/rome
+    sources:
+      - note: "infobox: died Rome, Lazio, Italy"
+        source: wikipedia-en-ludovico-chigi-albani-della-rovere
+        accessed: 2026-12-01

@@ -4,4 +4,12 @@ given_name: Henri
 family_name: Michel-Lévy
 birth: 1845
 death: 1914
+description_md: French Impressionist painter (11 July 1844, Passy – 17 September 1914, Paris), Henri Lévy, called Michel-Lévy, son of Michel Lévy and Thérèse Emerique. He owned Watteau's [[artwork/allegory-of-the-summer-in-ceres]]. The National Gallery of Art's record gives his birth as 1845.[[source/wikipedia-fr-henri-michel-levy]]
 wikidata_id: Q20089685
+relationships:
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"mort le 17 septembre 1914 à Paris"'
+        source: wikipedia-fr-henri-michel-levy
+        accessed: 2026-12-01

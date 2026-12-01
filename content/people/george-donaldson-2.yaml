@@ -4,4 +4,12 @@ given_name: George
 family_name: Donaldson
 birth: 1845
 death: 1925
+description_md: British antiquary, art dealer and collector (25 May 1845, Edinburgh – 19 March 1925, Hove), Sir George Hunter Donaldson, who in 1894 gave his collection of musical instruments to the Royal College of Music. He bought the [[artwork/mercury]] in 1900 (London).[[source/wikipedia-fr-george-donaldson]]
 wikidata_id: Q19040751
+relationships:
+  - type: born_in
+    to: place/edinburgh
+    sources:
+      - note: '"né à Édimbourg le 25 mai 1845"'
+        source: wikipedia-fr-george-donaldson
+        accessed: 2026-12-01

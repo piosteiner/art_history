@@ -4,4 +4,18 @@ given_name: Giovanni di Cosimo de'
 family_name: Medici
 birth: 1421
 death: 1463
+description_md: Italian banker and patron of the arts (3 June 1421, Florence – 23 September 1463, Florence), second son of Cosimo de' Medici the Elder and Contessina de' Bardi; in 1452 he married Ginevra degli Alessandri. He commissioned Filippo Lippi's triptych, of which the [[artwork/pair-of-panels-from-a-triptych-the-archangel-michael-and-st-anthony-abbot]] survives, as a gift for [[person/alfonso-v-of-aragon]].[[source/wikipedia-en-giovanni-di-cosimo-de-medici]]
 wikidata_id: Q981561
+relationships:
+  - type: born_in
+    to: place/florence
+    sources:
+      - note: '"Giovanni was born in Florence on 3 June 1421"'
+        source: wikipedia-en-giovanni-di-cosimo-de-medici
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/florence
+    sources:
+      - note: "infobox: died Florence, Republic of Florence"
+        source: wikipedia-en-giovanni-di-cosimo-de-medici
+        accessed: 2026-12-01

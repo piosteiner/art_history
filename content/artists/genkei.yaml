@@ -1,5 +1,7 @@
 public_id: 107346
 name: Genkei
+active: 1183/1226
+biography_md: "Buddhist sculptor (busshi) of the Kei school, probably the oldest of [[artist/unkei|Unkei]]'s pupils: his name is among the signatures in the colophon of the Lotus Sutra Unkei vowed to copy in 1183. Around 1212 he completed, with Seikei and under his master's direction, the Miroku (Maitreya) of the Hokuendō of Kōfuku-ji; in 1226 he carved the Zaō Gongen of Nyoirin-ji on his own.[[source/kotobank-genkei]]"
 wikidata_id: Q11564095
 metadata:
   sources: [Wikidata Q11564095 (retrieved 2026-11-01)]
@@ -28,3 +30,8 @@ relationships:
       - accessed: 2026-11-13
         property: P135
         wikidata: Q11564095
+sources:
+  active:
+    - note: 寿永2年運慶発願の「法華経」の奥書に署名 … 嘉禄2年単独で如意輪寺蔵王権現像 (日本人名大辞典+Plus); his first and last dated works
+      source: kotobank-genkei
+      accessed: 2026-11-30

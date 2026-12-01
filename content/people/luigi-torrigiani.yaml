@@ -4,3 +4,12 @@ given_name: Luigi
 family_name: Torrigiani
 birth: 1804
 death: 1869
+description_md: Italian marquis (1804–1869), Luigi Torrigiani, son of [[person/pietro-torrigiani]], who inherited Andrea del Castagno's [[artwork/portrait-of-a-man-castagno]] in the Palazzo Torrigiani, Florence; it passed to one of his sons, probably [[person/raffaele-torrigiani]].[[source/nga-1937-1-17]]
+relationships:
+  - type: child_of
+    to: person/pietro-torrigiani
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Marquis Luigi Torrigiani [1804-1869]"'
+        source: nga-1937-1-17
+        accessed: 2026-12-01

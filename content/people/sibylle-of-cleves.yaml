@@ -3,9 +3,23 @@ name: Sibylle of Cleves
 kind: person
 birth: 1512-01-27
 death: 1554-03-03
+description_md: Electress consort of Saxony (Düsseldorf 1512 – Weimar 1554), daughter of John III, Duke of Cleves, and wife of [[person/john-frederick-i]]. Wikipedia gives 17 January 1512 – 21 February 1554 (Julian); the dates stored here are the Gregorian equivalents.[[source/wikipedia-en-sibylle-of-cleves]]
 wikidata_id: Q69980
 metadata:
   sources: [Wikidata Q69980 (retrieved 2026-11-24)]
+relationships:
+  - type: born_in
+    to: place/dusseldorf
+    sources:
+      - note: '"Born in Düsseldorf"'
+        source: wikipedia-en-sibylle-of-cleves
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/weimar
+    sources:
+      - note: Died Weimar, 21 February 1554
+        source: wikipedia-en-sibylle-of-cleves
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-24

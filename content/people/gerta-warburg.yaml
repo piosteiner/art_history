@@ -2,3 +2,16 @@ public_id: 121293
 name: Gerta Warburg
 given_name: Gerta
 family_name: Warburg
+birth: 1856-11-23
+death: 1943-04-16
+description_md: Wife of the Hamburg banker [[person/albert-warburg]] (1856–1943), with whom she commissioned Munch's portrait of Ellen Warburg in 1905 ([[artwork/bildnis-ellen-warburg]]); she lent it to the Kunsthaus Zürich's Munch exhibition of 1922. Wikidata records her as a victim of the Holocaust.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q94751540
+sources:
+  birth:
+    - accessed: 2026-12-01
+      property: P569
+      wikidata: Q94751540
+  death:
+    - accessed: 2026-12-01
+      property: P570
+      wikidata: Q94751540

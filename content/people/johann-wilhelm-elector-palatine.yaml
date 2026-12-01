@@ -2,4 +2,25 @@ public_id: 125692
 name: Johann Wilhelm, Elector Palatine
 birth: 1658
 death: 1716
+description_md: Johann Wilhelm, "Jan Wellem" (Düsseldorf 1658 – Düsseldorf 1716), of the Wittelsbach dynasty, Elector Palatine from 1690 to 1716; his enormous collection of paintings by Rubens can still be seen in the Alte Pinakothek in Munich. His brother [[person/charles-iii-philip-elector-palatine]] succeeded him.[[source/wikipedia-en-john-william-elector-palatine]]
 wikidata_id: Q64266
+relationships:
+  - type: born_in
+    to: place/dusseldorf
+    sources:
+      - note: Born Düsseldorf, 19 April 1658
+        source: wikipedia-en-john-william-elector-palatine
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/dusseldorf
+    sources:
+      - note: Died Düsseldorf, 8 June 1716
+        source: wikipedia-en-john-william-elector-palatine
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/charles-iii-philip-elector-palatine
+    kinship: full
+    sources:
+      - note: '"Charles Philip succeeded his brother Johann Wilhelm, Elector Palatine on his death in 1716."'
+        source: wikipedia-en-charles-iii-philip-elector-palatine
+        accessed: 2026-12-01

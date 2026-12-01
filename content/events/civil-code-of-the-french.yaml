@@ -1,6 +1,7 @@
 public_id: 123001
 name: Civil Code of the French
-period: 1804
+period: 1804-03-21
+description_md: The French civil code drawn up under the Consulate — Napoleon appointed the commission of jurists on 12 August 1800 — and in force from 21 March 1804; often amended, it is still in force in France and was the first modern legal code adopted far across Europe.[[source/wikipedia-en-napoleonic-code]]
 wikidata_id: Q151060
 metadata:
   sources: [Wikidata Q151060 (retrieved 2026-11-23)]
@@ -9,3 +10,6 @@ sources:
     - accessed: 2026-11-23
       property: P585
       wikidata: Q151060
+    - note: '"Effective 21 March 1804"'
+      source: wikipedia-en-napoleonic-code
+      accessed: 2026-11-30

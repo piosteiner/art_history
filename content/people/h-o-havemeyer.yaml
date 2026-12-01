@@ -4,4 +4,12 @@ given_name: H. O.
 family_name: Havemeyer
 birth: 1847
 death: 1907
+description_md: American industrialist (18 October 1847, New York – 4 December 1907, Commack, New York), Henry Osborne Havemeyer, founder and president of the American Sugar Refining Company; with his wife [[person/louisine-w-havemeyer]] one of the earliest American collectors of Impressionism, guided by Mary Cassatt. Their H. O. Havemeyer Collection went to the Metropolitan Museum of Art. He owned [[artwork/portrait-of-charles-i-1600-1649]] in New York.[[source/wikipedia-en-henry-osborne-havemeyer]]
 wikidata_id: Q3132989
+relationships:
+  - type: born_in
+    to: place/new-york
+    sources:
+      - note: '"born in New York City on October 18, 1847"'
+        source: wikipedia-en-henry-osborne-havemeyer
+        accessed: 2026-12-01

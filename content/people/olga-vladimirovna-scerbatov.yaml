@@ -2,3 +2,25 @@ public_id: 128827
 name: Olga Vladimirovna Scerbatov
 given_name: Olga Vladimirovna
 family_name: Scerbatov
+description_md: Russian princess, Olga Vladimirovna Scerbatov, daughter of [[person/vladimir-scherbatoff]] and [[person/elena-petrovna-scerbatov]]; with her mother and her sister [[person/maria-vladimirovna-scerbatov]] she inherited Mino da Fiesole's [[artwork/madonna-and-child-fiesole]] in 1920 and sold it to the Cleveland Museum of Art in 1928.[[source/cma-1928-747]]
+relationships:
+  - type: child_of
+    to: person/elena-petrovna-scerbatov
+    kinship: biological
+    sources:
+      - note: '"by inheritance to the wife of Vladimir Scherbatoff and their children, Elena Petrovna Scerbatov, Olga Vladimirovna, Maria Vladimirovna, 1920"'
+        source: cma-1928-747
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/vladimir-scherbatoff
+    kinship: biological
+    sources:
+      - note: '"by inheritance to the wife of Vladimir Scherbatoff and their children, Elena Petrovna Scerbatov, Olga Vladimirovna, Maria Vladimirovna, 1920"'
+        source: cma-1928-747
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/maria-vladimirovna-scerbatov
+    sources:
+      - note: '"by inheritance to the wife of Vladimir Scherbatoff and their children, Elena Petrovna Scerbatov, Olga Vladimirovna, Maria Vladimirovna, 1920"'
+        source: cma-1928-747
+        accessed: 2026-12-01

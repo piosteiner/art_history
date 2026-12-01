@@ -1,9 +1,11 @@
 public_id: 130138
 name: Ryukyu Kingdom
+kind: kingdom
 founded: 1429
 dissolved: 1879
 place: naha
 location: [127.68333, 26.2]
+description_md: The kingdom of the Ryukyu Islands, from 1429 — when Shō Hashi, having conquered Hokuzan in 1416 and Nanzan in 1429, united Okinawa Island for the first time and built Shuri Castle and its town as his capital — until 1872, when it was reorganised as the Ryukyu Domain, and its abolition in 1879 (Okinawa Prefecture, 4 April 1879). As an institution here it is the owner of [[artwork/shuri-castle]].[[source/wikipedia-en-ryukyu-kingdom]]
 wikidata_id: Q28025
 metadata:
   sources: [Wikidata Q28025 (retrieved 2026-11-24)]

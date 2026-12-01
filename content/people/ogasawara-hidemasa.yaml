@@ -4,4 +4,13 @@ given_name: Ogasawara
 family_name: Hidemasa
 birth: 1569
 death: 1615
+description_md: Japanese warlord (7 April 1569 – 3 June 1615), son of [[person/ogasawara-sadayoshi]]. In 1613 he was moved from Iida to Matsumoto, his forefathers' land (80,000 koku), and held [[artwork/matsumoto-castle]]; at the summer campaign of Osaka in 1615 he and his son Tadanaga were mortally wounded.[[source/wikipedia-ja-ogasawara-hidemasa]]
 wikidata_id: Q8192119
+relationships:
+  - type: child_of
+    to: person/ogasawara-sadayoshi
+    kinship: biological
+    sources:
+      - note: "infobox 父母: 「父：小笠原貞慶、母：日野輝資の養女（高畠長成の娘）」"
+        source: wikipedia-ja-ogasawara-hidemasa
+        accessed: 2026-12-01

@@ -2,4 +2,19 @@ public_id: 127023
 name: Henry John Temple, 3rd Viscount Palmerston
 birth: 1784
 death: 1865
+description_md: Anglo-Irish nobleman and statesman (20 October 1784, Westminster – 18 October 1865, Brocket Hall, Hertfordshire), Henry John Temple, 3rd Viscount Palmerston, Prime Minister of the United Kingdom 1855–1858 and from 1859 until his death, son of [[person/henry-temple-2nd-viscount-palmerston]]; in 1839 he married Emily Lamb. He inherited Bellotto's [[artwork/the-fortress-of-konigstein]].[[source/wikipedia-en-henry-john-temple-3rd-viscount-palmerston]]
 wikidata_id: Q193656
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: "infobox: born Westminster, Middlesex, England"
+        source: wikipedia-en-henry-john-temple-3rd-viscount-palmerston
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/henry-temple-2nd-viscount-palmerston
+    kinship: biological
+    sources:
+      - note: '"by inheritence to his son Henry John Temple, 3rd viscount Palmerston"'
+        source: nga-1993-8-1
+        accessed: 2026-12-01

@@ -4,4 +4,25 @@ given_name: Felix
 family_name: Yusupov
 birth: 1887
 death: 1967
+description_md: Russian aristocrat of the house of Yusupov (Moika Palace, Saint Petersburg, 1887 – Paris 1967), best known for taking part in the murder of Grigori Rasputin in December 1916. After the Revolution he returned to the Moika Palace for jewels and two paintings by Rembrandt, the *Gentleman with a Tall Hat and Gloves* and the *Lady with an Ostrich-Feather Fan*, which Joseph E. Widener bought in 1921.[[source/wikipedia-en-felix-yusupov]]
 wikidata_id: Q312997
+relationships:
+  - type: born_in
+    to: place/saint-petersburg
+    sources:
+      - note: Born Moika Palace, Saint Petersburg (infobox)
+        source: wikipedia-en-felix-yusupov
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: Died Paris, 27 September 1967 (infobox)
+        source: wikipedia-en-felix-yusupov
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/zinaida-yusupova
+    kinship: biological
+    sources:
+      - note: '"sold 1921 by her son and heir, Prince Felix Felixovich Yusupov [1887-1967]"'
+        source: nga-1942-9-67
+        accessed: 2026-12-01

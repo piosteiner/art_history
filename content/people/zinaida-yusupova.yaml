@@ -4,4 +4,13 @@ given_name: Zinaida
 family_name: Yusupova
 birth: 1861
 death: 1939
+description_md: Russian princess (1861–1939), daughter of [[person/nikolai-borisovich-yusupov-2]], from whom she inherited the family's Rembrandt portraits of a man with a tall hat and gloves and a woman with an ostrich-feather fan; mother of [[person/felix-yusupov]], who sold them in 1921.[[source/nga-1942-9-67]]
 wikidata_id: Q899088
+relationships:
+  - type: child_of
+    to: person/nikolai-borisovich-yusupov-2
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his daughter, Princess Zinaida [Zenaida] Nikolaievna Yusupova"'
+        source: nga-1942-9-67
+        accessed: 2026-12-01

@@ -17,6 +17,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q107020495
+attribution_label: Anonymous, Japanese
 created: 8th century
 created_span: uncertain
 institution: todai-ji
@@ -61,3 +62,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q107020495
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: kunishitei-102-2440
+      accessed: 2026-11-29

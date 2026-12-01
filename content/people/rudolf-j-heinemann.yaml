@@ -4,4 +4,12 @@ given_name: Rudolf J.
 family_name: Heinemann
 birth: 1901
 death: 1975
+description_md: German-born American art dealer and collector of Old Masters (1901 – Lugano 1975), who emigrated to the United States in 1935 and opened his gallery in New York (from the 1940s under the firm name Pinakos, Inc.); he and later his wife Lore gave works to the Metropolitan Museum, the Frick Collection, the National Gallery of Art and the Morgan Library.[[source/wikipedia-en-rudolph-j-heinemann]]
 wikidata_id: Q35134777
+relationships:
+  - type: died_in
+    to: place/lugano
+    sources:
+      - note: Died Lugano, Switzerland, 7 February 1975
+        source: wikipedia-en-rudolph-j-heinemann
+        accessed: 2026-12-01

@@ -4,4 +4,31 @@ given_name: Louis-François
 family_name: Crozat
 birth: 1691
 death: 1750
+description_md: French general officer (Paris 1691 – Paris 1750), marquis du Châtel, nephew of the financier and collector [[person/pierre-crozat]], from whom he inherited a large part of his collection of paintings; on his death it passed to his brother [[person/louis-antoine-crozat]].[[source/wikipedia-fr-louis-francois-crozat]]
 wikidata_id: Q16185872
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: « Paris, paroisse Saint-Eustache, 1er septembre 1691 »
+        source: wikipedia-fr-louis-francois-crozat
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: « Paris, 31 janvier 1750 »
+        source: wikipedia-fr-louis-francois-crozat
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/joseph-antoine-crozat
+    sources:
+      - note: "siblings (infobox): Louis François Crozat, Louis Antoine Crozat"
+        source: wikipedia-fr-joseph-antoine-crozat
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/louis-antoine-crozat
+    kinship: full
+    sources:
+      - note: « Louis-Antoine Crozat, baron de Thiers » — his brother
+        source: wikipedia-fr-louis-francois-crozat
+        accessed: 2026-12-01

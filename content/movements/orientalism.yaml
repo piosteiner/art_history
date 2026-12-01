@@ -1,6 +1,8 @@
 public_id: 100814
 name: Orientalism
 kind: movement
+period: 19th century
+description_md: In art, the works of mostly 19th-century Western artists who specialised in "Oriental" subjects — above all West Asia and North Africa — often from their own travels there. Orientalist painting is generally treated as one of the many branches of 19th-century academic art; the Société des peintres orientalistes français was founded in 1893 with Jean-Léon Gérôme as honorary president.[[source/wikipedia-en-orientalism]]
 wikidata_id: Q42865
 metadata:
   sources: [Wikidata Q42865 (retrieved 2026-10-18)]
@@ -11,3 +13,7 @@ sources:
     - accessed: 2026-10-18
       property: P31
       wikidata: Q42865
+  period:
+    - note: '"the works of mostly 19th-century Western artists who specialized in Oriental subjects"'
+      source: wikipedia-en-orientalism
+      accessed: 2026-11-30

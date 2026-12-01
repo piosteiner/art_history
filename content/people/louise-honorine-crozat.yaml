@@ -4,4 +4,13 @@ given_name: Louise-Honorine
 family_name: Crozat
 birth: 1737
 death: 1801
+description_md: French letter writer (1737–1801), daughter of [[person/louis-francois-crozat]]; in 1750 she married [[person/etienne-francois-de-choiseul]]. She inherited her father's hôtel in Paris with Watteau's [[artwork/allegory-of-the-summer-in-ceres]]; the hôtel was sold in 1772 and demolished soon after.[[source/nga-1961-9-50]]
 wikidata_id: Q67109381
+relationships:
+  - type: child_of
+    to: person/louis-francois-crozat
+    kinship: biological
+    sources:
+      - note: '"by inheritance with the hôtel to his daughter, Louise-Honorine Crozat"'
+        source: nga-1961-9-50
+        accessed: 2026-12-01

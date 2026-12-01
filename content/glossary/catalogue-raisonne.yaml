@@ -1,0 +1,32 @@
+public_id: 133050
+name: catalogue raisonné
+names:
+  - role: alternative
+    text: Wildenstein number
+    note: the number a work has in one of the Wildenstein catalogues raisonnés ("W1288")
+    sources:
+      - note: '"each painting by an artist was assigned a unique number"'
+        source: wikipedia-en-wildenstein-index-number
+        accessed: 2026-11-30
+  - role: alternative
+    text: Wildenstein Index Number
+    note: the same, as Wikipedia calls it
+    sources:
+      - note: '"each painting by an artist was assigned a unique number"'
+        source: wikipedia-en-wildenstein-index-number
+        accessed: 2026-11-30
+  - lang: de
+    role: translation
+    text: Werkverzeichnis
+category: other
+definition: A complete, annotated list of an artist's works, in which every work has its own number.
+description_md: |-
+  A **catalogue raisonné** ("reasoned catalogue") is a published compendium of an artist's complete works or of a defined part of them.[[source/wpi-what-is-a-catalogue-raisonne]] It lists each work with its title, year, dimensions and medium,[[source/wikipedia-en-catalogue-raisonne]] and often with its provenance, exhibitions and literature.[[source/wpi-what-is-a-catalogue-raisonne]] Others rely on this information to identify works, and it plays an important part in authentication: inclusion can be taken as a mark of authenticity, and inclusion or exclusion can change a work's market price considerably.[[source/wikipedia-en-catalogue-raisonne]] The Wildenstein Plattner Institute, which continues several such catalogues, stresses that inclusion is no guarantee of authenticity and asks readers to treat the catalogues as authored publications rather than objective resources.[[source/wpi-what-is-a-catalogue-raisonne]]
+
+  ## Wildenstein numbers
+
+  In a catalogue raisonné every work receives its own number. The best known are those of the catalogues published by the Wildenstein family of art dealers ([[institution/wildenstein-co]]): in them "each painting by an artist was assigned a unique number", and these numbers are used throughout the art world, in art texts and on websites to identify one particular work.[[source/wikipedia-en-wildenstein-index-number]] [[person/daniel-wildenstein]] published the catalogues of Claude Monet, Édouard Manet and Paul Gauguin; his father [[person/georges-wildenstein]] those of Jean-Honoré Fragonard and Jean-Siméon Chardin in the 1960s; his son [[person/alec-wildenstein|Alec Wildenstein]] that of Odilon Redon (1992).[[source/wikipedia-en-wildenstein-index-number]] The Monet catalogue first appeared in black and white in four volumes from 1974, with a supplementary volume in 1991 that added paintings as well as drawings and pastels; the revised edition of 1996 (Taschen, four volumes, in French, English and German) leaves out the pastels, drawings, letters and footnotes, so the original remains the more valuable resource for scholars.[[source/wikipedia-en-wildenstein-index-number]]
+
+  A number written "W1288" thus means painting no. 1288 in Daniel Wildenstein's Monet catalogue[[source/wikipedia-en-haystacks-monet-series]] — the *[[artwork/grainstack-in-sunlight|Meule au soleil]]* of 1891 in the Kunsthaus Zürich.[[source/kunsthaus-zurich-sammlung-online]] On this site such numbers are listed among a work's further numbers, labelled with their catalogue ("Wildenstein Monet"; "Rouart/Wildenstein" for Manet).
+
+  Because the family decided which works went into these catalogues, critics have said this gave its foundation an effective monopoly over deciding whether a work is a genuine Monet.[[source/wikipedia-en-wildenstein-index-number]] Since 2016 the Wildenstein Plattner Institute in New York has been updating some of the catalogues it received from the Wildenstein Institute; new catalogues appear only online, and the institute does not authenticate works or say what they are worth.[[source/wpi-about]]

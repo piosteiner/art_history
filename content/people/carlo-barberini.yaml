@@ -4,4 +4,13 @@ given_name: Carlo
 family_name: Barberini
 birth: 1630
 death: 1704
+description_md: Italian cardinal (1630–1704), who inherited from Cardinal [[person/antonio-barberini]] the Barberini picture *Francesco Sforza* ([[artwork/francesco-sforza]]); it stayed in the family until it reached his grandniece [[person/cornelia-costanza-barberini]].[[source/nga-1942-9-4]]
 wikidata_id: Q1186836
+relationships:
+  - type: relative_of
+    to: person/cornelia-costanza-barberini
+    label: grandniece
+    sources:
+      - note: "\"by inheritance through the Barberini family to Carlo's grandniece, Cornelia Costanza\""
+        source: nga-1942-9-4
+        accessed: 2026-12-01

@@ -4,6 +4,8 @@ given_name: John
 family_name: Strange
 birth: 1732
 death: 1799
+description_md: English diplomat and writer (Barnet 1732 – Ridge 1799), from 1773 British resident at Venice, who collected pictures, chiefly by Bellini and other Venetian masters; his will had his collections sold. In 1772 he owned two views by Johann Heinrich Wüest, the Rhône Glacier and the Rhine Falls.[[source/wikipedia-en-john-strange-diplomat]]
+wikidata_id: Q6259378
 relationships:
   - type: born_in
     to: place/london

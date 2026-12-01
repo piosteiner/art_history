@@ -1,8 +1,10 @@
 public_id: 124226
 name: Ishibashi Foundation Art Research Center
+kind: research institute
 founded: 2015-05
 place: machida
 location: [139.38194, 35.60028]
+description_md: Research and storage facility of the Ishibashi Foundation in Machida, Tokyo (ARC), founded in May 2015 for the Bridgestone Museum of Art. It keeps the foundation's National Treasures and Important Cultural Properties, which are shown at the [[institution/artizon-museum]] (the former Bridgestone Museum, opened in January 2020); an extension was completed in March 2025.[[source/wikipedia-ja-ishibashi-zaidan-art-research-center]]
 website_url: https://www.artizon.museum/arc/
 wikidata_id: Q28687315
 metadata:
@@ -15,6 +17,10 @@ images:
 identifiers:
   viaf: "8150565642506252018"
 sources:
+  kind:
+    - note: 「美術館の学術研究・作品保管施設」
+      source: wikipedia-ja-ishibashi-zaidan-art-research-center
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

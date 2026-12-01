@@ -4,4 +4,12 @@ given_name: Matsudaira
 family_name: Harusato
 birth: 1751
 death: 1818
+description_md: Japanese daimyo of the Matsue domain (11 March 1751, Edo – 28 May 1818), second son of Matsudaira Munenobu, renowned as a tea master under the name Fumai. From his time the Matsudaira lords of Matsue owned the [[artwork/illustrated-tale-of-the-heiji-civil-war-scroll-of-the-imperial-visit-to-rokuhara]].[[source/wikipedia-en-matsudaira-harusato]]
 wikidata_id: Q11530504
+relationships:
+  - type: born_in
+    to: place/tokyo
+    sources:
+      - note: '"born at the Matsudaira residence in Edo (present-day Tokyo) in 1751"'
+        source: wikipedia-en-matsudaira-harusato
+        accessed: 2026-12-01

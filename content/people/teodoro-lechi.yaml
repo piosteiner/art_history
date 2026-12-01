@@ -4,4 +4,18 @@ given_name: Teodoro
 family_name: Lechi
 birth: 1778
 death: 1866
+description_md: Italian general, Jacobin and military adviser to King Carlo Alberto of Sardinia (Brescia 1778 – Milan 1866), who on 24 March 1837 bought Francia's portrait of Bishop Altobello Averoldo ([[artwork/bishop-altobello-averoldo]]) in Brescia.[[source/wikipedia-en-teodoro-lechi]]
 wikidata_id: Q2270546
+relationships:
+  - type: born_in
+    to: place/brescia
+    sources:
+      - note: Born Brescia (infobox)
+        source: wikipedia-en-teodoro-lechi
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/milan
+    sources:
+      - note: Died Milan (infobox)
+        source: wikipedia-en-teodoro-lechi
+        accessed: 2026-12-01

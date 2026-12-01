@@ -4,4 +4,12 @@ given_name: Hans
 family_name: Coray
 birth: 1906
 death: 1991
+description_md: Swiss artist and furniture designer (Wald, canton of Zürich, 1906 – Zürich 1991), best known for the Landi chair designed for the Swiss National Exhibition of 1939; from 1945 he worked as a designer, artist and art dealer. In about 1974 he inherited a Benin armlet now in the [[institution/museum-rietberg]].[[source/wikipedia-en-hans-coray]]
 wikidata_id: Q122480
+relationships:
+  - type: died_in
+    to: place/zurich
+    sources:
+      - note: Died Zurich, 22 November 1991
+        source: wikipedia-en-hans-coray
+        accessed: 2026-12-01

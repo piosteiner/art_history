@@ -2,4 +2,12 @@ public_id: 126224
 name: Lord Richard Frederick Cavendish
 birth: 1871
 death: 1946
+description_md: British aristocrat, author, magistrate and politician of the Cavendish family (Devonshire House, London, 1871 – Cartmel 1946), son of Lord Edward Cavendish and grandson of [[person/william-cavendish-7th-duke-of-devonshire]]; he owned Claude's *Rest on the Flight into Egypt* ([[artwork/rest-on-the-flight-into-egypt]]).[[source/wikipedia-en-lord-richard-cavendish-18711946]]
 wikidata_id: Q6679906
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: Born Devonshire House, Mayfair, London
+        source: wikipedia-en-lord-richard-cavendish-18711946
+        accessed: 2026-12-01

@@ -4,4 +4,12 @@ given_name: Pietro
 family_name: Camuccini
 birth: 1761
 death: 1833
+description_md: Italian picture restorer and dealer of Rome (1761–1833), brother of [[person/vincenzo-camuccini]], whom he first taught; in 1796/1797 he bought Giovanni Bellini's [[artwork/the-feast-of-the-gods]] for his brother's collection.[[source/nga-1942-9-1]]
 wikidata_id: Q52154363
+relationships:
+  - type: sibling_of
+    to: person/vincenzo-camuccini
+    sources:
+      - note: '"purchased 1796/1797 by Pietro Camuccini [1761-1833] for the collection of his brother, Vincenzo Camuccini"'
+        source: nga-1942-9-1
+        accessed: 2026-12-01

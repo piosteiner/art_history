@@ -1,2 +1,20 @@
 public_id: 117236
 name: St. Margareta (Düsseldorf-Gerresheim)
+kind: basilica
+place: dusseldorf
+location: [6.86296, 51.2371]
+description_md: Catholic parish church in Düsseldorf-Gerresheim, until 1803 the church of the Gerresheim convent of canonesses (Damenstift), which was dissolved in the secularisation on 12 September 1803. It was built between 1220 and 1230 in the Rhenish transitional style on the site of a 9th-century church and presumably consecrated in 1236; Pope John Paul II made it a basilica minor in 1982. The over-life-size Ottonian oak crucifix over the altar ([[artwork/gerresheimer-kruzifix]]), made around 960, comes from the earlier church.[[source/wikipedia-de-basilika-st-margareta]]
+wikidata_id: Q810113
+sources:
+  kind:
+    - note: '"Die Kirche wurde 1982 durch Papst Johannes Paul II. zur Basilica minor erhoben."'
+      source: wikipedia-de-basilika-st-margareta
+      accessed: 2026-11-30
+  place:
+    - note: '"ist eine katholische Pfarrkirche in Düsseldorf-Gerresheim"'
+      source: wikipedia-de-basilika-st-margareta
+      accessed: 2026-11-30
+  location:
+    - accessed: 2026-11-30
+      property: P625
+      wikidata: Q810113

@@ -2,4 +2,25 @@ public_id: 126994
 name: William Hamilton, 11th Duke of Hamilton
 birth: 1811
 death: 1863
+description_md: Scottish nobleman and premier peer of Scotland (19 February 1811, London – 8 July 1863, Hôtel Bristol, Paris), William Alexander Archibald Hamilton, 11th Duke of Hamilton and 8th Duke of Brandon, son of [[person/alexander-hamilton-10th-duke-of-hamilton]] and Susan Euphemia Beckford; he married Princess Marie Amelie of Baden in 1843. He inherited David's [[artwork/the-emperor-napoleon-in-his-study-at-the-tuileries]] at Hamilton Palace.[[source/wikipedia-en-william-hamilton-11th-duke-of-hamilton]]
 wikidata_id: Q336964
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: "infobox: born London, England"
+        source: wikipedia-en-william-hamilton-11th-duke-of-hamilton
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: "infobox: died Hôtel Bristol, Paris, France"
+        source: wikipedia-en-william-hamilton-11th-duke-of-hamilton
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/alexander-hamilton-10th-duke-of-hamilton
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, William Alexander Anthony Archibald Douglas, 11th duke of Hamilton"'
+        source: nga-1961-9-15
+        accessed: 2026-12-01

@@ -4,4 +4,18 @@ given_name: Louis
 family_name: Courajod
 birth: 1841
 death: 1896
+description_md: French art historian, archivist-palaeographer and curator at the Louvre (22 February 1841, Paris – 26 June 1896, Paris), Louis Charles Léon Courajod; from 1874 in charge of medieval sculpture and objets d'art, and from 1893 head of the department of sculpture of the Middle Ages, Renaissance and modern times. An old label "M. Courajod" on the stretcher of Lépicié's [[artwork/woman-reading]] suggests he owned it.[[source/wikipedia-fr-louis-courajod]]
 wikidata_id: Q2206419
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: '"né le 22 février 1841 à Paris"'
+        source: wikipedia-fr-louis-courajod
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"où il est mort dans le 16e arrondissement le 26 juin 1896"'
+        source: wikipedia-fr-louis-courajod
+        accessed: 2026-12-01

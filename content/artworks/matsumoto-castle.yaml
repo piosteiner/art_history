@@ -47,6 +47,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q739612
+attribution_label: Anonymous, Japanese
 created: 1504
 institution: ministry-of-education-culture-sports-science-and-technology
 location: [137.96917, 36.23889]
@@ -299,6 +300,20 @@ provenance:
         note: 所有者名 ： 国(文部科学省) 所有者種別 ： 国 管理団体・管理責任者名 ： 松本市
         source: kunishitei-102-920
         accessed: 2026-11-24
+phases:
+  - kind: alteration
+    title: Rebuilding begun
+    period: 1590/1593
+    notes_md: Ishikawa Kazumasa, given the domain in 1590, began rebuilding the castle at once; he died in 1593.[[source/kunishitei-102-920]]
+    people:
+      - who: person/ishikawa-kazumasa
+        patron: true
+  - kind: construction
+    title: Keep built
+    notes_md: After his father’s death in 1593 Ishikawa Yasunaga continued the work, built the keep and completed the castle.[[source/kunishitei-102-920]]
+    people:
+      - who: person/ishikawa-yasunaga
+        patron: true
 identifiers:
   viaf: "260315824"
 sources:
@@ -310,3 +325,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q739612
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: kunishitei-102-920
+      accessed: 2026-11-29

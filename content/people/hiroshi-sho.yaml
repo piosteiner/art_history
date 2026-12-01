@@ -1,5 +1,18 @@
 public_id: 129847
 name: Hiroshi Shō
 birth: 1918
-death: 1996
+death: 1997-08-30
+description_md: Head of the Shō family, the former Ryūkyū royal house (18 September 1918, Shuri – 30 August 1997, Tokyo), Marquess Hiroshi Shō, eldest son of Shō Shō, great-grandson of the last king Shō Tai. In 1992 he gave [[artwork/tamaudun]] and the royal garden Shikina-en, with many family possessions, to the City of Naha.[[source/wikipedia-en-hiroshi-sho]]
 wikidata_id: Q842696
+relationships:
+  - type: died_in
+    to: place/tokyo
+    sources:
+      - note: "infobox: died Tokyo, Japan"
+        source: wikipedia-en-hiroshi-sho
+        accessed: 2026-12-01
+sources:
+  death:
+    - note: '"(18 September 1918 – 30 August 1997)" — Wikidata gives 1996'
+      source: wikipedia-en-hiroshi-sho
+      accessed: 2026-12-01

@@ -2,8 +2,8 @@ public_id: 123859
 name: Jiao Bingzhen
 given_name: Jiao
 family_name: Bingzhen
-birth: 1689
-death: 1726
+active: 1689/1726
+biography_md: Chinese painter and astronomer from Jining in Shandong, active 1689–1726; his work drew on the Western art he met through the Jesuits of the Directorate of Astronomy — he became a Roman Catholic. Among his works is the illustrated *Tilling and Weaving* of 1696. (1689 and 1726 were stored as his birth and death; they are the years he was active.)[[source/wikipedia-en-jiao-bingzhen]]
 wikidata_id: Q2341628
 metadata:
   sources: [Wikidata Q2341628 (retrieved 2026-11-25)]
@@ -29,3 +29,7 @@ sources:
     - accessed: 2026-11-25
       property: P570
       wikidata: Q2341628
+  active:
+    - note: '"active 1689–1726"'
+      source: wikipedia-en-jiao-bingzhen
+      accessed: 2026-11-30

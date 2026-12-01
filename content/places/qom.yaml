@@ -1,6 +1,8 @@
 public_id: 124905
 name: Qom
-kind: site
+kind: settlement
+parent: iran
+country_code: IR
 location: [50.87639, 34.64]
 wikidata_id: Q170573
 metadata:

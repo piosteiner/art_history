@@ -4,3 +4,12 @@ given_name: Severance A.
 family_name: Millikin
 birth: 1895
 death: 1985
+description_md: American collector of Cleveland, Ohio, husband of [[person/greta-millikin]]; the couple bought Lépicié's [[artwork/woman-reading]] from the Galerie Cailleux, Paris, by 1960 and gave it, Prud'hon's [[artwork/mme-dufresne]] and Jan Baptist Weenix's [[artwork/hunters-near-ruins]] to the Cleveland Museum of Art in 1964. The museum's records give his years as 1895–1985 here and as 1895–1989 for *Mme Dufresne*.[[source/cma-1964-288]]
+relationships:
+  - type: married_to
+    to: person/greta-millikin
+    kinship: marriage
+    sources:
+      - note: '"Mr. and Mrs. Severance Millikin, Cleveland, 1964, by gift to the Cleveland Museum of Art, 1964."'
+        source: cma-1964-294
+        accessed: 2026-12-01

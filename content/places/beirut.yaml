@@ -1,6 +1,7 @@
 public_id: 117664
 name: Beirut
 kind: settlement
+parent: lebanon
 country_code: LB
 location: [35.51306, 33.88694]
 wikidata_id: Q3820

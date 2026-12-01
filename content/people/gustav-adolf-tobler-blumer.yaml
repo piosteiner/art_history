@@ -2,8 +2,10 @@ public_id: 120068
 name: Gustav Adolf Tobler-Blumer
 given_name: Gustav Adolf
 family_name: Tobler-Blumer
+names: [Gustav Adolf]
 birth: 1850
 death: 1923
+description_md: Zürich collector (1850–1923), born and died in Zürich, who owned the portrait of Emil Tobler-Finsler ([[artwork/bildnis-emil-tobler-finsler]]) from 1898; after his death in 1923 it passed with [[person/helene-durler-tobler]] and Alfred Wilhelm to the next owners.[[source/kunsthaus-zurich-sammlung-online]]
 relationships:
   - type: born_in
     to: place/zurich

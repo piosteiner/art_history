@@ -2,3 +2,20 @@ public_id: 127941
 name: Anna Louisa Agatha van Winter
 given_name: Anna Louisa Agatha
 family_name: van Winter
+description_md: Dutch heiress of Amsterdam (died 1877), daughter of [[person/pieter-van-winter]] and wife of [[person/willem-van-loon]]; in 1818 Adriaen van de Velde's [[artwork/pastoral-landscape-with-ruins]] was assigned to her share of her father's collection.[[source/aic-1894-1024]]
+relationships:
+  - type: child_of
+    to: person/pieter-van-winter
+    kinship: biological
+    sources:
+      - note: '"assigned to the portion of his daughter Anna Louisa Agatha and her husband Willem van Loon"'
+        source: aic-1894-1024
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/willem-van-loon
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"assigned to the portion of his daughter Anna Louisa Agatha and her husband Willem van Loon"'
+        source: aic-1894-1024
+        accessed: 2026-12-01

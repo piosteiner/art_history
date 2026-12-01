@@ -2,4 +2,12 @@ public_id: 130121
 name: Katō Kiyomasa
 birth: 1562
 death: 1611
+description_md: Japanese daimyo of the Azuchi–Momoyama and Edo periods (25 July 1562, Owari, now Nakamura-ku, Nagoya – 2 August 1611, Kumamoto), son of Katō Kiyotada. He owned the sword [[artwork/nikko-sukezane]], which passed to Tokugawa Ieyasu and to the Tōshō-gū.[[source/wikipedia-en-kato-kiyomasa]]
 wikidata_id: Q1069843
+relationships:
+  - type: born_in
+    to: place/nagoya
+    sources:
+      - note: '"Kiyomasa was born in what is now Nakamura-ku, Nagoya"'
+        source: wikipedia-en-kato-kiyomasa
+        accessed: 2026-12-01

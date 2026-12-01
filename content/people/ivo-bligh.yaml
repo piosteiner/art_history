@@ -4,4 +4,19 @@ given_name: Ivo
 family_name: Bligh
 birth: 1859
 death: 1927
+description_md: British nobleman, parliamentarian and cricketer (13 March 1859, London – 10 April 1927, Shorne, Kent), Ivo Francis Walter Bligh, 8th Earl of Darnley, second son of [[person/john-stuart-bligh]]; he captained England in the first Ashes series in Australia in 1882/83 and in 1884 married Florence Rose Morphy. He inherited [[artwork/prince-hercule-francois-duc-d-alencon]] from his brother [[person/edward-henry-stuart-bligh]].[[source/wikipedia-en-ivo-bligh-8th-earl-of-darnley]]
 wikidata_id: Q3529459
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: "infobox: born Westminster, London"
+        source: wikipedia-en-ivo-bligh-8th-earl-of-darnley
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/john-stuart-bligh
+    kinship: biological
+    sources:
+      - note: '"the second son of John Bligh, 6th Earl of Darnley, by Lady Harriet Mary"'
+        source: wikipedia-en-ivo-bligh-8th-earl-of-darnley
+        accessed: 2026-12-01

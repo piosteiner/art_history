@@ -2,3 +2,12 @@ public_id: 120779
 name: Maria Velde
 given_name: Maria
 family_name: Velde
+description_md: Maria Sèthe, who married the Belgian architect and designer [[person/henry-van-de-velde]] in 1894; with him she owned Munch's portrait of Herbert Esche ([[artwork/bildnis-herbert-esche]]), a gift.[[source/wikipedia-en-henry-van-de-velde]]
+relationships:
+  - type: married_to
+    to: person/henry-van-de-velde
+    kinship: marriage
+    sources:
+      - note: '"Maria Sèthe, his future wife" (m. 1894)'
+        source: wikipedia-en-henry-van-de-velde
+        accessed: 2026-12-01

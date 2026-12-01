@@ -4,4 +4,12 @@ given_name: Eugénie
 family_name: de Montijo
 birth: 1826
 death: 1920
+description_md: Empress of the French (5 May 1826, Granada – 11 July 1920, Madrid), born María Eugenia de Palafox y Kirkpatrick, daughter of the 8th Count of Montijo. She married [[person/napoleon-iii]] in a civil ceremony at the Tuileries on 29 January 1853 and at Notre-Dame the next day. Carpeaux's [[artwork/neapolitan-fisherboy]], bought by her husband, was officially recorded as hers, and she had acquired his [[artwork/girl-with-a-shell-jeune-fille-a-la-coquille]] by spring 1867; both went with the family into exile in England, and the *Fisherboy* was left in her estate at Farnborough Hill.[[source/wikipedia-en-eugenie-de-montijo]]
 wikidata_id: Q157130
+relationships:
+  - type: died_in
+    to: place/madrid
+    sources:
+      - note: "infobox: died 11 July 1920, Madrid"
+        source: wikipedia-en-eugenie-de-montijo
+        accessed: 2026-12-01

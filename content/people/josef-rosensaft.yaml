@@ -4,4 +4,20 @@ given_name: Josef
 family_name: Rosensaft
 birth: 1911
 death: 1975
+description_md: Holocaust survivor (15 January 1911, Będzin – 11 September 1975, London) who led the community of Jewish displaced persons at the Bergen-Belsen DP camp after his liberation there on 15 April 1945; in the camp he married the doctor [[person/hadassah-rosensaft]]. With her he bought Sérusier's [[artwork/farmhouse-at-le-pouldu]] in January 1956 (Montreux and New York). His large art collection had to be sold to settle debts after his death; the Tehran Museum of Contemporary Art bought the whole Sotheby's sale of 1976.[[source/wikipedia-en-josef-rosensaft]]
 wikidata_id: Q6280128
+relationships:
+  - type: died_in
+    to: place/london
+    sources:
+      - note: '"He died in London while on a business trip there"'
+        source: wikipedia-en-josef-rosensaft
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/hadassah-rosensaft
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"In 1946, she married Josef Rosensaft, chair of the Central Jewish Committee in the British Zone of Germany."'
+        source: wikipedia-en-hadassah-rosensaft
+        accessed: 2026-12-01

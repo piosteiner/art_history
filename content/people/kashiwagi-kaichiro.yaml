@@ -2,4 +2,12 @@ public_id: 129742
 name: Kashiwagi Kaichirō
 birth: 1841
 death: 1898
+description_md: Japanese antiquarian, connoisseur and collector of old art and master builder of the Meiji era (7 February 1841, Edo – 6 September 1898), ninth head of the Kashiwagi family of shogunal carpenters, who designed Japanese-style buildings and tea rooms (the Mitsui meeting hall, the houses of Masuda Takashi and Shibusawa Eiichi) and helped found the Ryūchikai. He bought the [[artwork/illustrated-handscroll-of-the-tale-of-genji]] from the Hachisuka family and owned it for a time; he died when struck by a train.[[source/wikipedia-ja-kashiwagi-kaichiro]]
 wikidata_id: Q18336751
+relationships:
+  - type: born_in
+    to: place/tokyo
+    sources:
+      - note: 「江戸・東京出身」
+        source: wikipedia-ja-kashiwagi-kaichiro
+        accessed: 2026-12-01

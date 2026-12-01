@@ -5,9 +5,25 @@ family_name: Lewis
 kind: person
 birth: 1779-03-31
 death: 1852-07-15
+description_md: "\"Nelly\" Custis (Mount Airy, Maryland, 1779 – Clarke County, Virginia, 1852), granddaughter of [[person/martha-washington]] and step-granddaughter of [[person/george-washington]]: after her father John Parke Custis died in 1781, she and her brother [[person/george-washington-parke-custis]] were placed under the guardianship of the Washingtons and grew up at Mount Vernon. On 22 February 1799 she married Washington's nephew Lawrence Lewis.[[source/wikipedia-en-eleanor-parke-custis-lewis]]"
 wikidata_id: Q1325736
 metadata:
   sources: [Wikidata Q1325736 (retrieved 2026-11-23)]
+relationships:
+  - type: child_of
+    to: person/george-washington
+    kinship: foster
+    sources:
+      - note: '"Nelly and her brother... were placed under the guardianship of the Washingtons and grew up at Mount Vernon." (Martha is also her grandmother by blood.)'
+        source: wikipedia-en-eleanor-parke-custis-lewis
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/martha-washington
+    kinship: foster
+    sources:
+      - note: '"Nelly and her brother... were placed under the guardianship of the Washingtons and grew up at Mount Vernon." (Martha is also her grandmother by blood.)'
+        source: wikipedia-en-eleanor-parke-custis-lewis
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-23

@@ -4,4 +4,12 @@ given_name: William Bell
 family_name: Scott
 birth: 1811
 death: 1890
+description_md: Scottish painter in oils and watercolour and occasional printmaker (Edinburgh 1811 – Penkill Castle 1890), who by 1876 owned William Blake's *St Matthew* ([[artwork/st-matthew]]), consigned for sale at Sotheby's.[[source/wikipedia-en-william-bell-scott]]
 wikidata_id: Q2075556
+relationships:
+  - type: born_in
+    to: place/edinburgh
+    sources:
+      - note: Born Edinburgh, 12 September 1811
+        source: wikipedia-en-william-bell-scott
+        accessed: 2026-12-01

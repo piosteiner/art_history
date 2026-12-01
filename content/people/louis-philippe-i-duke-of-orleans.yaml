@@ -2,4 +2,19 @@ public_id: 127454
 name: Louis Philippe I, Duke of Orléans
 birth: 1725
 death: 1785
+description_md: French prince of the House of Orléans (12 May 1725, Versailles – 18 November 1785, Château de Sainte-Assise, Seine-Port), known as le Gros, son of [[person/louis-duke-of-orleans]]; he married Louise Henriette de Bourbon in 1743 and Madame de Montesson in 1773. He inherited Teniers's [[artwork/game-of-backgammon]] in 1752.[[source/wikipedia-en-louis-philippe-i-duke-of-orleans]]
 wikidata_id: Q348183
+relationships:
+  - type: born_in
+    to: place/versailles
+    sources:
+      - note: "infobox: born Palace of Versailles"
+        source: wikipedia-en-louis-philippe-i-duke-of-orleans
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/louis-duke-of-orleans
+    kinship: biological
+    sources:
+      - note: "infobox: Father Louis, Duke of Orléans (born 1703); Mother Margravine Auguste of Baden-Baden"
+        source: wikipedia-en-louis-philippe-i-duke-of-orleans
+        accessed: 2026-12-01

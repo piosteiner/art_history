@@ -4,4 +4,19 @@ given_name: Edmond
 family_name: de Goncourt
 birth: 1822
 death: 1896
+description_md: French writer, critic and publisher (Nancy 1822 – 1896), founder of the Académie Goncourt, who with his brother [[person/jules-de-goncourt]] assembled a large collection of 18th-century French and Far Eastern art in their house at Auteuil; he was fascinated by Rococo and Japanese art and collected rare books. He died at Champrosay (Draveil).[[source/wikipedia-en-edmond-de-goncourt]]
 wikidata_id: Q1249210
+relationships:
+  - type: born_in
+    to: place/nancy
+    sources:
+      - note: Born Nancy, 26 May 1822
+        source: wikipedia-en-edmond-de-goncourt
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/jules-de-goncourt
+    kinship: full
+    sources:
+      - note: '"published books together with his brother Edmond"'
+        source: wikipedia-en-jules-de-goncourt
+        accessed: 2026-12-01

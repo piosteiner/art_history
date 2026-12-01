@@ -59,6 +59,12 @@ relationships:
       - accessed: 2026-11-02
         property: P135
         wikidata: Q961405
+  - type: sibling_of
+    to: artist/kano-naonobu
+    sources:
+      - note: "\"He was the younger brother of Kanō Tan'yū\""
+        source: wikipedia-en-kano-naonobu
+        accessed: 2026-11-30
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/2/22/Portrait_du_peintre_japonais_Kan%C5%8D_Tanny%C5%AB.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_du_peintre_japonais_Kan%C5%8D_Tanny%C5%AB.jpg

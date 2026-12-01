@@ -4,4 +4,12 @@ given_name: Antonio
 family_name: Barberini
 birth: 1608
 death: 1671
+description_md: Italian cardinal, Archbishop of Reims, military leader and patron of the arts (Rome 1607 – Nemi 1671), whose large collection included Caravaggio's *Cardsharps* and *Lute Player* and the collection of Cardinal del Monte; in 1636 he acquired Titian's portrait of Cardinal Pietro Bembo ([[artwork/portrait-of-cardinal-pietro-bembo]]). Wikipedia gives 5 August 1607 for his birth (1608 is stored here).[[source/wikipedia-en-antonio-barberini]]
 wikidata_id: Q599744
+relationships:
+  - type: born_in
+    to: place/rome
+    sources:
+      - note: Born Rome, 5 August 1607
+        source: wikipedia-en-antonio-barberini
+        accessed: 2026-12-01

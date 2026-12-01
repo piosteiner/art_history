@@ -5,9 +5,24 @@ family_name: Tadayoshi
 kind: person
 birth: 1306
 death: 1352-03-13
+description_md: Japanese samurai general of the Northern and Southern Courts period (1306 – Kamakura 1352), younger brother and close associate of [[person/ashikaga-takauji]], the first Muromachi shōgun; confined in the Jōmyō-ji in Kamakura, he died suddenly in March 1352.[[source/wikipedia-en-ashikaga-tadayoshi]]
 wikidata_id: Q725375
 metadata:
   sources: [Wikidata Q725375 (retrieved 2026-11-24)]
+relationships:
+  - type: died_in
+    to: place/kamakura
+    sources:
+      - note: '"1306 – March 13, 1352, Kamakura, Japan"'
+        source: wikipedia-en-ashikaga-tadayoshi
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/ashikaga-takauji
+    kinship: full
+    sources:
+      - note: '"a close associate of his elder brother Takauji" — "the same mother as Takauji"'
+        source: wikipedia-en-ashikaga-tadayoshi
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-24

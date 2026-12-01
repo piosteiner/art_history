@@ -1,6 +1,8 @@
 public_id: 126426
 name: Yamanaka & Co.
 kind: gallery
+place: new-york-city
+description_md: The art dealership of Yamanaka Sadajirō of Osaka, who came to the United States in 1894 and opened a small antique shop in New York, then branches in Boston (1899) and London (1900); in 1917 Yamanaka & Company took over a five-storey building on Fifth Avenue. Its New York, Chicago and Boston stock was confiscated and auctioned by the US Office of Alien Property Custodian in 1944.[[source/wikipedia-en-yamanaka-sadajiro]]
 wikidata_id: Q78158819
 metadata:
   sources: [Wikidata Q78158819 (retrieved 2026-11-24)]
@@ -12,3 +14,7 @@ sources:
     - accessed: 2026-11-24
       property: P31
       wikidata: Q78158819
+  place:
+    - note: '"opening a small antique shop in Chelsea, New York City"; Yamanaka & Company "took over a five-story building on Fifth Avenue in Manhattan"'
+      source: wikipedia-en-yamanaka-sadajiro
+      accessed: 2026-11-30

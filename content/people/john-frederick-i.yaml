@@ -5,9 +5,30 @@ family_name: Frederick
 kind: person
 birth: 1503-07-10
 death: 1554-03-13
+description_md: John Frederick I "the Magnanimous" (Torgau 1503 – Weimar 1554), prince-elector and arch-marshal of the Holy Roman Empire from 1532 to 1547; in Torgau on 9 February 1527 he married [[person/sibylle-of-cleves]]. Wikipedia gives 30 June 1503 (Julian; 10 July stored here). Lucas Cranach painted the hunt near his castle of Hartenfels ([[artwork/hunting-near-hartenfels-castle]]).[[source/wikipedia-en-john-frederick-i-elector-of-saxony]]
 wikidata_id: Q506182
 metadata:
   sources: [Wikidata Q506182 (retrieved 2026-11-24)]
+relationships:
+  - type: born_in
+    to: place/torgau
+    sources:
+      - note: Born Torgau, Electorate of Saxony (infobox)
+        source: wikipedia-en-john-frederick-i-elector-of-saxony
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/weimar
+    sources:
+      - note: Died Weimar, 3 March 1554
+        source: wikipedia-en-john-frederick-i-elector-of-saxony
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/sibylle-of-cleves
+    kinship: marriage
+    sources:
+      - note: '"In Torgau on 9 February 1527 John Frederick married Sibylle of Cleves, daughter of John III, Duke of Cleves"'
+        source: wikipedia-en-john-frederick-i-elector-of-saxony
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-24

@@ -4,4 +4,12 @@ given_name: Henri
 family_name: Parmentier
 birth: 1871
 death: 1949
+description_md: French architect, art historian and archaeologist (Paris 1870 – Phnom Penh 1949), who from 1902 to 1905 studied and preserved the Cham monuments of Vietnam, beginning with the Buddhist temple complex of Đồng Dương, where he excavated a seated deity now in the [[institution/museum-rietberg]] in 1902. (Wikipedia gives 1870 for his birth; 1871 is stored here.)[[source/wikipedia-en-henri-parmentier]]
 wikidata_id: Q1073926
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: Born Paris, 3 January 1870
+        source: wikipedia-en-henri-parmentier
+        accessed: 2026-12-01

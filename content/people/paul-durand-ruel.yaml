@@ -4,6 +4,8 @@ given_name: Paul
 family_name: Durand-Ruel
 birth: 1831
 death: 1922
+description_md: French art dealer (Paris 1831 – Paris 1922) of the Barbizon school and the Impressionists, the first to support artists such as Monet, Pissarro and Renoir; between 1891 and 1922 he bought nearly 12,000 paintings.[[source/wikipedia-en-paul-durand-ruel]]
+wikidata_id: Q649052
 relationships:
   - type: born_in
     to: place/paris

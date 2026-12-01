@@ -4,4 +4,18 @@ given_name: Vincenzo
 family_name: Camuccini
 birth: 1771
 death: 1844
+description_md: Italian Neoclassical painter (22 February 1771, Rome – 2 September 1844, Rome), first taught by his brother [[person/pietro-camuccini]], a picture restorer, who bought Giovanni Bellini's [[artwork/the-feast-of-the-gods]] for his collection in 1796/1797. More than seventy of his pictures were later bought by the Duke of Northumberland and taken to Alnwick Castle — in 1853 by [[person/algernon-percy-4th-duke-of-northumberland]] according to the National Gallery of Art, in 1856 according to Wikipedia.[[source/wikipedia-en-vincenzo-camuccini]]
 wikidata_id: Q718795
+relationships:
+  - type: born_in
+    to: place/rome
+    sources:
+      - note: "infobox: born Rome, Papal States"
+        source: wikipedia-en-vincenzo-camuccini
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/rome
+    sources:
+      - note: "infobox: died Rome, Papal States"
+        source: wikipedia-en-vincenzo-camuccini
+        accessed: 2026-12-01

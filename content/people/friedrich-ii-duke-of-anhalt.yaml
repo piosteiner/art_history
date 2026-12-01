@@ -2,4 +2,25 @@ public_id: 127487
 name: Friedrich II, Duke of Anhalt
 birth: 1856
 death: 1918
+description_md: Duke of Anhalt from 1904 to 1918 (19 August 1856, Dessau – 21 April 1918, Ballenstedt), son of [[person/friedrich-i-duke-of-anhalt]]; he married Princess Marie of Baden in 1889. He inherited Memling's [[artwork/madonna-and-child-with-angels]] and Rogier van der Weyden's [[artwork/portrait-of-a-lady]] (Gothic House, Wörlitz, and the ducal palace, Dessau).[[source/wikipedia-en-friedrich-ii-of-anhalt]]
 wikidata_id: Q657137
+relationships:
+  - type: born_in
+    to: place/dessau
+    sources:
+      - note: "infobox: born Dessau, Duchy of Anhalt"
+        source: wikipedia-en-friedrich-ii-of-anhalt
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/friedrich-i-duke-of-anhalt
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Friedrich II, Duke of Anhalt"'
+        source: nga-1937-1-41
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/eduard-duke-of-anhalt
+    sources:
+      - note: "both: infobox Father Friedrich I / Frederick I, Duke of Anhalt; Mother Princess Antoinette of Saxe-Altenburg"
+        source: wikipedia-en-eduard-duke-of-anhalt
+        accessed: 2026-12-01

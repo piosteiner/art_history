@@ -2,4 +2,12 @@ public_id: 126997
 name: Archibald Primrose, 5th Earl of Rosebery
 birth: 1847
 death: 1929
+description_md: British Liberal politician (7 May 1847, Mayfair, London – 21 May 1929, Epsom), Archibald Philip Primrose, 5th Earl of Rosebery, Prime Minister of the United Kingdom from March 1894 to June 1895; in 1878 he married Hannah de Rothschild. At the Hamilton Palace sale on 8 July 1882 the dealer F. Davis bought David's [[artwork/the-emperor-napoleon-in-his-study-at-the-tuileries]], probably for him.[[source/wikipedia-en-archibald-primrose-5th-earl-of-rosebery]]
 wikidata_id: Q244620
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: "\"in his parents' house in Charles Street, Mayfair, London\""
+        source: wikipedia-en-archibald-primrose-5th-earl-of-rosebery
+        accessed: 2026-12-01

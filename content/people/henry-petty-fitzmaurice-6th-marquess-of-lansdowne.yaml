@@ -2,4 +2,25 @@ public_id: 127039
 name: Henry Petty-Fitzmaurice, 6th Marquess of Lansdowne
 birth: 1872
 death: 1936
+description_md: British soldier and politician (14 January 1872, London – 5 March 1936, London), Henry William Edmund Petty-Fitzmaurice, 6th Marquess of Lansdowne, Earl of Kerry until 1927, son of [[person/henry-petty-fitzmaurice-5th-marquess-of-lansdowne]] and Maud Hamilton; in 1904 he married Elizabeth Hope. He inherited Bernardino Luini's [[artwork/the-magdalen]] at Bowood.[[source/wikipedia-en-henry-petty-fitzmaurice-6th-marquess-of-lansdowne]]
 wikidata_id: Q3784987
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: "infobox: born London, England"
+        source: wikipedia-en-henry-petty-fitzmaurice-6th-marquess-of-lansdowne
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: "infobox: died London, England"
+        source: wikipedia-en-henry-petty-fitzmaurice-6th-marquess-of-lansdowne
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/henry-petty-fitzmaurice-5th-marquess-of-lansdowne
+    kinship: biological
+    sources:
+      - note: "infobox parents: Henry Petty-Fitzmaurice, 5th Marquess of Lansdowne; Maud Hamilton"
+        source: wikipedia-en-henry-petty-fitzmaurice-6th-marquess-of-lansdowne
+        accessed: 2026-12-01

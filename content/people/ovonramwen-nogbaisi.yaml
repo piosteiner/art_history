@@ -4,4 +4,13 @@ given_name: Ovonramwen
 family_name: Nogbaisi
 birth: c. 1857
 death: 1914
+description_md: Oba Ovonramwen Nogbaisi, also called Overami (c. 1857 – Calabar 1914), the thirty-fifth Oba of the Kingdom of Benin, reigning from about 1888 to 1897. After the British punitive expedition of 1897 he escaped, returned to surrender formally on 5 August 1897 and was exiled to Calabar with two of his wives; the works of his palace in [[place/benin-city]] were looted by the expedition.[[source/wikipedia-en-ovonramwen]]
 wikidata_id: Q7114198
+relationships:
+  - type: child_of
+    to: person/adolo
+    kinship: biological
+    sources:
+      - note: '"Oba Adolo eventually died in 1888, allowing for his son, Prince Idugbowa (Ovonramwen) to succeed him."'
+        source: wikipedia-en-adolo
+        accessed: 2026-12-01

@@ -2,4 +2,18 @@ public_id: 126179
 name: Philip Howard, 20th Earl of Arundel
 birth: 1557
 death: 1595
+description_md: English nobleman (Strand, London, 1557 – Tower of London 1595), variously numbered the 1st, 13th or 20th Earl of Arundel, canonised by Pope Paul VI in 1970; father of [[person/thomas-howard-21st-earl-of-arundel]]. He possibly owned Cesati's medal portrait of Philip II.[[source/wikipedia-en-philip-howard-20th-earl-of-arundel]]
 wikidata_id: Q336320
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: Born Strand, London, 28 June 1557
+        source: wikipedia-en-philip-howard-20th-earl-of-arundel
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: Died Tower of London, 19 October 1595
+        source: wikipedia-en-philip-howard-20th-earl-of-arundel
+        accessed: 2026-12-01

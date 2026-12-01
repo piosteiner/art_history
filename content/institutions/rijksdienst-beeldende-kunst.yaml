@@ -1,2 +1,23 @@
 public_id: 126234
 name: Rijksdienst Beeldende Kunst
+kind: government agency
+founded: 1984
+dissolved: 1997
+place: the-hague
+description_md: The Dutch state service for the works of art in state ownership, formed in 1984 by the merger of the Dienst Verspreide Rijkscollecties (the former [[institution/dienst-voor-s-rijks-verspreide-kunstvoorwerpen]]) and merged in 1997 into the [[institution/instituut-collectie-nederland]].[[source/wikipedia-nl-instituut-collectie-nederland]]
+relationships:
+  - type: succeeded_by
+    to: institution/instituut-collectie-nederland
+    sources:
+      - note: '"in 1997 het Instituut Collectie Nederland opgericht"'
+        source: wikipedia-nl-instituut-collectie-nederland
+        accessed: 2026-11-30
+sources:
+  founded:
+    - note: '"In 1984 volgde een fusie tot de Rijksdienst Beeldende Kunst (RBK)"'
+      source: wikipedia-nl-instituut-collectie-nederland
+      accessed: 2026-11-30
+  dissolved:
+    - note: '"in 1997 het Instituut Collectie Nederland opgericht"'
+      source: wikipedia-nl-instituut-collectie-nederland
+      accessed: 2026-11-30

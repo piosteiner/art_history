@@ -4,4 +4,13 @@ given_name: Gabrielle
 family_name: Bentinck-Thyssen
 birth: 1915/1917
 death: 1999
+description_md: Art collector and benefactor (1915/1917–1999), Baroness Gabrielle Bentinck-Thyssen, daughter of [[person/heinrich-thyssen-bornemisza]], from whom she inherited Antonis Mor's [[artwork/portrait-of-a-young-man-mor]].[[source/nga-1961-9-79]]
 wikidata_id: Q61446519
+relationships:
+  - type: child_of
+    to: person/heinrich-thyssen-bornemisza
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his daughter, Baroness Gabrielle Bentinck-Thyssen [1915/1917-1999]"'
+        source: nga-1961-9-79
+        accessed: 2026-12-01

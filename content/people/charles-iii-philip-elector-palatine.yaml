@@ -2,4 +2,12 @@ public_id: 125693
 name: Charles III Philip, Elector Palatine
 birth: 1661
 death: 1742
+description_md: Elector Palatine, Count of Palatinate-Neuburg and Duke of Jülich and Berg from 1716 to 1742 (Neuburg an der Donau 1661 – Mannheim 1742), successor of his brother [[person/johann-wilhelm-elector-palatine]]; he inherited the Düsseldorf pictures.[[source/wikipedia-en-charles-iii-philip-elector-palatine]]
 wikidata_id: Q62594
+relationships:
+  - type: died_in
+    to: place/mannheim
+    sources:
+      - note: Died Mannheim, 31 December 1742
+        source: wikipedia-en-charles-iii-philip-elector-palatine
+        accessed: 2026-12-01

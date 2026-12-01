@@ -1,6 +1,8 @@
 public_id: 130183
 name: Heraklion Municipality
-kind: site
+kind: region
+parent: greece
+country_code: GR
 location: [25.13404, 35.33978]
 wikidata_id: Q12875662
 metadata:

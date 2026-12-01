@@ -1,7 +1,9 @@
 public_id: 126062
 name: Nishina Shinmei Shrine
+kind: shrine
 place: omachi
 location: [137.87903, 36.44994]
+description_md: Shinto shrine in Ōmachi, Nagano Prefecture, dating by tradition from the Kofun period; it is the oldest extant example of the shinmei-zukuri style. Its Main Hall (honden) and Inner Gate (chūmon) are National Treasures.[[source/wikipedia-en-nishina-shinmei-shrine]]
 website_url: https://www.sinmeigu.jp/
 wikidata_id: Q3342145
 metadata:
@@ -12,6 +14,10 @@ images:
     license: CC BY-SA 3.0
     credit: 江戸村のとくぞう
 sources:
+  kind:
+    - note: '"The shrine is the oldest extant example of shinmei-zukuri."'
+      source: wikipedia-en-nishina-shinmei-shrine
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

@@ -2,3 +2,18 @@ public_id: 121100
 name: Alfred Natanson
 given_name: Alfred
 family_name: Natanson
+description_md: French playwright and journalist (Warsaw 1873 – Neuilly-sur-Seine 1932), also known as Alfred Athis, who with his brothers Thadée and Alexandre took part in founding *La Revue blanche*; he married the actress Marthe Mellot ([[person/marthe-natanson]]). Vallotton painted his portrait in 1898, and with Marthe he commissioned Vallotton's portrait of her ([[artwork/marthe-mellot]]).[[source/wikipedia-fr-louis-alfred-natanson]]
+wikidata_id: Q11763652
+relationships:
+  - type: born_in
+    to: place/warsaw
+    sources:
+      - note: « né le 15 août 1873 à Varsovie »
+        source: wikipedia-fr-louis-alfred-natanson
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/neuilly-sur-seine
+    sources:
+      - note: « mort le 12 août 1932 à Neuilly-sur-Seine »
+        source: wikipedia-fr-louis-alfred-natanson
+        accessed: 2026-12-01

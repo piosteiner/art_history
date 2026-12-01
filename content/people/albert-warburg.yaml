@@ -2,3 +2,24 @@ public_id: 121292
 name: Albert Warburg
 given_name: Albert
 family_name: Warburg
+birth: 1843-06-23
+death: 1919-02-19
+description_md: Hamburg banker (1843–1919), Geheimrat and banker in Altona and Hamburg and president of the chamber of commerce (Wikidata), who with his wife [[person/gerta-warburg]] commissioned Munch's portrait of Ellen Warburg ([[artwork/bildnis-ellen-warburg]]) in 1905.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q110873671
+relationships:
+  - type: married_to
+    to: person/gerta-warburg
+    kinship: marriage
+    sources:
+      - accessed: 2026-12-01
+        property: P26
+        wikidata: Q94751540
+sources:
+  birth:
+    - accessed: 2026-12-01
+      property: P569
+      wikidata: Q110873671
+  death:
+    - accessed: 2026-12-01
+      property: P570
+      wikidata: Q110873671

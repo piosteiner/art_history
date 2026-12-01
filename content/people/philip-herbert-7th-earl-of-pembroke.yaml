@@ -2,4 +2,12 @@ public_id: 126574
 name: Philip Herbert, 7th Earl of Pembroke
 birth: 1653
 death: 1683
+description_md: English peer (1653–1683), 7th Earl of Pembroke of Wilton House, half-brother of [[person/william-herbert-6th-earl-of-pembroke]], from whom he inherited; he owned Mantegna's *Judith and Holofernes* ([[artwork/judith-and-holofernes]]), which descended through the earls of Pembroke from 1625 to 1917.[[source/nga-1942-9-42]]
 wikidata_id: Q6040490
+relationships:
+  - type: sibling_of
+    to: person/thomas-herbert-8th-earl-of-pembroke
+    sources:
+      - note: '"by inheritance to his brother, Thomas Herbert, 8th earl of Pembroke"'
+        source: nga-1942-9-42
+        accessed: 2026-12-01

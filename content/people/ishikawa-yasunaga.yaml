@@ -4,4 +4,13 @@ given_name: Ishikawa
 family_name: Yasunaga
 birth: 1554
 death: 1643
+description_md: "Japanese warlord (1554 – 30 January 1643), son of [[person/ishikawa-kazumasa]], whom he succeeded at [[artwork/matsumoto-castle]] in 1592. He carried on his father's building work: the keep ([[artwork/dai-tenshu]]), the [[artwork/inui-kotenshu]] and the [[artwork/watariyagura]] date from 1593–94. In 1613 he was implicated in the Ōkubo Nagayasu affair and stripped of his domain together with his brothers.[[source/wikipedia-ja-ishikawa-yasunaga]]"
 wikidata_id: Q11585799
+relationships:
+  - type: child_of
+    to: person/ishikawa-kazumasa
+    kinship: biological
+    sources:
+      - note: "infobox 父母: 「父：石川数正、母：内藤義清の娘」"
+        source: wikipedia-ja-ishikawa-yasunaga
+        accessed: 2026-12-01

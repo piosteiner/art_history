@@ -2,4 +2,13 @@ public_id: 126105
 name: George Walpole, 3rd Earl of Orford
 birth: 1730
 death: 1791
+description_md: English peer (1730–1791), son of [[person/robert-walpole-2nd-earl-of-orford]] and grandson of Sir Robert Walpole, who inherited the Houghton Hall collection and in 1779 sold it to Catherine II of Russia.[[source/nga-1937-1-50]]
 wikidata_id: Q5545843
+relationships:
+  - type: child_of
+    to: person/robert-walpole-2nd-earl-of-orford
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, George Walpole, 3rd earl of Orford [1730-1791], Houghton Hall"'
+        source: nga-1937-1-50
+        accessed: 2026-12-01

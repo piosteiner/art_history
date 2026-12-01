@@ -4,4 +4,18 @@ given_name: Vittorio
 family_name: Cini
 birth: 1885
 death: 1977
+description_md: Italian industrialist and politician (20 February 1885, Ferrara – 18 September 1977, Venice), Vittorio Cini, conte di Monselice, senator from 1934 to 1943 and minister of communications, son of Giorgio Cini and Eugenia Berti; in 1918 he married the actress Lyda Borelli. He founded the Giorgio Cini Foundation in Venice. In 1940 he bought Botticelli's [[artwork/portrait-of-giuliano-de-medici]] from Adele Bagnesi, and in the 1940s he owned Benozzo Gozzoli's [[artwork/the-feast-of-herod-and-the-beheading-of-saint-john-the-baptist]].[[source/wikipedia-en-vittorio-cini]]
 wikidata_id: Q2528876
+relationships:
+  - type: born_in
+    to: place/ferrara
+    sources:
+      - note: "infobox: born Ferrara, Kingdom of Italy"
+        source: wikipedia-en-vittorio-cini
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/venice
+    sources:
+      - note: "infobox: died Venice, Italy"
+        source: wikipedia-en-vittorio-cini
+        accessed: 2026-12-01

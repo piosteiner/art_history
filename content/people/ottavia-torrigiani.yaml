@@ -4,3 +4,11 @@ given_name: Ottavia
 family_name: Torrigiani
 birth: 1758
 death: 1825
+description_md: Florentine noblewoman (1758–1825), Ottavia Torrigiani, widow of Baron [[person/cerbone-del-nero]] and sister of [[person/pietro-torrigiani]], with whom she inherited Andrea del Castagno's [[artwork/portrait-of-a-man-castagno]] in the Palazzo Torrigiani (formerly Del Nero), Florence.[[source/nga-1937-1-17]]
+relationships:
+  - type: sibling_of
+    to: person/pietro-torrigiani
+    sources:
+      - note: '"by inheritance to his widow, Ottavia Torrigiani [1758-1825], and her brother, Marquis Pietro Torrigiani [1773-1848]"'
+        source: nga-1937-1-17
+        accessed: 2026-12-01

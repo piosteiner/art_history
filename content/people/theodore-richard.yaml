@@ -4,4 +4,12 @@ given_name: Théodore
 family_name: Richard
 birth: 1782
 death: 1859
+description_md: French painter (24 November 1782, Millau – 18 November 1859, Toulouse), Alexandre Louis Marie Théodore Richard, who had his studio in Toulouse from 1833. A "Théodore Richard [1782-1859], Paris" — the same dates — owned Nattier's [[artwork/joseph-bonnier-de-la-mosson]].[[source/wikipedia-fr-theodore-richard]]
 wikidata_id: Q640709
+relationships:
+  - type: died_in
+    to: place/toulouse
+    sources:
+      - note: '"mort à Toulouse le 18 novembre 1859"'
+        source: wikipedia-fr-theodore-richard
+        accessed: 2026-12-01

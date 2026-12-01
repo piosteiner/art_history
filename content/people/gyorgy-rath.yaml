@@ -4,4 +4,12 @@ given_name: György
 family_name: Ráth
 birth: 1828
 death: 1905
+description_md: Hungarian jurist, writer on law and art history, and collector of books and antiquities (6 May 1828, Szeged – 7 July 1905, Budapest), who organised the Museum of Applied Arts in Budapest in 1881 and directed it until 1896. He left his library to the Hungarian Academy of Sciences; his widow gave his collection of some 1,000 works to the state in 1905, kept in the Ráth György villa. He owned Ruisdael's [[artwork/landscape-with-the-ruins-of-the-castle-of-egmond]] by 1892.[[source/wikipedia-hu-rath-gyorgy]]
 wikidata_id: Q1252634
+relationships:
+  - type: died_in
+    to: place/budapest
+    sources:
+      - note: „(Szeged, 1828 május 6. – Budapest, 1905 július 7.)”
+        source: wikipedia-hu-rath-gyorgy
+        accessed: 2026-12-01

@@ -1,7 +1,9 @@
 public_id: 122914
 name: Master of Città di Castello
-birth: 1201/1300
-death: 1301/1400
+birth: 13th century
+death: 14th century
+active: 1290/1320
+biography_md: Anonymous Italian painter, active about 1290–1320, one of the early followers of Duccio, named in 1908 by F. Mason Perkins. The only firm date is that of the Montespecchio Polyptych (an event of 16 April 1307); all other dates rest on style — Freuler places his early works around 1285 and the last around 1330.[[source/wikipedia-en-master-of-citta-di-castello]]
 wikidata_id: Q4284300
 metadata:
   sources: [Wikidata Q4284300 (retrieved 2026-11-23)]
@@ -14,3 +16,7 @@ sources:
     - accessed: 2026-11-23
       property: P570
       wikidata: Q4284300
+  active:
+    - note: '"active 1290–1320"; Freuler: c. 1285–1330 (by style)'
+      source: wikipedia-en-master-of-citta-di-castello
+      accessed: 2026-11-30

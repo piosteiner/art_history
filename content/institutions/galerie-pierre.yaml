@@ -1,6 +1,11 @@
 public_id: 115221
 name: Galerie Pierre
 kind: gallery
+founded: 1924-10-17
+dissolved: 1963
+place: paris
+address: 2, rue des Beaux-Arts
+description_md: The Paris gallery of [[person/pierre-loeb]], opened on 17 October 1924 at 13, rue Bonaparte and moved in 1927 to 2, rue des Beaux-Arts. At the end of 1941 Loeb, who was Jewish, had to hand it over to an "Aryan" dealer under the Vichy laws (Georges Aubry took it over); it was returned to him in July 1945 and closed in 1963.[[source/wikipedia-fr-pierre-loeb-galeriste]]
 wikidata_id: Q97654636
 metadata:
   sources: [Wikidata Q97654636 (retrieved 2026-11-13)]
@@ -11,3 +16,19 @@ sources:
     - accessed: 2026-11-13
       property: P31
       wikidata: Q97654636
+  place:
+    - note: '"La galerie Pierre est inaugurée le 17 octobre 1924 au 13, rue Bonaparte à Paris"'
+      source: wikipedia-fr-pierre-loeb-galeriste
+      accessed: 2026-11-30
+  address:
+    - note: '"En 1927, la galerie déménage au 2, rue des Beaux-Arts."'
+      source: wikipedia-fr-pierre-loeb-galeriste
+      accessed: 2026-11-30
+  founded:
+    - note: '"La galerie Pierre est inaugurée le 17 octobre 1924 au 13, rue Bonaparte à Paris"'
+      source: wikipedia-fr-pierre-loeb-galeriste
+      accessed: 2026-11-30
+  dissolved:
+    - note: '"La galerie ferme ses portes en 1963."'
+      source: wikipedia-fr-pierre-loeb-galeriste
+      accessed: 2026-11-30

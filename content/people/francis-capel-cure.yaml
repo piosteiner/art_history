@@ -4,4 +4,13 @@ given_name: Francis Capel
 family_name: Cure
 birth: 1854
 death: 1933
+description_md: English landowner of Badger Hall (1854–1933), nephew of Alfred Capel Cure, who had inherited the house from [[person/edward-cheney]]; he owned Hogarth's [[artwork/a-scene-from-the-beggar-s-opera]] by 1905, and it passed to his nephew [[person/nigel-capel-cure]].[[source/nga-1983-1-42]]
 wikidata_id: Q115602871
+relationships:
+  - type: relative_of
+    to: person/nigel-capel-cure
+    label: nephew
+    sources:
+      - note: '"by descent to his nephew, Nigel Capel Cure [b.1908]"'
+        source: nga-1983-1-42
+        accessed: 2026-12-01

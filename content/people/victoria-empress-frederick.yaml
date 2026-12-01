@@ -11,6 +11,7 @@ names:
 kind: person
 birth: 1840-11-21
 death: 1901-08-05
+description_md: German Empress and Queen of Prussia (21 November 1840, Buckingham Palace, London – 5 August 1901, Schloss Friedrichshof, Kronberg), eldest daughter of Queen Victoria and Prince Albert, wife of Frederick III (married 1858), who died in 1888 after 99 days' reign; as a widow she built Friedrichshof in Kronberg im Taunus. [[artwork/saint-bartholomew]] was bequeathed to her.[[source/wikipedia-en-victoria-princess-royal]]
 wikidata_id: Q116728
 metadata:
   sources: [Wikidata Q116728 (retrieved 2026-11-24)]
@@ -33,6 +34,12 @@ relationships:
       - accessed: 2026-11-24
         property: P19
         wikidata: Q116728
+  - type: died_in
+    to: place/kronberg-im-taunus
+    sources:
+      - note: "infobox: died 5 August 1901, Schloss Friedrichshof, Cronberg"
+        source: wikipedia-en-victoria-princess-royal
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/8/80/Empress_Viktoria_of_Germany_%281840-1901%29.png
     source_url: https://commons.wikimedia.org/wiki/File:Empress_Viktoria_of_Germany_(1840-1901).png

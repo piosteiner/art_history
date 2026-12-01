@@ -4,3 +4,20 @@ given_name: Amelia Margaret
 family_name: Muir-Mackenzie
 birth: 1852
 death: 1900
+description_md: British heiress (1852–1900), Lady Muir Mackenzie, born Amelia Margaret ("Amy") Graham, daughter of [[person/william-graham]] MP; in 1874 she married [[person/kenneth-muir-mackenzie]]. With him she inherited Ghirlandaio's [[artwork/portrait-of-lucrezia-tornabuoni]].[[source/nga-1952-5-62]]
+relationships:
+  - type: child_of
+    to: person/william-graham
+    kinship: biological
+    sources:
+      - note: '"his daughter and son-in-law, Lady Muir-MacKenzie [née Amelia Margaret "Amy" Graham, 1852-1900]"'
+        source: nga-1952-5-62
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/kenneth-muir-mackenzie
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"Lord Muir-Mackenzie married Amelia, daughter of William Graham, MP, in 1874."'
+        source: wikipedia-en-kenneth-muir-mackenzie-1st-baron-muir-mackenzie
+        accessed: 2026-12-01

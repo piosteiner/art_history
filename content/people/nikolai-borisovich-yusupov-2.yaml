@@ -4,4 +4,13 @@ given_name: Nikolai Borisovich
 family_name: Yusupov
 birth: 1827
 death: 1891
+description_md: Russian prince (1827–1891), son of [[person/boris-nikolaievich-yusupov]], who inherited the family's Rembrandt portraits; they passed to his daughter [[person/zinaida-yusupova]] and in 1921 were sold by her son Felix to Joseph E. Widener.[[source/nga-1942-9-67]]
 wikidata_id: Q19478933
+relationships:
+  - type: child_of
+    to: person/boris-nikolaievich-yusupov
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Prince Nicolai Borisovich Yusupov [1827-1891]"'
+        source: nga-1942-9-67
+        accessed: 2026-12-01

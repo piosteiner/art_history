@@ -2,4 +2,13 @@ public_id: 128964
 name: John James Robert Manners, 7th Duke of Rutland
 birth: 1818
 death: 1906
+description_md: British statesman (13 December 1818, Belvoir Castle – 4 August 1906, Belvoir Castle), John James Robert Manners, 7th Duke of Rutland, Lord John Manners until 1888, younger son of [[person/john-henry-manners-5th-duke-of-rutland]] and brother of [[person/charles-cecil-john-manners-6th-duke-of-rutland]], whom he succeeded (the National Gallery of Art's record calls him his son); married Catherine Marley (1851) and Janetta Hughan (1862). He inherited Poussin's [[artwork/the-baptism-of-christ-poussin]].[[source/wikipedia-en-john-manners-7th-duke-of-rutland]]
 wikidata_id: Q2086683
+relationships:
+  - type: child_of
+    to: person/john-henry-manners-5th-duke-of-rutland
+    kinship: biological
+    sources:
+      - note: '"the younger son of John Manners, 5th Duke of Rutland, by Lady Elizabeth Howard"'
+        source: wikipedia-en-john-manners-7th-duke-of-rutland
+        accessed: 2026-12-01

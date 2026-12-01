@@ -7,6 +7,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q107020647
+attribution_label: Anonymous, Japanese
 created: 1327-04
 institution: jodo-ji-temple
 location: [133.2105, 34.41197]
@@ -41,3 +42,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q107020647
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: kunishitei-102-3125
+      accessed: 2026-11-29

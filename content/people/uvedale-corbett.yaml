@@ -4,4 +4,13 @@ given_name: Uvedale
 family_name: Corbett
 birth: 1909
 death: 2005
+description_md: British soldier, politician and businessman (12 September 1909, near Shrewsbury – 1 September 2005), Lieutenant-Colonel Uvedale Shobdon Corbett, MP for Ludlow 1945–1951, later in the poultry industry (Sun Valley Poultry). He presumably inherited [[artwork/nymphs-feeding-the-child-jupiter]] from his father [[person/cecil-uvedale-corbett]] in 1944 (Shobdon, Herefordshire).[[source/wikipedia-en-uvedale-corbett-politician]]
 wikidata_id: Q7903680
+relationships:
+  - type: child_of
+    to: person/cecil-uvedale-corbett
+    kinship: biological
+    sources:
+      - note: '"presumably by inheritance to his son, Lt.-Col. Uvedale Corbett [1909-2005]"'
+        source: nga-1952-2-21
+        accessed: 2026-12-01

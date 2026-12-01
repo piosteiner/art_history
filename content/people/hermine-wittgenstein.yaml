@@ -29,6 +29,13 @@ relationships:
       - accessed: 2026-11-23
         property: P22
         wikidata: Q96090154
+  - type: sibling_of
+    to: person/helene-wittgenstein
+    kinship: full
+    sources:
+      - note: "Kunsthaus Zürich, La Vanità: «Die Deutsche Reichsbank überschrieb Pauls Vermögen an seine Schwestern Hermine und Helene Wittgenstein.»"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-11-30
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/6/6b/Hermine_Wittgenstein.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Hermine_Wittgenstein.jpg

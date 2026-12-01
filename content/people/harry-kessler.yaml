@@ -4,4 +4,18 @@ given_name: Harry
 family_name: Kessler
 birth: 1868
 death: 1937
+description_md: Anglo-German diplomat, writer and patron of modern art (23 May 1868, Paris – 30 November 1937, Lyon), Count Harry Kessler, son of Adolf Wilhelm von Kessler and Alice Blosse-Lynch, patron of Aristide Maillol; his collections reflected a European intellectual and cultural community. He bought Renoir's [[artwork/the-apple-seller]] on 12 June 1896.[[source/wikipedia-en-harry-von-kessler]]
 wikidata_id: Q70618
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: '"Kessler was born, also in Paris, in 1868"'
+        source: wikipedia-en-harry-von-kessler
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/lyon
+    sources:
+      - note: "infobox: died Lyon, France"
+        source: wikipedia-en-harry-von-kessler
+        accessed: 2026-12-01

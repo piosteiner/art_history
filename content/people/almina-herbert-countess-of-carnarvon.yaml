@@ -2,4 +2,28 @@ public_id: 127417
 name: Almina Herbert, Countess of Carnarvon
 birth: c. 1877
 death: 1969
+description_md: English socialite, heiress and philanthropist (14 April 1876, Mayfair, London – May 1969, Bristol), born Almina Wombwell, the illegitimate daughter of the banker [[person/alfred-charles-de-rothschild]], whose fortune she inherited. In 1895 she married George Herbert, 5th Earl of Carnarvon, whose search for Tutankhamun's tomb her wealth helped to pay for; after his death she married Ian Onslow Dennistoun in December 1923 and went on supporting Carter's excavation until 1925. From him she received Hobbema's [[artwork/a-view-on-a-high-road]] and Girolamo da Carpi's [[artwork/saint-luke-drawing-the-virgin-and-christ-child]]. The museums' records give her birth as c. 1877; Wikipedia gives her death as 28 May in its lead and 8 May in its text.[[source/wikipedia-en-almina-herbert-countess-of-carnarvon]]
 wikidata_id: Q665436
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: "infobox: born Mayfair, London"
+        source: wikipedia-en-almina-herbert-countess-of-carnarvon
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/bristol
+    sources:
+      - note: "infobox: died Frenchay Hospital, Bristol"
+        source: wikipedia-en-almina-herbert-countess-of-carnarvon
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/alfred-charles-de-rothschild
+    kinship: outside_marriage
+    sources:
+      - note: "\"The illegitimate daughter of banker Alfred de Rothschild\" (infobox: Alfred de Rothschild (biological); Burke's cited as \"possibly\")"
+        source: wikipedia-en-almina-herbert-countess-of-carnarvon
+        accessed: 2026-12-01
+      - note: '"bequeathed to his illegitimate daughter, Almina Victoria, Countess of Carnarvon"'
+        source: nga-1937-1-62
+        accessed: 2026-12-01

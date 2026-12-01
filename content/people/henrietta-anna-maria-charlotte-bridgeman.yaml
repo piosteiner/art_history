@@ -2,3 +2,12 @@ public_id: 129798
 name: Henrietta Anna Maria Charlotte Bridgeman
 given_name: Henrietta Anna Maria Charlotte
 family_name: Bridgeman
+description_md: English heiress, Henrietta Anna Maria Charlotte Bridgeman, niece of Sir Richard Worsley, from whom she inherited Antonis Mor's [[artwork/portrait-of-a-seated-woman]] in 1805; in 1806 she married [[person/charles-anderson-pelham-1st-earl-of-yarborough]].[[source/aic-1941-29]]
+relationships:
+  - type: married_to
+    to: person/charles-anderson-pelham-1st-earl-of-yarborough
+    kinship: marriage
+    sources:
+      - note: '"his niece Henrietta Anna Maria Charlotte Bridgeman, who in 1806 married Charles, 2nd Baron Yarborough (1781–1846; created Earl of Yarborough 1837)"'
+        source: aic-1941-29
+        accessed: 2026-12-01

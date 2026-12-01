@@ -8,10 +8,12 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q2857960
+kind: shrine
 founded: 806-10-27
 place: hitoyoshi
 location: [130.75278, 32.21333]
 address: 熊本県人吉市上青井町118
+description_md: "Shinto shrine in Hitoyoshi, Kumamoto Prefecture. By tradition it was founded in 806, when the chief priest of the Aso Shrine enshrined the three Aso deities here (Wikipedia: 9 September 806; the 27 October 806 stored here follows Wikidata); it was rebuilt when Sagara Nagayori became lord of the area in 1198. Its main shrines, halls and tower gate were built between 1610 and 1618 and were designated National Treasures in 2008.[[source/wikipedia-en-aoi-aso-shrine]]"
 website_url: https://aoisan.jp/
 wikidata_id: Q2857960
 metadata:
@@ -24,6 +26,10 @@ images:
 identifiers:
   viaf: "253280284"
 sources:
+  kind:
+    - note: '"a Shinto shrine in Hitoyoshi, Kumamoto Prefecture"'
+      source: wikipedia-en-aoi-aso-shrine
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

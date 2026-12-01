@@ -1,2 +1,21 @@
 public_id: 117271
 name: Stiftskirche Heilig Kreuz (Wechselburg)
+kind: church
+founded: 1168
+place: wechselburg
+location: [12.771111111111, 51.005]
+description_md: The Romanesque basilica of the Holy Cross, church of the former Wechselburg Abbey in Saxony, founded by Dedo V of Wettin and dedicated in 1168. The monastery was dissolved in 1570; the basilica remained as the parish church, and in 1993 Benedictine monks from Ettal re-founded Wechselburg as a priory. It keeps its rood group ([[artwork/triumphkreuzgruppe-wechselburg]]).[[source/wikipedia-en-wechselburg-priory]]
+wikidata_id: Q1776257
+sources:
+  kind:
+    - note: '"The Romanesque basilica of the Holy Cross remains as the parish church."'
+      source: wikipedia-en-wechselburg-priory
+      accessed: 2026-11-30
+  place:
+    - note: '"a Benedictine priory in Wechselburg in Saxony"'
+      source: wikipedia-en-wechselburg-priory
+      accessed: 2026-11-30
+  founded:
+    - note: '"Dedo V of Wettin founded the monastery, dedicated in 1168."'
+      source: wikipedia-en-wechselburg-priory
+      accessed: 2026-11-30

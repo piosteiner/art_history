@@ -5,9 +5,18 @@ family_name: Cornaro
 kind: person
 birth: 1482
 death: 1524-08-03
+description_md: Italian cardinal and bishop (Venice 1482 – Venice 1524), son of Giorgio Cornaro and Elisabetta Morosini and nephew of Caterina Cornaro, Queen of Cyprus; his older brother Francesco was also a cardinal. Wikipedia gives 24 July 1524 as his death date (3 August stored here, from Wikidata). With his brother [[person/giacomo-corner]] he is shown investing [[person/andrea-cornaro]] as abbot of San Zeno.[[source/wikipedia-en-marco-cornaro-cardinal]]
 wikidata_id: Q927473
 metadata:
   sources: [Wikidata Q927473 (retrieved 2026-11-23)]
+relationships:
+  - type: sibling_of
+    to: person/giacomo-corner
+    kinship: full
+    sources:
+      - accessed: 2026-12-01
+        property: P3373
+        wikidata: Q109860606
 sources:
   kind:
     - accessed: 2026-11-23

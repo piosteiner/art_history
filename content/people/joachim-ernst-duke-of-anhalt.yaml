@@ -2,4 +2,25 @@ public_id: 127489
 name: Joachim Ernst, Duke of Anhalt
 birth: 1901
 death: 1947
+description_md: Last ruler of the Duchy of Anhalt, from 13 September to 12 November 1918 (11 January 1901, Dessau – 18 February 1947, NKVD special camp no. 2 near Weimar, the former Buchenwald concentration camp), son of [[person/eduard-duke-of-anhalt]]. He inherited Memling's [[artwork/madonna-and-child-with-angels]].[[source/wikipedia-en-joachim-ernst-duke-of-anhalt]]
 wikidata_id: Q62579
+relationships:
+  - type: born_in
+    to: place/dessau
+    sources:
+      - note: "infobox: born Dessau, Duchy of Anhalt"
+        source: wikipedia-en-joachim-ernst-duke-of-anhalt
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/weimar
+    sources:
+      - note: '"He died in the NKVD special camp Nr. 2 (the former Buchenwald concentration camp) near Weimar"'
+        source: wikipedia-en-joachim-ernst-duke-of-anhalt
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/eduard-duke-of-anhalt
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Joachim Ernst, Duke of Anhalt"'
+        source: nga-1937-1-41
+        accessed: 2026-12-01

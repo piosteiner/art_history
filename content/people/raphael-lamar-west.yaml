@@ -2,3 +2,11 @@ public_id: 129849
 name: Raphael Lamar West
 given_name: Raphael Lamar
 family_name: West
+description_md: Son of the painter Benjamin West, who with his brother [[person/benjamin-west-jr]] inherited their father's [[artwork/the-expulsion-of-adam-and-eve-from-paradise]] in 1820.[[source/aic-1984-175]]
+relationships:
+  - type: sibling_of
+    to: person/benjamin-west-jr
+    sources:
+      - note: '"by descent to his sons, Raphael Lamar West and Benjamin West Jr."'
+        source: aic-1984-175
+        accessed: 2026-12-01

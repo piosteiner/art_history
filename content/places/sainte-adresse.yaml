@@ -1,6 +1,8 @@
 public_id: 125199
 name: Sainte-Adresse
 kind: settlement
+parent: seine-maritime
+country_code: FR
 location: [0.08333, 49.50639]
 wikidata_id: Q604222
 metadata:

@@ -4,4 +4,18 @@ given_name: Bernhard
 family_name: Hausmann
 birth: 1784
 death: 1873
+description_md: German transport politician, manufacturer and art collector (15 May 1784, Hanover – 13 May 1873, Hanover), David Conrad Bernhard Hausmann, co-founder of the Kunstverein Hannover (1832); he published a catalogue of his painting collection in 1831 and opened it to visitors from 1833. His collection of Romantic and Biedermeier watercolours and drawings, "Andenken meiner Zeitgenossen", is on loan to the Herzog Anton Ulrich-Museum in Brunswick. He bought Ruisdael's [[artwork/dunes-by-the-sea]] in Bremen in 1828; according to the National Gallery of Art he sold his paintings to [[person/george-v-of-hanover]] on 1 October 1857 for 48,000 thaler.[[source/wikipedia-de-bernhard-hausmann-kunstsammler]]
 wikidata_id: Q825185
+relationships:
+  - type: born_in
+    to: place/hanover
+    sources:
+      - note: '"geboren 15. Mai 1784 in Hannover"'
+        source: wikipedia-de-bernhard-hausmann-kunstsammler
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/hanover
+    sources:
+      - note: '"gestorben 13. Mai 1873 ebenda"'
+        source: wikipedia-de-bernhard-hausmann-kunstsammler
+        accessed: 2026-12-01

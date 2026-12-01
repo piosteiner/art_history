@@ -4,4 +4,26 @@ given_name: Maurice
 family_name: de Talleyrand-Perigord
 birth: 1843
 death: 1917
+description_md: French aristocrat, soldier and author (25 January 1843, Paris – 5 January 1917, Villa Périgord, Monte Carlo), Charles Maurice Camille de Talleyrand-Périgord, 4th Duke of Dino, son of Alexandre de Talleyrand-Périgord and Valentine de Sainte-Aldegonde; married Elizabeth Beers-Curtis (1867, divorced 1886) and in 1887 [[person/adele-livingston-sampson]] (divorced 1903). He owned Nattier's [[artwork/portrait-of-a-woman-nattier]], which went to his second wife.[[source/wikipedia-en-maurice-de-talleyrand-perigord]]
 wikidata_id: Q61628608
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: '"He was born on 25 January 1843 in Paris, France"'
+        source: wikipedia-en-maurice-de-talleyrand-perigord
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/monte-carlo
+    sources:
+      - note: '"The Duke of Dino died at the Villa Périgord in Monte Carlo on 5 January 1917."'
+        source: wikipedia-en-maurice-de-talleyrand-perigord
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/adele-livingston-sampson
+    kinship: marriage
+    ended_by: divorce
+    sources:
+      - note: '"On 25 January 1887, shocking society, he married the U.S. divorcée Adele Livingston Stevens (née Sampson; 1841–1912) in Paris."'
+        source: wikipedia-en-maurice-de-talleyrand-perigord
+        accessed: 2026-12-01

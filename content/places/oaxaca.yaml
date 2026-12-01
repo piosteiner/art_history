@@ -1,6 +1,8 @@
 public_id: 124844
 name: Oaxaca
-kind: site
+kind: region
+parent: mexico
+country_code: MX
 location: [-96.65389, 17.055]
 wikidata_id: Q34110
 metadata:

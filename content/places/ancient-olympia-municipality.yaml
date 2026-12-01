@@ -1,6 +1,8 @@
 public_id: 130180
 name: Ancient Olympia Municipality
-kind: site
+kind: region
+parent: greece
+country_code: GR
 location: [21.66667, 37.66667]
 wikidata_id: Q3252409
 metadata:

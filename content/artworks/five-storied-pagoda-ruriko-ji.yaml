@@ -7,6 +7,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q107020653
+attribution_label: Anonymous, Japanese
 created: 1442
 institution: ruriko-ji
 location: [131.4729, 34.19018]
@@ -60,6 +61,13 @@ provenance:
         note: 毛利輝元が慶長9年（1604年）に香積寺を萩に引寺したため、跡地に元禄3年（1690年）、仁保瑠璃光寺を移転した。これが現在の瑠璃光寺である
         source: wikipedia-ja-ruriko-ji
         accessed: 2026-11-24
+phases:
+  - kind: construction
+    title: Built
+    notes_md: According to the inscription on the finial’s base (recast in 1661), Ōuchi Morimi built the pagoda after the death of his brother Ōuchi Yoshihiro (1399) to pray for him.[[source/kunishitei-102-3203]]
+    people:
+      - who: person/ouchi-moriakira
+        patron: true
 sources:
   created:
     - accessed: 2026-11-24
@@ -69,3 +77,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q107020653
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: kunishitei-102-3203
+      accessed: 2026-11-29

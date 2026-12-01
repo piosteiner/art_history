@@ -4,6 +4,8 @@ given_name: Carl
 family_name: Montag
 birth: 1880
 death: 1956
+description_md: Swiss painter and art agent (Winterthur 1880 – Meudon 1956), who from about 1905 mediated between dealers, galleries and collectors and from 1918 worked as a dealer, agent and organiser of exhibitions; he advised the Swiss collectors Oskar and Georg Reinhart, Arthur Hahnloser, Richard Bühler and others. During the war he played an inglorious part in the "aryanisation" of the Paris galleries [[institution/wildenstein-co]] and [[institution/bernheim-jeune]].[[source/wikipedia-de-carl-montag]]
+wikidata_id: Q1039808
 relationships:
   - type: born_in
     to: place/winterthur

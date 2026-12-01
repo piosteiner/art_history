@@ -1,6 +1,8 @@
 public_id: 117176
 name: Gothic painting
 kind: movement
+period: c. 1200–16th century
+description_md: "Painting in the Gothic style began around 1200, more than fifty years after Gothic architecture and sculpture — first in England and France, in Germany around 1220 and in Italy around 1300. It was practised in four main media: frescoes, panel paintings, manuscript illumination and stained glass. The court style of International Gothic went on developing until the late 15th century, and in Germany Late Gothic art continued well into the 16th.[[source/wikipedia-en-gothic-art]]"
 wikidata_id: Q947129
 metadata:
   sources: [Wikidata Q947129 (retrieved 2026-11-09)]
@@ -9,3 +11,7 @@ sources:
     - accessed: 2026-11-09
       property: P31
       wikidata: Q947129
+  period:
+    - note: '"Painting in the Gothic style did not exist until around 1200"; Gothic art "Late 12th century–16th century", in Germany "well into the 16th century"'
+      source: wikipedia-en-gothic-art
+      accessed: 2026-11-30

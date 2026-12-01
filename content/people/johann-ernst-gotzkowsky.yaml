@@ -4,4 +4,12 @@ given_name: Johann Ernst
 family_name: Gotzkowsky
 birth: 1710
 death: 1775
+description_md: Prussian merchant, diplomat and art dealer (Konitz 1710 – Berlin 1775), who began collecting Old Masters around 1750 and bought paintings for the collection of Frederick II; in 1763 his collection of 317 paintings went to Catherine the Great to settle his debts to the Russian crown.[[source/wikipedia-en-johann-ernst-gotzkowsky]]
 wikidata_id: Q214055
+relationships:
+  - type: died_in
+    to: place/berlin
+    sources:
+      - note: '"Gotzkowsky died in 1775 in Berlin."'
+        source: wikipedia-en-johann-ernst-gotzkowsky
+        accessed: 2026-12-01

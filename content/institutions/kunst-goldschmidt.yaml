@@ -1,2 +1,11 @@
 public_id: 115078
-name: Kunst- Goldschmidt
+name: Kunst- und Antiquitätenhandlung J. & S. Goldschmidt
+kind: gallery
+place: frankfurt
+description_md: Art and antiques dealers in Frankfurt am Main, which probably held Ochtervelt's *Mother Nursing her Child* ([[artwork/mutter-ihr-kind-stillend]]) in the 1930s.[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  place:
+    - url: https://collection.kunsthaus.ch/de/collection/item/2114/
+      note: «wohl, o.D., Kunst- und Antiquitätenhandlung J. & S. Goldschmidt (Kunsthandel), Frankfurt am Main»
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-11-30

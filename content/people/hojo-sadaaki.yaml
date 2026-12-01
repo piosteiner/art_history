@@ -3,9 +3,18 @@ name: Hōjō Sadaaki
 kind: person
 birth: 1278
 death: 1333-07-12
+description_md: The 12th rensho (1315–1326) and 15th shikken (April 1326) of the Kamakura shogunate (1278–1333), son of [[person/hojo-akitoki]] and father of [[person/hojo-sadayuki]]. Wikipedia gives 4 July 1333 (Julian); 12 July is the Gregorian date stored here.[[source/wikipedia-en-hojo-sadaaki]]
 wikidata_id: Q1083385
 metadata:
   sources: [Wikidata Q1083385 (retrieved 2026-11-24)]
+relationships:
+  - type: child_of
+    to: person/hojo-akitoki
+    kinship: biological
+    sources:
+      - note: 'Hōjō Sadaaki: father Hōjō Akitoki (infobox); Akitoki "was succeeded by his son Hōjō Sadaaki"'
+        source: wikipedia-en-hojo-sadaaki
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-24

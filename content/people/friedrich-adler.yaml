@@ -2,3 +2,28 @@ public_id: 126060
 name: Friedrich Adler
 given_name: Friedrich
 family_name: Adler
+birth: 1827-10-15
+death: 1908-09-15
+description_md: German architect and archaeologist (Berlin 1827 – Berlin 1908), one of the directors of the great excavations at Olympia from 1874 to 1881.[[source/wikipedia-en-friedrich-adler-architect]]
+relationships:
+  - type: born_in
+    to: place/berlin
+    sources:
+      - note: Born Berlin, 15 October 1827
+        source: wikipedia-en-friedrich-adler-architect
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/berlin
+    sources:
+      - note: '"Adler died in his home city of Berlin, aged 80."'
+        source: wikipedia-en-friedrich-adler-architect
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"(15 October 1827 – 15 September 1908) was a German architect and archaeologist"'
+      source: wikipedia-en-friedrich-adler-architect
+      accessed: 2026-12-01
+  death:
+    - note: '"(15 October 1827 – 15 September 1908) was a German architect and archaeologist"'
+      source: wikipedia-en-friedrich-adler-architect
+      accessed: 2026-12-01

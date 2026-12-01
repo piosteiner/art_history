@@ -1,6 +1,9 @@
 public_id: 127670
 name: John Levy Galleries
 kind: gallery
+place: new-york-city
+address: 559 Fifth Avenue
+description_md: New York gallery of American and foreign paintings at 559 Fifth Avenue.[[source/wikisource-the-arts-1-2-art-calendar]]
 wikidata_id: Q76515973
 metadata:
   sources: [Wikidata Q76515973 (retrieved 2026-11-24)]
@@ -11,3 +14,11 @@ sources:
     - accessed: 2026-11-24
       property: P31
       wikidata: Q76515973
+  place:
+    - note: '"John Levy Galleries, 559 5th Ave. American and Foreign Paintings."'
+      source: wikisource-the-arts-1-2-art-calendar
+      accessed: 2026-11-30
+  address:
+    - note: '"John Levy Galleries, 559 5th Ave. American and Foreign Paintings."'
+      source: wikisource-the-arts-1-2-art-calendar
+      accessed: 2026-11-30

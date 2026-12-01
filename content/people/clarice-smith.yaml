@@ -2,3 +2,11 @@ public_id: 128002
 name: Clarice Smith
 given_name: Clarice
 family_name: Smith
+description_md: American painter and portraitist (16 January 1933, Washington, D.C. – 9 December 2021, Arlington, Virginia), born Clarice Chasen, wife of [[person/robert-h-smith]]; with him she bought Teniers's [[artwork/tavern-scene]] in October 1972.[[source/wikipedia-en-clarice-smith]]
+relationships:
+  - type: born_in
+    to: place/washington-d-c
+    sources:
+      - note: "infobox: born Washington D.C."
+        source: wikipedia-en-clarice-smith
+        accessed: 2026-12-01

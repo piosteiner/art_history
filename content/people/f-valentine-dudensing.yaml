@@ -4,8 +4,15 @@ given_name: F. Valentine
 family_name: Dudensing
 birth: 1892
 death: 1967
+description_md: American art dealer (14 February 1892, New York – 21 February 1967), Francis Valentine Dudensing, who opened his gallery on East 57th Street, New York, in 1926 (later the Valentine Gallery, where *Guernica* was first shown in America in 1939) and helped bring modern art to American collectors and museums. He bought Matisse's [[artwork/apples]] in February 1927.[[source/wikipedia-fr-valentine-dudensing]]
 wikidata_id: Q20751651
 relationships:
+  - type: born_in
+    to: place/new-york
+    sources:
+      - note: '"né à New York en 1892"'
+        source: wikipedia-fr-valentine-dudensing
+        accessed: 2026-12-01
   - type: founded
     to: institution/valentine-gallery
     sources:

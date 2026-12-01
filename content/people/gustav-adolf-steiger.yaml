@@ -4,6 +4,7 @@ given_name: Gustav Adolf
 family_name: Steiger
 birth: 1862
 death: 1920
+description_md: Swiss physician (1862–1920), who commissioned his portrait from [[artist/ernst-wurtenberger]] ([[artwork/portrat-dr-med-gustav-adolf-steiger]]).[[source/kunsthaus-zurich-sammlung-online]]
 relationships:
   - type: died_in
     to: place/zurich

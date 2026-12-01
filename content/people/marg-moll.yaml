@@ -2,3 +2,15 @@ public_id: 120529
 name: Marg Moll
 given_name: Marg
 family_name: Moll
+names: [Greta Moll]
+birth: 1884
+death: 1977
+description_md: German sculptor, painter and writer (born Margarethe Haeffner, Mühlhausen 1884 – Munich 1977), wife of the painter [[person/oskar-moll]], with whom she studied at the Académie Matisse in 1907–1908; Matisse painted her portrait in 1908. The couple filled their home with paintings by Matisse, Léger, Braque and Picasso; their house and many of her works were destroyed by bombing in Berlin in 1943.[[source/wikipedia-en-marg-moll]]
+wikidata_id: Q462749
+relationships:
+  - type: died_in
+    to: place/munich
+    sources:
+      - note: Died 15 March 1977 in Munich
+        source: wikipedia-en-marg-moll
+        accessed: 2026-11-30

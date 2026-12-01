@@ -2,4 +2,13 @@ public_id: 127017
 name: Henry George Percy, 7th Duke of Northumberland
 birth: 1846
 death: 1918
+description_md: British Conservative politician (29 May 1846 – 14 May 1918), Henry George Percy, 7th Duke of Northumberland, son of [[person/algernon-george-percy-6th-duke-of-northumberland]] and Louisa Drummond; he married Lady Edith Campbell. He inherited Giovanni Bellini's [[artwork/the-feast-of-the-gods]] at Alnwick Castle.[[source/wikipedia-en-henry-percy-7th-duke-of-northumberland]]
 wikidata_id: Q762750
+relationships:
+  - type: child_of
+    to: person/algernon-george-percy-6th-duke-of-northumberland
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Henry George Percy, 7th duke of Northumberland"'
+        source: nga-1942-9-1
+        accessed: 2026-12-01

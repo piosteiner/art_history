@@ -1,6 +1,8 @@
 public_id: 123000
 name: Tuileries Palace
 kind: building
+parent: paris
+country_code: FR
 location: [2.33111, 48.86222]
 wikidata_id: Q234364
 metadata:

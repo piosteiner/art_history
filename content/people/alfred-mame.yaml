@@ -4,4 +4,18 @@ given_name: Alfred
 family_name: Mame
 birth: 1811
 death: 1893
+description_md: French printer and publisher (17 August 1811, Tours – 12 April 1893, Tours), Henry-Armand-Alfred Mame, of the Mame family of booksellers and printers of Angers and Tours (Éditions Mame), son of Armand Mame and father of [[person/paul-mame]], who took over the firm. Father and son owned Chardin's [[artwork/still-life-with-herrings]] until their sale in 1904.[[source/wikipedia-fr-alfred-mame]]
 wikidata_id: Q2835304
+relationships:
+  - type: born_in
+    to: place/tours
+    sources:
+      - note: '"né le 17 août 1811 à Tours"'
+        source: wikipedia-fr-alfred-mame
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/tours
+    sources:
+      - note: '"à Tours où il est mort le 12 avril 1893"'
+        source: wikipedia-fr-alfred-mame
+        accessed: 2026-12-01

@@ -4,4 +4,12 @@ given_name: Hugh Andrew Johnstone
 family_name: Munro
 birth: 1797
 death: 1864
+description_md: British art collector (13 February 1797, London – 22 November 1864, Novar), Hugh Andrew Johnstone Munro of Novar, son of Sir Alexander Munro; one of J. M. W. Turner's most important patrons, his close friend and executor. He gathered some 2,500 works, shown in his house in Mayfair and at Novar House, Ross-shire. Sir Thomas Lawrence bought Rembrandt's [[artwork/lucretia]] for him at auction on 31 May 1828.[[source/wikipedia-en-hugh-andrew-johnstone-munro-of-novar]]
 wikidata_id: Q5929852
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: '"H. A. J. Munro of Novar was born in London"'
+        source: wikipedia-en-hugh-andrew-johnstone-munro-of-novar
+        accessed: 2026-12-01

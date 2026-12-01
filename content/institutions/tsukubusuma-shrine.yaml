@@ -1,8 +1,10 @@
 public_id: 127919
 name: Tsukubusuma Shrine
+kind: shrine
 place: nagahama
 location: [136.14419, 35.42062]
 address: 滋賀県長浜市早崎町1665
+description_md: Shinto shrine on Chikubu Island in Lake Biwa, Shiga Prefecture, beside [[institution/hogon-ji-temple]]; its main hall ([[artwork/main-shrine-tsukubusuma-jinja]]) is a National Treasure.[[source/wikipedia-en-tsukubusuma-shrine]]
 website_url: https://www.chikubusima.or.jp/
 wikidata_id: Q11643470
 metadata:
@@ -17,6 +19,10 @@ identifiers:
   lc: no2014034499
   viaf: "251277929"
 sources:
+  kind:
+    - note: '"a Shinto shrine on Chikubu Island"'
+      source: wikipedia-en-tsukubusuma-shrine
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

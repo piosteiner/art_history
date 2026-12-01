@@ -57,6 +57,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q700448
+attribution_label: Anonymous, Japanese
 created: 678
 institution: kamigamo-shrine
 location: [135.75275, 35.06051]
@@ -102,3 +103,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q700448
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: wikipedia-ja-kamo-wakeikazuchi-jinja
+      accessed: 2026-11-29

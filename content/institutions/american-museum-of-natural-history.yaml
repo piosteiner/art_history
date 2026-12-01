@@ -1,8 +1,11 @@
 public_id: 126272
 name: American Museum of Natural History
+kind: museum
 founded: 1869-04-06
 place: new-york-city
 location: [-73.97444, 40.78083]
+address: 200 Central Park West
+description_md: Natural history museum at 200 Central Park West on the Upper West Side of Manhattan, New York, devised by the naturalist Albert S. Bickmore in 1861 and created by the law that Governor John T. Hoffman signed on 6 April 1869. Its collections hold about 32 million specimens, among them human cultural artefacts shown in its halls of peoples.[[source/wikipedia-en-american-museum-of-natural-history]]
 website_url: http://www.amnh.org/
 wikidata_id: Q217717
 metadata:
@@ -25,6 +28,10 @@ sources:
     - accessed: 2026-11-24
       property: P131
       wikidata: Q217717
+  address:
+    - note: '"200 Central Park West, New York, N.Y. 10024"'
+      source: wikipedia-en-american-museum-of-natural-history
+      accessed: 2026-11-30
   founded:
     - accessed: 2026-11-24
       property: P571

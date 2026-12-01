@@ -1,8 +1,10 @@
 public_id: 127924
 name: Namura Shrine
+kind: shrine
 place: ryuo
 location: [136.12792, 35.06486]
 address: 滋賀県蒲生郡竜王町大字綾戸467
+description_md: Shinto shrine in Ryūō, Shiga Prefecture, founded by its own legend in the time of Emperor Suinin and first documented in the Engishiki of 927. Its Nishi Honden ([[artwork/nishi-honden-namura-shrine]]), a three-bay nagare-zukuri hall of 1308, was designated a National Treasure in 1955.[[source/wikipedia-en-namura-shrine]]
 website_url: https://namurajinjya.ryuoh.org/
 wikidata_id: Q11616123
 metadata:
@@ -15,6 +17,10 @@ images:
 identifiers:
   viaf: "256609383"
 sources:
+  kind:
+    - note: a Shinto shrine located in the town of Ryūō
+      source: wikipedia-en-namura-shrine
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

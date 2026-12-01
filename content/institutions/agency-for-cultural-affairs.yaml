@@ -1,8 +1,10 @@
 public_id: 129752
 name: Agency for Cultural Affairs
+kind: government agency
 founded: 1968-06-15
 place: kyoto
 location: [135.75611, 35.02056]
+description_md: Japan's government agency for culture and cultural properties, formed on 15 June 1968 from the Cultural Bureau of the Ministry of Education and the [[institution/national-commission-for-the-protection-of-cultural-properties]]. Its main parts moved to Kamigyō-ku, Kyoto, in 2023; other parts stayed in Tokyo.[[source/wikipedia-en-agency-for-cultural-affairs]]
 website_url: https://www.bunka.go.jp
 wikidata_id: Q1009519
 metadata:
@@ -20,6 +22,10 @@ identifiers:
   ulan: "500309651"
   viaf: "140716033"
 sources:
+  kind:
+    - note: Agency for Cultural Affairs, formed June 15, 1968
+      source: wikipedia-en-agency-for-cultural-affairs
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

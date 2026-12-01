@@ -5,9 +5,30 @@ family_name: de Pastoret
 kind: person
 birth: 1791-01-02
 death: 1857-05-18
+description_md: French politician and writer (Paris 1791 – Paris 1857), later Marquis de Pastoret, son of the Marquis Emmanuel de Pastoret and [[person/adelaide-de-pastoret]]; Ingres painted his portrait in 1826 ([[artwork/amedee-david-the-comte-de-pastoret]]).[[source/wikipedia-fr-amedee-de-pastoret]]
 wikidata_id: Q15615042
 metadata:
   sources: [Wikidata Q15615042 (retrieved 2026-11-24)]
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: « né à Paris le 2 janvier 1791 »
+        source: wikipedia-fr-amedee-de-pastoret
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: « mort le 18 mai 1857 dans la même ville »
+        source: wikipedia-fr-amedee-de-pastoret
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/adelaide-de-pastoret
+    kinship: biological
+    sources:
+      - note: « fils du marquis Emmanuel de Pastoret … et d'Adélaïde Piscatory de Vaufreland »
+        source: wikipedia-fr-amedee-de-pastoret
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-24

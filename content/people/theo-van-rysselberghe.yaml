@@ -4,4 +4,12 @@ given_name: Théo
 family_name: van Rysselberghe
 birth: 1862
 death: 1926
+description_md: Belgian Neo-Impressionist painter (23 November 1862, Ghent – 13 December 1926, Saint-Clair, Var), who took up Neo-Impressionism after seeing Seurat's *A Sunday Afternoon on the Island of La Grande Jatte* in 1886. A friend of [[artist/georges-seurat]], he received works from Seurat's estate in 1891, among them [[artwork/study-for-bathers-at-asnieres]].[[source/wikipedia-en-theo-van-rysselberghe]]
 wikidata_id: Q671883
+relationships:
+  - type: born_in
+    to: place/ghent
+    sources:
+      - note: "infobox: born Ghent, Belgium"
+        source: wikipedia-en-theo-van-rysselberghe
+        accessed: 2026-12-01

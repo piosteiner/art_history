@@ -4,4 +4,12 @@ given_name: Nell
 family_name: Walden
 birth: 1887
 death: 1975
+description_md: Swedish painter, collector and writer (née Roslund, Karlskrona 1887 – Bern 1975), who ran the Sturm gallery in Berlin with her husband Herwarth Walden and gathered works for the Erster Deutscher Herbstsalon in 1913; her ethnographic collection was shown at the Musée d'ethnographie in Geneva in 1929.[[source/wikipedia-en-nell-walden]]
 wikidata_id: Q13581087
+relationships:
+  - type: died_in
+    to: place/bern
+    sources:
+      - note: Died Bern, Switzerland (infobox)
+        source: wikipedia-en-nell-walden
+        accessed: 2026-12-01

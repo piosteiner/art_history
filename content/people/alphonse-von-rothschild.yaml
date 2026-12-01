@@ -5,4 +5,19 @@ family_name: von Rothschild
 names: [Alphons de Rothschild, Alphonse de Rothschild]
 birth: 1878
 death: 1942
+description_md: Austrian art collector and philatelist (1878–1942) of the Vienna branch of the Rothschild banking family, son of [[person/albert-salomon-von-rothschild]]; he married [[person/clarice-de-rothschild]] in 1912. In 1905 he inherited works from his uncle [[person/nathaniel-de-rothschild]] (the museums' records call him Nathaniel's nephew), among them Houdon's bust of the comtesse de Pange ([[artwork/bust-of-anne-marie-louise-thomas-de-domangeville-de-serilly-comtesse-de-pange]]) and Francia's [[artwork/bishop-altobello-averoldo]]. After the Anschluss in 1938 the National Socialists confiscated his collection and his properties in Vienna and at Langau; he was in London at the time, emigrated with his family by way of Britain to the United States in 1940 and died at Bar Harbor, Maine, on 1 September 1942. Parts of the collection were returned to his heirs from 1999. After 1919, when Austria abolished titles of nobility, he was officially Alphonse Maier Rothschild.[[source/wikipedia-de-alphonse-maier-von-rothschild]]
 wikidata_id: Q48703095
+relationships:
+  - type: born_in
+    to: place/vienna
+    sources:
+      - note: '"* 15. Februar 1878 in Wien, Österreich-Ungarn"'
+        source: wikipedia-de-alphonse-maier-von-rothschild
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/albert-salomon-von-rothschild
+    kinship: biological
+    sources:
+      - note: '"Alphonse Meyer de Rothschild (1878–1942), who married Englishwoman Clarice Sebag-Montefiore, in 1912" (children of Albert)'
+        source: wikipedia-en-albert-salomon-von-rothschild
+        accessed: 2026-12-01

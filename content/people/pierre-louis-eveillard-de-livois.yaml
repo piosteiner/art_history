@@ -4,4 +4,12 @@ given_name: Pierre-Louis Éveillard
 family_name: de Livois
 birth: 1736
 death: 1790
+description_md: French collector (1736 – 2 December 1790, Angers), marquis de Livois, who gathered in his Hôtel de Livois in the rue Saint-Michel, Angers, a collection inventoried after his death with 395 works, 352 of them paintings (Chardin, Titian, Watteau, Jordaens, Greuze, Boucher …); among them was Rembrandt's [[artwork/the-apostle-paul]]. Seized in the Revolution, the collection was assigned to the city in 1799; two thirds went back to his heirs, and the rest formed the core of the Musée des Beaux-Arts d'Angers, opened in 1801.[[source/wikipedia-fr-pierre-louis-eveillard]]
 wikidata_id: Q3383276
+relationships:
+  - type: died_in
+    to: place/angers
+    sources:
+      - note: '"(1736-2 décembre 1790 à Angers)"'
+        source: wikipedia-fr-pierre-louis-eveillard
+        accessed: 2026-12-01

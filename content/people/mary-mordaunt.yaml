@@ -4,4 +4,14 @@ given_name: Mary
 family_name: Mordaunt
 birth: c. 1659
 death: 1705
+description_md: Only surviving daughter and heiress of the 2nd Earl of Peterborough (c. 1659 – 1705), Duchess of Norfolk as the wife of [[person/henry-howard-7th-duke-of-norfolk]], who divorced her in 1700 after an eight-year battle; in 1701 she married [[person/sir-john-germain]], to whom the Howard pictures passed.[[source/wikipedia-en-sir-john-germain-1st-baronet]]
 wikidata_id: Q6779799
+relationships:
+  - type: married_to
+    to: person/sir-john-germain
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"married Germain by licence dated 15 September 1701"'
+        source: wikipedia-en-sir-john-germain-1st-baronet
+        accessed: 2026-12-01

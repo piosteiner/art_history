@@ -2,3 +2,26 @@ public_id: 128819
 name: Vladimir Scherbatoff
 given_name: Vladimir
 family_name: Scherbatoff
+description_md: Russian prince (died by 1920), Vladimir Scherbatoff, son of [[person/maria-gregorievna-scerbatoff]] and brother of [[person/aleksandra-scherbatoff]], with whom he held Mino da Fiesole's [[artwork/madonna-and-child-fiesole]] from 1910; it passed in 1920 to his wife [[person/elena-petrovna-scerbatov]] and their daughters [[person/olga-vladimirovna-scerbatov]] and [[person/maria-vladimirovna-scerbatov]].[[source/cma-1928-747]]
+relationships:
+  - type: child_of
+    to: person/maria-gregorievna-scerbatoff
+    kinship: biological
+    sources:
+      - note: '"conveyed all rights of inheritance to her son and daughter, Vladimir and Aleksandra Scherbatoff, 1910"'
+        source: cma-1928-747
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/aleksandra-scherbatoff
+    sources:
+      - note: '"conveyed all rights of inheritance to her son and daughter, Vladimir and Aleksandra Scherbatoff, 1910"'
+        source: cma-1928-747
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/elena-petrovna-scerbatov
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"by inheritance to the wife of Vladimir Scherbatoff and their children, Elena Petrovna Scerbatov, Olga Vladimirovna, Maria Vladimirovna, 1920"'
+        source: cma-1928-747
+        accessed: 2026-12-01

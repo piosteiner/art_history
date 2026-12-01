@@ -4,4 +4,18 @@ given_name: Clarence
 family_name: Buckingham
 birth: 1854
 death: 1913
+description_md: American businessman and art collector of Chicago (1854–1913), brother of [[person/kate-sturges-buckingham]] and [[person/lucy-maud-buckingham]]. In December 1905 and 1906 he bought Hokusai's views of Mount Fuji, among them [[artwork/hokusai-sanka-hakuu]], [[artwork/hokusai-gaifu-kaisei]] and [[artwork/hokusai-tokaido-shinagawa-goten-yama-no-fuji]]; his sisters inherited them in 1913, and Kate gave his collection of Japanese prints to the Art Institute of Chicago in 1925. The Buckingham Fountain in Grant Park honours him.[[source/aic-1925-3230]]
 wikidata_id: Q76524550
+relationships:
+  - type: sibling_of
+    to: person/kate-sturges-buckingham
+    sources:
+      - note: '"She survived her brother, Clarence, who died in 1913 and her sister, Lucy Maud, who died in 1920."'
+        source: wikipedia-en-kate-sturges-buckingham
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/lucy-maud-buckingham
+    sources:
+      - note: '"by descent to his sisters Lucy Maud Buckingham (1870–1920) and Kate Sturges Buckingham (1858–1937), Chicago, 1913"'
+        source: aic-1925-3230
+        accessed: 2026-12-01

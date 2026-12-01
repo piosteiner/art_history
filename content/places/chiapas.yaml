@@ -1,6 +1,8 @@
 public_id: 124899
 name: Chiapas
-kind: site
+kind: region
+parent: mexico
+country_code: MX
 location: [-92.45, 16.53]
 wikidata_id: Q60123
 metadata:

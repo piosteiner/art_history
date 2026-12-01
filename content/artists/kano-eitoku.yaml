@@ -24,6 +24,12 @@ relationships:
       - accessed: 2026-11-02
         property: P135
         wikidata: Q536696
+  - type: sibling_of
+    to: artist/kano-naganobu
+    sources:
+      - note: "\"Naganobu was the youngest brother of the Kanō school's head, Kanō Eitoku.\""
+        source: wikipedia-en-kano-naganobu
+        accessed: 2026-11-30
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/d/d9/Kano_Eitoku_002a.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Kano_Eitoku_002a.JPG

@@ -4,4 +4,18 @@ given_name: Alexander
 family_name: von Humboldt
 birth: 1769
 death: 1859
+description_md: German polymath, geographer, naturalist and explorer (14 September 1769, Berlin – 6 May 1859, Berlin), who travelled in the Americas from 1799 to 1804. He owned the [[artwork/klapperschlange]] (rattlesnake) about 1803–1804, when he was in New Spain (Mexico); how he acquired it is unknown.[[source/wikipedia-en-alexander-von-humboldt]]
 wikidata_id: Q6694
+relationships:
+  - type: born_in
+    to: place/berlin
+    sources:
+      - note: "infobox: born Berlin, Prussia"
+        source: wikipedia-en-alexander-von-humboldt
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/berlin
+    sources:
+      - note: "infobox: died Berlin, Prussia"
+        source: wikipedia-en-alexander-von-humboldt
+        accessed: 2026-12-01

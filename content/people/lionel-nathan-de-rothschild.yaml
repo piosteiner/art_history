@@ -4,4 +4,18 @@ given_name: Lionel Nathan
 family_name: de Rothschild
 birth: 1882
 death: 1942
+description_md: British banker and Conservative politician (25 January 1882, London – 28 January 1942, London), Major Lionel Nathan de Rothschild, creator of Exbury Gardens in Hampshire (estate bought 1919), eldest son of Leopold de Rothschild and Marie Perugia; in 1912 he married Marie Louise Eugénie Beer. In 1918 he inherited Canova's [[artwork/terpsichore-lyran-muse-of-lyric-poetry]] from his uncle [[person/alfred-charles-de-rothschild]]; it passed to his son [[person/edmund-leopold-de-rothschild]] in 1942.[[source/wikipedia-en-lionel-de-rothschild-born-1882]]
 wikidata_id: Q13530034
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: "infobox: born London"
+        source: wikipedia-en-lionel-de-rothschild-born-1882
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: '"died in London, aged sixty, in 1942"'
+        source: wikipedia-en-lionel-de-rothschild-born-1882
+        accessed: 2026-12-01

@@ -2,4 +2,19 @@ public_id: 128962
 name: Charles Cecil John Manners, 6th Duke of Rutland
 birth: 1815
 death: 1888
+description_md: British politician (16 May 1815 – 3 March 1888, Belvoir Castle), Charles Cecil John Manners, 6th Duke of Rutland, eldest surviving son of [[person/john-henry-manners-5th-duke-of-rutland]]; he never married, and his younger brother [[person/john-james-robert-manners-7th-duke-of-rutland]] succeeded him. He inherited Poussin's [[artwork/the-baptism-of-christ-poussin]] at Belvoir Castle.[[source/wikipedia-en-charles-manners-6th-duke-of-rutland]]
 wikidata_id: Q3666446
+relationships:
+  - type: child_of
+    to: person/john-henry-manners-5th-duke-of-rutland
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Charles Cecil John Manners, 6th duke of Rutland"'
+        source: nga-1946-7-14
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/john-james-robert-manners-7th-duke-of-rutland
+    sources:
+      - note: '"Charles Manners, 6th Duke of Rutland, was his elder brother"'
+        source: wikipedia-en-john-manners-7th-duke-of-rutland
+        accessed: 2026-12-01

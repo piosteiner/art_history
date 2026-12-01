@@ -1,6 +1,8 @@
 public_id: 126378
 name: Van Diemen-Lilienfeld Galleries
 kind: gallery
+place: new-york-city
+description_md: "New York art gallery: the branch of the [[institution/galerie-van-diemen]] of which the German art historian and dealer Karl Lilienfeld (Leipzig 1885 – Cademario 1966) became director in 1926, later named Van Diemen-Lilienfeld Galleries.[[source/wikipedia-de-karl-lilienfeld]]"
 wikidata_id: Q78082026
 metadata:
   sources: [Wikidata Q78082026 (retrieved 2026-11-24)]
@@ -12,3 +14,7 @@ sources:
     - accessed: 2026-11-24
       property: P31
       wikidata: Q78082026
+  place:
+    - note: '"Im Jahr 1926 wurde er Direktor der Galerie van Diemen in New York, später Van Diemen-Lilienfeld Galleries."'
+      source: wikipedia-de-karl-lilienfeld
+      accessed: 2026-11-30

@@ -4,4 +4,18 @@ given_name: George
 family_name: Hayter
 birth: 1792
 death: 1871
+description_md: English painter (17 December 1792, London – 18 January 1871, London), Sir George Hayter, known for portraits and large pictures with sometimes hundreds of portraits; Queen Victoria made him her Principal Painter in Ordinary in 1841 and knighted him (1841 in the article's lead, 1842 in its text). He owned Rembrandt's [[artwork/the-apostle-paul]] and lent it to an exhibition in 1841.[[source/wikipedia-en-george-hayter]]
 wikidata_id: Q3760522
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: "infobox: born St. James's, London"
+        source: wikipedia-en-george-hayter
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: "infobox: died Marylebone, London"
+        source: wikipedia-en-george-hayter
+        accessed: 2026-12-01

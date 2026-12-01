@@ -4,6 +4,7 @@ given_name: Johann Heinrich
 family_name: Lavater
 birth: 1709
 death: 1771
+description_md: Zürich owner (1709–1771), born in Zürich, of a copy after Rubens's *Tribute Money* ([[artwork/der-zinsgroschen-nach-peter-paul-rubens]]), according to the Kunsthaus Zürich record; not the physiognomist Johann Caspar Lavater (1741–1801) nor the physician Johann Heinrich Lavater (1611–1691).[[source/kunsthaus-zurich-sammlung-online]]
 relationships:
   - type: born_in
     to: place/zurich

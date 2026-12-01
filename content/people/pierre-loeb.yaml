@@ -15,6 +15,12 @@ relationships:
       - accessed: 2026-10-30
         property: P27
         wikidata: Q1699547
+  - type: founded
+    to: institution/galerie-pierre
+    sources:
+      - note: '"Il est le fondateur de la galerie Pierre, qui a exposé des artistes majeurs du XXe siècle."'
+        source: wikipedia-fr-pierre-loeb-galeriste
+        accessed: 2026-11-30
 identifiers:
   bnf: 13191849d
   gnd: "143543091"

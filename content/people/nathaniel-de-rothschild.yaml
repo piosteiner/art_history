@@ -6,6 +6,7 @@ names: [Nathaniel Mayer von Rothschild]
 kind: person
 birth: 1836-10-26
 death: 1905-06-13
+description_md: Member of the Austrian Rothschild banking family (Vienna 1836 – Vienna 1905), known as an art collector and patron; rather than going into business he spent his life building mansions and collecting works of art. Wikipedia gives 16 June 1905 as his death date (13 June stored here, from Wikidata).[[source/wikipedia-en-nathaniel-meyer-von-rothschild]]
 wikidata_id: Q89219
 metadata:
   sources: [Wikidata Q89219 (retrieved 2026-11-24)]
@@ -28,6 +29,20 @@ relationships:
       - accessed: 2026-11-24
         property: P20
         wikidata: Q89219
+  - type: child_of
+    to: person/anselm-von-rothschild
+    kinship: biological
+    sources:
+      - note: '"Nathaniel Anselm (1836–1905), maecenas at Vienna" (sons of Anselm)'
+        source: wikipedia-en-anselm-von-rothschild
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/albert-salomon-von-rothschild
+    kinship: full
+    sources:
+      - note: "Sons of Anselm: Nathaniel Anselm (1836–1905) and Albert Salomon (1844–1911)"
+        source: wikipedia-en-anselm-von-rothschild
+        accessed: 2026-12-01
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Baron_Nathaniel_Rothschild_1884_Th._Mayerhofer.png/1280px-Baron_Nathaniel_Rothschild_1884_Th._Mayerhofer.png
     source_url: https://commons.wikimedia.org/wiki/File:Baron_Nathaniel_Rothschild_1884_Th._Mayerhofer.png

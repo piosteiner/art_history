@@ -4,4 +4,25 @@ given_name: Gustave
 family_name: de Rothschild
 birth: 1829
 death: 1911
+description_md: French banker (17 February 1829, Paris – 28 November 1911, Paris), Gustave Samuel James de Rothschild, second son of [[person/james-de-rothschild]] and Betty von Rothschild; in 1859 he married Cécile Anspach. Father of [[person/aline-de-rothschild-sassoon]]. He inherited Rembrandt's [[artwork/the-herdsman]].[[source/wikipedia-en-gustave-de-rothschild]]
 wikidata_id: Q3121371
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: '"(17 February 1829 in Paris – 28 November 1911 in Paris)"'
+        source: wikipedia-en-gustave-de-rothschild
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"(17 February 1829 in Paris – 28 November 1911 in Paris)"'
+        source: wikipedia-en-gustave-de-rothschild
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/james-de-rothschild
+    kinship: biological
+    sources:
+      - note: '"second son of James Mayer de Rothschild and Betty Salomon von Rothschild"'
+        source: wikipedia-en-gustave-de-rothschild
+        accessed: 2026-12-01

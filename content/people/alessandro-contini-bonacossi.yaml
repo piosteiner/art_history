@@ -5,4 +5,18 @@ family_name: Contini-Bonacossi
 names: [Alessandro Contini Bonacossi]
 birth: 1878
 death: 1955
+description_md: Italian politician, collector, dealer and philatelist (Ancona 1878 – Florence 1955), Count Contini-Bonacossi, who through [[person/walter-andreas-hofer]] sourced art for Göring's collection and was placed on the Art Looting Investigation Unit's Red Flag list in 1946. Many Italian paintings now in the National Gallery of Art passed through his hands.[[source/wikipedia-en-alessandro-contini-bonacossi]]
 wikidata_id: Q3609940
+relationships:
+  - type: born_in
+    to: place/ancona
+    sources:
+      - note: Born Ancona, 18 March 1878
+        source: wikipedia-en-alessandro-contini-bonacossi
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/florence
+    sources:
+      - note: '"died in Florence on 22 October 1955"'
+        source: wikipedia-en-alessandro-contini-bonacossi
+        accessed: 2026-12-01

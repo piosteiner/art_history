@@ -5,9 +5,23 @@ family_name: Madruzzo
 kind: person
 birth: 1532
 death: 1600-04-20
+description_md: Italian cardinal and statesman (Trento 1532 – Rome 1600), imperial crown-cardinal and Prince-Bishop of Trento, whose administration his uncle Cristoforo entrusted to him in 1550 while the Council of Trent was in progress.[[source/wikipedia-en-ludovico-madruzzo]]
 wikidata_id: Q1233211
 metadata:
   sources: [Wikidata Q1233211 (retrieved 2026-11-24)]
+relationships:
+  - type: born_in
+    to: place/trento
+    sources:
+      - note: Born 1532, Trento (infobox)
+        source: wikipedia-en-ludovico-madruzzo
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/rome
+    sources:
+      - note: Died 20 April 1600, Rome (infobox)
+        source: wikipedia-en-ludovico-madruzzo
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-24

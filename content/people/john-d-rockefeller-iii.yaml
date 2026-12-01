@@ -4,4 +4,26 @@ given_name: John D., III
 family_name: Rockefeller
 birth: 1906
 death: 1978
+description_md: American philanthropist (21 March 1906, New York – 10 July 1978, Mount Pleasant, New York), son of [[person/john-d-rockefeller-jr]] and [[person/abigail-greene-aldrich]]; in 1932 he married Blanchette Ferry Hooker; in 1956 he founded the Asia Society. He owned Sesson Shūkei's [[artwork/eight-views-of-xiao-xiang]].[[source/wikipedia-en-john-d-rockefeller-iii]]
 wikidata_id: Q1699735
+relationships:
+  - type: born_in
+    to: place/new-york
+    sources:
+      - note: '"born in New York City, New York"'
+        source: wikipedia-en-john-d-rockefeller-iii
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/abigail-greene-aldrich
+    kinship: biological
+    sources:
+      - note: '"His parents were John Davison Rockefeller Jr. (1874–1960) and Abigail Greene Aldrich (1874–1948)"'
+        source: wikipedia-en-john-d-rockefeller-iii
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/john-d-rockefeller-jr
+    kinship: biological
+    sources:
+      - note: '"His parents were John Davison Rockefeller Jr. (1874–1960) and Abigail Greene Aldrich (1874–1948)"'
+        source: wikipedia-en-john-d-rockefeller-iii
+        accessed: 2026-12-01

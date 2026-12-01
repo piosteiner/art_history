@@ -4,4 +4,12 @@ given_name: George, III
 family_name: Gund
 birth: 1937
 death: 2013
+description_md: American businessman and sports entrepreneur (7 May 1937, Cleveland – 15 January 2013, Palm Springs), son of the Cleveland banker George Gund II and brother of Agnes Gund; married to the film-maker Iara Lee. He bequeathed Shikibu Terutada's [[artwork/hanshan-and-shide-kanzan-and-jittoku]] to the Cleveland Museum of Art.[[source/wikipedia-en-george-gund-iii]]
 wikidata_id: Q5539971
+relationships:
+  - type: born_in
+    to: place/cleveland
+    sources:
+      - note: '"born in Cleveland, Ohio on May 7, 1937"'
+        source: wikipedia-en-george-gund-iii
+        accessed: 2026-12-01

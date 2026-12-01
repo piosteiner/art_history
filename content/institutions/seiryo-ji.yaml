@@ -1,9 +1,11 @@
 public_id: 129812
 name: Seiryō-ji
 kind: temple
+founded: 1015
 place: kyoto
 location: [135.67429, 35.02349]
 address: 京都府京都市右京区嵯峨釈迦堂藤ノ木町46
+description_md: Temple in the Saga district of Ukyō-ku, Kyoto, founded in 1015 by Chōnen, first Kegon, then Pure Land, and owned by the Jōdo school since the Genroku period. Its wooden Shaka ([[artwork/standing-shaka-nyorai-of-seiryo-ji]]) is a National Treasure and a hidden image (hibutsu).[[source/wikipedia-en-seiryo-ji]]
 website_url: http://seiryoji.or.jp/
 wikidata_id: Q534101
 metadata:
@@ -28,6 +30,10 @@ sources:
     - accessed: 2026-11-24
       property: P6375
       wikidata: Q534101
+  founded:
+    - note: '"The temple was founded in 1015 by Chōnen."'
+      source: wikipedia-en-seiryo-ji
+      accessed: 2026-11-30
   location:
     - accessed: 2026-11-24
       property: P625

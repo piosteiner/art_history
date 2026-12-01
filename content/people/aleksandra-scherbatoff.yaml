@@ -2,3 +2,12 @@ public_id: 128822
 name: Aleksandra Scherbatoff
 given_name: Aleksandra
 family_name: Scherbatoff
+description_md: Russian princess (died 1920), Aleksandra Scherbatoff, daughter of [[person/maria-gregorievna-scerbatoff]] and granddaughter of Count [[person/gregory-stroganoff]]; in 1910 her mother conveyed to her and her brother [[person/vladimir-scherbatoff]] the rights to Mino da Fiesole's [[artwork/madonna-and-child-fiesole]] in Rome.[[source/cma-1928-747]]
+relationships:
+  - type: child_of
+    to: person/maria-gregorievna-scerbatoff
+    kinship: biological
+    sources:
+      - note: '"conveyed all rights of inheritance to her son and daughter, Vladimir and Aleksandra Scherbatoff, 1910"'
+        source: cma-1928-747
+        accessed: 2026-12-01

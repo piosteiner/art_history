@@ -53,6 +53,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q692714
+attribution_label: Anonymous, Japanese
 created: 656
 institution: yasaka-shrine
 location: [135.77853, 35.00365]
@@ -92,6 +93,15 @@ provenance:
         note: 慶応4年=明治元年（1868年）の神仏分離令により「八坂神社」と改名された … 承応3年（1654年）には幕府によって本殿が再建されている
         source: wikipedia-ja-yasaka-shrine
         accessed: 2026-11-24
+phases:
+  - kind: reconstruction
+    title: Main hall rebuilt
+    part: main hall (honden)
+    period: "1654"
+    notes_md: The main hall was rebuilt by Tokugawa Ietsuna.[[source/wikipedia-ja-yasaka-jinja]]
+    people:
+      - who: person/tokugawa-ietsuna
+        patron: true
 identifiers:
   viaf: "155220504"
 sources:
@@ -103,3 +113,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q692714
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: wikipedia-ja-yasaka-jinja
+      accessed: 2026-11-29

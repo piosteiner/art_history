@@ -5,6 +5,8 @@ family_name: Nathan
 kind: person
 birth: 1861
 death: 1922
+description_md: German Jewish banker and collector of Frankfurt am Main, a director of the Deutsche Bank in Frankfurt; in 1912 he bought Van Gogh's *Diggers*, and he also collected Liebermann, Trübner and Hodler. He left his collection to his widow [[person/martha-nathan]]. (Wikipedia and Wikidata give 1861–1921; the death year 1922 stored here follows a Sotheby's reference cited on the same page.)[[source/wikipedia-en-hugo-nathan]]
+wikidata_id: Q104530765
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
 relationships:
@@ -20,3 +22,10 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/2561/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+  - type: married_to
+    to: person/martha-nathan
+    kinship: marriage
+    sources:
+      - note: "\"When the Nazis came to power in Germany in 1933, Nathan's widow Martha was persecuted\""
+        source: wikipedia-en-hugo-nathan
+        accessed: 2026-11-30

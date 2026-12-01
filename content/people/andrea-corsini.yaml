@@ -4,4 +4,25 @@ given_name: Andrea
 family_name: Corsini
 birth: 1804
 death: 1868
+description_md: Italian nobleman, politician and diplomat (16 July 1804, Florence – 5 March 1868, Rome), Andrea Corsini, 5th prince of Sismano, son of Tommaso, 4th prince, and Antonia Hayek von Waldstätten; in 1826 he married Luisa Scotto. His only son died young, and his nephew [[person/tommaso-corsini-2]] succeeded him. He inherited Botticelli's [[artwork/madonna-and-child-botticelli]].[[source/wikipedia-it-andrea-corsini-v-principe-di-sismano]]
 wikidata_id: Q87718105
+relationships:
+  - type: born_in
+    to: place/florence
+    sources:
+      - note: '"(Firenze, 16 luglio 1804 – Roma, 5 marzo 1868)"'
+        source: wikipedia-it-andrea-corsini-v-principe-di-sismano
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/rome
+    sources:
+      - note: '"(Firenze, 16 luglio 1804 – Roma, 5 marzo 1868)"'
+        source: wikipedia-it-andrea-corsini-v-principe-di-sismano
+        accessed: 2026-12-01
+  - type: relative_of
+    to: person/tommaso-corsini-2
+    label: nephew
+    sources:
+      - note: '"Nei titoli gli succederà il nipote Tommaso, figlio del fratello Neri."'
+        source: wikipedia-it-andrea-corsini-v-principe-di-sismano
+        accessed: 2026-12-01

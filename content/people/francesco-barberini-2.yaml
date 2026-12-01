@@ -4,4 +4,18 @@ given_name: Francesco
 family_name: Barberini
 birth: 1662
 death: 1738
+description_md: Italian cardinal of the family of Pope Urban VIII (Rome 1662 – Rome 1738), "Francesco iuniore", who inherited works including Caravaggio's *Cardsharps* in 1722 and owned Claude's *Seaport with the Embarkation of Saint Ursula*; Titian's portrait of Bembo is recorded in his inventory of 1730.[[source/wikipedia-en-francesco-barberini-16621738]]
 wikidata_id: Q2662344
+relationships:
+  - type: born_in
+    to: place/rome
+    sources:
+      - note: Born Rome, 12 November 1662
+        source: wikipedia-en-francesco-barberini-16621738
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/rome
+    sources:
+      - note: Died Rome, 17 August 1738
+        source: wikipedia-en-francesco-barberini-16621738
+        accessed: 2026-12-01

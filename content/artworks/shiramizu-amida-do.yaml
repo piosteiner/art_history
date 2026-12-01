@@ -19,6 +19,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q3095180
+attribution_label: Anonymous, Japanese
 created: 1160
 institution: ganjo-ji-temple
 location: [140.8372, 37.03651]
@@ -77,3 +78,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q3095180
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: kunishitei-102-204
+      accessed: 2026-11-29

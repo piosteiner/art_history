@@ -2,4 +2,12 @@ public_id: 126580
 name: George Herbert, 13th Earl of Pembroke
 birth: 1850
 death: 1895
+description_md: English peer (1850–1895), 13th Earl of Pembroke of Wilton House, George Robert Charles Herbert, nephew of [[person/robert-herbert-12th-earl-of-pembroke]]; he owned Mantegna's *Judith and Holofernes* ([[artwork/judith-and-holofernes]]), which descended through the earls of Pembroke from 1625 to 1917.[[source/nga-1942-9-42]]
 wikidata_id: Q5540511
+relationships:
+  - type: sibling_of
+    to: person/sidney-herbert-14th-earl-of-pembroke
+    sources:
+      - note: '"by inheritance to his brother, Sidney Herbert, 14th earl of Pembroke"'
+        source: nga-1942-9-42
+        accessed: 2026-12-01

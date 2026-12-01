@@ -4,3 +4,13 @@ given_name: Cerbone
 family_name: Del Nero
 birth: 1756
 death: 1816
+description_md: Florentine baron (1756–1816), Cerbone Del Nero, husband of [[person/ottavia-torrigiani]], who probably inherited Andrea del Castagno's [[artwork/portrait-of-a-man-castagno]] from the Del Nero family; after his death it passed to his widow and her brother [[person/pietro-torrigiani]].[[source/nga-1937-1-17]]
+relationships:
+  - type: married_to
+    to: person/ottavia-torrigiani
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"by inheritance to his widow, Ottavia Torrigiani [1758-1825]"'
+        source: nga-1937-1-17
+        accessed: 2026-12-01

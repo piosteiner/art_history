@@ -4,4 +4,12 @@ given_name: Aurélien
 family_name: Scholl
 birth: 1833
 death: 1902
+description_md: French author and journalist (13 July 1833, Bordeaux – 16 April 1902), who lent Boudin's [[artwork/view-of-bordeaux-from-the-quai-des-chartrons]] to the Boudin exhibition at the École des Beaux-Arts in 1899.[[source/wikipedia-en-aurelien-scholl]]
 wikidata_id: Q2872062
+relationships:
+  - type: born_in
+    to: place/bordeaux
+    sources:
+      - note: '"(July 13, 1833 in Bordeaux – April 16, 1902)"'
+        source: wikipedia-en-aurelien-scholl
+        accessed: 2026-12-01

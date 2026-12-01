@@ -11,6 +11,7 @@ names:
 kind: person
 birth: 1811-11-04
 death: 1875-01-11
+description_md: Infante of Portugal and Spain (4 November 1811, Rio de Janeiro – 14 February 1875, Pau), Sebastião Gabriel of Bourbon and Braganza, son of Infante Pedro Carlos and Infanta Maria Teresa of Portugal; married Princess Maria Amalia of the Two Sicilies in 1842 and, on 19 November 1860, his cousin [[person/maria-cristina-de-borbon]]. He bought El Greco's [[artwork/the-assumption-of-the-virgin]] about 1830; it was returned to him in 1861 and was in his estate under the Spanish government's custody from 1875 to 1887. The stored death date, 11 January 1875 (Wikidata), differs from Wikipedia's 14 February.[[source/wikipedia-en-infante-sebastiao-of-spain-and-portugal]]
 wikidata_id: Q2603194
 metadata:
   sources: [Wikidata Q2603194 (retrieved 2026-11-24)]
@@ -27,6 +28,10 @@ relationships:
       - accessed: 2026-11-24
         property: P19
         wikidata: Q2603194
+  - type: married_to
+    to: person/maria-cristina-de-borbon
+    kinship: marriage
+    ended_by: death
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/9/9a/Sebasti%C3%A1n_Gabriel_de_Borb%C3%B3n_%28Museo_del_Romanticismo_de_Madrid%29.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Sebasti%C3%A1n_Gabriel_de_Borb%C3%B3n_(Museo_del_Romanticismo_de_Madrid).JPG

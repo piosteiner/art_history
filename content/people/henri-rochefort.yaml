@@ -4,4 +4,12 @@ given_name: Henri
 family_name: Rochefort
 birth: 1831
 death: 1913
+description_md: French writer of vaudevilles and politician (30 January 1831, Paris – 30 June 1913, Aix-les-Bains), Victor Henri Rochefort, marquis de Rochefort-Luçay. He owned Prud'hon's [[artwork/mme-dufresne]] by 1887.[[source/wikipedia-en-victor-henri-rochefort-marquis-de-rochefort-lucay]]
 wikidata_id: Q642060
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: '"He was born in Paris and died in Aix-les-Bains."'
+        source: wikipedia-en-victor-henri-rochefort-marquis-de-rochefort-lucay
+        accessed: 2026-12-01

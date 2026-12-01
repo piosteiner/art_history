@@ -2,4 +2,13 @@ public_id: 126103
 name: Philip Wharton, 1st Duke of Wharton
 birth: 1699
 death: 1731
+description_md: English politician (1699–1731), 1st and last Duke of Wharton, son of [[person/thomas-wharton-1st-marquess-of-wharton]], who inherited the family's Van Dyck portraits.[[source/nga-1937-1-50]]
 wikidata_id: Q2748263
+relationships:
+  - type: child_of
+    to: person/thomas-wharton-1st-marquess-of-wharton
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Philip Wharton, 1st and last duke of Wharton"'
+        source: nga-1937-1-50
+        accessed: 2026-12-01

@@ -4,4 +4,13 @@ given_name: Giovanni Battista
 family_name: Camuccini
 birth: 1819
 death: 1904
+description_md: Italian collector of Rome (1819–1904), son of [[person/vincenzo-camuccini]], from whom he presumably inherited Giovanni Bellini's [[artwork/the-feast-of-the-gods]]; the Camuccini pictures went to the Duke of Northumberland in 1853.[[source/nga-1942-9-1]]
 wikidata_id: Q21464703
+relationships:
+  - type: child_of
+    to: person/vincenzo-camuccini
+    kinship: biological
+    sources:
+      - note: '"presumably by inheritance to Vincenzos son, Giovanni Battista Camuccini [1819-1904], Rome"'
+        source: nga-1942-9-1
+        accessed: 2026-12-01

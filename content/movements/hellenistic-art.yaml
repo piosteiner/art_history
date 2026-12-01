@@ -1,6 +1,8 @@
 public_id: 123129
 name: Hellenistic art
 kind: movement
+period: -323/-30
+description_md: The art of the Hellenistic period, from the death of Alexander the Great in 323 BCE to the Roman conquest of the Greek world — well under way by 146 BCE and complete with the conquest of Ptolemaic Egypt in 30 BCE, after the Battle of Actium. It followed Classical Greek art and spread Greek ideas over the lands Alexander had conquered; Greco-Roman art largely continued it.[[source/wikipedia-en-hellenistic-art]]
 wikidata_id: Q221375
 metadata:
   sources: [Wikidata Q221375 (retrieved 2026-11-23)]
@@ -9,3 +11,7 @@ sources:
     - accessed: 2026-11-23
       property: P31
       wikidata: Q221375
+  period:
+    - note: '"generally taken to begin with the death of Alexander the Great in 323 BC … essentially ending in 30 BC"'
+      source: wikipedia-en-hellenistic-art
+      accessed: 2026-11-30

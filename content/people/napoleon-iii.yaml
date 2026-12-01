@@ -2,8 +2,29 @@ public_id: 126642
 name: Napoléon III
 birth: 1808
 death: 1873
+description_md: Emperor of the French (20 April 1808, Paris – 9 January 1873, Chislehurst), born Charles-Louis Napoléon Bonaparte, son of Louis Bonaparte and Hortense de Beauharnais; first president of France from 1848 to 1852, then emperor until his deposition in 1870. He married [[person/eugenie-de-montijo]] in 1853. He bought Carpeaux's [[artwork/neapolitan-fisherboy]], possibly before February 1862, though it was officially recorded as his wife's; the family took it to their exile at Chislehurst, probably by the summer of 1871.[[source/wikipedia-en-napoleon-iii]]
 wikidata_id: Q7721
 relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: "infobox: born 20 April 1808, Paris"
+        source: wikipedia-en-napoleon-iii
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/chislehurst
+    sources:
+      - note: "infobox: died 9 January 1873, Chislehurst, Kent"
+        source: wikipedia-en-napoleon-iii
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/eugenie-de-montijo
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"They were wed on 29 January 1853 in a civil ceremony at the Tuileries, and on the 30th, there was a grander religious ceremony at Notre Dame."'
+        source: wikipedia-en-eugenie-de-montijo
+        accessed: 2026-12-01
   - type: participated_in
     to: event/1867-paris-world-s-fair
     label: organiser

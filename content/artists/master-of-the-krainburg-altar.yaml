@@ -1,7 +1,9 @@
 public_id: 124698
 name: Master of the Krainburg Altar
-birth: 1401/1500
-death: 1501/1600
+birth: 15th century
+death: 16th century
+active: c. 1500–1510
+biography_md: Late Gothic painter named after the winged altarpiece he made around 1510 for the parish church of Kranj (Krainburg), whose wings are now in the Belvedere in Vienna; probably active in southern Styria from 1500, stylistically of the school of Rueland Frueauf the Younger. *The Funeral of Saint Florian* in the Art Institute of Chicago is attributed to him.[[source/wikipedia-de-meister-des-krainburger-altars]]
 wikidata_id: Q1918557
 metadata:
   sources: [Wikidata Q1918557 (retrieved 2026-11-24)]
@@ -14,3 +16,7 @@ sources:
     - accessed: 2026-11-24
       property: P570
       wikidata: Q1918557
+  active:
+    - note: '"wohl ab 1500 in der südlichen Steiermark tätig"; the Krainburg altar "um 1510"'
+      source: wikipedia-de-meister-des-krainburger-altars
+      accessed: 2026-11-30

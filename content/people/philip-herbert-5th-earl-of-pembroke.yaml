@@ -2,4 +2,13 @@ public_id: 126572
 name: Philip Herbert, 5th Earl of Pembroke
 birth: 1621
 death: 1669
+description_md: English nobleman (1621–1669), son of [[person/philip-herbert-4th-earl-of-pembroke]] and Susan de Vere, who inherited Mantegna's *Judith and Holofernes* ([[artwork/judith-and-holofernes]]) and left it to his son [[person/william-herbert-6th-earl-of-pembroke]].[[source/nga-1942-9-42]]
 wikidata_id: Q4018412
+relationships:
+  - type: child_of
+    to: person/philip-herbert-4th-earl-of-pembroke
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Philip Herbert, 5th earl of Pembroke"'
+        source: nga-1942-9-42
+        accessed: 2026-12-01

@@ -1,11 +1,18 @@
 public_id: 124227
 title: Deeds of the Zen Masters
 creator: yintuoluo
+created: 14th century
+created_span: uncertain
 kind: series
+description_md: Fragments of *Zenki-zu* (禅機図, pictures of Zen encounters) by Yintuoluo, a painter-monk of the late Yuan dynasty of whom little is known; the fragments, among them *Hanshan and Shide* and *Budai*, are designated National Treasures of Japan.[[source/wikipedia-ja-indara]]
 wikidata_id: Q122508220
 metadata:
   sources: [Wikidata Q122508220 (retrieved 2026-11-24)]
 sources:
+  created:
+    - note: '"中国元末の画僧" (a painter-monk of the late Yuan)'
+      source: wikipedia-ja-indara
+      accessed: 2026-11-30
   creator:
     - accessed: 2026-11-25
       property: P170

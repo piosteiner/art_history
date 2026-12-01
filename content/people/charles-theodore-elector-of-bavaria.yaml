@@ -2,4 +2,18 @@ public_id: 125694
 name: Charles Theodore, Elector of Bavaria
 birth: 1724
 death: 1799
+description_md: German prince of the Sulzbach branch of the Wittelsbach (Drogenbos near Brussels 1724 – Munich 1799), Elector Palatine and later Elector of Bavaria; the Düsseldorf gallery, with many works by Rubens, was moved under him first to Mannheim and then to Munich, and he assembled a large collection of casts of antique sculpture at Mannheim.[[source/wikipedia-en-charles-theodore-elector-of-bavaria]]
 wikidata_id: Q44961
+relationships:
+  - type: born_in
+    to: place/brussels
+    sources:
+      - note: Born Drogenbos, Brussels, Austrian Netherlands
+        source: wikipedia-en-charles-theodore-elector-of-bavaria
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/munich
+    sources:
+      - note: Died Munich Residenz, 16 February 1799
+        source: wikipedia-en-charles-theodore-elector-of-bavaria
+        accessed: 2026-12-01

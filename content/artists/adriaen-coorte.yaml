@@ -2,8 +2,9 @@ public_id: 122870
 name: Adriaen Coorte
 given_name: Adriaen
 family_name: Coorte
-birth: 1665
-death: 1707
+birth: c. 1665
+death: after 1707
+biography_md: Dutch painter of still lifes, probably born in or near Middelburg, where he worked for most of his career; around 1680 a pupil of Melchior dHondecoeter in Amsterdam. He signed paintings between 1683 and 1707 — small, restrained arrangements of fruit, vegetables and shells. Neither his birth nor his death is securely documented.[[source/wikipedia-en-adriaen-coorte]]
 wikidata_id: Q367798
 metadata:
   sources: [Wikidata Q367798 (retrieved 2026-11-25)]
@@ -26,7 +27,13 @@ sources:
     - accessed: 2026-11-25
       property: P569
       wikidata: Q367798
+    - note: '"c. 1665 – after 1707"; "Neither his date of birth nor his date of death is securely documented."'
+      source: wikipedia-en-adriaen-coorte
+      accessed: 2026-11-30
   death:
     - accessed: 2026-11-25
       property: P570
       wikidata: Q367798
+    - note: '"c. 1665 – after 1707"; signed paintings until 1707'
+      source: wikipedia-en-adriaen-coorte
+      accessed: 2026-11-30

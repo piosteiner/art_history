@@ -4,4 +4,12 @@ given_name: Roberto
 family_name: Almagià
 birth: 1883
 death: 1947
-wikidata_id: Q2904093
+description_md: Italian collector of Rome (1883–1947), son of [[person/edoardo-almagia]] and father of [[person/edoardo-almagia-2]], who probably inherited Valentin de Boulogne's [[artwork/samson]] — the museum has no evidence beyond the likelihood. Not the geographer Roberto Almagià (1884–1962).[[source/cma-1972-50]]
+relationships:
+  - type: child_of
+    to: person/edoardo-almagia
+    kinship: biological
+    sources:
+      - note: '"Ing. Dr. Edoardo Almagià [b. 1841], Rome, by descent to his son Roberto Almagià"'
+        source: cma-1972-50
+        accessed: 2026-12-01

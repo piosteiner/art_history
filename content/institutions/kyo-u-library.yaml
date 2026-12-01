@@ -1,11 +1,17 @@
 public_id: 124525
 name: Kyo-U Library
+kind: library
 place: osaka
+description_md: The library of the Takeda Science Foundation (founded 1963 with a gift from Takeda Pharmaceutical) at Doshōmachi in Chūō-ku, Osaka; its name means "rain that moistens the apricot grove", i.e. medicine. It keeps, catalogues and opens to the public East Asian medical books and other documents; among its National Treasures is the Tang-period fragment of the wood radical section of the *Shuowen jiezi* ([[artwork/fragment-of-the-wood-radical-section-of-the-shuowen-jiezi]]).[[source/wikipedia-ja-takeda-kagaku-shinko-zaidan]]
 website_url: https://www.takeda-sci.or.jp/kyou/
 wikidata_id: Q131417186
 metadata:
   sources: [Wikidata Q131417186 (retrieved 2026-11-24)]
 sources:
+  kind:
+    - note: 「杏雨書屋（きょううしょおく）という図書資料館を有している」
+      source: wikipedia-ja-takeda-kagaku-shinko-zaidan
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

@@ -7,6 +7,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q107020338
+attribution_label: Anonymous, Japanese
 created: 1286
 institution: daizen-ji-koshu
 location: [138.743, 35.6571]
@@ -41,3 +42,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q107020338
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: kunishitei-102-882
+      accessed: 2026-11-29

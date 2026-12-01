@@ -1,10 +1,19 @@
 public_id: 126233
 name: Dienst voor 's Rijks Verspreide Kunstvoorwerpen
+kind: government agency
 founded: 1949
 dissolved: 1984
+description_md: The Dutch state service formed in 1949, after the Second World War, to manage the works of art in state ownership — among them the works recovered from Germany; in 1975 it was renamed Dienst Verspreide Rijkscollecties, and in 1984 it was merged into the [[institution/rijksdienst-beeldende-kunst]].[[source/wikipedia-nl-instituut-collectie-nederland]]
 wikidata_id: Q28045660
 metadata:
   sources: [Wikidata Q28045660 (retrieved 2026-11-24)]
+relationships:
+  - type: succeeded_by
+    to: institution/rijksdienst-beeldende-kunst
+    sources:
+      - note: '"In 1984 volgde een fusie tot de Rijksdienst Beeldende Kunst (RBK)"'
+        source: wikipedia-nl-instituut-collectie-nederland
+        accessed: 2026-11-30
 identifiers:
   lc: n79087865
   viaf: "126030941"

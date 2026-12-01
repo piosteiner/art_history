@@ -18,11 +18,18 @@ metadata:
   sources: [Wikidata Q130531 (retrieved 2026-10-13)]
 relationships:
   - type: nationality
-    to: polity/northern-low-countries
+    to: polity/burgundian-netherlands
+    period: 1445-01/1482-04-04
+    period_label: c. 1450 – 5 April 1482
     sources:
-      - accessed: 2026-10-18
-        property: P27
-        wikidata: Q130531
+      - by: 1
+        assumption: "Derived: Bosch was born, worked (1474–1516) and died in 's-Hertogenbosch (GND, RKD, LC, BnF, Wikidata), a town of the Duchy of Brabant, which belonged to the Burgundian Netherlands until 5 April 1482 and then to the Habsburg Netherlands (the polities' periods on this site). Replaces Wikidata's \"Northern Low Countries\" (Q27996474), whose Wikipedia article is a modern statistical region."
+  - type: nationality
+    to: polity/habsburg-netherlands
+    period: 1482-04-05/1516-08-09
+    sources:
+      - by: 1
+        assumption: "Derived: Bosch was born, worked (1474–1516) and died in 's-Hertogenbosch (GND, RKD, LC, BnF, Wikidata), a town of the Duchy of Brabant, which belonged to the Burgundian Netherlands until 5 April 1482 and then to the Habsburg Netherlands (the polities' periods on this site). Replaces Wikidata's \"Northern Low Countries\" (Q27996474), whose Wikipedia article is a modern statistical region."
   - type: born_in
     to: place/s-hertogenbosch
     sources:

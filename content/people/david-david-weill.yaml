@@ -4,4 +4,18 @@ given_name: David
 family_name: David-Weill
 birth: 1871
 death: 1952
+description_md: French-American banker (San Francisco 1871 – Neuilly-sur-Seine 1952), chairman of Lazard Frères in Paris, who built an important collection of paintings, drawings, miniatures, sculpture, furniture and silver; during the Second World War the Nazis plundered it and seized over 2,000 items.[[source/wikipedia-en-david-david-weill]]
 wikidata_id: Q1174166
+relationships:
+  - type: born_in
+    to: place/san-francisco
+    sources:
+      - note: Born San Francisco, 30 August 1871
+        source: wikipedia-en-david-david-weill
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/neuilly-sur-seine
+    sources:
+      - note: '"died in Neuilly-sur-Seine, Paris, on 7 July 1952"'
+        source: wikipedia-en-david-david-weill
+        accessed: 2026-12-01

@@ -1,10 +1,14 @@
 public_id: 129853
 name: American Art Galleries
-kind: gallery
+kind: auction house
 place: new-york-city
+description_md: The sale rooms of the [[institution/american-art-association]] in New York, founded in 1883 by James F. Sutton, R. Austin Robertson and Thomas Kirby, first at 6 East 23rd Street on Madison Square South and from 1922 at Madison Avenue and 56th Street; in 1929 the association merged with the [[institution/anderson-galleries]].[[source/wikipedia-en-american-art-association]]
 wikidata_id: Q18565755
 metadata:
   sources: [Wikidata Q18565755 (retrieved 2026-11-24)]
+relationships:
+  - type: part_of
+    to: institution/american-art-association
 identifiers:
   viaf: "130495622"
 sources:

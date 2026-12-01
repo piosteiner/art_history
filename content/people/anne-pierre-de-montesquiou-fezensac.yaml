@@ -4,4 +4,18 @@ given_name: Anne-Pierre
 family_name: de Montesquiou-Fézensac
 birth: 1739
 death: 1798
+description_md: French general and writer (17 October 1739, Paris – 30 December 1798, Paris), Anne-Pierre, marquis de Montesquiou-Fézensac, maréchal de camp from 1780, who as commander of the Army of the South completed the conquest of Savoy in 1792. He owned Watteau's [[artwork/the-dreamer]].[[source/wikipedia-en-anne-pierre-marquis-de-montesquiou-fezensac]]
 wikidata_id: Q1654307
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: "infobox: born Paris"
+        source: wikipedia-en-anne-pierre-marquis-de-montesquiou-fezensac
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: "infobox: died Paris, France"
+        source: wikipedia-en-anne-pierre-marquis-de-montesquiou-fezensac
+        accessed: 2026-12-01

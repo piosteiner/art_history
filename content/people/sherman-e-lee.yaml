@@ -4,4 +4,14 @@ given_name: Sherman E.
 family_name: Lee
 birth: 1918
 death: 2008
+description_md: American art historian and expert on Asian art (19 April 1918, Seattle – 9 July 2008, Chapel Hill, North Carolina), Sherman Emery Lee, from 1952 curator of Oriental art and from 1958 to 1983 director of the Cleveland Museum of Art. With his wife [[person/ruth-ward-lee]] he gave the museum [[artwork/a-high-ranking-noble-in-priest-s-robe]] (by 1966), and he gave Sesson Shūkei's [[artwork/eight-views-of-xiao-xiang]] in 1979.[[source/wikipedia-en-sherman-lee]]
 wikidata_id: Q7495209
+relationships:
+  - type: married_to
+    to: person/ruth-ward-lee
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"Dr. Sherman E. Lee [1918–2008] and Mrs. Ruth Ward Lee [1917–2011], Cleveland, OH"'
+        source: cma-1966-740
+        accessed: 2026-12-01

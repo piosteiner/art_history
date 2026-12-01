@@ -1,2 +1,16 @@
 public_id: 117283
 name: St. Jacobi (Göttingen)
+kind: church
+place: gottingen
+location: [9.93556, 51.535]
+description_md: Lutheran parish church in the old town of Göttingen, a three-aisled Gothic hall church built between 1361 (the choir begun in December, as a building inscription records) and 1433, with the tall west tower of 1426–1433. Its predecessor was built around 1186 as the chapel of the town castle Bolruz. Its greatest treasure is the Gothic winged altarpiece made by unknown artists in 1402 ([[artwork/gottinger-jacobi-hochaltar]]), which stands in the choir.[[source/wikipedia-de-st-jacobi-gottingen]]
+wikidata_id: Q1805915
+sources:
+  kind:
+    - note: '"Die evangelisch-lutherische Pfarrkirche St. Jacobi in der Altstadt von Göttingen"'
+      source: wikipedia-de-st-jacobi-gottingen
+      accessed: 2026-11-30
+  place:
+    - note: '"in der Altstadt von Göttingen in Niedersachsen"'
+      source: wikipedia-de-st-jacobi-gottingen
+      accessed: 2026-11-30

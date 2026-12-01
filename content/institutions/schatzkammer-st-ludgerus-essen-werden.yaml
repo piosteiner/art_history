@@ -1,2 +1,15 @@
 public_id: 117239
 name: Schatzkammer St. Ludgerus (Essen-Werden)
+kind: museum
+place: essen
+location: [7.00472, 51.3881]
+description_md: "The museum of the church treasure of St. Ludgerus in Essen-Werden. The church, one of the most important late Romanesque buildings in the Rhineland, began in the early 9th century as the abbey church of the Benedictine monastery of Werden founded by Liudger: a first church was built between 800 and 808, a new one consecrated in 875; it has been a basilica minor since 1993. Among the treasure is the Werden crucifix ([[artwork/werdener-bronzekruzifix]]).[[source/wikipedia-de-st-ludgerus-werden]]"
+sources:
+  kind:
+    - note: '"Der eigentliche Kirchenschatz ist in einem eigenen Museum untergebracht, der Schatzkammer St. Ludgerus." — "Darunter ist auch das Werdener Kruzifix."'
+      source: wikipedia-de-st-ludgerus-werden
+      accessed: 2026-11-30
+  location:
+    - accessed: 2026-11-30
+      property: P625
+      wikidata: Q2801504

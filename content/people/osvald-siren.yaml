@@ -4,4 +4,18 @@ given_name: Osvald
 family_name: Sirén
 birth: 1879
 death: 1966
+description_md: Finnish-born Swedish art historian (Helsinki 1879 – Stockholm 1966), whose interests included 18th-century Swedish art, Renaissance Italy and China, on which he wrote many books. (An NGA provenance names him with the dates 1879–1977.)[[source/wikipedia-en-osvald-siren]]
 wikidata_id: Q733791
+relationships:
+  - type: born_in
+    to: place/helsinki
+    sources:
+      - note: '"Sirén was born in Helsinki."'
+        source: wikipedia-en-osvald-siren
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/stockholm
+    sources:
+      - note: Died Stockholm, 26 June 1966
+        source: wikipedia-en-osvald-siren
+        accessed: 2026-12-01

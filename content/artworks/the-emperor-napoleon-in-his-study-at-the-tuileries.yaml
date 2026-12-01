@@ -66,12 +66,6 @@ metadata:
   sources: [Wikidata Q1313605 (retrieved 2026-11-23)]
 relationships:
   - type: depicts
-    to: event/1795-1820-in-western-fashion
-    sources:
-      - accessed: 2026-11-23
-        property: P180
-        wikidata: Q1313605
-  - type: depicts
     to: event/civil-code-of-the-french
     sources:
       - accessed: 2026-11-23

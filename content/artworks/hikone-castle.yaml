@@ -49,6 +49,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q1012374
+attribution_label: Anonymous, Japanese
 created: 1603
 materials: [wood]
 location: [136.25167, 35.27639]
@@ -130,6 +131,16 @@ provenance:
         note: The castle and its grounds were donated by the Ii clan to the city of Hikone in 1944.
         source: wikipedia-en-hikone-castle-2
         accessed: 2026-11-24
+phases:
+  - kind: construction
+    title: Built
+    period: 1603/1622
+    notes_md: Ii Naokatsu chose the site and began building in 1603, moving here from Sawayama Castle in 1604; Ii Naotaka continued the work, and the castle was largely complete in 1622.[[source/kunishitei-401-1591]]
+    people:
+      - who: person/ii-naokatsu
+        patron: true
+      - who: person/ii-naotaka
+        patron: true
 identifiers:
   viaf: "260315732"
 sources:
@@ -145,3 +156,7 @@ sources:
     - accessed: 2026-11-24
       property: P186
       wikidata: Q1012374
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: kunishitei-401-1591
+      accessed: 2026-11-29

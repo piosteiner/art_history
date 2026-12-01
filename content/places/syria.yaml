@@ -1,0 +1,78 @@
+public_id: 133070
+name: Syria
+names:
+  - text: Syrian Arab Republic
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q858
+  - text: Sūriyā
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q858
+  - lang: nl
+    role: translation
+    text: Syrië
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q858
+  - lang: fr
+    role: translation
+    text: Syrie
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q858
+  - lang: de
+    role: translation
+    text: Syrien
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q858
+  - lang: it
+    role: translation
+    text: Siria
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q858
+  - lang: ja
+    role: translation
+    text: シリア
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q858
+  - lang: zh
+    role: translation
+    text: 敘利亞
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q858
+  - lang: ko
+    role: translation
+    text: 시리아
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q858
+  - lang: ru
+    role: translation
+    text: Сирия
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q858
+kind: country
+country_code: SY
+boundary_code: SY
+location: [38.58333, 35.21667]
+wikidata_id: Q858
+metadata:
+  sources: [Wikidata Q858 (retrieved 2026-11-30)]
+identifiers:
+  gnd: 4058794-0
+  hls: "003428"
+sources:
+  kind:
+    - accessed: 2026-11-30
+      property: P31
+      wikidata: Q858
+  location:
+    - accessed: 2026-11-30
+      property: P625
+      wikidata: Q858

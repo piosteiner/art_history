@@ -4,3 +4,20 @@ given_name: Aline de Rothschild
 family_name: Sassoon
 birth: 1865
 death: 1909
+description_md: French-born society hostess (1865/1867–1909), Aline Caroline de Rothschild, daughter of [[person/gustave-de-rothschild]]; in 1887 she married [[person/edward-sassoon]]; mother of [[person/sybil-sassoon]]. She inherited Rembrandt's [[artwork/the-herdsman]] from her father. Wikipedia gives her birth as 1867 in her father's article and 1865 in her daughter's; the National Gallery of Art gives 1865.[[source/wikipedia-en-gustave-de-rothschild]]
+relationships:
+  - type: child_of
+    to: person/gustave-de-rothschild
+    kinship: biological
+    sources:
+      - note: '"Aline Caroline de Rothschild (1867–1909), who married Sir Edward Albert Sassoon (1856–1912) in 1887."'
+        source: wikipedia-en-gustave-de-rothschild
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/edward-sassoon
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"Aline Caroline de Rothschild (1867–1909), who married Sir Edward Albert Sassoon (1856–1912) in 1887."'
+        source: wikipedia-en-gustave-de-rothschild
+        accessed: 2026-12-01

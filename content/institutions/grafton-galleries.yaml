@@ -2,8 +2,12 @@ public_id: 127601
 name: Grafton Galleries
 kind: gallery
 founded: 1893
+dissolved: 1930/1936
+dissolved_label: 1930s
 place: city-of-westminster
 location: [-0.1437, 51.51]
+address: 8 Grafton Street
+description_md: Exhibition rooms at 8 Grafton Street in Mayfair, London, incorporated on 16 June 1891 and opened in February 1893; Roger Fry's *Manet and the Post-Impressionists* was shown there in 1910–1911. In 1930 the lease was bought and the premises turned into an auction house, still used now and then for exhibitions until about 1936; the building was damaged in the Second World War and not restored.[[source/wikipedia-en-grafton-galleries]]
 wikidata_id: Q15221999
 metadata:
   sources: [Wikidata Q15221999 (retrieved 2026-11-24)]
@@ -20,6 +24,10 @@ sources:
     - accessed: 2026-11-24
       property: P31
       wikidata: Q15221999
+  address:
+    - note: '"opened in February 1893 at 8 Grafton Street"'
+      source: wikipedia-en-grafton-galleries
+      accessed: 2026-11-30
   founded:
     - accessed: 2026-11-24
       property: P571
@@ -28,3 +36,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q15221999
+  dissolved:
+    - note: '"In 1930 a Mr Hurcomb of Piccadilly bought the lease and converted the premises into an auction house, but it was still occasionally used for exhibitions until around 1936."'
+      source: wikipedia-en-grafton-galleries
+      accessed: 2026-11-30

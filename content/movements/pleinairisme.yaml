@@ -1,6 +1,9 @@
 public_id: 103265
 name: Pleinairisme
 kind: movement
+period: 1850/1926
+period_label: 1850s–1920s
+description_md: Painting out of doors, to catch natural light and air (French *pleinairisme*, Japanese gaikōha 外光派). In France it began in the 1850s and 1860s with painters who finished their landscapes outside, among them Boudin and Jongkind, forerunners of Impressionism; from the 1880s the name also covers academic painters who took up Impressionist open-air light, such as Jules Bastien-Lepage and Raphaël Collin. Collin's pupils [[artist/kuroda-seiki|Kuroda Seiki]] and Kume Keiichirō brought it to Japan in the 1890s — the "purple school", from the violet of its shadows — and gathered in the Hakubakai of 1896; it led Japanese oil painting until the Taishō era.[[source/kotobank-gaikoha]]
 wikidata_id: Q2498493
 metadata:
   sources: [Wikidata Q2498493 (retrieved 2026-10-28)]
@@ -9,3 +12,7 @@ sources:
     - accessed: 2026-10-28
       property: P31
       wikidata: Q2498493
+  period:
+    - note: French plein-air painting from the 1850s–60s; in Japan from the 1890s, "大正期まで日本洋画界の主流" (Heibonsha)
+      source: kotobank-gaikoha
+      accessed: 2026-11-30

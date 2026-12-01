@@ -4,4 +4,25 @@ given_name: Napoléon-Hector
 family_name: Soult
 birth: 1802
 death: 1857
+description_md: French soldier, diplomat and politician (18 September 1802, Paris – 31 December 1857, Paris), Napoléon-Hector Soult, 2nd duc de Dalmatie, son of Marshal [[person/jean-de-dieu-soult]] and Louise Berg. He inherited Zurbarán's [[artwork/saint-romanus-of-antioch-and-saint-barulas]], listed in his post-mortem inventory of 18 January 1858.[[source/wikipedia-fr-napoleon-hector-soult-de-dalmatie]]
 wikidata_id: Q3335911
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: '"(18 septembre 1802, Paris - 31 décembre 1857, Paris)"'
+        source: wikipedia-fr-napoleon-hector-soult-de-dalmatie
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"(18 septembre 1802, Paris - 31 décembre 1857, Paris)"'
+        source: wikipedia-fr-napoleon-hector-soult-de-dalmatie
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/jean-de-dieu-soult
+    kinship: biological
+    sources:
+      - note: '"by descent to his son, Napoleon-Hector Soult (1802-1857), 2nd Duke of Dalmatia"'
+        source: aic-1947-793
+        accessed: 2026-12-01

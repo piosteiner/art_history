@@ -5,6 +5,7 @@ family_name: von Pannwitz
 kind: person
 birth: 1856-05-04
 death: 1920-11-08
+description_md: German lawyer, mayor of Kulmbach, collector and patron (Mehlsack, East Prussia, 1856 – Buenos Aires 1920), who began collecting young; his collection of about 500 pieces of applied art was sold in Munich in 1905. On 26 May 1908 he married [[person/catalina-von-pannwitz]] in Dresden.[[source/wikipedia-de-walter-von-pannwitz]]
 wikidata_id: Q2546959
 metadata:
   sources: [Wikidata Q2546959 (retrieved 2026-11-24)]
@@ -21,6 +22,13 @@ relationships:
       - accessed: 2026-11-24
         property: P20
         wikidata: Q2546959
+  - type: married_to
+    to: person/catalina-von-pannwitz
+    kinship: marriage
+    sources:
+      - note: "Married 26 May 1908 in Dresden: «Catalina (Käthe) Carolina Friedericke Georgine Roth»"
+        source: wikipedia-de-walter-von-pannwitz
+        accessed: 2026-12-01
 identifiers:
   gnd: 12483373X
   rkd: "426073"

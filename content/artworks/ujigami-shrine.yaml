@@ -47,6 +47,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q583589
+attribution_label: Anonymous, Japanese
 created: late 11th century
 created_span: uncertain
 institution: ujigami-shrine
@@ -88,3 +89,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q583589
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: wikipedia-ja-ujigami-jinja
+      accessed: 2026-11-29

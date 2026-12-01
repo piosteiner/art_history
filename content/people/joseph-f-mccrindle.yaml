@@ -4,4 +4,19 @@ given_name: Joseph F.
 family_name: McCrindle
 birth: 1923
 death: 2008
+description_md: American art collector, philanthropist and founder-editor of the *Transatlantic Review* (7 March 1923, New York – 11 July 2008), Joseph Feder McCrindle, son of [[person/odette-feder-moffett]]; his collection, from Old Master drawings to pre-Columbian sculpture, was distributed to some 30 museums by his foundation after his death. He inherited Jan de Bray's [[artwork/portrait-of-the-artist-s-parents-salomon-de-bray-and-anna-westerbaen]] from his mother.[[source/wikipedia-en-joseph-f-mccrindle]]
 wikidata_id: Q107657840
+relationships:
+  - type: born_in
+    to: place/new-york
+    sources:
+      - note: '"McCrindle was born in New York City to Odette Feder"'
+        source: wikipedia-en-joseph-f-mccrindle
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/odette-feder-moffett
+    kinship: biological
+    sources:
+      - note: '"McCrindle was born in New York City to Odette Feder"'
+        source: wikipedia-en-joseph-f-mccrindle
+        accessed: 2026-12-01

@@ -2,3 +2,12 @@ public_id: 128939
 name: Francis Wemyss-Charteris-Douglas, 9th Earl of Wemyss
 birth: 1796
 death: 1883
+description_md: Scottish peer (14 August 1795 – 1 January 1883), Francis Wemyss-Charteris, 9th Earl of Wemyss and 5th Earl of March, son of [[person/francis-8th-earl-of-wemyss]]; in 1817 he married Lady Louisa Bingham in Paris; father of [[person/francis-richard-charteris-10th-earl-of-wemyss]]. He possibly owned Masolino's [[artwork/the-annunciation-panicale]] at Gosford House. The National Gallery of Art gives his birth as 1796.[[source/wikipedia-en-francis-wemyss-charteris-9th-earl-of-wemyss]]
+relationships:
+  - type: child_of
+    to: person/francis-8th-earl-of-wemyss
+    kinship: biological
+    sources:
+      - note: '"the son of Francis Douglas, 8th Earl of Wemyss and the former Margaret Campbell"'
+        source: wikipedia-en-francis-wemyss-charteris-9th-earl-of-wemyss
+        accessed: 2026-12-01

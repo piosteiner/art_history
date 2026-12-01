@@ -4,4 +4,25 @@ given_name: Henry Thomas
 family_name: Hope
 birth: 1808
 death: 1862
+description_md: British politician and patron of the arts (30 April 1808, London – 4 December 1862, London), son of [[person/thomas-hope]]; in 1851 he married Anne Adèle Bichat. He showed his Old Masters at Duchess Street, 116 Piccadilly and Deepdene. In 1839 he inherited Van Dyck's [[artwork/the-virgin-as-intercessor]] from his uncle [[person/henry-philip-hope]].[[source/wikipedia-en-henry-thomas-hope]]
 wikidata_id: Q15990054
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: '"born 30 April 1808 in London"'
+        source: wikipedia-en-henry-thomas-hope
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: '"Hope died on 4 December 1862 at 116 Piccadilly, London"'
+        source: wikipedia-en-henry-thomas-hope
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/thomas-hope
+    kinship: biological
+    sources:
+      - note: '"His father, Thomas Hope, was an art collector"'
+        source: wikipedia-en-henry-thomas-hope
+        accessed: 2026-12-01

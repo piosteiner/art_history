@@ -2,4 +2,13 @@ public_id: 126190
 name: George Spencer-Churchill, 6th Duke of Marlborough
 birth: 1793
 death: 1857
+description_md: British nobleman and politician (Bill Hill, Hurst, Berkshire, 1793 – Blenheim Palace 1857), son of [[person/george-spencer-churchill-5th-duke-of-marlborough]], from whom he inherited in 1840.[[source/wikipedia-en-george-spencer-churchill-6th-duke-of-marlborough]]
 wikidata_id: Q333601
+relationships:
+  - type: child_of
+    to: person/george-spencer-churchill-5th-duke-of-marlborough
+    kinship: biological
+    sources:
+      - note: '"His eldest son George, Marquess of Blandford, succeeded in the title."'
+        source: wikipedia-en-george-spencer-churchill-5th-duke-of-marlborough
+        accessed: 2026-12-01

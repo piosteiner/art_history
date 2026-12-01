@@ -2,4 +2,19 @@ public_id: 127486
 name: Friedrich I, Duke of Anhalt
 birth: 1831
 death: 1904
+description_md: Duke of Anhalt from 1871 (29 April 1831, Dessau – 24 January 1904, Ballenstedt), son of [[person/leopold-iv-friedrich-duke-of-anhalt]]; in 1854 he married Princess Antoinette of Saxe-Altenburg. He inherited Memling's [[artwork/madonna-and-child-with-angels]] and owned Rogier van der Weyden's [[artwork/portrait-of-a-lady]], lent to the exhibition of Flemish primitives at Bruges in 1902.[[source/wikipedia-en-frederick-i-of-anhalt]]
 wikidata_id: Q704332
+relationships:
+  - type: born_in
+    to: place/dessau
+    sources:
+      - note: "infobox: born Dessau, Anhalt"
+        source: wikipedia-en-frederick-i-of-anhalt
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/leopold-iv-friedrich-duke-of-anhalt
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Friedrich I, Duke of Anhalt"'
+        source: nga-1937-1-41
+        accessed: 2026-12-01

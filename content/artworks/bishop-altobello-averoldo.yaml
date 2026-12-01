@@ -22,7 +22,7 @@ metadata:
   sources: [Wikidata Q20174943 (retrieved 2026-11-23)]
 relationships:
   - type: depicts_person
-    to: artist/altobello-de-averoldi
+    to: person/altobello-de-averoldi
     sources:
       - accessed: 2026-11-23
         property: P180

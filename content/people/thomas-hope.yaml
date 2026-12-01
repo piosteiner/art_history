@@ -4,4 +4,25 @@ given_name: Thomas
 family_name: Hope
 birth: 1769
 death: 1831
+description_md: Dutch-British interior designer, traveller, author, collector and partner in Hope & Co. (30 August 1769, Amsterdam – 2 February 1831, London), son of [[person/john-hope]] and Philippina van der Hoeven; in 1806 he married Louisa Beresford; father of [[person/henry-thomas-hope]]. He acquired Deepdene near Dorking. After [[person/henry-hope]]'s death in 1811 Van Dyck's [[artwork/the-virgin-as-intercessor]] presumably stayed with him.[[source/wikipedia-en-thomas-hope-designer]]
 wikidata_id: Q1308730
+relationships:
+  - type: born_in
+    to: place/amsterdam
+    sources:
+      - note: '"born on 30 August 1769 in Amsterdam"'
+        source: wikipedia-en-thomas-hope-designer
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: "infobox: died Duchess Street, London"
+        source: wikipedia-en-thomas-hope-designer
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/john-hope
+    kinship: biological
+    sources:
+      - note: '"His father, Jan Hope, was a partner and merchant banker at Hope & Co"'
+        source: wikipedia-en-thomas-hope-designer
+        accessed: 2026-12-01

@@ -4,4 +4,18 @@ given_name: Calouste S.
 family_name: Gulbenkian
 birth: 1869
 death: 1955
+description_md: Armenian-British businessman (23 March 1869, Scutari, Constantinople – 20 July 1955, Lisbon), Calouste Sarkis Gulbenkian, who amassed a huge fortune and an art collection, kept in a private museum in his Paris house and now largely in the Calouste Gulbenkian Museum in Lisbon. In June 1907 he bought Largillière's [[artwork/portrait-of-anne-louis-goislard-de-montsabert-comte-de-richbourg-le-toureil]] from Agnew's, who bought it back; on 3 March 1920 Colnaghi sold him [[artwork/the-terrace]].[[source/wikipedia-en-calouste-gulbenkian]]
 wikidata_id: Q345538
+relationships:
+  - type: born_in
+    to: place/istanbul
+    sources:
+      - note: "infobox: born Scutari, Constantinople (present-day Üsküdar, Istanbul)"
+        source: wikipedia-en-calouste-gulbenkian
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/lisbon
+    sources:
+      - note: "infobox: died Lisbon, Portugal"
+        source: wikipedia-en-calouste-gulbenkian
+        accessed: 2026-12-01

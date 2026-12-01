@@ -2,4 +2,12 @@ public_id: 128927
 name: Alexander I of Russia
 birth: 1777
 death: 1825
+description_md: Emperor of Russia from 1801 (23 December 1777, Winter Palace, Saint Petersburg – 1 December 1825, Taganrog; 12 December and 19 November in the Julian calendar then used in Russia), eldest son of Paul I and Sophie Dorothea of Württemberg; in 1793 he married Louise of Baden (Elizabeth Alexeievna). He bought Botticelli's [[artwork/the-adoration-of-the-magi-botticelli]] in 1808.[[source/wikipedia-en-alexander-i-of-russia]]
 wikidata_id: Q15193
+relationships:
+  - type: born_in
+    to: place/saint-petersburg
+    sources:
+      - note: "infobox: born Winter Palace, Saint Petersburg"
+        source: wikipedia-en-alexander-i-of-russia
+        accessed: 2026-12-01

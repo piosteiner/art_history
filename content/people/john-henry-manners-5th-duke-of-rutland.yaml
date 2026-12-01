@@ -2,4 +2,19 @@ public_id: 128960
 name: John Henry Manners, 5th Duke of Rutland
 birth: 1778
 death: 1857
+description_md: English landowner (4 January 1778, Knightsbridge, London – 20 January 1857, Belvoir Castle), John Henry Manners, 5th Duke of Rutland, eldest son of [[person/charles-manners-4th-duke-of-rutland]]; Lord Lieutenant of Leicestershire 1799–1857; in 1799 he married Lady Elizabeth Howard. He inherited Poussin's [[artwork/the-baptism-of-christ-poussin]] at Belvoir Castle.[[source/wikipedia-en-john-manners-5th-duke-of-rutland]]
 wikidata_id: Q3809455
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: '"Rutland was born at Knightsbridge, London"'
+        source: wikipedia-en-john-manners-5th-duke-of-rutland
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/charles-manners-4th-duke-of-rutland
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, John Henry Manners, 5th duke of Rutland"'
+        source: nga-1946-7-14
+        accessed: 2026-12-01

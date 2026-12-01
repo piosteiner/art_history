@@ -4,9 +4,17 @@ given_name: Francesco
 family_name: Pesellino
 birth: 1422
 death: 1457-07
+biography_md: Italian Renaissance painter in Florence, also called Francesco di Stefano, pupil of his grandfather Giuliano Pesello and one of the most distinguished pupils of Fra Filippo Lippi; his only surviving documented work is the Santa Trinita altarpiece of Pistoia, and he painted cassone panels such as the story of Griselda. He died of plague in Florence in July 1457, at 35.[[source/wikipedia-en-francesco-pesellino]]
 wikidata_id: Q930831
 metadata:
   sources: [Wikidata Q930831 (retrieved 2026-11-23)]
+relationships:
+  - type: student_of
+    to: artist/filippo-lippi
+    sources:
+      - note: '"Sandro Botticelli and Francesco di Pesello (called Pesellino) were among his most distinguished pupils"; "His son, Filippino Lippi, also studied under him"'
+        source: wikipedia-en-filippo-lippi
+        accessed: 2026-11-30
 sources:
   birth:
     - accessed: 2026-11-23

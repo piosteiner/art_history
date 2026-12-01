@@ -1,8 +1,10 @@
 public_id: 130159
 name: Yasaka Shrine
+kind: shrine
 founded: 656
 place: kyoto
 location: [135.77853, 35.00365]
+description_md: Shinto shrine in the Gion district of Kyoto, whose first construction began in 656.[[source/wikipedia-en-yasaka-shrine]]
 website_url: https://www.yasaka-jinja.or.jp/
 wikidata_id: Q692714
 metadata:
@@ -16,6 +18,10 @@ identifiers:
   idref: "131203894"
   lc: nr95005587
 sources:
+  kind:
+    - note: '"a Shinto shrine in the Gion District of Kyoto"'
+      source: wikipedia-en-yasaka-shrine
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

@@ -5,9 +5,17 @@ family_name: Dubois
 kind: person
 birth: 1656-09-06
 death: 1723-08-10
+description_md: French cardinal and statesman (Brive-la-Gaillarde 1656 – Versailles 1723).[[source/wikipedia-en-guillaume-dubois]]
 wikidata_id: Q542800
 metadata:
   sources: [Wikidata Q542800 (retrieved 2026-11-24)]
+relationships:
+  - type: died_in
+    to: place/versailles
+    sources:
+      - note: Died Versailles, 10 August 1723
+        source: wikipedia-en-guillaume-dubois
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-24

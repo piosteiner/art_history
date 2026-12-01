@@ -4,4 +4,12 @@ given_name: Harry
 family_name: Rawson
 birth: 1843
 death: 1910
+description_md: Royal Navy admiral (Walton-on-Hill, Lancashire, 1843 – London 1910), chiefly remembered for leading the Benin Expedition of 1897, a British punitive expedition against the Kingdom of Benin, in which the works of art of the royal court were looted.[[source/wikipedia-en-harry-rawson]]
 wikidata_id: Q723992
+relationships:
+  - type: died_in
+    to: place/london
+    sources:
+      - note: Died London, England (infobox)
+        source: wikipedia-en-harry-rawson
+        accessed: 2026-12-01

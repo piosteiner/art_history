@@ -6,6 +6,7 @@ names:
   - lang: ja
     role: original
     text: 青井阿蘇神社楼門
+attribution_label: Anonymous, Japanese
 created: 1613
 institution: aoi-aso-shrine
 location: [130.753, 32.21313]
@@ -45,3 +46,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q107020662
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: kunishitei-102-3569
+      accessed: 2026-11-29

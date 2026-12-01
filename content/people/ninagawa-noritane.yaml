@@ -4,4 +4,12 @@ given_name: Ninagawa
 family_name: Noritane
 birth: 1835
 death: 1882
+description_md: Japanese official and antiquarian of the early Meiji era (18 June 1835, Kyoto – 21 August 1882), son of Ninagawa Shiken, an official of Tō-ji; author of the illustrated pottery catalogue *Kanko zusetsu* (1876–1880), much used by collectors abroad. He owned the [[artwork/illustrated-handscroll-of-the-tale-of-genji]] after Furukawa Mikō and before [[person/kashiwagi-kaichiro]].[[source/wikipedia-ja-ninagawa-noritane]]
 wikidata_id: Q1430049
+relationships:
+  - type: born_in
+    to: place/kyoto
+    sources:
+      - note: 「京都に生まれた」
+        source: wikipedia-ja-ninagawa-noritane
+        accessed: 2026-12-01

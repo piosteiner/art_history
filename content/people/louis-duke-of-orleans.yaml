@@ -2,4 +2,25 @@ public_id: 127453
 name: Louis, Duke of Orléans
 birth: 1703
 death: 1752
+description_md: French prince of the House of Orléans (4 August 1703, Versailles – 4 February 1752, Abbey of Sainte-Geneviève, Paris), son of the regent [[person/philippe-ii-duke-of-orleans]]; in 1724 he married Auguste of Baden-Baden. He inherited the Orléans collection with Teniers's [[artwork/game-of-backgammon]] in 1723.[[source/wikipedia-en-louis-duke-of-orleans-born-1703]]
 wikidata_id: Q363992
+relationships:
+  - type: born_in
+    to: place/versailles
+    sources:
+      - note: "infobox: born Palace of Versailles"
+        source: wikipedia-en-louis-duke-of-orleans-born-1703
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: "infobox: died Abbaye de Sainte Geneviève, Paris"
+        source: wikipedia-en-louis-duke-of-orleans-born-1703
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/philippe-ii-duke-of-orleans
+    kinship: biological
+    sources:
+      - note: "infobox: Father Philippe II, Duke of Orléans; Mother Françoise Marie de Bourbon"
+        source: wikipedia-en-louis-duke-of-orleans-born-1703
+        accessed: 2026-12-01

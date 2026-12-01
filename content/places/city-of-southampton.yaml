@@ -1,7 +1,8 @@
 public_id: 122343
 name: City of Southampton
-kind: site
+kind: region
 parent: england
+country_code: GB
 location: [-1.38333, 50.91667]
 wikidata_id: Q21683230
 metadata:

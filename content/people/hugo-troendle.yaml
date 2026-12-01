@@ -4,4 +4,12 @@ given_name: Hugo
 family_name: Troendle
 birth: 1882
 death: 1955
+description_md: German artist (28 September 1882, Bruchsal – 22 February 1955, Munich). He owned Paul Sérusier's [[artwork/farmhouse-at-le-pouldu]] in Munich, possibly bought from the Thannhauser gallery.[[source/wikipedia-de-hugo-troendle]]
 wikidata_id: Q1635781
+relationships:
+  - type: died_in
+    to: place/munich
+    sources:
+      - note: '"† 22. Februar 1955 in München"'
+        source: wikipedia-de-hugo-troendle
+        accessed: 2026-12-01

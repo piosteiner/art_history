@@ -2,3 +2,17 @@ public_id: 125764
 name: Peter A. B. Widener
 given_name: Peter A. B.
 family_name: Widener
+description_md: American businessman, art collector and patriarch of the Widener family (Philadelphia 1834 – Lynnewood Hall, Elkins Park, 1915), who assembled a vast art collection, valued at $15–50 million, at his Lynnewood Hall estate; his son [[person/joseph-e-widener]] gave it to the [[institution/national-gallery-of-art]].[[source/wikipedia-en-peter-a-b-widener]]
+relationships:
+  - type: born_in
+    to: place/philadelphia
+    sources:
+      - note: Born Philadelphia, November 13, 1834
+        source: wikipedia-en-peter-a-b-widener
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/elkins-park
+    sources:
+      - note: Died Elkins Park, Pennsylvania (infobox)
+        source: wikipedia-en-peter-a-b-widener
+        accessed: 2026-12-01

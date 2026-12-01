@@ -2,4 +2,13 @@ public_id: 126582
 name: Reginald Herbert, 15th Earl of Pembroke
 birth: 1880
 death: 1960
+description_md: English peer (1880–1960), 15th Earl of Pembroke of Wilton House, son of [[person/sidney-herbert-14th-earl-of-pembroke]], who sold the painting at Sotheby's in July 1917; he owned Mantegna's *Judith and Holofernes* ([[artwork/judith-and-holofernes]]), which descended through the earls of Pembroke from 1625 to 1917.[[source/nga-1942-9-42]]
 wikidata_id: Q7308745
+relationships:
+  - type: child_of
+    to: person/sidney-herbert-14th-earl-of-pembroke
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Reginald Herbert, 15th earl of Pembroke"'
+        source: nga-1942-9-42
+        accessed: 2026-12-01

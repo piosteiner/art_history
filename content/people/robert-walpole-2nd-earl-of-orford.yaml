@@ -2,4 +2,13 @@ public_id: 126104
 name: Robert Walpole, 2nd Earl of Orford
 birth: 1700
 death: 1751
+description_md: English peer (1700–1751), son of the prime minister [[person/robert-walpole]], from whom he inherited the Houghton Hall pictures — among them Van Dyck's *Philip, Lord Wharton* and a Frans Hals — which passed to his son [[person/george-walpole-3rd-earl-of-orford]].[[source/nga-1937-1-50]]
 wikidata_id: Q7350828
+relationships:
+  - type: child_of
+    to: person/robert-walpole
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Robert Walpole, 2nd earl of Orford [1700-1751], Houghton Hall"'
+        source: nga-1937-1-50
+        accessed: 2026-12-01

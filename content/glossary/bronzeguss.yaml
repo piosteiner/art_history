@@ -1,25 +1,13 @@
 public_id: 122582
-name: Bronzeguss
+name: bronze casting
 names:
-  - lang: en
+  - lang: de
     role: translation
-    text: bronze casting
+    text: Bronzeguss
     sources:
       - note: "label (en): bronze casting"
         accessed: 2026-11-29
         wikidata: Q928402
-  - lang: fr
-    role: translation
-    text: fonte du bronze
-    sources:
-      - note: "label (fr): fonte du bronze"
-        accessed: 2026-11-29
-        wikidata: Q928402
-  - lang: es
-    role: translation
-    text: fundición de bronce
-    sources:
-      - note: "label (es): fundición de bronce"
-        accessed: 2026-11-29
-        wikidata: Q928402
 category: object type
+definition: A sculpture or object cast in bronze ("a bronze").
+description_md: 'A work cast in bronze — the most popular metal for cast sculpture, so that a cast bronze sculpture is often called simply "a bronze": statues, reliefs, statuettes and bronze parts fitted to other objects. Most are made by [[lost-wax-casting|lost-wax casting]]: a wax version of the model is invested in a mould that is heated until the wax runs out, and the bronze is poured into the space it leaves. Among cast bronze doors are Lorenzo Ghibertis gilt-bronze doors of the Florence Baptistery (1401–22).[[source/wikipedia-en-bronze-sculpture]]'

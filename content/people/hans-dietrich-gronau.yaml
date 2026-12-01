@@ -11,10 +11,10 @@ names:
       - accessed: 2026-11-24
         wikidata: Q52769978
 kind: person
-birth: 1951-03-09
-wikidata_id: Q52769978
-metadata:
-  sources: [Wikidata Q52769978 (retrieved 2026-11-24)]
+birth: 1904
+death: 1951-01-10
+description_md: German-British art historian (1904, San Domenico di Fiesole – 10 January 1951, London), son of the art historian [[person/georg-gronau]]; in 1935 he married the art historian Carmen von Wogau ([[person/carmen-gronau]]) and emigrated with her to London, where he advised the art trade and from 1945 was the Old Master paintings expert at Sotheby's. He inherited Girolamo da Carpi's [[artwork/saint-luke-drawing-the-virgin-and-christ-child]].[[source/wikipedia-de-hans-dietrich-gronau-kunsthistoriker]]
+wikidata_id: Q98012730
 relationships:
   - type: nationality
     to: polity/germany
@@ -22,17 +22,44 @@ relationships:
       - accessed: 2026-11-24
         property: P27
         wikidata: Q52769978
+  - type: born_in
+    to: place/fiesole
+    sources:
+      - note: '"* 1904 in San Domenico di Fiesole"'
+        source: wikipedia-de-hans-dietrich-gronau-kunsthistoriker
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: '"† 10. Januar 1951 in London"'
+        source: wikipedia-de-hans-dietrich-gronau-kunsthistoriker
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/georg-gronau
+    kinship: biological
+    sources:
+      - note: '"Sohn des Kunsthistorikers Georg Gronau (1868–1937)"'
+        source: wikipedia-de-hans-dietrich-gronau-kunsthistoriker
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/carmen-gronau
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"1935 heiratete er die Kunsthistorikerin Carmen von Wogau (1910–1999)."'
+        source: wikipedia-de-hans-dietrich-gronau-kunsthistoriker
+        accessed: 2026-12-01
 identifiers:
   gnd: "138612498"
   idref: "260877085"
   lc: n86024414
   viaf: "109986920"
 sources:
-  kind:
-    - accessed: 2026-11-24
-      property: P31
-      wikidata: Q52769978
   birth:
-    - accessed: 2026-11-24
-      property: P569
-      wikidata: Q52769978
+    - note: '"(* 1904 in San Domenico di Fiesole; † 10. Januar 1951 in London)"'
+      source: wikipedia-de-hans-dietrich-gronau-kunsthistoriker
+      accessed: 2026-12-01
+  death:
+    - note: '"(* 1904 in San Domenico di Fiesole; † 10. Januar 1951 in London)"'
+      source: wikipedia-de-hans-dietrich-gronau-kunsthistoriker
+      accessed: 2026-12-01

@@ -4,4 +4,12 @@ given_name: Bernard
 family_name: Berenson
 birth: 1865
 death: 1959
+description_md: American art historian of the Renaissance (26 June 1865, Butrimonys, Lithuania – 6 October 1959, Settignano near Florence), born Bernhard Valvrojenski; married to Mary Berenson; he left his villa I Tatti to Harvard, now the Harvard Center for Italian Renaissance Studies. He acquired Domenico Veneziano's [[artwork/saint-john-the-baptist-in-the-wilderness]], perhaps in London, by July 1913.[[source/wikipedia-en-bernard-berenson]]
 wikidata_id: Q359047
+relationships:
+  - type: died_in
+    to: place/florence
+    sources:
+      - note: "infobox: died Florence, Italy (text: Settignano)"
+        source: wikipedia-en-bernard-berenson
+        accessed: 2026-12-01

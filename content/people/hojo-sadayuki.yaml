@@ -3,9 +3,18 @@ name: Hōjō Sadayuki
 kind: person
 birth: 1302
 death: 1333-07-12
+description_md: Japanese samurai lord of the late Kamakura period (1302–1333), son and heir of [[person/hojo-sadaaki]]; during the siege of Kamakura in 1333 he withdrew to Tōshō-ji, the family temple of the Hōjō, and was killed. Wikipedia gives 4 July 1333 (Julian); 12 July is the Gregorian date stored here.[[source/wikipedia-en-hojo-sadayuki]]
 wikidata_id: Q2539353
 metadata:
   sources: [Wikidata Q2539353 (retrieved 2026-11-24)]
+relationships:
+  - type: child_of
+    to: person/hojo-sadaaki
+    kinship: biological
+    sources:
+      - note: '"He was the son and heir apparent of Hōjō Sadaaki"'
+        source: wikipedia-en-hojo-sadayuki
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-24

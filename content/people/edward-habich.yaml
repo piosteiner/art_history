@@ -4,4 +4,18 @@ given_name: Edward
 family_name: Habich
 birth: 1818
 death: 1901
+description_md: German brewer, collector and patron (Veckerhagen near Kassel 1818 – Kassel 1898), who after returning from the United States began forming an art collection in Kassel around 1878; it was auctioned in 1901. (German Wikipedia gives 1898 for his death; 1901 is stored here.)[[source/wikipedia-de-edward-habich]]
 wikidata_id: Q36704316
+relationships:
+  - type: born_in
+    to: place/kassel
+    sources:
+      - note: "* 7. Juli 1818 in Veckerhagen bei Kassel"
+        source: wikipedia-de-edward-habich
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/kassel
+    sources:
+      - note: † 12. September 1898 in Kassel
+        source: wikipedia-de-edward-habich
+        accessed: 2026-12-01

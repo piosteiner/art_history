@@ -1,0 +1,96 @@
+public_id: 133069
+name: Lebanon
+names:
+  - lang: ar
+    role: original
+    text: الجمهوريّة اللبنانيّة
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q822
+  - text: Lebanese Republic
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q822
+  - text: lb
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q822
+  - text: Republic of Lebanon
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q822
+  - text: Lubnan
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q822
+  - text: State of Lebanon
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q822
+  - lang: nl
+    role: translation
+    text: Libanon
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q822
+  - lang: fr
+    role: translation
+    text: Liban
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q822
+  - lang: it
+    role: translation
+    text: Libano
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q822
+  - lang: es
+    role: translation
+    text: Líbano
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q822
+  - lang: ja
+    role: translation
+    text: レバノン
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q822
+  - lang: zh
+    role: translation
+    text: 黎巴嫩
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q822
+  - lang: ko
+    role: translation
+    text: 레바논
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q822
+  - lang: ru
+    role: translation
+    text: Ливан
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q822
+kind: country
+country_code: LB
+boundary_code: LB
+location: [35.76667, 33.83333]
+wikidata_id: Q822
+metadata:
+  sources: [Wikidata Q822 (retrieved 2026-11-30)]
+identifiers:
+  gnd: 4035567-6
+  hls: "003419"
+sources:
+  kind:
+    - accessed: 2026-11-30
+      property: P31
+      wikidata: Q822
+  location:
+    - accessed: 2026-11-30
+      property: P625
+      wikidata: Q822

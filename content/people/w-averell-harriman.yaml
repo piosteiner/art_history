@@ -4,4 +4,12 @@ given_name: W. Averell
 family_name: Harriman
 birth: 1891
 death: 1986
+description_md: American politician and businessman, scion of the Harriman family (New York 1891 – Yorktown Heights 1986), husband of the gallery owner and collector [[person/marie-n-harriman]].[[source/wikipedia-en-w-averell-harriman]]
 wikidata_id: Q345531
+relationships:
+  - type: born_in
+    to: place/new-york-city
+    sources:
+      - note: Born New York City (infobox)
+        source: wikipedia-en-w-averell-harriman
+        accessed: 2026-12-01

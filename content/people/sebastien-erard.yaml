@@ -4,4 +4,18 @@ given_name: Sébastien
 family_name: Érard
 birth: 1752
 death: 1831
+description_md: French maker of pianos and harps (5 April 1752, Strasbourg – 5 August 1831, Passy), son of an upholsterer. At the Château de la Muette near the Bois de Boulogne he owned Rembrandt's [[artwork/the-herdsman]] and Rubens's [[artwork/the-holy-family-with-saint-elizabeth-and-saint-john]], sold in his estate sale there on 7 August 1832.[[source/wikipedia-en-sebastien-erard]]
 wikidata_id: Q708709
+relationships:
+  - type: born_in
+    to: place/strasbourg
+    sources:
+      - note: '"Érard was born in Strasbourg"'
+        source: wikipedia-en-sebastien-erard
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"Érard died at Passy, located in the XVIe arrondissement"'
+        source: wikipedia-en-sebastien-erard
+        accessed: 2026-12-01

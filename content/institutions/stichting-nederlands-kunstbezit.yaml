@@ -1,11 +1,21 @@
 public_id: 126232
 name: Stichting Nederlands Kunstbezit
+kind: foundation
 founded: 1945-06-11
 dissolved: 1951-11-01
+place: the-hague
+description_md: The Dutch foundation set up on 11 June 1945 to recover the art taken from the Netherlands during the war and to administer what came back (the NK collection, after its inventory numbers); on 1 November 1951 it was merged into the [[institution/dienst-voor-s-rijks-verspreide-kunstvoorwerpen]].[[source/wikidata-q28045665]]
 collection_url: https://wo2.collectienederland.nl/
 wikidata_id: Q28045665
 metadata:
   sources: [Wikidata Q28045665 (retrieved 2026-11-24)]
+relationships:
+  - type: succeeded_by
+    to: institution/dienst-voor-s-rijks-verspreide-kunstvoorwerpen
+    sources:
+      - accessed: 2026-11-30
+        property: P1366
+        wikidata: Q28045665
 identifiers:
   lc: n2003003296
 sources:

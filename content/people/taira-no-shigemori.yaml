@@ -5,9 +5,18 @@ family_name: Shigemori
 kind: person
 birth: 1138
 death: 1179-09-09
+description_md: Eldest son of the Taira clan's patriarch [[person/taira-no-kiyomori]] (1138–1179), who supported his father in the Heiji Rebellion and died two years before him. Tradition identifies him as the sitter of one of the three portraits of Jingo-ji ([[artwork/three-portraits-in-jingo-ji]]). Wikipedia gives 2 September 1179 (Julian); 9 September is the Gregorian date stored here.[[source/wikipedia-en-taira-no-shigemori]]
 wikidata_id: Q1184985
 metadata:
   sources: [Wikidata Q1184985 (retrieved 2026-11-24)]
+relationships:
+  - type: child_of
+    to: person/taira-no-kiyomori
+    kinship: biological
+    sources:
+      - note: '"the eldest regent of the Taira clan patriarch, Taira no Kiyomori" — "He died two years before his father."'
+        source: wikipedia-en-taira-no-shigemori
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-24

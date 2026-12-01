@@ -4,4 +4,19 @@ given_name: Matsudaira
 family_name: Mitsunaga
 birth: 1616
 death: 1707
+description_md: Japanese daimyo of the early Edo period, lord of Takada in Echigo (18 January 1616, Kitanoshō Castle, Fukui – 10 December 1707, Edo), son of [[person/matsudaira-tadanao]] and Katsuhime; his domain was confiscated after the Echigo disturbance (1680–81). He inherited the sword [[artwork/dojigiri]] from his father.[[source/wikipedia-ja-matsudaira-mitsunaga]]
 wikidata_id: Q11104448
+relationships:
+  - type: died_in
+    to: place/tokyo
+    sources:
+      - note: 「江戸にて」
+        source: wikipedia-ja-matsudaira-mitsunaga
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/matsudaira-tadanao
+    kinship: biological
+    sources:
+      - note: "infobox 父母: 父 松平忠直; 母 勝姫"
+        source: wikipedia-ja-matsudaira-mitsunaga
+        accessed: 2026-12-01

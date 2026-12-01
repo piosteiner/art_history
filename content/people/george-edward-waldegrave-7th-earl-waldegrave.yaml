@@ -2,4 +2,13 @@ public_id: 127930
 name: George Edward Waldegrave, 7th Earl Waldegrave
 birth: 1816
 death: 1846
+description_md: British peer (8 February 1816 – 28 September 1846), George Edward Waldegrave, 7th Earl Waldegrave, eldest legitimate son of [[person/john-james-waldegrave-6th-earl-waldegrave]]; in 1840 he married Frances Braham, widow of his elder half-brother. Heavily in debt, he sold Horace Walpole's collection at Strawberry Hill in 1842, with [[artwork/nymphs-feeding-the-child-jupiter]].[[source/wikipedia-en-george-waldegrave-7th-earl-waldegrave]]
 wikidata_id: Q5545806
+relationships:
+  - type: child_of
+    to: person/john-james-waldegrave-6th-earl-waldegrave
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, George Edward Waldegrave, 7th earl of Waldegrave"'
+        source: nga-1952-2-21
+        accessed: 2026-12-01

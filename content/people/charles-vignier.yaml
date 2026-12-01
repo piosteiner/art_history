@@ -4,4 +4,18 @@ given_name: Charles
 family_name: Vignier
 birth: 1863
 death: 1934
+description_md: French poet and writer of Swiss origin (Geneva 1863 – Paris 1934), who became a specialist, collector and dealer of Asian and Oriental art and in the 1920s and 1930s worked as an expert at the Hôtel Drouot.[[source/wikipedia-fr-charles-vignier]]
 wikidata_id: Q2960391
+relationships:
+  - type: born_in
+    to: place/geneva
+    sources:
+      - note: Born Genève, 8 May 1863 (infobox)
+        source: wikipedia-fr-charles-vignier
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: Died Paris, 5 February 1934
+        source: wikipedia-fr-charles-vignier
+        accessed: 2026-12-01

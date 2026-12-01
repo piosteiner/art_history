@@ -2,4 +2,13 @@ public_id: 126101
 name: Thomas Wharton, 1st Marquess of Wharton
 birth: 1648
 death: 1716
+description_md: English politician (1648–1716), 5th Baron and 1st Marquess of Wharton, son of [[person/philip-wharton-4th-baron-wharton]], from whom he inherited Van Dyck's portrait of his father ([[artwork/philip-lord-wharton]]); his son [[person/philip-wharton-1st-duke-of-wharton]] inherited it from him.[[source/nga-1937-1-50]]
 wikidata_id: Q3018066
+relationships:
+  - type: child_of
+    to: person/philip-wharton-4th-baron-wharton
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Thomas Wharton, 5th baron and 1st marquess of Wharton"'
+        source: nga-1937-1-50
+        accessed: 2026-12-01

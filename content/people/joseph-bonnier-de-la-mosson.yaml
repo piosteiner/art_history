@@ -5,9 +5,17 @@ family_name: de la Mosson
 kind: person
 birth: 1702-09-06
 death: 1744-07-26
+description_md: French aristocrat (Montpellier 1702 – 1744), whose fortune allowed him an army career and who became famous for the collection he built up in his Paris hôtel; after his death his fortune was squandered and his château sacked. Nattier painted his portrait ([[artwork/joseph-bonnier-de-la-mosson]]).[[source/wikipedia-en-joseph-bonnier-de-la-mosson]]
 wikidata_id: Q3184632
 metadata:
   sources: [Wikidata Q3184632 (retrieved 2026-11-23)]
+relationships:
+  - type: born_in
+    to: place/montpellier
+    sources:
+      - note: '"Joseph Bonnier (6 September 1702, Montpellier, Languedoc – 26 July 1744)"'
+        source: wikipedia-en-joseph-bonnier-de-la-mosson
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-23

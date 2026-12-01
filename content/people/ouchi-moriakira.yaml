@@ -1,0 +1,59 @@
+public_id: 133030
+name: Ōuchi Moriakira
+names:
+  - lang: ja
+    role: original
+    text: 大内盛見
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q11432556
+  - text: Oouchi Moriharu
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q11432556
+  - text: Ōuchi Morharu
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q11432556
+  - lang: zh
+    role: translation
+    text: 大內盛見
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q11432556
+  - lang: ko
+    role: translation
+    text: 오우치 모리하루
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q11432556
+  - lang: ru
+    role: translation
+    text: Морихару Ооти
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q11432556
+kind: person
+birth: 1377
+death: 1431-08-15
+wikidata_id: Q11432556
+metadata:
+  sources: [Wikidata Q11432556 (retrieved 2026-11-30)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Oouchi_Moriharu.jpg/1280px-Oouchi_Moriharu.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Oouchi_Moriharu.jpg
+    license: Public domain
+    credit: Unknown author
+sources:
+  kind:
+    - accessed: 2026-11-30
+      property: P31
+      wikidata: Q11432556
+  birth:
+    - accessed: 2026-11-30
+      property: P569
+      wikidata: Q11432556
+  death:
+    - accessed: 2026-11-30
+      property: P570
+      wikidata: Q11432556

@@ -4,4 +4,25 @@ given_name: Ailsa Mellon
 family_name: Bruce
 birth: 1901
 death: 1969
+description_md: American socialite, philanthropist and collector (Pittsburgh 1901 – New York 1969), daughter of the banker and diplomat [[person/andrew-w-mellon]], founder of the Avalon Foundation; she bequeathed 153 paintings, mainly by 19th-century French artists, to the [[institution/national-gallery-of-art]].[[source/wikipedia-en-ailsa-mellon-bruce]]
 wikidata_id: Q405352
+relationships:
+  - type: born_in
+    to: place/pittsburgh
+    sources:
+      - note: Born Pittsburgh, Pennsylvania (28 June 1901)
+        source: wikipedia-en-ailsa-mellon-bruce
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/new-york-city
+    sources:
+      - note: Died New York City (25 August 1969)
+        source: wikipedia-en-ailsa-mellon-bruce
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/andrew-w-mellon
+    kinship: biological
+    sources:
+      - note: '"the daughter of the banker and diplomat Andrew W. Mellon"'
+        source: wikipedia-en-ailsa-mellon-bruce
+        accessed: 2026-12-01

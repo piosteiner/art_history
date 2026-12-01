@@ -4,4 +4,18 @@ given_name: Frank
 family_name: Crowninshield
 birth: 1872
 death: 1947
+description_md: American journalist and critic of art and theatre (Paris 1872 – New York 1947), Francis Welch Crowninshield, who edited *Vanity Fair* for 21 years from 1914; he built a collection that included much African and modern French art, and sold 1,019 items in 1943. In 1928 he bought Matisse's *Geranium*.[[source/wikipedia-en-frank-crowninshield]]
 wikidata_id: Q5486043
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: Born Paris, France, 24 June 1872
+        source: wikipedia-en-frank-crowninshield
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/new-york-city
+    sources:
+      - note: '"died December 28, 1947, in New York"'
+        source: wikipedia-en-frank-crowninshield
+        accessed: 2026-12-01

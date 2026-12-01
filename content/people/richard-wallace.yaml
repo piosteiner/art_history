@@ -4,4 +4,32 @@ given_name: Richard
 family_name: Wallace
 birth: 1818
 death: 1890
+description_md: British aristocrat, art collector and Francophile (London 1818 – 1890), illegitimate son and heir of the [[person/richard-seymour-conway-4th-marquess-of-hertford]], who married his long-term companion [[person/julie-amelie-charlotte-castelnau]]. He died at the Château de Bagatelle in Paris on 20 July 1890 (the infobox gives 1 July and Abbeville).[[source/wikipedia-en-sir-richard-wallace-1st-baronet]]
 wikidata_id: Q2033868
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: Born London, 21 June 1818
+        source: wikipedia-en-sir-richard-wallace-1st-baronet
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"died at the Château de Bagatelle" — 20 July 1890'
+        source: wikipedia-en-sir-richard-wallace-1st-baronet
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/richard-seymour-conway-4th-marquess-of-hertford
+    kinship: outside_marriage
+    sources:
+      - note: Hertford's illegitimate son Sir Richard Wallace inherited the collection
+        source: wikipedia-en-richard-seymour-conway-4th-marquess-of-hertford
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/julie-amelie-charlotte-castelnau
+    kinship: marriage
+    sources:
+      - note: '"he married his long-term mistress Amélie Julie Charlotte Castelnau (1819–1897)"'
+        source: wikipedia-en-sir-richard-wallace-1st-baronet
+        accessed: 2026-12-01

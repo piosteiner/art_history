@@ -2,4 +2,19 @@ public_id: 127013
 name: Algernon Percy, 4th Duke of Northumberland
 birth: 1792
 death: 1865
+description_md: British naval commander, explorer and Conservative politician (15 December 1792 – 12 February 1865, Alnwick Castle), Algernon Percy, 4th Duke of Northumberland, son of Hugh Percy, 2nd Duke of Northumberland. In 1853 he bought the Camuccini collection, with Giovanni Bellini's [[artwork/the-feast-of-the-gods]], for Alnwick Castle; he died childless, and his cousin [[person/george-percy-5th-duke-of-northumberland]] inherited.[[source/wikipedia-en-algernon-percy-4th-duke-of-northumberland]]
 wikidata_id: Q1753204
+relationships:
+  - type: died_in
+    to: place/alnwick
+    sources:
+      - note: died "at Alnwick Castle"
+        source: wikipedia-en-algernon-percy-4th-duke-of-northumberland
+        accessed: 2026-12-01
+  - type: relative_of
+    to: person/george-percy-5th-duke-of-northumberland
+    label: first cousin
+    sources:
+      - note: '"after the death of his childless cousin Algernon Percy, 4th Duke of Northumberland" ("first cousin")'
+        source: wikipedia-en-george-percy-5th-duke-of-northumberland
+        accessed: 2026-12-01

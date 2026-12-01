@@ -4,4 +4,18 @@ given_name: Robert
 family_name: von Hirsch
 birth: 1883
 death: 1977
+description_md: German-born Swiss industrialist and patron of the arts (13 July 1883, Frankfurt am Main – 1 November 1977, Basel), Robert Max von Hirsch, son of Ferdinand Hirsch; in 1933 he left Nazi Germany for Basel, where his villa housed his collection of mainly medieval and Renaissance art; in 1945 he married the sculptor Martha Dreyfus-Koch. He lent and sold Waldmüller's [[artwork/prater-landscape]] to Fritz Nathan by 1945.[[source/wikipedia-en-robert-von-hirsch]]
 wikidata_id: Q2159298
+relationships:
+  - type: born_in
+    to: place/frankfurt
+    sources:
+      - note: '"born 13 July 1883 in Frankfurt am Main"'
+        source: wikipedia-en-robert-von-hirsch
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/basel
+    sources:
+      - note: "infobox: died Basel, Switzerland"
+        source: wikipedia-en-robert-von-hirsch
+        accessed: 2026-12-01

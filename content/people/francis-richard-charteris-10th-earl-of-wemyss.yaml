@@ -2,4 +2,13 @@ public_id: 128948
 name: Francis Richard Charteris, 10th Earl of Wemyss
 birth: 1818
 death: 1914
+description_md: British Whig politician (4 August 1818 – 30 June 1914), Francis Richard Charteris, 10th Earl of Wemyss and 6th Earl of March, Lord Elcho until 1883, eldest son of [[person/francis-wemyss-charteris-douglas-9th-earl-of-wemyss]]; married Lady Anne Anson (1843) and Grace Blackburn (1900). He inherited Masolino's [[artwork/the-annunciation-panicale]] at Gosford House by 1886.[[source/wikipedia-en-francis-charteris-10th-earl-of-wemyss]]
 wikidata_id: Q5480498
+relationships:
+  - type: child_of
+    to: person/francis-wemyss-charteris-douglas-9th-earl-of-wemyss
+    kinship: biological
+    sources:
+      - note: '"He was the eldest son and heir of Francis Wemyss-Charteris, 9th Earl of Wemyss and Lady Louisa Bingham."'
+        source: wikipedia-en-francis-charteris-10th-earl-of-wemyss
+        accessed: 2026-12-01

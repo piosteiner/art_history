@@ -1,8 +1,9 @@
 public_id: 126630
 name: Ichikawa Ryōzō
 kind: person
-birth: 1844-12-08
+birth: 1845-01-15
 death: 1908-02-15
+description_md: Japanese newspaper publisher, local politician and educator of the Meiji era (15 January 1845 – 15 February 1908), born into a village headman's family in the castle town of Matsumoto; later president of the Shinpi Shinbun and a member of the Nagano prefectural assembly. In 1872 the Ministry of Finance sold [[artwork/matsumoto-castle]] at auction for demolition; Ichikawa asked to rent the main enclosure and the keep for ten years and held exhibitions in the castle from November 1873 to 1876. He has long been credited with buying the keep back with their proceeds; according to a study of 2026 the sale itself was probably cancelled, and no buy-back took place.[[source/wikipedia-ja-ichikawa-ryozo]]
 wikidata_id: Q11480446
 metadata:
   sources: [Wikidata Q11480446 (retrieved 2026-11-24)]
@@ -13,6 +14,12 @@ relationships:
       - accessed: 2026-11-24
         property: P27
         wikidata: Q11480446
+  - type: born_in
+    to: place/matsumoto
+    sources:
+      - note: 「信濃国筑摩郡松本城下の下横田町の名主の家に生まれ」
+        source: wikipedia-ja-ichikawa-ryozo
+        accessed: 2026-12-01
 identifiers:
   viaf: "258471685"
 sources:
@@ -24,6 +31,9 @@ sources:
     - accessed: 2026-11-24
       property: P569
       wikidata: Q11480446
+    - note: 「1845年1月15日（弘化元年12月8日）」 — Wikidata's 8 December 1844 is the lunar date
+      source: wikipedia-ja-ichikawa-ryozo
+      accessed: 2026-12-01
   death:
     - accessed: 2026-11-24
       property: P570

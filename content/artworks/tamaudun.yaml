@@ -23,6 +23,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q1186324
+attribution_label: Anonymous, Ryukyuan
 created: 1501
 location: [127.71472, 26.21833]
 wikidata_id: Q1186324
@@ -80,6 +81,14 @@ provenance:
         note: 1992年に尚裕によって那覇市に寄贈された
         source: wikipedia-ja-tamaudun
         accessed: 2026-11-24
+phases:
+  - kind: construction
+    title: Built
+    period: c. 1501
+    notes_md: Built by King Shō Shin (reigned 1477–1527) to bury his father, King Shō En.[[source/wikipedia-ja-tamaudun]]
+    people:
+      - who: person/sho-shin
+        patron: true
 identifiers:
   viaf: "253633396"
 sources:
@@ -91,3 +100,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q1186324
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: kunishitei-911-44
+      accessed: 2026-11-29

@@ -4,4 +4,13 @@ given_name: Hugo Daniel
 family_name: Andriesse
 birth: 1867
 death: 1942
+description_md: Dutch collector (1867–1942) who with his wife [[person/elisabeth-j-spanjaard-andriesse]] (1871–1963) owned Caspar Netscher's *Woman feeding a parrot, with a page* ([[artwork/a-woman-feeding-a-parrot-with-a-page]]) by 1938.[[source/nga-2016-118-1]]
 wikidata_id: Q126366794
+relationships:
+  - type: married_to
+    to: person/elisabeth-j-spanjaard-andriesse
+    kinship: marriage
+    sources:
+      - note: '"Hugo Daniel [1867-1942] and Elisabeth J. Spanjaard [1871-1963] Andriesse"'
+        source: nga-2016-118-1
+        accessed: 2026-12-01

@@ -2,4 +2,18 @@ public_id: 127037
 name: Henry Petty-Fitzmaurice, 4th Marquess of Lansdowne
 birth: 1816
 death: 1866
+description_md: British politician (7 January 1816, Lansdowne House, London – 5 July 1866, Lansdowne House, London), Henry Thomas Petty-Fitzmaurice, 4th Marquess of Lansdowne, son of the 3rd Marquess; married first Lady Georgiana Herbert, then Emily de Flahault. He owned Bernardino Luini's [[artwork/the-magdalen]] at Bowood, Wiltshire, by 1844.[[source/wikipedia-en-henry-petty-fitzmaurice-4th-marquess-of-lansdowne]]
 wikidata_id: Q5935407
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: "infobox: born Lansdowne House, London"
+        source: wikipedia-en-henry-petty-fitzmaurice-4th-marquess-of-lansdowne
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: "infobox: died Lansdowne House, London"
+        source: wikipedia-en-henry-petty-fitzmaurice-4th-marquess-of-lansdowne
+        accessed: 2026-12-01

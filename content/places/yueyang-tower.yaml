@@ -1,6 +1,8 @@
 public_id: 124246
 name: Yueyang Tower
-kind: site
+kind: building
+parent: people-s-republic-of-china
+country_code: CN
 location: [113.08834, 29.38473]
 wikidata_id: Q1195796
 metadata:

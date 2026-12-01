@@ -1,9 +1,12 @@
 public_id: 124138
 name: Bernheimer Fine Old Masters
+names: [Bernheimer]
 kind: gallery
 founded: 1864
+dissolved: 2016
 place: munich
 location: [11.5764, 48.1427]
+description_md: Munich art gallery and dealership. Lehmann Bernheimer bought a small coffee house and beer garden in 1887 and built the Bernheimer-Haus, opened in December 1889 by the Prince Regent Luitpold; his son Otto Bernheimer took over in 1918. In the late 1930s the Nazis sent Otto and his family to Dachau concentration camp; they were eventually allowed to emigrate to Venezuela. Otto's grandson Konrad Bernheimer took over in 1977 and renamed the business Bernheimer Fine Old Masters; he bought [[institution/p-d-colnaghi-co-ltd]] in London in 2002 and closed the Munich business in 2016. (The founding year 1864 stored here comes from Wikidata; Wikipedia's history begins in 1887.)[[source/wikipedia-en-bernheimer-fine-old-masters]]
 website_url: http://www.bernheimer.com/index-en.html
 wikidata_id: Q826483
 metadata:
@@ -27,3 +30,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q826483
+  dissolved:
+    - note: '"In 2016, he shut down his business in Munich and concentrated on Colnaghi in London."'
+      source: wikipedia-en-bernheimer-fine-old-masters
+      accessed: 2026-11-30

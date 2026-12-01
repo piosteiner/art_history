@@ -1,6 +1,8 @@
 public_id: 122970
 name: Rubenshuis
 kind: building
+parent: antwerp
+country_code: BE
 location: [4.40944, 51.21722]
 wikidata_id: Q775644
 metadata:

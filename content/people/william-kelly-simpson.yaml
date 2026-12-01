@@ -4,4 +4,12 @@ given_name: William Kelly
 family_name: Simpson
 birth: 1928
 death: 2017
+description_md: American Egyptologist (3 January 1928, New York – 24 March 2017), professor at Yale, son of Kenneth Simpson; he married [[person/marilyn-m-simpson]] (Marilyn Ellen Milton, 1931–1980), granddaughter of John D. Rockefeller Jr. He inherited Kanō Naonobu's [[artwork/winter-scene-with-plum-trees-and-pheasants]] from her and gave it to the Cleveland Museum of Art in 2006.[[source/wikipedia-en-william-kelly-simpson]]
 wikidata_id: Q8013908
+relationships:
+  - type: born_in
+    to: place/new-york
+    sources:
+      - note: "infobox: born New York City"
+        source: wikipedia-en-william-kelly-simpson
+        accessed: 2026-12-01

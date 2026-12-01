@@ -3,9 +3,18 @@ name: Henry Stuart, Duke of Gloucester
 kind: person
 birth: 1640-07-08
 death: 1660-09-18
+description_md: Youngest son of Charles I, King of England, Scotland and Ireland, and Henrietta Maria of France (Oatlands Palace 1640 – Palace of Whitehall, London, 1660). Wikipedia gives 13 September 1660 as his death date (18 September stored here, from Wikidata).[[source/wikipedia-en-henry-stuart-duke-of-gloucester]]
 wikidata_id: Q2561668
 metadata:
   sources: [Wikidata Q2561668 (retrieved 2026-11-23)]
+relationships:
+  - type: child_of
+    to: person/charles-i-of-england
+    kinship: biological
+    sources:
+      - note: '"the youngest son of Charles I, King of England, Scotland, and Ireland, and Henrietta Maria of France"'
+        source: wikipedia-en-henry-stuart-duke-of-gloucester
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-23

@@ -4,4 +4,12 @@ given_name: Louis-Antoine
 family_name: Crozat
 birth: 1700
 death: 1770
+description_md: Baron de Thiers (1700–1770), nephew of [[person/pierre-crozat]] and brother of [[person/louis-francois-crozat]], whose share of the Crozat collection he inherited in 1750 and showed in his Hôtel d'Évreux in Paris.[[source/wikipedia-fr-louis-francois-crozat]]
 wikidata_id: Q3261068
+relationships:
+  - type: sibling_of
+    to: person/joseph-antoine-crozat
+    sources:
+      - note: "siblings (infobox): Louis François Crozat, Louis Antoine Crozat"
+        source: wikipedia-fr-joseph-antoine-crozat
+        accessed: 2026-12-01

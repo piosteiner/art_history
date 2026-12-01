@@ -1,8 +1,10 @@
 public_id: 130155
 name: Ujigami Shrine
+kind: shrine
 place: uji
 location: [135.81146, 34.89209]
 address: 京都府宇治市宇治山田59
+description_md: Shinto shrine at Ujiyamada in Uji, Kyoto Prefecture. Its main hall, of the late Heian period and dated by tree rings to about 1060, is the oldest example of the nagare-zukuri style; main hall and worship hall are National Treasures, and the shrine has been part of the UNESCO World Heritage Site of the Historic Monuments of Ancient Kyoto since 1994.[[source/wikipedia-en-ujigami-shrine]]
 website_url: https://ujikamijinja.amebaownd.com/
 wikidata_id: Q583589
 metadata:
@@ -15,6 +17,10 @@ images:
 identifiers:
   lc: nr2002014349
 sources:
+  kind:
+    - note: '"the oldest original Shinto shrine in Japan"'
+      source: wikipedia-en-ujigami-shrine
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

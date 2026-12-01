@@ -3,9 +3,18 @@ name: Hōjō Akitoki
 kind: person
 birth: 1248
 death: 1301-05-15
+description_md: Japanese military leader of the Kamakura period (1248–1301), son of [[person/hojo-sanetoki]] and a daughter of Hōjō Masamura; like his father a lover of learning, he contributed to the Kanazawa Bunko, and was succeeded by his son [[person/hojo-sadaaki]]. Wikipedia gives 7 May 1301 (Julian); 15 May is the Gregorian date stored here.[[source/wikipedia-en-hojo-akitoki]]
 wikidata_id: Q11402208
 metadata:
   sources: [Wikidata Q11402208 (retrieved 2026-11-24)]
+relationships:
+  - type: child_of
+    to: person/hojo-sanetoki
+    kinship: biological
+    sources:
+      - note: '"Akitoki was the son of Kanezawa Sanetoki and a daughter of Hōjō Masamura."'
+        source: wikipedia-en-hojo-akitoki
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-24

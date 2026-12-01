@@ -1,6 +1,8 @@
 public_id: 124866
 name: Tibet Autonomous Region
-kind: site
+kind: region
+parent: people-s-republic-of-china
+country_code: CN
 location: [86.94028, 31.70556]
 wikidata_id: Q17269
 metadata:

@@ -2,4 +2,18 @@ public_id: 126900
 name: George V of Hanover
 birth: 1819
 death: 1878
+description_md: Fifth and last King of Hanover (27 May 1819, Berlin – 12 June 1878, Paris), reigning from 1851 until his deposition in 1866, only child of King Ernest Augustus and Frederica of Mecklenburg-Strelitz. On 1 October 1857 he bought [[person/bernhard-hausmann]]'s whole collection of paintings, with Ruisdael's [[artwork/dunes-by-the-sea]], for 48,000 thaler.[[source/wikipedia-en-george-v-of-hanover]]
 wikidata_id: Q57428
+relationships:
+  - type: born_in
+    to: place/berlin
+    sources:
+      - note: "infobox: born 27 May 1819, Berlin, Kingdom of Prussia"
+        source: wikipedia-en-george-v-of-hanover
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: "infobox: died 12 June 1878, Paris"
+        source: wikipedia-en-george-v-of-hanover
+        accessed: 2026-12-01

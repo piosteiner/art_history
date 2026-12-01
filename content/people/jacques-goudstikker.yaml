@@ -17,6 +17,14 @@ death: 1940-05-16
 wikidata_id: Q127564
 metadata:
   sources: [Wikidata Q127564 (retrieved 2026-10-19)]
+relationships:
+  - type: married_to
+    to: person/desiree-goudstikker-von-saher
+    kinship: marriage
+    sources:
+      - note: Spouse Dési von Halban (m. 1937) — "While escaping the Nazis with his wife and their son"
+        source: wikipedia-en-jacques-goudstikker
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/0/0e/Jacques_Goudstikker_%281938%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jacques_Goudstikker_(1938).jpg

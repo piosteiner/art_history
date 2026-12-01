@@ -2,3 +2,12 @@ public_id: 127604
 name: Barbara Deering Danielson
 given_name: Barbara Deering
 family_name: Danielson
+description_md: American heiress, Mrs. Richard Ely Danielson, born Barbara Deering, daughter of [[person/charles-deering]]; with her sister [[person/marion-deering-mccormick]] she inherited Zurbarán's [[artwork/saint-romanus-of-antioch-and-saint-barulas]], which they gave to the Art Institute of Chicago.[[source/aic-1947-793]]
+relationships:
+  - type: child_of
+    to: person/charles-deering
+    kinship: biological
+    sources:
+      - note: '"by descent to his daughters, Mrs. Chauncey McCormick (née Marion Deering) and Mrs. Richard Ely Danielson (née Barbara Deering)"'
+        source: aic-1947-793
+        accessed: 2026-12-01

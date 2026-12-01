@@ -55,6 +55,14 @@ relationships:
       - accessed: 2026-10-28
         property: P135
         wikidata: Q161955
+  - type: married_to
+    to: person/simone-breton-collinet
+    kinship: marriage
+    ended_by: divorce
+    sources:
+      - note: «Am 15. September 1921 heirateten Kahn und Breton» — divorced 1929
+        source: wikipedia-de-simone-breton
+        accessed: 2026-11-30
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/f2/Andr%C3%A9_Breton_-_photo_Henri_Manuel.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Breton_-_photo_Henri_Manuel.jpg

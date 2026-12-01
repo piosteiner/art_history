@@ -3,6 +3,8 @@ name: Hauswedell & Nolte
 kind: auction house
 founded: 1927
 dissolved: 2015
+place: hamburg
+description_md: Hamburg auction house for books, prints and modern art. It grew out of the Buch-Club that Ernst Hauswedell (1901–1983) founded in 1927, to which he added an antiquarian bookshop in 1930; the firm took the name Hauswedell & Nolte on 1 January 1969 and continued under it until 2015.[[source/wikipedia-de-ernst-hauswedell]]
 website_url: http://www.hauswedell-nolte.de
 wikidata_id: Q47002736
 metadata:
@@ -16,6 +18,10 @@ sources:
     - accessed: 2026-11-13
       property: P31
       wikidata: Q47002736
+  place:
+    - note: Ernst Hauswedell, Hamburg; "seit 1. Januar 1969 Hauswedell & Nolte hieß und unter diesem Namen bis 2015 weiterbestand"
+      source: wikipedia-de-ernst-hauswedell
+      accessed: 2026-11-30
   founded:
     - accessed: 2026-11-13
       property: P571

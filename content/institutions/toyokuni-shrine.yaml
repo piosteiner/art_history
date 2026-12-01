@@ -1,9 +1,11 @@
 public_id: 127880
 name: Toyokuni Shrine
+kind: shrine
 founded: 1599
 place: kyoto
 location: [135.773, 34.9914]
 address: 京都府京都市東山区大和大路正面茶屋町530
+description_md: Shinto shrine in Kyoto, built in 1599 to commemorate Toyotomi Hideyoshi; Tokugawa Ieyasu closed it in June 1615, and the Meiji Emperor ordered it restored in 1868. Its Karamon, a National Treasure, is generally believed to have been built for Hideyoshi's Fushimi Castle in 1598 and came to the shrine in 1876 by way of Nijō Castle and Konchi-in. The Karamon of [[institution/hogon-ji-temple]] on Chikubu Island is said to come from Hideyoshi's mausoleum.[[source/wikipedia-en-toyokuni-shrine-kyoto]]
 wikidata_id: Q709822
 metadata:
   sources: [Wikidata Q709822 (retrieved 2026-11-24)]
@@ -15,6 +17,10 @@ images:
 identifiers:
   lc: nr2005004604
 sources:
+  kind:
+    - note: '"It was built in 1599 to commemorate Toyotomi Hideyoshi."'
+      source: wikipedia-en-toyokuni-shrine-kyoto
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

@@ -2,4 +2,19 @@ public_id: 127038
 name: Henry Petty-Fitzmaurice, 5th Marquess of Lansdowne
 birth: 1845
 death: 1927
+description_md: British statesman (14 January 1845, Lansdowne House, London – 3 June 1927, Clonmel, County Tipperary), Henry Charles Keith Petty-Fitzmaurice, 5th Marquess of Lansdowne, successively Governor General of Canada, Viceroy of India (1888–1894), Secretary of State for War and Foreign Secretary (1900–1905); son of [[person/henry-petty-fitzmaurice-4th-marquess-of-lansdowne]] and Emily de Flahault; in 1869 he married Lady Maud Hamilton. He inherited Bernardino Luini's [[artwork/the-magdalen]] at Bowood.[[source/wikipedia-en-henry-petty-fitzmaurice-5th-marquess-of-lansdowne]]
 wikidata_id: Q337386
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: "infobox: born London, England"
+        source: wikipedia-en-henry-petty-fitzmaurice-5th-marquess-of-lansdowne
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/henry-petty-fitzmaurice-4th-marquess-of-lansdowne
+    kinship: biological
+    sources:
+      - note: "infobox parents: Henry Petty-Fitzmaurice, 4th Marquess of Lansdowne; Emily, 8th Lady Nairne"
+        source: wikipedia-en-henry-petty-fitzmaurice-5th-marquess-of-lansdowne
+        accessed: 2026-12-01

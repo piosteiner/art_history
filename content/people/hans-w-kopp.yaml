@@ -4,4 +4,18 @@ given_name: Hans W.
 family_name: Kopp
 birth: 1931
 death: 2009
+description_md: Swiss lawyer and media expert (Lucerne 1931 – Zürich 2009), who probably bought a Benin armlet from [[person/hans-coray]]'s estate in 1985; it later came to the [[institution/museum-rietberg]].[[source/wikipedia-de-hans-w-kopp]]
 wikidata_id: Q1582917
+relationships:
+  - type: born_in
+    to: place/lucerne
+    sources:
+      - note: geboren 12. Juni 1931 in Luzern
+        source: wikipedia-de-hans-w-kopp
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/zurich
+    sources:
+      - note: gestorben 25. Januar 2009 in Zürich
+        source: wikipedia-de-hans-w-kopp
+        accessed: 2026-12-01

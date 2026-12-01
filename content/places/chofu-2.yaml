@@ -1,6 +1,8 @@
 public_id: 130184
 name: Chōfu
 kind: settlement
+parent: tokyo
+country_code: JP
 location: [139.54067, 35.65058]
 wikidata_id: Q210667
 metadata:

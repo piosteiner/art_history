@@ -2,6 +2,9 @@ public_id: 130204
 name: Smithsonian American Art Museum
 kind: museum
 founded: 1829
+place: washington-d-c
+address: 8th and F Streets NW
+description_md: The museum of American art of the Smithsonian Institution in Washington, D.C. (formerly the National Museum of American Art), with more than 7,000 artists represented and the world's largest collection of New Deal art. Its history goes back to the creation of the Smithsonian in 1846 — the collection was first shown in the original Smithsonian Building; since 6 May 1968 it has been housed in the Old Patent Office Building at 8th and F Streets NW, shared with the National Portrait Gallery. (Wikidata gives 1829 as the founding year, stored here.)[[source/wikipedia-en-smithsonian-american-art-museum]]
 wikidata_id: Q1192305
 metadata:
   sources: [Wikidata Q1192305 (retrieved 2026-11-24)]
@@ -10,6 +13,14 @@ sources:
     - accessed: 2026-11-24
       property: P31
       wikidata: Q1192305
+  place:
+    - note: '"a museum in Washington, D.C., part of the Smithsonian Institution"'
+      source: wikipedia-en-smithsonian-american-art-museum
+      accessed: 2026-11-30
+  address:
+    - note: 8th and F Streets NW, Washington, D.C.
+      source: wikipedia-en-smithsonian-american-art-museum
+      accessed: 2026-11-30
   founded:
     - accessed: 2026-11-24
       property: P571

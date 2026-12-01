@@ -2,3 +2,24 @@ public_id: 121099
 name: Marthe Natanson
 given_name: Marthe
 family_name: Natanson
+birth: 1870-02-16
+death: 1947-08-13
+description_md: The French actress Marthe Mellot (1870–1947), who married the playwright [[person/alfred-natanson]]; with him she commissioned Félix Vallotton's portrait of her ([[artwork/marthe-mellot]]) in 1898.[[source/wikipedia-fr-louis-alfred-natanson]]
+wikidata_id: Q3295203
+relationships:
+  - type: married_to
+    to: person/alfred-natanson
+    kinship: marriage
+    sources:
+      - note: « Louis-Alfred Natanson épouse l'actrice Marthe Mellot. »
+        source: wikipedia-fr-louis-alfred-natanson
+        accessed: 2026-12-01
+sources:
+  birth:
+    - accessed: 2026-12-01
+      property: P569
+      wikidata: Q3295203
+  death:
+    - accessed: 2026-12-01
+      property: P570
+      wikidata: Q3295203

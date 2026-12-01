@@ -4,4 +4,12 @@ given_name: Alpheus Hyatt
 family_name: Verrill
 birth: 1871
 death: 1954
+description_md: American zoologist, explorer, inventor, illustrator and writer (New Haven 1871 – 1954), who took part in archaeological expeditions to the West Indies and South and Central America; between November 1925 and April 1926 he found a figure now in the [[institution/museum-rietberg]].[[source/wikipedia-en-alpheus-hyatt-verrill]]
 wikidata_id: Q1960928
+relationships:
+  - type: born_in
+    to: place/new-haven
+    sources:
+      - note: '"Hyatt Verrill was born at New Haven, Connecticut."'
+        source: wikipedia-en-alpheus-hyatt-verrill
+        accessed: 2026-12-01

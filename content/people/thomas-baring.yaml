@@ -4,4 +4,13 @@ given_name: Thomas
 family_name: Baring
 birth: 1799
 death: 1873
+description_md: British banker of Barings and Conservative politician (1799–1873), member of parliament for Great Yarmouth (1835–1837) and Huntingdon (1844–1873), who acquired Watteau's *Italian Comedians* between 1851 and 1856 and Rubens's *Diana and her Nymphs*; his pictures passed to his nephew.[[source/wikipedia-en-thomas-baring-17991873]]
 wikidata_id: Q7787384
+relationships:
+  - type: relative_of
+    to: person/thomas-george-baring
+    label: nephew
+    sources:
+      - note: '"by inheritance to his nephew, Thomas George Baring, 1st earl of Northbrook"'
+        source: nga-1946-7-9
+        accessed: 2026-12-01

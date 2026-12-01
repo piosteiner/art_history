@@ -2,4 +2,25 @@ public_id: 126646
 name: Victor, Prince Napoléon
 birth: 1862
 death: 1926
+description_md: Bonapartist pretender to the French throne from 1879 until his death (18 July 1862, Palais-Royal, Paris – 3 May 1926, Brussels), Napoléon Victor Jérôme Frédéric Bonaparte, son of [[person/prince-napoleon]] and Princess Maria Clotilde of Savoy; in 1910 he married Princess Clémentine of Belgium. From the estate of Empress [[person/eugenie-de-montijo]] at Farnborough — the museum's record calls him her nephew — he inherited Carpeaux's [[artwork/neapolitan-fisherboy]] and [[artwork/girl-with-a-shell-jeune-fille-a-la-coquille]].[[source/wikipedia-en-victor-prince-napoleon]]
 wikidata_id: Q1918987
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: '"He was born in the Palais-Royal of Paris"'
+        source: wikipedia-en-victor-prince-napoleon
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/brussels
+    sources:
+      - note: "infobox: died 3 May 1926, Brussels"
+        source: wikipedia-en-victor-prince-napoleon
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/prince-napoleon
+    kinship: biological
+    sources:
+      - note: "\"the son of Napoleon's nephew Prince Napoléon-Jérôme Bonaparte and his wife, Princess Marie Clothilde of Savoy\""
+        source: wikipedia-en-victor-prince-napoleon
+        accessed: 2026-12-01

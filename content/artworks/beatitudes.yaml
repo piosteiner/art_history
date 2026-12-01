@@ -1,11 +1,18 @@
 public_id: 125242
 title: Béatitudes
+parts_count: 8
 creator: eustache-le-sueur
+created: 1650
 kind: series
+description_md: The eight Beatitudes — the qualities Jesus named in the Sermon on the Mount — that Le Sueur painted for the private chapel in his patron Guillaume Birssonnet's house in Paris. On a patterned gold ground, they lined the lower part of the walls, beside an Annunciation altarpiece, monochrome scenes of the life of the Virgin and a ceiling of her Assumption. Only the altarpiece and two of the Beatitudes survive.[[source/aic-1974-233]]
 wikidata_id: Q124414390
 metadata:
   sources: [Wikidata Q124414390 (retrieved 2026-11-24)]
 sources:
+  created:
+    - note: the date of the surviving Meekness, part of the set
+      source: aic-1974-233
+      accessed: 2026-11-30
   creator:
     - accessed: 2026-11-25
       property: P170

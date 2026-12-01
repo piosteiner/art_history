@@ -2,3 +2,24 @@ public_id: 127972
 name: Constance Woolworth Betts
 given_name: Constance Woolworth
 family_name: Betts
+description_md: American heiress, daughter of [[person/helena-woolworth-mccann]], who with her sister [[person/helena-woolworth-guest]] and her brother [[person/frasier-winfield-mccann]] inherited Gilbert Stuart's [[artwork/robert-liston]] in 1938; it was sold at Parke-Bernet on 21 February 1945.[[source/nga-1957-10-1]]
+relationships:
+  - type: child_of
+    to: person/helena-woolworth-mccann
+    kinship: biological
+    sources:
+      - note: '"her children, Constance Woolworth Betts, Helena Woolworth Guest, and Frasier Winfield McCann"'
+        source: nga-1957-10-1
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/frasier-winfield-mccann
+    sources:
+      - note: '"her children, Constance Woolworth Betts, Helena Woolworth Guest, and Frasier Winfield McCann"'
+        source: nga-1957-10-1
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/helena-woolworth-guest
+    sources:
+      - note: '"her children, Constance Woolworth Betts, Helena Woolworth Guest, and Frasier Winfield McCann"'
+        source: nga-1957-10-1
+        accessed: 2026-12-01

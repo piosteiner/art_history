@@ -4,4 +4,12 @@ given_name: Félix
 family_name: Fénéon
 birth: 1861
 death: 1944
+description_md: French art critic, gallery director, writer and anarchist (22 June 1861, Turin – 29 February 1944, Châtenay-Malabry), who coined the term Neo-Impressionism in 1886 for the artists around [[artist/georges-seurat]] and ardently promoted them. In 1929 he sold Seurat's [[artwork/study-for-bathers-at-asnieres]] to [[person/anson-conger-goodyear]] through de Hauke & Co.[[source/wikipedia-en-felix-feneon]]
 wikidata_id: Q432101
+relationships:
+  - type: born_in
+    to: place/turin
+    sources:
+      - note: "infobox: born Turin, Kingdom of Italy"
+        source: wikipedia-en-felix-feneon
+        accessed: 2026-12-01

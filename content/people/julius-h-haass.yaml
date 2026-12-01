@@ -4,3 +4,12 @@ given_name: Julius H.
 family_name: Haass
 birth: 1856
 death: 1931
+description_md: Detroit collector (1856–1931), who bought Veronese's *Annunciation* ([[artwork/the-annunciation]]) on 17 February 1925; his widow [[person/lillian-henkel-haass]] inherited it. In 1926 the Detroit Institute of Arts acquired a painting from him given in memory of his brother.[[source/nga-1959-9-6]]
+relationships:
+  - type: married_to
+    to: person/lillian-henkel-haass
+    kinship: marriage
+    sources:
+      - note: '"by inheritance to his wife, Lillian Henkel Haass [1879-1960], Detroit"'
+        source: nga-1959-9-6
+        accessed: 2026-12-01

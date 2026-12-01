@@ -282,6 +282,14 @@ relationships:
       - accessed: 2026-11-23
         property: P26
         wikidata: Q5599
+  - type: married_to
+    to: person/isabella-brant
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: "\"Isabella Brant married Peter Paul Rubens on 3 October 1609 in St. Michael's Abbey, Antwerp.\" — she died in 1626"
+        source: wikipedia-en-isabella-brant
+        accessed: 2026-12-01
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Sir_Peter_Paul_Rubens_-_Portrait_of_the_Artist_-_Google_Art_Project.jpg/1280px-Sir_Peter_Paul_Rubens_-_Portrait_of_the_Artist_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Sir_Peter_Paul_Rubens_-_Portrait_of_the_Artist_-_Google_Art_Project.jpg

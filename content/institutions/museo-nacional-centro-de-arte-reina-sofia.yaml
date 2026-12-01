@@ -2,6 +2,8 @@ public_id: 130214
 name: Museo Nacional Centro de Arte Reina Sofía
 kind: museum
 founded: 1992
+place: madrid
+description_md: Spain's national museum of 20th-century art in Madrid, near Atocha station. Its main building, on the site of Madrid's first General Hospital, was designed by José de Hermosilla and Francisco Sabatini and served as a hospital until 1969; it was an art centre from 1986, became the museum in 1988 and was officially inaugurated on 10 September 1992; Jean Nouvel's extension opened in October 2005. Its most famous work is Picasso's *Guernica* (1937).[[source/wikipedia-en-museo-reina-sofia]]
 wikidata_id: Q460889
 metadata:
   sources: [Wikidata Q460889 (retrieved 2026-11-24)]
@@ -10,6 +12,10 @@ sources:
     - accessed: 2026-11-24
       property: P31
       wikidata: Q460889
+  place:
+    - note: '"located in Madrid, near the Atocha train and metro stations"'
+      source: wikipedia-en-museo-reina-sofia
+      accessed: 2026-11-30
   founded:
     - accessed: 2026-11-24
       property: P571

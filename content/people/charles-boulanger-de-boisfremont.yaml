@@ -4,4 +4,18 @@ given_name: Charles Boulanger
 family_name: de Boisfremont
 birth: 1773
 death: 1838
+description_md: French painter (25 June 1773, Rouen – 5 March 1838, Paris), Charles Pompée Le Boulanger de Boisfrémont, friend of [[artist/pierre-paul-prud-hon]], whom he took into his studio in his last days and whose *Andromache and Astyanax* he completed. Five days before his death, on 11 February 1823, Prud'hon left him all his portfolios of drawings and studies, which probably included [[artwork/mme-dufresne]].[[source/wikipedia-fr-charles-boulanger-de-boisfremont]]
 wikidata_id: Q2958602
+relationships:
+  - type: born_in
+    to: place/rouen
+    sources:
+      - note: '"né à Rouen le 25 juin 1773"'
+        source: wikipedia-fr-charles-boulanger-de-boisfremont
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"mort le 5 mars 1838 à Paris"'
+        source: wikipedia-fr-charles-boulanger-de-boisfremont
+        accessed: 2026-12-01

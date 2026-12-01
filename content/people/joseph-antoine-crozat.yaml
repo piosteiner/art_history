@@ -4,4 +4,18 @@ given_name: Joseph Antoine
 family_name: Crozat
 birth: 1696
 death: 1751
+description_md: French magistrate and art collector (Toulouse 1696 – Paris 1751), marquis de Tugny, nephew and heir in 1740 of [[person/pierre-crozat]], who left him his paintings and sculptures; brother of [[person/louis-francois-crozat]] and [[person/louis-antoine-crozat]].[[source/wikipedia-fr-joseph-antoine-crozat]]
 wikidata_id: Q3184173
+relationships:
+  - type: born_in
+    to: place/toulouse
+    sources:
+      - note: « né à Toulouse le 12 janvier 1696 »
+        source: wikipedia-fr-joseph-antoine-crozat
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: « mort à Paris le 1er juin 1751 »
+        source: wikipedia-fr-joseph-antoine-crozat
+        accessed: 2026-12-01

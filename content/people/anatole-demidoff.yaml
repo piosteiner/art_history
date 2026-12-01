@@ -53,6 +53,27 @@ relationships:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q487488
+  - type: child_of
+    to: person/nikolai-demidov
+    kinship: biological
+    sources:
+      - note: 'children: "Anatoly Nikolaievich Demidov, 1st Prince of San Donato (1812/1813–1870)"'
+        source: wikipedia-en-nikolay-demidov
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/mathilde-bonaparte
+    kinship: marriage
+    sources:
+      - note: "infobox spouse: Anatoly Nikolaievich Demidov, 1st Prince of San Donato (m. 1840; sep. 1843)"
+        source: wikipedia-en-mathilde-bonaparte
+        accessed: 2026-12-01
+  - type: relative_of
+    to: person/paul-demidoff
+    label: nephew
+    sources:
+      - note: '"by descent to his nephew Prince Paul Demidoff (died 1885), San Donato"'
+        source: aic-1894-1024
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/59/Anatole_Demidoff.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Anatole_Demidoff.jpg

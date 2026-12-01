@@ -4,4 +4,12 @@ given_name: Charles
 family_name: de Morny
 birth: 1811
 death: 1865
+description_md: French statesman (15/16 September 1811, Switzerland – 10 March 1865, Paris), Charles Auguste Louis Joseph, 1st duc de Morny, son of Hortense de Beauharnais and Charles, comte de Flahaut, born outside marriage, half-brother of [[person/napoleon-iii]]; in 1857 he married Princess Sofia Trubetskaya. His valuable collection, with Fragonard's *The Swing*, was sold after his death; it included Ter Borch's [[artwork/the-suitor-s-visit]].[[source/wikipedia-en-charles-duc-de-morny]]
 wikidata_id: Q965335
+relationships:
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: "infobox: died Paris, 10 March 1865"
+        source: wikipedia-en-charles-duc-de-morny
+        accessed: 2026-12-01

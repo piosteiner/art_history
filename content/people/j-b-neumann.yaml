@@ -4,4 +4,12 @@ given_name: J. B.
 family_name: Neumann
 birth: 1887
 death: 1961
+description_md: Austro-Hungarian-born German and American art dealer and publisher (2 March 1887, Skole, Galicia – 28 April 1961, New York), Israel Ber ("J. B.") Neumann, who opened a book and art shop in Berlin in 1911, emigrated to the United States in 1923 and ran the Print Room / New Art Circle gallery on 57th Street, a promoter of 20th-century art. He owned the [[artwork/prancing-horse]] in New York by 1944.[[source/wikipedia-en-israel-ber-neumann]]
 wikidata_id: Q1674583
+relationships:
+  - type: died_in
+    to: place/new-york
+    sources:
+      - note: '"He died on 28 April 1961, in New York City"'
+        source: wikipedia-en-israel-ber-neumann
+        accessed: 2026-12-01

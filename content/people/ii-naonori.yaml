@@ -2,6 +2,23 @@ public_id: 127469
 name: Ii Naonori
 given_name: Ii
 family_name: Naonori
-birth: 1848
-death: 1904
+birth: 1848-05-22
+death: 1902-01-09
+description_md: Japanese daimyo, politician and peer (22 May 1848 – 9 January 1902, Tokyo), son of Ii Naosuke; the last lord of the Hikone domain and its governor after 1869, later a count in the House of Peers. [[artwork/hikone-castle]], which had become imperial property, was finally given to him and so preserved.[[source/wikipedia-ja-ii-naonori]]
 wikidata_id: Q7270239
+relationships:
+  - type: died_in
+    to: place/tokyo
+    sources:
+      - note: "infobox 死没地: 日本 東京府"
+        source: wikipedia-ja-ii-naonori
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: 「嘉永元年4月20日（1848年5月22日）」
+      source: wikipedia-ja-ii-naonori
+      accessed: 2026-12-01
+  death:
+    - note: 「明治35年1月9日（1902年1月9日）」 — Wikidata's 1904 is unsourced
+      source: wikipedia-ja-ii-naonori
+      accessed: 2026-12-01

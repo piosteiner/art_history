@@ -4,4 +4,12 @@ given_name: Emperor
 family_name: Fushimi
 birth: 1265
 death: 1317
+description_md: 92nd emperor of Japan, reigning 1287–1298 (10 May 1265 – 8 October 1317, Jimyōin, Heian-kyō), son of Emperor Go-Fukakusa. In the Kamakura period he set his monogram (kaō) on the paper joins of the [[artwork/akihagi-jo]].[[source/wikipedia-en-emperor-fushimi]]
 wikidata_id: Q373949
+relationships:
+  - type: died_in
+    to: place/kyoto
+    sources:
+      - note: "infobox: died Jimyōin, Heian-kyō"
+        source: wikipedia-en-emperor-fushimi
+        accessed: 2026-12-01

@@ -4,4 +4,26 @@ given_name: Tokugawa
 family_name: Hidetada
 birth: 1579
 death: 1632
+description_md: Second Tokugawa shogun (2 May 1579, Hamamatsu – 14 March 1632, Edo), son of Tokugawa Ieyasu. He owned the swords [[artwork/dojigiri]] — given by him to his son-in-law [[person/matsudaira-tadanao]] — and [[artwork/mikazuki-munechika]], which came to him in 1624 from the estate of Kōdai-in.[[source/wikipedia-en-tokugawa-hidetada]]
 wikidata_id: Q314464
+relationships:
+  - type: died_in
+    to: place/tokyo
+    sources:
+      - note: "infobox: died Edo"
+        source: wikipedia-en-tokugawa-hidetada
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/tokugawa-ieyasu
+    kinship: biological
+    sources:
+      - note: "infobox parents: Tokugawa Ieyasu (father); Saigō-no-Tsubone (mother)"
+        source: wikipedia-en-tokugawa-hidetada
+        accessed: 2026-12-01
+  - type: relative_of
+    to: person/matsudaira-tadanao
+    label: son-in-law
+    sources:
+      - note: 'infobox spouse: "daughter of Tokugawa Hidetada"'
+        source: wikipedia-en-matsudaira-tadanao
+        accessed: 2026-12-01

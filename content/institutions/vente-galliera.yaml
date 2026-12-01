@@ -1,6 +1,8 @@
 public_id: 120414
 name: Vente Galliera
+kind: auction house
 place: paris
+description_md: Auction sales held in the Palais Galliera in Paris, which the city rented to auctioneers for prestigious sales before it became the fashion museum (Musée de la Mode de la Ville de Paris) in 1977.[[source/wikipedia-en-palais-galliera]]
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/1826/

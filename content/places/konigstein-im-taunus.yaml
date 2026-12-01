@@ -1,6 +1,8 @@
 public_id: 130623
 name: Königstein im Taunus
 kind: settlement
+parent: germany
+country_code: DE
 location: [8.46354, 50.18313]
 wikidata_id: Q569661
 metadata:

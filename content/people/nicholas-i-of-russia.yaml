@@ -2,4 +2,12 @@ public_id: 128735
 name: Nicholas I of Russia
 birth: 1796
 death: 1855
+description_md: Emperor of Russia, King of Poland and Grand Duke of Finland from 1825 to 1855 (6 July 1796, Gatchina Palace – 2 March 1855, Winter Palace, Saint Petersburg; 25 June and 18 February in the Julian calendar then used in Russia), son of Paul I and Sophie Dorothea of Württemberg; in 1817 he married Charlotte of Prussia. He bought Raphael's [[artwork/alba-madonna]] in 1836 and, in 1850, Titian's [[artwork/venus-with-a-mirror]] from the Barbarigo heirs and Van Eyck's [[artwork/the-annunciation-eyck]], bought for him by Bruni at auction on 12 August 1850 (Saint Petersburg).[[source/wikipedia-en-nicholas-i-of-russia]]
 wikidata_id: Q130734
+relationships:
+  - type: died_in
+    to: place/saint-petersburg
+    sources:
+      - note: "infobox: died Winter Palace, Saint Petersburg"
+        source: wikipedia-en-nicholas-i-of-russia
+        accessed: 2026-12-01

@@ -4,6 +4,8 @@ given_name: Paul
 family_name: Vallotton
 birth: 1864
 death: 1936
+description_md: Art dealer in Lausanne (1864–1936), who in 1910–1914 handled paintings by Marquet, Manguin and Vuillard now in the [[institution/kunsthaus-zurich]]. His Lausanne gallery was the representation, earlier the branch, of the Paris gallery [[institution/bernheim-jeune]] (French Wikipedia, articles Galerie Moos and *Le Sommeil*).[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q121761604
 relationships:
   - type: born_in
     to: place/lausanne

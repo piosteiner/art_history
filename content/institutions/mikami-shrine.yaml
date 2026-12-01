@@ -1,8 +1,11 @@
 public_id: 127921
 name: Mikami Shrine
+kind: shrine
+founded: 718
 place: yasu
 location: [136.02739, 35.04981]
 address: 滋賀県野洲市三上838
+description_md: Shinto shrine in Yasu, Shiga Prefecture, dedicated to Ame-no-mikage, the kami of Mount Mikami. The site was used for rituals early on; Fujiwara no Fuhito is known to have ordered a shrine built here in 718. Its main hall ([[artwork/mikami-shrine-honden]]), estimated to date from the latter half of the Kamakura period, was protected from 1899 and designated a National Treasure in 1952.[[source/wikipedia-en-mikami-shrine]]
 website_url: http://www.mikami-jinja.jp/
 wikidata_id: Q11488762
 metadata:
@@ -15,6 +18,10 @@ images:
 identifiers:
   viaf: "252091271"
 sources:
+  kind:
+    - note: a Shinto shrine located in the city of Yasu
+      source: wikipedia-en-mikami-shrine
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131
@@ -23,6 +30,10 @@ sources:
     - accessed: 2026-11-24
       property: P6375
       wikidata: Q11488762
+  founded:
+    - note: '"Fujiwara no Fuhito ordered the construction of a shrine at the current location in 718 AD"'
+      source: wikipedia-en-mikami-shrine
+      accessed: 2026-11-30
   location:
     - accessed: 2026-11-24
       property: P625

@@ -62,6 +62,13 @@ relationships:
       - accessed: 2026-10-28
         property: P135
         wikidata: Q5598
+  - type: child_of
+    to: person/rembrandt-s-father
+    kinship: biological
+    sources:
+      - note: '"He was the ninth child born to Harmen Gerritszoon van Rijn and Neeltgen Willemsdochter van Zuijtbrouck."'
+        source: wikipedia-en-rembrandt
+        accessed: 2026-12-01
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg/1280px-Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg

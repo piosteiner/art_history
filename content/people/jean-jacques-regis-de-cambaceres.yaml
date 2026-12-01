@@ -4,4 +4,18 @@ given_name: Jean-Jacques-Régis
 family_name: de Cambacérès
 birth: 1753
 death: 1824
+description_md: French lawyer and statesman (18 October 1753, Montpellier – 8 March 1824, Paris), Jean-Jacques-Régis de Cambacérès, Duke of Parma, Arch-Chancellor of the Empire. He owned Antoine-François Gérard's [[artwork/the-game-of-leap-frog]].[[source/wikipedia-en-jean-jacques-regis-de-cambaceres]]
 wikidata_id: Q290045
+relationships:
+  - type: born_in
+    to: place/montpellier
+    sources:
+      - note: '"Cambacérès was born in Montpellier"'
+        source: wikipedia-en-jean-jacques-regis-de-cambaceres
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: "infobox: died Paris, France"
+        source: wikipedia-en-jean-jacques-regis-de-cambaceres
+        accessed: 2026-12-01

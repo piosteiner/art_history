@@ -4,4 +4,12 @@ given_name: C. C.
 family_name: Wang
 birth: 1907
 death: 2003
+description_md: Chinese-born artist and art collector based in New York (1907, Suzhou – 3 July 2003, New York), Wang Chi-chien (王己千), whose collection of ancient Chinese painting is counted among the greatest; in 1998 he gave 25 paintings to the Metropolitan Museum. He owned Gong Xian's [[artwork/a-thousand-peaks-and-a-myriad-ravines]].[[source/wikipedia-en-c-c-wang]]
 wikidata_id: Q5006342
+relationships:
+  - type: died_in
+    to: place/new-york
+    sources:
+      - note: '"Wang died on July 3, 2003, in New York City."'
+        source: wikipedia-en-c-c-wang
+        accessed: 2026-12-01

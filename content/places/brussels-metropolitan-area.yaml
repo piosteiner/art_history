@@ -1,6 +1,8 @@
 public_id: 124637
 name: Brussels metropolitan area
-kind: site
+kind: region
+parent: belgium
+country_code: BE
 location: [4.3525, 50.84667]
 wikidata_id: Q9005
 metadata:

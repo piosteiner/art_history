@@ -2,4 +2,13 @@ public_id: 127016
 name: Algernon George Percy, 6th Duke of Northumberland
 birth: 1810
 death: 1899
+description_md: British Conservative politician (20 May 1810 – 2 January 1899), Algernon George Percy, 6th Duke of Northumberland, son of [[person/george-percy-5th-duke-of-northumberland]]; he married Louisa Drummond in 1845. He inherited Giovanni Bellini's [[artwork/the-feast-of-the-gods]] at Alnwick Castle.[[source/wikipedia-en-algernon-percy-6th-duke-of-northumberland]]
 wikidata_id: Q337686
+relationships:
+  - type: child_of
+    to: person/george-percy-5th-duke-of-northumberland
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Algernon George Percy, 6th duke of Northumberland"'
+        source: nga-1942-9-1
+        accessed: 2026-12-01

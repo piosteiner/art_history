@@ -4,6 +4,8 @@ given_name: Curt
 family_name: Glaser
 birth: 1879
 death: 1943
+description_md: German Jewish art historian, critic and collector (Leipzig 1879 – Lake Placid, New York, 1943), director of the Staatliche Kunstbibliothek in Berlin from 1924. With his wife Elsa Kolker, whom he married in 1903, he built up an important collection including Beckmann, Kirchner, Matisse and Munch; persecuted by the Nazis, he was forced to sell large parts of it below value through the Max Perl auction house before emigrating to Switzerland in June 1933; in 1941 he went to the USA via Cuba.[[source/wikipedia-en-curt-glaser]]
+wikidata_id: Q112450
 relationships:
   - type: born_in
     to: place/leipzig

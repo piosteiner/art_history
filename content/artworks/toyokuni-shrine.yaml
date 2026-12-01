@@ -31,6 +31,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q709822
+attribution_label: Anonymous, Japanese
 created: 1599
 institution: toyokuni-shrine
 location: [135.773, 34.9914]
@@ -111,3 +112,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q709822
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: wikipedia-ja-toyokuni-jinja-kyoto
+      accessed: 2026-11-29

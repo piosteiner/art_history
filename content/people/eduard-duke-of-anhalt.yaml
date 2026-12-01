@@ -2,4 +2,19 @@ public_id: 127488
 name: Eduard, Duke of Anhalt
 birth: 1861
 death: 1918
+description_md: Duke of Anhalt from April to September 1918 (18 April 1861, Dessau – 13 September 1918, Berchtesgaden), son of [[person/friedrich-i-duke-of-anhalt]] and younger brother of [[person/friedrich-ii-duke-of-anhalt]], whom he succeeded; the National Gallery of Art's record calls him Friedrich II's son. He inherited Memling's [[artwork/madonna-and-child-with-angels]].[[source/wikipedia-en-eduard-duke-of-anhalt]]
 wikidata_id: Q546533
+relationships:
+  - type: born_in
+    to: place/dessau
+    sources:
+      - note: "infobox: born Dessau, Anhalt-Dessau"
+        source: wikipedia-en-eduard-duke-of-anhalt
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/friedrich-i-duke-of-anhalt
+    kinship: biological
+    sources:
+      - note: "infobox: Father Friedrich I, Duke of Anhalt; Mother Princess Antoinette of Saxe-Altenburg"
+        source: wikipedia-en-eduard-duke-of-anhalt
+        accessed: 2026-12-01

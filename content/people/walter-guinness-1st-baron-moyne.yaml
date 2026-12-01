@@ -2,4 +2,25 @@ public_id: 128022
 name: Walter Guinness, 1st Baron Moyne
 birth: 1880
 death: 1944
+description_md: British Conservative politician, soldier and businessman (29 March 1880, Dublin – 6 November 1944, Cairo), Walter Edward Guinness, 1st Baron Moyne, third son of [[person/edward-guinness-1st-earl-of-iveagh]]; in 1903 he married Lady Evelyn Erskine. He was assassinated in Cairo by the Lehi group. He inherited Watteau's [[artwork/the-italian-comedians]] in 1927.[[source/wikipedia-en-walter-guinness-1st-baron-moyne]]
 wikidata_id: Q332475
+relationships:
+  - type: born_in
+    to: place/dublin
+    sources:
+      - note: "infobox: born Dublin, Ireland"
+        source: wikipedia-en-walter-guinness-1st-baron-moyne
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/cairo
+    sources:
+      - note: "infobox: died Cairo, Egypt"
+        source: wikipedia-en-walter-guinness-1st-baron-moyne
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/edward-guinness-1st-earl-of-iveagh
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his third son, Walter Edward Guinness, 1st baron Moyne"'
+        source: nga-1946-7-9
+        accessed: 2026-12-01

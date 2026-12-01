@@ -2,3 +2,18 @@ public_id: 120617
 name: Gret Palucca
 given_name: Gret
 family_name: Palucca
+description_md: German dancer and dance teacher (born Margarethe Paluka, Munich 1902 – Dresden 1993), founder of the Palucca School of Dance in Dresden in 1925. In 1924 she married [[person/friedrich-bienert]], son of the collector Ida Bienert, who introduced her to the Bauhaus artists; with him she owned Mondrian's *Tableau No. I* ([[artwork/tableau-no-i]]).[[source/wikipedia-en-gret-palucca]]
+wikidata_id: Q441984
+relationships:
+  - type: born_in
+    to: place/munich
+    sources:
+      - note: Born 8 January 1902 in Munich
+        source: wikipedia-en-gret-palucca
+        accessed: 2026-11-30
+  - type: died_in
+    to: place/dresden
+    sources:
+      - note: Died 22 March 1993 in Dresden
+        source: wikipedia-en-gret-palucca
+        accessed: 2026-11-30

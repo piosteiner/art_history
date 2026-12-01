@@ -4,4 +4,12 @@ given_name: John D., Jr.
 family_name: Rockefeller
 birth: 1874
 death: 1960
+description_md: American financier and philanthropist (29 January 1874, Cleveland – 11 May 1960, Tucson), son of John D. Rockefeller and Laura Spelman Rockefeller; in 1901 he married [[person/abigail-greene-aldrich]] (Abby Aldrich Rockefeller, died 1948), and in 1951 Martha Baird. With Abby he owned Kanō Naonobu's [[artwork/winter-scene-with-plum-trees-and-pheasants]]; he bequeathed Lawrence's [[artwork/portrait-of-catherine-grey-lady-manners]] to the Cleveland Museum of Art.[[source/wikipedia-en-john-d-rockefeller-jr]]
 wikidata_id: Q363984
+relationships:
+  - type: born_in
+    to: place/cleveland
+    sources:
+      - note: "infobox: born Cleveland, Ohio"
+        source: wikipedia-en-john-d-rockefeller-jr
+        accessed: 2026-12-01

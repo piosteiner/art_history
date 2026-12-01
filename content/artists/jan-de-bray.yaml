@@ -4,9 +4,18 @@ given_name: Jan
 family_name: de Bray
 birth: 1627
 death: 1697-12
+biography_md: Dutch Golden Age painter, born in Haarlem, the most famous pupil (according to Houbraken) of his father Salomon de Bray, also influenced by Bartholomeus van der Helst and Frans Hals; declared bankrupt in 1689, he moved to Amsterdam, where he died, and was buried in Haarlem. Wikipedia gives his death as 4 April 1697 (December here, from Wikidata).[[source/wikipedia-en-jan-de-bray]]
 wikidata_id: Q541789
 metadata:
   sources: [Wikidata Q541789 (retrieved 2026-11-23)]
+relationships:
+  - type: child_of
+    to: artist/salomon-de-bray
+    kinship: biological
+    sources:
+      - note: '"the most famous pupil of his father, the painter, architect and poet Salomon de Bray"'
+        source: wikipedia-en-jan-de-bray
+        accessed: 2026-11-30
 sources:
   birth:
     - accessed: 2026-11-23

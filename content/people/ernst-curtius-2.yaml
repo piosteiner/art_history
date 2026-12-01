@@ -4,4 +4,18 @@ given_name: Ernst
 family_name: Curtius
 birth: 1814
 death: 1896
+description_md: German archaeologist, historian and museum director (Lübeck 1814 – Berlin 1896), who from 1875 led the large German excavations at Olympia, entrusted exclusively to Germany by the agreement of 1874; they found the [[artwork/hermes-and-the-infant-dionysus]] and the [[artwork/nike-of-paionios]].[[source/wikipedia-en-ernst-curtius]]
 wikidata_id: Q61407
+relationships:
+  - type: born_in
+    to: place/lubeck
+    sources:
+      - note: Born Lübeck
+        source: wikipedia-en-ernst-curtius
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/berlin
+    sources:
+      - note: Died Berlin, 11 July 1896
+        source: wikipedia-en-ernst-curtius
+        accessed: 2026-12-01

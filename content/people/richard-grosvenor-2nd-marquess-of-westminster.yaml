@@ -2,4 +2,13 @@ public_id: 126335
 name: Richard Grosvenor, 2nd Marquess of Westminster
 birth: 1795
 death: 1869
+description_md: British peer (1795–1869), son of [[person/robert-grosvenor-1st-marquess-of-westminster]], who inherited the Grosvenor pictures and left them to his son [[person/hugh-lupus-grosvenor-1st-duke-of-westminster]].[[source/nga-1959-9-6]]
 wikidata_id: Q4171078
+relationships:
+  - type: child_of
+    to: person/robert-grosvenor-1st-marquess-of-westminster
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Richard Grosvenor, 2nd Marquess of Westminster"'
+        source: nga-1959-9-6
+        accessed: 2026-12-01

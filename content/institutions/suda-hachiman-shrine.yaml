@@ -1,7 +1,9 @@
 public_id: 124481
 name: Suda Hachiman Shrine
+kind: shrine
 place: hashimoto
 location: [135.64556, 34.33319]
+description_md: Shinto shrine at Suda-chō, Hashimoto, Wakayama Prefecture; by tradition the Hachiman shrine was founded in the Jōgan era (859–877). It owns the bronze mirror with figures ([[artwork/suda-hachiman-shrine-mirror]]), one of the oldest inscriptions in Japan, designated a National Treasure in 1916 and again in 1951 and kept on deposit at the [[institution/tokyo-national-museum]].[[source/wikipedia-ja-suda-hachiman-jinja]]
 website_url: https://sudahachimanjinjya.org/
 wikidata_id: Q10961321
 metadata:
@@ -12,6 +14,10 @@ images:
     license: CC BY-SA 3.0
     credit: KENPEI
 sources:
+  kind:
+    - note: 「隅田八幡神社」— 八幡社
+      source: wikipedia-ja-suda-hachiman-jinja
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

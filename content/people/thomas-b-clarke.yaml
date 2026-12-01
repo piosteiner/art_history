@@ -4,4 +4,12 @@ given_name: Thomas B.
 family_name: Clarke
 birth: 1848
 death: 1931
+description_md: Art collector of New York (New York 1848 – 1931), patron of the Hudson River School painters in the 1870s, who retired from the linen business in 1888 to become a full-time art dealer and was an adviser and agent for J. P. Morgan; his collection was shown in 1883 in one of the first exhibitions of the American Art Association.[[source/wikipedia-en-thomas-b-clarke]]
 wikidata_id: Q7787233
+relationships:
+  - type: born_in
+    to: place/new-york-city
+    sources:
+      - note: Born New York City, 11 December 1848
+        source: wikipedia-en-thomas-b-clarke
+        accessed: 2026-12-01

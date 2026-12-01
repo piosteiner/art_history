@@ -11,6 +11,7 @@ names:
 kind: person
 birth: 1866-08-27
 death: 1934-06-26
+description_md: Japanese historian and sinologist (27 August 1866, Kemanai, Akita – 26 June 1934, Kamo, Kyoto), Naitō Torajirō, founder of the Kyoto School of historiography, from 1907 at Kyoto Imperial University. He acquired the Tang manuscript [[artwork/fragment-of-the-wood-radical-section-of-the-shuowen-jiezi]] in February 1926.[[source/wikipedia-en-naito-konan]]
 wikidata_id: Q3138959
 metadata:
   sources: [Wikidata Q3138959 (retrieved 2026-11-24)]
@@ -21,6 +22,12 @@ relationships:
       - accessed: 2026-11-24
         property: P27
         wikidata: Q3138959
+  - type: died_in
+    to: place/kyoto
+    sources:
+      - note: "infobox: died Kamo, Kyoto"
+        source: wikipedia-en-naito-konan
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/fb/NAITO_KONANN19340409.JPG
     source_url: https://commons.wikimedia.org/wiki/File:NAITO_KONANN19340409.JPG

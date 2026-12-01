@@ -2,3 +2,31 @@ public_id: 124441
 name: John L. Severance
 given_name: John L.
 family_name: Severance
+birth: 1863-05-08
+death: 1936-01-16
+description_md: American businessman and philanthropist of Cleveland (8 May 1863, Cleveland – 16 January 1936), John Long Severance, son of Louis Severance; in 1891 he married [[person/elisabeth-huntington-dewitt-severance]]. With her he gave the [[artwork/hand-cannon]] to the Cleveland Museum of Art in 1919; he owned Aelbert Cuyp's [[artwork/travelers-in-hilly-countryside]] from 1923, which his estate bequeathed to the museum in 1942.[[source/wikipedia-en-john-l-severance]]
+wikidata_id: Q62116732
+relationships:
+  - type: born_in
+    to: place/cleveland
+    sources:
+      - note: '"He was born in Cleveland, Ohio"'
+        source: wikipedia-en-john-l-severance
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/elisabeth-huntington-dewitt-severance
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"He married Elisabeth Huntingdon DeWitt (1865–1929) in 1891."'
+        source: wikipedia-en-john-l-severance
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"John Long Severance (May 8, 1863 – January 16, 1936)"'
+      source: wikipedia-en-john-l-severance
+      accessed: 2026-12-01
+  death:
+    - note: '"John Long Severance (May 8, 1863 – January 16, 1936)"'
+      source: wikipedia-en-john-l-severance
+      accessed: 2026-12-01

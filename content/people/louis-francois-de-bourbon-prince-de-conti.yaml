@@ -2,4 +2,18 @@ public_id: 126320
 name: Louis François de Bourbon, Prince de Conti
 birth: 1717
 death: 1776
+description_md: French nobleman (Paris 1717 – Paris 1776), Prince of Conti from 1727, who accumulated a vast and celebrated art collection in a special gallery at the Temple, dispersed at auction between April and June 1777; he bought Veronese's *Annunciation* in 1743.[[source/wikipedia-en-louis-francois-prince-of-conti]]
 wikidata_id: Q510336
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: Born Paris, 13 August 1717
+        source: wikipedia-en-louis-francois-prince-of-conti
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: Died Paris, 2 August 1776
+        source: wikipedia-en-louis-francois-prince-of-conti
+        accessed: 2026-12-01

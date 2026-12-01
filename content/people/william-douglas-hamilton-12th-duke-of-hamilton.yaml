@@ -2,4 +2,25 @@ public_id: 126995
 name: William Douglas-Hamilton, 12th Duke of Hamilton
 birth: 1845
 death: 1895
+description_md: Scottish nobleman (12 March 1845, London – 16 May 1895, Algiers), William Alexander Louis Stephen Douglas-Hamilton, 12th Duke of Hamilton, 9th Duke of Brandon and 2nd Duke of Châtellerault, son of [[person/william-hamilton-11th-duke-of-hamilton]] and Princess Marie Amelie of Baden; he married Lady Mary Louise Montagu in 1873. He inherited David's [[artwork/the-emperor-napoleon-in-his-study-at-the-tuileries]] at Hamilton Palace; it was sold in the Hamilton Palace sale of 1882.[[source/wikipedia-en-william-douglas-hamilton-12th-duke-of-hamilton]]
 wikidata_id: Q336666
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: '"born at Connaught Place, London"'
+        source: wikipedia-en-william-douglas-hamilton-12th-duke-of-hamilton
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/algiers
+    sources:
+      - note: "infobox: died Algiers, Algeria"
+        source: wikipedia-en-william-douglas-hamilton-12th-duke-of-hamilton
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/william-hamilton-11th-duke-of-hamilton
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, William Alexander Louis Stephen Douglas-Hamilton, 12th duke of Hamilton"'
+        source: nga-1961-9-15
+        accessed: 2026-12-01

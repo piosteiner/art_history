@@ -4,4 +4,12 @@ given_name: Charles-Louis
 family_name: Dreyfus
 birth: 1870
 death: 1929
+description_md: French businessman (21 August 1870, Zurich – 30 July 1929, Ville-d'Avray), co-director of the Louis Dreyfus Group, son of Léopold Louis-Dreyfus and Emilie Lang; in 1904 he married Sarah Germaine Hément. A "Charles-Louis Dreyfus [1870-1929], Paris" — the same dates — owned Watteau's [[artwork/allegory-of-the-summer-in-ceres]].[[source/wikipedia-en-charles-louis-dreyfus]]
 wikidata_id: Q26998223
+relationships:
+  - type: born_in
+    to: place/zurich
+    sources:
+      - note: '"Louis-Dreyfus was born in Zurich"'
+        source: wikipedia-en-charles-louis-dreyfus
+        accessed: 2026-12-01

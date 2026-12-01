@@ -3,4 +3,25 @@ name: Louis Cahen d'Anvers
 given_name: Louis Cahen
 family_name: d'Anvers
 occupations: [banker]
+description_md: French banker and politician (Antwerp 1837 – Paris 1922). He married [[person/louise-cahen-d-anvers]] (Louise de Morpurgo) of a wealthy Sephardi family of Trieste; their daughter [[person/irene-cahen-d-anvers]] (1872–1963) was painted by Renoir in 1880 ([[artwork/irene-cahen-danvers-la-petite-irene]]) — Louis was so dissatisfied with the picture that he hung it in the servants' quarters and delayed paying the 1,500 francs.[[source/wikipedia-en-louis-cahen-d-anvers]]
 wikidata_id: Q3261400
+relationships:
+  - type: born_in
+    to: place/antwerp
+    sources:
+      - note: Born 24 May 1837, Antwerp, Belgium (infobox)
+        source: wikipedia-en-louis-cahen-d-anvers
+        accessed: 2026-11-30
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: Died 20 December 1922, Paris, France (infobox)
+        source: wikipedia-en-louis-cahen-d-anvers
+        accessed: 2026-11-30
+  - type: married_to
+    to: person/louise-cahen-d-anvers
+    kinship: marriage
+    sources:
+      - note: '"He married Louise de Morpurgo, who was from a wealthy Sephardi Jewish family from Trieste."'
+        source: wikipedia-en-louis-cahen-d-anvers
+        accessed: 2026-11-30

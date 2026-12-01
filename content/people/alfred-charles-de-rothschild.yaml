@@ -2,3 +2,36 @@ public_id: 112349
 name: Alfred Charles de Rothschild
 given_name: Alfred Charles
 family_name: de Rothschild
+birth: 1842-07-20
+death: 1918-01-31
+description_md: English banker and art collector (20 July 1842, Piccadilly, London – 31 January 1918, Mayfair, London), son of Lionel de Rothschild and Charlotte von Rothschild, a director of the Bank of England from 1868 to 1889 and a trustee of the National Gallery and the Wallace Collection; he built Halton House (1880–1883). He left a large part of his estate to [[person/almina-herbert-countess-of-carnarvon]], probably his daughter with Marie Boyer Wombwell, and other works to his nephew [[person/lionel-nathan-de-rothschild]]. He owned Hobbema's [[artwork/a-view-on-a-high-road]] (bought 1912) and [[artwork/bauernhauser-unter-baumen]], Teniers's [[artwork/dorfkirmes]] (recorded at Halton in 1919), Cuyp's [[artwork/travelers-in-hilly-countryside]], Girolamo da Carpi's [[artwork/saint-luke-drawing-the-virgin-and-christ-child]] and Canova's [[artwork/terpsichore-lyran-muse-of-lyric-poetry]].[[source/wikipedia-en-alfred-de-rothschild]]
+wikidata_id: Q4723681
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: "infobox: born Piccadilly, Westminster"
+        source: wikipedia-en-alfred-de-rothschild
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: '"died at 1 Seamore Place, Mayfair"'
+        source: wikipedia-en-alfred-de-rothschild
+        accessed: 2026-12-01
+  - type: relative_of
+    to: person/lionel-nathan-de-rothschild
+    label: nephew
+    sources:
+      - note: '"by inheritance to his nephew, Lionel de Rothschild, 1918"'
+        source: cma-1968-212
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Alfred Charles de Rothschild, CVO (20 July 1842 – 31 January 1918)"'
+      source: wikipedia-en-alfred-de-rothschild
+      accessed: 2026-12-01
+  death:
+    - note: '"Alfred Charles de Rothschild, CVO (20 July 1842 – 31 January 1918)"'
+      source: wikipedia-en-alfred-de-rothschild
+      accessed: 2026-12-01

@@ -1,9 +1,11 @@
 public_id: 124311
 name: Korekawa Archaeological Institution (Korekawa Jōmon Kan)
 kind: museum
+founded: 2011-07-10
 place: hachinohe
 location: [141.48836, 40.47556]
 address: 青森県八戸市大字是川字横山1
+description_md: The Hachinohe City Buried Cultural Property Center in Korekawa, Hachinohe, Aomori Prefecture, opened on 10 July 2011, with the finds of the Jōmon sites of Korekawa and Kazahari I. From the latter comes the National Treasure Palms Together Dogū ([[artwork/dogu-with-palms-pressed-together]]).[[source/wikipedia-en-korekawa-archaeological-institution-korekawa-jomon-kan]]
 website_url: https://www.korekawa-jomon.jp/english-toppage/
 wikidata_id: Q11391172
 metadata:
@@ -28,6 +30,10 @@ sources:
     - accessed: 2026-11-24
       property: P6375
       wikidata: Q11391172
+  founded:
+    - note: Opened 10 July 2011 (infobox)
+      source: wikipedia-en-korekawa-archaeological-institution-korekawa-jomon-kan
+      accessed: 2026-11-30
   location:
     - accessed: 2026-11-24
       property: P625

@@ -4,3 +4,12 @@ given_name: Emmanuel Felix
 family_name: Agar
 birth: 1781
 death: 1866
+description_md: One of the two illegitimate sons of the collector [[person/welbore-ellis-agar-2]] (1781–1866), who with his brother [[person/welbore-felix-agar]] inherited his pictures and sold the Agar collection to [[person/robert-grosvenor-1st-marquess-of-westminster]] in 1806.[[source/nga-1937-1-62]]
+relationships:
+  - type: child_of
+    to: person/welbore-ellis-agar-2
+    kinship: outside_marriage
+    sources:
+      - note: '"by inheritance to his illegitimate sons, Welbore Felix Agar [d. 1836] and Emmanuel Felix Agar"'
+        source: nga-1937-1-62
+        accessed: 2026-12-01

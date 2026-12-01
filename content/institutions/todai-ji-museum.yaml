@@ -1,11 +1,16 @@
 public_id: 129873
 name: Tōdai-ji Museum
+kind: museum
 place: nara
 location: [135.83929, 34.68621]
+description_md: The museum of [[institution/todai-ji]] in Nara. Since 2011 the statues of Nikkō and Gakkō Bosatsu ([[artwork/clay-standing-statues-of-the-so-called-nikko-and-gakko-bosatsu-todai-ji]]), Kichijōten, Benzaiten, Fudō with two attendants and Jizō from the Hokke-dō have been kept there, in a building fitted with seismic isolation.[[source/jawiki-todaiji-hokkedo]]
 website_url: https://www.todaiji.or.jp/information/museum/
 wikidata_id: Q123143686
 metadata:
   sources: [Wikidata Q123143686 (retrieved 2026-11-24)]
+relationships:
+  - type: part_of
+    to: institution/todai-ji
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Todaiji_Culture_Center.JPG/1280px-Todaiji_Culture_Center.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Todaiji_Culture_Center.JPG

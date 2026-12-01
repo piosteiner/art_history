@@ -4,4 +4,12 @@ given_name: Walter Rockcliffe
 family_name: Farquhar
 birth: 1810
 death: 1900
+description_md: English landowner of Scottish descent (4 June 1810, London – 15 July 1900, Polesden Lacey, Surrey), Sir Walter Rockcliffe Farquhar, 3rd Baronet, son of Sir Thomas Farquhar, 2nd Baronet; he bought Polesden Lacey in 1853. He is said to have bought Van Dyck's [[artwork/the-prefect-raffaele-raggi]] from the Balbi family in Genoa.[[source/wikipedia-en-sir-walter-farquhar-3rd-baronet]]
 wikidata_id: Q30016771
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: "infobox: born St James's Street, London, 4 June 1810"
+        source: wikipedia-en-sir-walter-farquhar-3rd-baronet
+        accessed: 2026-12-01

@@ -34,12 +34,6 @@ wikidata_id: Q20175608
 metadata:
   sources: [Wikidata Q20175608 (retrieved 2026-11-23)]
 relationships:
-  - type: depicts
-    to: event/house-of-cornaro
-    sources:
-      - accessed: 2026-11-23
-        property: P180
-        wikidata: Q20175608
   - type: depicts_person
     to: person/andrea-cornaro
     sources:

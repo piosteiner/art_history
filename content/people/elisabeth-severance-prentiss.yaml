@@ -2,8 +2,15 @@ public_id: 126143
 name: Elisabeth Severance Prentiss
 given_name: Elisabeth Severance
 family_name: Prentiss
+description_md: American philanthropist and collector (Titusville, Pennsylvania, 1865 – Cleveland 1944), Mrs. Francis Fleury Prentiss, who used her inheritance after her father's death in 1913 to collect art; her collection, among it a Rembrandt and a ter Borch, went by bequest to the [[institution/cleveland-museum-of-art]].[[source/wikipedia-en-elisabeth-severance-prentiss]]
 wikidata_id: Q60903290
 relationships:
+  - type: died_in
+    to: place/cleveland
+    sources:
+      - note: Died Cleveland, Ohio, 4 January 1944
+        source: wikipedia-en-elisabeth-severance-prentiss
+        accessed: 2026-12-01
   - type: founded
     to: institution/allen-memorial-art-museum
     sources:

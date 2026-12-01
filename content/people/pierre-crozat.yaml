@@ -16,6 +16,26 @@ death: 1740-05-23
 wikidata_id: Q2007354
 metadata:
   sources: [Wikidata Q2007354 (retrieved 2026-10-19)]
+relationships:
+  - type: relative_of
+    to: person/joseph-antoine-crozat
+    label: nephew
+    sources:
+      - note: « Il hérite en effet en 1740 de son oncle, Pierre Crozat. »
+        source: wikipedia-fr-joseph-antoine-crozat
+        accessed: 2026-12-01
+  - type: relative_of
+    to: person/louis-antoine-crozat
+    sources:
+      - note: « Son oncle est le financier et collectionneur Pierre Crozat (1661-1740). » (nephew)
+        source: wikipedia-fr-louis-francois-crozat
+        accessed: 2026-12-01
+  - type: relative_of
+    to: person/louis-francois-crozat
+    sources:
+      - note: « Son oncle est le financier et collectionneur Pierre Crozat (1661-1740). » (nephew)
+        source: wikipedia-fr-louis-francois-crozat
+        accessed: 2026-12-01
 identifiers:
   bnf: 10304853f
   gnd: 12201149X

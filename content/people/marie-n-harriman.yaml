@@ -4,4 +4,25 @@ given_name: Marie N.
 family_name: Harriman
 birth: 1903
 death: 1970
+description_md: American art collector and First Lady of New York from 1955 to 1958 (née Norton, formerly Whitney; New York 1903 – Washington 1970), who from 1930 to 1942 ran the Marie Harriman Gallery on 57th Street in Manhattan; on their honeymoon she and [[person/w-averell-harriman]] bought paintings by Van Gogh, Degas, Cézanne, Picasso and Renoir, and they later gave many works to the [[institution/national-gallery-of-art]].[[source/wikipedia-en-marie-n-harriman]]
 wikidata_id: Q6762972
+relationships:
+  - type: born_in
+    to: place/new-york-city
+    sources:
+      - note: Born New York City, April 12, 1903
+        source: wikipedia-en-marie-n-harriman
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/washington-d-c
+    sources:
+      - note: Died Washington, D.C., September 26, 1970
+        source: wikipedia-en-marie-n-harriman
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/w-averell-harriman
+    kinship: marriage
+    sources:
+      - note: '"On their honeymoon in Europe, the Harrimans purchased oil paintings by Van Gogh, Degas, Cézanne, Picasso, and Renoir."'
+        source: wikipedia-en-marie-n-harriman
+        accessed: 2026-12-01

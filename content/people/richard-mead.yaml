@@ -4,4 +4,18 @@ given_name: Richard
 family_name: Mead
 birth: 1673
 death: 1754
+description_md: English physician (11 August 1673, Stepney, London – 16 February 1754, Bloomsbury, London), son of the Independent minister Matthew Mead; he collected paintings, rare books, classical sculpture, gems and zoological specimens, open for study in his Bloomsbury library. He possibly commissioned Watteau's [[artwork/the-italian-comedians]].[[source/wikipedia-en-richard-mead]]
 wikidata_id: Q3888733
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: '"Richard was born in Stepney, London on 11 August 1673"'
+        source: wikipedia-en-richard-mead
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: '"he died at his house in Bloomsbury in 1754"'
+        source: wikipedia-en-richard-mead
+        accessed: 2026-12-01

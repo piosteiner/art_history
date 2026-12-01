@@ -2,6 +2,9 @@ public_id: 130216
 name: Musée d'art moderne de Paris
 kind: museum
 founded: 1935
+place: paris
+address: 11 avenue du Président-Wilson
+description_md: The City of Paris's museum of modern and contemporary art, part of Paris Musées since 2013, in the east wing of the Palais de Tokyo at 11 avenue du Président-Wilson, built for the International Exhibition of 1937; the museum was inaugurated in 1961 (the 1935 stored here comes from Wikidata) and holds about 15,000 works. On 20 May 2010 Vjeran Tomic broke in and stole five paintings, by Picasso, Matisse, Braque, Modigliani and Léger.[[source/wikipedia-en-musee-d-art-moderne-de-paris]]
 wikidata_id: Q857276
 metadata:
   sources: [Wikidata Q857276 (retrieved 2026-11-24)]
@@ -10,6 +13,14 @@ sources:
     - accessed: 2026-11-24
       property: P31
       wikidata: Q857276
+  place:
+    - note: Palais de Tokyo, 11 avenue du Président Wilson, 75016 Paris
+      source: wikipedia-en-musee-d-art-moderne-de-paris
+      accessed: 2026-11-30
+  address:
+    - note: Palais de Tokyo, 11 avenue du Président Wilson, 75016 Paris
+      source: wikipedia-en-musee-d-art-moderne-de-paris
+      accessed: 2026-11-30
   founded:
     - accessed: 2026-11-24
       property: P571

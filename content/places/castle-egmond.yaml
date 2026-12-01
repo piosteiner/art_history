@@ -1,6 +1,8 @@
 public_id: 125122
 name: Castle Egmond
 kind: building
+parent: north-holland
+country_code: NL
 location: [4.65371, 52.6222]
 wikidata_id: Q2800737
 metadata:

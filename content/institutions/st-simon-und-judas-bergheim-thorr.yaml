@@ -1,2 +1,16 @@
 public_id: 117266
-name: St. Simon und Judas (Bergheim-Thorr)
+name: St. Simon und Judas Thaddäus (Bergheim-Thorr)
+kind: church
+place: bergheim
+location: [6.632317, 50.937892]
+description_md: Catholic parish church in Thorr, one of the 15 districts of Bergheim in the Rhein-Erft-Kreis, a listed building. The present church was built in 1893–1895 to designs by Hans Hubert Dreher, west of the old church, and consecrated in 1898; many furnishings come from the old church. Wikipedia dates its fork crucifix ([[artwork/gabelkreuz-thorr]]) to the end of the 13th century; the lecture source of the entry has the early 14th century.[[source/wikipedia-de-st-simon-und-judas-thaddaus-thorr]]
+wikidata_id: Q15848700
+sources:
+  kind:
+    - note: '"Die katholische Pfarrkirche St. Simon und Judas Thaddäus ist ein denkmalgeschütztes Bauwerk"'
+      source: wikipedia-de-st-simon-und-judas-thaddaus-thorr
+      accessed: 2026-11-30
+  place:
+    - note: '"befindet sich im Stadtteil Thorr, einem der 15 Stadtteile der Kreisstadt Bergheim im Rhein-Erft-Kreis"'
+      source: wikipedia-de-st-simon-und-judas-thaddaus-thorr
+      accessed: 2026-11-30

@@ -4,4 +4,26 @@ given_name: Abby Rockefeller
 family_name: Mauzé
 birth: 1903
 death: 1976
+description_md: American philanthropist (9 November 1903 – 27 May 1976, New York), Abigail Aldrich Rockefeller Mauzé, daughter of [[person/john-d-rockefeller-jr]] and [[person/abigail-greene-aldrich]]; married David M. Milton (1925), Irving H. Pardee (1946) and Jean Mauzé (1953); mother of [[person/marilyn-m-simpson]]. She inherited Kanō Naonobu's [[artwork/winter-scene-with-plum-trees-and-pheasants]] from her parents.[[source/wikipedia-en-abby-rockefeller-mauze]]
 wikidata_id: Q4664490
+relationships:
+  - type: died_in
+    to: place/new-york
+    sources:
+      - note: '"at her apartment in New York City"'
+        source: wikipedia-en-abby-rockefeller-mauze
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/abigail-greene-aldrich
+    kinship: biological
+    sources:
+      - note: '"by descent to their daughter, Abby Rockefeller [1903–1976]"'
+        source: cma-2006-142
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/john-d-rockefeller-jr
+    kinship: biological
+    sources:
+      - note: '"by descent to their daughter, Abby Rockefeller [1903–1976]"'
+        source: cma-2006-142
+        accessed: 2026-12-01

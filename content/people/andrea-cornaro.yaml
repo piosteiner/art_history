@@ -5,9 +5,18 @@ family_name: Cornaro
 kind: person
 birth: 1511-12-28
 death: 1551-02-09
+description_md: Italian bishop and cardinal (1511–1551), son of [[person/giacomo-corner]], shown as a boy being invested as abbot of San Zeno by his father and his uncle Cardinal [[person/marco-cornaro]].[[source/wikidata-q109860606]]
 wikidata_id: Q352258
 metadata:
   sources: [Wikidata Q352258 (retrieved 2026-11-23)]
+relationships:
+  - type: child_of
+    to: person/giacomo-corner
+    kinship: biological
+    sources:
+      - accessed: 2026-12-01
+        property: P40
+        wikidata: Q109860606
 sources:
   kind:
     - accessed: 2026-11-23

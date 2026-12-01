@@ -1,6 +1,8 @@
 public_id: 123119
 name: severe style
 kind: movement
+period: c. 490 BCE–c. 450 BCE
+description_md: "The Early Classical style of Greek sculpture, dominant from about 490 to 450 BCE: it broke with the canonical forms of Archaic art and opened the way to Classical art. There is no firm chronology; its first appearance is placed somewhere between 525 and 480 BCE. It was an international style, found in many Greek cities and media; the name has been tied to sculpture since Vagn Poulsen's study *Der strenge Stil* (1937).[[source/wikipedia-en-severe-style]]"
 wikidata_id: Q1777842
 metadata:
   sources: [Wikidata Q1777842 (retrieved 2026-11-23)]
@@ -9,3 +11,7 @@ sources:
     - accessed: 2026-11-23
       property: P31
       wikidata: Q1777842
+  period:
+    - note: '"the dominant idiom of Greek sculpture in the period ca. 490 to 450 BCE"; no firm chronology'
+      source: wikipedia-en-severe-style
+      accessed: 2026-11-30

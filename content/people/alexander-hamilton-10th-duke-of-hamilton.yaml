@@ -2,4 +2,18 @@ public_id: 126992
 name: Alexander Hamilton, 10th Duke of Hamilton
 birth: 1767
 death: 1852
+description_md: Scottish politician and art collector (3 October 1767, London – 18 August 1852, London), Alexander Hamilton, 10th Duke of Hamilton and 7th Duke of Brandon, eldest son of Archibald Hamilton, 9th Duke of Hamilton. A supporter of Napoleon, he commissioned, as marquis of Douglas, Jacques-Louis David's [[artwork/the-emperor-napoleon-in-his-study-at-the-tuileries]] for Hamilton Palace. His collection of paintings, objects, books and manuscripts was sold in July 1882 for £397,562.[[source/wikipedia-en-alexander-hamilton-10th-duke-of-hamilton]]
 wikidata_id: Q336657
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: born at St James's Square, London
+        source: wikipedia-en-alexander-hamilton-10th-duke-of-hamilton
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: died at 12 Portman Square, London
+        source: wikipedia-en-alexander-hamilton-10th-duke-of-hamilton
+        accessed: 2026-12-01

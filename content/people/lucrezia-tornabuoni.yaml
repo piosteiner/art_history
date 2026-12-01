@@ -5,9 +5,23 @@ family_name: Tornabuoni
 kind: person
 birth: 1427-07-01
 death: 1482-04-06
+description_md: Italian noblewoman and writer (Florence 1427 – Florence 1482), who married Piero di Cosimo de' Medici, de facto lord of Florence, on 3 June 1444; mother of Lorenzo the Magnificent and of [[person/giuliano-de-medici]], killed in the Pazzi conspiracy of 1478. Wikipedia gives 22 June 1427 and 25 or 28 March 1482 in the Julian calendar; the dates stored here are the Gregorian equivalents (1 July 1427, 6 April 1482).[[source/wikipedia-en-lucrezia-tornabuoni]]
 wikidata_id: Q1113645
 metadata:
   sources: [Wikidata Q1113645 (retrieved 2026-11-23)]
+relationships:
+  - type: born_in
+    to: place/florence
+    sources:
+      - note: Born Florence, 22 June 1427 (infobox)
+        source: wikipedia-en-lucrezia-tornabuoni
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/florence
+    sources:
+      - note: '"Lucrezia died in Florence on 25 March 1482"'
+        source: wikipedia-en-lucrezia-tornabuoni
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-23

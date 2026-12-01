@@ -4,4 +4,18 @@ given_name: Armando
 family_name: Brasini
 birth: 1879
 death: 1965
+description_md: Italian architect and urban designer (21 September 1879, Rome – 18 February 1965, Rome), a leading exemplar of Fascist architecture, son of Augusto Brasini and Rosa Piersigilli. He owned Bartolomeo Manfredi's [[artwork/cupid-chastised]] in Rome by about 1935.[[source/wikipedia-en-armando-brasini]]
 wikidata_id: Q3622896
+relationships:
+  - type: born_in
+    to: place/rome
+    sources:
+      - note: '"(Rome, 21 September 1879 - Rome, 18 February 1965)"'
+        source: wikipedia-en-armando-brasini
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/rome
+    sources:
+      - note: '"(Rome, 21 September 1879 - Rome, 18 February 1965)"'
+        source: wikipedia-en-armando-brasini
+        accessed: 2026-12-01

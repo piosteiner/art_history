@@ -2,3 +2,12 @@ public_id: 126186
 name: Lady Mary Beauclerc
 birth: 1743
 death: 1812
+description_md: Lady Mary Beauclerk (1743–1812), daughter of Vere Beauclerk, 1st Baron Vere, who married [[person/lord-charles-spencer]] on 2 October 1762; that year her great-aunt [[person/lady-elizabeth-germain]] gave her the Arundel gems and Cesati's medal portrait of Philip II.[[source/wikipedia-en-lord-charles-spencer]]
+relationships:
+  - type: married_to
+    to: person/lord-charles-spencer
+    kinship: marriage
+    sources:
+      - note: '"On 2 October 1762, Spencer was married to Lady Mary Beauclerk (1743–1812)"'
+        source: wikipedia-en-lord-charles-spencer
+        accessed: 2026-12-01

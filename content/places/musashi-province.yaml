@@ -1,6 +1,8 @@
 public_id: 130186
 name: Musashi Province
-kind: site
+kind: region
+parent: japan
+country_code: JP
 location: [139.40917, 35.80611]
 wikidata_id: Q907398
 metadata:

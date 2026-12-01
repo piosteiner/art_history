@@ -2,4 +2,13 @@ public_id: 126184
 name: Sir John Germain
 birth: 1650
 death: 1718
+description_md: British soldier and politician of Dutch origin (c. 1650 – 1718), member of parliament from 1713 to 1718, who married [[person/mary-mordaunt]], the divorced Duchess of Norfolk, in 1701 and, as his second wife, Lady Elizabeth Berkeley ([[person/lady-elizabeth-germain]]) in 1706, who inherited from him.[[source/wikipedia-en-sir-john-germain-1st-baronet]]
 wikidata_id: Q7527787
+relationships:
+  - type: married_to
+    to: person/lady-elizabeth-germain
+    kinship: marriage
+    sources:
+      - note: '"He married, as his second wife, Lady Elizabeth ("Betty") Berkeley in October 1706."'
+        source: wikipedia-en-sir-john-germain-1st-baronet
+        accessed: 2026-12-01

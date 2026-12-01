@@ -4,4 +4,12 @@ given_name: Robert
 family_name: Eberle
 birth: 1815
 death: 1860
+description_md: German animal painter (Meersburg on Lake Constance 1815 – Eberfing near Munich 1862), who settled at Eberfing and died there from an accidental pistol shot. A Robert Eberle bought a Tiepolo study for the martyrdom of Saint Sebastian at auction in 1852; that he is the painter is likely but not stated by the source. (Wikipedia gives 1862 for his death; 1860 is stored here.)[[source/wikipedia-en-robert-eberle]]
 wikidata_id: Q317352
+relationships:
+  - type: born_in
+    to: place/meersburg
+    sources:
+      - note: '"born at Meersburg, on Lake Constance"'
+        source: wikipedia-en-robert-eberle
+        accessed: 2026-12-01

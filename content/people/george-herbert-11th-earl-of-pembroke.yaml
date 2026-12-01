@@ -2,4 +2,13 @@ public_id: 126578
 name: George Herbert, 11th Earl of Pembroke
 birth: 1759
 death: 1827
+description_md: English peer (1759–1827), 11th Earl of Pembroke of Wilton House, George Augustus Herbert, son of [[person/henry-herbert-10th-earl-of-pembroke]]; he owned Mantegna's *Judith and Holofernes* ([[artwork/judith-and-holofernes]]), which descended through the earls of Pembroke from 1625 to 1917.[[source/nga-1942-9-42]]
 wikidata_id: Q4111755
+relationships:
+  - type: child_of
+    to: person/henry-herbert-10th-earl-of-pembroke
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, George Augustus Herbert, 11th earl of Pembroke"'
+        source: nga-1942-9-42
+        accessed: 2026-12-01

@@ -2,4 +2,25 @@ public_id: 128966
 name: Henry John Brinsley Manners, 8th Duke of Rutland
 birth: 1852
 death: 1925
+description_md: British peer and Conservative politician (16 April 1852, Mayfair, London – 8 May 1925, St James's, London), Henry John Brinsley Manners, 8th Duke of Rutland, only surviving child of [[person/john-james-robert-manners-7th-duke-of-rutland]] and Catherine Marley; in 1882 he married Violet Lindsay. He inherited Poussin's [[artwork/the-baptism-of-christ-poussin]] at Belvoir Castle.[[source/wikipedia-en-henry-manners-8th-duke-of-rutland]]
 wikidata_id: Q3784973
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: "infobox: born Mayfair, London"
+        source: wikipedia-en-henry-manners-8th-duke-of-rutland
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: "infobox: died St James's, London"
+        source: wikipedia-en-henry-manners-8th-duke-of-rutland
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/john-james-robert-manners-7th-duke-of-rutland
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Henry John Brinsley Manners, 8th duke of Rutland"'
+        source: nga-1946-7-14
+        accessed: 2026-12-01

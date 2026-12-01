@@ -109,6 +109,13 @@ relationships:
       - accessed: 2026-10-18
         property: P135
         wikidata: Q239394
+  - type: sibling_of
+    to: person/desiree-justinienne-pulcherie-marie-vuillard
+    kinship: full
+    sources:
+      - note: «Marie Vuillard, der Schwester von Edouard Vuillard»
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Self-Portrait%2C_Aged_21_A21192.jpg/1280px-Self-Portrait%2C_Aged_21_A21192.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Self-Portrait,_Aged_21_A21192.jpg

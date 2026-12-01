@@ -4,4 +4,18 @@ given_name: William Richard
 family_name: Hamilton
 birth: 1777
 death: 1859
+description_md: British antiquarian, traveller and diplomat (1777, London – 11 July 1859, London), who superintended the shipment of the Parthenon sculptures for Lord Elgin and the recovery of those lost at sea, and was a trustee of the British Museum from 1838 to 1858. After meeting him in Paris in 1815, [[artist/antonio-canova]] gave him [[artwork/giacomo-and-cardinal-marco-corner-investing-andrea-abbot-of-san-zeno-with-his-be]] in 1816, as an inscription on its back records. The article gives his birthday as 9 September in its lead and 9 January in its infobox.[[source/wikipedia-en-william-richard-hamilton]]
 wikidata_id: Q8017525
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: "infobox: born St Martin-in-the-Fields, London"
+        source: wikipedia-en-william-richard-hamilton
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: "infobox: died 11 July 1859, London"
+        source: wikipedia-en-william-richard-hamilton
+        accessed: 2026-12-01

@@ -1,5 +1,21 @@
 public_id: 128949
 name: Hugo Richard Charteris, 11th Earl of Wemyss
+names: ["Hugo Richard, 11th Earl of Wemyss"]
 birth: 1857
 death: 1937
+description_md: British Conservative politician (25 August 1857, Edinburgh – 12 July 1937), Hugo Richard Charteris, 11th Earl of Wemyss and 7th Earl of March, Lord Elcho 1883–1914, eldest surviving son of [[person/francis-richard-charteris-10th-earl-of-wemyss]]; in 1883 he married Mary Constance Wyndham. He inherited Masolino's [[artwork/the-annunciation-panicale]] and, by descent, [[artwork/allegory-of-venus-and-cupid]] at Gosford House.[[source/wikipedia-en-hugo-charteris-11th-earl-of-wemyss]]
 wikidata_id: Q5933848
+relationships:
+  - type: born_in
+    to: place/edinburgh
+    sources:
+      - note: "infobox: born Edinburgh"
+        source: wikipedia-en-hugo-charteris-11th-earl-of-wemyss
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/francis-richard-charteris-10th-earl-of-wemyss
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Hugo Richard Charteris, 11th earl of Wemyss"'
+        source: nga-1937-1-16
+        accessed: 2026-12-01

@@ -2,3 +2,11 @@ public_id: 125888
 name: Georg Kawerau
 given_name: Georg
 family_name: Kawerau
+description_md: German architect and building historian (Berlin 1856 – Stettin 1909), who with [[person/panagiotis-kavvadias]] directed the excavation of the Athenian Acropolis from 1885 to 1890, when the head of the [[artwork/kritios-boy]] was found; at Olympia he re-erected two columns of the Heraion.[[source/wikipedia-de-georg-kawerau]]
+relationships:
+  - type: born_in
+    to: place/berlin
+    sources:
+      - note: "* 12. Dezember 1856 in Berlin"
+        source: wikipedia-de-georg-kawerau
+        accessed: 2026-12-01

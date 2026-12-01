@@ -5,9 +5,23 @@ family_name: Medici
 kind: person
 birth: 1575-04-26
 death: 1642-07-03
+description_md: Queen of France and Navarre as the second wife of King Henry IV (Palazzo Pitti, Florence, 1575 – Cologne 1642); after Henry's assassination on 14 May 1610 she was regent for her young son Louis XIII, and in 1610 she commissioned Frans Pourbus's portrait of him ([[artwork/portrait-of-king-louis-xiii-of-france]]).[[source/wikipedia-en-marie-de-medici]]
 wikidata_id: Q182021
 metadata:
   sources: [Wikidata Q182021 (retrieved 2026-11-24)]
+relationships:
+  - type: born_in
+    to: place/florence
+    sources:
+      - note: Born Palazzo Pitti, Florence (infobox)
+        source: wikipedia-en-marie-de-medici
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/cologne
+    sources:
+      - note: Died Sternengasse 10, Cologne (infobox)
+        source: wikipedia-en-marie-de-medici
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-24

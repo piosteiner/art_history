@@ -1,9 +1,11 @@
 public_id: 124513
 name: Japanese Sword Museum
+kind: museum
 founded: 1968-05-25
 place: tokyo
 location: [139.79363, 35.69898]
 address: 東京都墨田区横網一丁目12番9号
+description_md: Small museum of the art of Japanese swordmaking in Tokyo, run by the Society for the Preservation of Japanese Art Swords (Nihon Bijutsu Tōken Hozon Kyōkai, founded 1948). It opened on 25 May 1968 in Yoyogi, Shibuya; the old museum closed at the end of March 2017, and the new one, designed by Maki and Associates, opened on 19 January 2018 in the former Yasuda Garden in Yokoami, Sumida (Ryōgoku). Its collection of about 190 objects — swords, mountings and armour — includes National Treasures.[[source/wikipedia-en-japanese-sword-museum]]
 website_url: https://www.touken.or.jp/museum/
 wikidata_id: Q3329874
 metadata:
@@ -18,6 +20,10 @@ identifiers:
   ulan: "500309688"
   viaf: "21147266859635482295"
 sources:
+  kind:
+    - note: '"a small museum dedicated to the art of Japanese swordmaking"'
+      source: wikipedia-en-japanese-sword-museum
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

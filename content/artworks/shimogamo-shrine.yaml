@@ -53,6 +53,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q701620
+attribution_label: Anonymous, Japanese
 created: 678
 institution: shimogamo-shrine
 location: [135.77301, 35.03907]
@@ -89,3 +90,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q701620
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: wikipedia-ja-kamo-mioya-jinja
+      accessed: 2026-11-29

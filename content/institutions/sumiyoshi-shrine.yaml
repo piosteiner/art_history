@@ -1,8 +1,10 @@
 public_id: 126669
 name: Sumiyoshi Shrine
+kind: shrine
 place: shimonoseki
 location: [130.95654, 33.99978]
 address: 山口県下関市一の宮住吉一丁目11-1
+description_md: Shinto shrine at Ichinomiya-Sumiyoshi in Shimonoseki, Yamaguchi Prefecture, the ichinomiya (chief shrine) of the former Nagato Province, dedicated to the three Sumiyoshi deities who by the Nihon Shoki protected Empress Jingū's crossing. It is first recorded in 859 and listed in the Engishiki of 927; the Ōuchi clan were its patrons. Its main sanctuary of 1370 ([[artwork/main-sanctuary-honden-of-sumiyoshi-shrine]]) is a National Treasure.[[source/wikipedia-en-sumiyoshi-shrine-shimonoseki]]
 wikidata_id: Q11381858
 metadata:
   sources: [Wikidata Q11381858 (retrieved 2026-11-24)]
@@ -15,6 +17,10 @@ identifiers:
   lc: no2011147278
   viaf: "183797324"
 sources:
+  kind:
+    - note: '"It is the ichinomiya of former Nagato Province."'
+      source: wikipedia-en-sumiyoshi-shrine-shimonoseki
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

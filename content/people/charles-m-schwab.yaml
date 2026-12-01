@@ -4,4 +4,12 @@ given_name: Charles M.
 family_name: Schwab
 birth: 1862
 death: 1939
+description_md: American steel magnate (Williamsburg, Pennsylvania, 1862 – New York 1939), who bought Titian's portrait of Cardinal Pietro Bembo ([[artwork/portrait-of-cardinal-pietro-bembo]]) through Knoedler in 1906.[[source/wikipedia-en-charles-m-schwab]]
 wikidata_id: Q365218
+relationships:
+  - type: died_in
+    to: place/new-york-city
+    sources:
+      - note: Died New York City (infobox)
+        source: wikipedia-en-charles-m-schwab
+        accessed: 2026-12-01

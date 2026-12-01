@@ -2,4 +2,12 @@ public_id: 126614
 name: Prince Henry of Prussia
 birth: 1726
 death: 1802
+description_md: Prussian prince, general, statesman and diplomat (18 January 1726, Berlin – 3 August 1802, Rheinsberg), Friedrich Heinrich Ludwig, son of King Frederick William I of Prussia and Sophia Dorothea of Hanover and younger brother of Frederick the Great. He bought Rembrandt's [[artwork/man-in-oriental-costume]].[[source/wikipedia-en-prince-henry-of-prussia-17261802]]
 wikidata_id: Q50993
+relationships:
+  - type: born_in
+    to: place/berlin
+    sources:
+      - note: "infobox: born 18 January 1726, Berlin, Prussia"
+        source: wikipedia-en-prince-henry-of-prussia-17261802
+        accessed: 2026-12-01

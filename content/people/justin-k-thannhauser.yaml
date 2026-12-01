@@ -4,7 +4,15 @@ given_name: Justin K.
 family_name: Thannhauser
 birth: 1892
 death: 1976
+description_md: German art dealer and collector (Munich 1892 – Gstaad 1976), son of the founder of the Moderne Galerie in Munich; he opened branches in Lucerne (1919) and Berlin (1927). In 1963 he decided to leave the core of his collection to the Guggenheim, which opened its Thannhauser wing in 1965. (Wikipedia's infobox gives 1894 for his birth; he died at his chalet in Gstaad, which lies in the canton of Bern.)[[source/wikipedia-en-justin-thannhauser]]
+wikidata_id: Q17421944
 relationships:
+  - type: born_in
+    to: place/munich
+    sources:
+      - note: born 7 May 1892 in Munich (lead)
+        source: wikipedia-en-justin-thannhauser
+        accessed: 2026-11-30
   - type: died_in
     to: place/bern
     sources:

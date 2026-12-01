@@ -4,8 +4,21 @@ given_name: Federico
 family_name: Borromeo
 birth: 1564
 death: 1631
+description_md: Italian cardinal, Archbishop of Milan and leading figure of the Counter-Reformation (18 August 1564, Milan – 21 September 1631, Milan), son of Giulio Cesare Borromeo. A great patron of the arts, he founded the [[institution/biblioteca-ambrosiana]], one of the first free public libraries in Europe, and in 1618 added a picture gallery to it with his own collection. He owned Bernardino Luini's [[artwork/the-magdalen]] by 1607.[[source/wikipedia-en-federico-borromeo]]
 wikidata_id: Q469171
 relationships:
+  - type: born_in
+    to: place/milan
+    sources:
+      - note: "infobox: born Milan, Duchy of Milan"
+        source: wikipedia-en-federico-borromeo
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/milan
+    sources:
+      - note: "infobox: died Milan, Duchy of Milan"
+        source: wikipedia-en-federico-borromeo
+        accessed: 2026-12-01
   - type: founded
     to: institution/biblioteca-ambrosiana
     sources:

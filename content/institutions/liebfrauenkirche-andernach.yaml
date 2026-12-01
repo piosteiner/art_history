@@ -1,2 +1,16 @@
 public_id: 117262
 name: Liebfrauenkirche (Andernach)
+kind: church
+place: andernach
+location: [7.396497, 50.439557]
+description_md: The Catholic parish church of Maria Himmelfahrt (the "Mariendom") in Andernach, a galleried basilica with four towers on the western edge of the town by the town wall. Carolingian graves beneath it show an earlier foundation; the present church was rebuilt as a three-aisled galleried basilica in the Rhenish transitional style, probably consecrated in 1220 and completed around 1250. Its fork crucifix, the "Ungarnkreuz" ([[artwork/gabelkreuz-andernach]]), was made at the beginning of the 14th century and, according to tradition, brought to Andernach in the 14th century by Hungarian pilgrims on their way to Cologne.[[source/wikipedia-de-maria-himmelfahrt-andernach]]
+wikidata_id: Q1895964
+sources:
+  kind:
+    - note: '"Die römisch-katholische Pfarrkirche Maria Himmelfahrt in Andernach ist eine mächtige Emporenbasilika mit vier Türmen"'
+      source: wikipedia-de-maria-himmelfahrt-andernach
+      accessed: 2026-11-30
+  place:
+    - note: '"Die römisch-katholische Pfarrkirche Maria Himmelfahrt in Andernach …"'
+      source: wikipedia-de-maria-himmelfahrt-andernach
+      accessed: 2026-11-30

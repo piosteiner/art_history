@@ -1,9 +1,11 @@
 public_id: 127447
 name: Gassan Shrine
+kind: shrine
 founded: 593
 place: shonai
 location: [140.02696, 38.5487]
 address: 山形県東田川郡庄内町立谷澤字本澤31
+description_md: Shinto shrine on Mount Gassan, the highest of the Three Mountains of Dewa in Yamagata Prefecture, dedicated to Tsukuyomi; established, according to Wikipedia, in 593. With [[institution/dewa-shrine]] and [[institution/yudonosan-shrine]] it forms the Dewa Sanzan Shrine, which owns the Five-storied Pagoda of Mount Haguro ([[artwork/five-storied-pagoda-haguro-san]]).[[source/wikipedia-en-gassan-shrine]]
 website_url: http://www.dewasanzan.jp/publics/index/51/
 wikidata_id: Q11516052
 metadata:
@@ -16,6 +18,10 @@ images:
 identifiers:
   viaf: "308774928"
 sources:
+  kind:
+    - note: '"It was established in 593." — a Shinto shrine on Mount Gassan'
+      source: wikipedia-en-gassan-shrine
+      accessed: 2026-11-30
   place:
     - accessed: 2026-11-24
       property: P131

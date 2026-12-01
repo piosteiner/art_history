@@ -21,6 +21,14 @@ death: 1673-07-15
 wikidata_id: Q1965732
 metadata:
   sources: [Wikidata Q1965732 (retrieved 2026-10-19)]
+relationships:
+  - type: sibling_of
+    to: person/susanna-fourment
+    kinship: full
+    sources:
+      - note: '"Susanna Fourment (1599–1628): married to Arnold Lunden, both painted by Rubens." (sisters of Helena Fourment)'
+        source: wikipedia-en-helena-fourment
+        accessed: 2026-12-01
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Helene_Fourment_in_her_Bridal_Gown_by_Rubens_%281630%29_-_Alte_Pinakothek_-_Munich_-_Germany_2017.jpg/1280px-Helene_Fourment_in_her_Bridal_Gown_by_Rubens_%281630%29_-_Alte_Pinakothek_-_Munich_-_Germany_2017.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Helene_Fourment_in_her_Bridal_Gown_by_Rubens_(1630)_-_Alte_Pinakothek_-_Munich_-_Germany_2017.jpg

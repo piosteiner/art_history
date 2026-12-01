@@ -4,4 +4,25 @@ given_name: Joseph E.
 family_name: Widener
 birth: 1871
 death: 1943
+description_md: American racehorse owner, breeder and racetrack owner (Philadelphia 1871 – Lynnewood Hall, Elkins Park, 1943), son of [[person/peter-a-b-widener]], who inherited and refined his father's art collection and gave over 2,000 works of art to the [[institution/national-gallery-of-art]].[[source/wikipedia-en-joseph-e-widener]]
 wikidata_id: Q4468398
+relationships:
+  - type: born_in
+    to: place/philadelphia
+    sources:
+      - note: Born Philadelphia (infobox)
+        source: wikipedia-en-joseph-e-widener
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/elkins-park
+    sources:
+      - note: Died Elkins Park, Pennsylvania (infobox)
+        source: wikipedia-en-joseph-e-widener
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/peter-a-b-widener
+    kinship: biological
+    sources:
+      - note: "Father: Peter A. B. Widener (infobox); \"inherited and refined his father's\" collection"
+        source: wikipedia-en-joseph-e-widener
+        accessed: 2026-12-01

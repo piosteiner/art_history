@@ -1,8 +1,11 @@
 public_id: 125744
 name: Museum of the American Indian, Heye Foundation
+names: [Museum of the American Indian]
 kind: museum
 founded: 1916
 dissolved: 1989
+place: new-york-city
+description_md: The museum founded and endowed by the collector George Gustav Heye in New York in 1916, opened in 1922 in a building at 155th Street and Broadway, part of the Audubon Terrace complex. Under the act of 1989 its collection passed to the Smithsonian's National Museum of the American Indian, which shows it in New York in the George Gustav Heye Center, opened in the Custom House in 1994.[[source/wikipedia-en-museum-of-the-american-indian]]
 wikidata_id: Q138795685
 metadata:
   sources: [Wikidata Q138795685 (retrieved 2026-11-24)]
@@ -18,6 +21,13 @@ sources:
     - accessed: 2026-11-24
       property: P31
       wikidata: Q138795685
+    - note: '"the Museum of the American Indian founded by George Heye in 1916"'
+      source: wikipedia-en-museum-of-the-american-indian
+      accessed: 2026-11-30
+  place:
+    - note: '"it opened in 1922, in a building at 155th Street and Broadway, part of the Audubon Terrace complex"'
+      source: wikipedia-en-museum-of-the-american-indian
+      accessed: 2026-11-30
   founded:
     - accessed: 2026-11-24
       property: P571

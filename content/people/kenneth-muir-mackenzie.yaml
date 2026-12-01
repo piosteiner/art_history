@@ -4,4 +4,12 @@ given_name: Kenneth
 family_name: Muir-Mackenzie
 birth: 1845
 death: 1930
+description_md: British barrister, civil servant and politician (29 June 1845 – 22 May 1930, London), Kenneth Augustus Muir Mackenzie, 1st Baron Muir Mackenzie, son of Sir John Muir Mackenzie, 2nd Baronet; in 1874 he married [[person/amelia-margaret-muir-mackenzie]], daughter of [[person/william-graham]] MP (she died in 1900). With her he inherited Ghirlandaio's [[artwork/portrait-of-lucrezia-tornabuoni]].[[source/wikipedia-en-kenneth-muir-mackenzie-1st-baron-muir-mackenzie]]
 wikidata_id: Q6390508
+relationships:
+  - type: died_in
+    to: place/london
+    sources:
+      - note: "\"died at his home in Cumberland Terrace, Regent's Park, London, in May 1930\""
+        source: wikipedia-en-kenneth-muir-mackenzie-1st-baron-muir-mackenzie
+        accessed: 2026-12-01

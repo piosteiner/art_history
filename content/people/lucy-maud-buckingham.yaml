@@ -4,3 +4,11 @@ given_name: Lucy Maud
 family_name: Buckingham
 birth: 1870
 death: 1920
+description_md: American collector of Chinese ritual bronzes (1870–1920) of Chicago, sister of [[person/clarence-buckingham]] and [[person/kate-sturges-buckingham]]; in 1913 she and Kate inherited Clarence's Japanese prints, among them Hokusai's [[artwork/hokusai-sanka-hakuu]] and [[artwork/hokusai-gaifu-kaisei]]. After her death Kate gave her collection of over 400 Chinese bronzes to the Art Institute of Chicago.[[source/wikipedia-en-kate-sturges-buckingham]]
+relationships:
+  - type: sibling_of
+    to: person/kate-sturges-buckingham
+    sources:
+      - note: '"She survived her brother, Clarence, who died in 1913 and her sister, Lucy Maud, who died in 1920."'
+        source: wikipedia-en-kate-sturges-buckingham
+        accessed: 2026-12-01

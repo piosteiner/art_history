@@ -4,4 +4,13 @@ given_name: Boris Nikolaievich
 family_name: Yusupov
 birth: 1794
 death: 1849
+description_md: Russian prince (1794–1849), son of [[person/nikolai-borisovich-yusupov]], from whom he inherited Rembrandt's pendant portraits of a man with a tall hat and gloves and a woman with an ostrich-feather fan; they passed to his son [[person/nikolai-borisovich-yusupov-2]].[[source/nga-1942-9-67]]
 wikidata_id: Q4535388
+relationships:
+  - type: child_of
+    to: person/nikolai-borisovich-yusupov
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Prince Boris Nicolaiovich Yusupov [1794-1849]"'
+        source: nga-1942-9-67
+        accessed: 2026-12-01

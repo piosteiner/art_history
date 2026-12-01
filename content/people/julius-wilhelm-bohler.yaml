@@ -2,4 +2,22 @@ public_id: 112174
 name: Julius Wilhelm Böhler
 given_name: Julius Wilhelm
 family_name: Böhler
+birth: 1883-12-12
+death: 1966
+description_md: German art dealer of the Munich firm of Julius Böhler (1883–1966).[[source/wikidata-q63342871]]
 wikidata_id: Q63342871
+sources:
+  birth:
+    - accessed: 2026-11-30
+      property: P569
+      wikidata: Q63342871
+    - note: '"Julius Wilhelm Böhler (1883–1966) und Otto Alfons Böhler (1887–1950)"'
+      source: wikipedia-de-julius-bohler
+      accessed: 2026-11-30
+  death:
+    - accessed: 2026-11-30
+      property: P570
+      wikidata: Q63342871
+    - note: '"Julius Wilhelm Böhler (1883–1966) und Otto Alfons Böhler (1887–1950)"'
+      source: wikipedia-de-julius-bohler
+      accessed: 2026-11-30

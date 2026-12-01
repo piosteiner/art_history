@@ -1,6 +1,10 @@
 public_id: 121432
 name: Robert Noortman Gallery
 kind: gallery
+founded: 1968
+dissolved: 2013
+place: maastricht
+description_md: The gallery of the Dutch art dealer Robert Noortman (1946–2007), opened in Hulsberg in 1968, with branches in London from 1974 and later New York; in 1980 he moved it to Maastricht and closed the foreign branches. He sold it in June 2006 (to Sotheby's, which owned it afterwards) and stayed on as director; under his son William it moved to Amsterdam and then London and closed in 2013.[[source/wikipedia-en-robert-noortman]]
 wikidata_id: Q114347516
 metadata:
   sources: [Wikidata Q114347516 (retrieved 2026-11-12)]
@@ -12,3 +16,15 @@ sources:
     - accessed: 2026-11-12
       property: P31
       wikidata: Q114347516
+  place:
+    - note: '"In 1980 he moved his Hulsberg gallery to Maastricht"'
+      source: wikipedia-en-robert-noortman
+      accessed: 2026-11-30
+  founded:
+    - note: '"Noortman opened his first gallery in Hulsberg in 1968."'
+      source: wikipedia-en-robert-noortman
+      accessed: 2026-11-30
+  dissolved:
+    - note: '"After moving first to Amsterdam and then to London, it closed in 2013."'
+      source: wikipedia-en-robert-noortman
+      accessed: 2026-11-30

@@ -2,4 +2,18 @@ public_id: 127485
 name: Leopold IV Friedrich, Duke of Anhalt
 birth: 1794
 death: 1871
+description_md: German prince of the House of Ascania (1 October 1794, Dessau – 22 May 1871, Dessau), Leopold IV Frederick, Duke of Anhalt, son of Frederick, Hereditary Prince of Anhalt-Dessau, and grandson of [[person/leopold-iii-friedrich-franz-duke-of-anhalt-dessau]]; in 1818 he married Princess Frederica of Prussia. He probably inherited Memling's [[artwork/madonna-and-child-with-angels]] and Rogier van der Weyden's [[artwork/portrait-of-a-lady]].[[source/wikipedia-en-leopold-iv-of-anhalt]]
 wikidata_id: Q545152
+relationships:
+  - type: born_in
+    to: place/dessau
+    sources:
+      - note: "infobox: born Dessau, Anhalt"
+        source: wikipedia-en-leopold-iv-of-anhalt
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/dessau
+    sources:
+      - note: "infobox: died Dessau, Anhalt"
+        source: wikipedia-en-leopold-iv-of-anhalt
+        accessed: 2026-12-01

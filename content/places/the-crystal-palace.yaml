@@ -1,6 +1,8 @@
 public_id: 125221
 name: The Crystal Palace
 kind: building
+parent: london
+country_code: GB
 location: [-0.07579, 51.42229]
 wikidata_id: Q202902
 metadata:

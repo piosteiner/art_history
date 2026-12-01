@@ -46,6 +46,14 @@ relationships:
       - accessed: 2026-11-23
         property: P40
         wikidata: Q115569
+  - type: married_to
+    to: person/emil-welti-escher
+    kinship: marriage
+    ended_by: divorce
+    sources:
+      - note: «der 1883 erfolgten Heirat mit Lydia Escher» — divorced 1890
+        source: wikipedia-de-friedrich-emil-welti
+        accessed: 2026-12-01
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Lydia_Welti_Escher.jpg/1280px-Lydia_Welti_Escher.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Lydia_Welti_Escher.jpg

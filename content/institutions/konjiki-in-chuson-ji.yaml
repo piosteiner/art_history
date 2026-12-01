@@ -1,6 +1,8 @@
 public_id: 129489
 name: Konjiki-in (Chūson-ji)
-place: japan
+kind: temple
+place: hiraizumi
+description_md: Sub-temple of [[institution/chuson-ji]] in Hiraizumi, Iwate Prefecture, that holds the statues and canopy inside the Konjiki-dō ([[artwork/statues-and-canopy-inside-konjikido]]). Chūson-ji, the head Tendai temple of the Tōhoku region, claims to have been founded in 850 by Ennin and was built on a large scale by Fujiwara no Kiyohira in the early 12th century; its Konjiki-dō, completed in 1124, was the first building designated a National Treasure.[[source/wikipedia-en-chuson-ji]]
 wikidata_id: Q107019215
 metadata:
   sources: [Wikidata Q107019215 (retrieved 2026-11-24)]
@@ -16,3 +18,6 @@ sources:
     - accessed: 2026-11-24
       property: P131
       wikidata: Q107019215
+    - note: '"in the town of Hiraizumi in southern Iwate Prefecture"'
+      source: wikipedia-en-chuson-ji
+      accessed: 2026-11-30

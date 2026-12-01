@@ -4,4 +4,18 @@ given_name: Henry
 family_name: Goldman
 birth: 1856
 death: 1937
+description_md: "American banker, philanthropist and art collector (21 September 1857, Philadelphia – 4 April 1937, New York), son of Marcus Goldman, instrumental in building Goldman Sachs; in 1890 he married Babette Kaufman. He collected Italian Renaissance, Dutch and Flemish paintings: Masolino's [[artwork/the-annunciation-panicale]] (by 1916; Duveen bought it from his estate) and Nardo di Cione's triptych ([[artwork/madonna-and-child-with-saints-peter-and-john-the-evangelist-and-man-of-sorrows-t]], bought 1923). The National Gallery of Art's records give his birth as 1856 and 1857.[[source/wikipedia-en-henry-goldman]]"
 wikidata_id: Q5722040
+relationships:
+  - type: born_in
+    to: place/philadelphia
+    sources:
+      - note: "infobox: born Philadelphia, Pennsylvania"
+        source: wikipedia-en-henry-goldman
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/new-york
+    sources:
+      - note: '"Goldman died on April 4, 1937, in New York City"'
+        source: wikipedia-en-henry-goldman
+        accessed: 2026-12-01

@@ -4,4 +4,19 @@ given_name: Edward Henry Stuart
 family_name: Bligh
 birth: 1851
 death: 1900
+description_md: English landowner (21 August 1851, Cobham Hall – 31 October 1900, Cobham Hall), Edward Henry Stuart Bligh, 7th Earl of Darnley, son of [[person/john-stuart-bligh]]; in 1899 he married Jemima Blackwood. He inherited [[artwork/prince-hercule-francois-duc-d-alencon]]; his brother [[person/ivo-bligh]] followed him.[[source/wikipedia-en-edward-bligh-7th-earl-of-darnley]]
 wikidata_id: Q23018613
+relationships:
+  - type: child_of
+    to: person/john-stuart-bligh
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Edward Henry Stuart Bligh, 7th earl of Darnley"'
+        source: nga-1961-9-55
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/ivo-bligh
+    sources:
+      - note: '"by inheritance to his brother, Ivo Francis Walter Bligh, 8th earl of Darnley"'
+        source: nga-1961-9-55
+        accessed: 2026-12-01

@@ -1,6 +1,8 @@
 public_id: 117674
 name: Grand Duchy of Finland
-kind: site
+kind: region
+parent: finland
+country_code: FI
 location: [26, 64]
 wikidata_id: Q62633
 metadata:

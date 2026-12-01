@@ -2,3 +2,11 @@ public_id: 120780
 name: Henry van de Velde
 given_name: Henry
 family_name: van de Velde
+description_md: Belgian painter, architect, interior designer and art theorist (Antwerp 1863 – 1957; Wikipedia gives both Oberägeri and Zürich as the place of death), married to Maria Sèthe from 1894. He built the Villa Esche in Chemnitz for [[person/herbert-eugen-esche]], with whom he and Maria owned Munch's portrait of Herbert Esche ([[artwork/bildnis-herbert-esche]]).[[source/wikipedia-en-henry-van-de-velde]]
+relationships:
+  - type: born_in
+    to: place/antwerp
+    sources:
+      - note: '"Henry Clemens van de Velde was born in Antwerp, Belgium"'
+        source: wikipedia-en-henry-van-de-velde
+        accessed: 2026-12-01

@@ -4,4 +4,12 @@ given_name: Francis
 family_name: Cook
 birth: 1817
 death: 1901
+description_md: British merchant and art collector (23 January 1817, Clapham, London – 17 February 1901, Richmond), Sir Francis Cook, 1st Baronet, Viscount of Monserrate; he bought Doughty House in Richmond in 1849 and Monserrate at Sintra in 1855, and had 510 major works by 1876; married Emily Martha Lucas (1841) and Tennessee Claflin (1885). On 6 June 1874 Giovanni Calvetti bought Fra Angelico's [[artwork/the-adoration-of-the-magi-angelico]] for him; his collection was left in trust to his heirs.[[source/wikipedia-en-francis-cook-1st-viscount-of-monserrate]]
 wikidata_id: Q5480608
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: '"Cook was born on 23 January 1817 in Clapham, London."'
+        source: wikipedia-en-francis-cook-1st-viscount-of-monserrate
+        accessed: 2026-12-01

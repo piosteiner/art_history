@@ -1,6 +1,8 @@
 public_id: 124994
 name: En school
 kind: movement
+period: 11th–13th century
+description_md: A line of Buddhist sculptors (busshi) going back to Chōsei, a pupil of Jōchō, later also called the Sanjō workshop after its studio in Sanjō, Kyoto. The name comes from the character *en* (円) in the names of most of its masters from Ensei on — Chōen, Ken'en, Myōen. With the In school it made images for the imperial house and the nobility and led sculpture in Kyoto through the 11th and 12th centuries, in a calm style that kept to Jōchō's manner; after the death of Myōen in 1199 it gave way to the Kei school. Ryūen and his pupils still worked on the thousand Kannon of the Sanjūsangendō in the mid-13th century.[[source/kotobank-enpa]]
 wikidata_id: Q11394807
 metadata:
   sources: [Wikidata Q11394807 (retrieved 2026-11-24)]
@@ -9,3 +11,7 @@ sources:
     - accessed: 2026-11-24
       property: P31
       wikidata: Q11394807
+  period:
+    - note: '"平安中期から鎌倉時代にかけて" (デジタル大辞泉); "11、12世紀を通じて大いに活躍" (ニッポニカ); 隆円 mid-13th century (世界大百科事典)'
+      source: kotobank-enpa
+      accessed: 2026-11-30

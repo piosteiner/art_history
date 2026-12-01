@@ -4,4 +4,13 @@ given_name: Hans Heinrich
 family_name: Thyssen-Bornemisza
 birth: 1921
 death: 2002
+description_md: Dutch-born Swiss industrialist and collector (Scheveningen 1921 – Sant Feliu de Guíxols, Spain, 2002), son of [[person/heinrich-thyssen-bornemisza]], who inherited and enlarged a major collection with hundreds of paintings of European masters.[[source/wikipedia-en-hans-heinrich-thyssen-bornemisza]]
 wikidata_id: Q670075
+relationships:
+  - type: child_of
+    to: person/heinrich-thyssen-bornemisza
+    kinship: biological
+    sources:
+      - note: '"who continued his collection before he sold it in 1993 to the Spanish government" (his son)'
+        source: wikipedia-en-heinrich-thyssen
+        accessed: 2026-12-01

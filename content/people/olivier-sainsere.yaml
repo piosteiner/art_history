@@ -4,4 +4,12 @@ given_name: Olivier
 family_name: Sainsère
 birth: 1852
 death: 1923
+description_md: French politician of the Third Republic and art collector (9 September 1852, Bar-le-Duc – 7 September 1923, Paris), conseiller d'État (1896–1913) and secretary-general of the presidency of the Republic (1915–1920), an important collector and patron of many artists, Picasso among them; his collection enriched the Louvre, the Carnavalet and the Musée d'Orsay. He bought Vuillard's [[artwork/luncheon-annette-and-her-grandmother]] on 29 April 1903.[[source/wikipedia-fr-olivier-sainsere]]
 wikidata_id: Q3351352
+relationships:
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"mort le 7 septembre 1923 à Paris"'
+        source: wikipedia-fr-olivier-sainsere
+        accessed: 2026-12-01

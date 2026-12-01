@@ -4,4 +4,12 @@ given_name: Richard
 family_name: von Kaufmann
 birth: 1850
 death: 1908
+description_md: German-Jewish economist and collector (Cologne 1849 – Charlottenburg 1908), who collected antiquities and medieval art and in Berlin paintings, sculpture and applied art of the early modern period on a large scale; his widow gave further works to the museums, and the collection was auctioned in 1918. (Wikipedia gives 1849 as his birth year; 1850 is stored here, from Wikidata.)[[source/wikipedia-de-richard-von-kaufmann]]
 wikidata_id: Q121735
+relationships:
+  - type: born_in
+    to: place/cologne
+    sources:
+      - note: "* 29. März 1849 in Köln"
+        source: wikipedia-de-richard-von-kaufmann
+        accessed: 2026-12-01

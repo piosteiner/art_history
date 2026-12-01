@@ -4,4 +4,25 @@ given_name: Ernest Arrighi
 family_name: de Casanova
 birth: 1814
 death: 1888
+description_md: French politician (26 September 1814, Paris – 28 March 1888, Paris), Ernest Louis Henry Hyacinthe Arrighi de Casanova, 2nd duc de Padoue, son of [[person/jean-toussaint-arrighi-de-casanova]] (whom the article calls Jean-Thomas). He inherited Zurbarán's [[artwork/crucifixion-of-christ]] and gave it to [[person/stanislas-du-lac]] in 1876; he also inherited Le Sueur's [[artwork/meekness-douceur-or-mansuetude]].[[source/wikipedia-fr-ernest-arrighi-de-casanova]]
 wikidata_id: Q657412
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: '"né le 26 septembre 1814 à Paris 1er"'
+        source: wikipedia-fr-ernest-arrighi-de-casanova
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"mort le 28 mars 1888 à Paris 16e"'
+        source: wikipedia-fr-ernest-arrighi-de-casanova
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/jean-toussaint-arrighi-de-casanova
+    kinship: biological
+    sources:
+      - note: '"by descent to his son, Ernest Louis Hyacinthe Arrighi de Casanova, 2nd Duc de Padoue"'
+        source: aic-1954-15
+        accessed: 2026-12-01

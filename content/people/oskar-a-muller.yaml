@@ -4,6 +4,8 @@ given_name: Oskar A.
 family_name: Müller
 birth: 1899
 death: 1994
+description_md: Swiss chemist and collector (1899–1994), who formed a large collection of the work of Albert von Keller and kept an inventory of it; he died in Zürich. Wikidata names Hannelore Müller-Behrendt (1930–2013), collector and museum donor, as his wife.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q135236630
 relationships:
   - type: died_in
     to: place/zurich

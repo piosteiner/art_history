@@ -1,6 +1,8 @@
 public_id: 126697
 name: Galerie Cailleux
 kind: gallery
+place: paris
+description_md: Paris art gallery of [[person/paul-cailleux]]. In the provenance records on this site it held works by Nattier (by 1952) and Largillière (1959) and, by 1960, a Lépicié whose other share Wildenstein sold it.
 wikidata_id: Q50990573
 metadata:
   sources: [Wikidata Q50990573 (retrieved 2026-11-24)]
@@ -14,3 +16,7 @@ sources:
     - accessed: 2026-11-24
       property: P31
       wikidata: Q50990573
+  place:
+    - note: '"(Galerie Cailleux, Paris), by 1952"'
+      source: nga-1961-9-30
+      accessed: 2026-11-30

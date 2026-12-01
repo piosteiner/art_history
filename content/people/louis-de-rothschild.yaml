@@ -4,4 +4,19 @@ given_name: Louis
 family_name: de Rothschild
 birth: 1882
 death: 1955
+description_md: Austrian banker (Vienna 1882 – Montego Bay, Jamaica, 1955), son of [[person/albert-salomon-von-rothschild]]. After the Anschluss of March 1938 he was arrested and held in Vienna's Hotel Metropole while the German government expropriated his business; most of his paintings were taken over by the Austrian state, which did not let them leave the country, and in 1998 over 200 works were returned to his heirs.[[source/wikipedia-en-louis-nathaniel-de-rothschild]]
 wikidata_id: Q87392
+relationships:
+  - type: born_in
+    to: place/vienna
+    sources:
+      - note: Born Vienna, 5 March 1882
+        source: wikipedia-en-louis-nathaniel-de-rothschild
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/albert-salomon-von-rothschild
+    kinship: biological
+    sources:
+      - note: '"Ludwig Nathaniel von Rothschild (1882–1955)" (children of Albert)'
+        source: wikipedia-en-albert-salomon-von-rothschild
+        accessed: 2026-12-01

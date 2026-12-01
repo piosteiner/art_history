@@ -5,9 +5,18 @@ family_name: van Schooten
 kind: person
 birth: 1615-05-15
 death: 1660-05-29
+description_md: Dutch mathematician (Leiden 1615 – Leiden 1660), best known for popularising the analytic geometry of René Descartes. Rembrandt painted the pendant marriage portraits of him and his wife [[person/margrieta-wijnants]], now in the National Gallery of Art.[[source/wikipedia-en-frans-van-schooten]]
 wikidata_id: Q767210
 metadata:
   sources: [Wikidata Q767210 (retrieved 2026-11-23)]
+relationships:
+  - type: married_to
+    to: person/margrieta-wijnants
+    kinship: marriage
+    sources:
+      - note: '"The pendant marriage portraits of him and his wife Margrieta Wijnants were painted by Rembrandt"'
+        source: wikipedia-en-frans-van-schooten
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-23

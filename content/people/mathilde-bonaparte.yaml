@@ -4,4 +4,12 @@ given_name: Mathilde
 family_name: Bonaparte
 birth: 1820
 death: 1904
+description_md: French princess and salonnière (27 May 1820, Trieste – 2 January 1904, Paris), daughter of Jérôme Bonaparte and Catharina of Württemberg; married [[person/anatole-demidoff]] in 1840 (separated 1843) and, in 1873, the artist Claudius Popelin; her salon received the leading men of arts and letters. In May 1868 Reiset bought Jan de Bray's [[artwork/portrait-of-the-artist-s-parents-salomon-de-bray-and-anna-westerbaen]] for her; she also owned Pourbus's [[artwork/marie-de-medici]] by 1868.[[source/wikipedia-en-mathilde-bonaparte]]
 wikidata_id: Q237700
+relationships:
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: "infobox: died Paris, France"
+        source: wikipedia-en-mathilde-bonaparte
+        accessed: 2026-12-01

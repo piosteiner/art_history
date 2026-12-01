@@ -1,8 +1,11 @@
 public_id: 130102
 name: Kasaishi Shrine
+kind: shrine
+founded: 1691
 place: ohtawara
 location: [140.12202, 36.81895]
 address: 栃木県大田原市湯津上430
+description_md: Shinto shrine in Ōtawara, Tochigi Prefecture, dedicated to Nasu no Atai Ide. It was set up in 1691 by order of Tokugawa Mitsukuni, with the memorial stone of 700 for Ide, governor of Nasu ([[artwork/nasu-no-kuni-no-miyatsuko-no-hi]]), as its sacred object; the granite stone, with 152 characters in eight lines of nineteen, is a National Treasure. It had been found in 1676 by the monk Enjun and the village head Ōgane Shigesada.[[source/kotobank-kasaishi-jinja]]
 wikidata_id: Q107030065
 metadata:
   sources: [Wikidata Q107030065 (retrieved 2026-11-24)]
@@ -20,6 +23,10 @@ sources:
     - accessed: 2026-11-24
       property: P6375
       wikidata: Q107030065
+  founded:
+    - note: "Britannica: 「元禄4 (1691) 年に設立された」"
+      source: kotobank-kasaishi-jinja
+      accessed: 2026-11-30
   location:
     - accessed: 2026-11-24
       property: P625

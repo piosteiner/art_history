@@ -4,4 +4,12 @@ given_name: Lionel
 family_name: Phillips
 birth: 1855
 death: 1936
+description_md: British-born South African financier, mining magnate and politician (6 August 1855, London – 2 July 1936, Vergelegen, Somerset West), Sir Lionel Phillips, 1st Baronet, son of Phillip Phillips and Jane Lazerus; in 1885 he married Florence Ortlepp. He rebuilt Tylney Hall in Hampshire and bought Watteau's [[artwork/allegory-of-the-summer-in-ceres]] in 1898.[[source/wikipedia-en-lionel-phillips]]
 wikidata_id: Q6555746
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: '"Phillips was born in London on 6 August 1855"'
+        source: wikipedia-en-lionel-phillips
+        accessed: 2026-12-01

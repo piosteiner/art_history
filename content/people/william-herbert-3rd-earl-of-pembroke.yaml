@@ -2,4 +2,13 @@ public_id: 126242
 name: William Herbert, 3rd Earl of Pembroke
 birth: 1580
 death: 1630
+description_md: English nobleman, politician and courtier of Wilton House (1580–1630); with his younger brother [[person/philip-herbert-4th-earl-of-pembroke]], who succeeded him, he was one of the "incomparable pair of brethren" to whom Shakespeare's First Folio was dedicated in 1623.[[source/wikipedia-en-william-herbert-3rd-earl-of-pembroke]]
 wikidata_id: Q335358
+relationships:
+  - type: sibling_of
+    to: person/philip-herbert-4th-earl-of-pembroke
+    kinship: full
+    sources:
+      - note: '"His titles passed to his younger brother, Philip"'
+        source: wikipedia-en-william-herbert-3rd-earl-of-pembroke
+        accessed: 2026-12-01

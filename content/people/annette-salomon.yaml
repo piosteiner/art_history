@@ -4,6 +4,7 @@ given_name: Annette
 family_name: Salomon
 birth: 1898
 death: 1968
+description_md: Niece of Édouard Vuillard (1898–1968), daughter of his sister Marie; after Marie Vuillard's death in 1948 she received the painter's self-portrait ([[artwork/autoportrait-3]]), which she and her husband [[person/jacques-salomon]] inherited.[[source/kunsthaus-zurich-sammlung-online]]
 relationships:
   - type: died_in
     to: place/paris
@@ -11,6 +12,20 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/3378/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+  - type: child_of
+    to: person/desiree-justinienne-pulcherie-marie-vuillard
+    kinship: biological
+    sources:
+      - note: «vermachte sie das Werk der Tochter von Marie Vuillard, Annette Salomon»
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/jacques-salomon
+    kinship: marriage
+    sources:
+      - note: "Kunsthaus Zürich, Autoportrait: «Die Nichte des Malers und ihr Ehemann erbten das Werk»"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-11-30
 sources:
   birth:
     - url: https://collection.kunsthaus.ch/de/collection/item/3378/

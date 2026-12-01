@@ -4,4 +4,18 @@ given_name: Edward
 family_name: Molyneux
 birth: 1891
 death: 1974
+description_md: British fashion designer (Hampstead, London, 1891 – Monte Carlo 1974), whose Paris salon ran from 1919 to 1950; he formed an extensive collection of Impressionist painting — Picasso, Monet, Manet and seventeen Renoirs — which in 1955 he sold as a lot to [[person/ailsa-mellon-bruce]].[[source/wikipedia-en-edward-molyneux]]
 wikidata_id: Q320741
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: '"born on 5 September 1891 in Hampstead, London"'
+        source: wikipedia-en-edward-molyneux
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/monte-carlo
+    sources:
+      - note: '"died on 23 March 1974 in Monte Carlo"'
+        source: wikipedia-en-edward-molyneux
+        accessed: 2026-12-01

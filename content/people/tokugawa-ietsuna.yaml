@@ -1,0 +1,59 @@
+public_id: 133027
+name: Tokugawa Ietsuna
+names:
+  - lang: ja
+    role: original
+    text: 徳川家綱
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q323422
+  - lang: zh
+    role: translation
+    text: 德川家綱
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q323422
+  - lang: ko
+    role: translation
+    text: 도쿠가와 이에쓰나
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q323422
+  - lang: ru
+    role: translation
+    text: Токугава Иэцуна
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q323422
+kind: person
+occupations: [samurai]
+birth: 1641-09-07
+death: 1680-06-04
+wikidata_id: Q323422
+metadata:
+  sources: [Wikidata Q323422 (retrieved 2026-11-30)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Tokugawa_Ietsuna.jpg/1280px-Tokugawa_Ietsuna.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Tokugawa_Ietsuna.jpg
+    license: Public domain
+    credit: Attributed to Kanō Yasunobu
+identifiers:
+  idref: 26522716X
+  viaf: "7640166838928336200008"
+sources:
+  kind:
+    - accessed: 2026-11-30
+      property: P31
+      wikidata: Q323422
+  birth:
+    - accessed: 2026-11-30
+      property: P569
+      wikidata: Q323422
+  death:
+    - accessed: 2026-11-30
+      property: P570
+      wikidata: Q323422
+  occupations:
+    - accessed: 2026-11-30
+      property: P106
+      wikidata: Q323422

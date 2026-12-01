@@ -23,6 +23,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q15717263
+attribution_label: Anonymous, Japanese
 created: 1640/1642
 materials: [wood]
 institution: enryaku-ji-temple
@@ -62,3 +63,7 @@ sources:
     - accessed: 2026-11-24
       property: P186
       wikidata: Q15717263
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: kunishitei-102-1320
+      accessed: 2026-11-29

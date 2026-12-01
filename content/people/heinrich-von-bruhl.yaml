@@ -4,4 +4,12 @@ given_name: Heinrich
 family_name: von Brühl
 birth: 1700
 death: 1763
+description_md: Polish-Saxon statesman (13 August 1700, Gangloffsömmern – 28 October 1763, Dresden), Count Heinrich von Brühl, minister at the court of Saxony and the Polish–Lithuanian Commonwealth under [[person/augustus-iii]]; a dedicated collector and patron, he had a library of some 70,000 volumes and a large picture gallery that Catherine II of Russia bought in 1768. He owned Adriaen Hanneman's [[artwork/henry-duke-of-gloucester]] in Dresden.[[source/wikipedia-en-heinrich-von-bruhl]]
 wikidata_id: Q214949
+relationships:
+  - type: died_in
+    to: place/dresden
+    sources:
+      - note: "infobox: died Dresden"
+        source: wikipedia-en-heinrich-von-bruhl
+        accessed: 2026-12-01

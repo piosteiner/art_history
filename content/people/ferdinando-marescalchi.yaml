@@ -4,4 +4,18 @@ given_name: Ferdinando
 family_name: Marescalchi
 birth: 1754
 death: 1816
+description_md: Italian diplomat and politician (26 February 1754, Bologna – 22 June 1816, Modena), count; Napoleon's minister of foreign affairs of the Italian Republic (1802–1805, resident in Paris) and of the Kingdom of Italy (1805–1814). He bought Rembrandt's [[artwork/the-apostle-paul]] soon after the sale of December 1811 for his collection in Bologna, whose inventories of 1813, 1817 and 1824 list it.[[source/wikipedia-it-ferdinando-marescalchi]]
 wikidata_id: Q3068715
+relationships:
+  - type: born_in
+    to: place/bologna
+    sources:
+      - note: '"(Bologna, 26 febbraio 1754 – Modena, 22 giugno 1816)"'
+        source: wikipedia-it-ferdinando-marescalchi
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/modena
+    sources:
+      - note: '"(Bologna, 26 febbraio 1754 – Modena, 22 giugno 1816)"'
+        source: wikipedia-it-ferdinando-marescalchi
+        accessed: 2026-12-01

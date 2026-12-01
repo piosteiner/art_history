@@ -1,0 +1,60 @@
+public_id: 133026
+name: Toyotomi Hideyori
+names:
+  - lang: ja
+    role: original
+    text: 豊臣秀頼
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q313641
+  - lang: zh
+    role: translation
+    text: 豐臣秀賴
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q313641
+  - lang: ko
+    role: translation
+    text: 도요토미 히데요리
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q313641
+  - lang: ru
+    role: translation
+    text: Тоётоми Хидэёри
+    sources:
+      - accessed: 2026-11-30
+        wikidata: Q313641
+kind: person
+occupations: [samurai]
+birth: 1593-08-29
+death: 1615-06-04
+wikidata_id: Q313641
+metadata:
+  sources: [Wikidata Q313641 (retrieved 2026-11-30)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/9e/Hideyori_Toyotomi.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hideyori_Toyotomi.jpg
+    license: Public domain
+    credit: Unknown author
+identifiers:
+  idref: "184485207"
+  lc: n82082345
+  viaf: "43185078"
+sources:
+  kind:
+    - accessed: 2026-11-30
+      property: P31
+      wikidata: Q313641
+  birth:
+    - accessed: 2026-11-30
+      property: P569
+      wikidata: Q313641
+  death:
+    - accessed: 2026-11-30
+      property: P570
+      wikidata: Q313641
+  occupations:
+    - accessed: 2026-11-30
+      property: P106
+      wikidata: Q313641

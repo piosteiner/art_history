@@ -1,10 +1,11 @@
 public_id: 129199
 name: Musée des Beaux-Arts de Dijon
 kind: museum
-founded: 1787
+founded: 1787-11-30
 place: dijon
 location: [5.04267, 47.3216]
 address: Palais des États de Bourgogne, place de la Libération, 21000 Dijon
+description_md: Art museum in Dijon, founded on 30 November 1787 by order of the Estates of Burgundy to serve the students of the drawing school that François Devosge had created in 1767; it opened to the public in 1799. It is housed in the former palace of the Dukes of Burgundy, seat of the Estates of Burgundy.[[source/wikipedia-en-musee-des-beaux-arts-de-dijon]]
 website_url: https://beaux-arts.dijon.fr
 wikidata_id: Q1955739
 metadata:
@@ -22,10 +23,6 @@ identifiers:
   ulan: "500306762"
   viaf: "124290561"
 sources:
-  kind:
-    - accessed: 2026-11-24
-      property: P31
-      wikidata: Q1955739
   place:
     - accessed: 2026-11-24
       property: P131
@@ -35,9 +32,9 @@ sources:
       property: P6375
       wikidata: Q1955739
   founded:
-    - accessed: 2026-11-24
-      property: P571
-      wikidata: Q1955739
+    - note: '"founded during the Age of Enlightenment on the order of the Estates of Burgundy on 30 November 1787"'
+      source: wikipedia-en-musee-des-beaux-arts-de-dijon
+      accessed: 2026-11-30
   location:
     - accessed: 2026-11-24
       property: P625

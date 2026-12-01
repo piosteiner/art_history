@@ -2,4 +2,20 @@ public_id: 126573
 name: William Herbert, 6th Earl of Pembroke
 birth: 1640
 death: 1674
+description_md: English politician and peer (1640–1674), son of [[person/philip-herbert-5th-earl-of-pembroke]], who inherited Mantegna's *Judith and Holofernes* ([[artwork/judith-and-holofernes]]).[[source/nga-1942-9-42]]
 wikidata_id: Q6160540
+relationships:
+  - type: child_of
+    to: person/philip-herbert-5th-earl-of-pembroke
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, William Herbert, 6th earl of Pembroke"'
+        source: nga-1942-9-42
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/philip-herbert-7th-earl-of-pembroke
+    kinship: half
+    sources:
+      - note: '"by inheritance to his half-brother, Philip Herbert, 7th earl of Pembroke"'
+        source: nga-1942-9-42
+        accessed: 2026-12-01

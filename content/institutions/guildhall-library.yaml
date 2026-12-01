@@ -1,2 +1,21 @@
 public_id: 117394
 name: Guildhall Library
+kind: library
+place: london
+location: [-0.09, 51.5164]
+address: Aldermanbury, London EC2V 7HH
+description_md: Public reference library of the City of London, administered by the Corporation of London and specialising in London and its history. A first library at Guildhall was founded around 1425 under the will of Richard Whittington; the Victorian library opened to the public in 1873 and the present one in the West Wing of Guildhall on 21 October 1974. In 2009–2010 its Prints and Maps and Manuscripts sections moved to the London Metropolitan Archives, so prints once in the Guildhall Library, like [[artwork/martyrium-des-sebastian-holzschnitt-guildhall]], are now kept there.[[source/wikipedia-en-guildhall-library]]
+wikidata_id: Q3779557
+sources:
+  kind:
+    - note: '"The Guildhall Library is a public reference library in London, England"'
+      source: wikipedia-en-guildhall-library
+      accessed: 2026-11-30
+  place:
+    - note: '"The Guildhall Library is a public reference library in London, England"'
+      source: wikipedia-en-guildhall-library
+      accessed: 2026-11-30
+  address:
+    - accessed: 2026-11-30
+      property: P6375
+      wikidata: Q3779557

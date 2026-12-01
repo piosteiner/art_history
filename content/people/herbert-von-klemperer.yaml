@@ -4,4 +4,25 @@ given_name: Herbert
 family_name: von Klemperer
 birth: 1878
 death: 1951
+description_md: German manager and collector (Dresden 1878 – New York 1951), general director of the Berliner Maschinenbau-Actien-Gesellschaft (BMAG), son of the Dresdner Bank director [[person/gustav-klemperer-von-klemenau]]; he collected "a multitude of paintings, European applied art and East Asian art" and co-founded the German Society for East Asian Art in 1926. He was forced to surrender ter Brugghen's *Bagpipe Player* when he left Germany.[[source/wikipedia-de-herbert-von-klemperer]]
 wikidata_id: Q107166572
+relationships:
+  - type: born_in
+    to: place/dresden
+    sources:
+      - note: geboren 29. Juli 1878 in Dresden
+        source: wikipedia-de-herbert-von-klemperer
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/new-york-city
+    sources:
+      - note: gestorben 18. Mai 1951 in New York City
+        source: wikipedia-de-herbert-von-klemperer
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/gustav-klemperer-von-klemenau
+    kinship: biological
+    sources:
+      - note: '«Sein Vater war Direktor der Dresdner Bank und österreichischer Honorarkonsul»; NGA: "his son, Dr. Herbert von Klemperer"'
+        source: wikipedia-de-herbert-von-klemperer
+        accessed: 2026-12-01

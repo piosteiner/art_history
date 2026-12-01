@@ -2,9 +2,17 @@ public_id: 124706
 name: Kanō Naonobu
 birth: 1607-11-25
 death: 1650-05-07
+biography_md: Japanese painter of the Kanō school in the early Edo period, born in Kyoto, second son of Kanō Takanobu, the younger brother and pupil of Kanō Tan'yū, with whom he carried out major commissions for the Tokugawa shogunate; called to Edo in 1630, he founded the Takekawa-chō workshop and served as goyō eshi. He went missing on 7 May 1650, said to have died of illness.[[source/wikipedia-en-kano-naonobu]]
 wikidata_id: Q3192787
 metadata:
   sources: [Wikidata Q3192787 (retrieved 2026-11-24)]
+relationships:
+  - type: student_of
+    to: artist/kano-tanyu
+    sources:
+      - note: "\"studied under his brother Tan'yū\""
+        source: wikipedia-en-kano-naonobu
+        accessed: 2026-11-30
 sources:
   birth:
     - accessed: 2026-11-24

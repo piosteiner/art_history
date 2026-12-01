@@ -4,4 +4,25 @@ given_name: Étienne-François
 family_name: de Choiseul
 birth: 1719
 death: 1785
+description_md: French army officer, diplomat and statesman (Nancy 1719 – Paris 1785), duc de Choiseul, who after his dismissal in 1770 retired to his Château de Chanteloup; Van Dyck's *Susanna Fourment and her Daughter* and Watteau's *Allegory of Summer* were in his collection, dispersed at his estate sale.[[source/wikipedia-en-etienne-francois-de-choiseul-duke-of-choiseul]]
 wikidata_id: Q289149
+relationships:
+  - type: born_in
+    to: place/nancy
+    sources:
+      - note: Born Nancy, Duchy of Lorraine, 28 June 1719
+        source: wikipedia-en-etienne-francois-de-choiseul-duke-of-choiseul
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"died in his private residence, the Hôtel Delaunay, in Paris, on 8 May 1785"'
+        source: wikipedia-en-etienne-francois-de-choiseul-duke-of-choiseul
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/louise-honorine-crozat
+    kinship: marriage
+    sources:
+      - note: '"Louise-Honorine Crozat [1737-1801, married 1750 to the duc de Choiseul]"'
+        source: nga-1961-9-50
+        accessed: 2026-12-01

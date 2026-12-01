@@ -1,6 +1,8 @@
 public_id: 124907
 name: Tehran
-kind: site
+kind: settlement
+parent: iran
+country_code: IR
 location: [51.38972, 35.68889]
 wikidata_id: Q3616
 metadata:

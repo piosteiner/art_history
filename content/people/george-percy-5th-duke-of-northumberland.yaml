@@ -2,4 +2,12 @@ public_id: 127015
 name: George Percy, 5th Duke of Northumberland
 birth: 1778
 death: 1867
+description_md: British Tory politician (22 June 1778, London – 22 August 1867), George Percy, 5th Duke of Northumberland, earlier Lord Lovaine and Earl of Beverley, son of Algernon Percy, 1st Earl of Beverley; in 1865 he succeeded his childless first cousin [[person/algernon-percy-4th-duke-of-northumberland]] and inherited Giovanni Bellini's [[artwork/the-feast-of-the-gods]] at Alnwick Castle.[[source/wikipedia-en-george-percy-5th-duke-of-northumberland]]
 wikidata_id: Q3760627
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: '"Born in London"'
+        source: wikipedia-en-george-percy-5th-duke-of-northumberland
+        accessed: 2026-12-01

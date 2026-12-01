@@ -2,4 +2,25 @@ public_id: 126902
 name: Ernest Augustus, Crown Prince of Hanover
 birth: 1845
 death: 1923
+description_md: Crown Prince of Hanover and 3rd Duke of Cumberland (21 September 1845, Hanover – 14 November 1923, Gmunden), only son of [[person/george-v-of-hanover]] and Marie of Saxe-Altenburg; he married Princess Thyra of Denmark in 1878. He inherited Ruisdael's [[artwork/dunes-by-the-sea]]; it was sold at his estate sale at Lepke's, Berlin, on 31 March 1925.[[source/wikipedia-en-ernest-augustus-crown-prince-of-hanover]]
 wikidata_id: Q437001
+relationships:
+  - type: born_in
+    to: place/hanover
+    sources:
+      - note: '"born at the Fürstenhof in Hanover"'
+        source: wikipedia-en-ernest-augustus-crown-prince-of-hanover
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/gmunden
+    sources:
+      - note: "infobox: died 14 November 1923, Gmunden"
+        source: wikipedia-en-ernest-augustus-crown-prince-of-hanover
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/george-v-of-hanover
+    kinship: biological
+    sources:
+      - note: '"was the eldest child and only son of George V of Hanover and his wife, Marie of Saxe-Altenburg"'
+        source: wikipedia-en-ernest-augustus-crown-prince-of-hanover
+        accessed: 2026-12-01

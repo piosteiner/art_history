@@ -4,4 +4,18 @@ given_name: Benjamin
 family_name: Altman
 birth: 1840
 death: 1913
+description_md: American department-store owner and art collector (12 July 1840, New York – 7 October 1913, New York), son of Bavarian Jews, who founded B. Altman and Company in 1865; on his death he left his collection to the Metropolitan Museum of Art. He bought Rogier van der Weyden's [[artwork/portrait-of-jean-gros]] on 3 July 1912.[[source/wikipedia-en-benjamin-altman]]
 wikidata_id: Q2895984
+relationships:
+  - type: born_in
+    to: place/new-york
+    sources:
+      - note: "infobox: born New York City"
+        source: wikipedia-en-benjamin-altman
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/new-york
+    sources:
+      - note: "infobox: died New York City"
+        source: wikipedia-en-benjamin-altman
+        accessed: 2026-12-01

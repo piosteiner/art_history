@@ -1,6 +1,13 @@
 public_id: 102979
 name: Southern Netherlands
+period: 1556/1794
 country_codes: [BE, LU]
+description_md: The parts of the Low Countries that belonged to the Holy Roman Empire and were ruled first by Habsburg Spain (the Spanish Netherlands, 1556–1714), then by the Austrian Habsburgs (the Austrian Netherlands, 1714–1794), until Revolutionary France occupied and annexed them. They took in most of today's Belgium and Luxembourg, small parts of the Netherlands and Germany, and until 1678 most of French Flanders and Artois.[[source/wikipedia-en-southern-netherlands]]
 wikidata_id: Q6581823
 metadata:
   sources: [Wikidata Q6581823 (retrieved 2026-10-28)]
+sources:
+  period:
+    - note: '"Spanish Netherlands, 1556–1714 … Austrian Netherlands, 1714–1794"'
+      source: wikipedia-en-southern-netherlands
+      accessed: 2026-11-30

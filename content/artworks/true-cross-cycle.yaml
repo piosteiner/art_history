@@ -1,8 +1,9 @@
 public_id: 117145
 title: True Cross cycle
-attribution_label: Gentile Bellini, Vittore Carpaccio and other Venetian painters
+attribution_label: Gentile Bellini with Lazzaro Bastiani, Vittore Carpaccio, Giovanni Mansueti and Benedetto Diana
 created: 1490s
 created_span: uncertain
+description_md: Canvases for the walls of the room in the Scuola Grande di San Giovanni Evangelista in Venice that kept a relic of the True Cross, once owned by the Patriarch of Constantinople and given to the Scuola in 1369 by Philippe de Mézières, chancellor of the Kingdom of Cyprus. A group of painters — Lazzaro Bastiani, Vittore Carpaccio, Giovanni Mansueti and Benedetto Diana — worked on them for about ten years from the mid-1490s, coordinated by Gentile Bellini, who painted three. The miracles are set in well-known places of the city, such as Piazza San Marco and the Rialto bridge; a booklet on the miracles written in 1590 by the Scuola's Guardian Grande, Giacomo de Melzi, names the painters, the events and the dates.[[source/gallerie-accademia-processione-in-piazza-san-marco]]
 wikidata_id: Q21608844
 metadata:
   sources: [Wikidata Q21608844 (retrieved 2026-11-09)]
@@ -23,3 +24,6 @@ sources:
     - source: wikipedia-en-miracle-of-the-relic-of-the-cross-at-the-ponte-di-rialto
       locator: introduction (the painters of the cycle)
       accessed: 2026-11-13
+    - note: '"Il ciclo fu realizzato … da un gruppo di artisti – Lazzaro Bastiani, Vittore Carpaccio, Giovanni Mansueti, Benedetto Diana – coordinati da Gentile Bellini, autore di tre tele"'
+      source: gallerie-accademia-processione-in-piazza-san-marco
+      accessed: 2026-11-30

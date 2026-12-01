@@ -4,6 +4,7 @@ given_name: Suzanne Aimée
 family_name: Cassirer-Paret
 birth: 1896
 death: 1963
+description_md: Suse Cassirer-Paret (1896–1963), daughter of the art dealer [[person/paul-cassirer]], who inherited works from her father — among them ten Cézanne watercolours and Cézanne's *Medea after Delacroix* ([[artwork/la-medee-d-apres-delacroix]]) — emigrated to Menton and later sent her collection to Amsterdam to be sold.[[source/kunsthaus-zurich-sammlung-online]]
 relationships:
   - type: born_in
     to: place/brussels
@@ -17,6 +18,13 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/8530/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+  - type: child_of
+    to: person/paul-cassirer
+    kinship: biological
+    sources:
+      - note: «Paul Cassirers Tochter Suse war nach Mentone emigriert und hatte die von ihrem Vater geerbten Kunstwerke … mitgenommen» (Samml.-Kat. 57 Meisterwerke 2000, S. 34)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
 sources:
   birth:
     - url: https://collection.kunsthaus.ch/de/collection/item/8530/

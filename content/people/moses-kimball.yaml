@@ -4,4 +4,12 @@ given_name: Moses
 family_name: Kimball
 birth: 1809
 death: 1895
+description_md: American politician, museum curator and owner, and showman (1809 – Boston 1895), who opened the Boston Museum in 1841; in 1839 he bought the contents of the New England Museum, with Savage's *Washington Family*. (Wikipedia gives both Newburyport and Ipswich as his birthplace.)[[source/wikipedia-en-moses-kimball]]
 wikidata_id: Q6915838
+relationships:
+  - type: died_in
+    to: place/boston
+    sources:
+      - note: Died Boston, Massachusetts (infobox)
+        source: wikipedia-en-moses-kimball
+        accessed: 2026-12-01

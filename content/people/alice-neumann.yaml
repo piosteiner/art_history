@@ -2,3 +2,12 @@ public_id: 115374
 name: Alice Neumann
 given_name: Alice
 family_name: Neumann
+description_md: Wife of the Vienna industrialist and collector [[person/richard-neumann]], with whom she owned his collection of more than 250 objects; after the Anschluss of 1938 the couple fled to Paris and later to Cuba.[[source/wikipedia-de-richard-neumann-sammler]]
+relationships:
+  - type: married_to
+    to: person/richard-neumann
+    kinship: marriage
+    sources:
+      - note: «Richard Neumann und seine Ehefrau Alice»
+        source: wikipedia-de-richard-neumann-sammler
+        accessed: 2026-11-30

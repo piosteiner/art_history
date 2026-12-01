@@ -1,8 +1,9 @@
 public_id: 127695
 name: Katakura Industries
 kind: company
-founded: 1943
+founded: 1920-03-23
 place: tokyo
+description_md: Japanese company with its head office in Chūō-ku, Tokyo, which grew out of the hand silk reeling begun by Katakura Ichisuke at Kawagishi in Suwa, Nagano, in 1873; it was incorporated on 23 March 1920 as Katakura Seishi Bōseki and renamed Katakura Kōgyō in 1943. In September 1939 it took over the former state-run [[artwork/tomioka-silk-mill]]; it stopped work there in March 1987, gave the buildings to the city of Tomioka in September 2005 and sold it the site in 2006.[[source/wikipedia-ja-katakura-kogyo]]
 website_url: https://www.katakura.co.jp/
 wikidata_id: Q11569525
 metadata:
@@ -24,6 +25,6 @@ sources:
       property: P131
       wikidata: Q11569525
   founded:
-    - accessed: 2026-11-24
-      property: P571
-      wikidata: Q11569525
+    - note: 設立 1920年（大正9年）3月23日 — 「片倉組を継承する組織として片倉製糸紡績株式会社を設立」
+      source: wikipedia-ja-katakura-kogyo
+      accessed: 2026-11-30

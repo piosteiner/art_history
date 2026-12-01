@@ -4,4 +4,12 @@ given_name: Heinrich
 family_name: Schliemann
 birth: 1822
 death: 1890
+description_md: German businessman and influential archaeologist (Neubukow 1822 – Naples 1890), who began digging at Mycenae in 1876, found the Shaft Graves and the so-called [[artwork/mask-of-agamemnon]], and collected the fragments of the [[artwork/warrior-vase]] there.[[source/wikipedia-en-heinrich-schliemann]]
 wikidata_id: Q57106
+relationships:
+  - type: died_in
+    to: place/naples
+    sources:
+      - note: '"he died in a Naples hotel room"'
+        source: wikipedia-en-heinrich-schliemann
+        accessed: 2026-12-01

@@ -2,4 +2,13 @@ public_id: 126181
 name: Henry Frederick Howard, 22nd Earl of Arundel
 birth: 1608
 death: 1652
+description_md: English nobleman (1608–1652), the 15th (or 22nd) Earl of Arundel, styled Lord Maltravers until 1640, second son of [[person/thomas-howard-21st-earl-of-arundel]], chiefly remembered for his part in the development of the rule against perpetuities; he inherited from his father in 1646.[[source/wikipedia-en-henry-howard-22nd-earl-of-arundel]]
 wikidata_id: Q337651
+relationships:
+  - type: child_of
+    to: person/thomas-howard-21st-earl-of-arundel
+    kinship: biological
+    sources:
+      - note: '"Henry Howard, 15th Earl of Arundel (1608–1652)" named as the second son'
+        source: wikipedia-en-thomas-howard-21st-earl-of-arundel
+        accessed: 2026-12-01

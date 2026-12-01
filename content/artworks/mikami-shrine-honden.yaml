@@ -7,6 +7,7 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q107020409
+attribution_label: Anonymous, Japanese
 created: 1275/1332
 institution: mikami-shrine
 location: [136.0273, 35.04999]
@@ -41,3 +42,7 @@ sources:
     - accessed: 2026-11-24
       property: P625
       wikidata: Q107020409
+  attribution_label:
+    - note: No builder named in this source (the register text and the Japanese Wikipedia article were both read).
+      source: kunishitei-102-1440
+      accessed: 2026-11-29

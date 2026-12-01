@@ -1,6 +1,8 @@
 public_id: 124685
 name: Prater
 kind: site
+parent: vienna
+country_code: AT
 location: [16.39556, 48.21611]
 wikidata_id: Q264752
 metadata:
