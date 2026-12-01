@@ -4,7 +4,7 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-01
 
-### Data: auto-created people — checked in batches of 10 (1–400 of 737)
+### Data: auto-created people — checked in batches of 10 (1–500 of 737)
 - **What:** (audit source `sql`) people created automatically by the imports (mostly provenance owners from the Kunsthaus
   Zürich, NGA and Cleveland records): identity checked against Wikipedia (fetch agent, verbatim quotes) or Wikidata by
   dates before linking an item; cited description; birth/death places and dates filled and cited where missing; family
@@ -32,6 +32,13 @@ Format: date — what — why — how to revert.
   Pembroke, Cavendish, Crozat, Goncourt, Agar — two sons born outside marriage); differing dates named (Lowther,
   Eberle, Habich, Parmentier, Antonio Barberini, Nikolai Yusupov 1750/1751 …); homonyms kept apart (W. F. Havemeyer
   not the mayor, Robert Eberle's identity with the buyer qualified).
+  Batches 41–53: the Matsumoto Castle lords (Shimadachi, Kiso, Ogasawara, Ishikawa, Matsudaira Naomasa, Hotta),
+  Hikone's Ii, the Napoleons/Montijo, Hanover, Orléans, Anhalt, Hamilton, Rosebery, Northumberland/Camuccini,
+  Lansdowne, Palmerston, Arrighi de Casanova; marriages and parents with sources. Dates corrected from the sources:
+  Ichikawa Ryōzō born 15 January 1845 (Wikidata had the lunar date 8 December 1844), Ii Naonori died 9 January 1902
+  (Wikidata 1904, unsourced). Merged: "Jeptha H. Wade" → Jeptha Homer Wade (II; bought 1897, after his grandfather's
+  death). Almina Carnarvon linked to Alfred de Rothschild (born outside marriage). Record errors named in the text
+  (Eduard of Anhalt "son" of his brother, Butkin's death years, the Matsumoto buy-back legend).
 - **Why:** owner, 2026-11-30: check every auto-created entry, batches of 10.
 - **Revert:** History page per entry (audit_log).
 
