@@ -4,7 +4,7 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-01
 
-### Data: auto-created people — checked in batches of 10 (1–100 of 737)
+### Data: auto-created people — checked in batches of 10 (1–200 of 737)
 - **What:** (audit source `sql`) people created automatically by the imports (mostly provenance owners from the Kunsthaus
   Zürich, NGA and Cleveland records): identity checked against Wikipedia (fetch agent, verbatim quotes) or Wikidata by
   dates before linking an item; cited description; birth/death places and dates filled and cited where missing; family
@@ -16,6 +16,13 @@ Format: date — what — why — how to revert.
   removed, its co-ownership moved to the gallery. Items not linked where identity could not be confirmed (Koetser,
   Henzi, Schneider-Christ, Fürstenberg-Cassirer). NB 2026-11-30 23:42–23:44 a second session (window closed by the
   owner) wrote people batches 2–3 in parallel; nothing was overwritten (descriptions are only filled when empty).
+  Batches 11–20: from id 7665 on the people are mostly sitters and saints from Wikidata (dates and items already set):
+  cited descriptions; existing saint texts (Golden Legend) kept and given a cited "**Historically:**" paragraph; dates
+  that differ only by the calendar named as Julian vs the stored Gregorian (Lucrezia Tornabuoni, Francis of Anjou,
+  Paul II, the Ashikaga and Hōjō, Shigemori, Gien …), other differences named. Family links with sources:
+  Washingtons (Parke Custis children as foster children), Rothschild (Anselm → Albert, Nathaniel; Albert → Louis,
+  Alphonse), Thyssen, Hōjō (Sanetoki → Akitoki → Sadaaki → Sadayuki), Ashikaga, Cornaro, Taira, Brant/Rubens,
+  Fourment, Stuart, Welti, Warburg, Natanson, Broissia. Merged: "Gustav Adolf" → Gustav Adolf Tobler-Blumer.
 - **Why:** owner, 2026-11-30: check every auto-created entry, batches of 10.
 - **Revert:** History page per entry (audit_log).
 
