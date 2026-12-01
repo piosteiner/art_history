@@ -77,6 +77,7 @@ export function detail(main: HTMLElement, plural: Plural, key: string) {
           ${e.type !== 'place' && e.type !== 'term' && e.type !== 'source' ? html`<a class="button-link" href="/graph/${plural}/${encodeURIComponent(e.slug)}">Show the network →</a>` : ''}
           <span class="set-slot"></span>
         </p>
+        ${otherWebPage(e)}
         <div class="detail-grid">
           <div class="detail-main">
             ${v.images.length ? gallery(v.images, v.title)
@@ -86,7 +87,6 @@ export function detail(main: HTMLElement, plural: Plural, key: string) {
             ${v.lead ? html`<p class="lead">${v.lead}</p>` : ''}
             ${v.leadHtml ? html`<p class="lead citation">${trusted(v.leadHtml)}</p>` : ''}
             ${v.text ? html`<div class="prose">${trusted(v.text)}</div>` : ''}
-            ${otherWebPage(e)}
             ${facts.length ? html`<dl class="facts">${facts.map(([k, value]) => html`<dt>${k}</dt><dd>${value}</dd>`)}</dl>` : ''}
             ${referenceRecords(e)}
             ${v.extra}

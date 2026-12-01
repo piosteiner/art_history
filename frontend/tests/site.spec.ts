@@ -3876,7 +3876,7 @@ test('open cases (API 248): "Being checked" under the title with each public not
   await expect(page.locator('aside.under-review')).toHaveCount(0);
 });
 
-test('the other web page (API 250): below the text, with the note that the holder has no page; "also" beside a holder\'s page', async ({ page }) => {
+test('the other web page (API 250): below the buttons at the top, with the note that the holder has no page; "also" beside a holder\'s page', async ({ page }) => {
   let body: Record<string, unknown> = {};
   await page.route(/\/v1\/artworks\/the-great-wave-off-kanagawa$/, async (route) => {
     const res = await route.fetch();
@@ -3888,6 +3888,7 @@ test('the other web page (API 250): below the text, with the note that the holde
   await expect(p).toContainText('No online page of the museum or collection holding it could be found. This work at Web Gallery of Art ↗ (link accessed 13 November 2026).');
   await expect(p.locator('a')).toHaveAttribute('href', 'https://www.wga.hu/test.html');
   await expect(page.locator('a.web-link', { hasText: 'Web Gallery' })).toHaveCount(0);   // never the "View at …" button
+  await expect(page.locator('p.detail-actions + p.other-web')).toHaveCount(1);              // right below the buttons (2026-12-01)
   body = { web_url: 'https://www.metmuseum.org/art/collection/search/36491', other_web_url: 'https://www.mfa.org/test', other_web_name: null, other_web_note: 'Another impression', other_web_accessed: null };
   await page.goto('/artworks/the-great-wave-off-kanagawa');
   await expect(p).toHaveText('Another impression also at mfa.org ↗.');

@@ -4,6 +4,12 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-01
 
+### Site: "This work also at …" right below the buttons at the top
+- **What:** `frontend/src/views/detail.ts` — the other web page (API 250) moves from below the text to right below the
+  buttons ("View at …", "Show the network"); `style.css` `.other-web`; test in `tests/site.spec.ts`.
+- **Why:** owner: below the text it read as part of the description; it belongs beside the link it complements.
+- **Revert:** the two lines in `detail.ts`.
+
 ### Data: firms entered as people → institutions; Graphisches Kabinett split; placeholder owners removed
 - **What:** (audit source `sql`, owner's decision) `convert_entry('person', …, 'institution')` for
   banque-cantonale-vaudoise-lausanne (4107, bank, Lausanne), d-katz (4108, gallery, Dieren), haus-hohenzollern (4110, noble

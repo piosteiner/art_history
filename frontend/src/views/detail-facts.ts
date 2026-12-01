@@ -234,6 +234,7 @@ export function webPage(e: Entity): { url: string; where: string; accessed: stri
 /**
  * The other web page (API 250): a good page about the work that is not its holder's — "View at …" stays for the
  * holder's own page (owner 2026-11-13). Without one: the note that no online page of the holder could be found.
+ * Shown right below the buttons at the top, beside the link it complements (owner 2026-12-01; was below the text).
  */
 export function otherWebPage(e: Entity) {
   if (e.type !== 'artwork' || !e.other_web_url || !/^https?:\/\//.test(e.other_web_url)) return '';
