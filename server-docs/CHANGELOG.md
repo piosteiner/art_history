@@ -4,7 +4,7 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-01
 
-### Data: auto-created entries at "info" level — in batches of 10 (started; 100 people of ~1,780 done)
+### Data: auto-created entries at "info" level — in batches of 10 (in progress; 200 people of ~1,780 done)
 - **What:** (audit source `sql`) the auto-created people and institutions that the Quality page lists as info (rule 252:
   no Wikidata item, no relationship), now worked through like the warnings before: identity checked by dates before a
   Wikidata item is linked (`wikidata_id`); a description citing the museum record and, where one exists, Wikipedia or
@@ -15,6 +15,11 @@ Format: date — what — why — how to revert.
   Ruckstuhl, Alba). Where sources disagree the text says so (Natanson d. 1936 not 1938; Salamanca d. 1883, not the NGA's
   1866; Paul Bottenwieser d. 12 March 1942 per Wikidata, the stored unsourced 1943 replaced). Each entry acknowledged in
   `quality_acks` (`auto_created`, note "checked: …"). Batch files in the session scratchpad (`info.py` generator).
+- **Batches 11–20:** more families (Wilberforce, Cowper/Desborough, Ullstein, Pellerin, Lucas/Bascle, Emden, Marx, Lapauze/Pomaret,
+  Goujon/Goujon-Reinach, van Eeden, Matisse, Sisley, Nothmann, Brame); conflicts named: Beurnonville (AIC's 1789–1876 vs.
+  his purchase of 1878 → Wikidata's 1825–1906), Silberberg (NGA d. 1944 vs. 'after 1942'). Found, not changed: the first
+  provenance step of Cézanne's *Portrait de l'artiste à la palette* names the artist as owner 1906–1947 (he died 1906 —
+  presumably his son Paul, whose widow Renée inherited in 1947).
 - **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
   rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
 - **Why:** owner's request (2026-12-01) to go on with the 1,849 info items after the warnings.
