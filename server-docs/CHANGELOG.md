@@ -20,7 +20,7 @@ Format: date — what — why — how to revert.
 - **Revert:** convert back with `convert_entry('institution', id, 'person')`; the deleted steps from the History page
   (audit_log, `provenance` ids 11283 and 18326).
 
-### Data: auto-created entries at "info" level — in batches of 10 (in progress; 300 people of ~1,780 done)
+### Data: auto-created entries at "info" level — in batches of 10 (in progress; 400 people of ~1,780 done)
 - **What:** (audit source `sql`) the auto-created people and institutions that the Quality page lists as info (rule 252:
   no Wikidata item, no relationship), now worked through like the warnings before: identity checked by dates before a
   Wikidata item is linked (`wikidata_id`); a description citing the museum record and, where one exists, Wikipedia or
@@ -43,6 +43,12 @@ Format: date — what — why — how to revert.
   unbekannte-r-kunstler-in (a placeholder as first holder of *Kalvarienberg*).
   More merges: charles-sedelmeyer-paris (5173) → charles-sedelmeyer (6062); george-montague-dunk-2nd-earl-of-halifax
   (5237) → george-montague-dunk (5236).
+- **Batches 31–40:** more firms/houses converted to institutions under the owner's rule (art-moderne merged into
+  l-art-moderne 4111; herzoge-von-sachsen-gotha-altenburg 4117, herzoge-von-sachsen-coburg-und-gotha 4116,
+  sonderauftrag-linz 4118, grafen-zu-toerring-jettenbach 4119). Merges: lionel-nathan-von-rothschild (5285) →
+  lionel-nathan-de-rothschild (9688); sir-francis-cook (5335) → francis-cook (10336); frederick-cook (10054) →
+  frederick-lucas-cook (10337), with the Cook line child_of from the NGA record; "Cousturier Edmond" renamed
+  Edmond Cousturier (slug edmond-cousturier).
 - **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
   rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
 - **Why:** owner's request (2026-12-01) to go on with the 1,849 info items after the warnings.
