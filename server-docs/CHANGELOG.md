@@ -57,7 +57,7 @@ Format: date — what — why — how to revert.
 - **Revert:** convert back with `convert_entry('institution', id, 'person')`; the deleted steps from the History page
   (audit_log, `provenance` ids 11283 and 18326).
 
-### Data: auto-created entries at "info" level — in batches of 10 (in progress; 600 people of ~1,780 done)
+### Data: auto-created entries at "info" level — in batches of 10 (in progress; 700 people of ~1,780 done)
 - **What:** (audit source `sql`) the auto-created people and institutions that the Quality page lists as info (rule 252:
   no Wikidata item, no relationship), now worked through like the warnings before: identity checked by dates before a
   Wikidata item is linked (`wikidata_id`); a description citing the museum record and, where one exists, Wikipedia or
@@ -109,6 +109,15 @@ Format: date — what — why — how to revert.
   (slug helen-crocker-russell; the record means Mrs. Henry Potter Russell). Not linked where only names matched:
   Franz Kleinberger (Kunsthaus 1858–1937 vs. Wikidata 1848/50–1936), Andrew Fountaine of Narford, Charles Butler,
   Ursula Ratjen, August Weidmann. André Schoeller: Kunsthaus/Wikidata 1879–1955 vs. the CMA's 1898–1991 (named).
+- **Batches 61–70:** merges: david-koetser (7268) → david-m-koetser (7156, Q55739545). margarethe-greulich (person 7248)
+  deleted — the estate step points to the artist (2915). Converted to institutions: kaare-berntsen-as (Oslo firm),
+  bergens-kunstforening and christiania-kunstforening (art associations), stadtmuseum-cottbus, neumeister-graf (Munich
+  dealers), johanniter-orden (Order of Saint John, Sonnenburg), j-d-klaassen (Rotterdam dealer). Family links:
+  Heinrich Escher-Escher (1776–1853) father of Alfred Escher (de Wikipedia + the record's inheritance); Jeanne Fèvre
+  niece of Degas (Wikidata); Lucien Vollard brother of Ambroise; Despiau's wife Marie Rudel; Koller's Bertha
+  Koller-Schlatter; the Jacquarts; the Heusser-Staubs. Not linked where the record gives no dates: Carl Kaskel (Dresden
+  banker?), Hector Crémieux (librettist?), Earl of Chesterfield, Viscount Allendale, Lord Rothermere, E. Speelmann
+  (Edward Speelman?), Maria Glaser-Ash (Curt Glaser's second wife Maria Milch?), Arnold Wille (the General's son?).
 - **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
   rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
 - **Why:** owner's request (2026-12-01) to go on with the 1,849 info items after the warnings.
