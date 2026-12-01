@@ -57,7 +57,7 @@ Format: date — what — why — how to revert.
 - **Revert:** convert back with `convert_entry('institution', id, 'person')`; the deleted steps from the History page
   (audit_log, `provenance` ids 11283 and 18326).
 
-### Data: auto-created entries at "info" level — in batches of 10 (in progress; 700 people of ~1,780 done)
+### Data: auto-created entries at "info" level — in batches of 10 (in progress; 800 people of ~1,780 done)
 - **What:** (audit source `sql`) the auto-created people and institutions that the Quality page lists as info (rule 252:
   no Wikidata item, no relationship), now worked through like the warnings before: identity checked by dates before a
   Wikidata item is linked (`wikidata_id`); a description citing the museum record and, where one exists, Wikipedia or
@@ -118,6 +118,15 @@ Format: date — what — why — how to revert.
   Koller-Schlatter; the Jacquarts; the Heusser-Staubs. Not linked where the record gives no dates: Carl Kaskel (Dresden
   banker?), Hector Crémieux (librettist?), Earl of Chesterfield, Viscount Allendale, Lord Rothermere, E. Speelmann
   (Edward Speelman?), Maria Glaser-Ash (Curt Glaser's second wife Maria Milch?), Arnold Wille (the General's son?).
+- **Batches 71–80:** "L" (7290, a bare initial for a Zürich owner in Pissarro/Venturi 1939) deleted — the Pissarro step
+  keeps the information as `owner_label`; curt-valentin (7488) deleted — its step points to the Buchholz Gallery –
+  Curt Valentin (3173) as dealer. Converted to institutions: mccormick-fonds (fund), solvil-beaux-arts (Geneva gallery),
+  matthiesen-fine-art (London dealers), deutsche-maschinenbau-aktiengesellschaft (DEMAG, Duisburg). Identified and
+  linked: Wolfgang Macke (August Macke's son, Q94871054), Biki Leonardi = the Milan couturier Elvira Leonardi Bouyeure
+  (Q3639894), Józef Poniatowski (the king's nephew and heir, Q154382), the Dent-Brocklehurst/Morrison line of Sudeley
+  (Mark Dent-Brocklehurst, his mother née Morrison, his wife later Lady Ashcombe), Suzanne Desprès and Lugné-Poe,
+  Sir Cuthbert Quilter, Julius H. Weitzner, George Heard Hamilton, Henry Grey Duke of Kent. "Axel Springer (Galerie)"
+  not linked to the publisher; Edouard Martel left as the Kunsthaus's "probably" Martell.
 - **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
   rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
 - **Why:** owner's request (2026-12-01) to go on with the 1,849 info items after the warnings.
