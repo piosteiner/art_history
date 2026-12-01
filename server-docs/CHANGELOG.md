@@ -4,7 +4,7 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-01
 
-### Data: auto-created people — checked in batches of 10 (1–200 of 737)
+### Data: auto-created people — checked in batches of 10 (1–300 of 737)
 - **What:** (audit source `sql`) people created automatically by the imports (mostly provenance owners from the Kunsthaus
   Zürich, NGA and Cleveland records): identity checked against Wikipedia (fetch agent, verbatim quotes) or Wikidata by
   dates before linking an item; cited description; birth/death places and dates filled and cited where missing; family
@@ -23,6 +23,10 @@ Format: date — what — why — how to revert.
   Washingtons (Parke Custis children as foster children), Rothschild (Anselm → Albert, Nathaniel; Albert → Louis,
   Alphonse), Thyssen, Hōjō (Sanetoki → Akitoki → Sadaaki → Sadayuki), Ashikaga, Cornaro, Taira, Brant/Rubens,
   Fourment, Stuart, Welti, Warburg, Natanson, Broissia. Merged: "Gustav Adolf" → Gustav Adolf Tobler-Blumer.
+  Batches 21–30: sitters, saints, collectors and dealers (Rothschild, Widener, Wallace/Hertford — Wallace linked as
+  born outside marriage —, Crozat, Liechtenstein, Thyssen, Klemperer, Benin obas Adolo → Ovonramwen, Kanazawa Hōjō,
+  Pastoret, Saxony, Harriman, Glanusk, Mellon/Bruce …); identities kept open where uncertain (Paul Eger, Venantius,
+  Rembrandt's father).
 - **Why:** owner, 2026-11-30: check every auto-created entry, batches of 10.
 - **Revert:** History page per entry (audit_log).
 
