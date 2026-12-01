@@ -57,7 +57,7 @@ Format: date — what — why — how to revert.
 - **Revert:** convert back with `convert_entry('institution', id, 'person')`; the deleted steps from the History page
   (audit_log, `provenance` ids 11283 and 18326).
 
-### Data: auto-created entries at "info" level — in batches of 10 (in progress; 800 people of ~1,780 done)
+### Data: auto-created entries at "info" level — in batches of 10 (in progress; 900 people of ~1,780 done)
 - **What:** (audit source `sql`) the auto-created people and institutions that the Quality page lists as info (rule 252:
   no Wikidata item, no relationship), now worked through like the warnings before: identity checked by dates before a
   Wikidata item is linked (`wikidata_id`); a description citing the museum record and, where one exists, Wikipedia or
@@ -135,6 +135,12 @@ Format: date — what — why — how to revert.
   collection is well defined; kunsthandel-vogel, marco-grassi-studio, derek-johns converted; anna-dodeck (7532) →
   anna-emma-dodeck (6029); atelier-edgar-degas (7520) deleted, its step → artist edgar-degas; "Vente M. Destouches" /
   "Vente La Fontaine" renamed M. Destouches / La Fontaine (the sellers of those sales).
+- **Batches 84–90:** richard-green (7571) deleted — both steps → richard-green-fine-paintings (3698); converted:
+  daphne-alazraki-fine-arts, het-oude-hof (The Hague dealer), mssrs-newmans → Messrs Newman, the-dukes-of-devonshire,
+  earls-of-warwick (noble houses). Merges: sir-g-lewis → gilbert-lewis (Sir Gilbert Lewis of Harpton Court),
+  sir-h-w-duff-gordon → w-h-duff-gordon, h-ker-colville → hugh-ker-colville (his sale at Market Drayton, by Bellaport).
+  Linked: Cardinal Giacomo Sannesio, Lord Islington (Dickson-Poynder) and his daughter Joan, Ferdinand Eduard von Stumm,
+  Rudolf von Gutmann, Friedrich Salomon Vögelin; Elsa Bosshart-Forrer married_to the writer Jakob Bosshart.
 - **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
   rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
 - **Why:** owner's request (2026-12-01) to go on with the 1,849 info items after the warnings.
