@@ -4,6 +4,19 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-01
 
+### Data: Haus Hohenzollern split; the Cézanne self-portrait's 1906–1947 owner is the artist's son
+- **What:** (audit source `sql`) new institution **haus-hohenzollern-sigmaringen** (noble house, Sigmaringen, Q3279396)
+  with the *Kalvarienberg* step (inherited 1885 → 1928); haus-hohenzollern (4110) kept for the Prussian house (Berlin,
+  Q83969): Asselijn *Hafenszene* (1926, Fürstenabfindung) and Kalf *Nautilusschale* ("Berliner Privatbesitz" 1883).
+  *Portrait de l'artiste à la palette* step 0 (provenance 10939, 1906–1947) named the artist himself as holder — the
+  Kunsthaus record has "Paul Cézanne (*1872 Paris, +1947 Paris) … Der Sohn des Künstlers": new person
+  **paul-cezanne-fils** (Q17277915; born 4 January 1872 Paris, died 1947 Paris; child_of Paul Cézanne and Hortense
+  Fiquet, married_to Renée Célina Rivière, ended by death) now holds the step; Rivière's text links him. No open case
+  needed — the source settles it.
+- **Why:** owner (2026-12-01): split the house like the Graphisches Kabinett; check the Cézanne owner.
+- **Revert:** History page (audit_log) for provenance 11286 and 10939, institutions 4110, people 5111; delete the two
+  new entries.
+
 ### Migration 262: characters of a literary work
 - **What:** relationship type `character_in` (glossary term → literary work, "character in" / "has character",
   category literature). Characters stay glossary terms (category "mythology and legend"); between them `related_term`
@@ -38,8 +51,7 @@ Format: date — what — why — how to revert.
   *d'Amphitrite*, Pissarro *Paysanne démêlant de la laine*). Provenance steps whose holder was a placeholder deleted and
   the chain renumbered: *Kalvarienberg* step 0 "Unbekannte/r Künstler/in" (Netherlands — the maker, not a holder) and the
   Fuseli *Der Künstler verzweifelnd…* step 8 "[Verbleib unbekannt?]"; both entries deleted — the gaps now show as gaps.
-  `type_doubtful` (name heuristic) acknowledged for 4107–4114. NB haus-hohenzollern mixes Hohenzollern-Sigmaringen
-  (*Kalvarienberg* 1885) and the Prussian house (Asselijn 1926 Fürstenabfindung, Kalf "Berliner Privatbesitz" 1883).
+  `type_doubtful` (name heuristic) acknowledged for 4107–4114 (haus-hohenzollern split later the same day, see above).
 - **Why:** owner (2026-12-01): these are institutions; an unknown holder belongs in the provenance only when something
   is known about them (where they lived …), else the period is a gap.
 - **Revert:** convert back with `convert_entry('institution', id, 'person')`; the deleted steps from the History page
