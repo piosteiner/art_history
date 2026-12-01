@@ -5,6 +5,10 @@ Format: date — what — why — how to revert.
 ## 2026-12-01
 
 ### Data: auto-created people — all checked in batches of 10 (737 warnings + ~60 that the new family links raised; Tutankhamun's dates added after)
+- **Satake Yoshizumi (10679), 2026-12-01:** renamed from "Satake Yoshimoto" (slug too; `slug_history` redirects) — 佐竹義処
+  is read よしずみ (Wikidata Q8514497, en/ja Wikipedia). The wrong reading was guessed by the import script of 2026-11-24
+  (mirror of Suijin Shrine; its Japanese sources give only kanji). Kanji added as original name; the shrine's text links him.
+  Revert: rename back (slug `satake-yoshimoto`).
 - **Tutankhamun (10931), 2026-12-01:** c. 1343 – c. 1324 BCE (±5 years, as other ancient dates) from the new source
   `hawass-2010-ancestry-pathology-tutankhamun` (JAMA 303/7, 2010: reign c. 1333–1324 BC, died in year 9 aged 19 — birth
   worked out from that, said so in the citation); Wikipedia's c. 1342–1323 named in a "**Dates.**" paragraph
