@@ -83,7 +83,8 @@ test('artist detail: facts, relationships, map, links to explore and network', a
   await expect(page.locator('.rel-presence')).toContainText('lived in');
   await expect(page.locator('.maplibregl-canvas')).toBeVisible();
   await page.click('text=Show on the map and timeline');
-  await expect(page).toHaveURL(/\/\?artists=vincent-van-gogh/);
+  await expect(page).toHaveURL(/around=artists/);                    // the artist and what is linked to him (2026-12-01)
+  expect((new URL(page.url()).searchParams.get('artists') ?? '').split(',')).toContain('vincent-van-gogh');
   await expect(page.locator('#map-status')).toContainText('chosen entries on the map');
   expect(errors).toEqual([]);
 });
@@ -818,6 +819,27 @@ test('privacy page from the footer (the CMS page "privacy"); the site sets no co
   await expect(page.locator('.text-page table tbody tr').first()).toBeVisible();          // the services, from the page's Markdown table
   await expect(page.locator('main a[href="mailto:info@piogino.ch"]').first()).toBeVisible();
   expect(await context.cookies()).toEqual([]); // the image stand-in offers a cookie (fixtures.ts): it must be refused
+});
+
+test('"Show on the map and timeline" from an entry: the entry and what is linked to it; many works offered, not drawn (2026-12-01)', async ({ page }) => {
+  await page.goto('/artworks/winged-victory-of-samothrace');
+  await expect(page.locator('a.button-link', { hasText: 'Show on the map and timeline' })).toHaveAttribute('href', '/?focus=artworks/winged-victory-of-samothrace');
+  await page.goto('/?focus=artworks/winged-victory-of-samothrace');
+  await expect(page).toHaveURL(/around=artworks%2Fwinged-victory-of-samothrace|around=artworks\/winged-victory-of-samothrace/);
+  const q = new URL(page.url()).searchParams;
+  expect(q.get('artworks')).toBe('winged-victory-of-samothrace');
+  expect(q.get('people')).toContain('charles-champoiseau');                 // the excavator, linked through the provenance
+  expect(q.get('artists')).toBe('none');                                     // nothing unlinked
+  expect(q.get('movements')).toBe('none');
+  await expect(page.locator('#around-note')).toContainText('linked to it');
+  await expect(page.locator('#around-note .more-works')).toHaveCount(0);
+  // a collector with hundreds of works: they start off, one click adds them
+  await page.goto('/?focus=people/emil-georg-buhrle');
+  await expect(page).toHaveURL(/more_works=\d+/);
+  expect(new URL(page.url()).searchParams.get('artworks')).toBe('none');
+  await page.locator('#around-note .more-works').click();
+  await expect(page).not.toHaveURL(/more_works=/);
+  expect((new URL(page.url()).searchParams.get('artworks') ?? '').split(',').length).toBeGreaterThan(25);
 });
 
 test('start map: routes of the selection, a place lists what happened there', async ({ page }) => {

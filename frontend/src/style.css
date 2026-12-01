@@ -193,6 +193,9 @@ main { max-width: 1200px; margin: 0 auto; padding: 1rem 16px 4rem; min-height: 6
   display: flex; align-items: center; justify-content: center; white-space: nowrap;
   font: 600 11px/1 var(--sans); color: #fff; background: var(--pc, var(--c-provenance));
   border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, .35); cursor: pointer;
+  /* centre the digits themselves, not the font's line box: Segoe UI (Windows) reserves room below the letters, which
+     put the numbers above the middle (owner 2026-12-01); Firefox ignores text-box and stays as before */
+  text-box: trim-both cap alphabetic; font-variant-numeric: tabular-nums;
 }
 .prov-stop.hollow, .prov-num.hollow { background: var(--surface); color: var(--pc, var(--c-provenance)); border: 2px dashed var(--pc, var(--c-provenance)); } /* probably */
 .prov-stop.area { min-width: 34px; height: 34px; border-radius: 17px; color: var(--text); border: 3px solid var(--pc, var(--c-provenance));

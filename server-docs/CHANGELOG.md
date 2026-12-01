@@ -4,6 +4,17 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-01
 
+### Site: "Show on the map and timeline" shows the entry and what is linked to it; numbers centred in their bubbles
+- **What:** the detail page's button links `/?focus=<plural>/<slug>`; the start map resolves it (`focusQuery()` in
+  `frontend/src/views/explore.ts`) from the network's links one step out (`/v1/graph/…?depth=1`, i.e. `graph_links`):
+  the entry and every linked artist, person, movement, state; works up to 25 (`FOCUS_MAX_WORKS`), more are left out with
+  "+ N linked works: show them"; linked museums and events in their layers; everything else "none". The address becomes
+  that selection plus `around=` (a note above the map) and `more_works=`. Bubbles (map markers and the provenance
+  list): `text-box: trim-both cap alphabetic` centres the digits — Segoe UI on Windows had put them above the middle.
+  Tests in `tests/site.spec.ts`.
+- **Why:** owner: the old link chose the entry among everything else (all artists, people …) — not helpful.
+- **Revert:** the link in `views/detail.ts` back to `/?<plural>=<slug>`; `focusQuery` and the note can stay.
+
 ### Site: "This work also at …" right below the buttons at the top
 - **What:** `frontend/src/views/detail.ts` — the other web page (API 250) moves from below the text to right below the
   buttons ("View at …", "Show the network"); `style.css` `.other-web`; test in `tests/site.spec.ts`.

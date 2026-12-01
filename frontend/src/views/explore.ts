@@ -10,7 +10,7 @@
 // The home page (/) shows curated views (/v1/featured, edited in the admin panel): the first one, others at
 // /?featured=<slug>, everything at /?all. A view is a saved URL query; changing the picks or the window makes it your own.
 import { ask } from '../dialog';
-import { deleteMyView, getClusters, getEntityMap, getEventsMap, getFeatured, getMyViews, getPlacesMap, getPresence, getPreviews, getProvenances, getSites, getView, listAll, PLURAL, previewDescription, saveMyView, updateMyView, type MyView } from '../api';
+import { deleteMyView, getClusters, getGraph, getEntityMap, getEventsMap, getFeatured, getMyViews, getPlacesMap, getPresence, getPreviews, getProvenances, getSites, getView, listAll, PLURAL, previewDescription, saveMyView, updateMyView, type MyView } from '../api';
 import { account } from '../account';
 import { wireTextLinks } from '../glossary';
 import { entries } from '../catalog';
@@ -24,7 +24,8 @@ import {
 import { fit, overlaps } from '../map-core';
 import { mountPickers, type PickerGroup } from '../picker';
 import { replaceQuery } from '../router';
-import { chosen, GROUPS, includes, isGroup, layerIncludes, parseSelection, writeSelection, type Selection } from '../selection';
+import { ALL, chosen, GROUPS, includes, isGroup, layerIncludes, parseSelection, writeSelection, type Selection } from '../selection';
+import { navigate } from '../router';
 import { reducedMotion } from '../theme';
 import { renderTimeline, type TimelineRow } from '../timeline';
 import type { DateRange, EntityType, EventsMap, FeaturedView, Plural, PresenceMap, ProvenanceMap, SitesMap, StopProps } from '../types';
@@ -59,7 +60,47 @@ function remembered(): URLSearchParams | null {
 /** The curated views around the one shown; `home`: shown at a plain / (the first view). */
 interface Curated { views: FeaturedView[]; view: FeaturedView; home: boolean; mine?: MyView }
 
+/** More linked works than this: the view starts without them and offers them (a collector's 209 works would each draw
+ *  their provenance across the map — owner 2026-12-01). */
+const FOCUS_MAX_WORKS = 25;
+
+/**
+ * "Show on the map and timeline" from an entry (/?focus=<plural>/<slug>, owner 2026-12-01): the entry and every entry
+ * linked to it directly — makers, owners, movements, states, museums, events; works up to FOCUS_MAX_WORKS — as an
+ * explicit selection (everything else "none"), from the same links as the network (graph_links, one step). The address
+ * becomes that selection with `around=` (the note above the map) and `more_works=` (works left out).
+ */
+async function focusQuery(focus: string): Promise<string> {
+  const [plural, ...rest] = focus.split('/');
+  const slug = decodeURIComponent(rest.join('/'));
+  const graph = await getGraph(plural as Plural, slug, 1);
+  const sel: Selection = { ...ALL };
+  for (const g of GROUPS) sel[g] = { mode: 'none' };
+  const near = graph.nodes.filter((n) => n.depth <= 1);
+  const of = (type: string) => near.filter((n) => n.type === type).map((n) => n.slug);
+  for (const g of GROUPS) if (of(g).length) sel[g] = { mode: 'some', slugs: of(g) };
+  const root = near.find((n) => n.depth === 0);
+  const works = of('artwork').filter((s) => !(root?.type === 'artwork' && root.slug === s));
+  const tooMany = works.length > FOCUS_MAX_WORKS;
+  if (tooMany) sel.artwork = root?.type === 'artwork' ? { mode: 'some', slugs: [root.slug] } : { mode: 'none' };
+  sel.institution = of('institution').length ? { mode: 'some', slugs: of('institution') } : { mode: 'none' };
+  sel.event = of('event').length ? { mode: 'some', slugs: of('event') } : { mode: 'none' };
+  const p = new URLSearchParams();
+  writeSelection(sel, p);
+  p.set('around', `${plural}/${slug}`);
+  if (tooMany) p.set('more_works', String(works.length));
+  return p.toString();
+}
+
 export function explore(main: HTMLElement, params: URLSearchParams) {
+  const focus = params.get('focus');
+  if (focus) {
+    let gone = false;
+    render(main, html`<section class="explore"><p class="muted small">Loading what is linked to it…</p></section>`);
+    focusQuery(focus).then((q) => { if (!gone) navigate(`/?${q}`, { replace: true }); })
+      .catch(() => { if (!gone) render(main, html`<section class="explore"><p class="flash">This entry could not be loaded — <a href="/?all">show everything</a>.</p></section>`); });
+    return () => { gone = true; };
+  }
   // a short address (/?v=<code>, API 072): the stored selection, shown under that address until it is changed
   const code = params.get('v');
   if (code) {
@@ -123,6 +164,7 @@ function start(main: HTMLElement, params: URLSearchParams, curated: Curated | nu
     <div class="featured-intro" id="featured-intro" hidden></div>
     <div class="my-views" id="my-views" hidden></div>
     <p class="restored" id="restored" hidden></p>
+    <p class="around-note" id="around-note" hidden></p>
     <div id="pickers" class="pickers-wrap"><p class="muted small">Loading entries…</p></div>
     <div class="view-chips" id="chips" hidden></div>
     <div class="map-wrap">
@@ -141,6 +183,29 @@ function start(main: HTMLElement, params: URLSearchParams, curated: Curated | nu
   // so the map stays as it is (owner 2026-11-04); stay in the tab: the picker names (a click ticks them; Ctrl+click
   // opens), the view switches and "explore everything" (/?…), and the site's own menu (outside this section)
   linksInNewTab(main.querySelector('.explore')!, '.explore a:not(.pick-link)', (h) => h === '/' || h.startsWith('/?') || h.startsWith('?'));
+
+  // around an entry (/?focus=… resolved, see focusQuery): say so, and offer the linked works left out
+  const around = params.get('around');
+  if (around) {
+    const [aPlural, ...aRest] = around.split('/');
+    const aSlug = aRest.join('/');
+    const more = Number(params.get('more_works')) || 0;
+    const noteEl = main.querySelector<HTMLElement>('#around-note')!;
+    getGraph(aPlural as Plural, aSlug, 1).then((graph) => {
+      const root = graph.nodes.find((n) => n.depth === 0);
+      const linked = graph.nodes.filter((n) => n.depth === 1).length;
+      noteEl.hidden = false;
+      render(noteEl, html`Showing <a href="/${aPlural}/${encodeURIComponent(aSlug)}">${root?.name ?? aSlug}</a> and the ${String(linked)} ${linked === 1 ? 'entry' : 'entries'} linked to it.
+        ${more ? html` <button type="button" class="link more-works">+ ${String(more)} linked works: show them</button>` : ''}`);
+      noteEl.querySelector('.more-works')?.addEventListener('click', () => {
+        const p = new URLSearchParams(location.search);
+        const works = graph.nodes.filter((n) => n.depth <= 1 && n.type === 'artwork').map((n) => n.slug);
+        p.set('artworks', works.join(','));
+        p.delete('more_works');
+        navigate(`/?${p}`, { replace: true });
+      });
+    }).catch(() => { /* the note is a help, the map works without it */ });
+  }
 
   const map = createMap(main.querySelector<HTMLElement>('#map')!);
   const status = main.querySelector<HTMLElement>('#map-status')!;
