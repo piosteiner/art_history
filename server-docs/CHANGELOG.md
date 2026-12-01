@@ -4,6 +4,22 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-01
 
+### Data: firms entered as people → institutions; Graphisches Kabinett split; placeholder owners removed
+- **What:** (audit source `sql`, owner's decision) `convert_entry('person', …, 'institution')` for
+  banque-cantonale-vaudoise-lausanne (4107, bank, Lausanne), d-katz (4108, gallery, Dieren), haus-hohenzollern (4110, noble
+  house), l-art-moderne (4111, gallery, Lucerne), lagerhaus-veron-grauer (4112, company, Geneva), stadt-zurich (4113,
+  municipality, Zürich) and graphisches-kabinett → **graphisches-kabinett-gunther-franke** (4109, Munich: Lehmbruck torso,
+  Beckmann); new **graphisches-kabinett-bremen** (4114) with the three Bremen steps (Delacroix *Triomphe de Bacchus* /
+  *d'Amphitrite*, Pissarro *Paysanne démêlant de la laine*). Provenance steps whose holder was a placeholder deleted and
+  the chain renumbered: *Kalvarienberg* step 0 "Unbekannte/r Künstler/in" (Netherlands — the maker, not a holder) and the
+  Fuseli *Der Künstler verzweifelnd…* step 8 "[Verbleib unbekannt?]"; both entries deleted — the gaps now show as gaps.
+  `type_doubtful` (name heuristic) acknowledged for 4107–4114. NB haus-hohenzollern mixes Hohenzollern-Sigmaringen
+  (*Kalvarienberg* 1885) and the Prussian house (Asselijn 1926 Fürstenabfindung, Kalf "Berliner Privatbesitz" 1883).
+- **Why:** owner (2026-12-01): these are institutions; an unknown holder belongs in the provenance only when something
+  is known about them (where they lived …), else the period is a gap.
+- **Revert:** convert back with `convert_entry('institution', id, 'person')`; the deleted steps from the History page
+  (audit_log, `provenance` ids 11283 and 18326).
+
 ### Data: auto-created entries at "info" level — in batches of 10 (in progress; 300 people of ~1,780 done)
 - **What:** (audit source `sql`) the auto-created people and institutions that the Quality page lists as info (rule 252:
   no Wikidata item, no relationship), now worked through like the warnings before: identity checked by dates before a
