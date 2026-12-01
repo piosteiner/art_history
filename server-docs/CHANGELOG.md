@@ -4,7 +4,7 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-01
 
-### Data: auto-created entries at "info" level — in batches of 10 (in progress; 200 people of ~1,780 done)
+### Data: auto-created entries at "info" level — in batches of 10 (in progress; 300 people of ~1,780 done)
 - **What:** (audit source `sql`) the auto-created people and institutions that the Quality page lists as info (rule 252:
   no Wikidata item, no relationship), now worked through like the warnings before: identity checked by dates before a
   Wikidata item is linked (`wikidata_id`); a description citing the museum record and, where one exists, Wikipedia or
@@ -20,6 +20,13 @@ Format: date — what — why — how to revert.
   his purchase of 1878 → Wikidata's 1825–1906), Silberberg (NGA d. 1944 vs. 'after 1942'). Found, not changed: the first
   provenance step of Cézanne's *Portrait de l'artiste à la palette* names the artist as owner 1906–1947 (he died 1906 —
   presumably his son Paul, whose widow Renée inherited in 1947).
+- **Batches 21–30:** Guillaume/Walter, Koenigs, Bibesco, Rouart, Boner, Biermann, Lévi de Benzion, Wildenstein, Arnhold
+  (adopted daughter), Puvis de Chavannes, Randon de Boisset links. Entries that are not people, described as what they are
+  and left for the owner: banque-cantonale-vaudoise-lausanne, lagerhaus-veron-grauer, l-art-moderne, stadt-zurich,
+  haus-hohenzollern, d-katz (firm), graphisches-kabinett (two firms, Munich and Bremen, in one entry) and
+  unbekannte-r-kunstler-in (a placeholder as first holder of *Kalvarienberg*).
+  More merges: charles-sedelmeyer-paris (5173) → charles-sedelmeyer (6062); george-montague-dunk-2nd-earl-of-halifax
+  (5237) → george-montague-dunk (5236).
 - **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
   rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
 - **Why:** owner's request (2026-12-01) to go on with the 1,849 info items after the warnings.
