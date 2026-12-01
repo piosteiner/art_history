@@ -4,7 +4,7 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-01
 
-### Data: auto-created people — checked in batches of 10 (about 660 so far)
+### Data: auto-created people — all checked in batches of 10 (737 warnings + ~60 that the new family links raised; Tutankhamun open)
 - **What:** (audit source `sql`) people created automatically by the imports (mostly provenance owners from the Kunsthaus
   Zürich, NGA and Cleveland records): identity checked against Wikipedia (fetch agent, verbatim quotes) or Wikidata by
   dates before linking an item; cited description; birth/death places and dates filled and cited where missing; family
@@ -47,6 +47,14 @@ Format: date — what — why — how to revert.
   Demidov) or between sources (Sebastián Gabriel, Diego de Castilla, Bernardo de Sandoval) named in the text.
   NB the queue grows while it is worked: an auto-created holder without Wikidata and without relationships is
   "info" (252); once a cited family link is added it becomes a warning and joins the queue.
+  Batches 69–79: Scherbatoff/Stroganoff, Torrigiani, Guicciardini, Cook, Corsini, Rutland, Wemyss, Hope, Guinness,
+  Rockefeller/Mauzé/Simpson, Severance, Smith (Kelvin), Lee, the Alpigers (Rietberg), Chinese and Japanese owners of the
+  Shuowen fragment, the Genji scroll and the swords. Merged: "Hugo Richard, 11th Earl of Wemyss" → Hugo Richard
+  Charteris, 11th Earl. Dates corrected from Wikipedia: Shō Shin died 13 January 1527 (was 1526), Hiroshi Shō
+  30 August 1997 (Wikidata 1996); Alfred de Rothschild, Edmund de Rothschild, John L. Severance, Georg Gronau,
+  the 8th Earl of Wemyss, Kelvin Smith, Helena Woolworth McCann and Adele Sampson given cited dates. Left for the
+  owner: "Satake Yoshimoto" is 佐竹義処, read Yoshizumi (named in the text, not renamed); Tutankhamun's dates
+  (waiting for the owner's reference). Site changelog draft (2026-11-30) has an item for it.
 - **Why:** owner, 2026-11-30: check every auto-created entry, batches of 10.
 - **Revert:** History page per entry (audit_log).
 
