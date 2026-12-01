@@ -127,6 +127,14 @@ Format: date — what — why — how to revert.
   (Mark Dent-Brocklehurst, his mother née Morrison, his wife later Lady Ashcombe), Suzanne Desprès and Lugné-Poe,
   Sir Cuthbert Quilter, Julius H. Weitzner, George Heard Hamilton, Henry Grey Duke of Kent. "Axel Springer (Galerie)"
   not linked to the publisher; Edouard Martel left as the Kunsthaus's "probably" Martell.
+- **Fix (batches 48–83):** `convert_entry()` gives the new institution a new id — the follow-up updates written
+  against the old person id (kind, place, name, description) and the acks had not applied to 21 converted entries
+  (institutions 4122–4142, Kloster Baindt … Schweizer Privatsammlung). Re-applied by new id the same day; acks
+  rewritten to the new ids. Batch 81–83 also: schweizer-privatsammlung (anonymous Swiss collection of the catalogue
+  *Ein Goldenes Zeitalter*, 2015, ~40 steps) converted to an institution (kind private collection), not deleted — the
+  collection is well defined; kunsthandel-vogel, marco-grassi-studio, derek-johns converted; anna-dodeck (7532) →
+  anna-emma-dodeck (6029); atelier-edgar-degas (7520) deleted, its step → artist edgar-degas; "Vente M. Destouches" /
+  "Vente La Fontaine" renamed M. Destouches / La Fontaine (the sellers of those sales).
 - **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
   rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
 - **Why:** owner's request (2026-12-01) to go on with the 1,849 info items after the warnings.
