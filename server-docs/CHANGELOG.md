@@ -4,7 +4,7 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-01
 
-### Data: auto-created people — checked in batches of 10 (1–300 of 737)
+### Data: auto-created people — checked in batches of 10 (1–400 of 737)
 - **What:** (audit source `sql`) people created automatically by the imports (mostly provenance owners from the Kunsthaus
   Zürich, NGA and Cleveland records): identity checked against Wikipedia (fetch agent, verbatim quotes) or Wikidata by
   dates before linking an item; cited description; birth/death places and dates filled and cited where missing; family
@@ -27,6 +27,11 @@ Format: date — what — why — how to revert.
   born outside marriage —, Crozat, Liechtenstein, Thyssen, Klemperer, Benin obas Adolo → Ovonramwen, Kanazawa Hōjō,
   Pastoret, Saxony, Harriman, Glanusk, Mellon/Bruce …); identities kept open where uncertain (Paul Eger, Venantius,
   Rembrandt's father).
+  Batches 31–40: English, French and Russian collecting families from the NGA/Cleveland chains, linked with sources
+  (Wharton, Walpole/Orford, Yusupov, Howard/Arundel/Norfolk, Spencer/Marlborough, Grosvenor/Westminster, Herbert/
+  Pembroke, Cavendish, Crozat, Goncourt, Agar — two sons born outside marriage); differing dates named (Lowther,
+  Eberle, Habich, Parmentier, Antonio Barberini, Nikolai Yusupov 1750/1751 …); homonyms kept apart (W. F. Havemeyer
+  not the mayor, Robert Eberle's identity with the buyer qualified).
 - **Why:** owner, 2026-11-30: check every auto-created entry, batches of 10.
 - **Revert:** History page per entry (audit_log).
 
