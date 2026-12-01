@@ -4,7 +4,7 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-01
 
-### Data: auto-created people — checked in batches of 10 (1–500 of 737)
+### Data: auto-created people — checked in batches of 10 (about 660 so far)
 - **What:** (audit source `sql`) people created automatically by the imports (mostly provenance owners from the Kunsthaus
   Zürich, NGA and Cleveland records): identity checked against Wikipedia (fetch agent, verbatim quotes) or Wikidata by
   dates before linking an item; cited description; birth/death places and dates filled and cited where missing; family
@@ -39,6 +39,14 @@ Format: date — what — why — how to revert.
   (Wikidata 1904, unsourced). Merged: "Jeptha H. Wade" → Jeptha Homer Wade (II; bought 1897, after his grandfather's
   death). Almina Carnarvon linked to Alfred de Rothschild (born outside marriage). Record errors named in the text
   (Eduard of Anhalt "son" of his brother, Butkin's death years, the Matsumoto buy-back legend).
+  Batches 54–68: Rothschild (Alfred, Lionel, Edmund, James, Gustave), Sassoon, Hope, Guinness, Corsini, Darnley,
+  Waldegrave, Woolworth, Buckingham, Deering, Gronau, Almagià, the Matsue lords, Hara Sankei. Wrong Wikidata links
+  found and fixed: Hans-Dietrich Gronau was the mathematician Q52769978 (→ Q98012730, dates and citations corrected),
+  Roberto Almagià was the geographer (link removed). Alfred de Rothschild, Georg Gronau, Edmund de Rothschild,
+  John L. Severance given their items and cited dates. Dates differing only by the calendar (Bembo, Nicholas I,
+  Demidov) or between sources (Sebastián Gabriel, Diego de Castilla, Bernardo de Sandoval) named in the text.
+  NB the queue grows while it is worked: an auto-created holder without Wikidata and without relationships is
+  "info" (252); once a cited family link is added it becomes a warning and joins the queue.
 - **Why:** owner, 2026-11-30: check every auto-created entry, batches of 10.
 - **Revert:** History page per entry (audit_log).
 
