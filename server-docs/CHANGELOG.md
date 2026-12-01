@@ -57,7 +57,7 @@ Format: date — what — why — how to revert.
 - **Revert:** convert back with `convert_entry('institution', id, 'person')`; the deleted steps from the History page
   (audit_log, `provenance` ids 11283 and 18326).
 
-### Data: auto-created entries at "info" level — in batches of 10 (in progress; 400 people of ~1,780 done)
+### Data: auto-created entries at "info" level — in batches of 10 (in progress; 500 people of ~1,780 done)
 - **What:** (audit source `sql`) the auto-created people and institutions that the Quality page lists as info (rule 252:
   no Wikidata item, no relationship), now worked through like the warnings before: identity checked by dates before a
   Wikidata item is linked (`wikidata_id`); a description citing the museum record and, where one exists, Wikipedia or
@@ -86,6 +86,16 @@ Format: date — what — why — how to revert.
   lionel-nathan-de-rothschild (9688); sir-francis-cook (5335) → francis-cook (10336); frederick-cook (10054) →
   frederick-lucas-cook (10337), with the Cook line child_of from the NGA record; "Cousturier Edmond" renamed
   Edmond Cousturier (slug edmond-cousturier).
+- **Batches 41–50:** lionel-von-rothschild (6015) was two people — renamed Lionel de Rothschild (1808–1879, Q333605,
+  buyer of the Heusch collection 1855); the 1918–1942 Hobbema step moved to his grandson lionel-nathan-de-rothschild
+  (9688). Merges: james-hamilton-of-hamilton (6067) → james-hamilton-1st-duke-of-hamilton (417); emil-welti (6152) →
+  emil-welti-escher (7398, Q1458961). francis-picabia (person 6115) deleted, his *Composition à la feuille* step now
+  points to the artist (2934). Converted to institutions: kunstsalon-franz-hancke (6104, gallery, Breslau),
+  zisterzienser-nonnenkloster-baindt → **Kloster Baindt** (6117, convent, Baindt). Families from the records/Wikipedia
+  (Hürlimann, Glattfelder, Bär, Lehmbruck, Beit, Schloss, Bondy, Brabeck/Stolberg, Grossmann/Melior, Duensing/Scherrer).
+  Identity left open where only the name matched: Christopher Norris, Alexander Walker (Troon; the whisky distiller has the
+  same years), Fritz Steinmeyer (Kunsthaus 1880–1959 vs. Wikidata's art dealer 1896–1961), Rudolf Frank.
+  Conflicts named: Pauline Kowarzik d. 1930 (Kunsthaus) / 1929 (Wikidata); Francis Matthiesen b. 1897 / 1898.
 - **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
   rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
 - **Why:** owner's request (2026-12-01) to go on with the 1,849 info items after the warnings.
