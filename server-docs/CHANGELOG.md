@@ -11,7 +11,7 @@ Format: date — what — why — how to revert.
 - **Why:** owner (2026-12-02): "if i click an entry in the quality tab … open in a new tab and navigate there".
 - **Revert:** `git revert` this commit and deploy.
 
-### Data: two British Museum works from their records (owner's PDFs)
+### Data: four British Museum works from their records (owner's PDFs)
 - **What:** (audit source `sql`) *Base of a royal incense burner, 1358* (1945,1110.1): number, Korean names, height
   22 cm + diameters (Portal 2000 p. 95 says 21.3 cm — in the note), text with the inscription (Sojae temple, Jijang,
   donors Myohae and Dalhae, King Gongmin), provenance Elspeth, Lady Invernairn → BM gift 1945 (new person, not
@@ -21,8 +21,18 @@ Format: date — what — why — how to revert.
   Honolulu, hanga-shū no. 384, exhibitions), provenance Mrs M Evans → Robert Vergez → BM purchase 1989 with the 2016
   exhibitions as records. Sources `british-museum-1945-1110-1`, `british-museum-1989-0314-0-81`. Also: the Great
   Buddha of Takaoka's web page = Daibutsu-ji's own site (Wikidata's "National Treasure" not taken, no source for it).
+  *Bronze kundika* (1974,1031.1 — the PDF was opened from the celadon kundika's queue page, but is the bronze one's):
+  BM as holder (was empty), number, web page, width, Korean name 정병, text, provenance Bluett & Sons (new institution,
+  no place: the record names none) → BM purchase 1974. *Portrait of a Confucian scholar* (1922,0630,0.11, Portal's back
+  cover "BM OA 1922,6-30.011" — the same painting) → *Draft portrait of a man, possibly Kang Yi-o*: probably Yi Jaegwan
+  (created from Q4275490), mid 19th century (BM; Portal 16th–17th c., ours was 18th c. without a source for it), oiled
+  paper, mount 54.4 × 45 cm, text after the NRICH 2016 catalogue and Park Hyunjung (quoted by the BM), `depicts_person`
+  Kang Yi-o (new person, b. 1788) as possible, provenance Arthur Morrison (Q4303218) → BM purchase 1922; old title kept
+  as a former name. Citations written by SQL got their `cited_value` (`field_value()`, as the CMS does); book
+  citations whose values were replaced by the BM's removed (Portal's heights, Mason's size and type of the Onchi).
 - **Why:** owner (2026-12-02): "update our entry where needed".
-- **Revert:** History page of the two works (source `sql`, 2026-12-02); delete the three new people.
+- **Revert:** History page of the four works (source `sql`, 2026-12-02); delete the new people (Lady Invernairn,
+  Mrs M Evans, Robert Vergez, Kang Yi-o, Arthur Morrison), artist Yi Jaegwan and institution Bluett & Sons.
 
 ### Documentation and site changelog
 - **What:** CMS page `projekt-dokumentation` (source `sql`): paragraphs on "character in" (Literarische Werke), the
