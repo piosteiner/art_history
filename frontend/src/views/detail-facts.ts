@@ -224,12 +224,18 @@ function numberFacts(e: Artwork): Fact[] {
 // The work's own page elsewhere (the museum's object page …): the way to see it when we have no free image.
 // Named after the holding institution, else the site's domain; "accessed" like a citation (the link may move).
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-export function webPage(e: Entity): { url: string; where: string; accessed: string | null } | null {
+// Not the holder's own page (API 263, owner 2026-12-02): the visitor sees what kind of link it is before clicking —
+// a state heritage register's record ("View the heritage record") or a portal's ("View at Deutsche Digitale Bibliothek"),
+// with a line naming the site and saying that the holder has no page of its own for the work.
+export interface WebPage { url: string; where: string; accessed: string | null; site: NonNullable<Artwork['web_site']> | null; holder: string | null }
+export function webPage(e: Entity): WebPage | null {
   if (e.type !== 'artwork' || !e.web_url || !/^https?:\/\//.test(e.web_url)) return null;
   let host = e.web_url;
   try { host = new URL(e.web_url).hostname.replace(/^www\./, ''); } catch { /* keep the link as written */ }
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(e.web_url_accessed ?? '');
-  return { url: e.web_url, where: e.institution?.name ?? host, accessed: m ? `${Number(m[3])} ${MONTHS[Number(m[2]) - 1]} ${m[1]}` : null };
+  const site = e.web_site ?? null;
+  return { url: e.web_url, where: site ? site.name : e.institution?.name ?? host, accessed: m ? `${Number(m[3])} ${MONTHS[Number(m[2]) - 1]} ${m[1]}` : null,
+    site, holder: e.institution?.name ?? null };
 }
 /**
  * The other web page (API 250): a good page about the work that is not its holder's — "View at …" stays for the
@@ -245,8 +251,19 @@ export function otherWebPage(e: Entity) {
   return html`<p class="other-web">${e.web_url ? '' : html`<span class="muted">No online page of the museum or collection holding it could be found.</span> `}${what} ${e.web_url ? 'also ' : ''}at
     <a href="${e.other_web_url}" target="_blank" rel="noopener">${site} ↗</a>${m ? html` <span class="muted small">(link accessed ${String(Number(m[3]))} ${MONTHS[Number(m[2]) - 1]} ${m[1]})</span>` : ''}.</p>`;
 }
-export function webPageLink(w: { url: string; where: string; accessed: string | null }) {
-  return html`<a class="button-link web-link" href="${w.url}" target="_blank" rel="noopener">View at ${w.where} ↗</a>`;
+export function webPageLink(w: WebPage) {
+  const label = w.site?.kind === 'heritage_register' ? 'View the heritage record' : `View at ${w.where}`;
+  const title = w.site ? `${w.site.name}${w.site.note ? ` — ${w.site.note}` : ''}` : null;
+  return html`<a class="button-link web-link${w.site ? ` web-${w.site.kind}` : ''}" href="${w.url}" target="_blank" rel="noopener"${title ? html` title="${title}"` : ''}>${label} ↗</a>`;
+}
+/** What the link is when it is not the holder's page: "A record in Japan's database of designated cultural properties
+ * (Agency for Cultural Affairs) — Hōryū-ji Temple has no page of its own for it." */
+export function webKindNote(w: WebPage) {
+  if (!w.site) return '';
+  const what = w.site.kind === 'heritage_register' ? 'A heritage register’s record' : 'A portal record';
+  const where = w.site.note ? `${w.site.note} (${w.site.name})` : w.site.name;
+  const whose = w.holder ? `${w.holder} has` : 'the holder has';
+  return html`<span class="muted small web-kind">${what} — ${where}; ${whose} no page of its own for it.</span>`;
 }
 export const accessedNote = (w: { accessed: string | null }) => (w.accessed ? html`<span class="muted small web-accessed">link accessed ${w.accessed}</span>` : '');
 

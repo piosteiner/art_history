@@ -3916,6 +3916,33 @@ test('the other web page (API 250): below the buttons at the top, with the note 
   await expect(p).toHaveText('Another impression also at mfa.org ↗.');
 });
 
+// API 263 (owner 2026-12-02): a web page that is not the holder's own says what it is before the click
+test('a web page from a heritage register or a portal: its own wording and a line saying what it is (API 263)', async ({ page }) => {
+  let body: Record<string, unknown> = {};
+  await page.route(/\/v1\/artworks\/the-great-wave-off-kanagawa$/, async (route) => {
+    const res = await route.fetch();
+    const json = await res.json();
+    await route.fulfill({ response: res, json: { ...json, ...body, images: [], image_url: null } });
+  });
+  body = { web_url: 'https://kunishitei.bunka.go.jp/heritage/detail/201/6', web_url_accessed: '2026-12-02',
+    web_site: { name: 'Agency for Cultural Affairs', kind: 'heritage_register', note: 'Japan’s database of designated cultural properties' } };
+  await page.goto('/artworks/the-great-wave-off-kanagawa');
+  const panel = page.locator('.web-panel');
+  await expect(panel.locator('a.web-link')).toHaveText('View the heritage record ↗');
+  await expect(panel.locator('a.web-link')).toHaveAttribute('title', 'Agency for Cultural Affairs — Japan’s database of designated cultural properties');
+  await expect(panel.locator('.web-kind')).toContainText('A heritage register’s record — Japan’s database of designated cultural properties (Agency for Cultural Affairs);');
+  await expect(panel.locator('.web-kind')).toContainText('has no page of its own for it.');
+  body = { web_url: 'https://www.deutsche-digitale-bibliothek.de/item/TEST', web_url_accessed: null,
+    web_site: { name: 'Deutsche Digitale Bibliothek', kind: 'portal', note: 'Germany’s national portal for cultural heritage' } };
+  await page.goto('/artworks/the-great-wave-off-kanagawa');
+  await expect(panel.locator('a.web-link')).toHaveText('View at Deutsche Digitale Bibliothek ↗');
+  await expect(panel.locator('.web-kind')).toContainText('A portal record — Germany’s national portal for cultural heritage (Deutsche Digitale Bibliothek);');
+  body = { web_url: 'https://www.metmuseum.org/art/collection/search/36491', web_site: null };   // the holder's own page: no line
+  await page.goto('/artworks/the-great-wave-off-kanagawa');
+  await expect(panel.locator('a.web-link')).toHaveText(/^View at .+ ↗$/);
+  await expect(page.locator('.web-kind')).toHaveCount(0);
+});
+
 test('a source with published reading notes: summary, contents with pages, chapters (API 253)', async ({ page }) => {
   await sampleBibliography(page);
   await page.route(/\/v1\/bibliography\/busch-1993$/, (r) => r.fulfill({ json: { type: 'source', slug: 'busch-1993', siglum: 'Busch 1993', citation: BUSCH.citation, name: 'Busch 1993',

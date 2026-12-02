@@ -4,6 +4,21 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-02
 
+### Web page links say what they are when they are not the holder's own (migration 263)
+- **What:** table `web_link_sites` (host → name, kind `heritage_register` / `portal`, note) with Japan's Agency for
+  Cultural Affairs (kunishitei, Cultural Heritage Online), the Korea Heritage Service, Italy's Catalogo generale,
+  France's POP, and the portals Art Platform Japan, Deutsche Digitale Bibliothek, Europeana, Kulturerbe Niedersachsen,
+  Kulturpool; `web_link_site(url)`; API artwork detail `web_site` (null = the holder's own page). Site: "View the
+  heritage record ↗" / "View at Deutsche Digitale Bibliothek ↗" with a tooltip and a line "A heritage register's
+  record — Japan's database of designated cultural properties (Agency for Cultural Affairs); Hōryū-ji Temple has no
+  page of its own for it." (`webKindNote()` in `frontend/src/views/detail-facts.ts`). CMS hint of the Web page field:
+  holder's page → heritage register → portal. Tests: `test/e2e/web-page-check.spec.js`, `frontend/tests/site.spec.ts`.
+- **Why:** owner (2026-12-02): aggregator records may be the main link if nothing else can be found, "a respective
+  note … so the user sees what type of link it is before they click it" — the ~170 heritage-register links set today
+  read "View at <temple>" until now.
+- **Revert:** `git revert`; `DROP FUNCTION web_link_site(text); DROP TABLE web_link_sites;` (the API column goes with
+  the revert).
+
 ### Data: artworks without a web page — worked through by holder (in progress: ~210 set, 581 open)
 - **What:** (audit source `sql`) `artworks.web_url` set only after matching the holder's record to the work
   (inventory number, title, maker, date): Albertina (IIIF manifests' object numbers), Akademie der bildenden Künste

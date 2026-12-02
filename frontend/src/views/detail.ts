@@ -16,7 +16,7 @@ import { wireTextLinks } from '../glossary';
 import { knownPreviews } from '../previews';
 import { partNav, seriesLine } from '../series';
 import { cite, resetCitations, wireCitations } from '../cite';
-import { accessedNote, factsFor, otherWebPage, webPage, webPageLink, withSources } from './detail-facts';
+import { accessedNote, factsFor, otherWebPage, webKindNote, webPage, webPageLink, withSources } from './detail-facts';
 import { wireWorkPictures } from './work-pictures';
 import { backlinks, crossedPaths, holdingsSections, relationshipSections, shownElsewhere } from './detail-sections';
 import { familyTree } from './family-tree';
@@ -71,7 +71,7 @@ export function detail(main: HTMLElement, plural: Plural, key: string) {
         ${e.type === 'artwork' ? html`${seriesLine(e)}${partNav(e)}` : ''}
         ${underReview(e)}
         <p class="detail-actions">
-          ${web ? html`<span class="web-top${v.images.length ? '' : ' narrow-only'}">${webPageLink(web)}${accessedNote(web)}</span>` : ''}
+          ${web ? html`<span class="web-top${v.images.length ? '' : ' narrow-only'}">${webPageLink(web)}${accessedNote(web)}${webKindNote(web)}</span>` : ''}
           ${GROUPS.includes(e.type as Group) ? html`<a class="button-link" href="/?focus=${PLURAL[e.type]}/${encodeURIComponent(e.slug)}">Show on the map and timeline →</a>` : ''}
           ${eventWindow?.[0] != null ? html`<a class="button-link" href="/?from=${String(eventWindow[0])}&to=${String(eventWindow[1])}">Show on the map and timeline →</a>` : ''}
           ${e.type !== 'place' && e.type !== 'term' && e.type !== 'source' ? html`<a class="button-link" href="/graph/${plural}/${encodeURIComponent(e.slug)}">Show the network →</a>` : ''}
@@ -82,7 +82,7 @@ export function detail(main: HTMLElement, plural: Plural, key: string) {
           <div class="detail-main">
             ${v.images.length ? gallery(v.images, v.title)
               : web ? html`<div class="web-panel"><p>There is no freely licensed image of this work we can show here.</p>
-                  <p>${webPageLink(web)}</p>${web.accessed ? html`<p>${accessedNote(web)}</p>` : ''}</div>` : ''}
+                  <p>${webPageLink(web)}</p>${web.site ? html`<p>${webKindNote(web)}</p>` : ''}${web.accessed ? html`<p>${accessedNote(web)}</p>` : ''}</div>` : ''}
             ${e.type === 'artwork' ? html`<div id="private-images" hidden></div>` : ''}
             ${v.lead ? html`<p class="lead">${v.lead}</p>` : ''}
             ${v.leadHtml ? html`<p class="lead citation">${trusted(v.leadHtml)}</p>` : ''}
