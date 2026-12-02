@@ -74,6 +74,21 @@ test('8.1 sigla: surnames and year, u. a., Kat. Ort Jahr, a/b for equal sigla', 
   ]);
   assert.deepEqual(['busch', 'ks', 'kat', 'j1', 'j2', 'many'].map((s) => c.get(s).siglum),
     ['Busch 1993', 'Kimpel und Suckale 1995', 'Kat. Paris 2007', 'Jacobsen 1992a', 'Jacobsen 1992b', 'A u. a. 2000']);
+  // without author or editor: site and title (2026-12-01), equal ones a … z, aa, ab …
+  const w = catalogue([
+    src({ slug: 'wp', kind: 'web', name: 'Amaterasu', container: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Amaterasu' }),
+    src({ slug: 'cb', kind: 'web', name: '那智濺瀑図 (Nachi Falls), A-11521', container: 'ColBase — Tokyo National Museum' }),
+    src({ slug: 'va', kind: 'web', name: 'The Great Exhibition of 1851: a turning point', container: 'Victoria and Albert Museum' }),
+    src({ slug: 'paren', kind: 'web', name: 'About Yasukuni Jinja│Yasukuni Jinja', container: '国宝松本城 (official website, Matsumoto City)' }),
+    src({ slug: 'host', kind: 'web', name: 'objecthub.keio.ac.jp', url: 'https://objecthub.keio.ac.jp/' }),
+    src({ slug: 'lex', kind: 'lexicon_entry', name: 'Stallburg', container: 'Wikipedia, die freie Enzyklopädie', year: '2026' }),
+    ...Array.from({ length: 28 }, (_, i) => src({ slug: `same${i}`, kind: 'web', name: 'Same page', container: 'Site' })),
+  ]);
+  assert.deepEqual(['wp', 'cb', 'va', 'host', 'lex'].map((s) => w.get(s).siglum),
+    ['Wikipedia, Amaterasu', 'ColBase, 那智濺瀑図 (Nachi Falls), A-11521', 'Victoria and Albert Museum, The Great Exhibition of 1851', 'objecthub.keio.ac.jp', 'Wikipedia, Stallburg 2026']);
+  assert.equal(w.get('paren').siglum, '国宝松本城, About Yasukuni Jinja');
+  assert.equal(w.get('same25').siglum, 'Site, Same pagez');
+  assert.equal(w.get('same26').siglum, 'Site, Same pageaa');
   assert.equal(locator('43'), 'S. 43');
   assert.equal(locator('45-47'), 'S. 45–47');
   assert.equal(locator('bes. S. 55'), 'bes. S. 55');

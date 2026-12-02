@@ -107,6 +107,28 @@ function full(s) {
   }
 }
 
+// Sources without author or editor (web pages, lexicon articles, catalogue records): "<site>, <title>" as the hand-set
+// sigla read ("SMB, Eisenwalzwerk", "Folger, Macbeth") — owner 2026-12-01; they had all been "Anon. o. J." + a letter,
+// and past z the letters became other alphabets ("Anon. o. J.χ"). The site: the container without its qualifiers
+// ("Wikipedia (en)" → "Wikipedia", "国宝松本城 (official website, Matsumoto City)" → "国宝松本城", "ColBase — Tokyo National
+// Museum" → "ColBase"), else the address's host; the title cut at a colon, dash or "│" (a page's own "Page│Site"),
+// else after about 50 characters at a word.
+const shortSite = (s) => {
+  const c = String(s.container || '').replace(/\s*\([^)]*\)/g, '').split(/\s+[—–]\s+|,\s+|\s*\(/)[0].trim();
+  if (c) return c;
+  try { return new URL(s.url).hostname.replace(/^www\./, ''); } catch { return ''; }
+};
+const shortTitle = (s) => {
+  let t = String(s.name || '').split(/:\s|\s+[—–]\s+|\s*[│|]\s*/)[0].trim();
+  if (t.length > 50) t = `${t.slice(0, 50).replace(/\s+\S*$/, '')} …`;
+  return t;
+};
+function authorlessSiglum(s) {
+  const site = shortSite(s); const title = shortTitle(s);
+  const parts = [site, title && title !== site ? title : ''].filter(has);
+  return parts.length ? `${parts.join(', ')}${has(s.year) ? ` ${s.year}` : ''}` : null;
+}
+
 // The siglum before disambiguation: "Busch 1993", "Kimpel und Suckale 1995", "Laffitte u. a. 2007", "Kat. Paris 2007"
 function baseSiglum(s) {
   if (has(s.siglum)) return s.siglum.trim();
@@ -117,9 +139,12 @@ function baseSiglum(s) {
     return `${T.cat}${city ? ` ${city}` : ''} ${year}`;
   }
   const names = people || ((s.editors || []).filter(has).length ? s.editors : null);
-  if (!names) return s.kind === 'archival' ? `${s.name}` : `${T.anon} ${year}`;
+  if (!names) return s.kind === 'archival' ? `${s.name}` : authorlessSiglum(s) || `${T.anon} ${year}`;
   return `${joinNames(names, surname)} ${year}`;
 }
+
+// a, b … z, aa, ab … (no longer other alphabets past z)
+const letters = (i) => (i < 26 ? String.fromCharCode(97 + i) : letters(Math.floor(i / 26) - 1) + String.fromCharCode(97 + (i % 26)));
 
 // sources: all bibliography rows → Map slug → { siglum, full, kind, primary } — equal sigla get a, b … (by title):
 // "Jacobsen 1992a", "Jacobsen 1992b".
@@ -134,7 +159,7 @@ function catalogue(sources) {
   for (const [base, list] of groups) {
     list.sort((a, b) => String(a.name).localeCompare(String(b.name)));
     list.forEach((s, i) => {
-      const siglum = list.length > 1 && !has(s.siglum) ? `${base}${String.fromCharCode(97 + i)}` : base;
+      const siglum = list.length > 1 && !has(s.siglum) ? `${base}${letters(i)}` : base;
       out.set(s.slug, { siglum, full: full(s), kind: s.kind, primary: !!s.primary_source });
     });
   }

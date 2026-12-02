@@ -4,6 +4,18 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-02
 
+### Bibliography: sources without author or editor get "<site>, <title>" as their short form
+- **What:** `baseSiglum()` in `backend/src/bibliography.js` — a source without author or editor (web pages, lexicon
+  articles, catalogue records) is cited as the site and the page title ("Wikipedia, Amaterasu", "ColBase, 那智濺瀑図
+  (Nachi Falls), A-11521", "国宝松本城, 天守築造年代"), as the hand-set sigla already read ("SMB, Eisenwalzwerk",
+  "Folger, Macbeth"). Site = the container without qualifiers in brackets or after a dash/comma, else the address's
+  host; title cut at a colon, dash or "│", else after ~50 characters at a word; a year if the source has one. Equal
+  short forms are told apart a … z, then aa, ab … (`letters()`). Hand-set sigla unchanged. Unit test in
+  `test/bibliography.test.js`.
+- **Why:** owner (2026-12-01): 3,745 of 4,423 sources were "Anon. o. J." + a letter, and past z the letters ran into
+  other alphabets ("Anon. o. J.χ") — the footnotes said nothing. Now: 0 "Anon.", 4,847 sources.
+- **Revert:** `git revert` this commit and deploy (no migration; sigla are computed, nothing stored).
+
 ### Web page links say what they are when they are not the holder's own (migration 263)
 - **What:** table `web_link_sites` (host → name, kind `heritage_register` / `portal`, note) with Japan's Agency for
   Cultural Affairs (kunishitei, Cultural Heritage Online), the Korea Heritage Service, Italy's Catalogo generale,
@@ -76,6 +88,30 @@ Format: date — what — why — how to revert.
 - **Why:** owner (2026-12-01): split the house like the Graphisches Kabinett; check the Cézanne owner.
 - **Revert:** History page (audit_log) for provenance 11286 and 10939, institutions 4110, people 5111; delete the two
   new entries.
+
+### Data: 45 literary works, their authors and 119 characters linked (`character_in`)
+- **What:** (audit source `script`) for the glossary's figures (category "mythology and legend") Wikidata's "present in
+  work" (P1441), kept only where the term's own "From:" line names the same work, then checked by hand (films, operas,
+  folklore collections and doubtful matches left out). The missing works created from Wikidata (`from-wikidata.js`):
+  *Iliad*, *Odyssey*, *Aeneid*, *Metamorphoses*, *The Golden Ass*, Livy's *History of Rome*, *Medea*, *Hecuba*,
+  *Gilgamesh*, *Enūma Eliš*, *Mahābhārata*, *Rāmāyaṇa*, *Ramakien*, *Silappatikaram*, *Shahnameh*, *Thousand and One
+  Nights*, the Bible (Genesis, Daniel as parts), *Popol Vuh*, *Westcar Papyrus*, *Ballad of Mulan*, *Kalevala*,
+  *Beowulf*, *Táin Bó Cúailnge*, *Mabinogion* (Math fab Mathonwy as part), *Poetic Edda*, *Vǫlundarkviða*, *Vǫlsunga*,
+  *Þiðreks*, *Gautreks* and *Hrólfs saga kraka*, *Hildebrandslied*, *Song of Roland*, *Parzival*, *Sir Gawain*, *Le
+  Morte d'Arthur*, *Divine Comedy*, *Orlando furioso*, *Gerusalemme liberata*, *Hamlet*, *A Midsummer Night's Dream*,
+  *Faust*, *Sleepy Hollow*, *Pinocchio*, Nart sagas; *Macbeth* by hand (kind play, 1606, summary after the Folger
+  Shakespeare Library) with the terms Macbeth, Banquo and the Three Witches (Folger) and Fuseli's *Die drei Hexen*
+  as illustration (Act I, scene 3). "Written by" from Wikidata P50 (cited), 11 authors created as people (Ferdowsi,
+  Daqiqi, Apuleius, Livy, Ariosto, Tasso, Malory, Wolfram von Eschenbach, Ilango Adigal, Collodi, Washington Irving);
+  no author where it is traditional or disputed (Bible, Edda — Wikidata's Sæmundr fróði not taken —, Mahābhārata,
+  Rāmāyaṇa, Song of Roland …). Each `character_in` cited to the figure's Wikidata item (P1441): 116 figures, 49 works.
+  Scratchpad `characters-survey.js`, `characters-build.js`.
+- **Open:** 47 of the new works have no summary yet (Quality page "missing description"); figures whose work Wikidata
+  doesn't give (many from Ovid, Livy, Grimm) are not linked.
+- **Why:** owner (2026-12-01): "with the new 'Character in' check all our existing entries if they have such a
+  relationship or need one together with a new literary work".
+- **Revert:** `DELETE FROM relationships WHERE relationship_type = 'character_in'`; the works and authors per entry
+  (History page, source `script`, 2026-12-01/02).
 
 ### Migration 262: characters of a literary work
 - **What:** relationship type `character_in` (glossary term → literary work, "character in" / "has character",
