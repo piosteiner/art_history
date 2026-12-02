@@ -46,6 +46,10 @@ Format: date — what — why — how to revert.
   century (Portal: late 12th), width 15.8 cm, text after Zwalf and NRICH 2016, provenance George Eumorfopoulos → BM
   1936. The bronze kundika's BM page shows Portal's fig. 49 photo of both vessels — the record itself is the bronze
   one's only; each text now names the other.
+  *Rampin Rider* from the Louvre record (source `louvre-tete-du-cavalier-rampin-ma-3104`): inventory Ma 3104 + entry
+  number MNC 2128 (the Louvre convention), c. 560–540 BCE, Pentelic marble with red paint traces, height 27 cm (the
+  head; torso and horse Acropolis Museum 590 — the entry stays the head with the Louvre as holder), French title,
+  text, the bequest dated 26 March 1896 (committee). Wikidata's "marble" citation removed (the Louvre's value).
 - **Why:** owner (2026-12-02): "update our entry where needed"; the ssireum leaf "seems to be only a page in a booklet".
 - **Revert:** History page of the four works (source `sql`, 2026-12-02); delete the new people (Lady Invernairn,
   Mrs M Evans, Robert Vergez, Kang Yi-o, Arthur Morrison), artist Yi Jaegwan and institution Bluett & Sons.
