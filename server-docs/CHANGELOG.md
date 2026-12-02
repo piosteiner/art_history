@@ -19,7 +19,7 @@ Format: date — what — why — how to revert.
 - **Revert:** `git revert`; `DROP FUNCTION web_link_site(text); DROP TABLE web_link_sites;` (the API column goes with
   the revert).
 
-### Data: artworks without a web page — worked through by holder (in progress: ~210 set, 581 open)
+### Data: artworks without a web page — worked through by holder (in progress: ~225 set, 593 open)
 - **What:** (audit source `sql`) `artworks.web_url` set only after matching the holder's record to the work
   (inventory number, title, maker, date): Albertina (IIIF manifests' object numbers), Akademie der bildenden Künste
   Wien (zetcom collection), British Library (archives catalogue, exact shelfmark), British Museum (registration
@@ -30,12 +30,16 @@ Format: date — what — why — how to revert.
   Collections), else the Agency for Cultural Affairs record (kunishitei / Cultural Heritage Online; 132 of them
   from Wikidata P4275); Korean designated heritage: the Korea Heritage Service portal. Owner (2026-12-02): works in
   churches/temples without a page of their own get the state heritage record. Mu Qi's triptych: Kannon as web page,
-  crane and monkey (designated apart) as other web page. Piraeus Apollo marked OK (no holder page).
+  crane and monkey (designated apart) as other web page. Also Ise Naikū, Katsura (Imperial Household Agency),
+  Kamigamo, Fukuoka Art Museum (Ninsei jar), Khalili (M 72, BL 39). Marked OK (no holder page): Piraeus Apollo,
+  Yabu Meizan vase S 111 (not in Khalili's online catalogue).
 - **Corrected on the way:** wrong Wikidata ids removed — `yayoi-pitcher-nara` (Q132397 = "pitcher") and
   `ciclo-dei-mesi-torre-aquila` (Q245602 = "cycle of the months"); numbers added from the holders' records: BL
   Or 7458 (1809 uigwe), BM 1999,0302.1 (moon jar), 1966,1221.1 (sutra box), SMB 8035 (Schreinmadonna), Freer
   F1950.24, GNM SP10419. Noted, not changed: the Kurita vessels are kept at the Kyushu National Museum (Mason 1995:
-  Amagi Museum); SMB dates the Schreinmadonna "um oder sogar vor 1300" (ours c. 1330).
+  Amagi Museum); SMB dates the Schreinmadonna "um oder sogar vor 1300" (ours c. 1330); the register dates Rosetsu's Yamauba
+  1795 (ours 1797), names Hyōgo Prefecture as Muichimotsu's owner (ours Egawa Museum) and Shōjōkō-ji as the Ippen
+  hijiri-e's (ours Kankikō-ji).
 - **Why:** owner (2026-12-02): go through the artworks without a web page one by one, sorted by museum.
 - **Revert:** per entry from the History page (audit_log, source `sql`, 2026-12-02).
 
