@@ -57,7 +57,7 @@ Format: date — what — why — how to revert.
 - **Revert:** convert back with `convert_entry('institution', id, 'person')`; the deleted steps from the History page
   (audit_log, `provenance` ids 11283 and 18326).
 
-### Data: auto-created entries at "info" level — in batches of 10 (in progress; 900 people of ~1,780 done)
+### Data: auto-created entries at "info" level — in batches of 10 (in progress; 1,000 people of ~1,780 done)
 - **What:** (audit source `sql`) the auto-created people and institutions that the Quality page lists as info (rule 252:
   no Wikidata item, no relationship), now worked through like the warnings before: identity checked by dates before a
   Wikidata item is linked (`wikidata_id`); a description citing the museum record and, where one exists, Wikipedia or
@@ -141,10 +141,24 @@ Format: date — what — why — how to revert.
   sir-h-w-duff-gordon → w-h-duff-gordon, h-ker-colville → hugh-ker-colville (his sale at Market Drayton, by Bellaport).
   Linked: Cardinal Giacomo Sannesio, Lord Islington (Dickson-Poynder) and his daughter Joan, Ferdinand Eduard von Stumm,
   Rudolf von Gutmann, Friedrich Salomon Vögelin; Elsa Bosshart-Forrer married_to the writer Jakob Bosshart.
+- **Batches 91–100 (2026-12-02):** a-wertheimer (8271) merged into asher-wertheimer (9916). Dates corrected where a
+  museum gave something else: Prince Peter Soltykoff — the CMA's "1840–1861" are his collecting years (Wikidata
+  P2031/P2032), life 1804–1889; Peter Andrews Putnam b. 1927 (Wikipedia; CMA 1925); Lady Sackville b. 1862 (Wikipedia;
+  NGA 1864); Clarence Mackay d. 1938 (NGA, Wikipedia; CMA 1939); Bela Hein b. 1883 (CMA) / 1880 (Wikidata) named.
+  Dates before a country's calendar change stored Gregorian with the Old Style in the label (Shuvalov, Kavvadias,
+  Papadimitriou). Families: the Newberrys (John Strong → Arthur St. John, his wife Emma), the Butkins (credit line
+  "Gift of Mr. and Mrs. Noah L. Butkin"), Putnam mother and son, Arntz/Kreis (nephew), Fuchs, the Galitzins (Fyodor
+  1805–1848), the Daveys (William John, his widow Lydia née Nicholls, son Harold — Wikidata's death years match each
+  inheritance of the Benin tusk; their daughter Lydia, 1890–1935, is not the owner), Henry Bevan's grandson Dean Paul,
+  Jane Taft Ingalls's daughter-in-law. Identified: Hosomi Ryō = Hosomi Ryōichi (細見亮市, 1901–1978, ja Wikipedia: Hosomi
+  Museum), Matsukata Shōsaku (Masayoshi's second son), Smit van Gelder = Pieter Smidt van Gelder of Antwerp, Richard
+  Foster of Clewer Manor (his 1876 Christie's catalogue). Not linked: Edward Ladd Betts (the NGA takes him for a
+  physician d. 1695; the railway contractor of that name has no tie to the picture), Felix Weil, Erich von Kreibig,
+  Heinrich Miller von Aichholz.
 - **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
   rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
 - **Why:** owner's request (2026-12-01) to go on with the 1,849 info items after the warnings.
-- **Revert:** per entry from the History page (audit_log, source `sql`, 2026-12-01); acks by `note LIKE 'checked:%(2026-12-01)'`.
+- **Revert:** per entry from the History page (audit_log, source `sql`, 2026-12-01/02); acks by `note LIKE 'checked:%(2026-12-0_)'`.
 
 ### Data: auto-created people — all checked in batches of 10 (737 warnings + ~60 that the new family links raised; Tutankhamun's dates added after)
 - **Satake Yoshizumi (10679), 2026-12-01:** renamed from "Satake Yoshimoto" (slug too; `slug_history` redirects) — 佐竹義処
