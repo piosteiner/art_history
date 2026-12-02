@@ -57,7 +57,7 @@ Format: date — what — why — how to revert.
 - **Revert:** convert back with `convert_entry('institution', id, 'person')`; the deleted steps from the History page
   (audit_log, `provenance` ids 11283 and 18326).
 
-### Data: auto-created entries at "info" level — in batches of 10 (in progress; 1,300 people of ~1,780 done)
+### Data: auto-created entries at "info" level — in batches of 10 (in progress; 1,400 people of ~1,780 done)
 - **What:** (audit source `sql`) the auto-created people and institutions that the Quality page lists as info (rule 252:
   no Wikidata item, no relationship), now worked through like the warnings before: identity checked by dates before a
   Wikidata item is linked (`wikidata_id`); a description citing the museum record and, where one exists, Wikipedia or
@@ -188,6 +188,16 @@ Format: date — what — why — how to revert.
   granddaughter. Linked after checking: Pompeo Aldrovandi, Arthur L. Nicholson (London dealer; the Bournemouth lender
   of 1935 left apart), Rosanjin, Shima Tokuzō, Mathias Komor, Annie Swan Coburn, Charles Pillet, Thomas Moore Slade,
   Samuel Sandars, Sir James Colebrooke (the 1756 buyer, not the banker d. 1752).
+- **Batches 131–140 (2026-12-02):** merge: alexandre-berthier (10577) → alexandre-berthier-prince-de-wagram (207).
+  Named where the museum differs: the NGA's "Sergei Alexandrovitch Stroganoff [1794–1882]" is linked to Count Sergei
+  Grigoryevich Stroganov (Q3479728, the same years, father of Grigory Sergeyevich of Rome) with the difference stated;
+  Leopold Koppel b. 1843 (Wikipedia; CMA 1854); Cardinal Camillo Massimo d. 1677 (AIC 1676); Princess Margaret of
+  Prussia d. 1954 (AIC 1953); Willy Blumenthal d. Dec. 1936 (AIC 1937). Lineages: Guicciardini (four generations),
+  dal Pozzo (Cassiano → brother Carlo Antonio → Gabriele → Cosimo Antonio → Maria Laura), Chigi (Alexander VII, nephew
+  Agostino), Hohenzollern-Sigmaringen (Karl Anton → Leopold → Wilhelm), Rutland (8th → 9th Duke), Morgan, Koppel,
+  Corsini/Pandolfini, Titian's son Pomponio (child_of the artist), Barbarigo, Alewijn/Graafland, Pastoret widow and
+  daughter, David-Weill widow, Bum, Palmer, Cereghetti's heir (Wikidata death date = the day the yoke passed).
+  Not linked: Masuda Tarō (Odawara not confirmed), Richard Lane of Tokyo (the scholar lived in Kyoto), Henri Blum.
 - **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
   rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
 - **Why:** owner's request (2026-12-01) to go on with the 1,849 info items after the warnings.
