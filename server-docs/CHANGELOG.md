@@ -175,7 +175,7 @@ Format: date — what — why — how to revert.
   Aldobrandini/Pamphili (Olimpia niece of Ippolito, her son Giovanni Battista, his son Girolamo), Borghese Aldobrandini,
   the five Earls Beauchamp and Else née Schiwe, Tacoli, Bianchi sisters (Murat/Fleury), Townend/Bullen, Sainsère/Richet/
   Souchère/Gelin, Bravo brothers, Pastoret, Stillman. Kept apart: Sergei Ivanovich "Stchoukine" (not linked to the Moscow
-  collector — his brother Ivan collected Spanish pictures), Adam Natanson, Nancy and Joseph Keithley (credit line only
+  collector — no source ties them), Adam Natanson, Nancy and Joseph Keithley (credit line only
   names both — no marriage entered).
 - **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
   rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
