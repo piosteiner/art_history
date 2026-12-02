@@ -57,7 +57,7 @@ Format: date — what — why — how to revert.
 - **Revert:** convert back with `convert_entry('institution', id, 'person')`; the deleted steps from the History page
   (audit_log, `provenance` ids 11283 and 18326).
 
-### Data: auto-created entries at "info" level — in batches of 10 (in progress; 1,000 people of ~1,780 done)
+### Data: auto-created entries at "info" level — in batches of 10 (in progress; 1,100 people of ~1,780 done)
 - **What:** (audit source `sql`) the auto-created people and institutions that the Quality page lists as info (rule 252:
   no Wikidata item, no relationship), now worked through like the warnings before: identity checked by dates before a
   Wikidata item is linked (`wikidata_id`); a description citing the museum record and, where one exists, Wikipedia or
@@ -155,6 +155,17 @@ Format: date — what — why — how to revert.
   Foster of Clewer Manor (his 1876 Christie's catalogue). Not linked: Edward Ladd Betts (the NGA takes him for a
   physician d. 1695; the railway contractor of that name has no tie to the picture), Felix Weil, Erich von Kreibig,
   Heinrich Miller von Aichholz.
+- **Batches 101–110 (2026-12-02):** merges: gerard-hoet-jr (8944) → gerard-hoet (8818); augustus-iii-of-poland (9119) →
+  augustus-iii (9410). Dates corrected or named: Ferdinando Carlo Gonzaga b. 1652 (Wikipedia; NGA 1650), Jean Balue
+  "c. 1421", Sommariva b. 1760 (CMA) / 1762 (Wikidata). simon-h-clarke given Wikidata Q46918081 (9th Baronet) and his
+  son the 10th Baronet linked (Wikipedia). Families from the records: Bembo (Torquato), Barberini (Maffeo nephew of
+  Antonio, Urbano his son), Faesch (son "probably" — certainty probable), Kann (Edouard son of Maurice per the Aved
+  record and Wikidata; the Dubois record calls him Rodolphe's son — named), Margaret Wedgwood (daughter of Josiah III,
+  mother of Ralph Vaughan Williams), Le Neve, Ulloa counts of Adanero, Arens/Haas/Meigher, Basevi, Timken, Valckenier/
+  Hooft, Reininghaus/Rothschild, Butts, Boisfremont, Potemkin's grand-niece, Goudstikker's daughter-in-law. Linked
+  after checking: Karl von der Heydt (Berlin banker who collected Rembrandts), Ottho van Thol and Pierre Remy
+  (auctioneers), Gaillard de Gagny, Mme Geoffrin, Jeronimo de Vries, Georg Plach, Tommaso Raggi, Victor Amadeus of
+  Carignano, Lady Sackville, Thomas Blayds, Pellicioli, Comiot.
 - **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
   rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
 - **Why:** owner's request (2026-12-01) to go on with the 1,849 info items after the warnings.
