@@ -30,7 +30,14 @@ Format: date — what — why — how to revert.
   Kang Yi-o (new person, b. 1788) as possible, provenance Arthur Morrison (Q4303218) → BM purchase 1922; old title kept
   as a former name. Citations written by SQL got their `cited_value` (`field_value()`, as the CMS does); book
   citations whose values were replaced by the BM's removed (Portal's heights, Mason's size and type of the Onchi).
-- **Why:** owner (2026-12-02): "update our entry where needed".
+  *Ssirŭm, after Kim Hong-do* was one leaf on its own: now leaf 8 (`parent_id`, `part_number`) of a new whole
+  **bm-album-of-genre-paintings-after-kim-hong-do** (1961,0513,0.4.1-12, kind = new glossary term **album**, format,
+  definition after the AAT 300026690; 12 leaves, 22 scenes listed by leaf after the NRICH 2016 entry in the BM record;
+  the seal of Mun Hyesan = probably the monk painter Chukyeon; provenance Kinchi Shoten (new institution) → BM 1961, the
+  V&A *Hallyu!* loan as a record), `copy_after` **danwon-pungsokdo-cheop** — Kim Hong-do's album in the National
+  Museum of Korea, created from Q625501 and completed from Portal p. 132 and the BM record (its Korean "Treasure"
+  status not entered: no glossary term for Korea's designations yet; its museum page still to find).
+- **Why:** owner (2026-12-02): "update our entry where needed"; the ssireum leaf "seems to be only a page in a booklet".
 - **Revert:** History page of the four works (source `sql`, 2026-12-02); delete the new people (Lady Invernairn,
   Mrs M Evans, Robert Vergez, Kang Yi-o, Arthur Morrison), artist Yi Jaegwan and institution Bluett & Sons.
 
