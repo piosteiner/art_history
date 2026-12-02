@@ -41,6 +41,11 @@ Format: date — what — why — how to revert.
   "early 12th century", NRICH "mid-Goryeo" — all three in the text), height 6.1, diameters 17.4/4.2 cm (Portal 17.8),
   lacquer (Japanese gold-lacquer repairs), provenance George Eumorfopoulos (created from Q5539037) → BM 1938 with four
   loans (San Francisco 2003–04, Seoul/Busan/Daegu 2005–06) as records.
+  *Celadon kundika* (1936,1012.198.a-b) → *Celadon kundika with inlaid peonies* (BM, Zwalf, NRICH: peony sprays;
+  Portal's "chrysanthemum roundels" and old title kept as former name and in the text): number, web page, 12th–13th
+  century (Portal: late 12th), width 15.8 cm, text after Zwalf and NRICH 2016, provenance George Eumorfopoulos → BM
+  1936. The bronze kundika's BM page shows Portal's fig. 49 photo of both vessels — the record itself is the bronze
+  one's only; each text now names the other.
 - **Why:** owner (2026-12-02): "update our entry where needed"; the ssireum leaf "seems to be only a page in a booklet".
 - **Revert:** History page of the four works (source `sql`, 2026-12-02); delete the new people (Lady Invernairn,
   Mrs M Evans, Robert Vergez, Kang Yi-o, Arthur Morrison), artist Yi Jaegwan and institution Bluett & Sons.
