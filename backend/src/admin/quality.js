@@ -558,7 +558,7 @@ function page({ rows, allCounts, filter, back, featured = 0, status: st = null, 
         ${!filter.acked ? html`<p class="actions qa-tools"><a class="button" href="${queueLink(list[0], qf, 0)}">Work through these →</a>
           ${BATCH[id] ? html`<a class="button secondary" href="${BATCH[id].href}${filter.type ? `${BATCH[id].href.includes('?') ? '&' : '?'}type=${filter.type}` : ''}">${BATCH[id].label}</a>` : ''}</p>` : ''}
         ${sorter}<div class="table-wrap"><table><tbody>${list.map((r, i) => html`${groupRow(r, i)}<tr>
-          <td><a href="${filter.acked ? link(r) : queueLink(r, qf, posOf(r))}">${r.name}</a> <span class="tag">${r.type}</span>${
+          <td><a href="${filter.acked ? link(r) : queueLink(r, qf, posOf(r))}" target="_blank" rel="noopener">${r.name}</a> <span class="tag">${r.type}</span>${
             SORTS[using] && SORTS[using].num && r.sort_num != null ? html` <span class="muted small qa-num">${SORTS[using].num(r.sort_num)}</span>` : ''}</td><td>${r.detail}
             ${r.acked_at ? html`<div class="muted small">OK’d by ${r.acked_by || '?'} on ${r.acked_at.toISOString().slice(0, 10)}${r.note ? ` — ${r.note}` : ''}</div>` : ''}</td>
           <td class="qa-actions">${ENRICH.includes(id) && !filter.acked ? html`<a class="button secondary" href="${link(r)}/enrich">Enrich…</a> ` : ''}${ackForm(r, back, !!r.acked_at)}</td></tr>`)}</tbody></table></div>${more}`;

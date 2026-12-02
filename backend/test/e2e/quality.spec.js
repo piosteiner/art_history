@@ -111,10 +111,13 @@ test('sorting: works without a web page grouped by museum by default; A–Z on r
     const slugs = (await group.locator('tbody tr:not(.qa-group-row) td:first-child a').evaluateAll((as) => as.map((a) => a.pathname.split('/')[2])));
     const after = slugs[slugs.indexOf('test-sort-b') + 1];
     const first = group.locator('tbody tr', { hasText: 'Bbb Test Sort Work' }).locator('td:first-child a');
-    await Promise.all([userA.waitForNavigation(), first.click()]);
-    await expect(userA).toHaveURL(/test-sort-b\?queue=/);
-    await Promise.all([userA.waitForNavigation(), userA.locator('.queue-bar a', { hasText: 'Next issue' }).click()]);
-    await expect(userA).toHaveURL(new RegExp(`/artworks/${after}\\?queue=`));
+    // an entry opens in a new tab (owner 2026-12-02); the list stays where it was
+    const [tab] = await Promise.all([userA.context().waitForEvent('page'), first.click()]);
+    await expect(tab).toHaveURL(/test-sort-b\?queue=/);
+    await expect(userA).toHaveURL(/\/quality\?check=artwork_without_web_page$/);
+    await Promise.all([tab.waitForNavigation(), tab.locator('.queue-bar a', { hasText: 'Next issue' }).click()]);
+    await expect(tab).toHaveURL(new RegExp(`/artworks/${after}\\?queue=`));
+    await tab.close();
 
     // A–Z, chosen from the check's orders
     await userA.goto('/quality?check=artwork_without_web_page');

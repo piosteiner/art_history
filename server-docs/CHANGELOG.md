@@ -4,6 +4,35 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-02
 
+### CMS Quality page: an entry opens in a new tab
+- **What:** `src/admin/quality.js` — the entry link of each finding (to the queue page with "Next issue →", or the
+  entry itself under "show only entries marked OK") has `target="_blank" rel="noopener"`; the browser switches to the
+  new tab, the list stays as it was. Test in `test/e2e/quality.spec.js` (the queue followed in the new tab).
+- **Why:** owner (2026-12-02): "if i click an entry in the quality tab … open in a new tab and navigate there".
+- **Revert:** `git revert` this commit and deploy.
+
+### Data: two British Museum works from their records (owner's PDFs)
+- **What:** (audit source `sql`) *Base of a royal incense burner, 1358* (1945,1110.1): number, Korean names, height
+  22 cm + diameters (Portal 2000 p. 95 says 21.3 cm — in the note), text with the inscription (Sojae temple, Jijang,
+  donors Myohae and Dalhae, King Gongmin), provenance Elspeth, Lady Invernairn → BM gift 1945 (new person, not
+  identified further — no source names her). The BM's "7 July 1358" not taken: the inscription says 六月日, a day of
+  the sixth month. Onchi *Image No. 7: Black Cat (a)* (1989,0314,0.81): number, web page, type print (paperblock, not
+  woodblock), image 45.2 × 36.3 cm + mount (Mason 49.9 × 36.1 in the note), text (two paper blocks, version (b) in
+  Honolulu, hanga-shū no. 384, exhibitions), provenance Mrs M Evans → Robert Vergez → BM purchase 1989 with the 2016
+  exhibitions as records. Sources `british-museum-1945-1110-1`, `british-museum-1989-0314-0-81`. Also: the Great
+  Buddha of Takaoka's web page = Daibutsu-ji's own site (Wikidata's "National Treasure" not taken, no source for it).
+- **Why:** owner (2026-12-02): "update our entry where needed".
+- **Revert:** History page of the two works (source `sql`, 2026-12-02); delete the three new people.
+
+### Documentation and site changelog
+- **What:** CMS page `projekt-dokumentation` (source `sql`): paragraphs on "character in" (Literarische Werke), the
+  short forms of authorless sources (Literaturverzeichnis und Fussnoten), the other web page and heritage-register
+  links (Webseite eines Werks), the Quality page's sort orders (Datenqualität) and the map button's focus view
+  (Startkarte); headings unchanged. Site changelog: drafts (unpublished) for 2026-12-01 (8 items) and 2026-12-02 (5).
+- **Why:** owner (2026-12-02): "check the changelog of the last two days and update it. also update the project
+  documentation where needed".
+- **Revert:** History page of the page and the changelog entries.
+
 ### Bibliography: sources without author or editor get "<site>, <title>" as their short form
 - **What:** `baseSiglum()` in `backend/src/bibliography.js` — a source without author or editor (web pages, lexicon
   articles, catalogue records) is cited as the site and the page title ("Wikipedia, Amaterasu", "ColBase, 那智濺瀑図
