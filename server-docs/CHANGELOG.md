@@ -37,6 +37,10 @@ Format: date — what — why — how to revert.
   V&A *Hallyu!* loan as a record), `copy_after` **danwon-pungsokdo-cheop** — Kim Hong-do's album in the National
   Museum of Korea, created from Q625501 and completed from Portal p. 132 and the BM record (its Korean "Treasure"
   status not entered: no glossary term for Korea's designations yet; its museum page still to find).
+  *Tea bowl with underglaze copper red* (1938,0524.763): number, Korean names, 13th century (BM; Portal p. 103
+  "early 12th century", NRICH "mid-Goryeo" — all three in the text), height 6.1, diameters 17.4/4.2 cm (Portal 17.8),
+  lacquer (Japanese gold-lacquer repairs), provenance George Eumorfopoulos (created from Q5539037) → BM 1938 with four
+  loans (San Francisco 2003–04, Seoul/Busan/Daegu 2005–06) as records.
 - **Why:** owner (2026-12-02): "update our entry where needed"; the ssireum leaf "seems to be only a page in a booklet".
 - **Revert:** History page of the four works (source `sql`, 2026-12-02); delete the new people (Lady Invernairn,
   Mrs M Evans, Robert Vergez, Kang Yi-o, Arthur Morrison), artist Yi Jaegwan and institution Bluett & Sons.
