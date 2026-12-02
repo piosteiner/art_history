@@ -57,7 +57,7 @@ Format: date — what — why — how to revert.
 - **Revert:** convert back with `convert_entry('institution', id, 'person')`; the deleted steps from the History page
   (audit_log, `provenance` ids 11283 and 18326).
 
-### Data: auto-created entries at "info" level — in batches of 10 (in progress; 1,100 people of ~1,780 done)
+### Data: auto-created entries at "info" level — in batches of 10 (in progress; 1,200 people of ~1,780 done)
 - **What:** (audit source `sql`) the auto-created people and institutions that the Quality page lists as info (rule 252:
   no Wikidata item, no relationship), now worked through like the warnings before: identity checked by dates before a
   Wikidata item is linked (`wikidata_id`); a description citing the museum record and, where one exists, Wikipedia or
@@ -166,6 +166,17 @@ Format: date — what — why — how to revert.
   after checking: Karl von der Heydt (Berlin banker who collected Rembrandts), Ottho van Thol and Pierre Remy
   (auctioneers), Gaillard de Gagny, Mme Geoffrin, Jeronimo de Vries, Georg Plach, Tommaso Raggi, Victor Amadeus of
   Carignano, Lady Sackville, Thomas Blayds, Pellicioli, Comiot.
+- **Batches 111–120 (2026-12-02):** merges: giovan-battista-pamphilj-aldobrandini (9398) → giovanni-battista-pamphili
+  (9662, now Q43987857); edouard-mortier (9685) → edouard-mortier-de-trevise (9366). Broken `[[links]]` found and fixed
+  while extending the batch check to date and relationship sources: two to the deleted person curt-valentin (now plain
+  text in buchholz-gallery-curt-valentin and karl-buchholz), person/ottilie-wilhelmine-roederstein → artist/…,
+  person/hans-e-mayenfisch → person/hans-mayenfisch; Rodolphe Kann's dates re-cited (the source row had been missing).
+  John Udny b. 1727 (Wikipedia; NGA 1757). Lineages: the Este dukes (Alfonso I → Ercole II → Alfonso II, cousin Cesare),
+  Aldobrandini/Pamphili (Olimpia niece of Ippolito, her son Giovanni Battista, his son Girolamo), Borghese Aldobrandini,
+  the five Earls Beauchamp and Else née Schiwe, Tacoli, Bianchi sisters (Murat/Fleury), Townend/Bullen, Sainsère/Richet/
+  Souchère/Gelin, Bravo brothers, Pastoret, Stillman. Kept apart: Sergei Ivanovich "Stchoukine" (not linked to the Moscow
+  collector — his brother Ivan collected Spanish pictures), Adam Natanson, Nancy and Joseph Keithley (credit line only
+  names both — no marriage entered).
 - **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
   rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
 - **Why:** owner's request (2026-12-01) to go on with the 1,849 info items after the warnings.
