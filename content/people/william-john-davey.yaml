@@ -2,3 +2,23 @@ public_id: 125754
 name: William John Davey
 given_name: William John
 family_name: Davey
+birth: 1853
+death: 1908-09-24
+description_md: Owner, before 1908, of the carved ivory tusk from a Benin ancestral altar ([[artwork/beschnitzter-elfenbeinzahn-eines-ahnenschreins-akon-eni-elao]]); it passed by inheritance to his wife [[person/lydia-davey]] in 1908, their son [[person/harold-davey]] in 1928 and [[person/florence-e-davey]] in 1946.[[source/rietberg-raf-607]]
+wikidata_id: Q75499569
+relationships:
+  - type: married_to
+    to: person/lydia-davey
+    sources:
+      - note: "spouse: William John Davey"
+        source: wikidata-q76091701
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q75499569
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q75499569
+      accessed: 2026-12-02

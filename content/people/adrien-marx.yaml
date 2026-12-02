@@ -2,3 +2,24 @@ public_id: 111925
 name: Adrien Marx
 given_name: Adrien
 family_name: Marx
+birth: 1837
+death: 1906
+description_md: Napoléon Adrien Marx (5 March 1837 – 15 July 1906), French journalist, playwright and writer for *Le Figaro*, also as "Jean de Paris";[[source/wikipedia-en-adrien-marx]] [[artist/edouard-manet]] gave him [[artwork/la-sultane]], dedicated "à l'ami Adrien Marx", and in 1892 he sold it to his nephew [[person/roger-marx]] for 450 francs.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q15229689
+relationships:
+  - type: relative_of
+    to: person/roger-marx
+    label: nephew
+    sources:
+      - note: „Neffe des Vorgenannten, erworben von dem Vorgenannten (Adrien Marx) für 450 FF“ (Manet, La Sultane)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Napoléon Adrien Marx (1837–1906)" — Wikidata: 5 March 1837'
+      source: wikipedia-en-adrien-marx
+      accessed: 2026-12-01
+  death:
+    - note: '"(1837–1906)" — Wikidata: 15 July 1906'
+      source: wikipedia-en-adrien-marx
+      accessed: 2026-12-01

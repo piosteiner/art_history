@@ -1,6 +1,9 @@
 public_id: 120409
 name: Hôtel de Bullion
+kind: auction house
 place: paris
+description_md: Former private mansion on the rue Plâtrière in Paris, used for sales.[[source/wikidata-q79890537]] [[artist/theodore-gericault]]'s [[artwork/le-marechal-ferrant]] was sold there on 17 November 1825 and on 22–23 May 1826.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q79890537
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/1826/

@@ -2,3 +2,23 @@ public_id: 115228
 name: Carl Sachs
 given_name: Carl
 family_name: Sachs
+birth: 1868
+death: 1943
+description_md: Jewish businessman in Breslau, who lived with his wife Margarethe in a villa in the Kleinburgstraße; his collection held French and German painting — Corot, Courbet, Delacroix, Monet, Pissarro, Renoir, Sisley, Leibl, Liebermann and others. After the war began in 1939 the couple fled to Switzerland, where they got a temporary residence permit only by pledging part of the works stored in the Kunsthaus Zürich.[[source/wikipedia-de-carl-sachs-unternehmer]] He owned [[artist/claude-monet]]'s [[artwork/l-homme-a-l-ombrelle]] by 1911, when he lent it to the Silesian Museum of Fine Arts, until 1939.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q94867126
+relationships:
+  - type: died_in
+    to: place/basel
+    sources:
+      - note: † 1943 in Basel
+        source: wikipedia-de-carl-sachs-unternehmer
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "* 1868 in Jauer/Jawor (Kunsthaus the same)"
+      source: wikipedia-de-carl-sachs-unternehmer
+      accessed: 2026-12-01
+  death:
+    - note: † 1943 in Basel (Kunsthaus the same)
+      source: wikipedia-de-carl-sachs-unternehmer
+      accessed: 2026-12-01

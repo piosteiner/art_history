@@ -11,11 +11,15 @@ names:
   - lang: de
     role: translation
     text: Galerie Kornfeld Auktionen
+  - lang: de
+    role: alternative
+    text: Kornfeld & Cie
 kind: gallery
 founded: 1864-10-01
 place: bern
 location: [7.43155, 46.94744]
 address: 41 Laupenstrasse
+description_md: Privately owned Swiss auction house in Bern, one of the leading in Switzerland for modern art and for old master prints and drawings.[[source/wikipedia-en-galerie-kornfeld]] Founded in 1864, it has also been known as Klipstein & Kornfeld.[[source/wikidata-q23984338]] [[artist/alberto-giacometti]]'s [[artwork/composition-surrealiste-ii]] was sold at its auction of 11–13 June 1975 (lot 355).[[source/kunsthaus-zurich-sammlung-online]]
 website_url: https://www.kornfeld.ch/
 wikidata_id: Q23984338
 metadata:

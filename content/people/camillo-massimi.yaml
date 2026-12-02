@@ -2,3 +2,27 @@ public_id: 129393
 name: Camillo Massimi
 given_name: Camillo
 family_name: Massimi
+names:
+  - lang: it
+    role: alternative
+    text: Camillo Massimo
+birth: 1620-07-20
+death: 1677-09-12
+description_md: Italian cardinal in Rome, a major patron of Poussin, Claude, Velázquez and Algardi.[[source/wikipedia-en-camillo-massimo]] He commissioned [[artist/claude-lorrain]]'s [[artwork/view-of-delphi-with-a-procession]] in 1673 with the Coast View with Perseus and the Origin of Coral, as inscriptions in Claude's Liber Veritatis record; at his death it passed to his younger brother [[person/fabio-camillo-massimi]]. The Art Institute gives his death as 1676.[[source/aic-1941-1020]]
+wikidata_id: Q1081418
+relationships:
+  - type: sibling_of
+    to: person/fabio-camillo-massimi
+    sources:
+      - note: at his death to his younger brother, Fabio Camillo Massimi
+        source: aic-1941-1020
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-camillo-massimo
+      accessed: 2026-12-02
+  death:
+    - note: "AIC: died 1676"
+      source: wikipedia-en-camillo-massimo
+      accessed: 2026-12-02

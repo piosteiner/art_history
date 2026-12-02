@@ -1,6 +1,9 @@
 public_id: 120896
 name: Kunsthandlung Resch
+kind: gallery
 place: munich
+description_md: Art dealer (Kunsthandel Franz Resch, Gauting, founded 1953),[[source/wikidata-q104976282]] whose invoice of 8 September 1978, issued as Kunsthandlung Resch, München, records the sale of [[artist/felix-vallotton]]'s [[artwork/jambon-et-tomates]] to the Kunsthaus Zürich.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q104976282
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/3105/

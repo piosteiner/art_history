@@ -29,6 +29,13 @@ relationships:
       - note: « fils du marquis Emmanuel de Pastoret … et d'Adélaïde Piscatory de Vaufreland »
         source: wikipedia-fr-amedee-de-pastoret
         accessed: 2026-12-01
+  - type: married_to
+    to: person/louise-alphonsine-alexandre-de-neufermeil-de-montry
+    ended_by: death
+    sources:
+      - note: by descent to his widow, the Comtesse Amédée de Pastoret
+        source: aic-1971-452
+        accessed: 2026-12-02
 sources:
   kind:
     - accessed: 2026-11-24

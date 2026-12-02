@@ -2,3 +2,20 @@ public_id: 120438
 name: Joseph Blake
 given_name: Joseph
 family_name: Blake
+names:
+  - lang: en
+    role: alternative
+    text: Joseph Blake, 3rd Baron Wallscourt
+birth: 1797-06-02
+death: 1849-05-28
+description_md: Irish peer (Joseph Blake, 3rd Baron Wallscourt) of Ardfry, who married Elizabeth Locke, daughter of [[person/william-locke]]; [[artist/henry-fuseli]]'s [[artwork/amor-und-psyche-2]], probably Locke's, then belonged to him.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q6281560
+sources:
+  birth:
+    - note: P569; the Kunsthaus gives *1797
+      source: wikidata-q6281560
+      accessed: 2026-12-01
+  death:
+    - note: P570; the Kunsthaus gives +1849
+      source: wikidata-q6281560
+      accessed: 2026-12-01

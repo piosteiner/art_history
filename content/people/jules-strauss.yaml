@@ -2,3 +2,23 @@ public_id: 112181
 name: Jules Strauss
 given_name: Jules
 family_name: Strauss
+birth: 1861-10-13
+death: 1943-07-22
+description_md: Art collector in Paris (13 October 1861 – 22 July 1943), plundered during the German occupation;[[source/wikidata-q77974540]] his [[artist/pierre-bonnard]], [[artwork/place-de-la-concorde]], was sold at the Galerie Georges Petit in 1932.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q77974540
+relationships:
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: place of death Paris (P20)
+        source: wikidata-q77974540
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: date of birth 13 October 1861 (P569)
+      source: wikidata-q77974540
+      accessed: 2026-12-01
+  death:
+    - note: date of death 22 July 1943 (P570, referenced), Paris (P20)
+      source: wikidata-q77974540
+      accessed: 2026-12-01

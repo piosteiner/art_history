@@ -2,3 +2,31 @@ public_id: 115027
 name: Werner Bär
 given_name: Werner
 family_name: Bär
+birth: 1899-10-30
+death: 1960-02-03
+description_md: Zürich banker, sculptor and collector, who built up a collection of modern sculpture with his wife [[person/nelly-bar]] from the 1930s — among them [[artist/pablo-picasso]]'s [[artwork/tete-de-femme-fernande]] (1933), [[artist/aristide-maillol]]'s [[artwork/baigneuse]] (1935) and [[artwork/pomona]] (1949), and [[artist/henri-matisse]]'s [[artwork/grand-nu-accroupi-olga]] (1948). After his death in 1960 she kept the collection; several of these works came to the Kunsthaus Zürich in 1968.[[source/kunsthaus-zurich-sammlung-online]][[source/wikidata-q85092588]]
+wikidata_id: Q85092588
+relationships:
+  - type: born_in
+    to: place/zurich
+    sources:
+      - note: P19
+        source: wikidata-q85092588
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/nelly-bar
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: P26
+        source: wikidata-q85092588
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: P569
+      source: wikidata-q85092588
+      accessed: 2026-12-01
+  death:
+    - note: "P570; the Kunsthaus: his widow's ownership from 1960"
+      source: wikidata-q85092588
+      accessed: 2026-12-01

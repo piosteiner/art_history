@@ -2,3 +2,18 @@ public_id: 127855
 name: Jacques Joseph de Boussairolles
 given_name: Jacques Joseph
 family_name: de Boussairolles
+death: 1814
+description_md: Baron Jacques Joseph de Boussairolles (died 1814), of the Château de Mogère, Montpellier, who bought [[artist/nicolas-bertin]]'s [[artwork/christ-washing-the-feet-of-his-disciples]] from [[person/abraham-fontanel]] in 1806 for 2,000 livres; it descended to his great-granddaughter [[person/marie-claire-boussairolles]].[[source/aic-1979-305]]
+relationships:
+  - type: relative_of
+    to: person/marie-claire-boussairolles
+    label: great-granddaughter
+    sources:
+      - note: by descent to his great-granddaughter, Marie-Claire Boussairolles
+        source: aic-1979-305
+        accessed: 2026-12-02
+sources:
+  death:
+    - note: d. 1814
+      source: aic-1979-305
+      accessed: 2026-12-02

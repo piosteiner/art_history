@@ -2,8 +2,23 @@ public_id: 101058
 name: Nina Kandinsky
 given_name: Nina
 family_name: Kandinsky
+names:
+  - kind: birth
+    role: former
+    text: Nina Andreyevskaya
 kind: person
-birth: 1899
-death: 1980
+birth: 1899-01-27
+death: 1980-09-02
+description_md: Russian art collector and writer (27 January 1899 – 2 September 1980), née Andreyevskaya, second wife of [[artist/wassily-kandinsky]]; after his death in 1944 she looked after his estate and sold works to major museums.[[source/wikipedia-en-nina-kandinsky]] In 1946 she offered his [[artwork/schwarzer-fleck]] to the Kunsthaus Zürich.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q18641919
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+sources:
+  birth:
+    - note: '"née Andreyevskaya; 27 January 1899 – 2 September 1980"'
+      source: wikipedia-en-nina-kandinsky
+      accessed: 2026-12-01
+  death:
+    - note: '"(27 January 1899 – 2 September 1980)"; "She was murdered in 1980."'
+      source: wikipedia-en-nina-kandinsky
+      accessed: 2026-12-01

@@ -1,6 +1,9 @@
 public_id: 120346
 name: Finarte Casa d'Aste
+kind: auction house
 place: milan
+description_md: Italian auction house based in Milan; it went bankrupt in 2011 and was relaunched in 2014.[[source/wikipedia-en-finarte]] [[artist/johan-christian-dahl]]'s [[artwork/der-vesuv-von-ischia-aus-gesehen]] was sold there in December 2008.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q5449767
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/179955/

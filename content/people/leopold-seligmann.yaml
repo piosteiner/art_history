@@ -2,3 +2,28 @@ public_id: 115311
 name: Leopold Seligmann
 given_name: Leopold
 family_name: Seligmann
+birth: 1886
+death: 1946
+description_md: Collector in Cologne, whose collection included the [[artwork/thronende-maria-mit-kind-madonna-seligmann]] (named after him) by 1921; it was auctioned by [[institution/hermann-ball]] and [[institution/paul-graupe]] in Berlin on 28–29 April 1930.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: born_in
+    to: place/cologne
+    sources:
+      - note: "*1886 Köln"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/cologne
+    sources:
+      - note: +1946 Köln
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1886 Köln, +1946 Köln"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1946 Köln
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

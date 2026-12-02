@@ -2,3 +2,20 @@ public_id: 123874
 name: Arthur de Schickler
 given_name: Arthur
 family_name: de Schickler
+names:
+  - lang: de
+    role: alternative
+    text: Arthur von Schickler
+birth: 1828
+death: 1919
+description_md: Banker and art collector (Arthur, Freiherr von Schickler).[[source/wikidata-q55882385]] Of Paris, he owned mourners from the tombs of the dukes of Burgundy, among them [[artwork/mourner-from-the-tomb-of-philip-the-bold-duke-of-burgundy-1364-1404]], bought from [[person/charles-stein]]; they then passed to the Count de Pourtalès.[[source/cma-1940-128]]
+wikidata_id: Q55882385
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q55882385
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q55882385
+      accessed: 2026-12-02

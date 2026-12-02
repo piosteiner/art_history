@@ -2,3 +2,15 @@ public_id: 115611
 name: Gustav Engelbrecht
 given_name: Gustav
 family_name: Engelbrecht
+birth: 1848
+death: 1923
+description_md: Collector, whose stamp (Lugt 1148) is on [[artist/lovis-corinth]]'s [[artwork/brustbild-charlotte-berend-corinth]]; by 1927 it belonged to [[person/julius-freund]] in Berlin.[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  birth:
+    - note: "*1848 Stralsund, +1923"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "+1923"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

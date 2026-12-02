@@ -1,6 +1,8 @@
 public_id: 121321
 name: Bonhams & Butterfields
+kind: auction house
 place: san-francisco
+description_md: San Francisco auction house through which [[artist/cornelis-verbeeck]]'s [[artwork/schiffe-in-rauer-see]] was sold on 16 May 2006.[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/6149/

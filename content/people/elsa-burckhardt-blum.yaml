@@ -2,3 +2,23 @@ public_id: 115468
 name: Elsa Burckhardt-Blum
 given_name: Elsa
 family_name: Burckhardt-Blum
+birth: 1900-11-27
+death: 1974-04-07
+description_md: Swiss architect, painter, draughtswoman and furniture designer, one of the first independent women architects in Switzerland.[[source/wikipedia-de-elsa-burckhardt-blum]] She bought [[artist/max-ernst]]'s [[artwork/le-juif-du-pole-nord]] from a dealer who had held most of Ernst's work of the previous two or three years — Ernst was pleased that she had it — and owned it until 1959.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q28605957
+relationships:
+  - type: born_in
+    to: place/zurich
+    sources:
+      - note: "* in Zürich"
+        source: wikipedia-de-elsa-burckhardt-blum
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: in Zürich
+      source: wikipedia-de-elsa-burckhardt-blum
+      accessed: 2026-12-01
+  death:
+    - note: in Küsnacht
+      source: wikipedia-de-elsa-burckhardt-blum
+      accessed: 2026-12-01

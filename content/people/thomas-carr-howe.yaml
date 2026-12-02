@@ -3,3 +3,23 @@ name: Thomas Carr Howe
 given_name: Thomas Carr
 family_name: Howe
 occupations: [Monuments Officer]
+birth: 1904
+death: 1994-07-12
+description_md: Thomas Carr Howe Jr. (1904 – 12 July 1994, San Francisco), director of the California Palace of the Legion of Honor and one of the Monuments Men who recovered art looted by the Nazis in the Second World War.[[source/wikipedia-en-thomas-carr-howe-jr]] He wrote about it in [[source/howe-1946]].
+wikidata_id: Q18737136
+relationships:
+  - type: died_in
+    to: place/san-francisco
+    sources:
+      - note: '"Howe died on July 12, 1994, in San Francisco, California"'
+        source: wikipedia-en-thomas-carr-howe-jr
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Thomas Carr Howe Jr. (1904–1994)"'
+      source: wikipedia-en-thomas-carr-howe-jr
+      accessed: 2026-12-01
+  death:
+    - note: '"Howe died on July 12, 1994, in San Francisco, California, at the age of 89."'
+      source: wikipedia-en-thomas-carr-howe-jr
+      accessed: 2026-12-01

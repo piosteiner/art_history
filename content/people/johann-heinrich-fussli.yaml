@@ -2,3 +2,33 @@ public_id: 120019
 name: Johann Heinrich Füssli
 given_name: Johann Heinrich
 family_name: Füssli
+names:
+  - lang: de
+    role: alternative
+    text: Hans Heinrich Füssli
+birth: 1745-12-03
+death: 1832-12-26
+description_md: Zürich councillor, professor of Swiss history and publisher (also called Hans Heinrich Füssli),[[source/wikipedia-de-hans-heinrich-fussli]] who commissioned [[artist/angelika-kauffmann]]'s [[artwork/bildnis-johann-joachim-winckelmann]]. Not the painter [[artist/henry-fuseli]] (1741–1825), whom the Kunsthaus also calls Johann Heinrich Füssli.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1529619
+relationships:
+  - type: born_in
+    to: place/zurich
+    sources:
+      - note: "* in Zürich"
+        source: wikipedia-de-hans-heinrich-fussli
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/zurich
+    sources:
+      - note: † ebenda
+        source: wikipedia-de-hans-heinrich-fussli
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: in Zürich; the Kunsthaus gives *1745 Zürich
+      source: wikipedia-de-hans-heinrich-fussli
+      accessed: 2026-12-01
+  death:
+    - note: in Zürich; the Kunsthaus gives +1832 Zürich
+      source: wikipedia-de-hans-heinrich-fussli
+      accessed: 2026-12-01

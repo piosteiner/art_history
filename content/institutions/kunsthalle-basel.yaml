@@ -1,2 +1,12 @@
 public_id: 112070
 name: Kunsthalle Basel
+kind: museum
+founded: 1872
+place: basel
+description_md: Switzerland's oldest institution for contemporary art, founded in 1872.[[source/wikipedia-en-kunsthalle-basel]] It held paintings deposited by Martha Nathan from 1931, among them [[artist/hans-von-marees]]'s [[artwork/selbstbildnis-mit-dem-hut-in-der-hand]] and [[artist/claude-monet]]'s [[artwork/le-diner]], and showed [[artist/lovis-corinth]]'s [[artwork/baum-am-walchensee]] in 1936.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q614652
+sources:
+  founded:
+    - note: ""
+      source: wikipedia-en-kunsthalle-basel
+      accessed: 2026-12-02

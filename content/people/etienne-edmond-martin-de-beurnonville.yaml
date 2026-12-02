@@ -2,3 +2,23 @@ public_id: 111893
 name: Etienne-Edmond-Martin de Beurnonville
 given_name: Etienne-Edmond-Martin
 family_name: de Beurnonville
+birth: 1825-01-11
+death: 1906-01-08
+description_md: French art collector (11 January 1825, Paris – 8 January 1906), baron;[[source/wikidata-q98149945]] he bought [[artist/eugene-delacroix]]'s [[artwork/le-christ-sur-le-lac-de-genesareth]] in June 1878 and sold it at the Hôtel Drouot in 1880; his Delacroix [[artwork/autoportrait-2]] was sold there in 1883.[[source/kunsthaus-zurich-sammlung-online]] The Art Institute of Chicago's record of [[artwork/landscape-with-the-ruins-of-the-castle-of-egmond]] gives him the dates 1789–1876 and has his estate sold in 1881 — which cannot be the buyer of 1878.[[source/aic-1947-475]]
+wikidata_id: Q98149945
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: place of birth Paris (P19, referenced)
+        source: wikidata-q98149945
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: date of birth 11 January 1825 (P569, referenced), place Paris — the AIC record's (1789-1876) contradicts his purchase of 1878
+      source: wikidata-q98149945
+      accessed: 2026-12-01
+  death:
+    - note: date of death 8 January 1906 (P570, referenced)
+      source: wikidata-q98149945
+      accessed: 2026-12-01

@@ -2,3 +2,10 @@ public_id: 115490
 name: Roger Varenne
 given_name: Roger
 family_name: Varenne
+death: 1985
+description_md: Collector in Geneva, who owned [[artist/kees-van-dongen]]'s [[artwork/fillette-au-bois]] until 1959, when he sold it to the firm of Walter Feilchenfeldt in Zürich, then run by [[person/marianne-feilchenfeldt]].[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  death:
+    - note: "+1985"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

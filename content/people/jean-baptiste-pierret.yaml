@@ -2,3 +2,15 @@ public_id: 115519
 name: Jean-Baptiste Pierret
 given_name: Jean-Baptiste
 family_name: Pierret
+birth: 1795
+death: 1854
+description_md: Bought [[artist/eugene-delacroix]]'s [[artwork/indien-arme-d-un-poignard-gurkha]] in 1830 and owned it until his death in 1854; his widow still had it in 1864.[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  birth:
+    - note: "*1795, +1854"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "*1795, +1854"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

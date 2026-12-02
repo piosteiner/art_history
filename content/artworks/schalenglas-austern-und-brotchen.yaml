@@ -144,14 +144,14 @@ provenance:
       - url: https://collection.kunsthaus.ch/de/collection/item/7418/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
-  - owner: person/daphne-alazraki-fine-arts
+  - owner: institution/daphne-alazraki-fine-arts
     direct: true
     place: new-york-city
     sources:
       - url: https://collection.kunsthaus.ch/de/collection/item/7418/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
-  - owner: person/schweizer-privatsammlung
+  - owner: institution/schweizer-privatsammlung
     acquired: 2006
     method: purchase
     direct: true

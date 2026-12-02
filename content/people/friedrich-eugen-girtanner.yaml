@@ -2,3 +2,16 @@ public_id: 111907
 name: Friedrich Eugen Girtanner
 given_name: Friedrich Eugen
 family_name: Girtanner
+birth: 1880
+death: 1956
+description_md: Swiss art collector (1880–1956),[[source/wikidata-q108531431]] who in 1940 offered [[artist/eugene-delacroix]]'s [[artwork/daniel-dans-la-fosse-aux-lions]] to the Zürcher Kunstgesellschaft for 35,000 francs; it declined.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q108531431
+sources:
+  birth:
+    - note: description "Swiss art collector (1880-1956)"
+      source: wikidata-q108531431
+      accessed: 2026-12-01
+  death:
+    - note: description "Swiss art collector (1880-1956)"
+      source: wikidata-q108531431
+      accessed: 2026-12-01

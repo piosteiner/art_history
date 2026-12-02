@@ -2,3 +2,11 @@ public_id: 130173
 name: August de Meyer
 given_name: August
 family_name: de Meyer
+description_md: Dr. August de Meyer of Bruges, son of [[person/isaac-joseph-de-meyer]], who inherited [[artist/rogier-van-der-weyden]]'s [[artwork/portrait-of-jean-gros]].[[source/aic-1933-1051]]
+relationships:
+  - type: child_of
+    to: person/isaac-joseph-de-meyer
+    sources:
+      - note: his son, Dr. August de Meyer, Bruges
+        source: aic-1933-1051
+        accessed: 2026-12-02

@@ -2,3 +2,23 @@ public_id: 115116
 name: Arthur Goldschmidt
 given_name: Arthur
 family_name: Goldschmidt
+birth: 1891
+death: 1960
+description_md: Antiques dealer from Frankfurt am Main with premises in Berlin (Victoriastraße 3/4), from whom [[person/friedrich-andreae]] bought [[artist/tilman-riemenschneider]]'s [[artwork/madonna-auf-der-mondsichel]] in 1927/28.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q94979681
+relationships:
+  - type: born_in
+    to: place/frankfurt
+    sources:
+      - note: "*1891 Frankfurt am Main"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1891 Frankfurt am Main, +1960; Wikidata P569 1891"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "+1960"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

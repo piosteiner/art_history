@@ -2,3 +2,16 @@ public_id: 111969
 name: Franz Burgers
 given_name: Franz
 family_name: Burgers
+birth: 1877
+death: 1930
+description_md: German entrepreneur and art collector (1877–1930),[[source/wikidata-q94800037]] who owned [[artist/claude-monet]]'s [[artwork/waterloo-bridge-effet-de-soleil]]; his estate offered it at the Galerie Fischer in Lucerne in 1932 and 1935, unsold.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q94800037
+sources:
+  birth:
+    - note: description "German entrepreneur and art collector (1877-1930)"
+      source: wikidata-q94800037
+      accessed: 2026-12-01
+  death:
+    - note: description "(1877-1930)" — the record's estate year 1930
+      source: wikidata-q94800037
+      accessed: 2026-12-01

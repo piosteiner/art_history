@@ -2,3 +2,27 @@ public_id: 128321
 name: Kjeld Thor Tage Otto Reedtz-Thott
 given_name: Kjeld Thor Tage Otto
 family_name: Reedtz-Thott
+names:
+  - lang: da
+    role: alternative
+    text: Tage Reedtz-Thott
+birth: 1839-03-13
+death: 1923-11-27
+description_md: Danish politician and landowner, Council President of Denmark from 1894 to 1897 (Tage Reedtz-Thott).[[source/wikipedia-en-tage-reedtz-thott]] He inherited [[artist/jacob-jordaens]]'s [[artwork/the-betrayal-of-christ]] from his father [[person/otto-reedtz-thott]]; it passed to his son [[person/otto-reedtz-thott-2]].[[source/cma-1970-32]]
+wikidata_id: Q1375050
+relationships:
+  - type: child_of
+    to: person/otto-reedtz-thott
+    sources:
+      - note: "child: Tage Reedtz-Thott (Q1375050)"
+        source: wikidata-q49267238
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-tage-reedtz-thott
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-tage-reedtz-thott
+      accessed: 2026-12-02

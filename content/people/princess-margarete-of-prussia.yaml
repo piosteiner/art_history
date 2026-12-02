@@ -1,2 +1,26 @@
 public_id: 129337
 name: Princess Margarete of Prussia
+names:
+  - lang: de
+    role: alternative
+    text: Margarethe Beatrice Feodora
+birth: 1872-04-22
+death: 1954-01-22
+description_md: Youngest child of Emperor Frederick III and [[person/victoria-empress-frederick]], sister of Wilhelm II.[[source/wikipedia-en-princess-margaret-of-prussia]] As Landgravine of Hesse, of Schloss Friedrichshof in the Taunus, she received [[artwork/saint-bartholomew]] by her mother's bequest in 1901; it was sold to Rosenberg & Stiebel in 1951. The Art Institute gives her death as 1953.[[source/aic-1952-253]]
+wikidata_id: Q61338
+relationships:
+  - type: child_of
+    to: person/victoria-empress-frederick
+    sources:
+      - note: bequeathed to her daughter, Princess Margarete of Prussia
+        source: aic-1952-253
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-princess-margaret-of-prussia
+      accessed: 2026-12-02
+  death:
+    - note: "AIC: d. 1953"
+      source: wikipedia-en-princess-margaret-of-prussia
+      accessed: 2026-12-02

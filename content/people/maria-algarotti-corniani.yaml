@@ -2,3 +2,12 @@ public_id: 100324
 name: Maria Algarotti Corniani
 given_name: Maria Algarotti
 family_name: Corniani
+description_md: Venetian countess (Contessa), daughter of [[person/bonomo-algarotti]]; she owned Tiepolo's [[artwork/diana-e-atteone]].[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: child_of
+    to: person/bonomo-algarotti
+    kinship: biological
+    sources:
+      - note: '"Contessa Maria Algarotti Corniani war die Tochter von Bonomo Algarotti." (Diana e Atteone)'
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01

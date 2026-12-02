@@ -2,3 +2,15 @@ public_id: 115149
 name: Alexander Walker
 given_name: Alexander
 family_name: Walker
+birth: 1869
+death: 1950
+description_md: Collector at Troon (Ayrshire), who bought [[artist/rembrandt]]'s [[artwork/der-apostel-simon]] from [[person/sir-offley-wakeman]] in 1945; it was sold through the London dealer [[person/c-marshall-spink]] to the [[institution/ruzicka-stiftung]] in 1949.[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  birth:
+    - note: "*1869, +1950"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "*1869, +1950"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

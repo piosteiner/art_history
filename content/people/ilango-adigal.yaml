@@ -1,0 +1,49 @@
+public_id: 134092
+name: Ilango Adigal
+given_name: Ilango
+family_name: Adigal
+names:
+  - text: Iḷaṅkõ Aṭikaḷ
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q3032538
+  - text: Ivangovadigal
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q3032538
+  - lang: ko
+    role: translation
+    text: 일랑고 아디갈
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q3032538
+kind: person
+occupations: [writer, poet]
+birth: 2nd century
+wikidata_id: Q3032538
+metadata:
+  sources: [Wikidata Q3032538 (retrieved 2026-12-01)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/MarinaBeach_IlangoAdigal_statue_2Feb2013.jpg/1280px-MarinaBeach_IlangoAdigal_statue_2Feb2013.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:MarinaBeach_IlangoAdigal_statue_2Feb2013.jpg
+    license: CC BY-SA 3.0
+    credit: Rasnaboy
+identifiers:
+  bnf: 12164906c
+  gnd: "120584417"
+  idref: "030180031"
+  lc: n79079453
+  viaf: "51729611"
+sources:
+  kind:
+    - accessed: 2026-12-01
+      property: P31
+      wikidata: Q3032538
+  birth:
+    - accessed: 2026-12-01
+      property: P569
+      wikidata: Q3032538
+  occupations:
+    - accessed: 2026-12-01
+      property: P106
+      wikidata: Q3032538

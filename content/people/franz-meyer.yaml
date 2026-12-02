@@ -2,3 +2,28 @@ public_id: 115088
 name: Franz Meyer
 given_name: Franz
 family_name: Meyer
+birth: 1889
+death: 1962
+description_md: Zürich collector, who gave [[artist/adolf-dietrich]]'s [[artwork/bildnis-eines-neffen-des-kunstlers]] to the Kunsthaus Zürich in 1942, and in 1955/56 acted for the Kunsthaus in buying [[artist/joan-miro]]'s [[artwork/portrait-iii]] from the Galerie Max Kaganovitch in Paris.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: born_in
+    to: place/zurich
+    sources:
+      - note: "*1889 Zürich"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/zurich
+    sources:
+      - note: +1962 Zürich
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1889 Zürich, +1962 Zürich"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1962 Zürich
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

@@ -1,0 +1,70 @@
+public_id: 134130
+name: Aeneid
+names:
+  - lang: la
+    role: original
+    text: Aenēis
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q60220
+  - text: Aeneis
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q60220
+  - text: Eneid
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q60220
+  - text: Æneid
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q60220
+  - text: Verg. A.
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q60220
+  - lang: fr
+    role: translation
+    text: Énéide
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q60220
+  - lang: it
+    role: translation
+    text: Eneide
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q60220
+  - lang: es
+    role: translation
+    text: Eneida
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q60220
+  - lang: ja
+    role: translation
+    text: アエネーイス
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q60220
+  - lang: zh
+    role: translation
+    text: 埃涅阿斯纪
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q60220
+  - lang: ko
+    role: translation
+    text: 아이네이스
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q60220
+  - lang: ru
+    role: translation
+    text: Энеида
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q60220
+wikidata_id: Q60220
+metadata:
+  sources: [Wikidata Q60220 (retrieved 2026-12-01)]

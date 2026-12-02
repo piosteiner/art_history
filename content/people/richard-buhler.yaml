@@ -2,3 +2,16 @@ public_id: 112007
 name: Richard Bühler
 given_name: Richard
 family_name: Bühler
+birth: 1879-05-28
+death: 1967-05-14
+description_md: Swiss textile manufacturer and art collector (28 May 1879 – 14 May 1967);[[source/wikidata-q50143208]] he owned [[artist/pierre-bonnard]]'s [[artwork/interieur]] by 1918 and bought [[artist/felix-vallotton]]'s [[artwork/la-dordogne-a-carennac]] in 1926.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q50143208
+sources:
+  birth:
+    - note: date of birth 28 May 1879 (P569)
+      source: wikidata-q50143208
+      accessed: 2026-12-01
+  death:
+    - note: date of death 14 May 1967 (P570)
+      source: wikidata-q50143208
+      accessed: 2026-12-01

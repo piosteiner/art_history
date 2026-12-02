@@ -1,0 +1,60 @@
+public_id: 134145
+name: Le Morte d'Arthur
+names:
+  - lang: mis
+    role: original
+    text: Le Morte Darthur
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1136104
+  - text: Death of Arthur
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1136104
+  - text: The Death of Arthur
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1136104
+  - text: Morte d'Arthur
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1136104
+  - lang: it
+    role: translation
+    text: La morte di Artù
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1136104
+  - lang: es
+    role: translation
+    text: La muerte de Arturo
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1136104
+  - lang: ja
+    role: translation
+    text: アーサー王の死
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1136104
+  - lang: zh
+    role: translation
+    text: 亞瑟之死
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1136104
+  - lang: ko
+    role: translation
+    text: 아서 왕의 죽음
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1136104
+  - lang: ru
+    role: translation
+    text: Смерть Артура
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1136104
+wikidata_id: Q1136104
+metadata:
+  sources: [Wikidata Q1136104 (retrieved 2026-12-01)]

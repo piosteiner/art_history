@@ -2,3 +2,16 @@ public_id: 115513
 name: Albert Kollmann
 given_name: Albert
 family_name: Kollmann
+birth: 1837-06-28
+death: 1915-12-15
+description_md: German merchant and art collector.[[source/wikipedia-de-albert-kollmann]] He probably commissioned [[artist/edvard-munch]]'s portrait of him, [[artwork/bildnis-albert-kollmann]], which by 1913 belonged to [[person/curt-glaser]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q16054256
+sources:
+  birth:
+    - note: in Grüssow; the Kunsthaus the same place
+      source: wikipedia-de-albert-kollmann
+      accessed: 2026-12-01
+  death:
+    - note: in Neuendettelsau; the Kunsthaus the same place
+      source: wikipedia-de-albert-kollmann
+      accessed: 2026-12-01

@@ -1,0 +1,58 @@
+public_id: 134106
+name: Silappatikaram
+names:
+  - lang: pl
+    role: original
+    text: Pieśń o bransolecie
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q3115588
+  - lang: pl
+    role: original
+    text: Silappadigaram
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q3115588
+  - text: Cilappatikāram
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q3115588
+  - text: Silappathikaram
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q3115588
+  - text: Silappadikaram
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q3115588
+  - text: Tale of an anklet
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q3115588
+  - lang: ja
+    role: translation
+    text: シラッパディハーラム
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q3115588
+  - lang: zh
+    role: translation
+    text: 西拉巴提伽拉姆
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q3115588
+  - lang: ko
+    role: translation
+    text: 실라파티카람
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q3115588
+  - lang: ru
+    role: translation
+    text: Силаппадикарам
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q3115588
+wikidata_id: Q3115588
+metadata:
+  sources: [Wikidata Q3115588 (retrieved 2026-12-01)]

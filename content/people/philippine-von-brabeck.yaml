@@ -2,3 +2,31 @@ public_id: 115234
 name: Philippine von Brabeck
 given_name: Philippine
 family_name: von Brabeck
+birth: 1796
+death: 1821
+description_md: The daughter of [[person/friedrich-moritz-von-brabeck]] and Anna Franziska von Brabeck (née von Weichs zur Wenne), whose collection she inherited — probably including [[artist/johannes-lingelbach]]'s [[artwork/selbstbildnis-mit-geige]]; she was married to [[person/andreas-graf-zu-stolberg-stolberg]], who outlived her by many years and probably inherited it from her.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: child_of
+    to: person/friedrich-moritz-von-brabeck
+    kinship: biological
+    sources:
+      - note: '"die Tochter von Friedrich Moritz von Brabeck"'
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/andreas-graf-zu-stolberg-stolberg
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"Philippine von Brabeck war verheiratet mit Andreas Graf zu Stolberg-Stolberg"'
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1796, +1821"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "*1796, +1821"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

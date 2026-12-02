@@ -162,7 +162,7 @@ provenance:
         note: traded 1936 with (Julius Böhler, Munich/Kunsthandlung AG Lucerne and the Galerie Fischer, Lucerne) in exchange for a painting by Giuseppe Maria Crespi;(6) — [6] … suggest that the painting may have been sent already in 1931 or 1932 to the Kunsthandel AG Lucerne (a sibling firm of Böhler) with a half share owned by Theodor Fischer. However, Lucerne index card L 10404 … confirms the exchange for the Crespi painting took place in 1936.
         source: nga-2016-118-1
         accessed: 2026-11-24
-  - owner: person/d-katz
+  - owner: institution/d-katz
     role: dealer
     acquired: 1937-01-01
     method: purchase
@@ -269,7 +269,7 @@ provenance:
         note: (sale, Christie, Manson & Woods, New York, 4 June 2014, no. 16);
         source: nga-2016-118-1
         accessed: 2026-11-24
-  - owner: person/richard-green
+  - owner: institution/richard-green-fine-paintings
     role: dealer
     method: auction
     direct: true

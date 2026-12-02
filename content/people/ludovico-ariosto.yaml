@@ -1,0 +1,84 @@
+public_id: 134095
+name: Ludovico Ariosto
+given_name: Ludovico
+family_name: Ariosto
+names:
+  - text: Lodovico Ariost
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48900
+  - text: Lodovico Ariosto
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48900
+  - text: Ariosto
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48900
+  - lang: fr
+    role: translation
+    text: L'Arioste
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48900
+  - lang: ja
+    role: translation
+    text: ルドヴィーコ・アリオスト
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48900
+  - lang: zh
+    role: translation
+    text: 阿里奥斯托
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48900
+  - lang: ko
+    role: translation
+    text: 루도비코 아리오스토
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48900
+  - lang: ru
+    role: translation
+    text: Лудовико Ариосто
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48900
+kind: person
+occupations: [poet, playwright, writer]
+birth: 1474-09-17
+death: 1533-07-16
+wikidata_id: Q48900
+metadata:
+  sources: [Wikidata Q48900 (retrieved 2026-12-01)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ariosto.jpg/1280px-Ariosto.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ariosto.jpg
+    license: CC BY-SA 3.0
+identifiers:
+  bnf: 11889084c
+  gnd: "118503952"
+  idref: "026690233"
+  kulturnav: 2d3da51e-ebdc-416f-a539-146356965346
+  lc: n79041715
+  nlk: KAC201401665
+  ulan: "500313522"
+  viaf: "71386455"
+sources:
+  kind:
+    - accessed: 2026-12-01
+      property: P31
+      wikidata: Q48900
+  birth:
+    - accessed: 2026-12-01
+      property: P569
+      wikidata: Q48900
+  death:
+    - accessed: 2026-12-01
+      property: P570
+      wikidata: Q48900
+  occupations:
+    - accessed: 2026-12-01
+      property: P106
+      wikidata: Q48900

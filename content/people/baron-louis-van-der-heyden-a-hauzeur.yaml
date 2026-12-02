@@ -1,2 +1,11 @@
 public_id: 100350
 name: Baron Louis van der Heyden à Hauzeur
+description_md: Baron, owner of [[artist/francisco-goya]]'s [[artwork/prozession-in-valencia]] from 1925; it passed to his niece [[person/helene-candida-berry]].[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: relative_of
+    to: person/helene-candida-berry
+    label: niece
+    sources:
+      - note: '"es handelt sich um die Nichte des Vorgenannten" (Prozession in Valencia)'
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01

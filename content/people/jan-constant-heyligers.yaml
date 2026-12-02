@@ -2,3 +2,15 @@ public_id: 115254
 name: Jan Constant Heyligers
 given_name: Jan Constant
 family_name: Heyligers
+birth: 1897
+death: 1978
+description_md: Dutch collector, who owned [[artist/fernand-leger]]'s [[artwork/composition-a-la-feuille]] by July 1947, when it was shown at the Stedelijk Museum in Amsterdam; earlier it had belonged to [[artist/francis-picabia]] in Cannes, later to the [[institution/galerie-rosengart]] in Lucerne.[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  birth:
+    - note: "*1897 Weltevreden/Jakarta, +1978"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "+1978"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

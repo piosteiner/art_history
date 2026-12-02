@@ -2,3 +2,29 @@ public_id: 115377
 name: Alexandre-Joseph Paillet
 given_name: Alexandre-Joseph
 family_name: Paillet
+birth: 1743-03-21
+death: 1814-01-16
+description_md: Parisian auctioneer and art dealer, who held 145 sales between 1774 and 1793 and was agent of the Crown from 1777 to 1789, buying paintings for the museum planned in the Louvre; the main rival of [[person/jean-baptiste-pierre-lebrun]].[[source/wikipedia-en-alexandre-joseph-paillet]] He sold [[artist/jacob-van-ruisdael]]'s [[artwork/blick-von-den-dunen-aufs-meer]] at auction in Paris on 15 December 1777 (lot 236),[[source/kunsthaus-zurich-sammlung-online]] [[artist/jean-antoine-watteau]]'s [[artwork/allegory-of-the-summer-in-ceres]] at the Choiseul estate sale in 1786,[[source/nga-1961-9-50]] [[artist/samuel-van-hoogstraten]]'s [[artwork/young-woman-at-an-open-half-door]] in 1791,[[source/aic-1894-1022]] and in February 1793 [[artist/nicolas-bertin]]'s [[artwork/christ-washing-the-feet-of-his-disciples]][[source/aic-1979-305]] and [[artist/jan-baptist-weenix]]'s [[artwork/hunters-near-ruins]].[[source/cma-1964-294]]
+wikidata_id: Q52154279
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: "*1743 Paris"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: +1814 Paris
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: P569; the Kunsthaus gives *1743 Paris
+      source: wikidata-q52154279
+      accessed: 2026-12-01
+  death:
+    - note: P570; the Kunsthaus gives +1814 Paris
+      source: wikidata-q52154279
+      accessed: 2026-12-01

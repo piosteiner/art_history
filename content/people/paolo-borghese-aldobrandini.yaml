@@ -2,3 +2,18 @@ public_id: 127007
 name: Paolo Borghese Aldobrandini
 given_name: Paolo Borghese
 family_name: Aldobrandini
+death: 1792
+description_md: Of Rome (died 1792), second son of the head of the Borghese family, on whom the Aldobrandini paintings were settled in 1769 after the lawsuit between the Colonna and Borghese, among them [[artist/giovanni-bellini]]'s [[artwork/the-feast-of-the-gods]]; it passed to his nephew [[person/giovan-battista-borghese-aldobrandini]].[[source/nga-1942-9-1]]
+relationships:
+  - type: relative_of
+    to: person/giovan-battista-borghese-aldobrandini
+    label: nephew
+    sources:
+      - note: by inheritance to his nephew, Giovan Battista Borghese Aldobrandini
+        source: nga-1942-9-1
+        accessed: 2026-12-02
+sources:
+  death:
+    - note: d. 1792
+      source: nga-1942-9-1
+      accessed: 2026-12-02

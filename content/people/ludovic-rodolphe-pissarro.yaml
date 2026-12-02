@@ -2,3 +2,11 @@ public_id: 129462
 name: Ludovic-Rodolphe Pissarro
 given_name: Ludovic-Rodolphe
 family_name: Pissarro
+relationships:
+  - type: child_of
+    to: person/julie-pissarro
+    kinship: biological
+    sources:
+      - note: '"by descent to her son, Ludovic-Rodolphe (Rodo) Pissarro, Paris, 1904"'
+        source: aic-1964-200
+        accessed: 2026-12-01

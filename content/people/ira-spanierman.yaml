@@ -2,9 +2,14 @@ public_id: 121155
 name: Ira Spanierman
 given_name: Ira
 family_name: Spanierman
-death: 2019
+death: 2019-07-10
+description_md: American art dealer.[[source/wikidata-q18572032]] He bought [[artist/titian]]'s [[artwork/paesaggio-serale-con-coppia-paesaggio-rogers]] at Sotheby's on 11 January 1996.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q18572032
 sources:
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/413958/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - note: P570
+      source: wikidata-q18572032
+      accessed: 2026-12-01

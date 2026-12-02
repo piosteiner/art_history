@@ -6,5 +6,22 @@ names: [Franz Rose von Döhlau]
 kind: person
 birth: 1854
 death: 1912
+description_md: Franz Rose (1854–1912), owner of the estate of Döhlau in East Prussia and patron especially of [[artist/albert-welti]] and Adolfo Wildt; Wildt's bust of him is still in the church of Döhlau (Dylewo).[[source/wikipedia-de-karl-von-rose]] He owned Welti's [[artwork/walpurgisnacht]] and [[artwork/das-haus-der-traume]].[[source/kunsthaus-zurich-sammlung-online]]
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+relationships:
+  - type: sibling_of
+    to: person/carl-von-rose
+    sources:
+      - note: „Carl Rose … war ein jüngerer Bruder des Gutsbesitzers Franz Rose (1854–1912)“
+        source: wikipedia-de-karl-von-rose
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: „ein jüngerer Bruder des Gutsbesitzers Franz Rose (1854–1912)“
+      source: wikipedia-de-karl-von-rose
+      accessed: 2026-12-01
+  death:
+    - note: „Franz Rose (1854–1912)“; „nach dem Tod seines Bruders Franz Rose 1912 geerbt“
+      source: wikipedia-de-karl-von-rose
+      accessed: 2026-12-01

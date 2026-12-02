@@ -2,3 +2,29 @@ public_id: 115622
 name: Herbert List
 given_name: Herbert
 family_name: List
+birth: 1903-10-07
+death: 1975-04-04
+description_md: German photographer, who worked for Vogue, Harper's Bazaar and Life and was associated with Magnum Photos.[[source/wikipedia-en-herbert-list]] A collector of drawings too (his mark is Lugt 4063), he bought [[artist/stefano-della-bella]]'s [[artwork/ein-kavalleriegefecht]] at Christie's in London on 4 July 1972 and sold it the same year to [[person/ursula-ratjen]] and [[person/adolf-ratjen]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q68223
+relationships:
+  - type: born_in
+    to: place/hamburg
+    sources:
+      - note: "*1903 Hamburg"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/munich
+    sources:
+      - note: +1975 München
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1903 Hamburg
+      source: wikipedia-en-herbert-list
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives +1975 München
+      source: wikipedia-en-herbert-list
+      accessed: 2026-12-01

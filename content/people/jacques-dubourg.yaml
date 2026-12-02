@@ -2,3 +2,29 @@ public_id: 100331
 name: Jacques Dubourg
 given_name: Jacques
 family_name: Dubourg
+birth: 1897-07-08
+death: 1981-04-03
+description_md: French art dealer in Paris (8 July 1897 – 3 April 1981), who encouraged Nicolas de Staël and showed André Lanskoy, Sam Francis, Joan Mitchell, Jean-Paul Riopelle and others until his gallery closed in 1973.[[source/wikipedia-fr-jacques-dubourg]]
+wikidata_id: Q17177416
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: '"né le 8 juillet 1897 à Paris"'
+        source: wikipedia-fr-jacques-dubourg
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"mort dans la même ville le 3 avril 1981"'
+        source: wikipedia-fr-jacques-dubourg
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Jacques André Dubourg, né le 8 juillet 1897 à Paris"'
+      source: wikipedia-fr-jacques-dubourg
+      accessed: 2026-12-01
+  death:
+    - note: '"mort dans la même ville le 3 avril 1981"'
+      source: wikipedia-fr-jacques-dubourg
+      accessed: 2026-12-01

@@ -2,3 +2,29 @@ public_id: 112318
 name: Ernst II. Ludwig von Sachsen-Gotha-Altenburg
 given_name: Ernst II. Ludwig
 family_name: von Sachsen-Gotha-Altenburg
+birth: 1745-01-30
+death: 1804-04-20
+description_md: Ernest II, Duke of Saxe-Gotha-Altenburg (30 January 1745 – 20 April 1804, both in Gotha), reigning duke from 1772;[[source/wikipedia-en-ernest-ii-of-saxe-gotha-altenburg]] in 1802 he bought [[artist/peter-paul-rubens]]'s [[artwork/der-heilige-augustin]] with three more of Rubens's oil sketches for the Jesuit church in Antwerp.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q213698
+relationships:
+  - type: born_in
+    to: place/gotha
+    sources:
+      - note: '"(Gotha, 30 January 1745 – …)"'
+        source: wikipedia-en-ernest-ii-of-saxe-gotha-altenburg
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/gotha
+    sources:
+      - note: '"Gotha, 20 April 1804"'
+        source: wikipedia-en-ernest-ii-of-saxe-gotha-altenburg
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"(Gotha, 30 January 1745 – Gotha, 20 April 1804)"'
+      source: wikipedia-en-ernest-ii-of-saxe-gotha-altenburg
+      accessed: 2026-12-01
+  death:
+    - note: "\"Gotha, 20 April 1804\" — the record's next step"
+      source: wikipedia-en-ernest-ii-of-saxe-gotha-altenburg
+      accessed: 2026-12-01

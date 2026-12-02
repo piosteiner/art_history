@@ -18,6 +18,12 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/521/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+  - type: sibling_of
+    to: person/ludwig-misch
+    sources:
+      - note: '"Ludwig Misch war der Bruder von Gertrud Perl"'
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
 sources:
   birth:
     - url: https://collection.kunsthaus.ch/de/collection/item/521/

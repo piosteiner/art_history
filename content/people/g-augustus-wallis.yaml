@@ -2,3 +2,20 @@ public_id: 126933
 name: G. Augustus Wallis
 given_name: G. Augustus
 family_name: Wallis
+names:
+  - lang: en
+    role: alternative
+    text: George Augustus Wallis
+birth: 1761
+death: 1847
+description_md: English painter active in Italy (George Augustus Wallis), who also dealt in art and worked in Spain in 1807–10 for the Scottish dealer [[person/william-buchanan]].[[source/wikipedia-en-george-augustus-wallis]] As Buchanan's agent he acquired [[artist/bartolome-esteban-murillo]]'s [[artwork/laban-searching-for-his-stolen-household-gods]] in Spain about 1808 for Buchanan and [[person/w-g-coesvelt]].[[source/cma-1965-469]]
+wikidata_id: Q3760431
+sources:
+  birth:
+    - note: "Merton, Surrey; Wikidata: 1770"
+      source: wikipedia-en-george-augustus-wallis
+      accessed: 2026-12-02
+  death:
+    - note: Florence
+      source: wikipedia-en-george-augustus-wallis
+      accessed: 2026-12-02

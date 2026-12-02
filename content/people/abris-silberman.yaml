@@ -2,3 +2,23 @@ public_id: 112197
 name: Abris Silberman
 given_name: Abris
 family_name: Silberman
+birth: 1896
+death: 1968
+description_md: Hungarian-born American art dealer in New York (1896–1968);[[source/wikidata-q77257348]] in 1956 he sold [[artist/georges-braque]]'s [[artwork/bateau-au-havre]] to Emil Bührle.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q77257348
+relationships:
+  - type: died_in
+    to: place/new-york-city
+    sources:
+      - note: place of death New York City (P20, referenced)
+        source: wikidata-q77257348
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: date of birth 1896 (P569, referenced)
+      source: wikidata-q77257348
+      accessed: 2026-12-01
+  death:
+    - note: date of death 1968 (P570, referenced), New York (P20)
+      source: wikidata-q77257348
+      accessed: 2026-12-01

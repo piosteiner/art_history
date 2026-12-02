@@ -4,12 +4,20 @@ given_name: James
 family_name: Morrison
 birth: 1789
 death: 1857
+description_md: British millionaire businessman and Whig Member of Parliament.[[source/wikipedia-en-james-morrison-businessman]] Through [[person/william-buchanan]] and [[person/robert-stayner-holford]] he bought [[artist/peter-paul-rubens]]'s [[artwork/heilige-familie]] after the Clarke sale of 1840 for Basildon Park; it stayed in the Morrison and Dent-Brocklehurst family until 1986.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q6140050
 sources:
   birth:
     - url: https://collection.kunsthaus.ch/de/collection/item/2672/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - note: (1789–1857); the Kunsthaus the same
+      source: wikipedia-en-james-morrison-businessman
+      accessed: 2026-12-01
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/2672/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - note: (1789–1857)
+      source: wikipedia-en-james-morrison-businessman
+      accessed: 2026-12-01

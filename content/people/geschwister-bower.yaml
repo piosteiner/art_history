@@ -1,4 +1,9 @@
 public_id: 121296
-name: Geschwister Bower
+name: Bower siblings
 given_name: Geschwister
 family_name: Bower
+names:
+  - lang: de
+    role: alternative
+    text: Geschwister Bower
+description_md: The Bower siblings of Boulogne-sur-Seine, whose collection held [[artist/pierre-bonnard]]'s [[artwork/panneaux-decoratifs-femmes-au-jardin]] from the artist's estate by 1965 until at least 1970.[[source/kunsthaus-zurich-sammlung-online]]

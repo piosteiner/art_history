@@ -1,6 +1,8 @@
 public_id: 121417
 name: Salle de vente Rosset
+kind: auction house
 place: geneva
+description_md: Geneva sale room of Maître Rosset, whose sale of 27 March 1974 included [[artist/felix-vallotton]]'s [[artwork/portrait-jules-moteley]] (no. 126).[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/7139/

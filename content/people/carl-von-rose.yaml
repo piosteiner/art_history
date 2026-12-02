@@ -3,7 +3,18 @@ name: Carl von Rose
 given_name: Carl
 family_name: von Rose
 kind: person
-birth: 1863
-death: 1945
+birth: 1863-04-15
+death: 1945-04-09
+description_md: Carl Friedrich Georg von Rose (15 April 1863, Döhlau, East Prussia – 9 April 1945, Zoppot), German civil servant and landowner; in 1912 he inherited the estate of Döhlau from his elder brother [[person/franz-rose-von-doehlau]] and with it his Welti paintings. He died fleeing East Prussia in 1945.[[source/wikipedia-de-karl-von-rose]]
+wikidata_id: Q19287733
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+sources:
+  birth:
+    - note: „* 15. April 1863 in Döhlau in Ostpreußen“
+      source: wikipedia-de-karl-von-rose
+      accessed: 2026-12-01
+  death:
+    - note: „† 9. April 1945 in Zoppot“
+      source: wikipedia-de-karl-von-rose
+      accessed: 2026-12-01

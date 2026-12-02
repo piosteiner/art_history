@@ -2,3 +2,23 @@ public_id: 111958
 name: Eugène Pertuiset
 given_name: Eugène
 family_name: Pertuiset
+birth: 1833-01-08
+death: 1909-09-07
+description_md: French traveller, writer and painter (8 January 1833, Anières – 7 September 1909, Paris),[[source/wikipedia-fr-eugene-pertuiset]] the first recorded owner of [[artist/edouard-manet]]'s [[artwork/un-coin-du-jardin-de-bellevue]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q23663392
+relationships:
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: « Paris 16e, 7 septembre 1909 »
+        source: wikipedia-fr-eugene-pertuiset
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: « (Anières, 8 janvier 1833 - Paris 16e, 7 septembre 1909) »
+      source: wikipedia-fr-eugene-pertuiset
+      accessed: 2026-12-01
+  death:
+    - note: "« Paris 16e, 7 septembre 1909 » — Wikidata: 2 September 1909"
+      source: wikipedia-fr-eugene-pertuiset
+      accessed: 2026-12-01

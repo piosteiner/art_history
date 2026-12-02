@@ -1,0 +1,18 @@
+public_id: 134021
+name: Leeds
+kind: settlement
+location: [-1.54361, 53.7975]
+wikidata_id: Q39121
+metadata:
+  sources: [Wikidata Q39121 (retrieved 2026-12-01)]
+identifiers:
+  gnd: 4111234-9
+sources:
+  kind:
+    - accessed: 2026-12-01
+      property: P31
+      wikidata: Q39121
+  location:
+    - accessed: 2026-12-01
+      property: P625
+      wikidata: Q39121

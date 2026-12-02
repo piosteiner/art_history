@@ -1,2 +1,16 @@
 public_id: 126650
 name: Meiji government
+kind: government
+founded: 1868
+dissolved: 1912
+description_md: The government of Meiji Japan, 1868–1912.[[source/wikidata-q1322181]] In January 1868 it set up its council of state (Dajōkan) in Nijō Castle, taking over the [[artwork/ninomaru-palace]].[[source/nijo-castle-nenpyo]]
+wikidata_id: Q1322181
+sources:
+  founded:
+    - note: ""
+      source: wikidata-q1322181
+      accessed: 2026-12-02
+  dissolved:
+    - note: ""
+      source: wikidata-q1322181
+      accessed: 2026-12-02

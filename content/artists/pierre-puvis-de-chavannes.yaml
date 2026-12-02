@@ -60,6 +60,13 @@ relationships:
       - accessed: 2026-11-03
         property: P135
         wikidata: Q216873
+  - type: relative_of
+    to: person/henri-puvis-de-chavannes
+    label: nephew
+    sources:
+      - note: „Neffe des Künstlers“ (L'Enfant prodigue)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Pierre-C%C3%A9cile_Puvis_de_Chavannes_BNF_Gallica.jpg/1280px-Pierre-C%C3%A9cile_Puvis_de_Chavannes_BNF_Gallica.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Pierre-C%C3%A9cile_Puvis_de_Chavannes_BNF_Gallica.jpg

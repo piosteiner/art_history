@@ -1,3 +1,13 @@
 public_id: 112163
 name: Kunsthaus Lempertz
 names: [Kunsthaus Lempertz - Auktionshaus in Köln]
+kind: auction house
+founded: 1845
+place: cologne
+description_md: German auction house that grew out of a bookshop and gallery founded in Bonn in 1845, owned by the Lempertz family and based in Cologne.[[source/wikipedia-en-lempertz]] Its sales included [[artist/emanuel-de-witte]]'s [[artwork/interior-of-a-church]] (1969),[[source/cma-1971-1]] [[artist/ludwig-richter]]'s [[artwork/the-fountain-at-grottaferrata]] (1989)[[source/aic-2011-123]] and [[artist/johann-konig]]'s [[artwork/the-resurrection-of-christ]] (2012).[[source/cma-2017-192]]
+wikidata_id: Q1272748
+sources:
+  founded:
+    - note: ""
+      source: wikipedia-en-lempertz
+      accessed: 2026-12-02

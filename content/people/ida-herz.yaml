@@ -2,8 +2,14 @@ public_id: 120932
 name: Ida Herz
 given_name: Ida
 family_name: Herz
+names:
+  - kind: birth
+    lang: de
+    role: alternative
+    text: Ida Marckwald
 birth: 1862
 death: 1943
+description_md: Née Marckwald, of Berlin, who had [[artist/karl-walser]]'s [[artwork/eremit]] from the estate of [[person/paul-herz]] in 1925; after her death it was with [[person/theda-stuckgold-schayer]].[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   birth:
     - url: https://collection.kunsthaus.ch/de/collection/item/3234/

@@ -2,8 +2,11 @@ public_id: 121444
 name: Hugh Ker Colville
 given_name: Hugh Ker
 family_name: Colville
+names: [H. Ker Colville]
 birth: 1847
-death: 1930
+death: 1930-02-22
+description_md: Of Bellaport House, who had [[artist/pieter-brueghel-ii]]'s four proverb roundels after [[person/edward-foster-coulson]]; at his death in 1930 they passed to [[person/john-willoughby-colville]].[[source/kunsthaus-zurich-sammlung-online]] He also owned [[artist/hendrick-van-der-burgh]]'s [[artwork/gartenhof-mit-frau-und-kind]] ("H. Ker Colville, Bristol"), sold at his sale at Market Drayton.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q75545096
 sources:
   birth:
     - url: https://collection.kunsthaus.ch/de/collection/item/7308/
@@ -13,3 +16,6 @@ sources:
     - url: https://collection.kunsthaus.ch/de/collection/item/7308/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - note: P570; the Kunsthaus gives +1930
+      source: wikidata-q75545096
+      accessed: 2026-12-01

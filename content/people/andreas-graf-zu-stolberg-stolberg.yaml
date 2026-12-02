@@ -2,3 +2,15 @@ public_id: 115235
 name: Andreas Graf zu Stolberg-Stolberg
 given_name: Andreas Graf
 family_name: zu Stolberg-Stolberg
+birth: 1786
+death: 1863
+description_md: The husband of [[person/philippine-von-brabeck]], whom he outlived by many years; from her, probably by inheritance in 1821, he had [[artist/johannes-lingelbach]]'s [[artwork/selbstbildnis-mit-geige]], which he kept at Schloss Söder until 1859.[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  birth:
+    - note: "*1786, +1863"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "*1786, +1863"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

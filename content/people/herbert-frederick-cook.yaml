@@ -2,14 +2,30 @@ public_id: 112468
 name: Herbert Frederick Cook
 given_name: Herbert Frederick
 family_name: Cook
-birth: 1868
-death: 1939
+birth: 1868-11-18
+death: 1939-05-04
+description_md: Sir Herbert Frederick Cook, 3rd Baronet (18 November 1868 – 4 May 1939), English art patron and art historian;[[source/wikipedia-en-herbert-cook]] son of [[person/frederick-lucas-cook]], he inherited the Cook collection at Doughty House, Richmond, including [[artist/fra-angelico]]'s [[artwork/the-adoration-of-the-magi-angelico]][[source/nga-1952-2-2]] and owned [[artist/hans-memling]]'s [[artwork/bildnis-eines-jungen-mannes]] by 1913.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q14945481
+relationships:
+  - type: child_of
+    to: person/frederick-lucas-cook
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Sir Herbert Frederick Cook, 3rd bt. [1868-1939], Doughty House"'
+        source: nga-1952-2-2
+        accessed: 2026-12-01
 sources:
   birth:
     - url: https://collection.kunsthaus.ch/de/collection/item/2663/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - note: '"Sir Herbert Frederick Cook, 3rd Baronet (18 November 1868 – 4 May 1939)"'
+      source: wikipedia-en-herbert-cook
+      accessed: 2026-12-01
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/2663/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - note: '"(18 November 1868 – 4 May 1939)"'
+      source: wikipedia-en-herbert-cook
+      accessed: 2026-12-01

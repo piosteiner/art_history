@@ -1,4 +1,19 @@
 public_id: 123703
 name: Matsukata Shōsaku
+names:
+  - lang: ja
+    role: original
+    text: 松方正作
 birth: 1863
 death: 1945
+description_md: Japanese diplomat (松方正作), second son of Matsukata Masayoshi; minister to Siam, later a director of the Inawashiro hydroelectric company.[[source/wikipedia-ja-matsukata-masayoshi]] He owned [[artist/watanabe-shiko]]'s [[artwork/irises]].[[source/cma-1954-603]]
+wikidata_id: Q142293759
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-ja-matsukata-masayoshi
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-ja-matsukata-masayoshi
+      accessed: 2026-12-02

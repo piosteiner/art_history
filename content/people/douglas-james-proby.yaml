@@ -2,3 +2,21 @@ public_id: 127544
 name: Douglas James Proby
 given_name: Douglas James
 family_name: Proby
+names:
+  - kind: birth
+    lang: en
+    role: alternative
+    text: Douglas James Hamilton
+birth: 1856-09-23
+death: 1931-11-18
+description_md: British politician and soldier (Colonel Douglas James Proby, known as Douglas James Hamilton until 1904).[[source/wikipedia-en-douglas-proby]] Of Elton Hall, Huntingdonshire, he inherited [[artist/thomas-lawrence]]'s [[artwork/portrait-of-catherine-grey-lady-manners]] from his aunt Lady Carysfort.[[source/cma-1961-220]]
+wikidata_id: Q5301898
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-douglas-proby
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-douglas-proby
+      accessed: 2026-12-02

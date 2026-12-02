@@ -2,3 +2,29 @@ public_id: 111905
 name: Theodor Ernst Behrens
 given_name: Theodor Ernst
 family_name: Behrens
+birth: 1857-02-06
+death: 1921-06-10
+description_md: German banker, art collector and patron (6 February 1857 – 10 June 1921, both in Hamburg), one of the important Hamburg collectors of the early 20th century, chiefly of German and French 19th-century painting and sculpture;[[source/wikipedia-de-theodor-behrens-kunstsammler]] [[artist/eugene-delacroix]]'s [[artwork/daniel-dans-la-fosse-aux-lions]] reached him in April 1914.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1594904
+relationships:
+  - type: born_in
+    to: place/hamburg
+    sources:
+      - note: „* 6. Februar 1857 in Hamburg“
+        source: wikipedia-de-theodor-behrens-kunstsammler
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/hamburg
+    sources:
+      - note: „† 10. Juni 1921 ebenda“
+        source: wikipedia-de-theodor-behrens-kunstsammler
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: „* 6. Februar 1857 in Hamburg“
+      source: wikipedia-de-theodor-behrens-kunstsammler
+      accessed: 2026-12-01
+  death:
+    - note: „† 10. Juni 1921 ebenda“ — the record's estate year 1921
+      source: wikipedia-de-theodor-behrens-kunstsammler
+      accessed: 2026-12-01

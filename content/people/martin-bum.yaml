@@ -2,3 +2,10 @@ public_id: 128996
 name: Martin Bum
 given_name: Martin
 family_name: Bum
+relationships:
+  - type: child_of
+    to: person/alfred-bum
+    sources:
+      - note: by descent to his son, Martin Bum
+        source: cma-2022-86
+        accessed: 2026-12-02

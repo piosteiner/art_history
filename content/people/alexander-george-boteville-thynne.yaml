@@ -2,3 +2,27 @@ public_id: 115361
 name: Alexander George Boteville Thynne
 given_name: Alexander George Boteville
 family_name: Thynne
+names:
+  - lang: en
+    role: alternative
+    text: Lord Alexander Thynne
+birth: 1873-02-17
+death: 1918-09-14
+description_md: British Army officer and Conservative politician (Lord Alexander Thynne).[[source/wikipedia-en-lord-alexander-thynne]] Under [[person/beriah-botfield]]'s will he inherited the Norton Hall estate in 1911 — probably with [[artist/emanuel-de-witte]]'s [[artwork/innenansicht-einer-barocken-kirche]]; when he was killed in action in 1918 it passed to his sister [[person/beatrice-thynne]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q6678901
+relationships:
+  - type: sibling_of
+    to: person/beatrice-thynne
+    sources:
+      - note: 'Baugh 1998: "his sister Lady Beatrice Thynne"'
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1873
+      source: wikipedia-en-lord-alexander-thynne
+      accessed: 2026-12-01
+  death:
+    - note: Wikidata also has 16 September; the Kunsthaus gives +1918
+      source: wikipedia-en-lord-alexander-thynne
+      accessed: 2026-12-01

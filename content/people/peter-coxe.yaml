@@ -2,3 +2,16 @@ public_id: 112268
 name: Peter Coxe
 given_name: Peter
 family_name: Coxe
+birth: 1753
+death: 1844
+description_md: English writer, poet, dealer and auctioneer (1753–1844);[[source/wikidata-q18546720]] his firm Coxe, Burrell and Foster sold [[artist/aelbert-cuyp]]'s [[artwork/gewitter-uber-dordrecht]] on 25 May 1802,[[source/kunsthaus-zurich-sammlung-online]] and he sold [[artist/adriaen-van-ostade]]'s [[artwork/merrymakers-in-an-inn]] at his sale of 25 April 1807.[[source/aic-1894-1028]]
+wikidata_id: Q18546720
+sources:
+  birth:
+    - note: date of birth 1753 (P569)
+      source: wikidata-q18546720
+      accessed: 2026-12-01
+  death:
+    - note: "date of death 1844 (P570; another statement: 22 January 1844)"
+      source: wikidata-q18546720
+      accessed: 2026-12-01

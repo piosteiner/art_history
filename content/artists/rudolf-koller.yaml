@@ -38,6 +38,14 @@ relationships:
       - accessed: 2026-11-03
         property: P69
         wikidata: Q123734
+  - type: married_to
+    to: person/bertha-koller-schlatter
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"Bertha Schlatter, die Braut des Künstlers"; named Koller-Schlatter'
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/0/0c/Rudolfkoller.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Rudolfkoller.jpg

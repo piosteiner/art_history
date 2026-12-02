@@ -4,3 +4,11 @@ given_name: Frederick Lucas
 family_name: Cook
 birth: 1844
 death: 1920
+relationships:
+  - type: child_of
+    to: person/francis-cook
+    kinship: biological
+    sources:
+      - note: '"by inheritance to his son, Sir Frederick Lucas Cook, 2nd bt. [1844-1920], Doughty House"'
+        source: nga-1952-2-2
+        accessed: 2026-12-01

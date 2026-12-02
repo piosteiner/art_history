@@ -1,0 +1,112 @@
+public_id: 134099
+name: Ferdowsi
+names:
+  - kind: birth
+    lang: fa
+    role: alternative
+    text: حَکیم اَبوالقاسِم فِردُوسی طوسی
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q43459
+  - lang: fa
+    role: original
+    text: فِردُوسی
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q43459
+  - text: Ferdowsi Tousi
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q43459
+  - text: Abu’l-Qasim Firdawsi
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q43459
+  - text: Firdawsi
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q43459
+  - text: Firdusi
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q43459
+  - text: Firdosi
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q43459
+  - text: Firdausi
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q43459
+  - text: Ferdusi
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q43459
+  - text: Firdawsī
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q43459
+  - text: Abu'l Qasim Firdausi
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q43459
+  - lang: ja
+    role: translation
+    text: フェルドウスィー
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q43459
+  - lang: zh
+    role: translation
+    text: 菲爾多西
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q43459
+  - lang: ko
+    role: translation
+    text: 피르다우시
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q43459
+  - lang: ru
+    role: translation
+    text: Фирдоуси
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q43459
+kind: person
+occupations: [poet, writer]
+birth: 940-01-08
+death: c. 1020
+wikidata_id: Q43459
+metadata:
+  sources: [Wikidata Q43459 (retrieved 2026-12-01)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/ff/Imaginary_depiction_of_the_poet_Firdausi._Folio_from_a_Khavarannama_%28The_Book_of_the_East%29_of_ibn_Husam_al-Din%2C_1476-1486.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Imaginary_depiction_of_the_poet_Firdausi._Folio_from_a_Khavarannama_(The_Book_of_the_East)_of_ibn_Husam_al-Din,_1476-1486.jpg
+    license: Public domain
+    credit: ca. 1476–86 artist
+identifiers:
+  bnf: 11902551m
+  gnd: "118532499"
+  idref: "073635219"
+  lc: n79094717
+  nlk: KAC201422979
+  viaf: "101359236"
+sources:
+  kind:
+    - accessed: 2026-12-01
+      property: P31
+      wikidata: Q43459
+  birth:
+    - accessed: 2026-12-01
+      property: P569
+      wikidata: Q43459
+  death:
+    - accessed: 2026-12-01
+      property: P570
+      wikidata: Q43459
+  occupations:
+    - accessed: 2026-12-01
+      property: P106
+      wikidata: Q43459

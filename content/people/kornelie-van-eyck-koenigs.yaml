@@ -2,3 +2,12 @@ public_id: 112134
 name: Kornelie van Eyck-Koenigs
 given_name: Kornelie
 family_name: van Eyck-Koenigs
+description_md: Daughter of [[person/franz-koenigs]] and Anna Koenigs; [[artist/henri-de-toulouse-lautrec]]'s [[artwork/les-deux-amies]] fell to her share of the estate in 1947–48 ("Twee frowen").[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: child_of
+    to: person/franz-koenigs
+    kinship: biological
+    sources:
+      - note: „Kornelie war die Tochter von Franz und Anna Koenigs“ (Les deux amies)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01

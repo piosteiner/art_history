@@ -2,3 +2,12 @@ public_id: 111981
 name: Hans Erich Emden
 given_name: Hans Erich
 family_name: Emden
+description_md: The only son and sole heir of [[person/max-james-emden]] (1940); branded a "first-degree hybrid Jew", he emigrated to Chile, and works he had returned to Swiss dealers were sold to collectors including Emil Bührle;[[source/wikipedia-en-max-emden]] among them [[artist/claude-monet]]'s [[artwork/champ-de-coquelicots-pres-de-vetheuil]].[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: child_of
+    to: person/max-james-emden
+    kinship: biological
+    sources:
+      - note: "\"After the sudden death of Max Emden in June 1940, his only son, Hans Erich Emden, became the sole heir to his father's fortune.\""
+        source: wikipedia-en-max-emden
+        accessed: 2026-12-01

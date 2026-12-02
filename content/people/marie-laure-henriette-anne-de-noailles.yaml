@@ -2,3 +2,44 @@ public_id: 115451
 name: Marie-Laure Henriette Anne de Noailles
 given_name: Marie-Laure Henriette Anne
 family_name: de Noailles
+names:
+  - lang: fr
+    role: alternative
+    text: Marie-Laure de Noailles
+  - kind: birth
+    lang: fr
+    role: alternative
+    text: Marie-Laure Bischoffsheim
+birth: 1902-10-31
+death: 1970-01-29
+description_md: French artist and patron (Vicomtesse de Noailles, née Bischoffsheim), one of the most daring patrons of the 20th century, associated with Dalí, Cocteau, Man Ray, Buñuel, Poulenc and others.[[source/wikipedia-en-marie-laure-de-noailles]] As a child she inherited the fortune of her father [[person/maurice-bischoffsheim]] with her grandparents' collection, which included [[artist/jacob-van-ruisdael]]'s [[artwork/dunen-mit-eichen-und-gewasser]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q275785
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: "*1902 Paris"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: +1970 Paris
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/maurice-bischoffsheim
+    kinship: biological
+    sources:
+      - note: '"père de Marie-Laure de Noailles"'
+        source: wikipedia-fr-ferdinand-bischoffsheim
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1902 Paris
+      source: wikipedia-en-marie-laure-de-noailles
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives +1970 Paris
+      source: wikipedia-en-marie-laure-de-noailles
+      accessed: 2026-12-01

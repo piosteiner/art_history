@@ -1,4 +1,28 @@
 public_id: 127027
 name: Henry, 5th Earl Beauchamp
-birth: 1829
-death: 1866
+birth: 1829-02-13
+death: 1866-03-04
+description_md: British politician (Henry Lygon).[[source/wikipedia-en-henry-lygon-5th-earl-beauchamp]] Son of [[person/henry-4th-earl-beauchamp]], to whom [[artist/bernardo-bellotto]]'s [[artwork/the-fortress-of-konigstein]] presumably descended; it passed to his brother [[person/frederick-6th-earl-beauchamp]].[[source/nga-1993-8-1]]
+wikidata_id: Q16065804
+relationships:
+  - type: child_of
+    to: person/henry-4th-earl-beauchamp
+    sources:
+      - note: presumably descended to his son, Henry, 5th earl Beauchamp
+        source: nga-1993-8-1
+        accessed: 2026-12-02
+  - type: sibling_of
+    to: person/frederick-6th-earl-beauchamp
+    sources:
+      - note: his brother, Frederick, 6th earl Beauchamp
+        source: nga-1993-8-1
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-henry-lygon-5th-earl-beauchamp
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-henry-lygon-5th-earl-beauchamp
+      accessed: 2026-12-02

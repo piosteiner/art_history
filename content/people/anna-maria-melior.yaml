@@ -2,3 +2,23 @@ public_id: 115247
 name: Anna Maria Melior
 given_name: Anna Maria
 family_name: Melior
+names:
+  - kind: birth
+    lang: de
+    role: alternative
+    text: Anna Maria Grossmann
+birth: 1891
+description_md: Née Grossmann, of Darmstadt; the daughter of [[person/otto-karl-eduard-grossmann]], from whom she had [[artist/tilman-riemenschneider]]'s [[artwork/maria-mit-kind]] from 1914 or later.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: child_of
+    to: person/otto-karl-eduard-grossmann
+    kinship: biological
+    sources:
+      - note: 'Justus Bier 1954: "im Besitz der Tochter Dr. Gossmanns"'
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1891 Trossingen"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

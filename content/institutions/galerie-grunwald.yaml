@@ -1,6 +1,8 @@
 public_id: 120041
 name: Galerie Grünwald
+kind: gallery
 place: munich
+description_md: Munich gallery of Dr. Michael D. Grünwald, which had [[artist/ferdinand-georg-waldmuller]]'s [[artwork/countess-szechenyi]] probably from 1972[[source/cma-1988-57]] and sold [[artist/angelika-kauffmann]]'s [[artwork/amor-und-psyche]] to the Kunsthaus Zürich in 1987, paid for by Jacobs Suchard AG.[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/1085/

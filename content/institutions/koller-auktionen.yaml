@@ -1,3 +1,13 @@
 public_id: 114938
 name: Koller Auktionen
 names: [Galerie Koller]
+kind: auction house
+founded: 1958
+place: zurich
+description_md: Swiss auction house based in Zürich, founded in 1958 by Pierre Koller, the leading auction house in Switzerland.[[source/wikipedia-de-koller-auktionen]] Its sales included [[artist/albert-anker]]'s [[artwork/die-kappeler-milchsuppe]] (1965), [[artist/henry-fuseli]]'s [[artwork/das-schweigen]] (1976) and [[artist/johan-christian-dahl]]'s [[artwork/blick-auf-die-elbe-vom-coselschen-garten-bei-dresden]] (2018),[[source/kunsthaus-zurich-sammlung-online]] and it had the Chinese [[artwork/modell-eines-schafstalls]] on consignment before 1984.[[source/rietberg-rch-433]]
+wikidata_id: Q1603862
+sources:
+  founded:
+    - note: ""
+      source: wikipedia-de-koller-auktionen
+      accessed: 2026-12-02

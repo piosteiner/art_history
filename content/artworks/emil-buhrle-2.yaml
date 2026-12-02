@@ -14,7 +14,7 @@ on_loan_since: 2021
 provenance_status: a_clear
 provenance_status_note: The work was created after 1945. This is not a case of cultural property confiscated as a result of Nazi persecution.
 provenance:
-  - owner: person/stadt-zurich
+  - owner: institution/stadt-zurich
     acquired: 1957
     ended: 1957
     direct: true

@@ -179,7 +179,7 @@ provenance:
         note: "Footnote: Auktion Christie, Manson & Wood, 27.5.1932, wie oben Fussnote 14."
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
-  - owner: person/frank-t-sabin
+  - owner: institution/frank-t-sabin
     acquired: 1932-05-27
     ended: 1938 or later
     method: purchase
@@ -190,7 +190,7 @@ provenance:
         note: "Footnote: Das Werk wurde von der Kunsthandlung Frank T. Sabin bei der Auktion von Christie's 1932 erworben, vgl. Auskunft Christie's, London, 04.09.2024. Zu diesem Zeitpunkt wurde die Kunsthandlung von Sidney Sabin geleitet. Im Jahr 1938 wurde das Bild bei der \"Landscape Exhibition\" der Kunsthandlung Frank T. Sabin als ein Werk von Tizian ausgestellt, vgl. Kat. Frank T. Sabin London 1938 Landscape Exhibitio…"
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
-  - owner: person/frank-t-sabin
+  - owner: institution/frank-t-sabin
     role: estate
     ended: 1956 or earlier
     method: inheritance
@@ -224,7 +224,7 @@ provenance:
         note: "Footnote: Auktion Galerie Fischer 12-16.06.1956, Lot 1477."
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
-  - owner: person/deutsche-maschinenbau-aktiengesellschaft
+  - owner: institution/deutsche-maschinenbau-aktiengesellschaft
     acquired: 1956-06-16
     ended: 1956-08-14
     method: purchase

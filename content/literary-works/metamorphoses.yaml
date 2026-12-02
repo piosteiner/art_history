@@ -1,0 +1,70 @@
+public_id: 134109
+name: Metamorphoses
+names:
+  - lang: la
+    role: original
+    text: Metamorphoseon libri
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q184742
+  - text: Ov. Met.
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q184742
+  - lang: nl
+    role: translation
+    text: Metamorfosen
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q184742
+  - lang: fr
+    role: translation
+    text: Métamorphoses
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q184742
+  - lang: de
+    role: translation
+    text: Metamorphosen
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q184742
+  - lang: it
+    role: translation
+    text: Le metamorfosi
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q184742
+  - lang: es
+    role: translation
+    text: Las metamorfosis
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q184742
+  - lang: ja
+    role: translation
+    text: 変身物語
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q184742
+  - lang: zh
+    role: translation
+    text: 变形记
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q184742
+  - lang: ko
+    role: translation
+    text: 변신 이야기
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q184742
+  - lang: ru
+    role: translation
+    text: Метаморфозы
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q184742
+wikidata_id: Q184742
+metadata:
+  sources: [Wikidata Q184742 (retrieved 2026-12-01)]

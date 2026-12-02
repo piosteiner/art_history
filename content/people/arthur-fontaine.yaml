@@ -2,3 +2,29 @@ public_id: 100450
 name: Arthur Fontaine
 given_name: Arthur
 family_name: Fontaine
+birth: 1860-11-03
+death: 1931-09-02
+description_md: Victor Arthur Léon Fontaine (3 November 1860 – 2 September 1931, both in Paris), French engineer and patron of the arts, Inspector General of Mines and president of the governing body of the International Labour Office.[[source/wikipedia-fr-arthur-fontaine]] He owned [[artist/paul-gauguin]]'s [[artwork/idylle-a-tahiti]] from 1906 and sold it to Jos Hessel.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q2865098
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: '"né le 3 novembre 1860 à Paris"'
+        source: wikipedia-fr-arthur-fontaine
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"à Paris où il est mort le 2 septembre 1931"'
+        source: wikipedia-fr-arthur-fontaine
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"né le 3 novembre 1860 à Paris"'
+      source: wikipedia-fr-arthur-fontaine
+      accessed: 2026-12-01
+  death:
+    - note: '"à Paris où il est mort le 2 septembre 1931"'
+      source: wikipedia-fr-arthur-fontaine
+      accessed: 2026-12-01

@@ -3,7 +3,25 @@ name: Paul-Ferdinand Gachet
 given_name: Paul-Ferdinand
 family_name: Gachet
 kind: person
-birth: 1828
-death: 1909
+birth: 1828-07-30
+death: 1909-01-09
+description_md: French physician (30 July 1828, Lille – 9 January 1909), who treated [[artist/vincent-van-gogh]] in his last weeks at Auvers-sur-Oise; a supporter of the Impressionists who welcomed Pissarro, Guillaumin and Cézanne to his house at Auvers and painted himself as "Paul van Ryssel".[[source/wikipedia-en-paul-gachet]] Van Gogh's family gave him [[artwork/blossoming-chestnut-branches]] in 1890.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1369513
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+relationships:
+  - type: born_in
+    to: place/lille
+    sources:
+      - note: '"Paul van Ryssel", referring to his birthplace: Rijsel is the Dutch name of Lille.'
+        source: wikipedia-en-paul-gachet
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Paul-Ferdinand Gachet (…; 30 July 1828 – 9 January 1909)"'
+      source: wikipedia-en-paul-gachet
+      accessed: 2026-12-01
+  death:
+    - note: '"(30 July 1828 – 9 January 1909)"'
+      source: wikipedia-en-paul-gachet
+      accessed: 2026-12-01

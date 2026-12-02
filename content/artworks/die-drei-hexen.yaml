@@ -31,6 +31,14 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/1107/
 provenance_status: b_no_indications
 provenance_status_note: no indications of a cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q131585785
+relationships:
+  - type: illustrates
+    to: literature/macbeth
+    label: Act I, scene 3
+    sources:
+      - url: https://collection.kunsthaus.ch/en/collection/item/1107/
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/0/05/Henry_Fuseli_-_Die_drei_Hexen_-_2540_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Henry_Fuseli_-_Die_drei_Hexen_-_2540_-_Kunsthaus_Z%C3%BCrich.jpg

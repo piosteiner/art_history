@@ -2,3 +2,20 @@ public_id: 126934
 name: W. G. Coesvelt
 given_name: W. G.
 family_name: Coesvelt
+names:
+  - lang: en
+    role: alternative
+    text: William Gordon Coesvelt
+birth: 1766
+death: 1844
+description_md: British banker and art collector (William Gordon Coesvelt), who worked in Madrid and Amsterdam.[[source/wikidata-q66317051]] With [[person/william-buchanan]] he acquired [[artist/bartolome-esteban-murillo]]'s [[artwork/laban-searching-for-his-stolen-household-gods]] in Spain about 1808 and sold it to the Marquis of Westminster;[[source/cma-1965-469]] he bought [[artist/raphael]]'s [[artwork/alba-madonna]] in 1820 (catalogued by Anna Jameson in 1836).[[source/nga-1937-1-24]]
+wikidata_id: Q66317051
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q66317051
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q66317051
+      accessed: 2026-12-02

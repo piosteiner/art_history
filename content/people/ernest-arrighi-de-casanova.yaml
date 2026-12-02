@@ -26,3 +26,10 @@ relationships:
       - note: '"by descent to his son, Ernest Louis Hyacinthe Arrighi de Casanova, 2nd Duc de Padoue"'
         source: aic-1954-15
         accessed: 2026-12-01
+  - type: relative_of
+    to: person/ernest-de-caraman
+    label: great-grandson
+    sources:
+      - note: by descent to his great grandson comte Ernest de Caraman
+        source: aic-1974-233
+        accessed: 2026-12-02

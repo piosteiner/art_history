@@ -2,3 +2,12 @@ public_id: 121563
 name: Joan Alice Katherine Dickson Poynder
 given_name: Joan Alice Katherine Dickson
 family_name: Poynder
+description_md: Of Tormarton Court, Badminton (Gloucestershire), the only daughter of [[person/sir-john-dickson-poynder]], later Joan, Lady Altrincham, who organised nursing in Africa;[[source/wikipedia-en-john-dickson-poynder-1st-baron-islington]] she inherited [[artist/aert-van-der-neer]]'s [[artwork/winterlandschaft-mit-feuersbrunst]], which passed from her estate to [[person/lady-aldingham]].[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: child_of
+    to: person/sir-john-dickson-poynder
+    kinship: biological
+    sources:
+      - note: '"They had one daughter, Joan"'
+        source: wikipedia-en-john-dickson-poynder-1st-baron-islington
+        accessed: 2026-12-01

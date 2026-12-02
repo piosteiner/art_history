@@ -2,3 +2,31 @@ public_id: 112237
 name: Pieter Fouquet
 given_name: Pieter
 family_name: Fouquet
+names: [Pierre Fouquet]
+birth: 1729-02-28
+death: 1800-04-11/1800-04-13
+death_label: April 1800
+description_md: Dutch art dealer in Amsterdam and publisher of an atlas of Amsterdam (28 February 1729 – April 1800);[[source/wikidata-q24018977]] he bought [[artist/jan-van-goyen]]'s [[artwork/flusslandschaft-mit-fahre]] at the van Slingeland sale in 1785.[[source/kunsthaus-zurich-sammlung-online]] He owned [[artwork/the-terrace]] before 1802, according to the Mettra catalogue of that year.[[source/aic-1948-81]]
+wikidata_id: Q24018977
+relationships:
+  - type: born_in
+    to: place/amsterdam
+    sources:
+      - note: place of birth Amsterdam (P19)
+        source: wikidata-q24018977
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/amsterdam
+    sources:
+      - note: place of death Amsterdam (P20, referenced)
+        source: wikidata-q24018977
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: date of birth 28 February 1729 (P569, referenced), Amsterdam (P19)
+      source: wikidata-q24018977
+      accessed: 2026-12-01
+  death:
+    - note: date of death 11 or 13 April 1800 (P570, two referenced statements), Amsterdam (P20)
+      source: wikidata-q24018977
+      accessed: 2026-12-01

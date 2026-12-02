@@ -2,3 +2,24 @@ public_id: 111882
 name: Paul-Louis Brame
 given_name: Paul-Louis
 family_name: Brame
+birth: 1898
+death: 1971
+description_md: French art dealer in Paris (1898–1971), son of [[person/hector-gustave-brame]];[[source/wikidata-q98804976]] he handled [[artist/edgar-degas]]'s [[artwork/ludovic-lepic-et-ses-filles]] and [[artist/edouard-manet]]'s [[artwork/oloron-sainte-marie]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q98804976
+relationships:
+  - type: child_of
+    to: person/hector-gustave-brame
+    kinship: biological
+    sources:
+      - note: father Hector-Gustave Brame (P22)
+        source: wikidata-q98804976
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: description "French art dealer (1898-1971)"
+      source: wikidata-q98804976
+      accessed: 2026-12-01
+  death:
+    - note: description "French art dealer (1898-1971)"
+      source: wikidata-q98804976
+      accessed: 2026-12-01

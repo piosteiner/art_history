@@ -2,3 +2,15 @@ public_id: 115165
 name: Clara Tobler
 given_name: Clara
 family_name: Tobler
+birth: 1871
+death: 1944
+description_md: Zürich collector, who left [[artist/ottilie-wilhelmine-roederstein]]'s [[artwork/frauenakt-vor-landschaft]] to the Kunsthaus Zürich in 1944.[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  birth:
+    - note: "*1871, +1944"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "*1871, +1944"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

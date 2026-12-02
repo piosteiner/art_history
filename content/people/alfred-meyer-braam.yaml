@@ -2,3 +2,16 @@ public_id: 115223
 name: Alfred Meyer-Braam
 given_name: Alfred
 family_name: Meyer-Braam
+names: [Alfred Meyer]
+birth: 1901
+death: 1967
+description_md: Collector between Paris and Zürich, who owned a cast of [[artist/henri-matisse]]'s [[artwork/grand-nu-accroupi-olga]] after [[person/daniel-tzanck]] (1930) and before [[person/werner-bar]] and [[person/nelly-bar]] (1948).[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  birth:
+    - note: "*1901 Bremgarten, +1967 Bremgarten"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1967 Bremgarten
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

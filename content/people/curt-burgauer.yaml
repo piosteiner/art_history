@@ -2,3 +2,29 @@ public_id: 115425
 name: Curt Burgauer
 given_name: Curt
 family_name: Burgauer
+birth: 1908-08-21
+death: 2002-10-09
+description_md: Swiss textile merchant, collector of contemporary art, author and publisher.[[source/wikipedia-de-curt-burgauer]] With [[person/erna-burgauer]] he collected [[artist/paul-klee]]; he bought [[artist/max-ernst]]'s [[artwork/oiseaux]] in 1944 and owned [[artist/hans-arp]]'s [[artwork/main-fruit]], which he left to the Kunsthaus Zürich (2002).[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q55947510
+relationships:
+  - type: born_in
+    to: place/st-gallen
+    sources:
+      - note: "* in St. Gallen"
+        source: wikipedia-de-curt-burgauer
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/zurich
+    sources:
+      - note: † in Zürich
+        source: wikipedia-de-curt-burgauer
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: in St. Gallen; the Kunsthaus gives *1908
+      source: wikipedia-de-curt-burgauer
+      accessed: 2026-12-01
+  death:
+    - note: in Zürich; the Kunsthaus gives +2002
+      source: wikipedia-de-curt-burgauer
+      accessed: 2026-12-01

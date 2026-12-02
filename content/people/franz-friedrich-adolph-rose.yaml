@@ -2,3 +2,19 @@ public_id: 115324
 name: Franz Friedrich Adolph Rose
 given_name: Franz Friedrich Adolph
 family_name: Rose
+names:
+  - lang: de
+    role: alternative
+    text: Franz Rose
+birth: 1854
+death: 1912
+description_md: Owner of the entailed estate of Döhlau in East Prussia and patron of [[artist/albert-welti]]; when Welti visited Döhlau with his family in the autumn of 1897 he painted Rose's portrait, [[artwork/bildnis-franz-rose-von-dohlau-vor-orientalischem-tuch]], and probably gave it to him then. After his death in 1912 his brother [[person/carl-von-rose]] and nephew [[person/botho-von-rose]] took care of his estate.[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  birth:
+    - note: "*1854, +1912"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "*1854, +1912"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

@@ -2,3 +2,23 @@ public_id: 112091
 name: Henry Lerolle
 given_name: Henry
 family_name: Lerolle
+birth: 1848-10-03
+death: 1929-04-22
+description_md: French painter, art collector and patron (3 October 1848 – 22 April 1929), born in Paris;[[source/wikipedia-en-henry-lerolle]] he bought [[artist/pierre-puvis-de-chavannes]]'s [[artwork/l-enfant-prodigue]] in 1883 and kept it until his death.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q2625979
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: '"born in Paris"'
+        source: wikipedia-en-henry-lerolle
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Henry Lerolle (3 October 1848 – 22 April 1929) was a French painter, art collector and patron, born in Paris."'
+      source: wikipedia-en-henry-lerolle
+      accessed: 2026-12-01
+  death:
+    - note: "\"(3 October 1848 – 22 April 1929)\" — the record's estate date"
+      source: wikipedia-en-henry-lerolle
+      accessed: 2026-12-01

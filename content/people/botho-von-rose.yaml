@@ -3,5 +3,20 @@ name: Botho von Rose
 given_name: Botho
 family_name: von Rose
 kind: person
+description_md: Son of [[person/carl-von-rose]], Dr. phil. and Prussian lieutenant, who ran and before 1937 inherited the estate of Döhlau in East Prussia;[[source/wikipedia-de-karl-von-rose]] he inherited [[artist/albert-welti]]'s [[artwork/walpurgisnacht]].[[source/kunsthaus-zurich-sammlung-online]]
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+relationships:
+  - type: child_of
+    to: person/carl-von-rose
+    kinship: biological
+    sources:
+      - note: „Sophie und Karl von Rose hatten vier Kinder, Botho, Ursula, Ludwig und Brigitte.“
+        source: wikipedia-de-karl-von-rose
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/ursula-rose-von-dohlau
+    sources:
+      - note: „… vier Kinder, Botho, Ursula, Ludwig und Brigitte.“
+        source: wikipedia-de-karl-von-rose
+        accessed: 2026-12-01

@@ -2,3 +2,16 @@ public_id: 130172
 name: Isaac Joseph de Meyer
 given_name: Isaac Joseph
 family_name: de Meyer
+birth: 1788-08-24
+death: 1861-05-29
+description_md: Physician who died in Bruges.[[source/wikidata-q2488237]] Dr. Isaac Joseph de Meyer of Bruges owned [[artist/rogier-van-der-weyden]]'s [[artwork/portrait-of-jean-gros]] by 1859; it passed to his son [[person/august-de-meyer]].[[source/aic-1933-1051]]
+wikidata_id: Q2488237
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q2488237
+      accessed: 2026-12-02
+  death:
+    - note: Bruges
+      source: wikidata-q2488237
+      accessed: 2026-12-02

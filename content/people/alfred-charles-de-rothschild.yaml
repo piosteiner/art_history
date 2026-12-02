@@ -19,6 +19,13 @@ relationships:
       - note: '"died at 1 Seamore Place, Mayfair"'
         source: wikipedia-en-alfred-de-rothschild
         accessed: 2026-12-01
+  - type: child_of
+    to: person/lionel-de-rothschild
+    kinship: biological
+    sources:
+      - note: P40
+        source: wikidata-q333605
+        accessed: 2026-12-01
   - type: relative_of
     to: person/lionel-nathan-de-rothschild
     label: nephew

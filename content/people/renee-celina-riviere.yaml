@@ -2,3 +2,13 @@ public_id: 112035
 name: Renée Célina Rivière
 given_name: Renée Célina
 family_name: Rivière
+description_md: The widow of [[person/paul-cezanne-fils]], the artist's son; she inherited [[artist/paul-cezanne]]'s [[artwork/portrait-de-l-artiste-a-la-palette]] from him on 16 October 1947. Emil Bührle wrote to her as "Renée Cézanne" in 1953.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: married_to
+    to: person/paul-cezanne-fils
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: "provenance: his widow"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01

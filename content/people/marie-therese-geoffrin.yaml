@@ -2,5 +2,21 @@ public_id: 126317
 name: Marie-Thérèse Geoffrin
 given_name: Marie-Thérèse
 family_name: Geoffrin
-birth: 1699
-death: 1777
+names:
+  - kind: birth
+    lang: fr
+    role: alternative
+    text: Marie Thérèse Rodet
+birth: 1699-06-26
+death: 1777-10-06
+description_md: French salon holder, one of the leading women of the French Enlightenment.[[source/wikipedia-en-marie-therese-geoffrin]] A patron of [[artist/joseph-marie-vien]], who often attended her salon, she bought his [[artwork/sweet-melancholy]] from him for 400 livres, possibly at the Salon of 1757.[[source/cma-1996-1]]
+wikidata_id: Q269865
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-marie-therese-geoffrin
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-marie-therese-geoffrin
+      accessed: 2026-12-02

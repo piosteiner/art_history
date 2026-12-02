@@ -3,6 +3,31 @@ name: Einar Perman
 given_name: Einar
 family_name: Perman
 kind: person
-birth: 1893
+birth: 1893-10-06
+death: 1976-08-12
+description_md: Swedish physician and art collector (6 October 1893 – 12 August 1976), born and died in Stockholm parishes;[[source/wikidata-q6041846]] he owned [[artist/jan-brueghel-the-elder]]'s [[artwork/die-sintflut-mit-der-arche-noah]] and, around 1949, his [[artwork/waldinneres]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q6041846
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+relationships:
+  - type: born_in
+    to: place/stockholm
+    sources:
+      - note: place of birth Jakob and Johannes parish, Stockholm (P19)
+        source: wikidata-q6041846
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/stockholm
+    sources:
+      - note: place of death Engelbrekt church parish, Stockholm (P20)
+        source: wikidata-q6041846
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: date of birth 6 October 1893 (P569), Jakob and Johannes parish, Stockholm (P19)
+      source: wikidata-q6041846
+      accessed: 2026-12-01
+  death:
+    - note: date of death 12 August 1976 (P570), Engelbrekt parish, Stockholm (P20)
+      source: wikidata-q6041846
+      accessed: 2026-12-01

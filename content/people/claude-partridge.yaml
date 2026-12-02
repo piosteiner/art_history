@@ -2,3 +2,15 @@ public_id: 115004
 name: Claude Partridge
 given_name: Claude
 family_name: Partridge
+birth: 1905
+death: 1958
+description_md: London collector, who bought [[artist/meindert-hobbema]]'s [[artwork/bauernhauser-unter-baumen]] in April 1942 from the estate of [[person/lionel-nathan-de-rothschild]], sold by his son [[person/edmund-leopold-de-rothschild]] to pay death duties.[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  birth:
+    - note: "provenance: *1905, +1958"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "provenance: *1905, +1958"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

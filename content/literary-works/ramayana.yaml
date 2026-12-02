@@ -1,0 +1,50 @@
+public_id: 134108
+name: Ramayana
+names:
+  - lang: sa
+    role: original
+    text: रामायण
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q37293
+  - text: Râmâyana
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q37293
+  - text: Valmiki Ramayana
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q37293
+  - lang: it
+    role: translation
+    text: Rāmāyaṇa
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q37293
+  - lang: ja
+    role: translation
+    text: ラーマーヤナ
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q37293
+  - lang: zh
+    role: translation
+    text: 罗摩衍那
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q37293
+  - lang: ko
+    role: translation
+    text: 라마야나
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q37293
+  - lang: ru
+    role: translation
+    text: Рамаяна
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q37293
+wikidata_id: Q37293
+metadata:
+  sources: [Wikidata Q37293 (retrieved 2026-12-01)]

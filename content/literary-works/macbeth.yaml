@@ -1,0 +1,66 @@
+public_id: 134087
+name: Macbeth
+names:
+  - text: The Scottish Play
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q130283
+  - text: The Bard's Play
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q130283
+  - text: The Tragedy of Macbeth
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q130283
+  - text: Tragedy of Macbeth
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q130283
+  - lang: ja
+    role: translation
+    text: マクベス
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q130283
+  - lang: zh
+    role: translation
+    text: 馬克白
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q130283
+  - lang: ko
+    role: translation
+    text: 맥베스
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q130283
+  - lang: ru
+    role: translation
+    text: Макбет
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q130283
+kind: play
+written: 1606
+description_md: |-
+  A tragedy by [[person/william-shakespeare|William Shakespeare]], set mostly in Scotland, of witchcraft, prophecy and murder.[[source/folger-macbeth]]
+
+  After a battle, the [[three-witches|Three Witches]] meet [[macbeth-character|Macbeth]] and his comrade [[banquo|Banquo]] and foretell that Macbeth will be king and that Banquo's descendants will reign. At his castle Macbeth and [[lady-macbeth|Lady Macbeth]] plot to kill King Duncan, who is to be their guest; after the murder Duncan's sons flee and Macbeth is crowned. Fearing the prophecy about Banquo's line, he has Banquo killed, and at a royal banquet that evening he sees Banquo's bloody ghost. He seeks out the witches again and draws comfort from their ambiguous promises. The nobleman Macduff joins Duncan's elder son Malcolm in England; Macbeth has Macduff's wife and children murdered. As Malcolm and Macduff lead an army against him, Lady Macbeth goes mad and takes her own life. Macbeth learns that the witches' promises were tricks but fights on, and Macduff kills him; Malcolm becomes king of Scotland.[[source/folger-macbeth]]
+
+  In art: [[artist/henry-fuseli|Henry Fuseli]]'s [[artwork/die-drei-hexen|Die drei Hexen]] (1783) shows the witches as they appear in Act I, scene 3.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q130283
+metadata:
+  sources: [Wikidata Q130283 (retrieved 2026-12-01)]
+relationships:
+  - type: written_by
+    to: person/william-shakespeare
+    sources:
+      - accessed: 2026-12-01
+        property: P50
+        wikidata: Q130283
+sources:
+  written:
+    - accessed: 2026-12-01
+      property: P571
+      wikidata: Q130283

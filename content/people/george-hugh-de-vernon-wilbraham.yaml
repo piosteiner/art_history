@@ -4,3 +4,11 @@ given_name: George Hugh de Vernon
 family_name: Wilbraham
 birth: 1890
 death: 1962
+description_md: Of Delamere House, Cheshire, who inherited [[artist/salomon-van-ruysdael]]'s [[artwork/river-landscape-with-ferry]] from his father [[person/hugh-edward-wilbraham]].[[source/nga-2007-116-1]]
+relationships:
+  - type: child_of
+    to: person/hugh-edward-wilbraham
+    sources:
+      - note: by inheritance to his son, George Hugh de Vernon Wilbraham
+        source: nga-2007-116-1
+        accessed: 2026-12-02

@@ -2,3 +2,12 @@ public_id: 111861
 name: Cécile oder Marguerite Lucas
 given_name: Cécile oder Marguerite
 family_name: Lucas
+description_md: One of the two daughters of [[person/lucas]] — the sources do not say which — who inherited [[artist/jean-baptiste-camille-corot]]'s [[artwork/la-liseuse]]; by 1939 it was with Paul Rosenberg.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: child_of
+    to: person/lucas
+    kinship: biological
+    sources:
+      - note: "„Auffret …: listet zwei Töchter von Lucas auf“ (La Liseuse)"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01

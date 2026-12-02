@@ -1,0 +1,38 @@
+public_id: 134105
+name: Kalevala
+names:
+  - text: The Kalevala
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q130924
+  - text: Kalewala
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q130924
+  - lang: ja
+    role: translation
+    text: カレワラ
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q130924
+  - lang: zh
+    role: translation
+    text: 卡勒瓦拉
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q130924
+  - lang: ko
+    role: translation
+    text: 칼레발라
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q130924
+  - lang: ru
+    role: translation
+    text: Калевала
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q130924
+wikidata_id: Q130924
+metadata:
+  sources: [Wikidata Q130924 (retrieved 2026-12-01)]

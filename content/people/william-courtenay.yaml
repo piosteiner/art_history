@@ -2,3 +2,20 @@ public_id: 115446
 name: William Courtenay
 given_name: William
 family_name: Courtenay
+names:
+  - lang: en
+    role: alternative
+    text: William Courtenay, 9th Earl of Devon
+birth: 1768-07-30
+death: 1835-05-26
+description_md: English peer (William Courtenay, 9th Earl of Devon, styled Viscount Courtenay of Powderham 1788–1831).[[source/wikipedia-en-william-courtenay-9th-earl-of-devon]] [[artist/jacob-van-ruisdael]]'s [[artwork/dunen-mit-eichen-und-gewasser]] was sold from his collection at Christie's in London on 26–27 April 1816 (lot 44).[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q7608216
+sources:
+  birth:
+    - note: the Kunsthaus gives *1768
+      source: wikipedia-en-william-courtenay-9th-earl-of-devon
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives +1835
+      source: wikipedia-en-william-courtenay-9th-earl-of-devon
+      accessed: 2026-12-01

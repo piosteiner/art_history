@@ -4,3 +4,11 @@ given_name: Lise Arens
 family_name: Haas
 birth: 1903
 death: 2011
+description_md: Daughter of [[person/gustav-arens]] (Mrs. Felix Haas), of Vienna and later Berkeley, California, who inherited [[artist/jan-victors]]'s [[artwork/the-slaughtered-hog]]; the Nazi authorities confiscated it from the Haas home in Vienna in 1938, it was restituted to the family in 1948 and passed to her daughter [[person/eva-l-meigher]].[[source/nga-2018-31-1]]
+relationships:
+  - type: child_of
+    to: person/gustav-arens
+    sources:
+      - note: by inheritance to his daughter, Lise Arens Haas
+        source: nga-2018-31-1
+        accessed: 2026-12-02

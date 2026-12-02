@@ -4,3 +4,11 @@ given_name: Marianne
 family_name: Gilbert
 birth: 1911
 death: 1996
+description_md: Daughter of [[person/herbert-ginsberg]], of New York, who inherited his Chinese mirror with cosmological decoration ([[artwork/spiegel-mit-kosmologischem-dekor]]) in 1962, lent it to the Museum Rietberg from 1974 and sold it to the museum in 1982.[[source/rietberg-rch-42]]
+relationships:
+  - type: child_of
+    to: person/herbert-ginsberg
+    sources:
+      - note: Tochter von Herbert Ginsberg
+        source: rietberg-rch-42
+        accessed: 2026-12-02

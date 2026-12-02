@@ -2,3 +2,23 @@ public_id: 128320
 name: Otto Reedtz-Thott
 given_name: Otto
 family_name: Reedtz-Thott
+birth: 1785-01-07
+death: 1862-03-22
+description_md: Baron, son of [[person/holger-reedtz-thott]],[[source/wikidata-q49267238]] from whom he inherited [[artist/jacob-jordaens]]'s [[artwork/the-betrayal-of-christ]]; it passed to his son [[person/kjeld-thor-tage-otto-reedtz-thott]].[[source/cma-1970-32]]
+wikidata_id: Q49267238
+relationships:
+  - type: child_of
+    to: person/holger-reedtz-thott
+    sources:
+      - note: "father: Holger Reedtz-Thott (Q12317084)"
+        source: wikidata-q49267238
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q49267238
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q49267238
+      accessed: 2026-12-02

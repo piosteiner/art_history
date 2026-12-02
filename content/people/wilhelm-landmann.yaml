@@ -2,3 +2,23 @@ public_id: 115572
 name: Wilhelm Landmann
 given_name: Wilhelm
 family_name: Landmann
+birth: 1891
+death: 1987
+description_md: German-Canadian art collector, who emigrated from Nazi Germany and lived in Toronto.[[source/wikidata-q142269626]] He lent [[artist/adolf-dietrich]]'s [[artwork/madchen-mit-gestreifter-schurze]] to the Dietrich memorial exhibition at the Kunsthaus Zürich in 1957, which then bought it for CHF 3,800.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q142269626
+relationships:
+  - type: died_in
+    to: place/toronto
+    sources:
+      - note: +1987 Toronto
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1891 Schifferstadt, +1987 Toronto (Wikidata: 16.03.1891–1987)"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1987 Toronto
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

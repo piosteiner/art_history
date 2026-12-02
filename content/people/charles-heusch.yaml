@@ -2,3 +2,15 @@ public_id: 115001
 name: Charles Heusch
 given_name: Charles
 family_name: Heusch
+birth: 1775
+death: 1848
+description_md: London collector, who owned [[artist/meindert-hobbema]]'s [[artwork/bauernhauser-unter-baumen]] by 1835, after the [[person/george-vivian]] sale of 1833; on his death in 1848 it passed to Frederick Heusch (1809–1870), with whose collection it was sold in 1855 to [[person/lionel-de-rothschild]].[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  birth:
+    - note: "provenance: *1775, +1848"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "provenance: *1775, +1848"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

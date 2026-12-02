@@ -3,7 +3,44 @@ name: Paul Gachet Jr.
 given_name: Paul, Jr.
 family_name: Gachet
 kind: person
-birth: 1873
-death: 1962
+birth: 1873-06-21
+death: 1962-04-29
+description_md: French painter (21 June 1873 – 29 April 1962, Auvers-sur-Oise), son of Dr [[person/paul-ferdinand-gachet]];[[source/wikidata-q16684949]] with his sister [[person/marguerite-gachet]] he gave [[artist/vincent-van-gogh]]'s [[artwork/self-portrait-van-gogh-1889-orsay]] to the French state in 1949, and in 1952 the national museums acquired [[artwork/the-church-at-auvers]] with his help.[[source/musee-d-orsay-collections]]
+wikidata_id: Q16684949
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+relationships:
+  - type: born_in
+    to: place/auvers-sur-oise
+    sources:
+      - note: place of birth Auvers-sur-Oise (P19)
+        source: wikidata-q16684949
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/auvers-sur-oise
+    sources:
+      - note: place of death Auvers-sur-Oise (P20)
+        source: wikidata-q16684949
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/paul-ferdinand-gachet
+    kinship: biological
+    sources:
+      - note: „Sohn des oben Genannten“ (Blossoming Chestnut Branches)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/marguerite-gachet
+    sources:
+      - note: '"dans la collection Paul et Marguerite Gachet, les enfants du docteur Gachet" (Van Gogh, self-portrait 1889)'
+        source: musee-d-orsay-collections
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: date of birth 21 June 1873 (P569; a second statement has the year only)
+      source: wikidata-q16684949
+      accessed: 2026-12-01
+  death:
+    - note: date of death 29 April 1962 (P570), Auvers-sur-Oise (P20)
+      source: wikidata-q16684949
+      accessed: 2026-12-01

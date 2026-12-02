@@ -2,3 +2,16 @@ public_id: 112031
 name: Martha Nothmann
 given_name: Martha
 family_name: Nothmann
+birth: 1874-05-22
+death: 1967-08-23
+description_md: German art collector persecuted by the Nazis because of her Jewish heritage (22 May 1874 – 23 August 1967);[[source/wikipedia-en-martha-nothmann]] widow of [[person/berthold-nothmann]], she inherited his [[artist/paul-cezanne]], [[artwork/paysage]], in 1942 and wrote about it to Oskar Reinhart from Stamford in 1947.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q108944618
+sources:
+  birth:
+    - note: '"Martha Nothmann (22 May 1874 - 23 August 1967)"'
+      source: wikipedia-en-martha-nothmann
+      accessed: 2026-12-01
+  death:
+    - note: '"(22 May 1874 - 23 August 1967)"'
+      source: wikipedia-en-martha-nothmann
+      accessed: 2026-12-01

@@ -1,2 +1,9 @@
 public_id: 126631
 name: Matsumoto Nōjikai (Matsumoto Agricultural Society)
+names:
+  - lang: ja
+    role: original
+    text: 松本農事会
+kind: association
+place: matsumoto
+description_md: Agricultural society formed in 1880 by fifty volunteers of the Azumi and Chikuma districts (松本農事会), which leased the main enclosure and keep of [[artwork/matsumoto-castle]] as an experimental farm, growing new kinds of fruit and vegetables for its members.[[source/matsumoto-castle-history]]

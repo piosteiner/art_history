@@ -2,3 +2,15 @@ public_id: 115175
 name: Paolo Falconieri
 given_name: Paolo
 family_name: Falconieri
+birth: 1638
+death: 1704
+description_md: Of Rome, who owned [[artist/nicolas-poussin]]'s [[artwork/venus-endormie-surprise-par-des-satyres]]; it stayed in the Casa Falconieri in Rome until about 1800.[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  birth:
+    - note: "*1638, +1704"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "*1638, +1704"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

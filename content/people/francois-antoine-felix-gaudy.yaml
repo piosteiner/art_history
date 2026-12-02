@@ -2,3 +2,22 @@ public_id: 115214
 name: François Antoine Félix Gaudy
 given_name: François Antoine Félix
 family_name: Gaudy
+birth: 1832
+death: 1895
+description_md: Collector at Vuillafans and a friend of [[artist/gustave-courbet]], from whom he bought works directly; he probably owned Courbet's [[artwork/la-source-de-la-loue]] until his death in 1895, when it passed to [[person/maurice-felix-gaudy]].[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: born_in
+    to: place/besancon
+    sources:
+      - note: "*1832 Besançon"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1832 Besançon, +1895 Enghien-les-Bains"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1895 Enghien-les-Bains
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

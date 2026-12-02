@@ -1,0 +1,30 @@
+public_id: 134147
+name: Parzival
+names:
+  - lang: ja
+    role: translation
+    text: パルツィヴァール
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1247232
+  - lang: zh
+    role: translation
+    text: 帕西瓦尔
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1247232
+  - lang: ko
+    role: translation
+    text: 파르치팔
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1247232
+  - lang: ru
+    role: translation
+    text: Парцифаль
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1247232
+wikidata_id: Q1247232
+metadata:
+  sources: [Wikidata Q1247232 (retrieved 2026-12-01)]

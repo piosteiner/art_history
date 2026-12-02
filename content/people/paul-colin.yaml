@@ -2,3 +2,16 @@ public_id: 100360
 name: Paul Colin
 given_name: Paul
 family_name: Colin
+birth: 1895-10-22
+death: 1943-04-08
+description_md: Belgian journalist and art critic (22 October 1895 – 8 April 1943), a collaborator during the German occupation of Belgium, assassinated by members of the Belgian Resistance.[[source/wikipedia-en-paul-colin-journalist]] He owned [[artist/edouard-manet]]'s [[artwork/le-grand-duc]] after the Brussels collector Louis-Henri Devillez; it was sold after his death at the Galerie Georges Giroux in 1948.[[source/kunsthaus-zurich-sammlung-online]] Wikidata also has 1890 as his year of birth and 14 April 1943 as the day of his death.
+wikidata_id: Q3370910
+sources:
+  birth:
+    - note: '"Paul Colin (…; 22 October 1895 – 8 April 1943)" — Wikidata also has 1890 and 22 October 1890'
+      source: wikipedia-en-paul-colin-journalist
+      accessed: 2026-12-01
+  death:
+    - note: '"(22 October 1895 – 8 April 1943)" — Wikidata also has 14 April 1943'
+      source: wikipedia-en-paul-colin-journalist
+      accessed: 2026-12-01

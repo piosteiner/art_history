@@ -41,7 +41,7 @@ images:
     license: Public domain
     credit: Salvator Rosa
 provenance:
-  - owner: person/the-dukes-of-devonshire
+  - owner: institution/the-dukes-of-devonshire
     label: Chatsworth (1761 in Chiswick House)
     sources:
       - url: https://collection.kunsthaus.ch/de/collection/item/2476/
@@ -59,7 +59,7 @@ provenance:
       - url: https://collection.kunsthaus.ch/de/collection/item/2476/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
-  - owner: person/david-koetser
+  - owner: person/david-m-koetser
     direct: true
     sources:
       - url: https://collection.kunsthaus.ch/de/collection/item/2476/

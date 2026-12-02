@@ -2,3 +2,15 @@ public_id: 129767
 name: Mo Shengsun
 given_name: Mo
 family_name: Shengsun
+names:
+  - lang: zh
+    role: original
+    text: 莫繩孫
+description_md: Son of [[person/mo-youzhi]] (莫縄孫), who inherited the [[artwork/fragment-of-the-wood-radical-section-of-the-shuowen-jiezi]] at his father's death in 1871 and, fallen into hardship, had to sell it.[[source/jawiki-setsumon-mokubu-zankan]]
+relationships:
+  - type: child_of
+    to: person/mo-youzhi
+    sources:
+      - note: 同書はその子である莫縄孫の手にわたった
+        source: jawiki-setsumon-mokubu-zankan
+        accessed: 2026-12-02

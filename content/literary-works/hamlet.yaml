@@ -1,0 +1,54 @@
+public_id: 134149
+name: Hamlet
+names:
+  - lang: en
+    role: original
+    text: The Tragedy of Hamlet, Prince of Denmark
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q41567
+  - text: Hamlet, Prince of Denmark
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q41567
+  - text: Tragedy of Hamlet
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q41567
+  - text: The Tragicall Hiſtorie of Hamlet, Prince of Denmarke
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q41567
+  - lang: it
+    role: translation
+    text: Amleto
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q41567
+  - lang: ja
+    role: translation
+    text: ハムレット
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q41567
+  - lang: zh
+    role: translation
+    text: 哈姆雷特
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q41567
+  - lang: ko
+    role: translation
+    text: 햄릿
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q41567
+  - lang: ru
+    role: translation
+    text: Гамлет
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q41567
+wikidata_id: Q41567
+metadata:
+  sources: [Wikidata Q41567 (retrieved 2026-12-01)]

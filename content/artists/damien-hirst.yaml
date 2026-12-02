@@ -1,0 +1,89 @@
+public_id: 134020
+name: Damien Hirst
+given_name: Damien
+family_name: Hirst
+birth: 1965-06-07
+wikidata_id: Q294326
+metadata:
+  sources: [Wikidata Q294326 (retrieved 2026-12-01)]
+relationships:
+  - type: nationality
+    to: polity/united-kingdom
+    sources:
+      - accessed: 2026-12-01
+        property: P27
+        wikidata: Q294326
+  - type: born_in
+    to: place/bristol
+    sources:
+      - accessed: 2026-12-01
+        property: P19
+        wikidata: Q294326
+      - url: https://d-nb.info/gnd/119210738
+        source: gnd
+        accessed: 2026-12-01
+      - url: https://rkd.nl/en/explore/artists/128845
+        source: rkd
+        accessed: 2026-12-01
+  - type: born_in
+    to: place/leeds
+    sources:
+      - url: https://d-nb.info/gnd/119210738
+        source: gnd
+        accessed: 2026-12-01
+  - type: worked_in
+    to: place/berlin
+    sources:
+      - accessed: 2026-12-01
+        property: P937
+        wikidata: Q294326
+  - type: worked_in
+    to: place/leeds
+    period: 1983/1984
+    sources:
+      - accessed: 2026-12-01
+        property: P937
+        wikidata: Q294326
+  - type: worked_in
+    to: place/london
+    period: 1984/2009
+    sources:
+      - accessed: 2026-12-01
+        property: P937
+        wikidata: Q294326
+  - type: member_of
+    to: movement/young-british-artists
+    sources:
+      - accessed: 2026-12-01
+        property: P463
+        wikidata: Q294326
+  - type: associated_with
+    to: movement/young-british-artists
+    sources:
+      - accessed: 2026-12-01
+        property: P135
+        wikidata: Q294326
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/07/Damien-Hirst-1_%282007%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Damien-Hirst-1_(2007).jpg
+    license: CC BY-SA 3.0
+identifiers:
+  bnf: 13492545z
+  gnd: "119210738"
+  idref: "050261886"
+  lc: no93026968
+  nlk: KAC202313060
+  rkd: "128845"
+  ulan: "500057379"
+  viaf: "96063124"
+sources:
+  birth:
+    - accessed: 2026-12-01
+      property: P569
+      wikidata: Q294326
+    - url: https://rkd.nl/en/explore/artists/128845
+      source: rkd
+      accessed: 2026-12-01
+    - url: https://id.loc.gov/authorities/names/no93026968.html
+      source: lc
+      accessed: 2026-12-01

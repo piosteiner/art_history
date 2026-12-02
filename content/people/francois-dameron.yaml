@@ -2,3 +2,16 @@ public_id: 129201
 name: François Dameron
 given_name: François
 family_name: Dameron
+birth: 1835-01-13
+death: 1900-08-13
+description_md: French sculptor born in Dijon.[[source/wikidata-q125739705]] [[artist/jacques-de-baerze]]'s [[artwork/corpus-of-christ-from-the-altarpiece-of-the-crucifixion]] was given to him in Dijon, and he kept it until his death in 1900.[[source/aic-1944-1370]]
+wikidata_id: Q125739705
+sources:
+  birth:
+    - note: Dijon
+      source: wikidata-q125739705
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q125739705
+      accessed: 2026-12-02

@@ -15,6 +15,14 @@ relationships:
       - accessed: 2026-11-04
         property: P27
         wikidata: Q4247435
+  - type: married_to
+    to: person/katrine-cecilia-cowper
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"Lord Cowper married Lady Katrine Compton, daughter of William Compton, 4th Marquess of Northampton, in 1870."'
+        source: wikipedia-en-francis-cowper-7th-earl-cowper
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/d/d6/Francis_Cowper%2C_7th_Earl_Cowper.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Francis_Cowper,_7th_Earl_Cowper.jpg

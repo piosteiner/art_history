@@ -1,6 +1,8 @@
 public_id: 120042
 name: Jacobs Suchard AG
+kind: company
 place: zurich
+description_md: Company that in 1987 paid the Kunsthaus Zürich the price of [[artist/angelika-kauffmann]]'s [[artwork/amor-und-psyche]], bought directly from the [[institution/galerie-grunwald]] in Munich.[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/1085/

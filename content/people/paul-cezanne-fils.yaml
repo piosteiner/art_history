@@ -1,0 +1,49 @@
+public_id: 134153
+name_lang: fr
+name: Paul Cézanne fils
+given_name: Paul Cézanne
+family_name: fils
+names:
+  - lang: fr
+    role: alternative
+    text: Paul Cézanne
+birth: 1872-01-04
+death: 1947
+description_md: The son of [[artist/paul-cezanne]] and [[person/marie-hortense-fiquet]], born in Paris in 1872.[[source/wikidata-q17277915]][[source/kunsthaus-zurich-sammlung-online]] He owned his father's [[artwork/portrait-de-l-artiste-a-la-palette]] from his father's death in 1906 until his own in 1947, lending it to the exhibitions in Basel (Kunsthalle, 1936) and Amsterdam (Stedelijk Museum, 1938); his widow [[person/renee-celina-riviere]] inherited it.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q17277915
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: "*1872 Paris"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: +1947 Paris
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/marie-hortense-fiquet
+    kinship: biological
+    sources:
+      - note: P25
+        source: wikidata-q17277915
+        accessed: 2026-12-01
+  - type: child_of
+    to: artist/paul-cezanne
+    kinship: biological
+    sources:
+      - note: P22
+        source: wikidata-q17277915
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: P569; the Kunsthaus gives the year 1872
+      source: wikidata-q17277915
+      accessed: 2026-12-01
+  death:
+    - note: "provenance: *1872 Paris, +1947 Paris; his widow inherited on 16 October 1947"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

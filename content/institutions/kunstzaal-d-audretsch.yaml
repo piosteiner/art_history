@@ -1,2 +1,10 @@
 public_id: 111996
 name: Kunstzaal d'Audretsch
+kind: gallery
+founded: 1913
+description_md: Gallery founded in 1913, which owned [[artist/vincent-van-gogh]]'s [[artwork/le-semeur-au-soleil-couchant]] and bought his [[artwork/tete-de-paysanne]], probably at auction on 22 April 1925.[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  founded:
+    - note: Die Galerie wurde 1913 gegründet.
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-02

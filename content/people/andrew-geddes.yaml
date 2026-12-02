@@ -2,3 +2,24 @@ public_id: 128249
 name: Andrew Geddes
 given_name: Andrew
 family_name: Geddes
+birth: 1783-04-05
+death: 1844-05-05
+description_md: Scottish portrait painter and etcher, A.R.A.[[source/wikipedia-en-andrew-geddes-artist]] Of London, he bought [[artist/nicolas-poussin]]'s [[artwork/landscape-with-saint-john-on-patmos]] at a sale in May 1840 for 86 guineas; at his death in 1844 it passed to his widow [[person/adela-plimer-geddes]].[[source/aic-1930-500]]
+wikidata_id: Q4757068
+relationships:
+  - type: married_to
+    to: person/adela-plimer-geddes
+    ended_by: death
+    sources:
+      - note: by descent to his widow, Adela Plimer Geddes
+        source: aic-1930-500
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-andrew-geddes-artist
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-andrew-geddes-artist
+      accessed: 2026-12-02

@@ -2,3 +2,28 @@ public_id: 115107
 name: Hélène de Mandrot
 given_name: Hélène
 family_name: de Mandrot
+names:
+  - kind: birth
+    lang: fr
+    role: alternative
+    text: Hélène Revilliod de Muralt
+birth: 1867-11-27
+death: 1948-12-26
+description_md: Swiss artist and patron of modern art and architecture, born Hélène Revilliod de Muralt.[[source/wikipedia-en-helene-de-mandrot]] From La Sarraz and Le Pradet she gave [[artist/auguste-rodin]]'s [[artwork/tete-de-severine-masque]] to the Kunsthaus Zürich in 1947.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q3144887
+relationships:
+  - type: born_in
+    to: place/geneva
+    sources:
+      - note: "*1867 Genf"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: P569; the Kunsthaus gives *1867 Genf
+      source: wikidata-q3144887
+      accessed: 2026-12-01
+  death:
+    - note: P570; the Kunsthaus gives +1948 Toulon
+      source: wikidata-q3144887
+      accessed: 2026-12-01

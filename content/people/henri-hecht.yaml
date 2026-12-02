@@ -2,3 +2,16 @@ public_id: 111894
 name: Henri Hecht
 given_name: Henri
 family_name: Hecht
+birth: c. 1840
+death: 1891-04-25
+description_md: French art collector (c. 1840 – 25 April 1891);[[source/wikidata-q123416174]] he bought [[artist/eugene-delacroix]]'s [[artwork/indien-arme-d-un-poignard-gurkha]] in 1879 and lent his [[artwork/le-christ-sur-le-lac-de-genesareth]] to the Delacroix exhibition at the École des Beaux-Arts in 1885.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q123416174
+sources:
+  birth:
+    - note: date of birth 1840 (P569; another statement, referenced to the GND, gives 1842)
+      source: wikidata-q123416174
+      accessed: 2026-12-01
+  death:
+    - note: date of death 25 April 1891 (P570, referenced)
+      source: wikidata-q123416174
+      accessed: 2026-12-01

@@ -27,6 +27,13 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/1693/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+  - type: child_of
+    to: person/heinrich-escher-escher-zum-wollenhof
+    kinship: biological
+    sources:
+      - note: '"Alfred Eschers Vater Heinrich Escher"; the Kunsthaus record has Alfred inherit from Heinrich Escher-Escher (1776–1853)'
+        source: wikipedia-de-alfred-escher
+        accessed: 2026-12-01
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/ETH-BIB-Escher%2C_Alfred_%281819-1882%29-Portrait-Portr_05342.tif_%28cropped%29.jpg/1280px-ETH-BIB-Escher%2C_Alfred_%281819-1882%29-Portrait-Portr_05342.tif_%28cropped%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:ETH-BIB-Escher,_Alfred_(1819-1882)-Portrait-Portr_05342.tif_(cropped).jpg

@@ -2,3 +2,12 @@ public_id: 126146
 name: Jean-Jacques de Faesch
 given_name: Jean-Jacques
 family_name: de Faesch
+description_md: Named "Jean-Jacques de Jean-Jacques de Faesch" in the catalogue of his sale in Amsterdam on 3 July 1833, probably a son of the same name of [[person/jan-jacob-faesch]]; [[artist/gerard-ter-borch]]'s [[artwork/portrait-of-a-woman-1944-93]] was sold there (no. 56, fl. 90).[[source/cma-1944-93]]
+relationships:
+  - type: child_of
+    to: person/jan-jacob-faesch
+    certainty: probable
+    sources:
+      - note: probably an indication that the seller was a similarly-named son of Faesch
+        source: cma-1944-93
+        accessed: 2026-12-02

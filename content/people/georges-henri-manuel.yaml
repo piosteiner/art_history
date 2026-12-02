@@ -2,3 +2,12 @@ public_id: 112360
 name: Georges-Henri Manuel
 given_name: Georges-Henri
 family_name: Manuel
+description_md: The sitter of [[artist/henri-de-toulouse-lautrec]]'s portrait [[artwork/georges-henri-manuel]], which the artist gave him in 1891.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: married_to
+    to: person/mme-g-h-manuel
+    kinship: marriage
+    sources:
+      - note: "'Mme G.-H. Manuel', owner of the portrait of Georges-Henri Manuel after him"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01

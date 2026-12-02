@@ -2,3 +2,15 @@ public_id: 115568
 name: Hugo Stüdeli
 given_name: Hugo
 family_name: Stüdeli
+birth: 1924
+death: 2022
+description_md: Of Solothurn, who had the [[artwork/figurenszene]] from the studio estate of [[person/otto-morach]] from 1973 and gave it to the Kunsthaus Zürich in 2020.[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  birth:
+    - note: "*1924, +2022"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "*1924, +2022"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

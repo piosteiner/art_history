@@ -2,3 +2,23 @@ public_id: 100440
 name: Victor V. Goloubew
 given_name: Victor V.
 family_name: Goloubew
+birth: 1878-02-12
+death: 1945-04-19
+description_md: Victor Viktorovich Goloubew (12 February 1878, Saint Petersburg – 19 April 1945, Hanoi), French orientalist of Russian origin and archaeologist of South-East Asia, who settled in Paris in 1905 and moved among artists and writers there.[[source/wikipedia-fr-victor-goloubew]] He owned [[artist/paul-gauguin]]'s [[artwork/nature-morte-aux-fleurs-et-a-l-idole]], possibly bought from Ambroise Vollard ("Goloubeff Gauguin" in Vollard's datebook of 1911).[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q21093966
+relationships:
+  - type: born_in
+    to: place/saint-petersburg
+    sources:
+      - note: '"né le 12 février 1878 à Saint-Pétersbourg"'
+        source: wikipedia-fr-victor-goloubew
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"né le 12 février 1878 à Saint-Pétersbourg"'
+      source: wikipedia-fr-victor-goloubew
+      accessed: 2026-12-01
+  death:
+    - note: '"mort le 19 avril 1945 à Hanoï"'
+      source: wikipedia-fr-victor-goloubew
+      accessed: 2026-12-01

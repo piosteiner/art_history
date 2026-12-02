@@ -2,3 +2,27 @@ public_id: 115338
 name: Moriz von Kuffner
 given_name: Moriz
 family_name: von Kuffner
+names:
+  - lang: de
+    role: alternative
+    text: Moriz Kuffner
+birth: 1854-01-30
+death: 1939-03-05
+description_md: Viennese brewer — owner of the Ottakringer brewery —, patron and mountaineer from the Jewish Kuffner family; he died in exile in Zürich.[[source/wikipedia-de-moriz-von-kuffner]] He owned [[artist/robert-russ]]'s [[artwork/san-romedio-schlucht-im-val-di-non]] by July 1938; in March 1939 [[person/stephan-von-kuffner]] gave it to the Kunsthaus Zürich "in memory of Moriz von Kuffner, from his family".[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q215186
+relationships:
+  - type: died_in
+    to: place/zurich
+    sources:
+      - note: † in Zürich
+        source: wikipedia-de-moriz-von-kuffner
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: in Ottakring bei Wien
+      source: wikipedia-de-moriz-von-kuffner
+      accessed: 2026-12-01
+  death:
+    - note: in Zürich
+      source: wikipedia-de-moriz-von-kuffner
+      accessed: 2026-12-01

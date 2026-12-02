@@ -2,3 +2,23 @@ public_id: 115402
 name: Ferdinand Victor Léon Roybet
 given_name: Ferdinand Victor Léon
 family_name: Roybet
+birth: 1840-04-12
+death: 1920-04-11
+description_md: French painter and engraver, known for his historical and costume genre scenes.[[source/wikipedia-en-ferdinand-roybet]] He owned the late Gothic [[artwork/stehende-madonna-2]], which was sold at the [[institution/galerie-georges-petit]] in Paris on 19 November 1920, after his death.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q3068651
+relationships:
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: +1920 Paris
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1840 Uzès
+      source: wikipedia-en-ferdinand-roybet
+      accessed: 2026-12-01
+  death:
+    - note: Wikidata has 10 or 11 April; the Kunsthaus gives +1920 Paris
+      source: wikipedia-en-ferdinand-roybet
+      accessed: 2026-12-01

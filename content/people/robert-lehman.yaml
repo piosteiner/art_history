@@ -2,3 +2,16 @@ public_id: 115492
 name: Robert Lehman
 given_name: Robert
 family_name: Lehman
+birth: 1891-09-29
+death: 1969-08-09
+description_md: American banker, long head of Lehman Brothers, art collector and philanthropist.[[source/wikipedia-en-robert-lehman]] He bought [[artist/kees-van-dongen]]'s [[artwork/fillette-au-bois]] in 1960; at his death in 1969 — he was then chairman of the Metropolitan Museum of Art — he left it with other pictures to the children of his son Robin, and it was sold at Christie's in London in 1990.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q3435730
+sources:
+  birth:
+    - note: the Kunsthaus gives *1891
+      source: wikipedia-en-robert-lehman
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives +1969
+      source: wikipedia-en-robert-lehman
+      accessed: 2026-12-01

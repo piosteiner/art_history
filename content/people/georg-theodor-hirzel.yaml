@@ -2,3 +2,22 @@ public_id: 115530
 name: Georg Theodor Hirzel
 given_name: Georg Theodor
 family_name: Hirzel
+birth: 1867
+death: 1924
+description_md: Leipzig collector, who owned [[artist/lovis-corinth]]'s [[artwork/selbstbildnis-mit-modell]] by 1909 and lent it to the Nationalgalerie in Berlin in 1923; by 1926 it was with [[person/heinrich-hirzel]].[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: born_in
+    to: place/leipzig
+    sources:
+      - note: "*1867 Leipzig"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1867 Leipzig, +1924 Kufstein"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1924 Kufstein
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

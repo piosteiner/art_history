@@ -2,5 +2,42 @@ public_id: 100483
 name: Béatrice Reinach
 given_name: Béatrice
 family_name: Reinach
-birth: 1894
+names:
+  - kind: birth
+    role: former
+    text: Béatrice de Camondo
+birth: 1894-07-09
 death: 1945
+description_md: Born Béatrice de Camondo in Paris (9 July 1894 – 1945), daughter of Count Moïse de Camondo and [[person/irene-cahen-d-anvers]]. In 1918 she married the composer [[person/leon-reinach]], from whom she was later divorced. In 1943 she, her former husband and their children Fanny and Bertrand were taken to the Drancy camp and deported to Auschwitz, where they were all murdered.[[source/wikipedia-en-beatrice-reinach]] Her mother's portrait by Renoir, [[artwork/irene-cahen-danvers-la-petite-irene]], was given to her before 1926.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1117554
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: '"Born into the wealthy Camondo family in the 16th arrondissement of Paris"'
+        source: wikipedia-en-beatrice-reinach
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/irene-cahen-d-anvers
+    kinship: biological
+    sources:
+      - note: "\"she was the daughter of Count Moïse de Camondo and Irène Cahen d'Anvers\""
+        source: wikipedia-en-beatrice-reinach
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/leon-reinach
+    kinship: marriage
+    ended_by: divorce
+    sources:
+      - note: '"He married Béatrice de Camondo in March 1919." — the article on Béatrice: "In 1918"; she wrote of her "ex-husband"'
+        source: wikipedia-en-leon-reinach
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Louise Béatrice Reinach (9 July 1894–1945)"'
+      source: wikipedia-en-beatrice-reinach
+      accessed: 2026-12-01
+  death:
+    - note: '"(9 July 1894–1945)"; deported from Drancy to Auschwitz and murdered there (1943 is the year of the deportation)'
+      source: wikipedia-en-beatrice-reinach
+      accessed: 2026-12-01

@@ -2,3 +2,37 @@ public_id: 111939
 name: Jeanne Sisley
 given_name: Jeanne
 family_name: Sisley
+names: [Jeanne Sisley Diets]
+birth: 1869-01-29
+death: 1919-02-04
+description_md: Printmaker, painter, watercolourist and collector (29 January 1869 – 4 February 1919, both in Paris), daughter of [[artist/alfred-sisley]];[[source/wikipedia-fr-jeanne-sisley]] in 1899 she inherited [[artist/pierre-auguste-renoir]]'s portrait of her father, [[artwork/alfred-sisley]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q108115692
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: « née le 29 janvier 1869 à Paris 17e »
+        source: wikipedia-fr-jeanne-sisley
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: « morte le 4 février 1919 à Paris 2e »
+        source: wikipedia-fr-jeanne-sisley
+        accessed: 2026-12-01
+  - type: child_of
+    to: artist/alfred-sisley
+    kinship: biological
+    sources:
+      - note: « fille du peintre franco-britannique Alfred Sisley »
+        source: wikipedia-fr-jeanne-sisley
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: « née le 29 janvier 1869 à Paris 17e »
+      source: wikipedia-fr-jeanne-sisley
+      accessed: 2026-12-01
+  death:
+    - note: « morte le 4 février 1919 à Paris 2e »
+      source: wikipedia-fr-jeanne-sisley
+      accessed: 2026-12-01

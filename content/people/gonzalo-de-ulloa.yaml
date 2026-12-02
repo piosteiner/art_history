@@ -4,3 +4,12 @@ given_name: Gonzalo
 family_name: de Ulloa
 birth: 1831
 death: 1882
+description_md: 9th Count of Adanero, of Madrid, who in the second half of the nineteenth century assembled the Adanero collection, among it [[artist/giulio-cesare-procaccini]]'s [[artwork/the-ecstasy-of-the-magdalen]]; it passed to his grandson [[person/alvaro-de-ulloa]].[[source/nga-2002-12-1]]
+relationships:
+  - type: relative_of
+    to: person/alvaro-de-ulloa
+    label: grandson
+    sources:
+      - note: by inheritance to his grandson, Álvaro de Ulloa
+        source: nga-2002-12-1
+        accessed: 2026-12-02

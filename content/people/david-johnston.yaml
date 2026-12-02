@@ -2,5 +2,16 @@ public_id: 127862
 name: David Johnston
 given_name: David
 family_name: Johnston
-birth: 1789
-death: 1854
+birth: 1789-09-12
+death: 1853-10-01
+description_md: French industrialist and politician (David William Johnston), mayor of Bordeaux from 1838 to 1842.[[source/wikipedia-fr-david-johnston-homme-politique-1789-1853]] The sitter of [[artist/pierre-paul-prud-hon]]'s [[artwork/david-johnston]], said to have been its first owner. The National Gallery of Art gives his death as 1854.[[source/nga-1961-9-84]]
+wikidata_id: Q16194934
+sources:
+  birth:
+    - note: Bordeaux
+      source: wikipedia-fr-david-johnston-homme-politique-1789-1853
+      accessed: 2026-12-02
+  death:
+    - note: "Villenave-d'Ornon; NGA: 1854"
+      source: wikipedia-fr-david-johnston-homme-politique-1789-1853
+      accessed: 2026-12-02

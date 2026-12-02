@@ -1,6 +1,9 @@
 public_id: 121569
 name: Brod Gallery
+kind: gallery
 place: london
+description_md: London gallery, called the Alfred Brod Gallery from 1954 to 1967 and then Brod Gallery,[[source/wikidata-q110582132]] which had [[artist/jan-van-goyen]]'s [[artwork/winter-beim-dorf]] in 1975.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q110582132
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/7944/

@@ -3,7 +3,44 @@ name: Pierre Franz Walther von Mendelssohn
 given_name: Pierre Franz Walther
 family_name: von Mendelssohn
 kind: person
-birth: 1865
-death: 1935
+birth: 1865-07-29
+death: 1935-06-13
+description_md: German banker and business leader (29 July 1865 – 13 June 1935, both in Berlin), younger son of the banker Franz von Mendelssohn (1829–1889), brother of [[person/robert-von-mendelssohn]] and father of [[person/robert-franz-carl-von-mendelssohn]];[[source/wikipedia-de-franz-von-mendelssohn-der-jungere]] in 1914 he bought [[artist/vincent-van-gogh]]'s [[artwork/le-semeur-au-soleil-couchant]] and owned his [[artwork/blossoming-chestnut-branches]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1449953
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+relationships:
+  - type: born_in
+    to: place/berlin
+    sources:
+      - note: „* 29. Juli 1865 in Berlin“
+        source: wikipedia-de-franz-von-mendelssohn-der-jungere
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/berlin
+    sources:
+      - note: „† 13. Juni 1935 ebenda“
+        source: wikipedia-de-franz-von-mendelssohn-der-jungere
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/robert-von-mendelssohn
+    sources:
+      - note: „Seine Grabstätte befindet sich zusammen mit derjenigen seiner Frau Marie, seiner Eltern, seines Bruders Robert und seines Sohnes …“; „der jüngere Sohn des Bankiers Franz von Mendelssohn (1829–1889)“
+        source: wikipedia-de-franz-von-mendelssohn-der-jungere
+        accessed: 2026-12-01
+  - type: relative_of
+    to: person/peter-nikolaus-witt
+    label: grandson
+    sources:
+      - note: „Enkel von Franz von Mendelssohn (und Sohn von Emma Witt-von Mendelssohn)“ (Blossoming Chestnut Branches, after Franz von Mendelssohn)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: „* 29. Juli 1865 in Berlin“
+      source: wikipedia-de-franz-von-mendelssohn-der-jungere
+      accessed: 2026-12-01
+  death:
+    - note: „† 13. Juni 1935 ebenda“ (Berlin)
+      source: wikipedia-de-franz-von-mendelssohn-der-jungere
+      accessed: 2026-12-01

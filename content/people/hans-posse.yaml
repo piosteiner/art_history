@@ -2,3 +2,16 @@ public_id: 114949
 name: Hans Posse
 given_name: Hans
 family_name: Posse
+birth: 1879-02-06
+death: 1942-12-07
+description_md: German art historian, director of the Dresden picture gallery and from summer 1939 Hitler's special representative for the planned Führermuseum in Linz;[[source/wikipedia-en-hans-posse]][[source/kunsthaus-zurich-sammlung-online]] in July 1940 he acquired [[artist/frans-hals]]'s [[artwork/bildnis-eines-alteren-dunkelhaarigen-mannes]] for it.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q95937
+sources:
+  birth:
+    - note: date of birth 6 February 1879 (P569)
+      source: wikidata-q95937
+      accessed: 2026-12-01
+  death:
+    - note: date of death 7 December 1942 (P570)
+      source: wikidata-q95937
+      accessed: 2026-12-01

@@ -2,3 +2,29 @@ public_id: 112317
 name: François-Xavier De Burtin
 given_name: François-Xavier
 family_name: De Burtin
+birth: 1743-10-15
+death: 1818-08-06
+description_md: Physician, naturalist, botanist and art collector (15 October 1743, Maastricht – 6 August 1818, Brussels);[[source/wikipedia-fr-francois-xavier-de-burtin]] he owned [[artist/peter-paul-rubens]]'s oil sketch [[artwork/der-heilige-augustin]] and [[artist/quiringh-van-brekelenkam]]'s [[artwork/interieur-mit-drei-frauen-und-einem-madchen]], sold at the sale in his house in 1819.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q94125931
+relationships:
+  - type: born_in
+    to: place/maastricht
+    sources:
+      - note: « né à Maastricht le 15 octobre 1743 »
+        source: wikipedia-fr-francois-xavier-de-burtin
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/brussels
+    sources:
+      - note: « mort à Bruxelles le 6 août 1818 »
+        source: wikipedia-fr-francois-xavier-de-burtin
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: « né à Maastricht le 15 octobre 1743 »
+      source: wikipedia-fr-francois-xavier-de-burtin
+      accessed: 2026-12-01
+  death:
+    - note: « mort à Bruxelles le 6 août 1818 »
+      source: wikipedia-fr-francois-xavier-de-burtin
+      accessed: 2026-12-01

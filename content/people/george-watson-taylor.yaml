@@ -2,3 +2,20 @@ public_id: 115447
 name: George Watson Taylor
 given_name: George Watson
 family_name: Taylor
+names:
+  - lang: en
+    role: alternative
+    text: George Watson-Taylor
+birth: 1771
+death: 1841-06-06
+description_md: British-born Jamaican plantation owner, politician and renowned art collector, of Cavendish Square, London, and Erlestoke Park; his finances later collapsed.[[source/wikipedia-en-george-watson-taylor]] [[artist/jacob-van-ruisdael]]'s [[artwork/dunen-mit-eichen-und-gewasser]] was sold from his collection at Christie's in June 1823 to [[person/alexander-baring]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q16741855
+sources:
+  birth:
+    - note: the Kunsthaus gives *1771 Saul's River
+      source: wikipedia-en-george-watson-taylor
+      accessed: 2026-12-01
+  death:
+    - note: died in Edinburgh (the Kunsthaus the same)
+      source: wikipedia-en-george-watson-taylor
+      accessed: 2026-12-01

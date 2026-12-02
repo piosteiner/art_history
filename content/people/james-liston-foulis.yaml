@@ -4,3 +4,11 @@ given_name: James Liston
 family_name: Foulis
 birth: 1847
 death: 1895
+description_md: Sir James Liston Foulis, 9th Baronet, of Woodhall and Millburn Tower, County Edinburgh, son of [[person/henrietta-ramage-liston-foulis]], from whom he inherited [[artist/gilbert-stuart]]'s [[artwork/robert-liston]]; it passed to his son [[person/william-liston-foulis]].[[source/nga-1957-10-1]]
+relationships:
+  - type: child_of
+    to: person/henrietta-ramage-liston-foulis
+    sources:
+      - note: her son, Sir James Liston Foulis, 9th baronet
+        source: nga-1957-10-1
+        accessed: 2026-12-02

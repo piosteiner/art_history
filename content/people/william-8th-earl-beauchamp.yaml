@@ -1,4 +1,29 @@
 public_id: 127030
 name: William, 8th Earl Beauchamp
-birth: 1903
-death: 1979
+birth: 1903-07-03
+death: 1979-01-03
+description_md: British politician (William Lygon), eldest son of [[person/william-7th-earl-beauchamp]]; in 1936 he married [[person/else-countess-beauchamp]], and they made their home at Madresfield Court.[[source/wikipedia-en-william-lygon-8th-earl-beauchamp]] He inherited [[artist/bernardo-bellotto]]'s [[artwork/the-fortress-of-konigstein]] from his father; it passed to his widow.[[source/nga-1993-8-1]]
+wikidata_id: Q7620014
+relationships:
+  - type: child_of
+    to: person/william-7th-earl-beauchamp
+    sources:
+      - note: his son, William, 8th earl Beauchamp
+        source: nga-1993-8-1
+        accessed: 2026-12-02
+  - type: married_to
+    to: person/else-countess-beauchamp
+    ended_by: death
+    sources:
+      - note: On 16 June 1936, Lygon married Else "Mona" Schiwe (1895–1989)
+        source: wikipedia-en-william-lygon-8th-earl-beauchamp
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-william-lygon-8th-earl-beauchamp
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-william-lygon-8th-earl-beauchamp
+      accessed: 2026-12-02

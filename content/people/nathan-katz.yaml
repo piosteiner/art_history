@@ -2,3 +2,16 @@ public_id: 111846
 name: Nathan Katz
 given_name: Nathan
 family_name: Katz
+birth: 1893-08-05
+death: 1949
+description_md: Dutch art dealer (5 August 1893 – 1949);[[source/wikidata-q54957364]] with his brother Benjamin he owned a gallery in Dieren, was allowed to leave the Netherlands and settled in Basel in February 1942, from where he sold Dutch paintings to Emil Bührle and Leopold Ruzicka.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q54957364
+sources:
+  birth:
+    - note: date of birth 5 August 1893 (P569, referenced; another statement has the year only)
+      source: wikidata-q54957364
+      accessed: 2026-12-01
+  death:
+    - note: date of death 1949 (P570; referenced statements give 1 August and 29 August 1949)
+      source: wikidata-q54957364
+      accessed: 2026-12-01

@@ -2,3 +2,26 @@ public_id: 125831
 name: Theodore Alexandrovich Galitzin
 given_name: Theodore Alexandrovich
 family_name: Galitzin
+names:
+  - lang: ru
+    role: original
+    text: Фёдор Александрович Голицын
+birth: 1805
+death: 1848
+description_md: Son of [[person/alexander-mikhailovich-galitzin]] (Fyodor, 1805–1848), chamberlain, writer and Jesuit, who stayed abroad.[[source/wikipedia-ru-golitsyn-aleksandr-mikhailovich-1772]] He inherited [[artist/pietro-perugino]]'s [[artwork/galitzin-triptych]] in his palace in Rome; after his death it lay in a storage closet there until 1862.[[source/nga-1937-1-27-a-c]]
+relationships:
+  - type: child_of
+    to: person/alexander-mikhailovich-galitzin
+    sources:
+      - note: by inheritance to his son, Theodore Alexandrovich Galitzin
+        source: nga-1937-1-27-a-c
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-ru-golitsyn-aleksandr-mikhailovich-1772
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-ru-golitsyn-aleksandr-mikhailovich-1772
+      accessed: 2026-12-02

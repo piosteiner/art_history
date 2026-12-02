@@ -2,3 +2,23 @@ public_id: 128952
 name: Cassiano dal Pozzo
 given_name: Cassiano dal
 family_name: Pozzo
+birth: 1588
+death: 1657-10-22
+description_md: Italian scholar, antiquary and patron, secretary of Cardinal Francesco Barberini and a long-term friend and patron of Poussin.[[source/wikipedia-en-cassiano-dal-pozzo]] He commissioned [[artist/nicolas-poussin]]'s Seven Sacraments, among them [[artwork/the-baptism-of-christ-poussin]], which hung in the Stanza de' Sagramenti of his palazzo in the via dei Chiavari in Rome; it passed to his brother [[person/carlo-antonio-dal-pozzo]].[[source/nga-1946-7-14]]
+wikidata_id: Q1048333
+relationships:
+  - type: sibling_of
+    to: person/carlo-antonio-dal-pozzo
+    sources:
+      - note: by inheritance to his brother, Carlo Antonio dal Pozzo
+        source: nga-1946-7-14
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-cassiano-dal-pozzo
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-cassiano-dal-pozzo
+      accessed: 2026-12-02

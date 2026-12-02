@@ -2,3 +2,19 @@ public_id: 128048
 name: Adèle Hope-Bichat
 given_name: Adèle
 family_name: Hope-Bichat
+death: 1884
+description_md: Wife of [[person/henry-thomas-hope]] (born Anne Adèle Bichat),[[source/wikidata-q75857127]] of London and Deepdene, who inherited from him in 1862 [[artist/anthony-van-dyck]]'s [[artwork/the-virgin-as-intercessor]]; at her death in 1884 it passed to her grandson [[person/henry-pelham-clinton-hope-8th-duke-of-newcastle-under-lyme]].[[source/nga-1942-9-88]]
+wikidata_id: Q75857127
+relationships:
+  - type: relative_of
+    to: person/henry-pelham-clinton-hope-8th-duke-of-newcastle-under-lyme
+    label: grandson
+    sources:
+      - note: by inheritance to her grandson, Henry Francis Hope Pelham-Clinton-Hope
+        source: nga-1942-9-88
+        accessed: 2026-12-02
+sources:
+  death:
+    - note: d. 1884
+      source: nga-1942-9-88
+      accessed: 2026-12-02

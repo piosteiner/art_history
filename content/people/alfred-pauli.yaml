@@ -2,3 +2,29 @@ public_id: 112216
 name: Alfred Pauli
 given_name: Alfred
 family_name: Pauli
+birth: 1896
+death: 1938
+description_md: German art historian, translator, illustrator and art dealer (1896, Dresden – 1938, Bremen),[[source/wikipedia-de-alfred-pauli-kunsthistoriker]] son of Gustav Pauli, former director of the Kunsthalle Bremen; then living in Amsterdam, he offered [[artist/eugene-delacroix]]'s [[artwork/triomphe-de-bacchus]] and [[artwork/triomphe-d-amphitrite]] to Oskar Reinhart in 1932.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q54878932
+relationships:
+  - type: born_in
+    to: place/dresden
+    sources:
+      - note: „* 1896 in Dresden“
+        source: wikipedia-de-alfred-pauli-kunsthistoriker
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/bremen
+    sources:
+      - note: „† 1938 in Bremen“
+        source: wikipedia-de-alfred-pauli-kunsthistoriker
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: „Alfred Pauli (* 1896 in Dresden; † 1938 in Bremen)“
+      source: wikipedia-de-alfred-pauli-kunsthistoriker
+      accessed: 2026-12-01
+  death:
+    - note: „† 1938 in Bremen“
+      source: wikipedia-de-alfred-pauli-kunsthistoriker
+      accessed: 2026-12-01

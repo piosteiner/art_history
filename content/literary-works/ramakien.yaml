@@ -1,0 +1,30 @@
+public_id: 134139
+name: Ramakien
+names:
+  - lang: de
+    role: translation
+    text: Ramakian
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1567623
+  - lang: ja
+    role: translation
+    text: ラーマキエン
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1567623
+  - lang: zh
+    role: translation
+    text: 拉玛坚
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1567623
+  - lang: ru
+    role: translation
+    text: Рамакиен
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1567623
+wikidata_id: Q1567623
+metadata:
+  sources: [Wikidata Q1567623 (retrieved 2026-12-01)]

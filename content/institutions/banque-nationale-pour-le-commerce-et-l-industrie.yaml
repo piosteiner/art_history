@@ -1,2 +1,16 @@
 public_id: 125897
 name: Banque Nationale pour le Commerce et l'Industrie
+kind: bank
+founded: 1932
+dissolved: 1966
+description_md: Major French bank, 1932–1966.[[source/wikipedia-en-banque-nationale-pour-le-commerce-et-l-industrie]] Part of the Rosenberg collection, with [[artist/gustave-courbet]]'s [[artwork/la-bretonnerie-in-the-department-of-indre]], was deposited at its branch in Libourne.[[source/nga-1972-9-8]]
+wikidata_id: Q2883419
+sources:
+  founded:
+    - note: ""
+      source: wikipedia-en-banque-nationale-pour-le-commerce-et-l-industrie
+      accessed: 2026-12-02
+  dissolved:
+    - note: ""
+      source: wikipedia-en-banque-nationale-pour-le-commerce-et-l-industrie
+      accessed: 2026-12-02

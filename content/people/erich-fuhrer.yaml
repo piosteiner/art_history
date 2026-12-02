@@ -2,3 +2,28 @@ public_id: 115040
 name: Erich Führer
 given_name: Erich
 family_name: Führer
+birth: 1900
+death: 1987
+description_md: Viennese lawyer, appointed by the Nazis in 1939 to administer and sell the property of [[person/ferdinand-bloch-bauer]], from the end of January 1939; only Bloch-Bauer's own portrait by [[artist/oskar-kokoschka]] ([[artwork/ferdinand-bloch-bauer]]) did he return to him, with an export licence, in June 1942 — Bloch-Bauer gave it to the Kunsthaus Zürich straight away.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: born_in
+    to: place/vienna
+    sources:
+      - note: "*1900 Wien"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/vienna
+    sources:
+      - note: +1987 Wien
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1900 Wien, +1987 Wien"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1987 Wien
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

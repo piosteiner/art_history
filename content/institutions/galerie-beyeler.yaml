@@ -1,11 +1,16 @@
 public_id: 108888
 name: Galerie Beyeler
+names:
+  - lang: fr
+    role: former
+    text: Librairie du Château d'Art E. Beyeler
 kind: gallery
 founded: 1945
 dissolved: 2011
 place: basel
 location: [7.59271, 47.55536]
 address: Bäumleingasse 9, 4001 Basel
+description_md: Basel gallery of Ernst Beyeler, 1945–2011.[[source/wikidata-q134513361]] As "Librairie du Château d'Art E. Beyeler" it had [[artist/ernst-barlach]]'s [[artwork/mutter-und-kind]] on 19 February 1947 and [[artist/paul-klee]]'s [[artwork/ohne-titel-vase-mit-blumen]] in April 1952; it had [[artist/ferdinand-hodler]]'s [[artwork/baum-am-brienzersee-vom-bodeli-aus]] from 1979.[[source/kunsthaus-zurich-sammlung-online]]
 wikidata_id: Q134513361
 metadata:
   sources: [Wikidata Q134513361 (retrieved 2026-11-02)]
@@ -28,6 +33,9 @@ sources:
     - accessed: 2026-11-02
       property: P571
       wikidata: Q134513361
+    - note: ""
+      source: wikidata-q134513361
+      accessed: 2026-12-02
   location:
     - accessed: 2026-11-02
       property: P625
@@ -36,3 +44,6 @@ sources:
     - accessed: 2026-11-02
       property: P576
       wikidata: Q134513361
+    - note: ""
+      source: wikidata-q134513361
+      accessed: 2026-12-02

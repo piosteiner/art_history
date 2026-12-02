@@ -1,2 +1,19 @@
 public_id: 128290
 name: Kamigamo Shrine
+names:
+  - lang: ja
+    role: original
+    text: 賀茂別雷神社
+  - lang: en
+    role: alternative
+    text: Kamo-wakeikazuchi Shrine
+kind: shrine
+founded: 678
+place: kyoto
+description_md: Shinto shrine on the Kamo River in north Kyoto, first founded in 678, formally the Kamo-wakeikazuchi Shrine, dedicated to the kami of thunder; part of the UNESCO World Heritage Site of the Historic Monuments of Ancient Kyoto.[[source/wikipedia-en-kamigamo-shrine]] Its buildings ([[artwork/kamigamo-shrine]]) are designated cultural properties;[[source/kunishitei-102-1550]] it owned [[artwork/repository-for-the-great-perfection-of-wisdom-sutra-and-eleven-volumes-of-the-gr]].[[source/cma-1969-130]]
+wikidata_id: Q700448
+sources:
+  founded:
+    - note: the Agency for Cultural Affairs dates its founding to before the Nara period
+      source: wikipedia-en-kamigamo-shrine
+      accessed: 2026-12-02

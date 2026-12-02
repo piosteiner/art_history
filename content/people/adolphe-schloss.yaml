@@ -2,3 +2,31 @@ public_id: 115208
 name: Adolphe Schloss
 given_name: Adolphe
 family_name: Schloss
+birth: 1842-08-10
+death: 1910-12-31
+description_md: German-French art collector and commission merchant, whose firm Adolphe Schloss Fils et Co. was important in the trade of Parisian haute couture.[[source/wikipedia-en-adolphe-schloss]] His collection of Dutch and Flemish pictures — among them [[artist/aert-van-der-neer]]'s [[artwork/flusslandschaft-mit-hohen-baumen-bei-sonnenuntergang]], [[artist/johannes-cornelisz-verspronck]]'s [[artwork/bildnis-einer-jungen-frau]], [[artist/adriaen-brouwer]]'s [[artwork/bauernfest]] and [[artist/philips-wouwerman]]'s [[artwork/halt-zweier-reiter]] — passed to his widow [[person/lucie-mathilde-schloss]] and then to their heirs, from whom it was seized in 1943 by the Vichy regime and the Germans.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1516726
+relationships:
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: +1910 Paris
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/lucie-mathilde-schloss
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: P26
+        source: wikidata-q107415553
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1842 Fürth
+      source: wikipedia-en-adolphe-schloss
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives +1910 Paris
+      source: wikipedia-en-adolphe-schloss
+      accessed: 2026-12-01

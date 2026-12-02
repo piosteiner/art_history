@@ -2,3 +2,12 @@ public_id: 111807
 name: Josef Ruckstuhl-Siegwart
 given_name: Josef
 family_name: Ruckstuhl-Siegwart
+description_md: General director of the Schweizerische Volksbank, who had worked for some years at the Banque Nationale de Crédit in Paris; husband of [[person/emma-ruckstuhl-siegwart]], with whom he owned [[artist/paul-cezanne]]'s [[artwork/la-montagne-sainte-victoire]].[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: married_to
+    to: person/emma-ruckstuhl-siegwart
+    kinship: marriage
+    sources:
+      - note: „Josef Ruckstuhl war der Ehemann von Emma Ruckstuhl“ (La Montagne Sainte-Victoire)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01

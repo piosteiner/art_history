@@ -1,0 +1,60 @@
+public_id: 134146
+name: The Song of Roland
+names:
+  - lang: fr
+    role: original
+    text: Grandes chroniques du Roland
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q185427
+  - lang: nl
+    role: translation
+    text: Roelantslied
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q185427
+  - lang: fr
+    role: original
+    text: Chanson de Roland
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q185427
+  - lang: de
+    role: translation
+    text: Rolandslied
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q185427
+  - lang: es
+    role: translation
+    text: Cantar de Roldán
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q185427
+  - lang: ja
+    role: translation
+    text: ローランの歌
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q185427
+  - lang: zh
+    role: translation
+    text: 罗兰之歌
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q185427
+  - lang: ko
+    role: translation
+    text: 롤랑의 노래
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q185427
+  - lang: ru
+    role: translation
+    text: Песнь о Роланде
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q185427
+wikidata_id: Q185427
+metadata:
+  sources: [Wikidata Q185427 (retrieved 2026-12-01)]

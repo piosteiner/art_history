@@ -2,3 +2,16 @@ public_id: 114961
 name: Hans Fetscherin
 given_name: Hans
 family_name: Fetscherin
+birth: 1908
+death: 1981
+description_md: German art dealer (1908–1981),[[source/wikidata-q115791377]] who handled [[artist/oskar-kokoschka]]'s [[artwork/ritter-tod-und-engel-i]] before the Bechtlers bought it in 1952.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q115791377
+sources:
+  birth:
+    - note: description "German art dealer (1908-1981)"
+      source: wikidata-q115791377
+      accessed: 2026-12-01
+  death:
+    - note: description "German art dealer (1908-1981)"
+      source: wikidata-q115791377
+      accessed: 2026-12-01

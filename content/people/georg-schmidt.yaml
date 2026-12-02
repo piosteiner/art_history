@@ -2,3 +2,29 @@ public_id: 115243
 name: Georg Schmidt
 given_name: Georg
 family_name: Schmidt
+birth: 1896-03-17
+death: 1965-05-26
+description_md: Swiss art historian, director of the [[institution/kunstmuseum-basel]] from 1939 to 1961.[[source/wikipedia-de-georg-schmidt-kunsthistoriker]] At the Galerie Fischer auction in Lucerne in March 1942 he bought [[artist/ernst-georg-ruegg]]'s [[artwork/grimmige-tiere-und-wilde-manner-bedrohen-das-menschenkind]] on behalf of the Kunsthaus Zürich.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1276212
+relationships:
+  - type: born_in
+    to: place/basel
+    sources:
+      - note: "* in Basel"
+        source: wikipedia-de-georg-schmidt-kunsthistoriker
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/basel
+    sources:
+      - note: † in Basel
+        source: wikipedia-de-georg-schmidt-kunsthistoriker
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1896 Basel
+      source: wikipedia-de-georg-schmidt-kunsthistoriker
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives +1965 Basel
+      source: wikipedia-de-georg-schmidt-kunsthistoriker
+      accessed: 2026-12-01

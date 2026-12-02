@@ -20,3 +20,10 @@ relationships:
       - note: '"Ludwig Nathaniel von Rothschild (1882–1955)" (children of Albert)'
         source: wikipedia-en-albert-salomon-von-rothschild
         accessed: 2026-12-01
+  - type: relative_of
+    to: person/bettina-reininghaus
+    label: niece
+    sources:
+      - note: his niece, Baroness Reininghaus
+        source: nga-1996-80-1
+        accessed: 2026-12-02

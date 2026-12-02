@@ -2,3 +2,24 @@ public_id: 128225
 name: Pierre Dubaut
 given_name: Pierre
 family_name: Dubaut
+birth: 1886-09-14
+death: 1968
+description_md: French artist,[[source/wikidata-q41340351]] co-author with the Duc de Trévise of the Géricault exhibition catalogue of 1924 and author of that of 1937.[[source/aic-1992-628]] He owned [[artist/theodore-gericault]]'s [[artwork/head-of-a-guillotined-man]] by 1952, possibly bought directly from [[person/edouard-mortier-de-trevise]], and lent it to London in 1952; it descended to his niece [[person/jacqueline-dubaut-bellonte]].[[source/aic-1992-628]]
+wikidata_id: Q41340351
+relationships:
+  - type: relative_of
+    to: person/jacqueline-dubaut-bellonte
+    label: niece
+    sources:
+      - note: by descent to his niece Jacqueline Dubaut-Bellonte
+        source: aic-1992-628
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q41340351
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q41340351
+      accessed: 2026-12-02

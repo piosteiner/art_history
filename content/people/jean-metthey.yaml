@@ -2,3 +2,16 @@ public_id: 112254
 name: Jean Metthey
 given_name: Jean
 family_name: Metthey
+birth: 1904-04-29
+death: 1955-04-15
+description_md: French art dealer (29 April 1904 – 15 April 1955);[[source/wikidata-q117355787]] as "Maître J. Metthey, Paris" he acquired [[artist/edouard-manet]]'s [[artwork/la-toilette]] with two paintings by Degas from the Kann heirs for Emil Bührle in 1951.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q117355787
+sources:
+  birth:
+    - note: date of birth 29 April 1904 (P569); description gives 29/04/1904 - 15/04/1955
+      source: wikidata-q117355787
+      accessed: 2026-12-01
+  death:
+    - note: description "French art dealer (29/04/1904 - 15/04/1955 )"
+      source: wikidata-q117355787
+      accessed: 2026-12-01

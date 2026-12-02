@@ -2,3 +2,16 @@ public_id: 111980
 name: Max James Emden
 given_name: Max James
 family_name: Emden
+birth: 1874-10-28
+death: 1940-06-26
+description_md: German-born Swiss businessman and art collector (28 October 1874 – 26 June 1940), owner of the Brissago Islands on Lake Maggiore from 1926; persecuted by the Nazis, he had to sell works from 1938.[[source/wikipedia-en-max-emden]] He bought [[artist/claude-monet]]'s [[artwork/champ-de-coquelicots-pres-de-vetheuil]] from the Galerie Caspari in 1929.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1912453
+sources:
+  birth:
+    - note: '"Max James Emden (28 October 1874 – 26 June 1940)"'
+      source: wikipedia-en-max-emden
+      accessed: 2026-12-01
+  death:
+    - note: '"(28 October 1874 – 26 June 1940)"'
+      source: wikipedia-en-max-emden
+      accessed: 2026-12-01

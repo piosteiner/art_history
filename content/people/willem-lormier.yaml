@@ -2,3 +2,16 @@ public_id: 115471
 name: Willem Lormier
 given_name: Willem
 family_name: Lormier
+birth: 1682
+death: 1758-11-07
+description_md: Dutch collector in The Hague, who owned [[artist/jan-van-der-heyden]]'s [[artwork/vor-der-porte-du-rivage-in-brussel]] in 1752; it was sold for 210 guilders at the auction of his collection in The Hague on 4 July 1763.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q29646370
+sources:
+  birth:
+    - note: "*1682 Den Haag, +1758 Den Haag"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: P570; the Kunsthaus gives +1758 Den Haag
+      source: wikidata-q29646370
+      accessed: 2026-12-01

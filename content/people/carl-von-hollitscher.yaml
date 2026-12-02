@@ -2,3 +2,16 @@ public_id: 115373
 name: Carl von Hollitscher
 given_name: Carl
 family_name: von Hollitscher
+birth: 1845
+death: 1925
+description_md: Austrian businessman, collector and patron.[[source/wikipedia-de-carl-von-hollitscher]] In Berlin he owned [[artist/giovanni-battista-tiepolo]]'s [[artwork/santi-massimo-e-osvaldo]], bought from the Paris trade in 1912 and shown at the Academy of Arts in Berlin in 1914.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q23713832
+sources:
+  birth:
+    - note: the Kunsthaus the same (*1845, +1925)
+      source: wikipedia-de-carl-von-hollitscher
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus the same
+      source: wikipedia-de-carl-von-hollitscher
+      accessed: 2026-12-01

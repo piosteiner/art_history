@@ -1,0 +1,58 @@
+public_id: 134114
+name: Mahabharata
+names:
+  - lang: sa
+    role: original
+    text: महाभारतम्
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8276
+  - text: Jaya
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8276
+  - text: Mahâbhârata
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8276
+  - text: Mahābhārata
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8276
+  - text: Mahabharatam
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8276
+  - lang: es
+    role: translation
+    text: Majabhárata
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8276
+  - lang: ja
+    role: translation
+    text: マハーバーラタ
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8276
+  - lang: zh
+    role: translation
+    text: 摩诃婆罗多
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8276
+  - lang: ko
+    role: translation
+    text: 마하바라타
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8276
+  - lang: ru
+    role: translation
+    text: Махабхарата
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8276
+wikidata_id: Q8276
+metadata:
+  sources: [Wikidata Q8276 (retrieved 2026-12-01)]

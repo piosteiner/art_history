@@ -4,3 +4,12 @@ given_name: Simona
 family_name: Machiavelli
 birth: 1584
 death: 1658
+description_md: Marchesa Simona Machiavelli of Florence, widow of [[person/piero-guicciardini]], who verified an inventory on 20 April 1643 that apparently records [[artist/fra-angelico]]'s [[artwork/the-adoration-of-the-magi-angelico]]; it passed to her great-nephew [[person/francesco-guicciardini]].[[source/nga-1952-2-2]]
+relationships:
+  - type: relative_of
+    to: person/francesco-guicciardini
+    label: great-nephew
+    sources:
+      - note: by inheritance to her great-nephew, Count Francesco Guicciardini
+        source: nga-1952-2-2
+        accessed: 2026-12-02

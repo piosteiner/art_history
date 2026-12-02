@@ -1,0 +1,40 @@
+public_id: 134151
+name: Faust
+names:
+  - text: Johann Wolfgang von Goethe's Faust
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q29478
+  - lang: es
+    role: translation
+    text: Fausto
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q29478
+  - lang: ja
+    role: translation
+    text: ファウスト (ゲーテの戯曲)
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q29478
+  - lang: zh
+    role: translation
+    text: 浮士德
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q29478
+  - lang: ko
+    role: translation
+    text: 파우스트
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q29478
+  - lang: ru
+    role: translation
+    text: Фауст
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q29478
+wikidata_id: Q29478
+metadata:
+  sources: [Wikidata Q29478 (retrieved 2026-12-01)]

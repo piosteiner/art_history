@@ -2,3 +2,16 @@ public_id: 123904
 name: François-Gérard Seligmann
 given_name: François-Gérard
 family_name: Seligmann
+birth: 1912
+death: 1999
+description_md: Paris art dealer.[[source/wikidata-q75839329]] He bought [[artist/leon-bonnat]]'s [[artwork/portrait-of-jean-leglise-merchant-mayor-of-saint-martin-de-seignanx]] with its pendant at the Hôtel Drouot on 14 March 1973, writing to his half-brother Germain of "une magnifique paire de portraits de BONNAT", and sold it to [[person/cyril-humphris]].[[source/cma-1980-232]]
+wikidata_id: Q75839329
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q75839329
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q75839329
+      accessed: 2026-12-02

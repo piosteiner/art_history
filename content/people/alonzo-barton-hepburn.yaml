@@ -3,7 +3,18 @@ name: Alonzo Barton Hepburn
 given_name: Alonzo Barton
 family_name: Hepburn
 kind: person
-birth: 1846
-death: 1922
+birth: 1846-07-24
+death: 1922-01-25
+description_md: American banker and politician from New York (24 July 1846 – 25 January 1922), chairman of the Hepburn Committee of 1879 and Comptroller of the Currency 1892–1893;[[source/wikipedia-en-a-barton-hepburn]] he bought [[artist/claude-monet]]'s [[artwork/grainstack-in-sunlight]] from Durand-Ruel in 1905.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q4647584
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+sources:
+  birth:
+    - note: '"Alonzo Barton Hepburn (July 24, 1846 – January 25, 1922)"'
+      source: wikipedia-en-a-barton-hepburn
+      accessed: 2026-12-01
+  death:
+    - note: "\"(July 24, 1846 – January 25, 1922)\" — the day Cordelia Hepburn Cushman's inheritance is dated in the Kunsthaus record"
+      source: wikipedia-en-a-barton-hepburn
+      accessed: 2026-12-01

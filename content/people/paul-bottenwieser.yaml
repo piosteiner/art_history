@@ -3,6 +3,13 @@ name: Paul Bottenwieser
 given_name: Paul
 family_name: Bottenwieser
 kind: person
-death: 1943
+death: 1942-03-12
+description_md: Art dealer and gallery owner, who died on 12 March 1942;[[source/wikidata-q57870222]] he owned [[artist/claude-monet]]'s [[artwork/le-phare-de-honfleur]] after [[person/martha-nathan]] and before [[person/adolf-johr]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q57870222
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+sources:
+  death:
+    - note: date of death 12 March 1942 (P570, referenced to a US court case at cite.case.law); the year 1943 stored before had no source
+      source: wikidata-q57870222
+      accessed: 2026-12-01

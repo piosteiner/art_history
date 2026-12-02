@@ -2,3 +2,23 @@ public_id: 115048
 name: Otto Hirschmann
 given_name: Otto
 family_name: Hirschmann
+birth: 1889-01-14
+death: 1962-04-27
+description_md: "Swiss-Dutch art historian and dealer: assistant to Cornelis Hofstede de Groot in The Hague 1914–1920, then head of the Hague branch of the [[institution/galerie-van-diemen]] until it closed in 1934, afterwards a dealer on his own.[[source/wikipedia-de-otto-hirschmann]] As a dealer in Amsterdam he owned [[artist/daniel-seghers]]'s [[artwork/rosen-in-einer-glasvase]] from 1938 until he sold it to the [[institution/ruzicka-stiftung]] in 1949.[[source/kunsthaus-zurich-sammlung-online]]"
+wikidata_id: Q62570241
+relationships:
+  - type: born_in
+    to: place/st-gallen
+    sources:
+      - note: "* in St. Gallen"
+        source: wikipedia-de-otto-hirschmann
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1889 St. Gallen
+      source: wikipedia-de-otto-hirschmann
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives +1962 Bad Ragaz
+      source: wikipedia-de-otto-hirschmann
+      accessed: 2026-12-01

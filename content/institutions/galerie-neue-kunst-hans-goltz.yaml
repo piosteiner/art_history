@@ -1,6 +1,8 @@
 public_id: 120201
 name: Galerie Neue Kunst Hans Goltz
+kind: gallery
 place: munich
+description_md: Munich gallery of Hans Goltz, art dealer and pioneer of modernism, editor of Der Ararat.[[source/wikipedia-en-hans-goltz]] [[artist/paul-klee]]'s [[artwork/buntes-beet]] was no. 22 in its catalogue of 1925.[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/1464/

@@ -1,5 +1,7 @@
 public_id: 100454
 name: Alexandre Louis Philippe Marie Berthier, 4th Prince of Wagram
+given_name: Alexandre
+family_name: Berthier
 names:
   - kind: birth
     lang: fr
@@ -11,6 +13,7 @@ names:
   - lang: en
     role: alternative
     text: 4th Prince of Wagram
+  - Alexandre Berthier
 kind: person
 occupations: [military officer, art collector]
 birth: 1883-07-20
@@ -20,7 +23,7 @@ description_md: |-
 
   At his mother’s death he inherited a fortune at twenty-one and, advised by the art founder Adrien-Aurélien Hébrard, bought some 400 works between March 1905 and March 1907: Delacroix, Courbet, Corot, Manet, Degas, Renoir, Monet, Puvis de Chavannes, the Barbizon painters, Sisley and Pissarro, [[artist/vincent-van-gogh|van Gogh]] and above all [[artist/paul-gauguin|Gauguin]], whose works Hébrard expected to rise most in value. To avoid paying at once he never bought at auction, but from dealers — [[institution/bernheim-jeune]] (of which he became a partner in 1907), [[institution/galerie-paul-cassirer|Paul Cassirer]], [[institution/durand-ruel]], [[institution/galerie-eugene-druet|Druet]], [[institution/galerie-barbazanges|Barbazanges]], [[institution/galerie-georges-petit|Georges Petit]], [[person/ambroise-vollard|Vollard]] — on credit or in instalments, and many of the works stayed with the seller unpaid. Bought, sold and exchanged in quick succession, his collection can hardly be pinned down; Marie-José Salmon and Anne Distel found him acting as a middleman, and he is often seen as a speculator rather than a collector. In 1907 his creditors, mostly dealers, called in their money, and in 1908 he had to sell most of the collection again, partly below what he had paid.[[source/wikipedia-de-alexandre-berthier-kunstsammler]]
 
-  He went on buying: Durand-Ruel’s inventory of his flat on the Quai d’Orsay in April 1914 lists 30 works, 16 paintings by [[artist/pierre-auguste-renoir|Renoir]] among them, and he commissioned Maurice Denis’s *L’Âge d’or* (1911–1912). A captain in the First World War, he was mortally wounded at [[place/barenton-sur-serre|Barenton-sur-Serre]] on 30 May 1918, in the Battle of the Aisne, by French artillery fire. His sisters inherited; in 1929 they sold the last 26 paintings to the [[institution/alex-reid-lefevre|Lefevre Gallery]] in London and [[institution/m-knoedler-co|M. Knoedler & Co.]] in New York. Proust drew on him for the young prince in *Le Côté de Guermantes* who collects Impressionist paintings and drives motor cars.[[source/wikipedia-de-alexandre-berthier-kunstsammler]]
+  He went on buying: Durand-Ruel’s inventory of his flat on the Quai d’Orsay in April 1914 lists 30 works, 16 paintings by [[artist/pierre-auguste-renoir|Renoir]] among them, and he commissioned Maurice Denis’s *L’Âge d’or* (1911–1912). A captain in the First World War, he was mortally wounded at [[place/barenton-sur-serre|Barenton-sur-Serre]] on 30 May 1918, in the Battle of the Aisne, by French artillery fire. His sisters inherited; in 1929 they sold the last 26 paintings to the [[institution/alex-reid-lefevre|Lefevre Gallery]] in London and [[institution/m-knoedler-co|M. Knoedler & Co.]] in New York. Proust drew on him for the young prince in *Le Côté de Guermantes* who collects Impressionist paintings and drives motor cars.[[source/wikipedia-de-alexandre-berthier-kunstsammler]] He owned [[artist/el-greco]]'s [[artwork/the-feast-in-the-house-of-simon]] in Paris by 1908.[[source/aic-1949-397]]
 wikidata_id: Q4720868
 metadata:
   sources: [Wikidata Q4720868 (retrieved 2026-11-06)]
@@ -50,6 +53,12 @@ relationships:
       - url: https://data.bnf.fr/ark:/12148/cb12651174k
         source: bnf
         accessed: 2026-11-06
+  - type: sibling_of
+    to: person/elisabeth-de-la-tour-d-auvergne
+    sources:
+      - note: possibly at his death to his sister, Elisabeth de la Tour d'Auvergne (née Elisabeth Bertier de Wagram)
+        source: aic-1930-78
+        accessed: 2026-12-02
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/8/88/Capitaine_alexandre_Berthier_prince_de_Wagram_03413.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Capitaine_alexandre_Berthier_prince_de_Wagram_03413.JPG

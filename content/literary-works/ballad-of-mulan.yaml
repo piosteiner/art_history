@@ -1,0 +1,30 @@
+public_id: 134115
+name: Ballad of Mulan
+names:
+  - lang: zh-Hant
+    role: original
+    text: 木蘭詩
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q3206364
+  - lang: fr
+    role: translation
+    text: La Ballade de Mulan
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q3206364
+  - lang: ko
+    role: translation
+    text: 목란사
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q3206364
+  - lang: ru
+    role: translation
+    text: Песнь о Мулань
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q3206364
+wikidata_id: Q3206364
+metadata:
+  sources: [Wikidata Q3206364 (retrieved 2026-12-01)]

@@ -1,4 +1,22 @@
 public_id: 127029
 name: William, 7th Earl Beauchamp
-birth: 1872
-death: 1938
+birth: 1872-02-20
+death: 1938-11-14
+description_md: British Liberal politician, Governor of New South Wales from 1899 to 1901 (William Lygon).[[source/wikipedia-en-william-lygon-7th-earl-beauchamp]] He inherited [[artist/bernardo-bellotto]]'s [[artwork/the-fortress-of-konigstein]] from his father [[person/frederick-6th-earl-beauchamp]]; it passed to his son [[person/william-8th-earl-beauchamp]].[[source/nga-1993-8-1]] He also owned Bellotto's [[artwork/view-of-pirna-from-sonnestein-castle]], according to a photograph and the stock book of Arthur Tooth and Sons; the Art Institute gives his death as 1936.[[source/aic-1961-44]]
+wikidata_id: Q2470852
+relationships:
+  - type: child_of
+    to: person/frederick-6th-earl-beauchamp
+    sources:
+      - note: his son, William, 7th earl Beauchamp
+        source: nga-1993-8-1
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-william-lygon-7th-earl-beauchamp
+      accessed: 2026-12-02
+  death:
+    - note: "AIC: died 1936"
+      source: wikipedia-en-william-lygon-7th-earl-beauchamp
+      accessed: 2026-12-02

@@ -46,7 +46,7 @@ provenance:
       - url: https://collection.kunsthaus.ch/de/collection/item/6541/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
-  - owner: person/schweizer-privatsammlung
+  - owner: institution/schweizer-privatsammlung
     acquired: 1984
     direct: true
     sources:

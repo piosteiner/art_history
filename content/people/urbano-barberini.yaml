@@ -2,3 +2,23 @@ public_id: 126156
 name: Urbano Barberini
 given_name: Urbano
 family_name: Barberini
+birth: 1664
+death: 1722-09-27
+description_md: Italian nobleman, third hereditary Prince of Palestrina and the last legitimate male heir of the Barberini line.[[source/wikipedia-en-urbano-barberini-1664-1722]] He inherited [[artist/titian]]'s [[artwork/portrait-of-cardinal-pietro-bembo]] from his father [[person/maffeo-barberini]] (inventory of 1686).[[source/nga-1952-5-28]]
+wikidata_id: Q7900243
+relationships:
+  - type: child_of
+    to: person/maffeo-barberini
+    sources:
+      - note: by inheritance to his son, Urbano Barberini
+        source: nga-1952-5-28
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-urbano-barberini-1664-1722
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-urbano-barberini-1664-1722
+      accessed: 2026-12-02

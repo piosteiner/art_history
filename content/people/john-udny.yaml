@@ -2,5 +2,16 @@ public_id: 126926
 name: John Udny
 given_name: John
 family_name: Udny
-birth: 1757
+birth: 1727-03-21
 death: 1800
+description_md: Scottish diplomat, British consul at Venice and Livorno.[[source/wikipedia-en-john-udny]] As British Resident in Venice he passed [[artwork/giacomo-and-cardinal-marco-corner-investing-andrea-abbot-of-san-zeno-with-his-be]] from the Corner family to Angelica Kauffmann, as a letter of 1788 from Gavin Hamilton to the dealer G. M. Sasso records. The National Gallery of Art gives his birth as 1757, Wikipedia as 1727.[[source/nga-1960-6-38]]
+wikidata_id: Q75708811
+sources:
+  birth:
+    - note: "NGA: 1757"
+      source: wikipedia-en-john-udny
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-john-udny
+      accessed: 2026-12-02

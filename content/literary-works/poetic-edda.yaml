@@ -1,0 +1,68 @@
+public_id: 134135
+name: Poetic Edda
+names:
+  - text: Elder Edda
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q205874
+  - text: Sæmundar Edda
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q205874
+  - lang: nl
+    role: translation
+    text: Poëtische Edda
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q205874
+  - lang: fr
+    role: translation
+    text: Edda poétique
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q205874
+  - lang: de
+    role: translation
+    text: Liederedda
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q205874
+  - lang: it
+    role: translation
+    text: Edda poetica
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q205874
+  - lang: es
+    role: translation
+    text: Edda poética
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q205874
+  - lang: ja
+    role: translation
+    text: 古エッダ
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q205874
+  - lang: zh
+    role: translation
+    text: 詩體埃達
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q205874
+  - lang: ko
+    role: translation
+    text: 고 에다
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q205874
+  - lang: ru
+    role: translation
+    text: Старшая Эдда
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q205874
+wikidata_id: Q205874
+metadata:
+  sources: [Wikidata Q205874 (retrieved 2026-12-01)]

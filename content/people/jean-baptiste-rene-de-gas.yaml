@@ -2,8 +2,20 @@ public_id: 101073
 name: Jean-Baptiste René de Gas
 given_name: Jean-Baptiste René
 family_name: de Gas
+names: [René de Gas]
 kind: person
-birth: 1845
-death: 1921
+birth: 1845-05-06
+death: 1921-04-30
+description_md: Brother of [[artist/edgar-degas]] (6 May 1845 – 30 April 1921);[[source/wikidata-q16890432]] at the sale of the artist's studio in December 1918 he bought back his [[artwork/etudes-de-bras-et-de-mains-madame-camus-au-piano]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q16890432
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+sources:
+  birth:
+    - note: date of birth 6 May 1845 (P569, referenced to the BnF)
+      source: wikidata-q16890432
+      accessed: 2026-12-01
+  death:
+    - note: date of death 30 April 1921 (P570, referenced to the BnF)
+      source: wikidata-q16890432
+      accessed: 2026-12-01

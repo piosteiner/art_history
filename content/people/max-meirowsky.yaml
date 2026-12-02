@@ -2,3 +2,23 @@ public_id: 100458
 name: Max Meirowsky
 given_name: Max
 family_name: Meirowsky
+birth: 1866-02-17
+death: 1949-12-01
+description_md: German-Jewish industrialist and art collector persecuted by the Nazis (17 February 1866, Guttstadt – 1 December 1949, Geneva).[[source/wikipedia-en-max-meirowsky]] He bought [[artist/paul-gauguin]]'s [[artwork/nature-morte-au-couteau]] in 1913; it was one of thirteen paintings he took with him when he left Germany through Holland and settled in Geneva on 5 September 1939.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1725631
+relationships:
+  - type: died_in
+    to: place/geneva
+    sources:
+      - note: '"died 1 December 1949 in Geneva"'
+        source: wikipedia-en-max-meirowsky
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"born 17 February 1866 in Guttstadt"'
+      source: wikipedia-en-max-meirowsky
+      accessed: 2026-12-01
+  death:
+    - note: '"died 1 December 1949 in Geneva" — the Kunsthaus record: died in Geneva on 01.12.1949'
+      source: wikipedia-en-max-meirowsky
+      accessed: 2026-12-01

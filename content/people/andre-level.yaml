@@ -2,3 +2,29 @@ public_id: 112259
 name: André Level
 given_name: André
 family_name: Level
+birth: 1863-01-22
+death: 1946-11-27
+description_md: French businessman and collector (22 January 1863 – 27 November 1946, both in Paris), who formed the first collection of modern French art held in common shares and was among the first promoters of African and Oceanic art in Paris;[[source/wikipedia-fr-andre-level]] he bought [[artist/henri-matisse]]'s [[artwork/pont-saint-michel-effet-de-neige]] in 1904 and owned [[artist/giorgio-de-chirico]]'s [[artwork/la-tour]].[[source/kunsthaus-zurich-sammlung-online]] Wikidata gives 23 January 1947 as the day of his death.
+wikidata_id: Q21091547
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: « né le 22 janvier 1863 à Paris 9e »
+        source: wikipedia-fr-andre-level
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: « mort le 27 novembre 1946 à Paris 17e »
+        source: wikipedia-fr-andre-level
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: « né le 22 janvier 1863 à Paris 9e »
+      source: wikipedia-fr-andre-level
+      accessed: 2026-12-01
+  death:
+    - note: "« mort le 27 novembre 1946 à Paris 17e » — Wikidata: 23 January 1947"
+      source: wikipedia-fr-andre-level
+      accessed: 2026-12-01

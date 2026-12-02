@@ -2,3 +2,29 @@ public_id: 112386
 name: Carl Bilfinger
 given_name: Carl
 family_name: Bilfinger
+birth: 1879-07-21
+death: 1958-12-02
+description_md: German scholar of constitutional and international law (21 July 1879, Ulm – 2 December 1958, Heidelberg);[[source/wikipedia-de-carl-bilfinger]] he lent [[artist/emanuel-de-witte]]'s [[artwork/das-innere-der-oude-kerk-in-amsterdam]] to the Kaiser-Friedrich-Museums-Verein exhibition in Berlin in 1925.[[source/kunsthaus-zurich-sammlung-online]] Wikidata gives 21 January 1879 as his birthday.
+wikidata_id: Q1037079
+relationships:
+  - type: born_in
+    to: place/ulm
+    sources:
+      - note: „* 21. Juli 1879 in Ulm“
+        source: wikipedia-de-carl-bilfinger
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/heidelberg
+    sources:
+      - note: „† 2. Dezember 1958 in Heidelberg“
+        source: wikipedia-de-carl-bilfinger
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "„* 21. Juli 1879 in Ulm“ — Wikidata: 21 January 1879"
+      source: wikipedia-de-carl-bilfinger
+      accessed: 2026-12-01
+  death:
+    - note: „† 2. Dezember 1958 in Heidelberg“
+      source: wikipedia-de-carl-bilfinger
+      accessed: 2026-12-01

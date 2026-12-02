@@ -2,3 +2,24 @@ public_id: 115362
 name: Beatrice Thynne
 given_name: Beatrice
 family_name: Thynne
+birth: 1867-05-27
+death: 1941-12-05
+description_md: Lady Beatrice Thynne, who inherited the Norton Hall estate from her brother [[person/alexander-george-boteville-thynne]] in 1918, sold part of it in 1920, and at her death in 1941 left the rest to her nephew [[person/henry-frederick-thynne]] — probably with [[artist/emanuel-de-witte]]'s [[artwork/innenansicht-einer-barocken-kirche]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q75267794
+relationships:
+  - type: relative_of
+    to: person/henry-frederick-thynne
+    label: nephew
+    sources:
+      - note: 'Baugh 1998: "her nephew Henry Frederick Thynne"'
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: P569; the Kunsthaus gives *1867
+      source: wikidata-q75267794
+      accessed: 2026-12-01
+  death:
+    - note: P570; the Kunsthaus gives +1941
+      source: wikidata-q75267794
+      accessed: 2026-12-01

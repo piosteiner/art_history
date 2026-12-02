@@ -6,3 +6,11 @@ birth: 1866
 death: 1949
 description_md: American collector of New York (1866–1949), William Robert Timken, of Croton-on-Hudson and New York City, named with [[person/lillian-guyer-timken]] (1881–1959) in the records of the Timken Collection. He owned Fragonard's [[artwork/diana-and-endymion]] (bought 1924), Pietro della Vecchia's [[artwork/portrait-of-titian]] (by 1931) and [[artwork/giacomo-and-cardinal-marco-corner-investing-andrea-abbot-of-san-zeno-with-his-be]] (by 1933), which came to the National Gallery of Art in 1960.[[source/nga-1960-6-38]]
 wikidata_id: Q94820017
+relationships:
+  - type: married_to
+    to: person/lillian-guyer-timken
+    ended_by: death
+    sources:
+      - note: by inheritance to his widow, Lillian Guyer Timken
+        source: nga-1960-6-2
+        accessed: 2026-12-02

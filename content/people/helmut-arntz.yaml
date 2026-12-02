@@ -2,5 +2,16 @@ public_id: 124126
 name: Helmut Arntz
 given_name: Helmut
 family_name: Arntz
-birth: 1912
-death: 2007
+birth: 1912-07-06
+death: 2007-05-31
+description_md: German Indo-Europeanist and runologist, nephew of the architect [[person/wilhelm-kreis]], whose papers he kept.[[source/wikipedia-de-helmut-arntz]] Kreis left him, his godson, [[artist/johann-konig]]'s [[artwork/the-resurrection-of-christ]] in 1955; it passed to his son [[person/joachim-arntz]].[[source/cma-2017-192]]
+wikidata_id: Q1603353
+sources:
+  birth:
+    - note: in Bonn
+      source: wikipedia-de-helmut-arntz
+      accessed: 2026-12-02
+  death:
+    - note: in Bonn
+      source: wikipedia-de-helmut-arntz
+      accessed: 2026-12-02

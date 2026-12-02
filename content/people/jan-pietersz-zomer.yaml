@@ -2,3 +2,20 @@ public_id: 125684
 name: Jan Pietersz. Zomer
 given_name: Jan Pietersz.
 family_name: Zomer
+names:
+  - lang: nl
+    role: alternative
+    text: Jan Pietersz van Zomer
+birth: 1641
+death: 1724
+description_md: Dutch engraver and art collector in Amsterdam (Jan Pietersz van Zomer).[[source/wikipedia-en-jan-pietersz-zomer]] A painting described in his sale in Amsterdam on 20 April 1707 (no. 15) as "Een Ambassadeur van Moscovien, van Rembrandt kragtig geschildert" may have been [[artist/rembrandt]]'s [[artwork/a-polish-nobleman]].[[source/nga-1937-1-78]]
+wikidata_id: Q6149719
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-jan-pietersz-zomer
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-jan-pietersz-zomer
+      accessed: 2026-12-02

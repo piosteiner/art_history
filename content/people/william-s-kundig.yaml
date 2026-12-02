@@ -2,3 +2,29 @@ public_id: 111826
 name: William S. Kundig
 given_name: William S.
 family_name: Kundig
+birth: 1893-06-03
+death: 1951-10-29
+description_md: Swiss antiquarian bookseller and art dealer in Geneva, 45 rue du Rhône (3 June 1893 – 29 October 1951, born and died in Geneva);[[source/wikidata-q96322400]] in 1941 he offered [[artist/gustave-courbet]]'s [[artwork/portrait-du-sculpteur-louis-joseph-leb-uf]] to the Kunsthaus Zürich and a [[artist/claude-monet]], [[artwork/le-jardin-de-monet-a-giverny]], to Oskar Reinhart.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q96322400
+relationships:
+  - type: born_in
+    to: place/geneva
+    sources:
+      - note: place of birth Geneva (P19, referenced)
+        source: wikidata-q96322400
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/geneva
+    sources:
+      - note: place of death Geneva (P20, referenced)
+        source: wikidata-q96322400
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: date of birth 3 June 1893, Geneva (P569/P19, referenced)
+      source: wikidata-q96322400
+      accessed: 2026-12-01
+  death:
+    - note: date of death 29 October 1951, Geneva (P570/P20, referenced)
+      source: wikidata-q96322400
+      accessed: 2026-12-01

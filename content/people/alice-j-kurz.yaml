@@ -2,3 +2,12 @@ public_id: 111878
 name: Alice J. Kurz
 given_name: Alice J.
 family_name: Kurz
+description_md: Daughter of [[person/alexander-lewin]], who inherited his [[artist/honore-daumier]], [[artwork/fumeur-et-buveur-d-absinthe]], in 1942.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: child_of
+    to: person/alexander-lewin
+    kinship: biological
+    sources:
+      - note: „Tochter von Alexander Lewin“ (Daumier, Fumeur et buveur d'absinthe)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01

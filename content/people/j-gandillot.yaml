@@ -2,3 +2,13 @@ public_id: 120412
 name: J. Gandillot
 given_name: J.
 family_name: Gandillot
+description_md: Owned [[artist/theodore-gericault]]'s [[artwork/le-marechal-ferrant]] after [[person/hector-cremieux]]; his widow [[person/witwe-j-gandillot]] had it in 1924.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: married_to
+    to: person/witwe-j-gandillot
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"Witwe J. Gandillot"'
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01

@@ -2,3 +2,11 @@ public_id: 126636
 name: Charles Boulanger de Boisfremont fils
 given_name: Charles Boulanger de Boisfremont
 family_name: fils
+description_md: Son of [[person/charles-boulanger-de-boisfremont]], in whose favour the Tribunal civil de la Seine ruled in May 1868; he probably owned [[artist/pierre-paul-prud-hon]]'s [[artwork/mme-dufresne]] from 1864, after his sister Madame Henri Power, and sold it at the Hôtel Drouot on 9 April 1870 (no. 8) to Monsieur de Norzy.[[source/cma-1964-292]]
+relationships:
+  - type: child_of
+    to: person/charles-boulanger-de-boisfremont
+    sources:
+      - note: the Tribunal civil de la Seine ruled in favor of Boisfremont's son
+        source: cma-1964-292
+        accessed: 2026-12-02

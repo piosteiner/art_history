@@ -2,3 +2,28 @@ public_id: 127005
 name: Olimpia Aldobrandini
 given_name: Olimpia
 family_name: Aldobrandini
+names:
+  - lang: it
+    role: alternative
+    text: Olimpia Aldobrandini Borghese Pamphilj
+birth: 1623-04-20
+death: 1681-12-18
+description_md: Italian noblewoman, sole heiress of the Aldobrandini fortune.[[source/wikipedia-en-olimpia-aldobrandini]] Niece of Cardinal [[person/ippolito-aldobrandini-2]], she inherited [[artist/giovanni-bellini]]'s [[artwork/the-feast-of-the-gods]], recorded in her inventory before 1665 and her posthumous inventory of 1682,[[source/nga-1942-9-1]] and [[artist/girolamo-da-carpi]]'s [[artwork/saint-luke-drawing-the-virgin-and-christ-child]] (1682 inventory no. 312, as Raphael).[[source/aic-2007-246]] Both passed to her son [[person/giovanni-battista-pamphili]].
+wikidata_id: Q7086876
+relationships:
+  - type: relative_of
+    to: person/ippolito-aldobrandini-2
+    label: niece
+    sources:
+      - note: by inheritance to his niece, Olimpia Aldobrandini
+        source: nga-1942-9-1
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-olimpia-aldobrandini
+      accessed: 2026-12-02
+  death:
+    - note: "AIC: died 1682"
+      source: wikipedia-en-olimpia-aldobrandini
+      accessed: 2026-12-02

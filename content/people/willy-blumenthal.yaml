@@ -2,3 +2,16 @@ public_id: 129498
 name: Willy Blumenthal
 given_name: Willy
 family_name: Blumenthal
+birth: 1845-10-11
+death: 1936-12
+description_md: Born in Frankfurt am Main, died in Paris.[[source/wikidata-q110580813]] He bought [[artist/jean-antoine-watteau]]'s [[artwork/the-dreamer]] at the sale of 28 May 1886 for 6,200 francs and owned it in Paris until at least 1929; the Art Institute gives his death as 1937, Wikidata as December 1936.[[source/aic-1960-305]]
+wikidata_id: Q110580813
+sources:
+  birth:
+    - note: Frankfurt am Main
+      source: wikidata-q110580813
+      accessed: 2026-12-02
+  death:
+    - note: "Paris; AIC: died 1937"
+      source: wikidata-q110580813
+      accessed: 2026-12-02

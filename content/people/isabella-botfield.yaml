@@ -2,3 +2,19 @@ public_id: 115360
 name: Isabella Botfield
 given_name: Isabella
 family_name: Botfield
+names:
+  - kind: birth
+    lang: en
+    role: alternative
+    text: Isabella Leighton
+  - kind: married
+    lang: en
+    role: alternative
+    text: Mrs. Alfred Seymour
+death: 1911
+description_md: Née Leighton, later Mrs. Alfred Seymour; the widow of [[person/beriah-botfield]], who held his Norton Hall estate for life from 1863 until her death in 1911 — probably with [[artist/emanuel-de-witte]]'s [[artwork/innenansicht-einer-barocken-kirche]].[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  death:
+    - note: +1911 (after Baugh 1998)
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

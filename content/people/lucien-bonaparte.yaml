@@ -2,5 +2,16 @@ public_id: 124249
 name: Lucien Bonaparte
 given_name: Lucien
 family_name: Bonaparte
-birth: 1775
-death: 1840
+birth: 1775-05-21
+death: 1840-06-29
+description_md: French politician and diplomat, brother of Napoleon, 1st Prince of Canino and Musignano.[[source/wikipedia-en-lucien-bonaparte]] He owned [[artist/bernardino-luini]]'s [[artwork/the-magdalen]] by 1812, in Paris and Rome, and offered it for private sale in London in 1815 as a Leonardo;[[source/nga-1961-9-56]] [[artist/claude-joseph-vernet]]'s [[artwork/the-waterfalls-at-tivoli]] was his at Ludlow, England, until 1812, and then [[person/william-buchanan]]'s.[[source/cma-1984-175]]
+wikidata_id: Q151098
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-lucien-bonaparte
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-lucien-bonaparte
+      accessed: 2026-12-02

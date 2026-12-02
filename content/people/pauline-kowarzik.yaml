@@ -2,3 +2,16 @@ public_id: 115179
 name: Pauline Kowarzik
 given_name: Pauline
 family_name: Kowarzik
+birth: 1852
+death: 1930
+description_md: Painter and art collector in Frankfurt.[[source/wikidata-q112722072]] In 1908 she bought [[artist/paula-modersohn-becker]]'s [[artwork/kopf-eines-madchens]] from the artist's estate for 270 marks; in 1926 it went to the [[institution/stadtische-galerie-frankfurt]], from which the Nazis seized it as "degenerate" in 1937.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q112722072
+sources:
+  birth:
+    - note: "*1852, +1930; Wikidata P569 1852"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1930; Wikidata P570 has 1929
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

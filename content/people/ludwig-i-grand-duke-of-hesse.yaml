@@ -1,4 +1,22 @@
 public_id: 124088
 name: Ludwig I, Grand Duke of Hesse
-birth: 1753
-death: 1830
+names:
+  - lang: en
+    role: alternative
+    text: Louis I, Grand Duke of Hesse
+  - lang: de
+    role: alternative
+    text: Ludwig I. (Hessen-Darmstadt)
+birth: 1753-06-14
+death: 1830-04-06
+description_md: Landgrave of Hesse-Darmstadt (as Louis X) and the first Grand Duke of Hesse and by Rhine.[[source/wikipedia-en-louis-i-grand-duke-of-hesse]] Between 1814 and 1820 he bought 81 paintings from the collection of [[person/joseph-von-waldburg-zeil-wurzach]], among them [[artist/johann-konig]]'s [[artwork/the-resurrection-of-christ]], which he presented to the Großherzogliches Museum in Darmstadt in 1820.[[source/cma-2017-192]]
+wikidata_id: Q213527
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-louis-i-grand-duke-of-hesse
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-louis-i-grand-duke-of-hesse
+      accessed: 2026-12-02

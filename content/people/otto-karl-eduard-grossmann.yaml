@@ -2,3 +2,22 @@ public_id: 115246
 name: Otto Karl Eduard Grossmann
 given_name: Otto Karl Eduard
 family_name: Grossmann
+birth: 1859
+death: 1930
+description_md: Physician (Sanitätsrat Dr. Otto Grossmann) and collector in Frankfurt am Main. He got [[artist/tilman-riemenschneider]]'s [[artwork/maria-mit-kind]] — once in the church of Grossostheim, about 1900 in private hands at Obernburg — from a dealer in exchange for a biscuit relief by J. P. Melchior, and published it in the *Hessenkunst* calendar of 1909 without daring to call it Riemenschneider's own work. It later belonged to his daughter [[person/anna-maria-melior]].[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: died_in
+    to: place/frankfurt
+    sources:
+      - note: +1930 Frankfurt am Main
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1859 Ulrichstein, +1930 Frankfurt am Main"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1930 Frankfurt am Main
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

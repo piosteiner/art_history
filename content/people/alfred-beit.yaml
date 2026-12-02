@@ -2,3 +2,35 @@ public_id: 115154
 name: Alfred Beit
 given_name: Alfred
 family_name: Beit
+birth: 1853-02-15
+death: 1906-07-16
+description_md: Anglo-German gold and diamond magnate in South Africa.[[source/wikipedia-en-alfred-beit]] He owned [[artist/peter-paul-rubens]]'s portrait of Philip IV ([[artwork/bildnis-konigs-philipp-iv-verbrannt]]), which after his death passed to his brother [[person/otto-john-beit]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q77802
+relationships:
+  - type: born_in
+    to: place/hamburg
+    sources:
+      - note: "*1853 Hamburg"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: +1906 London
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/otto-john-beit
+    sources:
+      - note: '"the younger brother of Alfred Beit"'
+        source: wikipedia-en-otto-beit
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1853 Hamburg
+      source: wikipedia-en-alfred-beit
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives 16.7.1906 London
+      source: wikipedia-en-alfred-beit
+      accessed: 2026-12-01

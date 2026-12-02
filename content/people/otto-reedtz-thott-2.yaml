@@ -2,3 +2,23 @@ public_id: 128322
 name: Otto Reedtz-Thott
 given_name: Otto
 family_name: Reedtz-Thott
+birth: 1872-06-29
+death: 1927-10-10
+description_md: Danish politician and baron, son of [[person/kjeld-thor-tage-otto-reedtz-thott]],[[source/wikidata-q12330607]] from whom he inherited [[artist/jacob-jordaens]]'s [[artwork/the-betrayal-of-christ]]; it passed to [[person/axel-reedtz-thott]].[[source/cma-1970-32]]
+wikidata_id: Q12330607
+relationships:
+  - type: child_of
+    to: person/kjeld-thor-tage-otto-reedtz-thott
+    sources:
+      - note: "father: Tage Reedtz-Thott (Q1375050)"
+        source: wikidata-q12330607
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q12330607
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q12330607
+      accessed: 2026-12-02

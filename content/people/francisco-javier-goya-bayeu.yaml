@@ -11,14 +11,28 @@ names:
   - lang: ru
     role: translation
     text: Франсиско Хавьер Гойя Байеу
+  - Javier Goya
 kind: person
 occupations: [painter, rentier]
 birth: 1784-12-02
 death: 1854-03-12
+description_md: Son of [[artist/francisco-goya]] and Josefa Bayeu and the only one of their children to reach adulthood;[[source/wikidata-q43372023]] he owned [[artwork/prozession-in-valencia]] from 1812, and after his death it passed to his son [[person/mariano-de-goya]].[[source/kunsthaus-zurich-sammlung-online]]
 wikidata_id: Q43372023
 metadata:
   sources: [Wikidata Q43372023 (retrieved 2026-10-19)]
 relationships:
+  - type: born_in
+    to: place/madrid
+    sources:
+      - note: place of birth Madrid (P19)
+        source: wikidata-q43372023
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/madrid
+    sources:
+      - note: place of death Madrid (P20)
+        source: wikidata-q43372023
+        accessed: 2026-12-01
   - type: child_of
     to: artist/francisco-goya
     sources:

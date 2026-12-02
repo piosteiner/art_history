@@ -2,3 +2,24 @@ public_id: 112210
 name: Joseph Rapahel Vitta
 given_name: Joseph Rapahel
 family_name: Vitta
+names: [Joseph Raphaël Vitta]
+birth: 1860-12-22
+death: 1942-12-29
+description_md: Joseph Raphaël Vitta (22 December 1860, Lyon – 29 December 1942, Le Breuil), banker, art collector and major donor to museums, of Italian nationality, born and living in France;[[source/wikipedia-fr-joseph-vitta]] he lent [[artist/eugene-delacroix]]'s [[artwork/apollon-vainqueur-du-serpent-python]] to the Louvre's Delacroix exhibition of 1930.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q3185757
+relationships:
+  - type: born_in
+    to: place/lyon
+    sources:
+      - note: « né le 22 décembre 1860 à Lyon »
+        source: wikipedia-fr-joseph-vitta
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: « né le 22 décembre 1860 à Lyon »
+      source: wikipedia-fr-joseph-vitta
+      accessed: 2026-12-01
+  death:
+    - note: « mort le 29 décembre 1942 au Breuil »
+      source: wikipedia-fr-joseph-vitta
+      accessed: 2026-12-01

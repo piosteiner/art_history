@@ -2,3 +2,16 @@ public_id: 126660
 name: Georg Plach
 given_name: Georg
 family_name: Plach
+birth: 1818-04-09
+death: 1885-09-26
+description_md: Austrian art dealer in Vienna.[[source/wikipedia-de-georg-plach]] At the [[person/friedrich-jacob-gsell]] sale on 14 March 1872 he bought [[artist/frans-hals]]'s [[artwork/portrait-of-tieleman-roosterman]] for 15,200 florins, probably on behalf of Baron [[person/anselm-von-rothschild]].[[source/cma-1999-173]]
+wikidata_id: Q1505644
+sources:
+  birth:
+    - note: Wien
+      source: wikipedia-de-georg-plach
+      accessed: 2026-12-02
+  death:
+    - note: Wien
+      source: wikipedia-de-georg-plach
+      accessed: 2026-12-02

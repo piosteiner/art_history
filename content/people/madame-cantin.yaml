@@ -2,3 +2,11 @@ public_id: 111974
 name: Madame Cantin
 given_name: Madame
 family_name: Cantin
+death: 1895
+description_md: French art collector, who died in 1895;[[source/wikidata-q124254879]] after [[person/cantin]] she owned [[artist/claude-monet]]'s [[artwork/champ-de-coquelicots-pres-de-vetheuil]], sold at the Hôtel Drouot on 19 April 1895.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q124254879
+sources:
+  death:
+    - note: description „französische Kunstsammlerin, gestorben 1895“
+      source: wikidata-q124254879
+      accessed: 2026-12-01

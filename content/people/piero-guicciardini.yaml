@@ -4,3 +4,12 @@ given_name: Piero
 family_name: Guicciardini
 birth: 1569
 death: 1626
+description_md: Marchese Piero Guicciardini, probably the owner of [[artist/fra-angelico]]'s [[artwork/the-adoration-of-the-magi-angelico]] after the Medici; it passed to his widow [[person/simona-machiavelli]].[[source/nga-1952-2-2]]
+relationships:
+  - type: married_to
+    to: person/simona-machiavelli
+    ended_by: death
+    sources:
+      - note: his widow, Marchesa Simona Machiavelli
+        source: nga-1952-2-2
+        accessed: 2026-12-02

@@ -2,3 +2,35 @@ public_id: 100328
 name: Alexandre Natanson
 given_name: Alexandre
 family_name: Natanson
+birth: 1866-09-27
+death: 1936-03-12
+description_md: Lawyer, art collector and publisher of *La Revue blanche* and *Le Cri de Paris* (27 September 1866, Warsaw – 12 March 1936, Paris), which he founded with his brothers Thadée and Louis-Alfred ([[person/alfred-natanson]]).[[source/wikipedia-fr-alexandre-natanson]][[source/wikipedia-en-alexandre-natanson]] In 1893 he commissioned nine canvases from [[artist/edouard-vuillard]] for his house in the Avenue du Bois de Boulogne, among them [[artwork/under-the-trees-from-the-public-gardens]].[[source/cma-1953-212]] English Wikipedia gives 1938 as the year of his death, but also says he was buried on 15 March 1936.[[source/wikipedia-en-alexandre-natanson]]
+wikidata_id: Q11685081
+relationships:
+  - type: born_in
+    to: place/warsaw
+    sources:
+      - note: '"né le 27 septembre 1866 à Varsovie"'
+        source: wikipedia-fr-alexandre-natanson
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"mort le 12 mars 1936 à Paris"'
+        source: wikipedia-fr-alexandre-natanson
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/alfred-natanson
+    sources:
+      - note: '"He and his brothers Thadée et Louis-Alfred created the artistic literary review La Revue blanche."'
+        source: wikipedia-en-alexandre-natanson
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"né le 27 septembre 1866 à Varsovie"'
+      source: wikipedia-fr-alexandre-natanson
+      accessed: 2026-12-01
+  death:
+    - note: "\"mort le 12 mars 1936 à Paris\"; en.wikipedia's intro says 1938, but: \"Alexandre Natanson was buried at Montmartre cemetery on 15 March 1936.\""
+      source: wikipedia-fr-alexandre-natanson
+      accessed: 2026-12-01

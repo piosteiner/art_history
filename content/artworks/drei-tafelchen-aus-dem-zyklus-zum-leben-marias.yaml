@@ -54,7 +54,7 @@ provenance:
       - url: https://collection.kunsthaus.ch/de/collection/item/943958/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
-  - owner: person/schweizer-privatsammlung
+  - owner: institution/schweizer-privatsammlung
     acquired: 2001-01-25
     method: purchase
     direct: true

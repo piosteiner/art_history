@@ -4,3 +4,11 @@ given_name: Gonzalo
 family_name: de Ulloa
 birth: 1925
 death: 1971
+description_md: 12th Count of Adanero, son of [[person/alvaro-de-ulloa]], from whom he inherited [[artist/giulio-cesare-procaccini]]'s [[artwork/the-ecstasy-of-the-magdalen]]; he owned it until at least 1965.[[source/nga-2002-12-1]]
+relationships:
+  - type: child_of
+    to: person/alvaro-de-ulloa
+    sources:
+      - note: by inheritance to his son Gonzalo de Ulloa, 12th count of Adanero
+        source: nga-2002-12-1
+        accessed: 2026-12-02

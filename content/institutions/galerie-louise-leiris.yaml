@@ -1,2 +1,16 @@
 public_id: 115093
 name: Galerie Louise Leiris
+names:
+  - lang: fr
+    role: former
+    text: Galerie Simon
+kind: gallery
+founded: 1920
+place: paris
+description_md: Paris gallery founded by Daniel-Henry Kahnweiler in 1920 as the Galerie Simon and run from 1940 under the name of his stepdaughter Louise Leiris.[[source/wikipedia-en-galerie-louise-leiris]] Its labels are on [[artist/henri-laurens]]'s [[artwork/grande-femme-assise]] and [[artwork/femme-a-la-draperie]].[[source/kunsthaus-zurich-sammlung-online]] As the Galerie Simon it had [[artist/andre-derain]]'s [[artwork/vue-de-martigues]] in 1920.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q5518450
+sources:
+  founded:
+    - note: ""
+      source: wikipedia-en-galerie-louise-leiris
+      accessed: 2026-12-02

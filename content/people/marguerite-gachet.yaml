@@ -13,6 +13,14 @@ death: 1949-11-08
 wikidata_id: Q16684190
 metadata:
   sources: [Wikidata Q16684190 (retrieved 2026-10-20)]
+relationships:
+  - type: child_of
+    to: person/paul-ferdinand-gachet
+    kinship: biological
+    sources:
+      - note: '"Gachet married Blanche Castets in 1868. Their daughter, Marguerite Clémentine Elisa was born in 1869."'
+        source: wikipedia-en-paul-gachet
+        accessed: 2026-12-01
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Van_Gogh_-_Marguerite_Gachet_am_Klavier.jpeg/1280px-Van_Gogh_-_Marguerite_Gachet_am_Klavier.jpeg
     source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Marguerite_Gachet_am_Klavier.jpeg

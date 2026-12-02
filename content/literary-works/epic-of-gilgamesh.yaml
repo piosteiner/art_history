@@ -1,0 +1,64 @@
+public_id: 134116
+name: Epic of Gilgamesh
+names:
+  - text: The Epic of Gilgamesh
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8272
+  - lang: nl
+    role: translation
+    text: Gilgamesj-epos
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8272
+  - lang: fr
+    role: translation
+    text: Épopée de Gilgamesh
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8272
+  - lang: de
+    role: translation
+    text: Gilgamesch-Epos
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8272
+  - lang: it
+    role: translation
+    text: Epopea di Gilgameš
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8272
+  - lang: es
+    role: translation
+    text: Poema de Gilgamesh
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8272
+  - lang: ja
+    role: translation
+    text: ギルガメシュ叙事詩
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8272
+  - lang: zh
+    role: translation
+    text: 吉尔伽美什史诗
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8272
+  - lang: ko
+    role: translation
+    text: 길가메시 서사시
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8272
+  - lang: ru
+    role: translation
+    text: Эпос о Гильгамеше
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8272
+wikidata_id: Q8272
+metadata:
+  sources: [Wikidata Q8272 (retrieved 2026-12-01)]

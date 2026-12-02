@@ -2,3 +2,27 @@ public_id: 115450
 name: Maurice Bischoffsheim
 given_name: Maurice
 family_name: Bischoffsheim
+names:
+  - lang: fr
+    role: alternative
+    text: Maurice Jonathan Bischoffsheim
+birth: 1875
+death: 1904
+description_md: Maurice Jonathan Bischoffsheim, the son of the banker [[person/ferdinand-bischoffsheim]] and Mary Paine and father of [[person/marie-laure-henriette-anne-de-noailles]].[[source/wikipedia-fr-ferdinand-bischoffsheim]] He died when his daughter was two; she inherited the family's wealth with her grandparents' collection of paintings, which included [[artist/jacob-van-ruisdael]]'s [[artwork/dunen-mit-eichen-und-gewasser]], bought by Ferdinand in 1909.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: child_of
+    to: person/ferdinand-bischoffsheim
+    kinship: biological
+    sources:
+      - note: '"dont un fils, Maurice Jonathan Bischoffsheim (1875–1904)"'
+        source: wikipedia-fr-ferdinand-bischoffsheim
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: (1875–1904); the Kunsthaus the same
+      source: wikipedia-fr-ferdinand-bischoffsheim
+      accessed: 2026-12-01
+  death:
+    - note: (1875–1904); the Kunsthaus the same
+      source: wikipedia-fr-ferdinand-bischoffsheim
+      accessed: 2026-12-01

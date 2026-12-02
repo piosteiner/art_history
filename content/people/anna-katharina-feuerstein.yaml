@@ -2,3 +2,15 @@ public_id: 115122
 name: Anna Katharina Feuerstein
 given_name: Anna Katharina
 family_name: Feuerstein
+birth: 1856
+death: 1935
+description_md: Of Bezau near Bregenz, who owned the [[artwork/kreuzigung-2]] by a master from the circle of the Manesse manuscript until 1930.[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  birth:
+    - note: "*1856, +1935"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "*1856, +1935"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

@@ -2,3 +2,16 @@ public_id: 129858
 name: Jacques Langlier
 given_name: Jacques
 family_name: Langlier
+birth: 1732
+death: 1814
+description_md: French art collector and dealer.[[source/wikidata-q36840357]] In Paris he acquired [[artist/peter-paul-rubens]]'s [[artwork/the-holy-family-with-saint-elizabeth-and-saint-john]] in three pieces, had it restored by the successors of Godefroid and sold it to Antoine Poullain for 24,000 francs.[[source/aic-1967-229]]
+wikidata_id: Q36840357
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q36840357
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q36840357
+      accessed: 2026-12-02

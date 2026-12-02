@@ -2,3 +2,10 @@ public_id: 126384
 name: Eva L. Meigher
 given_name: Eva L.
 family_name: Meigher
+relationships:
+  - type: child_of
+    to: person/lise-arens-haas
+    sources:
+      - note: by inheritance to her daughter, Eva L. Meigher
+        source: nga-2018-31-1
+        accessed: 2026-12-02

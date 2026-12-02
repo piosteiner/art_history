@@ -2,3 +2,16 @@ public_id: 112123
 name: René Gimpel
 given_name: René
 family_name: Gimpel
+birth: 1881-10-04
+death: 1945-01-03
+description_md: French art dealer of Alsatian Jewish descent (4 October 1881 – 3 January 1945), who died in the Neuengamme concentration camp;[[source/wikipedia-en-rene-gimpel]] he bought [[artist/chaim-soutine]]'s [[artwork/portrait-d-une-dame]] from the artist in the late 1920s; his family showed it at Gimpel Fils in London in 1947.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q3426274
+sources:
+  birth:
+    - note: '"René Albert Gimpel (4 October 1881–3 January 1945)"'
+      source: wikipedia-en-rene-gimpel
+      accessed: 2026-12-01
+  death:
+    - note: "\"(4 October 1881–3 January 1945) … died in 1945 in Neuengamme concentration camp\" — the record's estate date"
+      source: wikipedia-en-rene-gimpel
+      accessed: 2026-12-01

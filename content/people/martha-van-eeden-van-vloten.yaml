@@ -2,3 +2,20 @@ public_id: 111995
 name: Martha van Eeden- Van Vloten
 given_name: Martha van Eeden-
 family_name: Van Vloten
+names:
+  - kind: birth
+    role: former
+    text: Martha van Vloten
+birth: 1856-02-18
+death: 1943
+description_md: Dutch translator (18 February 1856 – 1943), born Martha van Vloten, wife of [[person/frederik-willem-van-eeden]];[[source/wikidata-q27697743]] she probably received his [[artist/vincent-van-gogh]], [[artwork/le-semeur-au-soleil-couchant]], in their divorce settlement of 1907.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q27697743
+sources:
+  birth:
+    - note: date of birth 18 February 1856 (P569; other statements give 1857)
+      source: wikidata-q27697743
+      accessed: 2026-12-01
+  death:
+    - note: "date of death June 1943 (P570: 4 or 10 June 1943)"
+      source: wikidata-q27697743
+      accessed: 2026-12-01

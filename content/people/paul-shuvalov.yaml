@@ -2,5 +2,22 @@ public_id: 125788
 name: Paul Shuvalov
 given_name: Paul
 family_name: Shuvalov
-birth: 1830
-death: 1908
+names:
+  - lang: en
+    role: alternative
+    text: Pavel Andreyevich Shuvalov
+birth: 1830-11-25
+birth_label: 25 November 1830 (13 November Old Style)
+death: 1908-04-20
+death_label: 20 April 1908 (7 April Old Style)
+description_md: Russian general and diplomat (Count Pavel Andreyevich Shuvalov).[[source/wikipedia-en-pavel-andreyevich-shuvalov]] Of Saint Petersburg, he owned the [[artwork/casket]] now in Cleveland; it later went to the Hermitage.[[source/cma-1949-16]]
+wikidata_id: Q643004
+sources:
+  birth:
+    - note: 25 November [O.S. 13 November] 1830
+      source: wikipedia-en-pavel-andreyevich-shuvalov
+      accessed: 2026-12-02
+  death:
+    - note: 20 April [O.S. 7 April] 1908, Yalta
+      source: wikipedia-en-pavel-andreyevich-shuvalov
+      accessed: 2026-12-02

@@ -8,6 +8,14 @@ death: 1883
 wikidata_id: Q120048434
 metadata:
   sources: [Wikidata Q120048434 (retrieved 2026-11-04)]
+relationships:
+  - type: relative_of
+    to: person/lucas
+    label: son-in-law
+    sources:
+      - note: „Schwiegersohn des oben Genannten, erworben bei obiger Auktion“ (La Liseuse, after Théophile Bascle)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-11-04

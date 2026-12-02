@@ -2,3 +2,11 @@ public_id: 126973
 name: Adelaide Tacoli
 given_name: Adelaide
 family_name: Tacoli
+description_md: Daughter of [[person/pietro-tacoli]] and wife of Alessandro Bellincini Bagnesi in Modena, who inherited [[artist/sandro-botticelli]]'s [[artwork/portrait-of-giuliano-de-medici]]; through her marriage it passed into the Bellincini Bagnesi family.[[source/nga-1952-5-56]]
+relationships:
+  - type: child_of
+    to: person/pietro-tacoli
+    sources:
+      - note: by inheritance to his daughter, Adelaide Tacoli
+        source: nga-1952-5-56
+        accessed: 2026-12-02

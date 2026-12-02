@@ -1,2 +1,12 @@
 public_id: 111976
 name: Galerie Paul Cassirer
+kind: gallery
+founded: 1901
+place: berlin
+description_md: Berlin art dealership founded in 1901 by [[person/paul-cassirer]].[[source/wikidata-q78060740]] It sold modern works such as [[artist/claude-monet]]'s [[artwork/l-homme-a-l-ombrelle]] (1907) and [[artist/ernst-barlach]]'s [[artwork/mutter-und-kind]],[[source/kunsthaus-zurich-sammlung-online]] had [[artist/paul-cezanne]]'s [[artwork/the-basket-of-apples]] in 1904 and 1907,[[source/aic-1926-252]] and with Hugo Helbing held auctions in Berlin — of the Albrecht Guttmann collection in 1917, with Monet's [[artwork/waterloo-bridge-gray-weather]],[[source/aic-1984-1173]] and on 31 May 1929, with [[artist/francesco-del-cossa]]'s [[artwork/saint-florian]].[[source/nga-1939-1-227]]
+wikidata_id: Q78060740
+sources:
+  founded:
+    - note: ""
+      source: wikidata-q78060740
+      accessed: 2026-12-02

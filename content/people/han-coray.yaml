@@ -3,7 +3,25 @@ name: Han Coray
 given_name: Han
 family_name: Coray
 kind: person
-birth: 1880
-death: 1974
+birth: 1880-04-26
+death: 1974-10-23
+description_md: Swiss educational reformer and art collector (26 April 1880, Thal SG – 23 October 1974, Agnuzzo), properly Karl Heinrich Ulrich Anton Coray;[[source/wikipedia-de-han-coray]] he collected early Italian painting and African art — the Wertheim auction in Berlin sold part of his collection on 1 October 1930.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1423741
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+relationships:
+  - type: died_in
+    to: place/agnuzzo
+    sources:
+      - note: „† 23. Oktober 1974 in Agnuzzo“
+        source: wikipedia-de-han-coray
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: „* 26. April 1880 in Thal SG“
+      source: wikipedia-de-han-coray
+      accessed: 2026-12-01
+  death:
+    - note: „† 23. Oktober 1974 in Agnuzzo“
+      source: wikipedia-de-han-coray
+      accessed: 2026-12-01

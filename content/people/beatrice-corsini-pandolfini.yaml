@@ -4,3 +4,11 @@ given_name: Beatrice Corsini
 family_name: Pandolfini
 birth: 1868
 death: 1955
+description_md: Daughter of Prince [[person/tommaso-corsini-2]], who married Count Roberto Pandolfini in 1889; [[artist/sandro-botticelli]]'s [[artwork/madonna-and-child-botticelli]] passed to her by inheritance, as a label on its back records, and was with the dealer [[person/luigi-grassi]] by 1930.[[source/nga-1937-1-21]]
+relationships:
+  - type: child_of
+    to: person/tommaso-corsini-2
+    sources:
+      - note: by inheritance to his daughter, Beatrice Corsini Pandolfini
+        source: nga-1937-1-21
+        accessed: 2026-12-02

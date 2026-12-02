@@ -1,6 +1,9 @@
 public_id: 121446
 name: Galerie R. Finck
+kind: gallery
 place: brussels
+description_md: Brussels art dealer (Galerie Robert Finck),[[source/wikidata-q113963012]] which had [[artist/pieter-brueghel-ii]]'s four proverb paintings, among them [[artwork/vier-sprichworter-der-neidische]] and [[artwork/vier-sprichworter-der-rosenstreuende-reiche]], between 1968 and 1976.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q113963012
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/7308/

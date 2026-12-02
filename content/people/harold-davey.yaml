@@ -2,3 +2,33 @@ public_id: 125756
 name: Harold Davey
 given_name: Harold
 family_name: Davey
+names:
+  - lang: en
+    role: alternative
+    text: Harold William Davey
+birth: 1880
+death: 1946
+description_md: Son of [[person/william-john-davey]] and [[person/lydia-davey]] (Harold William Davey),[[source/wikidata-q76091704]] who inherited the carved ivory tusk from a Benin ancestral altar ([[artwork/beschnitzter-elfenbeinzahn-eines-ahnenschreins-akon-eni-elao]]) in 1928; it passed to [[person/florence-e-davey]] in 1946.[[source/rietberg-raf-607]]
+wikidata_id: Q76091704
+relationships:
+  - type: child_of
+    to: person/lydia-davey
+    sources:
+      - note: "mother: Lydia Nicholls"
+        source: wikidata-q76091704
+        accessed: 2026-12-02
+  - type: child_of
+    to: person/william-john-davey
+    sources:
+      - note: "father: William John Davey"
+        source: wikidata-q76091704
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q76091704
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q76091704
+      accessed: 2026-12-02

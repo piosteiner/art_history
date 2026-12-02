@@ -1,2 +1,12 @@
 public_id: 115229
 name: Kunstmuseum Luzern
+kind: museum
+founded: 1932
+place: lucerne
+description_md: Art museum in Lucerne, founded in 1932.[[source/wikipedia-de-kunstmuseum-luzern]] It held [[artist/claude-monet]]'s [[artwork/l-homme-a-l-ombrelle]] from 1933 or later.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1792543
+sources:
+  founded:
+    - note: ""
+      source: wikipedia-de-kunstmuseum-luzern
+      accessed: 2026-12-02

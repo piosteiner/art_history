@@ -3,7 +3,18 @@ name: Peter Nikolaus Witt
 given_name: Peter Nikolaus
 family_name: Witt
 kind: person
-birth: 1918
-death: 1998
+birth: 1918-10-20
+death: 1998-09-21
+description_md: Pharmacologist and psychiatrist (20 October 1918 – 21 September 1998),[[source/wikidata-q94930405]] grandson of [[person/pierre-franz-walther-von-mendelssohn]] and son of Emma Witt-von Mendelssohn; from Bern he sold [[artist/vincent-van-gogh]]'s [[artwork/blossoming-chestnut-branches]] to Emil Bührle in 1951.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q94930405
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+sources:
+  birth:
+    - note: date of birth 20 October 1918 (P569)
+      source: wikidata-q94930405
+      accessed: 2026-12-01
+  death:
+    - note: date of death 21 September 1998 (P570)
+      source: wikidata-q94930405
+      accessed: 2026-12-01

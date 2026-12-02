@@ -2,3 +2,23 @@ public_id: 127853
 name: César Hippolyte de Choiseul-Praslin
 given_name: César Hippolyte
 family_name: de Choiseul-Praslin
+birth: 1757-08-04
+death: 1793-02-21
+description_md: Comte de Choiseul-Praslin and de Sainte-Suzanne, son of [[person/louis-cesar-renaud-de-choiseul]],[[source/wikidata-q131562379]] to whom [[artist/nicolas-bertin]]'s [[artwork/christ-washing-the-feet-of-his-disciples]] descended; it later belonged to [[person/abraham-fontanel]] of Montpellier.[[source/aic-1979-305]]
+wikidata_id: Q131562379
+relationships:
+  - type: child_of
+    to: person/louis-cesar-renaud-de-choiseul
+    sources:
+      - note: "father: Renaud César de Choiseul-Praslin (Q3424861)"
+        source: wikidata-q131562379
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: Paris
+      source: wikidata-q131562379
+      accessed: 2026-12-02
+  death:
+    - note: Neuilly-sur-Seine
+      source: wikidata-q131562379
+      accessed: 2026-12-02

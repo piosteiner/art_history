@@ -2,3 +2,29 @@ public_id: 115130
 name: Camille Goemans
 given_name: Camille
 family_name: Goemans
+birth: 1900-01-23
+death: 1960-06-04
+description_md: Belgian surrealist writer and dealer; he ran the gallery La Vierge poupine in Brussels from 1926 and opened the Galerie Goemans in the rue de Seine in Paris in 1929, with [[artist/rene-magritte]] under contract.[[source/wikipedia-fr-camille-goemans]] He owned Magritte's [[artwork/a-la-suite-de-l-eau-les-nuages]] before [[person/rene-gaffe]], and in 1927 bought [[artist/giorgio-de-chirico]]'s [[artwork/la-tour]] at the Hôtel Drouot for 6,500 francs.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q2934944
+relationships:
+  - type: born_in
+    to: place/leuven
+    sources:
+      - note: né à Louvain
+        source: wikipedia-fr-camille-goemans
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/brussels
+    sources:
+      - note: décédé à Bruxelles
+        source: wikipedia-fr-camille-goemans
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1900 Löwen
+      source: wikipedia-fr-camille-goemans
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives +1960 Brüssel
+      source: wikipedia-fr-camille-goemans
+      accessed: 2026-12-01

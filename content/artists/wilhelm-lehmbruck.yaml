@@ -62,6 +62,14 @@ relationships:
       - accessed: 2026-11-03
         property: P135
         wikidata: Q551282
+  - type: married_to
+    to: person/anita-lehmbruck
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"Witwe Anita Lehmbruck" (after Schubert 2001)'
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/e/e5/Wilhelm_Lehmbruck%2C_Selbstbildnis%2C_1902.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Wilhelm_Lehmbruck,_Selbstbildnis,_1902.jpg

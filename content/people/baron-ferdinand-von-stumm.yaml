@@ -1,2 +1,19 @@
 public_id: 121649
 name: Baron Ferdinand von Stumm
+names:
+  - lang: de
+    role: alternative
+    text: Ferdinand Eduard von Stumm
+birth: 1843-07-12
+death: 1925-05-10
+description_md: Prussian and German diplomat (Ferdinand Eduard, Freiherr von Stumm).[[source/wikipedia-en-ferdinand-eduard-von-stumm]] About 1900, in Berlin and Florence, he owned [[artist/sebastiano-ricci]]'s [[artwork/nesso-rapisce-deianira]]; from 1925, the year of his death, it belonged to [[person/nikolaus-von-stumm]] in Munich.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1327430
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-ferdinand-eduard-von-stumm
+      accessed: 2026-12-01
+  death:
+    - note: ""
+      source: wikipedia-en-ferdinand-eduard-von-stumm
+      accessed: 2026-12-01

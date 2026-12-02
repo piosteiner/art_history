@@ -1,0 +1,36 @@
+public_id: 134127
+name: Orlando Furioso
+names:
+  - lang: de
+    role: translation
+    text: Der rasende Roland
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48922
+  - lang: ja
+    role: translation
+    text: 狂えるオルランド
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48922
+  - lang: zh
+    role: translation
+    text: 瘋狂奧蘭多
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48922
+  - lang: ko
+    role: translation
+    text: 광란의 오를란도
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48922
+  - lang: ru
+    role: translation
+    text: Неистовый Роланд
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48922
+wikidata_id: Q48922
+metadata:
+  sources: [Wikidata Q48922 (retrieved 2026-12-01)]

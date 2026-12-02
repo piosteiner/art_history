@@ -4,3 +4,11 @@ given_name: William Liston
 family_name: Foulis
 birth: 1869
 death: 1918
+description_md: Sir William Liston Foulis, 10th Baronet, of Woodhall and Millburn Tower, son of [[person/james-liston-foulis]], from whom he inherited [[artist/gilbert-stuart]]'s [[artwork/robert-liston]]; Colnaghi and Knoedler had it in December 1919.[[source/nga-1957-10-1]]
+relationships:
+  - type: child_of
+    to: person/james-liston-foulis
+    sources:
+      - note: his son, Sir William Liston Foulis, 10th baronet
+        source: nga-1957-10-1
+        accessed: 2026-12-02

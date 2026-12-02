@@ -2,3 +2,16 @@ public_id: 111960
 name: Arnold Kunheim
 given_name: Arnold
 family_name: Kunheim
+birth: 1904-01-31
+death: 1974-12-19
+description_md: German art collector (31 January 1904 – 19 December 1974),[[source/wikidata-q127693022]] one of the heirs of [[person/eduard-arnhold]], whose collection was divided in 1939 as Arnhold's will provided; he received [[artist/edouard-manet]]'s [[artwork/un-coin-du-jardin-de-bellevue]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q127693022
+sources:
+  birth:
+    - note: date of birth 31 January 1904 (P569)
+      source: wikidata-q127693022
+      accessed: 2026-12-01
+  death:
+    - note: date of death 19 December 1974 (P570)
+      source: wikidata-q127693022
+      accessed: 2026-12-01

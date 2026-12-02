@@ -3,5 +3,14 @@ name: Ursula Rose von Döhlau
 given_name: Ursula Rose
 family_name: von Döhlau
 kind: person
+description_md: Daughter of [[person/carl-von-rose]], married to Christian Krull;[[source/wikipedia-de-karl-von-rose]] she inherited [[artist/albert-welti]]'s [[artwork/walpurgisnacht]] after her brother [[person/botho-von-rose]].[[source/kunsthaus-zurich-sammlung-online]]
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+relationships:
+  - type: child_of
+    to: person/carl-von-rose
+    kinship: biological
+    sources:
+      - note: „Sophie und Karl von Rose hatten vier Kinder, Botho, Ursula, Ludwig und Brigitte.“
+        source: wikipedia-de-karl-von-rose
+        accessed: 2026-12-01

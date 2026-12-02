@@ -2,3 +2,11 @@ public_id: 128332
 name: Charles Cunningham Jr.
 given_name: Charles, Jr.
 family_name: Cunningham
+description_md: Son of [[person/eleanor-allen-cunningham]], from whom he inherited [[artist/camille-pissarro]]'s [[artwork/the-lock-at-pontoise]] in 1961; Artemis Fine Arts and David Carritt sold it to the Cleveland Museum of Art in 1990.[[source/cma-1990-7]]
+relationships:
+  - type: child_of
+    to: person/eleanor-allen-cunningham
+    sources:
+      - note: by descent to her son, Charles Cunningham, Jr
+        source: cma-1990-7
+        accessed: 2026-12-02

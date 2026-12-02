@@ -15,6 +15,14 @@ relationships:
       - accessed: 2026-11-04
         property: P27
         wikidata: Q19295599
+  - type: married_to
+    to: person/paule-dinah-levi-de-benzion
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: „Witwe von Moïse Lévi de Benzion“ (Sisley, Été à Bougival)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
 identifiers:
   bnf: "167639626"
   idref: "199395713"

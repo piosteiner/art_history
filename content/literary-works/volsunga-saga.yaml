@@ -1,0 +1,56 @@
+public_id: 134134
+name: Völsunga saga
+names:
+  - text: The saga of the Volsungs
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q733340
+  - text: The saga of the Völsungs
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q733340
+  - lang: nl
+    role: translation
+    text: Völsunga-saga
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q733340
+  - lang: it
+    role: translation
+    text: Saga dei Völsungar
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q733340
+  - lang: es
+    role: translation
+    text: Saga Volsunga
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q733340
+  - lang: ja
+    role: translation
+    text: ヴォルスンガ・サガ
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q733340
+  - lang: zh
+    role: translation
+    text: 沃尔松格萨迦
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q733340
+  - lang: ko
+    role: translation
+    text: 볼숭 일족의 사가
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q733340
+  - lang: ru
+    role: translation
+    text: Сага о Вёльсунгах
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q733340
+wikidata_id: Q733340
+metadata:
+  sources: [Wikidata Q733340 (retrieved 2026-12-01)]

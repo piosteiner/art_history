@@ -2,5 +2,20 @@ public_id: 124301
 name: Charles Vere Townshend
 given_name: Charles Vere
 family_name: Townshend
-birth: 1785
-death: 1853
+names:
+  - lang: en
+    role: alternative
+    text: Lord Charles Vere Ferrers Townshend
+birth: 1785-09-16
+death: 1853-11-05
+description_md: British politician, member of parliament for Tamworth, second son of the 2nd Marquess Townshend (Lord Charles Vere Ferrers Townshend).[[source/wikipedia-en-lord-charles-townshend-1785-1853]] He owned [[artist/claude-joseph-vernet]]'s [[artwork/the-waterfalls-at-tivoli]] after [[person/edmund-higginson]]'s sale in 1846; his estate sold it in London on 13 May 1854.[[source/cma-1984-175]]
+wikidata_id: Q6679068
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-lord-charles-townshend-1785-1853
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-lord-charles-townshend-1785-1853
+      accessed: 2026-12-02

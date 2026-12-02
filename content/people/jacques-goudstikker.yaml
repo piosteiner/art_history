@@ -25,6 +25,13 @@ relationships:
       - note: Spouse Dési von Halban (m. 1937) — "While escaping the Nazis with his wife and their son"
         source: wikipedia-en-jacques-goudstikker
         accessed: 2026-12-01
+  - type: relative_of
+    to: person/marei-von-saher
+    label: daughter-in-law
+    sources:
+      - note: his daughter-in-law, Marei von Saher
+        source: nga-2007-116-1
+        accessed: 2026-12-02
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/0/0e/Jacques_Goudstikker_%281938%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jacques_Goudstikker_(1938).jpg

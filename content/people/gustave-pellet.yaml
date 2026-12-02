@@ -2,3 +2,24 @@ public_id: 112366
 name: Gustave Pellet
 given_name: Gustave
 family_name: Pellet
+birth: 1859
+death: 1919
+description_md: French art publisher (1859–1919), best known for the prints of erotic works by [[artist/henri-de-toulouse-lautrec]] and Louis Legrand;[[source/wikipedia-en-gustave-pellet]] he owned Lautrec's [[artwork/au-lit]], which passed at his death in 1919 to his son-in-law [[person/maurice-exsteens]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q15430516
+relationships:
+  - type: relative_of
+    to: person/maurice-exsteens
+    label: son-in-law
+    sources:
+      - note: „Exsteens war Schwiegersohn des oben genannten, verheiratet mit Maud Pellet“ (Toulouse-Lautrec, Au lit)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Gustave Pellet (1859–1919)" — Wikidata: 14 October 1859'
+      source: wikipedia-en-gustave-pellet
+      accessed: 2026-12-01
+  death:
+    - note: "\"(1859–1919)\" — Wikidata: 19 July 1919, the day of Exsteens's inheritance in the record"
+      source: wikipedia-en-gustave-pellet
+      accessed: 2026-12-01

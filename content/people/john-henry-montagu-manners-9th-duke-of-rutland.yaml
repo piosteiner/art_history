@@ -1,4 +1,22 @@
 public_id: 128967
 name: John Henry Montagu Manners, 9th Duke of Rutland
-birth: 1886
-death: 1940
+birth: 1886-08-21
+death: 1940-04-22
+description_md: English peer and expert on medieval art (Captain John Henry Montagu Manners).[[source/wikipedia-en-john-manners-9th-duke-of-rutland]] He inherited [[artist/nicolas-poussin]]'s [[artwork/the-baptism-of-christ-poussin]] at Belvoir Castle from his father [[person/henry-john-brinsley-manners-8th-duke-of-rutland]]; it was sold to Wildenstein in 1939.[[source/nga-1946-7-14]]
+wikidata_id: Q6246599
+relationships:
+  - type: child_of
+    to: person/henry-john-brinsley-manners-8th-duke-of-rutland
+    sources:
+      - note: by inheritance to his son, John Henry Montagu Manners, 9th duke of Rutland
+        source: nga-1946-7-14
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-john-manners-9th-duke-of-rutland
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-john-manners-9th-duke-of-rutland
+      accessed: 2026-12-02

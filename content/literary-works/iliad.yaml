@@ -1,0 +1,62 @@
+public_id: 134122
+name: Iliad
+names:
+  - lang: grc
+    role: original
+    text: Ἰλιάς
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8275
+  - text: the Iliad
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8275
+  - text: Hom. Il.
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8275
+  - lang: nl
+    role: translation
+    text: Ilias
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8275
+  - lang: fr
+    role: translation
+    text: Iliade
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8275
+  - lang: es
+    role: translation
+    text: Ilíada
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8275
+  - lang: ja
+    role: translation
+    text: イーリアス
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8275
+  - lang: zh
+    role: translation
+    text: 伊利亚特
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8275
+  - lang: ko
+    role: translation
+    text: 일리아스
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8275
+  - lang: ru
+    role: translation
+    text: Илиада
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8275
+wikidata_id: Q8275
+metadata:
+  sources: [Wikidata Q8275 (retrieved 2026-12-01)]

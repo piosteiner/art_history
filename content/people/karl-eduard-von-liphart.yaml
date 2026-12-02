@@ -13,3 +13,10 @@ relationships:
       - note: Died Florence, 15 February 1891
         source: wikipedia-en-karl-eduard-von-liphart
         accessed: 2026-12-01
+  - type: relative_of
+    to: person/renaud-de-liphart
+    label: grandson
+    sources:
+      - note: his grandson, Baron Renaud de Liphart
+        source: nga-1942-9-113
+        accessed: 2026-12-02

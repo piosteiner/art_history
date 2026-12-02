@@ -4,3 +4,11 @@ given_name: Simon Haughton
 family_name: Clarke
 birth: 1818
 death: 1849
+description_md: Son of [[person/simon-h-clarke]], the 9th Baronet,[[source/wikipedia-en-sir-simon-haughton-clarke-9th-baronet]] Sir Simon Haughton Clarke, 10th Baronet, of Oakhill, Hertfordshire; after his father's death in 1832 he owned [[artist/peter-paul-rubens]]'s [[artwork/diana-and-her-nymphs-departing-for-the-hunt]], sold at Christie's on 8–9 May 1840 (no. 52) to C. Nieuwenhuys. The museum's record gives the 10th Baronet's dates (1818–1849) with the ownership from 1803.[[source/cma-1959-190]]
+relationships:
+  - type: child_of
+    to: person/simon-h-clarke
+    sources:
+      - note: Clarke had at least two sons ... Sir Simon Haughton Clarke, 10th Baronet
+        source: wikipedia-en-sir-simon-haughton-clarke-9th-baronet
+        accessed: 2026-12-02

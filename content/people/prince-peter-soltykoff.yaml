@@ -1,4 +1,22 @@
 public_id: 125786
 name: Prince Peter Soltykoff
-birth: 1840
-death: 1861
+names:
+  - lang: fr
+    role: alternative
+    text: Pierre Soltykoff
+  - lang: ru
+    role: original
+    text: Салтыков, Пётр Дмитриевич
+birth: 1804
+death: 1889-02-24
+description_md: Russian collector in Paris (Pyotr Dmitrievich Saltykov, Pierre Soltykoff), collecting from 1840 to 1861.[[source/wikidata-q28664962]] He owned the [[artwork/casket]] now in Cleveland, after [[person/debruge-dumenil]], until 1861; it then belonged to [[person/george-attenborough]]. The museum gives 1840–1861, his years as a collector, as his dates.[[source/cma-1949-16]]
+wikidata_id: Q28664962
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q28664962
+      accessed: 2026-12-02
+  death:
+    - note: "Paris; CMA: 1861"
+      source: wikidata-q28664962
+      accessed: 2026-12-02

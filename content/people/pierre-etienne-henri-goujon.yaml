@@ -2,3 +2,23 @@ public_id: 111998
 name: Pierre Étienne Henri Goujon
 given_name: Pierre Étienne Henri
 family_name: Goujon
+birth: 1875-08-31
+death: 1914-08-25
+description_md: French politician of the Third Republic (31 August 1875, Paris – 25 August 1914, Méhoncourt), son of Étienne Goujon and son-in-law of Joseph Reinach; he fell in the first weeks of the First World War.[[source/wikipedia-fr-pierre-goujon]] Husband of [[person/julie-goujon-reinach]];[[source/wikidata-q3385281]] he owned [[artist/vincent-van-gogh]]'s [[artwork/les-ponts-d-asnieres]] from 1911, which his widow consigned to the Galerie Charpentier in 1951.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q3385281
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: « né le 31 août 1875 à Paris 12e »
+        source: wikipedia-fr-pierre-goujon
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: « né le 31 août 1875 à Paris 12e »
+      source: wikipedia-fr-pierre-goujon
+      accessed: 2026-12-01
+  death:
+    - note: « mort le 25 août 1914 à Méhoncourt en Meurthe-et-Moselle »
+      source: wikipedia-fr-pierre-goujon
+      accessed: 2026-12-01

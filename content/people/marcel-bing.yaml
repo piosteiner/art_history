@@ -2,3 +2,16 @@ public_id: 129202
 name: Marcel Bing
 given_name: Marcel
 family_name: Bing
+birth: 1875
+death: 1920
+description_md: Paris art dealer, son of Siegfried Bing.[[source/wikidata-q94828668]] He had [[artist/jacques-de-baerze]]'s [[artwork/corpus-of-christ-from-the-altarpiece-of-the-crucifixion]] by 1907, after a Dijon second-hand dealer, and sold it to [[person/bertha-palmer]] in 1910.[[source/aic-1944-1370]]
+wikidata_id: Q94828668
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q94828668
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q94828668
+      accessed: 2026-12-02

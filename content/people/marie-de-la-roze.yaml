@@ -2,3 +2,11 @@ public_id: 126322
 name: Marie de la Roze
 given_name: Marie
 family_name: de la Roze
+description_md: Born de Saint-Marc, daughter of [[person/jean-paul-andre-des-rasins-marquis-de-saint-marc]], whose collection she inherited in 1818 — among it [[artist/joseph-marie-vien]]'s [[artwork/sweet-melancholy]] — and put up for sale at the Hôtel Drouot in 1859.[[source/cma-1996-1]]
+relationships:
+  - type: child_of
+    to: person/jean-paul-andre-des-rasins-marquis-de-saint-marc
+    sources:
+      - note: by descent to his daughter, Marie de la Roze
+        source: cma-1996-1
+        accessed: 2026-12-02

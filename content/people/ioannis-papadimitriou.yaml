@@ -2,3 +2,21 @@ public_id: 126112
 name: Ioannis Papadimitriou
 given_name: Ioannis
 family_name: Papadimitriou
+names:
+  - lang: en
+    role: alternative
+    text: John Papadimitriou
+birth: 1904-09-04
+birth_label: 4 September 1904 (22 August Old Style)
+death: 1963-04-11
+description_md: Greek archaeologist (John Papadimitriou).[[source/wikipedia-en-john-papadimitriou]] He excavated the [[artwork/piraeus-apollo]], found in the ancient harbour of Piraeus in July 1959 with the Piraeus Athena and Artemis.[[source/wikipedia-en-piraeus-apollo]]
+wikidata_id: Q16831970
+sources:
+  birth:
+    - note: September 4 [O.S. August 22] 1904
+      source: wikipedia-en-john-papadimitriou
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-john-papadimitriou
+      accessed: 2026-12-02

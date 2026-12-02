@@ -70,6 +70,19 @@ relationships:
       - accessed: 2026-10-18
         property: P135
         wikidata: Q46373
+  - type: sibling_of
+    to: person/jean-baptiste-rene-de-gas
+    sources:
+      - note: '"brother of Edgar Degas" (description; sibling P3373)'
+        source: wikidata-q16890432
+        accessed: 2026-12-01
+  - type: relative_of
+    to: person/jeanne-fevre
+    label: niece
+    sources:
+      - note: '"Nichte von Edgar Degas"'
+        source: wikidata-q133455701
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/c0/Edgar_Degas_self_portrait_1855FXD.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Edgar_Degas_self_portrait_1855FXD.jpg

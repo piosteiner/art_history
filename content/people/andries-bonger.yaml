@@ -27,6 +27,14 @@ relationships:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q2155005
+  - type: married_to
+    to: person/francoise-willemina-maria-van-der-borch-van-verwolde
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: „Witwe von Andries Bonger“ (Redon, Le Calvaire); "Mme André Bonger-Baronne van der Borch van Verwolde, Almen"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Andries_Bonger%2C_staand_bij_boekenkast%2C_een_boek_in_zijn_handen%2C_RP-F-00-1429.jpg/1280px-Andries_Bonger%2C_staand_bij_boekenkast%2C_een_boek_in_zijn_handen%2C_RP-F-00-1429.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Andries_Bonger,_staand_bij_boekenkast,_een_boek_in_zijn_handen,_RP-F-00-1429.jpg

@@ -2,3 +2,16 @@ public_id: 112295
 name: Georges Bernheim
 given_name: Georges
 family_name: Bernheim
+birth: 1870
+death: 1958
+description_md: French art dealer in Paris (1870–1958);[[source/wikidata-q106452268]] he sold [[artist/odilon-redon]]'s [[artwork/vase-of-flowers]] to Knoedler in January 1929,[[source/cma-1935-233]] probably bought [[artist/amedeo-modigliani]]'s [[artwork/portrait-of-a-woman-modigliani]] at a sale in 1933[[source/cma-1951-358]] and owned [[artist/camille-pissarro]]'s [[artwork/paysanne-demelant-de-la-laine]] from 1919.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q106452268
+sources:
+  birth:
+    - note: description "French art dealer (1870-1958)"
+      source: wikidata-q106452268
+      accessed: 2026-12-01
+  death:
+    - note: description "French art dealer (1870-1958)"
+      source: wikidata-q106452268
+      accessed: 2026-12-01

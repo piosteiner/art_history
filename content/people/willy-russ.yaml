@@ -2,9 +2,11 @@ public_id: 120231
 name: Willy Russ
 given_name: Willy
 family_name: Russ
+names: [Willy Russ-Young]
 kind: person
-birth: 1877
-death: 1959
+birth: 1877-09-05
+death: 1959-01-16
+description_md: Swiss businessman, collector, museum curator and patron (5 September 1877 – 16 January 1959, both in Neuchâtel), head of the family firm Suchard from 1925; his collection centred on his friend [[artist/ferdinand-hodler]] and is now partly in the museums of Geneva and Neuchâtel.[[source/wikipedia-de-willy-russ-unternehmer]] He owned Hodler's [[artwork/der-grindelwaldgletscher]] from 1917.[[source/kunsthaus-zurich-sammlung-online]]
 wikidata_id: Q108525875
 metadata:
   sources: [Wikidata Q108525875 (retrieved 2026-11-12)]
@@ -48,7 +50,13 @@ sources:
     - url: https://collection.kunsthaus.ch/de/collection/item/1496/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - note: „geboren am 5. September 1877 in Neuenburg NE“
+      source: wikipedia-de-willy-russ-unternehmer
+      accessed: 2026-12-01
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/1496/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - note: „gestorben am 16. Januar 1959 ebendort“
+      source: wikipedia-de-willy-russ-unternehmer
+      accessed: 2026-12-01

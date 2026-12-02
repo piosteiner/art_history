@@ -2,5 +2,19 @@ public_id: 126167
 name: Margaret Wedgwood
 given_name: Margaret
 family_name: Wedgwood
+names:
+  - kind: married
+    lang: en
+    role: alternative
+    text: Margaret Susan Vaughan Williams
 birth: 1843
 death: 1937
+description_md: Daughter of [[person/josiah-wedgwood-iii]] and Caroline Wedgwood, born in 1843, and the mother of the composer Ralph Vaughan Williams.[[source/wikipedia-en-caroline-wedgwood]] She inherited [[artist/frans-pourbus-the-younger]]'s [[artwork/portrait-of-king-louis-xiii-of-france]] from her father; she was the wife of the Rev. Arthur Charles Vaughan-Williams (1834–1875), and the picture stayed with the Vaughan-Williams family at Tanhurst House, Leith Hill.[[source/cma-2003-225]]
+wikidata_id: Q55363643
+relationships:
+  - type: child_of
+    to: person/josiah-wedgwood-iii
+    sources:
+      - note: Margaret Susan - future mother of the composer Ralph Vaughan Williams
+        source: wikipedia-en-caroline-wedgwood
+        accessed: 2026-12-02

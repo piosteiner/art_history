@@ -2,3 +2,22 @@ public_id: 115457
 name: Pierre Mussard-Hirth
 given_name: Pierre
 family_name: Mussard-Hirth
+birth: 1891
+death: 1949
+description_md: Of Lausanne, who sold the [[artist/master-of-the-hohenlandberg-altarpiece]]'s [[artwork/geisselung-christi]] to the [[institution/vereinigung-zurcher-kunstfreunde]] in 1948 for CHF 15,000.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: born_in
+    to: place/geneva
+    sources:
+      - note: "*1891 Genf"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1891 Genf, +1949 Jura"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1949 Jura
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

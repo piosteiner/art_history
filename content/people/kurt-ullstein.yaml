@@ -2,3 +2,18 @@ public_id: 111823
 name: Kurt Ullstein
 given_name: Kurt
 family_name: Ullstein
+description_md: Son of [[person/franz-edgar-ullstein]], to whom his father passed [[artist/gustave-courbet]]'s [[artwork/portrait-du-sculpteur-louis-joseph-leb-uf]] in 1936.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: child_of
+    to: person/franz-edgar-ullstein
+    kinship: biological
+    sources:
+      - note: „Sohn des oben Genannten“ (Courbet, Louis-Joseph Lebœuf, after Franz Ullstein)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: sibling_of
+    to: person/elizabeth-malek-ullstein
+    sources:
+      - note: „Schwester von dem oben Genannten“ (after Kurt Ullstein)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01

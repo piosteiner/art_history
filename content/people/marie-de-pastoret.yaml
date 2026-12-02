@@ -2,3 +2,28 @@ public_id: 127566
 name: Marie de Pastoret
 given_name: Marie
 family_name: de Pastoret
+names:
+  - lang: fr
+    role: alternative
+    text: Marquise du Plessis-Bellière
+death: 1890
+description_md: French noblewoman, daughter of [[person/amedee-david-de-pastoret]].[[source/wikidata-q124541004]] As Madame la Marquise du Plessis-Bellière (born Marie-Jeanne-Louise-Thérèse de Pastoret), of the Château de Moreuil and Paris, she inherited Ingres's portrait of her father, [[artwork/amedee-david-the-comte-de-pastoret]], in 1866.[[source/aic-1971-452]] From her grandfather [[person/claude-emmanuel-de-pastoret]] she inherited [[artist/jacques-louis-david]]'s [[artwork/portrait-of-madame-adelaide-pastoret]]; she married Hervé de Rougé, marquis du Plessis-Bellière, in 1835, and the picture was sold at the Hôtel Drouot in May 1897.[[source/aic-1967-228]] The Art Institute gives her birth as 1817, Wikidata as 1815.
+wikidata_id: Q124541004
+relationships:
+  - type: child_of
+    to: person/amedee-david-de-pastoret
+    sources:
+      - note: by descent to their daughter, Madame la Marquise du Plessis-Bellière
+        source: aic-1971-452
+        accessed: 2026-12-02
+  - type: child_of
+    to: person/louise-alphonsine-alexandre-de-neufermeil-de-montry
+    sources:
+      - note: by descent to their daughter
+        source: aic-1971-452
+        accessed: 2026-12-02
+sources:
+  death:
+    - note: died 1890
+      source: aic-1967-228
+      accessed: 2026-12-02

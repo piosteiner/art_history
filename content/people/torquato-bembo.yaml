@@ -4,3 +4,11 @@ given_name: Torquato
 family_name: Bembo
 birth: 1525
 death: 1595
+description_md: Son of [[person/pietro-bembo]], who in his testament of 1544 left him his whole art collection, including [[artist/titian]]'s [[artwork/portrait-of-cardinal-pietro-bembo]]; Torquato sent important parts of it back to Rome for sale in 1581 and 1583.[[source/nga-1952-5-28]]
+relationships:
+  - type: child_of
+    to: person/pietro-bembo
+    sources:
+      - note: by inheritance to his son, Torquato Bembo
+        source: nga-1952-5-28
+        accessed: 2026-12-02

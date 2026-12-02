@@ -2,3 +2,28 @@ public_id: 112049
 name: Domenica Walter-Guillaume
 given_name: Domenica
 family_name: Walter-Guillaume
+names:
+  - kind: birth
+    role: former
+    text: Juliette Marie Léonie Lacaze
+  - Domenica Walter
+birth: 1898-05-19
+death: 1977-06-29
+description_md: Born Juliette Lacaze, called Domenica (19 May 1898, Millau – 29 June 1977, Neuilly-sur-Seine), French art collector; she inherited the modern paintings of the dealer [[person/paul-guillaume]], enlarged the collection with her second husband, the architect Jean Walter, and part of it is now in the Musée de l'Orangerie.[[source/wikipedia-fr-domenica-walter]] As Paul Guillaume's widow she sold [[artist/paul-cezanne]]'s [[artwork/mount-sainte-victoire]] between 1935 and 1939[[source/cma-1958-21]] and consigned [[artist/honore-daumier]]'s [[artwork/les-deux-avocats]] to Knoedler.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q25391673
+relationships:
+  - type: died_in
+    to: place/neuilly-sur-seine
+    sources:
+      - note: « morte à Neuilly-sur-Seine le 29 juin 1977 »
+        source: wikipedia-fr-domenica-walter
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: « née à Millau le 19 mai 1898 »
+      source: wikipedia-fr-domenica-walter
+      accessed: 2026-12-01
+  death:
+    - note: « morte à Neuilly-sur-Seine le 29 juin 1977 »
+      source: wikipedia-fr-domenica-walter
+      accessed: 2026-12-01

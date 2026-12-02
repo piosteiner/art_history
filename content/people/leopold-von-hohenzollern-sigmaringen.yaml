@@ -2,3 +2,23 @@ public_id: 128867
 name: Leopold von Hohenzollern-Sigmaringen
 given_name: Leopold
 family_name: von Hohenzollern-Sigmaringen
+birth: 1835-09-22
+death: 1905-06-08
+description_md: Head of the Swabian branch of the House of Hohenzollern (Leopold, Prince of Hohenzollern).[[source/wikipedia-en-leopold-prince-of-hohenzollern]] Son of [[person/karl-anton-joachim-zephyrinus-friedrich-meinrad-von-hohenzollern]], after whom he owned [[artist/antonis-mor]]'s [[artwork/portrait-of-a-young-man-mor]]; it passed to his son [[person/wilhelm-august-karl-von-hohenzollern-sigmaringen]].[[source/nga-1961-9-79]]
+wikidata_id: Q553168
+relationships:
+  - type: child_of
+    to: person/karl-anton-joachim-zephyrinus-friedrich-meinrad-von-hohenzollern
+    sources:
+      - note: His son, Prince Leopold von Hohenzollern-Sigmaringen
+        source: nga-1961-9-79
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-leopold-prince-of-hohenzollern
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-leopold-prince-of-hohenzollern
+      accessed: 2026-12-02

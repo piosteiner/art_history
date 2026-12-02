@@ -1,2 +1,19 @@
 public_id: 121562
 name: Sir John Dickson-Poynder
+names:
+  - lang: en
+    role: alternative
+    text: John Dickson-Poynder, 1st Baron Islington
+birth: 1866-10-31
+death: 1936-12-06
+description_md: British politician (John Dickson-Poynder, 1st Baron Islington), Governor of New Zealand 1910–1912, who inherited his maternal uncle's Poynder estates in Wiltshire, including Hartham near Corsham.[[source/wikipedia-en-john-dickson-poynder-1st-baron-islington]] [[artist/aert-van-der-neer]]'s [[artwork/winterlandschaft-mit-feuersbrunst]] passed from [[person/thomas-henry-poynder]] to him and then to his daughter [[person/joan-alice-katherine-dickson-poynder]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q6229408
+sources:
+  birth:
+    - note: the Kunsthaus gives *1866
+      source: wikipedia-en-john-dickson-poynder-1st-baron-islington
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives +1936
+      source: wikipedia-en-john-dickson-poynder-1st-baron-islington
+      accessed: 2026-12-01

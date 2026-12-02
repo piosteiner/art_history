@@ -2,5 +2,16 @@ public_id: 127952
 name: Agénor de Gramont
 given_name: Agénor
 family_name: de Gramont
-birth: 1857
-death: 1925
+birth: 1851-09-22
+death: 1925-01-30
+description_md: French aristocrat, soldier and landowner, 11th Duke of Gramont (Antoine Alfred Agénor de Gramont).[[source/wikipedia-en-agenor-de-gramont-11th-duke-of-gramont]] Of Paris, he owned [[artist/jan-de-bray]]'s [[artwork/portrait-of-the-artist-s-parents-salomon-de-bray-and-anna-westerbaen]]. The National Gallery of Art gives his birth as 1857.[[source/nga-2001-86-1]]
+wikidata_id: Q2827373
+sources:
+  birth:
+    - note: "NGA: 1857"
+      source: wikipedia-en-agenor-de-gramont-11th-duke-of-gramont
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-agenor-de-gramont-11th-duke-of-gramont
+      accessed: 2026-12-02

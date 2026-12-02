@@ -2,5 +2,20 @@ public_id: 128833
 name: Sergei Alexandrovich Stroganov
 given_name: Sergei Alexandrovich
 family_name: Stroganov
+names:
+  - lang: en
+    role: alternative
+    text: Sergei Grigoryevich Stroganov
 birth: 1794
 death: 1882
+description_md: Russian nobleman, statesman, art historian, archaeologist and collector, founder of the Stroganov Moscow academy of arts and industry; Wikipedia names him Sergei Grigoryevich, son of Baron Grigory Stroganov, married to Natalia Pavlovna Stroganova.[[source/wikipedia-en-sergei-grigoryevich-stroganov]] The National Gallery of Art, giving the same years, calls him Count Sergei Alexandrovitch Stroganoff of Rome, son of [[person/alexander-sergeyevich-stroganov]], from whom he inherited [[artwork/mercury]]; it passed to his son [[person/grigory-sergeyevich-stroganov]].[[source/nga-1937-1-131]]
+wikidata_id: Q3479728
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-sergei-grigoryevich-stroganov
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-sergei-grigoryevich-stroganov
+      accessed: 2026-12-02

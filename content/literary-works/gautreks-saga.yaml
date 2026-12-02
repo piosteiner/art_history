@@ -1,0 +1,30 @@
+public_id: 134104
+name: Gautreks saga
+names:
+  - lang: it
+    role: translation
+    text: Saga di Gautrekr
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q2290063
+  - lang: es
+    role: translation
+    text: Saga de Gautrek
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q2290063
+  - lang: ja
+    role: translation
+    text: ガウトレクのサガ
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q2290063
+  - lang: ru
+    role: translation
+    text: Сага о Гаутреке
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q2290063
+wikidata_id: Q2290063
+metadata:
+  sources: [Wikidata Q2290063 (retrieved 2026-12-01)]

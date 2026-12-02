@@ -2,3 +2,9 @@ public_id: 127504
 name: Elisabeth de La Tour d'Auvergne
 given_name: Elisabeth de La Tour
 family_name: d'Auvergne
+names:
+  - kind: birth
+    lang: fr
+    role: alternative
+    text: Elisabeth Berthier de Wagram
+description_md: Born Elisabeth Berthier de Wagram, of Paris, sister of [[person/alexandre-berthier-prince-de-wagram]], to whom [[artist/gustave-courbet]]'s [[artwork/mere-gregoire]] possibly passed at his death in 1918.[[source/aic-1930-78]]

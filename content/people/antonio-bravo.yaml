@@ -2,3 +2,11 @@ public_id: 127571
 name: Antonio Bravo
 given_name: Antonio
 family_name: Bravo
+description_md: Of Seville, who bought [[artist/bartolome-esteban-murillo]]'s [[artwork/saint-john-the-baptist-pointing-to-christ]] from the convent on 23 June 1812, as the manuscript catalogue of the Bravo collection in the University of Seville records; it passed to his brother [[person/aniceto-bravo]].[[source/aic-1960-2]]
+relationships:
+  - type: sibling_of
+    to: person/aniceto-bravo
+    sources:
+      - note: his brother, Aniceto Bravo
+        source: aic-1960-2
+        accessed: 2026-12-02

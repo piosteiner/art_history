@@ -2,3 +2,16 @@ public_id: 111911
 name: Alfred Strölin
 given_name: Alfred
 family_name: Strölin
+birth: 1871
+death: 1954
+description_md: Art dealer (1871–1954),[[source/wikidata-q69402968]] owner of [[artist/henri-fantin-latour]]'s [[artwork/autoportrait-assis-palette-a-la-main]] after Gustave Tempelaere.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q69402968
+sources:
+  birth:
+    - note: description "Art dealer (1871-1954)", P569 1871
+      source: wikidata-q69402968
+      accessed: 2026-12-01
+  death:
+    - note: description "Art dealer (1871-1954)", P570 1954
+      source: wikidata-q69402968
+      accessed: 2026-12-01

@@ -1,0 +1,38 @@
+public_id: 134133
+name: Mabinogion
+names:
+  - text: The Mabinogion
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q815523
+  - text: Y Mabinogion
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q815523
+  - lang: ja
+    role: translation
+    text: マビノギオン
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q815523
+  - lang: zh
+    role: translation
+    text: 马比诺吉昂
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q815523
+  - lang: ko
+    role: translation
+    text: 마비노기온
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q815523
+  - lang: ru
+    role: translation
+    text: Мабиногион
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q815523
+wikidata_id: Q815523
+metadata:
+  sources: [Wikidata Q815523 (retrieved 2026-12-01)]

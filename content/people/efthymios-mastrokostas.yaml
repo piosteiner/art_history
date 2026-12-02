@@ -2,3 +2,20 @@ public_id: 126108
 name: Efthymios Mastrokostas
 given_name: Efthymios
 family_name: Mastrokostas
+names:
+  - lang: el
+    role: original
+    text: Ευθύμιος Μαστροκώστας
+birth: 1915
+death: 1998-08-20
+description_md: Greek archaeologist.[[source/wikidata-q15113253]] In 1972 he found two marble statues in the tombs at Myrrhinous, a kouros and the [[artwork/phrasikleia-kore]].[[source/wikipedia-en-phrasikleia-kore]]
+wikidata_id: Q15113253
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q15113253
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q15113253
+      accessed: 2026-12-02

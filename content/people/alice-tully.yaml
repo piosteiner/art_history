@@ -3,7 +3,18 @@ name: Alice Tully
 given_name: Alice
 family_name: Tully
 kind: person
-birth: 1902
-death: 1993
+birth: 1902-09-14
+death: 1993-12-10
+description_md: American singer, patron of the arts and philanthropist from New York (14 September 1902 – 10 December 1993), a second cousin of Katharine Hepburn;[[source/wikipedia-en-alice-tully]] she owned [[artist/rene-magritte]]'s [[artwork/the-listening-room]] from 1978.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1673162
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+sources:
+  birth:
+    - note: '"Alice Bigelow Tully (September 14, 1902 – December 10, 1993)"'
+      source: wikipedia-en-alice-tully
+      accessed: 2026-12-01
+  death:
+    - note: '"(September 14, 1902 – December 10, 1993)"'
+      source: wikipedia-en-alice-tully
+      accessed: 2026-12-01

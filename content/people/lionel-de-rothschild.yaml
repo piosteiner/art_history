@@ -1,0 +1,34 @@
+public_id: 115002
+name: Lionel de Rothschild
+given_name: Lionel
+family_name: von Rothschild
+names:
+  - lang: de
+    role: alternative
+    text: Lionel von Rothschild
+birth: 1808-11-22
+death: 1879-06-03
+description_md: British banker and politician, the first practising Jew to sit in the House of Commons.[[source/wikipedia-en-lionel-de-rothschild]] He bought [[artist/meindert-hobbema]]'s [[artwork/bauernhauser-unter-baumen]] in 1855 with the whole Heusch collection; it later belonged to his son [[person/alfred-charles-de-rothschild]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q333605
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: "*1808 London"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: +1879 London
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1808 London
+      source: wikipedia-en-lionel-de-rothschild
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives +1879 London
+      source: wikipedia-en-lionel-de-rothschild
+      accessed: 2026-12-01

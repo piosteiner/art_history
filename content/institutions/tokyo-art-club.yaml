@@ -1,2 +1,9 @@
 public_id: 128240
 name: Tokyo Art Club
+names:
+  - lang: ja-Latn
+    role: alternative
+    text: Tokyo Bijutsu Kurabu
+kind: auction house
+place: tokyo
+description_md: Tokyo Art Club (Tokyo Bijutsu Kurabu), Tokyo, whose sales included [[artwork/horse-stable]] (4 April 1927, lot 100)[[source/cma-1934-373]] and [[artwork/kasuga-shrine-mandala]].[[source/cma-2015-137]]

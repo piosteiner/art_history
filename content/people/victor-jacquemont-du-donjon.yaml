@@ -2,3 +2,22 @@ public_id: 115225
 name: Victor Jacquemont Du Donjon
 given_name: Victor Jacquemont
 family_name: Du Donjon
+birth: 1841
+death: 1906-08-14
+description_md: A friend of [[artist/claude-monet]] from his youth and the sitter of [[artwork/l-homme-a-l-ombrelle]], which he owned — whether he commissioned it is not known. After his death his widow, Victorie Thierry, offered it at the Hôtel Drouot on 15 January 1907; it was not sold there, and went to [[institution/bernheim-jeune]] a few days later.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: "*1841 Paris"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1841 Paris, +1906 Pouilly-en-Auxois"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: his estate from 14.8.1906; +1906 Pouilly-en-Auxois
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

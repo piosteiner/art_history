@@ -2,3 +2,23 @@ public_id: 128299
 name: Bruce Borland
 given_name: Bruce
 family_name: Borland
+birth: 1880-07-31
+death: 1961-12-21
+description_md: Of Chicago, son of [[person/harriet-borland]],[[source/wikidata-q137738698]] who inherited [[artist/claude-monet]]'s [[artwork/sandvika-norway]] from her in 1933.[[source/aic-1961-790]]
+wikidata_id: Q137738698
+relationships:
+  - type: child_of
+    to: person/harriet-borland
+    sources:
+      - note: "mother: Harriet Olivia Blair (Q136736335)"
+        source: wikidata-q137738698
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q137738698
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q137738698
+      accessed: 2026-12-02

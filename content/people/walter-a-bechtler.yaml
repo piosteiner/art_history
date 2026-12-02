@@ -2,3 +2,16 @@ public_id: 114914
 name: Walter A. Bechtler
 given_name: Walter A.
 family_name: Bechtler
+birth: 1905-05-01
+death: 1994-05-07
+description_md: Swiss entrepreneur and art collector (1 May 1905 – 7 May 1994),[[source/wikidata-q2543578]] first owner of [[artist/julio-gonzalez]]'s [[artwork/la-grande-trompette]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q2543578
+sources:
+  birth:
+    - note: date of birth 1 May 1905 (P569)
+      source: wikidata-q2543578
+      accessed: 2026-12-01
+  death:
+    - note: date of death 7 May 1994 (P570)
+      source: wikidata-q2543578
+      accessed: 2026-12-01

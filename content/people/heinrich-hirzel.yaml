@@ -2,3 +2,22 @@ public_id: 115532
 name: Heinrich Hirzel
 given_name: Heinrich
 family_name: Hirzel
+birth: 1895
+death: 1963
+description_md: Of Leipzig, who had [[artist/lovis-corinth]]'s [[artwork/selbstbildnis-mit-modell]] from the estate of [[person/georg-theodor-hirzel]] by 1926, when it was shown at the Nationalgalerie in Berlin.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: born_in
+    to: place/leipzig
+    sources:
+      - note: "*1895 Leipzig"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1895 Leipzig, +1963"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "+1963"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

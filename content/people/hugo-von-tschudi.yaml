@@ -10,6 +10,15 @@ description_md: Director of the Nationalgalerie in Berlin, from 1909 director of
 wikidata_id: Q124186
 metadata:
   sources: [Wikidata Q124186 (retrieved 2026-10-18)]
+relationships:
+  - type: married_to
+    to: person/angela-von-tschudi
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"wife of Hugo von Tschudi" (description; spouse P26)'
+        source: wikidata-q112233974
+        accessed: 2026-12-01
 sources:
   kind:
     - accessed: 2026-10-18

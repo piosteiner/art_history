@@ -2,3 +2,35 @@ public_id: 112141
 name: Priscilla Hodgson
 given_name: Priscilla
 family_name: Hodgson
+birth: 1920
+death: 2004
+description_md: Priscilla, the only child of [[person/prince-antoine-bibesco]] and Elizabeth Asquith, born in London in 1920, died in Paris in 2004;[[source/wikipedia-en-antoine-bibesco]] as Priscilla Hodgson she inherited [[artist/edouard-vuillard]]'s [[artwork/le-numero-d-illusionniste]] at her father's death on 2 September 1951.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: born_in
+    to: place/london
+    sources:
+      - note: '"Priscilla, was born in London 1920"'
+        source: wikipedia-en-antoine-bibesco
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"she died in Paris in 2004"'
+        source: wikipedia-en-antoine-bibesco
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/prince-antoine-bibesco
+    kinship: biological
+    sources:
+      - note: '"Their only child, Priscilla, was born in London 1920"'
+        source: wikipedia-en-antoine-bibesco
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Their only child, Priscilla, was born in London 1920; she died in Paris in 2004."'
+      source: wikipedia-en-antoine-bibesco
+      accessed: 2026-12-01
+  death:
+    - note: '"she died in Paris in 2004"'
+      source: wikipedia-en-antoine-bibesco
+      accessed: 2026-12-01

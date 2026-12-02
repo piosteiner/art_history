@@ -2,9 +2,39 @@ public_id: 120717
 name: Geoffrey Mark Dent-Brocklehurst
 given_name: Geoffrey Mark
 family_name: Dent-Brocklehurst
-death: 1972
+names:
+  - lang: en
+    role: alternative
+    text: Mark Dent-Brocklehurst
+birth: 1932-04-25
+death: 1972-09-09
+description_md: British stockbroker and heir to Sudeley Castle, son of Major John Henry Dent-Brocklehurst and [[person/mary-ann-dent-brocklehurst]]; he died suddenly in 1972 and the castle passed to his wife [[person/mary-elizabeth-lady-ashcombe]] and their children.[[source/wikipedia-en-mark-dent-brocklehurst]] [[artist/peter-paul-rubens]]'s [[artwork/heilige-familie]] passed the same way.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q6767353
+relationships:
+  - type: child_of
+    to: person/mary-ann-dent-brocklehurst
+    kinship: biological
+    sources:
+      - note: '"his wife, Mary (née Morrison)" — his mother'
+        source: wikipedia-en-mark-dent-brocklehurst
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/mary-elizabeth-lady-ashcombe
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"his wife, Mary Elizabeth (née Chipps)"'
+        source: wikipedia-en-mark-dent-brocklehurst
+        accessed: 2026-12-01
 sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-mark-dent-brocklehurst
+      accessed: 2026-12-01
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/2672/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - note: ""
+      source: wikipedia-en-mark-dent-brocklehurst
+      accessed: 2026-12-01

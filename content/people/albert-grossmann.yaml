@@ -2,3 +2,15 @@ public_id: 115195
 name: Albert Grossmann
 given_name: Albert
 family_name: Grossmann
+birth: 1857
+death: 1934
+description_md: Merchant, manufacturer and collector at Brombach (Baden), the third son of the manufacturer Adolf Grossmann (1816–1874), known in his time as a collector, connoisseur and patron. By 1920 his collection included [[artist/jacobus-sibrandi-mancadan]]'s [[artwork/landschaft-mit-fischer]] and [[artist/claes-cornelisz-moeyaert]]'s [[artwork/abraham-und-melchisedek]]; [[artist/benjamin-gerritsz-cuyp]]'s [[artwork/die-bekehrung-des-paulus]] also came from it.[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  birth:
+    - note: "*1857 Aarburg, +1934 Brombach"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1934 Brombach
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

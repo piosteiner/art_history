@@ -2,3 +2,11 @@ public_id: 124135
 name: Joachim Arntz
 given_name: Joachim
 family_name: Arntz
+description_md: Son of [[person/helmut-arntz]], who inherited [[artist/johann-konig]]'s [[artwork/the-resurrection-of-christ]] in 2007 and sold it at Lempertz in Cologne on 17 November 2012.[[source/cma-2017-192]]
+relationships:
+  - type: child_of
+    to: person/helmut-arntz
+    sources:
+      - note: By descent to his son, Joachim Arntz
+        source: cma-2017-192
+        accessed: 2026-12-02

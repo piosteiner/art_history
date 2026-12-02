@@ -1,0 +1,72 @@
+public_id: 134123
+name: Odyssey
+names:
+  - lang: grc
+    role: original
+    text: Ὀδύσσεια
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q35160
+  - text: the Odyssey
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q35160
+  - text: Homer's Odyssey
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q35160
+  - text: Hom. Od.
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q35160
+  - lang: nl
+    role: translation
+    text: Odyssee
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q35160
+  - lang: fr
+    role: translation
+    text: Odyssée
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q35160
+  - lang: it
+    role: translation
+    text: Odissea
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q35160
+  - lang: es
+    role: translation
+    text: Odisea
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q35160
+  - lang: ja
+    role: translation
+    text: オデュッセイア
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q35160
+  - lang: zh
+    role: translation
+    text: 奥德赛
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q35160
+  - lang: ko
+    role: translation
+    text: 오디세이아
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q35160
+  - lang: ru
+    role: translation
+    text: Одиссея
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q35160
+wikidata_id: Q35160
+metadata:
+  sources: [Wikidata Q35160 (retrieved 2026-12-01)]

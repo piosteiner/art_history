@@ -2,3 +2,23 @@ public_id: 126285
 name: Thomas Butts Jr.
 given_name: Thomas, Jr.
 family_name: Butts
+birth: 1788
+death: 1862
+description_md: British engraver,[[source/wikidata-q80515100]] son of [[person/thomas-butts]], to whom [[artist/william-blake]] taught engraving.[[source/wikipedia-en-thomas-butts]] He inherited Blake's [[artwork/st-matthew]] in 1845 and kept it until his death in 1862.[[source/cma-2017-4]]
+wikidata_id: Q80515100
+relationships:
+  - type: child_of
+    to: person/thomas-butts
+    sources:
+      - note: by descent to his son, Thomas Butts, Jr.
+        source: cma-2017-4
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q80515100
+      accessed: 2026-12-02
+  death:
+    - note: died 1862
+      source: cma-2017-4
+      accessed: 2026-12-02

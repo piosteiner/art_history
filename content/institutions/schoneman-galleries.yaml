@@ -1,8 +1,16 @@
 public_id: 120622
 name: Schoneman Galleries
+kind: gallery
+founded: 1940
 place: new-york-city
+description_md: New York art dealership, founded in 1940,[[source/wikidata-q135486462]] which sold [[artist/claude-monet]]'s [[artwork/chaumiere-normande]] (invoice of 30 June 1955).[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q135486462
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/2449/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+  founded:
+    - note: ""
+      source: wikidata-q135486462
+      accessed: 2026-12-02

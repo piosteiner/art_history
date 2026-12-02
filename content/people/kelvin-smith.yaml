@@ -14,6 +14,13 @@ relationships:
       - note: '"given by Mrs. Kelvin [Eleanor Armstrong] Smith [1899–1998]"'
         source: cma-1985-254
         accessed: 2026-12-01
+  - type: relative_of
+    to: person/ellen-stirn-mavec
+    label: granddaughter
+    sources:
+      - note: by descent to their granddaughter Ellen Stirn Mavec
+        source: cma-2015-85
+        accessed: 2026-12-02
 sources:
   birth:
     - note: '"Kelvin [1899–1984] and Eleanor Armstrong Smith [1899–1998], Cleveland, OH"'

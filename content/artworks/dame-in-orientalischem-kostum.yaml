@@ -44,7 +44,7 @@ provenance:
         note: "Footnote: Wie oben Fussnote 3."
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-03
-  - owner: person/charles-sedelmeyer-paris
+  - owner: person/charles-sedelmeyer
     ended: 1899-03
     label: Lawrie & Co. London und M. Knoedler & Co. Inc. New York, Paris  and  London  and  New York
     sources:
@@ -81,7 +81,7 @@ provenance:
         note: "Footnote: Kat. Toledo Museum of Art 1940, No. 32."
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-03
-  - owner: person/d-katz
+  - owner: institution/d-katz
     role: dealer
     place: dieren
     sources:

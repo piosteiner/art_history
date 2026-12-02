@@ -6,3 +6,11 @@ birth: 1739
 death: 1791
 description_md: Russian statesman and favourite of Catherine the Great (11 October 1739, Chizhovo near Smolensk – 16 October 1791, near Iași; 30 September and 5 October in the Julian calendar then used in Russia), Prince Grigory Aleksandrovich Potemkin-Tavrichesky. He owned Claude Michel's (Clodion's) [[artwork/a-vestal]].[[source/wikipedia-en-grigory-potemkin]]
 wikidata_id: Q243201
+relationships:
+  - type: relative_of
+    to: person/darja-nikolajewna-lopouchina
+    label: grand-niece
+    sources:
+      - note: his grand niece, Darja Nikolajewna Lopouchina
+        source: nga-1952-5-99
+        accessed: 2026-12-02

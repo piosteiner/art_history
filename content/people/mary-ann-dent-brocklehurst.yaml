@@ -2,8 +2,14 @@ public_id: 120715
 name: Mary Ann Dent-Brocklehurst
 given_name: Mary Ann
 family_name: Dent-Brocklehurst
+names:
+  - kind: birth
+    lang: en
+    role: alternative
+    text: Mary Morrison
 birth: 1902
 death: 1988
+description_md: Née Morrison, the mother of [[person/geoffrey-mark-dent-brocklehurst]];[[source/wikipedia-en-mark-dent-brocklehurst]] she administered the Morrison picture settlement, brought it to Sudeley Castle and had [[artist/peter-paul-rubens]]'s [[artwork/heilige-familie]] from 1934.[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   birth:
     - url: https://collection.kunsthaus.ch/de/collection/item/2672/

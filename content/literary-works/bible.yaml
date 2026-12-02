@@ -1,0 +1,142 @@
+public_id: 134120
+name: Bible
+names:
+  - lang: en
+    role: original
+    text: The Holy Bible
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - lang: es
+    role: original
+    text: Santa Biblia
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - lang: eu
+    role: original
+    text: Biblia
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - lang: pt
+    role: original
+    text: Bíblia Sagrada
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - lang: sr
+    role: original
+    text: Света Библија
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - lang: it
+    role: original
+    text: Bibbia
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - lang: fr
+    role: original
+    text: La Bible
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - lang: eo
+    role: original
+    text: la Biblio
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - lang: sl
+    role: original
+    text: Biblija
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - lang: el
+    role: original
+    text: Αγία Γραφή
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - lang: el
+    role: original
+    text: Βίβλος
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - lang: ar
+    role: original
+    text: الكتاب المقدس
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - text: Holy Bible
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - text: Christian scriptures
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - text: The Bible
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - text: Holy Scriptures
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - text: God's Word
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - text: Judaeo-Christian Bible
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - text: Christian scripture
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - lang: nl
+    role: translation
+    text: bijbel
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - lang: de
+    role: translation
+    text: Bibel
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - lang: ja
+    role: translation
+    text: 聖書
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - lang: zh
+    role: translation
+    text: 聖經
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - lang: ko
+    role: translation
+    text: 성경
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+  - lang: ru
+    role: translation
+    text: Библия
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1845
+wikidata_id: Q1845
+metadata:
+  sources: [Wikidata Q1845 (retrieved 2026-12-01)]

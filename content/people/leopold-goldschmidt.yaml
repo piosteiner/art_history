@@ -2,3 +2,29 @@ public_id: 115207
 name: Leopold Goldschmidt
 given_name: Leopold
 family_name: Goldschmidt
+birth: 1830-05-05
+death: 1904-02-04
+description_md: Banker and art collector in Paris, born in Frankfurt am Main.[[source/wikidata-q27494221]] He owned [[artist/aert-van-der-neer]]'s [[artwork/flusslandschaft-mit-hohen-baumen-bei-sonnenuntergang]] after it was with [[person/charles-sedelmeyer]] in 1900, until 1904.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q27494221
+relationships:
+  - type: born_in
+    to: place/frankfurt
+    sources:
+      - note: P19
+        source: wikidata-q27494221
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: P20
+        source: wikidata-q27494221
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: P569
+      source: wikidata-q27494221
+      accessed: 2026-12-01
+  death:
+    - note: P570; the Kunsthaus has his ownership until 1904
+      source: wikidata-q27494221
+      accessed: 2026-12-01

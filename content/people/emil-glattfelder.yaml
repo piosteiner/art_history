@@ -2,3 +2,22 @@ public_id: 114989
 name: Emil Glattfelder
 given_name: Emil
 family_name: Glattfelder
+birth: 1876
+death: 1941
+description_md: Zürich collector and member of the Zürcher Kunstgesellschaft, who owned [[artist/karl-kaufmann]]'s two Venice paintings [[artwork/der-markusplatz-in-venedig]] and [[artwork/die-mole-in-venedig]]; after his death they passed to his sister [[person/emma-glattfelder]].[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: sibling_of
+    to: person/emma-glattfelder
+    sources:
+      - note: 'letter of Emma Glattfelder, 24.02.1960: "meinen verstorb. Bruder Emil Glattfelder"'
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "provenance: *1876, +1941"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "provenance: *1876, +1941"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

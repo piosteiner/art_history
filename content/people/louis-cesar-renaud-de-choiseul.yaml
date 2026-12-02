@@ -2,3 +2,23 @@ public_id: 127852
 name: Louis César Renaud de Choiseul
 given_name: Louis César Renaud
 family_name: de Choiseul
+birth: 1735-01-18
+death: 1791
+description_md: Vicomte de Choiseul (died 1791), to whom [[artist/nicolas-bertin]]'s [[artwork/christ-washing-the-feet-of-his-disciples]] descended from [[person/cesar-gabriel-de-choiseul]].[[source/aic-1979-305]]
+wikidata_id: Q3424861
+relationships:
+  - type: child_of
+    to: person/cesar-gabriel-de-choiseul
+    sources:
+      - note: "father: César Gabriel de Choiseul (Q1150721)"
+        source: wikidata-q3424861
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q3424861
+      accessed: 2026-12-02
+  death:
+    - note: d. 1791
+      source: aic-1979-305
+      accessed: 2026-12-02

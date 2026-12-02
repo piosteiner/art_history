@@ -2,3 +2,11 @@ public_id: 128955
 name: Cosimo Antonio dal Pozzo
 given_name: Cosimo Antonio dal
 family_name: Pozzo
+description_md: Of Rome (died about 1739), son of [[person/gabriele-dal-pozzo]], who inherited [[artist/nicolas-poussin]]'s [[artwork/the-baptism-of-christ-poussin]] and pledged it to the Marchese del Bufalo for a debt; it was recorded in the Palazzo Doria Pamphili in 1733 and 1739 but passed at his death to his daughter [[person/maria-laura-dal-pozzo-boccapaduli]].[[source/nga-1946-7-14]]
+relationships:
+  - type: child_of
+    to: person/gabriele-dal-pozzo
+    sources:
+      - note: by inheritance to his son, Cosimo Antonio dal Pozzo
+        source: nga-1946-7-14
+        accessed: 2026-12-02

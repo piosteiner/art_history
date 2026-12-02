@@ -2,3 +2,22 @@ public_id: 115596
 name: Julian Manheimer
 given_name: Julian
 family_name: Manheimer
+birth: 1871
+death: 1947
+description_md: Collector, who probably bought [[artist/vincent-van-gogh]]'s drawing [[artwork/la-route-de-tarascon]] in 1927/28; it came to the Kunsthaus Zürich in 1940 through the [[institution/galerie-aktuaryus]].[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: died_in
+    to: place/zurich
+    sources:
+      - note: +1947 Zürich
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1871 Posen, +1947 Zürich"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1947 Zürich
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

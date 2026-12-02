@@ -1,0 +1,64 @@
+public_id: 134102
+name: Thomas Malory
+given_name: Thomas
+family_name: Malory
+names:
+  - text: Sir Thomas Malory
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q309907
+  - lang: ja
+    role: translation
+    text: トマス・マロリー
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q309907
+  - lang: zh
+    role: translation
+    text: 托马斯·马洛礼
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q309907
+  - lang: ko
+    role: translation
+    text: 토머스 맬러리
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q309907
+  - lang: ru
+    role: translation
+    text: Томас Мэлори
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q309907
+kind: person
+occupations: [writer, politician, poet]
+birth: c. 1405
+death: 1471-03-23
+wikidata_id: Q309907
+metadata:
+  sources: [Wikidata Q309907 (retrieved 2026-12-01)]
+identifiers:
+  bnf: 12047520z
+  gnd: "118576836"
+  idref: "028691148"
+  lc: n80067109
+  nlk: KAC200004638
+  viaf: "54166393"
+sources:
+  kind:
+    - accessed: 2026-12-01
+      property: P31
+      wikidata: Q309907
+  birth:
+    - accessed: 2026-12-01
+      property: P569
+      wikidata: Q309907
+  death:
+    - accessed: 2026-12-01
+      property: P570
+      wikidata: Q309907
+  occupations:
+    - accessed: 2026-12-01
+      property: P106
+      wikidata: Q309907

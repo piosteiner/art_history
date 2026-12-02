@@ -2,5 +2,16 @@ public_id: 123616
 name: Rudolf von Gutmann
 given_name: Rudolf
 family_name: von Gutmann
-birth: 1880
-death: 1966
+birth: 1880-05-21
+death: 1966-07-09
+description_md: Austrian-Canadian industrialist, banker and collector (Rudolf Ritter von Gutmann).[[source/wikipedia-de-rudolf-von-gutmann]] His family lawyer [[person/karl-josef-steger]] hid a group of his works, among them [[artist/jacob-ochtervelt]]'s [[artwork/a-musical-company]], so that they escaped Nazi confiscation; after the war the Gutmanns sold Steger some of them in thanks for his work on their restitution claims.[[source/cma-1991-23]]
+wikidata_id: Q1360663
+sources:
+  birth:
+    - note: in Wien
+      source: wikipedia-de-rudolf-von-gutmann
+      accessed: 2026-12-01
+  death:
+    - note: in Victoria, Kanada
+      source: wikipedia-de-rudolf-von-gutmann
+      accessed: 2026-12-01

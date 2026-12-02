@@ -2,3 +2,10 @@ public_id: 127458
 name: Thomas Penrice
 given_name: Thomas
 family_name: Penrice
+death: 1816
+description_md: Of Great Yarmouth (died 1816), who owned [[artist/david-teniers-the-younger]]'s [[artwork/game-of-backgammon]]; it passed by inheritance to [[person/john-penrice]].[[source/cma-1943-377]]
+sources:
+  death:
+    - note: d. 1816
+      source: cma-1943-377
+      accessed: 2026-12-02

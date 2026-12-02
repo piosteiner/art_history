@@ -2,3 +2,29 @@ public_id: 115131
 name: René Gaffé
 given_name: René
 family_name: Gaffé
+birth: 1887
+death: 1968
+description_md: Belgian journalist, industrialist, art collector and critic.[[source/wikipedia-fr-rene-gaffe]] He owned [[artist/rene-magritte]]'s [[artwork/a-la-suite-de-l-eau-les-nuages]] from 1926/27 until about 1935, after [[person/camille-goemans]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q61976851
+relationships:
+  - type: born_in
+    to: place/brussels
+    sources:
+      - note: né à Bruxelles
+        source: wikipedia-fr-rene-gaffe
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/cagnes-sur-mer
+    sources:
+      - note: mort à Cagnes-sur-Mer
+        source: wikipedia-fr-rene-gaffe
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: né à Bruxelles en 1887
+      source: wikipedia-fr-rene-gaffe
+      accessed: 2026-12-01
+  death:
+    - note: mort à Cagnes-sur-Mer en 1968
+      source: wikipedia-fr-rene-gaffe
+      accessed: 2026-12-01

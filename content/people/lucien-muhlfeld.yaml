@@ -3,7 +3,31 @@ name: Lucien Muhlfeld
 given_name: Lucien
 family_name: Muhlfeld
 kind: person
-birth: 1870
-death: 1902
+birth: 1870-08-04
+death: 1902-12-01
+description_md: French novelist and drama critic (4 August 1870 – 1 December 1902, both in Paris), critic of *L'Écho de Paris* and *La Revue blanche*;[[source/wikipedia-en-lucien-muhlfeld]] in 1895 he owned [[artist/felix-vallotton]]'s [[artwork/bain-au-soir-dete]].[[source/kunsthaus-zurich-sammlung-online]] Wikidata gives 4 April 1870 as his birthday.
+wikidata_id: Q1873419
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: '"4 August 1870 in Paris"'
+        source: wikipedia-en-lucien-muhlfeld
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"1 December 1902 in Paris"'
+        source: wikipedia-en-lucien-muhlfeld
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Lucien Muhlfeld (4 August 1870 in Paris – 1 December 1902 in Paris)" — Wikidata: 4 April 1870'
+      source: wikipedia-en-lucien-muhlfeld
+      accessed: 2026-12-01
+  death:
+    - note: '"1 December 1902 in Paris"'
+      source: wikipedia-en-lucien-muhlfeld
+      accessed: 2026-12-01

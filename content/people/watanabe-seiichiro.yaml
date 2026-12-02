@@ -1,4 +1,25 @@
 public_id: 130093
 name: Watanabe Seiichirō
-birth: 1924
-death: 2001
+names:
+  - lang: ja
+    role: original
+    text: 渡辺誠一郎
+birth: 1924-01-06
+death: 2001-08-20
+description_md: Japanese businessman (渡辺誠一郎), son of [[person/watanabe-saburo]], in whose name the sword [[artwork/mikazuki-munechika]] was designated a National Treasure on 9 June 1951.[[source/wikipedia-ja-mikazuki-munechika]][[source/wikipedia-ja-watanabe-seiichiro]]
+relationships:
+  - type: child_of
+    to: person/watanabe-saburo
+    sources:
+      - note: 渡辺の息子・誠一郎
+        source: wikipedia-ja-mikazuki-munechika
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-ja-watanabe-seiichiro
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-ja-watanabe-seiichiro
+      accessed: 2026-12-02

@@ -2,3 +2,29 @@ public_id: 115021
 name: Gotthard Jedlicka
 given_name: Gotthard
 family_name: Jedlicka
+birth: 1899-05-06
+death: 1965-11-09
+description_md: Swiss art historian.[[source/wikipedia-de-gotthard-jedlicka]] He owned [[artist/max-gubler]]'s [[artwork/sizilianische-musikanten]] until his death; his widow ("Frau Prof. Jedlicka") kept it until 1973, when it came to the Kunsthaus Zürich.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q125453
+relationships:
+  - type: born_in
+    to: place/zurich
+    sources:
+      - note: "* in Zürich"
+        source: wikipedia-de-gotthard-jedlicka
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/duisburg
+    sources:
+      - note: † in Duisburg
+        source: wikipedia-de-gotthard-jedlicka
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1899 Zürich
+      source: wikipedia-de-gotthard-jedlicka
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives 9.11.1965 and Duisburg
+      source: wikipedia-de-gotthard-jedlicka
+      accessed: 2026-12-01

@@ -2,3 +2,16 @@ public_id: 127854
 name: Abraham Fontanel
 given_name: Abraham
 family_name: Fontanel
+birth: 1741-02-05
+death: 1817-09-02
+description_md: French art dealer and collector in Montpellier.[[source/wikipedia-fr-abraham-fontanel]] He owned [[artist/nicolas-bertin]]'s [[artwork/christ-washing-the-feet-of-his-disciples]] and sold it in 1806 to [[person/jacques-joseph-de-boussairolles]] for 2,000 livres.[[source/aic-1979-305]]
+wikidata_id: Q2821825
+sources:
+  birth:
+    - note: Mende
+      source: wikipedia-fr-abraham-fontanel
+      accessed: 2026-12-02
+  death:
+    - note: Montpellier
+      source: wikipedia-fr-abraham-fontanel
+      accessed: 2026-12-02

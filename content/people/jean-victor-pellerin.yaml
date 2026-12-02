@@ -2,3 +2,36 @@ public_id: 111852
 name: Jean-Victor Pellerin
 given_name: Jean-Victor
 family_name: Pellerin
+birth: 1889-05-03
+death: 1970-02-21
+description_md: French poet and playwright (3 May 1889 – 21 February 1970, both in Paris), son of [[person/auguste-pellerin]]; at his father's death in 1929 he and his sister Juliette inherited 117 paintings by [[artist/paul-cezanne]],[[source/wikipedia-fr-jean-victor-pellerin]] among them [[artwork/usines-pres-du-mont-de-cengle]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q17277800
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: « né le 3 mai 1889 à Paris »
+        source: wikipedia-fr-jean-victor-pellerin
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: « à Paris où il est mort le 21 février 1970 »
+        source: wikipedia-fr-jean-victor-pellerin
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/auguste-pellerin
+    kinship: biological
+    sources:
+      - note: « Il est le fils d'Auguste Pellerin (20 février 1853, Paris - 18 octobre 1929, Neuilly-sur-Seine) »
+        source: wikipedia-fr-jean-victor-pellerin
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: « né le 3 mai 1889 à Paris »
+      source: wikipedia-fr-jean-victor-pellerin
+      accessed: 2026-12-01
+  death:
+    - note: « à Paris où il est mort le 21 février 1970 »
+      source: wikipedia-fr-jean-victor-pellerin
+      accessed: 2026-12-01

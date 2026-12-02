@@ -19,3 +19,10 @@ relationships:
       - note: '"died in Neuilly-sur-Seine, Paris, on 7 July 1952"'
         source: wikipedia-en-david-david-weill
         accessed: 2026-12-01
+  - type: married_to
+    to: person/flora-david-weill
+    ended_by: death
+    sources:
+      - note: by descent to his widow, Madame David David-Weill
+        source: aic-1971-452
+        accessed: 2026-12-02

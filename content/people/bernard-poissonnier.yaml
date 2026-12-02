@@ -2,3 +2,16 @@ public_id: 115619
 name: Bernard Poissonnier
 given_name: Bernard
 family_name: Poissonnier
+birth: 1898
+death: 2000
+description_md: French art dealer in Paris, who had [[artist/giorgio-de-chirico]]'s [[artwork/la-tour]] from 1937 at the latest until 1954, when the [[institution/vereinigung-zurcher-kunstfreunde]] bought it for CHF 20,000; from 1949 it was on loan to the Kunstmuseum Basel.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q113541338
+sources:
+  birth:
+    - note: "*1898, +2000 (Wikidata: 1898 – c. 2000)"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "+2000"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

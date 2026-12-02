@@ -2,3 +2,11 @@ public_id: 126885
 name: Enrica Basevi
 given_name: Enrica
 family_name: Basevi
+description_md: Daughter of [[person/alessandro-basevi]], of Genoa, who probably inherited [[artist/johann-liss]]'s [[artwork/cupid-amor]] in 1959; she wrote to the Cleveland curator Ann Tzeutschler Lurie in 1972 that her father's paintings had been dispersed after his death.[[source/cma-1971-100]]
+relationships:
+  - type: child_of
+    to: person/alessandro-basevi
+    sources:
+      - note: Alessandro's daughter, Enrica Basevi
+        source: cma-1971-100
+        accessed: 2026-12-02

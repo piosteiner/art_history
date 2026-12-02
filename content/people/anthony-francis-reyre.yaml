@@ -2,3 +2,16 @@ public_id: 112433
 name: Anthony Francis Reyre
 given_name: Anthony Francis
 family_name: Reyre
+birth: 1882
+death: 1955
+description_md: Art dealer in New York (1882–1955),[[source/wikidata-q75613072]] who handled the [[artwork/jagdstillleben-mit-rohrdommel]] once given to [[artist/rembrandt]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q75613072
+sources:
+  birth:
+    - note: description "art dealer 1882-1955 New York City NY Dealer/Gallery"
+      source: wikidata-q75613072
+      accessed: 2026-12-01
+  death:
+    - note: description "art dealer 1882-1955"
+      source: wikidata-q75613072
+      accessed: 2026-12-01

@@ -2,3 +2,18 @@ public_id: 111927
 name: Max Silberberg
 given_name: Max
 family_name: Silberberg
+birth: 1878-02-27
+description_md: German Jewish entrepreneur, art collector and patron in Breslau (27 February 1878, Neuruppin – after 1942, Theresienstadt or Auschwitz), robbed and murdered by the Nazis; his collection, among the finest of its time, has been the object of many restitution claims.[[source/wikipedia-en-max-silberberg]] He bought [[artist/edouard-manet]]'s [[artwork/la-sultane]] by 1928[[source/kunsthaus-zurich-sammlung-online]] and [[artist/gustave-courbet]]'s [[artwork/a-young-woman-reading]] before 1931; the NGA's record gives his death as 1944.[[source/nga-1963-10-114]]
+wikidata_id: Q1913457
+relationships:
+  - type: born_in
+    to: place/neuruppin
+    sources:
+      - note: '"27 February 1878, in Neuruppin"'
+        source: wikipedia-en-max-silberberg
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Max Silberberg (27 February 1878, in Neuruppin – after 1942, in Ghetto Theresienstadt or Auschwitz concentration camp)"'
+      source: wikipedia-en-max-silberberg
+      accessed: 2026-12-01

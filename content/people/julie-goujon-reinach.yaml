@@ -10,6 +10,15 @@ death: 1971-12-18
 wikidata_id: Q114034769
 metadata:
   sources: [Wikidata Q114034769 (retrieved 2026-10-31)]
+relationships:
+  - type: married_to
+    to: person/pierre-etienne-henri-goujon
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: spouse Julie Goujon-Reinach (P26; reciprocal on Q114034769)
+        source: wikidata-q3385281
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/bd/Goujon-Reinach%2C_Julie_%28La_Gandara%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Goujon-Reinach,_Julie_(La_Gandara).jpg

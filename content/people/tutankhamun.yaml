@@ -1,7 +1,20 @@
 public_id: 130810
 name: Tutankhamun
+birth: c. 1343 BCE
+death: c. 1324 BCE
 description_md: |-
   He became king at about 9 and died at about 19. His tomb was discovered by Howard Carter in 1922, full of treasures, including his golden mask. When Lord Carnarvon, who paid for the dig, died soon afterwards, newspapers invented the "curse of the pharaohs".
 
+  **Dates.** Egyptian chronology is not fixed to the year, so his dates differ by a few years from book to book. The DNA and CT study of the royal mummies dates his reign c. 1333–1324 BCE: he died in the ninth year of his reign, c. 1324 BCE, aged 19 — so born c. 1343 BCE.[[source/hawass-2010-ancestry-pathology-tutankhamun]] Wikipedia gives a reign of c. 1332–1323 BCE, born c. 1342 BCE, died c. 1323 BCE aged around 18.[[source/wikipedia-en-tutankhamun]]
+
   *From:* Ancient Egyptian
 wikidata_id: Q12154
+sources:
+  birth:
+    - note: 'Not stated directly: died c. 1324 BC "at age 19 years" — c. 1343 BCE worked out from that.'
+      source: hawass-2010-ancestry-pathology-tutankhamun
+      accessed: 2026-12-01
+  death:
+    - note: '"He died in the ninth year of his reign, circa 1324 BC, at age 19 years." Table 1: "Pharaoh, circa 1333-1324 BC".'
+      source: hawass-2010-ancestry-pathology-tutankhamun
+      accessed: 2026-12-01

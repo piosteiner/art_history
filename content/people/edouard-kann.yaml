@@ -4,3 +4,19 @@ given_name: Edouard
 family_name: Kann
 birth: 1873
 death: 1927
+description_md: French art collector (Edouard Gustave Kann), son of [[person/maurice-kann]].[[source/wikidata-q112251235]] Of Paris, he owned [[artist/jacques-andre-joseph-aved]]'s [[artwork/portrait-of-jean-gabriel-du-theil-at-the-signing-of-the-treaty-of-vienna]] by 1922; the museum's record names him the nephew of Rodolphe Kann and son of Maurice Kann.[[source/cma-1964-89]] On 4 August 1907, in Berlin, he bought [[artist/hyacinthe-rigaud]]'s [[artwork/portrait-of-cardinal-guillaume-dubois]] and other works from the collection of [[person/rodolphe-kann]], according to the Duveen stock book — that record calls him Rodolphe's son.[[source/cma-1967-17]]
+wikidata_id: Q112251235
+relationships:
+  - type: child_of
+    to: person/maurice-kann
+    sources:
+      - note: The nephew of Rodolphe Kann and the son of Maurice Kann
+        source: cma-1964-89
+        accessed: 2026-12-02
+  - type: relative_of
+    to: person/rodolphe-kann
+    label: nephew
+    sources:
+      - note: The nephew of Rodolphe Kann
+        source: cma-1964-89
+        accessed: 2026-12-02

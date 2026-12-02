@@ -1,2 +1,23 @@
 public_id: 128785
 name: Kitaōji Rosanjin
+names:
+  - lang: ja
+    role: original
+    text: 北大路魯山人
+  - kind: birth
+    lang: ja
+    role: alternative
+    text: Kitaōji Fusajirō
+birth: 1883-03-23
+death: 1959-12-21
+description_md: Japanese artist and epicure (北大路魯山人), calligrapher, ceramicist, engraver, painter and lacquerer.[[source/wikipedia-en-rosanjin]] The [[artwork/inkstone-in-the-form-of-a-koto]] was in the Rosanjin Collection before Kaneda Kaichiro.[[source/cma-1971-168]]
+wikidata_id: Q7367324
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-rosanjin
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-rosanjin
+      accessed: 2026-12-02

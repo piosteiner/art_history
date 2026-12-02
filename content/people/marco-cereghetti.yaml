@@ -2,3 +2,24 @@ public_id: 129506
 name: Marco Cereghetti
 given_name: Marco
 family_name: Cereghetti
+birth: 1933-12-14
+death: 2021-06-15
+description_md: Swiss art collector and chemist.[[source/wikidata-q126049829]] Of Zürich, he bought the votive ballgame yoke [[artwork/votiv-joch-ballspiel]] on 2 November 1988; at his death it passed on 15 June 2021 to [[person/christine-baltzer-bader]].[[source/rietberg-2022-391]]
+wikidata_id: Q126049829
+relationships:
+  - type: relative_of
+    to: person/christine-baltzer-bader
+    label: family member
+    sources:
+      - note: Familienangehörige/r
+        source: rietberg-2022-391
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q126049829
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q126049829
+      accessed: 2026-12-02

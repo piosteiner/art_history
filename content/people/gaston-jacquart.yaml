@@ -2,3 +2,12 @@ public_id: 115483
 name: Gaston Jacquart
 given_name: Gaston
 family_name: Jacquart
+description_md: Paris collector, named by [[artist/charles-despiau]] in his will of 1942 as executor with full powers over his work; he held the cast of Despiau's [[artwork/bacchante]] from about 1946 until 1955 at the latest.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: married_to
+    to: person/augusta-fauveau
+    kinship: marriage
+    sources:
+      - note: "Despiau's will: \"Madame Gaston Jacquart née Augusta Fauveau\""
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01

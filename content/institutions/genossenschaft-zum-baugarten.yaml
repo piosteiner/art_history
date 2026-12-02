@@ -1,6 +1,8 @@
 public_id: 120244
 name: Genossenschaft zum Baugarten
+kind: association
 place: zurich
+description_md: Zürich cooperative that acquired [[artist/augusto-giacometti]]'s [[artwork/phaethon-im-zeichen-des-skorpions]] in 1991 and [[artist/giovanni-segantini]]'s [[artwork/oca-appesa]] in 1994.[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/1527/

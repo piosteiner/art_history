@@ -1,4 +1,19 @@
 public_id: 128765
 name: Shima Tokuzō
-birth: 1875
-death: 1938
+names:
+  - lang: ja
+    role: original
+    text: 島徳蔵
+birth: 1875-04-20
+death: 1938-11-03
+description_md: Japanese businessman and speculator of Osaka (島徳蔵), chairman of Nihon Kihatsuyu, called "the giant of Kitahama".[[source/wikipedia-ja-shima-tokuzo]] He owned [[artwork/horse-stable]].[[source/cma-1934-373]]
+wikidata_id: Q41695249
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-ja-shima-tokuzo
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-ja-shima-tokuzo
+      accessed: 2026-12-02

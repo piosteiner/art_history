@@ -2,3 +2,24 @@ public_id: 100362
 name: Ginette Cachin-Signac
 given_name: Ginette
 family_name: Cachin-Signac
+birth: 1913
+death: 1980-05-01
+description_md: Ginette Signac (1913 – 1 May 1980), daughter of [[artist/paul-signac]], married name Cachin;[[source/wikidata-q106989394]] the family still owned his [[artwork/les-modistes]] in 1954, when Marlborough Fine Art offered it to Emil Bührle.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q106989394
+relationships:
+  - type: child_of
+    to: artist/paul-signac
+    kinship: biological
+    sources:
+      - note: father Paul Signac (P22)
+        source: wikidata-q106989394
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: date of birth 2 October 1913 (P569, referenced), the item's description says 3 Oct 1913 — the year only
+      source: wikidata-q106989394
+      accessed: 2026-12-01
+  death:
+    - note: date of death 1 May 1980 (P570, referenced)
+      source: wikidata-q106989394
+      accessed: 2026-12-01

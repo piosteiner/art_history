@@ -1,6 +1,8 @@
 public_id: 120797
 name: Komitee der Schweizer Landesausstellung Zürich 1883
+kind: association
 place: zurich
+description_md: Committee of the Swiss National Exhibition in Zürich in 1883, which acquired [[artist/raphael-ritz]]'s [[artwork/spiel-ohne-gewinn]] that year.[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/2865/

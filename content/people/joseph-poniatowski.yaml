@@ -2,3 +2,20 @@ public_id: 121192
 name: Joseph Poniatowski
 given_name: Joseph
 family_name: Poniatowski
+names:
+  - lang: pl
+    role: alternative
+    text: Józef Antoni Poniatowski
+birth: 1763-05-07
+death: 1813-10-19
+description_md: Polish military officer and politician (Prince Józef Antoni Poniatowski), a nephew of King [[person/stanislaus-august-poniatowski]].[[source/wikipedia-en-jozef-poniatowski]] He inherited the king's [[artist/bernardo-bellotto]], [[artwork/rovine-della-kreuzkirche-di-dresda]], in 1798; after his death in 1813 it passed to [[person/maria-teresa-tyszkiewicz]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q154382
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-jozef-poniatowski
+      accessed: 2026-12-01
+  death:
+    - note: ""
+      source: wikipedia-en-jozef-poniatowski
+      accessed: 2026-12-01

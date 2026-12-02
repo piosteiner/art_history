@@ -2,3 +2,20 @@ public_id: 111844
 name: Katrine Cecilia Cowper
 given_name: Katrine Cecilia
 family_name: Cowper
+names:
+  - kind: birth
+    role: former
+    text: Katrine Cecilia Compton
+birth: 1845
+death: 1913-03-23
+description_md: Born Lady Katrine Compton (1845 – 23 March 1913), daughter of the 4th Marquess of Northampton, who in 1870 married [[person/francis-thomas-de-grey-cowper]], 7th Earl Cowper;[[source/wikipedia-en-francis-cowper-7th-earl-cowper]][[source/wikidata-q75594078]] at his death in 1905 she inherited [[artist/frans-hals]]'s [[artwork/herrenbildnis]], which passed on her death to [[person/ethel-anne-priscilla-grenfell]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q75594078
+sources:
+  birth:
+    - note: date of birth 1845 (P569)
+      source: wikidata-q75594078
+      accessed: 2026-12-01
+  death:
+    - note: date of death 23 March 1913 (P570) — the day Lady Desborough's ownership begins in the Kunsthaus record
+      source: wikidata-q75594078
+      accessed: 2026-12-01

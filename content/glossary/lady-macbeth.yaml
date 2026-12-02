@@ -12,11 +12,19 @@ description_md: |-
 
   - [[artist/henry-fuseli]], *Lady Macbeth Seizing the Daggers* (exhibited 1812?; Tate, London)
 
-  *From:* William Shakespeare, Macbeth · English
+  *From:* [[person/william-shakespeare|William Shakespeare]], [[literature/macbeth|Macbeth]] · English
 wikidata_id: Q2454065
 metadata:
   list: World Folklore Names
   section: "Ref 10: Arthurian and Medieval Legends"
+relationships:
+  - type: related_term
+    to: term/macbeth-character
+    label: married to
+    sources:
+      - accessed: 2026-12-01
+        property: P26
+        wikidata: Q10322723
 sources:
   definition:
     - source: wikipedia-en-lady-macbeth

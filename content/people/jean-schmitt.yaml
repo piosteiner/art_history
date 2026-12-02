@@ -2,3 +2,28 @@ public_id: 115297
 name: Jean Schmitt
 given_name: Jean
 family_name: Schmitt
+birth: 1895
+death: 1975
+description_md: Art dealer in Paris, who sold [[artist/juriaen-van-streeck]]'s [[artwork/stilleben-mit-chinesischem-porzellan-und-perserteppich]] — bought "from English private ownership" — to the [[institution/kunsthandel-ag]] in Lucerne on 26 February 1936.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: "*1895 Paris"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: +1975 Paris
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1895 Paris, +1975 Paris"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1975 Paris
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

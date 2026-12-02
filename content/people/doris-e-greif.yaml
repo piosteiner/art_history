@@ -2,3 +2,17 @@ public_id: 115329
 name: Doris E. Greif
 given_name: Doris E.
 family_name: Greif
+birth: 1895
+description_md: Of Geneva, born in Düsseldorf, who sold [[artist/quiringh-van-brekelenkam]]'s [[artwork/interieur-mit-drei-frauen-und-einem-madchen]] to the [[institution/ruzicka-stiftung]] in November 1949, and [[artist/gerard-ter-borch]]'s [[artwork/bildnis-eines-jungen-herrn-im-interieur]] to [[person/leopold-ruzicka]] at the same time.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: born_in
+    to: place/dusseldorf
+    sources:
+      - note: "*1895 Düsseldorf"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1895 Düsseldorf"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

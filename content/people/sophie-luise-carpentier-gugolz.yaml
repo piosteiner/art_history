@@ -2,3 +2,15 @@ public_id: 115320
 name: Sophie Luise Carpentier-Gugolz
 given_name: Sophie Luise
 family_name: Carpentier-Gugolz
+birth: 1876
+death: 1965
+description_md: Inherited [[artist/eduard-zimmermann]]'s [[artwork/bacchantenzug]] from [[person/hans-carpentier-gugolz]] on 31 March 1957 and left it to the Kunsthaus Zürich, which received it in 1965.[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  birth:
+    - note: "*1876, +1965"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "*1876, +1965"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

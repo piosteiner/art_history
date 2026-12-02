@@ -1,4 +1,19 @@
 public_id: 126280
 name: Victor Amadeus, Prince of Carignano
-birth: 1690
-death: 1741
+names:
+  - lang: fr
+    role: alternative
+    text: Victor-Amédée de Savoie-Carignan
+birth: 1690-03-01
+death: 1741-04-04
+description_md: Italian nobleman, 3rd Prince of Carignano from 1709.[[source/wikipedia-en-victor-amadeus-i-prince-of-carignano]] Of Paris, he probably commissioned [[artist/jean-baptiste-pater]]'s [[artwork/spring-1951-486]] in 1736, claimed by his agent Louis-Jacques Landrin after Pater's death; his sales of 1742 and 1743 called it Watteau.[[source/cma-1951-486]] [[artist/paolo-veronese]]'s [[artwork/the-annunciation]] was bought in at his estate sale at the Hôtel de Soissons in 1742 and sold there in 1743 (no. 101).[[source/nga-1959-9-6]]
+wikidata_id: Q2254102
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-victor-amadeus-i-prince-of-carignano
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-victor-amadeus-i-prince-of-carignano
+      accessed: 2026-12-02

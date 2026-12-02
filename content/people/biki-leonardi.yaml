@@ -2,14 +2,26 @@ public_id: 121105
 name: Biki Leonardi
 given_name: Biki
 family_name: Leonardi
-birth: 1906
-death: 1999
+names:
+  - lang: it
+    role: alternative
+    text: Elvira Leonardi Bouyeure
+birth: 1906-06-01
+death: 1999-02-24
+description_md: Italian fashion designer in Milan (Elvira Leonardi Bouyeure, known as Biki), creator of Maria Callas's style and a granddaughter of Giacomo Puccini.[[source/wikipedia-en-elvira-leonardi-bouyeure]] She owned [[artist/giovanni-battista-tiepolo]]'s [[artwork/la-famiglia-di-dario-dinanzi-ad-alessandro]] before 1993.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q3639894
 sources:
   birth:
     - url: https://collection.kunsthaus.ch/de/collection/item/3823/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - note: ""
+      source: wikipedia-en-elvira-leonardi-bouyeure
+      accessed: 2026-12-01
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/3823/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - note: ""
+      source: wikipedia-en-elvira-leonardi-bouyeure
+      accessed: 2026-12-01

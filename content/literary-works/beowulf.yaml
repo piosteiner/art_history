@@ -1,0 +1,36 @@
+public_id: 134132
+name: Beowulf
+names:
+  - lang: ang
+    role: original
+    text: Bēowulf
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48328
+  - lang: ja
+    role: translation
+    text: ベーオウルフ
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48328
+  - lang: zh
+    role: translation
+    text: 貝奧武夫
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48328
+  - lang: ko
+    role: translation
+    text: 베오울프
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48328
+  - lang: ru
+    role: translation
+    text: Беовульф
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q48328
+wikidata_id: Q48328
+metadata:
+  sources: [Wikidata Q48328 (retrieved 2026-12-01)]

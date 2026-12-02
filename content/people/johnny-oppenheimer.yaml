@@ -2,3 +2,20 @@ public_id: 123671
 name: Johnny Oppenheimer
 given_name: Johnny
 family_name: Oppenheimer
+names:
+  - lang: sv
+    role: alternative
+    text: Jonny Oppenheimer
+birth: 1923-02-04
+death: 2005
+description_md: German-Swedish painter (Nobert Nathan Oppenheimer), born in Berlin, who fled to Sweden in 1939 and painted landscapes of southern Halland.[[source/wikipedia-sv-jonny-oppenheimer]] Of Tönnersjö, Eldsberga, he bought [[artist/adriaen-coorte]]'s [[artwork/gooseberries-on-a-table]] from P. de Boer in 1975 and consigned it to the Charles Roelofsz Gallery in Amsterdam, which sold it in 1986.[[source/cma-1987-32]]
+wikidata_id: Q28529931
+sources:
+  birth:
+    - note: i Berlin
+      source: wikipedia-sv-jonny-oppenheimer
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-sv-jonny-oppenheimer
+      accessed: 2026-12-02

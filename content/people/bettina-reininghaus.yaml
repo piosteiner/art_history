@@ -2,5 +2,18 @@ public_id: 126296
 name: Bettina Reininghaus
 given_name: Bettina
 family_name: Reininghaus
+names:
+  - kind: birth
+    lang: de
+    role: alternative
+    text: Bettina Rothschild Springer
 birth: 1912
 death: 1974
+description_md: Niece of [[person/louis-de-rothschild]] (Baroness Reininghaus, née Bettina Rothschild Springer), who received [[artist/jan-van-huysum]]'s [[artwork/still-life-with-flowers-and-fruit]] after its return to him in 1949; it passed to her husband [[person/kurt-reininghaus]].[[source/nga-1996-80-1]]
+relationships:
+  - type: married_to
+    to: person/kurt-reininghaus
+    sources:
+      - note: her husband, Baron Kurt Reininghaus
+        source: nga-1996-80-1
+        accessed: 2026-12-02

@@ -1,6 +1,8 @@
 public_id: 120808
 name: Galerie Schlössli
+kind: gallery
 place: gontenschwil
+description_md: Gallery of Gontenschwil that had [[artist/alexandre-calame]]'s [[artwork/rocher-couvert-de-mousses-et-troncs-d-arbres-abattus]] in 2018.[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/289948/

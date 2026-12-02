@@ -2,3 +2,18 @@ public_id: 128243
 name: Albert John Kobler
 given_name: Albert John
 family_name: Kobler
+death: 1937
+description_md: Of New York (died 1937), who owned [[artist/bernard-d-agesci]]'s [[artwork/lady-reading-the-letters-of-heloise-and-abelard]].[[source/aic-1994-430]]
+relationships:
+  - type: married_to
+    to: person/mignon-kobler
+    ended_by: death
+    sources:
+      - note: by descent to his wife, Mignon Kobler
+        source: aic-1994-430
+        accessed: 2026-12-02
+sources:
+  death:
+    - note: died 1937
+      source: aic-1994-430
+      accessed: 2026-12-02

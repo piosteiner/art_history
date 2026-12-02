@@ -1,2 +1,17 @@
 public_id: 127646
 name: Museo Nacional de la Trinidad
+kind: museum
+founded: 1837
+dissolved: 1872
+place: madrid
+description_md: Spanish national museum of painting and sculpture in Madrid, 1837–1872, merged with the Prado.[[source/wikipedia-en-museo-de-la-trinidad]] [[artist/el-greco]]'s [[artwork/the-assumption-of-the-virgin]] was installed there in 1835, according to the Art Institute.[[source/aic-1906-99]]
+wikidata_id: Q6034310
+sources:
+  founded:
+    - note: "AIC: 1835"
+      source: wikipedia-en-museo-de-la-trinidad
+      accessed: 2026-12-02
+  dissolved:
+    - note: ""
+      source: wikipedia-en-museo-de-la-trinidad
+      accessed: 2026-12-02

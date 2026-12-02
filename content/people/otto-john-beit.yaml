@@ -2,3 +2,27 @@ public_id: 115155
 name: Otto John Beit
 given_name: Otto John
 family_name: Beit
+names:
+  - lang: en
+    role: alternative
+    text: Otto Beit
+birth: 1865-12-07
+death: 1930-12-07
+description_md: German-born British financier, philanthropist and art connoisseur (Sir Otto Beit, 1st Baronet), the younger brother of [[person/alfred-beit]].[[source/wikipedia-en-otto-beit]] He inherited [[artist/peter-paul-rubens]]'s portrait of Philip IV ([[artwork/bildnis-konigs-philipp-iv-verbrannt]]); in 1949 the London dealer [[person/c-marshall-spink]] sold it "from the Collection of Sir Alfred Beit" — his son, the 2nd Baronet — to the [[institution/ruzicka-stiftung]] for £7,500. It was destroyed in an arson attack in the Kunsthaus Zürich on 13 June 1985.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q3357791
+relationships:
+  - type: born_in
+    to: place/hamburg
+    sources:
+      - note: born in Hamburg
+        source: wikipedia-en-otto-beit
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1865 Hamburg
+      source: wikipedia-en-otto-beit
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives 7.12.1930
+      source: wikipedia-en-otto-beit
+      accessed: 2026-12-01

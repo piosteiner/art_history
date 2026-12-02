@@ -2,3 +2,16 @@ public_id: 112422
 name: Eduard August Veltman
 given_name: Eduard August
 family_name: Veltman
+birth: 1878
+death: 1964
+description_md: Art collector (1878–1964),[[source/wikidata-q134582447]] who lent [[artist/salomon-van-ruysdael]]'s [[artwork/flussufer-mit-dorf]] to the world exhibition in Brussels in 1935 and to the Orangerie in Paris in 1950.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q134582447
+sources:
+  birth:
+    - note: description "art collector ( 1878-1964)"
+      source: wikidata-q134582447
+      accessed: 2026-12-01
+  death:
+    - note: description "art collector ( 1878-1964)"
+      source: wikidata-q134582447
+      accessed: 2026-12-01

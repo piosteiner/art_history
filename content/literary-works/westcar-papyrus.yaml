@@ -1,0 +1,42 @@
+public_id: 134117
+name: Westcar Papyrus
+names:
+  - lang: nl
+    role: translation
+    text: Westcarpapyrus
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q591301
+  - lang: fr
+    role: translation
+    text: Papyrus Westcar
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q591301
+  - lang: it
+    role: translation
+    text: Papiro Westcar
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q591301
+  - lang: ja
+    role: translation
+    text: ウェストカー・パピルス
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q591301
+  - lang: zh
+    role: translation
+    text: 威斯卡紙莎草卷
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q591301
+  - lang: ru
+    role: translation
+    text: Папирус Весткар
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q591301
+wikidata_id: Q591301
+metadata:
+  sources: [Wikidata Q591301 (retrieved 2026-12-01)]

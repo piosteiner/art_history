@@ -1,0 +1,58 @@
+public_id: 134089
+name: Banquo
+names:
+  - lang: it
+    role: translation
+    text: Banco
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q806945
+  - lang: ja
+    role: translation
+    text: バンクォウ
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q806945
+  - lang: zh
+    role: translation
+    text: 班柯
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q806945
+  - lang: ko
+    role: translation
+    text: 뱅쿠오
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q806945
+  - lang: ru
+    role: translation
+    text: Банко
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q806945
+category: mythology and legend
+definition: Macbeth's fellow general in Shakespeare's Macbeth, to whom the Three Witches foretell that his descendants will reign; Macbeth has him killed, and his ghost appears at the royal banquet.
+description_md: "*From:* [[person/william-shakespeare|William Shakespeare]], [[literature/macbeth|Macbeth]]"
+wikidata_id: Q806945
+metadata:
+  sources: [Wikidata Q806945 (retrieved 2026-12-01)]
+relationships:
+  - type: related_term
+    to: term/three-witches
+    label: foretold that his descendants would reign
+    sources:
+      - source: folger-macbeth
+        accessed: 2026-12-01
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/b5/Th%C3%A9odore_Chass%C3%A9riau_-_Le_Spectre_de_Banquo.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Th%C3%A9odore_Chass%C3%A9riau_-_Le_Spectre_de_Banquo.jpg
+    license: Public domain
+    credit: Théodore Chassériau
+identifiers:
+  gnd: "1147239215"
+sources:
+  definition:
+    - accessed: 2026-12-01
+      wikidata: Q806945
+    - source: folger-macbeth

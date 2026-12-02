@@ -2,5 +2,16 @@ public_id: 128345
 name: Harry Sperling
 given_name: Harry
 family_name: Sperling
-birth: 1925
+birth: 1906
 death: 1971
+description_md: Art dealer who owned and directed the Kleinberger Galleries, also an OSS officer and European director of information at Radio Free Europe.[[source/wikipedia-en-harry-sperling]] In New York he had [[artist/vincent-van-gogh]]'s [[artwork/two-poplars-in-the-alpilles-near-saint-remy]] in July 1940. The Cleveland Museum of Art gives his birth as 1925.[[source/cma-1958-32]]
+wikidata_id: Q58328672
+sources:
+  birth:
+    - note: "CMA: 1925"
+      source: wikipedia-en-harry-sperling
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-harry-sperling
+      accessed: 2026-12-02

@@ -2,3 +2,29 @@ public_id: 115582
 name: Jean Ellissen
 given_name: Jean
 family_name: Ellissen
+birth: 1899
+death: 1978
+description_md: Of Paris, who had [[artist/edgar-degas]]'s [[artwork/l-entree-des-croises-a-constantinople-d-apres-delacroix]] after the war, after its seizure from [[person/robert-ellissen]] in 1944, and sold it at the [[institution/galerie-charpentier]] on 18 March 1959 for 520,000 francs to the [[institution/galerie-mouradian-vallotton]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q66922949
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: "*1899 Paris"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: +1978 Paris
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1899 Paris, +1978 Paris (Wikidata 16.09.1899–22.01.1978)"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1978 Paris
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

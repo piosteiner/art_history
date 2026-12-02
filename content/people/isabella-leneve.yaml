@@ -2,3 +2,12 @@ public_id: 126171
 name: Isabella Leneve
 given_name: Isabella
 family_name: Leneve
+description_md: Of the family of the sitter of [[artist/peter-lely]]'s [[artwork/portrait-of-mrs-leneve]], which came down to her and passed to her nephew [[person/peter-leneve]].[[source/cma-1942-247]]
+relationships:
+  - type: relative_of
+    to: person/peter-leneve
+    label: nephew
+    sources:
+      - note: by descent to her nephew, Peter Leneve
+        source: cma-1942-247
+        accessed: 2026-12-02

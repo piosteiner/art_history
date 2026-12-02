@@ -2,3 +2,23 @@ public_id: 115151
 name: Alfred Flechtheim
 given_name: Alfred
 family_name: Flechtheim
+birth: 1878-04-01
+death: 1937-03-09
+description_md: "German Jewish art dealer, collector, journalist and publisher, persecuted by the Nazis.[[source/wikipedia-en-alfred-flechtheim]] His [[institution/galerie-alfred-flechtheim]] in Düsseldorf and Berlin handled modern French art: he owned [[artist/andre-derain]]'s [[artwork/vue-de-martigues]] (\"Privatslg. A.F.\" in the gallery's catalogue of 1929),[[source/kunsthaus-zurich-sammlung-online]] bought [[artist/vincent-van-gogh]]'s [[artwork/two-poplars-in-the-alpilles-near-saint-remy]] in 1910,[[source/cma-1958-32]] and issued casts of [[artist/pierre-auguste-renoir]]'s bronzes such as [[artwork/petite-venus-debout]], and owned [[artist/aristide-maillol]]'s [[artwork/pomona]] and the bronze [[artwork/nu-couche-i-aurore]] before they reached Zürich.[[source/kunsthaus-zurich-sammlung-online]]"
+wikidata_id: Q74128
+relationships:
+  - type: died_in
+    to: place/london
+    sources:
+      - note: +1937 London
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1878 Münster
+      source: wikipedia-en-alfred-flechtheim
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives +1937 London
+      source: wikipedia-en-alfred-flechtheim
+      accessed: 2026-12-01

@@ -1,6 +1,8 @@
 public_id: 121241
 name: Galerie Habolt
+kind: gallery
 place: paris
+description_md: Paris gallery that had [[artist/jacob-gerritsz-cuyp]]'s [[artwork/zwei-jaguare]] before the [[institution/galerie-vervoord]].[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/5344/

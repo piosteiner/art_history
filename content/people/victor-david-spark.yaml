@@ -2,3 +2,16 @@ public_id: 111936
 name: Victor David Spark
 given_name: Victor David
 family_name: Spark
+birth: 1898
+death: 1991
+description_md: American art dealer in New York (1898–1991),[[source/wikidata-q53678090]] who advertised [[artist/pierre-puvis-de-chavannes]]'s [[artwork/concordia-studie]] in the *Art Quarterly* in 1953.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q53678090
+sources:
+  birth:
+    - note: description "American art dealer (1898-1991)"
+      source: wikidata-q53678090
+      accessed: 2026-12-01
+  death:
+    - note: description "American art dealer (1898-1991)"
+      source: wikidata-q53678090
+      accessed: 2026-12-01

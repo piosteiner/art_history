@@ -83,7 +83,7 @@ provenance:
         note: "Purchased by Sir John Charles Robinson, Madrid, for Sir Fancis Cook, Soughty House, Richmond, Surrey [date: 1871]"
         source: cma-1964-150
         accessed: 2026-11-24
-  - owner: person/sir-francis-cook
+  - owner: person/francis-cook
     acquired: 1871
     method: purchase
     direct: true
@@ -93,7 +93,7 @@ provenance:
         note: "Purchased by Sir John Charles Robinson, Madrid, for Sir Fancis Cook, Soughty House, Richmond, Surrey [date: 1871]"
         source: cma-1964-150
         accessed: 2026-11-24
-  - owner: person/frederick-cook
+  - owner: person/frederick-lucas-cook
     method: inheritance
     direct: true
     sources:

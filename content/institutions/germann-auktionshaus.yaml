@@ -1,6 +1,8 @@
 public_id: 121071
 name: Germann Auktionshaus
+kind: auction house
 place: zurich
+description_md: Zürich auction house through which [[artist/rudolf-koller]]'s [[artwork/ruhender-lowe]] was sold on 13 October 1994.[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/36892/

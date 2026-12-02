@@ -2,3 +2,33 @@ public_id: 115272
 name: Elisabeth Anna Bondy
 given_name: Elisabeth Anna
 family_name: Bondy
+names:
+  - kind: birth
+    lang: de
+    role: alternative
+    text: Elisabeth Anna Soinig
+birth: 1890
+death: 1974
+description_md: Née Soinig; the widow of [[person/oscar-bondy]], who after the war fought for years for the return of some 2,000 pieces from his collection; she died in Vienna in 1974.[[source/wikipedia-en-oscar-bondy]] In 1949 the [[artwork/vesperbild-5]] was released to her in New York; it had been stored at the museum in Klagenfurt, which first sent the wrong Pietà.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: born_in
+    to: place/vienna
+    sources:
+      - note: "*1890 Wien"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/vienna
+    sources:
+      - note: +1974 Wien
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1890 Wien, +1974 Wien"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1974 Wien
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

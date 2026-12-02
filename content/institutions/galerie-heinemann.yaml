@@ -1,8 +1,16 @@
 public_id: 120937
 name: Galerie Heinemann
+kind: gallery
+founded: 1872
 place: munich
+description_md: Munich art dealership founded in 1872, "Aryanized" under the Nazis by Friedrich Heinrich Zinckgraf.[[source/wikipedia-en-galerie-heinemann]] It sold [[artist/francisco-goya]]'s [[artwork/saint-ambrose]] (inventory no. 18609) to Alessandro Contini-Bonacossi between 1928 and 1930[[source/cma-1969-23]] and had [[artist/albert-welti]]'s [[artwork/selbstbildnis-mit-brille]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1491864
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/3243/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+  founded:
+    - note: ""
+      source: wikipedia-en-galerie-heinemann
+      accessed: 2026-12-02

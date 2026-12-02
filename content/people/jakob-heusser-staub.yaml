@@ -2,3 +2,25 @@ public_id: 120116
 name: Jakob Heusser-Staub
 given_name: Jakob
 family_name: Heusser-Staub
+birth: 1862-03-03
+death: 1941-08-23
+description_md: Swiss industrialist and philanthropist of Uster, who with the support of his wife Berta set up the Heusser-Staub foundation.[[source/wikipedia-en-jakob-heusser-staub]] With [[person/bertha-heusser-staub]] he gave [[artist/giovanni-segantini]]'s [[artwork/evocazione-creatrice-della-musica]] to the Kunsthaus Zürich in 1934.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q17352830
+relationships:
+  - type: married_to
+    to: person/bertha-heusser-staub
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"his wife, Berta"'
+        source: wikipedia-en-jakob-heusser-staub
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-jakob-heusser-staub
+      accessed: 2026-12-01
+  death:
+    - note: ""
+      source: wikipedia-en-jakob-heusser-staub
+      accessed: 2026-12-01

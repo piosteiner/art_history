@@ -2,5 +2,16 @@ public_id: 125895
 name: Clément Laurier
 given_name: Clément
 family_name: Laurier
-birth: 1831
-death: 1878
+birth: 1831-02-03
+death: 1878-09-20
+description_md: French lawyer and politician, born at Sainte-Radegonde in the Indre.[[source/wikipedia-fr-clement-laurier]] [[artist/gustave-courbet]] gave him [[artwork/la-bretonnerie-in-the-department-of-indre]].[[source/nga-1972-9-8]]
+wikidata_id: Q2980631
+sources:
+  birth:
+    - note: Sainte-Radegonde
+      source: wikipedia-fr-clement-laurier
+      accessed: 2026-12-02
+  death:
+    - note: Marseille
+      source: wikipedia-fr-clement-laurier
+      accessed: 2026-12-02

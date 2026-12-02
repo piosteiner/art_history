@@ -2,3 +2,28 @@ public_id: 115339
 name: Stephan von Kuffner
 given_name: Stephan
 family_name: von Kuffner
+birth: 1894
+death: 1976
+description_md: Of Vienna; in March 1939, from the estate of [[person/moriz-von-kuffner]], he gave [[artist/robert-russ]]'s [[artwork/san-romedio-schlucht-im-val-di-non]] to the Kunsthaus Zürich "in memory of Moriz von Kuffner, from his family".[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: born_in
+    to: place/vienna
+    sources:
+      - note: "*1894 Wien, Ottakring"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/zurich
+    sources:
+      - note: +1976 Zürich
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1894 Wien, Ottakring, +1976 Zürich"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1976 Zürich
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

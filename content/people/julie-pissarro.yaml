@@ -2,3 +2,20 @@ public_id: 100318
 name: Julie Pissarro
 given_name: Julie
 family_name: Pissarro
+names:
+  - kind: birth
+    role: former
+    text: Julie Vellay
+birth: 1838
+death: 1926-05-16
+description_md: Born Julie Vellay (1838 – 16 May 1926), wife of [[artist/camille-pissarro]], who had given her [[artwork/rabbit-warren-at-pontoise-snow]] by 1892.[[source/wikidata-q18116724]][[source/aic-1964-200]] After his death in 1903 she kept his paintings or sold them — [[artwork/edge-of-the-woods-near-l-hermitage-pontoise]] to Bernheim-Jeune on 17 December 1913.[[source/cma-1951-356]]
+wikidata_id: Q18116724
+sources:
+  birth:
+    - note: date of birth 1838 (P569, referenced to the BnF)
+      source: wikidata-q18116724
+      accessed: 2026-12-01
+  death:
+    - note: date of death 16 May 1926 (P570, referenced to the BnF)
+      source: wikidata-q18116724
+      accessed: 2026-12-01

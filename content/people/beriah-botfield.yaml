@@ -2,3 +2,25 @@ public_id: 115359
 name: Beriah Botfield
 given_name: Beriah
 family_name: Botfield
+birth: 1807-03-05
+death: 1863-08-07
+description_md: British MP for Ludlow, bibliographer, geologist and botanist.[[source/wikipedia-en-beriah-botfield]] The 1848 catalogue of his collection at Norton Hall, Northamptonshire, lists four church interiors by [[artist/emanuel-de-witte]] — one, from the collection of J. Stewart, probably [[artwork/innenansicht-einer-barocken-kirche]]. Under his will his estate passed to his widow [[person/isabella-botfield]] for life and in 1911 to [[person/alexander-george-boteville-thynne]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q4891795
+relationships:
+  - type: married_to
+    to: person/isabella-botfield
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: 'Baugh 1998: "his relict Mrs. Alfred Seymour"'
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1807
+      source: wikipedia-en-beriah-botfield
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives +1863
+      source: wikipedia-en-beriah-botfield
+      accessed: 2026-12-01

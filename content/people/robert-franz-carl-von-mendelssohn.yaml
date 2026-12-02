@@ -9,6 +9,13 @@ relationships:
     to: place/berlin
   - type: died_in
     to: place/worpswede
+  - type: child_of
+    to: person/pierre-franz-walther-von-mendelssohn
+    kinship: biological
+    sources:
+      - note: „Aus dieser Ehe gingen die Tochter Lilli … und der Sohn Robert (1902–1996) hervor, der ebenfalls Bankier wurde.“
+        source: wikipedia-de-franz-von-mendelssohn-der-jungere
+        accessed: 2026-12-01
 sources:
   birth:
     - url: https://gw.geneanet.org/pfdm?lang=de&n=von+mendelssohn&p=robert+franz+carl

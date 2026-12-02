@@ -2,3 +2,23 @@ public_id: 112332
 name: Adolphe Basler
 given_name: Adolphe
 family_name: Basler
+birth: 1878-04-28
+death: 1951-01-06
+description_md: Polish-French author, gallery owner, art critic, art historian and collector (28 April 1878, Tarnów – 6 January 1951, Paris);[[source/wikipedia-en-adolphe-basler]] he owned [[artist/georges-seurat]]'s [[artwork/etude-pour-la-parade]] and [[artist/amedeo-modigliani]]'s [[artwork/dr-louis-devraigne]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q15781773
+relationships:
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"died 6 January 1951 in Paris"'
+        source: wikipedia-en-adolphe-basler
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"born 28 April 1878 in Tarnów" — Wikidata also has 1876'
+      source: wikipedia-en-adolphe-basler
+      accessed: 2026-12-01
+  death:
+    - note: '"died 6 January 1951 in Paris"'
+      source: wikipedia-en-adolphe-basler
+      accessed: 2026-12-01

@@ -1,0 +1,52 @@
+public_id: 134111
+name: Þiðreks saga
+names:
+  - text: Þiðriks saga
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q195789
+  - text: Legends about Theodoric the Great
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q195789
+  - text: Thidreks saga
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q195789
+  - text: Þiðriks saga af Bern
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q195789
+  - lang: nl
+    role: translation
+    text: Thidrekssaga
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q195789
+  - lang: fr
+    role: translation
+    text: Þiðrekssaga
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q195789
+  - lang: es
+    role: translation
+    text: Leyenda de Teodorico
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q195789
+  - lang: ja
+    role: translation
+    text: シズレクのサガ
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q195789
+  - lang: ru
+    role: translation
+    text: Тидрек-сага
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q195789
+wikidata_id: Q195789
+metadata:
+  sources: [Wikidata Q195789 (retrieved 2026-12-01)]

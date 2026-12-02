@@ -2,3 +2,22 @@ public_id: 115181
 name: Helène de Beer
 given_name: Helène
 family_name: de Beer
+birth: 1898
+death: 1984
+description_md: Art dealer in London, who sold [[artist/paula-modersohn-becker]]'s [[artwork/kopf-eines-madchens]] to the Kunsthaus Zürich in October 1949 for CHF 800.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: died_in
+    to: place/london
+    sources:
+      - note: +1984 London
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1898 Emden, +1984 London"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1984 London
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

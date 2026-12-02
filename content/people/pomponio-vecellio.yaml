@@ -2,3 +2,23 @@ public_id: 129005
 name: Pomponio Vecellio
 given_name: Pomponio
 family_name: Vecellio
+birth: 1523
+death: 1594
+description_md: Italian Catholic priest (Filippo Pomponio Vecellio), son of [[artist/titian]].[[source/wikidata-q17067292]] He inherited Titian's [[artwork/venus-with-a-mirror]] in Venice; on 27 October 1581 it was sold with the contents of Titian's house to [[person/cristoforo-barbarigo]].[[source/nga-1937-1-34]]
+wikidata_id: Q17067292
+relationships:
+  - type: child_of
+    to: artist/titian
+    sources:
+      - note: by inheritance to his son, Pomponio Vecellio
+        source: nga-1937-1-34
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q17067292
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q17067292
+      accessed: 2026-12-02

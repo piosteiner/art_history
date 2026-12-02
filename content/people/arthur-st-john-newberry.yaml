@@ -6,3 +6,16 @@ birth: 1854
 death: 1912
 description_md: American lawyer, sportsman and author (17 December 1854 – 30 November 1912) of Cleveland, Ohio, who owned a Japanese bronze bell (dōtaku) ([[artwork/dotaku]]) and left it by bequest to his wife.[[source/wikidata-q136305618]]
 wikidata_id: Q136305618
+relationships:
+  - type: child_of
+    to: person/john-strong-newberry
+    sources:
+      - note: to his son Arthur St. John Newberry
+        source: cma-1916-1102
+        accessed: 2026-12-02
+  - type: married_to
+    to: person/emma-paige-eells-newberry
+    sources:
+      - note: by bequest to his wife
+        source: cma-1916-1102
+        accessed: 2026-12-02

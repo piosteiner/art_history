@@ -2,3 +2,23 @@ public_id: 128868
 name: Wilhelm August Karl von Hohenzollern-Sigmaringen
 given_name: Wilhelm August Karl
 family_name: von Hohenzollern-Sigmaringen
+birth: 1864-03-07
+death: 1927-10-22
+description_md: Head of the House of Hohenzollern-Sigmaringen from 1905 to 1927 (William, Prince of Hohenzollern).[[source/wikipedia-en-william-prince-of-hohenzollern]] Son of [[person/leopold-von-hohenzollern-sigmaringen]], after whom he owned [[artist/antonis-mor]]'s [[artwork/portrait-of-a-young-man-mor]]; it then belonged to the Fürstlich Hohenzollernsches Museum in Sigmaringen.[[source/nga-1961-9-79]]
+wikidata_id: Q66424
+relationships:
+  - type: child_of
+    to: person/leopold-von-hohenzollern-sigmaringen
+    sources:
+      - note: His son, Prince Wilhelm August Karl von Hohenzollern-Sigmaringen
+        source: nga-1961-9-79
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-william-prince-of-hohenzollern
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-william-prince-of-hohenzollern
+      accessed: 2026-12-02

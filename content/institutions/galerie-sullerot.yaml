@@ -1,6 +1,8 @@
 public_id: 121416
 name: Galerie Sullerot
+kind: gallery
 place: paris
+description_md: Paris gallery that had [[artist/felix-vallotton]]'s [[artwork/portrait-jules-moteley]].[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/7139/

@@ -2,3 +2,28 @@ public_id: 115549
 name: Franz Kleinberger
 given_name: Franz
 family_name: Kleinberger
+birth: 1858
+death: 1937
+description_md: Art dealer in Paris, founder of the [[institution/galerie-f-kleinberger]]; [[artist/adriaen-brouwer]]'s [[artwork/bauernfest]] passed through his hands to [[person/adolphe-schloss]].[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: born_in
+    to: place/budapest
+    sources:
+      - note: "*1858 Budapest"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: +1937 Paris
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1858 Budapest, +1937 Paris"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1937 Paris
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

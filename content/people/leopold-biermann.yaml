@@ -21,6 +21,14 @@ relationships:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q1819583
+  - type: married_to
+    to: person/frau-leopold-biermann
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: "'Frau Leopold Biermann' inherited the Delacroix pair on 9 September 1922, the day of Leopold Biermann's death"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
 identifiers:
   gnd: "116166339"
   viaf: "13050884"

@@ -2,3 +2,10 @@ public_id: 127586
 name: Girolamo Pamphili
 given_name: Girolamo
 family_name: Pamphili
+relationships:
+  - type: child_of
+    to: person/giovanni-battista-pamphili
+    sources:
+      - note: probably by descent to his son Prince Girolamo Pamphili
+        source: aic-2007-246
+        accessed: 2026-12-02

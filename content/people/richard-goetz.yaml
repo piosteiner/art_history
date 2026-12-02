@@ -2,3 +2,20 @@ public_id: 129459
 name: Richard Goetz
 given_name: Richard
 family_name: Goetz
+names:
+  - lang: de
+    role: alternative
+    text: Richard Götz
+birth: 1874-03-21
+death: 1954-12-10
+description_md: German art collector and painter (Richard Götz), a well-known figure of the Paris art world in the early twentieth century, who died in New York.[[source/wikipedia-de-richard-gotz]] He owned [[artist/theodore-gericault]]'s [[artwork/prancing-horse]] in Paris by 1922 and again later in New York.[[source/aic-1944-687]]
+wikidata_id: Q15297502
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-de-richard-gotz
+      accessed: 2026-12-02
+  death:
+    - note: New York
+      source: wikipedia-de-richard-gotz
+      accessed: 2026-12-02

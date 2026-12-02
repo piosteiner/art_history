@@ -21,6 +21,13 @@ relationships:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q17352287
+  - type: relative_of
+    to: person/jean-louis-millon-dainval
+    label: nephew
+    sources:
+      - note: „Neffe von Randon de Boisset“ (Boucher, Deux paysannes)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/c5/Jean-Baptiste_Greuze_002.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Greuze_002.jpg

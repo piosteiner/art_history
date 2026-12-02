@@ -2,5 +2,20 @@ public_id: 124002
 name: Huntington Hartford
 given_name: Huntington
 family_name: Hartford
-birth: 1911
-death: 2008
+names:
+  - lang: en
+    role: alternative
+    text: George Huntington Hartford II
+birth: 1911-04-18
+death: 2008-05-19
+description_md: American businessman, heir to the A&P supermarket fortune, philanthropist and art collector.[[source/wikipedia-en-huntington-hartford]] He bought [[artist/peter-paul-rubens]]'s [[artwork/study-for-the-bear-hunt-for-the-alcazar-madrid]] from Agnew's on 10 June 1937.[[source/cma-1983-69]]
+wikidata_id: Q5945352
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-huntington-hartford
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-huntington-hartford
+      accessed: 2026-12-02

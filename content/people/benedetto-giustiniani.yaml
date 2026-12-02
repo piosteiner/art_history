@@ -3,7 +3,25 @@ name: Benedetto Giustiniani
 given_name: Benedetto
 family_name: Giustiniani
 kind: person
-birth: 1554
-death: 1621
+birth: 1554-06-05
+death: 1621-03-27
+description_md: Italian cardinal (5 June 1554 – 27 March 1621), made cardinal by Sixtus V in 1586, bishop of Sabina and then of Porto; his post-mortem inventory listed 280 paintings.[[source/wikipedia-en-benedetto-giustiniani]] Brother of [[person/vincenzo-giustiniani]]; he owned [[artist/jan-brueghel-the-elder]]'s [[artwork/die-sintflut-mit-der-arche-noah]].[[source/kunsthaus-zurich-sammlung-online]] Wikidata gives 5 July 1554 as his birthday.
+wikidata_id: Q1079785
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+relationships:
+  - type: sibling_of
+    to: person/vincenzo-giustiniani
+    sources:
+      - note: '"Either he or his brother Vincenzo commissioned the 1621-1629 painting of Saint John the Evangelist by Domenichino."'
+        source: wikipedia-en-benedetto-giustiniani
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Benedetto Giustiniani (5 June 1554 – 27 March 1621)" — Wikidata: 5 July 1554'
+      source: wikipedia-en-benedetto-giustiniani
+      accessed: 2026-12-01
+  death:
+    - note: '"(5 June 1554 – 27 March 1621)"'
+      source: wikipedia-en-benedetto-giustiniani
+      accessed: 2026-12-01

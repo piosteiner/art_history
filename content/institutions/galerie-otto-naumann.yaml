@@ -1,6 +1,8 @@
 public_id: 121483
 name: Galerie Otto Naumann
+kind: gallery
 place: new-york-city
+description_md: New York dealers (Otto Naumann Ltd.), who with the Galerie Sanct Lucas bought [[artist/jacob-ochtervelt]]'s [[artwork/a-musical-company]] from a Viennese private collector in 1990 and sold it to the Cleveland Museum of Art,[[source/cma-1991-23]] sold and partly gave [[artist/jan-van-huysum]]'s [[artwork/still-life-with-flowers-and-fruit]] to the National Gallery of Art in 1996,[[source/nga-1996-80-1]] and had [[artist/philippe-de-champaigne]]'s [[artwork/le-voile-de-sainte-veronique]].[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/7582/

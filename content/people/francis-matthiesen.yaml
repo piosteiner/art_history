@@ -2,3 +2,37 @@ public_id: 115211
 name: Francis Matthiesen
 given_name: Francis
 family_name: Matthiesen
+names:
+  - kind: birth
+    lang: de
+    role: alternative
+    text: Franz Catzenstein
+  - lang: de
+    role: alternative
+    text: Franz Zatzenstein-Matthiesen
+birth: 1897-07-24
+death: 1963-05-10
+description_md: German-British gallerist and art dealer (born Franz Catzenstein, also Zatzenstein-Matthiesen).[[source/wikipedia-de-franz-catzenstein]] At the auction of the restituted [[person/adolphe-schloss]] collection at the [[institution/galerie-charpentier]] in Paris on 25 May 1949 he bought five Dutch and Flemish pictures for [[person/leopold-ruzicka]] — among them [[artist/adriaen-brouwer]]'s [[artwork/bauernfest]] and [[artist/philips-wouwerman]]'s [[artwork/halt-zweier-reiter]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1446452
+relationships:
+  - type: born_in
+    to: place/hanover
+    sources:
+      - note: geboren in Hannover
+        source: wikipedia-de-franz-catzenstein
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/london
+    sources:
+      - note: gestorben in London
+        source: wikipedia-de-franz-catzenstein
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1897 Hannover; Wikidata has 1898
+      source: wikipedia-de-franz-catzenstein
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives +1963 London
+      source: wikipedia-de-franz-catzenstein
+      accessed: 2026-12-01

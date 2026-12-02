@@ -2,3 +2,17 @@ public_id: 129447
 name: Jean Baptiste Brissonnet
 given_name: Jean Baptiste
 family_name: Brissonnet
+death: 1698
+description_md: Son of [[person/guillaume-brissonnet]] (died 1698), to whom [[artist/eustache-le-sueur]]'s [[artwork/meekness-douceur-or-mansuetude]], painted for the chapel of the family's Paris town house, descended; it was sold with the house to [[person/vincent-d-invault]] in 1698.[[source/aic-1974-233]]
+relationships:
+  - type: child_of
+    to: person/guillaume-brissonnet
+    sources:
+      - note: by descent to his son, Jean Baptiste Brissonnet
+        source: aic-1974-233
+        accessed: 2026-12-02
+sources:
+  death:
+    - note: died 1698
+      source: aic-1974-233
+      accessed: 2026-12-02

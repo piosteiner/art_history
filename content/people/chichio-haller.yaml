@@ -2,3 +2,33 @@ public_id: 115190
 name: Chichio Haller
 given_name: Chichio
 family_name: Haller
+names:
+  - lang: de
+    role: alternative
+    text: Chichio Haller-Trillhaase
+birth: 1894-07-07
+death: 1955-10-16
+description_md: Painter and gallerist in Zürich (Chichio Haller-Trillhaase), born in Düsseldorf.[[source/wikidata-q85097464]] She sold [[artist/emil-nolde]]'s [[artwork/herbstmeer-xi]] to the Kunsthaus Zürich in 1950 for CHF 3,500.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q85097464
+relationships:
+  - type: born_in
+    to: place/dusseldorf
+    sources:
+      - note: "*1894 Düsseldorf"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/zurich
+    sources:
+      - note: +1955 Zürich
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: P569; the Kunsthaus gives *1894 Düsseldorf
+      source: wikidata-q85097464
+      accessed: 2026-12-01
+  death:
+    - note: P570; the Kunsthaus gives +1955 Zürich
+      source: wikidata-q85097464
+      accessed: 2026-12-01

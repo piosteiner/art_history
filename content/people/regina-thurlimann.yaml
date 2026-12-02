@@ -2,3 +2,15 @@ public_id: 112300
 name: Regina Thürlimann
 given_name: Regina
 family_name: Thürlimann
+names:
+  - kind: birth
+    role: former
+    text: Regina Rohner
+death: 2002-01
+description_md: Swiss art collector (died January 2002), née Rohner, called "Gin"; with her husband Freddy Homburger, whom she married in Geneva in 1939, she formed a large collection and moved to the United States in 1941; it was auctioned at Christie's in 2002.[[source/wikipedia-en-regina-thurlimann]] It included [[artist/camille-pissarro]]'s [[artwork/la-route-de-versailles-louveciennes-neige]], which she inherited in 1957.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q120052567
+sources:
+  death:
+    - note: '"Freddy Homburger died in September 2001, and Regina died in January 2002."'
+      source: wikipedia-en-regina-thurlimann
+      accessed: 2026-12-01

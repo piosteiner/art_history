@@ -2,3 +2,20 @@ public_id: 126081
 name: P. Smit van Gelder
 given_name: P. Smit
 family_name: van Gelder
+names:
+  - lang: nl
+    role: alternative
+    text: Pieter Smidt van Gelder
+birth: 1878-03-10
+death: 1956-12-11
+description_md: Dutch paper manufacturer, art collector and patron (Pieter Smidt van Gelder), who died in Antwerp.[[source/wikidata-q2689062]] Of Antwerp, he probably bought [[artist/david-teniers-the-younger]]'s [[artwork/peasants-celebrating-twelfth-night]] from the firm D. Katz after 1939 and sold it to J. Kalb.[[source/nga-1972-10-1]]
+wikidata_id: Q2689062
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q2689062
+      accessed: 2026-12-02
+  death:
+    - note: Antwerp
+      source: wikidata-q2689062
+      accessed: 2026-12-02

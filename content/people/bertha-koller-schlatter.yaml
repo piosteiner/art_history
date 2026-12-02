@@ -2,7 +2,13 @@ public_id: 120531
 name: Bertha Koller-Schlatter
 given_name: Bertha
 family_name: Koller-Schlatter
+names:
+  - kind: birth
+    lang: de
+    role: alternative
+    text: Bertha Schlatter
 death: 1906
+description_md: Née Schlatter, [[artist/rudolf-koller]]'s bride and the sitter of his [[artwork/bertha-schlatter-die-braut-des-kunstlers]], which came to the Kunsthaus Zürich from his estate in 1905.[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/2193/

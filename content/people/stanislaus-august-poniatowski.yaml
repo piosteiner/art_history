@@ -35,6 +35,13 @@ relationships:
       - accessed: 2026-11-12
         property: P551
         wikidata: Q54019
+  - type: relative_of
+    to: person/joseph-poniatowski
+    label: nephew
+    sources:
+      - note: '"A nephew of King Stanislaus Augustus"'
+        source: wikipedia-en-jozef-poniatowski
+        accessed: 2026-12-01
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Marcello_Bacciarelli_-_Portrait_of_Stanislaus_Augustus_Poniatowski_in_Coronation_Robes_-_MNK_II-a-362_-_National_Museum_Krak%C3%B3w.jpg/1280px-Marcello_Bacciarelli_-_Portrait_of_Stanislaus_Augustus_Poniatowski_in_Coronation_Robes_-_MNK_II-a-362_-_National_Museum_Krak%C3%B3w.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Marcello_Bacciarelli_-_Portrait_of_Stanislaus_Augustus_Poniatowski_in_Coronation_Robes_-_MNK_II-a-362_-_National_Museum_Krak%C3%B3w.jpg

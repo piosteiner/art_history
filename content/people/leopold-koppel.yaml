@@ -2,5 +2,16 @@ public_id: 128934
 name: Leopold Koppel
 given_name: Leopold
 family_name: Koppel
-birth: 1854
-death: 1933
+birth: 1843-10-20
+death: 1933-08-29
+description_md: German banker and entrepreneur, founder of the bank Koppel & Co., of Auergesellschaft and OSRAM, and of the Koppel-Stiftung.[[source/wikipedia-en-leopold-koppel]] In Berlin he bought [[artist/paolo-veronese]]'s [[artwork/the-annunciation-veronese]] from Balboni in Venice in 1913; a planned donation never came about, as the family had to leave Germany when Hitler came to power, and the painting passed to his son [[person/albert-koppel]]. The Cleveland Museum of Art gives his birth as 1854.[[source/cma-1950-251]]
+wikidata_id: Q92411
+sources:
+  birth:
+    - note: "Dresden; CMA: 1854"
+      source: wikipedia-en-leopold-koppel
+      accessed: 2026-12-02
+  death:
+    - note: Berlin
+      source: wikipedia-en-leopold-koppel
+      accessed: 2026-12-02

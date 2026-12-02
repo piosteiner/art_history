@@ -2,3 +2,16 @@ public_id: 120155
 name: C. M. van Gogh
 given_name: C. M.
 family_name: van Gogh
+birth: 1824
+death: 1908
+description_md: Dutch publisher, bookseller and art dealer.[[source/wikidata-q94378647]] From his estate in The Hague [[artist/vincent-van-gogh]]'s [[artwork/chaumieres-a-chaponval]] was sold in 1908 to [[person/hans-schuler]] from the Van Gogh exhibition at the Künstlerhaus Zürich.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q94378647
+sources:
+  birth:
+    - note: P569
+      source: wikidata-q94378647
+      accessed: 2026-12-01
+  death:
+    - note: P570; the Kunsthaus has his estate until July 1908
+      source: wikidata-q94378647
+      accessed: 2026-12-01

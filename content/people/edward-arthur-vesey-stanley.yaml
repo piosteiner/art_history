@@ -4,3 +4,11 @@ given_name: Edward Arthur Vesey
 family_name: Stanley
 birth: 1879
 death: 1941
+description_md: Of Quantock Lodge, Somerset, son of [[person/edward-james-stanley]]; he inherited the estate in 1907, and its house and contents were sold at auction in September 1920 to clear his debts.[[source/wikipedia-en-quantock-lodge]] With it he inherited the bust [[artwork/lorenzo-de-medici]], sold at Sotheby's in London on 16 July 1920.[[source/nga-1943-4-92]]
+relationships:
+  - type: child_of
+    to: person/edward-james-stanley
+    sources:
+      - note: by inheritance to his son, Edward Arthur Vesey Stanley
+        source: nga-1943-4-92
+        accessed: 2026-12-02

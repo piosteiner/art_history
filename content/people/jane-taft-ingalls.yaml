@@ -4,3 +4,13 @@ given_name: Jane Taft
 family_name: Ingalls
 birth: 1874
 death: 1962
+description_md: Of Cleveland, who bought [[artist/jacob-van-ruisdael]]'s [[artwork/landscape-with-a-church-by-a-torrent]] and [[artist/david-teniers-the-younger]]'s [[artwork/landscape-with-peasants-dancing]] from Rosenberg & Stiebel in 1949; the first came to the Cleveland Museum of Art by her bequest in 1962, the second passed to her daughter-in-law [[person/frances-w-ingalls]].[[source/cma-1962-256]][[source/cma-1996-271]]
+wikidata_id: Q84552558
+relationships:
+  - type: relative_of
+    to: person/frances-w-ingalls
+    label: daughter-in-law
+    sources:
+      - note: by descent to her daughter-in-law, Frances W. Ingalls
+        source: cma-1996-271
+        accessed: 2026-12-02

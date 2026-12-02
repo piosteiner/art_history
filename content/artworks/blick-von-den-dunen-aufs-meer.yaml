@@ -141,7 +141,7 @@ provenance:
         note: "Footnote: Wie oben Fussnote 3."
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-03
-  - owner: institution/louis-francois-trouard
+  - owner: person/louis-francois-trouard
     role: agent
     acquired: 1779-02-22
     ended: 1779-02-22
@@ -326,7 +326,7 @@ provenance:
         note: "Footnote: Wie oben Fussnote 25; Archiv Kunsthandlung Böhler, ZIKG München, Inventarkarte [Nr. 36 2]; Eingehende Korrespondenz, Zentralinstitut für Kunstgeschichte, Dr. Stephan Klingen, 23.11.2018."
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-03
-  - owner: person/julius-bohler
+  - owner: institution/kunsthandlung-julius-bohler
     acquired: 1936-01-06
     ended: 1936-05-16
     method: purchase
@@ -349,7 +349,7 @@ provenance:
         note: "Footnote: Wie oben Fussnote 7; Eingehende Korrespondenz, wie oben Fussnote 26: «Und dann am 16. Mai des gleichen Jahres [1936] gegen den Anteil Cassirers an einem Barthel Bruyn aus der Sammlung Cremer (Böhler 36-73) getauscht worden zu sein.»; E-Mail-Korrespondenz, Strelow, 15.02.2023: Entsprechend einer Karteikarte des Zentralinstituts für Kunstgeschichte München (http://boehler.zikg.eu/wisski/navigate/112…"
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-03
-  - owner: person/robert-haberling
+  - owner: institution/robert-haberling
     role: custodian
     acquired: 1940-09-04
     ended: 1942-12-10 or earlier

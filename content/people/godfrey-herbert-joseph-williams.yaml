@@ -3,7 +3,18 @@ name: Godfrey Herbert Joseph Williams
 given_name: Godfrey Herbert Joseph
 family_name: Williams
 kind: person
-birth: 1875
-death: 1956
+birth: 1875-01-06
+death: 1956-04-07
+description_md: Godfrey Herbert Joseph Williams of Aberpergwm (6 January 1875 – 7 April 1956), son of Morgan Stuart Williams of Aberpergwm;[[source/wikidata-q75279112]] he inherited [[artist/jan-brueghel-the-elder]]'s [[artwork/die-sintflut-mit-der-arche-noah]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q75279112
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+sources:
+  birth:
+    - note: date of birth 6 January 1875 (P569)
+      source: wikidata-q75279112
+      accessed: 2026-12-01
+  death:
+    - note: date of death 7 April 1956 (P570)
+      source: wikidata-q75279112
+      accessed: 2026-12-01

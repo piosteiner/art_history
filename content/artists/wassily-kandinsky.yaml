@@ -20,6 +20,14 @@ relationships:
       - accessed: 2026-10-09
         property: P20
         wikidata: Q61064
+  - type: married_to
+    to: person/nina-kandinsky
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: "\"the second wife of Wassily Kandinsky\"; \"After Wassily's death in 1944\""
+        source: wikipedia-en-nina-kandinsky
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/d/d6/Wassily_kandinsky.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Wassily_kandinsky.jpg

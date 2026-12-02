@@ -2,5 +2,18 @@ public_id: 126945
 name: Jacqueline Souchère
 given_name: Jacqueline
 family_name: Souchère
+names:
+  - kind: birth
+    lang: fr
+    role: alternative
+    text: Jacqueline Richet
 birth: 1908
 death: 1984
+description_md: Born Richet, daughter of [[person/jeanne-richet]], from whom she inherited [[artist/edouard-vuillard]]'s [[artwork/luncheon-annette-and-her-grandmother]] by 1972; it passed to her daughter [[person/jeanne-gelin]].[[source/cma-2020-118]]
+relationships:
+  - type: child_of
+    to: person/jeanne-richet
+    sources:
+      - note: by descent to her daughter, Jacqueline (Richet) Souchère
+        source: cma-2020-118
+        accessed: 2026-12-02

@@ -2,3 +2,23 @@ public_id: 115028
 name: Nelly Bär
 given_name: Nelly
 family_name: Bär
+birth: 1910-04-07
+death: 1975-08-19
+description_md: Swiss collector and sculptor, born in St. Gallen; with her husband [[person/werner-bar]] she collected modern sculpture, which she kept after his death in 1960; several works passed from her to the Kunsthaus Zürich in 1968.[[source/wikidata-q27229296]][[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q27229296
+relationships:
+  - type: born_in
+    to: place/st-gallen
+    sources:
+      - note: P19
+        source: wikidata-q27229296
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: P569; the Kunsthaus gives *1910
+      source: wikidata-q27229296
+      accessed: 2026-12-01
+  death:
+    - note: P570; the Kunsthaus gives +1975 Castiglione della Pescaia
+      source: wikidata-q27229296
+      accessed: 2026-12-01

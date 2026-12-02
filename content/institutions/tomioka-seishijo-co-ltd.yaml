@@ -1,2 +1,9 @@
 public_id: 127694
 name: Tomioka Seishijo Co., Ltd.
+names:
+  - lang: ja
+    role: original
+    text: 株式会社富岡製糸所
+kind: company
+place: tomioka
+description_md: Company (株式会社富岡製糸所) under which the [[artwork/tomioka-silk-mill]] became independent in 1938.[[source/tomioka-silk-official-about]]

@@ -28,6 +28,13 @@ relationships:
       - accessed: 2026-11-24
         property: P20
         wikidata: Q372652
+  - type: relative_of
+    to: person/marie-de-pastoret
+    label: granddaughter
+    sources:
+      - note: by descent to his granddaughter, Marie de Pastoret
+        source: aic-1967-228
+        accessed: 2026-12-02
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/1/17/Claude-Emmanuel_de_Pastoret.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Claude-Emmanuel_de_Pastoret.jpg

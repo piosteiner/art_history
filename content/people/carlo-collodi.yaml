@@ -1,0 +1,80 @@
+public_id: 134093
+name: Carlo Collodi
+given_name: Carlo
+family_name: Collodi
+names:
+  - kind: birth
+    lang: it
+    role: former
+    text: Carlo Lorenzini
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q199588
+  - kind: pseudonym
+    role: alternative
+    text: for Carlo Lorenzini
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q199588
+  - lang: ja
+    role: translation
+    text: カルロ・コッローディ
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q199588
+  - lang: zh
+    role: translation
+    text: 卡洛·科洛迪
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q199588
+  - lang: ko
+    role: translation
+    text: 카를로 콜로디
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q199588
+  - lang: ru
+    role: translation
+    text: Карло Коллоди
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q199588
+kind: person
+occupations: [writer, novelist, children's writer, journalist, translator]
+birth: 1826-11-24
+death: 1890-10-26
+wikidata_id: Q199588
+metadata:
+  sources: [Wikidata Q199588 (retrieved 2026-12-01)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/60/Carlo_Collodi.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Carlo_Collodi.jpg
+    license: Public domain
+    credit: Unknown author
+identifiers:
+  bnf: "118973660"
+  gnd: "118669788"
+  idref: 02679537X
+  kulturnav: 560688b5-057a-4c92-bfa8-f38a5cb79b0f
+  lc: n79063096
+  nlk: KAC200100862
+  rkd: "306609"
+  viaf: "24599845"
+sources:
+  kind:
+    - accessed: 2026-12-01
+      property: P31
+      wikidata: Q199588
+  birth:
+    - accessed: 2026-12-01
+      property: P569
+      wikidata: Q199588
+  death:
+    - accessed: 2026-12-01
+      property: P570
+      wikidata: Q199588
+  occupations:
+    - accessed: 2026-12-01
+      property: P106
+      wikidata: Q199588

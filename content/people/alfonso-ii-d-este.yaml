@@ -2,3 +2,30 @@ public_id: 127002
 name: Alfonso II d'Este
 given_name: Alfonso II
 family_name: d'Este
+birth: 1533-11-22
+death: 1597-10-27
+description_md: Duke of Ferrara from 1559 to 1597, of the House of Este.[[source/wikipedia-en-alfonso-ii-d-este]] He inherited [[artist/giovanni-bellini]]'s [[artwork/the-feast-of-the-gods]] from his father [[person/ercole-ii-d-este]]; it passed to his cousin [[person/cesare-d-este]].[[source/nga-1942-9-1]]
+wikidata_id: Q1856074
+relationships:
+  - type: child_of
+    to: person/ercole-ii-d-este
+    sources:
+      - note: by inheritance to his son, Alfonso II d'Este
+        source: nga-1942-9-1
+        accessed: 2026-12-02
+  - type: relative_of
+    to: person/cesare-d-este
+    label: cousin
+    sources:
+      - note: by inheritance to his cousin, Cesare d'Este
+        source: nga-1942-9-1
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-alfonso-ii-d-este
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-alfonso-ii-d-este
+      accessed: 2026-12-02

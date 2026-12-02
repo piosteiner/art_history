@@ -1,3 +1,18 @@
 public_id: 114993
 name: Galerie Bachstitz
 names: [Galerie Bachstitz Den Haag]
+kind: gallery
+founded: 1921
+dissolved: 1942
+place: the-hague
+description_md: Art gallery in The Hague with an affiliate in Berlin, 1921–1942.[[source/wikidata-q29587290]] It sold [[artist/rogier-van-der-weyden]]'s [[artwork/portrait-of-a-lady]] to Duveen in 1925,[[source/nga-1937-1-44]] had [[artist/jacob-van-ruisdael]]'s [[artwork/landscape-with-the-ruins-of-the-castle-of-egmond]] by 1932 and again from 1933,[[source/aic-1947-475]] and dealt in [[artist/jan-steen]]'s [[artwork/die-zeitungsleser]] (1930) and [[artist/peter-paul-rubens]]'s [[artwork/orpheus-und-eurydike-vor-pluto-und-proserpina]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q29587290
+sources:
+  founded:
+    - note: ""
+      source: wikidata-q29587290
+      accessed: 2026-12-02
+  dissolved:
+    - note: ""
+      source: wikidata-q29587290
+      accessed: 2026-12-02

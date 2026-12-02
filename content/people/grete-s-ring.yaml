@@ -2,3 +2,32 @@ public_id: 115386
 name: Grete S. Ring
 given_name: Grete S.
 family_name: Ring
+names:
+  - lang: de
+    role: alternative
+    text: Margarete Ottilie Ida Ring
+birth: 1887-01-05
+death: 1952-08-18
+description_md: German art dealer, collector and historian of 19th-century painting and drawing, of Jewish descent; a partner in the firm of Paul Cassirer from 1924, she ran the Berlin gallery with [[person/walter-feilchenfeldt]] after Cassirer's death, and helped to uncover Otto Wacker's Van Gogh forgeries.[[source/wikipedia-en-grete-ring]] In 1936 she acquired [[artist/jacob-van-ruisdael]]'s [[artwork/blick-von-den-dunen-aufs-meer]] from the [[institution/kunsthandlung-julius-bohler]] in exchange; when she emigrated she left it with the [[institution/robert-haberling]] storage firm in Berlin, where it was seized as "enemy property".[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: born_in
+    to: place/berlin
+    sources:
+      - note: born in Berlin
+        source: wikipedia-en-grete-ring
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/zurich
+    sources:
+      - note: +1952 Zürich
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1887 Berlin
+      source: wikipedia-en-grete-ring
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives +1952 Zürich
+      source: wikipedia-en-grete-ring
+      accessed: 2026-12-01

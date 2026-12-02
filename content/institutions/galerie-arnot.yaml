@@ -1,11 +1,16 @@
 public_id: 121134
 name: Galerie Arnot
+names:
+  - lang: de
+    role: alternative
+    text: Kunsthandlung Arnot
 kind: gallery
 founded: 1909
 dissolved: 1928
 place: vienna
 location: [16.37327, 48.20183]
 address: Vienna, Kärntnerstrasse 15.Paris, 1-3 rue Lafitte
+description_md: Art gallery in Vienna's Innere Stadt, 1909–1928, run by the Austrian-British dealer and painter Guido Arnot;[[source/wikipedia-de-galerie-arnot]] it had [[artwork/venus-genitrix]] and, at a date not recorded, [[artist/ferdinand-georg-waldmuller]]'s [[artwork/prater-landscape]] (the Cleveland Museum of Art names it "Kunsthandlung Arnot").[[source/cma-1983-155]]
 wikidata_id: Q113495765
 metadata:
   sources: [Wikidata Q113495765 (retrieved 2026-11-12)]

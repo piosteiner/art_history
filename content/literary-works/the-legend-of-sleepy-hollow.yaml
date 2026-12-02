@@ -1,0 +1,48 @@
+public_id: 134121
+name: The Legend of Sleepy Hollow
+names:
+  - lang: fr
+    role: translation
+    text: La Légende de Sleepy Hollow
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q72309
+  - lang: it
+    role: translation
+    text: La leggenda di Sleepy Hollow
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q72309
+  - lang: es
+    role: translation
+    text: La leyenda de Sleepy Hollow
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q72309
+  - lang: ja
+    role: translation
+    text: スリーピー・ホロウの伝説
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q72309
+  - lang: zh
+    role: translation
+    text: 沉睡谷传奇
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q72309
+  - lang: ko
+    role: translation
+    text: 슬리피 할로우의 전설
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q72309
+  - lang: ru
+    role: translation
+    text: Легенда о Сонной Лощине
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q72309
+wikidata_id: Q72309
+metadata:
+  sources: [Wikidata Q72309 (retrieved 2026-12-01)]

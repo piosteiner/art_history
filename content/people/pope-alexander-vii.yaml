@@ -2,3 +2,29 @@ public_id: 129207
 name: Pope Alexander VII
 given_name: Pope, VII
 family_name: Alexander
+names:
+  - kind: birth
+    lang: it
+    role: alternative
+    text: Fabio Chigi
+birth: 1599-02-13
+death: 1667-05-22
+description_md: Pope from 1655 to 1667, born Fabio Chigi.[[source/wikipedia-en-pope-alexander-vii]] [[artist/bartolomeo-manfredi]]'s [[artwork/cupid-chastised]] descended to him and is recorded in the Chigi inventory of 1657 (no. 57); it descended to his nephew [[person/agostino-chigi-2]].[[source/aic-1947-58]]
+wikidata_id: Q127254
+relationships:
+  - type: relative_of
+    to: person/agostino-chigi-2
+    label: nephew
+    sources:
+      - note: by descent to his nephew, Agostino Chigi III
+        source: aic-1947-58
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-pope-alexander-vii
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-pope-alexander-vii
+      accessed: 2026-12-02

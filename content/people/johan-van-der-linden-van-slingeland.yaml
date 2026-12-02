@@ -2,3 +2,29 @@ public_id: 112236
 name: Johan van der Linden van Slingeland
 given_name: Johan van der Linden
 family_name: van Slingeland
+birth: 1701-02-15
+death: 1782-12-12
+description_md: Dutch art collector in Dordrecht (15 February 1701 – 12 December 1782);[[source/wikidata-q29359716]] his collection, with [[artist/jan-van-goyen]]'s [[artwork/flusslandschaft-mit-fahre]][[source/kunsthaus-zurich-sammlung-online]] and [[artist/aelbert-cuyp]]'s [[artwork/travelers-in-hilly-countryside]], was sold at Dordrecht on 22 August 1785.[[source/cma-1942-637]]
+wikidata_id: Q29359716
+relationships:
+  - type: born_in
+    to: place/dordrecht
+    sources:
+      - note: place of birth Dordrecht (P19)
+        source: wikidata-q29359716
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/dordrecht
+    sources:
+      - note: place of death Dordrecht (P20)
+        source: wikidata-q29359716
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: date of birth 15 February 1701 (P569), Dordrecht (P19)
+      source: wikidata-q29359716
+      accessed: 2026-12-01
+  death:
+    - note: date of death 12 December 1782 (P570), Dordrecht (P20) — the record's estate date
+      source: wikidata-q29359716
+      accessed: 2026-12-01

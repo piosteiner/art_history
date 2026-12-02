@@ -2,3 +2,11 @@ public_id: 129863
 name: Marjorie Weitzner Gambino
 given_name: Marjorie Weitzner
 family_name: Gambino
+description_md: Of Rome, daughter of [[person/julius-h-weitzner]], who gave her [[artist/peter-paul-rubens]]'s [[artwork/the-holy-family-with-saint-elizabeth-and-saint-john]]; it was sold on her behalf to the Art Institute of Chicago in 1967.[[source/aic-1967-229]]
+relationships:
+  - type: child_of
+    to: person/julius-h-weitzner
+    sources:
+      - note: given to his daughter Marjorie Weitzner Gambino
+        source: aic-1967-229
+        accessed: 2026-12-02

@@ -2,3 +2,29 @@ public_id: 100333
 name: Auguste Pellerin
 given_name: Auguste
 family_name: Pellerin
+birth: 1853-02-20
+death: 1929-10-18
+description_md: French entrepreneur and art collector (20 February 1853, Paris – 18 October 1929, Neuilly-sur-Seine), one of the most important collectors of the works of [[artist/edouard-manet]] and [[artist/paul-cezanne]] at the beginning of the 20th century.[[source/wikipedia-en-auguste-pellerin]]
+wikidata_id: Q766863
+relationships:
+  - type: born_in
+    to: place/paris
+    sources:
+      - note: '"20 February 1853, Paris"'
+        source: wikipedia-en-auguste-pellerin
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/neuilly-sur-seine
+    sources:
+      - note: '"18 October 1929, Neuilly-sur-Seine"'
+        source: wikipedia-en-auguste-pellerin
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Auguste Pellerin (20 February 1853, Paris - 18 October 1929, Neuilly-sur-Seine)"'
+      source: wikipedia-en-auguste-pellerin
+      accessed: 2026-12-01
+  death:
+    - note: '"18 October 1929, Neuilly-sur-Seine"'
+      source: wikipedia-en-auguste-pellerin
+      accessed: 2026-12-01

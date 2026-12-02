@@ -2,3 +2,15 @@ public_id: 115464
 name: Johannes Noll
 given_name: Johannes
 family_name: Noll
+birth: 1863
+death: 1931
+description_md: Frankfurt collector, from whose collection [[artist/peter-dell-the-elder]]'s [[artwork/stehende-heilige-mit-buch]] was auctioned by [[institution/hugo-helbing]] in Frankfurt on 12 June 1928 (lot 97, as Hans Leinberger).[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  birth:
+    - note: "*1863, +1931"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "*1863, +1931"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

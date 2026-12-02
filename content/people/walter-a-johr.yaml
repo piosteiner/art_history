@@ -3,7 +3,32 @@ name: Walter A. Jöhr
 given_name: Walter A.
 family_name: Jöhr
 kind: person
-birth: 1910
-death: 1987
+birth: 1910-02-08
+death: 1987-06-01
+description_md: Swiss economist (8 February 1910, Zürich – 1 June 1987, St. Gallen), son of the banker [[person/adolf-johr]];[[source/wikipedia-de-walter-adolf-johr]] in 1953 he inherited his father's [[artist/claude-monet]], [[artwork/le-phare-de-honfleur]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q2543431
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+relationships:
+  - type: born_in
+    to: place/zurich
+    sources:
+      - note: „* 8. Februar 1910 in Zürich“
+        source: wikipedia-de-walter-adolf-johr
+        accessed: 2026-12-01
+  - type: child_of
+    to: person/adolf-johr
+    kinship: biological
+    sources:
+      - note: „Walter Adolf Jöhr war der Sohn des Schweizer Bankiers und Funktionärs Adolf Jöhr.“
+        source: wikipedia-de-walter-adolf-johr
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: „* 8. Februar 1910 in Zürich“
+      source: wikipedia-de-walter-adolf-johr
+      accessed: 2026-12-01
+  death:
+    - note: „† 1. Juni 1987 in St. Gallen“
+      source: wikipedia-de-walter-adolf-johr
+      accessed: 2026-12-01

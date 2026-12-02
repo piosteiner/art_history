@@ -1,0 +1,66 @@
+public_id: 134119
+name: The Adventures of Pinocchio
+names:
+  - lang: it
+    role: original
+    text: Le avventure di Pinocchio
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8065468
+  - text: Pinocchio
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8065468
+  - text: Le avventure di Pinocchio. Storia di un burattino
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8065468
+  - text: The Story of a Puppet
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8065468
+  - lang: nl
+    role: translation
+    text: Pinokkio
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8065468
+  - lang: fr
+    role: translation
+    text: Les Aventures de Pinocchio
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8065468
+  - lang: de
+    role: translation
+    text: Die Abenteuer des Pinocchio
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8065468
+  - lang: es
+    role: translation
+    text: Las aventuras de Pinocho
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8065468
+  - lang: ja
+    role: translation
+    text: ピノッキオの冒険
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8065468
+  - lang: zh
+    role: translation
+    text: 木偶奇遇记
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8065468
+  - lang: ru
+    role: translation
+    text: Приключения Пиноккио. История деревянной куклы
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q8065468
+wikidata_id: Q8065468
+metadata:
+  sources: [Wikidata Q8065468 (retrieved 2026-12-01)]

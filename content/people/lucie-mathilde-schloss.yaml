@@ -2,3 +2,20 @@ public_id: 115209
 name: Lucie Mathilde Schloss
 given_name: Lucie Mathilde
 family_name: Schloss
+names:
+  - lang: fr
+    role: alternative
+    text: Lucie Haas Schloss
+birth: 1858-11-22
+death: 1938-11-20
+description_md: French art collector and artist (Lucie Haas Schloss), the wife of [[person/adolphe-schloss]].[[source/wikidata-q107415553]] She inherited his collection in 1911 and owned it until her death in 1938, when it passed to their children; whether [[artist/cornelis-de-vos]]'s [[artwork/bildnis-einer-jungen-dame]] was already his or bought by her is not known.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q107415553
+sources:
+  birth:
+    - note: P569; the Kunsthaus gives *1858
+      source: wikidata-q107415553
+      accessed: 2026-12-01
+  death:
+    - note: P570; the Kunsthaus gives +1938
+      source: wikidata-q107415553
+      accessed: 2026-12-01

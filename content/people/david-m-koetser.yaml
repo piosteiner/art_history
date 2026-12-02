@@ -2,4 +2,12 @@ public_id: 120140
 name: David M. Koetser
 given_name: David M.
 family_name: Koetser
+names: [David Koetser]
+death: 1992
 description_md: Art dealer and collector who with [[person/betty-koetser]] owned some thirty old master paintings now in the [[institution/kunsthaus-zurich]] — among them works by Memling, El Greco, Veronese, Jan Brueghel the Elder, Guardi and Bellotto — many of them bought between 1974 and 1981.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q55739545
+sources:
+  death:
+    - note: P570
+      source: wikidata-q55739545
+      accessed: 2026-12-01

@@ -2,8 +2,14 @@ public_id: 121486
 name: Kardinal Giacomo Sannesi
 given_name: Kardinal Giacomo
 family_name: Sannesi
+names:
+  - lang: it
+    role: alternative
+    text: Giacomo Sannesio
 birth: 1557
-death: 1621
+death: 1621-02-19
+description_md: Italian cardinal, prominent art collector and patron of early 17th-century artists (Giacomo Sannesio).[[source/wikipedia-en-giacomo-sannesio]] He owned [[artist/giovanni-lanfranco]]'s [[artwork/l-addio-di-rinaldo-ad-armida]] in Rome; it stayed in the Sannesi family — [[person/herzog-francesco-sannesi]], [[person/marchese-clemente-sannesi]] (inventory of 1720) — until the 18th century.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q3105092
 sources:
   birth:
     - url: https://collection.kunsthaus.ch/de/collection/item/7598/
@@ -13,3 +19,6 @@ sources:
     - url: https://collection.kunsthaus.ch/de/collection/item/7598/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - note: ""
+      source: wikipedia-en-giacomo-sannesio
+      accessed: 2026-12-01

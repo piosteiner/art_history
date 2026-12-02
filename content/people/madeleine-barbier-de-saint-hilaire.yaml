@@ -2,3 +2,9 @@ public_id: 125992
 name: Madeleine Barbier de Saint Hilaire
 given_name: Madeleine Barbier de Saint
 family_name: Hilaire
+names:
+  - kind: birth
+    lang: fr
+    role: alternative
+    text: Madeleine Stumpf
+description_md: Born Madeleine Stumpf, the child in [[artist/jean-baptiste-camille-corot]]'s [[artwork/madame-stumpf-and-her-daughter]], which she owned; it was sold by 1922 to Tedesco Frères and Paul Rosenberg.[[source/nga-1970-17-23]]

@@ -2,3 +2,28 @@ public_id: 127567
 name: Thérèse Murat
 given_name: Thérèse
 family_name: Murat
+names:
+  - kind: birth
+    lang: fr
+    role: alternative
+    text: Thérèse Bianchi
+birth: 1870
+death: 1940
+description_md: Comtesse Joachim Murat, born Thérèse Bianchi.[[source/wikidata-q55620552]] Of Paris, she owned [[artist/jacques-louis-david]]'s [[artwork/portrait-of-madame-adelaide-pastoret]] by 1909, when she lent it to an exhibition; at her death in 1940 it passed to her sister [[person/renee-fleury]].[[source/aic-1967-228]]
+wikidata_id: Q55620552
+relationships:
+  - type: sibling_of
+    to: person/renee-fleury
+    sources:
+      - note: at her death to her sister, vicomtesse Fleury (née Renée Bianchi)
+        source: aic-1967-228
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q55620552
+      accessed: 2026-12-02
+  death:
+    - note: died 1940
+      source: aic-1967-228
+      accessed: 2026-12-02

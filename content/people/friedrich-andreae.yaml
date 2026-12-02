@@ -2,3 +2,33 @@ public_id: 115075
 name: Friedrich Andreae
 given_name: Friedrich
 family_name: Andreae
+names:
+  - lang: de
+    role: alternative
+    text: Fritz Andreae
+birth: 1873-02-21
+death: 1950-01-30
+description_md: German banker (Fritz Andreae).[[source/wikipedia-de-fritz-andreae]] He bought late Gothic sculpture in the German trade in the 1920s — [[artist/tilman-riemenschneider]]'s [[artwork/madonna-auf-der-mondsichel]] from the dealer [[person/arthur-goldschmidt]] in Berlin in 1927/28, [[artwork/maria-mit-kind]], [[artist/matthaus-krinis]]'s [[artwork/stehender-bischof]], [[artist/peter-dell-the-elder]]'s [[artwork/stehende-heilige-mit-buch]], and the saints [[artwork/der-heilige-cosmas]] and [[artwork/der-heilige-damian]] — took them with him, with an official permit, when he moved to Zürich, and sold them to the Kunsthaus Zürich in 1944.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1465504
+relationships:
+  - type: born_in
+    to: place/frankfurt
+    sources:
+      - note: "* in Frankfurt am Main"
+        source: wikipedia-de-fritz-andreae
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/zurich
+    sources:
+      - note: † in Zürich
+        source: wikipedia-de-fritz-andreae
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1873 Frankfurt a. M.
+      source: wikipedia-de-fritz-andreae
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives +1950 Zürich
+      source: wikipedia-de-fritz-andreae
+      accessed: 2026-12-01

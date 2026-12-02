@@ -2,4 +2,15 @@ public_id: 100599
 name: Hugo Oberwelland
 given_name: Hugo
 family_name: Oberwelland
+birth: 1901
+death: 1978
 description_md: "Head of the Storck-Werke from 1921[[source/hamburger-kunsthalle-hk-5161|„Hugo Oberwelland leitete die Storck-Werke, Berlin, ab 1921“]]; Halle (Westf.)[[source/hamburger-kunsthalle-hk-5161|Provenienz: „Hugo Oberwelland (#### – ####), Storck-Werke), Halle (Westf.), ? – 1970“]]."
+sources:
+  birth:
+    - note: „Hugo Oberwelland (1901-1978), dem damaligen Leiter der Storck-Werke in Halle (Westfalen)“
+      source: hamburger-kunsthalle-hk-5161
+      accessed: 2026-12-01
+  death:
+    - note: „Hugo Oberwelland (1901-1978)“
+      source: hamburger-kunsthalle-hk-5161
+      accessed: 2026-12-01

@@ -2,3 +2,12 @@ public_id: 112205
 name: Sarah Streitz
 given_name: Sarah
 family_name: Streitz
+description_md: Daughter of [[person/moise-levi-de-benzion]], owner of [[artist/jean-baptiste-camille-corot]]'s [[artwork/moine-assis-lisant]].[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: child_of
+    to: person/moise-levi-de-benzion
+    kinship: biological
+    sources:
+      - note: „Tochter von Moïse Levi de Benzion“ (Corot, Moine assis lisant)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01

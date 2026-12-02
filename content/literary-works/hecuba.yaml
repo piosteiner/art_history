@@ -1,0 +1,58 @@
+public_id: 134124
+name: Hecuba
+names:
+  - lang: grc
+    role: original
+    text: Ἑκάβη
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1115611
+  - text: Eur. Hec.
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1115611
+  - lang: fr
+    role: translation
+    text: Hécube
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1115611
+  - lang: de
+    role: translation
+    text: Hekabe
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1115611
+  - lang: it
+    role: translation
+    text: Ecuba
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1115611
+  - lang: es
+    role: translation
+    text: Hécuba
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1115611
+  - lang: ja
+    role: translation
+    text: ヘカベ
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1115611
+  - lang: ko
+    role: translation
+    text: 헤카베
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1115611
+  - lang: ru
+    role: translation
+    text: Гекуба
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1115611
+wikidata_id: Q1115611
+metadata:
+  sources: [Wikidata Q1115611 (retrieved 2026-12-01)]

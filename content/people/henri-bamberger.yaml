@@ -2,3 +2,29 @@ public_id: 100348
 name: Henri Bamberger
 given_name: Henri
 family_name: Bamberger
+birth: 1826-03-17
+death: 1908-11-22
+description_md: Banker in Paris (17 March 1826, Mainz – 22 November 1908, Paris);[[source/wikipedia-fr-henri-bamberger]] he bought [[artist/francisco-goya]]'s [[artwork/prozession-in-valencia]] at the Hôtel Drouot on 26 January 1875.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q55848271
+relationships:
+  - type: born_in
+    to: place/mainz
+    sources:
+      - note: '"17 mars 1826, Mayence"'
+        source: wikipedia-fr-henri-bamberger
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: '"22 novembre 1908, Paris"'
+        source: wikipedia-fr-henri-bamberger
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Henri Bamberger (17 mars 1826, Mayence - 22 novembre 1908, Paris)"'
+      source: wikipedia-fr-henri-bamberger
+      accessed: 2026-12-01
+  death:
+    - note: '"22 novembre 1908, Paris"'
+      source: wikipedia-fr-henri-bamberger
+      accessed: 2026-12-01

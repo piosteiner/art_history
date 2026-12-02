@@ -2,3 +2,11 @@ public_id: 129204
 name: Honoré Palmer
 given_name: Honoré
 family_name: Palmer
+description_md: Of Chicago, son of [[person/bertha-palmer]], to whom [[artist/jacques-de-baerze]]'s [[artwork/corpus-of-christ-from-the-altarpiece-of-the-crucifixion]] descended.[[source/aic-1944-1370]]
+relationships:
+  - type: child_of
+    to: person/bertha-palmer
+    sources:
+      - note: by descent to her son, Honoré Palmer
+        source: aic-1944-1370
+        accessed: 2026-12-02

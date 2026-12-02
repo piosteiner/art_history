@@ -2,3 +2,12 @@ public_id: 112089
 name: Elisabeth Clewing
 given_name: Elisabeth
 family_name: Clewing
+description_md: Adopted daughter of [[person/eduard-arnhold]] and Johanna Arnhold, who in 1939 inherited [[artist/camille-pissarro]]'s [[artwork/vue-sur-le-village-de-marly-le-roi]] from the Arnhold collection; it passed from her estate in 1952.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: child_of
+    to: person/eduard-arnhold
+    kinship: adopted
+    sources:
+      - note: „Adoptivtochter von Eduard und Johanna Arnhold“ (Pissarro, Vue sur le village de Marly-le-Roi)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01

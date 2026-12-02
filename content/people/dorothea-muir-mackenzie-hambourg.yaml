@@ -2,3 +2,11 @@ public_id: 127948
 name: Dorothea Muir-Mackenzie Hambourg
 given_name: Dorothea Muir-Mackenzie
 family_name: Hambourg
+description_md: Daughter of [[person/amelia-margaret-muir-mackenzie]] and Kenneth Muir-Mackenzie, 1st Baron Muir-Mackenzie (Mrs. Mark Hambourg), of London, who inherited [[artist/domenico-ghirlandaio]]'s [[artwork/portrait-of-lucrezia-tornabuoni]]; Frank T. Sabin had it in 1937.[[source/nga-1952-5-62]]
+relationships:
+  - type: child_of
+    to: person/amelia-margaret-muir-mackenzie
+    sources:
+      - note: by inheritance to their daughter, Dorothea Muir-Mackenzie Hambourg
+        source: nga-1952-5-62
+        accessed: 2026-12-02

@@ -2,3 +2,11 @@ public_id: 128956
 name: Maria Laura dal Pozzo Boccapaduli
 given_name: Maria Laura dal Pozzo
 family_name: Boccapaduli
+description_md: Daughter of [[person/cosimo-antonio-dal-pozzo]], who inherited [[artist/nicolas-poussin]]'s [[artwork/the-baptism-of-christ-poussin]]; it passed to the Boccapaduli family of Rome, who sold the Seven Sacraments through [[person/james-byres]] in 1785.[[source/nga-1946-7-14]]
+relationships:
+  - type: child_of
+    to: person/cosimo-antonio-dal-pozzo
+    sources:
+      - note: by inheritance to his daughter, Maria Laura dal Pozzo Boccapaduli
+        source: nga-1946-7-14
+        accessed: 2026-12-02

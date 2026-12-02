@@ -2,3 +2,11 @@ public_id: 128935
 name: Albert Koppel
 given_name: Albert
 family_name: Koppel
+description_md: Son of [[person/leopold-koppel]], who inherited [[artist/paolo-veronese]]'s [[artwork/the-annunciation-veronese]], probably in 1933; after leaving Germany he lived in Switzerland and then Toronto, and consigned it to Rosenberg & Stiebel about 1950.[[source/cma-1950-251]]
+relationships:
+  - type: child_of
+    to: person/leopold-koppel
+    sources:
+      - note: by descent to his son, Albert Koppel
+        source: cma-1950-251
+        accessed: 2026-12-02

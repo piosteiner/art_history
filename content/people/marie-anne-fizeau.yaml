@@ -2,3 +2,15 @@ public_id: 127416
 name: Marie Anne Fizeau
 given_name: Marie Anne
 family_name: Fizeau
+names:
+  - kind: birth
+    lang: nl
+    role: alternative
+    text: Marie Anne Massé
+death: 1790
+description_md: Born Marie Anne Massé (Mme Jean Etienne Fizeau, died 1790), of Amsterdam, who owned [[artist/meindert-hobbema]]'s [[artwork/a-view-on-a-high-road]]; it was sold in her sale in Amsterdam on 27 April 1791.[[source/nga-1937-1-62]]
+sources:
+  death:
+    - note: d. 1790
+      source: nga-1937-1-62
+      accessed: 2026-12-02

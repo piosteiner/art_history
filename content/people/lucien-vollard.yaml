@@ -2,3 +2,16 @@ public_id: 120017
 name: Lucien Vollard
 given_name: Lucien
 family_name: Vollard
+birth: 1874
+death: 1952
+description_md: The brother of [[person/ambroise-vollard]][[source/wikidata-q112856989]], who after Ambroise's death in 1939 gave [[artist/jean-louis-forain]]'s [[artwork/a-l-opera]] from the estate to the Kunsthaus Zürich in 1940; because of the war it stayed in Paris with Charles Montag until 1946.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q112856989
+sources:
+  birth:
+    - note: P569
+      source: wikidata-q112856989
+      accessed: 2026-12-01
+  death:
+    - note: P570
+      source: wikidata-q112856989
+      accessed: 2026-12-01

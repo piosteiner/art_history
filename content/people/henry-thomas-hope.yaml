@@ -26,3 +26,10 @@ relationships:
       - note: '"His father, Thomas Hope, was an art collector"'
         source: wikipedia-en-henry-thomas-hope
         accessed: 2026-12-01
+  - type: married_to
+    to: person/adele-hope-bichat
+    ended_by: death
+    sources:
+      - note: by inheritance to his widow, Adèle Hope-Bichat
+        source: nga-1942-9-88
+        accessed: 2026-12-02

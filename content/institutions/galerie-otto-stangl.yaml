@@ -1,8 +1,21 @@
 public_id: 120649
 name: Galerie Otto Stangl
+kind: gallery
+founded: 1948
+dissolved: 1975
 place: munich
+description_md: Munich art gallery, 1948–1975,[[source/wikidata-q133855153]] through which [[artist/franz-marc]]'s [[artwork/wald-mit-eichhornchen]] came to the Kunsthaus Zürich.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q133855153
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/2517/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+  founded:
+    - note: ""
+      source: wikidata-q133855153
+      accessed: 2026-12-02
+  dissolved:
+    - note: ""
+      source: wikidata-q133855153
+      accessed: 2026-12-02

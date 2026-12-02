@@ -2,3 +2,17 @@ public_id: 127562
 name: Charles Chauncey Stillman
 given_name: Charles Chauncey
 family_name: Stillman
+death: 1927
+description_md: Of New York (died 1927), son of [[person/james-stillman]], from whom he inherited [[artist/giovanni-battista-moroni]]'s [[artwork/portrait-of-ludovico-madruzzo]] with the portraits of Gian Federico and Cardinal Cristoforo Madruzzo; it was sold at the American Art Association on 3 February 1927.[[source/aic-1929-912]]
+relationships:
+  - type: child_of
+    to: person/james-stillman
+    sources:
+      - note: by descent to his son Charles Chauncey Stillman
+        source: aic-1929-912
+        accessed: 2026-12-02
+sources:
+  death:
+    - note: died 1927
+      source: aic-1929-912
+      accessed: 2026-12-02

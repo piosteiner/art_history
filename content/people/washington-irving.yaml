@@ -1,0 +1,88 @@
+public_id: 134094
+name: Washington Irving
+given_name: Washington
+family_name: Irving
+names:
+  - kind: pseudonym
+    role: alternative
+    text: Geoffrey Crayon
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q181667
+  - kind: pseudonym
+    role: alternative
+    text: Launcelot Langstaff
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q181667
+  - kind: pseudonym
+    role: alternative
+    text: Diedrich Knickerbocker
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q181667
+  - text: Lauuncelot Langstaff
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q181667
+  - lang: ja
+    role: translation
+    text: ワシントン・アーヴィング
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q181667
+  - lang: zh
+    role: translation
+    text: 華盛頓·歐文
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q181667
+  - lang: ko
+    role: translation
+    text: 워싱턴 어빙
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q181667
+  - lang: ru
+    role: translation
+    text: Вашингтон Ирвинг
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q181667
+kind: person
+occupations: [politician, lawyer, writer, essayist, playwright, biographer, novelist, journalist, historian, ambassador]
+birth: 1783-04-03
+death: 1859-11-28
+wikidata_id: Q181667
+metadata:
+  sources: [Wikidata Q181667 (retrieved 2026-12-01)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c5/Portrait_of_Washington_Irving_attr._to_Charles_Robert_Leslie.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_Washington_Irving_attr._to_Charles_Robert_Leslie.jpg
+    license: Public domain
+    credit: Attributed to Charles Robert Leslie
+identifiers:
+  bnf: 11908273j
+  gnd: "118555855"
+  idref: "026931249"
+  lc: n79005645
+  nlk: KAC199613521
+  ulan: "500231645"
+  viaf: "295999941"
+sources:
+  kind:
+    - accessed: 2026-12-01
+      property: P31
+      wikidata: Q181667
+  birth:
+    - accessed: 2026-12-01
+      property: P569
+      wikidata: Q181667
+  death:
+    - accessed: 2026-12-01
+      property: P570
+      wikidata: Q181667
+  occupations:
+    - accessed: 2026-12-01
+      property: P106
+      wikidata: Q181667

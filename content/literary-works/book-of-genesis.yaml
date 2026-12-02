@@ -1,0 +1,86 @@
+public_id: 134144
+name: Book of Genesis
+names:
+  - lang: hbo
+    role: original
+    text: בראשית
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q9184
+  - lang: mul
+    role: original
+    text: Genesis
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q9184
+  - lang: sv
+    role: original
+    text: Första Moseboken
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q9184
+  - text: The Book of Genesis
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q9184
+  - text: Genesis (Book of the Bible)
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q9184
+  - text: Gen.
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q9184
+  - text: Gen
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q9184
+  - text: First Book of Moses
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q9184
+  - lang: fr
+    role: translation
+    text: La Genèse
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q9184
+  - lang: de
+    role: translation
+    text: 1. Mose
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q9184
+  - lang: it
+    role: translation
+    text: Genesi
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q9184
+  - lang: es
+    role: translation
+    text: Génesis
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q9184
+  - lang: ja
+    role: translation
+    text: 創世記
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q9184
+  - lang: ko
+    role: translation
+    text: 창세기
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q9184
+  - lang: ru
+    role: translation
+    text: Книга Бытия
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q9184
+wikidata_id: Q9184
+metadata:
+  sources: [Wikidata Q9184 (retrieved 2026-12-01)]

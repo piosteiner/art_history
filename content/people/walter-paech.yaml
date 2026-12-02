@@ -2,3 +2,28 @@ public_id: 115010
 name: Walter Paech
 given_name: Walter
 family_name: Paech
+birth: 1890
+death: 1974
+description_md: Art dealer in Amsterdam, born in Berlin.[[source/kunsthaus-zurich-sammlung-online]] He bought [[artist/willem-kalf]]'s [[artwork/stillleben-mit-meerschnecken]] at the Galerie Moos auction in Geneva on 25 May 1935,[[source/kunsthaus-zurich-sammlung-online]] and in 1940 bought [[artwork/the-martyrdom-of-saint-catherine]] in Amsterdam from [[person/mendel-mayer-rossler]], selling it to [[person/hans-posse]] for Hitler's planned museum in Linz.[[source/nga-1952-2-18]]
+relationships:
+  - type: born_in
+    to: place/berlin
+    sources:
+      - note: "*1890 Berlin"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/amsterdam
+    sources:
+      - note: +1974 Amsterdam
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "provenance: *1890 Berlin, +1974 Amsterdam"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "provenance: *1890 Berlin, +1974 Amsterdam"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

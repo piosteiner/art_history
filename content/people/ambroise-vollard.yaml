@@ -64,6 +64,12 @@ relationships:
       - url: https://d-nb.info/gnd/118627775
         source: gnd
         accessed: 2026-10-31
+  - type: sibling_of
+    to: person/lucien-vollard
+    sources:
+      - note: '"brother of Ambrose Vollard"'
+        source: wikidata-q112856989
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/2/23/Ambroise_Vollard%2C_standing_in_front_of_Picasso%27s_Evocaci%C3%B3n._El_entierro_de_Casagemas.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Ambroise_Vollard,_standing_in_front_of_Picasso%27s_Evocaci%C3%B3n._El_entierro_de_Casagemas.jpg

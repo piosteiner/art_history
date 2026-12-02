@@ -2,5 +2,23 @@ public_id: 128853
 name: J. Pierpont Morgan Jr.
 given_name: J. Pierpont, Jr.
 family_name: Morgan
-birth: 1867
-death: 1943
+birth: 1867-09-07
+death: 1943-03-13
+description_md: American banker who took over J. P. Morgan & Co. after his father's death in 1913.[[source/wikipedia-en-j-p-morgan-jr]] He inherited [[artist/andrea-del-castagno]]'s [[artwork/portrait-of-a-man-castagno]] from his father [[person/j-pierpont-morgan]].[[source/nga-1937-1-17]]
+wikidata_id: Q174774
+relationships:
+  - type: child_of
+    to: person/j-pierpont-morgan
+    sources:
+      - note: by inheritance to his son, J. Pierpont Morgan, Jr.
+        source: nga-1937-1-17
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-j-p-morgan-jr
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-j-p-morgan-jr
+      accessed: 2026-12-02

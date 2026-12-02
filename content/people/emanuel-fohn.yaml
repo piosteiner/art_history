@@ -2,3 +2,23 @@ public_id: 115180
 name: Emanuel Fohn
 given_name: Emanuel
 family_name: Fohn
+birth: 1881-03-26
+death: 1966-12-14
+description_md: Austrian painter, restorer and collector, who with his wife Sophie built up a collection of 18th- and 19th-century art; after the Nazis removed works as "degenerate" from German museums, the couple were able to buy many of them cheaply and so save them, and parts of their collection were given to the Bavarian State Painting Collections in 1964.[[source/wikipedia-de-emanuel-fohn]] Living in Rome, he took [[artist/paula-modersohn-becker]]'s [[artwork/kopf-eines-madchens]] in exchange on 3 February 1939, valued at 150 Reichsmark.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q5479500
+relationships:
+  - type: born_in
+    to: place/klagenfurt
+    sources:
+      - note: "* in Klagenfurt am Wörthersee"
+        source: wikipedia-de-emanuel-fohn
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: the Kunsthaus gives *1881 Klagenfurt
+      source: wikipedia-de-emanuel-fohn
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives +1966 Bozen
+      source: wikipedia-de-emanuel-fohn
+      accessed: 2026-12-01

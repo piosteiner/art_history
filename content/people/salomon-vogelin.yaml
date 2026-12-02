@@ -2,14 +2,39 @@ public_id: 121600
 name: Salomon Vögelin
 given_name: Salomon
 family_name: Vögelin
-birth: 1837
-death: 1888
+names:
+  - lang: de
+    role: alternative
+    text: Friedrich Salomon Vögelin
+birth: 1837-07-26
+death: 1888-10-17
+description_md: Swiss theologian, art historian and politician (Friedrich Salomon Vögelin), professor of cultural and art history at the University of Zürich from 1870, member of the National Council from 1875 and initiator of the Swiss National Museum.[[source/wikipedia-de-friedrich-salomon-vogelin]] He left [[artist/wilhelm-fussli]]'s [[artwork/romerin-2]] to the Kunsthaus Zürich.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1461838
+relationships:
+  - type: born_in
+    to: place/zurich
+    sources:
+      - note: "* in Zürich"
+        source: wikipedia-de-friedrich-salomon-vogelin
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/zurich
+    sources:
+      - note: † ebenda
+        source: wikipedia-de-friedrich-salomon-vogelin
+        accessed: 2026-12-01
 sources:
   birth:
     - url: https://collection.kunsthaus.ch/de/collection/item/869/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - note: in Zürich
+      source: wikipedia-de-friedrich-salomon-vogelin
+      accessed: 2026-12-01
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/869/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - note: in Zürich; the Kunsthaus has the bequest from 17.10.1888
+      source: wikipedia-de-friedrich-salomon-vogelin
+      accessed: 2026-12-01

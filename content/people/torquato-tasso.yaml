@@ -1,0 +1,76 @@
+public_id: 134096
+name: Torquato Tasso
+given_name: Torquato
+family_name: Tasso
+names:
+  - text: Torcuato Tasso
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q168962
+  - lang: fr
+    role: translation
+    text: Le Tasse
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q168962
+  - lang: ja
+    role: translation
+    text: トルクァート・タッソ
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q168962
+  - lang: zh
+    role: translation
+    text: 托尔夸托·塔索
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q168962
+  - lang: ko
+    role: translation
+    text: 토르콰토 타소
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q168962
+  - lang: ru
+    role: translation
+    text: Торквато Тассо
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q168962
+kind: person
+occupations: [poet, writer, playwright, prose writer, historian]
+birth: 1544-03-21
+death: 1595-04-25
+wikidata_id: Q168962
+metadata:
+  sources: [Wikidata Q168962 (retrieved 2026-12-01)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/6c/Torquato_Tasso%2C_aged_22%2C_by_Jacopo_da_Ponte%2C_called_Jacopo_Bassano_%28cropped%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Torquato_Tasso,_aged_22,_by_Jacopo_da_Ponte,_called_Jacopo_Bassano_(cropped).jpg
+    license: Public domain
+    credit: Jacopo Bassano
+identifiers:
+  bnf: "119260670"
+  gnd: "118620916"
+  idref: "027155471"
+  lc: n79082132
+  nlk: KAC201504009
+  ulan: "500326795"
+  viaf: "4936996"
+sources:
+  kind:
+    - accessed: 2026-12-01
+      property: P31
+      wikidata: Q168962
+  birth:
+    - accessed: 2026-12-01
+      property: P569
+      wikidata: Q168962
+  death:
+    - accessed: 2026-12-01
+      property: P570
+      wikidata: Q168962
+  occupations:
+    - accessed: 2026-12-01
+      property: P106
+      wikidata: Q168962

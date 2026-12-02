@@ -2,3 +2,18 @@ public_id: 127577
 name: Blanche Mary Townend Hall Bullen
 given_name: Blanche Mary Townend Hall
 family_name: Bullen
+death: 1886
+description_md: Who inherited [[artist/bartolome-esteban-murillo]]'s [[artwork/saint-john-the-baptist-pointing-to-christ]] from the Townend family; she married [[person/john-bullen-symes-bullen]] on 26 June 1884 and at her death in 1886 it passed to him.[[source/aic-1960-2]]
+relationships:
+  - type: married_to
+    to: person/john-bullen-symes-bullen
+    ended_by: death
+    sources:
+      - note: to her husband Major John Bullen Symes Bullen, whom she had married on 26 June 1884
+        source: aic-1960-2
+        accessed: 2026-12-02
+sources:
+  death:
+    - note: d. 1886
+      source: aic-1960-2
+      accessed: 2026-12-02

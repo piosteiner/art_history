@@ -4,3 +4,11 @@ given_name: Francesco Gaetano
 family_name: Guicciardini
 birth: 1699
 death: 1780
+description_md: Count Francesco Gaetano Guicciardini of Florence, son of [[person/lorenzo-guicciardini]], from whom he inherited [[artist/fra-angelico]]'s [[artwork/the-adoration-of-the-magi-angelico]]; it passed to his son [[person/lorenzo-guicciardini-2]].[[source/nga-1952-2-2]]
+relationships:
+  - type: child_of
+    to: person/lorenzo-guicciardini
+    sources:
+      - note: by inheritance to his son, Count Francesco Gaetano Guicciardini
+        source: nga-1952-2-2
+        accessed: 2026-12-02

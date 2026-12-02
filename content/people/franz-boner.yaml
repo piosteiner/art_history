@@ -2,3 +2,25 @@ public_id: 112218
 name: Franz Boner
 given_name: Franz
 family_name: Boner
+birth: 1868-08-14
+death: 1941-07-05
+description_md: German banker (14 August 1868, Emden – 5 July 1941, Garmisch-Partenkirchen);[[source/wikipedia-de-franz-boner]] he bought [[artist/eugene-delacroix]]'s [[artwork/triomphe-de-bacchus]] and [[artwork/triomphe-d-amphitrite]] in 1933; at his death they passed to his widow [[person/lisa-boner-strube]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q15810198
+relationships:
+  - type: married_to
+    to: person/lisa-boner-strube
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: „Witwe des oben Genannten“ (Delacroix, Triomphe de Bacchus, after Franz Boner)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: „* 14. August 1868 in Emden“
+      source: wikipedia-de-franz-boner
+      accessed: 2026-12-01
+  death:
+    - note: „† 5. Juli 1941 in Garmisch-Partenkirchen“ — the date of his widow's inheritance in the record
+      source: wikipedia-de-franz-boner
+      accessed: 2026-12-01

@@ -2,3 +2,24 @@ public_id: 124341
 name: Henry Bevan
 given_name: Henry
 family_name: Bevan
+birth: 1776-11-04
+death: 1860-09-11
+description_md: British banker and art collector.[[source/wikidata-q106539045]] He owned [[artist/aelbert-cuyp]]'s [[artwork/travelers-in-hilly-countryside]] in London in 1842; it passed to his grandson [[person/john-dean-paul]].[[source/cma-1942-637]]
+wikidata_id: Q106539045
+relationships:
+  - type: relative_of
+    to: person/john-dean-paul
+    label: grandson
+    sources:
+      - note: Sir John Dean Paul (grandson of Henry Bevan)
+        source: cma-1942-637
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: London
+      source: wikidata-q106539045
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q106539045
+      accessed: 2026-12-02

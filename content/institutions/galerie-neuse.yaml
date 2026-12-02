@@ -1,6 +1,8 @@
 public_id: 121037
 name: Galerie Neuse
+kind: gallery
 place: bremen
+description_md: Bremen gallery that had [[artist/johann-heinrich-wilhelm-tischbein]]'s [[artwork/brutus-entdeckt-die-namen-seiner-sohne-auf-der-liste-der-verschworer-u]].[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/3531/

@@ -2,3 +2,11 @@ public_id: 129511
 name: William Redfield
 given_name: William
 family_name: Redfield
+description_md: Of Chicago, who bought [[artist/claude-monet]]'s [[artwork/waterloo-bridge-gray-weather]] about 1927 and gave it to his sister [[person/ethel-r-harris]] about 1930.[[source/aic-1984-1173]]
+relationships:
+  - type: sibling_of
+    to: person/ethel-r-harris
+    sources:
+      - note: given to his sister, Ethel R. Harris
+        source: aic-1984-1173
+        accessed: 2026-12-02

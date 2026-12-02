@@ -2,3 +2,37 @@ public_id: 111994
 name: Frederik Willem van Eeden
 given_name: Frederik Willem
 family_name: van Eeden
+birth: 1860-04-03
+death: 1932-06-16
+description_md: Dutch writer and psychiatrist (3 April 1860, Haarlem – 16 June 1932, Bussum), a leading member of the Tachtigers and an editor of *De Nieuwe Gids*;[[source/wikipedia-en-frederik-van-eeden]] Jo van Gogh-Bonger gave him [[artist/vincent-van-gogh]]'s [[artwork/le-semeur-au-soleil-couchant]] on a visit in Paris on 28 October 1890.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q211514
+relationships:
+  - type: born_in
+    to: place/haarlem
+    sources:
+      - note: '"3 April 1860, Haarlem"'
+        source: wikipedia-en-frederik-van-eeden
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/bussum
+    sources:
+      - note: '"16 June 1932, Bussum"'
+        source: wikipedia-en-frederik-van-eeden
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/martha-van-eeden-van-vloten
+    kinship: marriage
+    ended_by: divorce
+    sources:
+      - note: „Ehefrau des oben Genannten … wohl von dem oben Genannten im Rahmen einer Scheidungsvereinbarung 1907 erhalten“
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Frederik Willem van Eeden (3 April 1860, Haarlem – 16 June 1932, Bussum)"'
+      source: wikipedia-en-frederik-van-eeden
+      accessed: 2026-12-01
+  death:
+    - note: '"16 June 1932, Bussum"'
+      source: wikipedia-en-frederik-van-eeden
+      accessed: 2026-12-01

@@ -2,3 +2,24 @@ public_id: 129310
 name: Jacob Alewijn
 given_name: Jacob
 family_name: Alewijn
+birth: 1714-01-21
+death: 1761-06-16
+description_md: Of Amsterdam,[[source/wikidata-q57150972]] who owned [[artist/rembrandt]]'s [[artwork/old-man-with-a-gold-chain]]; it passed to his widow [[person/margaretha-helena-graafland]].[[source/aic-1922-4467]]
+wikidata_id: Q57150972
+relationships:
+  - type: married_to
+    to: person/margaretha-helena-graafland
+    ended_by: death
+    sources:
+      - note: by descent to his widow Margaretha Helena Graafland
+        source: aic-1922-4467
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q57150972
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q57150972
+      accessed: 2026-12-02

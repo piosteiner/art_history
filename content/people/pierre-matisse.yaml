@@ -2,3 +2,24 @@ public_id: 112013
 name: Pierre Matisse
 given_name: Pierre
 family_name: Matisse
+birth: 1900-06-13
+death: 1989-08-10
+description_md: French and American art dealer in New York (13 June 1900 – 10 August 1989), the youngest child of [[artist/henri-matisse]];[[source/wikipedia-en-pierre-matisse]] he bought [[artist/georges-braque]]'s [[artwork/fruits-sur-une-nappe]] from the Galerie Fischer in Lucerne on 30 June 1939.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q326551
+relationships:
+  - type: child_of
+    to: artist/henri-matisse
+    kinship: biological
+    sources:
+      - note: '"He was the youngest child of French painter Henri Matisse."'
+        source: wikipedia-en-pierre-matisse
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Pierre Matisse (June 13, 1900 – August 10, 1989)"'
+      source: wikipedia-en-pierre-matisse
+      accessed: 2026-12-01
+  death:
+    - note: '"(June 13, 1900 – August 10, 1989)"'
+      source: wikipedia-en-pierre-matisse
+      accessed: 2026-12-01

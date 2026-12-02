@@ -2,3 +2,23 @@ public_id: 120385
 name: Georg Schäfer
 given_name: Georg
 family_name: Schäfer
+birth: 1896-09-07
+death: 1975-01-27
+description_md: German industrialist and art collector of Schweinfurt, whose collection is now mostly in the Museum Georg Schäfer there.[[source/wikipedia-en-georg-schafer-industrialist]] He bought [[artist/johan-christian-dahl]]'s [[artwork/die-oder-im-mondschein-bei-swinemunde]] from [[institution/neumeister-graf]] in 1953.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q109263
+relationships:
+  - type: born_in
+    to: place/schweinfurt
+    sources:
+      - note: born in Schweinfurt
+        source: wikipedia-en-georg-schafer-industrialist
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: in Schweinfurt
+      source: wikipedia-en-georg-schafer-industrialist
+      accessed: 2026-12-01
+  death:
+    - note: in Erlangen
+      source: wikipedia-en-georg-schafer-industrialist
+      accessed: 2026-12-01

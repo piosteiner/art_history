@@ -2,5 +2,16 @@ public_id: 123636
 name: John Strong Newberry
 given_name: John Strong
 family_name: Newberry
-birth: 1822
-death: 1892
+birth: 1822-12-22
+death: 1892-12-07
+description_md: American physician, geologist and palaeontologist, professor at the Columbia University School of Mines.[[source/wikipedia-en-john-strong-newberry]] He owned the [[artwork/dotaku]] now in Cleveland and left it to his son [[person/arthur-st-john-newberry]].[[source/cma-1916-1102]]
+wikidata_id: Q3822582
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-john-strong-newberry
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-john-strong-newberry
+      accessed: 2026-12-02

@@ -1,2 +1,17 @@
 public_id: 114998
 name: Galerie F. Kleinberger
+kind: gallery
+founded: 1848
+dissolved: 1973
+place: paris
+description_md: Art gallery in Paris and New York, founded in Paris in 1848 by Franz Kleinberger, later owned and run by his grandson [[person/harry-sperling]] until it closed in 1973.[[source/wikipedia-en-f-kleinberger-galleries]] It had [[artist/rogier-van-der-weyden]]'s [[artwork/portrait-of-jean-gros]] in 1912[[source/aic-1933-1051]] and the [[artwork/calvary]] in 1913,[[source/nga-2001-70-1]] and [[artist/jacob-van-ruisdael]]'s [[artwork/blick-von-den-dunen-aufs-meer]] several times between 1909 and 1924.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q24024925
+sources:
+  founded:
+    - note: ""
+      source: wikipedia-en-f-kleinberger-galleries
+      accessed: 2026-12-02
+  dissolved:
+    - note: ""
+      source: wikipedia-en-f-kleinberger-galleries
+      accessed: 2026-12-02

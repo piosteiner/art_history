@@ -2,3 +2,29 @@ public_id: 111975
 name: Julius Bernhard Stern
 given_name: Julius Bernhard
 family_name: Stern
+birth: 1858-07-26
+death: 1914-03-23
+description_md: German banker, art collector and patron (26 July 1858, Hamburg – 23 March 1914, Berlin);[[source/wikipedia-de-julius-stern-bankier]] he owned [[artist/claude-monet]]'s [[artwork/champ-de-coquelicots-pres-de-vetheuil]] and [[artwork/le-diner]]; his collection was auctioned by Paul Cassirer and Hugo Helbing in 1916.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q21001541
+relationships:
+  - type: born_in
+    to: place/hamburg
+    sources:
+      - note: „geboren am 26. Juli 1858 in Hamburg“
+        source: wikipedia-de-julius-stern-bankier
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/berlin
+    sources:
+      - note: „gestorben am 23. März 1914 in Berlin“
+        source: wikipedia-de-julius-stern-bankier
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: „geboren am 26. Juli 1858 in Hamburg“
+      source: wikipedia-de-julius-stern-bankier
+      accessed: 2026-12-01
+  death:
+    - note: „gestorben am 23. März 1914 in Berlin“ — the record's estate date
+      source: wikipedia-de-julius-stern-bankier
+      accessed: 2026-12-01

@@ -2,7 +2,13 @@ public_id: 120149
 name: Annemarie Boveri
 given_name: Annemarie
 family_name: Boveri
+names:
+  - kind: birth
+    lang: de
+    role: alternative
+    text: Annemarie Wydler
 death: 1990
+description_md: Née Wydler, of Zürich. [[artist/anton-graff]]'s [[artwork/bildnis-der-grafin-armfeld-mit-ihrer-tochter]], left to the Kunsthaus Zürich by [[person/walter-boveri]] in 1972, stayed with her on loan and came to the Kunsthaus in 1990 in her lifetime; only in 1999 was it settled that it belonged to the bequest of Annemarie and Walter Boveri.[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/1302/

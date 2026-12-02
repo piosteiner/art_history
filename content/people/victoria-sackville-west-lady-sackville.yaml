@@ -2,6 +2,21 @@ public_id: 125977
 name: Victoria Sackville-West, Lady Sackville
 given_name: Victoria
 family_name: Sackville-West
-names: [Victoria Sackville-West]
-birth: 1864
-death: 1936
+names:
+  - Victoria Sackville-West
+  - lang: en
+    role: alternative
+    text: Josephine Victoria Sackville-West
+birth: 1862-09-23
+death: 1936-01-30
+description_md: British noblewoman, mother of Vita Sackville-West.[[source/wikipedia-en-victoria-sackville-west-baroness-sackville]] Of Sevenoaks, Kent, she inherited from her friend Sir John Murray Scott works of the Wallace-Bagatelle collection that stayed in his Paris residence, among them [[artist/jean-honore-fragonard]]'s [[artwork/diana-and-endymion]],[[source/nga-1960-6-2]] [[artist/antoine-coysevox]]'s [[artwork/louis-of-france-the-grand-dauphin]],[[source/nga-1960-5-7]] the bust [[artwork/louis-duc-de-bourgogne]][[source/nga-1960-5-8]] and [[artist/jean-antoine-houdon]]'s [[artwork/giuseppe-balsamo-comte-di-cagliostro]].[[source/nga-1952-5-103]] The National Gallery of Art gives her birth as 1864, Wikipedia as 1862.
+wikidata_id: Q7927021
+sources:
+  birth:
+    - note: "NGA: 1864"
+      source: wikipedia-en-victoria-sackville-west-baroness-sackville
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-victoria-sackville-west-baroness-sackville
+      accessed: 2026-12-02

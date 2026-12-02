@@ -2,3 +2,23 @@ public_id: 126225
 name: Richard Edward Osborne Cavendish
 given_name: Richard Edward Osborne
 family_name: Cavendish
+birth: 1917-11-23
+death: 1972-08-14
+description_md: Art collector of Holker Hall, son of [[person/lord-richard-frederick-cavendish]],[[source/wikidata-q75250754]] who owned [[artist/claude-lorrain]]'s [[artwork/rest-on-the-flight-into-egypt]] after its sale at Christie's in 1930; it was sold at Christie's on 1 April 1960 to [[person/rudolf-j-heinemann]].[[source/cma-1962-151]]
+wikidata_id: Q75250754
+relationships:
+  - type: child_of
+    to: person/lord-richard-frederick-cavendish
+    sources:
+      - note: "father: Lord Richard Frederick Cavendish (Q6679906)"
+        source: wikidata-q75250754
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q75250754
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q75250754
+      accessed: 2026-12-02

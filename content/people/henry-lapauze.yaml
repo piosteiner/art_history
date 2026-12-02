@@ -27,6 +27,14 @@ relationships:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q18115370
+  - type: married_to
+    to: person/marie-paule-pomaret
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: „Marie-Paule Pomaret war die Witwe von Henry Lapauze.“ (Renoir, Alfred Sisley)
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/c5/Henry_Lapauze_-_Paul_Chabas.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Henry_Lapauze_-_Paul_Chabas.jpg

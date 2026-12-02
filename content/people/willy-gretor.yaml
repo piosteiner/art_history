@@ -2,3 +2,21 @@ public_id: 115598
 name: Willy Gretor
 given_name: Willy
 family_name: Gretor
+names:
+  - kind: birth
+    lang: da
+    role: alternative
+    text: Vilhelm Rudolf Julius Petersen
+birth: 1868-07-16
+death: 1923-07-31
+description_md: Danish painter and art dealer (born Vilhelm Rudolf Julius Petersen), who spent most of his life in Germany and Paris.[[source/wikipedia-en-willy-gretor]] In November 1891 he had [[artist/vincent-van-gogh]]'s [[artwork/cabanes-blanches-aux-saintes-maries]] from Johanna van Gogh-Bonger, as her cash book records.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q22811534
+sources:
+  birth:
+    - note: at Wundlacken Castle near Königsberg
+      source: wikipedia-en-willy-gretor
+      accessed: 2026-12-01
+  death:
+    - note: in Copenhagen
+      source: wikipedia-en-willy-gretor
+      accessed: 2026-12-01

@@ -2,3 +2,11 @@ public_id: 125852
 name: Franz Lissa
 given_name: Franz
 family_name: Lissa
+birth: 1878-09-06
+description_md: Architect and art collector, born in Berlin.[[source/wikidata-q133503177]] He bought a Guanyin ([[artwork/guanyin-in-der-haltung-koniglicher-lassigkeit]]) at the [[person/edgar-gutmann]] sale in Berlin on 29 March 1928; it later belonged to [[person/karl-haniel]].[[source/rietberg-rch-301]]
+wikidata_id: Q133503177
+sources:
+  birth:
+    - note: Berlin
+      source: wikidata-q133503177
+      accessed: 2026-12-02

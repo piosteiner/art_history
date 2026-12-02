@@ -2,3 +2,9 @@ public_id: 115484
 name: Augusta Fauveau
 given_name: Augusta
 family_name: Fauveau
+names:
+  - kind: married
+    lang: fr
+    role: alternative
+    text: Augusta Jacquart
+description_md: Madame Gaston Jacquart, née Augusta Fauveau, named with her husband [[person/gaston-jacquart]] as executor in [[artist/charles-despiau]]'s will of 1942; she lent the cast of Despiau's [[artwork/bacchante]] to an exhibition in the Middelheim park, Antwerp, in 1955 ("Mevrouw Jacquart, Parijs").[[source/kunsthaus-zurich-sammlung-online]]

@@ -1,0 +1,52 @@
+public_id: 134143
+name: Medea
+names:
+  - lang: grc
+    role: original
+    text: Μήδεια
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q286381
+  - text: Eur. Med.
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q286381
+  - lang: nl
+    role: translation
+    text: Medeia
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q286381
+  - lang: fr
+    role: translation
+    text: Médée
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q286381
+  - lang: ja
+    role: translation
+    text: メディア
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q286381
+  - lang: zh
+    role: translation
+    text: 美狄亚
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q286381
+  - lang: ko
+    role: translation
+    text: 메데이아
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q286381
+  - lang: ru
+    role: translation
+    text: Медея
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q286381
+wikidata_id: Q286381
+metadata:
+  sources: [Wikidata Q286381 (retrieved 2026-12-01)]

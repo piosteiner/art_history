@@ -2,3 +2,23 @@ public_id: 111991
 name: Italico Brass
 given_name: Italico
 family_name: Brass
+birth: 1870-12-14
+death: 1943-08-16
+description_md: Italian painter and art collector of German descent (14 December 1870, Gorizia – 16 August 1943, Venice);[[source/wikipedia-de-italico-brass]] he owned [[artist/bernardo-strozzi]]'s [[artwork/santa-caterina-d-alessandria]], which passed at his death to [[person/italico-brass-jr]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q1675056
+relationships:
+  - type: died_in
+    to: place/venice
+    sources:
+      - note: „† 16. August 1943 in Venedig“
+        source: wikipedia-de-italico-brass
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: „* 14. Dezember 1870 in Gorizia“
+      source: wikipedia-de-italico-brass
+      accessed: 2026-12-01
+  death:
+    - note: „† 16. August 1943 in Venedig“ — the date of the next step in the record
+      source: wikipedia-de-italico-brass
+      accessed: 2026-12-01

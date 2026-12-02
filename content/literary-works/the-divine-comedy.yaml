@@ -1,0 +1,82 @@
+public_id: 134148
+name: The Divine Comedy
+names:
+  - lang: it
+    role: original
+    text: La Divina Commedia
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q40185
+  - lang: en
+    role: original
+    text: Divine Comedy
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q40185
+  - lang: hr
+    role: original
+    text: Božanstvena komedija
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q40185
+  - text: Divina Commedia
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q40185
+  - text: Divina Comedia
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q40185
+  - text: Commedia
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q40185
+  - text: Comedìa
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q40185
+  - lang: nl
+    role: translation
+    text: De goddelijke komedie
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q40185
+  - lang: fr
+    role: translation
+    text: La Divine Comédie
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q40185
+  - lang: de
+    role: translation
+    text: Göttliche Komödie
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q40185
+  - lang: es
+    role: translation
+    text: La Divina comedia
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q40185
+  - lang: ja
+    role: translation
+    text: 神曲
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q40185
+  - lang: ko
+    role: translation
+    text: 신곡
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q40185
+  - lang: ru
+    role: translation
+    text: Божественная комедия
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q40185
+wikidata_id: Q40185
+metadata:
+  sources: [Wikidata Q40185 (retrieved 2026-12-01)]

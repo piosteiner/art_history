@@ -1,6 +1,8 @@
 public_id: 120102
 name: Galerie Herbert Tannenbaum
+kind: gallery
 place: mannheim
+description_md: Mannheim gallery of Herbert Tannenbaum, which had [[artist/james-ensor]]'s [[artwork/karneval-in-flandern]].[[source/kunsthaus-zurich-sammlung-online]]
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/12/

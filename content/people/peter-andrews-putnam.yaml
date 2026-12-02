@@ -2,5 +2,23 @@ public_id: 124012
 name: Peter Andrews Putnam
 given_name: Peter Andrews
 family_name: Putnam
-birth: 1925
-death: 1987
+birth: 1927-05-20
+death: 1987-12-07
+description_md: American physicist and philosopher, son of John and Mildred Putnam, who studied at Princeton.[[source/wikipedia-en-peter-putnam-scientist]] Of Cleveland, he inherited [[artist/odilon-redon]]'s [[artwork/symbolic-head]] from his mother [[person/mildred-andrews-putnam]] in 1984; at his death it was on loan to the Cleveland Museum of Art, which received it from his estate in 1988. The museum gives his birth as 1925, Wikipedia as 1927.[[source/cma-1988-91]]
+wikidata_id: Q137427843
+relationships:
+  - type: child_of
+    to: person/mildred-andrews-putnam
+    sources:
+      - note: by descent to her son, Peter Andrews Putnam
+        source: cma-1988-91
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: "CMA: 1925"
+      source: wikipedia-en-peter-putnam-scientist
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-peter-putnam-scientist
+      accessed: 2026-12-02

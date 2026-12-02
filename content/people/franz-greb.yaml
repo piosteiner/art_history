@@ -2,3 +2,22 @@ public_id: 115114
 name: Franz Greb
 given_name: Franz
 family_name: Greb
+birth: 1836
+death: 1907
+description_md: Munich jeweller, who owned [[artist/tilman-riemenschneider]]'s [[artwork/madonna-auf-der-mondsichel]] in 1903 — it came from Würzburg; it passed from his collection to [[person/carl-jourdan]] in Frankfurt.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: died_in
+    to: place/munich
+    sources:
+      - note: +1907 München
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1836 Ochsenfurt am Main, +1907 München"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1907 München
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

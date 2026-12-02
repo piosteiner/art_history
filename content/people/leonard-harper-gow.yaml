@@ -2,3 +2,23 @@ public_id: 128040
 name: Leonard Harper Gow
 given_name: Leonard Harper
 family_name: Gow
+birth: 1891-04-20
+death: 1965-02-18
+description_md: Son of [[person/leonard-gow]],[[source/wikidata-q136464395]] of Glasgow, to whom [[artwork/the-terrace]] descended.[[source/aic-1948-81]]
+wikidata_id: Q136464395
+relationships:
+  - type: child_of
+    to: person/leonard-gow
+    sources:
+      - note: "father: Leonard Gow (Q63158322)"
+        source: wikidata-q136464395
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q136464395
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q136464395
+      accessed: 2026-12-02

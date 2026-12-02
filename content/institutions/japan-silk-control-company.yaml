@@ -1,2 +1,8 @@
 public_id: 127696
 name: Japan Silk Control Company
+names:
+  - lang: ja
+    role: original
+    text: 日本蚕糸統制株式会社
+kind: company
+description_md: State-controlled silk company (日本蚕糸統制株式会社), set up in May 1941 under the silk industry control law, to which Katakura nominally leased the [[artwork/tomioka-silk-mill]]; it was dissolved on 1 March 1946 and the mill returned to Katakura.[[source/wikipedia-ja-tomioka-silk-mill]]

@@ -1,0 +1,66 @@
+public_id: 134131
+name: Book of Daniel
+names:
+  - lang: hbo
+    role: original
+    text: ספר דניאל
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q80115
+  - lang: de
+    role: original
+    text: Daniel
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q80115
+  - lang: nl
+    role: translation
+    text: Daniël
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q80115
+  - lang: fr
+    role: translation
+    text: Livre de Daniel
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q80115
+  - lang: it
+    role: translation
+    text: Libro di Daniele
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q80115
+  - lang: es
+    role: translation
+    text: Libro de Daniel
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q80115
+  - lang: ja
+    role: translation
+    text: ダニエル書
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q80115
+  - lang: zh
+    role: translation
+    text: 但以理書
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q80115
+  - lang: ko
+    role: translation
+    text: 다니엘
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q80115
+  - lang: ru
+    role: translation
+    text: Книга пророка Даниила
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q80115
+wikidata_id: Q80115
+metadata:
+  sources: [Wikidata Q80115 (retrieved 2026-12-01)]

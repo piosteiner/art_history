@@ -2,3 +2,20 @@ public_id: 120756
 name: Henry Grey
 given_name: Henry
 family_name: Grey
+names:
+  - lang: en
+    role: alternative
+    text: Henry Grey, 1st Duke of Kent
+birth: 1671
+death: 1740-06-05
+description_md: British politician and courtier (Henry Grey, 1st Duke of Kent), builder of Wrest Park in Bedfordshire.[[source/wikipedia-en-henry-grey-1st-duke-of-kent]] In 1734 he commissioned [[artist/giovanni-paolo-panini]]'s [[artwork/interno-di-san-pietro]], which hung in his town house in St James's Square until 1908 and passed by descent through the Lucas and Cowper families to [[person/julian-salmond]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q336031
+sources:
+  birth:
+    - note: the Kunsthaus gives *1671 Bedfordshire
+      source: wikipedia-en-henry-grey-1st-duke-of-kent
+      accessed: 2026-12-01
+  death:
+    - note: ""
+      source: wikipedia-en-henry-grey-1st-duke-of-kent
+      accessed: 2026-12-01

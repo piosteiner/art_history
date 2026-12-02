@@ -1,6 +1,9 @@
 public_id: 121138
 name: Galerie J. Kugel
+kind: gallery
 place: paris
+description_md: Art gallery in Paris,[[source/wikidata-q60519048]] which had [[artist/sebastien-stoskopff]]'s [[artwork/schrankbild-mit-trinkgeschirr-und-spanschachteln]] before the Dr. Joseph Scholz Stiftung.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q60519048
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/4115/

@@ -1,2 +1,17 @@
 public_id: 126920
 name: The 15th Bank
+kind: bank
+founded: 1877
+dissolved: 1944
+place: tokyo
+description_md: Japanese bank in Tokyo (Jūgo Ginkō), 1877–1944.[[source/wikipedia-en-fifteenth-bank]] It held [[artist/camille-pissarro]]'s [[artwork/fishmarket]] from 1927 to 1928, after [[person/kojiro-matsukata]] had to give up his property to keep his company afloat.[[source/cma-2020-113]]
+wikidata_id: Q11404832
+sources:
+  founded:
+    - note: ""
+      source: wikipedia-en-fifteenth-bank
+      accessed: 2026-12-02
+  dissolved:
+    - note: ""
+      source: wikipedia-en-fifteenth-bank
+      accessed: 2026-12-02

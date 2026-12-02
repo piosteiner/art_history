@@ -4,3 +4,12 @@ given_name: Raffaele
 family_name: Torrigiani
 birth: 1853
 death: 1927
+description_md: Of the Palazzo Torrigiani in Florence, probably the son of [[person/luigi-torrigiani]] to whom [[artist/andrea-del-castagno]]'s [[artwork/portrait-of-a-man-castagno]] passed by inheritance; it was then acquired by [[person/charles-fairfax-murray]] with Agnew's.[[source/nga-1937-1-17]]
+relationships:
+  - type: child_of
+    to: person/luigi-torrigiani
+    certainty: probable
+    sources:
+      - note: by inheritance to one of his sons, probably Raffaele Torrigiani
+        source: nga-1937-1-17
+        accessed: 2026-12-02

@@ -40,6 +40,13 @@ relationships:
       - accessed: 2026-11-23
         property: P22
         wikidata: Q215626
+  - type: married_to
+    to: person/jane-wildenstein
+    kinship: marriage
+    sources:
+      - note: spouse Georges Wildenstein (P26)
+        source: wikidata-q126736018
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/d/d2/Wildenstein.nathan.und.georges.1908.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Wildenstein.nathan.und.georges.1908.jpg

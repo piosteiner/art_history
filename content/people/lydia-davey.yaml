@@ -2,3 +2,21 @@ public_id: 125755
 name: Lydia Davey
 given_name: Lydia
 family_name: Davey
+names:
+  - kind: birth
+    lang: en
+    role: alternative
+    text: Lydia Nicholls
+birth: 1855
+death: 1928-02-09
+description_md: Born Lydia Nicholls, wife of [[person/william-john-davey]],[[source/wikidata-q76091701]] who inherited the carved ivory tusk from a Benin ancestral altar ([[artwork/beschnitzter-elfenbeinzahn-eines-ahnenschreins-akon-eni-elao]]) in 1908; it passed to [[person/harold-davey]] in 1928.[[source/rietberg-raf-607]]
+wikidata_id: Q76091701
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q76091701
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q76091701
+      accessed: 2026-12-02

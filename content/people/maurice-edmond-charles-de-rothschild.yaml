@@ -2,3 +2,24 @@ public_id: 100326
 name: Maurice Edmond Charles de Rothschild
 given_name: Maurice Edmond Charles
 family_name: de Rothschild
+birth: 1881-05-19
+death: 1957-09-04
+description_md: French art collector, vineyard owner, financier and politician (19 May 1881 – 4 September 1957) of the French Rothschild banking family,[[source/wikipedia-en-maurice-de-rothschild]] son of [[person/edmond-james-de-rothschild]].[[source/kunsthaus-zurich-sammlung-online]] The Einsatzstab Reichsleiter Rosenberg seized the collection in his Paris house on 6 September 1940;[[source/cma-1979-55]] [[artwork/der-besuch]] was restituted to him on 27 March 1946.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q3301570
+relationships:
+  - type: child_of
+    to: person/edmond-james-de-rothschild
+    kinship: biological
+    sources:
+      - note: '"Baron Maurice de Rothschild war der Sohn von Edmond James de Rothschild." (Diana e Atteone)'
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Maurice Edmond Karl de Rothschild (19 May 1881 – 4 September 1957)"'
+      source: wikipedia-en-maurice-de-rothschild
+      accessed: 2026-12-01
+  death:
+    - note: '"(19 May 1881 – 4 September 1957)"'
+      source: wikipedia-en-maurice-de-rothschild
+      accessed: 2026-12-01

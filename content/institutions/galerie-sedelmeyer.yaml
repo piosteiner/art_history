@@ -1,6 +1,9 @@
 public_id: 121223
 name: Galerie Sedelmeyer
+kind: gallery
 place: paris
+description_md: Paris art gallery of [[person/charles-sedelmeyer]].[[source/wikipedia-en-galerie-sedelmeyer]] It had [[artist/jean-antoine-watteau]]'s [[artwork/allegory-of-the-summer-in-ceres]] by 1895[[source/nga-1961-9-50]] and [[artist/anthony-van-dyck]]'s [[artwork/the-prefect-raffaele-raggi]],[[source/nga-1942-9-90]] and handled [[artist/jean-auguste-dominique-ingres]]'s [[artwork/profil-d-homme-barbu]] on 30 May 1892.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q131763890
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/5214/

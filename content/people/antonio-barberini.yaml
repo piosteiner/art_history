@@ -13,3 +13,10 @@ relationships:
       - note: Born Rome, 5 August 1607
         source: wikipedia-en-antonio-barberini
         accessed: 2026-12-01
+  - type: relative_of
+    to: person/maffeo-barberini
+    label: nephew
+    sources:
+      - note: by inheritance to his nephew, Maffeo Barberini
+        source: nga-1952-5-28
+        accessed: 2026-12-02

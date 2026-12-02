@@ -1,0 +1,30 @@
+public_id: 134110
+name: Völundarkviða
+names:
+  - lang: fr
+    role: translation
+    text: Völundarkvida
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1752252
+  - lang: ja
+    role: translation
+    text: ヴェルンドの歌
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1752252
+  - lang: zh
+    role: translation
+    text: 沃倫德之歌
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1752252
+  - lang: ru
+    role: translation
+    text: Песнь о Вёлунде
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1752252
+wikidata_id: Q1752252
+metadata:
+  sources: [Wikidata Q1752252 (retrieved 2026-12-01)]

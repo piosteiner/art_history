@@ -2,3 +2,16 @@ public_id: 111943
 name: John Campbell
 given_name: John
 family_name: Campbell
+birth: 1680-10-10
+death: 1743-10-04
+description_md: Field Marshal John Campbell, 2nd Duke of Argyll and 1st Duke of Greenwich (10 October 1680 – 4 October 1743), British army officer and politician, who led the government army at Sheriffmuir in 1715;[[source/wikipedia-en-john-campbell-2nd-duke-of-argyll]] he owned [[artist/canaletto]]'s [[artwork/canal-grande]] and [[artwork/santa-maria-della-salute]] at Adderbury House; through his daughter Caroline's marriage to Francis, Earl of Dalkeith, his collection went to the Dukes of Buccleuch at Dalkeith Palace.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q335974
+sources:
+  birth:
+    - note: '"(10 October 1680 – 4 October 1743)"'
+      source: wikipedia-en-john-campbell-2nd-duke-of-argyll
+      accessed: 2026-12-01
+  death:
+    - note: '"(10 October 1680 – 4 October 1743)" — the day the Kunsthaus records date the Buccleuch inheritance'
+      source: wikipedia-en-john-campbell-2nd-duke-of-argyll
+      accessed: 2026-12-01

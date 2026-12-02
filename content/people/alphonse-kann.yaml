@@ -28,6 +28,13 @@ relationships:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q4735374
+  - type: relative_of
+    to: person/charles-weil
+    label: nephew
+    sources:
+      - note: '"Neffe des oben Genannten" (Degas, Au piano, after Alphonse Kann)'
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/f7/Alphonse_Kann_%281870-1948%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Alphonse_Kann_(1870-1948).jpg

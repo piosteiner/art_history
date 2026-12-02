@@ -4,3 +4,11 @@ given_name: Grigory Sergeyevich
 family_name: Stroganov
 birth: 1829
 death: 1910
+description_md: Count Grigory Sergeievitch Stroganoff of Rome, son of [[person/sergei-alexandrovich-stroganov]], from whom he inherited [[artwork/mercury]]; it was sold in 1900 to Sir George Donaldson.[[source/nga-1937-1-131]]
+relationships:
+  - type: child_of
+    to: person/sergei-alexandrovich-stroganov
+    sources:
+      - note: by inheritance to his son, Count Grigory Sergeievitch Stroganoff
+        source: nga-1937-1-131
+        accessed: 2026-12-02

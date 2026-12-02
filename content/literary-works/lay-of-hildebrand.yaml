@@ -1,0 +1,58 @@
+public_id: 134136
+name: Lay of Hildebrand
+names:
+  - lang: de
+    role: original
+    text: Das Hildebrandslied
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q263158
+  - text: Hildebrandslied
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q263158
+  - lang: fr
+    role: translation
+    text: Le Chant de Hildebrand
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q263158
+  - lang: it
+    role: translation
+    text: Carme di Ildebrando
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q263158
+  - lang: es
+    role: translation
+    text: Cantar de Hildebrando
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q263158
+  - lang: ja
+    role: translation
+    text: ヒルデブラントの歌
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q263158
+  - lang: zh
+    role: translation
+    text: 希爾德布蘭特之歌
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q263158
+  - lang: ko
+    role: translation
+    text: 힐데브란트의 노래
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q263158
+  - lang: ru
+    role: translation
+    text: Песнь о Хильдебранде
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q263158
+wikidata_id: Q263158
+metadata:
+  sources: [Wikidata Q263158 (retrieved 2026-12-01)]

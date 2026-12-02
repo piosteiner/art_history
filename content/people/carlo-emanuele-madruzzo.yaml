@@ -16,6 +16,13 @@ relationships:
       - accessed: 2026-11-24
         property: P20
         wikidata: Q3659304
+  - type: relative_of
+    to: person/charlotte-de-lenoncourt
+    label: cousin
+    sources:
+      - note: possibly his cousin Charlotte de Lénoncourt
+        source: aic-1929-912
+        accessed: 2026-12-02
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/b3/Madruzzo_Carl_Emanuele.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Madruzzo_Carl_Emanuele.jpg

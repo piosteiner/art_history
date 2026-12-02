@@ -2,8 +2,20 @@ public_id: 101074
 name: Marcel Nemes
 given_name: Marcel
 family_name: Nemes
+names: [Marczell von Nemes]
 kind: person
-birth: 1866
-death: 1930
+birth: 1866-05-04
+death: 1930-10-28
+description_md: Hungarian art collector (4 May 1866 – 28 October 1930);[[source/wikidata-q587955]] as Marczell de Nemes of Budapest he bought [[artist/rembrandt]]'s [[artwork/old-man-with-a-gold-chain]] from Böhler in 1912,[[source/aic-1922-4467]] and he owned [[artist/paul-cezanne]]'s [[artwork/le-garcon-au-gilet-rouge]] until the Manzi-Joyant sale of 1913.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q587955
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+sources:
+  birth:
+    - note: date of birth 4 May 1866 (P569)
+      source: wikidata-q587955
+      accessed: 2026-12-01
+  death:
+    - note: date of death 28 October 1930 (P570)
+      source: wikidata-q587955
+      accessed: 2026-12-01

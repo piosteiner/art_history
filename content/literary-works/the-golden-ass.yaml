@@ -1,0 +1,94 @@
+public_id: 134150
+name: The Golden Ass
+names:
+  - lang: la
+    role: original
+    text: Metamorphoseon
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1044767
+  - lang: la
+    role: original
+    text: Asinus aureus
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1044767
+  - lang: pl
+    role: original
+    text: Metamorfozy albo Złoty osioł
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1044767
+  - text: Metamorfoses
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1044767
+  - text: Golden Ass
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1044767
+  - text: Metamorphoses
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1044767
+  - text: Apul. Met.
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1044767
+  - lang: nl
+    role: translation
+    text: De gouden ezel
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1044767
+  - lang: fr
+    role: translation
+    text: Métamorphoses
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1044767
+  - lang: de
+    role: translation
+    text: Metamorphosen
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1044767
+  - lang: it
+    role: translation
+    text: Le metamorfosi
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1044767
+  - lang: es
+    role: translation
+    text: El asno de oro
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1044767
+  - lang: ja
+    role: translation
+    text: 黄金のロバ
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1044767
+  - lang: zh
+    role: translation
+    text: 金驴记
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1044767
+  - lang: ko
+    role: translation
+    text: 황금 당나귀
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1044767
+  - lang: ru
+    role: translation
+    text: Метаморфозы
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1044767
+wikidata_id: Q1044767
+metadata:
+  sources: [Wikidata Q1044767 (retrieved 2026-12-01)]

@@ -4,3 +4,11 @@ given_name: Lorenzo
 family_name: Guicciardini
 birth: 1652
 death: 1710
+description_md: Count Lorenzo Guicciardini of Florence, son of [[person/francesco-guicciardini]], from whom he inherited [[artist/fra-angelico]]'s [[artwork/the-adoration-of-the-magi-angelico]]; it passed to his son [[person/francesco-gaetano-guicciardini]].[[source/nga-1952-2-2]]
+relationships:
+  - type: child_of
+    to: person/francesco-guicciardini
+    sources:
+      - note: by inheritance to his son, Count Lorenzo Guicciardini
+        source: nga-1952-2-2
+        accessed: 2026-12-02

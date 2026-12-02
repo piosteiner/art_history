@@ -3,7 +3,18 @@ name: François Depeaux
 given_name: François
 family_name: Depeaux
 kind: person
-birth: 1853
-death: 1920
+birth: 1853-07-13
+death: 1920-10-11
+description_md: French industrialist, art collector and patron (13 July 1853 – 11 October 1920), a defender of the School of Rouen;[[source/wikipedia-en-francois-depeaux]] he owned [[artist/claude-monet]]'s [[artwork/le-phare-de-honfleur]] and [[artwork/le-diner]] and [[artist/alfred-sisley]]'s [[artwork/ete-a-bougival]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q3084418
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+sources:
+  birth:
+    - note: '"François Depeaux (13 July 1853 - 11 October 1920)"'
+      source: wikipedia-en-francois-depeaux
+      accessed: 2026-12-01
+  death:
+    - note: "\"(13 July 1853 - 11 October 1920)\" — the date of the Kunsthaus record's estate step"
+      source: wikipedia-en-francois-depeaux
+      accessed: 2026-12-01

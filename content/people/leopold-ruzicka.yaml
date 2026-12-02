@@ -2,3 +2,21 @@ public_id: 114901
 name: Leopold Ruzicka
 given_name: Leopold
 family_name: Ruzicka
+names:
+  - Leopold Ružička
+  - kind: birth
+    role: former
+    text: Lavoslav Stjepan Ružička
+birth: 1887-09-13
+death: 1976-09-26
+description_md: Croatian-Swiss chemist (13 September 1887 – 26 September 1976), joint winner of the Nobel Prize in Chemistry of 1939, who worked most of his life in Switzerland;[[source/wikipedia-en-leopold-ruzicka]] from 1939 to 1951 he collected Dutch and Flemish paintings for the Kunsthaus Zürich (the Ruzicka foundation), among them [[artist/frans-hals]]'s [[artwork/bildnis-eines-alteren-dunkelhaarigen-mannes]] and [[artist/jan-steen]]'s [[artwork/hochzeitsfest-in-einer-bauernschenke]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q122996
+sources:
+  birth:
+    - note: '"born Lavoslav Stjepan Ružička; 13 September 1887 – 26 September 1976"'
+      source: wikipedia-en-leopold-ruzicka
+      accessed: 2026-12-01
+  death:
+    - note: '"(… 13 September 1887 – 26 September 1976)"'
+      source: wikipedia-en-leopold-ruzicka
+      accessed: 2026-12-01

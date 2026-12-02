@@ -2,3 +2,16 @@ public_id: 111832
 name: Reginald Garton Wilberforce
 given_name: Reginald Garton
 family_name: Wilberforce
+birth: 1838-01-23
+death: 1914-01-19
+description_md: English barrister (23 January 1838 – 19 January 1914), son of Samuel Wilberforce,[[source/wikidata-q43976892]] of Lavington House, Petworth, father of [[person/octavia-wilberforce]];[[source/wikipedia-en-octavia-wilberforce]] he owned [[artist/callisto-piazza]]'s [[artwork/il-gentiluomo-con-cagnolino]], once in the Orléans collection.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q43976892
+sources:
+  birth:
+    - note: date of birth 23 January 1838 (P569, referenced)
+      source: wikidata-q43976892
+      accessed: 2026-12-01
+  death:
+    - note: date of death 19 January 1914 (P570, referenced) — the year the record has the painting pass to Susan and Octavia Wilberforce
+      source: wikidata-q43976892
+      accessed: 2026-12-01

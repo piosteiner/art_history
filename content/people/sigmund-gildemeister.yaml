@@ -2,3 +2,16 @@ public_id: 112296
 name: Sigmund Gildemeister
 given_name: Sigmund
 family_name: Gildemeister
+birth: 1878
+death: 1954
+description_md: Merchant and art collector (1878–1954),[[source/wikidata-q140707429]] who owned [[artist/camille-pissarro]]'s [[artwork/paysanne-demelant-de-la-laine]] from the early 1920s, probably bought from the [[institution/graphisches-kabinett-bremen]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q140707429
+sources:
+  birth:
+    - note: description „Kaufmann und Kunstsammler 1878-1954“
+      source: wikidata-q140707429
+      accessed: 2026-12-01
+  death:
+    - note: description „Kaufmann und Kunstsammler 1878-1954“
+      source: wikidata-q140707429
+      accessed: 2026-12-01

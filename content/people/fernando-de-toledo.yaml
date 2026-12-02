@@ -2,3 +2,12 @@ public_id: 101257
 name: Fernando de Toledo
 given_name: Fernando
 family_name: de Toledo
+description_md: Illegitimate son of the Duke of Alba, [[person/fernando-alvarez-de-toledo-3rd-duke-of-alba]]; he held [[artist/hieronymus-bosch]]'s [[artwork/the-garden-of-earthly-delights]] from 1568 to 1591, when Philip II bought it at the sale of his goods.[[source/museo-del-prado-coleccion]]
+relationships:
+  - type: child_of
+    to: person/fernando-alvarez-de-toledo-3rd-duke-of-alba
+    kinship: outside_marriage
+    sources:
+      - note: “Fernando de Toledo, hijo ilegítimo del duque de Alba, 1568-91;” (The Garden of Earthly Delights)
+        source: museo-del-prado-coleccion
+        accessed: 2026-12-01

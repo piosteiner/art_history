@@ -1,2 +1,12 @@
 public_id: 115194
 name: Rudolph Lepke’s Kunst-Auctions-Haus
+kind: auction house
+founded: 1863
+place: berlin
+description_md: Berlin auction house founded in 1863 by the art dealer Rudolph Lepke; it ended with "Aryanization" in 1935.[[source/wikidata-q20054452]] Its sales included [[artist/jacob-van-ruisdael]]'s [[artwork/die-bleichen-von-haarlem]] (1887 and 1930)[[source/kunsthaus-zurich-sammlung-online]] and his [[artwork/dunes-by-the-sea]] (31 March 1925, 16,500 Reichsmarks).[[source/nga-2017-55-1]]
+wikidata_id: Q20054452
+sources:
+  founded:
+    - note: ""
+      source: wikidata-q20054452
+      accessed: 2026-12-02

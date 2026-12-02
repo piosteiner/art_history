@@ -1,8 +1,21 @@
 public_id: 121090
 name: Koninklijke Bijenkorf Beheer
+kind: company
+founded: 1966
+dissolved: 1999
 place: amsterdam
+description_md: Dutch holding company (KBB) of the Bijenkorf and HEMA group, formed on 1 February 1966 and taken over by Vendex in 1999.[[source/wikipedia-nl-koninklijke-bijenkorf-beheer]] It owned [[artist/theo-van-doesburg]]'s [[artwork/komposition-v-farbentwurf-fur-glasfenster]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q3087406
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/379/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+  founded:
+    - note: ""
+      source: wikipedia-nl-koninklijke-bijenkorf-beheer
+      accessed: 2026-12-02
+  dissolved:
+    - note: ""
+      source: wikipedia-nl-koninklijke-bijenkorf-beheer
+      accessed: 2026-12-02

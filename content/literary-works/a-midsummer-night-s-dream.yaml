@@ -1,0 +1,58 @@
+public_id: 134126
+name: A Midsummer Night's Dream
+names:
+  - text: A Midſommer nights Dreame
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q104871
+  - lang: fr
+    role: translation
+    text: Le Songe d'une nuit d'été
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q104871
+  - lang: de
+    role: translation
+    text: Ein Sommernachtstraum
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q104871
+  - lang: it
+    role: translation
+    text: Sogno di una notte di mezza estate
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q104871
+  - lang: es
+    role: translation
+    text: El sueño de una noche de verano
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q104871
+  - lang: ja
+    role: translation
+    text: 夏の夜の夢
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q104871
+  - lang: zh
+    role: translation
+    text: 仲夏夜之梦
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q104871
+  - lang: ko
+    role: translation
+    text: 한여름 밤의 꿈
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q104871
+  - lang: ru
+    role: translation
+    text: Сон в летнюю ночь
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q104871
+wikidata_id: Q104871
+metadata:
+  sources: [Wikidata Q104871 (retrieved 2026-12-01)]

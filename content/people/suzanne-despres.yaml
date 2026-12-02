@@ -2,3 +2,29 @@ public_id: 121012
 name: Suzanne Desprès
 given_name: Suzanne
 family_name: Desprès
+names:
+  - kind: birth
+    lang: fr
+    role: alternative
+    text: Joséphine-Charlotte Bonvalet
+birth: 1875-12-16
+death: 1951-07-01
+description_md: French stage and screen actress (born Joséphine-Charlotte Bonvalet), wife of the actor-manager [[person/aurelien-lugne-poe]]; Vuillard painted her portrait in 1908.[[source/wikipedia-en-suzanne-despres]] [[artist/edouard-vuillard]]'s [[artwork/annette-et-jacques-roussel-faisant-leur-devoir]] was painted on the back of that portrait, dedicated "à Suzanne Desprès"; the couple kept it until the sale of their collection at the Hôtel Drouot on 22 June 1945, after which the two paintings were separated.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q2749936
+relationships:
+  - type: married_to
+    to: person/aurelien-lugne-poe
+    kinship: marriage
+    sources:
+      - note: '"Desprès married Lugné-Poe"'
+        source: wikipedia-en-suzanne-despres
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: at Verdun (Wikidata also has 1873)
+      source: wikipedia-en-suzanne-despres
+      accessed: 2026-12-01
+  death:
+    - note: ""
+      source: wikipedia-en-suzanne-despres
+      accessed: 2026-12-01

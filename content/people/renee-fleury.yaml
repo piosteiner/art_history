@@ -2,3 +2,15 @@ public_id: 127568
 name: Renée Fleury
 given_name: Renée
 family_name: Fleury
+names:
+  - kind: birth
+    lang: fr
+    role: alternative
+    text: Renée Bianchi
+death: 1948
+description_md: Vicomtesse Fleury, born Renée Bianchi (died 1948), who inherited [[artist/jacques-louis-david]]'s [[artwork/portrait-of-madame-adelaide-pastoret]] from her sister [[person/therese-murat]] in 1940.[[source/aic-1967-228]]
+sources:
+  death:
+    - note: died 1948
+      source: aic-1967-228
+      accessed: 2026-12-02

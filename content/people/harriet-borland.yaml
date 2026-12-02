@@ -2,3 +2,21 @@ public_id: 128297
 name: Harriet Borland
 given_name: Harriet
 family_name: Borland
+names:
+  - kind: birth
+    lang: en
+    role: alternative
+    text: Harriet Olivia Blair
+birth: 1847-01-30
+death: 1933-09-16
+description_md: Born Harriet Olivia Blair,[[source/wikidata-q136736335]] of Chicago (Mrs. Harriet Borland), who bought [[artist/claude-monet]]'s [[artwork/sandvika-norway]] from Durand-Ruel in New York on 13 February 1901 for $3,500; at her death in 1933 it passed to her son [[person/bruce-borland]].[[source/aic-1961-790]]
+wikidata_id: Q136736335
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q136736335
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q136736335
+      accessed: 2026-12-02

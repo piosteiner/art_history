@@ -1,0 +1,48 @@
+public_id: 134141
+name: Nart saga
+names:
+  - lang: fr
+    role: translation
+    text: Nartes
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q613075
+  - lang: de
+    role: translation
+    text: Narten
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q613075
+  - lang: it
+    role: translation
+    text: Saghe dei Nart
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q613075
+  - lang: es
+    role: translation
+    text: Saga de los Nart
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q613075
+  - lang: ja
+    role: translation
+    text: ナルト叙事詩
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q613075
+  - lang: zh
+    role: translation
+    text: 納爾特敘事詩
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q613075
+  - lang: ru
+    role: translation
+    text: нартский эпос
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q613075
+wikidata_id: Q613075
+metadata:
+  sources: [Wikidata Q613075 (retrieved 2026-12-01)]

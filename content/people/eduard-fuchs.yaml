@@ -2,5 +2,23 @@ public_id: 124177
 name: Eduard Fuchs
 given_name: Eduard
 family_name: Fuchs
-birth: 1870
-death: 1940
+birth: 1870-01-31
+death: 1940-01-26
+description_md: German cultural historian, Marxist writer and art collector, editor of books on Daumier and Gavarni; he fled to France in 1933 and his collection was confiscated.[[source/wikipedia-de-eduard-fuchs-kulturwissenschaftler]] Of Berlin-Zehlendorf, he owned [[artist/honore-daumier]]'s [[artwork/the-troubadour]] by 1928; it may have been among nine Daumier paintings he transferred to his friend [[person/felix-weil]] as security for a loan and sent to Rotterdam, and so escaped the Gestapo; it passed to his wife [[person/margaret-fuchs]].[[source/cma-1958-23]]
+wikidata_id: Q78316
+relationships:
+  - type: married_to
+    to: person/margaret-fuchs
+    sources:
+      - note: by descent to his wife, Margaret Fuchs
+        source: cma-1958-23
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: in Göppingen
+      source: wikipedia-de-eduard-fuchs-kulturwissenschaftler
+      accessed: 2026-12-02
+  death:
+    - note: in Paris
+      source: wikipedia-de-eduard-fuchs-kulturwissenschaftler
+      accessed: 2026-12-02

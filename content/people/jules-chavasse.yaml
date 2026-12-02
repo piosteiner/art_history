@@ -2,3 +2,16 @@ public_id: 127936
 name: Jules Chavasse
 given_name: Jules
 family_name: Chavasse
+birth: 1858
+death: 1919
+description_md: French entrepreneur, patron and art collector, who died in Paris.[[source/wikidata-q108812219]] He owned [[artist/odilon-redon]]'s [[artwork/pandora]], sold in his sale at the Hôtel Drouot on 22 June 1922 (no. 26).[[source/nga-1963-10-56]]
+wikidata_id: Q108812219
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q108812219
+      accessed: 2026-12-02
+  death:
+    - note: Paris
+      source: wikidata-q108812219
+      accessed: 2026-12-02

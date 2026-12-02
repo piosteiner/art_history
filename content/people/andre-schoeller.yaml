@@ -2,3 +2,16 @@ public_id: 115579
 name: André Schoeller
 given_name: André
 family_name: Schoeller
+birth: 1879
+death: 1955
+description_md: Paris art historian, dealer and expert at the Hôtel Drouot.[[source/wikidata-q69555013]] He bought [[artist/edgar-degas]]'s [[artwork/l-entree-des-croises-a-constantinople-d-apres-delacroix]] at the Fèvre sale on 12 June 1934 for 4,350 francs, the sale at which he was one of the experts,[[source/kunsthaus-zurich-sammlung-online]] and in 1935 [[artist/camille-pissarro]]'s [[artwork/edge-of-the-woods-near-l-hermitage-pontoise]].[[source/cma-1951-356]]
+wikidata_id: Q69555013
+sources:
+  birth:
+    - note: "*1879, +1955 (Wikidata the same); the Cleveland Museum gives 1898–1991"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: "*1879, +1955"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

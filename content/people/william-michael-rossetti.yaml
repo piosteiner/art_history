@@ -2,5 +2,16 @@ public_id: 126286
 name: William Michael Rossetti
 given_name: William Michael
 family_name: Rossetti
-birth: 1829
-death: 1919
+birth: 1829-09-25
+death: 1919-02-05
+description_md: English writer and critic, of the Pre-Raphaelite circle.[[source/wikipedia-en-william-michael-rossetti]] He owned [[artist/william-blake]]'s [[artwork/st-matthew]] in London by 1863.[[source/cma-2017-4]]
+wikidata_id: Q719428
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-william-michael-rossetti
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-william-michael-rossetti
+      accessed: 2026-12-02

@@ -2,3 +2,25 @@ public_id: 100363
 name: Albert Julius Ullmann
 given_name: Albert Julius
 family_name: Ullmann
+birth: 1862
+death: 1912
+description_md: Managing director of the Frankfurt chemical works Cassella and art collector (1862–1912);[[source/wikidata-q134006281]] his collection of late Gothic sculpture, among them [[artist/niklaus-weckmann]]'s [[artwork/heiliger-sebastian]], was published in the *Cicerone* in 1916 and stayed with his widow [[person/hedwig-frieda-ullmann]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q134006281
+relationships:
+  - type: married_to
+    to: person/hedwig-frieda-ullmann
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"Witwe des Obengenannten" (Heiliger Sebastian, after Albert Julius Ullmann)'
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: date of birth 1862 (P569, referenced to Proveana)
+      source: wikidata-q134006281
+      accessed: 2026-12-01
+  death:
+    - note: date of death 1912 (P570, referenced to Proveana) — the year his widow inherited, per the Kunsthaus records
+      source: wikidata-q134006281
+      accessed: 2026-12-01

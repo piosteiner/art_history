@@ -1,2 +1,12 @@
 public_id: 115176
 name: Phillips
+kind: auction house
+founded: 1796
+place: london
+description_md: British auction house founded in London in 1796.[[source/wikipedia-en-phillips-auctioneers]] Its sales included [[artist/jan-steen]]'s [[artwork/hochzeitsfest-in-einer-bauernschenke]] (1815)[[source/kunsthaus-zurich-sammlung-online]] and [[artist/rembrandt]]'s [[artwork/lucretia]] (bought in on 14 April 1826, sold in the Zachary sale of 31 May 1828).[[source/nga-1937-1-76]]
+wikidata_id: Q1627928
+sources:
+  founded:
+    - note: ""
+      source: wikipedia-en-phillips-auctioneers
+      accessed: 2026-12-02

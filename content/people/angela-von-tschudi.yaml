@@ -2,6 +2,30 @@ public_id: 101110
 name: Angela von Tschudi
 given_name: Angela
 family_name: von Tschudi
+names:
+  - kind: birth
+    role: former
+    text: Angela Fausta Oliveras Gonzales
 kind: person
+birth: 1873-04-28
+death: 1952-06-17
+description_md: Born Angela Fausta Oliveras Gonzales in Spain (28 April 1873 – 17 June 1952, Madrid), wife of [[person/hugo-von-tschudi]].[[source/wikidata-q112233974]]
+wikidata_id: Q112233974
 metadata:
   sources: [Wikidata null (retrieved 2026-10-18)]
+relationships:
+  - type: died_in
+    to: place/madrid
+    sources:
+      - note: place of death Madrid (P20)
+        source: wikidata-q112233974
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: date of birth 28 April 1873 (P569), country of birth Spain (P19)
+      source: wikidata-q112233974
+      accessed: 2026-12-01
+  death:
+    - note: date of death 17 June 1952 (P570), Madrid (P20)
+      source: wikidata-q112233974
+      accessed: 2026-12-01

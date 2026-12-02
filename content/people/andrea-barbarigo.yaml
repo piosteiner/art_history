@@ -2,3 +2,11 @@ public_id: 129009
 name: Andrea Barbarigo
 given_name: Andrea
 family_name: Barbarigo
+description_md: Son of [[person/cristoforo-barbarigo]], from whom he inherited [[artist/titian]]'s [[artwork/venus-with-a-mirror]].[[source/nga-1937-1-34]]
+relationships:
+  - type: child_of
+    to: person/cristoforo-barbarigo
+    sources:
+      - note: by inheritance to his son, Andrea Barbarigo
+        source: nga-1937-1-34
+        accessed: 2026-12-02

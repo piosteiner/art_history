@@ -1,2 +1,16 @@
 public_id: 123776
 name: United States Forces in Austria
+kind: army
+founded: 1945
+dissolved: 1955
+description_md: The United States' military organisation in occupied Austria, 1945–1955, with administrative and cultural functions.[[source/wikipedia-de-united-states-forces-in-austria]] It held [[artist/david-teniers-the-younger]]'s [[artwork/landscape-with-peasants-dancing]] after its repatriation to Austria on 16 May 1946 and restituted it to Louis de Rothschild on 28 September 1946.[[source/cma-1996-271]]
+wikidata_id: Q2495328
+sources:
+  founded:
+    - note: ""
+      source: wikipedia-de-united-states-forces-in-austria
+      accessed: 2026-12-02
+  dissolved:
+    - note: ""
+      source: wikipedia-de-united-states-forces-in-austria
+      accessed: 2026-12-02

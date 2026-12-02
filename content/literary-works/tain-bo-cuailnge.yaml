@@ -1,0 +1,56 @@
+public_id: 134112
+name: Táin Bó Cúailnge
+names:
+  - text: The Cattle Raid of Cooley
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q399113
+  - text: The Táin
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q399113
+  - text: Tain Bo Cuailnge
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q399113
+  - text: The Tain
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q399113
+  - text: Táin Bó Cúalnge
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q399113
+  - lang: de
+    role: translation
+    text: Táin Bó Cuailnge
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q399113
+  - lang: ja
+    role: translation
+    text: クーリーの牛争い
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q399113
+  - lang: zh
+    role: translation
+    text: 夺牛长征记
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q399113
+  - lang: ko
+    role: translation
+    text: 쿠얼릉거의 소도둑
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q399113
+  - lang: ru
+    role: translation
+    text: Похищение быка из Куальнге
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q399113
+wikidata_id: Q399113
+metadata:
+  sources: [Wikidata Q399113 (retrieved 2026-12-01)]

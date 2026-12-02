@@ -2,3 +2,24 @@ public_id: 129797
 name: Richard Worsley
 given_name: Richard
 family_name: Worsley
+birth: 1751-02-13
+death: 1805-08-08
+description_md: British politician and collector of antiquities, of Appuldurcombe House, Isle of Wight (Sir Richard Worsley, 7th Baronet).[[source/wikipedia-en-sir-richard-worsley-7th-baronet]] He owned [[artist/antonis-mor]]'s [[artwork/portrait-of-a-seated-woman]] by 1804, as a pendant to a portrait of a seated man; it descended to his niece [[person/henrietta-anna-maria-charlotte-bridgeman]].[[source/aic-1941-29]]
+wikidata_id: Q7528684
+relationships:
+  - type: relative_of
+    to: person/henrietta-anna-maria-charlotte-bridgeman
+    label: niece
+    sources:
+      - note: by descent to his niece Henrietta Anna Maria Charlotte Bridgeman
+        source: aic-1941-29
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikipedia-en-sir-richard-worsley-7th-baronet
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikipedia-en-sir-richard-worsley-7th-baronet
+      accessed: 2026-12-02

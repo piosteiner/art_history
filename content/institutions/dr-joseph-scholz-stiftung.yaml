@@ -1,6 +1,8 @@
 public_id: 121139
 name: Dr. Joseph Scholz Stiftung
+kind: foundation
 place: zurich
+description_md: "Zürich foundation that acquired old master paintings recorded in the Kunsthaus Zürich collection: [[artist/sebastien-stoskopff]]'s [[artwork/schrankbild-mit-trinkgeschirr-und-spanschachteln]] (2007), [[artist/philippe-de-champaigne]]'s [[artwork/le-voile-de-sainte-veronique]] (2012), [[artist/giovanni-lanfranco]]'s [[artwork/l-addio-di-rinaldo-ad-armida]] (2014) and [[artist/titian]]'s [[artwork/paesaggio-serale-con-coppia-paesaggio-rogers]] (2019).[[source/kunsthaus-zurich-sammlung-online]]"
 sources:
   place:
     - url: https://collection.kunsthaus.ch/de/collection/item/4115/

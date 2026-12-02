@@ -2,3 +2,29 @@ public_id: 112277
 name: Jan Gildemeester Jansz
 given_name: Jan Gildemeester
 family_name: Jansz
+birth: 1744
+death: 1799
+description_md: Dutch art collector (1744, Lisbon – 1799, Amsterdam);[[source/wikipedia-en-jan-gildemeester]] [[artist/jacob-ochtervelt]]'s [[artwork/die-backgammon-spieler]] appears in Adriaan de Lelie's painting of his picture gallery at Herengracht 475 of 1794/95,[[source/kunsthaus-zurich-sammlung-online]] and he bought [[artist/adriaen-van-de-velde]]'s [[artwork/pastoral-landscape-with-ruins]] at auction in 1771.[[source/aic-1894-1024]]
+wikidata_id: Q2663888
+relationships:
+  - type: born_in
+    to: place/lisbon
+    sources:
+      - note: '"(Lisbon, 1744 – …)"'
+        source: wikipedia-en-jan-gildemeester
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/amsterdam
+    sources:
+      - note: '"Amsterdam, 1799"'
+        source: wikipedia-en-jan-gildemeester
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"Jan Gildemeester Jansz. (Lisbon, 1744 – Amsterdam, 1799)" — Wikidata: 18 April 1744'
+      source: wikipedia-en-jan-gildemeester
+      accessed: 2026-12-01
+  death:
+    - note: '"(Lisbon, 1744 – Amsterdam, 1799)" — Wikidata: 18 February 1799'
+      source: wikipedia-en-jan-gildemeester
+      accessed: 2026-12-01

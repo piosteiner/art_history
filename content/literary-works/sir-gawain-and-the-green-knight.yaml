@@ -1,0 +1,68 @@
+public_id: 134125
+name: Sir Gawain and the Green Knight
+names:
+  - lang: en
+    role: original
+    text: Sir Gawayn and þe Grene Knyȝt
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q756715
+  - text: Sir Gawayne and the Green Knight
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q756715
+  - text: Gawayne and the Grene Knight
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q756715
+  - lang: nl
+    role: translation
+    text: Heer Gawein en de groene ridder
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q756715
+  - lang: fr
+    role: translation
+    text: Sire Gauvain et le Chevalier vert
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q756715
+  - lang: it
+    role: translation
+    text: Sir Gawain e il Cavaliere Verde
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q756715
+  - lang: es
+    role: translation
+    text: Sir Gawain y el Caballero Verde
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q756715
+  - lang: ja
+    role: translation
+    text: ガウェイン卿と緑の騎士
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q756715
+  - lang: zh
+    role: translation
+    text: 高文爵士与绿骑士
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q756715
+  - lang: ko
+    role: translation
+    text: 가웨인 경과 녹기사
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q756715
+  - lang: ru
+    role: translation
+    text: Сэр Гавейн и Зелёный Рыцарь
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q756715
+wikidata_id: Q756715
+metadata:
+  sources: [Wikidata Q756715 (retrieved 2026-12-01)]

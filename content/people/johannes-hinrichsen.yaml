@@ -2,3 +2,16 @@ public_id: 111849
 name: Johannes Hinrichsen
 given_name: Johannes
 family_name: Hinrichsen
+birth: 1884-02-28
+death: 1971-03-30
+description_md: German art dealer (28 February 1884 – 30 March 1971);[[source/wikidata-q28977099]] from 1928 partner of Paul Lindpaintner in the Berlin firm Hinrichsen & Lindpaintner, he took part in Nazi looting as a buyer for [[person/hermann-goring]]; in 1938 he acquired Leopold von Andrian's villa at Altaussee and after 1945 dealt from there.[[source/wikipedia-de-johannes-hinrichsen]] Emil Bührle bought late Gothic sculptures from him, among them [[artwork/stehende-muttergottes-mit-taube]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q28977099
+sources:
+  birth:
+    - note: date of birth 28 February 1884 (P569, referenced to the GND)
+      source: wikidata-q28977099
+      accessed: 2026-12-01
+  death:
+    - note: date of death 30 March 1971 (P570, referenced to the GND)
+      source: wikidata-q28977099
+      accessed: 2026-12-01

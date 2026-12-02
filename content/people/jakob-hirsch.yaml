@@ -2,3 +2,23 @@ public_id: 112048
 name: Jakob Hirsch
 given_name: Jakob
 family_name: Hirsch
+birth: 1874-06-17
+death: 1955-06-24
+description_md: German-Swiss dealer in coins and antiquities (17 June 1874, Altenkunstadt – 24 June 1955, Paris);[[source/wikipedia-de-jacob-hirsch]] he owned [[artist/honore-daumier]]'s [[artwork/les-deux-avocats]] and, writing from New York in 1952, dealt with the Kunsthaus Zürich over the [[artwork/sitzende-maria-mit-kind]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q13693861
+relationships:
+  - type: died_in
+    to: place/paris
+    sources:
+      - note: „† 24. Juni 1955 in Paris“
+        source: wikipedia-de-jacob-hirsch
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: „* 17. Juni 1874 in Altenkunstadt in Oberfranken“
+      source: wikipedia-de-jacob-hirsch
+      accessed: 2026-12-01
+  death:
+    - note: „† 24. Juni 1955 in Paris“
+      source: wikipedia-de-jacob-hirsch
+      accessed: 2026-12-01

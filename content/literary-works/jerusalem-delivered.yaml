@@ -1,0 +1,72 @@
+public_id: 134128
+name: Jerusalem Delivered
+names:
+  - lang: it
+    role: original
+    text: Gerusalemme liberata
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1053313
+  - text: La Gerusalemme liberata
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1053313
+  - text: Jerusalem Liberated
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1053313
+  - text: The Liberation of Jerusalem
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1053313
+  - lang: nl
+    role: translation
+    text: Jeruzalem verlost
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1053313
+  - lang: fr
+    role: translation
+    text: La Jérusalem délivrée
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1053313
+  - lang: de
+    role: translation
+    text: Das befreite Jerusalem
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1053313
+  - lang: es
+    role: translation
+    text: Jerusalén liberada
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1053313
+  - lang: ja
+    role: translation
+    text: エルサレム解放
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1053313
+  - lang: zh
+    role: translation
+    text: 耶路撒冷的解放
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1053313
+  - lang: ko
+    role: translation
+    text: 해방된 예루살렘
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1053313
+  - lang: ru
+    role: translation
+    text: Освобождённый Иерусалим
+    sources:
+      - accessed: 2026-12-01
+        wikidata: Q1053313
+wikidata_id: Q1053313
+metadata:
+  sources: [Wikidata Q1053313 (retrieved 2026-12-01)]

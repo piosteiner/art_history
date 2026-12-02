@@ -112,6 +112,14 @@ relationships:
       - accessed: 2026-10-18
         property: P135
         wikidata: Q134741
+  - type: married_to
+    to: person/julie-pissarro
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"given to Julie Pissarro (artist’s wife), Paris, by 1892"'
+        source: aic-1964-200
+        accessed: 2026-12-01
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Pissarro-portrait-c1900.jpg/1280px-Pissarro-portrait-c1900.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Pissarro-portrait-c1900.jpg

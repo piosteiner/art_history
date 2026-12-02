@@ -4,12 +4,20 @@ given_name: Gustave
 family_name: Tempelaere
 birth: 1840
 death: 1904
+description_md: French art dealer in Paris (1840–1904), who in 1865 married Félicité Brame, sister of the dealer Hector Brame, and had his gallery in the rue Laffitte; he represented François Bonvin and [[artist/henri-fantin-latour]].[[source/wikipedia-en-gustave-tempelaere]] He owned Fantin-Latour's [[artwork/autoportrait-assis-palette-a-la-main]] and dealt in [[artist/eugene-delacroix]]'s [[artwork/marchand-d-oranges-au-maroc]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q112116470
 sources:
   birth:
     - url: https://collection.kunsthaus.ch/de/collection/item/342/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - note: '"Gustave Tempelaere (1840-1904), was a French art dealer in Paris."'
+      source: wikipedia-en-gustave-tempelaere
+      accessed: 2026-12-01
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/342/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - note: '"Gustave Tempelaere (1840-1904)"'
+      source: wikipedia-en-gustave-tempelaere
+      accessed: 2026-12-01

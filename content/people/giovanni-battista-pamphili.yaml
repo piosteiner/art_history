@@ -2,3 +2,27 @@ public_id: 127585
 name: Giovanni Battista Pamphili
 given_name: Giovanni Battista
 family_name: Pamphili
+names:
+  - lang: it
+    role: alternative
+    text: Giovan Battista Pamphilj Aldobrandini
+birth: 1648
+death: 1709-11-07
+description_md: Italian prince (Giovan Battista Pamphilj Aldobrandini), son of [[person/olimpia-aldobrandini]],[[source/wikidata-q43987857]] from whom he inherited [[artist/giovanni-bellini]]'s [[artwork/the-feast-of-the-gods]][[source/nga-1942-9-1]] and probably [[artist/girolamo-da-carpi]]'s [[artwork/saint-luke-drawing-the-virgin-and-christ-child]], which passed to his son [[person/girolamo-pamphili]].[[source/aic-2007-246]] The NGA gives his death as 1710, the AIC and Wikidata as 1709.
+wikidata_id: Q43987857
+relationships:
+  - type: child_of
+    to: person/olimpia-aldobrandini
+    sources:
+      - note: by inheritance to her son, Giovan Battista Pamphilj Aldobrandini
+        source: nga-1942-9-1
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: ""
+      source: wikidata-q43987857
+      accessed: 2026-12-02
+  death:
+    - note: "NGA: d. 1710"
+      source: wikidata-q43987857
+      accessed: 2026-12-02

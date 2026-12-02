@@ -2,3 +2,16 @@ public_id: 112154
 name: Hendrikus Egbertus ten Cate
 given_name: Hendrikus Egbertus
 family_name: ten Cate
+birth: 1868-01-07
+death: 1955-12-09
+description_md: Dutch art collector (7 January 1868 – 9 December 1955);[[source/wikidata-q104118613]] he owned [[artist/govert-flinck]]'s [[artwork/dame-in-orientalischem-kostum]], which he lent to the Toledo Museum of Art in 1940, and [[artist/philips-koninck]]'s [[artwork/landschaft-mit-rastendem-wanderer]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q104118613
+sources:
+  birth:
+    - note: date of birth 7 January 1868 (P569, referenced to the RKD)
+      source: wikidata-q104118613
+      accessed: 2026-12-01
+  death:
+    - note: date of death 9 December 1955 (P570, referenced to the RKD)
+      source: wikidata-q104118613
+      accessed: 2026-12-01

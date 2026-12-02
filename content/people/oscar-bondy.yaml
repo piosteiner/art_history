@@ -2,3 +2,44 @@ public_id: 115269
 name: Oscar Bondy
 given_name: Oscar
 family_name: Bondy
+birth: 1870-10-19
+death: 1944-12-03
+description_md: Austrian sugar industrialist ("Zucker-Bondy") and collector of art and musical instruments in Vienna, persecuted by the Nazis because he was Jewish; after the Anschluss of 1938 he fled to Switzerland and then to the United States, and his collection was seized.[[source/wikipedia-en-oscar-bondy]] Among the confiscated works was the [[artwork/vesperbild-5]], formerly in the [[person/rosa-weiller]] collection, which was returned to his widow [[person/elisabeth-anna-bondy]] in 1949.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q15428578
+relationships:
+  - type: born_in
+    to: place/vienna
+    sources:
+      - note: born in Vienna
+        source: wikipedia-en-oscar-bondy
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/new-york-city
+    sources:
+      - note: died in New York
+        source: wikipedia-en-oscar-bondy
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/elisabeth-anna-bondy
+    kinship: marriage
+    ended_by: death
+    sources:
+      - note: '"his widow Elisabeth"'
+        source: wikipedia-en-oscar-bondy
+        accessed: 2026-12-01
+  - type: married_to
+    to: person/elizabeth-bondy
+    ended_by: death
+    sources:
+      - note: restituted to Oscar's widow, Elizabeth Bondy
+        source: aic-1964-318
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: the Kunsthaus gives *1870 Wien
+      source: wikipedia-en-oscar-bondy
+      accessed: 2026-12-01
+  death:
+    - note: the Kunsthaus gives +1944 New York
+      source: wikipedia-en-oscar-bondy
+      accessed: 2026-12-01

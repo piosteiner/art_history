@@ -2,3 +2,36 @@ public_id: 120783
 name: Wolfgang Macke
 given_name: Wolfgang
 family_name: Macke
+birth: 1913-02-08
+death: 1975-04-14
+description_md: German botanist, son of [[artist/august-macke]], born and died in Bonn.[[source/wikidata-q94871054]] [[artwork/landschaft-mit-kuhen-und-kamel]] came from his father's estate; the Kunsthaus Zürich bought it from him in 1955.[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q94871054
+relationships:
+  - type: born_in
+    to: place/bonn
+    sources:
+      - note: P19
+        source: wikidata-q94871054
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/bonn
+    sources:
+      - note: P20
+        source: wikidata-q94871054
+        accessed: 2026-12-01
+  - type: child_of
+    to: artist/august-macke
+    kinship: biological
+    sources:
+      - note: P22
+        source: wikidata-q94871054
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: P569
+      source: wikidata-q94871054
+      accessed: 2026-12-01
+  death:
+    - note: P570
+      source: wikidata-q94871054
+      accessed: 2026-12-01

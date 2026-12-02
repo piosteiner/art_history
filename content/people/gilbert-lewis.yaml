@@ -1,4 +1,13 @@
 public_id: 120237
-name: Gilbert Lewis
+name: Sir Gilbert Lewis
 given_name: Gilbert
 family_name: Lewis
+names:
+  - lang: en
+    role: alternative
+    text: Gilbert Lewis
+  - lang: en
+    role: alternative
+    text: Sir G. Lewis
+description_md: Sir Gilbert Lewis of Harpton Court, Radnorshire, who owned [[artist/adriaen-isenbrant]]'s [[artwork/flucht-nach-agypten]] after the [[person/wynn-ellis]] sale at Christie's in 1876, and [[artist/francesco-guardi]]'s [[artwork/l-isola-della-giudecca-con-le-chiese-delle-zitelle-e-del-redentore]]; both passed to [[person/w-h-duff-gordon]].[[source/kunsthaus-zurich-sammlung-online]]
+wikidata_id: Q75342073

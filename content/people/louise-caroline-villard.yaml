@@ -2,3 +2,15 @@ public_id: 115203
 name: Louise Caroline Villard
 given_name: Louise Caroline
 family_name: Villard
+names:
+  - kind: birth
+    lang: fr
+    role: alternative
+    text: Louise Caroline Paul
+birth: 1872
+description_md: Née Paul, of Paris. On 4 February 1934 she inherited [[artist/henri-rousseau]]'s [[artwork/la-promenade-dans-la-foret]] from the estate of [[person/antoine-villard]], and sold it to the Kunsthaus Zürich in 1939.[[source/kunsthaus-zurich-sammlung-online]]
+sources:
+  birth:
+    - note: "*1872"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

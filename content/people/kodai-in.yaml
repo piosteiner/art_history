@@ -1,2 +1,17 @@
 public_id: 130087
 name: Kōdai-in
+names:
+  - lang: ja
+    role: original
+    text: 高台院
+  - lang: ja
+    role: alternative
+    text: Nene
+death: 1624-10-17
+description_md: Aristocrat and Buddhist nun (高台院, formerly Nene), principal wife of Toyotomi Hideyoshi and founder of the Kōdai-ji in Kyoto.[[source/wikipedia-en-kodai-in]] She owned the sword [[artwork/mikazuki-munechika]] by [[artist/sanjo-munechika]], which was given after her death to [[person/tokugawa-hidetada]].[[source/kunishitei-201-298]]
+wikidata_id: Q1146603
+sources:
+  death:
+    - note: ""
+      source: wikipedia-en-kodai-in
+      accessed: 2026-12-02

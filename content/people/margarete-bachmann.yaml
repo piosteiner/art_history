@@ -2,3 +2,28 @@ public_id: 115397
 name: Margarete Bachmann
 given_name: Margarete
 family_name: Bachmann
+birth: 1891
+death: 1976
+description_md: Teacher at a Munich municipal trade school, born in New York, who lived in Munich from 1931 until her death; she was probably from Dresden, where her father Eugen Otto Bachmann (1856–1927) was a doctor. She owned [[artist/otto-dix]]'s [[artwork/matrosenbraut]] until 1958 — possibly from her parents.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: born_in
+    to: place/new-york-city
+    sources:
+      - note: "*1891 New York, NY"
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/munich
+    sources:
+      - note: +1976 München
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1891 New York (Stadtarchiv München)"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1976 München
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

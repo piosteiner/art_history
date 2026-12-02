@@ -2,3 +2,27 @@ public_id: 115268
 name: Rosa Weiller
 given_name: Rosa
 family_name: Weiller
+names:
+  - kind: birth
+    lang: de
+    role: alternative
+    text: Rosa Goldschmidt
+birth: 1852
+death: 1929
+description_md: Née Goldschmidt; collector in Frankfurt am Main, whose collection included the [[artwork/vesperbild-5]] by 1921; it was sold before her collection was auctioned at Helbing in 1930, and later belonged to [[person/oscar-bondy]] in Vienna.[[source/kunsthaus-zurich-sammlung-online]]
+relationships:
+  - type: died_in
+    to: place/frankfurt
+    sources:
+      - note: +1929 Frankfurt am Main
+        source: kunsthaus-zurich-sammlung-online
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: "*1852 Bad Homburg, +1929 Frankfurt am Main"
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01
+  death:
+    - note: +1929 Frankfurt am Main
+      source: kunsthaus-zurich-sammlung-online
+      accessed: 2026-12-01

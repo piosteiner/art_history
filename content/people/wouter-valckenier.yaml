@@ -4,3 +4,12 @@ given_name: Wouter
 family_name: Valckenier
 birth: 1705
 death: 1784
+description_md: Of Amsterdam, who with his family owned [[artist/peter-paul-rubens]]'s [[artwork/diana-and-her-nymphs-departing-for-the-hunt]]; it passed to his widow [[person/elisabeth-hooft]].[[source/cma-1959-190]]
+relationships:
+  - type: married_to
+    to: person/elisabeth-hooft
+    ended_by: death
+    sources:
+      - note: by descent to his widow, Elisabeth Hooft
+        source: cma-1959-190
+        accessed: 2026-12-02

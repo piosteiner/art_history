@@ -2,3 +2,29 @@ public_id: 101265
 name: Alonso de Cárdenas
 given_name: Alonso
 family_name: de Cárdenas
+birth: c. 1592
+death: 1666-08-18
+description_md: Alonso de Cárdenas, 1st Viscount of Villahermosa de Ambite (Madrid, c. 1592 – Madrid, 18 August 1666), Spanish ambassador in London from 1638 to 1655;[[source/wikipedia-en-alonso-de-cardenas-ambassador]] he bought [[artist/albrecht-durer]]'s [[artwork/durer-self-portrait-1498]] from David Murray for [[person/luis-mendez-de-haro]].[[source/museo-del-prado-coleccion]]
+wikidata_id: Q19335408
+relationships:
+  - type: born_in
+    to: place/madrid
+    sources:
+      - note: '"(Madrid, c. 1592 – …)"'
+        source: wikipedia-en-alonso-de-cardenas-ambassador
+        accessed: 2026-12-01
+  - type: died_in
+    to: place/madrid
+    sources:
+      - note: '"Madrid, 18 August 1666"'
+        source: wikipedia-en-alonso-de-cardenas-ambassador
+        accessed: 2026-12-01
+sources:
+  birth:
+    - note: '"(Madrid, c. 1592 – Madrid, 18 August 1666)"'
+      source: wikipedia-en-alonso-de-cardenas-ambassador
+      accessed: 2026-12-01
+  death:
+    - note: '"(Madrid, c. 1592 – Madrid, 18 August 1666)"'
+      source: wikipedia-en-alonso-de-cardenas-ambassador
+      accessed: 2026-12-01

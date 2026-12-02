@@ -4,3 +4,12 @@ given_name: Henry G.
 family_name: Dalton
 birth: 1862
 death: 1939
+description_md: Of Cleveland, who owned [[artist/jean-baptiste-pater]]'s [[artwork/spring-1951-486]] from about 1928; it passed to his nephew [[person/harry-d-kendrick]].[[source/cma-1951-486]]
+relationships:
+  - type: relative_of
+    to: person/harry-d-kendrick
+    label: nephew
+    sources:
+      - note: by descent to his nephew, Harry D. Kendrick
+        source: cma-1951-486
+        accessed: 2026-12-02
