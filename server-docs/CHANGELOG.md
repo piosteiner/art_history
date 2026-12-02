@@ -57,7 +57,7 @@ Format: date — what — why — how to revert.
 - **Revert:** convert back with `convert_entry('institution', id, 'person')`; the deleted steps from the History page
   (audit_log, `provenance` ids 11283 and 18326).
 
-### Data: auto-created entries at "info" level — in batches of 10 (people all done; institutions in progress, ~100 of 342)
+### Data: auto-created entries at "info" level — in batches of 10 (people and institutions all done)
 - **What:** (audit source `sql`) the auto-created people and institutions that the Quality page lists as info (rule 252:
   no Wikidata item, no relationship), now worked through like the warnings before: identity checked by dates before a
   Wikidata item is linked (`wikidata_id`); a description citing the museum record and, where one exists, Wikipedia or
@@ -215,6 +215,22 @@ Format: date — what — why — how to revert.
   Caspari, Agnew's, Colnaghi, Böhler, Lempertz, Kleinberger, Bachstitz, Silberman, Rosengart, Kunsthalle Basel,
   Kunstmuseum St. Gallen/Luzern, Bavarian National Museum, Ringling Museum, Phillips, Lepke, Koller, Kornfeld, Artemis,
   Leiris, Carré, Fine Arts Associates, Zentralbibliothek Zürich, Vichy France and others.
+- **Institutions, batches I11–I35 (2026-12-02): the last institutions** — none left at "info" without a check
+  (213 institution and 770 people findings stay "info", all acknowledged). Each got kind, place, founding/dissolution
+  where a source gives them, and a cited description of what it did with the work. Merges: galerie-le-brun (3836) →
+  galerie-lebrun; kunsthandlung-arnot (3878) → galerie-arnot (3166, Q113495765 — the CMA's name kept as an
+  alternative). Francis A. Drey (institution 3956) was a person — converted (now person 10957, Q56525704; born Munich
+  3 April 1886 per Wikidata, whose own description says 1885; died Kensington 1952; worked for Galerie A. S. Drey).
+  Linked to Wikidata among others: Artcurial, Brummer, Duveen, Sam Fogg, Kremsmünster Abbey, US Forces in Austria,
+  Sainte-Chapelle Dijon, Mellon Trust, Umlauff, Durlacher, Neumeister, Städel, Weiss Gallery, Spink, Quaritch, San Marco
+  Florence, Brame et Lorenceau, MEXT, Meiji government, Ferdinandeum, A. S. Drey, Lazard Frères, Alcázar of Seville,
+  Detroit Institute of Arts, Museo de la Trinidad, Ernst Múzeum, RISD Museum, Kamigamo Shrine, Jinkō-in, Santa Maria
+  Maggiore (Rome), San Niccolò Oltrarno, Kirchheim convent (1267–1802), Chartreuse de Champmol (1383, Wikidata 1388),
+  Saint-Bénigne Dijon, Revolutionary Tribunal, Daian-ji, Alfred Daber (Wikidata 1924–1970, the AIC has it lending in
+  1975), Japan's Ministry of Education (1871–2001), Imperial Japanese Army, Shuri City, Okinawa Prefecture, Tenri
+  Sankōkan. Kuroda Tōen (CMA: name only) is described as *probably* the Ginza ceramics shop of that name (its own site:
+  80th anniversary 2015, Rosanjin its early benefactor) — the museum does not say so. Not linked where the name alone
+  matched (O'Brien & Son ≠ the vehicle maker O'Brien & Sons; Chōhō-ji and Shōden-in items in other cities).
 - **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
   rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
 - **Why:** owner's request (2026-12-01) to go on with the 1,849 info items after the warnings.
