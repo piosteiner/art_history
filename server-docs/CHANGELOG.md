@@ -57,7 +57,7 @@ Format: date — what — why — how to revert.
 - **Revert:** convert back with `convert_entry('institution', id, 'person')`; the deleted steps from the History page
   (audit_log, `provenance` ids 11283 and 18326).
 
-### Data: auto-created entries at "info" level — in batches of 10 (in progress; 1,400 people of ~1,780 done)
+### Data: auto-created entries at "info" level — in batches of 10 (people all done; institutions in progress, ~100 of 342)
 - **What:** (audit source `sql`) the auto-created people and institutions that the Quality page lists as info (rule 252:
   no Wikidata item, no relationship), now worked through like the warnings before: identity checked by dates before a
   Wikidata item is linked (`wikidata_id`); a description citing the museum record and, where one exists, Wikipedia or
@@ -198,6 +198,23 @@ Format: date — what — why — how to revert.
   Corsini/Pandolfini, Titian's son Pomponio (child_of the artist), Barbarigo, Alewijn/Graafland, Pastoret widow and
   daughter, David-Weill widow, Bum, Palmer, Cereghetti's heir (Wikidata death date = the day the yoke passed).
   Not linked: Masuda Tarō (Odawara not confirmed), Richard Lane of Tokyo (the scholar lived in Kyoto), Henri Blum.
+- **Batches 141–144 (2026-12-02): the last people.** Japanese and Chinese owners from Japanese Wikipedia and Cultural
+  Heritage Online (the Shuowen manuscript's Zhang Lianchen, Mo Shengsun son of Mo Youzhi, Wanyan Jingxian, Bai Jian,
+  Takeda Chōbei VI; the Genji scrolls' Furukawa Mitsura and Takanashi Nisaburō; Wowake no Omi of the Inariyama sword;
+  Jinbei, finder of the King of Na seal; Kōdai-in, the Watanabes and Tamari Sannosuke of the Mikazuki Munechika and
+  Dōjigiri swords; Viscounts Matsudaira of Akashi and Tsuyama), Sir Richard Worsley, the 4th Earl of Yarborough,
+  Stephen C. Clark, J. Horace Harding, George Blumenthal, Isaac de Meyer and son.
+- **Institutions, batches I1–I10 (2026-12-02):** the generator (`info.py`, `"type": "institution"`) now writes kind,
+  place (with a `place` citation), founded/dissolved. Dealers get kind *gallery* as the existing ones. Merges:
+  kornfeld-cie (2782) → galerie-kornfeld (301), librairie-du-chateau-d-art-e-beyeler (2774) → galerie-beyeler (2381),
+  galerie-simon (2838) → galerie-louise-leiris (its name 1920–40). louis-francois-trouard (institution 2818) was a person —
+  converted (`convert_entry`, now person 10956, Q3260513). Galerie Schleissheim is the Bavarian State Painting
+  Collections' gallery, not a dealer. Two attributions in my own first drafts were wrong and corrected the same hour
+  (the Silberman still life is Juan de Zurbarán's, the Rosengart self-portrait Hans von Marées's) — the batch lister
+  now prints each work's creator. Linked: Goupil, Boussod Valadon, Cassirer (and Bruno & Paul Cassirer 1898–1901),
+  Caspari, Agnew's, Colnaghi, Böhler, Lempertz, Kleinberger, Bachstitz, Silberman, Rosengart, Kunsthalle Basel,
+  Kunstmuseum St. Gallen/Luzern, Bavarian National Museum, Ringling Museum, Phillips, Lepke, Koller, Kornfeld, Artemis,
+  Leiris, Carré, Fine Arts Associates, Zentralbibliothek Zürich, Vichy France and others.
 - **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
   rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
 - **Why:** owner's request (2026-12-01) to go on with the 1,849 info items after the warnings.
