@@ -4,6 +4,26 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-02
 
+### Data: artworks without a web page — worked through by holder (in progress: ~210 set, 581 open)
+- **What:** (audit source `sql`) `artworks.web_url` set only after matching the holder's record to the work
+  (inventory number, title, maker, date): Albertina (IIIF manifests' object numbers), Akademie der bildenden Künste
+  Wien (zetcom collection), British Library (archives catalogue, exact shelfmark), British Museum (registration
+  number → `P_`/`A_` address), Smithsonian (accession number), Harvard, SAAM, Berlin SMB (museum-digital), GNM,
+  Heidelberg, Bodleian, Berlin State Library (METS shelfmark), holders' own pages (Aachen *Wolfstür*, Bamberg
+  Veit-Stoß-Altar, Derveni krater, Delphi Charioteer and Naxian Sphinx, Byōdō-in, Buonconsiglio Torre Aquila,
+  Acropolis Museum). Japanese works: ColBase where a national museum holds them (TNM, KNM, Museum of the Imperial
+  Collections), else the Agency for Cultural Affairs record (kunishitei / Cultural Heritage Online; 132 of them
+  from Wikidata P4275); Korean designated heritage: the Korea Heritage Service portal. Owner (2026-12-02): works in
+  churches/temples without a page of their own get the state heritage record. Mu Qi's triptych: Kannon as web page,
+  crane and monkey (designated apart) as other web page. Piraeus Apollo marked OK (no holder page).
+- **Corrected on the way:** wrong Wikidata ids removed — `yayoi-pitcher-nara` (Q132397 = "pitcher") and
+  `ciclo-dei-mesi-torre-aquila` (Q245602 = "cycle of the months"); numbers added from the holders' records: BL
+  Or 7458 (1809 uigwe), BM 1999,0302.1 (moon jar), 1966,1221.1 (sutra box), SMB 8035 (Schreinmadonna), Freer
+  F1950.24, GNM SP10419. Noted, not changed: the Kurita vessels are kept at the Kyushu National Museum (Mason 1995:
+  Amagi Museum); SMB dates the Schreinmadonna "um oder sogar vor 1300" (ours c. 1330).
+- **Why:** owner (2026-12-02): go through the artworks without a web page one by one, sorted by museum.
+- **Revert:** per entry from the History page (audit_log, source `sql`, 2026-12-02).
+
 ### CMS Quality page: each check sorted its own sensible way
 - **What:** `src/admin/quality.js` — `SORTS` (A–Z, by museum / collection, by artist, by kind of entry, by country, by
   language, by the entry it was created from, by finding, most connected first, most likely first, farthest first) and
