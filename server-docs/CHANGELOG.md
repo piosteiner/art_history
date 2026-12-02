@@ -57,7 +57,7 @@ Format: date — what — why — how to revert.
 - **Revert:** convert back with `convert_entry('institution', id, 'person')`; the deleted steps from the History page
   (audit_log, `provenance` ids 11283 and 18326).
 
-### Data: auto-created entries at "info" level — in batches of 10 (in progress; 1,200 people of ~1,780 done)
+### Data: auto-created entries at "info" level — in batches of 10 (in progress; 1,300 people of ~1,780 done)
 - **What:** (audit source `sql`) the auto-created people and institutions that the Quality page lists as info (rule 252:
   no Wikidata item, no relationship), now worked through like the warnings before: identity checked by dates before a
   Wikidata item is linked (`wikidata_id`); a description citing the museum record and, where one exists, Wikipedia or
@@ -177,6 +177,17 @@ Format: date — what — why — how to revert.
   Souchère/Gelin, Bravo brothers, Pastoret, Stillman. Kept apart: Sergei Ivanovich "Stchoukine" (not linked to the Moscow
   collector — no source ties them), Adam Natanson, Nancy and Joseph Keithley (credit line only
   names both — no marriage entered).
+- **Batches 121–130 (2026-12-02):** merge: pierre-fouquet (9925) → pieter-fouquet (5219). Dates the museums give
+  differently, named and the sourced date stored: David Johnston d. 1853 (fr Wikipedia; NGA 1854), Agénor de Gramont
+  b. 1851 (NGA 1857), Harry Sperling b. 1906 (Wikipedia; CMA 1925), Carlo de' Medici b. 1595 (Wikipedia; Wikidata 1599),
+  Olimpia Aldobrandini d. 1681 (AIC 1682), Henri Vever d. 1942 (the AIC's record says 1897), the 7th Earl Beauchamp
+  d. 1938 (AIC 1936). George Cornwall Legh (d. 1877) is the 1862 buyer — the CMA dates his ownership from the 1882
+  exhibition. Lineages: Choiseul-Praslin (César Gabriel → Renaud César, given Q3424861 → César Hippolyte, Wikidata),
+  Reedtz-Thott (four generations, Wikidata), Liston Foulis, Borland, Gow, Cunningham, Hope (Adèle née Bichat, widow of
+  Henry Thomas Hope; her grandson the 8th Duke of Newcastle), Boussairolles, Dubaut, Kobler, Geddes, Kelvin Smith's
+  granddaughter. Linked after checking: Pompeo Aldrovandi, Arthur L. Nicholson (London dealer; the Bournemouth lender
+  of 1935 left apart), Rosanjin, Shima Tokuzō, Mathias Komor, Annie Swan Coburn, Charles Pillet, Thomas Moore Slade,
+  Samuel Sandars, Sir James Colebrooke (the 1756 buyer, not the banker d. 1752).
 - **Merged duplicates:** javier-goya (133) → francisco-javier-goya-bayeu (381); willy-russ-young (315) → willy-russ (7182);
   rene-de-gas (7521) → jean-baptiste-rene-de-gas (320).
 - **Why:** owner's request (2026-12-01) to go on with the 1,849 info items after the warnings.
