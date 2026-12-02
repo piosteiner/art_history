@@ -306,10 +306,85 @@ async function stop() {
   if (running) await running;
 }
 
+// ---------------------------------------------------------------------------------------------------------------
+// Sorting (owner 2026-12-02: "the sorting should always be sensible to the type of quality issue"). Each check has
+// its own default — artworks without a web page by the museum that holds them (one museum's online collection at a
+// time), duplicates most likely first, missing descriptions most connected first … — and further orders to choose;
+// A–Z (and the other general orders) can be set for all checks at once. A sort either groups (`group`: the rows get
+// a heading per museum, artist, country …) or ranks by a number (`num`, shown beside the name). The queue ("Work
+// through these", "Next issue") follows the same order.
+// SQL: `label`/`num` are expressions over z (a finding: etype, eid, detail) — scalar subqueries in a CASE, so only the
+// lookup a row's sort needs runs (377,000 findings at 10× data: a join of every finding to its list row took seconds).
+// The connections are counted once per page (`deg`: graph_links grouped by entry), and only when a check sorts by them.
+// ---------------------------------------------------------------------------------------------------------------
+const SORTS = {
+  name: { label: 'A–Z' },
+  holder: { label: 'by museum / collection', group: true, none: 'No current holder',
+    sql: `(SELECT i.name FROM artworks w JOIN institutions i ON i.id = w.current_institution_id
+           WHERE z.etype = 'artwork' AND w.id = z.eid)` },
+  creator: { label: 'by artist', group: true, none: 'No creator', sql: `(SELECT r.row -> 'creator' ->> 'name' FROM entry_list_rows r WHERE r.type = z.etype AND r.id = z.eid)` },
+  type: { label: 'by kind of entry', group: true, sql: 'z.etype::text' },
+  country: { label: 'by country', group: true, none: 'No country',
+    sql: `(SELECT coalesce(r.row -> 'country' ->> 'name', r.row ->> 'country_code') FROM entry_list_rows r WHERE r.type = z.etype AND r.id = z.eid)` },
+  language: { label: 'by language', group: true, none: 'No language', sql: `(SELECT coalesce(r.row ->> 'name_lang', r.row ->> 'title_lang') FROM entry_list_rows r WHERE r.type = z.etype AND r.id = z.eid)` },
+  created_from: { label: 'by the entry it was created from', group: true, none: 'Not recorded',
+    sql: `(SELECT f.name FROM auto_created ac JOIN entity_index f ON f.type = ac.created_from_type AND f.id = ac.created_from_id
+           WHERE ac.entity_type = z.etype AND ac.entity_id = z.eid)` },
+  detail: { label: 'by finding', sql: 'z.detail' },
+  connections: { label: 'most connected first', num: (n) => `${n} link${n === 1 ? '' : 's'}`,
+    sql: 'coalesce(deg.n, 0)', deg: true },
+  score: { label: 'most likely first', num: (n) => `score ${n}`, sql: `substring(z.detail FROM 'score (\\d+)')::int` },
+  distance: { label: 'farthest first', num: (n) => `${n.toLocaleString('en')} km`, sql: `replace(substring(z.detail FROM '([\\d,]+) km'), ',', '')::int` },
+};
+// the general orders, offered for every check and for all at once
+const GENERAL_SORTS = ['name', 'type', 'country', 'connections'];
+// per check: its default first, then its own further orders (the general ones follow); a check not named here: A–Z
+const ARTWORK_SORTS = ['holder', 'creator'];
+const CHECK_SORTS = {
+  artwork_without_web_page: ARTWORK_SORTS, title_translation: ARTWORK_SORTS, artwork_without_creator: ['holder'],
+  creation_span_unstated: ['creator', 'holder'], loan_owner: ['holder'], provenance_last_owner: ['holder', 'creator'],
+  provenance_map_end: ['distance', 'holder'], provenance_date_narrowable: ARTWORK_SORTS, provenance_seizure_as_owner: ARTWORK_SORTS,
+  provenance_forced_transfer: ARTWORK_SORTS, provenance_stolen: ARTWORK_SORTS, holder_after_death: ARTWORK_SORTS,
+  holder_before_birth: ARTWORK_SORTS, acquired_before_creation: ARTWORK_SORTS, provenance_record_outside: ARTWORK_SORTS,
+  flagged_holder: ARTWORK_SORTS, created_where_artist_was_not: ['creator'], artwork_outside_creator_life: ['creator'],
+  group_parts_missing: ARTWORK_SORTS, part_missing_data: ARTWORK_SORTS, image_without_license: ['type', 'holder'],
+  possible_duplicate: ['score', 'type'], missing_romanization: ['language', 'type'],
+  auto_created: ['created_from', 'connections', 'type'], missing_description: ['connections', 'type'],
+  no_wikidata_id: ['connections', 'type'], weakly_sourced: ['connections', 'type', 'detail'], no_relationships: ['type'],
+  type_doubtful: ['type'], citation_outdated: ['detail', 'type'], presence_without_period: ['detail'], unlinked_term: ['detail'],
+  place_without_parent: ['country'], boundary_available: ['country'], parent_suggestion: ['country'], place_outside_country: ['country'],
+  outside_parent_area: ['country'], institution_without_place: ['name', 'country'], artist_missing_dates: ['name', 'country'],
+};
+const sortsOf = (check) => [...new Set([...(CHECK_SORTS[check] || ['name']), ...GENERAL_SORTS, 'detail'])];
+const defaultSort = (check) => (CHECK_SORTS[check] || ['name'])[0];
+// the sort a row of this check gets: the one chosen (for this check, or for all) where the check offers it, else its default
+const sortFor = (check, chosen) => (chosen && sortsOf(check).includes(chosen) ? chosen : defaultSort(check));
+
+// The SQL for the sort of each row: CASE over the checks (ids and expressions are this file's constants, never input).
+function sortSql(chosen, only = '') {
+  const by = {};
+  const ids = only ? [only] : [...new Set([...Object.keys(CHECKS), ...Object.keys(CHECK_SORTS), 'auto_created'])];
+  for (const id of ids) (by[sortFor(id, chosen)] ||= []).push(id);
+  const mode = `CASE ${Object.entries(by).map(([s, ids]) => `WHEN q.check_id IN (${ids.map((i) => `'${i}'`).join(', ')}) THEN '${s}'`).join(' ')} ELSE 'name' END`;
+  // only the sorts in use: a lookup no row needs isn't in the query at all
+  const branch = (pick) => {
+    const used = Object.entries(SORTS).filter(([k, s]) => by[k] && pick(s));
+    return used.length ? `CASE z.sort_mode ${used.map(([k, s]) => `WHEN '${k}' THEN ${s.sql}`).join(' ')} END` : 'NULL';
+  };
+  return {
+    mode,
+    label: branch((s) => s.sql && !s.num),
+    num: branch((s) => s.num),
+    // the connections are needed when any check is sorted by them
+    deg: Object.entries(by).some(([k]) => SORTS[k] && SORTS[k].deg),
+  };
+}
+
 // Findings with names, filtered; acknowledged ones only when asked for — always the stored result: computed live,
 // the checks would take as long as a refresh (seconds, more as the database grows).
 // perCheck: at most this many per check (the page; the queue needs them all) — each row also says how many its check has
-async function issues(db, { severity, check, type, entity, acked = false, perCheck = null } = {}) {
+// sort: a key of SORTS for every check that offers it ('' = each check's default) — rows carry sort_mode, sort_label, sort_num
+async function issues(db, { severity, check, type, entity, acked = false, perCheck = null, sort = '' } = {}) {
   const where = ['true'];
   const params = [];
   const p = (v) => { params.push(v); return `$${params.length}`; };
@@ -321,20 +396,27 @@ async function issues(db, { severity, check, type, entity, acked = false, perChe
   // in an open case (198): followed up there, not here
   where.push('NOT EXISTS (SELECT 1 FROM open_cases oc WHERE oc.check_id = q.check_id AND oc.issue_key = q.issue_key AND oc.closed_at IS NULL)');
   // the rank and the count per check by window functions over the filtered findings; the cut after them
+  const s = sortSql(SORTS[sort] ? sort : '', check || '');
+  // within a check: the group (museum, artist …; none last), the number (highest first), then the name
+  const order = 'y.sort_label IS NULL, y.sort_label COLLATE sort_natural, y.sort_num DESC NULLS LAST, y.sort_key COLLATE sort_natural';
   const { rows } = await db.query(`
+    ${s.deg ? `WITH deg AS (SELECT t, i, count(*)::int AS n FROM (SELECT subject_type AS t, subject_id AS i FROM graph_links
+                 UNION ALL SELECT object_type, object_id FROM graph_links) l GROUP BY t, i)` : ''}
     SELECT * FROM (
-      SELECT q.check_id, q.severity, q.entity_type::text AS type, q.issue_key, q.detail, e.slug, e.name,
-             a.note, a.acked_at, u.username AS acked_by,
-             row_number() OVER w AS rank, count(*) OVER (PARTITION BY q.check_id)::int AS of_check,
-             array_position(ARRAY['error', 'warning', 'info'], q.severity) AS sev_order, e.sort_key
-      FROM quality_issues q
-      JOIN entity_index e ON e.type = q.entity_type AND e.id = q.entity_id
-      LEFT JOIN quality_acks a ON a.check_id = q.check_id AND a.issue_key = q.issue_key
-      LEFT JOIN admin_users u ON u.id = a.acked_by
-      WHERE ${where.join(' AND ')}
-      WINDOW w AS (PARTITION BY q.check_id ORDER BY e.sort_key COLLATE sort_natural)) x
-    ${perCheck ? `WHERE x.rank <= ${p(perCheck)}` : ''}
-    ORDER BY x.sev_order, x.check_id, x.sort_key COLLATE sort_natural`, params);
+      SELECT y.*, row_number() OVER w AS rank, count(*) OVER (PARTITION BY y.check_id)::int AS of_check FROM (
+        SELECT z.*, ${s.label} AS sort_label, (${s.num})::int AS sort_num FROM (
+          SELECT q.check_id, q.severity, q.entity_type::text AS type, q.entity_type AS etype, q.entity_id AS eid, q.issue_key, q.detail,
+                 e.slug, e.name, a.note, a.acked_at, u.username AS acked_by,
+                 array_position(ARRAY['error', 'warning', 'info'], q.severity) AS sev_order, e.sort_key, ${s.mode} AS sort_mode
+          FROM quality_issues q
+          JOIN entity_index e ON e.type = q.entity_type AND e.id = q.entity_id
+          LEFT JOIN quality_acks a ON a.check_id = q.check_id AND a.issue_key = q.issue_key
+          LEFT JOIN admin_users u ON u.id = a.acked_by
+          WHERE ${where.join(' AND ')}) z
+        ${s.deg ? 'LEFT JOIN deg ON deg.t = z.etype AND deg.i = z.eid' : ''}) y
+      WINDOW w AS (PARTITION BY y.check_id ORDER BY ${order})) y
+    ${perCheck ? `WHERE y.rank <= ${p(perCheck)}` : ''}
+    ORDER BY y.sev_order, y.check_id, ${order}`, params);
   return rows;
 }
 
@@ -355,13 +437,14 @@ const link = (r) => `/${BY_TYPE[r.type].folder}/${r.slug}`;
 // issue →" → /quality/next, which opens the next entry of the same filter, in the order of the list. An entry whose
 // finding was fixed or marked OK has left the list — the position (pos) then already points at the next one.
 // ---------------------------------------------------------------------------------------------------------------
-const FILTER_KEYS = ['severity', 'check', 'type'];
+const FILTER_KEYS = ['severity', 'check', 'type', 'sort'];
 // a filter from the address (only known values) → { severity, check, type }
 function filterOf(query) {
   return {
     severity: SEVERITIES.includes(query.severity) ? query.severity : '',
     check: CHECKS[query.check] ? query.check : '',
     type: BY_TYPE[query.type] ? query.type : '',
+    sort: SORTS[query.sort] ? query.sort : '',
   };
 }
 const filterQuery = (f, extra = {}) => new URLSearchParams(Object.entries({ ...f, ...extra }).filter(([k, v]) => v !== '' && v !== undefined && (FILTER_KEYS.includes(k) || k in extra))).toString();
@@ -446,6 +529,8 @@ function page({ rows, allCounts, filter, back, featured = 0, status: st = null, 
       <select name="severity"><option value="">all levels</option>${SEVERITIES.map((s) => html`<option${filter.severity === s ? ' selected' : ''}>${s}</option>`)}</select>
       <select name="check"><option value="">all checks</option>${Object.entries(CHECKS).map(([id, c]) => html`<option value="${id}"${filter.check === id ? ' selected' : ''}>${c.title}</option>`)}</select>
       <select name="type"><option value="">all types</option>${Object.keys(BY_TYPE).map((t) => html`<option${filter.type === t ? ' selected' : ''}>${t}</option>`)}</select>
+      <select name="sort" aria-label="sort"><option value="">${filter.check ? `sorted ${SORTS[defaultSort(filter.check)].label} (default)` : 'each check sorted its own way'}</option>${
+        (filter.check ? sortsOf(filter.check).filter((k) => k !== defaultSort(filter.check)) : GENERAL_SORTS).map((k) => html`<option value="${k}"${filter.sort === k ? ' selected' : ''}>${filter.check ? `sorted ${SORTS[k].label}` : `all sorted ${SORTS[k].label}`}</option>`)}</select>
       <label class="choice"><input type="checkbox" name="acked" value="1"${filter.acked ? ' checked' : ''}> show only entries marked OK</label>
       <button class="secondary">Filter</button></form>
     <div data-live-results="quality">${!rows.length ? html`<p class="flash ok">${filter.acked ? 'Nothing marked as OK here.' : 'Nothing found — all clear for this filter.'}</p>` : ''}
@@ -457,13 +542,24 @@ function page({ rows, allCounts, filter, back, featured = 0, status: st = null, 
       const posOf = (r) => order.indexOf(`${r.type}/${r.slug}`);
       const total = list[0].of_check || list.length;
       const head = html`<h2><span class="tag qa-${list[0].severity}">${list[0].severity}</span> ${CHECKS[id] ? CHECKS[id].title : id} <span class="muted">(${total})</span></h2>`;
+      // this check's orders: the one in use, the others as links (narrowing the page to this check)
+      const using = list[0].sort_mode;
+      const sorter = html`<p class="small qa-sort">Sorted ${SORTS[using] ? SORTS[using].label : 'A–Z'}${using === defaultSort(id) ? ' (default)' : ''} · ${
+        sortsOf(id).filter((k) => k !== using).map((k, i) => html`${i ? ' · ' : ''}<a href="${q({ check: id, severity: '', sort: k === defaultSort(id) ? '' : k })}">${SORTS[k].label}</a>`)}</p>`;
+      // a heading row where the group (museum, artist, country …) changes — with how many of the shown rows it has
+      const grouped = SORTS[using] && SORTS[using].group;
+      const groupSize = {};
+      if (grouped) for (const r of list) groupSize[r.sort_label ?? ''] = (groupSize[r.sort_label ?? ''] || 0) + 1;
+      const groupRow = (r, i) => (grouped && (i === 0 || (list[i - 1].sort_label ?? '') !== (r.sort_label ?? ''))
+        ? html`<tr class="qa-group-row"><th colspan="3">${r.sort_label ?? SORTS[using].none ?? '—'} <span class="muted small">(${groupSize[r.sort_label ?? '']})</span></th></tr>` : '');
       const more = total > list.length ? html`<p class="muted small qa-more">The first ${list.length} of ${total} —
         ${filter.check ? 'narrow them by type above.' : html`<a href="${q({ check: id, severity: '' })}">all ${total} of this check</a>.`}</p>` : '';
       const body = html`${CHECKS[id] ? html`<p class="muted small">${CHECKS[id].fix}</p>` : ''}
         ${!filter.acked ? html`<p class="actions qa-tools"><a class="button" href="${queueLink(list[0], qf, 0)}">Work through these →</a>
           ${BATCH[id] ? html`<a class="button secondary" href="${BATCH[id].href}${filter.type ? `${BATCH[id].href.includes('?') ? '&' : '?'}type=${filter.type}` : ''}">${BATCH[id].label}</a>` : ''}</p>` : ''}
-        <div class="table-wrap"><table><tbody>${list.map((r) => html`<tr>
-          <td><a href="${filter.acked ? link(r) : queueLink(r, qf, posOf(r))}">${r.name}</a> <span class="tag">${r.type}</span></td><td>${r.detail}
+        ${sorter}<div class="table-wrap"><table><tbody>${list.map((r, i) => html`${groupRow(r, i)}<tr>
+          <td><a href="${filter.acked ? link(r) : queueLink(r, qf, posOf(r))}">${r.name}</a> <span class="tag">${r.type}</span>${
+            SORTS[using] && SORTS[using].num && r.sort_num != null ? html` <span class="muted small qa-num">${SORTS[using].num(r.sort_num)}</span>` : ''}</td><td>${r.detail}
             ${r.acked_at ? html`<div class="muted small">OK’d by ${r.acked_by || '?'} on ${r.acked_at.toISOString().slice(0, 10)}${r.note ? ` — ${r.note}` : ''}</div>` : ''}</td>
           <td class="qa-actions">${ENRICH.includes(id) && !filter.acked ? html`<a class="button secondary" href="${link(r)}/enrich">Enrich…</a> ` : ''}${ackForm(r, back, !!r.acked_at)}</td></tr>`)}</tbody></table></div>${more}`;
       // completeness hints (info) folded away unless asked for: the errors and warnings first
@@ -539,5 +635,5 @@ async function unack(db, { check_id: checkId, issue_key: issueKey }) {
   await db.query('DELETE FROM quality_acks WHERE check_id = $1 AND issue_key = $2', [checkId, issueKey]);
 }
 
-module.exports = { CHECKS, SEVERITIES, issues, counts, page, entityBox, ack, unack, start, stop, current, isFresh, refresh, status, queued, settled, statusLine, stale, drift, failures,
+module.exports = { CHECKS, SEVERITIES, SORTS, sortsOf, defaultSort, issues, counts, page, entityBox, ack, unack, start, stop, current, isFresh, refresh, status, queued, settled, statusLine, stale, drift, failures,
   filterOf, filterQuery, queue, next, queueLink, queueBar };

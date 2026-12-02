@@ -2,6 +2,27 @@
 
 Format: date — what — why — how to revert.
 
+## 2026-12-02
+
+### CMS Quality page: each check sorted its own sensible way
+- **What:** `src/admin/quality.js` — `SORTS` (A–Z, by museum / collection, by artist, by kind of entry, by country, by
+  language, by the entry it was created from, by finding, most connected first, most likely first, farthest first) and
+  `CHECK_SORTS` (each check's default first: artworks without a web page / title translations / provenance checks by
+  the museum holding the work; creation spans by artist; duplicates most likely first; missing descriptions, Wikidata
+  ids and weak sources most connected first; auto-created by the entry they came from; romanizations by language;
+  places by country …; a check not named: A–Z). A grouping sort puts a heading row per museum, artist … ("No current
+  holder" last). Each check's heading shows its order and the others as links; the filter bar's menu sorts all checks
+  at once (A–Z, by kind, by country, most connected). `?sort=` is part of the queue's filter, so "Work through these" /
+  "Next issue →" follow the chosen order. E2E test in `test/e2e/quality.spec.js`.
+- **Speed:** the lookups are scalar subqueries inside a CASE (only the sort a row needs runs); connections are counted
+  once per page (`graph_links` grouped) and only when a check sorts by them. Today's data: overview 995 → 734 ms, one
+  check unchanged. On the 10× copy (`scale_test`, 377,764 findings) the overview takes 6.9 s against 3.6 s before — both
+  over the 1.5 s budget (`npm run perf` itself gave up waiting 20 min for that copy's worker, so it measured nothing).
+  📌 If the page is slow as the data grows: store the sort label/number with each finding when the worker writes it.
+- **Why:** owner (2026-12-02): "the sorting should always be sensible to the type of quality issue … while also
+  offering the alphabetical sorting … the default being the one that is most sensible to the type of issue".
+- **Revert:** `git revert` this commit and deploy (no migration).
+
 ## 2026-12-01
 
 ### Data: Haus Hohenzollern split; the Cézanne self-portrait's 1906–1947 owner is the artist's son

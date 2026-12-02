@@ -89,3 +89,44 @@ test('a living artist: no notice with a Wikidata item, "may be living" without; 
     sql("DELETE FROM artists WHERE slug LIKE 'test-living-%'");
   }
 });
+
+// Sorting (owner 2026-12-02): each check sorted its own sensible way — artworks without a web page by the museum that
+// holds them, with a heading per museum —, its other orders as links, A–Z for all checks at once; the queue follows.
+test('sorting: works without a web page grouped by museum by default; A–Z on request; the queue in the same order', async ({ userA }) => {
+  sql(`DELETE FROM artworks WHERE slug LIKE 'test-sort-%';
+       INSERT INTO artworks (slug, title, current_institution_id) VALUES
+         ('test-sort-a', 'Aaa Test Sort Work', entity_id('institution', 'van-gogh-museum')),
+         ('test-sort-b', 'Bbb Test Sort Work', entity_id('institution', 'museum-of-modern-art')),
+         ('test-sort-c', 'Ccc Test Sort Work', entity_id('institution', 'van-gogh-museum'))`);
+  try {
+    await settled();
+    await userA.goto('/quality?check=artwork_without_web_page');
+    const group = userA.locator('.qa-group');
+    await expect(group.locator('.qa-sort')).toContainText('Sorted by museum / collection (default)');
+    const names = async () => (await group.locator('tbody tr:not(.qa-group-row) td:first-child a').allTextContents()).filter((t) => t.includes('Test Sort'));
+    // Museum of Modern Art before Van Gogh Museum: B, then A and C
+    expect(await names()).toEqual(['Bbb Test Sort Work', 'Aaa Test Sort Work', 'Ccc Test Sort Work']);
+    await expect(group.locator('tr.qa-group-row', { hasText: 'Van Gogh Museum' })).toHaveCount(1);
+    // the queue follows the order: "Next issue" after B opens the row below it in the list
+    const slugs = (await group.locator('tbody tr:not(.qa-group-row) td:first-child a').evaluateAll((as) => as.map((a) => a.pathname.split('/')[2])));
+    const after = slugs[slugs.indexOf('test-sort-b') + 1];
+    const first = group.locator('tbody tr', { hasText: 'Bbb Test Sort Work' }).locator('td:first-child a');
+    await Promise.all([userA.waitForNavigation(), first.click()]);
+    await expect(userA).toHaveURL(/test-sort-b\?queue=/);
+    await Promise.all([userA.waitForNavigation(), userA.locator('.queue-bar a', { hasText: 'Next issue' }).click()]);
+    await expect(userA).toHaveURL(new RegExp(`/artworks/${after}\\?queue=`));
+
+    // A–Z, chosen from the check's orders
+    await userA.goto('/quality?check=artwork_without_web_page');
+    await Promise.all([userA.waitForNavigation(), group.locator('.qa-sort a', { hasText: 'A–Z' }).click()]);
+    await expect(userA).toHaveURL(/sort=name/);
+    expect(await names()).toEqual(['Aaa Test Sort Work', 'Bbb Test Sort Work', 'Ccc Test Sort Work']);
+    await expect(userA.locator('tr.qa-group-row')).toHaveCount(0);
+    // A–Z for all checks at once: the overview's menu
+    await userA.goto('/quality?sort=name');
+    await expect(userA.locator('select[name=sort]')).toHaveValue('name');
+    await expect(userA.locator('.qa-group .qa-sort').first()).toContainText('Sorted A–Z');
+  } finally {
+    sql("DELETE FROM artworks WHERE slug LIKE 'test-sort-%'");
+  }
+});

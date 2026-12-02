@@ -487,6 +487,9 @@ details.qa-folded > summary { cursor: pointer; list-style: none; }
 details.qa-folded > summary::-webkit-details-marker { display: none; }
 details.qa-folded > summary h2 { display: inline; }
 details.qa-folded > summary h2::after { content: ' ▸'; color: var(--muted); }
+/* sorted lists (owner 2026-12-02): a heading row per museum, artist, country … */
+.qa-sort { margin: .2rem 0 .4rem; }
+tr.qa-group-row th { text-align: left; padding-top: .9rem; border-bottom: 1px solid var(--line); font-weight: 600; }
 details.qa-folded[open] > summary h2::after { content: ' ▾'; }
 .qa-tools { margin: .3rem 0 .6rem; }
 .queue-bar > .grow { flex: 1 1 20rem; }
@@ -687,7 +690,7 @@ button.theme-toggle:hover { color: var(--fg); border-color: var(--accent); }
 
 /* private reference images from a link (routes/private-images.js, editor/privateimages.js): a page's pictures to pick */
 .pi-link-bar input[name="pi-link"] { min-width: 18rem; }
-.pi-choose { margin: .5rem 0; padding: .6rem; border: 1px dashed var(--line, #ccc); border-radius: 6px; }
+.pi-choose { margin: .5rem 0; padding: .6rem; border: 1px dashed var(--line); border-radius: 6px; }
 .pi-choose-list { display: flex; flex-wrap: wrap; gap: .5rem; margin: .4rem 0 .6rem; }
 .pi-choice { position: relative; display: block; cursor: pointer; }
 .pi-choice img { display: block; max-height: 120px; max-width: 180px; border: 3px solid transparent; border-radius: 4px; }
