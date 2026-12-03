@@ -60,3 +60,10 @@ names:
 wikidata_id: Q8275
 metadata:
   sources: [Wikidata Q8275 (retrieved 2026-12-01)]
+relationships:
+  - type: written_by
+    to: person/homer
+    sources:
+      - accessed: 2026-12-02
+        property: P50
+        wikidata: Q8275

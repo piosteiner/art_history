@@ -110,3 +110,10 @@ names:
 wikidata_id: Q1155892
 metadata:
   sources: [Wikidata Q1155892 (retrieved 2026-12-01)]
+relationships:
+  - type: written_by
+    to: person/titus-livius
+    sources:
+      - accessed: 2026-12-02
+        property: P50
+        wikidata: Q1155892

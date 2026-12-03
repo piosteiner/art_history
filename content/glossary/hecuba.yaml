@@ -13,6 +13,19 @@ wikidata_id: Q193433
 metadata:
   list: World Folklore Names
   section: "Ref 4 Additions: More Figures from Troy and the Odyssey"
+relationships:
+  - type: character_in
+    to: literature/hecuba
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q193433
+  - type: character_in
+    to: literature/iliad
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q193433
 sources:
   definition:
     - source: wikipedia-en-hecuba

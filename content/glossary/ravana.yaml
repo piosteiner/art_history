@@ -18,6 +18,13 @@ wikidata_id: Q235102
 metadata:
   list: World Folklore Names
   section: "Part 5: India"
+relationships:
+  - type: character_in
+    to: literature/ramayana
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q235102
 sources:
   definition:
     - source: wikipedia-en-ravana

@@ -10,6 +10,13 @@ wikidata_id: Q2727397
 metadata:
   list: World Folklore Names
   section: "Part 5: India"
+relationships:
+  - type: character_in
+    to: literature/mahabharata
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q2727397
 sources:
   definition:
     - source: wikipedia-en-karna

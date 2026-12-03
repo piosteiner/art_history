@@ -19,6 +19,13 @@ wikidata_id: Q717996
 metadata:
   list: World Folklore Names
   section: "Ref 7: The Old Testament (Hebrew Bible)"
+relationships:
+  - type: character_in
+    to: literature/book-of-genesis
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q717996
 sources:
   definition:
     - source: wikipedia-en-cain-and-abel

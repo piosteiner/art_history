@@ -20,6 +20,13 @@ wikidata_id: Q126553
 metadata:
   list: World Folklore Names
   section: "Ref 7: The Old Testament (Hebrew Bible)"
+relationships:
+  - type: character_in
+    to: literature/book-of-genesis
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q126553
 sources:
   definition:
     - source: wikipedia-en-noahs-ark

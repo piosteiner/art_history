@@ -1,2 +1,16 @@
 public_id: 130150
 name: Tenri Sankōkan Museum
+names:
+  - lang: ja
+    role: original
+    text: 天理大学附属天理参考館
+kind: museum
+founded: 1930
+place: tenri
+description_md: Museum of Tenri University in Tenri, Nara Prefecture,[[source/wikidata-q17229261]] which kept the finds of the excavation of the Tōdaijiyama tomb from December 1961, among them [[artwork/todaijiyama-sword]].[[source/wikipedia-ja-kinzogan-mei-hanagata-kazari-kanto-tachi]]
+wikidata_id: Q17229261
+sources:
+  founded:
+    - note: ""
+      source: wikidata-q17229261
+      accessed: 2026-12-02

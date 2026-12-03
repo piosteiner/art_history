@@ -38,3 +38,10 @@ names:
 wikidata_id: Q29478
 metadata:
   sources: [Wikidata Q29478 (retrieved 2026-12-01)]
+relationships:
+  - type: written_by
+    to: person/johann-wolfgang-von-goethe
+    sources:
+      - accessed: 2026-12-02
+        property: P50
+        wikidata: Q29478

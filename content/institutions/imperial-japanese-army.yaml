@@ -1,2 +1,16 @@
 public_id: 130140
 name: Imperial Japanese Army
+kind: army
+founded: 1868
+dissolved: 1947
+description_md: Ground forces of the Empire of Japan, 1868–1947 according to Wikidata;[[source/wikidata-q276535]] after the annexation of the Ryūkyū kingdom in 1879 it used [[artwork/shuri-castle]] as barracks (its 6th Division) until 1908.[[source/wikipedia-en-shuri-castle]]
+wikidata_id: Q276535
+sources:
+  founded:
+    - note: ""
+      source: wikidata-q276535
+      accessed: 2026-12-02
+  dissolved:
+    - note: ""
+      source: wikidata-q276535
+      accessed: 2026-12-02

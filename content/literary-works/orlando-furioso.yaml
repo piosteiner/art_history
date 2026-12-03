@@ -34,3 +34,10 @@ names:
 wikidata_id: Q48922
 metadata:
   sources: [Wikidata Q48922 (retrieved 2026-12-01)]
+relationships:
+  - type: written_by
+    to: person/ludovico-ariosto
+    sources:
+      - accessed: 2026-12-02
+        property: P50
+        wikidata: Q48922

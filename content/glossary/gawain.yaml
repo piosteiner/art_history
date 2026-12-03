@@ -18,6 +18,13 @@ wikidata_id: Q831685
 metadata:
   list: World Folklore Names
   section: "Ref 10: Arthurian and Medieval Legends"
+relationships:
+  - type: character_in
+    to: literature/sir-gawain-and-the-green-knight
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q831685
 sources:
   definition:
     - source: wikipedia-en-gawain

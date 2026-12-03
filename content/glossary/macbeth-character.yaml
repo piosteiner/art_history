@@ -44,6 +44,12 @@ relationships:
     sources:
       - source: folger-macbeth
         accessed: 2026-12-01
+  - type: character_in
+    to: literature/macbeth
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q10322723
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Orson_Welles_as_Macbeth.jpg/1280px-Orson_Welles_as_Macbeth.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Orson_Welles_as_Macbeth.jpg

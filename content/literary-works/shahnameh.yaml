@@ -110,3 +110,16 @@ names:
 wikidata_id: Q8279
 metadata:
   sources: [Wikidata Q8279 (retrieved 2026-12-01)]
+relationships:
+  - type: written_by
+    to: person/abu-mansur-daqiqi
+    sources:
+      - accessed: 2026-12-02
+        property: P50
+        wikidata: Q8279
+  - type: written_by
+    to: person/ferdowsi
+    sources:
+      - accessed: 2026-12-02
+        property: P50
+        wikidata: Q8279

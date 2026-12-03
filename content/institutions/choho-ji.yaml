@@ -1,2 +1,9 @@
 public_id: 129339
 name: Chōhō-ji
+names:
+  - lang: ja
+    role: original
+    text: 長法寺
+kind: temple
+place: kyoto
+description_md: Temple in Kyoto that formerly owned [[artwork/shaka-rising-from-the-gold-coffin]].[[source/jaanus-kinkan-shutsugen-zu]]

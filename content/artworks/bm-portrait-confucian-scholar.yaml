@@ -1,38 +1,97 @@
 public_id: 108645
-title: Portrait of a Confucian scholar
-attribution_label: Anonymous
-created: 18th century
+title: Draft portrait of a man, possibly Kang Yi-o
+names:
+  - lang: en
+    role: original
+    text: Draft portrait of a man, possibly Kang Yi-o
+  - lang: ko
+    role: translation
+    text: 초상화 초본(강이오 추정)
+    status: official
+  - lang: ko
+    role: translation
+    text: 肖像畵 草本(姜彛五 推定)
+    status: official
+  - lang: en
+    role: former
+    text: Portrait of a Confucian scholar
+creator: yi-jae-gwan
+attribution_label: probably Yi Jaegwan
+created: mid 19th century
 created_span: uncertain
 kind: painting
-medium: Ink and colour on paper
+medium: Ink and colour on oiled paper
 materials: [ink, paper]
+dimensions: [54.4, 45]
+dimensions_note: Mount.
 institution: british-museum
-inventory_number: OA 1922.6-30.011
-description_md: A portrait of a Confucian scholar in a tall black hat, on the back cover of Portal’s book; in the [[institution/british-museum]]. [[source/portal-2000|p. cover, fig. cover]]
+inventory_number: 1922,0630,0.11
+web_url: https://www.britishmuseum.org/collection/object/A_1922-0630-0-11
+description_md: |-
+  A bust portrait of a bearded man of the *yangban* elite, painted on oiled paper. However detailed and finished it looks, the oiled paper shows that it is a draft for a final portrait. The face is drawn in brown outline, the features and wrinkles in finer lines and the texture of the skin with countless faint strokes; the hairs of the eyebrows, the beard and the moustache over the lips are drawn one by one. Over the head lie a net band (*manggeon*) woven of single horsehairs and the inner cap (*tanggeon*), through which the amber "wind hairpin" (*pungjam*) holding the topknot shows. The robe, in contrast, is set down in quick strokes and ink wash. On the back the colours are laid in from behind (*baechae*): peach for the face, white for the collar, light blue for the jacket. [[source/british-museum-1922-0630-0-11]]
+
+  He wears the inner cap without the outer horsehair hat (*gat*) that etiquette required outside the house or before a guest: he is shown at ease at home. The *pungjam* fixed the *gat* and, made of tortoiseshell, agate or amber, marked high rank. (Park Hyunjung, quoted in the museum's record.) [[source/british-museum-1922-0630-0-11]]
+
+  Who the sitter is, the painting doesn't say. His face is strikingly like that of [[person/kang-yi-o]] (b. 1788) in [[artist/yi-jae-gwan]]'s portrait in the National Museum of Korea; the museum therefore takes both for portraits of Kang Yi-o by Yi Jaegwan, this one the later, as the sitter looks older. The wrinkles and the shading with repeated fine lines show the influence of Western painting, which reached Korea in the 18th century through the Jesuits in China and the Korean embassies to Beijing. [[source/british-museum-1922-0630-0-11]]
+
+  The museum dates it to the mid-19th century — Yi Jaegwan died in 1837 —; Portal 2000, on whose back cover it appears as "portrait of a Confucian scholar", gave the 16th–17th century. The British Museum bought it in 1922 from the writer [[person/arthur-morrison]], a collector of Japanese paintings. [[source/british-museum-1922-0630-0-11]] [[source/portal-2000|back cover]]
 relationships:
   - type: created_in_polity
     to: polity/joseon
     sources:
       - source: portal-2000
         locator: p. cover, fig. cover
+  - type: depicts_person
+    to: person/kang-yi-o
+    certainty: possible
+    notes_md: The museum's identification by the likeness to Yi Jaegwan's portrait of Kang Yi-o in the National Museum of Korea; the painting names no sitter.
+    sources:
+      - source: british-museum-1922-0630-0-11
+        accessed: 2026-12-02
   - type: associated_with
     to: movement/joseon-period
     sources:
       - source: portal-2000
         locator: p. cover, fig. cover
+provenance:
+  - owner: person/arthur-morrison
+    ended: 1922
+    sources:
+      - source: british-museum-1922-0630-0-11
+        accessed: 2026-12-02
+  - owner: institution/british-museum
+    acquired: 1922
+    method: purchase
+    sources:
+      - source: british-museum-1922-0630-0-11
+        accessed: 2026-12-02
 sources:
   kind:
     - source: portal-2000
-      locator: p. cover, fig. cover
+      locator: back cover
   medium:
-    - source: portal-2000
-      locator: p. cover, fig. cover
+    - source: british-museum-1922-0630-0-11
+      accessed: 2026-12-02
   created:
-    - source: portal-2000
-      locator: p. cover, fig. cover
+    - source: british-museum-1922-0630-0-11
+      accessed: 2026-12-02
+  creator:
+    - source: british-museum-1922-0630-0-11
+      accessed: 2026-12-02
   materials:
     - source: portal-2000
-      locator: p. cover, fig. cover
+      locator: back cover
+    - source: british-museum-1922-0630-0-11
+      accessed: 2026-12-02
+  dimensions:
+    - source: british-museum-1922-0630-0-11
+      accessed: 2026-12-02
   institution:
     - source: portal-2000
-      locator: p. cover, fig. cover
+      locator: back cover
+  inventory_number:
+    - source: british-museum-1922-0630-0-11
+      accessed: 2026-12-02
+  attribution_label:
+    - source: british-museum-1922-0630-0-11
+      accessed: 2026-12-02

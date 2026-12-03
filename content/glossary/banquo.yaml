@@ -44,6 +44,12 @@ relationships:
     sources:
       - source: folger-macbeth
         accessed: 2026-12-01
+  - type: character_in
+    to: literature/macbeth
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q806945
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/b5/Th%C3%A9odore_Chass%C3%A9riau_-_Le_Spectre_de_Banquo.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Th%C3%A9odore_Chass%C3%A9riau_-_Le_Spectre_de_Banquo.jpg

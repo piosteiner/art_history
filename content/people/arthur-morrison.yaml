@@ -1,0 +1,72 @@
+public_id: 134623
+name: Arthur Morrison
+given_name: Arthur
+family_name: Morrison
+names:
+  - text: Arthur George Morrison
+    sources:
+      - accessed: 2026-12-02
+        wikidata: Q4303218
+  - text: A. G. Morrison
+    sources:
+      - accessed: 2026-12-02
+        wikidata: Q4303218
+  - text: Morrison, Arthur 1863-1945
+    sources:
+      - accessed: 2026-12-02
+        wikidata: Q4303218
+  - lang: ja
+    role: translation
+    text: アーサー・モリスン
+    sources:
+      - accessed: 2026-12-02
+        wikidata: Q4303218
+  - lang: zh
+    role: translation
+    text: 阿瑟·毛利森
+    sources:
+      - accessed: 2026-12-02
+        wikidata: Q4303218
+  - lang: ru
+    role: translation
+    text: Артур Джордж Моррисон
+    sources:
+      - accessed: 2026-12-02
+        wikidata: Q4303218
+kind: person
+occupations: [art historian, journalist, novelist, playwright, writer, art dealer, author]
+birth: 1863-11-01
+death: 1945-12-04
+wikidata_id: Q4303218
+metadata:
+  sources: [Wikidata Q4303218 (retrieved 2026-12-02)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/9f/Picture_of_Arthur_Morrison.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Picture_of_Arthur_Morrison.jpg
+    license: Public domain
+    credit: not stated
+identifiers:
+  bnf: 11916926p
+  gnd: "118584278"
+  idref: "027039226"
+  lc: n50005691
+  nlk: KAC200505098
+  rkd: "450456"
+  viaf: "27069152"
+sources:
+  kind:
+    - accessed: 2026-12-02
+      property: P31
+      wikidata: Q4303218
+  birth:
+    - accessed: 2026-12-02
+      property: P569
+      wikidata: Q4303218
+  death:
+    - accessed: 2026-12-02
+      property: P570
+      wikidata: Q4303218
+  occupations:
+    - accessed: 2026-12-02
+      property: P106
+      wikidata: Q4303218

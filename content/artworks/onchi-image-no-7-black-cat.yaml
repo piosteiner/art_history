@@ -2,37 +2,91 @@ public_id: 108244
 title: "Image No. 7: Black Cat (a)"
 creator: onchi-koshiro
 created: 1952
-kind: Japanese woodblock print
+kind: print
 medium: Colour paperblock print
 materials: [paper]
-dimensions: [49.9, 36.1]
+dimensions: [45.2, 36.3]
+dimensions_note: Image. Mason gives 49.9 × 36.1 cm.
+other_dimensions:
+  - cm: [68.7, 50.9]
+    part: mount
 institution: british-museum
-description_md: "A [[paperblock-print]] of [[artist/onchi-koshiro]]’s last years: simple shapes pressed onto the sheet, the ink smearing outside its form — the old Zen [[wabi]] in a stark, even numinous image. [[source/history-of-japanese-art|p. 386, fig. 461]]"
+inventory_number: 1989,0314,0.81
+web_url: https://www.britishmuseum.org/collection/object/A_1989-0314-0-81
+description_md: |-
+  A [[paperblock-print]] of [[artist/onchi-koshiro]]’s last years: simple shapes pressed onto the sheet, the ink smearing outside its form — the old Zen [[wabi]] in a stark, even numinous image. [[source/history-of-japanese-art|p. 386, fig. 461]]
+
+  A black shape in the centre with a red triangle to either side, printed from just two blocks of cut-out paper. The technique left the print messy — the colour oozes outside the blocks, as Oliver Statler described Onchi’s paperblock printing in 1956 —, but the famously self-critical Onchi let it survive. Its starkness comes close to traditional Japanese calligraphy. [[source/british-museum-1989-0314-0-81]]
+
+  Onchi made a second *Image No. 7: Black Cat (b)* the same year, a completely different design, now in the [[institution/honolulu-museum-of-art]]. The version (a) is the one reproduced in the catalogue of Onchi’s prints (*Onchi Kōshirō hanga-shū*, no. 384). [[source/british-museum-1989-0314-0-81]] [[source/smith-1994-modern-japanese-prints|no. 80]]
+
+  It was shown at the Shōtō Museum of Art in Tokyo in 1982 and in the Onchi retrospective of 2016 at the National Museum of Modern Art, Tokyo, and the Museum of Modern Art, Wakayama. [[source/british-museum-1989-0314-0-81]]
 relationships:
   - type: associated_with
     to: movement/showa-period
     sources:
       - source: history-of-japanese-art
         locator: p. 386, fig. 461
+provenance:
+  - owner: person/mrs-m-evans
+    notes_md: The museum names her as previous owner without a date; that she owned the print before Robert Vergez is not stated.
+    sources:
+      - source: british-museum-1989-0314-0-81
+        accessed: 2026-12-02
+  - owner: person/robert-vergez
+    ended: 1989
+    notes_md: Seal of the Vergez Collection on the reverse.
+    sources:
+      - source: british-museum-1989-0314-0-81
+        accessed: 2026-12-02
+  - owner: institution/british-museum
+    acquired: 1989
+    method: purchase
+    sources:
+      - source: british-museum-1989-0314-0-81
+        accessed: 2026-12-02
+    records:
+      - kind: exhibition
+        date: 2016-01-13/2016-02-28
+        place: tokyo
+        document: Onchi Kōshirō, National Museum of Modern Art, Tokyo
+      - kind: exhibition
+        date: 2016-04-29/2016-06-12
+        place: wakayama
+        document: Onchi Kōshirō, Museum of Modern Art, Wakayama
 sources:
   kind:
-    - source: history-of-japanese-art
-      locator: p. 386, fig. 461
+    - source: british-museum-1989-0314-0-81
+      accessed: 2026-12-02
   medium:
     - source: history-of-japanese-art
       locator: p. 386, fig. 461
+    - source: british-museum-1989-0314-0-81
+      accessed: 2026-12-02
   created:
     - source: history-of-japanese-art
       locator: p. 386, fig. 461
+    - source: british-museum-1989-0314-0-81
+      accessed: 2026-12-02
   creator:
     - source: history-of-japanese-art
       locator: p. 386, fig. 461
+    - source: british-museum-1989-0314-0-81
+      accessed: 2026-12-02
   materials:
     - source: history-of-japanese-art
       locator: p. 386, fig. 461
+    - source: british-museum-1989-0314-0-81
+      accessed: 2026-12-02
   dimensions:
-    - source: history-of-japanese-art
-      locator: p. 386, fig. 461
+    - source: british-museum-1989-0314-0-81
+      accessed: 2026-12-02
   institution:
     - source: history-of-japanese-art
       locator: p. 386, fig. 461
+  inventory_number:
+    - source: british-museum-1989-0314-0-81
+      accessed: 2026-12-02
+  other_dimensions:
+    - source: british-museum-1989-0314-0-81
+      accessed: 2026-12-02

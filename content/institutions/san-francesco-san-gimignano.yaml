@@ -1,2 +1,11 @@
 public_id: 128885
 name: San Francesco, San Gimignano
+kind: church
+dissolved: 1553
+place: san-gimignano
+description_md: Franciscan church outside the walls of San Gimignano, demolished in 1553, whose high altar the panels of [[artist/lippo-memmi]]'s altarpiece with [[artwork/saint-john-the-baptist-memmi]] probably adorned; the friars then moved to [[institution/san-giovanni-battista-san-gimignano]].[[source/nga-1939-1-291]]
+sources:
+  dissolved:
+    - note: demolished
+      source: nga-1939-1-291
+      accessed: 2026-12-02

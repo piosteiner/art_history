@@ -1,2 +1,16 @@
 public_id: 129198
 name: Abbey of Saint-Bénigne, Dijon
+names:
+  - lang: fr
+    role: original
+    text: Abbaye Saint-Bénigne de Dijon
+kind: abbey
+founded: 9th century
+place: dijon
+description_md: Benedictine abbey in the centre of Dijon, founded in the ninth century; its abbey church is today the cathedral of Saint-Bénigne.[[source/wikipedia-fr-abbaye-saint-benigne-de-dijon]] [[artwork/corpus-of-christ-from-the-altarpiece-of-the-crucifixion]] was taken there from the [[institution/chartreuse-de-champmol]] in 1792.[[source/aic-1944-1370]]
+wikidata_id: Q2820362
+sources:
+  founded:
+    - note: ""
+      source: wikipedia-fr-abbaye-saint-benigne-de-dijon
+      accessed: 2026-12-02

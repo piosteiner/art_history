@@ -10,6 +10,13 @@ wikidata_id: Q899184
 metadata:
   list: World Folklore Names
   section: "Part 27: More from Ovid's Metamorphoses"
+relationships:
+  - type: character_in
+    to: literature/metamorphoses
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q899184
 sources:
   definition:
     - source: wikipedia-en-erysichthon-of-thessaly

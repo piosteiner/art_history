@@ -28,3 +28,10 @@ names:
 wikidata_id: Q1247232
 metadata:
   sources: [Wikidata Q1247232 (retrieved 2026-12-01)]
+relationships:
+  - type: written_by
+    to: person/wolfram-von-eschenbach
+    sources:
+      - accessed: 2026-12-02
+        property: P50
+        wikidata: Q1247232

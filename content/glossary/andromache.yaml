@@ -18,6 +18,13 @@ wikidata_id: Q19376
 metadata:
   list: World Folklore Names
   section: "Ref 4: The Trojan War and the Odyssey"
+relationships:
+  - type: character_in
+    to: literature/iliad
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q19376
 sources:
   definition:
     - source: wikipedia-en-andromache

@@ -92,3 +92,10 @@ names:
 wikidata_id: Q1044767
 metadata:
   sources: [Wikidata Q1044767 (retrieved 2026-12-01)]
+relationships:
+  - type: written_by
+    to: person/apuleius
+    sources:
+      - accessed: 2026-12-02
+        property: P50
+        wikidata: Q1044767

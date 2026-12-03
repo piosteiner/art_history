@@ -56,3 +56,10 @@ names:
 wikidata_id: Q3115588
 metadata:
   sources: [Wikidata Q3115588 (retrieved 2026-12-01)]
+relationships:
+  - type: written_by
+    to: person/ilango-adigal
+    sources:
+      - accessed: 2026-12-02
+        property: P50
+        wikidata: Q3115588

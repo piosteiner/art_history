@@ -1,15 +1,37 @@
 public_id: 108635
 title: Tea bowl with underglaze copper red
+names:
+  - lang: en
+    role: original
+    text: Tea bowl with underglaze copper red
+  - lang: ko
+    role: translation
+    text: 청자동화모란당초문완
+    status: official
+  - lang: ko
+    role: translation
+    text: 靑磁銅畵牡丹唐草文盌
+    status: official
 attribution_label: Anonymous
-created: early 12th century
+created: 13th century
 created_span: uncertain
 kind: tea bowl
-medium: Stoneware with underglaze copper-red decoration
-materials: [stoneware]
-dimensions_note: diameter 17.8 cm
+medium: Stoneware with underglaze copper-red decoration under a celadon glaze; Japanese gold lacquer repairs
+materials: [stoneware, lacquer]
+dimensions: [6.1]
+dimensions_note: Diameter 17.4 cm (mouth), 4.2 cm (foot); 0.3 kg. Portal 2000 gives a diameter of 17.8 cm.
 institution: british-museum
+inventory_number: 1938,0524.763
+web_url: https://www.britishmuseum.org/collection/object/A_1938-0524-763
 region: east_asia
-description_md: One of the best examples of the very rare and difficult underglaze copper-red technique — flower scrolls under a celadon glaze, a Korean innovation never used on Chinese celadons. In the [[institution/british-museum]]. [[source/portal-2000|p. 103, fig. 54]]
+description_md: |-
+  One of the best examples of the very rare and difficult underglaze copper-red technique — flower scrolls under a [[celadon]] glaze, a Korean innovation never used on Chinese celadons. In the [[institution/british-museum]]. [[source/portal-2000|p. 103, fig. 54]]
+
+  Inside, peony scrolls — four peonies with leaves and scrolls —, a band of copper red about 2 cm wide around the rim; outside, panels of floral scrolls. The cracks were mended in Japan with gold [[lacquer]]. The Korean name says what it is: a celadon bowl painted in copper with peonies and scrolls. [[source/british-museum-1938-0524-763]]
+
+  The museum dates it to the 13th century, the National Research Institute of Cultural Heritage (2016) to the middle Goryeo period; Portal 2000 gave the early 12th century. [[source/british-museum-1938-0524-763]] [[source/portal-2000|p. 103]]
+
+  The British Museum bought it from the collector [[person/george-eumorfopoulos]]. It was lent to *Goryeo Dynasty: Korea's Age of Enlightenment* (Asian Art Museum, San Francisco, 2003–04) and to *Treasures of the World's Cultures* in Seoul, Busan and Daegu (2005–06). [[source/british-museum-1938-0524-763]]
 relationships:
   - type: created_in_polity
     to: polity/goryeo
@@ -21,19 +43,52 @@ relationships:
     sources:
       - source: portal-2000
         locator: p. 103, fig. 54
+provenance:
+  - owner: person/george-eumorfopoulos
+    ended: 1938
+    sources:
+      - source: british-museum-1938-0524-763
+        accessed: 2026-12-02
+  - owner: institution/british-museum
+    acquired: 1938
+    method: purchase
+    sources:
+      - source: british-museum-1938-0524-763
+        accessed: 2026-12-02
+    records:
+      - kind: exhibition
+        date: 2003-10-18/2004-01-11
+        place: san-francisco
+        document: "Goryeo Dynasty: Korea's Age of Enlightenment, Asian Art Museum"
+      - kind: exhibition
+        date: 2005-04-11/2005-07-10
+        place: seoul
+        document: Treasures of the World's Cultures, Seoul Arts Centre
+      - kind: exhibition
+        date: 2005-07-25/2005-10-08
+        document: Treasures of the World's Cultures, Busan Museum
+      - kind: exhibition
+        date: 27 October 2005 – 31 January 2006
+        document: Treasures of the World's Cultures, Haengso Museum, Keimyung University, Daegu
 sources:
   kind:
     - source: portal-2000
       locator: p. 103, fig. 54
   medium:
-    - source: portal-2000
-      locator: p. 103, fig. 54
+    - source: british-museum-1938-0524-763
+      accessed: 2026-12-02
   created:
-    - source: portal-2000
-      locator: p. 103, fig. 54
+    - source: british-museum-1938-0524-763
+      accessed: 2026-12-02
   materials:
-    - source: portal-2000
-      locator: p. 103, fig. 54
+    - source: british-museum-1938-0524-763
+      accessed: 2026-12-02
+  dimensions:
+    - source: british-museum-1938-0524-763
+      accessed: 2026-12-02
   institution:
     - source: portal-2000
       locator: p. 103, fig. 54
+  inventory_number:
+    - source: british-museum-1938-0524-763
+      accessed: 2026-12-02

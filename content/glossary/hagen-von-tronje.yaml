@@ -11,6 +11,13 @@ wikidata_id: Q1568447
 metadata:
   list: World Folklore Names
   section: "Part 21: Old German Heroic Legend"
+relationships:
+  - type: character_in
+    to: literature/nibelungenlied
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q1568447
 sources:
   definition:
     - source: wikipedia-en-hagen-legend

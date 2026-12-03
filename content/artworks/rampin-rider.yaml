@@ -43,10 +43,29 @@ names:
     sources:
       - accessed: 2026-11-23
         wikidata: Q974300
+  - lang: fr
+    role: translation
+    text: Tête du cavalier Rampin
+    status: official
 attribution_label: Anonymous
-materials: [marble]
+created: -560/-540
+created_label: c. 560–540 BCE
+created_span: uncertain
+kind: sculpture
+medium: Pentelic marble with traces of red paint
+materials: [Pentelic marble]
+dimensions: [27]
+dimensions_note: The head in the Louvre. In Paris it is shown on a cast of the torso and horse, in Athens the torso and horse with a cast of the head.
 institution: department-of-greek-etruscan-and-roman-antiquities-of-the-louvre
+inventory_number: Ma 3104
+web_url: https://collections.louvre.fr/ark:/53355/cl010276879
 location: [23.7281, 37.9687]
+description_md: |-
+  An archaic marble horseman from the Athenian Acropolis, made in Athens around 560–540 BCE: a smiling young man, facing straight ahead, with a short beard and a wreath of oak leaves over his curled hair. Traces of red paint remain on the hair, the irises and perhaps the beard and moustache, and a trace on the head shows where a *meniskos*, a metal spike, was fixed. The head is well preserved, chipped only on the hair, the right cheek and the tip of the nose. Datings vary within these years: 550 BCE for Rolley and Triantis, 550–540 for Holtzmann. [[source/louvre-tete-du-cavalier-rampin-ma-3104]]
+
+  Only the head is in the Louvre; the torso of the rider and parts of his horse are in the [[institution/acropolis-museum]] (Acr. 590). The head, found on the Acropolis in 1877, was bought by Georges Rampin and left by him to the Louvre in 1896; Humfry Payne recognised in 1935 that it belongs to the torso in Athens, and since then each museum shows its part completed with a cast of the other. [[source/louvre-tete-du-cavalier-rampin-ma-3104]] [[source/wikipedia-de-reiter-rampin]]
+
+  In Paris it is on view in Room 170 (Denon wing, Greece before the classical period); in 2021–22 it was in the Louvre's exhibition *Paris–Athènes. Naissance de la Grèce moderne*. [[source/louvre-tete-du-cavalier-rampin-ma-3104]]
 wikidata_id: Q974300
 metadata:
   sources: [Wikidata Q974300 (retrieved 2026-11-23)]
@@ -88,17 +107,21 @@ provenance:
         note: und von dem französischen Botschaftssekretär in Athen, Georges Rampin, für seine Sammlung erworben.
         source: wikipedia-de-reiter-rampin
         accessed: 2026-11-24
+      - source: louvre-tete-du-cavalier-rampin-ma-3104
+        accessed: 2026-12-02
   - owner: institution/department-of-greek-etruscan-and-roman-antiquities-of-the-louvre
-    acquired: 1896
+    acquired: 1896-03-26
     method: bequest
     direct: true
     place: paris
-    label: inventory 3104 (Ma 3104); 'donated' in the English article
+    label: inventory 3104 (Ma 3104); the date is the acquisitions committee's
     sources:
       - url: https://de.wikipedia.org/wiki/Reiter_Rampin
         note: Im Jahr 1896 vermachte er den 27 Zentimeter hohen Kopf dem Louvre in Paris, wo er unter der Inventarnummer 3104 ausgestellt wird.
         source: wikipedia-de-reiter-rampin
         accessed: 2026-11-24
+      - source: louvre-tete-du-cavalier-rampin-ma-3104
+        accessed: 2026-12-02
   - owner_label: unknown
     role: event
     acquired: 1935
@@ -109,22 +132,42 @@ provenance:
         note: Im Jahr 1935 erkannte Humfry Payne die Zusammengehörigkeit beider Funde, die er mit Hilfe eines Gipsabgusses des Kopfes in Athen überprüfte. Das Ergebnis publizierte er 1936.
         source: wikipedia-de-reiter-rampin
         accessed: 2026-11-24
+numbers:
+  - number: MNC 2128
+    institution: department-of-greek-etruscan-and-roman-antiquities-of-the-louvre
+    label: entry number
+    sources:
+      - source: louvre-tete-du-cavalier-rampin-ma-3104
+        accessed: 2026-12-02
 identifiers:
   gnd: "1127659537"
   viaf: "318148997668959870003"
 sources:
+  medium:
+    - source: louvre-tete-du-cavalier-rampin-ma-3104
+      accessed: 2026-12-02
+  created:
+    - source: louvre-tete-du-cavalier-rampin-ma-3104
+      accessed: 2026-12-02
   location:
     - accessed: 2026-11-23
       property: P625
       wikidata: Q974300
   materials:
-    - accessed: 2026-11-23
-      property: P186
-      wikidata: Q974300
+    - source: louvre-tete-du-cavalier-rampin-ma-3104
+      accessed: 2026-12-02
+  dimensions:
+    - source: louvre-tete-du-cavalier-rampin-ma-3104
+      accessed: 2026-12-02
   institution:
     - accessed: 2026-11-23
       property: P195
       wikidata: Q974300
+    - source: louvre-tete-du-cavalier-rampin-ma-3104
+      accessed: 2026-12-02
+  inventory_number:
+    - source: louvre-tete-du-cavalier-rampin-ma-3104
+      accessed: 2026-12-02
   attribution_label:
     - accessed: 2026-11-25
       property: P170

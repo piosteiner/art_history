@@ -10,6 +10,13 @@ wikidata_id: Q45148466
 metadata:
   list: World Folklore Names
   section: "Part 23: Celtic and Irish Legends"
+relationships:
+  - type: character_in
+    to: literature/math-fab-mathonwy
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q45148466
 sources:
   definition:
     - source: wikipedia-en-blodeuwedd

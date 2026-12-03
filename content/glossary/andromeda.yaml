@@ -19,6 +19,13 @@ wikidata_id: Q161582
 metadata:
   list: World Folklore Names
   section: "Ref 5: Love Stories and Transformations (Ovid's Metamorphoses)"
+relationships:
+  - type: character_in
+    to: literature/metamorphoses
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q161582
 sources:
   definition:
     - source: wikipedia-en-andromeda-mythology

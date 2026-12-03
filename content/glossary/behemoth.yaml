@@ -10,6 +10,13 @@ wikidata_id: Q378477
 metadata:
   list: World Folklore Names
   section: "Part 39: Jewish Folklore and Legend"
+relationships:
+  - type: character_in
+    to: literature/bible
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q378477
 sources:
   definition:
     - source: wikipedia-en-behemoth

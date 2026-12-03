@@ -64,3 +64,10 @@ names:
 wikidata_id: Q8065468
 metadata:
   sources: [Wikidata Q8065468 (retrieved 2026-12-01)]
+relationships:
+  - type: written_by
+    to: person/carlo-collodi
+    sources:
+      - accessed: 2026-12-02
+        property: P50
+        wikidata: Q8065468

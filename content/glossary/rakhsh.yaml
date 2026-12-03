@@ -10,6 +10,13 @@ wikidata_id: Q630911
 metadata:
   list: World Folklore Names
   section: "Part 1: Kings, Villains and Heroes of the Shahnameh"
+relationships:
+  - type: character_in
+    to: literature/shahnameh
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q630911
 sources:
   definition:
     - source: wikipedia-en-rakhsh

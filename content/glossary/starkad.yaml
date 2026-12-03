@@ -11,6 +11,13 @@ wikidata_id: Q957042
 metadata:
   list: World Folklore Names
   section: "Part 20: The Norse Sagas"
+relationships:
+  - type: character_in
+    to: literature/gautreks-saga
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q957042
 sources:
   definition:
     - source: wikipedia-en-starkad

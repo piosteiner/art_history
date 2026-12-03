@@ -1,2 +1,16 @@
 public_id: 129791
 name: Daian-ji
+names:
+  - lang: ja
+    role: original
+    text: 大安寺
+kind: temple
+founded: 639
+place: nara
+description_md: Buddhist temple in Nara, founded by Emperor Jomei in 639 at the capital Asuka-kyō and moved with the capital to Heijō-kyō, one of the Seven Great Temples of Nara.[[source/wikipedia-en-daian-ji]] A repair inscription of 1285 on two of the bases says that [[artwork/four-guardian-kings-shitenno-of-the-north-octagonal-hall-kofuku-ji]] were Daian-ji's Four Guardian Kings, made in the fourth month of 791 (Enryaku 10).[[source/kunishitei-201-264]]
+wikidata_id: Q1044009
+sources:
+  founded:
+    - note: at Asuka-kyō; moved to Heijō-kyō with the capital
+      source: wikipedia-en-daian-ji
+      accessed: 2026-12-02

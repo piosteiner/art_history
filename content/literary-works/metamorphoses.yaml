@@ -68,3 +68,10 @@ names:
 wikidata_id: Q184742
 metadata:
   sources: [Wikidata Q184742 (retrieved 2026-12-01)]
+relationships:
+  - type: written_by
+    to: person/ovid
+    sources:
+      - accessed: 2026-12-02
+        property: P50
+        wikidata: Q184742

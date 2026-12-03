@@ -20,6 +20,13 @@ wikidata_id: Q332885
 metadata:
   list: World Folklore Names
   section: "Ref 10: Arthurian and Medieval Legends"
+relationships:
+  - type: character_in
+    to: literature/faust
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q332885
 sources:
   definition:
     - source: wikipedia-en-faust

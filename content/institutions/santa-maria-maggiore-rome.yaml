@@ -1,2 +1,10 @@
 public_id: 128809
 name: Santa Maria Maggiore, Rome
+names:
+  - lang: it
+    role: original
+    text: Basilica di Santa Maria Maggiore
+kind: basilica
+place: rome
+description_md: The largest Marian church in Rome,[[source/wikidata-q186282]] which had [[artist/mino-da-fiesole]]'s [[artwork/madonna-and-child-fiesole]] from 1461 or earlier until after 1839 ("dismantled in 1747, components moved to the Capitolo Liberiano after 1839").[[source/cma-1928-747]]
+wikidata_id: Q186282

@@ -1,0 +1,43 @@
+public_id: 128923
+name: Francis A. Drey
+given_name: Francis A.
+family_name: Drey
+names:
+  - lang: en
+    role: alternative
+    text: Francis Drey
+  - lang: de
+    role: alternative
+    text: Franz Drey
+birth: 1886-04-03
+death: 1952-03-14
+description_md: German Jewish art dealer (also Franz Drey), born in Munich, who worked for [[institution/galerie-a-s-drey]] and died in Kensington, London; Wikidata gives his birth as 3 April 1886 while its description says 1885.[[source/wikidata-q56525704]] In February 1947 he sold [[artist/fra-angelico]]'s [[artwork/the-adoration-of-the-magi-angelico]], then thought to be by Filippo Lippi, from London to the Samuel H. Kress Foundation.[[source/nga-1952-2-2]]
+wikidata_id: Q56525704
+relationships:
+  - type: born_in
+    to: place/munich
+    sources:
+      - note: ""
+        source: wikidata-q56525704
+        accessed: 2026-12-02
+  - type: died_in
+    to: place/kensington
+    sources:
+      - note: ""
+        source: wikidata-q56525704
+        accessed: 2026-12-02
+  - type: worked_in
+    to: institution/galerie-a-s-drey
+    sources:
+      - note: employer
+        source: wikidata-q56525704
+        accessed: 2026-12-02
+sources:
+  birth:
+    - note: Wikidata's own description gives 1885
+      source: wikidata-q56525704
+      accessed: 2026-12-02
+  death:
+    - note: ""
+      source: wikidata-q56525704
+      accessed: 2026-12-02

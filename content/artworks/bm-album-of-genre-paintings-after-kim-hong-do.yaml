@@ -1,0 +1,83 @@
+public_id: 134630
+title: Album of genre paintings, after Kim Hong-do
+names:
+  - lang: en
+    role: original
+    text: Album of genre paintings, after Kim Hong-do
+  - lang: ko
+    role: translation
+    text: 풍속도첩
+    status: official
+  - lang: ko
+    role: translation
+    text: 風俗圖帖
+    status: official
+parts_count: 12
+attribution_label: after Kim Hong-do
+created: 19th century
+created_span: uncertain
+kind: album
+medium: Ink and colour on paper
+materials: [ink, paper]
+dimensions: [36.1, 32.2]
+dimensions_note: Album; the leaves 32.2 × 24.5 cm on average.
+institution: british-museum
+inventory_number: 1961,0513,0.4.1-12
+web_url: https://www.britishmuseum.org/collection/object/A_1961-0513-0-4-1-12
+description_md: |-
+  A copy of [[artwork/danwon-pungsokdo-cheop]], [[artist/kim-hong-do]]'s album of genre paintings in the National Museum of Korea: twelve leaves with 22 paintings — one of Daoist immortals and 21 genre scenes —, where the original has two of immortals and 25 scenes. Threshing, Horseshoeing, Honeymooning and Pedlar are missing, and the Road to Market, which spreads over two pages in Seoul, is copied only by its left half. [[source/british-museum-1961-0513-0-4-1-12]] Several copies of the album exist; this one was probably made in the 19th century. [[source/portal-2000|p. 132, fig. 69]]
+
+  The leaves in order: 1 Dancer and musicians, Lunch · 2 Divination, Village well · 3 Tobacco cutting, Mat weaving · 4 Game of *gonu*, Smiling faces on the road · 5 Daoist immortals (over both pages) · 6 Women washing clothes, Classroom · 7 Tilling a rice paddy, Archery · 8 Wrestlers ([[artwork/bm-ssireum-after-kim-hong-do]]), Looking at paintings · 9 Weaving, Ferry · 10 Tavern, Tiling a roof · 11 Blacksmiths, Road to market · 12 Fishing. The end-papers carry a print of the *Gengzhi tu* (pictures of tilling and weaving) and a world map. [[source/british-museum-1961-0513-0-4-1-12]]
+
+  The copies are fairly faithful; the painter may have seen Kim Hong-do's album. Most scenes bear the square seal *Mun Hyesan jang* (文蕙山章, "seal of Mun Hyesan"); the game of *gonu* two more, one over the other. Mun Hyesan was most likely the Buddhist monk painter Chukyeon (竺衍, c. 1850 – after 1930), of the Mun family, with the sobriquets Hyesan and Gosan, praised in 1915 by the *Maeil Sinbo* as a master of Buddhist painting and known for taking secular forms into it — he may have copied the album to study genre painting. (2016 catalogue of the National Research Institute of Cultural Heritage, quoted in the museum's record.) [[source/british-museum-1961-0513-0-4-1-12]]
+
+  The British Museum bought it in 1961 from Kinchi Shoten. [[source/british-museum-1961-0513-0-4-1-12]]
+relationships:
+  - type: copy_after
+    to: artwork/danwon-pungsokdo-cheop
+    sources:
+      - source: british-museum-1961-0513-0-4-1-12
+        accessed: 2026-12-02
+provenance:
+  - owner: institution/kinchi-shoten
+    role: dealer
+    ended: 1961
+    sources:
+      - source: british-museum-1961-0513-0-4-1-12
+        accessed: 2026-12-02
+  - owner: institution/british-museum
+    acquired: 1961
+    method: purchase
+    sources:
+      - source: british-museum-1961-0513-0-4-1-12
+        accessed: 2026-12-02
+    records:
+      - kind: exhibition
+        date: 2022-09-24/2023-06-25
+        place: london
+        document: Hallyu! The Korean Wave, Victoria and Albert Museum
+sources:
+  kind:
+    - source: british-museum-1961-0513-0-4-1-12
+      accessed: 2026-12-02
+  medium:
+    - source: british-museum-1961-0513-0-4-1-12
+      accessed: 2026-12-02
+  created:
+    - source: british-museum-1961-0513-0-4-1-12
+      accessed: 2026-12-02
+  materials:
+    - source: british-museum-1961-0513-0-4-1-12
+      accessed: 2026-12-02
+  dimensions:
+    - source: british-museum-1961-0513-0-4-1-12
+      accessed: 2026-12-02
+  institution:
+    - source: british-museum-1961-0513-0-4-1-12
+      accessed: 2026-12-02
+  inventory_number:
+    - source: british-museum-1961-0513-0-4-1-12
+      accessed: 2026-12-02
+  attribution_label:
+    - source: british-museum-1961-0513-0-4-1-12
+      accessed: 2026-12-02

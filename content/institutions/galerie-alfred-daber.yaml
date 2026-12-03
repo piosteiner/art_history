@@ -1,2 +1,17 @@
 public_id: 129805
 name: Galerie Alfred Daber
+kind: gallery
+founded: 1924
+dissolved: 1970
+place: paris
+description_md: Paris gallery of Alfred Daber, 1924–1970 according to Wikidata;[[source/wikidata-q72853002]] it had [[artist/gustave-courbet]]'s [[artwork/reverie-portrait-of-gabrielle-borreau]] by 1960 and, according to the Art Institute of Chicago, until at least 1975, when it lent it to an exhibition in Paris.[[source/aic-1987-259]]
+wikidata_id: Q72853002
+sources:
+  founded:
+    - note: ""
+      source: wikidata-q72853002
+      accessed: 2026-12-02
+  dissolved:
+    - note: the Art Institute of Chicago has it lending in 1975
+      source: wikidata-q72853002
+      accessed: 2026-12-02

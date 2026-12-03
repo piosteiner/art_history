@@ -19,6 +19,13 @@ wikidata_id: Q1800888
 metadata:
   list: World Folklore Names
   section: "Ref 10: Arthurian and Medieval Legends"
+relationships:
+  - type: character_in
+    to: literature/hamlet
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q1800888
 sources:
   definition:
     - source: wikipedia-en-ophelia

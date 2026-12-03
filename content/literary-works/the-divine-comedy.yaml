@@ -80,3 +80,10 @@ names:
 wikidata_id: Q40185
 metadata:
   sources: [Wikidata Q40185 (retrieved 2026-12-01)]
+relationships:
+  - type: written_by
+    to: person/dante-alighieri
+    sources:
+      - accessed: 2026-12-02
+        property: P50
+        wikidata: Q40185

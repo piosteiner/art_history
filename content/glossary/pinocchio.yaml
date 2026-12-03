@@ -10,6 +10,13 @@ wikidata_id: Q6502703
 metadata:
   list: World Folklore Names
   section: "Part 35: The Balkans and Southern Europe"
+relationships:
+  - type: character_in
+    to: literature/the-adventures-of-pinocchio
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q6502703
 sources:
   definition:
     - source: wikipedia-en-pinocchio

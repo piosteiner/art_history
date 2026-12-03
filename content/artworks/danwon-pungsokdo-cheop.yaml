@@ -1,0 +1,54 @@
+public_id: 134626
+title: Danwon pungsokdo cheop
+names:
+  - lang: ja
+    role: translation
+    text: 檀園風俗図帖
+    sources:
+      - accessed: 2026-12-02
+        wikidata: Q625501
+  - lang: zh
+    role: translation
+    text: 檀园风俗画帖
+    sources:
+      - accessed: 2026-12-02
+        wikidata: Q625501
+  - lang: ko
+    role: translation
+    text: 김홍도 필 풍속도 화첩
+    sources:
+      - accessed: 2026-12-02
+        wikidata: Q625501
+  - lang: en
+    role: translation
+    text: Album of Genre Paintings
+  - lang: ko
+    role: translation
+    text: 風俗圖帖
+creator: kim-hong-do
+created: late 18th century
+created_span: uncertain
+kind: album
+institution: national-museum-of-korea
+description_md: |-
+  [[artist/kim-hong-do]]'s album of genre paintings in the [[institution/national-museum-of-korea]]: two paintings of Daoist immortals and twenty-five scenes of everyday life — washing clothes, eating, tiling a roof, wrestlers, entertainers, schoolboys, pedlars and farmers. Kim's genre scenes show ordinary life in a humorous light, without any background, the figures arranged in space with mastery, often in a circle; round faces with large noses and horizontal, almond-shaped eyes mark his hand. The original paintings have been heavily retouched. [[source/portal-2000|p. 132]] [[source/british-museum-1961-0513-0-4-1-12]]
+
+  Several copies of the album exist; the one in the British Museum, probably of the 19th century, follows it closely enough that its painter may have seen the original. [[source/portal-2000|p. 132]] [[source/british-museum-1961-0513-0-4-1-12]]
+wikidata_id: Q625501
+metadata:
+  sources: [Wikidata Q625501 (retrieved 2026-12-02)]
+sources:
+  kind:
+    - source: british-museum-1961-0513-0-4-1-12
+      accessed: 2026-12-02
+  created:
+    - source: british-museum-1961-0513-0-4-1-12
+      accessed: 2026-12-02
+  creator:
+    - source: portal-2000
+      locator: p. 132
+      accessed: 2026-12-02
+  institution:
+    - source: portal-2000
+      locator: p. 132
+      accessed: 2026-12-02

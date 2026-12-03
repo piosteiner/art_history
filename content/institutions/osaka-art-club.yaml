@@ -1,2 +1,12 @@
 public_id: 128766
 name: Osaka Art Club
+names:
+  - lang: ja
+    role: original
+    text: 大阪美術俱楽部
+  - lang: ja-Latn
+    role: alternative
+    text: Osaka Bijutsu Kurabu
+kind: auction house
+place: osaka
+description_md: Osaka Art Club (Osaka Bijutsu Kurabu), Osaka, where [[artwork/horse-stable]] was sold on 29 November 1934 as lot 82.[[source/cma-1934-373]]

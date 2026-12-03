@@ -1,2 +1,24 @@
 public_id: 130128
 name: Ministry of Education (Japan)
+names:
+  - lang: ja
+    role: original
+    text: 文部省
+  - lang: ja-Latn
+    role: alternative
+    text: Monbushō
+kind: ministry
+founded: 1871
+dissolved: 2001-01-06
+place: tokyo
+description_md: Japanese government ministry, created in 1871, which on 6 January 2001 merged with the Science and Technology Agency into the Ministry of Education, Culture, Sports, Science and Technology.[[source/wikipedia-en-ministry-of-education-science-sports-and-culture]] In 1967 it bought the sword [[artwork/o-kanehira]] from the Ikeda family for 65 million yen; it has since been kept at the [[institution/tokyo-national-museum]].[[source/wikipedia-ja-o-kanehira]]
+wikidata_id: Q11080185
+sources:
+  founded:
+    - note: ""
+      source: wikipedia-en-ministry-of-education-science-sports-and-culture
+      accessed: 2026-12-02
+  dissolved:
+    - note: merged into MEXT
+      source: wikipedia-en-ministry-of-education-science-sports-and-culture
+      accessed: 2026-12-02

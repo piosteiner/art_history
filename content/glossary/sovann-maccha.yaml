@@ -13,6 +13,13 @@ wikidata_id: Q6579359
 metadata:
   list: World Folklore Names
   section: "Part 12: Cambodia (Khmer)"
+relationships:
+  - type: character_in
+    to: literature/ramakien
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q6579359
 sources:
   definition:
     - source: wikipedia-en-suvannamaccha

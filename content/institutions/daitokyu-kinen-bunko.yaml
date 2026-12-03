@@ -1,2 +1,15 @@
 public_id: 129870
 name: Daitōkyū Kinen Bunko
+names:
+  - lang: ja
+    role: original
+    text: 大東急記念文庫
+kind: library
+founded: 1949
+place: tokyo
+description_md: Library founded in 1949 by [[person/goto-keita]], run together with the [[institution/gotoh-museum]] by the Gotoh Museum foundation, which owns its national treasures and important cultural properties, among them [[artwork/the-sixth-patriarch-carrying-a-pole]].[[source/wikipedia-ja-gotoh-museum]]
+sources:
+  founded:
+    - note: ""
+      source: wikipedia-ja-gotoh-museum
+      accessed: 2026-12-02

@@ -4,3 +4,10 @@ birth: 1882
 death: 1959
 description_md: Japanese businessman, politician and educator (18 April 1882, Tonoda, Nagano – 14 August 1959), who built the Tokyu Group; his collection, with several National Treasures, is preserved in the Gotoh Museum, Tokyo. He acquired the [[artwork/illustrated-handscroll-of-the-tale-of-genji]] and the [[artwork/murasaki-shikibu-nikki-emaki-goto]], formerly [[person/masuda-takashi]]'s, after the war.[[source/wikipedia-en-keita-goto-industrialist]]
 wikidata_id: Q3194717
+relationships:
+  - type: founded
+    to: institution/daitokyu-kinen-bunko
+    sources:
+      - note: ""
+        source: wikipedia-ja-gotoh-museum
+        accessed: 2026-12-02

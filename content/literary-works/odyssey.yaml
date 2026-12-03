@@ -70,3 +70,10 @@ names:
 wikidata_id: Q35160
 metadata:
   sources: [Wikidata Q35160 (retrieved 2026-12-01)]
+relationships:
+  - type: written_by
+    to: person/homer
+    sources:
+      - accessed: 2026-12-02
+        property: P50
+        wikidata: Q35160

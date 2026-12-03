@@ -19,6 +19,13 @@ wikidata_id: Q905162
 metadata:
   list: World Folklore Names
   section: "Ref 6: Roman Legends and Early History"
+relationships:
+  - type: character_in
+    to: literature/aeneid
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q905162
 sources:
   definition:
     - source: wikipedia-en-dido

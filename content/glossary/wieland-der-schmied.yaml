@@ -13,6 +13,19 @@ wikidata_id: Q33150
 metadata:
   list: World Folklore Names
   section: "Part 21: Old German Heroic Legend"
+relationships:
+  - type: character_in
+    to: literature/thidreks-saga
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q33150
+  - type: character_in
+    to: literature/volundarkvida
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q33150
 sources:
   definition:
     - source: wikipedia-en-wayland-the-smith

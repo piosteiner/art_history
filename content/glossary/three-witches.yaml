@@ -44,6 +44,13 @@ description_md: |-
 wikidata_id: Q15698345
 metadata:
   sources: [Wikidata Q15698345 (retrieved 2026-12-01)]
+relationships:
+  - type: character_in
+    to: literature/macbeth
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q15698345
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/d/d5/Three_Witches_%28scene_from_Macbeth%29_by_William_Rimmer.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Three_Witches_(scene_from_Macbeth)_by_William_Rimmer.jpg

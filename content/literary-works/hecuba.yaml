@@ -56,3 +56,10 @@ names:
 wikidata_id: Q1115611
 metadata:
   sources: [Wikidata Q1115611 (retrieved 2026-12-01)]
+relationships:
+  - type: written_by
+    to: person/euripides
+    sources:
+      - accessed: 2026-12-02
+        property: P50
+        wikidata: Q1115611

@@ -1,2 +1,12 @@
 public_id: 128938
 name: San Niccolò Oltrarno, Florence
+kind: church
+founded: 1184
+place: florence
+description_md: Church in Florence,[[source/wikidata-q3671413]] for whose Guardini chapel, on the left of the rood screen, [[artist/masolino-da-panicale]]'s [[artwork/the-annunciation-panicale]] was painted as the altarpiece, probably in place by 1426.[[source/nga-1937-1-16]]
+wikidata_id: Q3671413
+sources:
+  founded:
+    - note: ""
+      source: wikidata-q3671413
+      accessed: 2026-12-02

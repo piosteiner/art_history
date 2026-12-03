@@ -1,15 +1,38 @@
 public_id: 108631
-title: Celadon kundika with inlaid chrysanthemums
+title: Celadon kundika with inlaid peonies
+names:
+  - lang: en
+    role: original
+    text: Celadon kundika with inlaid peonies
+  - lang: ko
+    role: translation
+    text: 청자상감모란문정병
+    status: official
+  - lang: ko
+    role: translation
+    text: 靑磁象嵌牡丹文淨甁
+    status: official
+  - lang: en
+    role: former
+    text: Celadon kundika with inlaid chrysanthemums
 attribution_label: Anonymous
-created: late 12th century
+created: 12th–13th century
 created_span: uncertain
 kind: kundika
-medium: Stoneware with inlaid decoration under celadon glaze
+medium: Stoneware with white-slip inlay (sanggam) under a celadon glaze
 materials: [stoneware]
-dimensions: [44.5]
+dimensions: [44.5, 15.8]
+dimensions_note: Width = greatest diameter; diameter of the spout 1.1 cm.
 institution: british-museum
+inventory_number: 1936,1012.198.a-b
+web_url: https://www.britishmuseum.org/collection/object/A_1936-1012-198-a-b
 region: east_asia
-description_md: A stoneware [[kundika]] with inlaid ([[sanggam]]) roundels of stylized chrysanthemums under a celadon glaze; the same florets are found on Koryŏ silks. In the [[institution/british-museum]]. [[source/portal-2000|pp. 91, 96–97, fig. 49]]
+description_md: |-
+  A stoneware [[kundika]] (Korean *jeongbyeong*, "pure-water bottle") with inlaid ([[sanggam]]) flowers under a celadon glaze, for purifying the ground in Buddhist ceremonies. Ceramic kundikas follow the shape of metal ones; the shape came from India and was made in bronze and celadon in Goryeo. [[source/portal-2000|pp. 96–97, fig. 49]] [[source/british-museum-1936-1012-198-a-b]]
+
+  Unlike a bottle or ewer, it is filled through the short spout on the shoulder, closed by a lid hinged with a ring, and poured out through the tall octagonal mouth at the top, which narrows upwards and bent a little in the kiln. Peonies in full bloom with leaves and branches, in white inlay, cover the body in regular rows — a motif often found in Korean Buddhist art of the 13th century —, a fret band runs round the foot, a double lotus round the spout, peonies on the disc below the mouth and scrolls on each face of the mouth. The semi-transparent light green glaze is thick and even; round the foot, where it was wiped off before firing, the clay and the inlay show, with the marks of the sand spurs it stood on in the kiln. It is one of the best preserved and most beautiful celadon kundikas, very like one in the Goryeo Celadon Museum in Gangjin. (Zwalf 1985 and the 2016 catalogue of the National Research Institute of Cultural Heritage, quoted in the museum's record.) [[source/british-museum-1936-1012-198-a-b]]
+
+  The museum dates it to the 12th–13th century; Portal 2000 gave the late 12th century and read the flowers as stylized chrysanthemum roundels, the same florets as on Goryeo silks. [[source/british-museum-1936-1012-198-a-b]] [[source/portal-2000|pp. 91, 96–97, fig. 49]] Portal shows it beside the [[artwork/bm-bronze-kundika]], and the museum's record of the bronze one uses the same photograph. The British Museum bought it from [[person/george-eumorfopoulos]]; it is shown in the Korea Foundation Gallery (Room 67). [[source/british-museum-1936-1012-198-a-b]]
 relationships:
   - type: created_in_polity
     to: polity/goryeo
@@ -21,22 +44,41 @@ relationships:
     sources:
       - source: portal-2000
         locator: pp. 91, 96–97, fig. 49
+provenance:
+  - owner: person/george-eumorfopoulos
+    ended: 1936
+    sources:
+      - source: british-museum-1936-1012-198-a-b
+        accessed: 2026-12-02
+  - owner: institution/british-museum
+    acquired: 1936
+    method: purchase
+    sources:
+      - source: british-museum-1936-1012-198-a-b
+        accessed: 2026-12-02
 sources:
   kind:
     - source: portal-2000
       locator: pp. 91, 96–97, fig. 49
+    - source: british-museum-1936-1012-198-a-b
+      accessed: 2026-12-02
   medium:
-    - source: portal-2000
-      locator: pp. 91, 96–97, fig. 49
+    - source: british-museum-1936-1012-198-a-b
+      accessed: 2026-12-02
   created:
-    - source: portal-2000
-      locator: pp. 91, 96–97, fig. 49
+    - source: british-museum-1936-1012-198-a-b
+      accessed: 2026-12-02
   materials:
     - source: portal-2000
       locator: pp. 91, 96–97, fig. 49
+    - source: british-museum-1936-1012-198-a-b
+      accessed: 2026-12-02
   dimensions:
-    - source: portal-2000
-      locator: pp. 91, 96–97, fig. 49
+    - source: british-museum-1936-1012-198-a-b
+      accessed: 2026-12-02
   institution:
     - source: portal-2000
       locator: pp. 91, 96–97, fig. 49
+  inventory_number:
+    - source: british-museum-1936-1012-198-a-b
+      accessed: 2026-12-02

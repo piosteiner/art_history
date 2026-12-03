@@ -1,2 +1,16 @@
 public_id: 128291
 name: Jinkō-in
+names:
+  - lang: ja
+    role: original
+    text: 神光院
+kind: temple
+founded: 1217
+place: kyoto
+description_md: Shingon temple in Kita-ku, Kyoto, said to have been founded in 1217 by Matsushita Yoshihisa, a priest of [[institution/kamigamo-shrine]], who invited Keien from Yamato; abandoned in the early Meiji years and re-founded in 1878.[[source/wikipedia-ja-jinko-in]] It held the [[artwork/repository-for-the-great-perfection-of-wisdom-sutra-and-eleven-volumes-of-the-gr]] after the Kamigamo Shrine.[[source/cma-1969-130]]
+wikidata_id: Q11588753
+sources:
+  founded:
+    - note: founded 1217 (Kenpō 5), according to the temple's tradition
+      source: wikipedia-ja-jinko-in
+      accessed: 2026-12-02

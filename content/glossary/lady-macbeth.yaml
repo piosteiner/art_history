@@ -25,6 +25,12 @@ relationships:
       - accessed: 2026-12-01
         property: P26
         wikidata: Q10322723
+  - type: character_in
+    to: literature/macbeth
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q2454065
 sources:
   definition:
     - source: wikipedia-en-lady-macbeth

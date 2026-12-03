@@ -10,6 +10,13 @@ wikidata_id: Q391118
 metadata:
   list: World Folklore Names
   section: "Part 28: Mesopotamia — Gilgamesh and Babylon"
+relationships:
+  - type: character_in
+    to: literature/epic-of-gilgamesh
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q391118
 sources:
   definition:
     - source: wikipedia-en-shamhat

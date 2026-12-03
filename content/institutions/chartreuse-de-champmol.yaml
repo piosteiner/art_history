@@ -1,2 +1,21 @@
 public_id: 129197
 name: Chartreuse de Champmol
+names:
+  - lang: fr
+    role: alternative
+    text: Chartreuse de la Sainte-Trinité de Champmol
+kind: monastery
+founded: 1383
+dissolved: 1791
+place: dijon
+description_md: Carthusian monastery on the outskirts of Dijon, founded in 1383 by [[person/philip-the-bold]] as the burial place of the Valois dukes of Burgundy and dissolved in 1791;[[source/wikipedia-en-chartreuse-de-champmol]] Wikidata dates the founding to 1388.[[source/wikidata-q922303]] [[artist/jacques-de-baerze]]'s altarpiece of the Crucifixion, with [[artwork/corpus-of-christ-from-the-altarpiece-of-the-crucifixion]], was set up on the high altar of its Saint-Jean chapel by Melchior Broederlam in 1399;[[source/aic-1944-1370]] [[artist/jan-van-eyck]]'s [[artwork/the-annunciation-eyck]] may be the painting recorded there.[[source/nga-1937-1-39]]
+wikidata_id: Q922303
+sources:
+  founded:
+    - note: Wikidata gives 1388
+      source: wikipedia-en-chartreuse-de-champmol
+      accessed: 2026-12-02
+  dissolved:
+    - note: ""
+      source: wikipedia-en-chartreuse-de-champmol
+      accessed: 2026-12-02

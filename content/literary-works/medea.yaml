@@ -50,3 +50,10 @@ names:
 wikidata_id: Q286381
 metadata:
   sources: [Wikidata Q286381 (retrieved 2026-12-01)]
+relationships:
+  - type: written_by
+    to: person/euripides
+    sources:
+      - accessed: 2026-12-02
+        property: P50
+        wikidata: Q286381

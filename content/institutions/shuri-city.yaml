@@ -1,2 +1,20 @@
 public_id: 130143
 name: Shuri City
+names:
+  - lang: ja
+    role: original
+    text: 首里市
+kind: government
+founded: 1921
+dissolved: 1954
+description_md: "Municipality in Okinawa, dissolved in 1954;[[source/wikidata-q100137684]] it bought [[artwork/shuri-castle]] from the army in 1908 (the Japanese Wikipedia: it was handed over to the ward of Shuri, later Shuri City) but had no money to restore it.[[source/wikipedia-en-shuri-castle]][[source/wikipedia-ja-shuri-castle]]"
+wikidata_id: Q100137684
+sources:
+  founded:
+    - note: Wikidata also gives 1896 (the ward of Shuri)
+      source: wikidata-q100137684
+      accessed: 2026-12-02
+  dissolved:
+    - note: ""
+      source: wikidata-q100137684
+      accessed: 2026-12-02

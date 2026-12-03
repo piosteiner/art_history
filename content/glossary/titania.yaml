@@ -19,6 +19,13 @@ wikidata_id: Q2332221
 metadata:
   list: World Folklore Names
   section: "Ref 10: Arthurian and Medieval Legends"
+relationships:
+  - type: character_in
+    to: literature/a-midsummer-night-s-dream
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q2332221
 sources:
   definition:
     - source: wikipedia-en-titania-a-midsummer-nights-dream

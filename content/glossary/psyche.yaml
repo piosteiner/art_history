@@ -21,6 +21,13 @@ wikidata_id: Q843382
 metadata:
   list: World Folklore Names
   section: "Ref 5: Love Stories and Transformations (Ovid's Metamorphoses)"
+relationships:
+  - type: character_in
+    to: literature/the-golden-ass
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q843382
 sources:
   definition:
     - source: wikipedia-en-psyche-mythology

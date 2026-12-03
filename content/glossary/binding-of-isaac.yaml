@@ -20,6 +20,13 @@ wikidata_id: Q5007906
 metadata:
   list: World Folklore Names
   section: "Ref 7: The Old Testament (Hebrew Bible)"
+relationships:
+  - type: character_in
+    to: literature/bible
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q5007906
 sources:
   definition:
     - source: wikipedia-en-binding-of-isaac

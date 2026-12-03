@@ -1,2 +1,15 @@
 public_id: 130144
 name: Okinawa Prefecture
+names:
+  - lang: ja
+    role: original
+    text: 沖縄県
+kind: government
+founded: 1879
+description_md: Prefecture of Japan, created in 1879,[[source/wikidata-q766445]] to which the management and running of [[artwork/shuri-castle]], whose buildings belong to the state, passed on 1 February 2019.[[source/wikipedia-ja-shuri-castle]]
+wikidata_id: Q766445
+sources:
+  founded:
+    - note: ""
+      source: wikidata-q766445
+      accessed: 2026-12-02

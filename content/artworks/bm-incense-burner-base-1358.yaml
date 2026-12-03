@@ -1,14 +1,36 @@
 public_id: 108639
 title: Base of a royal incense burner, 1358
+names:
+  - lang: en
+    role: original
+    text: Base of a royal incense burner, 1358
+  - lang: ko
+    role: translation
+    text: "'지정18년'명향완받침대"
+    status: official
+  - lang: ko
+    role: translation
+    text: "'至正十八年'銘香臺"
+    status: official
 attribution_label: Anonymous
 created: 1358
 kind: censer
 medium: Cast bronze inlaid with silver
 materials: [bronze, silver]
-dimensions: [21.3]
+dimensions: [22]
+dimensions_note: Diameter 27.8 cm (foot), 16.6 cm (top). Portal 2000 gives the height as 21.3 cm.
 institution: british-museum
+inventory_number: 1945,1110.1
+web_url: https://www.britishmuseum.org/collection/object/A_1945-1110-1
 region: east_asia
-description_md: The base of a cast-bronze incense burner inlaid with silver thread and strips — clouds and scrolls on the dark patina. The inscription incised around it says it was part of a royal incense burner made for [[person/gongmin-of-goryeo]] in 1358 as a pious offering at Sojae temple. [[source/portal-2000|pp. 95–96, figs. 48a–b]]
+description_md: |-
+  The base of a cast-bronze incense burner inlaid with silver thread and strips — clouds and scrolls on the dark patina, a dragon on the stem. [[source/portal-2000|pp. 95–96, figs. 48a–b]] [[source/british-museum-1945-1110-1]] Seven dated and one undated silver-inlaid Goryeo incense burners in the shape of a pedestal cup are known; the British Museum has one of the dated ones and an undated one. [[source/portal-2000|p. 95]]
+
+  The inscription inlaid around the foot rim dates it to the sixth month of the eighteenth year of the Zhizheng era (1358) and names the place: before the bodhisattva Jijang (Ksitigarbha, [[jizo]]) at Sojae temple on Biseul Mountain — today Dalseong-gun, Daegu. Incense was to be burned there by the great donor Myohae and the monk Dalhae for the long life of the king, [[person/gongmin-of-goryeo]], of the princess royal and of the queen, and for peace under heaven. The incense burner was therefore part of a royal offering, made in 1358 for King Gongmin. [[source/british-museum-1945-1110-1]]
+
+  > 至正十八年戊戌六月日 毗瑟山逍災社 地藏前香垸 主上殿(下?)萬歲公主殿下壽千秋 王后殿下壽無疆天下大平大功德主妙海化主逵海
+
+  It was given to the British Museum in 1945 by Elspeth, Lady Invernairn, and is shown in the Korea gallery (Room 67); in 2018–19 it was lent to the exhibition on the Goryeo dynasty at the National Museum of Korea in Seoul. [[source/british-museum-1945-1110-1]]
 relationships:
   - type: created_in_polity
     to: polity/goryeo
@@ -20,6 +42,18 @@ relationships:
     sources:
       - source: portal-2000
         locator: pp. 95–96, figs. 48a–b
+provenance:
+  - owner: person/elspeth-lady-invernairn
+    ended: 1945
+    sources:
+      - source: british-museum-1945-1110-1
+        accessed: 2026-12-02
+  - owner: institution/british-museum
+    acquired: 1945
+    method: gift
+    sources:
+      - source: british-museum-1945-1110-1
+        accessed: 2026-12-02
 sources:
   kind:
     - source: portal-2000
@@ -27,15 +61,24 @@ sources:
   medium:
     - source: portal-2000
       locator: pp. 95–96, figs. 48a–b
+    - source: british-museum-1945-1110-1
+      accessed: 2026-12-02
   created:
     - source: portal-2000
       locator: pp. 95–96, figs. 48a–b
+    - source: british-museum-1945-1110-1
+      accessed: 2026-12-02
   materials:
     - source: portal-2000
       locator: pp. 95–96, figs. 48a–b
+    - source: british-museum-1945-1110-1
+      accessed: 2026-12-02
   dimensions:
-    - source: portal-2000
-      locator: pp. 95–96, figs. 48a–b
+    - source: british-museum-1945-1110-1
+      accessed: 2026-12-02
   institution:
     - source: portal-2000
       locator: pp. 95–96, figs. 48a–b
+  inventory_number:
+    - source: british-museum-1945-1110-1
+      accessed: 2026-12-02

@@ -1,2 +1,21 @@
 public_id: 128972
 name: Cistercian convent of Kirchheim am Ries
+names:
+  - lang: de
+    role: original
+    text: Zisterzienserinnenabtei Mariä Himmelfahrt Kirchheim
+kind: convent
+founded: 1267
+dissolved: 1802
+place: kirchheim-am-ries
+description_md: Cistercian nunnery of the Assumption of the Virgin in Kirchheim am Ries, 1267–1802,[[source/wikipedia-de-zisterzienserinnenabtei-kirchheim]] probably the first home of [[artwork/the-holy-kinship-franconian]].[[source/nga-2002-13-1]]
+wikidata_id: Q23787065
+sources:
+  founded:
+    - note: ""
+      source: wikipedia-de-zisterzienserinnenabtei-kirchheim
+      accessed: 2026-12-02
+  dissolved:
+    - note: ""
+      source: wikipedia-de-zisterzienserinnenabtei-kirchheim
+      accessed: 2026-12-02

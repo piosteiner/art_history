@@ -1,0 +1,31 @@
+public_id: 134622
+name: Yi Jaegwan
+given_name: Yi
+family_name: Jaegwan
+names:
+  - lang: ko
+    role: translation
+    text: 이재관
+    sources:
+      - accessed: 2026-12-02
+        wikidata: Q4275490
+  - lang: ru
+    role: translation
+    text: Ли Джэгван
+    sources:
+      - accessed: 2026-12-02
+        wikidata: Q4275490
+birth: 1783
+death: 1837
+wikidata_id: Q4275490
+metadata:
+  sources: [Wikidata Q4275490 (retrieved 2026-12-02)]
+sources:
+  birth:
+    - accessed: 2026-12-02
+      property: P569
+      wikidata: Q4275490
+  death:
+    - accessed: 2026-12-02
+      property: P570
+      wikidata: Q4275490

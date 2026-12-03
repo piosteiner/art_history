@@ -1,5 +1,7 @@
 public_id: 108648
 title: Ssirŭm (Korean wrestling), after Kim Hong-do
+parent: bm-album-of-genre-paintings-after-kim-hong-do
+part_number: "8"
 attribution_label: after Kim Hong-do
 created: 19th century
 created_span: uncertain
@@ -8,7 +10,13 @@ medium: Ink and colour on paper
 materials: [ink, paper]
 dimensions: [31, 26]
 institution: british-museum
-description_md: "A copy of a scene from [[artist/kim-hong-do]]’s album of genre paintings, in the [[institution/british-museum]]: a ring of spectators around two wrestlers, a sweet-seller at the side, drawn with simple strokes without background — Kim’s humorous view of ordinary life. [[source/portal-2000|p. 132, fig. 69]]"
+web_url: https://www.britishmuseum.org/collection/object/A_1961-0513-0-4-1-12
+description_md: |-
+  A copy of a scene from [[artist/kim-hong-do]]’s album of genre paintings, in the [[institution/british-museum]]: a ring of spectators around two wrestlers, a sweet-seller at the side, drawn with simple strokes without background — Kim’s humorous view of ordinary life. [[source/portal-2000|p. 132, fig. 69]]
+
+  The scene of the Ssirŭm is in the online collection of the British Museum not publicly available.
+
+  Leaf 8 of the [[artwork/bm-album-of-genre-paintings-after-kim-hong-do]], beside a scene of men looking at paintings; the sweet-seller sits by the ring. In 2016–17 this leaf was shown for the Chuseok harvest festival in the museum's Korea gallery. [[source/british-museum-1961-0513-0-4-1-12]]
 relationships:
   - type: created_in_polity
     to: polity/joseon
@@ -27,6 +35,9 @@ sources:
   medium:
     - source: portal-2000
       locator: p. 132, fig. 69
+  parent:
+    - source: british-museum-1961-0513-0-4-1-12
+      accessed: 2026-12-02
   created:
     - source: portal-2000
       locator: p. 132, fig. 69

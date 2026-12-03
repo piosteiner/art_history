@@ -1,2 +1,21 @@
 public_id: 129720
 name: Revolutionary Tribunal, Paris
+names:
+  - lang: fr
+    role: original
+    text: Tribunal révolutionnaire
+kind: government
+founded: 1793
+dissolved: 1795
+place: paris
+description_md: Court set up by the National Convention during the French Revolution to try political offenders, from October 1793 one of the most powerful engines of the Terror;[[source/wikipedia-en-revolutionary-tribunal]] it confiscated [[artist/jean-antoine-houdon]]'s [[artwork/bust-of-anne-marie-louise-thomas-de-domangeville-de-serilly-comtesse-de-pange]] in 1794.[[source/aic-1996-79]]
+wikidata_id: Q248122
+sources:
+  founded:
+    - note: ""
+      source: wikidata-q248122
+      accessed: 2026-12-02
+  dissolved:
+    - note: ""
+      source: wikidata-q248122
+      accessed: 2026-12-02

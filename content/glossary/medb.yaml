@@ -11,6 +11,13 @@ wikidata_id: Q1141828
 metadata:
   list: World Folklore Names
   section: "Part 23: Celtic and Irish Legends"
+relationships:
+  - type: character_in
+    to: literature/tain-bo-cuailnge
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q1141828
 sources:
   definition:
     - source: wikipedia-en-medb

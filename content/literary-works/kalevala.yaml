@@ -36,3 +36,10 @@ names:
 wikidata_id: Q130924
 metadata:
   sources: [Wikidata Q130924 (retrieved 2026-12-01)]
+relationships:
+  - type: written_by
+    to: person/elias-lonnrot
+    sources:
+      - accessed: 2026-12-02
+        property: P50
+        wikidata: Q130924

@@ -13,6 +13,13 @@ wikidata_id: Q29372
 metadata:
   list: World Folklore Names
   section: "Ref 10: Arthurian and Medieval Legends"
+relationships:
+  - type: character_in
+    to: literature/beowulf
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q29372
 sources:
   definition:
     - source: wikipedia-en-grendel

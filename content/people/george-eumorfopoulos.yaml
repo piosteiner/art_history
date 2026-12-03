@@ -1,0 +1,57 @@
+public_id: 134631
+name: George Eumorfopoulos
+given_name: George
+family_name: Eumorfopoulos
+names:
+  - text: George Aristides Eumorfopoulos
+    sources:
+      - accessed: 2026-12-02
+        wikidata: Q5539037
+  - lang: ja
+    role: translation
+    text: ジョージ・ユーモルフォポロス
+    sources:
+      - accessed: 2026-12-02
+        wikidata: Q5539037
+  - lang: zh
+    role: translation
+    text: 乔治·尤莫霍浦路斯
+    sources:
+      - accessed: 2026-12-02
+        wikidata: Q5539037
+kind: person
+occupations: [art collector, orientalist, merchant]
+birth: 1863-04-18
+death: 1939-12-19
+wikidata_id: Q5539037
+metadata:
+  sources: [Wikidata Q5539037 (retrieved 2026-12-02)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/9e/George_Eumorfopoulos05.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:George_Eumorfopoulos05.jpg
+    license: Public domain
+    credit: Elphinstone
+identifiers:
+  bnf: 14361220w
+  gnd: "116610999"
+  idref: "231468946"
+  lc: nb2018007687
+  ulan: "500317419"
+  viaf: "22898157"
+sources:
+  kind:
+    - accessed: 2026-12-02
+      property: P31
+      wikidata: Q5539037
+  birth:
+    - accessed: 2026-12-02
+      property: P569
+      wikidata: Q5539037
+  death:
+    - accessed: 2026-12-02
+      property: P570
+      wikidata: Q5539037
+  occupations:
+    - accessed: 2026-12-02
+      property: P106
+      wikidata: Q5539037

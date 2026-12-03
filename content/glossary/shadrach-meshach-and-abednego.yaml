@@ -18,6 +18,13 @@ wikidata_id: Q1429777
 metadata:
   list: World Folklore Names
   section: "Ref 7: The Old Testament (Hebrew Bible)"
+relationships:
+  - type: character_in
+    to: literature/book-of-daniel
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q1429777
 sources:
   definition:
     - source: wikipedia-en-shadrach-meshach-and-abednego

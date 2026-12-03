@@ -1,0 +1,22 @@
+public_id: 134628
+name: album
+names:
+  - lang: de
+    role: translation
+    text: Album
+  - lang: it
+    role: translation
+    text: album
+  - lang: es
+    role: translation
+    text: álbum
+  - lang: ko
+    role: translation
+    text: 화첩
+category: format
+definition: A bound book of leaves with paintings, calligraphy, prints or photographs, made to be looked at leaf by leaf; in Korean hwacheop (화첩). Its single leaves are album leaves.
+sources:
+  definition:
+    - source: getty-aat
+      locator: albums (books), 300026690
+      accessed: 2026-12-02

@@ -70,3 +70,10 @@ names:
 wikidata_id: Q1053313
 metadata:
   sources: [Wikidata Q1053313 (retrieved 2026-12-01)]
+relationships:
+  - type: written_by
+    to: person/torquato-tasso
+    sources:
+      - accessed: 2026-12-02
+        property: P50
+        wikidata: Q1053313

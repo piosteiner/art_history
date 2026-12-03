@@ -14,6 +14,13 @@ wikidata_id: Q596552
 metadata:
   list: World Folklore Names
   section: "Ref 4 Additions: More Figures from Troy and the Odyssey"
+relationships:
+  - type: character_in
+    to: literature/odyssey
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q596552
 sources:
   definition:
     - source: wikipedia-en-lotus-eaters

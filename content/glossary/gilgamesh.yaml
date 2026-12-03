@@ -12,6 +12,13 @@ wikidata_id: Q159709
 metadata:
   list: World Folklore Names
   section: "Part 11: Good Gods and Demigods"
+relationships:
+  - type: character_in
+    to: literature/epic-of-gilgamesh
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q159709
 sources:
   definition:
     - source: wikipedia-en-gilgamesh

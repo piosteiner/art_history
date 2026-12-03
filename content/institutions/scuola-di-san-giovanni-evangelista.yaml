@@ -1,2 +1,10 @@
 public_id: 130176
 name: Scuola di San Giovanni Evangelista
+names:
+  - lang: it
+    role: original
+    text: Scuola Grande di San Giovanni Evangelista
+kind: association
+place: venice
+description_md: Confraternity in Venice, whose building is the Scuola Grande di San Giovanni Evangelista,[[source/wikidata-q52083605]] which commissioned [[artist/titian]]'s [[artwork/saint-john-the-evangelist-on-patmos]].[[source/nga-1957-14-6]]
+wikidata_id: Q52083605

@@ -11,6 +11,13 @@ wikidata_id: Q2519089
 metadata:
   list: World Folklore Names
   section: "Part 20: The Norse Sagas"
+relationships:
+  - type: character_in
+    to: literature/hrolfs-saga-kraka
+    sources:
+      - accessed: 2026-12-02
+        property: P1441
+        wikidata: Q2519089
 sources:
   definition:
     - source: wikipedia-en-bodvar-bjarki
