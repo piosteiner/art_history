@@ -2,6 +2,30 @@
 
 Format: date — what — why — how to revert.
 
+## 2026-12-07
+
+### Lists filtered by relationships (migration 264)
+- **What:** on every list page of the site, "+ Filter by relationship": *has* / *has not* + a relationship from the
+  entries' side (born in, nationality, worked in, teacher of …, or any) + the entry at the other end, picked from those
+  actually linked with how many each finds. Several conditions as chips, the included ones *all of them* or *any of
+  them*, the excluded ones never; kept in the address (`/artists?has=born_in:places/switzerland,nationality:polities/switzerland&match=any&not=worked_in:places/italy`).
+  A place stands for everything within it: materialized view `place_within` (every place with its parents — a
+  recursive CTE over `parent_id` — and its country from `place_country()`), refreshed in `refresh_quality_global()` only
+  after places or boundaries changed (sequence `place_within_changes`, statement triggers, `quality_refresh.place_within_seen`).
+  SQL `relation_subjects()` (who has a relationship to an entry, over `graph_links`, so provenance-derived links count)
+  and `relation_options()` (the menus); API `src/routes/relations.js` — `GET /v1/relations/<plural>` and
+  `/options` (backend/docs/api.md); site `frontend/src/relation-filter.ts` in `views/list.ts`. Tests:
+  `test/e2e/relations.spec.js`, site test "artists filtered by relationships". The list's count says "N of M entries ·
+  with these relationships"; the glossary's "filed under their calendars" note now counts only the filed terms.
+- **Why:** owner (2026-12-07): searching "Switzerland" in Artists doesn't give the Swiss artists (the text search also
+  matches "Works formerly in: … Switzerland", 42 artists); wanted: born in and nationality Switzerland, include and
+  exclude ("worked in Switzerland and not in Italy"). Found on the way: 48 of the 117 artists shown as Swiss have no
+  birthplace, their country comes from the nationality — "born in Switzerland" finds 69.
+- **Revert:** `git revert`; `DROP FUNCTION relation_options(entity_type), relation_subjects(entity_type, text, boolean,
+  entity_type, bigint), place_within_touch() CASCADE; DROP MATERIALIZED VIEW place_within; DROP SEQUENCE
+  place_within_changes; ALTER TABLE quality_refresh DROP COLUMN place_within_seen;` and take the `place_within` block
+  out of `refresh_quality_global()`.
+
 ## 2026-12-02
 
 ### CMS Quality page: an entry opens in a new tab

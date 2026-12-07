@@ -624,3 +624,22 @@ export const getQuizArtists = (n: number, own: boolean, region?: string | null) 
 export const getQuizMovements = (n: number, mode: string, own: boolean, region?: string | null) =>
   quiz<{ data: QuizMovementRound[] }>('movement', own, { n, mode, region });
 export const getQuizGlossary = (n: number, mode: string) => fresh<{ data: QuizTermRound[] }>('/quiz/glossary', { n, mode });
+
+// ---- lists filtered by relationships (API 264) ----------------------------------------------------
+
+/** A relationship the entries of a list have, from their side ("born in", or `inverse`: "teacher of"). */
+export interface RelationOption { rel: string; inverse: boolean; label: string; category: string | null; targets: Plural[]; n: number }
+/** An entry at the other end, with how many entries of the list it would find (a place: everything within it too). */
+export interface RelationTarget { type: EntityType; plural: Plural; slug: string; public_id: number; name: string; kind: string | null; n: number }
+export interface RelationCondition {
+  rel: string | null; inverse: boolean; not: boolean; label: string;
+  target: { type: EntityType; plural: Plural; slug: string; public_id: number; name: string }; n: number;
+}
+export const getRelationOptions = (plural: Plural) =>
+  get<{ data: RelationOption[] }>(`/relations/${plural}/options`).then((r) => r.data);
+export const getRelationTargets = (plural: Plural, rel: string | null, inverse: boolean) =>
+  get<{ data: RelationTarget[] }>(`/relations/${plural}/options`, { rel: rel ?? '*', inverse: inverse ? '1' : undefined }).then((r) => r.data);
+/** `has` / `not`: conditions written <rel>:<plural>/<slug> (`~` before: from the other end, `*`: any relationship). */
+export const filterByRelations = (plural: Plural, has: string[], not: string[], match: 'all' | 'any') =>
+  get<{ data: string[]; total: number; conditions: RelationCondition[] }>(`/relations/${plural}`,
+    { has: has.join(',') || undefined, not: not.join(',') || undefined, match: match === 'any' ? 'any' : undefined });

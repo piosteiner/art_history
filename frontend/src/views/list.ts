@@ -2,6 +2,7 @@ import { ownThumbsReady } from '../account';
 import { applySuggestion, listAll, listEntities, suggest } from '../api';
 import { describeQuery, parseQuery } from '../query';
 import { replaceUrl } from '../router';
+import { mountRelationFilter, relationsFromUrl, relationsToUrl, type RelationState } from '../relation-filter';
 import { partLabel, partWord, wholeKind } from '../series';
 import { countryName, countryText, creatorNames, creatorsOf, dateLabel, displayName, link, personDates, personWhat, href, html, langAttr, PLURAL_LABEL, ownThumb, previewImg, render, thumb, type Html } from '../html';
 import type { NameEntry } from '../types';
@@ -174,6 +175,7 @@ export function list(main: HTMLElement, plural: Plural) {
     <p class="muted small" id="stats"></p>
     <div class="category-filter" id="categories" hidden role="group" aria-label="Filter"></div>
     <div class="category-filter" id="gap-filter" hidden></div>
+    <div class="rel-filter" id="relations"></div>
     <p class="muted" id="count"></p>
     <ul class="cards" id="items"></ul>
   </section>`);
@@ -255,8 +257,13 @@ export function list(main: HTMLElement, plural: Plural) {
   const gapEl = main.querySelector<HTMLElement>('#gap-filter')!;
   let gapOnly = plural === 'artworks' && new URLSearchParams(location.search).get('provenance_gap') === '1933-1945';
   const openQuestion = (e: Entry<AnyItem>) => !!(e.item as { provenance_coverage?: { gap_1933_1945: boolean } | null }).provenance_coverage?.gap_1933_1945;
+  // relationships (API 264): "born in Switzerland", "has not worked in Italy" — the slugs they let through, null = no condition
+  let relState: RelationState = relationsFromUrl(new URLSearchParams(location.search));
+  let relSlugs: Set<string> | null = null;
+  let stopRelations: (() => void) | null = null;
   const urlNow = () => {
     const q = new URLSearchParams();
+    relationsToUrl(relState, q);
     if (chosen?.length && FILTER) q.set(FILTER.param, chosen.join(','));
     if (gapOnly) q.set('provenance_gap', '1933-1945');
     if (heldBy) q.set('institution', heldBy);
@@ -340,7 +347,7 @@ export function list(main: HTMLElement, plural: Plural) {
       : plural === 'literary-works' && !query_ ? all.filter((e) => !(e.item as LiteratureItem).part_of)
         : plural === 'glossary' && !query_ ? listed() : all;
     const pool = inWhole.filter(inChosen).filter((e) => !gapOnly || openQuestion(e))
-      .filter((e) => !heldBy || inHolding(e));
+      .filter((e) => !heldBy || inHolding(e)).filter((e) => !relSlugs || relSlugs.has(e.slug));
     const hits = query_ ? pool.filter((e) => matches(e, parsed)) : pool;
     let last = '';
     // the list's small pictures: only where a good share of the section has them (artists, artworks …)
@@ -381,14 +388,15 @@ export function list(main: HTMLElement, plural: Plural) {
         return html`${head}${entryHtml(e)}`;
       })}
       ${similar.length ? html`<li class="cards-heading cards-heading-similar">Similar names</li>${similar.map(one)}` : ''}
-      ${!hits.length && !similar.length ? html`<li class="muted">${query_ ? `Nothing found for “${query_}”.` : chosen && !chosen.length ? 'Nothing ticked — tick one or more above, or “All”.' : 'No entries yet.'}</li>` : ''}`);
+      ${!hits.length && !similar.length ? html`<li class="muted">${query_ ? `Nothing found for “${query_}”.` : relSlugs ? 'No entry has these relationships.' : chosen && !chosen.length ? 'Nothing ticked — tick one or more above, or “All”.' : 'No entries yet.'}</li>` : ''}`);
     const total = pool.length;
     render(count, query_
       ? html`${hits.length} of ${total} match${similar.length ? `, ${similar.length} similar ${similar.length === 1 ? 'name' : 'names'}` : ''}${
         parsed.special ? html` <span class="query-read" title="How the search was read">· ${describeQuery(parsed)}</span>` : ''}${
         corrected ? html`<span class="query-fix"> — nothing for “${asked}”, showing “${corrected}”. <button type="button" class="link-button" data-literal>Search for “${asked}” instead</button></span>` : ''}${
         suggested ? html`<span class="query-fix"> — did you mean <button type="button" class="link-button" data-suggest="${suggested}">${suggested}</button>?</span>` : ''}`
-      : html`${total} ${total === 1 ? 'entry' : 'entries'}${all.length > total ? html` <span class="muted">(${String(all.length - total)} more filed under their calendars)</span>` : ''}`);
+      : relSlugs ? html`${total} of ${String(inWhole.length)} ${inWhole.length === 1 ? 'entry' : 'entries'} <span class="muted">· with these relationships</span>`
+        : html`${total} ${total === 1 ? 'entry' : 'entries'}${all.length > inWhole.length ? html` <span class="muted">(${String(all.length - inWhole.length)} more filed under their calendars)</span>` : ''}`);
   }
 
   // same search as the explore pickers: every word in name, details or hidden fields (type, birthplace …)
@@ -441,6 +449,9 @@ export function list(main: HTMLElement, plural: Plural) {
       all = entries(plural, res.data as ItemByPlural[typeof plural][]) as Entry<AnyItem>[];
       if (FILTER) drawCategories();
       if (plural === 'artworks') drawGapFilter();
+      stopRelations = mountRelationFilter(main.querySelector<HTMLElement>('#relations')!, plural, relState,
+        (slugs) => { relSlugs = slugs; if (current()) draw(); },
+        (s) => { relState = s; replaceUrl(urlNow()); });
       if (partOf) {
         const whole = all.find((x) => x.slug === partOf);
         render(main.querySelector('#stats')!, html`Parts of ${whole ? link('artwork', partOf, whole.name) : partOf} · <a href="/artworks">all artworks</a>`);
@@ -472,5 +483,5 @@ export function list(main: HTMLElement, plural: Plural) {
     clearTimeout(timer);
     timer = window.setTimeout(() => search(filter.value.trim()), 150);
   });
-  return () => clearTimeout(timer);
+  return () => { clearTimeout(timer); stopRelations?.(); };
 }

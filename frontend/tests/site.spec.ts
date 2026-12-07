@@ -4173,3 +4173,79 @@ test('family tree: generations around Ferdinando II de\' Medici, opened further;
   await expect(page.locator('#family-tree .family-gap').first()).toContainText('parents not recorded');
   expect(errors).toEqual([]);
 });
+
+test('artists filtered by relationships: born in or of Swiss nationality, not worked in Italy (API 264)', async ({ page }) => {
+  const asked: string[] = [];
+  await page.route(/\/v1\/relations\/artists\/options(\?.*)?$/, (r) => {
+    const rel = new URL(r.request().url()).searchParams.get('rel');
+    if (!rel) {
+      return r.fulfill({ json: { data: [
+        { rel: 'worked_in', inverse: false, label: 'worked in', category: 'presence', targets: ['places'], n: 600 },
+        { rel: 'born_in', inverse: false, label: 'born in', category: 'presence', targets: ['places'], n: 400 },
+        { rel: 'nationality', inverse: false, label: 'nationality', category: 'membership', targets: ['polities'], n: 700 },
+        { rel: 'student_of', inverse: true, label: 'teacher of', category: 'education', targets: ['artists'], n: 90 },
+      ] } });
+    }
+    const places = [{ type: 'place', plural: 'places', slug: 'switzerland', public_id: 1, name: 'Switzerland', kind: 'country', n: 69 },
+      { type: 'place', plural: 'places', slug: 'italy', public_id: 2, name: 'Italy', kind: 'country', n: 110 }];
+    const polities = [{ type: 'polity', plural: 'polities', slug: 'switzerland', public_id: 3, name: 'Switzerland', kind: null, n: 127 }];
+    return r.fulfill({ json: { rel, inverse: false, label: rel, data: rel === 'nationality' ? polities : places } });
+  });
+  await page.route(/\/v1\/relations\/artists\?/, (r) => {
+    const q = new URL(r.request().url()).searchParams;
+    asked.push(`${q.get('has') ?? ''}|${q.get('not') ?? ''}|${q.get('match') ?? 'all'}`);
+    const cond = (s: string, not: boolean, n: number) => {
+      const [rel, target] = s.split(':');
+      const [plural, slug] = target.split('/');
+      return { rel, inverse: false, not, label: rel.replace('_', ' '), n,
+        target: { type: plural === 'places' ? 'place' : 'polity', plural, slug, public_id: 1, name: slug === 'switzerland' ? 'Switzerland' : 'Italy' } };
+    };
+    const has = (q.get('has') ?? '').split(',').filter(Boolean);
+    const not = (q.get('not') ?? '').split(',').filter(Boolean);
+    const data = not.length ? ['cuno-amiet', 'paul-klee'] : q.get('match') === 'any' ? ['cuno-amiet', 'ferdinand-hodler', 'paul-klee'] : has.length > 1 ? ['ferdinand-hodler'] : ['ferdinand-hodler', 'paul-klee'];
+    return r.fulfill({ json: { data, total: data.length, match: q.get('match') ?? 'all',
+      conditions: [...has.map((s) => cond(s, false, 69)), ...not.map((s) => cond(s, true, 110))] } });
+  });
+  await page.goto('/artists');
+  await expect(page.locator('#count')).toContainText(/\d+ entries/);
+  await page.getByRole('button', { name: '+ Filter by relationship' }).click();
+  await page.locator('.rel-rel').selectOption('born_in');
+  await page.locator('.rel-target').fill('switz');
+  await page.locator('.rel-suggest button', { hasText: 'Switzerland' }).click();
+  await expect(page.locator('.rel-chip')).toHaveCount(1);
+  await expect(page.locator('.rel-chip')).toContainText('born in');
+  await expect(page.locator('.rel-chip a')).toHaveText('Switzerland');
+  await expect(page.locator('#count')).toHaveText(/^2 of \d+ entries · with these relationships$/);
+  await expect(page).toHaveURL(/\/artists\?has=born_in%3Aplaces%2Fswitzerland$/);
+  // a second condition: all of them by default, any of them on a click
+  await page.getByRole('button', { name: '+ Filter by relationship' }).click();
+  await page.locator('.rel-rel').selectOption('nationality');
+  await page.locator('.rel-target').fill('swi');
+  await page.locator('.rel-target').press('Enter');
+  await expect(page.locator('.rel-chip')).toHaveCount(2);
+  await expect(page.locator('#count')).toHaveText(/^1 of \d+ entries/);
+  await page.locator('.rel-match button[data-match="any"]').click();
+  await expect(page.locator('#count')).toHaveText(/^3 of \d+ entries/);
+  await expect(page).toHaveURL(/match=any/);
+  // and an exclusion: has not worked in Italy
+  await page.getByRole('button', { name: '+ Filter by relationship' }).click();
+  await page.locator('.rel-mode').selectOption('not');
+  await page.locator('.rel-rel').selectOption('worked_in');
+  await page.locator('.rel-target').fill('ital');
+  await page.locator('.rel-suggest button', { hasText: 'Italy' }).click();
+  await expect(page.locator('.rel-chip.rel-not')).toContainText('not');
+  await expect(page.locator('#count')).toHaveText(/^2 of \d+ entries · with these relationships$/);
+  await expect(page.locator('#items')).toContainText('Cuno Amiet');
+  await expect(page.locator('#items')).not.toContainText('Ferdinand Hodler');
+  expect(asked.at(-1)).toBe('born_in:places/switzerland,nationality:polities/switzerland|worked_in:places/italy|any');
+  // the address brings it all back; a text search works within it
+  await page.reload();
+  await expect(page.locator('.rel-chip')).toHaveCount(3);
+  await expect(page.locator('#count')).toHaveText(/^2 of \d+ entries · with these relationships$/);
+  await page.locator('.filter').fill('klee');
+  await expect(page.locator('#count')).toContainText('1 of 2 match');
+  // removing every condition: the whole list again
+  await page.getByRole('button', { name: 'Clear', exact: true }).click();
+  await expect(page.locator('.rel-chip')).toHaveCount(0);
+  await expect(page).not.toHaveURL(/has=/);
+});

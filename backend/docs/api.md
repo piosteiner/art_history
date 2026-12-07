@@ -649,6 +649,23 @@ An `<entry>` is its public number (`100476` — unique across types) or `<plural
   depth 2 = with one of those (`via`) … up to 4. `together`: held at the same time. Not the artist, and not hands both
   works are still in (a museum's whole collection) unless `current=1`.
 
+## Lists filtered by relationships (264)
+"Artists born in Switzerland or of Swiss nationality", "who worked in Switzerland but not in Italy". A condition is
+`<rel>:<plural>/<slug or number>` — `born_in:places/switzerland`, `nationality:polities/switzerland`; `~` before the
+relationship reads it from the other end (`~student_of:artists/ferdinand-hodler` = the artists Hodler was a student of,
+read "teacher of Ferdinand Hodler"), `*` = any relationship. A **place stands for everything within it** — its parents' tree
+and, for a country, every place whose country (`place_country()`) it is (materialized view `place_within`). Read over
+`graph_links`, so derived links count too (an artwork *kept in* a place through its provenance, *owned by* …).
+- `GET /v1/relations/<plural>?has=<cond>,<cond>[&match=any][&not=<cond>,…]` — `{data: [slug …], total, match,
+  conditions: [{rel, inverse, not, label, target: {type, plural, slug, public_id, name}, n}]}`; `has`: all of them
+  (default) or any (`match=any`); `not`: none of them (only `not`: everything else). `n` = what a condition finds on its
+  own. At most 8 conditions; an unknown entry → 404, an unknown relationship → 400.
+- `GET /v1/relations/<plural>/options` — the relationships the type's entries have, per direction: `data: [{rel,
+  inverse, label ("born in", "teacher of"), category, targets: [plural …], n}]`, most entries first.
+- `GET /v1/relations/<plural>/options?rel=<rel>[&inverse=1]` (`rel=*`: any) — the entries at the other end with how
+  many each would find, places also counted for what they lie within (`Switzerland` 69): `data: [{type, plural, slug,
+  public_id, name, kind, n}]`, most found first. Both cached per data version.
+
 ## Versions: as of a date (089)
 - `GET /v1/<plural>/<number or slug>?as_of=2026-10-12` (the end of that day, Zurich time; today = now) or
   `?as_of=2026-10-12T14:03:00.123456Z` — the entry **as recorded then**, rebuilt from the audit log:

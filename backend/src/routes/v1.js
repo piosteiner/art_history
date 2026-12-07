@@ -7,6 +7,7 @@ const map = require('./map');
 const graph = require('./graph');
 const family = require('./family');
 const network = require('./network');
+const relations = require('./relations');
 const periods = require('./periods');
 const thumbs = require('./thumbs');
 const quiz = require('./quiz');
@@ -548,6 +549,7 @@ router.use('/map', map);
 router.use('/graph', graph);
 router.use('/family', family);   // family trees around a person or artist (261)
 router.use('/network', network);
+router.use('/relations', relations);  // lists filtered by relationships (264)
 router.use('/periods', periods);
 router.use('/thumb', thumbs.router);  // small WebPs of museum-hosted images (thumbs.js)
 router.use('/history', history);
