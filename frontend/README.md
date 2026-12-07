@@ -302,6 +302,14 @@ slash GitHub Pages serves a folder's page at), small forwarding pages at the old
   rest folded); the handovers dated in the window. Linked from the artworks list (beside "Works with open questions")
   and from an artwork's 1933–1945 status line; prerendered and in the sitemap.
 
+## Filter by relationship (API 264, 2026-12-07)
+Every list page: "+ Filter by relationship" → *has* / *has not*, a relationship from the entries' side (from
+`/v1/relations/<plural>/options`), the entry at the other end (typed, with how many each finds). Conditions are chips;
+the included ones *all of them* or *any of them*, the excluded ones never; a place stands for everything within it.
+The address keeps them (`?has=born_in:places/switzerland,nationality:polities/switzerland&match=any&not=worked_in:places/italy`);
+the list keeps the slugs `/v1/relations/<plural>` lets through, the text search works within them
+(`src/relation-filter.ts`, mounted by `views/list.ts`).
+
 ## Spatial history and prices (API 090–091)
 - Travel: under an artwork's provenance map, `travel` as "Travelled ≈ 2,232 km over 12 of 15 steps" (tooltip: the
   moves between different places); nothing when `travel` is null.
