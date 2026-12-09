@@ -139,7 +139,10 @@ function truthy(e, prop) {
   const best = all.some((s) => s.rank === 'preferred') ? all.filter((s) => s.rank === 'preferred') : all;
   return best.filter((s) => s.mainsnak.datavalue);
 }
-const creatorIds = (e) => [...new Set(truthy(e, 'P170').filter((s) => !attributed(s)).map((s) => s.mainsnak.datavalue.value.id).filter(Boolean))];
+// "anonymous" (Q4233718) as a creator item says the same as "unknown value" — no creator, never an artist entry
+// (2026-12-09: five Geneva antiquities had made an artist "anonymous").
+const ANONYMOUS = new Set(['Q4233718']);
+const creatorIds = (e) => [...new Set(truthy(e, 'P170').filter((s) => !attributed(s)).map((s) => s.mainsnak.datavalue.value.id).filter((id) => id && !ANONYMOUS.has(id)))];
 const itemIds = (e, prop) => [...new Set(statements(e, prop).map((s) => s.mainsnak.datavalue.value.id).filter(Boolean))];
 const firstString = (e, prop) => { const s = statements(e, prop)[0]; return s ? String(s.mainsnak.datavalue.value) : null; };
 // monolingual text (street address P6375, title P1476): { text, language } → the text
@@ -342,7 +345,7 @@ function fieldsFor(t, e) {
   // the label is then offered as a translation among the other names.
   // Only in Latin script (English, French, German …): a Japanese title stays among the other names as "original",
   // the English label is the title (the owner's convention).
-  const original = t.type === 'artwork' && statements(e, 'P1476').map((s) => s.mainsnak.datavalue.value)
+  const original = (t.type === 'artwork' || t.type === 'literature') && statements(e, 'P1476').map((s) => s.mainsnak.datavalue.value)
     .find((v) => v && v.text && /[A-Za-zÀ-ɏ]/.test(v.text));
   const main = original ? original.text : name;
   if (main) f[nameKey] = { kind: 'text', value: main };
@@ -425,13 +428,18 @@ function fieldsFor(t, e) {
     if (c) f.location = { kind: 'point', value: c };
     ref('parent', 'event', 'P361');
   }
+  // a literary work (192): when it was written — inception only; a publication date (P577) is not the writing
+  if (t.type === 'literature') date('written', 'P571');
   if (t.type === 'artwork') {
     date('created', 'P571');
     { const id = creatorIds(e)[0]; if (id && 'creator' in t.fields) f.creator = { kind: 'ref', ref: { type: 'artist', qid: id } }; }
-    ref('institution', 'institution', 'P195');
+    // the collection now: one without an end (P582) — Wikidata keeps former collections under P195 too (2026-12-09)
+    { const now = statements(e, 'P195').find((st) => !((st.qualifiers || {}).P582 || []).length && st.mainsnak.datavalue.value.id);
+      const id = now ? now.mainsnak.datavalue.value.id : itemIds(e, 'P195')[0];
+      if (id && 'institution' in t.fields) f.institution = { kind: 'ref', ref: { type: 'institution', qid: id } }; }
     text('web_url', firstString(e, 'P973'));  // "described at URL" — usually the museum's page of the work (038)
     // An inventory number belongs to a collection (qualifier P195): prefer the one of the collection suggested above.
-    const collection = itemIds(e, 'P195')[0];
+    const collection = (f.institution && f.institution.ref.qid) || itemIds(e, 'P195')[0];
     const invs = statements(e, 'P217');
     const inv = invs.find((s) => ((s.qualifiers || {}).P195 || []).some((q) => q.datavalue && q.datavalue.value.id === collection)) || invs[0];
     if (inv && 'inventory_number' in t.fields) {
@@ -469,6 +477,7 @@ const REL_PROPS = {
   movement: [['P495', 'active_in'], ['P112', '~founded']],  // P112 founded by (054)
   // participants (P710) took part in it; "main subject" (P921) is what it concerns
   event: [['P710', '~participated_in'], ['P921', 'concerns']],
+  literature: [['P50', 'written_by']],  // author (2026-12-09); illustrations are artworks (illustrates), not suggested here
   polity: [],
   term: [],
   institution: [['P112', '~founded'], ['P361', 'part_of']],  // founded by (054): the founders, people or institutions; part of (097): its authority
@@ -550,7 +559,11 @@ async function localByQid(db, qids) {
 // Humans only become artists or people, and nothing else becomes one of those. A human is an artist when an
 // occupation says so (painter, printmaker …) — the rule: whoever made art is an artist, everyone else a person.
 const ARTIST_OCCUPATIONS = ['Q1028181', 'Q483501', 'Q1281618', 'Q11569986', 'Q33231', 'Q329439', 'Q1925963', 'Q3391743', 'Q15296811', 'Q10862983'];
+// Wikipedia's list articles ("list of cultural properties in Riehen" — P361 "part of" on Swiss museums) are no entry
+// of any kind (2026-12-09: 20 such "institutions" were made by a links pass)
+const WIKIMEDIA_LIST = 'Q13406463';
 function targetType(allowed, e) {
+  if (itemIds(e, 'P31').includes(WIKIMEDIA_LIST)) return null;
   const human = itemIds(e, 'P31').includes(HUMAN);
   if (human) {
     const artist = itemIds(e, 'P106').some((o) => ARTIST_OCCUPATIONS.includes(o));
@@ -582,12 +595,20 @@ function couldBe(type, e) {
   return true;
 }
 
+const lowerOf = (v) => { try { return parseFuzzyDate(v, { openEnd: true }).range.match(/[[(]([^,]*),/)[1]; } catch { return null; } };
+function deathAfterBirth(b, d) { const x = lowerOf(b); const y = lowerOf(d); return !x || !y || y >= x || /BC/.test(x + y); }
+
 // Minimal doc for creating a missing target from Wikidata (shown in the review, created only if ticked).
 function newEntryDoc(type, e) {
   const t = BY_TYPE[type];
   const doc = { [t.name]: labelOf(e), wikidata_id: e.id };
   if (type === 'place') { const c = coords(e); if (!c) return null; doc.location = c; doc.kind = placeKind(e); }
-  if (type === 'artist') { const b = firstTime(e, 'P569'); const d = firstTime(e, 'P570'); if (b) doc.birth = b.value; if (d) doc.death = d.value; }
+  if (type === 'artist') {
+    const b = firstTime(e, 'P569'); const d = firstTime(e, 'P570'); if (b) doc.birth = b.value; if (d) doc.death = d.value;
+    // a death known only to the century that begins before the birth ("1528" – "16th century") can't be stored
+    // (artists_check): left out, not guessed — 2026-12-09, Catarina van Hemessen
+    if (b && d && !deathAfterBirth(b.value, d.value)) delete doc.death;
+  }
   if (type === 'movement') { const s = firstTime(e, 'P580', 'P571'); if (s) doc.period = s.value; doc.kind = 'movement'; }
   if (type === 'institution') { const f = firstTime(e, 'P571'); if (f) doc.founded = f.value; const k = institutionKind(e); if (k) doc.kind = k; }
   if (type === 'event') {

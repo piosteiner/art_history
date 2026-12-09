@@ -90,18 +90,22 @@ async function takeAll(plan) {
   return choices;
 }
 
-// the title in the preferred language, when one of the names is the work's name in it ("Las Meninas | es | original")
+// the name in the preferred language, when one of the names is the entry's name in it ("Las Meninas | es | original";
+// an institution's own language: "Fondation Beyeler | fr") — the type's main name field (title, name)
+const NAME_KEY = Object.entries(t.fields).find(([, kind]) => kind === 'name')?.[0] || 'title';
 function preferTitle(form) {
   if (!PREFER) return;
+  const f = `f.${NAME_KEY}`;
+  const fl = `f.${NAME_KEY}_lang`;
   const lines = String(form['f.names'] || '').split('\n').filter(Boolean);
   const i = lines.findIndex((l) => { const [, lang, role] = l.split(' | '); return lang === PREFER && role !== 'translation'; });
-  if (i < 0 || form['f.title_lang'] === PREFER) return;
+  if (i < 0 || form[fl] === PREFER) return;
   const [text] = lines[i].split(' | ');
-  const old = form['f.title'] ? `${form['f.title']} | ${form['f.title_lang'] || ''} | translation` : null;
+  const old = form[f] ? `${form[f]} | ${form[fl] || ''} | translation` : null;
   lines.splice(i, 1);
-  if (old && !lines.some((l) => l.split(' | ')[0] === form['f.title'])) lines.push(old);
-  form['f.title'] = text;
-  form['f.title_lang'] = PREFER;
+  if (old && !lines.some((l) => l.split(' | ')[0] === form[f])) lines.push(old);
+  form[f] = text;
+  form[fl] = PREFER;
   form['f.names'] = lines.join('\n');
 }
 
@@ -137,14 +141,20 @@ async function patiently(fn) {
         const result = await tx(user, (db) => wikidata.apply(db, t, null, plan, choices, user.id));
         const form = wikidata.withProvenance(result.form, {}, qid);
         preferTitle(form);
-        slug = slugFor[qid] || wikidata.slugify(plan.label || qid);
+        slug = slugFor[qid] || wikidata.slugify(form[`f.${NAME_KEY}`] || plan.label || qid);
         const different = (opt('different') || '').split(',').filter(Boolean);
         const okIds = different.length ? (await adminPool.query(`SELECT id::text FROM ${t.table} WHERE slug = ANY ($1)`, [different])).rows.map((r) => r.id) : [];
         const body = { slug, ...form, ...SET, ...(flag('trust-type') ? { 'type.ok': '1' } : {}), ...(okIds.length ? { 'dup.ok': okIds } : {}),
           ...(result.pendingImages.length ? { 'wd.images': JSON.stringify(result.pendingImages) } : {}),
           ...(result.pendingIds.length ? { 'wd.ids': JSON.stringify(result.pendingIds) } : {}),
           ...(result.cites.length ? { 'wd.cite': JSON.stringify({ qid, cites: result.cites }) } : {}) };
-        const saved = await saveEntity(user, t, body, null);
+        let saved = await saveEntity(user, t, body, null);
+        // many works share a title ("Selbstbildnis"): once more with the creator's slug, else the Q-id, after it
+        if (saved.errors && saved.errors.some((x) => /slug is already taken/.test(x)) && !slugFor[qid]) {
+          const by = String(form['f.creator'] || '').replace(/^new:[a-z]+:/, '');
+          body.slug = `${slug}-${by ? wikidata.slugify(by) : qid.toLowerCase()}`.slice(0, 120);
+          saved = await saveEntity(user, t, body, null);
+        }
         if (saved.errors) { console.log(`${qid} ✗ ${saved.errors.join('; ')}${saved.duplicates ? ` (${saved.duplicates.map((d) => d.slug || d.name).join(', ')})` : ''}`); continue; }
         slug = saved.slug;
         made = [...result.created, ...saved.created.map((c) => `${c.type} ${c.name}`)];

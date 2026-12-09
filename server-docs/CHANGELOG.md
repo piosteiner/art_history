@@ -4,6 +4,37 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-09
 
+### Swiss art: museums, artists, collectors and works imported from Wikidata, facts cited from SIKART (content + scripts)
+- **What:** content, entered with `backend/scripts/from-wikidata.js` (as "+ from Wikidata…" + Create: duplicate check,
+  every field cited to Wikidata, first free image):
+  - 31 Swiss museums and collections under their own names (German/French/Italian, English as a translation — e.g.
+    Fondation Beyeler, Sammlung Rosengart, Kunstmuseum Solothurn, MCBA, MAMCO, Collection de l'Art Brut, Museo Vincenzo
+    Vela), plus Amerbach-Kabinett and the Bergier Commission.
+  - 76 artists (35 contemporary: Fischli/Weiss, Pipilotti Rist, Ugo Rondinone …; artist-writers Hesse, Dürrenmatt,
+    Keller, Töpffer, Ball, Hennings, Tzara, Richter, Janco, Lasker-Schüler) and 7 of their literary works with authors;
+    13 collectors (Beyeler, Rosengart, Hahnloser, Brown, Im Obersteg, Planque, Sigg, Gurlitt …).
+  - Up to 50 works per museum (works with a free Commons picture first) and 44 contemporary works: 905 artworks in
+    all; with the auto-created creators, sitters, places and materials: 208 artists, 69 people, 123 places, 48 terms.
+    Swiss museums now hold 2,178 works in the database (1,828 with a picture).
+  - New `backend/scripts/cite-from-sikart.js [--dry-run] [--swiss] [artist/slug …]`: per artist with a SIKART number,
+    SIKART's dates and places of birth and death compared like on Enrich; agreeing facts cited, missing birth/death
+    places added when the place exists; everything else printed "for Enrich". Run over every Swiss artist (≈ 300).
+    Facts only — SIKART's texts and images stay linked, not copied.
+  - Clean-up after the import: 31 Wikipedia list items and building/collection items that had become institutions
+    deleted; 87 works moved from building or collection items to their museum (Solothurn, Winterthur, Villa Flora,
+    Basel, Luzern); 12 works whose former holder Wikidata lists first (the "degenerate art" seizure, dealers) set to
+    the Swiss museum, confiscation numbers removed; "statelessness" polity, an artist "anonymous" deleted; art-brut-2
+    and a second Niklaus Manuel (another Wikidata item for the same man) merged.
+- Code: `src/admin/wikidata.js` — literary works read title P1476, written P571, author P50; Wikimedia list items
+  (Q13406463) are never relationship targets; an artwork's institution = the first collection (P195) without an end
+  date; a death date before the birth is left out of a new artist (Catarina van Hemessen: "16th century" vs 1528);
+  the creator item "anonymous" (Q4233718) = no creator. `scripts/from-wikidata.js` — `--prefer-lang` for every type's
+  name field, a taken slug retried with the creator's name.
+- **Why:** owner (2026-12-09), a student in Switzerland: more Swiss museums, artists, works and collectors; SIKART where
+  possible; contemporary art; artists who were writers; 50 works per museum.
+- **Revert:** content — the entries carry today's `audit_log` rows (sources `admin`, `wikidata`, `enrich`, `sql`, `merge`); restore from the
+  2026-12-09 backup or delete by `auto_created`/audit id. Code — `git revert`.
+
 ### Selections into study sets and onto the start map; sets and views connected (migration 265)
 - **What:** a list narrowed by a search or a filter (e.g. artists who worked in Switzerland) gets a bar: "Show on the
   start map →" and "+ Add to a set" (a new set or one the account may change at once). `POST /site/sets` takes
