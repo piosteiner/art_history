@@ -16,6 +16,10 @@
 //   POST /site/sets/:id/delete            → 204
 //   POST /site/sets/:id/items             type, slug → {count}   (adding twice changes nothing)
 //   POST /site/sets/:id/items/remove      type, slug → {count}
+//   POST /site/sets/:id/items/many        entries ("artist:ferdinand-hodler,artwork:…", ≤ MAX_ITEMS) → {count, added,
+//                                         unknown} — a filtered list or a start-map view at once (owner 2026-12-09); the
+//                                         owner and full rights only (with approval or votes each entry is a proposal)
+//   POST /site/sets                       … + entries: a new set with them in it
 //   GET  /site/sets/:id/cards             {set, cards: [card + progress {forward, reverse}]} (src/study.js)
 //   POST /site/sets/progress              type, slug, direction (forward|reverse), known (1|0) → {box}
 // Shared sets (219) — the router `shared` below, mounted at /site/shared before any login is asked:
@@ -178,6 +182,25 @@ async function entryId(type, slug) {
   return rows[0] ? rows[0].id : null;
 }
 const countOf = async (setId) => (await adminPool.query('SELECT count(*)::int AS n FROM study_set_items WHERE set_id = $1', [setId])).rows[0].n;
+/** "artist:ferdinand-hodler,artwork:the-starry-night" → [{type, slug}] of the types a set takes (others dropped) */
+const parseEntries = (v) => String(v ?? '').split(',').map((x) => x.trim()).filter(Boolean)
+  .map((x) => { const i = x.indexOf(':'); return i > 0 ? { type: x.slice(0, i), slug: x.slice(i + 1) } : null; })
+  .filter((e) => e && TYPES.includes(e.type) && e.slug);
+/** Many entries into a set in one statement, inside the caller's transaction (db = asUser's client): the ones not
+ *  found are counted, entries already there stay; more than MAX_ITEMS in the end → an error, nothing added. */
+async function addMany(db, setId, userId, entries) {
+  const { rows: [r] } = await db.query(`
+    WITH k AS (SELECT DISTINCT t, s FROM unnest($2::text[], $3::text[]) k(t, s)),
+    found AS (SELECT e.type, e.id FROM k JOIN entity_index e ON e.type = k.t::entity_type AND e.slug = k.s),
+    ins AS (INSERT INTO study_set_items (set_id, entity_type, entity_id, added_by) SELECT $1, type, id, $4 FROM found
+            ON CONFLICT DO NOTHING RETURNING 1)
+    SELECT (SELECT count(*) FROM ins)::int AS added, (SELECT count(*) FROM k)::int - (SELECT count(*) FROM found)::int AS unknown`,
+  [setId, entries.map((e) => e.type), entries.map((e) => e.slug), userId]);
+  const n = (await db.query('SELECT count(*)::int AS n FROM study_set_items WHERE set_id = $1', [setId])).rows[0].n;
+  if (n > MAX_ITEMS) { const err = new Error(`at most ${MAX_ITEMS} entries in a set — this would make ${n}`); err.status = 422; throw err; }
+  if (r.added) await db.query('UPDATE study_sets SET updated_by = $2 WHERE id = $1', [setId, userId]);
+  return { count: n, added: r.added, unknown: r.unknown };
+}
 
 /** A set's entries as the lists show them (entry_previews: name, the line under it, a picture; an artwork without a
  *  public picture: the viewer's own reference image — never its owner's for anyone else); those deleted since left out. */
@@ -498,10 +521,20 @@ router.post('/', async (req, res) => {
   if (!name) return fail(res, 422, 'a set needs a name');
   const { rows: [{ n }] } = await adminPool.query('SELECT count(*)::int AS n FROM study_sets WHERE owner_id = $1', [req.user.id]);
   if (n >= MAX_SETS) return fail(res, 422, `at most ${MAX_SETS} sets`);
-  const { rows: [{ id }] } = await asUser(req, (db) => db.query(`INSERT INTO study_sets (owner_id, name, topic, description) VALUES ($1, $2, $3, $4) RETURNING id`,
-    [req.user.id, name, text(req.body.topic, 80) || null, text(req.body.description, MAX_DESCRIPTION) || null]));
+  const entries = parseEntries(req.body.entries);
+  let id; let added = null;
+  try {
+    ({ id, added } = await asUser(req, async (db) => {
+      const { rows: [row] } = await db.query(`INSERT INTO study_sets (owner_id, name, topic, description) VALUES ($1, $2, $3, $4) RETURNING id`,
+        [req.user.id, name, text(req.body.topic, 80) || null, text(req.body.description, MAX_DESCRIPTION) || null]);
+      return { id: row.id, added: entries.length ? await addMany(db, row.id, req.user.id, entries) : null };
+    }));
+  } catch (err) {
+    if (err.status === 422) return fail(res, 422, err.message);
+    throw err;
+  }
   req.params.id = String(id);
-  res.status(201).json({ set: await ownSet(req) });
+  res.status(201).json({ set: await ownSet(req), ...(added ? { added } : {}) });
 });
 
 // the answer to one card (Leitner): known → one box up (at most 5), not known → back to box 1
@@ -757,6 +790,21 @@ router.post('/:id/items', async (req, res) => {
     if (rowCount) await db.query('UPDATE study_sets SET updated_by = $2 WHERE id = $1', [set.id, req.user.id]);
   });
   res.json({ count: await countOf(set.id) });
+});
+
+router.post('/:id/items/many', async (req, res) => {
+  const set = await ownSet(req);
+  if (!set) return fail(res, 404, 'not_found');
+  if (viewerOut(res, set) || lockedOut(res, set)) return;
+  if (!direct(set)) return fail(res, 403, 'this set takes changes as proposals — add entries one at a time, or ask its owner');
+  const entries = parseEntries(req.body.entries);
+  if (!entries.length) return fail(res, 422, 'no entries to add');
+  try {
+    res.json(await asUser(req, (db) => addMany(db, set.id, req.user.id, entries)));
+  } catch (err) {
+    if (err.status === 422) return fail(res, 422, err.message);
+    throw err;
+  }
 });
 
 router.post('/:id/items/remove', async (req, res) => {

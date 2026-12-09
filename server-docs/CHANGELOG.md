@@ -2,6 +2,25 @@
 
 Format: date — what — why — how to revert.
 
+## 2026-12-09
+
+### Selections into study sets and onto the start map; sets and views connected (migration 265)
+- **What:** a list narrowed by a search or a filter (e.g. artists who worked in Switzerland) gets a bar: "Show on the
+  start map →" and "+ Add to a set" (a new set or one the account may change at once). `POST /site/sets` takes
+  `entries` ("artist:slug,…" — the set made and filled in one transaction), new `POST /site/sets/:id/items/many`
+  (owner and full rights only; at most 3,000 entries; one `INSERT … SELECT FROM unnest(…) JOIN entity_index … ON
+  CONFLICT DO NOTHING`). A set as a start view: `/?set=<id or share code>`. The start map's "Make a study set of it…";
+  `account_views.set_id` (265, `ON DELETE SET NULL`) links an own view to a set — it then shows the set's entries as
+  they are now. A view's query may be 60,000 characters (was 4,000: a list of a few hundred slugs). Site
+  `src/selection-actions.ts`, `views/list.ts`, `views/explore.ts`, `views/sets/page.ts`. Tests:
+  `test/e2e/site-sets-many.spec.js`, site test "a selection into a study set and onto the start map (265)".
+- **Why:** owner (2026-12-09): "if i select all artists that have worked in switzerland i want to be able to make a set
+  out of that … and also to be able to view this filtered list in a landingpage"; sets and start views should turn into
+  each other.
+- **Revert:** `git revert`; `ALTER TABLE account_views DROP COLUMN set_id; ALTER TABLE account_views DROP CONSTRAINT
+  account_views_query_check, ADD CONSTRAINT account_views_query_check CHECK (length(query) <= 4000);` (after shortening
+  or deleting longer queries).
+
 ## 2026-12-07
 
 ### Lists filtered by relationships (migration 264)

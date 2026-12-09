@@ -310,6 +310,18 @@ The address keeps them (`?has=born_in:places/switzerland,nationality:polities/sw
 the list keeps the slugs `/v1/relations/<plural>` lets through, the text search works within them
 (`src/relation-filter.ts`, mounted by `views/list.ts`).
 
+## A selection into a study set or onto the start map (265, 2026-12-09)
+- A list narrowed by a search or a filter shows a bar above it: "These 41:" · **Show on the start map →** (the
+  entries as the pickers' choices, `mapAddress()` — a short `/?v=` address above 300 characters) · **+ Add to a set**
+  (logged in: the account's sets it may change at once — own, or full rights and not locked — or a new one; one request
+  `POST /site/sets/:id/items/many` or `POST /site/sets` with `entries`). Shared code: `src/selection-actions.ts`.
+- `/?set=<id>` (own or member's set) or `/?set=<share code>` (public set) = the set as a start view: its entries in the
+  pickers and layers, its description as the intro, a line with what the map can't show (terms, sources …). A set's
+  page links there ("Show on the start map →") and lists the account's saved views of it.
+- On the start map, logged in: **Make a study set of it…** = a set of the entries the selection names (a picker on
+  "all" names none). An own view shown unchanged is linked to the new set (`account_views.set_id`) and shows the set's
+  entries as they are now from then on; its own query keeps the window and layers.
+
 ## Spatial history and prices (API 090–091)
 - Travel: under an artwork's provenance map, `travel` as "Travelled ≈ 2,232 km over 12 of 15 steps" (tooltip: the
   moves between different places); nothing when `travel` is null.

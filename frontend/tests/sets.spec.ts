@@ -42,6 +42,15 @@ async function loggedIn(page: Page, { login = true, conflict = false } = {}) {
   const hidden = new Set<string>();
   const others: FakeSet = { id: '99', name: 'Hokusai for beginners', topic: 'Japanese art', description: '**Read** the [[artist/katsushika-hokusai]] page first.', visibility: 'public', code: CODE,
     items: ['the-great-wave-off-kanagawa', 'nishiki-e', 'katsushika-hokusai', 'diego-velazquez'].map((slug) => ({ type: (CARD[slug] as { type: string }).type, slug, name: slug })) };
+  /** "type:slug,…" into a set as the server does it (265): twice = once, counted */
+  const addMany = (s: FakeSet, entries: string) => {
+    let added = 0;
+    for (const e of entries.split(',')) {
+      const [type, slug] = e.split(':');
+      if (!s.items.some((i) => i.slug === slug)) { s.items.push({ type, slug, name: slug }); added++; }
+    }
+    return { count: s.items.length, added, unknown: 0 };
+  };
   if (login) await page.addInitScript(() => localStorage.setItem('arthistory.account', '1'));
   const json = (route: Route, body: unknown, status = 200) => route.fulfill({ status, contentType: 'application/json', body: JSON.stringify(body),
     headers: { 'access-control-allow-origin': new URL(page.url() || 'http://localhost:5180').origin, 'access-control-allow-credentials': 'true' } });
@@ -99,8 +108,12 @@ async function loggedIn(page: Page, { login = true, conflict = false } = {}) {
     if (path === '/sets' && req.method() === 'POST') {
       const s: FakeSet = { id: String(next++), name: form.get('name')!, topic: form.get('topic') || null, description: form.get('description') || null, visibility: 'private', code: null, items: [] };
       sets.unshift(s);
-      return json(route, { set: summary(s) }, 201);
+      const added = form.get('entries') ? addMany(s, form.get('entries')!) : undefined;
+      return json(route, { set: summary(s), ...(added ? { added } : {}) }, 201);
     }
+    if (path === '/views' && req.method() === 'GET') return json(route, { views: [] });
+    const many = /^\/sets\/(\d+)\/items\/many$/.exec(path);
+    if (many) { posts.push(`many:${many[1]}:${form.get('entries')!}`); return json(route, addMany(sets.find((x) => x.id === many[1])!, form.get('entries')!)); }
     if (path === '/sets/preview') return json(route, { html: md(form.get('text') ?? '') });
     if (path === '/sets/of') return json(route, { sets: sets.map((s) => ({ id: s.id, name: s.name, locked: Boolean((s as { locked?: boolean }).locked), has: s.items.some((i) => i.type === url.searchParams.get('type') && i.slug === url.searchParams.get('slug')) })) });
     if (path === '/sets/progress') { answers.push(`${form.get('slug')}:${form.get('direction')}:${form.get('known')}`); return json(route, { box: form.get('known') === '1' ? 2 : 1, seen: 1, known: Number(form.get('known')) }); }
@@ -896,4 +909,46 @@ test('the account menu in the header: logged out Log in and Sign up; logged in t
   await expect(visitor.locator('.nav a', { hasText: 'Sets' })).toHaveAttribute('href', '/sets/shared');
   await visitor.close();
   expect(errors).toEqual([]);
+});
+
+test('a selection into a study set and onto the start map (265): a searched list\'s bar, a set shown as a start view, a view made a set', async ({ page }) => {
+  const { sets, posts } = await loggedIn(page);
+  await page.goto('/artists?q=hokusai');
+  const bar = page.locator('#selection-bar');
+  await expect(bar).toBeVisible();
+  await expect(bar.locator('.selection-what')).toHaveText(/^(This one|These \d+):$/);
+  // a new set with them, then once more into it: nothing twice
+  await bar.getByText('+ Add to a set').click();
+  await bar.getByLabel('Name of a new set').fill('Hokusai found');
+  await bar.getByRole('button', { name: 'Create' }).click();
+  await expect(bar.locator('.set-menu-msg')).toContainText(/added to Hokusai found/);
+  expect(sets[0].items.map((i) => i.slug)).toContain('katsushika-hokusai');
+  await bar.getByText('+ Add to a set').click();   // closes
+  await bar.getByText('+ Add to a set').click();   // opens with the set listed
+  await bar.locator('.set-menu-list').getByRole('button', { name: /Hokusai found/ }).click();
+  await expect(bar.locator('.set-menu-msg')).toContainText('All already in Hokusai found');
+  expect(posts.some((p) => p.startsWith(`many:${sets[0].id}:`) && p.includes('artist:katsushika-hokusai'))).toBe(true);
+  // on the start map: the address names them
+  await bar.getByRole('button', { name: 'Show on the start map →' }).click();
+  await expect(page).toHaveURL(/artists=[^&]*katsushika-hokusai/);
+
+  // a shared set as a start view: its name, its entries, what the map can't show
+  await page.goto(`/?set=${CODE}`);
+  await expect(page.locator('.set-on-map')).toContainText('Study set · 4 entries — open the set →');
+  await expect(page.locator('.set-on-map')).toContainText('1 entry not on the map (glossary)');
+  await expect(page.locator('.set-on-map a')).toHaveAttribute('href', `/sets/s/${CODE}`);
+  await expect(page.getByRole('link', { name: 'Study set “Hokusai for beginners” →' })).toBeVisible();
+
+  // a start view of chosen entries made into a set
+  await page.goto('/?artists=katsushika-hokusai,diego-velazquez');
+  await page.getByRole('button', { name: 'Make a study set of it…' }).click();
+  await expect(page.locator('.my-set-count')).toHaveText('2 entries');
+  await page.locator('.my-set-form input[name=name]').fill('Two painters');
+  await page.getByRole('button', { name: 'Make the set' }).click();
+  await expect(page.locator('.my-msg')).toContainText('Made the study set Two painters with 2 entries');
+  expect(sets.find((s) => s.name === 'Two painters')!.items.map((i) => i.slug)).toEqual(['katsushika-hokusai', 'diego-velazquez']);
+
+  // the set's page: back to the start map
+  await page.goto(`/sets/${sets[0].id}`);
+  await expect(page.getByRole('link', { name: 'Show on the start map →' })).toHaveAttribute('href', `/?set=${sets[0].id}`);
 });

@@ -1977,3 +1977,9 @@ a.tag.friend-shared:hover { border-color: var(--accent); }
 .rel-suggest button { display: block; width: 100%; text-align: left; font: inherit; font-size: .9rem; border: 0; background: none; color: var(--text); padding: .3rem .6rem; cursor: pointer; }
 .rel-suggest button:hover, .rel-suggest button:focus, .rel-suggest button.first { background: var(--picked-bg); }
 .rel-hint { flex-basis: 100%; margin: 0; }
+
+/* a selection elsewhere → the start map or a study set (2026-12-09) */
+.selection-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .9rem; margin: -.3rem 0 .6rem; }
+.selection-bar .set-menu-many { position: relative; }
+.my-set-form { display: flex; flex-wrap: wrap; gap: .4rem .6rem; align-items: center; margin: .4rem 0; }
+.sets-map { margin: .2rem 0 .8rem; }

@@ -10,11 +10,13 @@
 // The home page (/) shows curated views (/v1/featured, edited in the admin panel): the first one, others at
 // /?featured=<slug>, everything at /?all. A view is a saved URL query; changing the picks or the window makes it your own.
 import { ask } from '../dialog';
-import { deleteMyView, getClusters, getGraph, getEntityMap, getEventsMap, getFeatured, getMyViews, getPlacesMap, getPresence, getPreviews, getProvenances, getSites, getView, listAll, PLURAL, previewDescription, saveMyView, updateMyView, type MyView } from '../api';
+import { createSetWith, deleteMyView, getClusters, getGraph, getEntityMap, getEventsMap, getFeatured, getMyViews, getPlacesMap, getPresence, getPreviews, getProvenances, getSet, getSites, getView, listAll, PLURAL, previewDescription, saveMyView, updateMyView, type MyView, type StudyItem, type StudySet } from '../api';
 import { account } from '../account';
 import { wireTextLinks } from '../glossary';
 import { entries } from '../catalog';
-import { creatorsOf, href, html, linksInNewTab, render, trusted } from '../html';
+import { creatorsOf, href, html, linksInNewTab, PLURAL_LABEL, render, trusted } from '../html';
+import { plural } from '../format';
+import { listOf, onMap, selectionOf, type EntryRef } from '../selection-actions';
 import { compareUrl, encounterLine } from '../crossings';
 import { findEncounters, type Encounter, type Stay } from '../encounters';
 import {
@@ -24,7 +26,7 @@ import {
 import { fit, overlaps } from '../map-core';
 import { mountPickers, type PickerGroup } from '../picker';
 import { replaceQuery } from '../router';
-import { ALL, chosen, GROUPS, includes, isGroup, layerIncludes, parseSelection, writeSelection, type Selection } from '../selection';
+import { ALL, chosen, GROUPS, includes, isGroup, LAYERS, layerIncludes, parseSelection, writeSelection, type Selection } from '../selection';
 import { navigate } from '../router';
 import { reducedMotion } from '../theme';
 import { renderTimeline, type TimelineRow } from '../timeline';
@@ -58,7 +60,33 @@ function remembered(): URLSearchParams | null {
 }
 
 /** The curated views around the one shown; `home`: shown at a plain / (the first view). */
-interface Curated { views: FeaturedView[]; view: FeaturedView; home: boolean; mine?: MyView }
+interface Curated { views: FeaturedView[]; view: FeaturedView; home: boolean; mine?: MyView; set?: ShownSet }
+/** A study set shown on the map (/?set=<id or share code>, or an own view linked to it — 265): its entries as they are now */
+interface ShownSet { id: string | null; code: string | null; name: string }
+
+/**
+ * The map's query for a set's entries: its pickers hold the set's entries (none where it has none of a kind); a layer
+ * holds the set's museums or events, else keeps what `base` says (the address's or the view's: automatic by default).
+ * The time window comes from `base`.
+ */
+function withSet(base: URLSearchParams, items: StudyItem[]): URLSearchParams {
+  const q = new URLSearchParams(base);
+  q.delete('set');
+  const sel = parseSelection(q);
+  const ofSet = selectionOf(items);
+  for (const g of GROUPS) sel[g] = ofSet[g];
+  for (const l of LAYERS) if (items.some((i) => i.type === l)) sel[l] = ofSet[l];
+  writeSelection(sel, q);
+  return q;
+}
+
+/** The intro of a set on the map: its description, a link to it, what of it the map can't show */
+function setIntro(set: StudySet, items: StudyItem[], to: string): string {
+  const off = items.filter((i) => !onMap(i.type));
+  const kinds = [...new Set(off.map((i) => PLURAL_LABEL[PLURAL[i.type]].toLowerCase()))];
+  return html`${set.description_html ? trusted(set.description_html) : ''}<p class="muted small set-on-map">Study set · <a href="${to}">${plural(items.length, 'entry', 'entries')} — open the set →</a>${
+    off.length ? ` · ${plural(off.length, 'entry', 'entries')} not on the map (${kinds.join(', ')})` : ''}</p>`.value;
+}
 
 /** More linked works than this: the view starts without them and offers them (a collector's 209 works would each draw
  *  their provenance across the map — owner 2026-12-01). */
@@ -119,17 +147,41 @@ export function explore(main: HTMLElement, params: URLSearchParams) {
       cleanup?.();
     };
   }
-  // an account's own saved view (/?mine=<id>, API 227): its selection with its name and description
+  // a study set on the map (/?set=<id> — the account's own or one it is a member of — or /?set=<share code> for a public
+  // set; owner 2026-12-09): its entries as they are now, its name and description as the intro
+  const setRef = params.get('set');
+  if (setRef) {
+    let gone = false;
+    let cleanup: (() => void) | undefined;
+    render(main, html`<section class="explore"><p class="muted small">Loading the set…</p></section>`);
+    const ownId = /^\d+$/.test(setRef) ? setRef : null;
+    getSet(ownId ? { own: ownId } : { code: setRef }).then((r) => {
+      if (gone) return;
+      if (!r) { render(main, html`<section class="explore"><p class="flash">${ownId ? 'Log in to see this set on the map.' : 'This set is not shared (any more).'} <a href="/?all">Show everything</a></p></section>`); return; }
+      const q = withSet(params, r.items);
+      const to = ownId ? `/sets/${ownId}` : `/sets/s/${setRef}`;
+      cleanup = start(main, q, { views: [], view: { slug: '', title: r.set.name, intro_html: setIntro(r.set, r.items, to), query: q.toString() }, home: false,
+        set: { id: ownId, code: ownId ? null : setRef, name: r.set.name } });
+    }).catch(() => { if (!gone) render(main, html`<section class="explore"><p class="flash">This set could not be loaded — <a href="/?all">show everything</a>.</p></section>`); });
+    return () => { gone = true; cleanup?.(); };
+  }
+  // an account's own saved view (/?mine=<id>, API 227): its selection with its name and description; a view of a set
+  // (265) shows the set's entries as they are now, with the view's window and layers
   const mine = params.get('mine');
   if (mine) {
     let gone = false;
     let cleanup: (() => void) | undefined;
     render(main, html`<section class="explore"><p class="muted small">Loading…</p></section>`);
-    getMyViews().then((list) => {
+    getMyViews().then(async (list) => {
       if (gone) return;
       const v = list?.find((x) => x.id === mine);
       if (!v) { render(main, html`<section class="explore"><p class="flash">${list ? 'This view is not among your saved views.' : 'Log in to open your saved views.'} <a href="/?all">Show everything</a></p></section>`); return; }
-      cleanup = start(main, new URLSearchParams(v.query), { views: [], view: { slug: '', title: v.name, intro_html: v.description_html, query: v.query }, home: false, mine: v });
+      const ofSet = v.set_id ? await getSet({ own: v.set_id }).catch(() => null) : null;
+      if (gone) return;
+      const q = ofSet ? withSet(new URLSearchParams(v.query), ofSet.items) : new URLSearchParams(v.query);
+      const intro = ofSet ? `${v.description_html ?? ''}${setIntro({ ...ofSet.set, description_html: null }, ofSet.items, `/sets/${v.set_id}`)}` : v.description_html;
+      cleanup = start(main, q, { views: [], view: { slug: '', title: v.name, intro_html: intro, query: q.toString() }, home: false, mine: v,
+        set: ofSet ? { id: v.set_id!, code: null, name: ofSet.set.name } : undefined });
     }).catch(() => { if (!gone) render(main, html`<section class="explore"><p class="flash">Your views could not be loaded.</p></section>`); });
     return () => { gone = true; cleanup?.(); };
   }
@@ -351,15 +403,34 @@ function start(main: HTMLElement, params: URLSearchParams, curated: Curated | nu
     if (win) { p.set('from', String(win.from)); p.set('to', String(win.to)); }
     return p.toString();
   };
+  /** The entries the selection names (owner 2026-12-09: a view → a study set): every picker's and layer's chosen ones,
+   *  artworks "by the chosen artists" resolved; a picker showing everything gives none (a set of every work is no set). */
+  const selectedEntries = (): EntryRef[] => {
+    const out: EntryRef[] = [];
+    for (const k of [...GROUPS, ...LAYERS]) {
+      const p = sel[k];
+      if (p.mode === 'some') out.push(...p.slugs.map((slug) => ({ type: k as EntityType, slug })));
+    }
+    if (sel.artwork.mode === 'by-artists' && lists) {
+      for (const a of lists.artworks) if (includes(sel, 'artwork', a.slug, artistsOf)) out.push({ type: 'artwork', slug: a.slug });
+    }
+    return out;
+  };
   function drawMine(note = '') {
     myEl.hidden = false;
     const shown = curated?.mine;
+    const ofSet = curated?.set;
     render(myEl, html`<span class="muted small">Your views</span>
       ${myViews.map((v) => html`<a class="chip${shown && v.id === shown.id && !own ? ' on' : ''}" href="/?mine=${v.id}">${v.name}</a>`)}
       <button type="button" class="link-button my-save">${shown && own ? `Save as a new view…` : 'Save this view…'}</button>
       ${shown && own ? html`<button type="button" class="link-button my-update">Update “${shown.name}” with this selection</button>` : ''}
       ${shown ? html`<button type="button" class="link-button my-edit">Edit “${shown.name}”…</button> <button type="button" class="link-button muted my-delete">Delete</button>` : ''}
+      ${ofSet && !own ? html`<a class="link-button" href="${ofSet.id ? `/sets/${ofSet.id}` : `/sets/s/${ofSet.code}`}">Study set “${ofSet.name}” →</a>`
+        : html`<button type="button" class="link-button my-set" title="A new study set with the entries this view names — the view stays linked to it">Make a study set of it…</button>`}
       <span class="small my-msg" role="status">${note}</span>
+      <form class="my-set-form" hidden><label>Name of the set <input name="name" maxlength="120" required></label>
+        <span class="muted small">with <span class="my-set-count"></span>${shown && !own ? html` — “${shown.name}” stays linked to it` : ''}</span>
+        <button type="submit">Make the set</button> <button type="button" class="secondary my-set-cancel">Cancel</button></form>
       <form class="my-form" hidden><label>Name <input name="name" maxlength="120" required></label>
         <label class="my-desc"><span>Description</span><textarea name="description" rows="5" maxlength="10000" placeholder="What this view shows, what to look at …"></textarea></label>
         <button type="submit">Save</button> <button type="button" class="secondary my-cancel">Cancel</button></form>`);
@@ -377,7 +448,36 @@ function start(main: HTMLElement, params: URLSearchParams, curated: Curated | nu
       nameIn.focus();
     };
     const msg = myEl.querySelector<HTMLElement>('.my-msg')!;
+    const setForm = myEl.querySelector<HTMLFormElement>('.my-set-form')!;
+    const setName = setForm.querySelector<HTMLInputElement>('input[name=name]')!;
+    setForm.querySelector('.my-set-cancel')!.addEventListener('click', () => { setForm.hidden = true; });
+    setForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const entries = selectedEntries();
+      const description = shown && !own ? shown.description ?? '' : '';
+      msg.textContent = 'Making the set…';
+      createSetWith(setName.value.trim(), listOf(entries), description)
+        .then(async (r) => {
+          const id = r?.set?.id;
+          if (!id) return;
+          if (shown && !own) await updateMyView(shown.id, { set_id: id });   // the view now shows the set
+          setForm.hidden = true;
+          render(msg, html`Made the study set <a href="/sets/${id}">${r!.set.name}</a> with ${plural(r!.added?.count ?? entries.length, 'entry', 'entries')}${
+            r!.added?.unknown ? ` (${r!.added.unknown} not found)` : ''}.`);
+        })
+        .catch((err: Error) => { msg.textContent = err.message; });
+    });
     myEl.querySelector('.my-save')?.addEventListener('click', () => open(null));
+    // a view → a study set: its entries now; an own view shown unchanged is linked to the new set (265)
+    myEl.querySelector('.my-set')?.addEventListener('click', () => {
+      const entries = selectedEntries();
+      if (!entries.length) { msg.textContent = 'Pick entries first: the pickers show everything, and a set of everything is no set.'; return; }
+      const name = shown && !own ? shown.name : curated?.view.title && !own ? curated.view.title : '';
+      setForm.hidden = false;
+      setName.value = name;
+      setForm.querySelector('.my-set-count')!.textContent = plural(entries.length, 'entry', 'entries');
+      setName.focus();
+    });
     myEl.querySelector('.my-edit')?.addEventListener('click', () => open(shown!));
     myEl.querySelector('.my-cancel')?.addEventListener('click', () => { form.hidden = true; });
     myEl.querySelector('.my-update')?.addEventListener('click', () => {
@@ -390,7 +490,8 @@ function start(main: HTMLElement, params: URLSearchParams, curated: Curated | nu
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       const description = (form.querySelector<HTMLTextAreaElement>('textarea[name=description]') ?? area).value;
-      const save = editing ? updateMyView(editing.id, { name: nameIn.value, description }) : saveMyView({ name: nameIn.value, description, query: queryNow() });
+      const save = editing ? updateMyView(editing.id, { name: nameIn.value, description })
+        : saveMyView({ name: nameIn.value, description, query: queryNow(), set_id: ofSet?.id && !own ? ofSet.id : undefined });
       save.then((v) => { if (v) location.assign(`/?mine=${v.id}`); }).catch((err: Error) => { msg.textContent = err.message; });
     });
   }

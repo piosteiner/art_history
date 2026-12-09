@@ -1,9 +1,10 @@
 // Study sets — see index.ts for the whole picture. This file: page.
 import { account } from '../../account';
-import { ApiError, PLURAL, copyOwnSet, copySet, getSet, getSetStats, getSets, leaveSet, lockSet, previewDescription, removeFromSet, updateSet, type Proposed, type SetRef, type StudyItem, type StudyPlan, type StudySet } from '../../api';
+import { ApiError, PLURAL, copyOwnSet, copySet, getMyViews, getSet, getSetStats, getSets, leaveSet, lockSet, previewDescription, removeFromSet, updateSet, type Proposed, type SetRef, type StudyItem, type StudyPlan, type StudySet } from '../../api';
 import { ask, askText } from '../../dialog';
 import { plural } from '../../format';
 import { PLURAL_LABEL, href, html, render, trusted } from '../../html';
+import { onMap } from '../../selection-actions';
 import { setChat } from './chat';
 import { aboutClosed, failed, itemPicture, loggedOut, loginLink, meta, proposedText, rememberAbout, together, topicOptions, visBadge, yourPart } from './common';
 import { history } from './history';
@@ -83,6 +84,8 @@ export function one(main: HTMLElement, ref: SetRef, note = '') {
         ${studyForm(ref, items.length, Boolean(me))}</div></section>` : studyForm(ref, 0, Boolean(me))}
       ${me ? html`<section class="sets-stats sets-card" aria-label="Your results"></section>` : ''}
       ${own && (proposals.length || decided.length) ? html`<section class="sets-proposals" id="sets-proposals"></section>` : ''}
+      ${items.some((i) => onMap(i.type)) ? html`<p class="sets-map small"><a href="/?set=${own ? set.id ?? '' : set.code ?? ''}" title="Its artists, works, movements, states, people, museums and events on the start map and timeline — as the set is now">Show on the start map →</a>
+        <span class="sets-views muted"></span></p>` : ''}
       ${items.length ? html`<section class="sets-entries" aria-labelledby="sets-entries-title"><h2 id="sets-entries-title" class="sets-entries-title">Entries <span class="muted">${String(items.length)}</span></h2>
       ${byType.size > 1 ? html`<nav class="sets-jump" aria-label="Kinds of entries">${[...byType.entries()].map(([type, list]) => html`<a class="chip" href="#sets-${type}">${PLURAL_LABEL[PLURAL[type as StudyItem['type']]]} <span class="muted">${String(list.length)}</span></a>`)}</nav>` : ''}
       ${[...byType.entries()].map(([type, list]) => html`<section class="sets-group" id="sets-${type}"><h3>${PLURAL_LABEL[PLURAL[type as StudyItem['type']]]} <span class="muted">${String(list.length)}</span></h3>
@@ -97,6 +100,12 @@ export function one(main: HTMLElement, ref: SetRef, note = '') {
         })}</ul></section>`)}</section>` : ''}
     </section>`);
     const msg = main.querySelector<HTMLElement>('.sets-msg')!;
+    // the account's saved start-map views of this set (265): they show its entries as they are now
+    const viewsEl = main.querySelector<HTMLElement>('.sets-views');
+    if (own && viewsEl && me) getMyViews().then((views) => {
+      const of = (views ?? []).filter((v) => v.set_id === String(set.id));
+      if (of.length) render(viewsEl, html` · your ${of.length === 1 ? 'view' : 'views'} of it: ${of.map((v, i) => html`${i ? ', ' : ''}<a href="/?mine=${v.id}">${v.name}</a>`)}`);
+    }).catch(() => { /* the link above still works */ });
     main.querySelector<HTMLDetailsElement>('.sets-about')?.addEventListener('toggle', (e) => rememberAbout(ref, !(e.target as HTMLDetailsElement).open));
     main.querySelector('.sets-about-hide')?.addEventListener('click', () => { const d = main.querySelector<HTMLDetailsElement>('.sets-about')!; d.open = false; d.scrollIntoView({ block: 'nearest' }); });
     // Manage this set: one of its panels open at a time (owner 2026-11-06)

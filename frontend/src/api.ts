@@ -385,10 +385,12 @@ export const deleteSetChat = (id: string, message: string) => account<null>(`/se
 export const setChatMember = (id: string, action: 'remove' | 'readmit', accountId: string) => account<null>(`/sets/${id}/chat/${action}`, form({ account: accountId }));
 export const reportSetChat = (id: string, what: { message?: string; account?: string }, note: string) => account<{ ok: boolean }>(`/sets/${id}/chat/report`, form({ ...what, note } as Record<string, string>));
 // an account's own start-map views (227)
-export interface MyView { id: string; name: string; description: string | null; description_html: string | null; query: string; created_at: string; updated_at: string }
+/** `set_id` (265): the study set the view shows — its entries as they are now; `query` then keeps the window and layers */
+export interface MyView { id: string; name: string; description: string | null; description_html: string | null; query: string; set_id?: string | null; set_name?: string | null; created_at: string; updated_at: string }
 export const getMyViews = () => account<{ views: MyView[] }>('/views').then((r) => r?.views ?? null);
-export const saveMyView = (data: { name: string; description: string; query: string }) => account<{ view: MyView }>('/views', form(data)).then((r) => r?.view ?? null);
-export const updateMyView = (id: string, data: { name?: string; description?: string; query?: string }) =>
+export const saveMyView = (data: { name: string; description: string; query: string; set_id?: string }) =>
+  account<{ view: MyView }>('/views', form(Object.fromEntries(Object.entries(data).filter(([, v]) => v !== undefined)) as Record<string, string>)).then((r) => r?.view ?? null);
+export const updateMyView = (id: string, data: { name?: string; description?: string; query?: string; set_id?: string }) =>
   account<{ view: MyView }>(`/views/${id}`, form(Object.fromEntries(Object.entries(data).filter(([, v]) => v !== undefined)) as Record<string, string>)).then((r) => r?.view ?? null);
 export const deleteMyView = (id: string) => account<null>(`/views/${id}/delete`, form({}));
 export const copyOwnSet = (id: string) => account<{ set: { id: string; name: string } }>(`/sets/${id}/copy`, form({})).then((r) => r?.set ?? null);
@@ -500,6 +502,12 @@ export const decideProposal = (id: string, pid: string, decision: 'accepted' | '
 export const withdrawProposal = (id: string, pid: string) => account<{ proposals: SetProposal[] }>(`/sets/${id}/proposals/${pid}/withdraw`, form({}));
 export const setsOf = (type: EntityType, slug: string) =>
   account<{ sets: { id: string; name: string; has: boolean; rights: SetRights | 'owner'; vote_mode: VoteMode; locked: boolean; proposed: 'add' | 'remove' | null }[] }>(`/sets/of?${new URLSearchParams({ type, slug })}`).then((r) => r?.sets ?? null);
+/** Many entries at once (owner 2026-12-09): `entries` = "artist:slug,artwork:slug…"; the owner and full rights only */
+export interface AddedMany { count: number; added: number; unknown: number }
+export const addManyToSet = (id: string, entries: string) => account<AddedMany>(`/sets/${id}/items/many`, form({ entries }));
+/** A new set with these entries in it */
+export const createSetWith = (name: string, entries: string, description = '') =>
+  account<{ set: StudySet; added?: AddedMany }>('/sets', form({ name, topic: '', description, entries }));
 /** Added / removed — or, editing with approval or votes (228), proposed (`proposed: true`) */
 export const addToSet = (id: string, type: EntityType, slug: string, reason = '') => account<{ count: number } | Proposed>(`/sets/${id}/items`, form({ type, slug, reason }));
 export const removeFromSet = (id: string, type: EntityType, slug: string, reason = '') => account<{ count: number } | Proposed>(`/sets/${id}/items/remove`, form({ type, slug, reason }));

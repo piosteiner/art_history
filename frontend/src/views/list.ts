@@ -1,8 +1,9 @@
 import { ownThumbsReady } from '../account';
 import { applySuggestion, listAll, listEntities, suggest } from '../api';
 import { describeQuery, parseQuery } from '../query';
-import { replaceUrl } from '../router';
+import { navigate, replaceUrl } from '../router';
 import { mountRelationFilter, relationsFromUrl, relationsToUrl, type RelationState } from '../relation-filter';
+import { addAllToSetMenu, mapAddress, onMap } from '../selection-actions';
 import { partLabel, partWord, wholeKind } from '../series';
 import { countryName, countryText, creatorNames, creatorsOf, dateLabel, displayName, link, personDates, personWhat, href, html, langAttr, PLURAL_LABEL, ownThumb, previewImg, render, thumb, type Html } from '../html';
 import type { NameEntry } from '../types';
@@ -177,6 +178,9 @@ export function list(main: HTMLElement, plural: Plural) {
     <div class="category-filter" id="gap-filter" hidden></div>
     <div class="rel-filter" id="relations"></div>
     <p class="muted" id="count"></p>
+    <p class="selection-bar small" id="selection-bar" hidden><span class="selection-what"></span>
+      <button type="button" class="link-button selection-map" hidden>Show on the start map →</button>
+      <span class="selection-set"></span></p>
     <ul class="cards" id="items"></ul>
   </section>`);
   const items = main.querySelector<HTMLElement>('#items')!;
@@ -336,6 +340,28 @@ export function list(main: HTMLElement, plural: Plural) {
       a.before ? html` <span class="muted">(${a.now ? `${a.now} there now, ` : ''}${String(a.before)} formerly)</span>` : ''}`;
   };
 
+  // the entries the list shows now, when it is narrowed down (a search, a filter): on the start map or into a study set
+  // (owner 2026-12-09) — the bar's buttons ask for them when clicked
+  let shownNow: Entry<AnyItem>[] = [];
+  const bar = main.querySelector<HTMLElement>('#selection-bar')!;
+  const mapButton = bar.querySelector<HTMLButtonElement>('.selection-map')!;
+  const theseWords = () => (shownNow.length === 1 ? 'this entry' : `these ${shownNow.length} entries`);
+  addAllToSetMenu(bar.querySelector<HTMLElement>('.selection-set')!, () => shownNow.map((e) => ({ type: e.type, slug: e.slug })), theseWords);
+  mapButton.addEventListener('click', () => {
+    mapButton.disabled = true;
+    mapAddress(shownNow.map((e) => ({ type: e.type, slug: e.slug })))
+      .then((to) => navigate(to))
+      .catch((err: Error) => { mapButton.textContent = `Could not open the map: ${err.message}`; })
+      .finally(() => { mapButton.disabled = false; });
+  });
+  function drawBar(hits: Entry<AnyItem>[], narrowed: boolean) {
+    shownNow = hits;
+    bar.hidden = !narrowed || !hits.length;
+    if (bar.hidden) return;
+    bar.querySelector('.selection-what')!.textContent = `${hits.length === 1 ? 'This one' : `These ${hits.length}`}:`;
+    mapButton.hidden = !hits.some((e) => onMap(e.type));
+  }
+
   function draw() {
     const asked = query;
     const query_ = corrected ?? query;
@@ -349,6 +375,7 @@ export function list(main: HTMLElement, plural: Plural) {
     const pool = inWhole.filter(inChosen).filter((e) => !gapOnly || openQuestion(e))
       .filter((e) => !heldBy || inHolding(e)).filter((e) => !relSlugs || relSlugs.has(e.slug));
     const hits = query_ ? pool.filter((e) => matches(e, parsed)) : pool;
+    drawBar(hits, hits.length < inWhole.length || (!!query_ && hits.length > 0));
     let last = '';
     // the list's small pictures: only where a good share of the section has them (artists, artworks …)
     const thumbs = view === 'rows' && all.filter((e) => cardParts(plural, e.item).image).length >= all.length / 10;
