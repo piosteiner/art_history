@@ -1,0 +1,94 @@
+public_id: 134982
+name: Ernst Beyeler
+given_name: Ernst
+family_name: Beyeler
+names:
+  - kind: pseudonym
+    role: alternative
+    text: Ernst Paul
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q118101
+  - lang: ja
+    role: translation
+    text: エルンスト・バイエラー
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q118101
+  - lang: zh
+    role: translation
+    text: 恩斯特·貝耶勒
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q118101
+  - lang: ru
+    role: translation
+    text: Эрнст Бейелер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q118101
+kind: person
+occupations: [art collector, art dealer, patron of the arts, gallerist, collector, merchant]
+birth: 1921-07-16
+death: 2010-02-25
+wikidata_id: Q118101
+metadata:
+  sources: [Wikidata Q118101 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q118101
+  - type: born_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q118101
+  - type: died_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q118101
+  - type: died_in
+    to: place/riehen
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q118101
+  - type: founded
+    to: institution/fondation-beyeler
+    sources:
+      - accessed: 2026-12-09
+        property: P112
+        wikidata: Q673833
+identifiers:
+  bnf: 13493262z
+  dodis: P26296
+  gnd: "119136988"
+  hls: "027693"
+  idref: 05029587X
+  lc: n84208748
+  rkd: "369124"
+  ulan: "500651222"
+  viaf: "7542711"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q118101
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q118101
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q118101
+  occupations:
+    - accessed: 2026-12-09
+      property: P106
+      wikidata: Q118101

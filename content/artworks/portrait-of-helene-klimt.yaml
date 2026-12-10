@@ -1,0 +1,50 @@
+public_id: 135353
+title: Portrait of Helene Klimt
+names:
+  - lang: nl
+    role: translation
+    text: Portret Helene Klimt
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138306782
+creator: gustav-klimt
+created: 1898
+materials: [oil paint, cardboard]
+dimensions: [60, 40]
+institution: kunstmuseum-bern
+wikidata_id: Q138306782
+metadata:
+  sources: [Wikidata Q138306782 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/helene-klimt
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q138306782
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f0/Gustav_Klimt_Portrait_of_Helene_Klimt_%28his_niece%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gustav_Klimt_Portrait_of_Helene_Klimt_(his_niece).jpg
+    license: Public domain
+    credit: Gustav Klimt
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q138306782
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q138306782
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q138306782
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q138306782
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q138306782

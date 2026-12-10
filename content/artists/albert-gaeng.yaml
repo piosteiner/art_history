@@ -1,0 +1,18 @@
+public_id: 136357
+name: Albert Gaeng
+given_name: Albert
+family_name: Gaeng
+birth: 1904
+death: 1975
+wikidata_id: Q122166633
+metadata:
+  sources: [Wikidata Q122166633 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q122166633
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q122166633

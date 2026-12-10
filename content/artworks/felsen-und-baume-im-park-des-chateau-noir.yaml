@@ -1,0 +1,51 @@
+public_id: 135524
+title_lang: de
+title: Felsen und Bäume im Park des Château Noir
+names:
+  - lang: en
+    role: original
+    text: Trees and Rocks in the Park of the Château Noir
+  - lang: fr
+    role: translation
+    text: Arbres et rochers dans le parc du Château Noir
+creator: paul-cezanne
+created: c. 1904
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [92, 73]
+institution: museum-langmatt
+inventory_number: "124"
+web_url: https://www.langmatt.ch/en/collection/paul-cezanne-trees-and-rocks-in-the-park-of-the-chateau-noir-circa-1904
+wikidata_id: Q67609611
+metadata:
+  sources: [Wikidata Q67609611 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/ac/C%C3%A9zanne_-_FWN_337.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:C%C3%A9zanne_-_FWN_337.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67609611
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67609611
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67609611
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67609611
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67609611
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67609611

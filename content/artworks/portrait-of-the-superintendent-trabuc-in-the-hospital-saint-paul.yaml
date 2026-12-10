@@ -1,0 +1,55 @@
+public_id: 135844
+title: Portrait of the superintendent Trabuc in the Hospital Saint-Paul
+names:
+  - lang: de
+    role: translation
+    text: Bildnis des Oberaufsehers Trabuc im Hospital Saint-Paul
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26221173
+creator: vincent-van-gogh
+created: 1889-09
+materials: [oil paint, canvas]
+dimensions: [61, 46]
+institution: kunstmuseum-solothurn
+inventory_number: C 80.1
+wikidata_id: Q26221173
+metadata:
+  sources: [Wikidata Q26221173 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/saint-remy-de-provence
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q26221173
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/41/Vincent_Willem_van_Gogh_093.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_093.jpg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q26221173
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q26221173
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q26221173
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q26221173
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q26221173
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q26221173

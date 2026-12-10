@@ -1,0 +1,16 @@
+public_id: 134740
+name: Neyruz
+kind: settlement
+location: [7.06667, 46.76667]
+wikidata_id: Q66466
+metadata:
+  sources: [Wikidata Q66466 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q66466
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q66466

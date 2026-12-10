@@ -1,0 +1,69 @@
+public_id: 135260
+title_lang: de
+title: Stehender Akt (Elvira)
+names:
+  - lang: en
+    role: translation
+    text: Standing Nude (Elvira)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3879277
+  - lang: nl
+    role: translation
+    text: Nu debout - Elvira
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3879277
+  - lang: fr
+    role: translation
+    text: Nu debout (Elvira)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3879277
+  - lang: it
+    role: translation
+    text: Nudo in piedi
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3879277
+  - lang: es
+    role: translation
+    text: Desnudo de pie (Elvira)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3879277
+creator: amedeo-modigliani
+created: 1918
+materials: [oil paint, canvas]
+dimensions: [92, 60]
+institution: kunstmuseum-bern
+web_url: https://secretmodigliani.com/1918-w-14.html
+wikidata_id: Q3879277
+metadata:
+  sources: [Wikidata Q3879277 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/2c/Amedeo_Modigliani_062.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani_062.jpg
+    license: Public domain
+    credit: Amedeo Modigliani
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q3879277
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q3879277
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q3879277
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q3879277
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q3879277

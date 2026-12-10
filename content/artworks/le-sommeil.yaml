@@ -1,0 +1,50 @@
+public_id: 136176
+title_lang: fr
+title: Le sommeil
+names:
+  - lang: en
+    role: translation
+    text: The Sleep
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116869765
+  - lang: de
+    role: translation
+    text: Der Schlaf
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116869765
+creator: felix-vallotton
+created: 1908
+materials: [oil paint, canvas]
+dimensions: [113.5, 162.5]
+institution: musee-d-art-et-d-histoire-de-geneve
+wikidata_id: Q116869765
+metadata:
+  sources: [Wikidata Q116869765 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/93/F%C3%A9lix_Vallotton%2C_1908_-_Le_sommeil.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1908_-_Le_sommeil.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116869765
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116869765
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116869765
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116869765
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116869765

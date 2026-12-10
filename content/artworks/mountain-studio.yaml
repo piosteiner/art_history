@@ -1,0 +1,45 @@
+public_id: 135935
+title: Mountain-Studio
+names:
+  - lang: fr
+    role: translation
+    text: Atelier en montagne
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19962931
+  - lang: de
+    role: translation
+    text: Bergatelier
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19962931
+creator: ernst-ludwig-kirchner
+created: 1930s
+created_span: uncertain
+materials: [oil paint, canvas]
+institution: kirchner-museum-davos
+wikidata_id: Q19962931
+metadata:
+  sources: [Wikidata Q19962931 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Ernst_Ludwig_Kirchner_-_Bergatelier_-_1937.jpg/1280px-Ernst_Ludwig_Kirchner_-_Bergatelier_-_1937.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner_-_Bergatelier_-_1937.jpg
+    license: Public domain
+    credit: Ernst Ludwig Kirchner
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q19962931
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q19962931
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q19962931
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q19962931

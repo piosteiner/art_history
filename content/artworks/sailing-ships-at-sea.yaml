@@ -1,0 +1,50 @@
+public_id: 135269
+title: Sailing Ships at Sea
+names:
+  - text: Marine, temps d’orage
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q20746066
+  - lang: ja
+    role: translation
+    text: 嵐の海
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q20746066
+creator: edouard-manet
+created: 1864/1868
+created_label: c. 1860s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [55, 72.5]
+institution: gurlitt-hoard
+web_url: https://archive.kunstmuseumbern.ch/en/service/media/media-releases-2019/08-11-19-gurlitt-sale-of-edouard-manet-2226.html
+wikidata_id: Q20746066
+metadata:
+  sources: [Wikidata Q20746066 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e8/%C3%89douard_Manet_-_Marine%2C_temps_d%E2%80%99orage_%28RW_200%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Marine,_temps_d%E2%80%99orage_(RW_200).jpg
+    license: Public domain
+    credit: Édouard Manet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q20746066
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q20746066
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q20746066
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q20746066
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q20746066

@@ -1,0 +1,31 @@
+public_id: 135779
+title: Coquelicots et graminées
+creator: pierre-bonnard
+created: 1914
+dimensions: [36, 45]
+institution: villa-flora
+wikidata_id: Q92640895
+metadata:
+  sources: [Wikidata Q92640895 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/85/Pierre_Bonnard_Flowers_1914_3.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_Flowers_1914_3.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640895
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640895
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640895
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640895

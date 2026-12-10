@@ -1,0 +1,37 @@
+public_id: 135374
+title_lang: de
+title: Bildnis Askan Demme mit Sohn Karl Hermann.
+creator: johann-friedrich-dietler
+created: 1840
+materials: [oil paint, canvas]
+dimensions: [100.6, 81.5]
+institution: kunstmuseum-bern
+wikidata_id: Q140592136
+metadata:
+  sources: [Wikidata Q140592136 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f0/Dietler_Askan_Demme.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Dietler_Askan_Demme.jpg
+    license: Public domain
+    credit: Johann Friedrich Dietler
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q140592136
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q140592136
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q140592136
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q140592136
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q140592136

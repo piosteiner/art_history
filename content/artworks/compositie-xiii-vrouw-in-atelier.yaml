@@ -1,0 +1,68 @@
+public_id: 135816
+title_lang: nl
+title: Compositie XIII (vrouw in atelier)
+names:
+  - lang: en
+    role: original
+    text: Composition XIII (woman in studio)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2045994
+  - lang: nl
+    role: original
+    text: Compositie XIII
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2045994
+  - lang: fr
+    role: translation
+    text: Composition XIII (Femme dans un atelier)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2045994
+creator: theo-van-doesburg
+created: 1918
+materials: [oil paint, canvas]
+dimensions: [51, 39.5]
+institution: kunstmuseum-winterthur
+inventory_number: "1170"
+wikidata_id: Q2045994
+metadata:
+  sources: [Wikidata Q2045994 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/de-stijl
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q2045994
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Theo_van_Doesburg_Composition_XIII_%28woman_in_studio%29.jpg/1280px-Theo_van_Doesburg_Composition_XIII_%28woman_in_studio%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Theo_van_Doesburg_Composition_XIII_(woman_in_studio).jpg
+    license: Public domain
+    credit: Theo van Doesburg
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q2045994
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q2045994
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q2045994
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q2045994
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q2045994
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q2045994

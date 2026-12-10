@@ -1,0 +1,50 @@
+public_id: 135339
+title_lang: fr
+title: Nature morte au masque de plâtre
+names:
+  - lang: en
+    role: translation
+    text: Still life with plaster mask
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133254041
+creator: fernand-leger
+created: 1927
+materials: [oil paint, canvas]
+dimensions: [88.5, 130]
+institution: fondation-beyeler
+inventory_number: "69.1"
+web_url: https://www.fondationbeyeler.ch/en/beyeler-collection/work?tx_wmdbbasefbey_pi5%5Bartwork%5D=240&cHash=2cffe78662f5631ea965141fd60f65e5
+wikidata_id: Q133254041
+metadata:
+  sources: [Wikidata Q133254041 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/2e/Nature_morte_au_masque_de_pl%C3%A2tre%2C_1927_-_Fernand_L%C3%A9ger.png
+    source_url: https://commons.wikimedia.org/wiki/File:Nature_morte_au_masque_de_pl%C3%A2tre,_1927_-_Fernand_L%C3%A9ger.png
+    license: Public domain
+    credit: Fernand Léger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133254041
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133254041
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133254041
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133254041
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133254041
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133254041

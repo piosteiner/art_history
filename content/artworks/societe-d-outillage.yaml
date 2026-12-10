@@ -1,0 +1,37 @@
+public_id: 136286
+title_lang: fr
+title: Société d'outillage
+creator: jean-dubuffet
+created: 1964-05-31
+materials: [oil paint, canvas]
+dimensions: [89, 116]
+institution: fondation-planque
+inventory_number: FJSP-998-075
+wikidata_id: Q133282400
+metadata:
+  sources: [Wikidata Q133282400 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133282400
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133282400
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133282400
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133282400
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133282400
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133282400

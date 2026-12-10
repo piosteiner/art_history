@@ -1,0 +1,16 @@
+public_id: 134789
+name: University of Bern
+kind: university
+founded: 1834
+wikidata_id: Q659080
+metadata:
+  sources: [Wikidata Q659080 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q659080
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q659080

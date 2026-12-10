@@ -1,0 +1,44 @@
+public_id: 135869
+title_lang: de
+title: Valentine Godé-Darel im Krankenbett
+creator: ferdinand-hodler
+created: 1914
+materials: [oil paint, canvas]
+dimensions: [63, 86]
+institution: kunstmuseum-solothurn
+wikidata_id: Q117532917
+metadata:
+  sources: [Wikidata Q117532917 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/valentine-gode-darel
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q117532917
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Hodler_-_Valentine_God%C3%A9-Darel_im_Krankenbett_-_1914.jpeg/1280px-Hodler_-_Valentine_God%C3%A9-Darel_im_Krankenbett_-_1914.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Valentine_God%C3%A9-Darel_im_Krankenbett_-_1914.jpeg
+    license: Public domain
+    credit: Ferdinand Hodler
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q117532917
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q117532917
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q117532917
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q117532917
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q117532917

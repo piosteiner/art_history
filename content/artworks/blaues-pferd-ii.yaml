@@ -1,0 +1,55 @@
+public_id: 135329
+title_lang: de
+title: Blaues Pferd II
+names:
+  - lang: en
+    role: translation
+    text: Blue Horse II
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q52086906
+  - lang: nl
+    role: translation
+    text: Blauw Paard II
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q52086906
+creator: franz-marc
+created: 1911
+materials: [oil paint, canvas]
+dimensions: [112, 86]
+institution: kunstmuseum-bern
+inventory_number: G 79.046
+wikidata_id: Q52086906
+metadata:
+  sources: [Wikidata Q52086906 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/47/Franz_Marc%2C_Blaues_Pferd_II%2C_1911.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Franz_Marc,_Blaues_Pferd_II,_1911.jpg
+    license: Public domain
+    credit: Franz Marc
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q52086906
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q52086906
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q52086906
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q52086906
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q52086906
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q52086906

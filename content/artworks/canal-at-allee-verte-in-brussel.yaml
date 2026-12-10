@@ -1,0 +1,55 @@
+public_id: 135847
+title: Canal at Allèe Verte in Brüssel
+names:
+  - lang: fr
+    role: translation
+    text: Canal de l’Allée-Verte, Bruxelles
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116025716
+  - lang: de
+    role: translation
+    text: Kanal an der Allèe Verte in Brüssel
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116025716
+creator: eugene-boudin
+created: 1871
+materials: [oil paint, canvas]
+dimensions: [42.5, 66]
+institution: kunstmuseum-winterthur
+inventory_number: G.2000.6
+web_url: https://kmw.zetcom.net/de/collection/item/7516/
+wikidata_id: Q116025716
+metadata:
+  sources: [Wikidata Q116025716 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Eug%C3%A8ne_Boudin_-_Kanal_an_der_All%C3%A8e_Verte_in_Br%C3%BCssel.jpg/1280px-Eug%C3%A8ne_Boudin_-_Kanal_an_der_All%C3%A8e_Verte_in_Br%C3%BCssel.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Boudin_-_Kanal_an_der_All%C3%A8e_Verte_in_Br%C3%BCssel.jpg
+    license: Public domain
+    credit: Eugène Louis Boudin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116025716
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116025716
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116025716
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116025716
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116025716
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q116025716

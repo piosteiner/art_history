@@ -1,0 +1,57 @@
+public_id: 135400
+title_lang: fr
+title: Château des environs de Paris
+names:
+  - text: The Chateau de Marines
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64231470
+creator: paul-cezanne
+created: 1888/1890
+created_label: c. 1888
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [73, 92]
+institution: kunstmuseum-bern
+inventory_number: G 95.025
+web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=612
+wikidata_id: Q64231470
+metadata:
+  sources: [Wikidata Q64231470 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/chateau-de-marines
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q64231470
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Ch%C3%A2teau_des_environs_de_Paris%2C_par_Paul_C%C3%A9zanne%2C_Yorck.jpg/1280px-Ch%C3%A2teau_des_environs_de_Paris%2C_par_Paul_C%C3%A9zanne%2C_Yorck.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_des_environs_de_Paris,_par_Paul_C%C3%A9zanne,_Yorck.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64231470
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64231470
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q64231470
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q64231470
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64231470
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q64231470

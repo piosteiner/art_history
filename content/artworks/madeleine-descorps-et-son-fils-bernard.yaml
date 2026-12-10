@@ -1,0 +1,43 @@
+public_id: 135757
+title: Madeleine Descorps et son fils Bernard
+names:
+  - lang: de
+    role: translation
+    text: Madeleine Descorps und ihr Sohn Bernard
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92640490
+creator: edouard-vuillard
+created: 1919
+materials: [oil paint, canvas]
+dimensions: [92, 73]
+institution: villa-flora
+wikidata_id: Q92640490
+metadata:
+  sources: [Wikidata Q92640490 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/5d/%C3%89douard_Vuillard_-_Madeleine_Descorps_et_son_fils_Bernard.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:%C3%89douard_Vuillard_-_Madeleine_Descorps_et_son_fils_Bernard.jpg
+    license: Public domain
+    credit: Édouard Vuillard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640490
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640490
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92640490
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640490
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640490

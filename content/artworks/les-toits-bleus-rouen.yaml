@@ -1,0 +1,63 @@
+public_id: 135630
+title_lang: fr
+title: Les toits bleus, Rouen
+names:
+  - lang: en
+    role: translation
+    text: Blue roofs of Rouen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q15877817
+  - lang: de
+    role: translation
+    text: Blaue Dächer bei Rouen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q15877817
+creator: paul-gauguin
+created: 1884
+materials: [oil paint, canvas]
+dimensions: [74, 60]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1931.6
+web_url: https://www.bundessammlungen.ch/de/collection/item/11370/
+wikidata_id: Q15877817
+metadata:
+  sources: [Wikidata Q15877817 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/rouen
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q15877817
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/2b/Paul_Gauguin_012.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Gauguin_012.jpg
+    license: Public domain
+    credit: Paul Gauguin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q15877817
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q15877817
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q15877817
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q15877817
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q15877817
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q15877817

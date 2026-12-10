@@ -1,0 +1,48 @@
+public_id: 135527
+title: The Flower Seller
+names:
+  - lang: de
+    role: translation
+    text: Der Blumenverkäufer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q115057406
+creator: jacques-laurent-agasse
+created: 1822
+materials: [oil paint, canvas]
+dimensions: [35, 43.5]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: "11"
+wikidata_id: Q115057406
+metadata:
+  sources: [Wikidata Q115057406 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Jacques-Laurent_Agasse_-_The_Flower_Seller.jpg/1280px-Jacques-Laurent_Agasse_-_The_Flower_Seller.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jacques-Laurent_Agasse_-_The_Flower_Seller.jpg
+    license: Public domain
+    credit: Jacques-Laurent Agasse
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q115057406
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q115057406
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q115057406
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q115057406
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q115057406
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q115057406

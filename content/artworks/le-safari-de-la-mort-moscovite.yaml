@@ -1,0 +1,32 @@
+public_id: 136050
+title_lang: mul
+title: Le Safari de la Mort Moscovite
+creator: jean-tinguely
+materials: [sheet metal, skull, lamp, electric motor, car]
+dimensions: [270, 180]
+institution: museum-tinguely
+wikidata_id: Q136563203
+metadata:
+  sources: [Wikidata Q136563203 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Fribourg_celebrates_Tinguely_Safari_de_la_mort_moscovite_01.jpg/1280px-Fribourg_celebrates_Tinguely_Safari_de_la_mort_moscovite_01.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Fribourg_celebrates_Tinguely_Safari_de_la_mort_moscovite_01.jpg
+    license: CC BY-SA 4.0
+    credit: Martin Thurnherr
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q136563203
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q136563203
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q136563203
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q136563203

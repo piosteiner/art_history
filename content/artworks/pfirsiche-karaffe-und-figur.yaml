@@ -1,0 +1,51 @@
+public_id: 135540
+title_lang: de
+title: Pfirsiche, Karaffe und Figur
+names:
+  - lang: fr
+    role: translation
+    text: Pêches, carafe et personnage
+  - lang: en
+    role: translation
+    text: Peaches, Carafe, and Figure
+creator: paul-cezanne
+created: c. 1900
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [60, 73]
+institution: museum-langmatt
+inventory_number: "123"
+web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=818
+wikidata_id: Q124419539
+metadata:
+  sources: [Wikidata Q124419539 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/C%C3%A9zanne_-_FWN_879.jpg/1280px-C%C3%A9zanne_-_FWN_879.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:C%C3%A9zanne_-_FWN_879.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q124419539
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q124419539
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q124419539
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q124419539
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q124419539
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q124419539

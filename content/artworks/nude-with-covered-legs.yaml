@@ -1,0 +1,43 @@
+public_id: 135773
+title: Nude with Covered Legs
+names:
+  - lang: fr
+    role: translation
+    text: Nu au couvre-pieds
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92640669
+creator: pierre-bonnard
+created: 1911
+materials: [oil paint, canvas]
+dimensions: [125, 57]
+institution: villa-flora
+wikidata_id: Q92640669
+metadata:
+  sources: [Wikidata Q92640669 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/30/Nude-with-covered-legs-1911.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nude-with-covered-legs-1911.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640669
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640669
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92640669
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640669
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640669

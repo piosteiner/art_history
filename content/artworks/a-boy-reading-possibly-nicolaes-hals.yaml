@@ -1,0 +1,62 @@
+public_id: 135471
+title: A boy reading, possibly Nicolaes Hals
+names:
+  - lang: de
+    role: translation
+    text: Lesender Knabe
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18756301
+creator: frans-hals
+created: 1638
+materials: [oil paint, canvas]
+dimensions: [76, 63]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+wikidata_id: Q18756301
+metadata:
+  sources: [Wikidata Q18756301 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q18756301
+  - type: depicts_person
+    to: artist/nicolaes-hals
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q18756301
+  - type: co_creator
+    to: artist/judith-leyster
+    sources:
+      - accessed: 2026-12-09
+        property: P170
+        wikidata: Q18756301
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Frans_Hals_023.jpg/1280px-Frans_Hals_023.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frans_Hals_023.jpg
+    license: Public domain
+    credit: Frans Hals / Judith Leyster
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q18756301
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q18756301
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q18756301
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q18756301
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q18756301

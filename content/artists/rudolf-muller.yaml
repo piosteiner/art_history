@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q2173493
+      - url: https://recherche.sik-isea.ch/sik:person-4031832/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/rome
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q2173493
+      - url: https://recherche.sik-isea.ch/sik:person-4031832/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/2/2d/Grave_of_Rudolf_Mueller_at_Cimitero_acattolico_Rome_%28portrait_cropped%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Grave_of_Rudolf_Mueller_at_Cimitero_acattolico_Rome_(portrait_cropped).jpg
@@ -42,7 +48,13 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q2173493
+    - url: https://recherche.sik-isea.ch/sik:person-4031832/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q2173493
+    - url: https://recherche.sik-isea.ch/sik:person-4031832/in/sikart
+      source: sikart
+      accessed: 2026-12-09

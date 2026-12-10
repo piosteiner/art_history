@@ -1,0 +1,54 @@
+public_id: 136289
+title_lang: fr
+title: Portrait de Madame Arsène Houssaye
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Madame Arsène Houssaye
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q108179742
+creator: charles-gleyre
+created: 1845/1850
+created_label: c. 1840s
+created_span: uncertain
+dimensions: [60, 40]
+institution: mcba-lausanne
+inventory_number: "1343"
+web_url: https://www.mcba.ch/collection/portrait-de-madame-arsene-houssaye/
+wikidata_id: Q108179742
+metadata:
+  sources: [Wikidata Q108179742 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/stephanie-bourgeois
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q108179742
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a3/Houssaye%2C_Fannie_%28Gleyre%2C_v._1845-1850%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Houssaye,_Fannie_(Gleyre,_v._1845-1850).png
+    license: Public domain
+    credit: Charles Gleyre
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q108179742
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q108179742
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q108179742
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q108179742
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q108179742

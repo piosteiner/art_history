@@ -1,0 +1,25 @@
+public_id: 134809
+name: Bluma Odess Ronkin
+given_name: Bluma Odess
+family_name: Ronkin
+birth: 1912-11-14
+death: 2007
+wikidata_id: Q20502445
+metadata:
+  sources: [Wikidata Q20502445 (retrieved 2026-12-09)]
+relationships:
+  - type: student_of
+    to: artist/marcel-janco
+    sources:
+      - accessed: 2026-12-09
+        property: P802
+        wikidata: Q366217
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q20502445
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q20502445

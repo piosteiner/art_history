@@ -1,0 +1,39 @@
+public_id: 136145
+title: Cycladic idole-MAHG 6148
+names:
+  - lang: fr
+    role: translation
+    text: statuette idole cycladique 006148
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q89132607
+created: -2400/-2200
+materials: [marble]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "006148"
+web_url: https://collections.geneve.ch/mah/oeuvre/statuette/006148
+wikidata_id: Q89132607
+metadata:
+  sources: [Wikidata Q89132607 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Cycladic_idole-MAHG_6148-P8050415-gradient.jpg/1280px-Cycladic_idole-MAHG_6148-P8050415-gradient.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Cycladic_idole-MAHG_6148-P8050415-gradient.jpg
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q89132607
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q89132607
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q89132607
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q89132607

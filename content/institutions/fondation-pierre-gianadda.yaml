@@ -1,0 +1,56 @@
+public_id: 134669
+name_lang: fr
+name: Fondation Pierre Gianadda
+names:
+  - lang: es
+    role: translation
+    text: Fundación Pierre Gianadda
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q687778
+  - lang: ja
+    role: translation
+    text: ピエール・ジアナダ財団
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q687778
+kind: museum
+founded: 1976
+place: martigny
+location: [7.0708, 46.09513]
+address: Rue du Forum 59, 1920 Martigny
+website_url: https://www.gianadda.ch
+wikidata_id: Q687778
+metadata:
+  sources: [Wikidata Q687778 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Fondation_Gianadda.jpg/1280px-Fondation_Gianadda.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Fondation_Gianadda.jpg
+    license: CC BY-SA 3.0
+    credit: Sylenius
+identifiers:
+  bnf: "120807559"
+  idref: "029113989"
+  lc: n81016614
+  viaf: "126711443"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q687778
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q687778
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q687778
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q687778
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q687778

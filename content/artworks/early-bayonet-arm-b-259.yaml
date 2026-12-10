@@ -1,0 +1,39 @@
+public_id: 136147
+title: Early bayonet-Arm B 259
+names:
+  - lang: fr
+    role: translation
+    text: baïonette primitive-Arm B 259
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q89185738
+created: 17th century
+created_span: uncertain
+materials: [steel, wood]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: Arm B 259
+wikidata_id: Q89185738
+metadata:
+  sources: [Wikidata Q89185738 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Early_bayonet-Arm_B_259-P8050286-gradient.jpg/1280px-Early_bayonet-Arm_B_259-P8050286-gradient.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Early_bayonet-Arm_B_259-P8050286-gradient.jpg
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q89185738
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q89185738
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q89185738
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q89185738

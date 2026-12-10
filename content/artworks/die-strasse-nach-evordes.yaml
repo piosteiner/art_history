@@ -1,0 +1,38 @@
+public_id: 135537
+title_lang: de
+title: Die Strasse nach Evordes
+creator: ferdinand-hodler
+created: c. 1890
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [62.5, 44.5]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+wikidata_id: Q117536880
+metadata:
+  sources: [Wikidata Q117536880 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e5/Ferdinand_Hodler_Die_Strasse_nach_Evordes.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ferdinand_Hodler_Die_Strasse_nach_Evordes.jpg
+    license: Public domain
+    credit: Ferdinand Hodler
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q117536880
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q117536880
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q117536880
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q117536880
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q117536880

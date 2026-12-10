@@ -1,0 +1,52 @@
+public_id: 136352
+title_lang: fr
+title: Sans titre
+creator: gabriel-stanulis
+created: 1971
+materials: [concrete]
+dimensions: [80, 3864]
+institution: fmac-geneve
+inventory_number: 1971-012
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=5368&page=detail&pageaffich=3&collections=&table=annee&lettre=1971&critere=all
+location: [6.16072, 46.19837]
+wikidata_id: Q122158975
+metadata:
+  sources: [Wikidata Q122158975 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1971
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Sans_titre-Gabriel_Stanulis-FMAC_1971-012-IMG_0539.JPG/1280px-Sans_titre-Gabriel_Stanulis-FMAC_1971-012-IMG_0539.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Sans_titre-Gabriel_Stanulis-FMAC_1971-012-IMG_0539.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122158975
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122158975
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122158975
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122158975
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122158975
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122158975
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122158975

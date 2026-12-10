@@ -1,0 +1,38 @@
+public_id: 136465
+title: Porträt des Adrian Zingg
+creator: anton-graff
+created: 1796/1799
+created_label: c. 1790s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [160, 98]
+institution: kunstmuseum-st-gallen
+wikidata_id: Q122842199
+metadata:
+  sources: [Wikidata Q122842199 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/3c/Adrian_Zingg.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Adrian_Zingg.jpg
+    license: Public domain
+    credit: Anton Graff
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122842199
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122842199
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122842199
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122842199
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122842199

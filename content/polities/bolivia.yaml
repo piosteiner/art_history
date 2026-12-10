@@ -1,0 +1,16 @@
+public_id: 134820
+name: Bolivia
+period: 1825/
+country_codes: [BO]
+wikidata_id: Q750
+metadata:
+  sources: [Wikidata Q750 (retrieved 2026-12-09)]
+sources:
+  period:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q750
+  country_codes:
+    - accessed: 2026-12-09
+      property: P297
+      wikidata: Q750

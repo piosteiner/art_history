@@ -1,0 +1,16 @@
+public_id: 136225
+name: Romanel-sur-Lausanne
+kind: settlement
+location: [6.6, 46.56667]
+wikidata_id: Q70254
+metadata:
+  sources: [Wikidata Q70254 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q70254
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q70254

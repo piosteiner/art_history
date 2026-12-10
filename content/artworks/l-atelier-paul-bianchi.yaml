@@ -1,0 +1,58 @@
+public_id: 136380
+title_lang: fr
+title: L'Atelier
+creator: paul-bianchi
+created: 1958
+materials: [limestone]
+dimensions: [562, 260, 22]
+institution: fmac-geneve
+inventory_number: 1958-001
+web_url: https://www.tdg.ch/une-scene-datelier-a-saint-gervais-290965742891
+location: [6.14091, 46.20668]
+wikidata_id: Q122171325
+metadata:
+  sources: [Wikidata Q122171325 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1958
+  - type: depicts_person
+    to: person/jean-jacques-rousseau
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q122171325
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/L%27Atelier-Paul_Bianchi-FMAC_1958-001-IMG_0442.jpg/1280px-L%27Atelier-Paul_Bianchi-FMAC_1958-001-IMG_0442.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:L%27Atelier-Paul_Bianchi-FMAC_1958-001-IMG_0442.jpg
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122171325
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122171325
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122171325
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122171325
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122171325
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122171325
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122171325

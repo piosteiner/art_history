@@ -1,0 +1,74 @@
+public_id: 134980
+name: Basilius Amerbach
+given_name: Basilius
+family_name: Amerbach
+names:
+  - lang: es
+    role: translation
+    text: Basilio Amerbach
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q122171
+  - lang: ja
+    role: translation
+    text: バジリウス・アマーバッハ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q122171
+kind: person
+occupations: [historian, university teacher, lawyer, art collector, jurist, writer]
+birth: 1533-12-01
+death: 1591-04-25
+wikidata_id: Q122171
+metadata:
+  sources: [Wikidata Q122171 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q122171
+  - type: born_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q122171
+  - type: died_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q122171
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Basilius_Amerbach.jpg/1280px-Basilius_Amerbach.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Basilius_Amerbach.jpg
+    license: Public domain
+    credit: Unknown author
+identifiers:
+  bnf: 12258973f
+  gnd: "118825720"
+  hls: "015828"
+  idref: "165315679"
+  lc: nr92001866
+  rkd: "440107"
+  ulan: "500698654"
+  viaf: "54945094"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q122171
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q122171
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q122171
+  occupations:
+    - accessed: 2026-12-09
+      property: P106
+      wikidata: Q122171

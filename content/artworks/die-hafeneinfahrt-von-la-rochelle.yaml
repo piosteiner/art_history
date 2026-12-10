@@ -1,0 +1,70 @@
+public_id: 135555
+title_lang: de
+title: Die Hafeneinfahrt von La Rochelle
+names:
+  - lang: en
+    role: original
+    text: Entrance of La Rochelle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133330204
+  - lang: fr
+    role: original
+    text: L'Entree du port de La Rochelle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133330204
+  - text: Harbour entrance of La Rochelle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133330204
+  - text: The Entrance to the Port of La Rochelle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133330204
+creator: pierre-auguste-renoir
+created: 1896
+materials: [oil paint, canvas]
+dimensions: [32, 41]
+institution: museum-langmatt
+inventory_number: 186/GZ
+wikidata_id: Q133330204
+metadata:
+  sources: [Wikidata Q133330204 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/la-rochelle
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q133330204
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/L%27Entree_du_port_de_La_Rochelle_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8647_%28without_frame%29.jpg/1280px-L%27Entree_du_port_de_La_Rochelle_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8647_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:L%27Entree_du_port_de_La_Rochelle_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8647_(without_frame).jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133330204
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133330204
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133330204
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133330204
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133330204
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133330204

@@ -1,0 +1,75 @@
+public_id: 135273
+title_lang: fr
+title: Portrait de l'artiste au chapeau à large bord
+names:
+  - text: Self-portrait in a Wide-brimmed hat
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3185287
+  - lang: en
+    role: translation
+    text: Artist's portrait with hat
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3185287
+  - lang: nl
+    role: translation
+    text: Zelfportret met hoed
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3185287
+  - lang: it
+    role: translation
+    text: Autoritratto con cappello
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3185287
+creator: paul-cezanne
+created: 1879/1880
+created_label: c. 1879
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [65, 50]
+institution: kunstmuseum-bern
+inventory_number: G 1674
+web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=408
+wikidata_id: Q3185287
+metadata:
+  sources: [Wikidata Q3185287 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/paul-cezanne
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q3185287
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/44/Portrait_de_l%27artiste_au_chapeau_%C3%A0_large_bord%2C_par_Paul_C%C3%A9zanne%2C_Yorck.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_de_l%27artiste_au_chapeau_%C3%A0_large_bord,_par_Paul_C%C3%A9zanne,_Yorck.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q3185287
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q3185287
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q3185287
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q3185287
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q3185287
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q3185287

@@ -1,0 +1,16 @@
+public_id: 136264
+name: Bertha of Swabia
+kind: person
+birth: c. 907
+wikidata_id: Q270395
+metadata:
+  sources: [Wikidata Q270395 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q270395
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q270395

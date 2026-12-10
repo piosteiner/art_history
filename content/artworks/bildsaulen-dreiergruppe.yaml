@@ -1,0 +1,52 @@
+public_id: 135357
+title_lang: de
+title: Bildsäulen-Dreiergruppe
+creator: max-bill
+created: 1989
+materials: [steel, vitreous enamel]
+dimensions: [3200]
+institution: mercedes-benz-art-collection
+location: [9.23333, 48.7875]
+wikidata_id: Q861171
+metadata:
+  sources: [Wikidata Q861171 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/stuttgart
+    period: 1989
+  - type: associated_with
+    to: movement/concrete-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q861171
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d5/Mercedes-benz-center-bill-2006.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Mercedes-benz-center-bill-2006.jpg
+    license: CC BY-SA 3.0
+    credit: User:Enslin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q861171
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q861171
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q861171
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q861171
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q861171
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q861171

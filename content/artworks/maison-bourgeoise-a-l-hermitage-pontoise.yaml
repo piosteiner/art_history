@@ -1,0 +1,43 @@
+public_id: 135946
+title: Maison bourgeoise à l'Hermitage, Pontoise
+names:
+  - lang: de
+    role: translation
+    text: bürgerliches Haus Hermitage, Pontoise
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94662993
+creator: camille-pissarro
+created: 1873
+materials: [oil paint, canvas]
+dimensions: [50.5, 65.5]
+institution: kunstmuseum-st-gallen
+wikidata_id: Q94662993
+metadata:
+  sources: [Wikidata Q94662993 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/56/Pissarro_-_Pissarro_and_Durand-Ruel_Snollaerts%2C_308.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pissarro_-_Pissarro_and_Durand-Ruel_Snollaerts,_308.jpg
+    license: Public domain
+    credit: Camille Pissarro
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94662993
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94662993
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q94662993
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q94662993
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94662993

@@ -1,0 +1,72 @@
+public_id: 136144
+title: Virgin forest with sunset
+names:
+  - lang: fr
+    role: translation
+    text: Forêt vierge au soleil couchant
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94636943
+  - lang: it
+    role: translation
+    text: Foresta vergine al tramonto
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94636943
+  - lang: es
+    role: translation
+    text: Selva virgen al atardecer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94636943
+parent: jungles
+creator: henri-rousseau
+created: 1909
+materials: [oil paint, canvas]
+dimensions: [114, 162]
+institution: kunstmuseum-basel
+inventory_number: "2225"
+wikidata_id: Q94636943
+metadata:
+  sources: [Wikidata Q94636943 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/naive-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q94636943
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Henri_Rousseau_-_Foret_vierge_au_soleil_couchant.jpg/1280px-Henri_Rousseau_-_Foret_vierge_au_soleil_couchant.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Foret_vierge_au_soleil_couchant.jpg
+    license: Public domain
+    credit: Henri Rousseau
+sources:
+  parent:
+    - accessed: 2026-12-09
+      property: P179
+      wikidata: Q94636943
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94636943
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94636943
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q94636943
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q94636943
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94636943
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q94636943

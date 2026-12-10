@@ -1,0 +1,16 @@
+public_id: 134716
+name: Höchstetten
+kind: settlement
+location: [7.63167, 47.14389]
+wikidata_id: Q67792
+metadata:
+  sources: [Wikidata Q67792 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q67792
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q67792

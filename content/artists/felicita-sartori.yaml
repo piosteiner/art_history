@@ -1,0 +1,18 @@
+public_id: 136160
+name: Felicita Sartori
+given_name: Felicita
+family_name: Sartori
+birth: 1714
+death: 1782-07-24
+wikidata_id: Q33743656
+metadata:
+  sources: [Wikidata Q33743656 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q33743656
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q33743656

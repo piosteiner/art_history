@@ -1,0 +1,33 @@
+public_id: 135450
+title: Santa Catarina de Alexandria
+creator: alvaro-pirez-d-evora
+created: 1428
+institution: kunstmuseum-bern
+wikidata_id: Q101069311
+metadata:
+  sources: [Wikidata Q101069311 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/catherine-of-alexandria
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q101069311
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Alvaro_pirez_d%27evora%2C_santa_caterina_d%27alessandria%2C_1428.JPG/1280px-Alvaro_pirez_d%27evora%2C_santa_caterina_d%27alessandria%2C_1428.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Alvaro_pirez_d%27evora,_santa_caterina_d%27alessandria,_1428.JPG
+    license: Public domain
+    credit: Sailko
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q101069311
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q101069311
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q101069311

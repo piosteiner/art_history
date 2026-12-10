@@ -1,0 +1,50 @@
+public_id: 135733
+title: La sieste
+names:
+  - lang: de
+    role: translation
+    text: La sieste ou Le rocking chair, Jeanne
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q60832192
+creator: henri-manguin
+created: 1905
+materials: [oil paint, canvas]
+dimensions: [89, 117]
+institution: villa-flora
+wikidata_id: Q60832192
+metadata:
+  sources: [Wikidata Q60832192 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/fauvism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q60832192
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Henri_Manguin%2C_1905%2C_La_Sieste_%28Le_repos%2C_Jeanne%29%2C_oil_on_canvas%2C_88.9_x_116.84_cm%2C_Villa_Flora%2C_Winterthur.jpg/1280px-Henri_Manguin%2C_1905%2C_La_Sieste_%28Le_repos%2C_Jeanne%29%2C_oil_on_canvas%2C_88.9_x_116.84_cm%2C_Villa_Flora%2C_Winterthur.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Henri_Manguin,_1905,_La_Sieste_(Le_repos,_Jeanne),_oil_on_canvas,_88.9_x_116.84_cm,_Villa_Flora,_Winterthur.jpg
+    license: Public domain
+    credit: Henri Manguin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q60832192
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q60832192
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q60832192
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q60832192
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q60832192

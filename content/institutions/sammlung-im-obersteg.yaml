@@ -1,0 +1,38 @@
+public_id: 134642
+name_lang: de
+name: Sammlung Im Obersteg
+names:
+  - lang: fr
+    role: translation
+    text: fondation et collection Im Obersteg
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94591163
+  - lang: de
+    role: translation
+    text: Sammlung Stiftung Im Obersteg
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94591163
+  - lang: en
+    role: translation
+    text: Im Obersteg Foundation collection
+founded: 1992-08-26
+place: basel
+website_url: http://www.sammlung-im-obersteg.ch/
+wikidata_id: Q94591163
+metadata:
+  sources: [Wikidata Q94591163 (retrieved 2026-12-09)]
+identifiers:
+  idref: "081230893"
+  lc: n2004018915
+  viaf: "145215240"
+sources:
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q94591163
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94591163

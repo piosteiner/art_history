@@ -1,0 +1,57 @@
+public_id: 135519
+title_lang: de
+title: Fischerboote, Erinnerung an Venedig
+names:
+  - lang: en
+    role: original
+    text: "Fishing Boats: Memory of Venice"
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609603
+  - lang: fr
+    role: original
+    text: Barques. Souvenir de Venise
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609603
+creator: odilon-redon
+created: c. 1908
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [40, 73.5]
+institution: museum-langmatt
+inventory_number: "177"
+web_url: https://www.langmatt.ch/en/collection/odilon-redon-fishing-boats-memory-of-venice-circa-1908
+wikidata_id: Q67609603
+metadata:
+  sources: [Wikidata Q67609603 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d4/Redon_-_Fishing_Boats_Memory_of_Venice%2C_circa_1908.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Redon_-_Fishing_Boats_Memory_of_Venice,_circa_1908.jpg
+    license: Public domain
+    credit: Odilon Redon
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67609603
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67609603
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67609603
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67609603
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67609603
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67609603

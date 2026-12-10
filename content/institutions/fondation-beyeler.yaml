@@ -1,0 +1,92 @@
+public_id: 134635
+name_lang: fr
+name: Fondation Beyeler
+names:
+  - text: Stiftung Beyeler
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q673833
+  - text: Beyeler-Museum
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q673833
+  - lang: it
+    role: translation
+    text: Fondazione Beyeler
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q673833
+  - lang: es
+    role: translation
+    text: Fundación Beyeler
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q673833
+  - lang: ja
+    role: translation
+    text: バイエラー財団
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q673833
+  - lang: zh
+    role: translation
+    text: 贝耶勒基金会
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q673833
+  - lang: ko
+    role: translation
+    text: 바이엘러 재단
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q673833
+  - lang: ru
+    role: translation
+    text: Музей фонда Бейелер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q673833
+  - lang: en
+    role: translation
+    text: Beyeler Foundation
+kind: museum
+founded: 1982
+place: riehen
+location: [7.65111, 47.58806]
+address: Baselstrasse 101
+website_url: https://www.fondationbeyeler.ch
+wikidata_id: Q673833
+metadata:
+  sources: [Wikidata Q673833 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Switzerland_riehen_fondation_beyeler.jpg/1280px-Switzerland_riehen_fondation_beyeler.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Switzerland_riehen_fondation_beyeler.jpg
+    license: CC BY-SA 3.0
+identifiers:
+  bnf: "134947450"
+  gnd: 2165822-5
+  idref: 05035812X
+  lc: nr98002358
+  ulan: "500258146"
+  viaf: "121803365"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q673833
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q673833
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q673833
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q673833
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q673833

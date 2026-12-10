@@ -1,0 +1,58 @@
+public_id: 134661
+name_lang: de
+name: Kunstmuseum Thun
+names:
+  - lang: fr
+    role: translation
+    text: musée d'art de Thoune
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1309669
+  - lang: zh
+    role: translation
+    text: 图恩艺术博物馆
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1309669
+  - lang: en
+    role: translation
+    text: Art Museum Thun
+kind: museum
+founded: 1948
+place: thun
+location: [7.63395, 46.75594]
+address: Hofstettenstrasse 14, 3600 Thun
+website_url: https://www.kunstmuseumthun.ch
+wikidata_id: Q1309669
+metadata:
+  sources: [Wikidata Q1309669 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Thunerhof2.jpg/1280px-Thunerhof2.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Thunerhof2.jpg
+    license: CC BY-SA 3.0
+    credit: Gidoca
+identifiers:
+  gnd: 2092857-9
+  lc: n86069119
+  viaf: "146089336"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1309669
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q1309669
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q1309669
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1309669
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q1309669

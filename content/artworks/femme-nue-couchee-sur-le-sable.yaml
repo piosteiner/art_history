@@ -1,0 +1,48 @@
+public_id: 135860
+title: Femme nue couchée sur le sable
+names:
+  - lang: de
+    role: translation
+    text: Nackte Frau auf dem Sand liegend
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114067211
+creator: felix-vallotton
+created: 1908
+materials: [oil paint, canvas]
+dimensions: [115, 162]
+institution: kunstmuseum-solothurn
+inventory_number: C I 746
+wikidata_id: Q114067211
+metadata:
+  sources: [Wikidata Q114067211 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/68/Vallotton_-_Femme_nue_couch%C3%A9e_sur_le_sable%2C_1908%2C_Inv.-Nr._C_I_746.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Femme_nue_couch%C3%A9e_sur_le_sable,_1908,_Inv.-Nr._C_I_746.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114067211
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114067211
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114067211
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q114067211
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114067211
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q114067211

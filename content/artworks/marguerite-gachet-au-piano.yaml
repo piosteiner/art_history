@@ -1,0 +1,87 @@
+public_id: 135201
+title_lang: nl
+title: Marguerite Gachet au piano
+names:
+  - lang: en
+    role: original
+    text: Marguerite Gachet at the Piano
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q11768670
+  - lang: de
+    role: translation
+    text: Mademoiselle Gachet am Klavier
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q11768670
+  - lang: it
+    role: translation
+    text: Marguerite Gachet al piano
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q11768670
+  - lang: ja
+    role: translation
+    text: ピアノを弾くマルグリット・ガシェ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q11768670
+  - lang: ko
+    role: translation
+    text: 피아노를 치는 마르그리트 가셰
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q11768670
+creator: vincent-van-gogh
+created: 1890-06
+materials: [oil paint, canvas]
+dimensions: [102.5, 50]
+institution: kunstmuseum-basel
+inventory_number: "1635"
+web_url: http://www.vggallery.com/painting/p_0772.htm
+wikidata_id: Q11768670
+metadata:
+  sources: [Wikidata Q11768670 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/auvers-sur-oise
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q11768670
+  - type: depicts_person
+    to: person/marguerite-gachet
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q11768670
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Vincent_van_Gogh_-_Mademoiselle_Gachet_au_piano.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Mademoiselle_Gachet_au_piano.jpg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q11768670
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q11768670
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q11768670
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q11768670
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q11768670
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q11768670

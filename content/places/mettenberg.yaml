@@ -1,0 +1,16 @@
+public_id: 135503
+name: Mettenberg
+kind: natural
+location: [8.07889, 46.60853]
+wikidata_id: Q670293
+metadata:
+  sources: [Wikidata Q670293 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q670293
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q670293

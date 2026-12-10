@@ -1,0 +1,47 @@
+public_id: 134995
+name: Jenny Brown
+given_name: Jenny
+family_name: Brown
+names:
+  - text: Jenny Brown-Sulzer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94733228
+kind: person
+occupations: [art collector]
+birth: 1871
+death: 1968
+wikidata_id: Q94733228
+metadata:
+  sources: [Wikidata Q94733228 (retrieved 2026-12-09)]
+relationships:
+  - type: born_in
+    to: place/winterthur
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q94733228
+identifiers:
+  bnf: 14403642q
+  dodis: P28758
+  gnd: "120271184"
+  idref: "196501717"
+  lc: nr94030625
+  viaf: "67293047"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q94733228
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q94733228
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q94733228
+  occupations:
+    - accessed: 2026-12-09
+      property: P106
+      wikidata: Q94733228

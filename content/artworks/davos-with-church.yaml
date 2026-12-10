@@ -1,0 +1,47 @@
+public_id: 135937
+title: Davos with Church
+names:
+  - text: Davos in Summer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q27074252
+  - lang: de
+    role: translation
+    text: Davos mit Kirche
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q27074252
+creator: ernst-ludwig-kirchner
+created: 1925
+materials: [oil paint, canvas]
+dimensions: [121, 170.5]
+institution: kirchner-museum-davos
+wikidata_id: Q27074252
+metadata:
+  sources: [Wikidata Q27074252 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/26/Ernst_Ludwig_Kirchner_Davos_im_Sommer.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner_Davos_im_Sommer.jpg
+    license: Public domain
+    credit: Ernst Ludwig Kirchner
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q27074252
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q27074252
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q27074252
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q27074252
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q27074252

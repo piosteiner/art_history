@@ -1,0 +1,37 @@
+public_id: 136254
+title_lang: fr
+title: Récit du sol
+creator: jean-dubuffet
+created: 1959-09
+materials: [oil paint, canvas]
+dimensions: [89, 116]
+institution: fondation-planque
+inventory_number: FJSP-998-079
+wikidata_id: Q133220556
+metadata:
+  sources: [Wikidata Q133220556 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133220556
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133220556
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133220556
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133220556
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133220556
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133220556

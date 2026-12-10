@@ -26,12 +26,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q18508647
+      - url: https://recherche.sik-isea.ch/sik:person-4022943/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/zurich
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q18508647
+      - url: https://recherche.sik-isea.ch/sik:person-4022943/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/3/3f/Sigismund_Righini_Selbstbildnis_des_K%C3%BCnstlers_mit_Brissago.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Sigismund_Righini_Selbstbildnis_des_K%C3%BCnstlers_mit_Brissago.jpg
@@ -52,7 +58,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q18508647
+    - url: https://recherche.sik-isea.ch/sik:person-4022943/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q18508647
+    - url: https://recherche.sik-isea.ch/sik:person-4022943/in/sikart
+      source: sikart
+      accessed: 2026-12-09

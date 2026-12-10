@@ -1,0 +1,37 @@
+public_id: 135762
+title: Bildnis Frau Konsul Haering
+creator: ferdinand-hodler
+created: 1878
+materials: [oil paint, canvas]
+dimensions: [72, 58]
+institution: kunstmuseum-luzern
+inventory_number: M 3x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4416
+wikidata_id: Q135646045
+metadata:
+  sources: [Wikidata Q135646045 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135646045
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135646045
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135646045
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135646045
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135646045
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135646045

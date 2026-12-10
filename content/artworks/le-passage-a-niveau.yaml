@@ -1,0 +1,57 @@
+public_id: 135205
+title_lang: fr
+title: Le Passage à niveau
+names:
+  - lang: en
+    role: translation
+    text: The Level Crossing (Le Passage à niveau)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q60606856
+creator: fernand-leger
+created: 1912
+materials: [oil paint, canvas]
+dimensions: [94, 81]
+institution: fondation-beyeler
+inventory_number: "80.1"
+web_url: https://www.fondationbeyeler.ch/fr/collection/oeuvre/detail/192-le-passage-a-niveau/
+wikidata_id: Q60606856
+metadata:
+  sources: [Wikidata Q60606856 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/salon-cubism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q60606856
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/33/The_Level_Crossing_%28Le_Passage_%C3%A0_niveau%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:The_Level_Crossing_(Le_Passage_%C3%A0_niveau).png
+    license: Public domain
+    credit: Fernand Léger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q60606856
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q60606856
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q60606856
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q60606856
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q60606856
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q60606856

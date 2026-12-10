@@ -1,0 +1,36 @@
+public_id: 136185
+title: Socrates-MAHG 19575
+created: c. 50
+created_span: uncertain
+materials: [marble]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "19575"
+wikidata_id: Q120906931
+metadata:
+  sources: [Wikidata Q120906931 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Socrates-MAHG_19575-IMG_2556.JPG/1280px-Socrates-MAHG_19575-IMG_2556.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Socrates-MAHG_19575-IMG_2556.JPG
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q120906931
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q120906931
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q120906931
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q120906931
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q120906931

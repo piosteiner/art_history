@@ -1,0 +1,59 @@
+public_id: 136428
+title_lang: fr
+title: Femme agenouillée
+names:
+  - lang: en
+    role: translation
+    text: Kneeling woman
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q120985937
+creator: henri-paquet
+created: 1951
+materials: [bronze]
+dimensions: [130, 56, 69.5]
+institution: fmac-geneve
+inventory_number: 1985-016
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=148146&page=detail&collections=&lettre=P&table=auteur&critere=P%C3%A2quet+Henri
+location: [6.15147, 46.2171]
+wikidata_id: Q120985937
+metadata:
+  sources: [Wikidata Q120985937 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1951
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Femme_agenouill%C3%A9e-1985-016-IMG_3036.JPG/1280px-Femme_agenouill%C3%A9e-1985-016-IMG_3036.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Femme_agenouill%C3%A9e-1985-016-IMG_3036.JPG
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q120985937
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q120985937
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q120985937
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q120985937
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q120985937
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q120985937
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q120985937

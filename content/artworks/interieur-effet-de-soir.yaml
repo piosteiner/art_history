@@ -1,0 +1,42 @@
+public_id: 135903
+title: Intérieur, effet de soir
+creator: edouard-vuillard
+created: 1893
+materials: [oil paint, canvas]
+dimensions: [46, 38]
+institution: kunstmuseum-winterthur
+inventory_number: KV 639
+web_url: https://kmw.zetcom.net/de/collection/item/4555/
+wikidata_id: Q116025710
+metadata:
+  sources: [Wikidata Q116025710 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/b6/Vuillard_-_Salomon_and_Cogeval%2C_IV-090.png
+    source_url: https://commons.wikimedia.org/wiki/File:Vuillard_-_Salomon_and_Cogeval,_IV-090.png
+    license: Public domain
+    credit: Édouard Vuillard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116025710
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116025710
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116025710
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116025710
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116025710
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q116025710

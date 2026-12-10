@@ -1,0 +1,85 @@
+public_id: 135169
+title: The Muse Inspiring the Poet
+names:
+  - lang: nl
+    role: translation
+    text: De muze inspireert de dichter [Marie Laurencin en Guillaume Apollinaire; tweede versie].
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q59511250
+  - lang: fr
+    role: translation
+    text: La Muse inspirant le poète
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q59511250
+  - lang: ko
+    role: translation
+    text: 시인에게 영감을 주는 뮤즈
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q59511250
+  - lang: ru
+    role: translation
+    text: Муза, вдохновляющая поэта
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q59511250
+creator: henri-rousseau
+created: 1909
+materials: [oil paint, canvas]
+dimensions: [146.2, 96.9]
+institution: kunstmuseum-basel
+inventory_number: "1774"
+wikidata_id: Q59511250
+metadata:
+  sources: [Wikidata Q59511250 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/guillaume-apollinaire
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q59511250
+  - type: depicts_person
+    to: artist/marie-laurencin
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q59511250
+  - type: associated_with
+    to: movement/naive-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q59511250
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f6/La_muse_inspirant_le_po%C3%A8te.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:La_muse_inspirant_le_po%C3%A8te.jpg
+    license: Public domain
+    credit: Henri Rousseau
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q59511250
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q59511250
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q59511250
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q59511250
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q59511250
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q59511250

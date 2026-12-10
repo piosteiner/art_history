@@ -1,0 +1,16 @@
+public_id: 134867
+name: Osaka University of Foreign Studies
+kind: university
+founded: 1949-05
+wikidata_id: Q1142082
+metadata:
+  sources: [Wikidata Q1142082 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1142082
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1142082

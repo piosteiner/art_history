@@ -1,0 +1,16 @@
+public_id: 134848
+name: San Rafael
+kind: site
+location: [-122.53083, 37.97333]
+wikidata_id: Q631915
+metadata:
+  sources: [Wikidata Q631915 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q631915
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q631915

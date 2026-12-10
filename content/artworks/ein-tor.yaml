@@ -1,0 +1,42 @@
+public_id: 135362
+title_lang: de
+title: Ein Tor
+creator: paul-klee
+created: 1939
+materials: [distemper, Ingres paper, cardboard]
+dimensions: [31.6, 14]
+institution: fondation-beyeler
+inventory_number: "66.1"
+wikidata_id: Q133256000
+metadata:
+  sources: [Wikidata Q133256000 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/1d/Paul_Klee_Ein_Tor_1939.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_Ein_Tor_1939.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133256000
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133256000
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133256000
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133256000
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133256000
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133256000

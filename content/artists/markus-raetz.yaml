@@ -1,0 +1,105 @@
+public_id: 134832
+name: Markus Raetz
+given_name: Markus
+family_name: Raetz
+names:
+  - text: Markus Rätz
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q477409
+  - text: Marcus Raetz
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q477409
+  - lang: ja
+    role: translation
+    text: マーカス・レェツ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q477409
+  - lang: ru
+    role: translation
+    text: Маркус Ретц
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q477409
+birth: 1941-06-06
+death: 2020-04-14
+wikidata_id: Q477409
+metadata:
+  sources: [Wikidata Q477409 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q477409
+  - type: born_in
+    to: place/bern
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q477409
+      - url: https://recherche.sik-isea.ch/sik:person-4000072/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: born_in
+    to: place/buren-an-der-aare
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q477409
+  - type: died_in
+    to: place/bern
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q477409
+      - url: https://recherche.sik-isea.ch/sik:person-4000072/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/poland
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q477409
+  - type: worked_in
+    to: place/amsterdam
+    period: 1969/1973
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q477409
+  - type: member_of
+    to: institution/academy-of-arts-berlin
+    sources:
+      - accessed: 2026-12-09
+        property: P463
+        wikidata: Q477409
+identifiers:
+  bnf: "122930607"
+  dodis: P48559
+  gnd: "118597760"
+  idref: "061658626"
+  lc: n81056832
+  rkd: "65426"
+  sikart: "4000072"
+  ulan: "500007626"
+  viaf: "90720512"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q477409
+    - url: https://recherche.sik-isea.ch/sik:person-4000072/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q477409
+    - url: https://recherche.sik-isea.ch/sik:person-4000072/in/sikart
+      source: sikart
+      accessed: 2026-12-09

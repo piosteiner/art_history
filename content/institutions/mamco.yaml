@@ -1,0 +1,82 @@
+public_id: 134671
+name_lang: fr
+name: MAMCO – Musée d'art moderne et contemporain, Genève
+names:
+  - text: Building of the museum
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3329535
+  - lang: nl
+    role: translation
+    text: Musée d'Art Moderne et Contemporain (MAMCO)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3329535
+  - lang: fr
+    role: translation
+    text: musée d'Art moderne et contemporain / Mamco
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3329535
+  - lang: de
+    role: translation
+    text: MAMCO / Museum für moderne und zeitgenössische Kunst
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3329535
+  - lang: it
+    role: translation
+    text: MAMCO / Museo di arte moderna e contemporanea
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3329535
+  - lang: ja
+    role: translation
+    text: ジュネーヴ近現代美術館
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3329535
+  - lang: ru
+    role: translation
+    text: Музей современного искусства (Женева)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3329535
+  - lang: en
+    role: translation
+    text: MAMCO
+founded: 1973
+place: geneva
+location: [6.1375, 46.19877]
+address: Rue de Vieux-Grenadier 10, 1205 Genève
+website_url: https://www.mamco.ch
+wikidata_id: Q3329535
+metadata:
+  sources: [Wikidata Q3329535 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Geneve_mamco_2011-09-24_11_31_56_PICT4889.JPG/1280px-Geneve_mamco_2011-09-24_11_31_56_PICT4889.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Geneve_mamco_2011-09-24_11_31_56_PICT4889.JPG
+    license: CC BY-SA 3.0
+    credit: Romano1246
+identifiers:
+  gnd: 5200358-9
+  idref: "059512571"
+  lc: n97118915
+  viaf: "139232869"
+sources:
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q3329535
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q3329535
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q3329535
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q3329535

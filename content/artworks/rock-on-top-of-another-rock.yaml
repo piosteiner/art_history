@@ -1,0 +1,31 @@
+public_id: 135392
+title: Rock on Top of Another Rock
+names:
+  - lang: es
+    role: translation
+    text: Roca encima de otra roca
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18161482
+creator: fischli-weiss
+location: [-0.1754, 51.5043]
+wikidata_id: Q18161482
+metadata:
+  sources: [Wikidata Q18161482 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/city-of-westminster
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Rock_on_Top_of_Another_Rock_south.jpg/1280px-Rock_on_Top_of_Another_Rock_south.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rock_on_Top_of_Another_Rock_south.jpg
+    license: CC BY-SA 3.0
+    credit: Andrew Davidson
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q18161482
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q18161482

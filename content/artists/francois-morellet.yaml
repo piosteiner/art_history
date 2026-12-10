@@ -1,0 +1,18 @@
+public_id: 136397
+name: François Morellet
+given_name: François
+family_name: Morellet
+birth: 1926-04-30
+death: 2016-05-11
+wikidata_id: Q667780
+metadata:
+  sources: [Wikidata Q667780 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q667780
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q667780

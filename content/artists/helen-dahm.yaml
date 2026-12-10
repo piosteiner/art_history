@@ -1,0 +1,74 @@
+public_id: 134774
+name: Helen Dahm
+given_name: Helen
+family_name: Dahm
+names:
+  - text: Helene Dahm
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1500100
+birth: 1878-05-21
+death: 1968-05-24
+wikidata_id: Q1500100
+metadata:
+  sources: [Wikidata Q1500100 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q1500100
+  - type: born_in
+    to: place/egelshofen
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q1500100
+      - url: https://recherche.sik-isea.ch/sik:person-4000039/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/mannedorf
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q1500100
+      - url: https://recherche.sik-isea.ch/sik:person-4000039/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: associated_with
+    to: movement/expressionism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q1500100
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/8f/Helen_Dahm.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Helen_Dahm.jpg
+    license: Public domain
+    credit: Unknown author
+identifiers:
+  gnd: "118810820"
+  hls: "022261"
+  idref: "235500771"
+  lc: n84115444
+  rkd: "125542"
+  sikart: "4000039"
+  ulan: "500096278"
+  viaf: "30333366"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q1500100
+    - url: https://recherche.sik-isea.ch/sik:person-4000039/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q1500100
+    - url: https://recherche.sik-isea.ch/sik:person-4000039/in/sikart
+      source: sikart
+      accessed: 2026-12-09

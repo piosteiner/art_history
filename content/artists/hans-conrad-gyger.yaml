@@ -1,0 +1,18 @@
+public_id: 136021
+name: Hans Conrad Gyger
+given_name: Hans Conrad
+family_name: Gyger
+birth: 1599-07-22
+death: 1674-09-25
+wikidata_id: Q119974
+metadata:
+  sources: [Wikidata Q119974 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q119974
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q119974

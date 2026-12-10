@@ -1,0 +1,38 @@
+public_id: 136011
+title: Portrait of Andreas Schmid
+creator: hans-asper
+created: 1538
+institution: swiss-national-museum
+inventory_number: LM-3716
+wikidata_id: Q64683204
+metadata:
+  sources: [Wikidata Q64683204 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/andreas-schmid
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q64683204
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ef/Andreasschmid.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Andreasschmid.jpg
+    license: CC BY-SA 4.0
+    credit: "upload VonSchmid; author/painter: Asper, Hans (I.)"
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64683204
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64683204
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64683204
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q64683204

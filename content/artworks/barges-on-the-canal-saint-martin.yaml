@@ -1,0 +1,62 @@
+public_id: 135632
+title: Barges on the Canal Saint-Martin
+names:
+  - lang: fr
+    role: translation
+    text: Péniches sur le canal Saint-Martin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19820449
+  - lang: de
+    role: translation
+    text: Lastkähne auf dem Kanal Saint-Martin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19820449
+creator: alfred-sisley
+created: 1870
+materials: [oil paint, canvas]
+dimensions: [55, 74]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1923.20
+web_url: https://www.bundessammlungen.ch/de/collection/item/11228/
+wikidata_id: Q19820449
+metadata:
+  sources: [Wikidata Q19820449 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/canal-saint-martin
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q19820449
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/P%C3%A9niches_sur_le_canal_Saint-Martin_-_Alfred_Sisley_-_Paris_1863_%E2%80%93_1874-_Revolution_in_der_Kunst-4709_%28without_picture_frame%29.jpg/1280px-P%C3%A9niches_sur_le_canal_Saint-Martin_-_Alfred_Sisley_-_Paris_1863_%E2%80%93_1874-_Revolution_in_der_Kunst-4709_%28without_picture_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:P%C3%A9niches_sur_le_canal_Saint-Martin_-_Alfred_Sisley_-_Paris_1863_%E2%80%93_1874-_Revolution_in_der_Kunst-4709_(without_picture_frame).jpg
+    license: Public domain
+    credit: Raimond Spekking
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q19820449
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q19820449
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q19820449
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q19820449
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q19820449
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q19820449

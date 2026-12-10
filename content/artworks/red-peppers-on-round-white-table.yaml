@@ -1,0 +1,54 @@
+public_id: 135853
+title: Red Peppers on round, white Table
+names:
+  - lang: fr
+    role: translation
+    text: Poivrons rouges sur table ronde, laquée blanc
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q49023952
+  - lang: de
+    role: translation
+    text: Rote Pfefferfrüchte auf rundem, weisslackiertem Tisch
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q49023952
+creator: felix-vallotton
+created: 1915
+materials: [oil paint, canvas]
+dimensions: [63.5, 72.5]
+institution: kunstmuseum-solothurn
+inventory_number: C 80.15
+wikidata_id: Q49023952
+metadata:
+  sources: [Wikidata Q49023952 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/79/Felix_Vallotton_-_Pfefferfr%C3%BCchte.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Felix_Vallotton_-_Pfefferfr%C3%BCchte.jpg
+    license: Public domain
+    credit: Unknown author
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q49023952
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q49023952
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q49023952
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q49023952
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q49023952
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q49023952

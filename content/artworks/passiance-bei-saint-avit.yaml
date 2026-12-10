@@ -1,0 +1,50 @@
+public_id: 135918
+title_lang: de
+title: Passiance, bei Saint-Avit
+names:
+  - lang: fr
+    role: translation
+    text: Passiance, près Saint-Avit
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116025727
+creator: jean-baptiste-camille-corot
+created: 1872
+materials: [oil paint, canvas]
+dimensions: [27, 35]
+institution: kunstmuseum-winterthur
+inventory_number: G.2000.7
+web_url: https://kmw.zetcom.net/de/collection/item/9162/
+wikidata_id: Q116025727
+metadata:
+  sources: [Wikidata Q116025727 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Jean-Baptiste_Camille_Corot_-_Passiance%2C_bei_Saint-Avit.jpeg/1280px-Jean-Baptiste_Camille_Corot_-_Passiance%2C_bei_Saint-Avit.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Camille_Corot_-_Passiance,_bei_Saint-Avit.jpeg
+    license: Public domain
+    credit: Jean-Baptiste Camille Corot
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116025727
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116025727
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116025727
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116025727
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116025727
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q116025727

@@ -1,0 +1,52 @@
+public_id: 136421
+title_lang: en
+title: Water Ring
+creator: gerald-ducimetiere
+created: 1977
+materials: [stone, porphyry]
+dimensions: [35]
+institution: fmac-geneve
+inventory_number: 1977-002
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=375383&page=detail&pageaffich=2&collections=&table=libre&critere=water&x=0&y=0
+location: [6.14979, 46.20185]
+wikidata_id: Q98554792
+metadata:
+  sources: [Wikidata Q98554792 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1977
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Fontaine_Water_Ring.jpg/1280px-Fontaine_Water_Ring.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Fontaine_Water_Ring.jpg
+    license: CC BY-SA 4.0
+    credit: Sylvain Vuilleumier
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q98554792
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q98554792
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q98554792
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q98554792
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q98554792
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q98554792
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q98554792

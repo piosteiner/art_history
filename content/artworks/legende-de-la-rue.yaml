@@ -1,0 +1,37 @@
+public_id: 136242
+title_lang: fr
+title: Légende de la rue
+creator: jean-dubuffet
+created: 1963-05
+materials: [oil paint, canvas]
+dimensions: [131, 164]
+institution: fondation-planque
+inventory_number: FJSP-998-076
+wikidata_id: Q133162865
+metadata:
+  sources: [Wikidata Q133162865 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133162865
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133162865
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133162865
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133162865
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133162865
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133162865

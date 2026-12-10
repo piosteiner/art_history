@@ -1,0 +1,53 @@
+public_id: 135549
+title_lang: de
+title: Frau beim Erbsenschälen im Garten
+names:
+  - lang: fr
+    role: original
+    text: Julie Pissarro écossant des pois
+  - lang: en
+    role: original
+    text: Julie Pissarro shelling peas
+  - lang: fr
+    role: translation
+    text: Femme écossant des pois dans un jardin
+creator: camille-pissarro
+created: c. 1877
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [55.5, 46]
+institution: museum-langmatt
+inventory_number: "169"
+wikidata_id: Q124419542
+metadata:
+  sources: [Wikidata Q124419542 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Julie_Pissarro_%C3%A9cossant_des_pois%2C_Camille_Pissarro_-_3160_%28cropped%29.jpg/1280px-Julie_Pissarro_%C3%A9cossant_des_pois%2C_Camille_Pissarro_-_3160_%28cropped%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Julie_Pissarro_%C3%A9cossant_des_pois,_Camille_Pissarro_-_3160_(cropped).jpg
+    license: Public domain
+    credit: Elke Wetzig (User:Elya)
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q124419542
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q124419542
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q124419542
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q124419542
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q124419542
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q124419542

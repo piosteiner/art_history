@@ -1,0 +1,33 @@
+public_id: 135924
+title: Lehrer Florian Bätschi mit Schulkindern
+names:
+  - lang: es
+    role: translation
+    text: El profesor Florian Bätschi con escolares
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q28500419
+creator: ernst-ludwig-kirchner
+materials: [wood]
+institution: kirchner-museum-davos
+wikidata_id: Q28500419
+metadata:
+  sources: [Wikidata Q28500419 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Ernst_Ludwig_Kirchner_Lehrer_Florian_B%C3%A4tschi_mit_Schulkindern_1K4A4369.jpg/1280px-Ernst_Ludwig_Kirchner_Lehrer_Florian_B%C3%A4tschi_mit_Schulkindern_1K4A4369.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner_Lehrer_Florian_B%C3%A4tschi_mit_Schulkindern_1K4A4369.jpg
+    license: CC BY-SA 4.0
+    credit: Bobo11
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q28500419
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q28500419
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q28500419

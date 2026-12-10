@@ -28,6 +28,9 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q2654919
+      - url: https://recherche.sik-isea.ch/sik:person-4022954/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/5c/Martha_stettler_Alice_dannenberg_1894.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Martha_stettler_Alice_dannenberg_1894.jpg
@@ -48,7 +51,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q2654919
+    - url: https://recherche.sik-isea.ch/sik:person-4022954/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q2654919
+    - url: https://recherche.sik-isea.ch/sik:person-4022954/in/sikart
+      source: sikart
+      accessed: 2026-12-09

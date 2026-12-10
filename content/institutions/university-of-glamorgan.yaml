@@ -1,0 +1,16 @@
+public_id: 134842
+name: University of Glamorgan
+kind: university
+founded: 1913
+wikidata_id: Q1143242
+metadata:
+  sources: [Wikidata Q1143242 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1143242
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1143242

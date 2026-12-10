@@ -1,0 +1,49 @@
+public_id: 135858
+title: Beim Verlassen des Bades
+names:
+  - lang: fr
+    role: translation
+    text: Après le bain
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114067209
+creator: edgar-degas
+created: c. 1888
+created_span: uncertain
+materials: [pastel crayon, cardboard]
+dimensions: [94.5, 80.5]
+institution: kunstmuseum-solothurn
+inventory_number: C 80.6
+wikidata_id: Q114067209
+metadata:
+  sources: [Wikidata Q114067209 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/31/Edgar_Degas_-_Apr%C3%A8s_le_bain_%28Solothurn%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_Apr%C3%A8s_le_bain_(Solothurn).jpg
+    license: Public domain
+    credit: Edgar Degas
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114067209
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114067209
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114067209
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q114067209
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114067209
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q114067209

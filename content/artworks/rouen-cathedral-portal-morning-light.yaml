@@ -1,0 +1,67 @@
+public_id: 135276
+title: Rouen Cathedral, Portal, Morning Light
+names:
+  - lang: fr
+    role: translation
+    text: La Cathédrale de Rouen, le Portail, Effet du matin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q17436697
+parent: rouen-cathedral-series
+creator: claude-monet
+created: 1893
+materials: [oil paint, canvas]
+dimensions: [107, 74]
+institution: fondation-beyeler
+inventory_number: "82.2"
+web_url: https://www.fondationbeyeler.ch/fr/collection/oeuvre/detail/111/
+wikidata_id: Q17436697
+metadata:
+  sources: [Wikidata Q17436697 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/rouen-cathedral
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q17436697
+  - type: associated_with
+    to: movement/impressionism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q17436697
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Claude_Monet_-_Rouen_Cathedral%2C_Facade_and_Tour_d%27AlbaneI.JPG/1280px-Claude_Monet_-_Rouen_Cathedral%2C_Facade_and_Tour_d%27AlbaneI.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Rouen_Cathedral,_Facade_and_Tour_d%27AlbaneI.JPG
+    license: Public domain
+    credit: Claude Monet
+sources:
+  parent:
+    - accessed: 2026-12-09
+      property: P179
+      wikidata: Q17436697
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q17436697
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q17436697
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q17436697
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q17436697
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q17436697
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q17436697

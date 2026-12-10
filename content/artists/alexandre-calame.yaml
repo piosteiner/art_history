@@ -14,6 +14,12 @@ relationships:
       - accessed: 2026-11-03
         property: P27
         wikidata: Q621994
+  - type: born_in
+    to: place/vevey
+    sources:
+      - url: https://recherche.sik-isea.ch/sik:person-4000036/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/d/d9/Alexandre_Calame.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Alexandre_Calame.jpg
@@ -35,6 +41,9 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q621994
+    - url: https://recherche.sik-isea.ch/sik:person-4000036/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-03
       property: P570

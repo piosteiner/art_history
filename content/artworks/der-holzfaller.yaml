@@ -1,0 +1,49 @@
+public_id: 135303
+title_lang: de
+title: Der Holzfäller
+names:
+  - lang: fr
+    role: translation
+    text: Le Bûcheron
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q137798591
+creator: ferdinand-hodler
+created: 1910
+materials: [oil paint, canvas]
+dimensions: [260, 211]
+institution: kunstmuseum-bern
+inventory_number: "252"
+wikidata_id: Q137798591
+metadata:
+  sources: [Wikidata Q137798591 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/dd/Le_B%C3%BBcheron%2C_par_Ferdinand_Hodler.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Le_B%C3%BBcheron,_par_Ferdinand_Hodler.jpg
+    license: Public domain
+    credit: Ferdinand Hodler
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q137798591
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q137798591
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q137798591
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q137798591
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q137798591
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q137798591

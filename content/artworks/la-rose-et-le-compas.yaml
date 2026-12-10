@@ -1,0 +1,43 @@
+public_id: 136223
+title_lang: fr
+title: La Rose et le compas
+creator: fernand-leger
+created: 1925
+materials: [oil paint, canvas]
+dimensions: [65, 50.3]
+institution: fondation-planque
+inventory_number: FJSP-998-108
+web_url: https://web.archive.org/web/20240226023659/https://fondationplanque.ch/leger/
+wikidata_id: Q133254096
+metadata:
+  sources: [Wikidata Q133254096 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/6d/La_Rose_et_le_compas%2C_1925_-_Fernand_L%C3%A9ger.png
+    source_url: https://commons.wikimedia.org/wiki/File:La_Rose_et_le_compas,_1925_-_Fernand_L%C3%A9ger.png
+    license: Public domain
+    credit: Fernand Léger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133254096
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133254096
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133254096
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133254096
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133254096
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133254096

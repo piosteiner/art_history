@@ -1,0 +1,48 @@
+public_id: 135410
+title: Nude and fur hat
+names:
+  - lang: fr
+    role: translation
+    text: Nu à la toque
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92640575
+creator: pierre-bonnard
+created: 1911
+materials: [oil paint, canvas]
+dimensions: [135, 50]
+institution: villa-flora
+inventory_number: Lg 2779
+wikidata_id: Q92640575
+metadata:
+  sources: [Wikidata Q92640575 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/79/Pierre_Bonnard_Nude_with_a_Fur_Hat.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_Nude_with_a_Fur_Hat.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640575
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640575
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92640575
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640575
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640575
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q92640575

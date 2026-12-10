@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q19976545
+      - url: https://recherche.sik-isea.ch/sik:person-4023046/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/a/ac/Wilhelm_Heinrich_F%C3%BCssli_1852.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Wilhelm_Heinrich_F%C3%BCssli_1852.jpg
@@ -38,7 +41,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q19976545
+    - url: https://recherche.sik-isea.ch/sik:person-4023046/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q19976545
+    - url: https://recherche.sik-isea.ch/sik:person-4023046/in/sikart
+      source: sikart
+      accessed: 2026-12-09

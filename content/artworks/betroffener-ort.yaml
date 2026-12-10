@@ -1,0 +1,55 @@
+public_id: 135826
+title_lang: de
+title: Betroffener Ort
+names:
+  - text: Stricken Place
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138603696
+  - lang: en
+    role: translation
+    text: Affected Place
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138603696
+  - lang: fr
+    role: translation
+    text: Lieu visé
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138603696
+creator: paul-klee
+created: 1922
+materials: [quill, pencil, watercolor paint, paper, cardboard]
+dimensions: [30.7, 23.1]
+institution: zentrum-paul-klee
+web_url: https://archive.org/details/gtu_32400000818207/page/392
+wikidata_id: Q138603696
+metadata:
+  sources: [Wikidata Q138603696 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/5f/Betroffener_Ort%2C_Paul_Klee_%281922%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Betroffener_Ort,_Paul_Klee_(1922).jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q138603696
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q138603696
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q138603696
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q138603696
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q138603696

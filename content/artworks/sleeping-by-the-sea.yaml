@@ -1,0 +1,49 @@
+public_id: 135702
+title: Sleeping by the sea
+names:
+  - lang: de
+    role: translation
+    text: Schlafende am Meer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q66372316
+creator: pierre-auguste-renoir
+created: 1897
+materials: [oil paint, canvas]
+dimensions: [65.5, 81]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1923.27
+web_url: https://www.bundessammlungen.ch/de/collection/item/11221/
+wikidata_id: Q66372316
+metadata:
+  sources: [Wikidata Q66372316 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Pierre-Auguste_Renoir_-_Sleeping_by_the_sea.jpg/1280px-Pierre-Auguste_Renoir_-_Sleeping_by_the_sea.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Sleeping_by_the_sea.jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q66372316
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q66372316
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q66372316
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q66372316
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q66372316
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q66372316

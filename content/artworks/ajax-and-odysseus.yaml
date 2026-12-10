@@ -1,0 +1,26 @@
+public_id: 136040
+title: Ajax and Odysseus
+created: 1667
+materials: [oil paint, panel]
+institution: swiss-national-museum
+wikidata_id: Q142276380
+metadata:
+  sources: [Wikidata Q142276380 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ajax_and_Odysseus_-_Lochmann_Hall%2C_Landesmuseum_Zurich.jpg/1280px-Ajax_and_Odysseus_-_Lochmann_Hall%2C_Landesmuseum_Zurich.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ajax_and_Odysseus_-_Lochmann_Hall,_Landesmuseum_Zurich.jpg
+    license: CC BY-SA 4.0
+    credit: historia
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q142276380
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q142276380
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q142276380

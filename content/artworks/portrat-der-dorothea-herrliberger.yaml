@@ -1,0 +1,39 @@
+public_id: 136028
+title: Porträt der Dorothea Herrliberger
+names:
+  - lang: de
+    role: translation
+    text: Damenporträt Dorothea Herrliberger geb. Ulrich (1704-1760) aus Zürich
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q122060886
+created: c. 1737
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [81.5, 64.5]
+institution: swiss-national-museum
+wikidata_id: Q122060886
+metadata:
+  sources: [Wikidata Q122060886 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/30/Herrliberger_Dorothea_Portrait_c1737.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Herrliberger_Dorothea_Portrait_c1737.jpg
+    license: Public domain
+    credit: Unidentified painter
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122060886
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122060886
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122060886
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122060886

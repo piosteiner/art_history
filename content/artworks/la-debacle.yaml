@@ -1,0 +1,49 @@
+public_id: 135446
+title: La Débâcle
+names:
+  - lang: de
+    role: translation
+    text: Die Schneeschmelze
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92787534
+creator: claude-monet
+created: 1882
+materials: [oil paint, canvas]
+dimensions: [61.5, 100]
+institution: kunstmuseum-bern
+inventory_number: G 1870
+web_url: https://archive.kunstmuseumbern.ch/admin/data/hosts/kmb/files/page_editorial_paragraph_file/file/1777/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf?#page=812
+wikidata_id: Q92787534
+metadata:
+  sources: [Wikidata Q92787534 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/10/Monet_w571.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Monet_w571.jpg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92787534
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92787534
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92787534
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92787534
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92787534
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q92787534

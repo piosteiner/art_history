@@ -1,0 +1,16 @@
+public_id: 135806
+name: River Thames
+kind: natural
+location: [0.61, 51.5]
+wikidata_id: Q19686
+metadata:
+  sources: [Wikidata Q19686 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q19686
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q19686

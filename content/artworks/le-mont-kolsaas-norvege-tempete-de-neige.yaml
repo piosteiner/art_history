@@ -1,0 +1,49 @@
+public_id: 136205
+title_lang: fr
+title: Le Mont Kolsaas, Norvège (Tempête de neige)
+creator: claude-monet
+created: 1895
+materials: [oil paint, canvas]
+dimensions: [65, 100]
+institution: fondation-planque
+inventory_number: FJSP-998-115
+wikidata_id: Q133253891
+metadata:
+  sources: [Wikidata Q133253891 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/kolsas
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q133253891
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Claude_Monet_-_Le_Mont_Kolsaas%2C_Norv%C3%A8ge_02.jpg/1280px-Claude_Monet_-_Le_Mont_Kolsaas%2C_Norv%C3%A8ge_02.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_Mont_Kolsaas,_Norv%C3%A8ge_02.jpg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133253891
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133253891
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133253891
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133253891
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133253891
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133253891

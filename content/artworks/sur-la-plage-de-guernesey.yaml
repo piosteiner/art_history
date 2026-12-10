@@ -1,0 +1,43 @@
+public_id: 135744
+title: Sur la plage de Guernesey
+names:
+  - lang: de
+    role: translation
+    text: Am Strand von Guernesey
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q68716636
+creator: pierre-auguste-renoir
+created: 1883
+materials: [oil paint, canvas]
+dimensions: [46, 55]
+institution: villa-flora
+wikidata_id: Q68716636
+metadata:
+  sources: [Wikidata Q68716636 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Pierre-Auguste_Renoir_005.jpg/1280px-Pierre-Auguste_Renoir_005.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_005.jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q68716636
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q68716636
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q68716636
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q68716636
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q68716636

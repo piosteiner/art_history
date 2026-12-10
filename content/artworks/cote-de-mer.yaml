@@ -1,0 +1,48 @@
+public_id: 136007
+title: Côte de mer
+names:
+  - text: The Seashore
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q136090497
+  - lang: de
+    role: translation
+    text: Meeresküste
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q136090497
+creator: maurice-de-vlaminck
+created: c. 1932
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [66, 81]
+institution: sammlung-im-obersteg
+inventory_number: Im 1602
+wikidata_id: Q136090497
+metadata:
+  sources: [Wikidata Q136090497 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q136090497
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q136090497
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q136090497
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q136090497
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q136090497
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q136090497

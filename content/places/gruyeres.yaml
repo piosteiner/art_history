@@ -1,0 +1,29 @@
+public_id: 135439
+name: Gruyères
+names:
+  - lang: ru
+    role: translation
+    text: Грюйер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q69600
+kind: settlement
+parent: switzerland
+country_code: CH
+location: [7.08194, 46.58361]
+wikidata_id: Q69600
+metadata:
+  sources: [Wikidata Q69600 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q69600
+  parent:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q69600
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q69600

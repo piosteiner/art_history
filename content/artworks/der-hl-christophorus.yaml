@@ -1,0 +1,93 @@
+public_id: 136175
+title_lang: de
+title: Der hl. Christophorus
+names:
+  - lang: en
+    role: translation
+    text: Saint Christopher
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q126717878
+  - lang: nl
+    role: translation
+    text: De heilige Christophorus
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q126717878
+  - lang: fr
+    role: translation
+    text: Saint Christophe
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q126717878
+  - lang: de
+    role: original
+    text: Der heilige Christophorus
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q126717878
+  - lang: it
+    role: translation
+    text: San Cristoforo
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q126717878
+  - lang: es
+    role: translation
+    text: San Cristóbal
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q126717878
+  - lang: ja
+    role: translation
+    text: 聖クリストフォロス
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q126717878
+  - lang: ru
+    role: translation
+    text: Святой Христофор
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q126717878
+creator: konrad-witz
+created: 1435/1445
+created_label: c. 15th century
+created_span: uncertain
+materials: [mixed technique, oak panel]
+dimensions: [101.5, 81]
+institution: kunstmuseum-basel
+inventory_number: "646"
+wikidata_id: Q126717878
+metadata:
+  sources: [Wikidata Q126717878 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Konrad_Witz_-_Der_hl._Christophorus_%28Kunstmuseum_Basel%29.jpg/1280px-Konrad_Witz_-_Der_hl._Christophorus_%28Kunstmuseum_Basel%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Konrad_Witz_-_Der_hl._Christophorus_(Kunstmuseum_Basel).jpg
+    license: Public domain
+    credit: Konrad Witz
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q126717878
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q126717878
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q126717878
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q126717878
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q126717878
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q126717878

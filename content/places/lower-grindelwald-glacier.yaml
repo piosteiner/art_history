@@ -1,0 +1,16 @@
+public_id: 135502
+name: Lower Grindelwald Glacier
+kind: site
+location: [8.061, 46.5925]
+wikidata_id: Q674056
+metadata:
+  sources: [Wikidata Q674056 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q674056
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q674056

@@ -1,0 +1,32 @@
+public_id: 135556
+title: Waldschlucht Stafel
+creator: ernst-ludwig-kirchner
+materials: [oil paint, canvas]
+dimensions: [120.5, 120]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+web_url: https://kmw.zetcom.net/de/collection/item/8136/
+wikidata_id: Q125199951
+metadata:
+  sources: [Wikidata Q125199951 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/5f/Kirchner_-_Waldschlucht_Stafel%2C_1918%E2%80%931919%2C_KV_853.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Kirchner_-_Waldschlucht_Stafel,_1918%E2%80%931919,_KV_853.jpg
+    license: Public domain
+    credit: Ernst Ludwig Kirchner
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q125199951
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q125199951
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q125199951
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q125199951

@@ -1,0 +1,31 @@
+public_id: 135612
+title: La Promenade
+creator: marc-chagall
+created: 1929
+materials: [oil paint, cardboard]
+dimensions: [55.5, 39]
+institution: sammlung-rosengart
+wikidata_id: Q62568927
+metadata:
+  sources: [Wikidata Q62568927 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q62568927
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q62568927
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q62568927
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q62568927
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q62568927

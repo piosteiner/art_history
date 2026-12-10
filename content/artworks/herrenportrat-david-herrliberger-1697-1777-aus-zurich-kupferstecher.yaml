@@ -1,0 +1,33 @@
+public_id: 136029
+title_lang: de
+title: Herrenporträt David Herrliberger (1697-1777) aus Zürich, Kupferstecher
+created: c. 1754
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [81.5, 64.5]
+institution: swiss-national-museum
+wikidata_id: Q122060903
+metadata:
+  sources: [Wikidata Q122060903 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/2e/Herrliberger_David_Portrait_c1754.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Herrliberger_David_Portrait_c1754.jpg
+    license: Public domain
+    credit: Unidentified painter
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122060903
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122060903
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122060903
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122060903

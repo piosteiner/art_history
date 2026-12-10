@@ -1,0 +1,68 @@
+public_id: 136146
+title_lang: en
+title: The Death of Pietro Aretino
+names:
+  - lang: de
+    role: translation
+    text: Der Tod des Dichters Pietro Aretino
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1197436
+  - lang: it
+    role: translation
+    text: la morte di pietro aretino
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1197436
+  - lang: es
+    role: translation
+    text: La muerte de Pietro Aretino
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1197436
+creator: anselm-feuerbach
+created: 1854
+materials: [oil paint, canvas]
+dimensions: [267.5, 176.5]
+institution: kunstmuseum-basel
+inventory_number: "209"
+wikidata_id: Q1197436
+metadata:
+  sources: [Wikidata Q1197436 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/pietro-aretino
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q1197436
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/La_muerte_de_Pietro_Aretino%2C_por_Anselm_Feuerbach.jpg/1280px-La_muerte_de_Pietro_Aretino%2C_por_Anselm_Feuerbach.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:La_muerte_de_Pietro_Aretino,_por_Anselm_Feuerbach.jpg
+    license: Public domain
+    credit: Anselm Feuerbach
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1197436
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q1197436
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q1197436
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q1197436
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q1197436
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q1197436

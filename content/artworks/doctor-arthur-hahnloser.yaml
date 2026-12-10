@@ -1,0 +1,50 @@
+public_id: 135731
+title: Doctor Arthur Hahnloser
+names:
+  - lang: fr
+    role: translation
+    text: Le Docteur Arthur Hahnloser
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q49019568
+creator: felix-vallotton
+created: 1909
+materials: [oil paint, canvas]
+dimensions: [80, 62]
+institution: villa-flora
+wikidata_id: Q49019568
+metadata:
+  sources: [Wikidata Q49019568 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/arthur-hahnloser
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q49019568
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/7a/F%C3%A9lix_Vallotton%2C_1909_-_Le_Docteur_Arthur_Hahnloser.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1909_-_Le_Docteur_Arthur_Hahnloser.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q49019568
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q49019568
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q49019568
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q49019568
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q49019568

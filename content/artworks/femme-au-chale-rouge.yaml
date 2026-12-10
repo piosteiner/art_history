@@ -1,0 +1,39 @@
+public_id: 136300
+title_lang: fr
+title: Femme au châle rouge
+names:
+  - lang: de
+    role: translation
+    text: Frau mit rotem Schal
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116869781
+creator: felix-vallotton
+created: 1920
+materials: [oil paint, canvas]
+institution: mcba-lausanne
+wikidata_id: Q116869781
+metadata:
+  sources: [Wikidata Q116869781 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a8/F%C3%A9lix_Vallotton%2C_1920_-_Femme_au_ch%C3%A2le_rouge.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1920_-_Femme_au_ch%C3%A2le_rouge.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116869781
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116869781
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116869781
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116869781

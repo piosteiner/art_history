@@ -1,0 +1,72 @@
+public_id: 135467
+title_lang: nl
+title: Moulin de la Galette
+names:
+  - text: The mill le Radet, Rue Lepic
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26220185
+  - lang: en
+    role: original
+    text: Le Moulin de la Galette
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26220185
+parent: le-moulin-de-la-galette
+creator: vincent-van-gogh
+created: 1886
+materials: [oil paint, canvas]
+dimensions: [38, 46]
+institution: museum-langmatt
+inventory_number: 203/GZ
+web_url: http://www.vggallery.com/painting/p_0226.htm
+wikidata_id: Q26220185
+metadata:
+  sources: [Wikidata Q26220185 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q26220185
+  - type: depicts
+    to: place/moulin-de-la-galette
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q26220185
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Le_Moulin_de_la_Galette_-_Museum_Langmatt-8617_%28without_frame%29.jpg/1280px-Le_Moulin_de_la_Galette_-_Museum_Langmatt-8617_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Le_Moulin_de_la_Galette_-_Museum_Langmatt-8617_(without_frame).jpg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  parent:
+    - accessed: 2026-12-09
+      property: P179
+      wikidata: Q26220185
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q26220185
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q26220185
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q26220185
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q26220185
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q26220185
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q26220185

@@ -1,0 +1,66 @@
+public_id: 135315
+title_lang: fr
+title: Une allée de jardin de Rueil
+names:
+  - text: An Alley in the Garden at Rueil
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q43325394
+  - lang: en
+    role: translation
+    text: A garden path in Rueil
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q43325394
+  - lang: fr
+    role: original
+    text: Une allée du jardin de Rueil
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q43325394
+  - lang: de
+    role: translation
+    text: Gartenallee in Rueil
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q43325394
+creator: edouard-manet
+created: 1882
+materials: [oil paint, canvas]
+dimensions: [82, 66]
+institution: kunstmuseum-bern
+inventory_number: G 1823
+web_url: https://archive.kunstmuseumbern.ch/admin/data/hosts/kmb/files/page_editorial_paragraph_file/file/1692/2016_2017_kmb_provenienzberichte.pdf?#page=56
+wikidata_id: Q43325394
+metadata:
+  sources: [Wikidata Q43325394 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/%C3%89douard_Manet_-_Une_all%C3%A9e_de_jardin_de_Rueil_%28RW_402%29.jpg/1280px-%C3%89douard_Manet_-_Une_all%C3%A9e_de_jardin_de_Rueil_%28RW_402%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Une_all%C3%A9e_de_jardin_de_Rueil_(RW_402).jpg
+    license: Public domain
+    credit: Édouard Manet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q43325394
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q43325394
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q43325394
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q43325394
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q43325394
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q43325394

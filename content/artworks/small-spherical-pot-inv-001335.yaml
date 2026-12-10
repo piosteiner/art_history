@@ -1,0 +1,39 @@
+public_id: 136120
+title: Small spherical pot-Inv 001335
+names:
+  - lang: fr
+    role: translation
+    text: petit pot sphérique-Inv 001335
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q88976026
+created: 4th century
+created_span: uncertain
+materials: [glass]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "001335"
+wikidata_id: Q88976026
+metadata:
+  sources: [Wikidata Q88976026 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Small_spherical_pot-Inv_001335-P8190123-gradient.jpg/1280px-Small_spherical_pot-Inv_001335-P8190123-gradient.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Small_spherical_pot-Inv_001335-P8190123-gradient.jpg
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q88976026
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q88976026
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q88976026
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q88976026

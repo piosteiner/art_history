@@ -1,0 +1,51 @@
+public_id: 136383
+title_lang: fr
+title: Géométrie
+creator: roque-carmona
+created: 1971
+materials: [stone, sand, acrylic paint, plywood]
+institution: fmac-geneve
+inventory_number: 1979-004/2
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=248340&page=detail&pageaffich=2&collections=&table=annee&lettre=1978&critere=all
+wikidata_id: Q122171900
+metadata:
+  sources: [Wikidata Q122171900 (retrieved 2026-12-09)]
+relationships:
+  - type: co_creator
+    to: artist/aldo-guarnera
+    sources:
+      - accessed: 2026-12-09
+        property: P170
+        wikidata: Q122171900
+  - type: co_creator
+    to: artist/heinrich-richard-reimann
+    sources:
+      - accessed: 2026-12-09
+        property: P170
+        wikidata: Q122171900
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/G%C3%A9om%C3%A9trie-Roque_Carmona_Aldo_Guarnera_and_Heinrich_Richard_Reimann-FMAC_1979-004-IMG_1282.jpg/1280px-G%C3%A9om%C3%A9trie-Roque_Carmona_Aldo_Guarnera_and_Heinrich_Richard_Reimann-FMAC_1979-004-IMG_1282.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:G%C3%A9om%C3%A9trie-Roque_Carmona_Aldo_Guarnera_and_Heinrich_Richard_Reimann-FMAC_1979-004-IMG_1282.jpg
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122171900
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122171900
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122171900
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122171900
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122171900

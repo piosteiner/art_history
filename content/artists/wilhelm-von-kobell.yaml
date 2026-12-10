@@ -1,0 +1,18 @@
+public_id: 135520
+name: Wilhelm von Kobell
+given_name: Wilhelm
+family_name: von Kobell
+birth: 1766-04-06
+death: 1853-07-15
+wikidata_id: Q878197
+metadata:
+  sources: [Wikidata Q878197 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q878197
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q878197

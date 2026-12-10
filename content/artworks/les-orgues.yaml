@@ -1,0 +1,63 @@
+public_id: 136418
+title_lang: fr
+title: Les Orgues
+names:
+  - text: Les orgues (Organs)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q98520364
+  - lang: en
+    role: translation
+    text: Les Orgues (Nicoïdski)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q98520364
+creator: robert-nicoidski
+created: 1968
+materials: [stone, metal, stainless steel]
+dimensions: [350, 320, 50]
+institution: fmac-geneve
+inventory_number: 1968-002
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=7948&page=detail&collections=&table=libre&critere=les+orgues&x=0&y=0
+location: [6.12575, 46.20789]
+wikidata_id: Q98520364
+metadata:
+  sources: [Wikidata Q98520364 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1968
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Les_Orgues_%28Nico%C3%AFdski%29-01-c.jpg/1280px-Les_Orgues_%28Nico%C3%AFdski%29-01-c.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Les_Orgues_(Nico%C3%AFdski)-01-c.jpg
+    license: CC BY-SA 4.0
+    credit: MHM55
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q98520364
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q98520364
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q98520364
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q98520364
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q98520364
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q98520364
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q98520364

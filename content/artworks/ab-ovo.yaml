@@ -1,0 +1,33 @@
+public_id: 135774
+title: Ab ovo
+names:
+  - lang: fr
+    role: translation
+    text: ab ovo paul klee
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16001328
+creator: paul-klee
+created: 1917
+institution: zentrum-paul-klee
+wikidata_id: Q16001328
+metadata:
+  sources: [Wikidata Q16001328 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d3/Paul_Klee_-_Ab_ovo.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Ab_ovo.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q16001328
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q16001328
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q16001328

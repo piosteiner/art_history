@@ -1,0 +1,42 @@
+public_id: 135569
+title: Der Lebensmüde
+creator: ferdinand-hodler
+created: 1887
+materials: [oil paint, canvas]
+dimensions: [128]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: Inv. 307
+web_url: https://recherche.sik-isea.ch/it/sik:work-6008348/in/catalogues.hodler/work/tiles?0.0.type=work&0.0.sikapi:is_part_of_work_group=sik:work-12770175&0.type=work
+wikidata_id: Q132858793
+metadata:
+  sources: [Wikidata Q132858793 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/6a/Hodler%2C_Ferdinand_-_Der_Lebensm%C3%BCde.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hodler,_Ferdinand_-_Der_Lebensm%C3%BCde.jpg
+    license: Public domain
+    credit: Ferdinand Hodler
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q132858793
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q132858793
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q132858793
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q132858793
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q132858793
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q132858793

@@ -1,0 +1,52 @@
+public_id: 136442
+title_lang: fr
+title: Totem ou Ambiguë
+creator: alain-schaller
+created: 1976
+materials: [bronze]
+dimensions: [405, 286, 145]
+institution: fmac-geneve
+inventory_number: 1978-011
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=337664&page=detail&collections=&table=libre&critere=totem&x=0&y=0
+location: [6.12694, 46.21349]
+wikidata_id: Q121061096
+metadata:
+  sources: [Wikidata Q121061096 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1976
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Totem_ou_Ambigu%C3%AB-Alain_Schaller-1978-011-L1002569.jpg/1280px-Totem_ou_Ambigu%C3%AB-Alain_Schaller-1978-011-L1002569.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Totem_ou_Ambigu%C3%AB-Alain_Schaller-1978-011-L1002569.jpg
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121061096
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q121061096
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q121061096
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121061096
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q121061096
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121061096
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q121061096

@@ -1,0 +1,79 @@
+public_id: 134654
+name_lang: de
+name: Stiftsbibliothek St. Gallen
+names:
+  - text: Abbey library of Saint Gall
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q689896
+  - lang: fr
+    role: translation
+    text: Bibliothèque de l'abbaye de Saint-Gall
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q689896
+  - lang: it
+    role: translation
+    text: Biblioteca dell'Abbazia di San Gallo
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q689896
+  - lang: es
+    role: translation
+    text: Biblioteca de la Abadía de San Gall
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q689896
+  - lang: zh
+    role: translation
+    text: 聖加侖修道院圖書館
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q689896
+  - lang: ru
+    role: translation
+    text: Библиотека Монастыря Санкт Галлена
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q689896
+  - lang: en
+    role: translation
+    text: Abbey library of St. Gallen
+place: st-gallen
+location: [9.3764, 47.4228]
+address: Klosterhof 6d, 9000 St. Gallen
+website_url: https://www.stiftsbezirk.ch
+wikidata_id: Q689896
+metadata:
+  sources: [Wikidata Q689896 (retrieved 2026-12-09)]
+relationships:
+  - type: part_of
+    to: institution/abbey-of-saint-gall
+    sources:
+      - accessed: 2026-12-09
+        property: P361
+        wikidata: Q689896
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d3/BibliothekSG.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:BibliothekSG.jpg
+    license: CC BY-SA 3.0
+    credit: Stiftsbibliothek St. Gallen
+identifiers:
+  bnf: 12219248q
+  gnd: 2089619-0
+  idref: "137038887"
+  lc: n80104321
+  viaf: "133462571"
+sources:
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q689896
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q689896
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q689896

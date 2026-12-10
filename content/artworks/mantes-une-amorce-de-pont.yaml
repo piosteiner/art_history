@@ -1,0 +1,49 @@
+public_id: 135707
+title: Mantes. Une amorce de pont
+names:
+  - lang: de
+    role: translation
+    text: Mantes Brücke
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q91932188
+creator: jean-baptiste-camille-corot
+created: 1855
+materials: [oil paint, canvas]
+dimensions: [24, 35]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1923.7
+web_url: https://www.bundessammlungen.ch/de/collection/item/11324/
+wikidata_id: Q91932188
+metadata:
+  sources: [Wikidata Q91932188 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/09/Corot_-_Die_Br%C3%BCcke_von_Mantes%2C_um_1855-60.png
+    source_url: https://commons.wikimedia.org/wiki/File:Corot_-_Die_Br%C3%BCcke_von_Mantes,_um_1855-60.png
+    license: Public domain
+    credit: Jean-Baptiste Camille Corot
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q91932188
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q91932188
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q91932188
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q91932188
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q91932188
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q91932188

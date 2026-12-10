@@ -1,0 +1,49 @@
+public_id: 135715
+title: La Seine à Tournedos
+names:
+  - lang: de
+    role: translation
+    text: Die Seine in Tournedos
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q135642920
+creator: felix-vallotton
+created: 1922
+materials: [oil paint, canvas]
+dimensions: [96.5, 80.5]
+institution: kunstmuseum-luzern
+inventory_number: M 96.2x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2950
+wikidata_id: Q135642920
+metadata:
+  sources: [Wikidata Q135642920 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/59/Vallotton_-_La_Seine_%C3%A0_Tournedos%2C_1922%2C_Inv.-Nr._M_96.2x.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_La_Seine_%C3%A0_Tournedos,_1922,_Inv.-Nr._M_96.2x.jpeg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135642920
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135642920
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135642920
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135642920
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135642920
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135642920

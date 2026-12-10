@@ -1,0 +1,16 @@
+public_id: 135287
+name: Museum Ludwig
+kind: museum
+founded: 1976
+wikidata_id: Q703640
+metadata:
+  sources: [Wikidata Q703640 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q703640
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q703640

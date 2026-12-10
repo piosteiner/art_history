@@ -1,0 +1,37 @@
+public_id: 135740
+title: L'avenue du Bois de Boulogne
+creator: raoul-dufy
+created: 1928
+materials: [oil paint, canvas]
+dimensions: [60, 73.5]
+institution: kunstmuseum-luzern
+inventory_number: 364x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4037
+wikidata_id: Q135642068
+metadata:
+  sources: [Wikidata Q135642068 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135642068
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135642068
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135642068
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135642068
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135642068
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135642068

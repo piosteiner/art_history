@@ -1,0 +1,37 @@
+public_id: 136035
+title_lang: de
+title: Porträt Abraham Johann Freiherr von Hallwyl (1746–1779).
+creator: jakob-emanuel-handmann
+created: 1760
+materials: [oil paint, canvas]
+institution: swiss-national-museum
+inventory_number: SH 94
+wikidata_id: Q133445508
+metadata:
+  sources: [Wikidata Q133445508 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/bf/Bildnis_Abraham_Johann_Freiherr_von_Hallwyl_-_Jakob_Emmanuel_Handmann.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bildnis_Abraham_Johann_Freiherr_von_Hallwyl_-_Jakob_Emmanuel_Handmann.jpg
+    license: Public domain
+    credit: Jakob Emanuel Handmann
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133445508
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133445508
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133445508
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133445508
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133445508

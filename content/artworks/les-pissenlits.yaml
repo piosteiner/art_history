@@ -1,0 +1,58 @@
+public_id: 135827
+title_lang: nl
+title: Les pissenlits
+names:
+  - lang: en
+    role: translation
+    text: Meadow with yellow flowers
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26221159
+  - lang: de
+    role: translation
+    text: Wiese mit gelben Blumen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26221159
+creator: vincent-van-gogh
+created: 1889-04
+materials: [oil paint, canvas]
+dimensions: [34.5, 53]
+institution: kunstmuseum-winterthur
+web_url: http://www.vggallery.com/painting/p_0584.htm
+wikidata_id: Q26221159
+metadata:
+  sources: [Wikidata Q26221159 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/arles
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q26221159
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Van_Gogh_-_Wiese_mit_gelben_Blumen.jpeg/1280px-Van_Gogh_-_Wiese_mit_gelben_Blumen.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Wiese_mit_gelben_Blumen.jpeg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q26221159
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q26221159
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q26221159
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q26221159
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q26221159

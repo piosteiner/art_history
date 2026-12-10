@@ -1,0 +1,83 @@
+public_id: 134643
+name_lang: de
+name: Museum Tinguely
+names:
+  - text: Museum Jean Tinguely
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q180904
+  - text: Tinguely museum
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q180904
+  - lang: fr
+    role: translation
+    text: musée Tinguely
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q180904
+  - lang: it
+    role: translation
+    text: Museo Tinguely
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q180904
+  - lang: ja
+    role: translation
+    text: ティンゲリー美術館
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q180904
+  - lang: zh
+    role: translation
+    text: 丁格利博物馆
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q180904
+  - lang: ru
+    role: translation
+    text: Музей Тенгели
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q180904
+kind: museum
+founded: 1996
+place: basel
+location: [7.61222, 47.55917]
+address: Paul Sacher-Anlage 2
+website_url: https://www.tinguely.ch
+wikidata_id: Q180904
+metadata:
+  sources: [Wikidata Q180904 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/81/Basel_Museum_Tinguely_2008-5-31.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Basel_Museum_Tinguely_2008-5-31.jpg
+    license: CC BY 2.0
+    credit: Alan Philip Müller from Milano, Italy
+identifiers:
+  bnf: "125686782"
+  gnd: 5184841-7
+  idref: "034995005"
+  lc: no97043465
+  viaf: "169332114"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q180904
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q180904
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q180904
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q180904
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q180904

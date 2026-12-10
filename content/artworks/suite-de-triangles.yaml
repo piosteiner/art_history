@@ -1,0 +1,30 @@
+public_id: 135348
+title: Suite de triangles
+creator: felice-varini
+created: 2007
+location: [-2.19833, 47.2756]
+wikidata_id: Q3503253
+metadata:
+  sources: [Wikidata Q3503253 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/saint-nazaire
+    period: 2007
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Saint-Nazaire_Port_view_from_Espadon_submarine_base.JPG/1280px-Saint-Nazaire_Port_view_from_Espadon_submarine_base.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Saint-Nazaire_Port_view_from_Espadon_submarine_base.JPG
+    license: CC BY-SA 3.0
+    credit: Demeester
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q3503253
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q3503253
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q3503253

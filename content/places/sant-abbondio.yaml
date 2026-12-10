@@ -1,0 +1,16 @@
+public_id: 134792
+name: Sant'Abbondio
+kind: settlement
+location: [8.76667, 46.11667]
+wikidata_id: Q668068
+metadata:
+  sources: [Wikidata Q668068 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q668068
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q668068

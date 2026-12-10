@@ -1,0 +1,51 @@
+public_id: 136062
+title: Alberto Giacometti reading
+names:
+  - lang: fr
+    role: translation
+    text: Alberto Giacometti lisant
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q125581363
+  - lang: de
+    role: translation
+    text: Alberto Giacometti beim Lesen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q125581363
+  - lang: it
+    role: translation
+    text: Alberto Giacometti legge
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q125581363
+creator: giovanni-giacometti
+created: c. 1914
+created_span: uncertain
+materials: [oil paint, canvas]
+institution: bundner-kunstmuseum
+wikidata_id: Q125581363
+metadata:
+  sources: [Wikidata Q125581363 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Alberto_reading_%28ca._1914%29_-_Giovanni_Giacometti_%28B%C3%BCndner_Kunstmuseum%2C_Chur%29.jpg/1280px-Alberto_reading_%28ca._1914%29_-_Giovanni_Giacometti_%28B%C3%BCndner_Kunstmuseum%2C_Chur%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Alberto_reading_(ca._1914)_-_Giovanni_Giacometti_(B%C3%BCndner_Kunstmuseum,_Chur).jpg
+    license: Public domain
+    credit: Paradise Chronicle
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q125581363
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q125581363
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q125581363
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q125581363

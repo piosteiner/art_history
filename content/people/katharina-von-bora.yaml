@@ -1,0 +1,23 @@
+public_id: 136204
+name: Katharina von Bora
+given_name: Katharina
+family_name: von Bora
+kind: person
+birth: 1499-02-07
+death: 1552-12-30
+wikidata_id: Q77239
+metadata:
+  sources: [Wikidata Q77239 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q77239
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q77239
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q77239

@@ -1,0 +1,16 @@
+public_id: 134791
+name: Pirmasens
+kind: site
+location: [7.6, 49.2]
+wikidata_id: Q14849
+metadata:
+  sources: [Wikidata Q14849 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q14849
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q14849

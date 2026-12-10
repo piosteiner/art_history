@@ -1,0 +1,52 @@
+public_id: 136112
+title: Sarcophagus for a child-MF 1361
+names:
+  - text: container of a child's sarcophage
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q88971405
+  - text: MF 1361
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q88971405
+  - lang: fr
+    role: translation
+    text: Sarcophage pour un enfant-MF 1361
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q88971405
+created: 170/180
+materials: [marble]
+dimensions: [29.5, 112.5, 37]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: MF 1361
+web_url: https://www.mahmah.ch/collection/oeuvres/cuve-de-sarcophage-denfant/mf-1361
+wikidata_id: Q88971405
+metadata:
+  sources: [Wikidata Q88971405 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Sarcophage_for_a_child-MF_1361-P8190032.JPG/1280px-Sarcophage_for_a_child-MF_1361-P8190032.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Sarcophage_for_a_child-MF_1361-P8190032.JPG
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q88971405
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q88971405
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q88971405
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q88971405
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q88971405

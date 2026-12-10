@@ -1,0 +1,73 @@
+public_id: 136212
+title: Play of the Nereides
+names:
+  - lang: nl
+    role: translation
+    text: Het spel der Nereïden
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q89041159
+  - lang: fr
+    role: translation
+    text: Le jeu des Néréides
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q89041159
+  - lang: de
+    role: translation
+    text: Das Spiel der Nereïden
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q89041159
+  - lang: it
+    role: translation
+    text: Il gioco delle Naiadi
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q89041159
+  - lang: es
+    role: translation
+    text: El juego de las Nereidas
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q89041159
+  - lang: ru
+    role: translation
+    text: Игра нереид
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q89041159
+creator: arnold-bocklin
+created: 1886
+materials: [oil paint, canvas]
+institution: kunstmuseum-basel
+inventory_number: "111"
+wikidata_id: Q89041159
+metadata:
+  sources: [Wikidata Q89041159 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Play_of_the_Nereides_by_Arnold_B%C3%B6cklin.jpg/1280px-Play_of_the_Nereides_by_Arnold_B%C3%B6cklin.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Play_of_the_Nereides_by_Arnold_B%C3%B6cklin.jpg
+    license: Public domain
+    credit: Arnold Böcklin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q89041159
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q89041159
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q89041159
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q89041159
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q89041159

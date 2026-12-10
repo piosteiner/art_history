@@ -1,0 +1,82 @@
+public_id: 135226
+title_lang: de
+title: Der Tod und das Mädchen
+names:
+  - text: Death and Lust
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q97097631
+  - text: Death and the Maiden
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q97097631
+  - lang: en
+    role: translation
+    text: Death and the Maiden (Baldung)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q97097631
+  - lang: nl
+    role: translation
+    text: De dood en het meisje
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q97097631
+  - lang: de
+    role: original
+    text: Der Tod und das Mädchen (Der Tod und die Wollust)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q97097631
+  - lang: it
+    role: translation
+    text: La morte e la fanciulla
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q97097631
+  - lang: es
+    role: translation
+    text: La Muerte y la doncella
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q97097631
+creator: hans-baldung-grien
+created: 1517
+materials: [tempera, lime]
+dimensions: [30.3, 14.7]
+institution: kunstmuseum-basel
+inventory_number: "18"
+web_url: https://www.bildindex.de/document/obj20830886
+wikidata_id: Q97097631
+metadata:
+  sources: [Wikidata Q97097631 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Gw11_0001031_20170619_001_Baldung_Der_Tod_und_das_Maedchen.jpg/1280px-Gw11_0001031_20170619_001_Baldung_Der_Tod_und_das_Maedchen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gw11_0001031_20170619_001_Baldung_Der_Tod_und_das_Maedchen.jpg
+    license: Public domain
+    credit: "Hans Baldung: Der Tod und das Mädchen, 1517 (Kunstmuseum Basel, Museum Faesch 1823_Inv. 18) MIT freundlicher Genehmigung des Kunstmuseums Basel zur Verwendung. Merci Vielmals"
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q97097631
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q97097631
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q97097631
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q97097631
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q97097631
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q97097631

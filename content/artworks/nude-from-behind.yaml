@@ -1,0 +1,33 @@
+public_id: 135604
+title: Nude from Behind
+names:
+  - lang: de
+    role: translation
+    text: weiblicher Akt von hinten
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67959128
+creator: pierre-auguste-renoir
+created: 1879
+institution: sammlung-rosengart
+wikidata_id: Q67959128
+metadata:
+  sources: [Wikidata Q67959128 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/34/Pierre_Auguste_Renoir_-_Nude_from_Behind_-_Rosengart_collection.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre_Auguste_Renoir_-_Nude_from_Behind_-_Rosengart_collection.jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67959128
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67959128
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67959128

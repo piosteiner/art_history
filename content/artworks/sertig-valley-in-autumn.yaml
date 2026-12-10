@@ -1,0 +1,49 @@
+public_id: 135930
+title: Sertig Valley in Autumn
+names:
+  - lang: fr
+    role: translation
+    text: Vallée de Sertig en automne
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q27062264
+  - lang: de
+    role: translation
+    text: Sertigtal im Herbst
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q27062264
+creator: ernst-ludwig-kirchner
+created: 1925
+materials: [oil paint, canvas]
+dimensions: [136, 200]
+institution: kirchner-museum-davos
+wikidata_id: Q27062264
+metadata:
+  sources: [Wikidata Q27062264 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Ernst_Ludwig_Kirchner_Sertigtal_im_Herbst.jpg/1280px-Ernst_Ludwig_Kirchner_Sertigtal_im_Herbst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner_Sertigtal_im_Herbst.jpg
+    license: Public domain
+    credit: Ernst Ludwig Kirchner
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q27062264
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q27062264
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q27062264
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q27062264
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q27062264

@@ -1,0 +1,54 @@
+public_id: 135526
+title_lang: de
+title: Früchte und Zuckerdose
+names:
+  - lang: en
+    role: original
+    text: Fruit and Sugar Bowl
+  - lang: fr
+    role: original
+    text: Fruits et sucrier
+  - lang: fr
+    role: translation
+    text: Fruits et boîte à poudre
+creator: paul-cezanne
+created: c. 1878
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [24, 33.5]
+institution: museum-langmatt
+inventory_number: "117"
+web_url: https://www.langmatt.ch/en/collection/painting/paul-cezanne-fruit-and-sugar-bowl-circa-1877-1880/
+wikidata_id: Q67609612
+metadata:
+  sources: [Wikidata Q67609612 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/C%C3%A9zanne_-_FWN_729.jpg/1280px-C%C3%A9zanne_-_FWN_729.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:C%C3%A9zanne_-_FWN_729.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67609612
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67609612
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67609612
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67609612
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67609612
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67609612

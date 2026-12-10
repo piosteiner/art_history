@@ -1,0 +1,18 @@
+public_id: 136290
+name: Nicolas de Staël
+given_name: Nicolas
+family_name: de Staël
+birth: 1914-01-05
+death: 1955-03-16
+wikidata_id: Q470551
+metadata:
+  sources: [Wikidata Q470551 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q470551
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q470551

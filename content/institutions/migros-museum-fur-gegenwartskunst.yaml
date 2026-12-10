@@ -1,0 +1,48 @@
+public_id: 134656
+name_lang: de
+name: Migros Museum für Gegenwartskunst
+names:
+  - lang: fr
+    role: translation
+    text: musée Migros d'art contemporain
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1380528
+  - lang: en
+    role: translation
+    text: Migros Museum of Contemporary Art
+kind: museum
+place: zurich
+location: [8.52485, 47.3894]
+address: Limmatstrasse 270
+website_url: http://www.migrosmuseum.ch/
+wikidata_id: Q1380528
+metadata:
+  sources: [Wikidata Q1380528 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Migros-Museum.jpg/1280px-Migros-Museum.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Migros-Museum.jpg
+    license: CC BY-SA 3.0
+    credit: Juerg.hug
+identifiers:
+  gnd: 2167649-5
+  idref: "123987598"
+  lc: no2004010440
+  viaf: "124511379"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1380528
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q1380528
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q1380528
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q1380528

@@ -28,12 +28,21 @@ relationships:
       - accessed: 2026-11-12
         property: P27
         wikidata: Q6120859
+  - type: born_in
+    to: place/morges
+    sources:
+      - url: https://recherche.sik-isea.ch/sik:person-4022879/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q6120859
+      - url: https://recherche.sik-isea.ch/sik:person-4022879/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Jacques_Sablet%2C_par_lui-m%C3%AAme.jpg/1280px-Jacques_Sablet%2C_par_lui-m%C3%AAme.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jacques_Sablet,_par_lui-m%C3%AAme.jpg
@@ -55,6 +64,9 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q6120859
+    - url: https://recherche.sik-isea.ch/sik:person-4022879/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570

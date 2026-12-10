@@ -1,0 +1,44 @@
+public_id: 135550
+title_lang: fr
+title: Halte de la diligence de Portsmouth
+names:
+  - lang: en
+    role: translation
+    text: The Last Stage on the Portsmouth Road
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124340494
+creator: jacques-laurent-agasse
+created: 1815
+materials: [oil paint, canvas]
+dimensions: [103, 128]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+wikidata_id: Q124340494
+metadata:
+  sources: [Wikidata Q124340494 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/4b/Jacques-Laurent_Agasse_-_The_Last_Stage_on_the_Portsmouth_Road.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jacques-Laurent_Agasse_-_The_Last_Stage_on_the_Portsmouth_Road.jpg
+    license: Public domain
+    credit: Jacques-Laurent Agasse
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q124340494
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q124340494
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q124340494
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q124340494
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q124340494

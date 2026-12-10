@@ -1,0 +1,16 @@
+public_id: 134707
+name: Ligornetto
+kind: settlement
+location: [8.93333, 45.86667]
+wikidata_id: Q70330
+metadata:
+  sources: [Wikidata Q70330 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q70330
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q70330

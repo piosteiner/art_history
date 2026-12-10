@@ -1,0 +1,54 @@
+public_id: 135498
+title: Man reading by lamplight
+names:
+  - lang: de
+    role: translation
+    text: Lesender Mann beim Lampenlicht
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q70020046
+  - lang: ru
+    role: translation
+    text: Человек, читая при свете лампы
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q70020046
+creator: georg-friedrich-kersting
+created: 1067
+materials: [oil paint, canvas]
+dimensions: [47.5, 37]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: "232"
+wikidata_id: Q70020046
+metadata:
+  sources: [Wikidata Q70020046 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/b3/Georg_Friedrich_Kersting_-_Man_Reading_at_Lamplight_-_WGA12122.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Georg_Friedrich_Kersting_-_Man_Reading_at_Lamplight_-_WGA12122.jpg
+    license: Public domain
+    credit: Georg Friedrich Kersting
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q70020046
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q70020046
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q70020046
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q70020046
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q70020046
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q70020046

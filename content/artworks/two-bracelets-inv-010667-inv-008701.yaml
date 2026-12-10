@@ -1,0 +1,52 @@
+public_id: 136139
+title: Two bracelets-Inv 010667-Inv 008701
+names:
+  - lang: fr
+    role: translation
+    text: deux bracelets-Inv 010667-Inv 008701
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q89085444
+created: 4th century
+created_span: uncertain
+materials: [glass]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "010667"
+wikidata_id: Q89085444
+metadata:
+  sources: [Wikidata Q89085444 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/anatolia
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q89085444
+  - type: created_in
+    to: place/ashkelon
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q89085444
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Two_bracelets-Inv_010667-Inv_008701-P8190081.JPG/1280px-Two_bracelets-Inv_010667-Inv_008701-P8190081.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Two_bracelets-Inv_010667-Inv_008701-P8190081.JPG
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q89085444
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q89085444
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q89085444
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q89085444

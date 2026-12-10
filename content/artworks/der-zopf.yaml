@@ -1,0 +1,79 @@
+public_id: 135463
+title_lang: de
+title: Der Zopf
+names:
+  - lang: en
+    role: original
+    text: The Braid
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609600
+  - lang: fr
+    role: original
+    text: La Natte
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609600
+  - text: Girl Braiding Her Hair
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609600
+  - text: Portrait of Suzanne Valadon
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609600
+  - lang: ko
+    role: translation
+    text: 땋은 머리
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609600
+creator: pierre-auguste-renoir
+created: 1886/1887
+created_label: c. 1880s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [57, 47]
+institution: museum-langmatt
+inventory_number: "182"
+web_url: https://www.langmatt.ch/en/collection/pierre-auguste-renoir-the-braid-circa-1886/87
+wikidata_id: Q67609600
+metadata:
+  sources: [Wikidata Q67609600 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/suzanne-valadon
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q67609600
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f9/Pierre-Auguste_Renoir_-_Suzanne_Valadon_-_La_Natte.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Suzanne_Valadon_-_La_Natte.jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67609600
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67609600
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67609600
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67609600
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67609600
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67609600

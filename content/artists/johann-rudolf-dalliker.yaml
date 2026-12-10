@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q2387708
+      - url: https://recherche.sik-isea.ch/sik:person-4030512/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/schaffhausen
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q2387708
+      - url: https://recherche.sik-isea.ch/sik:person-4030512/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Johann_Rudolf_D%C3%A4lliker.jpg/1280px-Johann_Rudolf_D%C3%A4lliker.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Johann_Rudolf_D%C3%A4lliker.jpg
@@ -42,7 +48,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q2387708
+    - url: https://recherche.sik-isea.ch/sik:person-4030512/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q2387708
+    - url: https://recherche.sik-isea.ch/sik:person-4030512/in/sikart
+      source: sikart
+      accessed: 2026-12-09

@@ -1,0 +1,39 @@
+public_id: 135786
+title: The Hero with the Wing
+names:
+  - lang: fr
+    role: translation
+    text: Le Héros à l’aile
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111249166
+  - lang: de
+    role: translation
+    text: Der Held mit dem Flügel
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111249166
+creator: paul-klee
+created: 1905
+institution: zentrum-paul-klee
+wikidata_id: Q111249166
+metadata:
+  sources: [Wikidata Q111249166 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/88/Der_Held_mit_dem_Fl%C3%BCgel%2C_Paul_Klee_%28Invention_2%2C_1905%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Der_Held_mit_dem_Fl%C3%BCgel,_Paul_Klee_(Invention_2,_1905).jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111249166
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111249166
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111249166

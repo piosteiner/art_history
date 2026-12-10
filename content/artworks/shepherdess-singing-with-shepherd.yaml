@@ -1,0 +1,43 @@
+public_id: 136188
+title: Shepherdess singing with Shepherd
+names:
+  - lang: de
+    role: translation
+    text: Singende Schäferin mit Schäfer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q105392217
+created: 1630
+materials: [oil paint, canvas]
+dimensions: [107.8, 92.5]
+institution: kunstmuseum-basel
+inventory_number: "535"
+wikidata_id: Q105392217
+metadata:
+  sources: [Wikidata Q105392217 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Singende_Sch%C3%A4ferin_mit_Sch%C3%A4fer.jpg/1280px-Singende_Sch%C3%A4ferin_mit_Sch%C3%A4fer.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Singende_Sch%C3%A4ferin_mit_Sch%C3%A4fer.jpg
+    license: Public domain
+    credit: möglicherweise Johann Moreelse
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q105392217
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q105392217
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q105392217
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q105392217
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q105392217

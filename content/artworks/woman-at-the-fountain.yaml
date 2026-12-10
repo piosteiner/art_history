@@ -1,0 +1,50 @@
+public_id: 135558
+title: Woman at the Fountain
+names:
+  - lang: de
+    role: translation
+    text: Alpenlandschaft mit Frau am Brunnen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q125200067
+  - lang: it
+    role: translation
+    text: Donna alla Fonte
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q125200067
+creator: giovanni-segantini
+created: c. 1893
+created_span: uncertain
+materials: [oil paint]
+dimensions: [71.5, 121]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+wikidata_id: Q125200067
+metadata:
+  sources: [Wikidata Q125200067 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Alpenlandschaft.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Alpenlandschaft.jpg
+    license: Public domain
+    credit: Giovanni Segantini
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q125200067
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q125200067
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q125200067
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q125200067
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q125200067

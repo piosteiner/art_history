@@ -1,0 +1,47 @@
+public_id: 136181
+title_lang: fr
+title: Homme aux bras écartés
+creator: pablo-picasso
+created: 1991
+dimensions: [800]
+institution: kunstmuseum-basel
+location: [7.59478, 47.55329]
+wikidata_id: Q141638274
+metadata:
+  sources: [Wikidata Q141638274 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/winterthur
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q141638274
+  - type: created_in
+    to: place/basel
+    period: 1991
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d0/Basler_Kunstmuseum_Picasso_Skulptur.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Basler_Kunstmuseum_Picasso_Skulptur.jpg
+    license: CC BY-SA 3.0
+    credit: "Wladyslaw Sojka at German Wikipedia (Original text: --Wladyslaw Disk.)"
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q141638274
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q141638274
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q141638274
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q141638274
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q141638274

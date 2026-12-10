@@ -1,0 +1,49 @@
+public_id: 135700
+title: Confidences
+names:
+  - lang: de
+    role: translation
+    text: Vertraute
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q66372304
+creator: pierre-auguste-renoir
+created: 1878
+materials: [oil paint, canvas]
+dimensions: [61.5, 50.5]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1923.26
+web_url: https://www.bundessammlungen.ch/de/collection/item/11220/
+wikidata_id: Q66372304
+metadata:
+  sources: [Wikidata Q66372304 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Pierre-Auguste_Renoir_-_Confidences.jpg/1280px-Pierre-Auguste_Renoir_-_Confidences.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Confidences.jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q66372304
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q66372304
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q66372304
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q66372304
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q66372304
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q66372304

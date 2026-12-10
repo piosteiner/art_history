@@ -1,0 +1,50 @@
+public_id: 135399
+title_lang: de
+title: Wald-Hexen
+names:
+  - lang: en
+    role: translation
+    text: Forest Witches
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133256111
+creator: paul-klee
+created: 1938
+materials: [oil paint, paper]
+dimensions: [99, 74]
+institution: fondation-beyeler
+inventory_number: "99.1"
+web_url: https://artsandculture.google.com/asset/ewHxkAH4h2Sjtw
+wikidata_id: Q133256111
+metadata:
+  sources: [Wikidata Q133256111 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Paul_Klee_-_Forest_Witches_-_Google_Art_Project.jpg/1280px-Paul_Klee_-_Forest_Witches_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Forest_Witches_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133256111
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133256111
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133256111
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133256111
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133256111
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133256111

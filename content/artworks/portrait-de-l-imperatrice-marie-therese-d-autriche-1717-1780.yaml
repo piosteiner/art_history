@@ -1,0 +1,58 @@
+public_id: 136162
+title_lang: fr
+title: Portrait de l'impératrice Marie-Thérèse d'Autriche (1717-1780)
+names:
+  - lang: fr
+    role: original
+    text: Portrait de l'impératrice Marie-Thérèse d'Autriche
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q106765943
+creator: jean-etienne-liotard
+created: 1762
+materials: [pastel crayon]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: 1839-0010
+web_url: https://collections.geneve.ch/mah/oeuvre/portrait-de-limperatrice-marie-therese-dautriche-1717-1780/1839-0010
+wikidata_id: Q106765943
+metadata:
+  sources: [Wikidata Q106765943 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/maria-theresa-of-austria
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q106765943
+  - type: depicts_person
+    to: person/maria-theresa-of-spain
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q106765943
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/3b/Jean-%C3%89tienne_Liotard_-_Empress_Maria_Theresia_of_Austria.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jean-%C3%89tienne_Liotard_-_Empress_Maria_Theresia_of_Austria.jpg
+    license: Public domain
+    credit: Jean-Étienne Liotard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q106765943
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q106765943
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q106765943
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q106765943
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q106765943

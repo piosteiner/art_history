@@ -1,0 +1,47 @@
+public_id: 135942
+title_lang: de
+title: Schwarze Schwertlilien
+names:
+  - lang: en
+    role: translation
+    text: Black Iris
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q131913342
+creator: max-beckmann
+created: 1928
+materials: [oil paint, canvas]
+institution: kirchner-museum-davos
+web_url: https://beckmann-gemaelde.org/285-schwarze-schwertlilien
+wikidata_id: Q131913342
+metadata:
+  sources: [Wikidata Q131913342 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/frankfurt
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q131913342
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Beckmann_-_Tiedemann%2C_0285.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Beckmann_-_Tiedemann,_0285.jpg
+    license: Public domain
+    credit: Max Beckmann
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q131913342
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q131913342
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q131913342
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q131913342

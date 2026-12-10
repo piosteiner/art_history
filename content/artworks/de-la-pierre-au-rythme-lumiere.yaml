@@ -1,0 +1,55 @@
+public_id: 136396
+title_lang: fr
+title: De la pierre au rythme lumière
+creator: andre-nicolas-suter
+created: 1986/1987
+created_label: c. 1986
+created_span: uncertain
+materials: [granite]
+dimensions: [150, 150]
+institution: fmac-geneve
+inventory_number: 1987-043
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=168587&page=detail&collections=&table=auteur&critere=Suter+Andr%C3%A9&lettre=S
+location: [6.10493, 46.20987]
+wikidata_id: Q122178498
+metadata:
+  sources: [Wikidata Q122178498 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/vernier
+    period: 1986/1987
+    period_label: c. 1986
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/De_la_pierre_au_rythme_lumi%C3%A8re-Andr%C3%A9_Suter-FMAC_1987-043-IMG_0969.JPG/1280px-De_la_pierre_au_rythme_lumi%C3%A8re-Andr%C3%A9_Suter-FMAC_1987-043-IMG_0969.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:De_la_pierre_au_rythme_lumi%C3%A8re-Andr%C3%A9_Suter-FMAC_1987-043-IMG_0969.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122178498
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122178498
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122178498
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122178498
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122178498
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122178498
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122178498

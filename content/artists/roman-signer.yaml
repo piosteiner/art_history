@@ -1,0 +1,66 @@
+public_id: 134834
+name: Roman Signer
+given_name: Roman
+family_name: Signer
+names:
+  - lang: ja
+    role: translation
+    text: ローマン・シグネール
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q463844
+  - lang: ru
+    role: translation
+    text: Роман Зигнер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q463844
+birth: 1938-05-19
+wikidata_id: Q463844
+metadata:
+  sources: [Wikidata Q463844 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q463844
+  - type: born_in
+    to: place/appenzell
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q463844
+      - url: https://recherche.sik-isea.ch/sik:person-4001595/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/st-gallen
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q463844
+  - type: associated_with
+    to: movement/abstract-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q463844
+identifiers:
+  bnf: 12417561m
+  gnd: "118838725"
+  idref: "081013698"
+  lc: n80063732
+  rkd: "221880"
+  sikart: "4001595"
+  ulan: "500096318"
+  viaf: "96390236"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q463844
+    - url: https://recherche.sik-isea.ch/sik:person-4001595/in/sikart
+      source: sikart
+      accessed: 2026-12-09

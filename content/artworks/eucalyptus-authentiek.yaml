@@ -1,0 +1,49 @@
+public_id: 135322
+title_lang: nl
+title: Eucalyptus (authentiek)
+names:
+  - lang: en
+    role: original
+    text: Eucalyptus
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q102257314
+creator: piet-mondrian
+created: 1912
+materials: [oil paint, canvas]
+dimensions: [60, 51]
+institution: fondation-beyeler
+inventory_number: "59.7"
+wikidata_id: Q102257314
+metadata:
+  sources: [Wikidata Q102257314 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/dd/Piet_Mondriaan_-_Eucalyptus_%28authentiek%29_-_B22_-_Piet_Mondrian%2C_catalogue_raisonn%C3%A9.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Piet_Mondriaan_-_Eucalyptus_(authentiek)_-_B22_-_Piet_Mondrian,_catalogue_raisonn%C3%A9.jpg
+    license: Public domain
+    credit: Piet Mondrian
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q102257314
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q102257314
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q102257314
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q102257314
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q102257314
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q102257314

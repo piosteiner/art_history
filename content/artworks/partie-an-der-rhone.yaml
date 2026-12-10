@@ -1,0 +1,33 @@
+public_id: 136058
+title_lang: de
+title: Partie an der Rhone
+creator: ferdinand-hodler
+created: c. 1891
+created_span: uncertain
+materials: [oil paint, canvas]
+institution: bundner-kunstmuseum
+wikidata_id: Q117537930
+metadata:
+  sources: [Wikidata Q117537930 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Hodler_-_Partie_an_der_Rhone_-_ca1891.jpeg/1280px-Hodler_-_Partie_an_der_Rhone_-_ca1891.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Partie_an_der_Rhone_-_ca1891.jpeg
+    license: Public domain
+    credit: Ferdinand Hodler
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q117537930
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q117537930
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q117537930
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q117537930

@@ -1,0 +1,36 @@
+public_id: 135564
+title: Iphigenie.
+creator: anselm-feuerbach
+created: 1870
+materials: [oil paint, canvas]
+dimensions: [62.5, 49.5]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+wikidata_id: Q126721521
+metadata:
+  sources: [Wikidata Q126721521 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/AnselmFeuerbach_Iphigenia_II.jpg/1280px-AnselmFeuerbach_Iphigenia_II.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:AnselmFeuerbach_Iphigenia_II.jpg
+    license: Public domain
+    credit: Anselm Feuerbach
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q126721521
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q126721521
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q126721521
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q126721521
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q126721521

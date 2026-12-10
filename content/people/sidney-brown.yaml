@@ -1,0 +1,75 @@
+public_id: 134993
+name: Sidney Brown
+given_name: Sidney
+family_name: Brown
+names:
+  - text: Sidney William Brown
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2281881
+  - text: Sidney W. Brown
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2281881
+  - lang: ru
+    role: translation
+    text: Сидни Браун
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2281881
+kind: person
+occupations: [art collector, entrepreneur, patron of the arts]
+birth: 1865-03-07
+death: 1941-08-01
+wikidata_id: Q2281881
+metadata:
+  sources: [Wikidata Q2281881 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q2281881
+  - type: born_in
+    to: place/winterthur
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q2281881
+  - type: died_in
+    to: place/baden
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q2281881
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/65/Sydney_W_Brown_Brown_by_Max_Oppenheimer%2C_museum_Langmatt.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Sydney_W_Brown_Brown_by_Max_Oppenheimer,_museum_Langmatt.jpg
+    license: Public domain
+    credit: Max Oppenheimer
+identifiers:
+  bnf: 14403647f
+  dodis: P25434
+  gnd: "120271095"
+  hls: "029569"
+  lc: nr94030621
+  rkd: "500189"
+  viaf: "839057"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q2281881
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q2281881
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q2281881
+  occupations:
+    - accessed: 2026-12-09
+      property: P106
+      wikidata: Q2281881

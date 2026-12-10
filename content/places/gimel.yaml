@@ -1,0 +1,16 @@
+public_id: 134720
+name: Gimel
+kind: settlement
+location: [6.30658, 46.51015]
+wikidata_id: Q70245
+metadata:
+  sources: [Wikidata Q70245 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q70245
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q70245

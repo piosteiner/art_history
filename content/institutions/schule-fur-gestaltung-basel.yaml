@@ -1,0 +1,16 @@
+public_id: 134824
+name: Schule für Gestaltung Basel
+kind: art academy
+founded: 1980
+wikidata_id: Q1540070
+metadata:
+  sources: [Wikidata Q1540070 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1540070
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1540070

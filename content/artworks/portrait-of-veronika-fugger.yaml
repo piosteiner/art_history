@@ -1,0 +1,48 @@
+public_id: 135397
+title: Portrait of Veronika Fugger
+names:
+  - lang: de
+    role: translation
+    text: Bildnis von Veronika Fugger
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q58211543
+creator: joseph-heintz-the-elder
+created: 1598
+materials: [oil paint, canvas]
+dimensions: [87, 70]
+institution: kunstmuseum-bern
+inventory_number: G1817
+wikidata_id: Q58211543
+metadata:
+  sources: [Wikidata Q58211543 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Joseph_Heintz_d._%C3%84._-_Bildnis_von_Veronika_Fugger_%281598%29.jpg/1280px-Joseph_Heintz_d._%C3%84._-_Bildnis_von_Veronika_Fugger_%281598%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Joseph_Heintz_d._%C3%84._-_Bildnis_von_Veronika_Fugger_(1598).jpg
+    license: Public domain
+    credit: Joseph Heintz the Elder
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q58211543
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q58211543
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q58211543
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q58211543
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q58211543
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q58211543

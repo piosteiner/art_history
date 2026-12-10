@@ -14,12 +14,21 @@ relationships:
       - accessed: 2026-11-12
         property: P27
         wikidata: Q364847
+  - type: born_in
+    to: place/solothurn-2
+    sources:
+      - url: https://recherche.sik-isea.ch/sik:person-4022900/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/munich
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q364847
+      - url: https://recherche.sik-isea.ch/sik:person-4022900/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/a/ab/Thoma_froelicher.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Thoma_froelicher.jpg
@@ -38,7 +47,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q364847
+    - url: https://recherche.sik-isea.ch/sik:person-4022900/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q364847
+    - url: https://recherche.sik-isea.ch/sik:person-4022900/in/sikart
+      source: sikart
+      accessed: 2026-12-09

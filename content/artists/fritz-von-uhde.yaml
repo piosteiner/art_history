@@ -1,0 +1,18 @@
+public_id: 135529
+name: Fritz von Uhde
+given_name: Fritz
+family_name: von Uhde
+birth: 1848-05-22
+death: 1911-02-25
+wikidata_id: Q210201
+metadata:
+  sources: [Wikidata Q210201 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q210201
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q210201

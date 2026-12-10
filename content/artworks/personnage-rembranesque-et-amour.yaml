@@ -1,0 +1,32 @@
+public_id: 135676
+title: Personnage rembranesque et amour
+creator: pablo-picasso
+created: 1969-02-19
+materials: [oil paint, canvas]
+dimensions: [162, 130]
+institution: sammlung-rosengart
+web_url: https://www.rosengart.ch/images/content/EG-PicassoRauminfofranzoesisch.pdf
+wikidata_id: Q135411193
+metadata:
+  sources: [Wikidata Q135411193 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135411193
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135411193
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135411193
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135411193
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135411193

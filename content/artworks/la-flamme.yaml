@@ -1,0 +1,52 @@
+public_id: 136444
+title_lang: fr
+title: La Flamme
+creator: andre-bucher
+created: 1976
+materials: [bronze]
+dimensions: [200, 54, 54]
+institution: fmac-geneve
+inventory_number: 1976-001
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=191394&page=detail&collections=&table=libre&critere=lancy&x=0&y=0#
+location: [6.11966, 46.1976]
+wikidata_id: Q121064805
+metadata:
+  sources: [Wikidata Q121064805 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1976
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/La_Flamme-Andre_Bucher-IMG_3901.JPG/1280px-La_Flamme-Andre_Bucher-IMG_3901.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:La_Flamme-Andre_Bucher-IMG_3901.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121064805
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q121064805
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q121064805
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121064805
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q121064805
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121064805
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q121064805

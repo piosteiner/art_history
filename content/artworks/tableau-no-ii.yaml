@@ -1,0 +1,42 @@
+public_id: 135327
+title_lang: nl
+title: Tableau no. II
+creator: piet-mondrian
+created: 1921
+materials: [oil paint, canvas]
+dimensions: [75.5, 65.5]
+institution: fondation-beyeler
+inventory_number: "94.3"
+wikidata_id: Q102257650
+metadata:
+  sources: [Wikidata Q102257650 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f5/Piet_Mondriaan_-_Tableau_no._II_-_B121.154_%28first_state%29_-_Piet_Mondrian%2C_catalogue_raisonn%C3%A9.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Piet_Mondriaan_-_Tableau_no._II_-_B121.154_(first_state)_-_Piet_Mondrian,_catalogue_raisonn%C3%A9.jpg
+    license: Public domain
+    credit: Piet Mondrian
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q102257650
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q102257650
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q102257650
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q102257650
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q102257650
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q102257650

@@ -1,0 +1,50 @@
+public_id: 136423
+title: Clémentine
+creator: heinz-schwarz
+created: 1974
+materials: [bronze]
+dimensions: [183, 40]
+institution: fmac-geneve
+inventory_number: 1975-006
+location: [6.14905, 46.20016]
+wikidata_id: Q112746275
+metadata:
+  sources: [Wikidata Q112746275 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1974
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Statue_Cl%C3%A9mentine_%28Heinz_Schwarz%29_%C3%A0_Gen%C3%A8ve_%28Suisse%29_en_ao%C3%BBt_2018.jpg/1280px-Statue_Cl%C3%A9mentine_%28Heinz_Schwarz%29_%C3%A0_Gen%C3%A8ve_%28Suisse%29_en_ao%C3%BBt_2018.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Statue_Cl%C3%A9mentine_(Heinz_Schwarz)_%C3%A0_Gen%C3%A8ve_(Suisse)_en_ao%C3%BBt_2018.jpg
+    license: CC0
+    credit: Benoît Prieur
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q112746275
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q112746275
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q112746275
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q112746275
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q112746275
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q112746275
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q112746275

@@ -1,0 +1,61 @@
+public_id: 135610
+title: The Death of Ophelia
+names:
+  - lang: fr
+    role: translation
+    text: La Mort d'Ophélie
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q91932260
+  - lang: de
+    role: translation
+    text: Der Tod von Ophelia
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q91932260
+  - lang: ja
+    role: translation
+    text: オフィーリアの死
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q91932260
+creator: eugene-delacroix
+created: 1853
+materials: [oil paint, canvas]
+dimensions: [55, 64]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1960.1
+web_url: https://www.bundessammlungen.ch/de/collection/item/11364/
+wikidata_id: Q91932260
+metadata:
+  sources: [Wikidata Q91932260 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f9/Delacroix_-_Ophelias_Tod%2C_1844.png
+    source_url: https://commons.wikimedia.org/wiki/File:Delacroix_-_Ophelias_Tod,_1844.png
+    license: CC BY-SA 4.0
+    credit: Eugène Delacroix
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q91932260
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q91932260
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q91932260
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q91932260
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q91932260
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q91932260

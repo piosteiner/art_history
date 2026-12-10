@@ -1,0 +1,52 @@
+public_id: 136338
+title_lang: fr
+title: Le grand voyage
+creator: andre-raboud
+created: 1980
+materials: [granite]
+dimensions: [180, 100]
+institution: fmac-geneve
+inventory_number: 1984-013
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=336668&page=detail&collections=&table=libre&critere=grand+voyage&x=0&y=0
+location: [6.16745, 46.20949]
+wikidata_id: Q121789454
+metadata:
+  sources: [Wikidata Q121789454 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1980
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Le_grand_voyage-Andr%C3%A9_Raboud-FMAC_1984-013-IMG_8035.JPG/1280px-Le_grand_voyage-Andr%C3%A9_Raboud-FMAC_1984-013-IMG_8035.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Le_grand_voyage-Andr%C3%A9_Raboud-FMAC_1984-013-IMG_8035.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121789454
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q121789454
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q121789454
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121789454
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q121789454
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121789454
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q121789454

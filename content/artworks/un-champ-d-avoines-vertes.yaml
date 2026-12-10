@@ -1,0 +1,48 @@
+public_id: 135863
+title: Un champ d'avoines vertes
+names:
+  - lang: de
+    role: translation
+    text: Feld mit grünem Hafer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114067214
+creator: felix-vallotton
+created: 1912
+materials: [oil paint, canvas]
+dimensions: [73, 100]
+institution: kunstmuseum-solothurn
+inventory_number: A 80.192
+wikidata_id: Q114067214
+metadata:
+  sources: [Wikidata Q114067214 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/4f/Vallotton_-_Un_champ_d%27avoines_vertes%2C_1912%2C_Inv.-Nr._A_80.192.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Un_champ_d%27avoines_vertes,_1912,_Inv.-Nr._A_80.192.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114067214
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114067214
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114067214
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q114067214
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114067214
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q114067214

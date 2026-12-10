@@ -1,0 +1,78 @@
+public_id: 134649
+name_lang: de
+name: Aargauer Kunsthaus
+names:
+  - text: Aargauer Kunsthaus (Sammlung)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q301250
+  - text: Aargau house of art (collection)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q301250
+  - lang: fr
+    role: translation
+    text: musée des Beaux-Arts d'Argovie
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q301250
+  - lang: it
+    role: translation
+    text: Collezione del Museo di Belle Arti di Argovia
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q301250
+  - lang: ja
+    role: translation
+    text: アールガウ美術館
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q301250
+  - lang: ru
+    role: translation
+    text: Аргауская художественная галерея
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q301250
+kind: museum
+founded: 1956
+place: aarau
+location: [8.04451, 47.39]
+address: Aargauerplatz 1, 5001 Aarau
+website_url: https://www.aargauerkunsthaus.ch
+wikidata_id: Q301250
+metadata:
+  sources: [Wikidata Q301250 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Aargauer_Kunsthaus_1.jpg/1280px-Aargauer_Kunsthaus_1.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Aargauer_Kunsthaus_1.jpg
+    license: CC BY-SA 3.0
+    credit: Rudolf Künzli
+identifiers:
+  bnf: 11991165t
+  gnd: 4205540-4
+  idref: "076924378"
+  lc: n50069453
+  ulan: "500234030"
+  viaf: "128413181"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q301250
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q301250
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q301250
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q301250
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q301250

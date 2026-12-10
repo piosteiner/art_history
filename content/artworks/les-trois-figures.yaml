@@ -1,0 +1,44 @@
+public_id: 135891
+title_lang: fr
+title: Les trois figures
+names:
+  - lang: en
+    role: translation
+    text: Three People
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114067217
+creator: fernand-leger
+created: 1921
+materials: [oil paint, canvas]
+dimensions: [91.5, 73]
+institution: kunstmuseum-solothurn
+inventory_number: C I 728
+wikidata_id: Q114067217
+metadata:
+  sources: [Wikidata Q114067217 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114067217
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114067217
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114067217
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q114067217
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114067217
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q114067217

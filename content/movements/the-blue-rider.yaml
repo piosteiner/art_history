@@ -1,0 +1,16 @@
+public_id: 135174
+name: The Blue Rider
+kind: movement
+period: 1911
+wikidata_id: Q117035
+metadata:
+  sources: [Wikidata Q117035 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q117035
+  period:
+    - accessed: 2026-12-09
+      property: P580
+      wikidata: Q117035

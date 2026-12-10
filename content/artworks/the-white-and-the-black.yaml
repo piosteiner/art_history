@@ -1,0 +1,73 @@
+public_id: 135714
+title: The White and the Black
+names:
+  - lang: nl
+    role: translation
+    text: De blanke en de zwarte
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18331571
+  - lang: fr
+    role: translation
+    text: La Blanche et la Noire
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18331571
+  - lang: de
+    role: translation
+    text: Die Weiße und die Schwarze
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18331571
+  - lang: it
+    role: translation
+    text: La bianca e la nera
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18331571
+  - lang: es
+    role: translation
+    text: La blanca y la negra
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18331571
+creator: felix-vallotton
+created: 1913
+materials: [oil paint, canvas]
+dimensions: [114, 147]
+institution: villa-flora
+inventory_number: Lg 2739
+web_url: https://web.archive.org/web/20161228124754/http://www.stiftung-moritzburg.de/sonderausstellungen/einzelansicht/?tx_ttnews%5Btt_news%5D=888&cHash=0ded015fb18e0c462ed4ed2058945333
+wikidata_id: Q18331571
+metadata:
+  sources: [Wikidata Q18331571 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/La_Blanche_et_la_Noire_-_F%C3%A9lix_Vallotton_-_1913.jpg/1280px-La_Blanche_et_la_Noire_-_F%C3%A9lix_Vallotton_-_1913.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:La_Blanche_et_la_Noire_-_F%C3%A9lix_Vallotton_-_1913.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q18331571
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q18331571
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q18331571
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q18331571
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q18331571
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q18331571

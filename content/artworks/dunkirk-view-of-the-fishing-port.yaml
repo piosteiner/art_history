@@ -1,0 +1,55 @@
+public_id: 135672
+title: Dunkirk, view of the fishing port
+names:
+  - lang: fr
+    role: translation
+    text: Dunkerque, vue du port de pêche
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18177863
+  - lang: de
+    role: translation
+    text: Dünkirchen, Blick auf den Fischhafen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18177863
+creator: jean-baptiste-camille-corot
+created: 1873
+materials: [canvas, oil paint]
+dimensions: [46.5, 55.5]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1949.2
+web_url: https://www.bundessammlungen.ch/de/collection/item/11329/
+wikidata_id: Q18177863
+metadata:
+  sources: [Wikidata Q18177863 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/79/Corot_-_D%C3%BCnkirchen%2C_Blick_von_einem_Fischereibecken_aus%2C_1873.png
+    source_url: https://commons.wikimedia.org/wiki/File:Corot_-_D%C3%BCnkirchen,_Blick_von_einem_Fischereibecken_aus,_1873.png
+    license: Public domain
+    credit: Jean-Baptiste Camille Corot
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q18177863
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q18177863
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q18177863
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q18177863
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q18177863
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q18177863

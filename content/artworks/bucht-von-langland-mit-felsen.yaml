@@ -1,0 +1,55 @@
+public_id: 135429
+title_lang: de
+title: Bucht von Langland mit Felsen
+names:
+  - lang: en
+    role: translation
+    text: Storr's Rock, Langland Bay-Morning
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92787524
+  - lang: fr
+    role: translation
+    text: La Baie de Langland, Storr's Rock, Matin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92787524
+creator: alfred-sisley
+created: 1897
+materials: [oil paint, canvas]
+dimensions: [65.5, 81.5]
+institution: kunstmuseum-bern
+inventory_number: G 1851
+wikidata_id: Q92787524
+metadata:
+  sources: [Wikidata Q92787524 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Alfred_Sisley_013.jpg/1280px-Alfred_Sisley_013.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Alfred_Sisley_013.jpg
+    license: Public domain
+    credit: Alfred Sisley
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92787524
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92787524
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92787524
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92787524
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92787524
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q92787524

@@ -1,0 +1,101 @@
+public_id: 134837
+name: Urs Fischer
+given_name: Urs
+family_name: Fischer
+names:
+  - lang: ja
+    role: translation
+    text: ウルス・フィッシャー
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q503641
+  - lang: zh
+    role: translation
+    text: 烏爾斯·費歇爾
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q503641
+  - lang: ko
+    role: translation
+    text: 우르스 피셔
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q503641
+  - lang: ru
+    role: translation
+    text: Урс Фишер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q503641
+birth: 1973-05-02
+wikidata_id: Q503641
+metadata:
+  sources: [Wikidata Q503641 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q503641
+  - type: born_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q503641
+      - url: https://recherche.sik-isea.ch/sik:person-9794539/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q503641
+  - type: worked_in
+    to: place/new-york-city
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q503641
+  - type: worked_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q503641
+  - type: student_of
+    to: artist/didier-vermeiren
+    sources:
+      - accessed: 2026-12-09
+        property: P1066
+        wikidata: Q503641
+  - type: associated_with
+    to: movement/conceptual-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q503641
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a1/Urs_Fisher_en_Ciudad_de_M%C3%A9xico.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Urs_Fisher_en_Ciudad_de_M%C3%A9xico.jpg
+    license: CC BY-SA 4.0
+    credit: TSolange
+identifiers:
+  bnf: "145688704"
+  gnd: "122387821"
+  idref: "078158834"
+  lc: no2002012755
+  rkd: "239892"
+  sikart: "9794539"
+  ulan: "500293983"
+  viaf: "2713914"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q503641
+    - url: https://recherche.sik-isea.ch/sik:person-9794539/in/sikart
+      source: sikart
+      accessed: 2026-12-09

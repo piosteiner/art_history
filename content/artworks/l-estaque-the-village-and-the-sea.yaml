@@ -1,0 +1,51 @@
+public_id: 135585
+title: L'Estaque, the Village and the Sea
+names:
+  - lang: fr
+    role: translation
+    text: L'Estaque, le village et la mer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67959115
+creator: paul-cezanne
+created: 1882
+materials: [oil paint, canvas]
+dimensions: [53.5, 64.5]
+institution: sammlung-rosengart
+web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=480
+wikidata_id: Q67959115
+metadata:
+  sources: [Wikidata Q67959115 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/l-estaque
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q67959115
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Paul_C%C3%A9zanne_-_L%27Estaque%2C_the_Village_and_the_Sea_-_Rosengart_collection.jpg/1280px-Paul_C%C3%A9zanne_-_L%27Estaque%2C_the_Village_and_the_Sea_-_Rosengart_collection.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_L%27Estaque,_the_Village_and_the_Sea_-_Rosengart_collection.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67959115
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67959115
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67959115
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67959115
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67959115

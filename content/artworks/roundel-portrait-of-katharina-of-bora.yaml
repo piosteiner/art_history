@@ -1,0 +1,69 @@
+public_id: 136203
+title_lang: en
+title: Roundel portrait of Katharina of Bora
+names:
+  - lang: en
+    role: original
+    text: Round Portrait of Katharina von Bora, wife of Martin Luther
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q110209527
+  - lang: nl
+    role: translation
+    text: Deksel-portret van Katharina von Bora, wife of Martin Luther
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q110209527
+  - lang: fr
+    role: translation
+    text: Portrait de Katharina von Bora, l'épouse de Martin Luther
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q110209527
+  - lang: de
+    role: translation
+    text: Kapselbildnis der Katharina von Bora, der Gattin Martin Luthers
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q110209527
+creator: lucas-cranach-the-elder
+created: 1525
+materials: [mixed technique, beech wood]
+institution: kunstmuseum-basel
+inventory_number: 177 a
+wikidata_id: Q110209527
+metadata:
+  sources: [Wikidata Q110209527 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/katharina-von-bora
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q110209527
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Katharina_von_Bora%2C_Remember_Me_exhibition%2C_Rijksmuseum_122_%28cropped%29.jpg/1280px-Katharina_von_Bora%2C_Remember_Me_exhibition%2C_Rijksmuseum_122_%28cropped%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Katharina_von_Bora,_Remember_Me_exhibition,_Rijksmuseum_122_(cropped).jpg
+    license: Public domain
+    credit: Jane023
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q110209527
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q110209527
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q110209527
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q110209527
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q110209527

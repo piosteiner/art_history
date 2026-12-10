@@ -1,0 +1,37 @@
+public_id: 136025
+title_lang: de
+title: Kinderporträt Barbara von Orelli
+created: 1682-03
+materials: [oil paint, canvas]
+dimensions: [90, 75]
+institution: swiss-national-museum
+inventory_number: LM-22506
+wikidata_id: Q121127034
+metadata:
+  sources: [Wikidata Q121127034 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/5a/Kinderportr%C3%A4t_Barbara_von_Orelli_1682.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Kinderportr%C3%A4t_Barbara_von_Orelli_1682.jpg
+    license: Public domain
+    credit: anonymous / Unidentified painter
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121127034
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121127034
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q121127034
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121127034
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q121127034

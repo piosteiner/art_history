@@ -1,0 +1,18 @@
+public_id: 134708
+name: Benedetto Cacciatori
+given_name: Benedetto
+family_name: Cacciatori
+birth: 1794-12-29
+death: 1871-09-25
+wikidata_id: Q2895728
+metadata:
+  sources: [Wikidata Q2895728 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q2895728
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q2895728

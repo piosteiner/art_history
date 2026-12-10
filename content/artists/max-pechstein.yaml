@@ -1,0 +1,18 @@
+public_id: 135729
+name: Max Pechstein
+given_name: Max
+family_name: Pechstein
+birth: 1881-12-31
+death: 1955-06-29
+wikidata_id: Q162105
+metadata:
+  sources: [Wikidata Q162105 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q162105
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q162105

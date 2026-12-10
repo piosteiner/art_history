@@ -1,0 +1,44 @@
+public_id: 135796
+title_lang: de
+title: Sie brüllt, wir spielen
+names:
+  - lang: fr
+    role: translation
+    text: Elle mugit, nous jouons
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q112210846
+creator: paul-klee
+created: 1928
+materials: [oil paint, canvas]
+dimensions: [43.5, 56.5]
+institution: zentrum-paul-klee
+wikidata_id: Q112210846
+metadata:
+  sources: [Wikidata Q112210846 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Sie_br%C3%BCllt%2C_wir_spielen%2C_Paul_Klee_%281928%29.jpg/1280px-Sie_br%C3%BCllt%2C_wir_spielen%2C_Paul_Klee_%281928%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Sie_br%C3%BCllt,_wir_spielen,_Paul_Klee_(1928).jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q112210846
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q112210846
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q112210846
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q112210846
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q112210846

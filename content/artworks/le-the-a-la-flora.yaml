@@ -1,0 +1,33 @@
+public_id: 135781
+title: Le Thé à la Flora
+creator: henri-manguin
+created: 1912
+institution: villa-flora
+wikidata_id: Q108889342
+metadata:
+  sources: [Wikidata Q108889342 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/hedy-hahnloser-buhler
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q108889342
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/dc/Le_Th%C3%A9_%C3%A0_la_Flora.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Le_Th%C3%A9_%C3%A0_la_Flora.jpg
+    license: Public domain
+    credit: Henri Manguin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q108889342
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q108889342
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q108889342

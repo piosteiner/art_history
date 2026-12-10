@@ -1,0 +1,18 @@
+public_id: 136392
+name: Jean-Daniel Guerry
+given_name: Jean-Daniel
+family_name: Guerry
+birth: 1911
+death: 1971
+wikidata_id: Q122173351
+metadata:
+  sources: [Wikidata Q122173351 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q122173351
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q122173351

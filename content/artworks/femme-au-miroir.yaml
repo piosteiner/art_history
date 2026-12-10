@@ -1,0 +1,37 @@
+public_id: 136238
+title_lang: fr
+title: Femme au miroir
+creator: pablo-picasso
+created: 1959
+materials: [oil paint, enamel paint, canvas]
+dimensions: [100, 81]
+institution: fondation-planque
+inventory_number: FSJP-998-132
+wikidata_id: Q133160567
+metadata:
+  sources: [Wikidata Q133160567 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133160567
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133160567
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133160567
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133160567
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133160567
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133160567

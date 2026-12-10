@@ -1,0 +1,36 @@
+public_id: 136030
+title: Porträt des Niklaus Tscharner
+creator: jakob-emanuel-handmann
+created: 1755
+materials: [oil paint, canvas]
+dimensions: [83.5, 65]
+institution: swiss-national-museum
+wikidata_id: Q122186684
+metadata:
+  sources: [Wikidata Q122186684 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/19/Niklaus_Tscharner_1755.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Niklaus_Tscharner_1755.jpg
+    license: Public domain
+    credit: Jakob Emanuel Handmann
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122186684
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122186684
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122186684
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122186684
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122186684

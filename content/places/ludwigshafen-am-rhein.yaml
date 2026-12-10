@@ -1,0 +1,41 @@
+public_id: 135351
+name: Ludwigshafen am Rhein
+names:
+  - lang: zh
+    role: translation
+    text: 路德维希港
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2910
+  - lang: ko
+    role: translation
+    text: 루트비히스하펜
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2910
+  - lang: ru
+    role: translation
+    text: Людвигсхафен-на-Рейне
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2910
+kind: settlement
+parent: rheinland-pfalz
+country_code: DE
+location: [8.43528, 49.48111]
+wikidata_id: Q2910
+metadata:
+  sources: [Wikidata Q2910 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q2910
+  parent:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q2910
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q2910

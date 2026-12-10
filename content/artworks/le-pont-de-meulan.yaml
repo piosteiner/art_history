@@ -1,0 +1,42 @@
+public_id: 136214
+title_lang: fr
+title: Le Pont de Meulan
+creator: roger-de-la-fresnaye
+created: 1911
+materials: [oil paint, canvas]
+dimensions: [60.5, 72.6]
+institution: fondation-planque
+inventory_number: FJSP-998-106
+wikidata_id: Q128795907
+metadata:
+  sources: [Wikidata Q128795907 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Roger_de_La_Fresnaye_-_Le_Pont_de_Meulan.jpg/1280px-Roger_de_La_Fresnaye_-_Le_Pont_de_Meulan.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Roger_de_La_Fresnaye_-_Le_Pont_de_Meulan.jpg
+    license: Public domain
+    credit: Roger de La Fresnaye
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q128795907
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q128795907
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q128795907
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q128795907
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q128795907
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q128795907

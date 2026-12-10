@@ -1,0 +1,43 @@
+public_id: 135987
+title: Baigneur assis au bord de l'eau
+creator: paul-cezanne
+created: c. 1876
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [29, 21]
+institution: sammlung-im-obersteg
+inventory_number: Im 1071
+web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=264
+wikidata_id: Q94637072
+metadata:
+  sources: [Wikidata Q94637072 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/64/C%C3%A9zanne_-_FWN_927.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:C%C3%A9zanne_-_FWN_927.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94637072
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94637072
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q94637072
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q94637072
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94637072
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q94637072

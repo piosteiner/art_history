@@ -1,0 +1,13 @@
+public_id: 134944
+name_lang: fr
+name: La Première aventure céleste de Monsieur Antipyrine
+wikidata_id: Q24307754
+metadata:
+  sources: [Wikidata Q24307754 (retrieved 2026-12-09)]
+relationships:
+  - type: written_by
+    to: artist/tristan-tzara
+    sources:
+      - accessed: 2026-12-09
+        property: P50
+        wikidata: Q24307754

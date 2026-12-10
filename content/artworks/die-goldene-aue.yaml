@@ -1,0 +1,37 @@
+public_id: 135535
+title_lang: de
+title: Die goldene Aue
+creator: ferdinand-hodler
+created: 1890
+materials: [oil paint, canvas]
+dimensions: [70.5, 52]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+wikidata_id: Q117536875
+metadata:
+  sources: [Wikidata Q117536875 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Hodler_-_Die_goldene_Aue_-_1890.jpeg/1280px-Hodler_-_Die_goldene_Aue_-_1890.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Die_goldene_Aue_-_1890.jpeg
+    license: Public domain
+    credit: Ferdinand Hodler
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q117536875
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q117536875
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q117536875
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q117536875
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q117536875

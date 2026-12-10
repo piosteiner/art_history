@@ -1,0 +1,62 @@
+public_id: 135470
+title_lang: de
+title: Kastanienbäume in Louveciennes, Frühling
+names:
+  - lang: en
+    role: original
+    text: Chestnut Trees at Louveciennes, Spring
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609594
+  - lang: fr
+    role: original
+    text: Châtaigniers à Louveciennes (printemps)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609594
+  - lang: fr
+    role: original
+    text: Châtaigniers à Louveciennes au printemps
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609594
+creator: camille-pissarro
+created: 1870
+materials: [oil paint, canvas]
+dimensions: [59.5, 73]
+institution: museum-langmatt
+inventory_number: "168"
+web_url: https://www.langmatt.ch/en/collection/camille-pissarro-chestnut-trees-at-louveciennes-spring-1870
+wikidata_id: Q67609594
+metadata:
+  sources: [Wikidata Q67609594 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ch%C3%A2taigniers_%C3%A0_Louveciennes_au_printemps_-_Camille_Pissarro_-_Museum_Langmatt-8637_%28without_frame%29.jpg/1280px-Ch%C3%A2taigniers_%C3%A0_Louveciennes_au_printemps_-_Camille_Pissarro_-_Museum_Langmatt-8637_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ch%C3%A2taigniers_%C3%A0_Louveciennes_au_printemps_-_Camille_Pissarro_-_Museum_Langmatt-8637_(without_frame).jpg
+    license: Public domain
+    credit: Camille Pissarro
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67609594
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67609594
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67609594
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67609594
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67609594
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67609594

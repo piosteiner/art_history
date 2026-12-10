@@ -1,0 +1,72 @@
+public_id: 134662
+name_lang: fr
+name: Musée cantonal des Beaux-Arts de Lausanne
+names:
+  - text: Musee cantonal des beaux-arts de Lausanne
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3329523
+  - text: Kantonales Museum der schönen Künste Lausanne
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3329523
+  - text: Musée cantonal des beaux-arts de Lausanne
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3329523
+  - text: Vaud Museum of Fine Arts
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3329523
+  - lang: ja
+    role: translation
+    text: ローザンヌ州立美術館
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3329523
+  - lang: en
+    role: translation
+    text: Cantonal Museum of Fine Arts
+kind: museum
+founded: 1841
+place: lausanne
+location: [6.62544, 46.51799]
+address: Place de la Gare 16, 1003 Lausanne
+website_url: https://www.mcba.ch
+collection_url: https://www.mcba.ch/en/collection/
+wikidata_id: Q3329523
+metadata:
+  sources: [Wikidata Q3329523 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/MCBA-ext%C3%A9rieur-03.jpg/1280px-MCBA-ext%C3%A9rieur-03.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:MCBA-ext%C3%A9rieur-03.jpg
+    license: CC BY-SA 4.0
+    credit: MHM55
+identifiers:
+  bnf: 11877339p
+  gnd: 214584-4
+  idref: "026545942"
+  lc: n80103755
+  ulan: "500237733"
+  viaf: "248189299"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q3329523
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q3329523
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q3329523
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q3329523
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q3329523

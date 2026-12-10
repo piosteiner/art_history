@@ -1,0 +1,44 @@
+public_id: 135596
+title_lang: fr
+title: Laurette au turban blanc
+names:
+  - lang: en
+    role: translation
+    text: Laurette with White Turban
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67959121
+creator: henri-matisse
+created: 1916
+materials: [oil paint, panel]
+dimensions: [32, 26.5]
+institution: sammlung-rosengart
+wikidata_id: Q67959121
+metadata:
+  sources: [Wikidata Q67959121 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/2a/Laurette_au_turban_blanc%2C_par_Henri_Matisse.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Laurette_au_turban_blanc,_par_Henri_Matisse.jpg
+    license: Public domain
+    credit: Henri Matisse
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67959121
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67959121
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67959121
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67959121
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67959121

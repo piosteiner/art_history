@@ -1,0 +1,37 @@
+public_id: 136184
+title: Bust of Marcus_Aurelus-MAHG 19050
+created: 161/169
+created_label: c. 160s
+created_span: uncertain
+materials: [marble]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "19050"
+wikidata_id: Q120906727
+metadata:
+  sources: [Wikidata Q120906727 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Bust_of_Marcus_Aurelus-MAHG_19050-IMG_2601.JPG/1280px-Bust_of_Marcus_Aurelus-MAHG_19050-IMG_2601.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Bust_of_Marcus_Aurelus-MAHG_19050-IMG_2601.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q120906727
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q120906727
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q120906727
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q120906727
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q120906727

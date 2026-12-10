@@ -1,0 +1,113 @@
+public_id: 134816
+name: Eugen Gomringer
+given_name: Eugen
+family_name: Gomringer
+names:
+  - lang: ru
+    role: translation
+    text: Ойген Гомрингер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q123516
+birth: 1925-01-20
+death: 2025-08-21
+wikidata_id: Q123516
+metadata:
+  sources: [Wikidata Q123516 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/bolivia
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q123516
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q123516
+  - type: born_in
+    to: place/cachuela-esperanza
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q123516
+      - url: https://recherche.sik-isea.ch/sik:person-9665280/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/bamberg
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q123516
+      - url: https://recherche.sik-isea.ch/sik:person-9665280/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/dusseldorf
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q123516
+  - type: worked_in
+    to: place/rehau
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q123516
+  - type: worked_in
+    to: place/ulm
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q123516
+  - type: studied_at
+    to: institution/university-of-bern
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q123516
+  - type: member_of
+    to: institution/academy-of-arts-berlin
+    sources:
+      - accessed: 2026-12-09
+        property: P463
+        wikidata: Q123516
+  - type: associated_with
+    to: movement/concrete-poetry
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q123516
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Eugen_Gomringer_auf_dem_Poesiefestival_Berlin_01.jpg/1280px-Eugen_Gomringer_auf_dem_Poesiefestival_Berlin_01.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Eugen_Gomringer_auf_dem_Poesiefestival_Berlin_01.jpg
+    license: CC BY-SA 4.0
+    credit: Kritzolina
+identifiers:
+  bnf: 12805342s
+  dodis: P52112
+  gnd: 11869636X
+  hls: "011833"
+  idref: "074300776"
+  lc: n50034484
+  sikart: "9665280"
+  ulan: "500352087"
+  viaf: "37043702"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q123516
+    - url: https://recherche.sik-isea.ch/sik:person-9665280/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q123516
+    - url: https://recherche.sik-isea.ch/sik:person-9665280/in/sikart
+      source: sikart
+      accessed: 2026-12-09

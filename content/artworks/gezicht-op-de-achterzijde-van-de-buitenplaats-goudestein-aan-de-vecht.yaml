@@ -1,0 +1,56 @@
+public_id: 135171
+title_lang: nl
+title: Gezicht op de achterzijde van de buitenplaats Goudestein aan de Vecht
+names:
+  - lang: en
+    role: translation
+    text: The Castle of Goudestein on the Vecht
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57551537
+  - lang: de
+    role: translation
+    text: Schloss Goedestein an der Vecht
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57551537
+creator: jan-van-der-heyden
+created: 1670
+materials: [oil paint, panel]
+dimensions: [48, 60]
+institution: foundation-e-g-buhrle-collection
+wikidata_id: Q57551537
+metadata:
+  sources: [Wikidata Q57551537 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/goudestein
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q57551537
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/33/HUA-201263-Gezicht_op_de_achtergevel_van_het_huis_Goudestein_in_zijn_omgeving_te_Maarssen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:HUA-201263-Gezicht_op_de_achtergevel_van_het_huis_Goudestein_in_zijn_omgeving_te_Maarssen.jpg
+    license: Public domain
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q57551537
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q57551537
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q57551537
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q57551537
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q57551537

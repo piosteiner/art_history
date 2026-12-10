@@ -1,0 +1,53 @@
+public_id: 135425
+title: Quai de la Bourse, Rouen, afternoon
+names:
+  - text: Rouen Docks, Afternoon
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92787522
+  - lang: fr
+    role: translation
+    text: Quai de la Bourse, Rouen, après-midi
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92787522
+creator: camille-pissarro
+created: 1898
+materials: [oil paint, canvas]
+dimensions: [65, 81]
+institution: kunstmuseum-bern
+inventory_number: G 94.005
+web_url: https://www.akg-images.com/archive/-2UMEBMYCQ3SI4.html
+wikidata_id: Q92787522
+metadata:
+  sources: [Wikidata Q92787522 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/53/Pissarro_-_Pissarro_and_Durand-Ruel_Snollaerts%2C_1230.png
+    source_url: https://commons.wikimedia.org/wiki/File:Pissarro_-_Pissarro_and_Durand-Ruel_Snollaerts,_1230.png
+    license: Public domain
+    credit: Camille Pissarro
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92787522
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92787522
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92787522
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92787522
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92787522
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q92787522

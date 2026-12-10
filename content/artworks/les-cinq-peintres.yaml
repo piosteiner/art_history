@@ -1,0 +1,83 @@
+public_id: 135810
+title_lang: fr
+title: Les Cinq Peintres
+names:
+  - lang: de
+    role: translation
+    text: Die fünf Maler
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47519597
+creator: felix-vallotton
+created: 1900/1909
+created_label: 1900s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [145, 187]
+institution: kunstmuseum-winterthur
+inventory_number: KV 749
+web_url: https://kmw.zetcom.net/de/collection/item/3969/
+wikidata_id: Q47519597
+metadata:
+  sources: [Wikidata Q47519597 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/charles-cottet
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q47519597
+  - type: depicts_person
+    to: artist/edouard-vuillard
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q47519597
+  - type: depicts_person
+    to: artist/felix-vallotton
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q47519597
+  - type: depicts_person
+    to: artist/ker-xavier-roussel
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q47519597
+  - type: depicts_person
+    to: artist/pierre-bonnard
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q47519597
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/F%C3%A9lix_Vallotton_-_Die_f%C3%BCnf_Maler.jpeg/1280px-F%C3%A9lix_Vallotton_-_Die_f%C3%BCnf_Maler.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_-_Die_f%C3%BCnf_Maler.jpeg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47519597
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47519597
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47519597
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q47519597
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47519597
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q47519597

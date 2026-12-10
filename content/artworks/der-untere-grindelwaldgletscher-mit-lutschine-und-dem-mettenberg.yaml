@@ -1,0 +1,69 @@
+public_id: 135500
+title_lang: de
+title: Der Untere Grindelwaldgletscher mit Lütschine und dem Mettenberg
+names:
+  - lang: en
+    role: translation
+    text: The Lower Grindelwald Glacier with Lütschine and the Mettenberg
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q106810707
+creator: caspar-wolf
+created: 1774
+materials: [oil paint, canvas]
+dimensions: [53.5, 81]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: "478"
+web_url: https://recherche.sik-isea.ch/de/sik:work-9879731/in/sikart/work/tiles
+wikidata_id: Q106810707
+metadata:
+  sources: [Wikidata Q106810707 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/lower-grindelwald-glacier
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q106810707
+  - type: depicts
+    to: place/lutschine
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q106810707
+  - type: depicts
+    to: place/mettenberg
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q106810707
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Horror_und_Delight-Wolf-The_Lower_Grindelwald_Glacier_with_L%C3%BCtschine_and_the_Mettenberg_DSC2091.jpg/1280px-Horror_und_Delight-Wolf-The_Lower_Grindelwald_Glacier_with_L%C3%BCtschine_and_the_Mettenberg_DSC2091.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Horror_und_Delight-Wolf-The_Lower_Grindelwald_Glacier_with_L%C3%BCtschine_and_the_Mettenberg_DSC2091.jpg
+    license: Public domain
+    credit: Caspar Wolf
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q106810707
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q106810707
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q106810707
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q106810707
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q106810707
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q106810707

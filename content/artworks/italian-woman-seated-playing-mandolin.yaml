@@ -1,0 +1,49 @@
+public_id: 135670
+title: Italian Woman Seated Playing Mandolin
+names:
+  - lang: fr
+    role: translation
+    text: Italienne Assise Jouant de la Mandoline
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18177862
+creator: jean-baptiste-camille-corot
+created: 1865
+materials: [canvas, oil paint]
+dimensions: [61, 50]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1924.9
+web_url: https://www.bundessammlungen.ch/de/collection/item/11328/
+wikidata_id: Q18177862
+metadata:
+  sources: [Wikidata Q18177862 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/51/Corot_italienne_mandoline.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Corot_italienne_mandoline.jpg
+    license: Public domain
+    credit: Jean-Baptiste Camille Corot
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q18177862
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q18177862
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q18177862
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q18177862
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q18177862
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q18177862

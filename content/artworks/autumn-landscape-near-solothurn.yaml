@@ -1,0 +1,50 @@
+public_id: 135710
+title: Autumn Landscape near Solothurn
+names:
+  - lang: de
+    role: translation
+    text: Herbstlandschaft bei Solothurn
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q135642697
+creator: ferdinand-hodler
+created: c. 1898
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [33, 46]
+institution: kunstmuseum-luzern
+inventory_number: 82x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4820
+wikidata_id: Q135642697
+metadata:
+  sources: [Wikidata Q135642697 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Autumn_landscape_in_Solothurn_by_Ferdinand_Hodler.jpg/1280px-Autumn_landscape_in_Solothurn_by_Ferdinand_Hodler.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Autumn_landscape_in_Solothurn_by_Ferdinand_Hodler.jpg
+    license: Public domain
+    credit: Paradise Chronicle
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135642697
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135642697
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135642697
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135642697
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135642697
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135642697

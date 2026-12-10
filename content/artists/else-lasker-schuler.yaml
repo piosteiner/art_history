@@ -1,0 +1,129 @@
+public_id: 134812
+name: Else Lasker-Schüler
+given_name: Else
+family_name: Lasker-Schüler
+names:
+  - kind: birth
+    lang: de
+    role: alternative
+    text: Elisabeth Schüler
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q58033
+  - text: Else Lasker-Schuler
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q58033
+  - text: e. lasker-schuler
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q58033
+  - text: else lasker-schueler
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q58033
+  - text: Else Lasker Schuler
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q58033
+  - text: Elisabeth Lasker-Schüler
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q58033
+  - text: Else Schüler
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q58033
+  - lang: ja
+    role: translation
+    text: エルゼ・ラスカー＝シューラー
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q58033
+  - lang: zh
+    role: translation
+    text: 埃尔莎·拉斯克-许勒
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q58033
+  - lang: ko
+    role: translation
+    text: 엘제 라스커쉴러
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q58033
+  - lang: ru
+    role: translation
+    text: Эльза Ласкер-Шюлер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q58033
+birth: 1869-02-11
+death: 1945-01-22
+wikidata_id: Q58033
+metadata:
+  sources: [Wikidata Q58033 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/prussia
+    period: 1938
+    period_label: until 1938
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q58033
+  - type: born_in
+    to: place/elberfeld
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q58033
+      - url: https://recherche.sik-isea.ch/sik:person-13097519/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/jerusalem
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q58033
+      - url: https://recherche.sik-isea.ch/sik:person-13097519/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/jerusalem
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q58033
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ef/Else_Lasker-Sch%C3%BCler_1875.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Else_Lasker-Sch%C3%BCler_1875.jpg
+    license: Public domain
+    credit: unknown, uploader Pitichinaccio
+identifiers:
+  bnf: 12054598c
+  dodis: P31587
+  gnd: "118569880"
+  hls: "012068"
+  idref: "027396703"
+  lc: n80034059
+  rkd: "241006"
+  sikart: "13097519"
+  ulan: "500062177"
+  viaf: "61565628"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q58033
+    - url: https://recherche.sik-isea.ch/sik:person-13097519/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q58033
+    - url: https://recherche.sik-isea.ch/sik:person-13097519/in/sikart
+      source: sikart
+      accessed: 2026-12-09

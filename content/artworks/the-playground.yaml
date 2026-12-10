@@ -1,0 +1,49 @@
+public_id: 135475
+title: The Playground
+names:
+  - lang: fr
+    role: translation
+    text: La Place de jeu
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21693159
+  - lang: de
+    role: translation
+    text: Der Spielplatz
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21693159
+creator: jacques-laurent-agasse
+created: 1838
+materials: [oil paint, canvas]
+dimensions: [54, 45]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+wikidata_id: Q21693159
+metadata:
+  sources: [Wikidata Q21693159 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/The_Playground_%281830%29_-_Jacques_Laurent_Agasse_%28Kunstmuseum_Winterthur%29.jpg/1280px-The_Playground_%281830%29_-_Jacques_Laurent_Agasse_%28Kunstmuseum_Winterthur%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:The_Playground_(1830)_-_Jacques_Laurent_Agasse_(Kunstmuseum_Winterthur).jpg
+    license: Public domain
+    credit: Jacques-Laurent Agasse
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q21693159
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q21693159
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q21693159
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q21693159
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q21693159

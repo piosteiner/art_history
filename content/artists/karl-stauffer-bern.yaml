@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q117489
+      - url: https://recherche.sik-isea.ch/sik:person-4022842/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: worked_in
     to: place/berlin
     sources:
@@ -61,7 +64,13 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q117489
+    - url: https://recherche.sik-isea.ch/sik:person-4022842/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q117489
+    - url: https://recherche.sik-isea.ch/sik:person-4022842/in/sikart
+      source: sikart
+      accessed: 2026-12-09

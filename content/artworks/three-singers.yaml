@@ -1,0 +1,44 @@
+public_id: 136059
+title: Three singers
+names:
+  - lang: fr
+    role: translation
+    text: Trois chanteuses
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q122889349
+  - lang: de
+    role: translation
+    text: Drei Sängerinnen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q122889349
+creator: angelika-kauffmann
+created: 1795
+materials: [oil paint]
+institution: bundner-kunstmuseum
+wikidata_id: Q122889349
+metadata:
+  sources: [Wikidata Q122889349 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/00/Angelika_Kauffmann_Drei_S%C3%A4ngerinnen_1795.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Angelika_Kauffmann_Drei_S%C3%A4ngerinnen_1795.jpg
+    license: Public domain
+    credit: Angelica Kauffmann
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122889349
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122889349
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122889349
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122889349

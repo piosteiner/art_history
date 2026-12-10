@@ -1,0 +1,46 @@
+public_id: 136127
+title: Three vase-shaped beads-MF 3666-MF 3667-MF 3668
+names:
+  - lang: fr
+    role: translation
+    text: trois perles en forme de vases-MF 3666-MF 3667-MF 3668
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q89043307
+created: 4th century
+created_span: uncertain
+materials: [glass]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: MF 3666
+wikidata_id: Q89043307
+metadata:
+  sources: [Wikidata Q89043307 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/middle-east
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q89043307
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Three_vase-shaped_pearls-MF_3666-MF_3667-MF_3668-P8190086.JPG/1280px-Three_vase-shaped_pearls-MF_3666-MF_3667-MF_3668-P8190086.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Three_vase-shaped_pearls-MF_3666-MF_3667-MF_3668-P8190086.JPG
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q89043307
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q89043307
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q89043307
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q89043307

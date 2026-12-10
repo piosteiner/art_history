@@ -1,0 +1,20 @@
+public_id: 134806
+name: Peter Klasen
+given_name: Peter
+family_name: Klasen
+birth: 1935-08-18
+wikidata_id: Q2076300
+metadata:
+  sources: [Wikidata Q2076300 (retrieved 2026-12-09)]
+relationships:
+  - type: student_of
+    to: artist/hans-richter
+    sources:
+      - accessed: 2026-12-09
+        property: P802
+        wikidata: Q213597
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q2076300

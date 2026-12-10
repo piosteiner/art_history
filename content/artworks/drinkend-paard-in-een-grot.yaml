@@ -1,0 +1,50 @@
+public_id: 135887
+title_lang: nl
+title: Drinkend paard in een grot
+names:
+  - lang: en
+    role: original
+    text: A Rider in Oriental Dress halting in a Grotto with his Horse and his Dog
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q56144871
+  - lang: nl
+    role: original
+    text: Drinkend paard in een grot, 1642 gedateerd
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q56144871
+creator: pieter-cornelisz-verbeeck
+created: 1642
+materials: [oil paint, panel]
+dimensions: [38.5, 30]
+institution: kunstmuseum-winterthur
+wikidata_id: Q56144871
+metadata:
+  sources: [Wikidata Q56144871 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Pieter_Verbeeck_-_A_Rider_in_Oriental_Dress_halting_in_a_Grotto_with_his_Horse_and_his_Dog.jpg/1280px-Pieter_Verbeeck_-_A_Rider_in_Oriental_Dress_halting_in_a_Grotto_with_his_Horse_and_his_Dog.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pieter_Verbeeck_-_A_Rider_in_Oriental_Dress_halting_in_a_Grotto_with_his_Horse_and_his_Dog.jpg
+    license: Public domain
+    credit: Pieter Cornelisz Verbeeck
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q56144871
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q56144871
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q56144871
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q56144871
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q56144871

@@ -1,0 +1,44 @@
+public_id: 136481
+title: Вакханалия
+names:
+  - lang: de
+    role: translation
+    text: Bacchantenfest
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q127020948
+creator: arnold-bocklin
+created: c. 1856
+created_span: uncertain
+dimensions: [50, 42]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: OR 88
+wikidata_id: Q127020948
+metadata:
+  sources: [Wikidata Q127020948 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Arnold_B%C3%B6cklin_-_Bacchantenfest.jpg/1280px-Arnold_B%C3%B6cklin_-_Bacchantenfest.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Bacchantenfest.jpg
+    license: Public domain
+    credit: Arnold Böcklin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q127020948
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q127020948
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q127020948
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q127020948
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q127020948

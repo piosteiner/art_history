@@ -1,0 +1,16 @@
+public_id: 134749
+name: Trujillo
+kind: settlement
+location: [-79.02889, -8.11194]
+wikidata_id: Q214173
+metadata:
+  sources: [Wikidata Q214173 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q214173
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q214173

@@ -1,0 +1,33 @@
+public_id: 135209
+title: Der Tröpfler
+names:
+  - text: Der Tröpfler „Il gocciolatoio“
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19962188
+  - text: Il Gocciolatoio
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19962188
+creator: daniel-spoerri
+location: [8.80752, 53.07487]
+wikidata_id: Q19962188
+metadata:
+  sources: [Wikidata Q19962188 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/bremen
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Il-Gocciolatoio-Brunnen-02.jpg/1280px-Il-Gocciolatoio-Brunnen-02.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Il-Gocciolatoio-Brunnen-02.jpg
+    license: CC BY-SA 2.0 de
+    credit: Jürgen Howaldt
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q19962188
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q19962188

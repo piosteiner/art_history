@@ -1,0 +1,25 @@
+public_id: 135405
+title: Kanäle, Himmel, Eisenbahnbrücke, Wind, Schiffe, Lagerhäuser, Wolken, Hafenkräne
+creator: remy-zaugg
+created: 1992
+location: [10.00685, 53.54515]
+wikidata_id: Q121334539
+metadata:
+  sources: [Wikidata Q121334539 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/hamburg
+    period: 1992
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121334539
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q121334539
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q121334539

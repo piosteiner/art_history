@@ -1,0 +1,52 @@
+public_id: 136393
+title_lang: fr
+title: La prière
+creator: jean-daniel-guerry
+created: 1980
+materials: [bronze]
+dimensions: [55, 48]
+institution: fmac-geneve
+inventory_number: 1980-002
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=155972&page=detail&collections=&table=annee&lettre=1980&critere=all
+location: [6.1475, 46.1968]
+wikidata_id: Q122173335
+metadata:
+  sources: [Wikidata Q122173335 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1980
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/La_Pri%C3%A8re-Jean-Daniel_Guerry-FMAC_1980-002-L1002843.jpg/1280px-La_Pri%C3%A8re-Jean-Daniel_Guerry-FMAC_1980-002-L1002843.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:La_Pri%C3%A8re-Jean-Daniel_Guerry-FMAC_1980-002-L1002843.jpg
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122173335
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122173335
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122173335
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122173335
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122173335
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122173335
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122173335

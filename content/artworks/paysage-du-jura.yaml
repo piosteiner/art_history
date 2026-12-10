@@ -1,0 +1,43 @@
+public_id: 135948
+title: Paysage du Jura
+names:
+  - lang: de
+    role: translation
+    text: Landschaft des Jura
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94663012
+creator: gustave-courbet
+created: 1855
+materials: [oil paint, canvas]
+dimensions: [54, 65]
+institution: kunstmuseum-st-gallen
+wikidata_id: Q94663012
+metadata:
+  sources: [Wikidata Q94663012 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Courbet_-_Paysage_du_Jura_-_St-Gallen.jpg/1280px-Courbet_-_Paysage_du_Jura_-_St-Gallen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Courbet_-_Paysage_du_Jura_-_St-Gallen.jpg
+    license: Public domain
+    credit: Gustave Courbet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94663012
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94663012
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q94663012
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q94663012
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94663012

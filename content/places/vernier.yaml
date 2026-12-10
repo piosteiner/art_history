@@ -1,0 +1,29 @@
+public_id: 136395
+name: Vernier
+names:
+  - lang: ru
+    role: translation
+    text: Вернье
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q63922
+kind: settlement
+parent: geneve
+country_code: CH
+location: [6.1, 46.2]
+wikidata_id: Q63922
+metadata:
+  sources: [Wikidata Q63922 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q63922
+  parent:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q63922
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q63922

@@ -1,0 +1,36 @@
+public_id: 135776
+title: Le fiacre
+creator: pierre-bonnard
+created: 1894
+materials: [oil paint, cardboard]
+dimensions: [25, 22]
+institution: villa-flora
+wikidata_id: Q92640729
+metadata:
+  sources: [Wikidata Q92640729 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/01/Pierre_Bonnard_The_Hansom_Cab.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_The_Hansom_Cab.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640729
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640729
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92640729
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640729
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640729

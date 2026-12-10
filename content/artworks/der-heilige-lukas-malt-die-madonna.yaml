@@ -1,0 +1,34 @@
+public_id: 135341
+title_lang: de
+title: Der heilige Lukas malt die Madonna.
+names:
+  - lang: en
+    role: translation
+    text: Saint Luke painting the Virgin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q123686536
+creator: niklaus-manuel
+created: 1515
+institution: kunstmuseum-bern
+wikidata_id: Q123686536
+metadata:
+  sources: [Wikidata Q123686536 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/20170808_016_berne.jpg/1280px-20170808_016_berne.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:20170808_016_berne.jpg
+    license: CC BY-SA 4.0
+    credit: Jean Housen
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q123686536
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q123686536
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q123686536

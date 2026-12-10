@@ -1,0 +1,49 @@
+public_id: 135716
+title: Femme au châle noir
+names:
+  - lang: de
+    role: translation
+    text: Frau mit schwarzem Schal
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q135642928
+creator: felix-vallotton
+created: 1909
+materials: [oil paint, canvas]
+dimensions: [109, 93]
+institution: kunstmuseum-luzern
+inventory_number: M 27x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1898
+wikidata_id: Q135642928
+metadata:
+  sources: [Wikidata Q135642928 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a7/Vallotton_-_Femme_au_ch%C3%A2le_noir%2C_1909%2C_Inv.-Nr._M_27x.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Femme_au_ch%C3%A2le_noir,_1909,_Inv.-Nr._M_27x.jpeg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135642928
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135642928
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135642928
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135642928
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135642928
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135642928

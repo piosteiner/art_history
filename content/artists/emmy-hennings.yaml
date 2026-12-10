@@ -1,0 +1,119 @@
+public_id: 134794
+name: Emmy Hennings
+given_name: Emmy
+family_name: Hennings
+names:
+  - kind: pseudonym
+    role: alternative
+    text: Charlotte Leander
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q76815
+  - text: Emma Maria Cordsen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q76815
+  - text: Emma Hennings
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q76815
+  - lang: ja
+    role: translation
+    text: エミー・ヘニングス
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q76815
+  - lang: ko
+    role: translation
+    text: 에미 발
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q76815
+birth: 1885-01-17
+death: 1948-08-10
+wikidata_id: Q76815
+metadata:
+  sources: [Wikidata Q76815 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/germany
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q76815
+  - type: born_in
+    to: place/flensburg
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q76815
+      - url: https://recherche.sik-isea.ch/sik:person-4023638/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/lugano
+    sources:
+      - url: https://recherche.sik-isea.ch/sik:person-4023638/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/sorengo
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q76815
+  - type: worked_in
+    to: place/berlin
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q76815
+  - type: worked_in
+    to: place/munich
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q76815
+  - type: worked_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q76815
+  - type: associated_with
+    to: movement/dada
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q76815
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/G-63-11113_Postkarte-Portraetfotografie-E-Hennings-ONLINE.jpg/1280px-G-63-11113_Postkarte-Portraetfotografie-E-Hennings-ONLINE.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:G-63-11113_Postkarte-Portraetfotografie-E-Hennings-ONLINE.jpg
+    license: Public domain
+    credit: Unknown author
+identifiers:
+  bnf: 12064195f
+  gnd: "118665855"
+  hls: "028179"
+  idref: 02890236X
+  lc: n50068729
+  nlk: KAC201947816
+  rkd: "214193"
+  sikart: "4023638"
+  ulan: "500069330"
+  viaf: "41862035"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q76815
+    - url: https://recherche.sik-isea.ch/sik:person-4023638/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q76815
+    - url: https://recherche.sik-isea.ch/sik:person-4023638/in/sikart
+      source: sikart
+      accessed: 2026-12-09

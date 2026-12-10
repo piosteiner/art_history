@@ -1,0 +1,34 @@
+public_id: 136010
+title: Allianzteppich
+names:
+  - lang: fr
+    role: translation
+    text: Le Renouvellement de l'alliance entre la France et les Cantons suisses à Notre-Dame de Paris, de la tenture de l’Histoire du Roi
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124569248
+parent: the-history-of-the-king
+created: 17th century
+created_span: uncertain
+institution: swiss-national-museum
+wikidata_id: Q124569248
+metadata:
+  sources: [Wikidata Q124569248 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Allianzteppich_Landesmuseum_Z%C3%BCrich_2.jpg/1280px-Allianzteppich_Landesmuseum_Z%C3%BCrich_2.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Allianzteppich_Landesmuseum_Z%C3%BCrich_2.jpg
+    license: CC0
+    credit: Spucky123r
+sources:
+  parent:
+    - accessed: 2026-12-09
+      property: P179
+      wikidata: Q124569248
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q124569248
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q124569248

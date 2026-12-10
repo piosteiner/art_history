@@ -1,0 +1,50 @@
+public_id: 135413
+title_lang: de
+title: Zeichen in Gelb
+names:
+  - lang: en
+    role: translation
+    text: Signs In Yellow
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133256168
+creator: paul-klee
+created: 1937
+materials: [pastel crayon, hessian, cotton, tempera]
+dimensions: [83.5, 50.3]
+institution: fondation-beyeler
+inventory_number: "68.1"
+web_url: https://artsandculture.google.com/asset/UAHNdRnrPnGKDw
+wikidata_id: Q133256168
+metadata:
+  sources: [Wikidata Q133256168 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Paul_Klee_-_Signs_In_Yellow_-_Google_Art_Project.jpg/1280px-Paul_Klee_-_Signs_In_Yellow_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Signs_In_Yellow_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133256168
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133256168
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133256168
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133256168
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133256168
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133256168

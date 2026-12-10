@@ -1,0 +1,16 @@
+public_id: 134636
+name: Baden
+kind: settlement
+location: [8.30799, 47.47291]
+wikidata_id: Q63939
+metadata:
+  sources: [Wikidata Q63939 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q63939
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q63939

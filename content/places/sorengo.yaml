@@ -1,0 +1,16 @@
+public_id: 134796
+name: Sorengo
+kind: settlement
+location: [8.93333, 46]
+wikidata_id: Q69995
+metadata:
+  sources: [Wikidata Q69995 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q69995
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q69995

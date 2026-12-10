@@ -1,0 +1,50 @@
+public_id: 136005
+title_lang: fr
+title: Buveuse d'absinthe
+names:
+  - lang: en
+    role: translation
+    text: The Absinthe Drinker
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133825555
+  - lang: de
+    role: translation
+    text: Die Absinth-Trinkerin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133825555
+creator: pablo-picasso
+created: 1901
+materials: [oil paint, canvas]
+dimensions: [81, 60]
+institution: sammlung-im-obersteg
+inventory_number: Im 1411
+wikidata_id: Q133825555
+metadata:
+  sources: [Wikidata Q133825555 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133825555
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133825555
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133825555
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133825555
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133825555
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133825555

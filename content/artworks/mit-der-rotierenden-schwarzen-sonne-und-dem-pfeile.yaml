@@ -1,0 +1,49 @@
+public_id: 136201
+title_lang: de
+title: Mit der rotierenden schwarzen Sonne und dem Pfeile
+names:
+  - lang: fr
+    role: translation
+    text: Avec le soleil noir tournant et la flèche
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111449499
+creator: paul-klee
+created: 1919
+materials: [gouache paint, tempera, chalk, canvas]
+dimensions: [24.5, 31.5]
+institution: fondation-planque
+inventory_number: FJSP-998-100
+wikidata_id: Q111449499
+metadata:
+  sources: [Wikidata Q111449499 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mit_der_rotierenden_schwarzen_Sonne_und_dem_Pfeile%2C_Paul_Klee_%281919%29.jpg/1280px-Mit_der_rotierenden_schwarzen_Sonne_und_dem_Pfeile%2C_Paul_Klee_%281919%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Mit_der_rotierenden_schwarzen_Sonne_und_dem_Pfeile,_Paul_Klee_(1919).jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111449499
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111449499
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111449499
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111449499
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111449499
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111449499

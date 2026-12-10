@@ -1,0 +1,58 @@
+public_id: 134891
+name: Balthasar Burkhard
+given_name: Balthasar
+family_name: Burkhard
+birth: 1944-12-24
+death: 2010-04-16
+wikidata_id: Q2881577
+metadata:
+  sources: [Wikidata Q2881577 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q2881577
+  - type: born_in
+    to: place/bern
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q2881577
+      - url: https://recherche.sik-isea.ch/sik:person-4004156/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/bern
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q2881577
+      - url: https://recherche.sik-isea.ch/sik:person-4004156/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+identifiers:
+  bnf: 12210329j
+  gnd: 11920889X
+  idref: "030749530"
+  lc: n84234723
+  rkd: "14254"
+  sikart: "4004156"
+  ulan: "500264827"
+  viaf: "56658869"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q2881577
+    - url: https://recherche.sik-isea.ch/sik:person-4004156/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q2881577
+    - url: https://recherche.sik-isea.ch/sik:person-4004156/in/sikart
+      source: sikart
+      accessed: 2026-12-09

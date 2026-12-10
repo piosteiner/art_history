@@ -1,0 +1,65 @@
+public_id: 135005
+name: Arthur Hahnloser
+given_name: Arthur
+family_name: Hahnloser
+kind: person
+occupations: [ophthalmologist, art collector]
+birth: 1870-04-12
+death: 1936-05-17
+wikidata_id: Q50143136
+metadata:
+  sources: [Wikidata Q50143136 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q50143136
+  - type: born_in
+    to: place/winterthur
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q50143136
+  - type: died_in
+    to: place/cannes
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q50143136
+  - type: lived_in
+    to: institution/villa-flora
+    sources:
+      - accessed: 2026-12-09
+        property: P551
+        wikidata: Q50143136
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/7a/F%C3%A9lix_Vallotton%2C_1909_-_Le_Docteur_Arthur_Hahnloser.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1909_-_Le_Docteur_Arthur_Hahnloser.jpg
+    license: Public domain
+    credit: Félix Vallotton
+identifiers:
+  bnf: 13603920f
+  gnd: 11930483X
+  hls: "027722"
+  idref: "076541959"
+  lc: nr97037965
+  viaf: "62355453"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q50143136
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q50143136
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q50143136
+  occupations:
+    - accessed: 2026-12-09
+      property: P106
+      wikidata: Q50143136

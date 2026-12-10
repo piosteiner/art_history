@@ -1,0 +1,18 @@
+public_id: 136390
+name: Jean Baier
+given_name: Jean
+family_name: Baier
+birth: 1932-02-24
+death: 1999-01-14
+wikidata_id: Q42816112
+metadata:
+  sources: [Wikidata Q42816112 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q42816112
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q42816112

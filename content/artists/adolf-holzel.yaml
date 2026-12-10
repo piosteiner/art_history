@@ -1,0 +1,18 @@
+public_id: 134764
+name: Adolf Hölzel
+given_name: Adolf
+family_name: Hölzel
+birth: 1853-05-13
+death: 1934-10-17
+wikidata_id: Q362498
+metadata:
+  sources: [Wikidata Q362498 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q362498
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q362498

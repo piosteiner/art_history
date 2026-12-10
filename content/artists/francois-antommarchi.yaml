@@ -1,0 +1,18 @@
+public_id: 136089
+name: François Antommarchi
+given_name: François
+family_name: Antommarchi
+birth: 1789-07-05
+death: 1838-04-03
+wikidata_id: Q714001
+metadata:
+  sources: [Wikidata Q714001 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q714001
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q714001

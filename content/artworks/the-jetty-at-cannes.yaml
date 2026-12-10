@@ -1,0 +1,49 @@
+public_id: 135752
+title: The Jetty at Cannes
+names:
+  - lang: fr
+    role: translation
+    text: Le Débarcadère de Cannes
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q68716650
+creator: pierre-bonnard
+created: c. 1930
+created_span: uncertain
+materials: [oil paint, cardboard]
+dimensions: [43, 56.5]
+institution: villa-flora
+inventory_number: HJS 17
+wikidata_id: Q68716650
+metadata:
+  sources: [Wikidata Q68716650 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/dc/Pierre_Bonnard_The_Jetty_at_Cannes.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_The_Jetty_at_Cannes.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q68716650
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q68716650
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q68716650
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q68716650
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q68716650
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q68716650

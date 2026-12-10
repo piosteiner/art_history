@@ -1,0 +1,21 @@
+public_id: 136164
+name: Maria Theresa of Spain
+kind: person
+birth: 1638-09-10
+death: 1683-07-30
+wikidata_id: Q152549
+metadata:
+  sources: [Wikidata Q152549 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q152549
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q152549
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q152549

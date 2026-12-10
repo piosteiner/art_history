@@ -1,0 +1,18 @@
+public_id: 135885
+name: Pieter Cornelisz Verbeeck
+given_name: Pieter Cornelisz
+family_name: Verbeeck
+birth: c. 1600
+death: 1654
+wikidata_id: Q3388035
+metadata:
+  sources: [Wikidata Q3388035 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q3388035
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q3388035

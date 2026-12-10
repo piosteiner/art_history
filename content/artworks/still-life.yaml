@@ -1,0 +1,81 @@
+public_id: 135461
+title_lang: en
+title: Still Life
+names:
+  - lang: nl
+    role: translation
+    text: Stilleven
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q110561985
+  - lang: fr
+    role: translation
+    text: Nature morte
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q110561985
+  - lang: de
+    role: translation
+    text: Stillleben
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q110561985
+  - lang: it
+    role: translation
+    text: Natura morta
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q110561985
+  - lang: es
+    role: translation
+    text: Bodegón
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q110561985
+  - lang: ja
+    role: translation
+    text: 静物画
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q110561985
+  - lang: ko
+    role: translation
+    text: 정물화
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q110561985
+  - lang: ru
+    role: translation
+    text: Натюрморт
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q110561985
+creator: albrecht-kauw
+created: 1678
+materials: [oil paint, canvas]
+institution: kunstmuseum-bern
+wikidata_id: Q110561985
+metadata:
+  sources: [Wikidata Q110561985 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Albrecht_Kauw_001.jpg/1280px-Albrecht_Kauw_001.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albrecht_Kauw_001.jpg
+    license: Public domain
+    credit: Albrecht Kauw
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q110561985
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q110561985
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q110561985
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q110561985

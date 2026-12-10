@@ -1,0 +1,32 @@
+public_id: 135684
+title: L'aubade
+creator: pablo-picasso
+created: 1967-06-18
+materials: [oil paint, plywood]
+dimensions: [161.7, 122]
+institution: sammlung-rosengart
+web_url: https://www.rosengart.ch/images/content/EG-PicassoRauminfofranzoesisch.pdf
+wikidata_id: Q135412814
+metadata:
+  sources: [Wikidata Q135412814 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135412814
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135412814
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135412814
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135412814
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135412814

@@ -1,0 +1,38 @@
+public_id: 135929
+title: The Lion Chase
+names:
+  - lang: fr
+    role: translation
+    text: Chasse au lion
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94663000
+creator: eugene-delacroix
+created: 1860
+dimensions: [34.5, 47]
+institution: kunstmuseum-st-gallen
+wikidata_id: Q94663000
+metadata:
+  sources: [Wikidata Q94663000 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Delacroix_-_Studie_zur_L%C3%B6wenjagd_-_St-Gallen.jpg/1280px-Delacroix_-_Studie_zur_L%C3%B6wenjagd_-_St-Gallen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Delacroix_-_Studie_zur_L%C3%B6wenjagd_-_St-Gallen.jpg
+    license: Public domain
+    credit: Eugène Delacroix
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94663000
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94663000
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q94663000
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94663000

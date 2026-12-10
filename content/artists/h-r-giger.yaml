@@ -1,0 +1,130 @@
+public_id: 134863
+name: H. R. Giger
+given_name: H. R.
+family_name: Giger
+names:
+  - kind: birth
+    lang: de
+    role: alternative
+    text: Hans Rudolf Giger
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q312640
+  - lang: de-CH
+    role: original
+    text: Hansruedi Giger
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q312640
+  - text: Hans Ruedi Giger
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q312640
+  - lang: nl
+    role: translation
+    text: Hans Rüdi Giger
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q312640
+  - lang: de
+    role: translation
+    text: HR Giger
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q312640
+  - lang: ja
+    role: translation
+    text: H・R・ギーガー
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q312640
+  - lang: zh
+    role: translation
+    text: H·R·吉格尔
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q312640
+  - lang: ko
+    role: translation
+    text: H. R. 기거
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q312640
+  - lang: ru
+    role: translation
+    text: Гигер, Ганс Рудольф
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q312640
+birth: 1940-02-05
+death: 2014-05-12
+wikidata_id: Q312640
+metadata:
+  sources: [Wikidata Q312640 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q312640
+  - type: born_in
+    to: place/chur
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q312640
+      - url: https://recherche.sik-isea.ch/sik:person-4002059/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q312640
+      - url: https://recherche.sik-isea.ch/sik:person-4002059/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: lived_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P551
+        wikidata: Q312640
+  - type: studied_at
+    to: institution/zurich-university-of-the-arts
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q312640
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/92/HR_Giger_2012.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:HR_Giger_2012.jpg
+    license: CC BY-SA 3.0
+    credit: Matthias Belz
+identifiers:
+  bnf: "131761227"
+  gnd: "118539248"
+  idref: "035238712"
+  lc: n50028041
+  nlk: KAC200309812
+  rkd: "31559"
+  sikart: "4002059"
+  ulan: "500124877"
+  viaf: "111076634"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q312640
+    - url: https://recherche.sik-isea.ch/sik:person-4002059/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q312640
+    - url: https://recherche.sik-isea.ch/sik:person-4002059/in/sikart
+      source: sikart
+      accessed: 2026-12-09

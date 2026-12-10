@@ -1,0 +1,16 @@
+public_id: 134813
+name: Elberfeld
+kind: district
+location: [7.14917, 51.25722]
+wikidata_id: Q702259
+metadata:
+  sources: [Wikidata Q702259 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q702259
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q702259

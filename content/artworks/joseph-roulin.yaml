@@ -1,0 +1,63 @@
+public_id: 135814
+title_lang: nl
+title: Joseph Roulin
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Joseph Roulin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26220271
+  - lang: de
+    role: translation
+    text: Bildnis Joseph Roulin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26220271
+creator: vincent-van-gogh
+created: 1888
+materials: [oil paint, canvas]
+dimensions: [65, 54]
+institution: kunstmuseum-winterthur
+wikidata_id: Q26220271
+metadata:
+  sources: [Wikidata Q26220271 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/arles
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q26220271
+  - type: depicts_person
+    to: person/joseph-roulin
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q26220271
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Van_Gogh_-_Bildnis_Joseph_Roulin.jpeg/1280px-Van_Gogh_-_Bildnis_Joseph_Roulin.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Bildnis_Joseph_Roulin.jpeg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q26220271
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q26220271
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q26220271
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q26220271
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q26220271

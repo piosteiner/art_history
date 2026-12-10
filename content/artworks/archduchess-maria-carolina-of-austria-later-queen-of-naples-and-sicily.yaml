@@ -1,0 +1,52 @@
+public_id: 136166
+title_lang: en
+title: Archduchess Maria Carolina of Austria, later Queen of Naples and Sicily
+names:
+  - lang: fr
+    role: original
+    text: Portrait de Maria Caroline, archiduchesse d'Autriche, future reine de Naples-Sicile, sans activité (1752-1814)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q109933487
+creator: jean-etienne-liotard
+created: 1762
+dimensions: [32, 24.5]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: 1947-0041
+web_url: https://collections.geneve.ch/mah/oeuvre/portrait-de-maria-caroline-archiduchesse-dautriche-future-reine-de-naples-sicile-sans
+wikidata_id: Q109933487
+metadata:
+  sources: [Wikidata Q109933487 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/maria-carolina-of-austria
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q109933487
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d7/Liotard_-_Portrait_de_Maria_Caroline%2C_archiduchesse_d%27Autriche%2C_future_reine_de_Naples-Sicile%2C_sans_activit%C3%A9_%281752-1814%29%2C_1762%2C_1947-0041.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Liotard_-_Portrait_de_Maria_Caroline,_archiduchesse_d%27Autriche,_future_reine_de_Naples-Sicile,_sans_activit%C3%A9_(1752-1814),_1762,_1947-0041.jpeg
+    license: Public domain
+    credit: Jean-Étienne Liotard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q109933487
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q109933487
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q109933487
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q109933487
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q109933487

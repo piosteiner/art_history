@@ -1,0 +1,41 @@
+public_id: 135673
+title: Landscape of Provence
+names:
+  - text: Paysage de Provence
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q135410991
+  - text: Paysage à Mougins III
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q135410991
+creator: pablo-picasso
+created: 1965-02-17
+materials: [oil paint, canvas]
+dimensions: [73, 92]
+institution: sammlung-rosengart
+web_url: https://www.rosengart.ch/images/content/EG-PicassoRauminfofranzoesisch.pdf
+wikidata_id: Q135410991
+metadata:
+  sources: [Wikidata Q135410991 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135410991
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135410991
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135410991
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135410991
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135410991

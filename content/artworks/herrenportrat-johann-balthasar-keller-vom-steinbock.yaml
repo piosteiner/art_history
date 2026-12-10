@@ -1,0 +1,49 @@
+public_id: 136023
+title: Herrenporträt Johann Balthasar Keller vom Steinbock
+creator: hyacinthe-rigaud
+created: 1693
+materials: [oil paint, canvas]
+dimensions: [43.5, 35.5]
+institution: swiss-national-museum
+inventory_number: DEP-2935
+web_url: https://hyacinthe-rigaud.com/catalogue-raisonne-hyacinthe-rigaud/portraits/405-keller-hans-basthasar-2
+wikidata_id: Q113959617
+metadata:
+  sources: [Wikidata Q113959617 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/johann-balthasar-keller
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q113959617
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/17/Erzgiesser_Johann_Balthasar_Keller_vom_Steinbock.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Erzgiesser_Johann_Balthasar_Keller_vom_Steinbock.jpg
+    license: Public domain
+    credit: Hyacinthe Rigaud
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q113959617
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q113959617
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q113959617
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q113959617
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q113959617
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q113959617

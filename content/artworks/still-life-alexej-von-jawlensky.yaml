@@ -1,0 +1,36 @@
+public_id: 136467
+title: Still Life
+creator: alexej-von-jawlensky
+created: 1915
+dimensions: [51.44, 37.47]
+institution: kunstmuseum-basel
+inventory_number: Im 1252
+wikidata_id: Q118233414
+metadata:
+  sources: [Wikidata Q118233414 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/4c/%27Still_Life%27_by_Alexej_von_Jawlensky%2C_1915%2C_Basel.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:%27Still_Life%27_by_Alexej_von_Jawlensky,_1915,_Basel.jpg
+    license: Public domain
+    credit: Alexej von Jawlensky
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q118233414
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q118233414
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q118233414
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q118233414
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q118233414

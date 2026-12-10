@@ -1,0 +1,62 @@
+public_id: 135574
+title_lang: de
+title: Neapel und das Castel dell’Ovo
+names:
+  - lang: fr
+    role: original
+    text: Vue de Naples
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133454708
+creator: jean-baptiste-camille-corot
+created: 1828
+materials: [oil paint, paper, canvas]
+dimensions: [24, 41]
+institution: museum-langmatt
+inventory_number: "127"
+wikidata_id: Q133454708
+metadata:
+  sources: [Wikidata Q133454708 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/castel-dell-ovo
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q133454708
+  - type: depicts
+    to: place/naples
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q133454708
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Vue_de_Naples_-_Jean-Baptiste_Camille_Corot_-_Museum_Langmatt-8519_%28without_frame%29.jpg/1280px-Vue_de_Naples_-_Jean-Baptiste_Camille_Corot_-_Museum_Langmatt-8519_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vue_de_Naples_-_Jean-Baptiste_Camille_Corot_-_Museum_Langmatt-8519_(without_frame).jpg
+    license: Public domain
+    credit: Jean-Baptiste Camille Corot
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133454708
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133454708
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133454708
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133454708
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133454708
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133454708

@@ -1,0 +1,42 @@
+public_id: 135697
+title: Ausritt der maurischen Reiter
+creator: arnold-bocklin
+created: 1873
+materials: [oil paint, canvas]
+dimensions: [54.3, 77.3]
+institution: kunstmuseum-luzern
+inventory_number: C 6x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2695
+wikidata_id: Q135642118
+metadata:
+  sources: [Wikidata Q135642118 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/dd/B%C3%B6cklin_-_Ausritt_der_maurischen_Reiter%2C_1873%2C_C_6x.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:B%C3%B6cklin_-_Ausritt_der_maurischen_Reiter,_1873,_C_6x.jpg
+    license: Public domain
+    credit: Arnold Böcklin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135642118
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135642118
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135642118
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135642118
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135642118
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135642118

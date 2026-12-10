@@ -1,0 +1,39 @@
+public_id: 136104
+title: Silvanus-Inv 19569
+created: 2nd century
+created_span: uncertain
+materials: [marble]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "19569"
+wikidata_id: Q88955831
+metadata:
+  sources: [Wikidata Q88955831 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/verona
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q88955831
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Serapis-Inv_8945-P8190055-gradient.jpg/1280px-Serapis-Inv_8945-P8190055-gradient.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Serapis-Inv_8945-P8190055-gradient.jpg
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q88955831
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q88955831
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q88955831
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q88955831

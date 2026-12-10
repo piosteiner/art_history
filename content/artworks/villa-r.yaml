@@ -1,0 +1,52 @@
+public_id: 136095
+title_lang: de
+title: Villa R
+names:
+  - text: House at the roadside
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q41696660
+  - text: Maison au bord du chemin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q41696660
+creator: paul-klee
+created: 1919
+materials: [oil paint, cardboard]
+dimensions: [26.5, 22.4]
+institution: kunstmuseum-basel
+inventory_number: "1744"
+web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=117745&viewType=detailView
+wikidata_id: Q41696660
+metadata:
+  sources: [Wikidata Q41696660 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Villa_R%2C_1919_-_Paul_Klee.jpg/1280px-Villa_R%2C_1919_-_Paul_Klee.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Villa_R,_1919_-_Paul_Klee.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q41696660
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q41696660
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q41696660
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q41696660
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q41696660
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q41696660

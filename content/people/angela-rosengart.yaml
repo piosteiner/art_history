@@ -1,0 +1,40 @@
+public_id: 134988
+name: Angela Rosengart
+given_name: Angela
+family_name: Rosengart
+kind: person
+occupations: [art collector, art dealer]
+birth: 1932-06-28
+death: 2026-06-30
+wikidata_id: Q81485925
+metadata:
+  sources: [Wikidata Q81485925 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q81485925
+identifiers:
+  gnd: "123862485"
+  idref: "069408599"
+  lc: nr89001820
+  viaf: "202521415"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q81485925
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q81485925
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q81485925
+  occupations:
+    - accessed: 2026-12-09
+      property: P106
+      wikidata: Q81485925

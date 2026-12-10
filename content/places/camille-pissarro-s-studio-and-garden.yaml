@@ -1,0 +1,16 @@
+public_id: 135493
+name: Camille Pissarro's studio and garden
+kind: site
+location: [1.7752, 49.31333]
+wikidata_id: Q22979957
+metadata:
+  sources: [Wikidata Q22979957 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q22979957
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q22979957

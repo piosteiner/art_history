@@ -1,0 +1,55 @@
+public_id: 136211
+title_lang: de
+title: Alte Stadt und Brücke
+names:
+  - lang: en
+    role: translation
+    text: Old Town and Bridge
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111479356
+  - lang: fr
+    role: translation
+    text: Vieille ville et pont
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111479356
+creator: paul-klee
+created: 1928
+materials: [tempera, canvas]
+dimensions: [11.5, 42.5]
+institution: fondation-planque
+inventory_number: FJSP-998-104
+wikidata_id: Q111479356
+metadata:
+  sources: [Wikidata Q111479356 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Alte_Stadt_und_Br%C3%BCcke%2C_1928_-_Paul_Klee.jpg/1280px-Alte_Stadt_und_Br%C3%BCcke%2C_1928_-_Paul_Klee.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Alte_Stadt_und_Br%C3%BCcke,_1928_-_Paul_Klee.jpg
+    license: CC BY-SA 4.0
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111479356
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111479356
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111479356
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111479356
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111479356
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111479356

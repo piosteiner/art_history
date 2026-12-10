@@ -1,0 +1,87 @@
+public_id: 136152
+title_lang: en
+title: Frederick the Wise, Elector of Saxony
+names:
+  - lang: nl
+    role: translation
+    text: Portret van Frederik III de Wijze
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18338487
+  - lang: fr
+    role: translation
+    text: Frédéric le Sage
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18338487
+  - lang: de
+    role: translation
+    text: Friedrich der Weise, Kurfürst von Sachsen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18338487
+  - lang: it
+    role: translation
+    text: Ritratto di Giovanni I di Sassonia
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18338487
+creator: albrecht-durer
+created: 1524
+materials: [paper]
+dimensions: [19.2, 12.7]
+institution: cleveland-museum-of-art
+inventory_number: "1939.565"
+web_url: https://clevelandart.org/art/1939.565
+wikidata_id: Q18338487
+metadata:
+  sources: [Wikidata Q18338487 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/nuremberg
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q18338487
+  - type: depicts_person
+    to: person/frederick-iii-of-saxony
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q18338487
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q18338487
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Albrecht_D%C3%BCrer%2C_Frederick_the_Wise%2C_Elector_of_Saxony%2C_1524%2C_NGA_6669.jpg/1280px-Albrecht_D%C3%BCrer%2C_Frederick_the_Wise%2C_Elector_of_Saxony%2C_1524%2C_NGA_6669.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Frederick_the_Wise,_Elector_of_Saxony,_1524,_NGA_6669.jpg
+    license: CC0
+    credit: Albrecht Dürer
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q18338487
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q18338487
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q18338487
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q18338487
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q18338487
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q18338487

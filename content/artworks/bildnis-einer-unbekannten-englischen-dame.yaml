@@ -1,0 +1,51 @@
+public_id: 135667
+title_lang: de
+title: Bildnis einer unbekannten englischen Dame
+names:
+  - lang: en
+    role: translation
+    text: Portrait of an Unknown English Lady
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q142387833
+creator: hans-holbein-the-younger
+created: 1530s
+created_span: uncertain
+materials: [tempera, oak]
+dimensions: [32.9, 25.4]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1934.2
+web_url: https://www.bundessammlungen.ch/de/collection/item/30711/
+wikidata_id: Q142387833
+metadata:
+  sources: [Wikidata Q142387833 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/9a/English_Lady%2C_by_Hans_Holbein_the_Younger.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:English_Lady,_by_Hans_Holbein_the_Younger.jpg
+    license: Public domain
+    credit: Hans Holbein the Younger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q142387833
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q142387833
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q142387833
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q142387833
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q142387833
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q142387833

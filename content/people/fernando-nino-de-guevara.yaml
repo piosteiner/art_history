@@ -1,0 +1,23 @@
+public_id: 135464
+name: Fernando Niño de Guevara
+given_name: Fernando Niño
+family_name: de Guevara
+kind: person
+birth: 1541
+death: 1609-01-08
+wikidata_id: Q1392508
+metadata:
+  sources: [Wikidata Q1392508 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1392508
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q1392508
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q1392508

@@ -1,0 +1,47 @@
+public_id: 134664
+name_lang: fr
+name: Fondation Baur, Musée des Arts d'Extrême-Orient
+names:
+  - lang: fr
+    role: translation
+    text: Fondation Baur
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q27481219
+  - lang: en
+    role: translation
+    text: Collections Baur
+kind: museum
+place: geneva
+location: [6.15337, 46.19759]
+address: Rue Munier-Romilly 8, 1206 Genève
+website_url: https://www.fondationbaur.ch
+wikidata_id: Q27481219
+metadata:
+  sources: [Wikidata Q27481219 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Salle_chinoise_du_mus%C3%A9e_Baur.jpg/1280px-Salle_chinoise_du_mus%C3%A9e_Baur.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Salle_chinoise_du_mus%C3%A9e_Baur.jpg
+    license: CC BY-SA 4.0
+    credit: Leyla Caragnano
+identifiers:
+  gnd: 16065760-X
+  lc: n83200064
+  viaf: "130956865"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q27481219
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q27481219
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q27481219
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q27481219

@@ -1,0 +1,23 @@
+public_id: 135870
+name: Valentine Godè-Darel
+given_name: Valentine
+family_name: Godè-Darel
+kind: person
+birth: 1873
+death: 1915
+wikidata_id: Q102422784
+metadata:
+  sources: [Wikidata Q102422784 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q102422784
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q102422784
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q102422784

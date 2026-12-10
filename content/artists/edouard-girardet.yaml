@@ -20,12 +20,21 @@ relationships:
       - accessed: 2026-11-12
         property: P27
         wikidata: Q1287565
+  - type: born_in
+    to: place/neuchatel
+    sources:
+      - url: https://recherche.sik-isea.ch/sik:person-4022904/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/versailles
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q1287565
+      - url: https://recherche.sik-isea.ch/sik:person-4022904/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/b9/Edouard_Girardet.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Edouard_Girardet.jpg
@@ -46,7 +55,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q1287565
+    - url: https://recherche.sik-isea.ch/sik:person-4022904/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q1287565
+    - url: https://recherche.sik-isea.ch/sik:person-4022904/in/sikart
+      source: sikart
+      accessed: 2026-12-09

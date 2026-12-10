@@ -1,0 +1,42 @@
+public_id: 135908
+title: Le bateau de pêche
+creator: edouard-vuillard
+created: 1908
+materials: [oil paint, cardboard]
+dimensions: [75, 83.5]
+institution: kunstmuseum-winterthur
+inventory_number: KV 751
+web_url: https://kmw.zetcom.net/de/collection/item/4373/
+wikidata_id: Q116025714
+metadata:
+  sources: [Wikidata Q116025714 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/88/Vuillard_-_Salomon_and_Cogeval%2C_VIII-257.png
+    source_url: https://commons.wikimedia.org/wiki/File:Vuillard_-_Salomon_and_Cogeval,_VIII-257.png
+    license: Public domain
+    credit: Édouard Vuillard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116025714
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116025714
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116025714
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116025714
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116025714
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q116025714

@@ -1,0 +1,39 @@
+public_id: 136107
+title: Monumental sarcophagus-Inv 26003
+names:
+  - lang: fr
+    role: translation
+    text: sarcophage monumental-Inv 26003
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q88962867
+created: c. 300
+created_span: uncertain
+materials: [stone]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "26003"
+wikidata_id: Q88962867
+metadata:
+  sources: [Wikidata Q88962867 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Monumental_sarcophage-Inv_26003-P8190018.JPG/1280px-Monumental_sarcophage-Inv_26003-P8190018.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Monumental_sarcophage-Inv_26003-P8190018.JPG
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q88962867
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q88962867
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q88962867
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q88962867

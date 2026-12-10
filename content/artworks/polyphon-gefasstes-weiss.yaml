@@ -1,0 +1,45 @@
+public_id: 135809
+title_lang: de
+title: Polyphon gefasstes Weiss
+names:
+  - lang: fr
+    role: translation
+    text: Blanc polyphoniquement serti
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138539207
+creator: paul-klee
+created: 1930
+materials: [watercolor paint, paper, cardboard, plume]
+dimensions: [33.3, 24.5]
+institution: zentrum-paul-klee
+web_url: https://journals.openedition.org/genesis/125
+wikidata_id: Q138539207
+metadata:
+  sources: [Wikidata Q138539207 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Polyphon_gefasstes_Weiss%2C_1930_-_Paul_Klee.jpg/1280px-Polyphon_gefasstes_Weiss%2C_1930_-_Paul_Klee.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Polyphon_gefasstes_Weiss,_1930_-_Paul_Klee.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q138539207
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q138539207
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q138539207
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q138539207
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q138539207

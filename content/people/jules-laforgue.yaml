@@ -1,0 +1,23 @@
+public_id: 134801
+name: Jules Laforgue
+given_name: Jules
+family_name: Laforgue
+kind: person
+birth: 1860-08-16
+death: 1887-08-20
+wikidata_id: Q380275
+metadata:
+  sources: [Wikidata Q380275 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q380275
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q380275
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q380275

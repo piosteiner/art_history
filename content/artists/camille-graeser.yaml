@@ -1,0 +1,111 @@
+public_id: 134760
+name: Camille Graeser
+given_name: Camille
+family_name: Graeser
+names:
+  - text: Camille Louis Graeser
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q121000
+  - text: Camille Gräser
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q121000
+birth: 1892-02-27
+death: 1980-02-21
+wikidata_id: Q121000
+metadata:
+  sources: [Wikidata Q121000 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q121000
+  - type: born_in
+    to: place/carouge
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q121000
+      - url: https://recherche.sik-isea.ch/sik:person-4005574/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/wald
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q121000
+      - url: https://recherche.sik-isea.ch/sik:person-4005574/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/stuttgart
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q121000
+  - type: worked_in
+    to: place/weissenhof-estate
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q121000
+  - type: worked_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q121000
+  - type: student_of
+    to: artist/adolf-holzel
+    sources:
+      - accessed: 2026-12-09
+        property: P1066
+        wikidata: Q121000
+  - type: student_of
+    to: artist/bernhard-pankok
+    sources:
+      - accessed: 2026-12-09
+        property: P1066
+        wikidata: Q121000
+  - type: studied_at
+    to: institution/state-academy-of-fine-arts-stuttgart
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q121000
+  - type: member_of
+    to: institution/deutscher-werkbund
+    sources:
+      - accessed: 2026-12-09
+        property: P463
+        wikidata: Q121000
+identifiers:
+  bnf: 14974986q
+  dodis: P48565
+  gnd: "118541277"
+  hls: "022023"
+  idref: "069777594"
+  lc: n82152970
+  rkd: "33217"
+  sikart: "4005574"
+  ulan: "500016403"
+  viaf: "10121763"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q121000
+    - url: https://recherche.sik-isea.ch/sik:person-4005574/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q121000
+    - url: https://recherche.sik-isea.ch/sik:person-4005574/in/sikart
+      source: sikart
+      accessed: 2026-12-09

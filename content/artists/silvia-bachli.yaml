@@ -1,0 +1,70 @@
+public_id: 134881
+name: Silvia Bächli
+given_name: Silvia
+family_name: Bächli
+names:
+  - text: Silvia Bachli
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2286681
+  - text: Silvia Baechli
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2286681
+birth: 1956-03-16
+wikidata_id: Q2286681
+metadata:
+  sources: [Wikidata Q2286681 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q2286681
+  - type: born_in
+    to: place/wettingen
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q2286681
+      - url: https://recherche.sik-isea.ch/sik:person-4002552/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q2286681
+  - type: worked_in
+    to: place/basel
+    period: 1993/2009
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q2286681
+  - type: member_of
+    to: institution/academy-of-arts-berlin
+    sources:
+      - accessed: 2026-12-09
+        property: P463
+        wikidata: Q2286681
+identifiers:
+  bnf: 13190420b
+  gnd: "118848917"
+  idref: "069027382"
+  lc: n86068490
+  nlk: KAC202247345
+  rkd: "101571"
+  sikart: "4002552"
+  ulan: "500125349"
+  viaf: "9988650"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q2286681
+    - url: https://recherche.sik-isea.ch/sik:person-4002552/in/sikart
+      source: sikart
+      accessed: 2026-12-09

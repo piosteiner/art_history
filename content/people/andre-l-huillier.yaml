@@ -1,0 +1,30 @@
+public_id: 135087
+name: André L'Huillier
+given_name: André
+family_name: L'Huillier
+kind: person
+birth: 1937-03-13
+death: 1998-04-18
+wikidata_id: Q121617501
+metadata:
+  sources: [Wikidata Q121617501 (retrieved 2026-12-09)]
+relationships:
+  - type: founded
+    to: institution/mamco
+    sources:
+      - accessed: 2026-12-09
+        property: P112
+        wikidata: Q3329535
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q121617501
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q121617501
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q121617501

@@ -1,0 +1,18 @@
+public_id: 135975
+name: Charles-François Daubigny
+given_name: Charles-François
+family_name: Daubigny
+birth: 1817-02-15
+death: 1878-02-19
+wikidata_id: Q252357
+metadata:
+  sources: [Wikidata Q252357 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q252357
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q252357

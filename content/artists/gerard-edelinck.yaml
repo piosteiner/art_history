@@ -1,0 +1,18 @@
+public_id: 135914
+name: Gérard Edelinck
+given_name: Gérard
+family_name: Edelinck
+birth: 1640-10-20
+death: 1707-04-02
+wikidata_id: Q893319
+metadata:
+  sources: [Wikidata Q893319 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q893319
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q893319

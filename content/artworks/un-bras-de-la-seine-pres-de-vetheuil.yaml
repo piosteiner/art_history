@@ -1,0 +1,36 @@
+public_id: 135974
+title: Un Bras de la Seine près de Vétheuil
+creator: claude-monet
+created: 1878
+materials: [oil paint, canvas]
+dimensions: [46, 73]
+institution: kunstmuseum-st-gallen
+wikidata_id: Q138881177
+metadata:
+  sources: [Wikidata Q138881177 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e6/Claude_Monet_-_Un_Bras_de_la_Seine_pr%C3%A8s_de_V%C3%A9theuil.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Un_Bras_de_la_Seine_pr%C3%A8s_de_V%C3%A9theuil.jpg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q138881177
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q138881177
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q138881177
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q138881177
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q138881177

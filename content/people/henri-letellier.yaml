@@ -1,0 +1,23 @@
+public_id: 135658
+name: Henri Letellier
+given_name: Henri
+family_name: Letellier
+kind: person
+birth: 1783-02-19
+death: 1818-07-09
+wikidata_id: Q16641587
+metadata:
+  sources: [Wikidata Q16641587 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q16641587
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q16641587
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q16641587

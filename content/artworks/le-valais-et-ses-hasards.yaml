@@ -1,0 +1,38 @@
+public_id: 136398
+title_lang: fr
+title: Le Valais et ses hasards
+creator: francois-morellet
+created: 1998
+materials: [neon tube, paint, metal]
+institution: fmac-geneve
+inventory_number: 1998-039
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=191718&page=detail&pageaffich=7&collections=&table=annee&lettre=1998&critere=all#
+wikidata_id: Q122178982
+metadata:
+  sources: [Wikidata Q122178982 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Rue_du_Valais-04.jpg/1280px-Rue_du_Valais-04.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rue_du_Valais-04.jpg
+    license: CC BY-SA 4.0
+    credit: MHM55
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122178982
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122178982
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122178982
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122178982
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122178982

@@ -1,0 +1,38 @@
+public_id: 135637
+title_lang: fr
+title: L'Atelier
+names:
+  - text: L'atelier de La Californie II
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133885935
+creator: pablo-picasso
+created: 1955-10-23
+materials: [oil paint, canvas]
+dimensions: [116, 89]
+institution: sammlung-rosengart
+web_url: https://picasso.shsu.edu/PDF/Catalogue%20of%201955%20-%20On-line%20Picasso%20Project.pdf
+wikidata_id: Q133885935
+metadata:
+  sources: [Wikidata Q133885935 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133885935
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133885935
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133885935
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133885935
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133885935

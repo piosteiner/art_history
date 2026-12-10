@@ -1,0 +1,23 @@
+public_id: 136014
+name: Anna Schärer
+given_name: Anna
+family_name: Schärer
+kind: person
+birth: 1516
+death: 1553
+wikidata_id: Q64683211
+metadata:
+  sources: [Wikidata Q64683211 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q64683211
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q64683211
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q64683211

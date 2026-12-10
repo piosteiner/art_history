@@ -1,0 +1,18 @@
+public_id: 136345
+name: Charles-François Philippe
+given_name: Charles-François
+family_name: Philippe
+birth: 1919-11-16
+death: 2003-01-11
+wikidata_id: Q23900778
+metadata:
+  sources: [Wikidata Q23900778 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q23900778
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q23900778

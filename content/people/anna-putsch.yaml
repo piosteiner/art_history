@@ -1,0 +1,23 @@
+public_id: 135607
+name: Anna Putsch
+given_name: Anna
+family_name: Putsch
+kind: person
+birth: 1485
+death: 1513
+wikidata_id: Q55875688
+metadata:
+  sources: [Wikidata Q55875688 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q55875688
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q55875688
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q55875688

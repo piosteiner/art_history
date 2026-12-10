@@ -1,0 +1,48 @@
+public_id: 135393
+title: Tub in a mirror
+names:
+  - lang: fr
+    role: translation
+    text: Effet de glace
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47037501
+creator: pierre-bonnard
+created: 1909
+materials: [oil paint, canvas]
+dimensions: [73, 84.5]
+institution: villa-flora
+inventory_number: Lg 2692
+wikidata_id: Q47037501
+metadata:
+  sources: [Wikidata Q47037501 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a9/Tub-in-a-mirror-1915.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Tub-in-a-mirror-1915.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47037501
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47037501
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47037501
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q47037501
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47037501
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q47037501

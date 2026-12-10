@@ -1,0 +1,18 @@
+public_id: 136350
+name: Gabriel Stanulis
+given_name: Gabriel
+family_name: Stanulis
+birth: 1915-10-21
+death: 1999-08-29
+wikidata_id: Q85103073
+metadata:
+  sources: [Wikidata Q85103073 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q85103073
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q85103073

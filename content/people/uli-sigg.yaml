@@ -1,0 +1,59 @@
+public_id: 135000
+name: Uli Sigg
+given_name: Uli
+family_name: Sigg
+names:
+  - text: Ulrich Adolf Sigg
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2475016
+  - lang: zh
+    role: translation
+    text: 乌利·希客
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2475016
+kind: person
+occupations: [businessperson, diplomat, journalist, entrepreneur, art collector, ambassador, economic journalist]
+birth: 1946-04-29
+wikidata_id: Q2475016
+metadata:
+  sources: [Wikidata Q2475016 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q2475016
+  - type: born_in
+    to: place/lucerne
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q2475016
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/48/Uli_Sigg%2C_2010_%28cropped%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Uli_Sigg,_2010_(cropped).jpg
+    license: Public domain
+    credit: "Swiss Federal Department of Foreign Affairs: official photo for the re-use by the media as mentioned in the official photo release"
+identifiers:
+  bnf: "128532573"
+  dodis: P16135
+  gnd: 10873594X
+  idref: "126071780"
+  lc: no2005089015
+  viaf: "261176888"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q2475016
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q2475016
+  occupations:
+    - accessed: 2026-12-09
+      property: P106
+      wikidata: Q2475016

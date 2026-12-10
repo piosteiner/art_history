@@ -1,0 +1,43 @@
+public_id: 135695
+title_lang: de
+title: Selbstporträt mit Panamahut
+creator: lovis-corinth
+created: 1912
+materials: [oil paint, canvas]
+dimensions: [66, 52]
+institution: kunstmuseum-luzern
+inventory_number: 470x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4697
+wikidata_id: Q117865474
+metadata:
+  sources: [Wikidata Q117865474 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Lovis_Corinth_Selbstportr%C3%A4t_mit_Panamahut_1912.jpg/1280px-Lovis_Corinth_Selbstportr%C3%A4t_mit_Panamahut_1912.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lovis_Corinth_Selbstportr%C3%A4t_mit_Panamahut_1912.jpg
+    license: Public domain
+    credit: Lovis Corinth
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q117865474
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q117865474
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q117865474
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q117865474
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q117865474
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q117865474

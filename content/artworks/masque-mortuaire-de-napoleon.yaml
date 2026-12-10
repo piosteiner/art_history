@@ -1,0 +1,64 @@
+public_id: 136088
+title_lang: fr
+title: Masque mortuaire de Napoléon
+names:
+  - lang: en
+    role: translation
+    text: death mask of Napoleon
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q121775195
+creator: susse-freres
+created: c. 1833
+created_span: uncertain
+materials: [plaster]
+dimensions: [18, 31]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "002793"
+web_url: https://www.mahmah.ch/collection/oeuvres/masque-mortuaire-de-napoleon-1769-1821/002793
+wikidata_id: Q121775195
+metadata:
+  sources: [Wikidata Q121775195 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/napoleon
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q121775195
+  - type: co_creator
+    to: artist/francois-antommarchi
+    sources:
+      - accessed: 2026-12-09
+        property: P170
+        wikidata: Q121775195
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Death_mask_of_Napoleon-MAHG_002793-IMG_8871.JPG/1280px-Death_mask_of_Napoleon-MAHG_002793-IMG_8871.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Death_mask_of_Napoleon-MAHG_002793-IMG_8871.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121775195
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q121775195
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121775195
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q121775195
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121775195
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q121775195

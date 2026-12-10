@@ -1,0 +1,47 @@
+public_id: 135360
+name: Vaulx-en-Velin
+names:
+  - lang: ja
+    role: translation
+    text: ヴォー＝アン＝ヴラン
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q13596
+  - lang: zh
+    role: translation
+    text: 沃昂沃兰
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q13596
+  - lang: ko
+    role: translation
+    text: 보앙벨랭
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q13596
+  - lang: ru
+    role: translation
+    text: Вольс-ан-Велен
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q13596
+kind: settlement
+parent: rhone
+country_code: FR
+location: [4.925, 45.78694]
+wikidata_id: Q13596
+metadata:
+  sources: [Wikidata Q13596 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q13596
+  parent:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q13596
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q13596

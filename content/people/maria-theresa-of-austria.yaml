@@ -1,0 +1,21 @@
+public_id: 136163
+name: Maria Theresa of Austria
+kind: person
+birth: 1717-05-13
+death: 1780-11-29
+wikidata_id: Q131706
+metadata:
+  sources: [Wikidata Q131706 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q131706
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q131706
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q131706

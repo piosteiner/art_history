@@ -1,0 +1,72 @@
+public_id: 135609
+title: Portrait of Augustine Roulin
+names:
+  - text: Augustine Roulin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26221130
+  - text: The Mother
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26221130
+  - lang: fr
+    role: translation
+    text: Portrait d'Augustine Roulin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26221130
+  - lang: de
+    role: translation
+    text: Bildnis Augustine Roulin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26221130
+creator: vincent-van-gogh
+created: 1888-11/1888-12
+created_label: c. 1888
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [55, 65]
+institution: sammlung-oskar-reinhart-am-romerholz
+wikidata_id: Q26221130
+metadata:
+  sources: [Wikidata Q26221130 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/arles
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q26221130
+  - type: depicts_person
+    to: person/augustine-roulin
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q26221130
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Van_Gogh_-_Bildnis_Augustine_Roulin.jpeg/1280px-Van_Gogh_-_Bildnis_Augustine_Roulin.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Bildnis_Augustine_Roulin.jpeg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q26221130
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q26221130
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q26221130
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q26221130
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q26221130

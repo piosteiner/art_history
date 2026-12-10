@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q568480
+      - url: https://recherche.sik-isea.ch/sik:person-4025478/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 identifiers:
   dome: "13209"
   gnd: "1160449430"
@@ -32,7 +35,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q568480
+    - url: https://recherche.sik-isea.ch/sik:person-4025478/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q568480
+    - url: https://recherche.sik-isea.ch/sik:person-4025478/in/sikart
+      source: sikart
+      accessed: 2026-12-09

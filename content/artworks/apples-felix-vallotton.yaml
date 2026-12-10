@@ -1,0 +1,54 @@
+public_id: 136455
+title: Apples
+names:
+  - lang: fr
+    role: translation
+    text: Pommes
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q49024028
+  - lang: de
+    role: translation
+    text: Äpfel
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q49024028
+creator: felix-vallotton
+created: 1919
+materials: [oil paint, canvas]
+dimensions: [54, 73]
+institution: kunstmuseum-winterthur
+inventory_number: KV 1552
+wikidata_id: Q49024028
+metadata:
+  sources: [Wikidata Q49024028 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/F%C3%A9lix_Vallotton_-_%C3%84pfel.jpeg/1280px-F%C3%A9lix_Vallotton_-_%C3%84pfel.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_-_%C3%84pfel.jpeg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q49024028
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q49024028
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q49024028
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q49024028
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q49024028
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q49024028

@@ -1,0 +1,20 @@
+public_id: 134857
+name: Martine Andernach
+given_name: Martine
+family_name: Andernach
+birth: 1948
+wikidata_id: Q29350729
+metadata:
+  sources: [Wikidata Q29350729 (retrieved 2026-12-09)]
+relationships:
+  - type: student_of
+    to: artist/daniel-spoerri
+    sources:
+      - accessed: 2026-12-09
+        property: P802
+        wikidata: Q123487
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q29350729

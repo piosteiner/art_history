@@ -1,0 +1,52 @@
+public_id: 136373
+title_lang: fr
+title: Sans titre
+creator: pierre-alain-zuber
+created: 1974
+materials: [stainless steel]
+dimensions: [398, 538, 10]
+institution: fmac-geneve
+inventory_number: 1974-007/1
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=226876&page=detail&pageaffich=2&collections=&table=annee&lettre=1975&critere=all
+location: [6.1583, 46.20013]
+wikidata_id: Q122167102
+metadata:
+  sources: [Wikidata Q122167102 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1974
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Sans_titre-Pierre-Alain_Zuber-FMAC_1974-007_1-IMG_0477.JPG/1280px-Sans_titre-Pierre-Alain_Zuber-FMAC_1974-007_1-IMG_0477.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Sans_titre-Pierre-Alain_Zuber-FMAC_1974-007_1-IMG_0477.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122167102
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122167102
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122167102
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122167102
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122167102
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122167102
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122167102

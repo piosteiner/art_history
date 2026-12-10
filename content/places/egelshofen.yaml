@@ -1,0 +1,16 @@
+public_id: 134775
+name: Egelshofen
+kind: settlement
+location: [9.17556, 47.6478]
+wikidata_id: Q1297143
+metadata:
+  sources: [Wikidata Q1297143 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1297143
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q1297143

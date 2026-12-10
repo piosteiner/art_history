@@ -1,0 +1,55 @@
+public_id: 136044
+title: Midday in the Alps
+names:
+  - lang: fr
+    role: translation
+    text: Midi dans les Alpes
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q121070299
+  - lang: de
+    role: translation
+    text: Mittag in den Alpen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q121070299
+  - lang: it
+    role: translation
+    text: Mezzogiorno sulle Alpi
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q121070299
+creator: giovanni-segantini
+created: 1891
+materials: [oil paint, canvas]
+dimensions: [78, 71.5]
+institution: segantini-museum
+wikidata_id: Q121070299
+metadata:
+  sources: [Wikidata Q121070299 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/10/Segantini_-_Midday_in_the_Alps%2C_1891.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Segantini_-_Midday_in_the_Alps,_1891.jpg
+    license: Public domain
+    credit: Giovanni Segantini
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121070299
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q121070299
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121070299
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q121070299
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121070299

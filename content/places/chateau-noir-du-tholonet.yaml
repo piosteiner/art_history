@@ -1,0 +1,16 @@
+public_id: 135692
+name: Château Noir du Tholonet
+kind: site
+location: [5.54634, 43.52171]
+wikidata_id: Q59830123
+metadata:
+  sources: [Wikidata Q59830123 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q59830123
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q59830123

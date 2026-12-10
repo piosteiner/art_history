@@ -1,0 +1,62 @@
+public_id: 135257
+title_lang: de
+title: Die Entführung der Europa
+names:
+  - lang: en
+    role: translation
+    text: The Abduction of Europa
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16943480
+  - lang: fr
+    role: translation
+    text: L'Enlèvement d'Europe
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16943480
+  - lang: it
+    role: translation
+    text: Il ratto di Europa
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16943480
+  - lang: es
+    role: translation
+    text: El rapto de Europa
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16943480
+creator: felix-vallotton
+created: 1908
+materials: [oil paint, canvas]
+dimensions: [130, 162]
+institution: kunstmuseum-bern
+wikidata_id: Q16943480
+metadata:
+  sources: [Wikidata Q16943480 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Felix_Vallotton_The_Rape_of_Europa.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Felix_Vallotton_The_Rape_of_Europa.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q16943480
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q16943480
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q16943480
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q16943480
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q16943480

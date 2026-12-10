@@ -1,0 +1,65 @@
+public_id: 135469
+title: Woman on the beach of Ruegen
+names:
+  - text: Woman at the sea
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18603120
+  - lang: fr
+    role: translation
+    text: Femme sur la plage de Rügen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18603120
+  - lang: de
+    role: translation
+    text: Frau am Strand von Rügen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18603120
+  - lang: ru
+    role: translation
+    text: Женщина на пляже Рюген
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18603120
+creator: borsch-supan-jahnig-1973
+created: 1810s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [21.5, 30]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: "162"
+wikidata_id: Q18603120
+metadata:
+  sources: [Wikidata Q18603120 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Caspar_David_Friedrich_-_Frau_am_Strand_von_R%C3%BCgen_%28ca.1818%29.jpg/1280px-Caspar_David_Friedrich_-_Frau_am_Strand_von_R%C3%BCgen_%28ca.1818%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Frau_am_Strand_von_R%C3%BCgen_(ca.1818).jpg
+    license: Public domain
+    credit: Caspar David Friedrich
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q18603120
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q18603120
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q18603120
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q18603120
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q18603120
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q18603120

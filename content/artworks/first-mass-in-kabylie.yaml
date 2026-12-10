@@ -1,0 +1,33 @@
+public_id: 136220
+title: First mass in Kabylie
+names:
+  - lang: fr
+    role: translation
+    text: Première messe en Kabylie
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25550631
+creator: horace-vernet
+created: 1854
+institution: mcba-lausanne
+wikidata_id: Q25550631
+metadata:
+  sources: [Wikidata Q25550631 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d9/Premiere_messe_en_kabylie_horace_vernet.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Premiere_messe_en_kabylie_horace_vernet.jpg
+    license: Public domain
+    credit: Horace Vernet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q25550631
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q25550631
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q25550631

@@ -1,0 +1,16 @@
+public_id: 134762
+name: Wald
+kind: settlement
+location: [8.91444, 47.27528]
+wikidata_id: Q67272
+metadata:
+  sources: [Wikidata Q67272 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q67272
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q67272

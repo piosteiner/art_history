@@ -36,6 +36,12 @@ relationships:
       - accessed: 2026-11-12
         property: P27
         wikidata: Q44007
+  - type: died_in
+    to: place/muralto
+    sources:
+      - url: https://recherche.sik-isea.ch/sik:person-4000058/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: worked_in
     to: place/bern
     sources:
@@ -147,7 +153,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q44007
+    - url: https://recherche.sik-isea.ch/sik:person-4000058/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q44007
+    - url: https://recherche.sik-isea.ch/sik:person-4000058/in/sikart
+      source: sikart
+      accessed: 2026-12-09

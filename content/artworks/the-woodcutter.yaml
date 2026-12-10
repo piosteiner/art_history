@@ -1,0 +1,50 @@
+public_id: 135705
+title: The Woodcutter
+names:
+  - lang: de
+    role: translation
+    text: Der Holzfäller
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q135642568
+creator: ferdinand-hodler
+created: c. 1910
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [142.5, 117.5]
+institution: kunstmuseum-luzern
+inventory_number: M 72x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4931
+wikidata_id: Q135642568
+metadata:
+  sources: [Wikidata Q135642568 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c8/Der_Holzf%C3%A4ller_CR_1431.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Der_Holzf%C3%A4ller_CR_1431.jpg
+    license: Public domain
+    credit: Marc Latzel
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135642568
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135642568
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135642568
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135642568
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135642568
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135642568

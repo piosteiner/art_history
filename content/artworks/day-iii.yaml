@@ -1,0 +1,49 @@
+public_id: 135703
+title: Day III
+names:
+  - text: Der Tag III
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q135642462
+creator: ferdinand-hodler
+created: 1900/1910
+created_label: c. 1900s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [208, 408]
+institution: kunstmuseum-luzern
+inventory_number: M 45x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3222
+wikidata_id: Q135642462
+metadata:
+  sources: [Wikidata Q135642462 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/68/Hodler%2C_Ferdinand_-_Le_Jour_III_-_c._1910.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hodler,_Ferdinand_-_Le_Jour_III_-_c._1910.jpg
+    license: Public domain
+    credit: Ferdinand Hodler
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135642462
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135642462
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135642462
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135642462
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135642462
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135642462

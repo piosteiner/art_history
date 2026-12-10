@@ -1,0 +1,38 @@
+public_id: 135250
+title: Der grüne Zuschauer (einer der zuschaut, wie ein anderer stirbt)
+names:
+  - lang: fr
+    role: translation
+    text: Der grüne Zuschauer (Einer, der zusieht, wie ein anderer stirbt)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q127587691
+creator: meret-oppenheim
+created: 1933
+web_url: https://nrw-skulptur.net/skulptur/der-gruene-zuschauer-einer-der-zuschaut-wie-ein-anderer-stirbt/
+location: [6.76589, 51.43047]
+wikidata_id: Q127587691
+metadata:
+  sources: [Wikidata Q127587691 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/duisburg
+    period: 1933
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Duisburg_SLM_Oppenheim_01.JPG/1280px-Duisburg_SLM_Oppenheim_01.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Duisburg_SLM_Oppenheim_01.JPG
+    license: Public domain
+    credit: Gerardus
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q127587691
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q127587691
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q127587691

@@ -1,0 +1,16 @@
+public_id: 134739
+name: Fribourg
+kind: settlement
+location: [7.15, 46.8]
+wikidata_id: Q36378
+metadata:
+  sources: [Wikidata Q36378 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q36378
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q36378

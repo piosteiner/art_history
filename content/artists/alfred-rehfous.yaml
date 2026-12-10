@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q52063688
+      - url: https://recherche.sik-isea.ch/sik:person-4023215/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/geneva
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q52063688
+      - url: https://recherche.sik-isea.ch/sik:person-4023215/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: student_of
     to: artist/barthelemy-menn
     sources:
@@ -52,6 +58,9 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q52063688
+    - url: https://recherche.sik-isea.ch/sik:person-4023215/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570

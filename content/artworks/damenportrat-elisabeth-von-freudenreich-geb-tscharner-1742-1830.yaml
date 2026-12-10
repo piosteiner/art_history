@@ -1,0 +1,32 @@
+public_id: 136033
+title_lang: de
+title: Damenporträt Elisabeth von Freudenreich, geb. Tscharner (1742–1830)
+created: 1760
+materials: [oil paint, canvas]
+dimensions: [111.5, 93]
+institution: swiss-national-museum
+wikidata_id: Q123311741
+metadata:
+  sources: [Wikidata Q123311741 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/b4/Elisabeth_Freudenreich_1760.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Elisabeth_Freudenreich_1760.jpg
+    license: Public domain
+    credit: Louis Grabiel Blanchet (3NK8-9MK0)
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q123311741
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q123311741
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q123311741
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q123311741

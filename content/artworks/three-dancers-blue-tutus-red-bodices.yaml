@@ -1,0 +1,50 @@
+public_id: 135294
+title: Three Dancers (Blue Tutus, Red Bodices)
+names:
+  - lang: fr
+    role: translation
+    text: Trois Danseuses (Jupes Bleues, Corsages Rouges)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q74425857
+creator: edgar-degas
+created: c. 1903
+created_span: uncertain
+materials: [pastel crayon, paper]
+dimensions: [94, 81]
+institution: fondation-beyeler
+inventory_number: "96.5"
+web_url: https://www.fondationbeyeler.ch/fr/collection/oeuvre/detail/167/
+wikidata_id: Q74425857
+metadata:
+  sources: [Wikidata Q74425857 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Edgar_Degas_-_Three_Dancers_%28Blue_Tutus%2C_Red_Bodices%29_-_Google_Art_Project.jpg/1280px-Edgar_Degas_-_Three_Dancers_%28Blue_Tutus%2C_Red_Bodices%29_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_Three_Dancers_(Blue_Tutus,_Red_Bodices)_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Edgar Degas
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q74425857
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q74425857
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q74425857
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q74425857
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q74425857
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q74425857

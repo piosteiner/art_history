@@ -1,0 +1,52 @@
+public_id: 136349
+title_lang: fr
+title: Sans titre
+creator: nicole-lachat-martin
+created: 1971
+materials: [wood]
+dimensions: [280, 600]
+institution: fmac-geneve
+inventory_number: 1971-009
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=188916&page=detail&pageaffich=2&collections=&table=annee&lettre=1971&critere=all
+location: [6.15782, 46.19985]
+wikidata_id: Q122158759
+metadata:
+  sources: [Wikidata Q122158759 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1971
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Sans_titre-Nicole_Lachat-Martin-FMAC_1971-009-IMG_0484.JPG/1280px-Sans_titre-Nicole_Lachat-Martin-FMAC_1971-009-IMG_0484.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Sans_titre-Nicole_Lachat-Martin-FMAC_1971-009-IMG_0484.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122158759
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122158759
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122158759
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122158759
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122158759
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122158759
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122158759

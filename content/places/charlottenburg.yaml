@@ -1,0 +1,16 @@
+public_id: 134729
+name: Charlottenburg
+kind: site
+location: [13.3, 52.51667]
+wikidata_id: Q162049
+metadata:
+  sources: [Wikidata Q162049 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q162049
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q162049

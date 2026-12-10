@@ -1,0 +1,37 @@
+public_id: 136245
+title_lang: fr
+title: Marine
+creator: pablo-picasso
+created: 1967-07-08
+materials: [enamel paint, plywood]
+dimensions: [22.4, 52]
+institution: fondation-planque
+inventory_number: FJSP-998-134
+wikidata_id: Q133163873
+metadata:
+  sources: [Wikidata Q133163873 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133163873
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133163873
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133163873
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133163873
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133163873
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133163873

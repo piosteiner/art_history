@@ -1,0 +1,49 @@
+public_id: 135338
+title: Martwa natura z pstrągami z rzeki Loue
+names:
+  - lang: fr
+    role: translation
+    text: Les trois truites de la Loue
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q109752394
+creator: gustave-courbet
+created: 1873
+materials: [oil paint, canvas]
+dimensions: [116, 87]
+institution: kunstmuseum-bern
+inventory_number: G 1894
+web_url: https://www.sikart.ch/werke.aspx?id=12784183
+wikidata_id: Q109752394
+metadata:
+  sources: [Wikidata Q109752394 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/16/Courbet_-_Les_trois_truites_de_la_Loue_1873_Bern.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Courbet_-_Les_trois_truites_de_la_Loue_1873_Bern.jpg
+    license: Public domain
+    credit: Gustave Courbet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q109752394
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q109752394
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q109752394
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q109752394
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q109752394
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q109752394

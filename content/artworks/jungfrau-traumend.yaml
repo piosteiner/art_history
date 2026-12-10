@@ -1,0 +1,60 @@
+public_id: 135819
+title_lang: de
+title: Jungfrau (träumend)
+names:
+  - text: Virgin in a Tree
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138568115
+  - lang: en
+    role: translation
+    text: Virgin (dreaming)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138568115
+  - lang: fr
+    role: translation
+    text: Vierge (rêvant)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138568115
+creator: paul-klee
+created: 1903
+materials: [etching, wove paper]
+dimensions: [23.6, 29.8]
+institution: zentrum-paul-klee
+inventory_number: "335.1941"
+web_url: https://www.brooklynmuseum.org/objects/62907
+wikidata_id: Q138568115
+metadata:
+  sources: [Wikidata Q138568115 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Jungfrau_%28tr%C3%A4umend%29%2C_Paul_Klee_%281903%29.jpg/1280px-Jungfrau_%28tr%C3%A4umend%29%2C_Paul_Klee_%281903%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jungfrau_(tr%C3%A4umend),_Paul_Klee_(1903).jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q138568115
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q138568115
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q138568115
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q138568115
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q138568115
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q138568115

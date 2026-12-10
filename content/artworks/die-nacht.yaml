@@ -1,0 +1,83 @@
+public_id: 135279
+title_lang: de
+title: Die Nacht
+names:
+  - lang: en
+    role: original
+    text: The Night
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q46352560
+  - lang: fr
+    role: translation
+    text: La Nuit
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q46352560
+  - lang: it
+    role: translation
+    text: la notte
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q46352560
+  - lang: ru
+    role: translation
+    text: Ночь
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q46352560
+creator: ferdinand-hodler
+created: 1889/1890
+created_label: c. 19th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [116.5, 299]
+institution: kunstmuseum-bern
+inventory_number: G 248, 1901
+web_url: https://archive.kunstmuseumbern.ch/en/see/collection/videos-higlights-collection/ferdinand-hodler-the-night-271.html
+wikidata_id: Q46352560
+metadata:
+  sources: [Wikidata Q46352560 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/art-nouveau
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q46352560
+  - type: associated_with
+    to: movement/symbolism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q46352560
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ferdinand_Hodler_005.jpg/1280px-Ferdinand_Hodler_005.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ferdinand_Hodler_005.jpg
+    license: Public domain
+    credit: Ferdinand Hodler
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q46352560
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q46352560
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q46352560
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q46352560
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q46352560
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q46352560

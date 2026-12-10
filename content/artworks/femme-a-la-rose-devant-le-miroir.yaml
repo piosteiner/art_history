@@ -1,0 +1,49 @@
+public_id: 135867
+title: Femme à la rose devant le miroir
+names:
+  - lang: de
+    role: translation
+    text: Frau mit Rose vorm Spiegel
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114067227
+creator: pierre-auguste-renoir
+created: c. 1910
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [65, 54.5]
+institution: kunstmuseum-solothurn
+inventory_number: C I 735
+wikidata_id: Q114067227
+metadata:
+  sources: [Wikidata Q114067227 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/3f/Pierre-Auguste_Renoir_-_M%C3%A4dchen_mit_Rosen_vor_dem_Spiegel%2C_um_1910.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_M%C3%A4dchen_mit_Rosen_vor_dem_Spiegel,_um_1910.jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114067227
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114067227
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114067227
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q114067227
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114067227
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q114067227

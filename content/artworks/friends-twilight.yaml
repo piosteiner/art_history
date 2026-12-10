@@ -1,0 +1,39 @@
+public_id: 135344
+title: Friends (Twilight)
+names:
+  - lang: fr
+    role: translation
+    text: Les amies (Contre-jour)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q134773263
+  - lang: it
+    role: translation
+    text: Il tè delle cinque
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q134773263
+creator: louise-catherine-breslau
+created: 1888
+institution: kunstmuseum-bern
+wikidata_id: Q134773263
+metadata:
+  sources: [Wikidata Q134773263 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/50/Breslau_-_Il_t%C3%A8_delle_cinque.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Breslau_-_Il_t%C3%A8_delle_cinque.jpg
+    license: Public domain
+    credit: Louise Catherine Breslau
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q134773263
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q134773263
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q134773263

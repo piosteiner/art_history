@@ -1,0 +1,16 @@
+public_id: 136117
+name: Roman Syria
+kind: site
+location: [36.15, 36.2]
+wikidata_id: Q207118
+metadata:
+  sources: [Wikidata Q207118 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q207118
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q207118

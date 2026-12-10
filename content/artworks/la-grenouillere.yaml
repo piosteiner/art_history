@@ -1,0 +1,42 @@
+public_id: 135650
+title: La Grenouillère
+creator: pierre-auguste-renoir
+created: 1869
+materials: [oil paint, canvas]
+dimensions: [65, 92]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1931.4
+web_url: https://www.bundessammlungen.ch/de/collection/item/11214/
+wikidata_id: Q91932601
+metadata:
+  sources: [Wikidata Q91932601 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Renoir_-_La_Grenouill%C3%A8re_-_Am_R%C3%B6merholz.jpg/1280px-Renoir_-_La_Grenouill%C3%A8re_-_Am_R%C3%B6merholz.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Renoir_-_La_Grenouill%C3%A8re_-_Am_R%C3%B6merholz.jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q91932601
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q91932601
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q91932601
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q91932601
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q91932601
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q91932601

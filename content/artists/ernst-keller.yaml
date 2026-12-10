@@ -1,0 +1,18 @@
+public_id: 134757
+name: Ernst Keller
+given_name: Ernst
+family_name: Keller
+birth: 1891-06-15
+death: 1968-11-04
+wikidata_id: Q52831574
+metadata:
+  sources: [Wikidata Q52831574 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q52831574
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q52831574

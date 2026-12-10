@@ -1,0 +1,33 @@
+public_id: 135636
+title_lang: fr
+title: Nu accroupi
+creator: pablo-picasso
+created: 1954-03-18
+materials: [oil paint, canvas]
+dimensions: [130.5, 97]
+institution: sammlung-rosengart
+web_url: https://picasso.shsu.edu/PDF/Catalogue%20of%201954%20-%20On-line%20Picasso%20Project.pdf
+wikidata_id: Q133885923
+metadata:
+  sources: [Wikidata Q133885923 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133885923
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133885923
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133885923
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133885923
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133885923

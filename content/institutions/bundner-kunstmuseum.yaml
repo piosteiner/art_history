@@ -1,0 +1,64 @@
+public_id: 134653
+name_lang: de
+name: Bündner Kunstmuseum
+names:
+  - text: Graubünden Art Museum
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1020806
+  - text: Museum of Fine Arts Chur​​
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1020806
+  - text: Graubünden Art Museum Chur
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1020806
+  - lang: fr
+    role: translation
+    text: musée grison des Beaux-Arts
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1020806
+  - lang: it
+    role: translation
+    text: Museo d'arte dei Grigioni
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1020806
+kind: museum
+place: chur
+location: [9.53236, 46.85133]
+address: Bahnhofstrasse 35, CH-7000 Chur
+website_url: https://kunstmuseum.gr.ch/
+wikidata_id: Q1020806
+metadata:
+  sources: [Wikidata Q1020806 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Kunstmuseum_Chur.jpg/1280px-Kunstmuseum_Chur.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Kunstmuseum_Chur.jpg
+    license: CC BY-SA 3.0
+    credit: Adrian Michael
+identifiers:
+  bnf: 12210440b
+  gnd: 1047909-0
+  idref: "030750881"
+  lc: n82068945
+  viaf: "147509152"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1020806
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q1020806
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q1020806
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q1020806

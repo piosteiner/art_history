@@ -1,0 +1,45 @@
+public_id: 135800
+title_lang: de
+title: Das Licht und die Schärfen
+names:
+  - lang: fr
+    role: translation
+    text: La lumière et les arêtes
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138498819
+creator: paul-klee
+created: 1935
+materials: [watercolor paint, pencil, paper, cardboard]
+dimensions: [32, 48]
+institution: zentrum-paul-klee
+web_url: https://journals.openedition.org/genesis/125
+wikidata_id: Q138498819
+metadata:
+  sources: [Wikidata Q138498819 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Das_Licht_und_die_Sch%C3%A4rfen%2C_Paul_Klee_%281935%29.jpg/1280px-Das_Licht_und_die_Sch%C3%A4rfen%2C_Paul_Klee_%281935%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Das_Licht_und_die_Sch%C3%A4rfen,_Paul_Klee_(1935).jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q138498819
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q138498819
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q138498819
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q138498819
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q138498819

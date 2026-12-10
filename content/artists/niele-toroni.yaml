@@ -1,0 +1,73 @@
+public_id: 134845
+name: Niele Toroni
+given_name: Niele
+family_name: Toroni
+names:
+  - text: Eniele Toroni
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q556530
+  - text: Nick Toroni
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q556530
+  - lang: ja
+    role: translation
+    text: ニエーレ・トローニ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q556530
+  - lang: ru
+    role: translation
+    text: Ниле Торони
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q556530
+birth: 1937-03-15
+wikidata_id: Q556530
+metadata:
+  sources: [Wikidata Q556530 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q556530
+  - type: born_in
+    to: place/muralto
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q556530
+      - url: https://recherche.sik-isea.ch/sik:person-4000358/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q556530
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f5/Niele_Toroni_%281995%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Niele_Toroni_(1995).png
+    license: CC BY-SA 3.0
+    credit: Pantalaskas
+identifiers:
+  bnf: "120183263"
+  gnd: "119465213"
+  idref: "027936716"
+  lc: n78068614
+  rkd: "98135"
+  sikart: "4000358"
+  ulan: "500053946"
+  viaf: "17235118"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q556530
+    - url: https://recherche.sik-isea.ch/sik:person-4000358/in/sikart
+      source: sikart
+      accessed: 2026-12-09

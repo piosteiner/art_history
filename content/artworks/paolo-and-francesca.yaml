@@ -1,0 +1,80 @@
+public_id: 135486
+title: Paolo and Francesca
+names:
+  - lang: nl
+    role: translation
+    text: Paolo en Francesca
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q127019724
+  - lang: fr
+    role: translation
+    text: Paolo et Francesca
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q127019724
+  - lang: de
+    role: translation
+    text: Paolo und Francesca
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q127019724
+  - lang: ru
+    role: translation
+    text: Паоло и Франческа
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q127019724
+creator: arnold-bocklin
+created: 1893
+materials: [oil paint, canvas]
+dimensions: [110.5, 80]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: OR 95
+web_url: https://kmw.zetcom.net/de/collection/item/15468/
+wikidata_id: Q127019724
+metadata:
+  sources: [Wikidata Q127019724 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/francesca-da-rimini
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q127019724
+  - type: depicts_person
+    to: person/paolo-malatesta
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q127019724
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Arnold_B%C3%B6cklin_-_Paolo_und_Francesca_%281893%29.jpg/1280px-Arnold_B%C3%B6cklin_-_Paolo_und_Francesca_%281893%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Paolo_und_Francesca_(1893).jpg
+    license: Public domain
+    credit: Arnold Böcklin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q127019724
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q127019724
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q127019724
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q127019724
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q127019724
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q127019724

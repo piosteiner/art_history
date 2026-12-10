@@ -1,0 +1,23 @@
+public_id: 135955
+name: Balthasar von Kerpen
+given_name: Balthasar
+family_name: von Kerpen
+kind: person
+birth: c. 1485
+death: 1550/1559
+wikidata_id: Q98843283
+metadata:
+  sources: [Wikidata Q98843283 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q98843283
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q98843283
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q98843283

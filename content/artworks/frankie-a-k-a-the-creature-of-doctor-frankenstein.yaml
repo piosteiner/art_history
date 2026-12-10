@@ -1,0 +1,65 @@
+public_id: 136416
+title_lang: en
+title: Frankie a.k.a. The Creature of Doctor Frankenstein
+names:
+  - lang: en
+    role: original
+    text: Frankenstein’s monster
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q56433191
+  - lang: fr
+    role: translation
+    text: Monstre de Frankenstein
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q56433191
+creator: klat
+created: 2014
+materials: [bronze]
+dimensions: [230, 140, 120]
+institution: fmac-geneve
+inventory_number: 2014-015
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=464888&page=detail&pageaffich=2&collections=&table=libre&critere=plainpalais&x=0&y=0
+location: [6.1412, 46.19969]
+wikidata_id: Q56433191
+metadata:
+  sources: [Wikidata Q56433191 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 2014
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Image_de_Gen%C3%A8ve_%28Suisse%29_-_2018-08-17_-_en_ao%C3%BBt_2018_-_5.JPG/1280px-Image_de_Gen%C3%A8ve_%28Suisse%29_-_2018-08-17_-_en_ao%C3%BBt_2018_-_5.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Image_de_Gen%C3%A8ve_(Suisse)_-_2018-08-17_-_en_ao%C3%BBt_2018_-_5.JPG
+    license: CC0
+    credit: Benoît Prieur
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q56433191
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q56433191
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q56433191
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q56433191
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q56433191
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q56433191
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q56433191

@@ -1,0 +1,46 @@
+public_id: 136114
+title: Plate-Inv 018564
+names:
+  - lang: fr
+    role: translation
+    text: Plat-Inv 018564
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q88975257
+created: 4th century
+created_span: uncertain
+materials: [glass]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "018564"
+wikidata_id: Q88975257
+metadata:
+  sources: [Wikidata Q88975257 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/roman-syria
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q88975257
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Plate-Inv_018564-P8190120-gradient.jpg/1280px-Plate-Inv_018564-P8190120-gradient.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Plate-Inv_018564-P8190120-gradient.jpg
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q88975257
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q88975257
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q88975257
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q88975257

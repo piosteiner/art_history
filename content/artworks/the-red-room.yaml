@@ -1,0 +1,86 @@
+public_id: 136216
+title_lang: en
+title: The Red Room
+names:
+  - lang: fr
+    role: original
+    text: La chambre rouge
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47517342
+  - lang: nl
+    role: translation
+    text: De rode kamer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47517342
+  - lang: de
+    role: translation
+    text: Das rote Zimmer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47517342
+  - lang: es
+    role: translation
+    text: La habitación roja
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47517342
+  - lang: ja
+    role: translation
+    text: 赤い部屋
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47517342
+parent: interiors-with-figures
+creator: felix-vallotton
+created: 1898
+materials: [tempera, cardboard]
+dimensions: [50, 68.5]
+institution: mcba-lausanne
+inventory_number: 1983-067
+web_url: https://www.mcba.ch/en/collection/the-red-room/
+wikidata_id: Q47517342
+metadata:
+  sources: [Wikidata Q47517342 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/etretat
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q47517342
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Vallotton_-_La_chambre_rouge%2C_1898%2C_Inv._1983-067.jpg/1280px-Vallotton_-_La_chambre_rouge%2C_1898%2C_Inv._1983-067.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_La_chambre_rouge,_1898,_Inv._1983-067.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  parent:
+    - accessed: 2026-12-09
+      property: P179
+      wikidata: Q47517342
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47517342
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47517342
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47517342
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q47517342
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47517342
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q47517342

@@ -1,0 +1,23 @@
+public_id: 134787
+name: Richard Herbertz
+given_name: Richard
+family_name: Herbertz
+kind: person
+birth: 1878-08-15
+death: 1959-10-07
+wikidata_id: Q2149770
+metadata:
+  sources: [Wikidata Q2149770 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q2149770
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q2149770
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q2149770

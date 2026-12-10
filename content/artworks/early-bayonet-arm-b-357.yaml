@@ -1,0 +1,39 @@
+public_id: 136151
+title: Early bayonet-Arm B 357
+names:
+  - lang: fr
+    role: translation
+    text: baïonette primitive-Arm B 357
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q89186394
+created: 17th century
+created_span: uncertain
+materials: [steel, wood]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: Arm B 357
+wikidata_id: Q89186394
+metadata:
+  sources: [Wikidata Q89186394 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Early_bayonet-Arm_B_357-P8050287-gradient.jpg/1280px-Early_bayonet-Arm_B_357-P8050287-gradient.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Early_bayonet-Arm_B_357-P8050287-gradient.jpg
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q89186394
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q89186394
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q89186394
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q89186394

@@ -1,0 +1,64 @@
+public_id: 136342
+title_lang: fr
+title: L'enfant au pied blessé
+names:
+  - text: 1982-012
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q121840096
+  - lang: en
+    role: translation
+    text: Child with a wounded foot
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q121840096
+creator: luc-jaggi
+created: 20th century
+created_span: uncertain
+materials: [bronze]
+dimensions: [132, 92, 50]
+institution: fmac-geneve
+inventory_number: 1982-012
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=149662&page=detail&collections=&table=libre&critere=pied+bless%C3%A9&x=0&y=0
+location: [6.11726, 46.21101]
+wikidata_id: Q121840096
+metadata:
+  sources: [Wikidata Q121840096 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 20th century
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Parc_des_Franchises-2019-1.jpg/1280px-Parc_des_Franchises-2019-1.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Parc_des_Franchises-2019-1.jpg
+    license: CC BY-SA 4.0
+    credit: MHM55
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121840096
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q121840096
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q121840096
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121840096
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q121840096
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121840096
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q121840096

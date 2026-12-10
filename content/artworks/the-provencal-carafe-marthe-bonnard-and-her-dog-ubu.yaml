@@ -1,0 +1,56 @@
+public_id: 135407
+title: The Provençal Carafe, Marthe Bonnard and Her Dog Ubu
+names:
+  - lang: fr
+    role: translation
+    text: La carafe provençale
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q68716647
+creator: pierre-bonnard
+created: 1915
+materials: [oil paint, canvas]
+dimensions: [63, 66]
+institution: villa-flora
+inventory_number: Lg 2697
+web_url: https://www.akg-images.com/archive/-2UMDHU275LHD.html
+wikidata_id: Q68716647
+metadata:
+  sources: [Wikidata Q68716647 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/marthe-bonnard
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q68716647
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/2f/Pierre_Bonnard_The_Proven%C3%A7al_Carafe%2C_Marthe_Bonnard_and_Her_Dog_Ubu.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_The_Proven%C3%A7al_Carafe,_Marthe_Bonnard_and_Her_Dog_Ubu.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q68716647
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q68716647
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q68716647
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q68716647
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q68716647
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q68716647

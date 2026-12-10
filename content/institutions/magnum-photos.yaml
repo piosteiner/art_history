@@ -1,0 +1,16 @@
+public_id: 134751
+name: Magnum Photos
+kind: company
+founded: 1947-04-27
+wikidata_id: Q372899
+metadata:
+  sources: [Wikidata Q372899 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q372899
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q372899

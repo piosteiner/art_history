@@ -1,0 +1,18 @@
+public_id: 134694
+name: François Bocion
+given_name: François
+family_name: Bocion
+birth: 1828-03-30
+death: 1890-12-12
+wikidata_id: Q672079
+metadata:
+  sources: [Wikidata Q672079 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q672079
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q672079

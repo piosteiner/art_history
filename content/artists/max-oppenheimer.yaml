@@ -1,0 +1,18 @@
+public_id: 135478
+name: Max Oppenheimer
+given_name: Max
+family_name: Oppenheimer
+birth: 1885-07-01
+death: 1954-10-19
+wikidata_id: Q216480
+metadata:
+  sources: [Wikidata Q216480 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q216480
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q216480

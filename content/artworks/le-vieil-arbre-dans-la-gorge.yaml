@@ -1,0 +1,42 @@
+public_id: 136270
+title: Le vieil arbre dans la gorge
+creator: gustave-courbet
+created: 1871
+materials: [oil paint, canvas]
+dimensions: [92, 73]
+institution: mcba-lausanne
+inventory_number: "324"
+web_url: https://www.mcba.ch/collection/le-vieil-arbre-dans-la-gorge/
+wikidata_id: Q67895952
+metadata:
+  sources: [Wikidata Q67895952 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/83/Courbet_757.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Courbet_757.jpg
+    license: Public domain
+    credit: Gustave Courbet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67895952
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67895952
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67895952
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67895952
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67895952
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67895952

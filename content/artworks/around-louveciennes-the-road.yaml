@@ -1,0 +1,50 @@
+public_id: 135587
+title: Around Louveciennes, the Road
+names:
+  - lang: fr
+    role: translation
+    text: La route de Versailles, Louveciennes, soleil d’hiver et neige
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67959126
+  - lang: de
+    role: translation
+    text: Bei Louveciennes, die Strasse
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67959126
+creator: camille-pissarro
+created: 1871
+materials: [oil paint, canvas]
+dimensions: [46, 55]
+institution: sammlung-rosengart
+web_url: https://www.rosengart.ch/de/Kuenstler
+wikidata_id: Q67959126
+metadata:
+  sources: [Wikidata Q67959126 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/3d/Camille_Pissarro_-_Near_Louveciennes%2C_the_Street_-_Rosengart_collection.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Near_Louveciennes,_the_Street_-_Rosengart_collection.jpg
+    license: Public domain
+    credit: Camille Pissarro
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67959126
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67959126
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67959126
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67959126
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67959126

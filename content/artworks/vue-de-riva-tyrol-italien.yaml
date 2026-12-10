@@ -1,0 +1,43 @@
+public_id: 135940
+title: Vue de Riva, Tyrol italien
+names:
+  - lang: de
+    role: translation
+    text: Blick auf Riva, Tirol
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q41515911
+creator: jean-baptiste-camille-corot
+created: 1834
+materials: [oil paint, canvas]
+dimensions: [29, 41]
+institution: kunstmuseum-st-gallen
+wikidata_id: Q41515911
+metadata:
+  sources: [Wikidata Q41515911 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Corot_-_Bei_Riva_am_Gardasee%2C_1834.jpg/1280px-Corot_-_Bei_Riva_am_Gardasee%2C_1834.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Corot_-_Bei_Riva_am_Gardasee,_1834.jpg
+    license: CC BY-SA 4.0
+    credit: Jean-Baptiste Camille Corot
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q41515911
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q41515911
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q41515911
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q41515911
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q41515911

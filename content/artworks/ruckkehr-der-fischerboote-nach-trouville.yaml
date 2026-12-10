@@ -1,0 +1,56 @@
+public_id: 135584
+title_lang: de
+title: Rückkehr der Fischerboote nach Trouville
+names:
+  - lang: fr
+    role: original
+    text: Rentrée des bateaux de pêche à Trouville
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133454794
+creator: eugene-boudin
+created: 1896
+materials: [oil paint, panel]
+dimensions: [24, 32]
+institution: museum-langmatt
+inventory_number: "107"
+wikidata_id: Q133454794
+metadata:
+  sources: [Wikidata Q133454794 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/trouville-sur-mer
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q133454794
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Rentr%C3%A9e_des_bateaux_sur_la_plage_de_Trouville_-_Eug%C3%A8ne_Boudin_-_Museum_Langmatt-8534_%28without_frame%29.jpg/1280px-Rentr%C3%A9e_des_bateaux_sur_la_plage_de_Trouville_-_Eug%C3%A8ne_Boudin_-_Museum_Langmatt-8534_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rentr%C3%A9e_des_bateaux_sur_la_plage_de_Trouville_-_Eug%C3%A8ne_Boudin_-_Museum_Langmatt-8534_(without_frame).jpg
+    license: Public domain
+    credit: Eugène Louis Boudin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133454794
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133454794
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133454794
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133454794
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133454794
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133454794

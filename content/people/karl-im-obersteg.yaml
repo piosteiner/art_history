@@ -1,0 +1,33 @@
+public_id: 134991
+name: Karl Im Obersteg
+given_name: Karl Im
+family_name: Obersteg
+kind: person
+occupations: [entrepreneur, art collector]
+birth: 1883
+death: 1969
+wikidata_id: Q94760265
+metadata:
+  sources: [Wikidata Q94760265 (retrieved 2026-12-09)]
+identifiers:
+  gnd: "119267365"
+  idref: "077837819"
+  lc: nr96005608
+  viaf: "40184552"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q94760265
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q94760265
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q94760265
+  occupations:
+    - accessed: 2026-12-09
+      property: P106
+      wikidata: Q94760265

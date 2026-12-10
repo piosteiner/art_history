@@ -1,0 +1,18 @@
+public_id: 135544
+name: Eduard Gaertner
+given_name: Eduard
+family_name: Gaertner
+birth: 1801-07-02
+death: 1877-02-22
+wikidata_id: Q880509
+metadata:
+  sources: [Wikidata Q880509 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q880509
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q880509

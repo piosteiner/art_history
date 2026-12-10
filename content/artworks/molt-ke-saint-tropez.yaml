@@ -1,0 +1,33 @@
+public_id: 135737
+title: Molt ke Saint-Tropez
+names:
+  - lang: fr
+    role: translation
+    text: Le Port de Saint-Tropez
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q139665576
+creator: albert-marquet
+created: 1905
+institution: villa-flora
+wikidata_id: Q139665576
+metadata:
+  sources: [Wikidata Q139665576 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/79/The_Port_of_Saint-Tropez_Albert_Marquet_%281905%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:The_Port_of_Saint-Tropez_Albert_Marquet_(1905).jpg
+    license: Public domain
+    credit: Albert Marquet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q139665576
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q139665576
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q139665576

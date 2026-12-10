@@ -1,0 +1,16 @@
+public_id: 134793
+name: Gentilino
+kind: settlement
+location: [8.93528, 45.99111]
+wikidata_id: Q2629030
+metadata:
+  sources: [Wikidata Q2629030 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q2629030
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q2629030

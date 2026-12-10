@@ -1,0 +1,37 @@
+public_id: 136269
+title_lang: fr
+title: Fragment texturologique IX
+creator: jean-dubuffet
+created: 1958-10
+materials: [oil paint, canvas]
+dimensions: [47.5, 28]
+institution: fondation-planque
+inventory_number: FJSP-998-068
+wikidata_id: Q133253976
+metadata:
+  sources: [Wikidata Q133253976 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133253976
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133253976
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133253976
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133253976
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133253976
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133253976

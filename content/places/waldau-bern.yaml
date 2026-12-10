@@ -1,0 +1,16 @@
+public_id: 134717
+name: Waldau (Bern)
+kind: site
+location: [7.48166, 46.96723]
+wikidata_id: Q124262263
+metadata:
+  sources: [Wikidata Q124262263 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q124262263
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q124262263

@@ -1,0 +1,16 @@
+public_id: 134808
+name: Ein Hod
+kind: settlement
+location: [34.98001, 32.70146]
+wikidata_id: Q991378
+metadata:
+  sources: [Wikidata Q991378 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q991378
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q991378

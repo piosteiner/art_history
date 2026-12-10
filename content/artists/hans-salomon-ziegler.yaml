@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q52154606
+      - url: https://recherche.sik-isea.ch/sik:person-4030889/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 identifiers:
   gnd: "1050532023"
   rkd: "204193"
@@ -30,7 +33,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q52154606
+    - url: https://recherche.sik-isea.ch/sik:person-4030889/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q52154606
+    - url: https://recherche.sik-isea.ch/sik:person-4030889/in/sikart
+      source: sikart
+      accessed: 2026-12-09

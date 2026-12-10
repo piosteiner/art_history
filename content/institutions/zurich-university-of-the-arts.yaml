@@ -1,0 +1,16 @@
+public_id: 134864
+name: Zurich University of the Arts
+kind: art academy
+founded: 2007
+wikidata_id: Q222450
+metadata:
+  sources: [Wikidata Q222450 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q222450
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q222450

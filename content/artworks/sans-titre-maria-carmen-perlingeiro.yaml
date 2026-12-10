@@ -1,0 +1,52 @@
+public_id: 136366
+title_lang: fr
+title: Sans titre
+creator: maria-carmen-perlingeiro
+created: 1974
+materials: [epoxy resins]
+dimensions: [340, 1320]
+institution: fmac-geneve
+inventory_number: 1974-007/2
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=2918&page=detail&pageaffich=2&collections=&table=annee&lettre=1975&critere=all
+location: [6.15849, 46.20024]
+wikidata_id: Q122167068
+metadata:
+  sources: [Wikidata Q122167068 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1974
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Sans_titre-Maria_Carmen_Perlingeiro-FMAC_1974-007_2-IMG_0474.JPG/1280px-Sans_titre-Maria_Carmen_Perlingeiro-FMAC_1974-007_2-IMG_0474.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Sans_titre-Maria_Carmen_Perlingeiro-FMAC_1974-007_2-IMG_0474.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122167068
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122167068
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122167068
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122167068
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122167068
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122167068
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122167068

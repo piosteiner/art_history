@@ -1,0 +1,50 @@
+public_id: 136006
+title_lang: fr
+title: Nu couché
+names:
+  - lang: en
+    role: translation
+    text: Reclining Nude
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133825589
+  - lang: de
+    role: translation
+    text: Liegender Akt
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133825589
+creator: pablo-picasso
+created: 1934-06-16
+materials: [oil paint, canvas]
+dimensions: [33, 55]
+institution: sammlung-im-obersteg
+inventory_number: Im 1413
+wikidata_id: Q133825589
+metadata:
+  sources: [Wikidata Q133825589 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133825589
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133825589
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133825589
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133825589
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133825589
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133825589

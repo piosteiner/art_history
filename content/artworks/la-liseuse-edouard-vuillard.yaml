@@ -1,0 +1,43 @@
+public_id: 136457
+title: La liseuse
+creator: edouard-vuillard
+created: c. 1910
+created_span: uncertain
+materials: [oil paint, cardboard]
+dimensions: [75.5, 75]
+institution: kunstmuseum-winterthur
+inventory_number: KV 893
+web_url: https://kmw.zetcom.net/de/collection/item/4766/
+wikidata_id: Q116025713
+metadata:
+  sources: [Wikidata Q116025713 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Vuillard_-_Salomon_and_Cogeval%2C_IX-025.png
+    source_url: https://commons.wikimedia.org/wiki/File:Vuillard_-_Salomon_and_Cogeval,_IX-025.png
+    license: Public domain
+    credit: Édouard Vuillard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116025713
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116025713
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116025713
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116025713
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116025713
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q116025713

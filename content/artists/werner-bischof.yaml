@@ -1,0 +1,112 @@
+public_id: 134748
+name: Werner Bischof
+given_name: Werner
+family_name: Bischof
+names:
+  - text: Werner Bishcof
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q120369
+  - text: Wener Adalbert Bischof
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q120369
+  - text: Werner Adalbert Bischof
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q120369
+  - lang: ja
+    role: translation
+    text: ワーナー・ビショフ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q120369
+  - lang: zh
+    role: translation
+    text: 沃纳·比肖夫
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q120369
+  - lang: ru
+    role: translation
+    text: Вернер Бишоф
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q120369
+birth: 1916-04-26
+death: 1954-05-16
+wikidata_id: Q120369
+metadata:
+  sources: [Wikidata Q120369 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q120369
+  - type: born_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q120369
+      - url: https://recherche.sik-isea.ch/sik:person-4000287/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/trujillo
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q120369
+      - url: https://recherche.sik-isea.ch/sik:person-4000287/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: student_of
+    to: artist/hans-finsler
+    sources:
+      - accessed: 2026-12-09
+        property: P1066
+        wikidata: Q120369
+  - type: studied_at
+    to: institution/kunstgewerbeschule-zurich
+    period: 1932/1936
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q120369
+  - type: member_of
+    to: institution/magnum-photos
+    period: 1949
+    period_label: from 1949
+    sources:
+      - accessed: 2026-12-09
+        property: P463
+        wikidata: Q120369
+identifiers:
+  bnf: 12068862c
+  gnd: "118663496"
+  hls: "027193"
+  idref: "028961501"
+  lc: n50014519
+  nlk: KAC201858893
+  rkd: "222410"
+  sikart: "4000287"
+  ulan: "500070840"
+  viaf: "49247992"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q120369
+    - url: https://recherche.sik-isea.ch/sik:person-4000287/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q120369
+    - url: https://recherche.sik-isea.ch/sik:person-4000287/in/sikart
+      source: sikart
+      accessed: 2026-12-09

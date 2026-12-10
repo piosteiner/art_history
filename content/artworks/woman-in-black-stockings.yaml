@@ -1,0 +1,56 @@
+public_id: 135592
+title: Woman in Black Stockings
+names:
+  - text: Woman with Black Stockings
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47037507
+  - lang: fr
+    role: translation
+    text: Femme aux bas noirs
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47037507
+  - lang: de
+    role: translation
+    text: Frau mit schwarzen Strümpfen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47037507
+creator: pierre-bonnard
+created: c. 1900
+created_span: uncertain
+materials: [oil paint, canvas]
+institution: sammlung-rosengart
+wikidata_id: Q47037507
+metadata:
+  sources: [Wikidata Q47037507 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/marthe-bonnard
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q47037507
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/6b/Femme_aux_bas_noirs.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Femme_aux_bas_noirs.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47037507
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47037507
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47037507
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47037507

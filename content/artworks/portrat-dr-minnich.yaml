@@ -1,0 +1,37 @@
+public_id: 135730
+title: Porträt Dr. Minnich
+creator: max-pechstein
+created: 1925
+materials: [oil paint, canvas]
+dimensions: [73.9, 55.4]
+institution: kunstmuseum-luzern
+inventory_number: 353x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2653
+wikidata_id: Q135642000
+metadata:
+  sources: [Wikidata Q135642000 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135642000
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135642000
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135642000
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135642000
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135642000
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135642000

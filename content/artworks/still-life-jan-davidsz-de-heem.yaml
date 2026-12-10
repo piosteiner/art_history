@@ -1,0 +1,56 @@
+public_id: 136461
+title: Still Life
+names:
+  - lang: ja
+    role: translation
+    text: 静物画
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q61757027
+  - lang: ko
+    role: translation
+    text: 정물화
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q61757027
+  - lang: ru
+    role: translation
+    text: Натюрморт
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q61757027
+creator: jan-davidsz-de-heem
+created: c. 1650
+created_span: uncertain
+materials: [oil paint]
+dimensions: [47, 61]
+institution: kunstmuseum-st-gallen
+wikidata_id: Q61757027
+metadata:
+  sources: [Wikidata Q61757027 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Jan_Davidsz._de_Heem_-_Still-Life_-_WGA11265.jpg/1280px-Jan_Davidsz._de_Heem_-_Still-Life_-_WGA11265.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Davidsz._de_Heem_-_Still-Life_-_WGA11265.jpg
+    license: Public domain
+    credit: Jan Davidsz. de Heem
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q61757027
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q61757027
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q61757027
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q61757027
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q61757027

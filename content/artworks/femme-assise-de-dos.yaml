@@ -1,0 +1,49 @@
+public_id: 135711
+title: Femme assise de dos
+names:
+  - lang: de
+    role: translation
+    text: Weiblicher Rückenakt
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q135642841
+creator: felix-vallotton
+created: 1915
+materials: [oil paint, canvas]
+dimensions: [92, 73]
+institution: kunstmuseum-luzern
+inventory_number: KGL.2016/279.x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=6874
+wikidata_id: Q135642841
+metadata:
+  sources: [Wikidata Q135642841 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Vallotton_-_Femme_assise_de_dos%2C_1915%2C_Inv.-Nr._KGL.2016279.x.jpeg/1280px-Vallotton_-_Femme_assise_de_dos%2C_1915%2C_Inv.-Nr._KGL.2016279.x.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Femme_assise_de_dos,_1915,_Inv.-Nr._KGL.2016279.x.jpeg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135642841
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135642841
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135642841
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135642841
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135642841
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135642841

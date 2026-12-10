@@ -1,0 +1,37 @@
+public_id: 135764
+title: Landschaft mit Häusern
+creator: chaim-soutine
+created: 1918
+materials: [oil paint, canvas]
+dimensions: [67.5, 79]
+institution: kunstmuseum-luzern
+inventory_number: 365x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3383
+wikidata_id: Q135646519
+metadata:
+  sources: [Wikidata Q135646519 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135646519
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135646519
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135646519
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135646519
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135646519
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135646519

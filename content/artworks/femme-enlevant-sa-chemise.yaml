@@ -1,0 +1,36 @@
+public_id: 135778
+title: Femme enlevant sa chemise
+creator: pierre-bonnard
+created: 1905
+materials: [oil paint, canvas]
+dimensions: [61, 52]
+institution: villa-flora
+wikidata_id: Q92640786
+metadata:
+  sources: [Wikidata Q92640786 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ea/Pierre_Bonnard_Woman_Removing_Her_Shirt.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_Woman_Removing_Her_Shirt.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640786
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640786
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92640786
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640786
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640786

@@ -1,0 +1,52 @@
+public_id: 136391
+title_lang: fr
+title: Formes dans l'espace
+creator: jean-baier
+created: 1980
+materials: [bronze]
+dimensions: [150, 60]
+institution: fmac-geneve
+inventory_number: 1980-001
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=8762&page=detail&collections=&table=annee&lettre=1980&critere=all
+location: [6.14032, 46.19306]
+wikidata_id: Q122173316
+metadata:
+  sources: [Wikidata Q122173316 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1980
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Formes_dans_l_espace-Jean_Baier-FMAC_1980-001-L1001436.JPG/1280px-Formes_dans_l_espace-Jean_Baier-FMAC_1980-001-L1001436.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Formes_dans_l_espace-Jean_Baier-FMAC_1980-001-L1001436.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122173316
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122173316
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122173316
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122173316
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122173316
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122173316
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122173316

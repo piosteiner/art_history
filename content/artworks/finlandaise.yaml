@@ -1,0 +1,37 @@
+public_id: 136272
+title_lang: fr
+title: Finlandaise
+creator: sonia-delaunay
+created: 1907
+materials: [oil paint, canvas]
+dimensions: [40, 23]
+institution: fondation-planque
+inventory_number: FJSP-998-062
+wikidata_id: Q133254323
+metadata:
+  sources: [Wikidata Q133254323 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133254323
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133254323
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133254323
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133254323
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133254323
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133254323

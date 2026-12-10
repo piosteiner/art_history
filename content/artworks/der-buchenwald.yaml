@@ -1,0 +1,32 @@
+public_id: 135872
+title_lang: de
+title: Der Buchenwald
+creator: ferdinand-hodler
+created: 1885
+materials: [oil paint, canvas]
+institution: kunstmuseum-solothurn
+wikidata_id: Q117536673
+metadata:
+  sources: [Wikidata Q117536673 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Hodler_-_Der_Buchenwald_-_1885.jpg/1280px-Hodler_-_Der_Buchenwald_-_1885.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Der_Buchenwald_-_1885.jpg
+    license: Public domain
+    credit: Ferdinand Hodler
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q117536673
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q117536673
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q117536673
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q117536673

@@ -1,0 +1,42 @@
+public_id: 136477
+title_lang: de
+title: Diana
+creator: paul-klee
+created: 1931
+materials: [oil paint, canvas]
+dimensions: [80, 60]
+institution: fondation-beyeler
+inventory_number: "94.2"
+wikidata_id: Q133249572
+metadata:
+  sources: [Wikidata Q133249572 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Diana%2C1931_-_Paul_Klee.jpg/1280px-Diana%2C1931_-_Paul_Klee.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Diana,1931_-_Paul_Klee.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133249572
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133249572
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133249572
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133249572
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133249572
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133249572

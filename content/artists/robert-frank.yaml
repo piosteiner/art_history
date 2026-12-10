@@ -1,0 +1,152 @@
+public_id: 134744
+name: Robert Frank
+given_name: Robert
+family_name: Frank
+names:
+  - lang: de
+    role: original
+    text: Robert Louis Frank
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q467574
+  - lang: ja
+    role: translation
+    text: ロバート・フランク
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q467574
+  - lang: zh
+    role: translation
+    text: 羅伯特·弗蘭克
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q467574
+  - lang: ko
+    role: translation
+    text: 로버트 프랭크
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q467574
+  - lang: ru
+    role: translation
+    text: Роберт Франк
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q467574
+birth: 1924-11-09
+death: 2019-09-09
+wikidata_id: Q467574
+metadata:
+  sources: [Wikidata Q467574 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q467574
+  - type: nationality
+    to: polity/united-states
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q467574
+  - type: born_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q467574
+      - url: https://recherche.sik-isea.ch/sik:person-4005204/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/inverness
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q467574
+      - url: https://recherche.sik-isea.ch/sik:person-4005204/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: lived_in
+    to: place/manhattan
+    sources:
+      - accessed: 2026-12-09
+        property: P551
+        wikidata: Q467574
+  - type: lived_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P551
+        wikidata: Q467574
+  - type: lived_in
+    to: place/mabou
+    period: 1971
+    period_label: from 1971
+    sources:
+      - accessed: 2026-12-09
+        property: P551
+        wikidata: Q467574
+  - type: worked_in
+    to: place/canada
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q467574
+  - type: worked_in
+    to: place/detroit
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q467574
+  - type: worked_in
+    to: place/new-york-city
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q467574
+  - type: worked_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q467574
+  - type: influenced_by
+    to: artist/walker-evans
+    sources:
+      - accessed: 2026-12-09
+        property: P737
+        wikidata: Q467574
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/ba/Robert_Frank_%281953%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Robert_Frank_(1953).jpg
+    license: Public domain
+    credit: Unknown author
+identifiers:
+  bnf: "120698540"
+  gnd: "118855387"
+  hls: "027208"
+  idref: "028974263"
+  lc: nr2002027404
+  nlk: KAC201519554
+  rkd: "29099"
+  sikart: "4005204"
+  ulan: "500019916"
+  viaf: "95803661"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q467574
+    - url: https://recherche.sik-isea.ch/sik:person-4005204/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q467574
+    - url: https://recherche.sik-isea.ch/sik:person-4005204/in/sikart
+      source: sikart
+      accessed: 2026-12-09

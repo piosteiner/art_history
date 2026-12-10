@@ -1,0 +1,23 @@
+public_id: 135901
+name: Berta Vautier
+given_name: Berta
+family_name: Vautier
+kind: person
+birth: 1837-01-09
+death: 1886-10-18
+wikidata_id: Q123938391
+metadata:
+  sources: [Wikidata Q123938391 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q123938391
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q123938391
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q123938391

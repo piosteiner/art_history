@@ -1,0 +1,23 @@
+public_id: 135533
+name: Justine Favart
+given_name: Justine
+family_name: Favart
+kind: person
+birth: 1727-06-14
+death: 1772-04-21
+wikidata_id: Q443256
+metadata:
+  sources: [Wikidata Q443256 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q443256
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q443256
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q443256

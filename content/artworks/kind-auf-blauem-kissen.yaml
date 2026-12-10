@@ -1,0 +1,50 @@
+public_id: 135531
+title_lang: de
+title: Kind auf blauem Kissen
+names:
+  - lang: en
+    role: original
+    text: Baby in Blue in Its Carriage
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609616
+creator: mary-cassatt
+created: 1881
+materials: [pastel crayon, paper]
+dimensions: [44, 43]
+institution: museum-langmatt
+inventory_number: "115"
+web_url: https://www.langmatt.ch/en/collection/mary-cassatt-baby-in-blue-in-its-carriage-1881
+wikidata_id: Q67609616
+metadata:
+  sources: [Wikidata Q67609616 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/1d/Cassatt_L%27Enfant_bleu.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Cassatt_L%27Enfant_bleu.jpg
+    license: Public domain
+    credit: Mary Cassatt
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67609616
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67609616
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67609616
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67609616
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67609616
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67609616

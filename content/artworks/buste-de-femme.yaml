@@ -1,0 +1,32 @@
+public_id: 135683
+title: Buste de femme
+creator: pablo-picasso
+created: 1955-07-10
+materials: [oil paint, canvas]
+dimensions: [93, 72]
+institution: sammlung-rosengart
+web_url: https://www.rosengart.ch/images/content/EG-PicassoRauminfofranzoesisch.pdf
+wikidata_id: Q135412806
+metadata:
+  sources: [Wikidata Q135412806 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135412806
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135412806
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135412806
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135412806
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135412806

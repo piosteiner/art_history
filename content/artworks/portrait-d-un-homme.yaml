@@ -1,0 +1,26 @@
+public_id: 135982
+title: Portrait d'un homme
+creator: jean-francois-millet
+created: 1845
+dimensions: [56, 46]
+institution: kunstmuseum-st-gallen
+wikidata_id: Q94663014
+metadata:
+  sources: [Wikidata Q94663014 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94663014
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94663014
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q94663014
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94663014

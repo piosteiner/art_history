@@ -1,0 +1,16 @@
+public_id: 134822
+name: Grabs
+kind: settlement
+location: [9.45, 47.18306]
+wikidata_id: Q67048
+metadata:
+  sources: [Wikidata Q67048 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q67048
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q67048

@@ -1,0 +1,41 @@
+public_id: 135988
+title: La grenouille
+creator: suzanne-valadon
+created: 1910
+materials: [pastel crayon, paper]
+dimensions: [58.5, 49.5]
+institution: sammlung-im-obersteg
+inventory_number: Im 1591
+wikidata_id: Q94637164
+metadata:
+  sources: [Wikidata Q94637164 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/1d/%27The_Frog%27_by_Suzanne_Valadon%2C_1910.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:%27The_Frog%27_by_Suzanne_Valadon,_1910.jpg
+    license: Public domain
+    credit: Suzanne Valadon
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94637164
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94637164
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q94637164
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q94637164
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94637164
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q94637164

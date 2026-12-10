@@ -1,0 +1,18 @@
+public_id: 136425
+name: Robert Hainard
+given_name: Robert
+family_name: Hainard
+birth: 1906-09-11
+death: 1999-12-26
+wikidata_id: Q3435340
+metadata:
+  sources: [Wikidata Q3435340 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q3435340
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q3435340

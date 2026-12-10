@@ -1,0 +1,59 @@
+public_id: 136430
+title_lang: fr
+title: "L'Immigré [Clandestins : afin que leur silence devienne parlant]"
+names:
+  - lang: en
+    role: translation
+    text: L'Immigré
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q120986206
+creator: ousmane-sow
+created: 2007
+materials: [bronze]
+dimensions: [115, 80]
+institution: fmac-geneve
+inventory_number: 2008-002
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=212073&page=detail&collections=&table=annee&lettre=2008&critere=all
+location: [6.14348, 46.20929]
+wikidata_id: Q120986206
+metadata:
+  sources: [Wikidata Q120986206 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 2007
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/L%27Immigr%C3%A9_by_Ousmane_Sow-IMG_3040.JPG/1280px-L%27Immigr%C3%A9_by_Ousmane_Sow-IMG_3040.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:L%27Immigr%C3%A9_by_Ousmane_Sow-IMG_3040.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q120986206
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q120986206
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q120986206
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q120986206
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q120986206
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q120986206
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q120986206

@@ -1,0 +1,43 @@
+public_id: 136258
+title: Egyptian Temple
+names:
+  - lang: fr
+    role: translation
+    text: Temple égyptien
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19900992
+creator: charles-gleyre
+created: 1840
+materials: [oil paint, canvas]
+dimensions: [36, 49]
+institution: mcba-lausanne
+wikidata_id: Q19900992
+metadata:
+  sources: [Wikidata Q19900992 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/9e/GLEYRE_Charles_Gabriel_Egyptian_Temple.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:GLEYRE_Charles_Gabriel_Egyptian_Temple.jpg
+    license: Public domain
+    credit: Charles Gleyre
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q19900992
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q19900992
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q19900992
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q19900992
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q19900992

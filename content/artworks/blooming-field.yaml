@@ -1,0 +1,58 @@
+public_id: 135825
+title: Blooming Field
+names:
+  - text: The Blossoming Field
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19913537
+  - lang: fr
+    role: translation
+    text: Champ en fleur
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19913537
+  - lang: de
+    role: translation
+    text: Das blühende Feld
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19913537
+creator: felix-vallotton
+created: 1912
+materials: [oil paint, canvas]
+dimensions: [60.5, 73.5]
+institution: kunstmuseum-winterthur
+inventory_number: G.2003.2
+wikidata_id: Q19913537
+metadata:
+  sources: [Wikidata Q19913537 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/F%C3%A9lix_Vallotton_-_Das_bl%C3%BChende_Feld.jpeg/1280px-F%C3%A9lix_Vallotton_-_Das_bl%C3%BChende_Feld.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_-_Das_bl%C3%BChende_Feld.jpeg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q19913537
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q19913537
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q19913537
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q19913537
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q19913537
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q19913537

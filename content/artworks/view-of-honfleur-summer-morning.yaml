@@ -1,0 +1,56 @@
+public_id: 135823
+title: View of Honfleur, Summer Morning
+names:
+  - lang: fr
+    role: translation
+    text: Vue de Honfleur, matin d'été
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19913512
+  - lang: de
+    role: translation
+    text: Ansicht von Honfleur, Sommermorgen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19913512
+creator: felix-vallotton
+created: 1905
+materials: [oil paint, canvas]
+institution: kunstmuseum-winterthur
+inventory_number: KV 354
+wikidata_id: Q19913512
+metadata:
+  sources: [Wikidata Q19913512 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/honfleur
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q19913512
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/F%C3%A9lix_Vallotton_-_Ansicht_von_Honfleur%2C_Sommermorgen.jpeg/1280px-F%C3%A9lix_Vallotton_-_Ansicht_von_Honfleur%2C_Sommermorgen.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_-_Ansicht_von_Honfleur,_Sommermorgen.jpeg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q19913512
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q19913512
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q19913512
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q19913512
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q19913512

@@ -1,0 +1,44 @@
+public_id: 135735
+title_lang: fr
+title: Baigneuse de face
+names:
+  - lang: de
+    role: translation
+    text: Badende, Vorderansicht
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q113553130
+creator: felix-vallotton
+created: 1907
+materials: [oil paint, panel]
+dimensions: [81, 65.1]
+institution: villa-flora
+wikidata_id: Q113553130
+metadata:
+  sources: [Wikidata Q113553130 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/1b/F%C3%A9lix_Vallotton%2C_1907_-_Baigneuse_de_face.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1907_-_Baigneuse_de_face.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q113553130
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q113553130
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q113553130
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q113553130
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q113553130

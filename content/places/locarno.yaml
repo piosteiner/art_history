@@ -1,0 +1,16 @@
+public_id: 134804
+name: Locarno
+kind: settlement
+location: [8.79972, 46.16639]
+wikidata_id: Q11935
+metadata:
+  sources: [Wikidata Q11935 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q11935
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q11935

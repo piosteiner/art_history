@@ -1,0 +1,49 @@
+public_id: 135415
+title: Waterloo Bridge
+names:
+  - lang: fr
+    role: translation
+    text: Waterloo Bridge, temps gris
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92787519
+creator: claude-monet
+created: 1903
+materials: [oil paint, canvas]
+dimensions: [65, 101.5]
+institution: kunstmuseum-bern
+inventory_number: Lost Art-ID 532967
+web_url: https://gurlitt.kunstmuseumbern.ch/en/collection/item/157371
+wikidata_id: Q92787519
+metadata:
+  sources: [Wikidata Q92787519 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Monet_w1562.jpg/1280px-Monet_w1562.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Monet_w1562.jpg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92787519
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92787519
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92787519
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92787519
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92787519
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q92787519

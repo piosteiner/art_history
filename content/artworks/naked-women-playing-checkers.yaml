@@ -1,0 +1,60 @@
+public_id: 136078
+title: Naked Women playing Checkers
+names:
+  - lang: fr
+    role: translation
+    text: Femmes nues jouant aux dames
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47540047
+  - lang: it
+    role: translation
+    text: Donne nude che giocano a dama
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47540047
+  - lang: es
+    role: translation
+    text: Mujeres desnudas jugando a las damas
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47540047
+creator: felix-vallotton
+created: 1897
+materials: [oil paint, cardboard]
+dimensions: [25.5, 52.5]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: 1971-0010
+wikidata_id: Q47540047
+metadata:
+  sources: [Wikidata Q47540047 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c3/F%C3%A9lix_Vallotton%2C_1897_-_Femmes_nues_jouant_dames.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1897_-_Femmes_nues_jouant_dames.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47540047
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47540047
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47540047
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q47540047
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47540047
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q47540047

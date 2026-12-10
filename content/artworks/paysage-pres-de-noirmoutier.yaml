@@ -1,0 +1,49 @@
+public_id: 135653
+title: Paysage près de Noirmoutier
+names:
+  - lang: de
+    role: translation
+    text: Landschaft bei Noirmoutier
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q91932636
+creator: pierre-auguste-renoir
+created: 1892
+materials: [oil paint, canvas]
+dimensions: [65, 81]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1923.28
+web_url: https://www.bundessammlungen.ch/de/collection/item/11223/
+wikidata_id: Q91932636
+metadata:
+  sources: [Wikidata Q91932636 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/83/Renoir_-_Landschaft_bei_Noirmoutiers%2C_1892.png
+    source_url: https://commons.wikimedia.org/wiki/File:Renoir_-_Landschaft_bei_Noirmoutiers,_1892.png
+    license: CC BY-SA 4.0
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q91932636
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q91932636
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q91932636
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q91932636
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q91932636
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q91932636

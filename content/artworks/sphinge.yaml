@@ -1,0 +1,52 @@
+public_id: 136432
+title_lang: fr
+title: Sphinge
+creator: francois-lempereur
+created: 1855
+materials: [marble]
+dimensions: [95, 55]
+institution: fmac-geneve
+inventory_number: 1982-017
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=312076&page=detail&collections=&lettre=1982&table=annee&critere=Lempereur+Fran%C3%A7ois
+location: [6.14349, 46.20915]
+wikidata_id: Q120986405
+metadata:
+  sources: [Wikidata Q120986405 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1855
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Sphinges_of_Hotel_de_Russie_by_Francois_Lempereur-IMG_3098.JPG/1280px-Sphinges_of_Hotel_de_Russie_by_Francois_Lempereur-IMG_3098.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Sphinges_of_Hotel_de_Russie_by_Francois_Lempereur-IMG_3098.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q120986405
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q120986405
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q120986405
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q120986405
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q120986405
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q120986405
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q120986405

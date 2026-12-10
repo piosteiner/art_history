@@ -1,0 +1,38 @@
+public_id: 135768
+title: Das Zimmermädchen
+creator: chaim-soutine
+created: c. 1930
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [110.3, 34]
+institution: kunstmuseum-luzern
+inventory_number: 366x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4764
+wikidata_id: Q135646532
+metadata:
+  sources: [Wikidata Q135646532 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135646532
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135646532
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135646532
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135646532
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135646532
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135646532

@@ -1,0 +1,82 @@
+public_id: 136131
+title: Odysseus and Calypso
+names:
+  - text: Ulysses and Calypso
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64506467
+  - lang: nl
+    role: translation
+    text: Odysseus en Calypso
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64506467
+  - lang: fr
+    role: translation
+    text: Ulysse et Calypso
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64506467
+  - lang: de
+    role: translation
+    text: Odysseus und Kalypso
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64506467
+  - lang: it
+    role: translation
+    text: Ulisse e Calipso
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64506467
+  - lang: es
+    role: translation
+    text: Ulises y Calipso
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64506467
+  - lang: ru
+    role: translation
+    text: Одиссей и Калипсо
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64506467
+creator: arnold-bocklin
+created: 1882
+materials: [oil paint, mahogany wood]
+dimensions: [103.5, 149.8]
+institution: kunstmuseum-basel
+inventory_number: "108"
+wikidata_id: Q64506467
+metadata:
+  sources: [Wikidata Q64506467 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Arnold_B%C3%B6cklin_008.jpg/1280px-Arnold_B%C3%B6cklin_008.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_008.jpg
+    license: Public domain
+    credit: Arnold Böcklin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64506467
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64506467
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q64506467
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q64506467
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64506467
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q64506467

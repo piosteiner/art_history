@@ -1,0 +1,29 @@
+public_id: 136020
+title: Commanding Colonel of the 2nd Swiss Regiment in the service of the Kingdom of Naples, app. 1850.
+names:
+  - lang: de
+    role: translation
+    text: Oberst-Kommandant des 2. Schweizerregiments in neapolitanischen Diensten, um 1850.
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q112169298
+created: c. 1850
+created_span: uncertain
+institution: swiss-national-museum
+wikidata_id: Q112169298
+metadata:
+  sources: [Wikidata Q112169298 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Di_Lorenzi_Oberst_Kommandant_CH_Truppen_Neapel.jpg/1280px-Di_Lorenzi_Oberst_Kommandant_CH_Truppen_Neapel.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Di_Lorenzi_Oberst_Kommandant_CH_Truppen_Neapel.jpg
+    license: Public domain
+    credit: A. di Lorenzo
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q112169298
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q112169298

@@ -1,0 +1,18 @@
+public_id: 136239
+name: François Dubois
+given_name: François
+family_name: Dubois
+birth: c. 1529
+death: 1584-08-24
+wikidata_id: Q369663
+metadata:
+  sources: [Wikidata Q369663 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q369663
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q369663

@@ -1,0 +1,56 @@
+public_id: 135882
+title_lang: de
+title: Gestrandetes Boot in Fécamp
+names:
+  - lang: en
+    role: translation
+    text: Stranded boat in Fécamp
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q50807787
+  - lang: fr
+    role: translation
+    text: Bateau échoué à Fécamp
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q50807787
+creator: claude-monet
+created: 1868
+materials: [oil paint, canvas]
+dimensions: [61.5, 46.5]
+institution: kunstmuseum-winterthur
+inventory_number: G.2000.13
+web_url: https://kmw.zetcom.net/de/collection/item/7627/
+wikidata_id: Q50807787
+metadata:
+  sources: [Wikidata Q50807787 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Monet_-_Gestrandetes_Boot_in_F%C3%A9camp.jpeg/1280px-Monet_-_Gestrandetes_Boot_in_F%C3%A9camp.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Monet_-_Gestrandetes_Boot_in_F%C3%A9camp.jpeg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q50807787
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q50807787
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q50807787
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q50807787
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q50807787
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q50807787

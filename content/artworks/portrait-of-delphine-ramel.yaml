@@ -1,0 +1,80 @@
+public_id: 135602
+title: Portrait of Delphine Ramel
+names:
+  - lang: fr
+    role: translation
+    text: Portrait de Madame Ingres née Ramel
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q14753025
+  - lang: de
+    role: translation
+    text: Portrait von Delphine Ramel
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q14753025
+  - lang: it
+    role: translation
+    text: Ritratto di Madame Ingres
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q14753025
+  - lang: es
+    role: translation
+    text: Retrato de Madame Ingres
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q14753025
+creator: jean-auguste-dominique-ingres
+created: 1859
+materials: [oil paint, canvas]
+dimensions: [65, 53]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1924.6
+web_url: https://www.bundessammlungen.ch/de/collection/item/11392/
+wikidata_id: Q14753025
+metadata:
+  sources: [Wikidata Q14753025 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/delphine-ramel
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q14753025
+  - type: associated_with
+    to: movement/neoclassicism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q14753025
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ingres-Delphine-Ramel-1859.jpg/1280px-Ingres-Delphine-Ramel-1859.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ingres-Delphine-Ramel-1859.jpg
+    license: Public domain
+    credit: Jean-Auguste-Dominique Ingres
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q14753025
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q14753025
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q14753025
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q14753025
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q14753025
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q14753025

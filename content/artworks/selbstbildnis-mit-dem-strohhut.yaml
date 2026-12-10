@@ -1,0 +1,103 @@
+public_id: 135388
+title_lang: de
+title: Selbstbildnis mit dem Strohhut
+names:
+  - lang: de
+    role: original
+    text: Selbstporträt mit Strohhut
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q41668919
+  - lang: pl
+    role: original
+    text: Autoportret w słomkowym kapeluszu
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q41668919
+  - text: Selfportrait with Straw Hat
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q41668919
+  - lang: en
+    role: translation
+    text: Self-Portrait in Straw Hat
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q41668919
+  - lang: nl
+    role: translation
+    text: Zelfportret met hoed
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q41668919
+  - lang: fr
+    role: translation
+    text: Autoportrait au chapeau
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q41668919
+  - lang: it
+    role: translation
+    text: Autoritratto con cappello
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q41668919
+  - lang: ja
+    role: translation
+    text: 自画像
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q41668919
+  - lang: ru
+    role: translation
+    text: Автопортрет
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q41668919
+creator: lovis-corinth
+created: 1923
+materials: [oil paint, cardboard]
+dimensions: [68.5, 84]
+institution: kunstmuseum-bern
+inventory_number: G 1488
+web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=111931&viewType=detailView
+wikidata_id: Q41668919
+metadata:
+  sources: [Wikidata Q41668919 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/lovis-corinth
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q41668919
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Lovis_Corinth_Selbstbildnis_mit_dem_Strohhut.jpg/1280px-Lovis_Corinth_Selbstbildnis_mit_dem_Strohhut.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lovis_Corinth_Selbstbildnis_mit_dem_Strohhut.jpg
+    license: Public domain
+    credit: Lovis Corinth
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q41668919
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q41668919
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q41668919
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q41668919
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q41668919
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q41668919

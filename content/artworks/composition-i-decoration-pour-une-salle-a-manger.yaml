@@ -1,0 +1,43 @@
+public_id: 135445
+title_lang: fr
+title: Composition I (Décoration pour une salle à manger)
+creator: fernand-leger
+created: 1930
+materials: [oil paint, canvas]
+dimensions: [141, 291]
+institution: fondation-beyeler
+inventory_number: "97.12"
+web_url: https://web.archive.org/web/20211128093334/https://www.fondationbeyeler.ch/en/beyeler-collection/work?tx_wmdbbasefbey_pi5%5Bartwork%5D=91&cHash=0fe1fd7eb442aa969d49f5c4328a17e9
+wikidata_id: Q133262900
+metadata:
+  sources: [Wikidata Q133262900 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/fd/Composition_I_%28D%C3%A9coration_pour_une_salle_%C3%A0_manger%29%2C_1930_-_Fernand_L%C3%A9ger.png
+    source_url: https://commons.wikimedia.org/wiki/File:Composition_I_(D%C3%A9coration_pour_une_salle_%C3%A0_manger),_1930_-_Fernand_L%C3%A9ger.png
+    license: Public domain
+    credit: Fernand Léger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133262900
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133262900
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133262900
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133262900
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133262900
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133262900

@@ -1,0 +1,42 @@
+public_id: 135655
+title: Arabe seul avec son cheval
+creator: theodore-chasseriau
+created: 1855
+materials: [oil paint, canvas]
+dimensions: [27, 36]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1949.5
+web_url: https://www.bundessammlungen.ch/de/collection/item/11262/
+wikidata_id: Q91932651
+metadata:
+  sources: [Wikidata Q91932651 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/22/Chass%C3%A9riau_-_Arabe_et_chaval_blanc%2C_AKG894076.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Chass%C3%A9riau_-_Arabe_et_chaval_blanc,_AKG894076.jpg
+    license: Public domain
+    credit: Théodore Chassériau
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q91932651
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q91932651
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q91932651
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q91932651
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q91932651
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q91932651

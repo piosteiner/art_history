@@ -1,0 +1,60 @@
+public_id: 135820
+title: The rest of the models
+names:
+  - lang: fr
+    role: translation
+    text: Le Repos des modèles
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19888129
+  - lang: de
+    role: translation
+    text: Die Ruhepause der Modelle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19888129
+  - lang: es
+    role: translation
+    text: El descanso de las modelos
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19888129
+creator: felix-vallotton
+created: 1905
+materials: [oil paint, canvas]
+dimensions: [130, 195.5]
+institution: kunstmuseum-winterthur
+inventory_number: KV 750
+wikidata_id: Q19888129
+metadata:
+  sources: [Wikidata Q19888129 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/F%C3%A9lix_Vallotton_-_Die_Ruhepause_der_Modelle.jpeg/1280px-F%C3%A9lix_Vallotton_-_Die_Ruhepause_der_Modelle.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_-_Die_Ruhepause_der_Modelle.jpeg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q19888129
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q19888129
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q19888129
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q19888129
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q19888129
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q19888129

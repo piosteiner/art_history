@@ -1,0 +1,66 @@
+public_id: 136135
+title: Beheading of John the Baptist
+names:
+  - lang: nl
+    role: translation
+    text: De onthoofding van Johannes de Doper
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q66689126
+  - lang: fr
+    role: translation
+    text: La Décollation de Saint Jean
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q66689126
+  - lang: de
+    role: translation
+    text: Die Enthauptung des heiligen Johannes des Täufers
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q66689126
+  - lang: es
+    role: translation
+    text: La decapitación de san Juan Bautista
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q66689126
+creator: niklaus-manuel
+created: 1517
+materials: [tempera, panel]
+dimensions: [33, 25]
+institution: kunstmuseum-basel
+inventory_number: "424"
+wikidata_id: Q66689126
+metadata:
+  sources: [Wikidata Q66689126 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Niklaus_Manuel_Deutsch_-_Beheading_of_John_the_Baptist.jpg/1280px-Niklaus_Manuel_Deutsch_-_Beheading_of_John_the_Baptist.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Niklaus_Manuel_Deutsch_-_Beheading_of_John_the_Baptist.jpg
+    license: Public domain
+    credit: Niklaus Manuel
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q66689126
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q66689126
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q66689126
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q66689126
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q66689126
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q66689126

@@ -1,0 +1,56 @@
+public_id: 135641
+title: Portrait of Victor Chocquet
+names:
+  - lang: de
+    role: translation
+    text: Portrait von Victor Chocquet
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q66372234
+creator: pierre-auguste-renoir
+created: 1876
+materials: [oil paint, canvas]
+dimensions: [46, 36]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1925.9
+web_url: https://www.bundessammlungen.ch/de/collection/item/11219/
+wikidata_id: Q66372234
+metadata:
+  sources: [Wikidata Q66372234 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/victor-chocquet
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q66372234
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Renoir_Chocquet.jpg/1280px-Renoir_Chocquet.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Renoir_Chocquet.jpg
+    license: CC BY-SA 4.0
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q66372234
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q66372234
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q66372234
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q66372234
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q66372234
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q66372234

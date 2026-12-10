@@ -1,0 +1,16 @@
+public_id: 134688
+name: Bad Schwalbach
+kind: settlement
+location: [8.06944, 50.14014]
+wikidata_id: Q522541
+metadata:
+  sources: [Wikidata Q522541 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q522541
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q522541

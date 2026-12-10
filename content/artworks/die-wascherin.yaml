@@ -1,0 +1,37 @@
+public_id: 135753
+title: Die Wäscherin
+creator: ferdinand-hodler
+created: 1874
+materials: [oil paint, canvas]
+dimensions: [88, 71.5]
+institution: gottfried-keller-stiftung
+inventory_number: EM 2008.4x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=5487
+wikidata_id: Q135645972
+metadata:
+  sources: [Wikidata Q135645972 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135645972
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135645972
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135645972
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135645972
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135645972
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135645972

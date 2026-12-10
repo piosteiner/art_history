@@ -1,0 +1,18 @@
+public_id: 134750
+name: Hans Finsler
+given_name: Hans
+family_name: Finsler
+birth: 1891-12-07
+death: 1972-04-03
+wikidata_id: Q686188
+metadata:
+  sources: [Wikidata Q686188 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q686188
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q686188

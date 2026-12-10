@@ -1,0 +1,33 @@
+public_id: 135350
+title: Морской штиль
+names:
+  - lang: de
+    role: translation
+    text: Die Meerestille
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q135688757
+creator: arnold-bocklin
+dimensions: [103, 150]
+institution: kunstmuseum-bern
+wikidata_id: Q135688757
+metadata:
+  sources: [Wikidata Q135688757 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/78/B%C3%B6cklin_Die_Meerestille.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:B%C3%B6cklin_Die_Meerestille.jpg
+    license: Public domain
+    credit: Arnold Böcklin
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135688757
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135688757
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135688757

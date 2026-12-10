@@ -1,0 +1,18 @@
+public_id: 135170
+name: Marie Laurencin
+given_name: Marie
+family_name: Laurencin
+birth: 1883-10-31
+death: 1956-06-08
+wikidata_id: Q233088
+metadata:
+  sources: [Wikidata Q233088 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q233088
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q233088

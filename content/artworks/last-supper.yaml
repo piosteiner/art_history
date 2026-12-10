@@ -1,0 +1,46 @@
+public_id: 136165
+title_lang: en
+title: Last Supper
+names:
+  - lang: de
+    role: translation
+    text: Letztes Abendmahl
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111821973
+creator: hans-holbein-the-younger
+created: 1524/1525
+created_label: c. 1524
+created_span: uncertain
+dimensions: [115.5, 97.3]
+institution: kunstmuseum-basel
+inventory_number: "316"
+wikidata_id: Q111821973
+metadata:
+  sources: [Wikidata Q111821973 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/75/Holbein_avondmaal.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Holbein_avondmaal.jpg
+    license: Public domain
+    credit: Hans Holbein the Younger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111821973
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111821973
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111821973
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111821973
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111821973

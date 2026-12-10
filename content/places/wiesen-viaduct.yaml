@@ -1,0 +1,16 @@
+public_id: 135922
+name: Wiesen Viaduct
+kind: site
+location: [9.71278, 46.69444]
+wikidata_id: Q355556
+metadata:
+  sources: [Wikidata Q355556 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q355556
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q355556

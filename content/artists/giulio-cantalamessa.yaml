@@ -1,0 +1,25 @@
+public_id: 134712
+name: Giulio Cantalamessa
+given_name: Giulio
+family_name: Cantalamessa
+birth: 1846-04-01
+death: 1924-09-12
+wikidata_id: Q24035646
+metadata:
+  sources: [Wikidata Q24035646 (retrieved 2026-12-09)]
+relationships:
+  - type: student_of
+    to: artist/antonio-ciseri
+    sources:
+      - accessed: 2026-12-09
+        property: P802
+        wikidata: Q601609
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q24035646
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q24035646

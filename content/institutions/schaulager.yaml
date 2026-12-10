@@ -1,0 +1,58 @@
+public_id: 134658
+name_lang: de
+name: Schaulager
+names:
+  - lang: zh
+    role: translation
+    text: 舒拉格美术馆
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q666572
+  - lang: ru
+    role: translation
+    text: Шаулагер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q666572
+kind: museum
+founded: 2003
+place: munchenstein
+location: [7.61028, 47.52833]
+address: Ruchfeldstrasse 19, 4142 Münchenstein
+website_url: https://www.schaulager.org
+wikidata_id: Q666572
+metadata:
+  sources: [Wikidata Q666572 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Basel_schalulager_240705.jpg/1280px-Basel_schalulager_240705.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Basel_schalulager_240705.jpg
+    license: CC BY-SA 3.0
+    credit: Hans Peter Schaefer, www.reserv-a-rt.de
+identifiers:
+  bnf: "167537377"
+  gnd: 3056505-4
+  idref: "114394172"
+  lc: nr2006026233
+  ulan: "500281825"
+  viaf: "147542241"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q666572
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q666572
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q666572
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q666572
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q666572

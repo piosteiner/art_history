@@ -1,0 +1,18 @@
+public_id: 136422
+name: Heinz Schwarz
+given_name: Heinz
+family_name: Schwarz
+birth: 1920-07-02
+death: 1994-08-12
+wikidata_id: Q3129547
+metadata:
+  sources: [Wikidata Q3129547 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q3129547
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q3129547

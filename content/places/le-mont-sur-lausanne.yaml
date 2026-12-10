@@ -1,0 +1,16 @@
+public_id: 134719
+name: Le Mont-sur-Lausanne
+kind: settlement
+location: [6.63333, 46.55]
+wikidata_id: Q70221
+metadata:
+  sources: [Wikidata Q70221 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q70221
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q70221

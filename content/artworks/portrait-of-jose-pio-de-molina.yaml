@@ -1,0 +1,50 @@
+public_id: 135459
+title: Portrait of José Pío de Molina
+names:
+  - lang: fr
+    role: translation
+    text: Portrait de José Pío de Molina
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16563693
+  - lang: de
+    role: translation
+    text: Portrait von José Pío de Molina
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16563693
+  - lang: es
+    role: translation
+    text: Retrato de José Pío de Molina
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16563693
+creator: francisco-goya
+created: 1827
+materials: [oil paint]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+wikidata_id: Q16563693
+metadata:
+  sources: [Wikidata Q16563693 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/34/Portrait_of_Jose_Pio_de_Molina_Goya.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_Jose_Pio_de_Molina_Goya.JPG
+    license: Public domain
+    credit: Francisco Goya
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q16563693
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q16563693
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q16563693
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q16563693

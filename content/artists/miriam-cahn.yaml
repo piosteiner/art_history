@@ -1,0 +1,61 @@
+public_id: 134828
+name: Miriam Cahn
+given_name: Miriam
+family_name: Cahn
+names:
+  - lang: ja
+    role: translation
+    text: ミリアム・カーン
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q530599
+  - lang: ko
+    role: translation
+    text: 미리암 칸
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q530599
+birth: 1949-07-21
+wikidata_id: Q530599
+metadata:
+  sources: [Wikidata Q530599 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q530599
+  - type: born_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q530599
+      - url: https://recherche.sik-isea.ch/sik:person-4000291/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/berlin
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q530599
+identifiers:
+  bnf: "145574472"
+  gnd: "119363828"
+  idref: "074211269"
+  kulturnav: 06530ab7-20e2-4123-a6fa-db07bca9836d
+  lc: n81121369
+  rkd: "127197"
+  sikart: "4000291"
+  ulan: "500111352"
+  viaf: "59892592"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q530599
+    - url: https://recherche.sik-isea.ch/sik:person-4000291/in/sikart
+      source: sikart
+      accessed: 2026-12-09

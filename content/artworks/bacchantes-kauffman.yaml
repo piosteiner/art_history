@@ -1,0 +1,28 @@
+public_id: 136056
+title: Bacchantes (Kauffman)
+names:
+  - lang: ru
+    role: translation
+    text: Вакханки (картина Кауфман)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133520133
+creator: angelika-kauffmann
+institution: bundner-kunstmuseum
+wikidata_id: Q133520133
+metadata:
+  sources: [Wikidata Q133520133 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/The_bacchants_by_Angelica_Kauffmann.jpg/1280px-The_bacchants_by_Angelica_Kauffmann.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:The_bacchants_by_Angelica_Kauffmann.jpg
+    license: Public domain
+    credit: Paradise Chronicle
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133520133
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133520133

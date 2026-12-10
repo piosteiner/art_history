@@ -1,0 +1,23 @@
+public_id: 136292
+name: Stéphanie Bourgeois
+given_name: Stéphanie
+family_name: Bourgeois
+kind: person
+birth: 1821-11-26
+death: 1854-12-12
+wikidata_id: Q20202659
+metadata:
+  sources: [Wikidata Q20202659 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q20202659
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q20202659
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q20202659

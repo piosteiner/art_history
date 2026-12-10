@@ -1,0 +1,18 @@
+public_id: 136429
+name: Ousmane Sow
+given_name: Ousmane
+family_name: Sow
+birth: 1935-10-10
+death: 2016-12-01
+wikidata_id: Q2784081
+metadata:
+  sources: [Wikidata Q2784081 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q2784081
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q2784081

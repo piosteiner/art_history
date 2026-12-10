@@ -1,0 +1,35 @@
+public_id: 135361
+title: Ici
+creator: ugo-rondinone
+created: 2015-06-06
+materials: [stone]
+location: [4.9342, 45.8053]
+wikidata_id: Q20653418
+metadata:
+  sources: [Wikidata Q20653418 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/vaulx-en-velin
+    period: 2015-06-06
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ici_%28sculpture%29_-_texture.JPG/1280px-Ici_%28sculpture%29_-_texture.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Ici_(sculpture)_-_texture.JPG
+    license: CC0
+    credit: Benoît Prieur
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q20653418
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q20653418
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q20653418
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q20653418

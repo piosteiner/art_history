@@ -1,0 +1,16 @@
+public_id: 134876
+name: Langnau im Emmental
+kind: settlement
+location: [7.78528, 46.94333]
+wikidata_id: Q66300
+metadata:
+  sources: [Wikidata Q66300 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q66300
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q66300

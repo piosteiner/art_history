@@ -1,0 +1,49 @@
+public_id: 135718
+title: Œillets roses et livres
+names:
+  - lang: de
+    role: translation
+    text: Rosa Nelken und Bücher
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q135645767
+creator: felix-vallotton
+created: 1911
+materials: [oil paint, canvas]
+dimensions: [88, 75]
+institution: kunstmuseum-luzern
+inventory_number: M 98.3x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=717
+wikidata_id: Q135645767
+metadata:
+  sources: [Wikidata Q135645767 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/2c/Vallotton_-_%C5%92illets_roses_et_livres%2C_1911%2C_Inv.-Nr._M_98.3x.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_%C5%92illets_roses_et_livres,_1911,_Inv.-Nr._M_98.3x.jpeg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135645767
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135645767
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135645767
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135645767
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135645767
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135645767

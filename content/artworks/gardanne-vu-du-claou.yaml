@@ -1,0 +1,37 @@
+public_id: 135784
+title: Gardanne vu du Claou
+creator: paul-cezanne
+created: 1883
+materials: [oil paint, canvas]
+dimensions: [58, 79]
+institution: villa-flora
+web_url: https://www.akg-images.com/archive/-2UMDHUF3BLQS.html
+wikidata_id: Q92640543
+metadata:
+  sources: [Wikidata Q92640543 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/C%C3%A9zanne_-_FWN_197.jpg/1280px-C%C3%A9zanne_-_FWN_197.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:C%C3%A9zanne_-_FWN_197.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640543
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640543
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92640543
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640543
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640543

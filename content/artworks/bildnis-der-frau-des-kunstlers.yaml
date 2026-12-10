@@ -1,0 +1,63 @@
+public_id: 135900
+title_lang: de
+title: Bildnis der Frau des Künstlers
+names:
+  - lang: en
+    role: translation
+    text: Bertha Vautier
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116025707
+  - lang: fr
+    role: translation
+    text: Portrait de la femme de l'artiste
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116025707
+creator: benjamin-vautier
+created: 1864
+materials: [oil paint, canvas]
+dimensions: [51, 41]
+institution: kunstmuseum-winterthur
+inventory_number: OR 434
+web_url: https://kmw.zetcom.net/de/collection/item/17706/
+wikidata_id: Q116025707
+metadata:
+  sources: [Wikidata Q116025707 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/berta-vautier
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q116025707
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Benjamin_Vautier_-_Bildnis_der_Frau_des_K%C3%BCnstlers_%281864%29.jpg/1280px-Benjamin_Vautier_-_Bildnis_der_Frau_des_K%C3%BCnstlers_%281864%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Benjamin_Vautier_-_Bildnis_der_Frau_des_K%C3%BCnstlers_(1864).jpg
+    license: Public domain
+    credit: Benjamin Vautier
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116025707
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116025707
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116025707
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116025707
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116025707
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q116025707

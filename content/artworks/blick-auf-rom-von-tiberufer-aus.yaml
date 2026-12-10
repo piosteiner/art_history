@@ -1,0 +1,51 @@
+public_id: 135567
+title_lang: de
+title: Blick auf Rom von Tiberufer aus
+names:
+  - lang: fr
+    role: original
+    text: Vue de Rome prise des bords du Tibre
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133454702
+creator: edgar-degas
+created: 1857/1858
+created_label: c. 1850s
+created_span: uncertain
+materials: [oil paint, paper, canvas]
+dimensions: [18.1, 26]
+institution: museum-langmatt
+inventory_number: "134"
+wikidata_id: Q133454702
+metadata:
+  sources: [Wikidata Q133454702 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Vue_de_Rome_prise_des_bords_du_Tibre_-_Edgar_Degas_-_Museum_Langmatt-8571_%28without_frame%29.jpg/1280px-Vue_de_Rome_prise_des_bords_du_Tibre_-_Edgar_Degas_-_Museum_Langmatt-8571_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vue_de_Rome_prise_des_bords_du_Tibre_-_Edgar_Degas_-_Museum_Langmatt-8571_(without_frame).jpg
+    license: Public domain
+    credit: Edgar Degas
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133454702
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133454702
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133454702
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133454702
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133454702
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133454702

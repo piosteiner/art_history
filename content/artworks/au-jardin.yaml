@@ -1,0 +1,41 @@
+public_id: 135442
+title: Au jardin
+creator: paul-gauguin
+created: 1885
+materials: [oil paint, canvas]
+dimensions: [65.4, 46]
+institution: kunstmuseum-bern
+inventory_number: G 94.004
+wikidata_id: Q92787533
+metadata:
+  sources: [Wikidata Q92787533 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c9/Gauguin_-_Wildenstein_2002%2C_176.png
+    source_url: https://commons.wikimedia.org/wiki/File:Gauguin_-_Wildenstein_2002,_176.png
+    license: Public domain
+    credit: Paul Gauguin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92787533
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92787533
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92787533
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92787533
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92787533
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q92787533

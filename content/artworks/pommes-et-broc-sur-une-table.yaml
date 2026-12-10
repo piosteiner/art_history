@@ -1,0 +1,51 @@
+public_id: 135696
+title_lang: fr
+title: Pommes et broc sur une table
+names:
+  - lang: de
+    role: translation
+    text: Stilleben mit Fayencekrug und Früchten
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64433781
+creator: paul-cezanne
+created: c. 1900
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [73, 100]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1925.8
+web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=823
+wikidata_id: Q64433781
+metadata:
+  sources: [Wikidata Q64433781 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/37/Cezanne_-_Stilleben_mit_Vaijencekrug.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Cezanne_-_Stilleben_mit_Vaijencekrug.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64433781
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64433781
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q64433781
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q64433781
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64433781
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q64433781

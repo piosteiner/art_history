@@ -1,0 +1,18 @@
+public_id: 135990
+name: Alexej von Jawlensky
+given_name: Alexej
+family_name: von Jawlensky
+birth: 1864-03-25
+death: 1941-03-15
+wikidata_id: Q156426
+metadata:
+  sources: [Wikidata Q156426 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q156426
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q156426

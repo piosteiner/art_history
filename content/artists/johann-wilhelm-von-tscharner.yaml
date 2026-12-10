@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q1696648
+      - url: https://recherche.sik-isea.ch/sik:person-4023424/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/7/7e/Johann_von_Tscharner%2C_ca_1910.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Johann_von_Tscharner,_ca_1910.jpg
@@ -40,7 +43,13 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q1696648
+    - url: https://recherche.sik-isea.ch/sik:person-4023424/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q1696648
+    - url: https://recherche.sik-isea.ch/sik:person-4023424/in/sikart
+      source: sikart
+      accessed: 2026-12-09

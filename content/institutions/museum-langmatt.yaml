@@ -1,0 +1,68 @@
+public_id: 134637
+name_lang: de
+name: Museum Langmatt
+names:
+  - text: Museum Langmatt Stiftung Sidney und Jenny Brown
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1341595
+  - text: Stiftung Langmatt Sidney und Jenny Brown
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1341595
+  - lang: fr
+    role: translation
+    text: musée Langmatt
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1341595
+  - lang: ko
+    role: translation
+    text: 랑마트 미술관
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1341595
+  - lang: en
+    role: translation
+    text: Museum Langmatt Sidney and Jenny Brown Foundation
+kind: museum
+founded: 1990
+place: baden
+location: [8.30754, 47.48138]
+address: Römerstrasse 30, 5401 Baden
+website_url: https://www.langmatt.ch
+wikidata_id: Q1341595
+metadata:
+  sources: [Wikidata Q1341595 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Villa_Langmatt%2C_Stein_mit_Inschrift_Sidney_William_Brown_%281865-1941%29_und_Jenny_Sulzer_%281871-1968%29.JPG/1280px-Villa_Langmatt%2C_Stein_mit_Inschrift_Sidney_William_Brown_%281865-1941%29_und_Jenny_Sulzer_%281871-1968%29.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Villa_Langmatt,_Stein_mit_Inschrift_Sidney_William_Brown_(1865-1941)_und_Jenny_Sulzer_(1871-1968).JPG
+    license: CC BY-SA 3.0
+    credit: Fanimu
+identifiers:
+  bnf: 14403651p
+  gnd: 2112629-X
+  idref: "058601473"
+  lc: n94026751
+  viaf: "132777254"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1341595
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q1341595
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q1341595
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1341595
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q1341595

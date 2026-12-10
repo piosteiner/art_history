@@ -1,0 +1,54 @@
+public_id: 136159
+title_lang: fr
+title: Portrait de Felicita Sartori en costume turc
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Felicita Sartori in Turkish costume
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q106765662
+  - lang: ru
+    role: translation
+    text: Портрет Феличиты Сартори в турецком костюме
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q106765662
+creator: rosalba-carriera
+created: c. 1740
+created_span: uncertain
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: BA 2004-0003-D
+web_url: https://collections.geneve.ch/mah/oeuvre/portrait-de-felicita-sartori-en-costume-turc/ba-2004-0003-d
+wikidata_id: Q106765662
+metadata:
+  sources: [Wikidata Q106765662 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/felicita-sartori
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q106765662
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Rosalba_carriera%2C_ritratto_di_felicita_sartori_in_vestito_turco%2C_1740_ca..JPG/1280px-Rosalba_carriera%2C_ritratto_di_felicita_sartori_in_vestito_turco%2C_1740_ca..JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Rosalba_carriera,_ritratto_di_felicita_sartori_in_vestito_turco,_1740_ca..JPG
+    license: CC BY 3.0
+    credit: Sailko
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q106765662
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q106765662
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q106765662
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q106765662

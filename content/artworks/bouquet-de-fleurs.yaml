@@ -1,0 +1,75 @@
+public_id: 136199
+title_lang: fr
+title: Bouquet de fleurs
+names:
+  - lang: en
+    role: translation
+    text: Bouquet of gladioli of various colors
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q28146941
+  - lang: fr
+    role: original
+    text: Bouquet de glaïeuls de diverses couleurs
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q28146941
+  - lang: de
+    role: translation
+    text: Blumenstrauß aus Gladiolen in verschiedenen Farben
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q28146941
+creator: vincent-van-gogh
+created: 1886
+materials: [oil paint, canvas]
+dimensions: [65, 35.2]
+institution: fondation-planque
+inventory_number: FJSP-998-181
+web_url: http://www.vggallery.com/painting/p_0248b.htm
+wikidata_id: Q28146941
+metadata:
+  sources: [Wikidata Q28146941 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q28146941
+  - type: associated_with
+    to: movement/post-impressionism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q28146941
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Granet_II_01_Van_Gogh.jpg/1280px-Granet_II_01_Van_Gogh.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Granet_II_01_Van_Gogh.jpg
+    license: CC BY-SA 4.0
+    credit: Finoskov
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q28146941
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q28146941
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q28146941
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q28146941
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q28146941
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q28146941

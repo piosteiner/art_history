@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q2571824
+      - url: https://recherche.sik-isea.ch/sik:person-4022984/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/4/40/Portrait_von_Wilhelm_Balmer_%281865%E2%80%931922%29_Maler.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_von_Wilhelm_Balmer_(1865%E2%80%931922)_Maler.jpg
@@ -39,7 +42,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q2571824
+    - url: https://recherche.sik-isea.ch/sik:person-4022984/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q2571824
+    - url: https://recherche.sik-isea.ch/sik:person-4022984/in/sikart
+      source: sikart
+      accessed: 2026-12-09

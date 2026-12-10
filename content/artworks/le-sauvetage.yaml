@@ -1,0 +1,37 @@
+public_id: 136230
+title_lang: fr
+title: Le Sauvetage
+creator: pablo-picasso
+created: 1933-01-11
+materials: [oil paint, canvas]
+dimensions: [73, 92]
+institution: fondation-planque
+inventory_number: FJSP-998-129
+wikidata_id: Q133159946
+metadata:
+  sources: [Wikidata Q133159946 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133159946
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133159946
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133159946
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133159946
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133159946
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133159946

@@ -1,0 +1,16 @@
+public_id: 134646
+name: Riggisberg
+kind: settlement
+location: [7.47806, 46.80944]
+wikidata_id: Q65618
+metadata:
+  sources: [Wikidata Q65618 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q65618
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q65618

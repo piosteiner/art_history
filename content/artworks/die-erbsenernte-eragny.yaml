@@ -1,0 +1,56 @@
+public_id: 135501
+title_lang: de
+title: Die Erbsenernte, Eragny
+names:
+  - lang: en
+    role: original
+    text: Pea Harvest, Eragny
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609595
+  - lang: fr
+    role: original
+    text: La cueillette des pois, Éragny
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609595
+creator: camille-pissarro
+created: 1893
+materials: [oil paint, canvas]
+dimensions: [46, 55]
+institution: museum-langmatt
+inventory_number: "170"
+web_url: https://www.langmatt.ch/en/collection/camille-pissarro-pea-harvest-eragny-1893
+wikidata_id: Q67609595
+metadata:
+  sources: [Wikidata Q67609595 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/La_cueillette_des_pois_-_Camille_Pissarro_-_Museum_Langmatt-8643_%28without_frame%29.jpg/1280px-La_cueillette_des_pois_-_Camille_Pissarro_-_Museum_Langmatt-8643_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:La_cueillette_des_pois_-_Camille_Pissarro_-_Museum_Langmatt-8643_(without_frame).jpg
+    license: Public domain
+    credit: Camille Pissarro
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67609595
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67609595
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67609595
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67609595
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67609595
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67609595

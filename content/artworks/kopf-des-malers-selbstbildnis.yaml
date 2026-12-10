@@ -1,0 +1,51 @@
+public_id: 135932
+title_lang: de
+title: Kopf des Malers (Selbstbildnis)
+names:
+  - lang: en
+    role: translation
+    text: Head of the painter (Selfportrait)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64214820
+creator: ernst-ludwig-kirchner
+created: 1925
+materials: [canvas, oil paint]
+dimensions: [60, 50]
+institution: kirchner-museum-davos
+wikidata_id: Q64214820
+metadata:
+  sources: [Wikidata Q64214820 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/ernst-ludwig-kirchner
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q64214820
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Kopf_des_Malers_%28Ernst_Ludwig_Kirchner%29-WUS00640_%28cropped%29.jpg/1280px-Kopf_des_Malers_%28Ernst_Ludwig_Kirchner%29-WUS00640_%28cropped%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Kopf_des_Malers_(Ernst_Ludwig_Kirchner)-WUS00640_(cropped).jpg
+    license: Public domain
+    credit: Ernst Ludwig Kirchner
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64214820
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64214820
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q64214820
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q64214820
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64214820

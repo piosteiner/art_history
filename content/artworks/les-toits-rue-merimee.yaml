@@ -1,0 +1,57 @@
+public_id: 136246
+title_lang: fr
+title: Les toits, rue Mérimée
+names:
+  - lang: en
+    role: translation
+    text: The roofs, rue Mérimée
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q115136671
+  - lang: nl
+    role: translation
+    text: De daken, rue Mérimée
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q115136671
+  - lang: de
+    role: translation
+    text: Die Dächer, rue Mérimée
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q115136671
+creator: felix-vallotton
+created: c. 1903
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [60, 42]
+institution: mcba-lausanne
+wikidata_id: Q115136671
+metadata:
+  sources: [Wikidata Q115136671 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d8/F%C3%A9lix_Vallotton%2C_1903_ca_-_Les_toits%2C_rue_M%C3%A9rim%C3%A9e.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1903_ca_-_Les_toits,_rue_M%C3%A9rim%C3%A9e.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q115136671
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q115136671
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q115136671
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q115136671
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q115136671

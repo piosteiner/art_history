@@ -1,0 +1,18 @@
+public_id: 136445
+name: Seth Kane Kwei
+given_name: Seth Kane
+family_name: Kwei
+birth: 1922
+death: 1992
+wikidata_id: Q3958285
+metadata:
+  sources: [Wikidata Q3958285 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q3958285
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q3958285

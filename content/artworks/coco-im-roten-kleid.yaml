@@ -1,0 +1,57 @@
+public_id: 135578
+title_lang: de
+title: Coco im roten Kleid
+names:
+  - lang: fr
+    role: original
+    text: Coco en costume rouge
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133454709
+creator: pierre-auguste-renoir
+created: c. 1905
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [11.7, 7.8]
+institution: museum-langmatt
+inventory_number: "192"
+wikidata_id: Q133454709
+metadata:
+  sources: [Wikidata Q133454709 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/claude-renoir
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q133454709
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/31/Coco_en_costume_rouge%2C_Pierre-Auguste_Renoir_-_3209_%28cropped%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Coco_en_costume_rouge,_Pierre-Auguste_Renoir_-_3209_(cropped).jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133454709
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133454709
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133454709
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133454709
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133454709
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133454709

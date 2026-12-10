@@ -1,0 +1,76 @@
+public_id: 135462
+title_lang: es
+title: El cardenal Fernando Niño de Guevara, retratado de medio cuerpo
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Cardinal Don Fernando Niño de Guevara
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67574097
+  - lang: nl
+    role: translation
+    text: Portret van Cardinal Don Fernando Niño de Guevara
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67574097
+  - lang: fr
+    role: translation
+    text: Portrait de Cardinal Don Fernando Niño de Guevara
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67574097
+  - lang: de
+    role: translation
+    text: Porträt des Kardinalinquisitors Don Fernando Niño de Guevara
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67574097
+  - lang: es
+    role: original
+    text: Retrato del Cardenal Inquisidor Don Fernando Niño de Guevara
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67574097
+creator: el-greco
+created: c. 1600
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [74, 51]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+wikidata_id: Q67574097
+metadata:
+  sources: [Wikidata Q67574097 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/fernando-nino-de-guevara
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q67574097
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/bf/Portrait_of_a_Cardinal_by_El_Greco.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_a_Cardinal_by_El_Greco.jpg
+    license: Public domain
+    credit: El Greco
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67574097
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67574097
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67574097
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67574097
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67574097

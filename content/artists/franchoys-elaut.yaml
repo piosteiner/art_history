@@ -1,0 +1,18 @@
+public_id: 135961
+name: Franchoys Elaut
+given_name: Franchoys
+family_name: Elaut
+birth: 1589-08-27
+death: 1635-09-22
+wikidata_id: Q15438546
+metadata:
+  sources: [Wikidata Q15438546 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q15438546
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q15438546

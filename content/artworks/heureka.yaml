@@ -1,0 +1,38 @@
+public_id: 135190
+title_lang: de
+title: Heureka
+names:
+  - lang: fr
+    role: translation
+    text: Euréka
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1378316
+creator: jean-tinguely
+created: 1963
+location: [8.55232, 47.353]
+wikidata_id: Q1378316
+metadata:
+  sources: [Wikidata Q1378316 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/zurich
+    period: 1963
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Z%C3%BCrichhorn_-_Blatterwiese_2013-06-13_15-07-26.JPG/1280px-Z%C3%BCrichhorn_-_Blatterwiese_2013-06-13_15-07-26.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Z%C3%BCrichhorn_-_Blatterwiese_2013-06-13_15-07-26.JPG
+    license: CC BY-SA 3.0
+    credit: Roland zh
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1378316
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q1378316
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q1378316

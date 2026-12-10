@@ -1,0 +1,16 @@
+public_id: 134786
+name: Konolfingen
+kind: settlement
+location: [7.61667, 46.88333]
+wikidata_id: Q66211
+metadata:
+  sources: [Wikidata Q66211 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q66211
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q66211

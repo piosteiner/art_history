@@ -1,0 +1,18 @@
+public_id: 135517
+name: Pieter Lastman
+given_name: Pieter
+family_name: Lastman
+birth: 1583
+death: 1633
+wikidata_id: Q352864
+metadata:
+  sources: [Wikidata Q352864 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q352864
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q352864

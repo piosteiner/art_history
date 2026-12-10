@@ -1,0 +1,44 @@
+public_id: 136182
+title_lang: fr
+title: Aphrodite
+names:
+  - lang: en
+    role: translation
+    text: Aphrodite-MAHG 19025
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q120906597
+created: c. 150 BCE
+created_span: uncertain
+materials: [marble]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "19025"
+wikidata_id: Q120906597
+metadata:
+  sources: [Wikidata Q120906597 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Aphrodite-MAHG_19025-IMG_2480.JPG/1280px-Aphrodite-MAHG_19025-IMG_2480.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Aphrodite-MAHG_19025-IMG_2480.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q120906597
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q120906597
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q120906597
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q120906597
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q120906597

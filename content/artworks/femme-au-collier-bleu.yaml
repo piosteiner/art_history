@@ -1,0 +1,48 @@
+public_id: 135843
+title_lang: fr
+title: Femme au collier bleu
+names:
+  - text: Woman with a blue necklace
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q113553163
+creator: felix-vallotton
+created: 1925
+materials: [oil paint, canvas]
+dimensions: [79, 63]
+institution: kunstmuseum-stuttgart
+inventory_number: KV 495
+web_url: https://kmw.zetcom.net/de/collection/item/4481/
+wikidata_id: Q113553163
+metadata:
+  sources: [Wikidata Q113553163 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/b2/F%C3%A9lix_Vallotton%2C_1925_-_Femme_au_collier_bleu.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1925_-_Femme_au_collier_bleu.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q113553163
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q113553163
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q113553163
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q113553163
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q113553163
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q113553163

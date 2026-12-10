@@ -1,0 +1,55 @@
+public_id: 135680
+title_lang: nl
+title: Portret van Jan Boursse (1622-1671)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Jan Boursse
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21528774
+  - lang: en
+    role: original
+    text: Portrait of Jan Boursse, Sitting by a Stove
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21528774
+creator: rembrandt
+created: 1666
+materials: [oil paint, oak panel]
+dimensions: [47.3, 40.7]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: "1922.3"
+wikidata_id: Q21528774
+metadata:
+  sources: [Wikidata Q21528774 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Rembrandt_Portrait_of_Jan_Boursse%2C_Sitting_by_a_Stove.jpg/1280px-Rembrandt_Portrait_of_Jan_Boursse%2C_Sitting_by_a_Stove.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_Portrait_of_Jan_Boursse,_Sitting_by_a_Stove.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q21528774
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q21528774
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q21528774
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q21528774
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q21528774
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q21528774

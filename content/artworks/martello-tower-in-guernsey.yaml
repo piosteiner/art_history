@@ -1,0 +1,50 @@
+public_id: 135854
+title: Martello Tower in Guernsey
+names:
+  - lang: fr
+    role: translation
+    text: Une tour Martello à Guernesey
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19913532
+creator: felix-vallotton
+created: 1907
+materials: [ink, paper]
+dimensions: [23, 32]
+institution: kunstmuseum-winterthur
+wikidata_id: Q19913532
+metadata:
+  sources: [Wikidata Q19913532 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/guernsey
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q19913532
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Vallotton_-_Une_tour_Martello_%C3%A0_Guernesey.jpeg/1280px-Vallotton_-_Une_tour_Martello_%C3%A0_Guernesey.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Une_tour_Martello_%C3%A0_Guernesey.jpeg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q19913532
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q19913532
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q19913532
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q19913532
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q19913532

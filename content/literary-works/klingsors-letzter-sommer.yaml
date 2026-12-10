@@ -1,0 +1,200 @@
+public_id: 134933
+name_lang: de
+name: Klingsors letzter Sommer
+names:
+  - lang: ar
+    role: original
+    text: Al-̣Sayf al-akh¯ir
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: en
+    role: original
+    text: Klingsor's last summer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: et
+    role: original
+    text: Klingsori viimane suvi
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: fr
+    role: original
+    text: Le dernier été de Klingsor
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: el
+    role: original
+    text: To teleutaio kalokairi tu Klinnkzor
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: he
+    role: original
+    text: ha-̣Kayits ha-ạharon be-̣hayạv shel ̣Klingsor
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: it
+    role: original
+    text: L' ultima estate di Klingsor
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: ja
+    role: original
+    text: Klingsor no saigo no natsu
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: ca
+    role: original
+    text: L' últim estiu de Klingsor
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: ko
+    role: original
+    text: K'ullingjooui majimak yorum
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: lt
+    role: original
+    text: Paskutin˙e Klingzoro vasar
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: nl
+    role: original
+    text: Klingsor's laatste zomer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: nb
+    role: original
+    text: Klingsors siste sommer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: fa
+    role: original
+    text: ¯Akharin t¯abest¯an-e Klingzor
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: pl
+    role: original
+    text: Ostatnie lato Klingsora
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: pt
+    role: original
+    text: O último verão de Klingsor
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: ro
+    role: original
+    text: Ultima vara a lui Klingsor
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: ru
+    role: original
+    text: Klingzor
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: sv
+    role: original
+    text: Klingsor
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: sh
+    role: original
+    text: Klingsorovo poslednje leto
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: es
+    role: original
+    text: El último verano de Klingsor
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: th
+    role: original
+    text: "F̱ai-jiviṯ : ṛatū-r'an-p̱ī-sut-dāy-kh'aṅ-glinj̱a̮r"
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: cs
+    role: original
+    text: Klingsorovo posledni léto
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: tr
+    role: original
+    text: Klingsor'un son yazı
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: hu
+    role: original
+    text: Klingsor utolsó nyara
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: sk
+    role: original
+    text: Klingsorovo posledné leto
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: it
+    role: original
+    text: L'ultima estate di Klingsor
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: zh
+    role: translation
+    text: 克林索尔的最后夏天
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: ko
+    role: original
+    text: 클링조어의 마지막 여름
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+  - lang: ru
+    role: original
+    text: Последнее лето Клингзора
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q442608
+written: 1919
+wikidata_id: Q442608
+metadata:
+  sources: [Wikidata Q442608 (retrieved 2026-12-09)]
+relationships:
+  - type: written_by
+    to: artist/hermann-hesse
+    sources:
+      - accessed: 2026-12-09
+        property: P50
+        wikidata: Q442608
+sources:
+  written:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q442608

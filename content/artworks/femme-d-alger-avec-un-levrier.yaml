@@ -1,0 +1,49 @@
+public_id: 135910
+title: Femme d’Alger avec un lévrier
+names:
+  - lang: de
+    role: translation
+    text: Frau aus Algier mit Windhund
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116025717
+creator: eugene-delacroix
+created: 1854
+materials: [oil paint, panel]
+dimensions: [32, 24]
+institution: kunstmuseum-winterthur
+inventory_number: G.2000.9
+web_url: https://kmw.zetcom.net/de/collection/item/9136/
+wikidata_id: Q116025717
+metadata:
+  sources: [Wikidata Q116025717 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Eug%C3%A8ne_Delacroix_-_Frau_aus_Algier_mit_Windhund.jpeg/1280px-Eug%C3%A8ne_Delacroix_-_Frau_aus_Algier_mit_Windhund.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Frau_aus_Algier_mit_Windhund.jpeg
+    license: Public domain
+    credit: Eugène Delacroix
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116025717
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116025717
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116025717
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116025717
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116025717
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q116025717

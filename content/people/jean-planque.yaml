@@ -1,0 +1,48 @@
+public_id: 134997
+name: Jean Planque
+given_name: Jean
+family_name: Planque
+kind: person
+occupations: [art collector, art dealer]
+birth: 1910-07-07
+death: 1998-08-27
+wikidata_id: Q3174044
+metadata:
+  sources: [Wikidata Q3174044 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q3174044
+  - type: born_in
+    to: place/ferreyres
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q3174044
+identifiers:
+  bnf: "137751074"
+  gnd: "123280982"
+  idref: "032736495"
+  lc: n93014703
+  ulan: "500444703"
+  viaf: "79098061"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q3174044
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q3174044
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q3174044
+  occupations:
+    - accessed: 2026-12-09
+      property: P106
+      wikidata: Q3174044

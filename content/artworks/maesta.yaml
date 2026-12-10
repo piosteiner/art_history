@@ -1,0 +1,38 @@
+public_id: 135378
+title: Maestà
+creator: duccio-di-buoninsegna
+materials: [tempera, panel]
+dimensions: [31.5, 22.5]
+institution: kunstmuseum-bern
+wikidata_id: Q141804252
+metadata:
+  sources: [Wikidata Q141804252 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q141804252
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/cd/Duccio_di_Buoninsegna_-_Maest%C3%A0_-_WGA06713.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_-_Maest%C3%A0_-_WGA06713.jpg
+    license: Public domain
+    credit: Duccio di Buoninsegna
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q141804252
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q141804252
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q141804252
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q141804252

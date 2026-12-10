@@ -1,0 +1,56 @@
+public_id: 135296
+title: Le Peintre Krémègne
+names:
+  - lang: de
+    role: translation
+    text: Der Maler Krémègne
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q123706329
+creator: amedeo-modigliani
+created: 1916
+materials: [oil paint, canvas]
+dimensions: [81, 55]
+institution: kunstmuseum-bern
+inventory_number: G 81.036
+web_url: https://archive.kunstmuseumbern.ch/admin/data/hosts/kmb/files/page_editorial_paragraph_file/file/1689/20201207_provenienzbericht-bak-gemalde-ill.pdf?#page=97
+wikidata_id: Q123706329
+metadata:
+  sources: [Wikidata Q123706329 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/pinchus-kremegne
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q123706329
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Modigliani_-_Ceroni%2C_142.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Modigliani_-_Ceroni,_142.jpg
+    license: Public domain
+    credit: Amedeo Modigliani
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q123706329
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q123706329
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q123706329
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q123706329
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q123706329
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q123706329

@@ -1,0 +1,51 @@
+public_id: 135282
+title_lang: nl
+title: Composition no. XVI (authentic)
+names:
+  - lang: en
+    role: original
+    text: Composition No. XVI, Composition 1 (Trees)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18710640
+creator: piet-mondrian
+created: 1910s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [85.8, 75]
+institution: fondation-beyeler
+inventory_number: "75.3"
+web_url: http://www.fondationbeyeler.ch/sammlung/piet-mondrian
+wikidata_id: Q18710640
+metadata:
+  sources: [Wikidata Q18710640 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/1f/Piet_Mondriaan_-_Composition_No._XVI%2C_Compositie_1_%28Arbres%29%2C_1912_-_1913_-_Fondation_Beyeler.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Piet_Mondriaan_-_Composition_No._XVI,_Compositie_1_(Arbres),_1912_-_1913_-_Fondation_Beyeler.jpg
+    license: Public domain
+    credit: Piet Mondrian
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q18710640
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q18710640
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q18710640
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q18710640
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q18710640
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q18710640

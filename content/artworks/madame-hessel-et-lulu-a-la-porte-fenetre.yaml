@@ -1,0 +1,43 @@
+public_id: 136316
+title: Madame Hessel et Lulu à la porte-fenêtre
+creator: edouard-vuillard
+created: c. 1932
+created_span: uncertain
+materials: [glue tempera painting, paper, canvas]
+dimensions: [81, 60]
+institution: mcba-lausanne
+inventory_number: 1999-003
+web_url: https://www.mcba.ch/collection/madame-hessel-et-lulu-a-la-porte-fenetre/
+wikidata_id: Q124734231
+metadata:
+  sources: [Wikidata Q124734231 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ed/Vuillard_-_Salomon_and_Cogeval%2C_XII-194.png
+    source_url: https://commons.wikimedia.org/wiki/File:Vuillard_-_Salomon_and_Cogeval,_XII-194.png
+    license: Public domain
+    credit: Édouard Vuillard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q124734231
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q124734231
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q124734231
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q124734231
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q124734231
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q124734231

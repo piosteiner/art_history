@@ -18,6 +18,9 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q685428
+      - url: https://recherche.sik-isea.ch/sik:person-4000086/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 identifiers:
   bnf: 13165572f
   gnd: "118626159"
@@ -33,7 +36,13 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q685428
+    - url: https://recherche.sik-isea.ch/sik:person-4000086/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q685428
+    - url: https://recherche.sik-isea.ch/sik:person-4000086/in/sikart
+      source: sikart
+      accessed: 2026-12-09

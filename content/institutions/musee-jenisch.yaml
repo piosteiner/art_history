@@ -1,0 +1,76 @@
+public_id: 134667
+name_lang: fr
+name: Musée Jenisch Vevey
+names:
+  - text: Musee Jenisch
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2400378
+  - lang: fr
+    role: translation
+    text: musée Jenisch Vevey
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2400378
+  - lang: de
+    role: translation
+    text: Museum Jenisch
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2400378
+  - lang: ja
+    role: translation
+    text: イェーニッシュ美術館
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2400378
+  - lang: zh
+    role: translation
+    text: 耶尼施美术馆
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2400378
+  - lang: en
+    role: translation
+    text: Musée Jenisch
+kind: museum
+founded: 1897
+place: vevey
+location: [6.8453, 46.4615]
+address: Avenue de la Gare 2, 1800 Vevey
+website_url: http://www.museejenisch.ch
+wikidata_id: Q2400378
+metadata:
+  sources: [Wikidata Q2400378 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Musee_Jenisch.jpg/1280px-Musee_Jenisch.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Musee_Jenisch.jpg
+    license: CC BY-SA 3.0
+    credit: Dirrival
+identifiers:
+  bnf: 12169492m
+  gnd: 1006828-4
+  idref: "030235782"
+  lc: n82101181
+  viaf: "154094814"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q2400378
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q2400378
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q2400378
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q2400378
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q2400378

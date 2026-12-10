@@ -1,0 +1,45 @@
+public_id: 135557
+title_lang: de
+title: Sitzende in Profilansicht
+names:
+  - lang: fr
+    role: original
+    text: Femme assise de profil
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133414155
+creator: pierre-auguste-renoir
+created: c. 1915
+created_span: uncertain
+materials: [oil paint, canvas]
+institution: museum-langmatt
+inventory_number: 197/GZ
+wikidata_id: Q133414155
+metadata:
+  sources: [Wikidata Q133414155 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Femme_assise_de_profil_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8649_%28without_frame%29.jpg/1280px-Femme_assise_de_profil_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8649_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Femme_assise_de_profil_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8649_(without_frame).jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133414155
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133414155
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133414155
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133414155
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133414155

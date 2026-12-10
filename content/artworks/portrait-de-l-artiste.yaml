@@ -1,0 +1,89 @@
+public_id: 135694
+title_lang: fr
+title: Portrait de l'artiste
+names:
+  - lang: en
+    role: translation
+    text: Self-portrait
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64303989
+  - lang: nl
+    role: translation
+    text: Zelfportret
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64303989
+  - lang: it
+    role: translation
+    text: Autoritratto
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64303989
+  - lang: es
+    role: translation
+    text: Autorretrato
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64303989
+  - lang: ja
+    role: translation
+    text: 自画像
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64303989
+  - lang: ru
+    role: translation
+    text: Автопортрет
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64303989
+creator: paul-cezanne
+created: 1879/1880
+created_label: c. 19th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [33.5, 24.5]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1918.1
+web_url: https://www.bundessammlungen.ch/de/collection/item/11355/
+wikidata_id: Q64303989
+metadata:
+  sources: [Wikidata Q64303989 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/paul-cezanne
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q64303989
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/1c/Cezanne_-_Self-portrait_-_1879-80.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Cezanne_-_Self-portrait_-_1879-80.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64303989
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64303989
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q64303989
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q64303989
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64303989
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q64303989

@@ -1,0 +1,16 @@
+public_id: 134746
+name: Mabou
+kind: settlement
+location: [-61.3917, 46.0719]
+wikidata_id: Q785416
+metadata:
+  sources: [Wikidata Q785416 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q785416
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q785416

@@ -1,0 +1,16 @@
+public_id: 136124
+name: Montagne Sainte-Victoire
+kind: natural
+location: [5.64528, 43.53917]
+wikidata_id: Q1518970
+metadata:
+  sources: [Wikidata Q1518970 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1518970
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q1518970

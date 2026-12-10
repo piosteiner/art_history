@@ -1,0 +1,16 @@
+public_id: 135468
+name: Moulin de la Galette
+kind: site
+location: [2.33708, 48.88736]
+wikidata_id: Q924480
+metadata:
+  sources: [Wikidata Q924480 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q924480
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q924480

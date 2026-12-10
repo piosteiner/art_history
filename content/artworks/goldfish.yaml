@@ -1,0 +1,70 @@
+public_id: 135835
+title: Goldfish
+names:
+  - text: To My Detractors
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q104120179
+  - lang: nl
+    role: translation
+    text: Goudvis
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q104120179
+  - lang: de
+    role: translation
+    text: Goldfische
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q104120179
+  - lang: es
+    role: translation
+    text: Peces dorados
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q104120179
+  - lang: ru
+    role: translation
+    text: Золотые рыбки
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q104120179
+creator: gustav-klimt
+created: 1902
+materials: [oil paint, canvas]
+dimensions: [181, 67]
+institution: kunstmuseum-solothurn
+inventory_number: C 80.22
+wikidata_id: Q104120179
+metadata:
+  sources: [Wikidata Q104120179 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Klimt_-_Goldfische_-_1901-02.jpeg/1280px-Klimt_-_Goldfische_-_1901-02.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Klimt_-_Goldfische_-_1901-02.jpeg
+    license: Public domain
+    credit: Gustav Klimt
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q104120179
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q104120179
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q104120179
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q104120179
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q104120179
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q104120179

@@ -1,0 +1,71 @@
+public_id: 134889
+name: Pamela Rosenkranz
+given_name: Pamela
+family_name: Rosenkranz
+birth: 1979-06-05
+wikidata_id: Q19974293
+metadata:
+  sources: [Wikidata Q19974293 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/germany
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q19974293
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q19974293
+  - type: born_in
+    to: place/altdorf
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q19974293
+      - url: https://recherche.sik-isea.ch/sik:person-11013301/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q19974293
+  - type: worked_in
+    to: place/amsterdam
+    period: 2011/2012
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q19974293
+  - type: studied_at
+    to: institution/rijksakademie-van-beeldende-kunsten
+    period: 2011/2012
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q19974293
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pamela_Rosenkranz_2008_01_31-.jpg/1280px-Pamela_Rosenkranz_2008_01_31-.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pamela_Rosenkranz_2008_01_31-.jpg
+    license: CC BY-SA 4.0
+    credit: Haemmerli
+identifiers:
+  gnd: "133726886"
+  idref: "156616742"
+  lc: no2011142038
+  rkd: "351484"
+  sikart: "11013301"
+  ulan: "500390099"
+  viaf: "288233656"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q19974293
+    - url: https://recherche.sik-isea.ch/sik:person-11013301/in/sikart
+      source: sikart
+      accessed: 2026-12-09

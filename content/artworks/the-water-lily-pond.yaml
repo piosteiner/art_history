@@ -1,0 +1,50 @@
+public_id: 135233
+title: The Water-lily Pond
+names:
+  - lang: fr
+    role: translation
+    text: Le bassin aux nymphéas
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q74425853
+creator: claude-monet
+created: c. 1917
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [200.5, 903]
+institution: fondation-beyeler
+inventory_number: "77.3"
+web_url: https://www.fondationbeyeler.ch/fr/collection/oeuvre/detail/126/
+wikidata_id: Q74425853
+metadata:
+  sources: [Wikidata Q74425853 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Claude_Monet_-_The_Water-lily_Pond_-_Google_Art_Project.jpg/1280px-Claude_Monet_-_The_Water-lily_Pond_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Water-lily_Pond_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q74425853
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q74425853
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q74425853
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q74425853
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q74425853
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q74425853

@@ -1,0 +1,114 @@
+public_id: 134875
+name: Bernhard Luginbühl
+given_name: Bernhard
+family_name: Luginbühl
+names:
+  - text: Bernhard Luginbuhl
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q461165
+  - text: Henri Luginbühl
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q461165
+  - text: Bernhard Luginbuehl
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q461165
+  - lang: ja
+    role: translation
+    text: ベルンハルト・ルジンブール
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q461165
+  - lang: ru
+    role: translation
+    text: Бернхард Лугинбюль
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q461165
+birth: 1929-02-16
+death: 2011-02-19
+wikidata_id: Q461165
+metadata:
+  sources: [Wikidata Q461165 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q461165
+  - type: born_in
+    to: place/bern
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q461165
+      - url: https://recherche.sik-isea.ch/sik:person-4000063/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/langnau-im-emmental
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q461165
+      - url: https://recherche.sik-isea.ch/sik:person-4000063/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/motschwil
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q461165
+  - type: worked_in
+    to: place/oldenburg
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q461165
+  - type: student_of
+    to: artist/eugen-jordi
+    sources:
+      - accessed: 2026-12-09
+        property: P1066
+        wikidata: Q461165
+  - type: associated_with
+    to: movement/abstract-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q461165
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/41/Bernhard_Luginb%C3%BChl_%282007%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bernhard_Luginb%C3%BChl_(2007).jpg
+    license: CC BY-SA 4.0
+    credit: Moncho333
+identifiers:
+  bnf: 11990842v
+  dodis: P48560
+  gnd: "118729632"
+  hls: "022082"
+  idref: "078180821"
+  lc: n85091112
+  rkd: "51248"
+  sikart: "4000063"
+  ulan: "500024568"
+  viaf: "34465803"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q461165
+    - url: https://recherche.sik-isea.ch/sik:person-4000063/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q461165
+    - url: https://recherche.sik-isea.ch/sik:person-4000063/in/sikart
+      source: sikart
+      accessed: 2026-12-09

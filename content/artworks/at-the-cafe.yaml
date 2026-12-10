@@ -1,0 +1,62 @@
+public_id: 135628
+title: At the Café
+names:
+  - text: In the cafe
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q11904699
+  - lang: fr
+    role: translation
+    text: Au café
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q11904699
+  - lang: de
+    role: translation
+    text: Im Café
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q11904699
+creator: edouard-manet
+created: 1878
+materials: [oil paint, canvas]
+dimensions: [78, 84]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1953.3
+web_url: https://www.bundessammlungen.ch/de/collection/item/11399/
+wikidata_id: Q11904699
+metadata:
+  sources: [Wikidata Q11904699 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Im_Caf%C3%A9-_Cabaret_von_Reichshoffen_%281878%29_-_Edouard_Manet.jpg/1280px-Im_Caf%C3%A9-_Cabaret_von_Reichshoffen_%281878%29_-_Edouard_Manet.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Im_Caf%C3%A9-_Cabaret_von_Reichshoffen_(1878)_-_Edouard_Manet.jpg
+    license: Public domain
+    credit: Édouard Manet
+identifiers:
+  gnd: 7635134-8
+  viaf: "174357462"
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q11904699
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q11904699
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q11904699
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q11904699
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q11904699
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q11904699

@@ -1,0 +1,45 @@
+public_id: 136299
+title_lang: de
+title: Der Fährmann
+names:
+  - lang: fr
+    role: original
+    text: Le passeur
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q136514155
+creator: louis-valtat
+created: c. 1905
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [65, 81]
+institution: wallraf-richartz-museum
+inventory_number: Dep. 0803 FC
+wikidata_id: Q136514155
+metadata:
+  sources: [Wikidata Q136514155 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q136514155
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q136514155
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q136514155
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q136514155
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q136514155
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q136514155

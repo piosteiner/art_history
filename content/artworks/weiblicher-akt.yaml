@@ -1,0 +1,51 @@
+public_id: 135528
+title_lang: de
+title: Weiblicher Akt
+names:
+  - lang: en
+    role: original
+    text: Female Nude
+  - lang: fr
+    role: translation
+    text: Nu féminin
+creator: edgar-degas
+created: c. 1886
+created_span: uncertain
+materials: [pastel crayon, paper]
+dimensions: [71, 70]
+institution: museum-langmatt
+inventory_number: "136"
+web_url: https://www.langmatt.ch/en/collection/edgar-degas-female-nude-circa-1885/86
+wikidata_id: Q67609615
+metadata:
+  sources: [Wikidata Q67609615 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Nu_f%C3%A9minin_-_Edgar_Degas_-_Museum_Langmatt-8598_%28without_frame%29.jpg/1280px-Nu_f%C3%A9minin_-_Edgar_Degas_-_Museum_Langmatt-8598_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nu_f%C3%A9minin_-_Edgar_Degas_-_Museum_Langmatt-8598_(without_frame).jpg
+    license: Public domain
+    credit: Raymond
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67609615
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67609615
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67609615
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67609615
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67609615
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67609615

@@ -1,0 +1,51 @@
+public_id: 136331
+title: Two Women with a Bouquet of Flowers
+names:
+  - lang: fr
+    role: translation
+    text: Deux femmes avec bouquet de fleurs
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138505166
+  - lang: de
+    role: translation
+    text: Zwei Frauen mit Blumenstrauss
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138505166
+creator: charles-gleyre
+created: 1848/1852
+created_label: c. 19th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [58, 70]
+institution: mcba-lausanne
+wikidata_id: Q138505166
+metadata:
+  sources: [Wikidata Q138505166 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/4b/Gleyre_Charles_Zwei_Frauen_mit_Blumenstrauss.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gleyre_Charles_Zwei_Frauen_mit_Blumenstrauss.jpg
+    license: Public domain
+    credit: Charles Gleyre
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q138505166
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q138505166
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q138505166
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q138505166
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q138505166

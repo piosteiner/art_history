@@ -1,0 +1,57 @@
+public_id: 136344
+title_lang: fr
+title: Les Inséparables
+names:
+  - text: 2016-068
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q121851251
+creator: esther-shalev-gerz
+created: 2016
+materials: [stainless steel, aluminium]
+dimensions: [185, 300, 35]
+institution: fmac-geneve
+inventory_number: 2016-068
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=513669&page=detail&collections=&table=libre&critere=ins%C3%A9parables&x=0&y=0
+location: [6.1443, 46.20761]
+wikidata_id: Q121851251
+metadata:
+  sources: [Wikidata Q121851251 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 2016
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Les_Ins%C3%A9parables-Esther_Shalev-Gerz-FMAC_2016-068-IMG_7995-contrast.jpg/1280px-Les_Ins%C3%A9parables-Esther_Shalev-Gerz-FMAC_2016-068-IMG_7995-contrast.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Les_Ins%C3%A9parables-Esther_Shalev-Gerz-FMAC_2016-068-IMG_7995-contrast.jpg
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121851251
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q121851251
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q121851251
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121851251
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q121851251
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121851251
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q121851251

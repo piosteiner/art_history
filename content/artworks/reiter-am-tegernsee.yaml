@@ -1,0 +1,49 @@
+public_id: 135523
+title_lang: de
+title: Reiter am Tegernsee
+names:
+  - lang: en
+    role: translation
+    text: Horseman at the Tegernsee
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q113602057
+creator: wilhelm-von-kobell
+created: 1825
+materials: [oil paint, panel]
+dimensions: [34.5, 26]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: "234"
+wikidata_id: Q113602057
+metadata:
+  sources: [Wikidata Q113602057 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c7/Kobell_Reiter_am_Tegernsee.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Kobell_Reiter_am_Tegernsee.jpg
+    license: Public domain
+    credit: Wilhelm von Kobell
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q113602057
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q113602057
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q113602057
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q113602057
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q113602057
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q113602057

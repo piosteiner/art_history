@@ -1,0 +1,25 @@
+public_id: 134695
+name: Guy Pène du Bois
+given_name: Guy Pène
+family_name: du Bois
+birth: 1884-01-04
+death: 1958-07-18
+wikidata_id: Q5622550
+metadata:
+  sources: [Wikidata Q5622550 (retrieved 2026-12-09)]
+relationships:
+  - type: student_of
+    to: artist/theophile-steinlen
+    sources:
+      - accessed: 2026-12-09
+        property: P802
+        wikidata: Q706041
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q5622550
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q5622550

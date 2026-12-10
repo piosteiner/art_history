@@ -1,0 +1,50 @@
+public_id: 136229
+title_lang: fr
+title: La bibliothèque
+names:
+  - lang: en
+    role: translation
+    text: The library
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47531665
+creator: felix-vallotton
+created: 1915
+materials: [oil paint, canvas]
+dimensions: [116, 89]
+institution: mcba-lausanne
+inventory_number: Inv. 2004-055
+web_url: https://www.mcba.ch/collection/la-bibliotheque/
+wikidata_id: Q47531665
+metadata:
+  sources: [Wikidata Q47531665 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Vallotton_-_La_biblioth%C3%A8que%2C_1915%2C_Inv._2004-055.jpg/1280px-Vallotton_-_La_biblioth%C3%A8que%2C_1915%2C_Inv._2004-055.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_La_biblioth%C3%A8que,_1915,_Inv._2004-055.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47531665
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47531665
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47531665
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q47531665
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47531665
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q47531665

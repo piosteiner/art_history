@@ -1,0 +1,100 @@
+public_id: 134756
+name: Richard Paul Lohse
+given_name: Richard Paul
+family_name: Lohse
+names:
+  - lang: ja
+    role: translation
+    text: リヒャルト・パウル・ローゼ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q547803
+  - lang: ru
+    role: translation
+    text: Рихард Пауль Лозе
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q547803
+birth: 1902-09-13
+death: 1988-09-16
+wikidata_id: Q547803
+metadata:
+  sources: [Wikidata Q547803 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q547803
+  - type: born_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q547803
+      - url: https://recherche.sik-isea.ch/sik:person-4000062/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q547803
+      - url: https://recherche.sik-isea.ch/sik:person-4000062/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/zurich
+    period: 1918/1988
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q547803
+  - type: student_of
+    to: artist/ernst-keller
+    period: 1922
+    period_label: until 1922
+    sources:
+      - accessed: 2026-12-09
+        property: P1066
+        wikidata: Q547803
+  - type: studied_at
+    to: institution/kunstgewerbeschule-zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q547803
+  - type: member_of
+    to: institution/schweizerischer-werkbund
+    sources:
+      - accessed: 2026-12-09
+        property: P463
+        wikidata: Q547803
+identifiers:
+  bnf: 12060252g
+  dodis: P48557
+  gnd: "118574108"
+  hls: "022078"
+  idref: 07605621X
+  lc: n85353929
+  rkd: "50643"
+  sikart: "4000062"
+  ulan: "500010583"
+  viaf: "114189504"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q547803
+    - url: https://recherche.sik-isea.ch/sik:person-4000062/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q547803
+    - url: https://recherche.sik-isea.ch/sik:person-4000062/in/sikart
+      source: sikart
+      accessed: 2026-12-09

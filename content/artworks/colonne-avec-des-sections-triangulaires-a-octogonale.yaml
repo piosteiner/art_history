@@ -1,0 +1,65 @@
+public_id: 136411
+title_lang: fr
+title: Colonne avec des sections triangulaires à octogonale
+names:
+  - lang: en
+    role: translation
+    text: Colonne (section triangulaire développée en octogone)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q24666187
+creator: max-bill
+created: 1966
+materials: [granite]
+dimensions: [420, 60, 60]
+institution: fmac-geneve
+inventory_number: 1972-009
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=9800&page=detail&collections=&table=libre&critere=triangulaire&x=0&y=0
+location: [6.1486, 46.2]
+wikidata_id: Q24666187
+metadata:
+  sources: [Wikidata Q24666187 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1966
+  - type: associated_with
+    to: movement/concrete-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q24666187
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Colonne_avec_des_sections_triangulaires_%C3%A0_octogonale-Max_Bill-FMAC_1972-009-L1002868.jpg/1280px-Colonne_avec_des_sections_triangulaires_%C3%A0_octogonale-Max_Bill-FMAC_1972-009-L1002868.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Colonne_avec_des_sections_triangulaires_%C3%A0_octogonale-Max_Bill-FMAC_1972-009-L1002868.jpg
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q24666187
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q24666187
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q24666187
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q24666187
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q24666187
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q24666187
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q24666187

@@ -1,0 +1,16 @@
+public_id: 136197
+name: Leicester Square
+kind: street
+location: [-0.13028, 51.51028]
+wikidata_id: Q848912
+metadata:
+  sources: [Wikidata Q848912 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q848912
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q848912

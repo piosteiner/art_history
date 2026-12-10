@@ -1,0 +1,23 @@
+public_id: 136012
+name: Andreas Schmid
+given_name: Andreas
+family_name: Schmid
+kind: person
+birth: 1504
+death: 1565
+wikidata_id: Q64683199
+metadata:
+  sources: [Wikidata Q64683199 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q64683199
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q64683199
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q64683199

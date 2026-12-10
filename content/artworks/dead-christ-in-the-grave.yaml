@@ -1,0 +1,54 @@
+public_id: 135881
+title: Dead Christ in the Grave
+names:
+  - lang: de
+    role: translation
+    text: Leichnam Christi im Grabe
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q22994514
+creator: hans-bock
+created: 1580s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [39, 210]
+institution: kunstmuseum-solothurn
+inventory_number: A I 131
+wikidata_id: Q22994514
+metadata:
+  sources: [Wikidata Q22994514 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q22994514
+identifiers:
+  gnd: 4753644-5
+  viaf: "207949495"
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q22994514
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q22994514
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q22994514
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q22994514
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q22994514
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q22994514

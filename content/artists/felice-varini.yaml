@@ -1,0 +1,65 @@
+public_id: 134865
+name: Felice Varini
+given_name: Felice
+family_name: Varini
+names:
+  - lang: ja
+    role: translation
+    text: フェリチェ・ヴァリーニ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q180931
+  - lang: zh
+    role: translation
+    text: 费利切·瓦里尼
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q180931
+  - lang: ru
+    role: translation
+    text: Феличе Варини
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q180931
+birth: 1952-03-06
+wikidata_id: Q180931
+metadata:
+  sources: [Wikidata Q180931 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q180931
+  - type: born_in
+    to: place/locarno
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q180931
+      - url: https://recherche.sik-isea.ch/sik:person-4004324/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/da/Felice_Varini.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Felice_Varini.jpg
+    license: CC BY-SA 3.0
+    credit: FV14
+identifiers:
+  bnf: "146087803"
+  gnd: "118902334"
+  idref: 08001304X
+  lc: nr98012553
+  rkd: "252796"
+  sikart: "4004324"
+  ulan: "500061476"
+  viaf: "59336405"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q180931
+    - url: https://recherche.sik-isea.ch/sik:person-4004324/in/sikart
+      source: sikart
+      accessed: 2026-12-09

@@ -1,0 +1,43 @@
+public_id: 135831
+title: Le Pont Neuf
+names:
+  - lang: de
+    role: translation
+    text: Le Pont-Neuf
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47546659
+creator: felix-vallotton
+created: 1901
+dimensions: [37, 57]
+institution: kunstmuseum-winterthur
+inventory_number: KV 388
+wikidata_id: Q47546659
+metadata:
+  sources: [Wikidata Q47546659 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/F%C3%A9lix_Vallotton_-_Le_Pont-Neuf.jpeg/1280px-F%C3%A9lix_Vallotton_-_Le_Pont-Neuf.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_-_Le_Pont-Neuf.jpeg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47546659
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47546659
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q47546659
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47546659
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q47546659

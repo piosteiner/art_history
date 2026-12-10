@@ -1,0 +1,16 @@
+public_id: 135457
+name: Baltic Sea
+kind: site
+location: [20, 58]
+wikidata_id: Q545
+metadata:
+  sources: [Wikidata Q545 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q545
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q545

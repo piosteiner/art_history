@@ -1,0 +1,36 @@
+public_id: 135950
+title: Le jardin
+creator: alfred-sisley
+created: 1873
+materials: [oil paint, canvas]
+dimensions: [46.5, 65]
+institution: kunstmuseum-st-gallen
+wikidata_id: Q94663329
+metadata:
+  sources: [Wikidata Q94663329 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Sisley_-_Jardin_-_St-Gallen.jpg/1280px-Sisley_-_Jardin_-_St-Gallen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Sisley_-_Jardin_-_St-Gallen.jpg
+    license: Public domain
+    credit: Alfred Sisley
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94663329
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94663329
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q94663329
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q94663329
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94663329

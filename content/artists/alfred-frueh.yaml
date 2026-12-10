@@ -1,0 +1,25 @@
+public_id: 134699
+name: Alfred Frueh
+given_name: Alfred
+family_name: Frueh
+birth: 1880-09-02
+death: 1968-09-14
+wikidata_id: Q2835133
+metadata:
+  sources: [Wikidata Q2835133 (retrieved 2026-12-09)]
+relationships:
+  - type: student_of
+    to: artist/theophile-steinlen
+    sources:
+      - accessed: 2026-12-09
+        property: P802
+        wikidata: Q706041
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q2835133
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q2835133

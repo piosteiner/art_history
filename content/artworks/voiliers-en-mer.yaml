@@ -1,0 +1,42 @@
+public_id: 136277
+title: Voiliers en mer
+creator: claude-monet
+created: 1868
+materials: [oil paint, canvas]
+dimensions: [50, 61]
+institution: mcba-lausanne
+inventory_number: 2006-001
+web_url: https://www.mcba.ch/collection/voiliers-en-mer-1868/
+wikidata_id: Q67895969
+metadata:
+  sources: [Wikidata Q67895969 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e0/Monet_Sailing_Boats_at_Sea_w125.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Monet_Sailing_Boats_at_Sea_w125.jpg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67895969
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67895969
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67895969
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67895969
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67895969
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67895969

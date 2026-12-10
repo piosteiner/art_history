@@ -1,0 +1,75 @@
+public_id: 136471
+title: Self-portrait
+names:
+  - lang: fr
+    role: translation
+    text: Autoportrait
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23037312
+  - lang: de
+    role: translation
+    text: Selbstbildnis mit Büste der Minerva
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23037312
+  - lang: it
+    role: translation
+    text: Autoritratto
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23037312
+  - lang: es
+    role: translation
+    text: Autorretrato
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23037312
+  - lang: ja
+    role: translation
+    text: 自画像
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23037312
+  - lang: ru
+    role: translation
+    text: Автопортрет
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23037312
+creator: angelika-kauffmann
+created: 1780
+materials: [oil paint, canvas]
+institution: bundner-kunstmuseum
+wikidata_id: Q23037312
+metadata:
+  sources: [Wikidata Q23037312 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/angelika-kauffmann
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q23037312
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Angelika_Kauffmann_Selbstbildnis_mit_B%C3%BCste_der_Minerva_1780.jpg/1280px-Angelika_Kauffmann_Selbstbildnis_mit_B%C3%BCste_der_Minerva_1780.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Angelika_Kauffmann_Selbstbildnis_mit_B%C3%BCste_der_Minerva_1780.jpg
+    license: Public domain
+    credit: Angelica Kauffmann
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q23037312
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q23037312
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q23037312
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q23037312

@@ -1,0 +1,38 @@
+public_id: 135291
+title_lang: fr
+title: Quai de Clichy. Temps gris
+creator: paul-signac
+created: 1887
+materials: [oil paint, canvas]
+dimensions: [46, 65.5]
+institution: kunstmuseum-bern
+web_url: https://gurlitt.kunstmuseumbern.ch/en/collection/item/157346
+wikidata_id: Q110038400
+metadata:
+  sources: [Wikidata Q110038400 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Signac_-_Quai_de_Clichy._Temps_gris%2C_lot.13.jpg/1280px-Signac_-_Quai_de_Clichy._Temps_gris%2C_lot.13.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Signac_-_Quai_de_Clichy._Temps_gris,_lot.13.jpg
+    license: Public domain
+    credit: Paul Signac
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q110038400
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q110038400
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q110038400
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q110038400
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q110038400

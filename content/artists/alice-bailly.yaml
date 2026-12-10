@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q2836533
+      - url: https://recherche.sik-isea.ch/sik:person-4000018/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/lausanne
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q2836533
+      - url: https://recherche.sik-isea.ch/sik:person-4000018/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/9/94/Alice_Bailly%2C_Autorretrato%2C_1927.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Alice_Bailly,_Autorretrato,_1927.jpg
@@ -47,7 +53,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q2836533
+    - url: https://recherche.sik-isea.ch/sik:person-4000018/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q2836533
+    - url: https://recherche.sik-isea.ch/sik:person-4000018/in/sikart
+      source: sikart
+      accessed: 2026-12-09

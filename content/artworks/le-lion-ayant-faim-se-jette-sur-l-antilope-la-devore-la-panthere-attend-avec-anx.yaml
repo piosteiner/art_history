@@ -1,0 +1,95 @@
+public_id: 135184
+title_lang: fr
+title: Le lion, ayant faim, se jette sur l’Antilope, la dévore, la panthère attend avec anxiété le moment où, elle aussi, pourra en avoir sa part. Des oiseaux carnivores ont déchiqueté chacun un morceau de chair de dessus le pauvre animal versant un pleur ! Soleil couchant
+names:
+  - text: The Hungry Lion
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7741023
+  - lang: en
+    role: translation
+    text: The Hungry Lion Throws Itself on the Antelope
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7741023
+  - lang: fr
+    role: original
+    text: Le lion, ayant faim, se jette sur l’antilope
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7741023
+  - lang: es
+    role: translation
+    text: León hambriento atacando a un antílope
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7741023
+  - lang: ja
+    role: translation
+    text: 飢えたライオン
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7741023
+  - lang: zh
+    role: translation
+    text: 饿狮
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7741023
+  - lang: ko
+    role: translation
+    text: 굶주린 사자가 영양을 덮치다
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7741023
+parent: jungles
+creator: henri-rousseau
+created: 1905
+materials: [oil paint, canvas]
+dimensions: [201.5, 301.5]
+institution: fondation-beyeler
+inventory_number: "88.4"
+wikidata_id: Q7741023
+metadata:
+  sources: [Wikidata Q7741023 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/naive-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q7741023
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Henri_Rousseau_%E2%80%94_The_Hungry_Lion_Throws_Itself_on_the_Antelope.jpg/1280px-Henri_Rousseau_%E2%80%94_The_Hungry_Lion_Throws_Itself_on_the_Antelope.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Henri_Rousseau_%E2%80%94_The_Hungry_Lion_Throws_Itself_on_the_Antelope.jpg
+    license: CC0
+    credit: Gsimonov
+sources:
+  parent:
+    - accessed: 2026-12-09
+      property: P179
+      wikidata: Q7741023
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q7741023
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q7741023
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q7741023
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q7741023
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q7741023
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q7741023

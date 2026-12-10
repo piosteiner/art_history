@@ -1,0 +1,16 @@
+public_id: 134871
+name: Rijksakademie van beeldende kunsten
+kind: art academy
+founded: 1870-05-26
+wikidata_id: Q1816228
+metadata:
+  sources: [Wikidata Q1816228 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1816228
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1816228

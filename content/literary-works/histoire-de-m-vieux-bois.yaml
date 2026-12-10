@@ -1,0 +1,40 @@
+public_id: 134941
+name_lang: fr
+name: Histoire de M. Vieux Bois
+names:
+  - text: Les amours de Mr. Vieux Bois
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3929716
+  - text: The Adventures of Obadiah Oldbuck
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3929716
+  - lang: fr
+    role: translation
+    text: Les Amours de monsieur Vieux Bois
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3929716
+  - lang: es
+    role: translation
+    text: Los Amores del Señor Vieux Bois
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3929716
+  - lang: zh
+    role: translation
+    text: 木头先生的故事
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3929716
+wikidata_id: Q3929716
+metadata:
+  sources: [Wikidata Q3929716 (retrieved 2026-12-09)]
+relationships:
+  - type: written_by
+    to: artist/rodolphe-topffer
+    sources:
+      - accessed: 2026-12-09
+        property: P50
+        wikidata: Q3929716

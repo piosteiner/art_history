@@ -1,0 +1,47 @@
+public_id: 135563
+title_lang: de
+title: Landschaft mit Bergen
+names:
+  - lang: fr
+    role: translation
+    text: Paysage avec montagne
+creator: pierre-auguste-renoir
+created: c. 1895
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [32.5, 41]
+institution: museum-langmatt
+inventory_number: 187/GZ
+wikidata_id: Q133418816
+metadata:
+  sources: [Wikidata Q133418816 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Paysage_avec_montagne_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8655_%28without_frame%29.jpg/1280px-Paysage_avec_montagne_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8655_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paysage_avec_montagne_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8655_(without_frame).jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133418816
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133418816
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133418816
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133418816
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133418816
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133418816

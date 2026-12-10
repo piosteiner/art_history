@@ -1,0 +1,84 @@
+public_id: 136121
+title_lang: en
+title: Kiss of Judas
+names:
+  - lang: nl
+    role: original
+    text: De Passie van Christus
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111821963
+  - lang: en
+    role: original
+    text: The Passion of Christ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111821963
+  - text: "The Passion of Christ: Agony in the Garden, Capture of Christ, Christ before Kaiphas, Flagellation, Crowning with Thorus, Christ Carrying the Cross, Crucifixion, Entombment"
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111821963
+  - lang: en
+    role: original
+    text: Altar of Passion
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111821963
+  - lang: nl
+    role: original
+    text: Passie-altaarstuk
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111821963
+  - lang: fr
+    role: translation
+    text: "La Passion du Christ: Au jardin des oliviers, L’arrestation du Christ, Le Christ devant Caïphe, La flagellation, Le couronnement d’épines, Le portement de croix, La crucifixion, La mise au tombeau"
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111821963
+  - lang: de
+    role: translation
+    text: Passionsaltar
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111821963
+creator: hans-holbein-the-younger
+created: c. 1523
+created_span: uncertain
+materials: [tempera, oil paint, lime panel]
+dimensions: [149.5, 124]
+institution: kunstmuseum-basel
+inventory_number: "315"
+wikidata_id: Q111821963
+metadata:
+  sources: [Wikidata Q111821963 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/59/Hans_Holbein_d._J._-_The_Passion_-_WGA11510.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hans_Holbein_d._J._-_The_Passion_-_WGA11510.jpg
+    license: Public domain
+    credit: Hans Holbein the Younger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111821963
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111821963
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111821963
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111821963
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111821963
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111821963

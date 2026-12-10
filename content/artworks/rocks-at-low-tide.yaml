@@ -1,0 +1,44 @@
+public_id: 136312
+title: Rocks at low tide
+names:
+  - lang: fr
+    role: translation
+    text: Rochers à marée basse
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114950085
+  - lang: de
+    role: translation
+    text: Felsen bei Ebbe
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114950085
+creator: felix-vallotton
+created: 1917
+materials: [oil paint, canvas]
+institution: musee-jenisch
+wikidata_id: Q114950085
+metadata:
+  sources: [Wikidata Q114950085 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Vallotton_-_Rochers_%C3%A0_mar%C3%A9e_basse%2C_MuseeJenisch.jpg/1280px-Vallotton_-_Rochers_%C3%A0_mar%C3%A9e_basse%2C_MuseeJenisch.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Rochers_%C3%A0_mar%C3%A9e_basse,_MuseeJenisch.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114950085
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114950085
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114950085
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114950085

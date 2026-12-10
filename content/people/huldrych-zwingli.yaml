@@ -1,0 +1,23 @@
+public_id: 135890
+name: Huldrych Zwingli
+given_name: Huldrych
+family_name: Zwingli
+kind: person
+birth: 1484-01-10
+death: 1531-10-21
+wikidata_id: Q123034
+metadata:
+  sources: [Wikidata Q123034 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q123034
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q123034
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q123034

@@ -1,0 +1,55 @@
+public_id: 135516
+title: Ice Floes at Twilight
+names:
+  - lang: fr
+    role: translation
+    text: La Débâcle de la Seine
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609602
+  - lang: de
+    role: translation
+    text: Die Eisschmelze auf der Seine
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609602
+creator: claude-monet
+created: 1893
+materials: [oil paint, canvas]
+dimensions: [60, 100]
+institution: museum-langmatt
+inventory_number: "154"
+web_url: https://www.langmatt.ch/en/collection/claude-monet-ice-floes-at-twilight-1893
+wikidata_id: Q67609602
+metadata:
+  sources: [Wikidata Q67609602 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/La_D%C3%A9b%C3%A2cle_de_la_Seine_-_Claude_Monet_-_Museum_Langmatt-8639_%28without_frame%29.jpg/1280px-La_D%C3%A9b%C3%A2cle_de_la_Seine_-_Claude_Monet_-_Museum_Langmatt-8639_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:La_D%C3%A9b%C3%A2cle_de_la_Seine_-_Claude_Monet_-_Museum_Langmatt-8639_(without_frame).jpg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67609602
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67609602
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67609602
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67609602
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67609602
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67609602

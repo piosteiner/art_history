@@ -1,0 +1,20 @@
+public_id: 134940
+name_lang: de
+name: Der Prinz von Theben
+names:
+  - lang: en
+    role: translation
+    text: The Prince of Thebes
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19521066
+wikidata_id: Q19521066
+metadata:
+  sources: [Wikidata Q19521066 (retrieved 2026-12-09)]
+relationships:
+  - type: written_by
+    to: artist/else-lasker-schuler
+    sources:
+      - accessed: 2026-12-09
+        property: P50
+        wikidata: Q19521066

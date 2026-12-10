@@ -1,0 +1,54 @@
+public_id: 135188
+title_lang: de
+title: Improvisation Nr. 10
+names:
+  - text: Improvisation No. 10
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111798796
+  - lang: en
+    role: translation
+    text: Improvisation 10
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111798796
+creator: wassily-kandinsky
+created: 1910
+materials: [oil paint, canvas]
+dimensions: [120, 140]
+institution: fondation-beyeler
+inventory_number: "16057"
+web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=116846&viewType=detailView
+wikidata_id: Q111798796
+metadata:
+  sources: [Wikidata Q111798796 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/57/Kandinsky%2C_Improvisation_10%2C_1910.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Kandinsky,_Improvisation_10,_1910.jpg
+    license: Public domain
+    credit: Wassily Kandinsky
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111798796
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111798796
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111798796
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111798796
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111798796
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111798796

@@ -1,0 +1,44 @@
+public_id: 135871
+title_lang: nl
+title: De voetoperatie
+names:
+  - lang: en
+    role: original
+    text: The foot operation
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21549398
+creator: rembrandt
+created: 1630
+materials: [oil paint, panel]
+dimensions: [31.8, 24.4]
+institution: kunstmuseum-winterthur
+wikidata_id: Q21549398
+metadata:
+  sources: [Wikidata Q21549398 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/0e/Rembrandt_The_Foot_Operation.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_The_Foot_Operation.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q21549398
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q21549398
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q21549398
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q21549398
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q21549398

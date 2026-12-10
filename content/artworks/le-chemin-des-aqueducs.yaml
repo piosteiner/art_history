@@ -1,0 +1,42 @@
+public_id: 135663
+title: Le Chemin des aqueducs
+creator: alfred-sisley
+created: 1876
+materials: [oil paint, canvas]
+dimensions: [46, 55]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1919.4
+web_url: https://www.bundessammlungen.ch/de/collection/item/11230/
+wikidata_id: Q136666320
+metadata:
+  sources: [Wikidata Q136666320 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/77/Le_Chemin_des_aqueducs.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Le_Chemin_des_aqueducs.jpg
+    license: Public domain
+    credit: Alfred Sisley
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q136666320
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q136666320
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q136666320
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q136666320
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q136666320
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q136666320

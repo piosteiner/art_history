@@ -1,0 +1,67 @@
+public_id: 135723
+title: The Sower II
+names:
+  - lang: fr
+    role: translation
+    text: Le semeur II
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26221126
+  - lang: de
+    role: translation
+    text: Der Sämann II
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26221126
+parent: the-sower
+creator: vincent-van-gogh
+created: 1888
+materials: [oil paint, canvas]
+dimensions: [72, 91.5]
+institution: villa-flora
+inventory_number: Lg 2705
+web_url: http://www.villaflora.ch/de/ausstellung/archiv/2002-vangogh-saemann.php
+wikidata_id: Q26221126
+metadata:
+  sources: [Wikidata Q26221126 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/arles
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q26221126
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Van_Gogh_-_Der_S%C3%A4mann3.jpeg/1280px-Van_Gogh_-_Der_S%C3%A4mann3.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Der_S%C3%A4mann3.jpeg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  parent:
+    - accessed: 2026-12-09
+      property: P179
+      wikidata: Q26221126
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q26221126
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q26221126
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q26221126
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q26221126
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q26221126
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q26221126

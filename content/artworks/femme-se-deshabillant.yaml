@@ -1,0 +1,43 @@
+public_id: 135905
+title: Femme se déshabillant
+creator: edouard-vuillard
+created: c. 1901
+created_span: uncertain
+materials: [oil paint, cardboard]
+dimensions: [39.5, 44]
+institution: kunstmuseum-winterthur
+inventory_number: KV 1553
+web_url: https://kmw.zetcom.net/de/collection/item/2162/
+wikidata_id: Q116025711
+metadata:
+  sources: [Wikidata Q116025711 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/17/Vuillard_-_Femme_se_d%C3%A9shabillant%2C_um_1900%E2%80%931901%2C_KV_1553.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vuillard_-_Femme_se_d%C3%A9shabillant,_um_1900%E2%80%931901,_KV_1553.jpg
+    license: Public domain
+    credit: Édouard Vuillard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116025711
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116025711
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116025711
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116025711
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116025711
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q116025711

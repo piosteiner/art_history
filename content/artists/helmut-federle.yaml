@@ -1,0 +1,65 @@
+public_id: 134880
+name: Helmut Federle
+given_name: Helmut
+family_name: Federle
+names:
+  - text: Helmut M. Federle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q688444
+birth: 1944-10-31
+wikidata_id: Q688444
+metadata:
+  sources: [Wikidata Q688444 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q688444
+  - type: born_in
+    to: place/solothurn-2
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q688444
+      - url: https://recherche.sik-isea.ch/sik:person-4000506/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/dusseldorf
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q688444
+  - type: worked_in
+    to: place/vienna
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q688444
+  - type: worked_in
+    to: place/basel
+    period: 1964/1969
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q688444
+identifiers:
+  bnf: 12403317d
+  gnd: "118816314"
+  idref: "029808197"
+  lc: n80001898
+  rkd: "27500"
+  sikart: "4000506"
+  ulan: "500066736"
+  viaf: "49310373"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q688444
+    - url: https://recherche.sik-isea.ch/sik:person-4000506/in/sikart
+      source: sikart
+      accessed: 2026-12-09

@@ -1,0 +1,54 @@
+public_id: 135477
+title_lang: de
+title: Die Kinderkrippe
+names:
+  - The Crèche
+  - lang: fr
+    role: translation
+    text: Crèche
+  - lang: de
+    role: original
+    text: Die Kinderkrippe I
+  - lang: en
+    role: translation
+    text: Creche
+creator: albert-anker
+created: 1890
+materials: [oil paint, canvas]
+dimensions: [79.5, 142]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: "31"
+web_url: http://www.sikart.ch/werke.aspx?id=6002631
+wikidata_id: Q111821783
+metadata:
+  sources: [Wikidata Q111821783 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/The_Cr%C3%A8che.jpg/1280px-The_Cr%C3%A8che.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:The_Cr%C3%A8che.jpg
+    license: Public domain
+    credit: Albert Anker
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111821783
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111821783
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111821783
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111821783
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111821783
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111821783

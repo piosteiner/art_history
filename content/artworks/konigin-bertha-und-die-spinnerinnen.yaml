@@ -1,0 +1,68 @@
+public_id: 136263
+title_lang: de
+title: Königin Bertha und die Spinnerinnen
+names:
+  - lang: en
+    role: translation
+    text: Queen Bertha and the Spinners
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23795682
+  - lang: fr
+    role: translation
+    text: La Reine Berthe et les fileuses
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23795682
+  - lang: it
+    role: translation
+    text: La regina Berta e le filatrici
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23795682
+creator: albert-anker
+created: 1881
+materials: [oil paint, canvas]
+dimensions: [86, 126.5]
+institution: mcba-lausanne
+inventory_number: "687"
+wikidata_id: Q23795682
+metadata:
+  sources: [Wikidata Q23795682 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/bertha-of-swabia
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q23795682
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Reine_Berthe_et_les_fileueses%2C_1888.jpg/1280px-Reine_Berthe_et_les_fileueses%2C_1888.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Reine_Berthe_et_les_fileueses,_1888.jpg
+    license: Public domain
+    credit: Albert Anker
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q23795682
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q23795682
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q23795682
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q23795682
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q23795682
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q23795682

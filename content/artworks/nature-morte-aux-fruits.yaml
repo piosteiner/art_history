@@ -1,0 +1,36 @@
+public_id: 135893
+title: Nature morte aux fruits
+creator: georges-braque
+created: 1925
+materials: [oil paint, canvas]
+dimensions: [38, 45.5]
+institution: kunstmuseum-solothurn
+inventory_number: C 80.9
+wikidata_id: Q114067218
+metadata:
+  sources: [Wikidata Q114067218 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114067218
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114067218
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114067218
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q114067218
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114067218
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q114067218

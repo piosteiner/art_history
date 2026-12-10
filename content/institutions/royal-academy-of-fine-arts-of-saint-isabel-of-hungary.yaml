@@ -1,0 +1,16 @@
+public_id: 134869
+name: Royal Academy of Fine Arts of Saint Isabel of Hungary
+kind: museum
+founded: 1660
+wikidata_id: Q670077
+metadata:
+  sources: [Wikidata Q670077 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q670077
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q670077

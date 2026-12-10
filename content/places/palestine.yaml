@@ -1,0 +1,16 @@
+public_id: 136137
+name: Palestine
+kind: region
+location: [35.14526, 31.62532]
+wikidata_id: Q23792
+metadata:
+  sources: [Wikidata Q23792 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q23792
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q23792

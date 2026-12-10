@@ -1,0 +1,45 @@
+public_id: 135698
+title_lang: fr
+title: Compotier, pommes et miche de pain
+creator: paul-cezanne
+created: 1879/1880
+created_label: c. 19th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [55, 74.5]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1921.2
+web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=413
+wikidata_id: Q64433970
+metadata:
+  sources: [Wikidata Q64433970 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/5f/Cezanne_-_Stilleben_mit_Obstschale_und_%C3%84pfeln.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Cezanne_-_Stilleben_mit_Obstschale_und_%C3%84pfeln.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64433970
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64433970
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q64433970
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q64433970
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64433970
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q64433970

@@ -1,0 +1,38 @@
+public_id: 136259
+title_lang: fr
+title: Dame de province (reine de cirque)
+creator: georges-rouault
+created: c. 1918
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [54.3, 34]
+institution: fondation-planque
+inventory_number: FJSP-998-149
+wikidata_id: Q133253934
+metadata:
+  sources: [Wikidata Q133253934 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133253934
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133253934
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133253934
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133253934
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133253934
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133253934

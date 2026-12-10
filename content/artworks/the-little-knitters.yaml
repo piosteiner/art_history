@@ -1,0 +1,38 @@
+public_id: 135525
+title: The little knitters
+names:
+  - lang: de
+    role: translation
+    text: Die kleinen Strickerinnen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114763842
+creator: albert-anker
+created: 1850/1900
+materials: [oil paint, panel]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+wikidata_id: Q114763842
+metadata:
+  sources: [Wikidata Q114763842 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a0/Albert_Anker_Die_kleinen_Strickerinnen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Anker_Die_kleinen_Strickerinnen.jpg
+    license: Public domain
+    credit: Albert Anker
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114763842
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114763842
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114763842
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114763842

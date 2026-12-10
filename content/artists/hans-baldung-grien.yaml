@@ -1,0 +1,18 @@
+public_id: 135225
+name: Hans Baldung Grien
+given_name: Hans Baldung
+family_name: Grien
+birth: 1484/1485
+death: 1545-09
+wikidata_id: Q164696
+metadata:
+  sources: [Wikidata Q164696 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q164696
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q164696

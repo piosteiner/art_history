@@ -1,0 +1,74 @@
+public_id: 136155
+title_lang: nl
+title: Hommage à Blériot
+names:
+  - lang: en
+    role: original
+    text: Homage to Blériot
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19861802
+  - lang: en
+    role: original
+    text: Hommage to Blériot
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19861802
+creator: robert-delaunay
+created: 1914
+materials: [tempera, canvas]
+dimensions: [250, 251]
+institution: kunstmuseum-basel
+inventory_number: G 1962.6
+wikidata_id: Q19861802
+metadata:
+  sources: [Wikidata Q19861802 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: artwork/eiffel-tower
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q19861802
+  - type: associated_with
+    to: movement/orphism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q19861802
+  - type: associated_with
+    to: movement/simultanism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q19861802
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Robert_Delaunay%2C_Hommage_%C3%A0_Bl%C3%A9riot%2C_1914.jpg/1280px-Robert_Delaunay%2C_Hommage_%C3%A0_Bl%C3%A9riot%2C_1914.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Robert_Delaunay,_Hommage_%C3%A0_Bl%C3%A9riot,_1914.jpg
+    license: Public domain
+    credit: Robert Delaunay
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q19861802
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q19861802
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q19861802
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q19861802
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q19861802
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q19861802

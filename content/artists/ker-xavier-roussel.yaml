@@ -1,0 +1,18 @@
+public_id: 135812
+name: Ker-Xavier Roussel
+given_name: Ker-Xavier
+family_name: Roussel
+birth: 1867-12-10
+death: 1944-06-06
+wikidata_id: Q533859
+metadata:
+  sources: [Wikidata Q533859 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q533859
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q533859

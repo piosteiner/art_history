@@ -1,0 +1,80 @@
+public_id: 136094
+title_lang: ty
+title: Ta matete
+names:
+  - lang: fr
+    role: original
+    text: Nous n'irons pas au marché aujourd'hui
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9081326
+  - text: The Market
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9081326
+  - lang: en
+    role: translation
+    text: We Shall Not Go to the Market Today
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9081326
+  - lang: de
+    role: translation
+    text: der Markt
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9081326
+  - lang: es
+    role: translation
+    text: Ta Matete (El Mercado)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9081326
+creator: paul-gauguin
+created: 1892
+materials: [oil paint, canvas]
+dimensions: [73, 92]
+institution: kunstmuseum-basel
+inventory_number: "1849"
+wikidata_id: Q9081326
+metadata:
+  sources: [Wikidata Q9081326 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q9081326
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Paul_Gauguin%2C_1892%2C_Ta_matete_%28Le_March%C3%A9%29%2C_oil_on_canvas%2C_73.2_x_91.5_cm%2C_Kunstmuseum_Basel.jpg/1280px-Paul_Gauguin%2C_1892%2C_Ta_matete_%28Le_March%C3%A9%29%2C_oil_on_canvas%2C_73.2_x_91.5_cm%2C_Kunstmuseum_Basel.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Gauguin,_1892,_Ta_matete_(Le_March%C3%A9),_oil_on_canvas,_73.2_x_91.5_cm,_Kunstmuseum_Basel.jpg
+    license: Public domain
+    credit: Paul Gauguin
+identifiers:
+  wpi: "71652"
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q9081326
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q9081326
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q9081326
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q9081326
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q9081326
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q9081326

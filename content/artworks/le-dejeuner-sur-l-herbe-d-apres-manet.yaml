@@ -1,0 +1,32 @@
+public_id: 135671
+title: Le déjeuner sur l'herbe (d'après Manet)
+creator: pablo-picasso
+created: 1961-07-16
+materials: [oil paint, canvas]
+dimensions: [88.7, 115.7]
+institution: sammlung-rosengart
+web_url: https://picasso.shsu.edu/PDF/Catalogue%20of%201961%20-%20On-line%20Picasso%20Project.pdf
+wikidata_id: Q135410751
+metadata:
+  sources: [Wikidata Q135410751 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135410751
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135410751
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135410751
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135410751
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135410751

@@ -1,0 +1,125 @@
+public_id: 134752
+name: Gottfried Honegger
+given_name: Gottfried
+family_name: Honegger
+names:
+  - text: Gottfried Honegger-Lavater
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q115873
+  - lang: ru
+    role: translation
+    text: Готфрид Хонеггер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q115873
+birth: 1917-06-12
+death: 2016-01-17
+wikidata_id: Q115873
+metadata:
+  sources: [Wikidata Q115873 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q115873
+  - type: born_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q115873
+      - url: https://recherche.sik-isea.ch/sik:person-4000766/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q115873
+      - url: https://recherche.sik-isea.ch/sik:person-4000766/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: lived_in
+    to: place/mouans-sartoux
+    sources:
+      - accessed: 2026-12-09
+        property: P551
+        wikidata: Q115873
+  - type: lived_in
+    to: place/new-york-city
+    period: 1958/1960
+    sources:
+      - accessed: 2026-12-09
+        property: P551
+        wikidata: Q115873
+  - type: worked_in
+    to: place/cannes
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q115873
+  - type: worked_in
+    to: place/mouans-sartoux
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q115873
+  - type: worked_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q115873
+  - type: worked_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q115873
+  - type: studied_at
+    to: institution/kunstgewerbeschule
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q115873
+  - type: associated_with
+    to: movement/concrete-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q115873
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/12/Gottfried_Honegger_%281995%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Gottfried_Honegger_(1995).png
+    license: CC BY-SA 3.0
+    credit: Pantalaskas
+identifiers:
+  bnf: 12168920w
+  gnd: "118553402"
+  idref: "027325008"
+  kulturnav: ea9253cc-ed56-4be0-b389-5dddd6800fcf
+  lc: n82256087
+  nlk: KAC202271346
+  rkd: "39425"
+  sikart: "4000766"
+  ulan: "500027064"
+  viaf: "114269842"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q115873
+    - url: https://recherche.sik-isea.ch/sik:person-4000766/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q115873
+    - url: https://recherche.sik-isea.ch/sik:person-4000766/in/sikart
+      source: sikart
+      accessed: 2026-12-09

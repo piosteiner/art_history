@@ -1,0 +1,38 @@
+public_id: 135984
+title: Tête d'enfant (Henri Prignot)
+names:
+  - lang: de
+    role: translation
+    text: Kinderkopf (Henri Prignot)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94663019
+creator: pierre-auguste-renoir
+created: 1882
+materials: [oil paint, canvas]
+dimensions: [25, 22]
+institution: kunstmuseum-st-gallen
+wikidata_id: Q94663019
+metadata:
+  sources: [Wikidata Q94663019 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94663019
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94663019
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q94663019
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q94663019
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94663019

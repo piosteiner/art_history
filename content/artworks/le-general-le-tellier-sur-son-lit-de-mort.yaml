@@ -1,0 +1,49 @@
+public_id: 135657
+title: Le général Le Tellier sur son lit de mort
+creator: theodore-gericault
+created: 1818
+materials: [oil paint, canvas]
+dimensions: [24.5, 32.5]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1953.2
+web_url: https://www.bundessammlungen.ch/de/collection/item/11373/
+wikidata_id: Q91932660
+metadata:
+  sources: [Wikidata Q91932660 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/henri-letellier
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q91932660
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f1/Gericault_159.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gericault_159.jpg
+    license: Public domain
+    credit: Théodore Géricault
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q91932660
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q91932660
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q91932660
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q91932660
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q91932660
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q91932660

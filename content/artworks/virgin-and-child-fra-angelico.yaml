@@ -1,0 +1,41 @@
+public_id: 136447
+title: Virgin and Child
+names:
+  - lang: de
+    role: translation
+    text: Madonna mit Kind
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q142370779
+creator: fra-angelico
+created: c. 1450
+created_span: uncertain
+institution: kunstmuseum-bern
+wikidata_id: Q142370779
+metadata:
+  sources: [Wikidata Q142370779 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q142370779
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Angelico%2C_madonna_col_bambino%2C_1450_ca..JPG/1280px-Angelico%2C_madonna_col_bambino%2C_1450_ca..JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Angelico,_madonna_col_bambino,_1450_ca..JPG
+    license: CC BY-SA 3.0
+    credit: Sailko
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q142370779
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q142370779
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q142370779

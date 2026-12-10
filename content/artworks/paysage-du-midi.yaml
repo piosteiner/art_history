@@ -1,0 +1,43 @@
+public_id: 136321
+title: Paysage du Midi
+creator: pierre-auguste-renoir
+created: c. 1910
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [21, 27]
+institution: mcba-lausanne
+inventory_number: 2004-045
+web_url: https://www.mcba.ch/collection/paysage-du-midi/
+wikidata_id: Q124734234
+metadata:
+  sources: [Wikidata Q124734234 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/9d/Renoir_-_Paysage_du_Midi%2C_vers_1910.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Renoir_-_Paysage_du_Midi,_vers_1910.jpg
+    license: CC BY-SA 4.0
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q124734234
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q124734234
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q124734234
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q124734234
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q124734234
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q124734234

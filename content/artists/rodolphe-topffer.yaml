@@ -1,0 +1,135 @@
+public_id: 134690
+name: Rodolphe Töpffer
+given_name: Rodolphe
+family_name: Töpffer
+names:
+  - text: Rodolphe Topffer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q4247
+  - text: Rudolphe Töpffer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q4247
+  - text: Rodolphe Toepffer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q4247
+  - text: Rudolf Töpffer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q4247
+  - lang: ja
+    role: translation
+    text: ロドルフ・テプフェール
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q4247
+  - lang: zh
+    role: translation
+    text: 鲁道夫·托普佛
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q4247
+  - lang: ko
+    role: translation
+    text: 로돌페 퇴퍼
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q4247
+  - lang: ru
+    role: translation
+    text: Родольф Тёпфер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q4247
+birth: 1799-01-31
+death: 1846-06-08
+wikidata_id: Q4247
+metadata:
+  sources: [Wikidata Q4247 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/france
+    period: 1813
+    period_label: until 1813
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q4247
+  - type: nationality
+    to: polity/republic-of-geneva
+    period: 1813/1815
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q4247
+  - type: nationality
+    to: polity/switzerland
+    period: 1815
+    period_label: from 1815
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q4247
+  - type: born_in
+    to: place/geneva
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q4247
+      - url: https://recherche.sik-isea.ch/sik:person-4022847/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/geneva
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q4247
+      - url: https://recherche.sik-isea.ch/sik:person-4022847/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/paris
+    period: 1819/1820
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q4247
+  - type: studied_at
+    to: institution/college-calvin
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q4247
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/32/Rodolfe_Toepffer.png
+    source_url: https://commons.wikimedia.org/wiki/File:Rodolfe_Toepffer.png
+    license: Public domain
+    credit: Rodolphe Töpffer (1799-1846)
+identifiers:
+  bnf: 11926815z
+  gnd: "118623141"
+  hls: "016191"
+  idref: "027165582"
+  lc: n82142410
+  rkd: "77881"
+  sikart: "4022847"
+  ulan: "500007716"
+  viaf: "32003599"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q4247
+    - url: https://recherche.sik-isea.ch/sik:person-4022847/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q4247
+    - url: https://recherche.sik-isea.ch/sik:person-4022847/in/sikart
+      source: sikart
+      accessed: 2026-12-09

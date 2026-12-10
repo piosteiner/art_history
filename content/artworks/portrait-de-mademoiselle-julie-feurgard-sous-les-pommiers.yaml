@@ -1,0 +1,77 @@
+public_id: 136255
+title_lang: fr
+title: Portrait de Mademoiselle Julie Feurgard (Sous les pommiers)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Julie Feurgard (Under the Apple Trees)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q128318681
+  - lang: de
+    role: original
+    text: Porträt Julie Feurgard (Unter den Apfelbäumen)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q128318681
+  - text: Portrait of Julie Feurgard
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q128318681
+  - text: Under the Apple Trees
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q128318681
+  - lang: es
+    role: translation
+    text: Bajo los manzanos (Louise Catherine Breslau)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q128318681
+creator: louise-catherine-breslau
+created: 1886
+materials: [oil paint, canvas]
+dimensions: [171.5, 186.5]
+institution: mcba-lausanne
+inventory_number: "1082"
+web_url: https://www.mcba.ch/collection/portrait-de-mlle-julie-feurgard-sous-les-pommiers-1886-2/
+wikidata_id: Q128318681
+metadata:
+  sources: [Wikidata Q128318681 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/julie-delance-feurgard
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q128318681
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/3d/Breslau_Julie_Feurgard.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Breslau_Julie_Feurgard.jpg
+    license: Public domain
+    credit: Louise Breslau (1856 - 1927)
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q128318681
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q128318681
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q128318681
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q128318681
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q128318681
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q128318681

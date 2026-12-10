@@ -1,0 +1,31 @@
+public_id: 135756
+title: Le vase bleu
+creator: edouard-vuillard
+created: 1932
+dimensions: [35, 27]
+institution: villa-flora
+wikidata_id: Q92640488
+metadata:
+  sources: [Wikidata Q92640488 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e2/Vuillard_-_Salomon_and_Cogeval%2C_XII-275.png
+    source_url: https://commons.wikimedia.org/wiki/File:Vuillard_-_Salomon_and_Cogeval,_XII-275.png
+    license: Public domain
+    credit: Édouard Vuillard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640488
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640488
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640488
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640488

@@ -1,0 +1,47 @@
+public_id: 134872
+name: Walter Pfeiffer
+given_name: Walter
+family_name: Pfeiffer
+birth: 1946-03-29
+wikidata_id: Q279824
+metadata:
+  sources: [Wikidata Q279824 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q279824
+  - type: born_in
+    to: place/beggingen
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q279824
+      - url: https://recherche.sik-isea.ch/sik:person-4001239/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: born_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q279824
+identifiers:
+  bnf: "121412785"
+  gnd: "118827774"
+  idref: "029880149"
+  lc: no2009008015
+  rkd: "321032"
+  sikart: "4001239"
+  ulan: "500353529"
+  viaf: "90775854"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q279824
+    - url: https://recherche.sik-isea.ch/sik:person-4001239/in/sikart
+      source: sikart
+      accessed: 2026-12-09

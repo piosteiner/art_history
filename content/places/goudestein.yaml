@@ -1,0 +1,16 @@
+public_id: 135172
+name: Goudestein
+kind: site
+location: [5.03289, 52.14409]
+wikidata_id: Q4989402
+metadata:
+  sources: [Wikidata Q4989402 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q4989402
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q4989402

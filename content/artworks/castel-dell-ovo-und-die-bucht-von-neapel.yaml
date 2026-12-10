@@ -1,0 +1,49 @@
+public_id: 135570
+title_lang: de
+title: Castel dell’Ovo und die Bucht von Neapel
+names:
+  - lang: fr
+    role: original
+    text: Castello del l'Ovo et la baie de Naples
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133454704
+creator: edgar-degas
+created: 1860
+materials: [oil paint, cardboard]
+dimensions: [18.1, 26.2]
+institution: museum-langmatt
+inventory_number: "135"
+wikidata_id: Q133454704
+metadata:
+  sources: [Wikidata Q133454704 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Castello_del_l%27Ovo_et_la_baie_de_Naples_-_Edgar_Degas_-_Museum_Langmatt-8573_%28without_frame%29.jpg/1280px-Castello_del_l%27Ovo_et_la_baie_de_Naples_-_Edgar_Degas_-_Museum_Langmatt-8573_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Castello_del_l%27Ovo_et_la_baie_de_Naples_-_Edgar_Degas_-_Museum_Langmatt-8573_(without_frame).jpg
+    license: Public domain
+    credit: Edgar Degas
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133454704
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133454704
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133454704
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133454704
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133454704
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133454704

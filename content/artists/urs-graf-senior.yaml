@@ -1,0 +1,80 @@
+public_id: 134680
+name: Urs Graf senior
+given_name: Urs Graf
+family_name: senior
+names:
+  - lang: de
+    role: original
+    text: Urs Graf
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q688304
+  - lang: de
+    role: original
+    text: Urs Graf der Ältere
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q688304
+  - lang: ja
+    role: translation
+    text: ウルス・グラフ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q688304
+  - lang: ru
+    role: translation
+    text: Урс Граф
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q688304
+birth: 1485
+death: 1528
+wikidata_id: Q688304
+metadata:
+  sources: [Wikidata Q688304 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q688304
+  - type: born_in
+    to: place/solothurn-2
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q688304
+      - url: https://recherche.sik-isea.ch/sik:person-4022809/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q688304
+  - type: worked_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q688304
+identifiers:
+  bnf: "129278051"
+  gnd: 11869703X
+  hls: "018294"
+  idref: "083072748"
+  lc: n83219706
+  sikart: "4022809"
+  ulan: "500021231"
+  viaf: "37046640"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q688304
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q688304

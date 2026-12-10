@@ -1,0 +1,57 @@
+public_id: 135964
+title_lang: de
+title: Stockhornkette mit Thunersee
+names:
+  - lang: en
+    role: original
+    text: Stockhorn Chain with Lake Thun
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q113696881
+  - text: Thunersee mit Stockhornkette
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q113696881
+  - text: Lake Thun with Stockhorn Mountains
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q113696881
+  - text: Stockhorn Mountains with Lake Thun
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q113696881
+  - text: Lake Thun with Stockhorn Chain
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q113696881
+creator: ferdinand-hodler
+created: c. 1913
+created_span: uncertain
+materials: [oil paint, canvas]
+institution: kunstmuseum-st-gallen
+web_url: https://kunstmuseumsg.ch/fileadmin/daten/downloads/sammlung_frick/Zur_Herkunft_des_Gemaeldes_Thunersee_mit_Stockhornkette_von_Ferdinand_Hodler.pdf
+wikidata_id: Q113696881
+metadata:
+  sources: [Wikidata Q113696881 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/50/Ferdinand_Hodler_-_Stockhornkette_mit_Thunersee.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ferdinand_Hodler_-_Stockhornkette_mit_Thunersee.jpg
+    license: Public domain
+    credit: Ferdinand Hodler
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q113696881
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q113696881
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q113696881
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q113696881

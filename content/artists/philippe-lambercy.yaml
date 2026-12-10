@@ -1,0 +1,18 @@
+public_id: 136353
+name: Philippe Lambercy
+given_name: Philippe
+family_name: Lambercy
+birth: 1919-01-29
+death: 2006-06-07
+wikidata_id: Q52157371
+metadata:
+  sources: [Wikidata Q52157371 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q52157371
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q52157371

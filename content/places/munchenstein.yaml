@@ -1,0 +1,16 @@
+public_id: 134657
+name: Münchenstein
+kind: settlement
+location: [7.61739, 47.51857]
+wikidata_id: Q69030
+metadata:
+  sources: [Wikidata Q69030 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q69030
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q69030

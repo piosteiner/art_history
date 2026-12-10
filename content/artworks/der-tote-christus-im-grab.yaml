@@ -1,0 +1,86 @@
+public_id: 135160
+title_lang: de
+title: Der tote Christus im Grab
+names:
+  - Body of the Dead Christ in the Tomb
+  - lang: nl
+    role: translation
+    text: De dode Christus in het graf
+  - lang: fr
+    role: translation
+    text: Le Christ mort
+  - lang: de
+    role: original
+    text: Der Leichnam Christi im Grabe
+  - lang: it
+    role: translation
+    text: Il corpo di Cristo morto nella tomba
+  - lang: es
+    role: translation
+    text: El cuerpo de Cristo en la tumba
+  - lang: ja
+    role: translation
+    text: 墓の中のキリストの屍
+  - lang: zh
+    role: translation
+    text: 基督尸体
+  - lang: ru
+    role: translation
+    text: Мёртвый Христос в гробу
+  - lang: en
+    role: translation
+    text: The Body of the Dead Christ in the Tomb
+creator: hans-holbein-the-younger
+created: 1520/1522
+created_label: c. 1520s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [30.5, 200]
+institution: kunstmuseum-basel
+inventory_number: "318"
+wikidata_id: Q4310527
+metadata:
+  sources: [Wikidata Q4310527 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q4310527
+  - type: associated_with
+    to: movement/northern-renaissance
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q4310527
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Holbein_%E2%80%94_Dead_Christ.jpg/1280px-Holbein_%E2%80%94_Dead_Christ.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Holbein_%E2%80%94_Dead_Christ.jpg
+    license: CC0
+    credit: Gsimonov
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q4310527
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q4310527
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q4310527
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q4310527
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q4310527
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q4310527

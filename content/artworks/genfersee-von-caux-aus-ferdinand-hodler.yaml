@@ -1,0 +1,37 @@
+public_id: 136493
+title_lang: de
+title: Genfersee von Caux aus
+creator: ferdinand-hodler
+created: 1917
+materials: [oil paint, canvas]
+dimensions: [65, 81]
+institution: kunstmuseum-solothurn
+wikidata_id: Q117599077
+metadata:
+  sources: [Wikidata Q117599077 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Hodler_-_Genfersee_von_Caux_aus_-_1917.jpg/1280px-Hodler_-_Genfersee_von_Caux_aus_-_1917.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Genfersee_von_Caux_aus_-_1917.jpg
+    license: Public domain
+    credit: Ferdinand Hodler
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q117599077
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q117599077
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q117599077
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q117599077
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q117599077

@@ -1,0 +1,55 @@
+public_id: 136209
+title_lang: de
+title: Ein Klang der nördlichen Flora
+names:
+  - lang: en
+    role: translation
+    text: A Sound of the Northern Flora
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111479074
+  - lang: fr
+    role: translation
+    text: Un son de la flore nordique
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111479074
+creator: paul-klee
+created: 1924
+materials: [gouache paint, chalk, tempera, canvas]
+dimensions: [28.3, 41]
+institution: fondation-planque
+inventory_number: FJSP-998-101
+wikidata_id: Q111479074
+metadata:
+  sources: [Wikidata Q111479074 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Ein_Klang_der_n%C3%B6rdlichen_Flora%2C_1924_-_Paul_Klee%2C_2.jpg/1280px-Ein_Klang_der_n%C3%B6rdlichen_Flora%2C_1924_-_Paul_Klee%2C_2.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ein_Klang_der_n%C3%B6rdlichen_Flora,_1924_-_Paul_Klee,_2.jpg
+    license: CC BY-SA 4.0
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111479074
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111479074
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111479074
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111479074
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111479074
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111479074

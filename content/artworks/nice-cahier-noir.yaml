@@ -1,0 +1,33 @@
+public_id: 135763
+title_lang: fr
+title: Nice, cahier noir
+creator: henri-matisse
+created: 1918
+dimensions: [33, 40.7]
+institution: villa-flora
+web_url: https://kmw.zetcom.net/de/collection/item/93137/
+wikidata_id: Q92640522
+metadata:
+  sources: [Wikidata Q92640522 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c0/Matisse_-_Carra%2C_270.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Matisse_-_Carra,_270.jpg
+    license: Public domain
+    credit: Henri Matisse
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640522
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640522
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640522
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640522

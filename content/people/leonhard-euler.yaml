@@ -1,0 +1,23 @@
+public_id: 136169
+name: Leonhard Euler
+given_name: Leonhard
+family_name: Euler
+kind: person
+birth: 1707-04-15
+death: 1783-09-18
+wikidata_id: Q7604
+metadata:
+  sources: [Wikidata Q7604 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q7604
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q7604
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q7604

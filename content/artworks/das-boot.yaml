@@ -1,0 +1,57 @@
+public_id: 135512
+title_lang: de
+title: Das Boot
+names:
+  - lang: en
+    role: original
+    text: The Boat
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609598
+  - lang: fr
+    role: original
+    text: La barque
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609598
+creator: pierre-auguste-renoir
+created: c. 1878
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [54.5, 65.5]
+institution: museum-langmatt
+inventory_number: "183"
+web_url: https://www.langmatt.ch/en/collection/pierre-auguste-renoir-the-boat-circa-1878
+wikidata_id: Q67609598
+metadata:
+  sources: [Wikidata Q67609598 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/La_barque_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8653_%28without_frame%29.jpg/1280px-La_barque_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8653_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:La_barque_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8653_(without_frame).jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67609598
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67609598
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67609598
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67609598
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67609598
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67609598

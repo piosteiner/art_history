@@ -1,0 +1,39 @@
+public_id: 136333
+title: Minerva and the Three Graces
+names:
+  - lang: fr
+    role: translation
+    text: Minerve et les Grâces
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q140161262
+  - lang: it
+    role: translation
+    text: Minerva e le Grazie
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q140161262
+creator: charles-gleyre
+created: 1866
+materials: [oil paint, canvas]
+institution: mcba-lausanne
+wikidata_id: Q140161262
+metadata:
+  sources: [Wikidata Q140161262 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q140161262
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q140161262
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q140161262
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q140161262

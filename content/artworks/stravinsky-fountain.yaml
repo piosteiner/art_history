@@ -1,0 +1,95 @@
+public_id: 135181
+title: Stravinsky Fountain
+names:
+  - lang: nl
+    role: translation
+    text: Strawinsky-fontein
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q281309
+  - lang: fr
+    role: translation
+    text: fontaine Stravinsky
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q281309
+  - lang: de
+    role: translation
+    text: Strawinski-Brunnen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q281309
+  - lang: it
+    role: translation
+    text: Fontana Stravinsky
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q281309
+  - lang: es
+    role: translation
+    text: Fuente Stravinsky
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q281309
+  - lang: ja
+    role: translation
+    text: ストラヴィンスキーの噴水
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q281309
+  - lang: zh
+    role: translation
+    text: 斯特拉文斯基喷泉
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q281309
+  - lang: ru
+    role: translation
+    text: Фонтан Стравинского
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q281309
+creator: jean-tinguely
+created: 1983
+web_url: https://h2o.do/Q281309
+location: [2.35139, 48.85944]
+wikidata_id: Q281309
+metadata:
+  sources: [Wikidata Q281309 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/paris
+    period: 1983
+  - type: co_creator
+    to: artist/niki-de-saint-phalle
+    sources:
+      - accessed: 2026-12-09
+        property: P170
+        wikidata: Q281309
+  - type: associated_with
+    to: movement/nouveau-realisme
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q281309
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Paris_75004_Place_Igor-Stravinsky_Fountain_01b.jpg/1280px-Paris_75004_Place_Igor-Stravinsky_Fountain_01b.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paris_75004_Place_Igor-Stravinsky_Fountain_01b.jpg
+    license: CC BY-SA 4.0
+    credit: ChrisSampson87
+identifiers:
+  gnd: 4210416-6
+  viaf: "247700481"
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q281309
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q281309
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q281309

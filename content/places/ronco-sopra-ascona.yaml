@@ -1,0 +1,16 @@
+public_id: 134711
+name: Ronco sopra Ascona
+kind: settlement
+location: [8.73333, 46.13333]
+wikidata_id: Q68336
+metadata:
+  sources: [Wikidata Q68336 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q68336
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q68336

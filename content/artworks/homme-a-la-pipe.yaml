@@ -1,0 +1,32 @@
+public_id: 135678
+title: Homme à la pipe
+creator: pablo-picasso
+created: 1968-11-22
+materials: [oil paint, canvas]
+dimensions: [146, 89]
+institution: sammlung-rosengart
+web_url: https://www.rosengart.ch/images/content/EG-PicassoRauminfofranzoesisch.pdf
+wikidata_id: Q135411203
+metadata:
+  sources: [Wikidata Q135411203 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135411203
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135411203
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135411203
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135411203
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135411203

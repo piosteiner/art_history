@@ -1,0 +1,26 @@
+public_id: 135789
+title: Le provincial
+creator: felix-vallotton
+created: 1909
+dimensions: [50, 53]
+institution: villa-flora
+wikidata_id: Q92640501
+metadata:
+  sources: [Wikidata Q92640501 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640501
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640501
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640501
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640501

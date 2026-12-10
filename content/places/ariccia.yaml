@@ -1,0 +1,16 @@
+public_id: 135487
+name: Ariccia
+kind: settlement
+location: [12.66667, 41.71667]
+wikidata_id: Q241744
+metadata:
+  sources: [Wikidata Q241744 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q241744
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q241744

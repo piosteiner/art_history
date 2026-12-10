@@ -1,0 +1,56 @@
+public_id: 135841
+title: Madonna of the Strawberries
+names:
+  - lang: fr
+    role: translation
+    text: La Madone aux fraisiers
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3210261
+  - lang: de
+    role: translation
+    text: Madonna mit den Erdbeeren
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3210261
+creator: upper-rhenish-master
+created: 1420/1430
+created_label: c. 15th century
+created_span: uncertain
+materials: [tempera, panel]
+dimensions: [145.5, 87]
+institution: kunstmuseum-solothurn
+inventory_number: A I 32
+wikidata_id: Q3210261
+metadata:
+  sources: [Wikidata Q3210261 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/82/Oberrheinischer_Meister_-_Madonna_mit_den_Erdbeeren.png
+    source_url: https://commons.wikimedia.org/wiki/File:Oberrheinischer_Meister_-_Madonna_mit_den_Erdbeeren.png
+    license: Public domain
+    credit: Upper Rhenish Master
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q3210261
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q3210261
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q3210261
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q3210261
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q3210261
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q3210261

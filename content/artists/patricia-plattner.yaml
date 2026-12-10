@@ -1,0 +1,18 @@
+public_id: 136359
+name: Patricia Plattner
+given_name: Patricia
+family_name: Plattner
+birth: 1953-01-22
+death: 2016-09-05
+wikidata_id: Q3369138
+metadata:
+  sources: [Wikidata Q3369138 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q3369138
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q3369138

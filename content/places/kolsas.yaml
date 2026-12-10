@@ -1,0 +1,16 @@
+public_id: 136206
+name: Kolsås
+kind: natural
+location: [10.51667, 59.93333]
+wikidata_id: Q3137579
+metadata:
+  sources: [Wikidata Q3137579 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q3137579
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q3137579

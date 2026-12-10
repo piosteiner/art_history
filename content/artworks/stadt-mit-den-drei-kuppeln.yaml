@@ -1,0 +1,62 @@
+public_id: 135989
+title_lang: de
+title: Stadt mit den drei Kuppeln
+names:
+  - lang: en
+    role: translation
+    text: Town with the Three Domes
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111480744
+  - lang: nl
+    role: translation
+    text: Stad met drie koepels
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111480744
+  - lang: fr
+    role: translation
+    text: Ville aux trois coupoles
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111480744
+creator: paul-klee
+created: 1914
+materials: [watercolor paint, gouache paint]
+dimensions: [16.5, 18.5]
+institution: kunstmuseum-basel
+inventory_number: Im 1301
+web_url: https://sammlungonline.kunstmuseumbasel.ch/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=15678
+wikidata_id: Q111480744
+metadata:
+  sources: [Wikidata Q111480744 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Stadt_mit_den_drei_Kuppeln%2C_Paul_Klee_%281914%29.jpg/1280px-Stadt_mit_den_drei_Kuppeln%2C_Paul_Klee_%281914%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Stadt_mit_den_drei_Kuppeln,_Paul_Klee_(1914).jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111480744
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111480744
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111480744
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111480744
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111480744
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111480744

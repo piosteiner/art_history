@@ -1,0 +1,42 @@
+public_id: 136202
+title_lang: fr
+title: L'Escalier du Cannet
+creator: pierre-bonnard
+created: 1946
+materials: [oil paint, pencil]
+dimensions: [41, 33]
+institution: fondation-planque
+inventory_number: FJSP-998-045
+wikidata_id: Q129262597
+metadata:
+  sources: [Wikidata Q129262597 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Pierre_Bonnard_-_L%27Escalier_du_Cannet_02.jpg/1280px-Pierre_Bonnard_-_L%27Escalier_du_Cannet_02.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_-_L%27Escalier_du_Cannet_02.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q129262597
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q129262597
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q129262597
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q129262597
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q129262597
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q129262597

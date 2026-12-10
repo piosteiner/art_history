@@ -1,0 +1,16 @@
+public_id: 136143
+name: Etruria
+kind: site
+location: [11.83891, 42.22787]
+wikidata_id: Q206730
+metadata:
+  sources: [Wikidata Q206730 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q206730
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q206730

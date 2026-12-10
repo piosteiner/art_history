@@ -1,0 +1,73 @@
+public_id: 134870
+name: Marc Bauer
+given_name: Marc
+family_name: Bauer
+names:
+  - lang: ru
+    role: translation
+    text: Марк Бауэр
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3287795
+birth: 1975-05-28
+wikidata_id: Q3287795
+metadata:
+  sources: [Wikidata Q3287795 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/italy
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q3287795
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q3287795
+  - type: born_in
+    to: place/geneva
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q3287795
+      - url: https://recherche.sik-isea.ch/sik:person-10117710/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/amsterdam
+    period: 2002/2003
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q3287795
+  - type: studied_at
+    to: institution/rijksakademie-van-beeldende-kunsten
+    period: 2002/2003
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q3287795
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/33/Marc_Bauer_in_his_Berlin_studio_October_2012.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Marc_Bauer_in_his_Berlin_studio_October_2012.jpg
+    license: CC BY-SA 3.0
+    credit: Vincentvandermarck
+identifiers:
+  bnf: "166940345"
+  gnd: "123297206"
+  idref: 06032113X
+  lc: no2013090779
+  rkd: "244585"
+  sikart: "10117710"
+  ulan: "500355609"
+  viaf: "57517237"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q3287795
+    - url: https://recherche.sik-isea.ch/sik:person-10117710/in/sikart
+      source: sikart
+      accessed: 2026-12-09

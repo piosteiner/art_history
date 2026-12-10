@@ -1,0 +1,50 @@
+public_id: 136063
+title: Thoughtful farmer
+names:
+  - lang: fr
+    role: translation
+    text: Fermier pensif
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138943930
+  - lang: de
+    role: translation
+    text: Nachdenklicher Bauer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138943930
+  - lang: it
+    role: translation
+    text: Contadino pensieroso
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138943930
+creator: giovanni-giacometti
+created: 1922
+materials: [oil paint, canvas]
+institution: bundner-kunstmuseum
+wikidata_id: Q138943930
+metadata:
+  sources: [Wikidata Q138943930 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Contadino_pensieroso%2C_1922%2C_Giovanni_Giacometti.jpg/1280px-Contadino_pensieroso%2C_1922%2C_Giovanni_Giacometti.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Contadino_pensieroso,_1922,_Giovanni_Giacometti.jpg
+    license: Public domain
+    credit: Paradise Chronicle
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q138943930
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q138943930
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q138943930
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q138943930

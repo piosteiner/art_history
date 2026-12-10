@@ -1,0 +1,18 @@
+public_id: 135497
+name: Georg Friedrich Kersting
+given_name: Georg Friedrich
+family_name: Kersting
+birth: 1785-10-31
+death: 1847-07-01
+wikidata_id: Q215590
+metadata:
+  sources: [Wikidata Q215590 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q215590
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q215590

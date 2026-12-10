@@ -1,0 +1,61 @@
+public_id: 136141
+title_lang: fr
+title: Trois femmes et une petite fille jouant dans l'eau
+names:
+  - lang: en
+    role: translation
+    text: Three Women and One Little Girl Playing in the Water
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94636886
+  - lang: nl
+    role: translation
+    text: Drie vrouwen en een klein meisje in het water spelend
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94636886
+  - lang: de
+    role: translation
+    text: Drei Frauen und ein kleines Mädchen im Wasser spielend
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94636886
+creator: felix-vallotton
+created: 1907
+materials: [oil paint, canvas]
+dimensions: [131, 196]
+institution: kunstmuseum-basel
+inventory_number: G 1957.2
+wikidata_id: Q94636886
+metadata:
+  sources: [Wikidata Q94636886 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Vallotton_-_Trois_femmes_et_une_petite_fille_jouant_dans_l%27eau%2C_1907%2C_G_1957.2.jpg/1280px-Vallotton_-_Trois_femmes_et_une_petite_fille_jouant_dans_l%27eau%2C_1907%2C_G_1957.2.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Trois_femmes_et_une_petite_fille_jouant_dans_l%27eau,_1907,_G_1957.2.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94636886
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94636886
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q94636886
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q94636886
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94636886
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q94636886

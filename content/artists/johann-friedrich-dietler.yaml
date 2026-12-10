@@ -1,0 +1,18 @@
+public_id: 135373
+name: Johann Friedrich Dietler
+given_name: Johann Friedrich
+family_name: Dietler
+birth: 1804-02-04
+death: 1874-05-04
+wikidata_id: Q1693541
+metadata:
+  sources: [Wikidata Q1693541 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q1693541
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q1693541

@@ -1,0 +1,73 @@
+public_id: 136222
+title_lang: fr
+title: Autoportrait à l’âge de vingt ans
+names:
+  - text: My portrait
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47520926
+  - lang: en
+    role: translation
+    text: Self-portrait at 20
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47520926
+  - lang: fr
+    role: original
+    text: Autoportrait à l'âge de vingt ans
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47520926
+  - lang: es
+    role: translation
+    text: Autorretrato a los veinte años
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47520926
+creator: felix-vallotton
+created: 1885
+materials: [oil paint, canvas]
+dimensions: [70, 55.2]
+institution: mcba-lausanne
+inventory_number: "620"
+web_url: https://www.mcba.ch/collection/autoportrait-a-lage-de-vingt-ans-1885-2/
+wikidata_id: Q47520926
+metadata:
+  sources: [Wikidata Q47520926 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/felix-vallotton
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q47520926
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Vallotton_Mon_portrait_1885.jpg/1280px-Vallotton_Mon_portrait_1885.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_Mon_portrait_1885.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47520926
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47520926
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47520926
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q47520926
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47520926
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q47520926

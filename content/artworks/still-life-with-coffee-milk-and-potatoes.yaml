@@ -1,0 +1,55 @@
+public_id: 135455
+title: Still-Life with Coffee, Milk and Potatoes
+names:
+  - lang: fr
+    role: translation
+    text: Café, lait et pommes de terre
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q108073426
+  - lang: de
+    role: translation
+    text: Kaffee, Milch und Kartoffeln
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q108073426
+creator: albert-anker
+created: c. 1896
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [42, 52]
+institution: kunstmuseum-bern
+inventory_number: G 1572
+wikidata_id: Q108073426
+metadata:
+  sources: [Wikidata Q108073426 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/5d/Albert_Anker_-_Kaffee%2C_Milch_und_Kartoffeln_%28ca._1896%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Anker_-_Kaffee,_Milch_und_Kartoffeln_(ca._1896).jpg
+    license: Public domain
+    credit: Albert Anker
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q108073426
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q108073426
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q108073426
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q108073426
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q108073426
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q108073426

@@ -14,6 +14,18 @@ relationships:
       - accessed: 2026-10-12
         property: P27
         wikidata: Q214564
+  - type: born_in
+    to: place/bern
+    sources:
+      - url: https://recherche.sik-isea.ch/sik:person-4000055/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/geneva
+    sources:
+      - url: https://recherche.sik-isea.ch/sik:person-4000055/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: influenced_by
     to: artist/gustave-courbet
     sources:

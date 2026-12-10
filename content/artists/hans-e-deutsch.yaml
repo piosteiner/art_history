@@ -1,0 +1,18 @@
+public_id: 135972
+name: Hans E. Deutsch
+given_name: Hans E.
+family_name: Deutsch
+birth: 1927-04-18
+death: 2014-06-15
+wikidata_id: Q21946843
+metadata:
+  sources: [Wikidata Q21946843 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q21946843
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q21946843

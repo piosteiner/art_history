@@ -1,0 +1,37 @@
+public_id: 135749
+title: Artischocken
+creator: max-pechstein
+created: 1912
+materials: [oil paint, canvas]
+dimensions: [69, 80]
+institution: kunstmuseum-luzern
+inventory_number: 354x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3649
+wikidata_id: Q135645781
+metadata:
+  sources: [Wikidata Q135645781 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135645781
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135645781
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135645781
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135645781
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135645781
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135645781

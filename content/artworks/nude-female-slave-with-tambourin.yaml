@@ -1,0 +1,54 @@
+public_id: 135849
+title: Nude female slave with tambourin
+names:
+  - lang: fr
+    role: translation
+    text: Esclave nue au tambourin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19888151
+  - lang: de
+    role: translation
+    text: Nackte Sklavin mit Tamburin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19888151
+creator: frank-buchser
+created: 1880
+materials: [oil paint, canvas]
+dimensions: [83, 63]
+institution: kunstmuseum-solothurn
+inventory_number: B I 64
+wikidata_id: Q19888151
+metadata:
+  sources: [Wikidata Q19888151 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c0/Frank_Buchser_Nackte_Sklavin_mit_Tamburin_1880.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Frank_Buchser_Nackte_Sklavin_mit_Tamburin_1880.JPG
+    license: Public domain
+    credit: Frank Buchser
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q19888151
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q19888151
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q19888151
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q19888151
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q19888151
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q19888151

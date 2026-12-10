@@ -1,0 +1,51 @@
+public_id: 134659
+name_lang: de
+name: Fotomuseum Winterthur
+names:
+  - lang: ru
+    role: translation
+    text: Музей фотографии (Винтертур)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1350100
+kind: museum
+founded: 1993
+place: winterthur
+location: [8.73902, 47.49602]
+address: Grüzenstrasse 44 + 45, 8400 Winterthur
+website_url: https://www.fotomuseum.ch/en
+wikidata_id: Q1350100
+metadata:
+  sources: [Wikidata Q1350100 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Fotomuseum%2C_Gr%C3%BCzenstrasse_44_in_Winterthur_2011-09-08_15-07-12.JPG/1280px-Fotomuseum%2C_Gr%C3%BCzenstrasse_44_in_Winterthur_2011-09-08_15-07-12.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Fotomuseum,_Gr%C3%BCzenstrasse_44_in_Winterthur_2011-09-08_15-07-12.JPG
+    license: CC BY-SA 3.0
+    credit: Roland zh
+identifiers:
+  bnf: 13520355z
+  gnd: 5081895-8
+  idref: "050651129"
+  lc: n94040620
+  viaf: "140275192"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1350100
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q1350100
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q1350100
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1350100
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q1350100

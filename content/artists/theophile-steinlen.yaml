@@ -1,0 +1,193 @@
+public_id: 134692
+name: Théophile Steinlen
+given_name: Théophile
+family_name: Steinlen
+names:
+  - lang: fr
+    role: original
+    text: Théophile Alexandre Steinlen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+  - text: Theophile Alexandre Steinlen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+  - text: Aleksandŭr Staĭnlen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+  - text: Alexandre Théophile Steinlen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+  - text: Aleksandǔr Staǐnlen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+  - text: Petit-Pierre
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+  - text: Th. A. Steinlen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+  - text: A. Th. Steinlen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+  - text: Theophile Steinlen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+  - text: Alexandre Theophile Steinlen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+  - text: Theophile-Alexandre Steinlen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+  - text: th. steinlen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+  - text: a. steinlen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+  - text: theophil steinlen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+  - text: alex theophile steinlen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+  - lang: nl
+    role: translation
+    text: Théophile-Alexandre Steinlen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+  - lang: ja
+    role: translation
+    text: テオフィル・アレクサンドル・スタンラン
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+  - lang: ru
+    role: translation
+    text: Теофиль-Александр Стейнлен
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q706041
+birth: 1859-11-10
+death: 1923-12-13
+wikidata_id: Q706041
+metadata:
+  sources: [Wikidata Q706041 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q706041
+  - type: nationality
+    to: polity/france
+    period: 1901
+    period_label: from 1901
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q706041
+  - type: born_in
+    to: place/lausanne
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q706041
+      - url: https://recherche.sik-isea.ch/sik:person-4022878/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/18th-arrondissement-of-paris
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q706041
+  - type: died_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q706041
+  - type: worked_in
+    to: place/mulhouse
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q706041
+  - type: worked_in
+    to: place/munich
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q706041
+  - type: worked_in
+    to: place/norway
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q706041
+  - type: worked_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q706041
+  - type: student_of
+    to: artist/francois-bocion
+    sources:
+      - accessed: 2026-12-09
+        property: P1066
+        wikidata: Q706041
+  - type: studied_at
+    to: institution/university-of-lausanne
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q706041
+  - type: associated_with
+    to: movement/art-nouveau
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q706041
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c1/SteinlenGat.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:SteinlenGat.jpg
+    license: Public domain
+    credit: Agence de presse Meurisse
+identifiers:
+  bnf: 11925496f
+  dodis: P55301
+  gnd: "118753320"
+  hls: "021963"
+  idref: "027148246"
+  lc: n50023495
+  rkd: "74984"
+  sikart: "4022878"
+  ulan: "500017451"
+  viaf: "76323168"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q706041
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q706041

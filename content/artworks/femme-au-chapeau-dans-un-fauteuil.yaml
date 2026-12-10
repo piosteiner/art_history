@@ -1,0 +1,37 @@
+public_id: 136232
+title_lang: fr
+title: Femme au chapeau dans un fauteuil
+creator: pablo-picasso
+created: 1939-05-21
+materials: [oil paint, canvas]
+dimensions: [65, 54]
+institution: fondation-planque
+inventory_number: FJSP-998-131
+wikidata_id: Q133160096
+metadata:
+  sources: [Wikidata Q133160096 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133160096
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133160096
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133160096
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133160096
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133160096
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133160096

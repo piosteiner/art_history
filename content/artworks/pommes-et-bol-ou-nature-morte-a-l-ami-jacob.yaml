@@ -1,0 +1,50 @@
+public_id: 135771
+title_lang: fr
+title: Pommes et bol, ou Nature morte à l'ami Jacob
+names:
+  - lang: fr
+    role: original
+    text: Nature morte à l'ami Jacob
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92640656
+  - lang: de
+    role: translation
+    text: Stilleben »à l'ami Jacob«
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92640656
+creator: paul-gauguin
+created: 1888
+materials: [oil paint, canvas]
+dimensions: [27, 35]
+institution: villa-flora
+wikidata_id: Q92640656
+metadata:
+  sources: [Wikidata Q92640656 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Paul_Gauguin_114.jpg/1280px-Paul_Gauguin_114.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Gauguin_114.jpg
+    license: Public domain
+    credit: Paul Gauguin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640656
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640656
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92640656
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640656
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640656

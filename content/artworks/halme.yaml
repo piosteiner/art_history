@@ -1,0 +1,43 @@
+public_id: 135266
+title_lang: de
+title: Halme
+creator: paul-klee
+created: 1938
+materials: [colourant, paper, cardboard]
+dimensions: [50, 35]
+institution: fondation-beyeler
+inventory_number: 6 (6)
+web_url: https://www.fondationbeyeler.ch/sammlung/werk?tx_wmdbbasefbey_pi5%5Bartwork%5D=267&cHash=bef84dbd185d70cf0f4b93337cf9e8c9
+wikidata_id: Q138589691
+metadata:
+  sources: [Wikidata Q138589691 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Paul_Klee_Halme_1938.jpg/1280px-Paul_Klee_Halme_1938.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_Halme_1938.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q138589691
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q138589691
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q138589691
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q138589691
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q138589691
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q138589691

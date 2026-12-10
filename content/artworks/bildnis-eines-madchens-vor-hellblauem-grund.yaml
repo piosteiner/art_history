@@ -1,0 +1,46 @@
+public_id: 135559
+title_lang: de
+title: Bildnis eines Mädchens vor hellblauem Grund
+names:
+  - lang: fr
+    role: translation
+    text: Tête de jeune fille sur fond bleu-clair
+creator: pierre-auguste-renoir
+created: 1885
+materials: [oil paint, canvas]
+dimensions: [51, 44]
+institution: museum-langmatt
+inventory_number: 184/GZ
+wikidata_id: Q133415176
+metadata:
+  sources: [Wikidata Q133415176 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/T%C3%AAte_de_jeune_fille_sur_fond_bleu-clair_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8657_%28without_frame%29.jpg/1280px-T%C3%AAte_de_jeune_fille_sur_fond_bleu-clair_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8657_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:T%C3%AAte_de_jeune_fille_sur_fond_bleu-clair_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8657_(without_frame).jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133415176
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133415176
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133415176
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133415176
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133415176
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133415176

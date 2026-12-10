@@ -1,0 +1,57 @@
+public_id: 135571
+title_lang: de
+title: Fischerfrauen am Strand von Berck
+names:
+  - lang: fr
+    role: original
+    text: Femmes de pêcheurs au repos
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133454706
+  - lang: en
+    role: original
+    text: Fishwomen Seated on the Beach at Berck
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133454706
+creator: eugene-boudin
+created: 1875/1878
+created_label: c. 1870s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [16.2, 28.7]
+institution: museum-langmatt
+inventory_number: "105"
+wikidata_id: Q133454706
+metadata:
+  sources: [Wikidata Q133454706 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Femmes_de_p%C3%AAcheurs_au_repos_-_Eug%C3%A8ne_Boudin_-_Museum_Langmatt-8541_%28without_frame%29.jpg/1280px-Femmes_de_p%C3%AAcheurs_au_repos_-_Eug%C3%A8ne_Boudin_-_Museum_Langmatt-8541_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Femmes_de_p%C3%AAcheurs_au_repos_-_Eug%C3%A8ne_Boudin_-_Museum_Langmatt-8541_(without_frame).jpg
+    license: Public domain
+    credit: Eugène Louis Boudin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133454706
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133454706
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133454706
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133454706
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133454706
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133454706

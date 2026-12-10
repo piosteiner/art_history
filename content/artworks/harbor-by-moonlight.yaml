@@ -1,0 +1,61 @@
+public_id: 135491
+title: Harbor by moonlight
+names:
+  - lang: fr
+    role: translation
+    text: Port au clair de lune
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18602472
+  - lang: de
+    role: translation
+    text: Hafen bei Mondschein
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18602472
+creator: borsch-supan-jahnig-1973
+created: 1811
+materials: [oil paint, canvas]
+dimensions: [24, 36.5]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: OR%20161
+wikidata_id: Q18602472
+metadata:
+  sources: [Wikidata Q18602472 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q18602472
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/96/Caspar_David_Friedrich_-_Hafen_bei_Mondschein.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Hafen_bei_Mondschein.jpg
+    license: Public domain
+    credit: Caspar David Friedrich
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q18602472
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q18602472
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q18602472
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q18602472
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q18602472
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q18602472

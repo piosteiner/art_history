@@ -1,0 +1,226 @@
+public_id: 134687
+name: Matthäus Merian
+given_name: Matthäus
+family_name: Merian
+names:
+  - lang: de
+    role: original
+    text: Matthäus Merian der Ältere
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Matthias Merian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Matthaus I Merian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Matthew Merian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Vom alten Merian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Matthaus, I Merian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Matthäus Merian the Elder
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Matthaeus Merian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Von alten Merian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Matthäus, the elder Merian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Matthaeus Merian the Elder
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Matthaeus Merian (I)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Matthäus Merian (I)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Matth. Merian d. Ae.
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: matthaeus merian d. a.
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: M. Meriaen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: mathias merian d. a.
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: M. d. Ae. Merian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Matthäus d.Ä. Merian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: M. de Ae. Merian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: d. Ael. M. Merian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: matthaus merian der altere
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Matthäus Merian d. Ä.
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Merian d. Ael. M.
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Meriaen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: matheus merian d. a.
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: M. MERIAN d. Ä.
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Matthäus (the Elder) Merian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - text: Matthäes Merian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - lang: nl
+    role: translation
+    text: Matthäus Merian de Oude
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - lang: ja
+    role: translation
+    text: マテウス・メーリアン
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - lang: zh
+    role: translation
+    text: 馬特烏斯.梅里安
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - lang: ko
+    role: translation
+    text: 마테우스 메리안
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+  - lang: ru
+    role: translation
+    text: Маттеус Мериан
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q57968
+birth: 1593-09-22
+death: 1650-06-19
+wikidata_id: Q57968
+metadata:
+  sources: [Wikidata Q57968 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/holy-roman-empire
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q57968
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q57968
+  - type: born_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q57968
+      - url: https://recherche.sik-isea.ch/sik:person-4022817/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/bad-schwalbach
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q57968
+  - type: worked_in
+    to: place/frankfurt
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q57968
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q57968
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/0e/MatthaeusMerian.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:MatthaeusMerian.jpg
+    license: Public domain
+    credit: Joachim von Sandrart the Elder
+identifiers:
+  bnf: "119156614"
+  gnd: "118581090"
+  hls: "019075"
+  idref: "027024040"
+  kulturnav: 9a58177e-0f87-4b1e-a38f-6b8eaf18ae61
+  lc: n50035966
+  rkd: "55358"
+  sikart: "4022817"
+  ulan: "500010137"
+  viaf: "32000392"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q57968
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q57968
+    - url: https://recherche.sik-isea.ch/sik:person-4022817/in/sikart
+      source: sikart
+      accessed: 2026-12-09

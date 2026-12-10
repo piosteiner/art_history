@@ -1,0 +1,18 @@
+public_id: 135297
+name: Pinchus Krémègne
+given_name: Pinchus
+family_name: Krémègne
+birth: 1890-07-28
+death: 1981-04-05
+wikidata_id: Q955906
+metadata:
+  sources: [Wikidata Q955906 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q955906
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q955906

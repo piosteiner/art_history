@@ -1,0 +1,52 @@
+public_id: 135928
+title_lang: de
+title: Reiterin
+names:
+  - lang: en
+    role: translation
+    text: The Rider
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q27096198
+  - lang: fr
+    role: translation
+    text: Cavalière
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q27096198
+creator: ernst-ludwig-kirchner
+created: 1931/1932
+created_label: c. 1930s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [200, 150]
+institution: kirchner-museum-davos
+wikidata_id: Q27096198
+metadata:
+  sources: [Wikidata Q27096198 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/The_Rider.jpg/1280px-The_Rider.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:The_Rider.jpg
+    license: Public domain
+    credit: Ernst Ludwig Kirchner
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q27096198
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q27096198
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q27096198
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q27096198
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q27096198

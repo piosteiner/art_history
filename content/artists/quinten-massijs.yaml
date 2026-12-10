@@ -1,0 +1,18 @@
+public_id: 135660
+name: Quinten Massijs
+given_name: Quinten
+family_name: Massijs
+birth: 1466
+death: 1530-09-24
+wikidata_id: Q314275
+metadata:
+  sources: [Wikidata Q314275 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q314275
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q314275

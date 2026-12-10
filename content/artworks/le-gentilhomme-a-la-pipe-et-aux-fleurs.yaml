@@ -1,0 +1,48 @@
+public_id: 135640
+title_lang: fr
+title: Le Gentilhomme à la pipe et aux fleurs
+names:
+  - lang: fr
+    role: original
+    text: Mousquetaire à la pipe et fleurs
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133885945
+  - text: Musketeer with Pipe and Flowers
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133885945
+  - text: Le gentilhomme à la pipe
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133885945
+creator: pablo-picasso
+created: 1968-11-05
+materials: [oil paint, canvas]
+dimensions: [145.5, 97]
+institution: sammlung-rosengart
+web_url: https://picasso.shsu.edu/PDF/Catalogue%20of%201968%20-%20On-line%20Picasso%20Project.pdf
+wikidata_id: Q133885945
+metadata:
+  sources: [Wikidata Q133885945 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133885945
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133885945
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133885945
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133885945
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133885945

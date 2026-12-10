@@ -1,0 +1,36 @@
+public_id: 135363
+title_lang: en
+title: Yellow Orange Hermit
+creator: ugo-rondinone
+created: 2024
+materials: [bronze]
+location: [-0.17465, 51.5164]
+wikidata_id: Q136593152
+metadata:
+  sources: [Wikidata Q136593152 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/city-of-westminster
+    period: 2024
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Statue%2C_Paddington_Square%2C_Paddington%2C_Westminster%2C_London%2C_England.jpg/1280px-Statue%2C_Paddington_Square%2C_Paddington%2C_Westminster%2C_London%2C_England.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Statue,_Paddington_Square,_Paddington,_Westminster,_London,_England.jpg
+    license: CC BY-SA 4.0
+    credit: Fry72
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q136593152
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q136593152
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q136593152
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q136593152

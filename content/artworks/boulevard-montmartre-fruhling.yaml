@@ -1,0 +1,65 @@
+public_id: 135507
+title_lang: de
+title: Boulevard Montmartre, Frühling
+names:
+  - lang: en
+    role: original
+    text: Boulevard Montmartre, Spring
+  - lang: fr
+    role: original
+    text: Boulevard Montmartre, Printemps
+  - lang: fr
+    role: translation
+    text: Le Boulevard Montmartre, Printemps
+parent: boulevard-montmartre
+creator: camille-pissarro
+created: 1897
+materials: [oil paint, canvas]
+dimensions: [46, 55]
+institution: museum-langmatt
+inventory_number: "171"
+web_url: https://www.langmatt.ch/en/collection/camille-pissarro-boulevard-montmartre-spring-1897
+wikidata_id: Q67609596
+metadata:
+  sources: [Wikidata Q67609596 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/boulevard-montmartre
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q67609596
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Camille_Pissarro_-_Boulevard_Montmartre%2C_printemps_-_Museum_Langmatt.jpg/1280px-Camille_Pissarro_-_Boulevard_Montmartre%2C_printemps_-_Museum_Langmatt.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Boulevard_Montmartre,_printemps_-_Museum_Langmatt.jpg
+    license: Public domain
+    credit: Camille Pissarro
+sources:
+  parent:
+    - accessed: 2026-12-09
+      property: P179
+      wikidata: Q67609596
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67609596
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67609596
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67609596
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67609596
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67609596
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67609596

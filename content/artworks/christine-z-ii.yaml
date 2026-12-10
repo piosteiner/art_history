@@ -1,0 +1,52 @@
+public_id: 136436
+title_lang: de
+title: Christine Z II
+creator: heinz-schwarz
+created: 1987
+materials: [bronze]
+dimensions: [185, 48, 38]
+institution: fmac-geneve
+inventory_number: 1986-029
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=6098&page=detail&collections=&lettre=S&table=auteur&critere=Schwarz+Heinz
+location: [6.14691, 46.22779]
+wikidata_id: Q121031876
+metadata:
+  sources: [Wikidata Q121031876 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1987
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/5c/Christine_Z_II-statue.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Christine_Z_II-statue.jpg
+    license: CC BY-SA 4.0
+    credit: MHM55
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121031876
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q121031876
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q121031876
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121031876
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q121031876
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121031876
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q121031876

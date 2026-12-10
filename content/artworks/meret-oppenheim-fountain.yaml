@@ -1,0 +1,53 @@
+public_id: 135246
+title: Meret Oppenheim fountain
+names:
+  - text: Meret-Brunnen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2027080
+  - lang: fr
+    role: translation
+    text: fontaine Meret Oppenheim
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2027080
+creator: meret-oppenheim
+created: 1983-11-25
+materials: [concrete, plant, aluminium]
+dimensions: [800]
+location: [7.44443, 46.9498]
+wikidata_id: Q2027080
+metadata:
+  sources: [Wikidata Q2027080 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/bern
+    period: 1983-11-25
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/25/Oppenheimbrunnen.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Oppenheimbrunnen.JPG
+    license: CC BY-SA 3.0
+    credit: Supermutz at German Wikipedia
+identifiers:
+  viaf: "236557576"
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q2027080
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q2027080
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q2027080
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q2027080
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q2027080

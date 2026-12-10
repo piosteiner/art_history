@@ -1,0 +1,39 @@
+public_id: 135661
+title_lang: nl
+title: Portret van een man
+names:
+  - lang: en
+    role: original
+    text: Portrait of a man
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q121503818
+creator: quinten-massijs
+created: 1509
+materials: [oil paint, panel]
+institution: sammlung-oskar-reinhart-am-romerholz
+wikidata_id: Q121503818
+metadata:
+  sources: [Wikidata Q121503818 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/1f/Quentin_Massys%2C_Bildnis_eines_einundf%C3%BCnfzigj%C3%A4hrigen_Mannes%2C_um_1509-12.png
+    source_url: https://commons.wikimedia.org/wiki/File:Quentin_Massys,_Bildnis_eines_einundf%C3%BCnfzigj%C3%A4hrigen_Mannes,_um_1509-12.png
+    license: Public domain
+    credit: Quinten Massijs
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121503818
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q121503818
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121503818
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121503818

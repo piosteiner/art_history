@@ -1,0 +1,81 @@
+public_id: 134852
+name: Shirana Shahbazi
+given_name: Shirana
+family_name: Shahbazi
+names:
+  - lang: fa
+    role: original
+    text: شیرانا شهبازی
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q12054190
+  - text: Shirana Shabazi
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q12054190
+  - lang: ru
+    role: translation
+    text: Ширана Шахбази
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q12054190
+birth: 1974-06-15
+wikidata_id: Q12054190
+metadata:
+  sources: [Wikidata Q12054190 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/germany
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q12054190
+  - type: born_in
+    to: place/tehran
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q12054190
+      - url: https://recherche.sik-isea.ch/sik:person-10421495/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/dortmund
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q12054190
+  - type: worked_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q12054190
+  - type: associated_with
+    to: movement/contemporary-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q12054190
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/67/Shirana_Shahbazi_Rudolfinum-2.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Shirana_Shahbazi_Rudolfinum-2.JPG
+    license: CC BY-SA 3.0
+    credit: Gampe
+identifiers:
+  bnf: 14932872f
+  gnd: 12369793X
+  idref: "123935318"
+  lc: no2005061714
+  rkd: "232958"
+  sikart: "10421495"
+  ulan: "500344147"
+  viaf: "15685767"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q12054190
+    - url: https://recherche.sik-isea.ch/sik:person-10421495/in/sikart
+      source: sikart
+      accessed: 2026-12-09

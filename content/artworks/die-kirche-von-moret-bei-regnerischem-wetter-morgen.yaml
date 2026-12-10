@@ -1,0 +1,56 @@
+public_id: 135536
+title_lang: de
+title: Die Kirche von Moret bei regnerischem Wetter, Morgen
+names:
+  - lang: fr
+    role: original
+    text: L'Église de Moret, temps pluvieux le matin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q107531202
+  - lang: en
+    role: translation
+    text: The church at Moret, Rainy Weather, Morning
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q107531202
+parent: moret-church
+creator: alfred-sisley
+created: 1893
+dimensions: [81, 65]
+institution: museum-langmatt
+inventory_number: "200"
+web_url: https://www.langmatt.ch/en/collection/alfred-sisley-the-church-of-moret-1893
+wikidata_id: Q107531202
+metadata:
+  sources: [Wikidata Q107531202 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/The_church_at_Moret%2C_Rainy_Weather%2C_Morning_-_Alfred_Sisley_-_Museum_Langmatt-8641_%28without_frame%29.jpg/1280px-The_church_at_Moret%2C_Rainy_Weather%2C_Morning_-_Alfred_Sisley_-_Museum_Langmatt-8641_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:The_church_at_Moret,_Rainy_Weather,_Morning_-_Alfred_Sisley_-_Museum_Langmatt-8641_(without_frame).jpg
+    license: Public domain
+    credit: Alfred Sisley
+sources:
+  parent:
+    - accessed: 2026-12-09
+      property: P179
+      wikidata: Q107531202
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q107531202
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q107531202
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q107531202
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q107531202
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q107531202

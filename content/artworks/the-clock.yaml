@@ -1,0 +1,24 @@
+public_id: 135398
+title_lang: en
+title: The Clock
+names:
+  - lang: ru
+    role: translation
+    text: Часы (фильм, 2010)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3520309
+creator: christian-marclay
+created: 2010
+wikidata_id: Q3520309
+metadata:
+  sources: [Wikidata Q3520309 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q3520309
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q3520309

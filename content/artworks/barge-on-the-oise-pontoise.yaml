@@ -1,0 +1,54 @@
+public_id: 135938
+title: Barge on the Oise, Pontoise
+names:
+  - lang: fr
+    role: translation
+    text: Au bord de la rivière, Pontoise
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21475094
+  - lang: de
+    role: translation
+    text: Flussufer bei Pontoise
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21475094
+creator: camille-pissarro
+created: 1866
+materials: [canvas, oil paint]
+dimensions: [43.5, 65.5]
+institution: kunstmuseum-st-gallen
+inventory_number: G 1936.12
+wikidata_id: Q21475094
+metadata:
+  sources: [Wikidata Q21475094 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Flussufer_bei_Pontoise.jpg/1280px-Flussufer_bei_Pontoise.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Flussufer_bei_Pontoise.jpg
+    license: Public domain
+    credit: Camille Pissarro
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q21475094
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q21475094
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q21475094
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q21475094
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q21475094
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q21475094

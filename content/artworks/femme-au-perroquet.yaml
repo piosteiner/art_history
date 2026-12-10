@@ -1,0 +1,43 @@
+public_id: 135759
+title: Femme au perroquet
+names:
+  - lang: de
+    role: translation
+    text: Frau mit Papagei
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92640496
+creator: felix-vallotton
+created: 1909
+materials: [oil paint, canvas]
+dimensions: [114, 163]
+institution: villa-flora
+wikidata_id: Q92640496
+metadata:
+  sources: [Wikidata Q92640496 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/F%C3%A9lix_Vallotton%2C_1909_-_La_femme_au_perroquet.jpg/1280px-F%C3%A9lix_Vallotton%2C_1909_-_La_femme_au_perroquet.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1909_-_La_femme_au_perroquet.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640496
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640496
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92640496
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640496
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640496

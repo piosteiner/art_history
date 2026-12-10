@@ -1,0 +1,62 @@
+public_id: 135635
+title: A Corner of L'Hermitage, Pontoise
+names:
+  - lang: fr
+    role: translation
+    text: L’Hermitage, pres de Pontoise 1874
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21588627
+  - lang: de
+    role: translation
+    text: Landschaft bei Pontoise
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21588627
+creator: camille-pissarro
+created: 1874
+materials: [canvas, oil paint]
+dimensions: [61, 81]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1923.16
+web_url: https://www.bundessammlungen.ch/de/collection/item/11407/
+wikidata_id: Q21588627
+metadata:
+  sources: [Wikidata Q21588627 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/pontoise
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q21588627
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Camille_Pissarro_023.jpg/1280px-Camille_Pissarro_023.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Camille_Pissarro_023.jpg
+    license: Public domain
+    credit: Camille Pissarro
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q21588627
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q21588627
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q21588627
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q21588627
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q21588627
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q21588627

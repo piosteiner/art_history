@@ -1,0 +1,50 @@
+public_id: 135301
+title: Breakfast After The Bath
+names:
+  - lang: fr
+    role: translation
+    text: Le petit déjeuner après le bain
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q74425860
+creator: edgar-degas
+created: c. 1896
+created_span: uncertain
+materials: [pastel crayon, paper]
+dimensions: [82.5, 79]
+institution: fondation-beyeler
+inventory_number: "95.4"
+web_url: https://www.fondationbeyeler.ch/fr/collection/oeuvre/detail/171/
+wikidata_id: Q74425860
+metadata:
+  sources: [Wikidata Q74425860 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Edgar_Degas_-_Breakfast_After_The_Bath_%28The_Bath%29_-_Google_Art_Project.jpg/1280px-Edgar_Degas_-_Breakfast_After_The_Bath_%28The_Bath%29_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_Breakfast_After_The_Bath_(The_Bath)_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Edgar Degas
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q74425860
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q74425860
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q74425860
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q74425860
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q74425860
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q74425860

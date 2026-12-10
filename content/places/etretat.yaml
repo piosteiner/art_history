@@ -1,0 +1,16 @@
+public_id: 136217
+name: Étretat
+kind: settlement
+location: [0.20667, 49.70639]
+wikidata_id: Q290936
+metadata:
+  sources: [Wikidata Q290936 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q290936
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q290936

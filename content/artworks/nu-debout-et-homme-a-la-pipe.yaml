@@ -1,0 +1,44 @@
+public_id: 135643
+title_lang: fr
+title: Nu debout et homme à la pipe
+names:
+  - text: Nu et fumeur
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133885956
+  - lang: en
+    role: translation
+    text: Nu debout et homme à la pipe assis
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133885956
+creator: pablo-picasso
+created: 1968-11-10
+materials: [oil paint, canvas]
+dimensions: [162, 130]
+institution: sammlung-rosengart
+web_url: https://www.rosengart.ch/images/content/EG-PicassoRauminfofranzoesisch.pdf
+wikidata_id: Q133885956
+metadata:
+  sources: [Wikidata Q133885956 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133885956
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133885956
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133885956
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133885956
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133885956

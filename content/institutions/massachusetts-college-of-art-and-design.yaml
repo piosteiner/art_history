@@ -1,0 +1,16 @@
+public_id: 134850
+name: Massachusetts College of Art and Design
+kind: art academy
+founded: 1873
+wikidata_id: Q4381563
+metadata:
+  sources: [Wikidata Q4381563 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q4381563
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q4381563

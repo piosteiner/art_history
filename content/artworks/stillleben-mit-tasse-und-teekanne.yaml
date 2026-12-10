@@ -1,0 +1,50 @@
+public_id: 135551
+title_lang: de
+title: Stillleben mit Tasse und Teekanne
+names:
+  - lang: fr
+    role: original
+    text: Nature morte, tasse et théière
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124419543
+creator: camille-pissarro
+created: c. 1899
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [21.4, 28]
+institution: museum-langmatt
+inventory_number: "173"
+wikidata_id: Q124419543
+metadata:
+  sources: [Wikidata Q124419543 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Nature_morte%2C_tasse_et_th%C3%A9i%C3%A8re_-_Camille_Pissarro_-_Museum_Langmatt-8673_%28without_frame%29.jpg/1280px-Nature_morte%2C_tasse_et_th%C3%A9i%C3%A8re_-_Camille_Pissarro_-_Museum_Langmatt-8673_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nature_morte,_tasse_et_th%C3%A9i%C3%A8re_-_Camille_Pissarro_-_Museum_Langmatt-8673_(without_frame).jpg
+    license: Public domain
+    credit: Camille Pissarro
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q124419543
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q124419543
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q124419543
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q124419543
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q124419543
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q124419543

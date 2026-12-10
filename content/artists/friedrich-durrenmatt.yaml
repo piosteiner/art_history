@@ -1,0 +1,140 @@
+public_id: 134785
+name: Friedrich Dürrenmatt
+given_name: Friedrich
+family_name: Dürrenmatt
+names:
+  - lang: de
+    role: original
+    text: Friedrich Reinhold Dürrenmatt
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23481
+  - text: P'ŭridŭrihi Dwirenmat'ŭ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23481
+  - text: Fridrikh Diurrenmatt
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23481
+  - text: Fritrish Tiwrrěmat't'
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23481
+  - text: Friedrich Duerrenmatt
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23481
+  - text: Friedrich Dürenmatt
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23481
+  - lang: ja
+    role: translation
+    text: フリードリヒ・デュレンマット
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23481
+  - lang: zh
+    role: translation
+    text: 弗里德里希·迪伦马特
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23481
+  - lang: ko
+    role: translation
+    text: 프리드리히 뒤렌마트
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23481
+  - lang: ru
+    role: translation
+    text: Фридрих Дюрренматт
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23481
+birth: 1921-01-05
+death: 1990-12-14
+wikidata_id: Q23481
+metadata:
+  sources: [Wikidata Q23481 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q23481
+  - type: born_in
+    to: place/konolfingen
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q23481
+      - url: https://recherche.sik-isea.ch/sik:person-4004739/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/neuchatel
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q23481
+      - url: https://recherche.sik-isea.ch/sik:person-4004739/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: student_of
+    to: person/richard-herbertz
+    sources:
+      - accessed: 2026-12-09
+        property: P1066
+        wikidata: Q23481
+  - type: studied_at
+    to: institution/university-of-bern
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q23481
+  - type: studied_at
+    to: institution/university-of-zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q23481
+  - type: member_of
+    to: institution/modern-language-association
+    sources:
+      - accessed: 2026-12-09
+        property: P463
+        wikidata: Q23481
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d4/Friedrich_duerrenmatt_19890427.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Friedrich_duerrenmatt_19890427.jpg
+    license: CC BY-SA 3.0
+    credit: Elke Wetzig (elya)
+identifiers:
+  bnf: "119006622"
+  dodis: P13527
+  gnd: "118527908"
+  hls: "011759"
+  idref: "026837951"
+  lc: n79006753
+  rkd: "239043"
+  sikart: "4004739"
+  ulan: "500079798"
+  viaf: "64004790"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q23481
+    - url: https://recherche.sik-isea.ch/sik:person-4004739/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q23481
+    - url: https://recherche.sik-isea.ch/sik:person-4004739/in/sikart
+      source: sikart
+      accessed: 2026-12-09

@@ -1,0 +1,45 @@
+public_id: 135894
+title_lang: de
+title: Unterer «Grindelwaldgletscher»
+creator: felix-meyer
+created: c. 1700
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [56, 76]
+institution: kunstmuseum-winterthur
+wikidata_id: Q106591001
+metadata:
+  sources: [Wikidata Q106591001 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/lower-grindelwald-glacier
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q106591001
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/60/Felix_Meyer_-_Unterer_Grindelwaldgletscher.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Felix_Meyer_-_Unterer_Grindelwaldgletscher.jpg
+    license: Public domain
+    credit: Felix Meyer
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q106591001
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q106591001
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q106591001
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q106591001
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q106591001

@@ -1,0 +1,59 @@
+public_id: 135013
+name_lang: de
+name: Unabhängige Expertenkommission Schweiz – Zweiter Weltkrieg
+names:
+  - text: Independent Commission of Experts Switzerland – Second World War
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q318815
+  - lang: fr
+    role: translation
+    text: Commission Bergier
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q318815
+  - lang: de
+    role: translation
+    text: Unabhängige Expertenkommission Schweiz – Zweiter Weltkrieg
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q318815
+  - lang: it
+    role: translation
+    text: Commissione Bergier
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q318815
+  - lang: es
+    role: translation
+    text: Comisión Bergier
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q318815
+  - lang: de
+    role: alternative
+    text: Bergier-Kommission
+  - lang: en
+    role: translation
+    text: Bergier Commission
+founded: 1996-12-19
+place: bern
+website_url: https://www.uek.ch/en/index.htm
+wikidata_id: Q318815
+metadata:
+  sources: [Wikidata Q318815 (retrieved 2026-12-09)]
+identifiers:
+  bnf: 13575552q
+  gnd: 5337021-1
+  idref: "053460626"
+  lc: no2001026985
+  viaf: "124419689"
+sources:
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q318815
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q318815

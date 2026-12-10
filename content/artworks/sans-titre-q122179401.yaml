@@ -1,0 +1,42 @@
+public_id: 136402
+title_lang: fr
+title: Sans titre
+created: 1965
+materials: [stained glass]
+institution: fmac-geneve
+inventory_number: 1966-003
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=227513&page=detail&pageaffich=16&collections=&table=categorie&lettre=5&critere=all#
+location: [6.15986, 46.202]
+wikidata_id: Q122179401
+metadata:
+  sources: [Wikidata Q122179401 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1965
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Sans_titre-Geneva_University_of_Art_and_Design-FMAC_1966-003-IMG_0571.JPG/1280px-Sans_titre-Geneva_University_of_Art_and_Design-FMAC_1966-003-IMG_0571.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Sans_titre-Geneva_University_of_Art_and_Design-FMAC_1966-003-IMG_0571.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122179401
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122179401
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122179401
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122179401
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122179401

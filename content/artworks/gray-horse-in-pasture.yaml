@@ -1,0 +1,54 @@
+public_id: 135554
+title: Gray horse in pasture
+names:
+  - lang: fr
+    role: translation
+    text: Cheval gris dans les prés
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124347643
+  - lang: de
+    role: translation
+    text: Schimmel auf der Weide
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124347643
+creator: jacques-laurent-agasse
+created: 1806-07
+materials: [oil paint, canvas]
+dimensions: [85, 112.5]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: "10"
+wikidata_id: Q124347643
+metadata:
+  sources: [Wikidata Q124347643 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/White_Horse_in_Pasture.jpg/1280px-White_Horse_in_Pasture.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:White_Horse_in_Pasture.jpg
+    license: Public domain
+    credit: Jacques-Laurent Agasse
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q124347643
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q124347643
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q124347643
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q124347643
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q124347643
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q124347643

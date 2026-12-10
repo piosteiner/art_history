@@ -1,0 +1,49 @@
+public_id: 134888
+name: Claudia Comte
+given_name: Claudia
+family_name: Comte
+birth: 1983-12-12
+wikidata_id: Q51574564
+metadata:
+  sources: [Wikidata Q51574564 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q51574564
+  - type: born_in
+    to: place/morges
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q51574564
+  - type: worked_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q51574564
+  - type: worked_in
+    to: place/berlin
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q51574564
+identifiers:
+  gnd: "1019767405"
+  idref: "200080016"
+  lc: no2017105357
+  rkd: "486158"
+  sikart: "12630204"
+  ulan: "500463686"
+  viaf: "231895336"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q51574564
+    - url: https://recherche.sik-isea.ch/sik:person-12630204/in/sikart
+      source: sikart
+      accessed: 2026-12-09

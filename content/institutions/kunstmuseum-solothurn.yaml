@@ -1,0 +1,52 @@
+public_id: 134651
+name_lang: de
+name: Kunstmuseum Solothurn
+names:
+  - text: Kunstmuseum (Sammlung)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q56229814
+  - lang: de
+    role: translation
+    text: Kunstmuseum Solothurn (Sammlung)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q56229814
+  - lang: it
+    role: translation
+    text: Museo d'Arte di Soletta (collezione)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q56229814
+  - lang: en
+    role: translation
+    text: Museum of Art (collection)
+kind: collection
+place: solothurn-2
+location: [7.53748, 47.21036]
+address: Werkhofstrasse 30, 4500 Solothurn
+wikidata_id: Q56229814
+metadata:
+  sources: [Wikidata Q56229814 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Solothurn_Madonna%2C_by_Hans_Holbein_the_Younger.jpg/1280px-Solothurn_Madonna%2C_by_Hans_Holbein_the_Younger.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Solothurn_Madonna,_by_Hans_Holbein_the_Younger.jpg
+    license: Public domain
+    credit: Hans Holbein the Younger
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q56229814
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q56229814
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q56229814
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q56229814

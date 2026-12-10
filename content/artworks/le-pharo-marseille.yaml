@@ -1,0 +1,35 @@
+public_id: 136267
+title_lang: fr
+title: Le Pharo, Marseille
+creator: felix-vallotton
+created: 1901
+institution: mcba-lausanne
+web_url: http://www.mcba.ch/collection/artistes/oeuvres-commentees-art-ancien-et-moderne/vallotton-le-pharo-marseille/
+wikidata_id: Q48298903
+metadata:
+  sources: [Wikidata Q48298903 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/le-pharo
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q48298903
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Vallotton_-_Le_Pharo%2C_Marseille%2C_1901%2C_Inv._1987-053.jpg/1280px-Vallotton_-_Le_Pharo%2C_Marseille%2C_1901%2C_Inv._1987-053.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Le_Pharo,_Marseille,_1901,_Inv._1987-053.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q48298903
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q48298903
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q48298903

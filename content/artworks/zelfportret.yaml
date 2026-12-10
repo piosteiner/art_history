@@ -1,0 +1,114 @@
+public_id: 136091
+title_lang: nl
+title: Zelfportret
+names:
+  - lang: nl
+    role: original
+    text: Zelfportret van Catharina van Hemessen (1527/28-after 1567)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7447985
+  - lang: en
+    role: original
+    text: Self-portrait of Catharina van Hemessen (1527/28-after 1567
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7447985
+  - text: Self-portrait
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7447985
+  - lang: en
+    role: original
+    text: Self-Portrait of Catharina van Hemessen (Kunstmuseum Basel)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7447985
+  - lang: nl
+    role: original
+    text: Zelfportret van Catharina van Hemessen (Kunstmuseum Basel)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7447985
+  - lang: fr
+    role: translation
+    text: Autoportrait de Catharina van Hemessen (Kunstmuseum Basel)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7447985
+  - lang: de
+    role: translation
+    text: Selbstporträt von Catharina van Hemessen (Kunstmuseum Basel)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7447985
+  - lang: it
+    role: translation
+    text: Autoritratto di Catharina van Hemessen (Kunstmuseum Basel)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7447985
+  - lang: es
+    role: translation
+    text: Autorretrato de Catharina van Hemessen (Kunstmuseum Basel)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7447985
+  - lang: ja
+    role: translation
+    text: 自画像
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7447985
+  - lang: ru
+    role: translation
+    text: Автопортрет
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7447985
+creator: catarina-van-hemessen
+created: 1548
+materials: [oil paint, panel]
+dimensions: [32, 25]
+institution: kunstmuseum-basel
+inventory_number: "1361"
+wikidata_id: Q7447985
+metadata:
+  sources: [Wikidata Q7447985 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/catarina-van-hemessen
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q7447985
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Self-Portrait_with_easel%E2%80%93Catharina_van_Hemessen.jpg/1280px-Self-Portrait_with_easel%E2%80%93Catharina_van_Hemessen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Self-Portrait_with_easel%E2%80%93Catharina_van_Hemessen.jpg
+    license: Public domain
+    credit: Paradise Chronicle
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q7447985
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q7447985
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q7447985
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q7447985
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q7447985
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q7447985

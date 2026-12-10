@@ -1,0 +1,27 @@
+public_id: 135370
+title: Schokoladenmeer
+creator: dieter-roth
+created: 1970
+institution: macba-barcelona-museum-of-contemporary-art
+inventory_number: "1477"
+web_url: http://www.macba.cat/en/schokoladenmeer-1477
+wikidata_id: Q11947927
+metadata:
+  sources: [Wikidata Q11947927 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q11947927
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q11947927
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q11947927
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q11947927

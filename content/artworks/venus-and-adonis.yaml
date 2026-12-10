@@ -1,0 +1,78 @@
+public_id: 136086
+title: Venus and Adonis
+names:
+  - lang: nl
+    role: translation
+    text: Venus en Adonis
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23642601
+  - lang: fr
+    role: translation
+    text: Vénus et Adonis
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23642601
+  - lang: de
+    role: translation
+    text: Venus und Adonis
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23642601
+  - lang: it
+    role: translation
+    text: Adone e Venere
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23642601
+  - lang: es
+    role: translation
+    text: Venus y Adonis
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23642601
+  - lang: ru
+    role: translation
+    text: Венера и Адонис
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23642601
+creator: antonio-canova
+created: 1795
+materials: [Carrara marble]
+dimensions: [180, 80, 60]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: LG 4929
+wikidata_id: Q23642601
+metadata:
+  sources: [Wikidata Q23642601 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Antonio_Canova-Venus_and_Adonis-LG_4929-IMG_9116-gradient.jpg/1280px-Antonio_Canova-Venus_and_Adonis-LG_4929-IMG_9116-gradient.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Antonio_Canova-Venus_and_Adonis-LG_4929-IMG_9116-gradient.jpg
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q23642601
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q23642601
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q23642601
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q23642601
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q23642601
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q23642601

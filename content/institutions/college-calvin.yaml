@@ -1,0 +1,16 @@
+public_id: 134691
+name: Collège Calvin
+kind: school
+founded: 1559
+wikidata_id: Q672022
+metadata:
+  sources: [Wikidata Q672022 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q672022
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q672022

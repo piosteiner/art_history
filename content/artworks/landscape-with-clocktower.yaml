@@ -1,0 +1,53 @@
+public_id: 135787
+title: Landscape with clocktower
+names:
+  - text: Landscape with church spire
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92640633
+  - lang: fr
+    role: translation
+    text: Paysage au clocher
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92640633
+  - lang: de
+    role: translation
+    text: Landschaft mit Glockenturm
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92640633
+creator: henri-rousseau
+created: 1890
+materials: [oil paint, canvas]
+dimensions: [22, 27]
+institution: villa-flora
+wikidata_id: Q92640633
+metadata:
+  sources: [Wikidata Q92640633 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c3/Henri_Rousseau_-_Landscape_with_church_spire.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Landscape_with_church_spire.jpg
+    license: Public domain
+    credit: Henri Rousseau
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640633
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640633
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92640633
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640633
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640633

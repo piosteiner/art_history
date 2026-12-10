@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q264295
+      - url: https://recherche.sik-isea.ch/sik:person-4022822/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/geneva
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q264295
+      - url: https://recherche.sik-isea.ch/sik:person-4022822/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/50/BartholemyMenn-ByJeanLacroix-before1894_BibliothequeDeGeneveCentreDIconographie.jpg
     source_url: https://commons.wikimedia.org/wiki/File:BartholemyMenn-ByJeanLacroix-before1894_BibliothequeDeGeneveCentreDIconographie.jpg
@@ -45,7 +51,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q264295
+    - url: https://recherche.sik-isea.ch/sik:person-4022822/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q264295
+    - url: https://recherche.sik-isea.ch/sik:person-4022822/in/sikart
+      source: sikart
+      accessed: 2026-12-09

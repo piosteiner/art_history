@@ -1,0 +1,55 @@
+public_id: 136377
+title_lang: fr
+title: La donation
+creator: blaise-perret
+created: 1974/1976
+created_label: c. 1974
+created_span: uncertain
+materials: [terracotta]
+dimensions: [310, 615]
+institution: fmac-geneve
+inventory_number: 1976-003
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=371096&page=detail&collections=&table=annee&lettre=1976&critere=all
+location: [6.12312, 46.21298]
+wikidata_id: Q122167142
+metadata:
+  sources: [Wikidata Q122167142 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1974/1976
+    period_label: c. 1974
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/La_donation-Blaise_Perret-FMAC_1976-003-IMG_0425.JPG/1280px-La_donation-Blaise_Perret-FMAC_1976-003-IMG_0425.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:La_donation-Blaise_Perret-FMAC_1976-003-IMG_0425.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122167142
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122167142
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122167142
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122167142
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122167142
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122167142
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122167142

@@ -1,0 +1,62 @@
+public_id: 135158
+title: The Sower
+names:
+  - lang: nl
+    role: translation
+    text: Zaaien bij zonsondergang
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3955068
+  - lang: de
+    role: translation
+    text: Der Sämann
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3955068
+  - lang: it
+    role: translation
+    text: Seminatore al tramonto
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3955068
+  - lang: ko
+    role: translation
+    text: 씨 뿌리는 사람
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3955068
+  - lang: ru
+    role: translation
+    text: Сеятель (картина Ван Гога)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3955068
+creator: vincent-van-gogh
+created: 1888
+dimensions: [64]
+institution: van-gogh-museum
+wikidata_id: Q3955068
+metadata:
+  sources: [Wikidata Q3955068 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Sower_at_Sunset_-_Vincent_Van_Gogh.jpg/1280px-Sower_at_Sunset_-_Vincent_Van_Gogh.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Sower_at_Sunset_-_Vincent_Van_Gogh.jpg
+    license: CC BY-SA 4.0
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q3955068
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q3955068
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q3955068
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q3955068

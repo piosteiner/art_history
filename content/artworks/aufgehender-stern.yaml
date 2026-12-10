@@ -1,0 +1,56 @@
+public_id: 135330
+title_lang: de
+title: Aufgehender Stern
+names:
+  - lang: fr
+    role: original
+    text: Une étoile se lève
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111352000
+  - lang: fr
+    role: original
+    text: Étoile montante
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111352000
+creator: paul-klee
+created: 1931
+materials: [oil paint, canvas]
+dimensions: [63, 50]
+institution: fondation-beyeler
+inventory_number: "67.4"
+web_url: https://www.fondationbeyeler.ch/fr/collection/oeuvre?tx_wmdbbasefbey_pi5%5Bartwork%5D=297&cHash=ab301c7439f8f0f865ffca360c2a1575
+wikidata_id: Q111352000
+metadata:
+  sources: [Wikidata Q111352000 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Aufgehender_Stern%2C_1931_-_Paul_Klee.jpg/1280px-Aufgehender_Stern%2C_1931_-_Paul_Klee.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Aufgehender_Stern,_1931_-_Paul_Klee.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111352000
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111352000
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111352000
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111352000
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111352000
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111352000

@@ -1,0 +1,49 @@
+public_id: 136231
+title: Chaste Suzanne
+names:
+  - lang: fr
+    role: translation
+    text: La Chaste Suzanne
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47540560
+creator: felix-vallotton
+created: 1922
+materials: [oil paint, canvas]
+dimensions: [54, 73]
+institution: mcba-lausanne
+inventory_number: 1993-017
+web_url: https://www.mcba.ch/collection/la-chaste-suzanne/
+wikidata_id: Q47540560
+metadata:
+  sources: [Wikidata Q47540560 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c8/F%C3%A9lix_Vallotton%2C_1922_-_La_Chaste_Suzanne.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1922_-_La_Chaste_Suzanne.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47540560
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47540560
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47540560
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q47540560
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47540560
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q47540560

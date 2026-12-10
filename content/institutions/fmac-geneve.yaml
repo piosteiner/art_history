@@ -1,0 +1,73 @@
+public_id: 134670
+name_lang: fr
+name: Fonds d'art contemporain de la Ville de Genève (FMAC)
+names:
+  - text: FMAC
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16636570
+  - text: City of Geneva Municipal Contemporary Art Fund
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16636570
+  - text: Fonds municipal d'art contemporain de la Ville de Genève (FMAC)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16636570
+  - text: Fonds d'art contemporain de la Ville de Genève
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16636570
+  - lang: fr
+    role: translation
+    text: fonds municipal d'art contemporain de Genève
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16636570
+  - lang: de
+    role: translation
+    text: Stiftung für zeitgenössische Kunst der Stadt Genf (FMAC)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16636570
+  - lang: en
+    role: translation
+    text: Municipal Fund for Contemporary Art Geneva
+kind: collection
+founded: 1950
+place: geneva
+location: [6.13755, 46.19938]
+address: Rue des Bains 34, 1205 Genève
+wikidata_id: Q16636570
+metadata:
+  sources: [Wikidata Q16636570 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Geneve_mamco_2011-09-24_11_31_48_PICT4888.JPG/1280px-Geneve_mamco_2011-09-24_11_31_48_PICT4888.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Geneve_mamco_2011-09-24_11_31_48_PICT4888.JPG
+    license: CC BY-SA 3.0
+    credit: Romano1246
+identifiers:
+  gnd: 10135859-3
+  idref: "244806462"
+  viaf: "234493533"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q16636570
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q16636570
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q16636570
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q16636570
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q16636570

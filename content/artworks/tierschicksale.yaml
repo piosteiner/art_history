@@ -1,0 +1,88 @@
+public_id: 135173
+title_lang: de
+title: Tierschicksale
+names:
+  - text: Fate of the Animals
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2432407
+  - lang: en
+    role: translation
+    text: The fate of the animals
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2432407
+  - lang: nl
+    role: translation
+    text: Het lot der dieren
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2432407
+  - lang: fr
+    role: translation
+    text: Destins d'animaux
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2432407
+  - lang: es
+    role: translation
+    text: El destino de los animales
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2432407
+  - lang: ja
+    role: translation
+    text: 動物の運命
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2432407
+creator: franz-marc
+created: 1913
+materials: [oil paint, canvas]
+dimensions: [196, 266]
+institution: kunstmuseum-basel
+inventory_number: "1739"
+web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=119228&viewType=detailView
+wikidata_id: Q2432407
+metadata:
+  sources: [Wikidata Q2432407 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/the-blue-rider
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q2432407
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/32/Franz_Marc-The_fate_of_the_animals-1913.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Franz_Marc-The_fate_of_the_animals-1913.jpg
+    license: Public domain
+    credit: Franz Marc
+identifiers:
+  gnd: 4341619-6
+  viaf: "181165402"
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q2432407
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q2432407
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q2432407
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q2432407
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q2432407
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q2432407

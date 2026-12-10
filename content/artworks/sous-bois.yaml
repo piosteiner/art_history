@@ -1,0 +1,39 @@
+public_id: 136298
+title_lang: fr
+title: Sous-bois
+names:
+  - lang: de
+    role: translation
+    text: Unterholz
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114975849
+creator: felix-vallotton
+created: 1904
+materials: [oil paint, canvas]
+institution: mcba-lausanne
+wikidata_id: Q114975849
+metadata:
+  sources: [Wikidata Q114975849 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/39/F%C3%A9lix_Vallotton%2C_1904_-_Sous-bois.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1904_-_Sous-bois.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114975849
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114975849
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114975849
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114975849

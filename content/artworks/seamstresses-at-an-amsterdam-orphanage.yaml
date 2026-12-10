@@ -1,0 +1,23 @@
+public_id: 136073
+title: Seamstresses at an Amsterdam orphanage
+names:
+  - lang: de
+    role: translation
+    text: Nähschule im Waisenhaus Amsterdam
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q140460519
+creator: max-liebermann
+institution: bundner-kunstmuseum
+wikidata_id: Q140460519
+metadata:
+  sources: [Wikidata Q140460519 (retrieved 2026-12-09)]
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q140460519
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q140460519

@@ -1,0 +1,44 @@
+public_id: 135317
+title_lang: fr
+title: La Petite vallée, ou Le Vallon
+names:
+  - lang: en
+    role: translation
+    text: Le Vallon
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92640544
+creator: paul-gauguin
+created: 1892
+materials: [oil paint, canvas]
+dimensions: [42, 67]
+institution: fondation-beyeler
+wikidata_id: Q92640544
+metadata:
+  sources: [Wikidata Q92640544 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Paul_Gauguin_-_Le_vallon_%281892%29.jpg/1280px-Paul_Gauguin_-_Le_vallon_%281892%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Gauguin_-_Le_vallon_(1892).jpg
+    license: Public domain
+    credit: Paul Gauguin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640544
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640544
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92640544
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640544
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640544

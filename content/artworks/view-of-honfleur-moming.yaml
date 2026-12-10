@@ -1,0 +1,38 @@
+public_id: 135797
+title: View of Honfleur, moming
+names:
+  - lang: fr
+    role: translation
+    text: Vue de Honfleur, matin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92640520
+creator: felix-vallotton
+created: 1910
+dimensions: [89, 117]
+institution: villa-flora
+inventory_number: Lg 2735
+wikidata_id: Q92640520
+metadata:
+  sources: [Wikidata Q92640520 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640520
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640520
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640520
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640520
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q92640520

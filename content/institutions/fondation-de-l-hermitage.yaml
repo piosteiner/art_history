@@ -1,0 +1,59 @@
+public_id: 134673
+name_lang: fr
+name: Fondation de l'Hermitage
+names:
+  - lang: de
+    role: translation
+    text: Fondation de l’Hermitage
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3075622
+  - lang: ja
+    role: translation
+    text: エルミタージュ財団
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3075622
+  - lang: en
+    role: translation
+    text: Hermitage Foundation
+kind: museum
+founded: 1984
+place: lausanne
+location: [6.63716, 46.52818]
+address: Route du Signal 2, 1018 Lausanne
+website_url: https://www.fondation-hermitage.ch/index.php?id=54&L=0
+wikidata_id: Q3075622
+metadata:
+  sources: [Wikidata Q3075622 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/HermitageSud.jpg/1280px-HermitageSud.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:HermitageSud.jpg
+    license: CC BY-SA 3.0
+    credit: Archipat
+identifiers:
+  gnd: 668238-8
+  idref: "027715841"
+  lc: n84186105
+  viaf: "154355972"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q3075622
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q3075622
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q3075622
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q3075622
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q3075622

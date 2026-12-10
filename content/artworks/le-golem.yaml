@@ -1,0 +1,44 @@
+public_id: 135203
+title_lang: fr
+title: Le Golem
+names:
+  - lang: en
+    role: translation
+    text: the Golem
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q6697833
+  - lang: de
+    role: translation
+    text: Golem
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q6697833
+creator: niki-de-saint-phalle
+created: 1972
+location: [35.17192, 31.76163]
+wikidata_id: Q6697833
+metadata:
+  sources: [Wikidata Q6697833 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/jerusalem
+    period: 1972
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Jerusalem_HaMifletzet_garden.jpg/1280px-Jerusalem_HaMifletzet_garden.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jerusalem_HaMifletzet_garden.jpg
+    license: CC BY-SA 4.0
+    credit: Utilisateur:Djampa - User:Djampa
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q6697833
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q6697833
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q6697833

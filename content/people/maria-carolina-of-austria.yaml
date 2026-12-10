@@ -1,0 +1,21 @@
+public_id: 136167
+name: Maria Carolina of Austria
+kind: person
+birth: 1752-08-13
+death: 1814-09-08
+wikidata_id: Q158229
+metadata:
+  sources: [Wikidata Q158229 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q158229
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q158229
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q158229

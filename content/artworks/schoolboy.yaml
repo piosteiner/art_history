@@ -1,0 +1,44 @@
+public_id: 135560
+title: Schoolboy
+names:
+  - lang: de
+    role: translation
+    text: Schulknabe
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q125966249
+creator: albert-anker
+created: 1881
+materials: [oil paint, canvas]
+dimensions: [56, 42.5]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+web_url: https://kmw.zetcom.net/de/collection/item/17667/
+wikidata_id: Q125966249
+metadata:
+  sources: [Wikidata Q125966249 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Albert_Anker_-_Schulknabe.jpg/1280px-Albert_Anker_-_Schulknabe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Anker_-_Schulknabe.jpg
+    license: Public domain
+    credit: Albert Anker
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q125966249
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q125966249
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q125966249
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q125966249
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q125966249

@@ -1,0 +1,36 @@
+public_id: 136233
+title: Quatre torses
+creator: felix-vallotton
+created: 1916
+materials: [oil paint, canvas]
+dimensions: [92, 72.5]
+institution: mcba-lausanne
+wikidata_id: Q47544609
+metadata:
+  sources: [Wikidata Q47544609 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/86/F%C3%A9lix_Vallotton%2C_1916_-_Quatre_torses.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1916_-_Quatre_torses.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47544609
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47544609
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47544609
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q47544609
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47544609

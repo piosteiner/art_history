@@ -1,0 +1,48 @@
+public_id: 135865
+title: Une rue de Pérouse
+names:
+  - lang: de
+    role: translation
+    text: Strasse in Pérouse
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114067216
+creator: felix-vallotton
+created: 1913
+materials: [oil paint, canvas]
+dimensions: [65, 46]
+institution: kunstmuseum-solothurn
+inventory_number: C 2005.151
+wikidata_id: Q114067216
+metadata:
+  sources: [Wikidata Q114067216 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c4/Vallotton_-_Rue_%C3%A0_Perouse%2C_1913%2C_Inv.-Nr._C_2005.151.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Rue_%C3%A0_Perouse,_1913,_Inv.-Nr._C_2005.151.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114067216
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114067216
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114067216
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q114067216
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114067216
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q114067216

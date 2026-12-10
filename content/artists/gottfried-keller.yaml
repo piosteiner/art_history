@@ -1,0 +1,126 @@
+public_id: 134778
+name: Gottfried Keller
+given_name: Gottfried
+family_name: Keller
+names:
+  - lang: ja
+    role: translation
+    text: ゴットフリート・ケラー
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q122370
+  - lang: zh
+    role: translation
+    text: 戈特弗里德·凯勒
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q122370
+  - lang: ko
+    role: translation
+    text: 고트프리트 켈러
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q122370
+  - lang: ru
+    role: translation
+    text: Готфрид Келлер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q122370
+birth: 1819-07-19
+death: 1890-07-15
+wikidata_id: Q122370
+metadata:
+  sources: [Wikidata Q122370 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q122370
+  - type: born_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q122370
+      - url: https://recherche.sik-isea.ch/sik:person-4022821/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q122370
+      - url: https://recherche.sik-isea.ch/sik:person-4022821/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/berlin
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q122370
+  - type: worked_in
+    to: place/heidelberg
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q122370
+  - type: worked_in
+    to: place/munich
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q122370
+  - type: worked_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q122370
+  - type: studied_at
+    to: institution/academy-of-fine-arts-munich
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q122370
+  - type: studied_at
+    to: institution/heidelberg-university
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q122370
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ed/Johannes_Ganz_Gottfried_Keller_1885.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johannes_Ganz_Gottfried_Keller_1885.jpg
+    license: Public domain
+    credit: Johannes Ganz (1821-1886)
+identifiers:
+  bnf: "119095592"
+  dodis: P188
+  gnd: 11856109X
+  hls: "012024"
+  idref: "026947226"
+  lc: n80035887
+  rkd: "43794"
+  sikart: "4022821"
+  ulan: "500020209"
+  viaf: "102319551"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q122370
+    - url: https://recherche.sik-isea.ch/sik:person-4022821/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q122370
+    - url: https://recherche.sik-isea.ch/sik:person-4022821/in/sikart
+      source: sikart
+      accessed: 2026-12-09

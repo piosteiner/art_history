@@ -22,12 +22,21 @@ relationships:
       - accessed: 2026-11-12
         property: P27
         wikidata: Q1372410
+  - type: born_in
+    to: place/morges
+    sources:
+      - url: https://recherche.sik-isea.ch/sik:person-4024154/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/darmstadt
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q1372410
+      - url: https://recherche.sik-isea.ch/sik:person-4024154/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: worked_in
     to: place/berlin
     sources:
@@ -60,6 +69,9 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q1372410
+    - url: https://recherche.sik-isea.ch/sik:person-4024154/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570

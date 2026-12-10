@@ -1,0 +1,60 @@
+public_id: 136080
+title: Hate
+names:
+  - lang: fr
+    role: translation
+    text: La Haine
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47521324
+  - lang: it
+    role: translation
+    text: L'odio
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47521324
+  - lang: es
+    role: translation
+    text: El odio
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47521324
+creator: felix-vallotton
+created: 1908
+materials: [oil paint, canvas]
+dimensions: [206, 146]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: BA 2001-0025
+wikidata_id: Q47521324
+metadata:
+  sources: [Wikidata Q47521324 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/be/F%C3%A9lix_Vallotton%2C_1908_-_La_haine.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1908_-_La_haine.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47521324
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47521324
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47521324
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q47521324
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47521324
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q47521324

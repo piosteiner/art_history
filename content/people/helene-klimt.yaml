@@ -1,0 +1,23 @@
+public_id: 135354
+name: Helene Klimt
+given_name: Helene
+family_name: Klimt
+kind: person
+birth: 1892-07-28
+death: 1980-01-05
+wikidata_id: Q138306793
+metadata:
+  sources: [Wikidata Q138306793 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q138306793
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q138306793
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q138306793

@@ -1,0 +1,40 @@
+public_id: 135742
+title_lang: fr
+title: Groupe de maisons – Les Toits
+creator: paul-cezanne
+created: 1876/1877
+created_label: c. 1870s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [50, 60]
+institution: villa-flora
+web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=293
+wikidata_id: Q64364677
+metadata:
+  sources: [Wikidata Q64364677 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f4/Cezanne_-_Die_D%C3%A4cher.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Cezanne_-_Die_D%C3%A4cher.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64364677
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64364677
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q64364677
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q64364677
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64364677

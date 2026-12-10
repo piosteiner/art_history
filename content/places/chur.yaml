@@ -1,0 +1,16 @@
+public_id: 134652
+name: Chur
+kind: settlement
+location: [9.52965, 46.85212]
+wikidata_id: Q69007
+metadata:
+  sources: [Wikidata Q69007 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q69007
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q69007

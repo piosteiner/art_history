@@ -1,0 +1,27 @@
+public_id: 136070
+title: Elisabeth Vigée Lebrun
+creator: angelika-kauffmann
+created: 1780
+institution: bundner-kunstmuseum
+web_url: https://kunstmuseum.gr.ch/de/Seiten/start.aspx
+wikidata_id: Q140667691
+metadata:
+  sources: [Wikidata Q140667691 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Angelika_Kauffmann_%E2%80%93_Marie-Louise_Elisabeth_Vig%C3%A9e_Lebrun.jpg/1280px-Angelika_Kauffmann_%E2%80%93_Marie-Louise_Elisabeth_Vig%C3%A9e_Lebrun.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Angelika_Kauffmann_%E2%80%93_Marie-Louise_Elisabeth_Vig%C3%A9e_Lebrun.jpg
+    license: Public domain
+    credit: Paradise Chronicle
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q140667691
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q140667691
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q140667691

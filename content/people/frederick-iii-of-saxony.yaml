@@ -1,0 +1,21 @@
+public_id: 136153
+name: Frederick III of Saxony
+kind: person
+birth: 1463-01-26
+death: 1525-05-15
+wikidata_id: Q77233
+metadata:
+  sources: [Wikidata Q77233 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q77233
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q77233
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q77233

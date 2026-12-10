@@ -1,0 +1,50 @@
+public_id: 135897
+title_lang: fr
+title: Les Trois vaches
+names:
+  - lang: en
+    role: translation
+    text: Three Cows
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q110653261
+creator: paul-gauguin
+created: 1884
+materials: [oil paint, canvas]
+dimensions: [60, 73]
+institution: kunstmuseum-winterthur
+inventory_number: G.2000.10
+web_url: https://kmw.zetcom.net/de/collection/item/8942/
+wikidata_id: Q110653261
+metadata:
+  sources: [Wikidata Q110653261 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Gauguin_1884_Les_Trois_vaches.jpg/1280px-Gauguin_1884_Les_Trois_vaches.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gauguin_1884_Les_Trois_vaches.jpg
+    license: Public domain
+    credit: Paul Gauguin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q110653261
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q110653261
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q110653261
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q110653261
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q110653261
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q110653261

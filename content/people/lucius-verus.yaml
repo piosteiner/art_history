@@ -1,0 +1,23 @@
+public_id: 136179
+name: Lucius Verus
+given_name: Lucius
+family_name: Verus
+kind: person
+birth: 130-12-14
+death: 169-01-22
+wikidata_id: Q1433
+metadata:
+  sources: [Wikidata Q1433 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1433
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q1433
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q1433

@@ -1,0 +1,203 @@
+public_id: 134683
+name: Jost Amman
+given_name: Jost
+family_name: Amman
+names:
+  - text: Justus de Alemannia
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Justus de Allamagna
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Justus d'Allamagna
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Iodoco Amano
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Justus de Allemagna
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Justus d'Allemagna
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Jos Ammann
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Jobst Amman
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Allamagna
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Jodocus Amman
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Jos Amman
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Justus Amman
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Jost Ammann
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Iodocus Amman
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Iodoco Amman
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: I. Amman
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Jost Ammon
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Jobst Ammon
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Jobst Ammann
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Jos Ammon
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Jos Amann
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Joos Amman von Ravensburg
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Giusto d'Alemagna
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Joost van Ravensburg
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Jost von Ravensburg
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - text: Giusto d'Allamagna
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - lang: it
+    role: translation
+    text: Jost Ammanl
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - lang: ja
+    role: translation
+    text: ヨースト・アマン
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+  - lang: ru
+    role: translation
+    text: Йост Амман
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116240
+birth: 1539
+death: 1591-03-17
+wikidata_id: Q116240
+metadata:
+  sources: [Wikidata Q116240 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/germany
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q116240
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q116240
+  - type: born_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q116240
+      - url: https://recherche.sik-isea.ch/sik:person-4022856/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/nuremberg
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q116240
+      - url: https://recherche.sik-isea.ch/sik:person-4022856/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/nuremberg
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q116240
+  - type: student_of
+    to: artist/virgil-solis
+    sources:
+      - accessed: 2026-12-09
+        property: P1066
+        wikidata: Q116240
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/24/Jost_Amman.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jost_Amman.jpg
+    license: Public domain
+    credit: Unknown author
+identifiers:
+  bnf: 12173832m
+  gnd: "118502573"
+  hls: "019080"
+  idref: "032865376"
+  kulturnav: b43bcd91-80bf-4b9f-8330-bdb0fdc0483b
+  lc: n50021592
+  rkd: "1548"
+  sikart: "4022856"
+  ulan: "500115433"
+  viaf: "32038452"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q116240
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q116240
+    - url: https://recherche.sik-isea.ch/sik:person-4022856/in/sikart
+      source: sikart
+      accessed: 2026-12-09

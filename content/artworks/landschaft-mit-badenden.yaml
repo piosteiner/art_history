@@ -1,0 +1,38 @@
+public_id: 135941
+title_lang: de
+title: Landschaft mit Badenden
+names:
+  - text: Landscape with Bathers
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q113953912
+creator: otto-mueller
+created: 1915
+dimensions: [102.4, 80.4]
+institution: kirchner-museum-davos
+web_url: https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+wikidata_id: Q113953912
+metadata:
+  sources: [Wikidata Q113953912 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Otto_Mueller_-_Landschaft_mit_Badenden_-_ca_1915.jpeg/1280px-Otto_Mueller_-_Landschaft_mit_Badenden_-_ca_1915.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Otto_Mueller_-_Landschaft_mit_Badenden_-_ca_1915.jpeg
+    license: Public domain
+    credit: Otto Mueller
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q113953912
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q113953912
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q113953912
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q113953912

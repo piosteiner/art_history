@@ -1,0 +1,80 @@
+public_id: 136108
+title_lang: de
+title: Bildnis der Frau des Künstlers mit den beiden ältesten Kindern
+names:
+  - lang: nl
+    role: original
+    text: Portret van de vrouw van de kunstenaar met hun twee oudste kinderen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q37027299
+  - lang: en
+    role: original
+    text: Portrait of the painters' wife and their two oldest children
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q37027299
+  - text: The Artist's Family
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q37027299
+  - lang: en
+    role: original
+    text: Portrait of the Artist's Family
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q37027299
+  - lang: es
+    role: translation
+    text: Retrato de la esposa del artista con sus dos hijos
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q37027299
+  - lang: ja
+    role: translation
+    text: 画家の家族の肖像 (ホルバイン)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q37027299
+creator: hans-holbein-the-younger
+created: 1528/1529
+created_label: c. 1528
+created_span: uncertain
+materials: [mixed technique, paper, lime panel]
+dimensions: [79.4, 64.7]
+institution: kunstmuseum-basel
+inventory_number: "325"
+web_url: https://sammlungonline.kunstmuseumbasel.ch/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=979&viewType=detailView
+wikidata_id: Q37027299
+metadata:
+  sources: [Wikidata Q37027299 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Retrato_de_la_esposa_del_artista_con_sus_dos_hijos%2C_por_Hans_Holbein_el_Joven.jpg/1280px-Retrato_de_la_esposa_del_artista_con_sus_dos_hijos%2C_por_Hans_Holbein_el_Joven.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Retrato_de_la_esposa_del_artista_con_sus_dos_hijos,_por_Hans_Holbein_el_Joven.jpg
+    license: Public domain
+    credit: Hans Holbein the Younger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q37027299
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q37027299
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q37027299
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q37027299
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q37027299
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q37027299

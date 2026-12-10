@@ -1,0 +1,44 @@
+public_id: 135629
+title_lang: fr
+title: Maya au bateau
+names:
+  - text: Fillette au bateau, Maya
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133885890
+  - lang: en
+    role: translation
+    text: Maya au bateau, 30th January 1938
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133885890
+creator: pablo-picasso
+created: 1938-01-30
+materials: [oil paint, canvas]
+dimensions: [61, 46]
+institution: sammlung-rosengart
+web_url: https://picasso.shsu.edu/PDF/Catalogue%20of%201938%20-%20On-line%20Picasso%20Project.pdf
+wikidata_id: Q133885890
+metadata:
+  sources: [Wikidata Q133885890 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133885890
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133885890
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133885890
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133885890
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133885890

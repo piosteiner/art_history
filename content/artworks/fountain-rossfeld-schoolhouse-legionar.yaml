@@ -1,0 +1,55 @@
+public_id: 135431
+title: Fountain Rossfeld schoolhouse / Legionär
+names:
+  - text: Brunnen Rossfeldschulhaus
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q55732993
+  - text: Legionär
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q55732993
+  - lang: de
+    role: translation
+    text: Brunnen Rossfeldschulhaus / Legionär
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q55732993
+creator: bernhard-luginbuhl
+created: 1958
+materials: [iron, concrete]
+dimensions: [160]
+location: [7.44996, 46.97438]
+wikidata_id: Q55732993
+metadata:
+  sources: [Wikidata Q55732993 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/bern
+    period: 1958
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Brunnen_Rossfeldschulhaus_%28Legion%C3%A4r_-_Bernhard_Luginb%C3%BChl_1958%29_04.jpg/1280px-Brunnen_Rossfeldschulhaus_%28Legion%C3%A4r_-_Bernhard_Luginb%C3%BChl_1958%29_04.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Brunnen_Rossfeldschulhaus_(Legion%C3%A4r_-_Bernhard_Luginb%C3%BChl_1958)_04.jpg
+    license: CC BY-SA 4.0
+    credit: AnBuKu
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q55732993
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q55732993
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q55732993
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q55732993
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q55732993

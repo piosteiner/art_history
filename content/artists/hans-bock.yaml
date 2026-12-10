@@ -1,0 +1,18 @@
+public_id: 135880
+name: Hans Bock
+given_name: Hans
+family_name: Bock
+birth: 1550/1559
+death: 1624-03-16
+wikidata_id: Q693916
+metadata:
+  sources: [Wikidata Q693916 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q693916
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q693916

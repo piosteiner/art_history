@@ -1,0 +1,44 @@
+public_id: 135931
+title: Palazzo Contarini
+names:
+  - lang: fr
+    role: translation
+    text: Le Palais Contarini
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114413855
+  - lang: de
+    role: translation
+    text: Der Palazzo Contarini
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114413855
+creator: claude-monet
+created: 1908
+materials: [oil paint, canvas]
+institution: kunstmuseum-st-gallen
+wikidata_id: Q114413855
+metadata:
+  sources: [Wikidata Q114413855 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Claude_Monet_-_Le_Palais_Contarini_%28W_1767%29.jpg/1280px-Claude_Monet_-_Le_Palais_Contarini_%28W_1767%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_Palais_Contarini_(W_1767).jpg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114413855
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114413855
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114413855
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114413855

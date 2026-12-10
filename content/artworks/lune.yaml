@@ -1,0 +1,55 @@
+public_id: 136387
+title_lang: fr
+title: Lune
+creator: bao-tri-nguyen-phuoc
+created: 1976/1978
+created_label: c. 1976
+created_span: uncertain
+materials: [neon tube]
+dimensions: [12, 60]
+institution: fmac-geneve
+inventory_number: 1978-001
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=236129&page=detail&pageaffich=3&collections=&table=annee&lettre=1978&critere=all#
+location: [6.13316, 46.20427]
+wikidata_id: Q122172761
+metadata:
+  sources: [Wikidata Q122172761 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1976/1978
+    period_label: c. 1976
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Lune-Bao-Tri_Nguyen-Phuoc-FMAC_1978-001-L1003370.jpg/1280px-Lune-Bao-Tri_Nguyen-Phuoc-FMAC_1978-001-L1003370.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lune-Bao-Tri_Nguyen-Phuoc-FMAC_1978-001-L1003370.jpg
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122172761
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122172761
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122172761
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122172761
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122172761
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122172761
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122172761

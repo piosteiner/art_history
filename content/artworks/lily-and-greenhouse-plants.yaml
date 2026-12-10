@@ -1,0 +1,49 @@
+public_id: 135621
+title: Lily and Greenhouse Plants
+names:
+  - lang: fr
+    role: translation
+    text: Nature morte, arum et fleurs
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q91932627
+creator: pierre-auguste-renoir
+created: 1864
+materials: [oil paint, canvas]
+dimensions: [130, 96]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1927.4
+web_url: https://www.bundessammlungen.ch/de/collection/item/11213/
+wikidata_id: Q91932627
+metadata:
+  sources: [Wikidata Q91932627 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/b7/Arum-and-conservatory-plants-1864.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Arum-and-conservatory-plants-1864.jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q91932627
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q91932627
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q91932627
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q91932627
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q91932627
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q91932627

@@ -1,0 +1,62 @@
+public_id: 136407
+title_lang: fr
+title: Sans titre
+names:
+  - lang: en
+    role: translation
+    text: Babel dans la nuit
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q122181708
+creator: yvo-mariotti
+created: 1971/1972
+created_label: c. 1971
+created_span: uncertain
+materials: [oak]
+dimensions: [345, 80]
+institution: fmac-geneve
+inventory_number: 1985-013
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=354042&page=detail&pageaffich=30&collections=&table=categorie&lettre=5&critere=all#
+location: [6.15539, 46.19878]
+wikidata_id: Q122181708
+metadata:
+  sources: [Wikidata Q122181708 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1971/1972
+    period_label: c. 1971
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Babel_dans_la_nuit-Yvo_Mariotti-FMAC_1985-013-IMG_0590.JPG/1280px-Babel_dans_la_nuit-Yvo_Mariotti-FMAC_1985-013-IMG_0590.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Babel_dans_la_nuit-Yvo_Mariotti-FMAC_1985-013-IMG_0590.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122181708
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122181708
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122181708
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122181708
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122181708
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122181708
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122181708

@@ -1,0 +1,51 @@
+public_id: 135761
+title: Portrait of Hedy Hahnloser
+names:
+  - lang: fr
+    role: translation
+    text: Portrait de Hedy Hahnloser
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92640517
+creator: felix-vallotton
+created: 1908
+materials: [oil paint, canvas]
+dimensions: [81, 63]
+institution: villa-flora
+web_url: https://arthive.com/felixvallotton/works/386923
+wikidata_id: Q92640517
+metadata:
+  sources: [Wikidata Q92640517 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/hedy-hahnloser-buhler
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q92640517
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/7c/Vallotton_-_Hedy_Hahnloser%2C_1908%2C_AKG8427730.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Hedy_Hahnloser,_1908,_AKG8427730.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640517
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640517
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92640517
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640517
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640517

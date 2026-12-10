@@ -1,0 +1,57 @@
+public_id: 135514
+title_lang: de
+title: Auf der Insel Chatou
+names:
+  - lang: en
+    role: original
+    text: On Chatou Island
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609599
+  - lang: fr
+    role: original
+    text: Au bord de la Seine à Argenteuil
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609599
+creator: pierre-auguste-renoir
+created: c. 1879
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [46, 55.5]
+institution: museum-langmatt
+inventory_number: "180"
+web_url: https://www.langmatt.ch/en/collection/pierre-auguste-renoir-on-chatou-island-circa-1879
+wikidata_id: Q67609599
+metadata:
+  sources: [Wikidata Q67609599 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/39/Renoir_-_Auf_der_Insel_Chatou%2C_Um_1879.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Renoir_-_Auf_der_Insel_Chatou,_Um_1879.jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67609599
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67609599
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67609599
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67609599
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67609599
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67609599

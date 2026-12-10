@@ -1,0 +1,37 @@
+public_id: 136274
+title_lang: fr
+title: Retour au logis
+creator: jean-dubuffet
+created: 1959-06
+materials: [oil paint, canvas]
+dimensions: [79, 51]
+institution: fondation-planque
+inventory_number: FJSP-998-073
+wikidata_id: Q133268539
+metadata:
+  sources: [Wikidata Q133268539 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133268539
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133268539
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133268539
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133268539
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133268539
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133268539

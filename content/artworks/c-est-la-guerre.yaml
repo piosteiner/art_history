@@ -1,0 +1,26 @@
+public_id: 136170
+title: C'est la Guerre!
+creator: felix-vallotton
+created: 2016
+institution: musee-d-art-et-d-histoire-de-geneve
+wikidata_id: Q111145632
+metadata:
+  sources: [Wikidata Q111145632 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f5/Vallotton_-_C%27EST_LA_GUERRE%2C_Epor_0006.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_C%27EST_LA_GUERRE,_Epor_0006.jpeg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111145632
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111145632
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111145632

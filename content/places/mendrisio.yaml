@@ -1,0 +1,16 @@
+public_id: 134674
+name: Mendrisio
+kind: settlement
+location: [8.98333, 45.86667]
+wikidata_id: Q69041
+metadata:
+  sources: [Wikidata Q69041 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q69041
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q69041

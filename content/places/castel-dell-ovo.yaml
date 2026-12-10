@@ -1,0 +1,16 @@
+public_id: 135575
+name: Castel dell'Ovo
+kind: building
+location: [14.24766, 40.82832]
+wikidata_id: Q645041
+metadata:
+  sources: [Wikidata Q645041 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q645041
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q645041

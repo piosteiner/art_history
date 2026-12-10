@@ -1,0 +1,63 @@
+public_id: 135775
+title_lang: de
+title: Tod und Feuer
+names:
+  - lang: en
+    role: translation
+    text: Death and Fire
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q17001528
+  - lang: fr
+    role: translation
+    text: Mort et Feu
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q17001528
+  - lang: zh
+    role: translation
+    text: 死与火
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q17001528
+creator: paul-klee
+created: 1940
+materials: [oil paint, hessian]
+institution: zentrum-paul-klee
+inventory_number: 332 (G 12)
+wikidata_id: Q17001528
+metadata:
+  sources: [Wikidata Q17001528 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q17001528
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d9/Death_and_Fire_%281940%29_-_Paul_Klee_%28Zentrum_Paul_Klee%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Death_and_Fire_(1940)_-_Paul_Klee_(Zentrum_Paul_Klee).jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q17001528
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q17001528
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q17001528
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q17001528
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q17001528

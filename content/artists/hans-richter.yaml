@@ -1,0 +1,166 @@
+public_id: 134802
+name: Hans Richter
+given_name: Hans
+family_name: Richter
+names:
+  - kind: birth
+    lang: de
+    role: alternative
+    text: Johannes Siegfried Richter
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q213597
+  - text: Hans, II Richter
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q213597
+  - text: Johannes Richter
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q213597
+  - text: Hans Richter II
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q213597
+  - text: Hans Siegfried Richter
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q213597
+  - text: Johann Siegfried Richter
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q213597
+  - lang: ja
+    role: translation
+    text: ハンス・リヒター
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q213597
+  - lang: zh
+    role: translation
+    text: 漢斯·李希特 (藝術家)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q213597
+  - lang: ko
+    role: translation
+    text: 한스 리히터
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q213597
+  - lang: ru
+    role: translation
+    text: Ханс Рихтер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q213597
+birth: 1888-04-06
+death: 1976-02-01
+wikidata_id: Q213597
+metadata:
+  sources: [Wikidata Q213597 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/germany
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q213597
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q213597
+  - type: nationality
+    to: polity/united-states
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q213597
+  - type: born_in
+    to: place/berlin
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q213597
+      - url: https://recherche.sik-isea.ch/sik:person-4026129/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/locarno
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q213597
+  - type: died_in
+    to: place/minusio
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q213597
+      - url: https://recherche.sik-isea.ch/sik:person-4026129/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: lived_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P551
+        wikidata: Q213597
+  - type: worked_in
+    to: place/new-york-city
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q213597
+  - type: worked_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q213597
+  - type: student_of
+    to: person/ferruccio-busoni
+    sources:
+      - accessed: 2026-12-09
+        property: P1066
+        wikidata: Q213597
+  - type: associated_with
+    to: movement/cubism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q213597
+  - type: associated_with
+    to: movement/dada
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q213597
+identifiers:
+  bnf: 12174449g
+  dome: "4121"
+  gnd: "118600435"
+  hls: "028061"
+  idref: "030299551"
+  lc: n50044733
+  rkd: "66692"
+  sikart: "4026129"
+  ulan: "500018123"
+  viaf: "1146998283018941483"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q213597
+    - url: https://recherche.sik-isea.ch/sik:person-4026129/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q213597
+    - url: https://recherche.sik-isea.ch/sik:person-4026129/in/sikart
+      source: sikart
+      accessed: 2026-12-09

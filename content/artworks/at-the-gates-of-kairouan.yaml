@@ -1,0 +1,39 @@
+public_id: 135783
+title: At the Gates of Kairouan
+names:
+  - lang: fr
+    role: translation
+    text: Aux portes de Kairouan
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111234489
+  - lang: de
+    role: translation
+    text: Vor den Toren v. Kairuan
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111234489
+creator: paul-klee
+created: 1914
+institution: zentrum-paul-klee
+wikidata_id: Q111234489
+metadata:
+  sources: [Wikidata Q111234489 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/de/Vor_den_Toren_v._Kairuan%2C_Paul_Klee_%281914%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Vor_den_Toren_v._Kairuan,_Paul_Klee_(1914).png
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111234489
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111234489
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111234489

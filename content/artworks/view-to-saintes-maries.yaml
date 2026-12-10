@@ -1,0 +1,48 @@
+public_id: 135685
+title: View to Saintes-Maries
+names:
+  - text: View of Les Saintes-Maries-de-la-Mer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26221309
+  - lang: de
+    role: translation
+    text: Blick auf Saintes-Maries
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26221309
+creator: vincent-van-gogh
+created: 1888
+materials: [ink, pen]
+dimensions: [43, 60]
+institution: sammlung-oskar-reinhart-am-romerholz
+web_url: https://www.bundessammlungen.ch/de/collection/item/11260/
+wikidata_id: Q26221309
+metadata:
+  sources: [Wikidata Q26221309 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/99/Gogh_-_Ansicht_von_Les_Saintes-Maries-de-la-Mer%2C_1888.png
+    source_url: https://commons.wikimedia.org/wiki/File:Gogh_-_Ansicht_von_Les_Saintes-Maries-de-la-Mer,_1888.png
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q26221309
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q26221309
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q26221309
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q26221309
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q26221309

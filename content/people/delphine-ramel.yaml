@@ -1,0 +1,23 @@
+public_id: 135603
+name: Delphine Ramel
+given_name: Delphine
+family_name: Ramel
+kind: person
+birth: 1808-12-26
+death: 1887-05-11
+wikidata_id: Q18010301
+metadata:
+  sources: [Wikidata Q18010301 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q18010301
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q18010301
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q18010301

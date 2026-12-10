@@ -1,0 +1,91 @@
+public_id: 134759
+name: Verena Loewensberg
+given_name: Verena
+family_name: Loewensberg
+names:
+  - text: Vreni Loewensberg
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2805607
+  - text: Verena Löwensberg
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2805607
+  - text: Verena Wickart-Loewensberg
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2805607
+  - lang: ja
+    role: translation
+    text: ヴェレーナ・レーヴェンスベルク
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2805607
+birth: 1912-05-28
+death: 1986-04-27
+wikidata_id: Q2805607
+metadata:
+  sources: [Wikidata Q2805607 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q2805607
+  - type: born_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q2805607
+      - url: https://recherche.sik-isea.ch/sik:person-4001130/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q2805607
+      - url: https://recherche.sik-isea.ch/sik:person-4001130/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/basel
+    period: 1927/1929
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q2805607
+  - type: associated_with
+    to: movement/concrete-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q2805607
+identifiers:
+  bnf: 16679890n
+  gnd: "118573993"
+  hls: "022499"
+  idref: "168026082"
+  lc: n83182250
+  rkd: "50595"
+  sikart: "4001130"
+  ulan: "500013942"
+  viaf: "72186177"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q2805607
+    - url: https://recherche.sik-isea.ch/sik:person-4001130/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q2805607
+    - url: https://recherche.sik-isea.ch/sik:person-4001130/in/sikart
+      source: sikart
+      accessed: 2026-12-09

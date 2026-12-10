@@ -1,0 +1,16 @@
+public_id: 134724
+name: Morges
+kind: settlement
+location: [6.49861, 46.50945]
+wikidata_id: Q69401
+metadata:
+  sources: [Wikidata Q69401 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q69401
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q69401

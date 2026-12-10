@@ -1,0 +1,42 @@
+public_id: 135920
+title: Portrait de Julie de Thellusson-Ployard
+creator: jean-etienne-liotard
+created: 1760
+materials: [pastel crayon, paper]
+dimensions: [70, 58]
+institution: kunstmuseum-winterthur
+inventory_number: OR 278
+web_url: https://kmw.zetcom.net/de/collection/item/16104/
+wikidata_id: Q116025728
+metadata:
+  sources: [Wikidata Q116025728 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d6/Liotard_-_Bildnis_Julie_de_Thellusson-Ployard%2C_1760%2C_OR_278.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Liotard_-_Bildnis_Julie_de_Thellusson-Ployard,_1760,_OR_278.jpg
+    license: Public domain
+    credit: Jean-Étienne Liotard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116025728
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116025728
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116025728
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116025728
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116025728
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q116025728

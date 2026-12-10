@@ -1,0 +1,80 @@
+public_id: 135804
+title: Under the Bridge of Hampton Court
+names:
+  - lang: fr
+    role: translation
+    text: Sous le pont de Hampton Court
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3492138
+  - lang: de
+    role: translation
+    text: Unter der Brücke von Hampton Court
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3492138
+  - lang: ko
+    role: translation
+    text: 햄프턴 코트 다리 아래
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3492138
+creator: alfred-sisley
+created: 1874
+materials: [oil paint, canvas]
+dimensions: [50, 76]
+institution: kunstmuseum-winterthur
+inventory_number: KV 1549
+web_url: https://www.lootedart.com/web_images/artwork/immunity_seizure_sisley.pdf
+wikidata_id: Q3492138
+metadata:
+  sources: [Wikidata Q3492138 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/hampton-court-bridge
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q3492138
+  - type: depicts
+    to: place/river-thames
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q3492138
+  - type: associated_with
+    to: movement/impressionism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q3492138
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Alfred_Sisley_066.jpg/1280px-Alfred_Sisley_066.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Alfred_Sisley_066.jpg
+    license: Public domain
+    credit: Alfred Sisley
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q3492138
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q3492138
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q3492138
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q3492138
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q3492138
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q3492138

@@ -1,0 +1,46 @@
+public_id: 136129
+title: Unguent container-Inv 001909
+names:
+  - lang: fr
+    role: translation
+    text: balsamaire-Inv 001909
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q89045899
+created: 4th century
+created_span: uncertain
+materials: [glass]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "001909"
+wikidata_id: Q89045899
+metadata:
+  sources: [Wikidata Q89045899 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/middle-east
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q89045899
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Unguent_container-Inv_001909-P8190152-gradient.jpg/1280px-Unguent_container-Inv_001909-P8190152-gradient.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Unguent_container-Inv_001909-P8190152-gradient.jpg
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q89045899
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q89045899
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q89045899
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q89045899

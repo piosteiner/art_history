@@ -1,0 +1,61 @@
+public_id: 135485
+title_lang: de
+title: Ariccia, der Chigi Palast
+names:
+  - lang: en
+    role: original
+    text: Ariccia with the Palazzo Chigi
+  - Chigi Palace, Ariccia
+  - lang: it
+    role: translation
+    text: Ariccia, Palazzo Chigi
+  - lang: fr
+    role: translation
+    text: Ariccia, palais Chigi
+creator: jean-baptiste-camille-corot
+created: 1826
+materials: [canvas, oil paint]
+dimensions: [23.3, 35.6]
+institution: museum-langmatt
+inventory_number: "126"
+web_url: https://www.langmatt.ch/en/collection/translate-to-englisch-camille-corot-ariccia-1826
+wikidata_id: Q18177916
+metadata:
+  sources: [Wikidata Q18177916 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/ariccia
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q18177916
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ef/Corot_Ariccia_Palazzo_Chigi.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Corot_Ariccia_Palazzo_Chigi.jpg
+    license: Public domain
+    credit: Jean-Baptiste Camille Corot
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q18177916
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q18177916
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q18177916
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q18177916
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q18177916
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q18177916

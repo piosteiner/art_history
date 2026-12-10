@@ -1,0 +1,66 @@
+public_id: 135717
+title: A Girl in the Street, Two Coaches in the Background
+names:
+  - text: Girl at a stop
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q4657041
+  - lang: fr
+    role: translation
+    text: Fille dans la rue
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q4657041
+  - lang: de
+    role: translation
+    text: Mädchen an einer Haltestelle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q4657041
+  - lang: ko
+    role: translation
+    text: 거리의 소녀와 배경의 마차 두 대
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q4657041
+creator: vincent-van-gogh
+created: 1882-08
+materials: [oil paint, canvas, panel]
+dimensions: [42, 53]
+institution: villa-flora
+wikidata_id: Q4657041
+metadata:
+  sources: [Wikidata Q4657041 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/the-hague
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q4657041
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Girl_in_the_Street%2C_Two_Coaches_in_the_Background%2C_A.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Girl_in_the_Street,_Two_Coaches_in_the_Background,_A.jpg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q4657041
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q4657041
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q4657041
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q4657041
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q4657041

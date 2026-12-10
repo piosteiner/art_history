@@ -1,0 +1,16 @@
+public_id: 134753
+name: Mouans-Sartoux
+kind: settlement
+location: [6.97194, 43.62]
+wikidata_id: Q322723
+metadata:
+  sources: [Wikidata Q322723 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q322723
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q322723

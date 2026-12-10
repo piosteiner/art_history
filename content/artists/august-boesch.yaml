@@ -26,6 +26,9 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q761037
+      - url: https://recherche.sik-isea.ch/sik:person-4023485/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/7/7d/August_B%C3%B6sch_%281857%E2%80%931911%29_Bildhauer%2C_Medailleur.jpg
     source_url: https://commons.wikimedia.org/wiki/File:August_B%C3%B6sch_(1857%E2%80%931911)_Bildhauer,_Medailleur.jpg
@@ -41,7 +44,13 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q761037
+    - url: https://recherche.sik-isea.ch/sik:person-4023485/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q761037
+    - url: https://recherche.sik-isea.ch/sik:person-4023485/in/sikart
+      source: sikart
+      accessed: 2026-12-09

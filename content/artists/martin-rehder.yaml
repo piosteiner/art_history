@@ -1,0 +1,18 @@
+public_id: 136313
+name: Martin Rehder
+given_name: Martin
+family_name: Rehder
+birth: 1858
+death: 1934
+wikidata_id: Q95761233
+metadata:
+  sources: [Wikidata Q95761233 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q95761233
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q95761233

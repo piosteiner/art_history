@@ -1,0 +1,18 @@
+public_id: 136279
+name: Jean-Léon Gérôme
+given_name: Jean-Léon
+family_name: Gérôme
+birth: 1824-05-11
+death: 1904-01-10
+wikidata_id: Q212499
+metadata:
+  sources: [Wikidata Q212499 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q212499
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q212499

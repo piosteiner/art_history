@@ -1,0 +1,16 @@
+public_id: 135369
+name: MACBA Barcelona Museum of Contemporary Art
+kind: museum
+founded: 1995-11-28
+wikidata_id: Q1067140
+metadata:
+  sources: [Wikidata Q1067140 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1067140
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1067140

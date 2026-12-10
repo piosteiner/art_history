@@ -1,0 +1,18 @@
+public_id: 136419
+name: Gérald Ducimetière
+given_name: Gérald
+family_name: Ducimetière
+birth: 1940-04-26
+death: 2022-01-26
+wikidata_id: Q27758152
+metadata:
+  sources: [Wikidata Q27758152 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q27758152
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q27758152

@@ -1,0 +1,49 @@
+public_id: 135561
+title_lang: de
+title: Brustbild einer jungen Frau
+names:
+  - lang: en
+    role: translation
+    text: Bust of a Young Woman
+  - lang: fr
+    role: translation
+    text: Portrait en buste d’une jeune femme
+creator: pierre-auguste-renoir
+created: 1900
+materials: [oil paint, canvas]
+dimensions: [15.5, 13.5]
+institution: museum-langmatt
+inventory_number: 189/GZ
+wikidata_id: Q133415491
+metadata:
+  sources: [Wikidata Q133415491 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Renoir_-_Buste_de_jeune_femme_blonde%2C_1900.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Renoir_-_Buste_de_jeune_femme_blonde,_1900.jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133415491
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133415491
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133415491
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133415491
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133415491
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133415491

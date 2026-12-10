@@ -1,0 +1,56 @@
+public_id: 135624
+title: Still life with fruit, bottles, breads
+names:
+  - lang: de
+    role: translation
+    text: Stilleben mit Früchten, Flaschen, Broten
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q11770760
+  - lang: es
+    role: translation
+    text: Naturaleza muerta con frutas, botellas, panes
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q11770760
+  - lang: ru
+    role: translation
+    text: Натюрморт с фруктами, бутылки, хлеб
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q11770760
+creator: francisco-goya
+created: 1820s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [45, 62]
+institution: sammlung-oskar-reinhart-am-romerholz
+wikidata_id: Q11770760
+metadata:
+  sources: [Wikidata Q11770760 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Naturaleza_muerta_con_botellas%2C_frutas_y_pan_por_Goya.jpg/1280px-Naturaleza_muerta_con_botellas%2C_frutas_y_pan_por_Goya.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Naturaleza_muerta_con_botellas,_frutas_y_pan_por_Goya.jpg
+    license: Public domain
+    credit: Francisco Goya
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q11770760
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q11770760
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q11770760
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q11770760
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q11770760

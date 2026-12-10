@@ -1,0 +1,55 @@
+public_id: 134655
+name_lang: de
+name: Kunsthalle Zürich
+names:
+  - text: Kunsthalle Zurich
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1792425
+  - lang: ru
+    role: translation
+    text: Кунстхалле Цюриха
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1792425
+kind: museum
+founded: 1985
+place: zurich
+location: [8.5252, 47.38928]
+address: Seefeldstrasse 219, 8008 Zürich
+website_url: http://www.kunsthallezurich.ch
+wikidata_id: Q1792425
+metadata:
+  sources: [Wikidata Q1792425 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Kunsthalle_Zuerich.jpg/1280px-Kunsthalle_Zuerich.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Kunsthalle_Zuerich.jpg
+    license: CC BY-SA 3.0
+    credit: ONAR
+identifiers:
+  bnf: "169304279"
+  gnd: 515022-X
+  idref: "123532760"
+  lc: n88217084
+  viaf: "131930876"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1792425
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q1792425
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q1792425
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1792425
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q1792425

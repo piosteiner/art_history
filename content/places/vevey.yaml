@@ -1,0 +1,16 @@
+public_id: 134666
+name: Vevey
+kind: settlement
+location: [6.85, 46.46667]
+wikidata_id: Q68160
+metadata:
+  sources: [Wikidata Q68160 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q68160
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q68160

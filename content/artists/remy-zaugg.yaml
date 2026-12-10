@@ -1,0 +1,75 @@
+public_id: 134878
+name: Rémy Zaugg
+given_name: Rémy
+family_name: Zaugg
+names:
+  - text: Remy Zaugg
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q681927
+  - text: Reemy Zaugg
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q681927
+birth: 1943-01-11
+death: 2005-08-23
+wikidata_id: Q681927
+metadata:
+  sources: [Wikidata Q681927 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q681927
+  - type: born_in
+    to: place/courgenay
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q681927
+      - url: https://recherche.sik-isea.ch/sik:person-4000362/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/arlesheim
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q681927
+      - url: https://recherche.sik-isea.ch/sik:person-4000362/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q681927
+identifiers:
+  bnf: 12016180v
+  gnd: "118772309"
+  hls: "048862"
+  idref: "028297601"
+  kulturnav: 68bb2136-db33-4d22-8763-b3de3a20e979
+  lc: n82165619
+  rkd: "86187"
+  sikart: "4000362"
+  ulan: "500034523"
+  viaf: "51701217"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q681927
+    - url: https://recherche.sik-isea.ch/sik:person-4000362/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q681927
+    - url: https://recherche.sik-isea.ch/sik:person-4000362/in/sikart
+      source: sikart
+      accessed: 2026-12-09

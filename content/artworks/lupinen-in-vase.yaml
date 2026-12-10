@@ -1,0 +1,45 @@
+public_id: 135951
+title_lang: de
+title: Lupinen in Vase
+names:
+  - lang: en
+    role: translation
+    text: Luppines in a vase
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111801296
+creator: karl-schmidt-rottluff
+created: 1921
+materials: [oil paint, canvas]
+dimensions: [72.5, 65]
+institution: kirchner-museum-davos
+inventory_number: "13662"
+web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=124283&viewType=detailView
+wikidata_id: Q111801296
+metadata:
+  sources: [Wikidata Q111801296 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111801296
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111801296
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111801296
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111801296
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111801296
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111801296

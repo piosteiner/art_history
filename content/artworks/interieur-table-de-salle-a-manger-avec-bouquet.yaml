@@ -1,0 +1,49 @@
+public_id: 135846
+title_lang: fr
+title: Intérieur, table de salle à manger avec bouquet
+names:
+  - lang: fr
+    role: original
+    text: Table de salle à manger avec bouquet
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114067213
+creator: felix-vallotton
+created: 1904
+materials: [oil paint, canvas]
+dimensions: [67, 55]
+institution: kunstmuseum-solothurn
+inventory_number: C 80.14
+wikidata_id: Q114067213
+metadata:
+  sources: [Wikidata Q114067213 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Vallotton_-_Int%C3%A9rieur_Esszimmertisch_mit_Blumenstrauss%2C_1904%2C_Inv.-Nr._C_80.14.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Int%C3%A9rieur_Esszimmertisch_mit_Blumenstrauss,_1904,_Inv.-Nr._C_80.14.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114067213
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114067213
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114067213
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q114067213
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114067213
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q114067213

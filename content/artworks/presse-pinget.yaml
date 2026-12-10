@@ -1,0 +1,48 @@
+public_id: 136410
+title_lang: fr
+title: Presse Pinget
+created: c. 1900
+created_span: uncertain
+materials: [cast iron]
+dimensions: [500, 330, 205]
+institution: fmac-geneve
+inventory_number: 1979-010
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=9948&page=detail&collections=&table=libre&critere=presse&x=0&y=0
+location: [6.12703, 46.20808]
+wikidata_id: Q122186914
+metadata:
+  sources: [Wikidata Q122186914 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: c. 1900
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/b7/Turning_on_red_signal_for_cyclists_road_sign%2C_Geneva%2C_place_des_Charmilles-Presse.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Turning_on_red_signal_for_cyclists_road_sign,_Geneva,_place_des_Charmilles-Presse.jpg
+    license: CC BY-SA 4.0
+    credit: MHM55
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122186914
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122186914
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122186914
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122186914
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122186914
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122186914

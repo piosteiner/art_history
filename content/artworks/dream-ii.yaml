@@ -1,0 +1,44 @@
+public_id: 135326
+title: Dream II
+names:
+  - lang: de
+    role: translation
+    text: Traum II
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q52086836
+creator: franz-marc
+created: 1913
+materials: [oil paint, paper, cardboard]
+institution: kunstmuseum-bern
+inventory_number: G 1642
+web_url: https://www.kunstmuseumbern.ch/app/kmb/action/counterproxy/200204_werkliste-sammlung.pdf?id=1536
+wikidata_id: Q52086836
+metadata:
+  sources: [Wikidata Q52086836 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Marc_-_Traum.jpg/1280px-Marc_-_Traum.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Marc_-_Traum.jpg
+    license: Public domain
+    credit: Franz Marc
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q52086836
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q52086836
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q52086836
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q52086836
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q52086836

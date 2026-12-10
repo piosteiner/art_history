@@ -1,0 +1,56 @@
+public_id: 135390
+title: The Way Things Go
+names:
+  - text: Der Lauf der Dinge
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q290919
+  - text: Way Things Go
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q290919
+  - lang: fr
+    role: translation
+    text: Le Cours des choses
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q290919
+  - lang: es
+    role: translation
+    text: Der Lauf der Dinge (Así son las cosas)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q290919
+  - lang: ja
+    role: translation
+    text: 事の次第
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q290919
+  - lang: ru
+    role: translation
+    text: Ход вещей
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q290919
+creator: fischli-weiss
+institution: institut-valencia-d-art-modern
+wikidata_id: Q290919
+metadata:
+  sources: [Wikidata Q290919 (retrieved 2026-12-09)]
+relationships:
+  - type: co_creator
+    to: artist/peter-fischli
+    sources:
+      - accessed: 2026-12-09
+        property: P170
+        wikidata: Q290919
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q290919
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q290919

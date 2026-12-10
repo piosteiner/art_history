@@ -1,0 +1,28 @@
+public_id: 135318
+title: Homo Sapiens Sapiens (video)
+names:
+  - lang: fr
+    role: translation
+    text: Homo sapiens sapiens
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q130162323
+creator: pipilotti-rist
+created: 2005
+wikidata_id: Q130162323
+metadata:
+  sources: [Wikidata Q130162323 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d8/Homo_Sapiens_Sapiens_still.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Homo_Sapiens_Sapiens_still.jpg
+    license: CC BY-SA 4.0
+    credit: Pipilotti Rist
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q130162323
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q130162323

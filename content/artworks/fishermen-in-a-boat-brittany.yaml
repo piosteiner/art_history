@@ -1,0 +1,33 @@
+public_id: 135594
+title: Fishermen in a Boat, Brittany
+names:
+  - lang: fr
+    role: translation
+    text: Pêcheurs dans un bateau
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67959111
+creator: pierre-bonnard
+created: 1907
+institution: sammlung-rosengart
+wikidata_id: Q67959111
+metadata:
+  sources: [Wikidata Q67959111 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/7a/Pierre_Bonnard_-_Fishermen_in_the_Boat_-_Rosengart_collection.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_-_Fishermen_in_the_Boat_-_Rosengart_collection.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67959111
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67959111
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67959111

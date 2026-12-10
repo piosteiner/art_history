@@ -1,0 +1,33 @@
+public_id: 135947
+title_lang: de
+title: Tinzenhorn; Zügenschlucht bei Monstein
+creator: ernst-ludwig-kirchner
+materials: [oil paint, canvas]
+dimensions: [119, 119]
+institution: kirchner-museum-davos
+inventory_number: "8740"
+web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=117536&viewType=detailView
+wikidata_id: Q111798865
+metadata:
+  sources: [Wikidata Q111798865 (retrieved 2026-12-09)]
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111798865
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111798865
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111798865
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111798865
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111798865

@@ -1,0 +1,67 @@
+public_id: 136111
+title_lang: nl
+title: Venus is gewond door Diomedes en stijgt op ten hemel
+names:
+  - lang: en
+    role: original
+    text: Venus wounded by Diomede ascends to heaven
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94636963
+  - lang: en
+    role: original
+    text: Venus, Injured by Diomedes, Returns to Olympus
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94636963
+  - lang: fr
+    role: translation
+    text: Vénus blessée par Diomède remonte à l'Olympe
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94636963
+  - lang: it
+    role: translation
+    text: Venere, ferita da Diomede, ritorna sull'Olimpo
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94636963
+creator: jean-auguste-dominique-ingres
+created: 1805
+materials: [oil paint, panel]
+dimensions: [27, 33]
+institution: kunstmuseum-basel
+inventory_number: G 1977.38
+wikidata_id: Q94636963
+metadata:
+  sources: [Wikidata Q94636963 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Jean_Auguste_Dominique_Ingres_-_Venus%2C_Injured_by_Diomedes%2C_Returns_to_OlympusFXD.jpg/1280px-Jean_Auguste_Dominique_Ingres_-_Venus%2C_Injured_by_Diomedes%2C_Returns_to_OlympusFXD.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jean_Auguste_Dominique_Ingres_-_Venus,_Injured_by_Diomedes,_Returns_to_OlympusFXD.jpg
+    license: Public domain
+    credit: Jean-Auguste-Dominique Ingres
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94636963
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94636963
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q94636963
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q94636963
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94636963
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q94636963

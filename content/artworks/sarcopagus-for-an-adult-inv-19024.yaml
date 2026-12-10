@@ -1,0 +1,39 @@
+public_id: 136110
+title: Sarcopagus for an adult-Inv 19024
+names:
+  - lang: fr
+    role: translation
+    text: Sarcopage pour un adulte-Inv 19024
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q88970179
+created: c. 190
+created_span: uncertain
+materials: [stone]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "19024"
+wikidata_id: Q88970179
+metadata:
+  sources: [Wikidata Q88970179 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Sarcopage_for_an_adult-Inv_19024-P8190008-gradient.jpg/1280px-Sarcopage_for_an_adult-Inv_19024-P8190008-gradient.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Sarcopage_for_an_adult-Inv_19024-P8190008-gradient.jpg
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q88970179
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q88970179
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q88970179
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q88970179

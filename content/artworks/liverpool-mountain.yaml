@@ -1,0 +1,40 @@
+public_id: 135367
+title: Liverpool Mountain
+creator: ugo-rondinone
+created: 2018
+dimensions: [1000]
+institution: tate-liverpool
+location: [-2.99457, 53.40104]
+wikidata_id: Q60344476
+metadata:
+  sources: [Wikidata Q60344476 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/liverpool
+    period: 2018
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Liverpool_Mountain_7.jpg/1280px-Liverpool_Mountain_7.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Liverpool_Mountain_7.jpg
+    license: CC BY-SA 4.0
+    credit: Rodhullandemu
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q60344476
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q60344476
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q60344476
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q60344476
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q60344476

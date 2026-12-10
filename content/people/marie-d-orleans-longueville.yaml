@@ -1,0 +1,23 @@
+public_id: 136285
+name: Marie d'Orléans-Longueville
+given_name: Marie
+family_name: d'Orléans-Longueville
+kind: person
+birth: 1625-03-05
+death: 1707-06-16
+wikidata_id: Q1825637
+metadata:
+  sources: [Wikidata Q1825637 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1825637
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q1825637
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q1825637

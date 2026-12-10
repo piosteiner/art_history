@@ -1,0 +1,55 @@
+public_id: 135321
+title: Landscape of Ruins and Fires
+names:
+  - lang: fr
+    role: translation
+    text: Paysage de ruines et d'incendies
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47543307
+creator: felix-vallotton
+created: 1915
+materials: [oil paint, canvas]
+dimensions: [115.2, 147]
+institution: kunstmuseum-bern
+inventory_number: G 83.010
+wikidata_id: Q47543307
+metadata:
+  sources: [Wikidata Q47543307 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: event/world-war-i
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q47543307
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/F%C3%A9lix_Vallotton%2C_1915_-_Paysage_de_ruines_et_d%27incendies.jpg/1280px-F%C3%A9lix_Vallotton%2C_1915_-_Paysage_de_ruines_et_d%27incendies.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1915_-_Paysage_de_ruines_et_d%27incendies.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47543307
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47543307
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47543307
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q47543307
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47543307
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q47543307

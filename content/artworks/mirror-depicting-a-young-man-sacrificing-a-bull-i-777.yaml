@@ -1,0 +1,40 @@
+public_id: 136142
+title: Mirror depicting a young man sacrificing a bull-I 777
+names:
+  - lang: fr
+    role: translation
+    text: Mirroir représentant un jeune homme sacrifiant un taureau-I 777
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q89123290
+materials: [bronze]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: I 777
+wikidata_id: Q89123290
+metadata:
+  sources: [Wikidata Q89123290 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/etruria
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q89123290
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Miror-I_777-IMG_6779-gradient.jpg/1280px-Miror-I_777-IMG_6779-gradient.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Miror-I_777-IMG_6779-gradient.jpg
+    license: Public domain
+    credit: Rama
+sources:
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q89123290
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q89123290
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q89123290

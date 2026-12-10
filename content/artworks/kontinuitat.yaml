@@ -1,0 +1,41 @@
+public_id: 135359
+title: Kontinuität
+creator: max-bill
+created: 1986
+materials: [granite]
+location: [8.66874, 50.11365]
+wikidata_id: Q1783218
+metadata:
+  sources: [Wikidata Q1783218 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/frankfurt
+    period: 1986
+  - type: associated_with
+    to: movement/concrete-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q1783218
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/FFM_Sculpture_Kontinuitaet_2012_Max_Bill_1986_1.jpg/1280px-FFM_Sculpture_Kontinuitaet_2012_Max_Bill_1986_1.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:FFM_Sculpture_Kontinuitaet_2012_Max_Bill_1986_1.jpg
+    license: CC BY-SA 3.0
+    credit: Frank Behnsen
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1783218
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q1783218
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q1783218
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q1783218

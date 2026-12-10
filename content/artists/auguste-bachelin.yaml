@@ -1,0 +1,18 @@
+public_id: 136039
+name: Auguste Bachelin
+given_name: Auguste
+family_name: Bachelin
+birth: 1830-09-30
+death: 1890-08-03
+wikidata_id: Q18934860
+metadata:
+  sources: [Wikidata Q18934860 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q18934860
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q18934860

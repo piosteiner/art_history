@@ -1,0 +1,42 @@
+public_id: 135448
+title_lang: de
+title: Tropische Dämmerung
+creator: paul-klee
+created: 1921
+materials: [oil paint, cardboard, paper]
+dimensions: [33.5, 23]
+institution: fondation-beyeler
+inventory_number: "61.3"
+wikidata_id: Q133262922
+metadata:
+  sources: [Wikidata Q133262922 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d2/Paul_Klee_Tropische_D%C3%A4mmerung.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_Tropische_D%C3%A4mmerung.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133262922
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133262922
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133262922
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133262922
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133262922
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133262922

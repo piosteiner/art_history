@@ -1,0 +1,80 @@
+public_id: 136103
+title: Death and the Woman
+names:
+  - lang: nl
+    role: translation
+    text: De dood en de vrouw
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q20012502
+  - lang: fr
+    role: translation
+    text: La Mort et la Femme
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q20012502
+  - lang: de
+    role: translation
+    text: Der Tod und die Frau
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q20012502
+  - lang: it
+    role: translation
+    text: La morte e la donna
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q20012502
+  - lang: es
+    role: translation
+    text: La mujer y la Muerte
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q20012502
+  - lang: ru
+    role: translation
+    text: Женщина и Смерть
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q20012502
+creator: hans-baldung-grien
+created: 1518/1520
+created_label: c. 16th century
+created_span: uncertain
+materials: [tempera, panel]
+dimensions: [31.1, 18.7]
+institution: kunstmuseum-basel
+inventory_number: "19"
+wikidata_id: Q20012502
+metadata:
+  sources: [Wikidata Q20012502 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Gw11_0001030_20170619_001_Baldung_Der_Tod_und_die_Frau.jpg/1280px-Gw11_0001030_20170619_001_Baldung_Der_Tod_und_die_Frau.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gw11_0001030_20170619_001_Baldung_Der_Tod_und_die_Frau.jpg
+    license: Public domain
+    credit: "Hans Baldung: Der Tod und die Frau, um 1520/25 (Kunstmuseum Basel, Museum Faesch 1823_Inv. 19) MIT freundlicher Genehmigung des Kunstmuseums Basel zur Verwendung. Merci Vielmals"
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q20012502
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q20012502
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q20012502
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q20012502
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q20012502
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q20012502

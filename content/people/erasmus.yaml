@@ -1,0 +1,21 @@
+public_id: 136150
+name: Erasmus
+kind: person
+birth: 1466-11-06
+death: 1536-07-22
+wikidata_id: Q43499
+metadata:
+  sources: [Wikidata Q43499 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q43499
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q43499
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q43499

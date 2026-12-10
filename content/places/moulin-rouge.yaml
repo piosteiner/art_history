@@ -1,0 +1,16 @@
+public_id: 135648
+name: Moulin Rouge
+kind: site
+location: [2.33222, 48.88417]
+wikidata_id: Q151030
+metadata:
+  sources: [Wikidata Q151030 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q151030
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q151030

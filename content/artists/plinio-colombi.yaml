@@ -1,0 +1,18 @@
+public_id: 135956
+name: Plinio Colombi
+given_name: Plinio
+family_name: Colombi
+birth: 1873-02-14
+death: 1951-09-22
+wikidata_id: Q28343430
+metadata:
+  sources: [Wikidata Q28343430 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q28343430
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q28343430

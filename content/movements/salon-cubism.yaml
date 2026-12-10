@@ -1,0 +1,16 @@
+public_id: 135207
+name: Salon Cubism
+kind: movement
+period: 1900/1909
+wikidata_id: Q60367157
+metadata:
+  sources: [Wikidata Q60367157 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q60367157
+  period:
+    - accessed: 2026-12-09
+      property: P580
+      wikidata: Q60367157

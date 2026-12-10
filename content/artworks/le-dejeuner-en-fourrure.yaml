@@ -1,0 +1,76 @@
+public_id: 135221
+title_lang: fr
+title: Le Déjeuner en fourrure
+names:
+  - text: Le Dejeuner en fourrure
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2919779
+  - text: Fur Breakfast
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2919779
+  - text: Breakfast in Fur
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2919779
+  - lang: en
+    role: translation
+    text: Object
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2919779
+  - lang: de
+    role: translation
+    text: Déjeuner en fourrure
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2919779
+  - lang: it
+    role: translation
+    text: Colazione in pelliccia
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2919779
+  - lang: ja
+    role: translation
+    text: 毛皮の昼食
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2919779
+creator: meret-oppenheim
+created: 1936
+dimensions: [7.3]
+institution: museum-of-modern-art
+inventory_number: 130.1946.a-c
+wikidata_id: Q2919779
+metadata:
+  sources: [Wikidata Q2919779 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/surrealism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q2919779
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q2919779
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q2919779
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q2919779
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q2919779
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q2919779

@@ -1,0 +1,49 @@
+public_id: 136282
+title: Lausanne et le lac Léman, juillet 1842
+names:
+  - lang: de
+    role: translation
+    text: Lausanne und der Genfersee, Juli 1842
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67896086
+creator: jean-baptiste-camille-corot
+created: 1842
+materials: [oil paint, canvas]
+dimensions: [25, 36]
+institution: mcba-lausanne
+inventory_number: 1955-016
+web_url: https://www.mcba.ch/collection/lausanne-et-le-lac-leman-1842/
+wikidata_id: Q67896086
+metadata:
+  sources: [Wikidata Q67896086 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Corot_-_Lausanne_et_le_lac_L%C3%A9man%2C_juillet_1842%2C_Inv._1955-016.jpg/1280px-Corot_-_Lausanne_et_le_lac_L%C3%A9man%2C_juillet_1842%2C_Inv._1955-016.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Corot_-_Lausanne_et_le_lac_L%C3%A9man,_juillet_1842,_Inv._1955-016.jpg
+    license: Public domain
+    credit: Jean-Baptiste Camille Corot
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67896086
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67896086
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67896086
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67896086
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67896086
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67896086

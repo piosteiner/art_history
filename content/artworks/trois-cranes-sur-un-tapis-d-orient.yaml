@@ -1,0 +1,50 @@
+public_id: 135856
+title_lang: fr
+title: Trois crânes sur un tapis d'Orient
+names:
+  - lang: en
+    role: translation
+    text: Three Skulls on an Oriental Carpet
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64409342
+creator: paul-cezanne
+created: 1904
+materials: [oil paint, canvas]
+dimensions: [54.5, 65]
+institution: kunstmuseum-solothurn
+inventory_number: C 80.2
+web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=800
+wikidata_id: Q64409342
+metadata:
+  sources: [Wikidata Q64409342 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Trois_cr%C3%A2nes_sur_un_tapis_d%27Orient%2C_par_Paul_C%C3%A9zanne%2C_1904.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Trois_cr%C3%A2nes_sur_un_tapis_d%27Orient,_par_Paul_C%C3%A9zanne,_1904.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64409342
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64409342
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q64409342
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q64409342
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64409342
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q64409342

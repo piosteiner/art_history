@@ -1,0 +1,66 @@
+public_id: 136123
+title_lang: fr
+title: La Montagne Sainte-Victoire vue des Lauves
+names:
+  - lang: en
+    role: translation
+    text: Mont Sainte-Victoire Seen from Les Lauves
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64255035
+  - lang: nl
+    role: translation
+    text: De Mont-Sainte Victoire gezien vanuit Les Lauves
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64255035
+  - lang: de
+    role: translation
+    text: Der Mont Sainte-Victoire von Les Lauves aus gesehen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64255035
+creator: paul-cezanne
+created: 1904/1906
+created_label: c. 1900s
+created_span: uncertain
+dimensions: [59.9, 72.2]
+institution: kunstmuseum-basel
+inventory_number: G 1955.12
+web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=904
+wikidata_id: Q64255035
+metadata:
+  sources: [Wikidata Q64255035 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/montagne-sainte-victoire
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q64255035
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/6d/Mont_Sainte-Victoire_Seen_from_Les_Lauves_%28Basel%29_1904-1906_Paul_Cezzane.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Mont_Sainte-Victoire_Seen_from_Les_Lauves_(Basel)_1904-1906_Paul_Cezzane.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64255035
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64255035
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q64255035
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64255035
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q64255035

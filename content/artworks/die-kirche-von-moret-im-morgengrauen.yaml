@@ -1,0 +1,59 @@
+public_id: 135838
+title_lang: de
+title: Die Kirche von Moret im Morgengrauen
+names:
+  - lang: fr
+    role: translation
+    text: L'Église de Moret au soleil du matin
+parent: moret-church
+creator: alfred-sisley
+created: 1893
+materials: [oil paint, canvas]
+dimensions: [81, 65]
+institution: kunstmuseum-winterthur
+inventory_number: KV 1548
+web_url: https://kmw.zetcom.net/de/collection/item/10837/
+wikidata_id: Q107542786
+metadata:
+  sources: [Wikidata Q107542786 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/eglise-notre-dame
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q107542786
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sisley_-_Die_Kirche_von_Moret_im_Morgengrauen.jpeg/1280px-Sisley_-_Die_Kirche_von_Moret_im_Morgengrauen.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Sisley_-_Die_Kirche_von_Moret_im_Morgengrauen.jpeg
+    license: Public domain
+    credit: Alfred Sisley
+sources:
+  parent:
+    - accessed: 2026-12-09
+      property: P179
+      wikidata: Q107542786
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q107542786
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q107542786
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q107542786
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q107542786
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q107542786
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q107542786

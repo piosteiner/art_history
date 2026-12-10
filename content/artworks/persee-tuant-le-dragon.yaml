@@ -1,0 +1,56 @@
+public_id: 136077
+title_lang: fr
+title: Persée tuant le dragon
+names:
+  - lang: it
+    role: translation
+    text: Perseo che uccide il drago
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47540058
+  - lang: es
+    role: translation
+    text: Perseo matando al dragón
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47540058
+creator: felix-vallotton
+created: 1910
+materials: [oil paint, canvas]
+dimensions: [160, 233]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: 1974-0012
+web_url: https://collections.geneve.ch/mah/oeuvre/persee-tuant-le-dragon/1974-0012
+wikidata_id: Q47540058
+metadata:
+  sources: [Wikidata Q47540058 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/F%C3%A9lix_Vallotton_Pers%C3%A9e_tuant_le_dragon_1910.JPG/1280px-F%C3%A9lix_Vallotton_Pers%C3%A9e_tuant_le_dragon_1910.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_Pers%C3%A9e_tuant_le_dragon_1910.JPG
+    license: CC BY-SA 4.0
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47540058
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47540058
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47540058
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q47540058
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47540058
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q47540058

@@ -1,0 +1,25 @@
+public_id: 134697
+name: Hilda Rix Nicholas
+given_name: Hilda Rix
+family_name: Nicholas
+birth: 1884-09-01
+death: 1961-08-03
+wikidata_id: Q15999661
+metadata:
+  sources: [Wikidata Q15999661 (retrieved 2026-12-09)]
+relationships:
+  - type: student_of
+    to: artist/theophile-steinlen
+    sources:
+      - accessed: 2026-12-09
+        property: P802
+        wikidata: Q706041
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q15999661
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q15999661

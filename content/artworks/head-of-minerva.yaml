@@ -1,0 +1,58 @@
+public_id: 136099
+title: Head of Minerva
+names:
+  - lang: fr
+    role: translation
+    text: Tête de Minerve
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q121791805
+created: 2nd century
+created_span: uncertain
+materials: [marble]
+dimensions: [20.2, 19]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "006130"
+web_url: https://www.mahmah.ch/collection/oeuvres/statue-fragment/006130
+location: [6.15157, 46.1993]
+wikidata_id: Q121791805
+metadata:
+  sources: [Wikidata Q121791805 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 2nd century
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Head_of_Minerva-MAHG_6130-IMG_9155-gradient.jpg/1280px-Head_of_Minerva-MAHG_6130-IMG_9155-gradient.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Head_of_Minerva-MAHG_6130-IMG_9155-gradient.jpg
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121791805
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q121791805
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q121791805
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121791805
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q121791805
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121791805
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q121791805

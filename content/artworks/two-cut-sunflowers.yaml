@@ -1,0 +1,62 @@
+public_id: 135308
+title: Two Cut Sunflowers
+names:
+  - text: Zwei abgeschnittene Sonnenblumen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26220251
+  - lang: fr
+    role: translation
+    text: Deux Tournesols coupés
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26220251
+creator: vincent-van-gogh
+created: 1887-08/1887-09
+created_label: c. 1887
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [50, 60]
+institution: kunstmuseum-bern
+inventory_number: G 2140
+web_url: http://www.vggallery.com/painting/p_0376.htm
+wikidata_id: Q26220251
+metadata:
+  sources: [Wikidata Q26220251 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q26220251
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Van_Gogh_-_Zwei_abgeschnittene_Sonnenblumen1.jpeg/1280px-Van_Gogh_-_Zwei_abgeschnittene_Sonnenblumen1.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Zwei_abgeschnittene_Sonnenblumen1.jpeg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q26220251
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q26220251
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q26220251
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q26220251
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q26220251
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q26220251

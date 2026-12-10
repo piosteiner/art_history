@@ -1,0 +1,42 @@
+public_id: 135734
+title: Modellpause
+names:
+  - text: The Model's Pause
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q135642020
+creator: max-pechstein
+created: 1925
+materials: [oil paint, canvas]
+dimensions: [84.5, 101]
+institution: kunstmuseum-luzern
+inventory_number: 357x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3314
+wikidata_id: Q135642020
+metadata:
+  sources: [Wikidata Q135642020 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135642020
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135642020
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135642020
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135642020
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135642020
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135642020

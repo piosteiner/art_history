@@ -1,0 +1,40 @@
+public_id: 136433
+title: L'Enfant et la Brebis
+creator: luc-jaggi
+created: 1982
+materials: [stone]
+institution: fmac-geneve
+location: [6.13162, 46.20895]
+wikidata_id: Q120986799
+metadata:
+  sources: [Wikidata Q120986799 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1982
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Enfant_et_Brebis-Luc_Jaggi-IMG_3129.JPG/1280px-Enfant_et_Brebis-Luc_Jaggi-IMG_3129.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Enfant_et_Brebis-Luc_Jaggi-IMG_3129.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q120986799
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q120986799
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q120986799
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q120986799
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q120986799

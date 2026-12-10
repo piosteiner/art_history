@@ -1,0 +1,56 @@
+public_id: 135992
+title: Child with a Toy
+names:
+  - lang: nl
+    role: translation
+    text: Kind met speeltuig
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94636814
+  - lang: fr
+    role: translation
+    text: L'enfant au jouet
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94636814
+  - lang: de
+    role: translation
+    text: Kind mit Spielzeug
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94636814
+creator: chaim-soutine
+created: c. 1919
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [81, 65]
+institution: sammlung-im-obersteg
+inventory_number: Im 1521
+wikidata_id: Q94636814
+metadata:
+  sources: [Wikidata Q94636814 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94636814
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94636814
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q94636814
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q94636814
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94636814
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q94636814

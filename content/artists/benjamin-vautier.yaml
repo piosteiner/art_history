@@ -1,0 +1,18 @@
+public_id: 135899
+name: Benjamin Vautier
+given_name: Benjamin
+family_name: Vautier
+birth: 1829-04-27
+death: 1898-04-25
+wikidata_id: Q817719
+metadata:
+  sources: [Wikidata Q817719 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q817719
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q817719

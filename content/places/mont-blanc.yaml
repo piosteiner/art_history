@@ -1,0 +1,16 @@
+public_id: 136075
+name: Mont Blanc
+kind: natural
+location: [6.865, 45.83278]
+wikidata_id: Q583
+metadata:
+  sources: [Wikidata Q583 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q583
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q583

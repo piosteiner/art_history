@@ -1,0 +1,62 @@
+public_id: 136113
+title: Double Portrait of Jakob Meyer zum Hasen and Dorothea Kannengießer
+names:
+  - lang: nl
+    role: translation
+    text: Dubbelportret van Jakob Meyer zum Hasen en Dorothea Kannengießer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23784169
+  - lang: de
+    role: translation
+    text: Doppelbildnis des Jakob Meyer zum Hasen und der Dorothea Kannengießer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q23784169
+creator: hans-holbein-the-younger
+created: 1516
+materials: [oil paint, lime panel, tempera]
+institution: kunstmuseum-basel
+inventory_number: "312"
+wikidata_id: Q23784169
+metadata:
+  sources: [Wikidata Q23784169 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/dorothea-kannengiesser
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q23784169
+  - type: depicts_person
+    to: person/jakob-meyer-zum-hasen
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q23784169
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Remember_Me_exhibition%2C_Rijksmuseum_14.jpg/1280px-Remember_Me_exhibition%2C_Rijksmuseum_14.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Remember_Me_exhibition,_Rijksmuseum_14.jpg
+    license: Public domain
+    credit: Jane023
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q23784169
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q23784169
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q23784169
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q23784169
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q23784169

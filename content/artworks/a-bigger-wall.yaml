@@ -1,0 +1,31 @@
+public_id: 135383
+title: A bigger wall
+creator: shirana-shahbazi
+created: 2020-01-30
+materials: [ceramic, paint, metal]
+dimensions: [575, 4000]
+wikidata_id: Q96400132
+metadata:
+  sources: [Wikidata Q96400132 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Wandkeramik_A_bigger_wall_%28Shirana_Shahbazi_2020%29_15.JPG/1280px-Wandkeramik_A_bigger_wall_%28Shirana_Shahbazi_2020%29_15.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Wandkeramik_A_bigger_wall_(Shirana_Shahbazi_2020)_15.JPG
+    license: CC BY-SA 4.0
+    credit: AnBuKu
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q96400132
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q96400132
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q96400132
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q96400132

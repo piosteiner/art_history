@@ -1,0 +1,42 @@
+public_id: 135379
+title_lang: de
+title: vor dem Blitz
+creator: paul-klee
+created: 1923
+materials: [watercolor paint, pencil, paper]
+dimensions: [28, 31.5]
+institution: fondation-beyeler
+inventory_number: "61.4"
+wikidata_id: Q133256025
+metadata:
+  sources: [Wikidata Q133256025 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/42/Paul_Klee_Vor_dem_Blitz.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_Vor_dem_Blitz.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133256025
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133256025
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133256025
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133256025
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133256025
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133256025

@@ -1,0 +1,51 @@
+public_id: 135543
+title_lang: de
+title: Junges Mädchen mit Katze
+names:
+  - lang: en
+    role: original
+    text: Young Girl with a Cat
+  - lang: fr
+    role: translation
+    text: La Jeune Fille au chat
+creator: jean-honore-fragonard
+created: c. 1770
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [42, 33]
+institution: museum-langmatt
+inventory_number: "69"
+web_url: https://www.langmatt.ch/en/collection/jean-honore-fragonard-young-girl-with-a-cat-circa-1770
+wikidata_id: Q124419541
+metadata:
+  sources: [Wikidata Q124419541 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Fragonard_194_ohne_Farbstreifen_bb5c1380c2.jpg/1280px-Fragonard_194_ohne_Farbstreifen_bb5c1380c2.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Fragonard_194_ohne_Farbstreifen_bb5c1380c2.jpg
+    license: Public domain
+    credit: Jean-Honoré Fragonard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q124419541
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q124419541
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q124419541
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q124419541
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q124419541
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q124419541

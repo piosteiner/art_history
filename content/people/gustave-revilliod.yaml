@@ -1,0 +1,30 @@
+public_id: 135089
+name: Gustave Revilliod
+given_name: Gustave
+family_name: Revilliod
+kind: person
+birth: 1817-04-08
+death: 1890-12-21
+wikidata_id: Q1361405
+metadata:
+  sources: [Wikidata Q1361405 (retrieved 2026-12-09)]
+relationships:
+  - type: founded
+    to: institution/musee-ariana
+    sources:
+      - accessed: 2026-12-09
+        property: P112
+        wikidata: Q671822
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1361405
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q1361405
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q1361405

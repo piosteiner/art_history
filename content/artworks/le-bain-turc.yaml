@@ -1,0 +1,50 @@
+public_id: 136079
+title_lang: fr
+title: Le Bain turc
+names:
+  - lang: it
+    role: translation
+    text: Il bagno turco
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47520836
+creator: felix-vallotton
+created: 1907
+materials: [oil paint, canvas]
+dimensions: [130.5, 195.5]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: 1977-0329
+web_url: https://collections.geneve.ch/mah/oeuvre/le-bain-turc/1977-0329
+wikidata_id: Q47520836
+metadata:
+  sources: [Wikidata Q47520836 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a9/Le_Bain_turc_-_F%C3%A9lix_Edouard_Vallotton.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Le_Bain_turc_-_F%C3%A9lix_Edouard_Vallotton.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47520836
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47520836
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47520836
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q47520836
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47520836
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q47520836

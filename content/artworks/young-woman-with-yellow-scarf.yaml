@@ -1,0 +1,44 @@
+public_id: 136237
+title_lang: en
+title: Young Woman with Yellow Scarf
+names:
+  - lang: fr
+    role: original
+    text: Jeune femme au foulard jaune
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q49019593
+creator: felix-vallotton
+created: 1911
+materials: [oil paint, canvas]
+dimensions: [100, 80]
+institution: mcba-lausanne
+wikidata_id: Q49019593
+metadata:
+  sources: [Wikidata Q49019593 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/53/F%C3%A9lix_Vallotton%2C_1911_-_Jeune_femme_au_foulard_jaune.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1911_-_Jeune_femme_au_foulard_jaune.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q49019593
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q49019593
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q49019593
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q49019593
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q49019593

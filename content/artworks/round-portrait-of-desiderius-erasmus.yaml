@@ -1,0 +1,64 @@
+public_id: 136195
+title: Round Portrait of Desiderius Erasmus
+names:
+  - lang: nl
+    role: translation
+    text: Rond portret van Desiderius Erasmus
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q110085974
+  - lang: fr
+    role: translation
+    text: Portrait de Desiderius Erasmus
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q110085974
+  - lang: de
+    role: translation
+    text: Bildnis des Erasmus von Rotterdam "im Rund"
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q110085974
+creator: hans-holbein-the-younger
+created: c. 1532
+created_span: uncertain
+materials: [oil paint]
+institution: kunstmuseum-basel
+inventory_number: "324"
+web_url: http://sammlungonline.kunstmuseumbasel.ch/eMuseumPlus?service=ExternalInterface&module=collection&objectId=982&viewType=detailView
+wikidata_id: Q110085974
+metadata:
+  sources: [Wikidata Q110085974 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/erasmus
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q110085974
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/BaselErasmusHolbein1532.jpg/1280px-BaselErasmusHolbein1532.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:BaselErasmusHolbein1532.jpg
+    license: CC BY-SA 4.0
+    credit: Hans Holbein the Younger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q110085974
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q110085974
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q110085974
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q110085974
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q110085974

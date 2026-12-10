@@ -1,0 +1,32 @@
+public_id: 135664
+title: Portrait of a Painter (after El Greco)
+creator: pablo-picasso
+created: 1950-02-22
+materials: [oil paint, plywood]
+dimensions: [100.5, 81]
+institution: sammlung-rosengart
+web_url: https://i.pinimg.com/564x/a5/69/8d/a5698dc25440992977cc36c97b1085ac.jpg
+wikidata_id: Q133888128
+metadata:
+  sources: [Wikidata Q133888128 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133888128
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133888128
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133888128
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133888128
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133888128

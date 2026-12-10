@@ -1,0 +1,51 @@
+public_id: 135802
+title_lang: de
+title: "Deutsch: Einst dem Grau der Nacht enttaucht…"
+names:
+  - lang: en
+    role: translation
+    text: Once emerged from the grey of night…
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138498840
+  - lang: fr
+    role: translation
+    text: Jadis surgi du gris de la nuit…
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138498840
+  - lang: de
+    role: original
+    text: Einst dem Grau der Nacht enttaucht…
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138498840
+creator: paul-klee
+created: 1918
+materials: [watercolor paint]
+institution: zentrum-paul-klee
+wikidata_id: Q138498840
+metadata:
+  sources: [Wikidata Q138498840 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Einst_dem_Grau_der_Nacht_enttaucht...%2C_Paul_Klee_%281918%29.jpg/1280px-Einst_dem_Grau_der_Nacht_enttaucht...%2C_Paul_Klee_%281918%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Einst_dem_Grau_der_Nacht_enttaucht...,_Paul_Klee_(1918).jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q138498840
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q138498840
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q138498840
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q138498840

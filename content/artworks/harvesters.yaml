@@ -1,0 +1,53 @@
+public_id: 135164
+title: Harvesters
+names:
+  - text: The Reapers
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q131364532
+  - lang: fr
+    role: translation
+    text: Moissonneurs
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q131364532
+  - lang: ja
+    role: translation
+    text: 刈入れをする人々
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q131364532
+creator: pierre-auguste-renoir
+created: 1873
+materials: [oil paint, canvas]
+dimensions: [60, 74]
+institution: foundation-e-g-buhrle-collection
+wikidata_id: Q131364532
+metadata:
+  sources: [Wikidata Q131364532 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/89/Pierre-Auguste_Renoir_-_The_Reapers.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_The_Reapers.jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q131364532
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q131364532
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q131364532
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q131364532
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q131364532

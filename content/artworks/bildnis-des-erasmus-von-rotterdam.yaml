@@ -1,0 +1,70 @@
+public_id: 136148
+title_lang: de
+title: Bildnis des Erasmus von Rotterdam
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Desiderius Erasmus, after Hans Holbein the Younger
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q11824908
+  - lang: nl
+    role: translation
+    text: Portret van Erasmus van Rotterdam
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q11824908
+  - lang: fr
+    role: translation
+    text: Portrait d'Erasme de Rotterdam
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q11824908
+created: c. 1530
+created_span: uncertain
+materials: [oil paint, tempera, lime panel]
+dimensions: [18.2, 14.5]
+institution: kunstmuseum-basel
+inventory_number: G 1972.9
+wikidata_id: Q11824908
+metadata:
+  sources: [Wikidata Q11824908 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/erasmus
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q11824908
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q11824908
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Hans_Holbein_d._J._%28Werkstatt%29_-_Bildnis_des_Erasmus_von_Rotterdam_%28ca._1530%29.jpg/1280px-Hans_Holbein_d._J._%28Werkstatt%29_-_Bildnis_des_Erasmus_von_Rotterdam_%28ca._1530%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hans_Holbein_d._J._(Werkstatt)_-_Bildnis_des_Erasmus_von_Rotterdam_(ca._1530).jpg
+    license: Public domain
+    credit: Workshop of Hans Holbein the Younger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q11824908
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q11824908
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q11824908
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q11824908
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q11824908

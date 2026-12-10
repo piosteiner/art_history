@@ -1,0 +1,16 @@
+public_id: 135508
+name: boulevard Montmartre
+kind: site
+location: [2.34139, 48.87167]
+wikidata_id: Q1027566
+metadata:
+  sources: [Wikidata Q1027566 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1027566
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q1027566

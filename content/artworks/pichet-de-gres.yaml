@@ -1,0 +1,57 @@
+public_id: 135223
+title_lang: fr
+title: Pichet de grès
+names:
+  - lang: en
+    role: translation
+    text: Stoneware Pitcher
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64376364
+creator: paul-cezanne
+created: 1894
+materials: [oil paint, canvas]
+dimensions: [38, 46]
+institution: fondation-beyeler
+inventory_number: "99.7"
+web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=721
+wikidata_id: Q64376364
+metadata:
+  sources: [Wikidata Q64376364 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: artwork/yayoi-pitcher-nara
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q64376364
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Paul_C%C3%A9zanne_-_Stoneware_Pitcher_-_Google_Art_Project.jpg/1280px-Paul_C%C3%A9zanne_-_Stoneware_Pitcher_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Stoneware_Pitcher_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64376364
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64376364
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q64376364
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q64376364
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64376364
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q64376364

@@ -1,0 +1,50 @@
+public_id: 136319
+title: Coco. Portrait de Claude Renoir
+creator: pierre-auguste-renoir
+created: c. 1908
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [29, 23]
+institution: mcba-lausanne
+inventory_number: 1955-017
+web_url: https://www.mcba.ch/collection/coco-portrait-de-claude-renoir/
+wikidata_id: Q124734232
+metadata:
+  sources: [Wikidata Q124734232 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/claude-renoir
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q124734232
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d4/Renoir_-_Coco._Portrait_de_Claude_Renoir%2C_1908.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Renoir_-_Coco._Portrait_de_Claude_Renoir,_1908.jpg
+    license: CC BY-SA 4.0
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q124734232
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q124734232
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q124734232
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q124734232
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q124734232
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q124734232

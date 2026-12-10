@@ -1,0 +1,18 @@
+public_id: 134765
+name: Bernhard Pankok
+given_name: Bernhard
+family_name: Pankok
+birth: 1872-05-16
+death: 1943-04-05
+wikidata_id: Q86346
+metadata:
+  sources: [Wikidata Q86346 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q86346
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q86346

@@ -1,0 +1,16 @@
+public_id: 134817
+name: Cachuela Esperanza
+kind: settlement
+location: [-65.59722, -10.53667]
+wikidata_id: Q992821
+metadata:
+  sources: [Wikidata Q992821 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q992821
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q992821

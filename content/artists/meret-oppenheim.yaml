@@ -1,0 +1,194 @@
+public_id: 134728
+name: Meret Oppenheim
+given_name: Meret
+family_name: Oppenheim
+names:
+  - text: Méret Oppenheim
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q61594
+  - text: Meret la Roche Oppenheim
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q61594
+  - text: Meret Elisabeth La Roche-Oppenheim
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q61594
+  - text: Méret Elisabeth Oppenheim
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q61594
+  - text: Mayret Oppenheim
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q61594
+  - lang: ja
+    role: translation
+    text: メレット・オッペンハイム
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q61594
+  - lang: zh
+    role: translation
+    text: 梅雷特·奧本海姆
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q61594
+  - lang: ko
+    role: translation
+    text: 메레트 오펜하임
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q61594
+  - lang: ru
+    role: translation
+    text: Мерет Оппенгейм
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q61594
+birth: 1913-10-06
+death: 1985-11-15
+wikidata_id: Q61594
+metadata:
+  sources: [Wikidata Q61594 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/germany
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q61594
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q61594
+  - type: born_in
+    to: place/berlin
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q61594
+      - url: https://recherche.sik-isea.ch/sik:person-4000327/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: born_in
+    to: place/charlottenburg
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q61594
+  - type: died_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q61594
+      - url: https://recherche.sik-isea.ch/sik:person-4000327/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: lived_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P551
+        wikidata: Q61594
+  - type: lived_in
+    to: place/bern
+    sources:
+      - accessed: 2026-12-09
+        property: P551
+        wikidata: Q61594
+  - type: lived_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P551
+        wikidata: Q61594
+  - type: lived_in
+    to: place/thun
+    sources:
+      - accessed: 2026-12-09
+        property: P551
+        wikidata: Q61594
+  - type: worked_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q61594
+  - type: worked_in
+    to: place/bern
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q61594
+  - type: worked_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q61594
+  - type: worked_in
+    to: place/steinen
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q61594
+  - type: worked_in
+    to: place/thun
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q61594
+  - type: studied_at
+    to: institution/academie-de-la-grande-chaumiere
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q61594
+  - type: studied_at
+    to: institution/basel-school-of-design
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q61594
+  - type: associated_with
+    to: movement/surrealism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q61594
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Meret_Oppenheim.jpg/1280px-Meret_Oppenheim.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Meret_Oppenheim.jpg
+    license: CC BY-SA 4.0
+    credit: Sandra Becker 01
+identifiers:
+  bnf: 11918165v
+  dodis: P61217
+  gnd: "118787136"
+  hls: "012190"
+  idref: "027053199"
+  lc: n82233272
+  rkd: "60868"
+  sikart: "4000327"
+  ulan: "500029314"
+  viaf: "61550307"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q61594
+    - url: https://recherche.sik-isea.ch/sik:person-4000327/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q61594
+    - url: https://recherche.sik-isea.ch/sik:person-4000327/in/sikart
+      source: sikart
+      accessed: 2026-12-09

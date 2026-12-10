@@ -1,0 +1,17 @@
+public_id: 135839
+name: Église Notre-Dame
+kind: building
+parent: moret-sur-loing
+location: [2.8181, 48.37198]
+wikidata_id: Q1697240
+metadata:
+  sources: [Wikidata Q1697240 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1697240
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q1697240

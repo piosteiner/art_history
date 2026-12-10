@@ -1,0 +1,18 @@
+public_id: 136378
+name: Paul Bianchi
+given_name: Paul
+family_name: Bianchi
+birth: 1920-10-21
+death: 1973-11-25
+wikidata_id: Q110176333
+metadata:
+  sources: [Wikidata Q110176333 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q110176333
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q110176333

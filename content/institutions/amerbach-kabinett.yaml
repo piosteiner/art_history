@@ -1,0 +1,43 @@
+public_id: 135010
+name_lang: de
+name: Amerbach-Kabinett
+names:
+  - lang: de
+    role: translation
+    text: Amerbachkabinett
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q20604988
+  - lang: ja
+    role: translation
+    text: アマーバッハ家
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q20604988
+  - lang: en
+    role: translation
+    text: Amerbach Cabinet
+kind: museum
+place: basel
+location: [7.59028, 47.55667]
+wikidata_id: Q20604988
+metadata:
+  sources: [Wikidata Q20604988 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/66/Hess_Haus_zur_M%C3%BCcke_1837.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hess_Haus_zur_M%C3%BCcke_1837.jpg
+    license: Public domain
+    credit: Hieronymus Hess
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q20604988
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q20604988
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q20604988

@@ -1,0 +1,18 @@
+public_id: 135409
+name: Marthe Bonnard
+given_name: Marthe
+family_name: Bonnard
+birth: 1869-02-22
+death: 1942-01-26
+wikidata_id: Q21495534
+metadata:
+  sources: [Wikidata Q21495534 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q21495534
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q21495534

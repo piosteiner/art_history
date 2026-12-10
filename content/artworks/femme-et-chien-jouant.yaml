@@ -1,0 +1,33 @@
+public_id: 135656
+title_lang: fr
+title: Femme et chien jouant
+creator: pablo-picasso
+created: 1953-03-08
+materials: [enamel paint, plywood]
+dimensions: [81, 100]
+institution: sammlung-rosengart
+web_url: https://picasso.shsu.edu/PDF/Catalogue%20of%201953%20-%20On-line%20Picasso%20Project.pdf
+wikidata_id: Q133885967
+metadata:
+  sources: [Wikidata Q133885967 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133885967
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133885967
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133885967
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133885967
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133885967

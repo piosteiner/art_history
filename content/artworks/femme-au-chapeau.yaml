@@ -1,0 +1,38 @@
+public_id: 135666
+title_lang: fr
+title: Femme au chapeau
+names:
+  - text: "Femme assise au chapeau : buste"
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133895758
+creator: pablo-picasso
+created: 1961-01-28
+materials: [oil paint, canvas]
+dimensions: [116, 89]
+institution: sammlung-rosengart
+web_url: https://picasso.shsu.edu/PDF/Catalogue%20of%201961%20-%20On-line%20Picasso%20Project.pdf
+wikidata_id: Q133895758
+metadata:
+  sources: [Wikidata Q133895758 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133895758
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133895758
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133895758
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133895758
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133895758

@@ -1,0 +1,36 @@
+public_id: 136475
+title: Water Lilies
+parent: water-lilies-2
+creator: claude-monet
+created: 1914
+dimensions: [15000, 20000]
+institution: fondation-beyeler
+wikidata_id: Q141170951
+metadata:
+  sources: [Wikidata Q141170951 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/9b/Monet_w1814.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Monet_w1814.jpg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  parent:
+    - accessed: 2026-12-09
+      property: P179
+      wikidata: Q141170951
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q141170951
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q141170951
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q141170951
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q141170951

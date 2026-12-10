@@ -1,0 +1,63 @@
+public_id: 136161
+title_lang: fr
+title: Les Maisons dans les arbres. Paysage no 3,
+names:
+  - lang: en
+    role: translation
+    text: The Houses in the Trees. Landscape No. 3
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q60606533
+  - lang: fr
+    role: original
+    text: Les Maisons dans les arbres
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q60606533
+creator: fernand-leger
+created: 1914
+materials: [oil paint, canvas]
+dimensions: [130.4, 96.9]
+institution: kunstmuseum-basel
+inventory_number: "2301"
+web_url: https://sammlungonline.kunstmuseumbasel.ch/eMP/eMuseumPlus?service=ExternalInterface&module=collection&viewType=detailView&objectId=1772
+wikidata_id: Q60606533
+metadata:
+  sources: [Wikidata Q60606533 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/cubism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q60606533
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/90/Les_maisons_dans_les_arbres._Paysage_No_3_-_Fernand_L%C3%A9ger.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Les_maisons_dans_les_arbres._Paysage_No_3_-_Fernand_L%C3%A9ger.jpg
+    license: Public domain
+    credit: Fernand Léger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q60606533
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q60606533
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q60606533
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q60606533
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q60606533
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q60606533

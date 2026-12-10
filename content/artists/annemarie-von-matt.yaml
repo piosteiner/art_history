@@ -1,0 +1,68 @@
+public_id: 134769
+name: Annemarie von Matt
+given_name: Annemarie
+family_name: von Matt
+names:
+  - text: Annemarie Gunz
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21685170
+  - text: Annemarie von Matt-Gunz
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21685170
+birth: 1905-04-10
+death: 1967-11-27
+wikidata_id: Q21685170
+metadata:
+  sources: [Wikidata Q21685170 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q21685170
+  - type: born_in
+    to: place/root
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q21685170
+      - url: https://recherche.sik-isea.ch/sik:person-4025915/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/stans
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q21685170
+      - url: https://recherche.sik-isea.ch/sik:person-4025915/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+identifiers:
+  bnf: 15639493m
+  gnd: 11946702X
+  hls: "048225"
+  idref: "076971740"
+  lc: nr2004035969
+  rkd: "311369"
+  sikart: "4025915"
+  ulan: "500355558"
+  viaf: "95152324"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q21685170
+    - url: https://recherche.sik-isea.ch/sik:person-4025915/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q21685170
+    - url: https://recherche.sik-isea.ch/sik:person-4025915/in/sikart
+      source: sikart
+      accessed: 2026-12-09

@@ -1,0 +1,44 @@
+public_id: 135821
+title_lang: de
+title: Betrachtung der Ruinen von Bt.
+names:
+  - lang: fr
+    role: original
+    text: Contemplation des ruines de Bt.
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138589662
+creator: paul-klee
+created: 1924
+materials: [watercolor paint, pencil, paper, cardboard]
+dimensions: [22, 15.2]
+institution: zentrum-paul-klee
+wikidata_id: Q138589662
+metadata:
+  sources: [Wikidata Q138589662 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/bf/Betrachtung_der_Ruinen_von_Bt.%2C_Paul_Klee_%281924%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Betrachtung_der_Ruinen_von_Bt.,_Paul_Klee_(1924).jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q138589662
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q138589662
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q138589662
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q138589662
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q138589662

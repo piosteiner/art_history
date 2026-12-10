@@ -1,0 +1,16 @@
+public_id: 134779
+name: Heidelberg University
+kind: university
+founded: 1386
+wikidata_id: Q151510
+metadata:
+  sources: [Wikidata Q151510 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q151510
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q151510

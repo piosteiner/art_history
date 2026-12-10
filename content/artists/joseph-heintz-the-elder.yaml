@@ -1,0 +1,18 @@
+public_id: 135396
+name: Joseph Heintz the Elder
+given_name: Joseph, the Elder
+family_name: Heintz
+birth: 1564-06-11
+death: 1609-10-15
+wikidata_id: Q535474
+metadata:
+  sources: [Wikidata Q535474 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q535474
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q535474

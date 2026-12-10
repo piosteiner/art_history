@@ -1,0 +1,23 @@
+public_id: 135384
+name: Eli Krog
+given_name: Eli
+family_name: Krog
+kind: person
+birth: 1891-05-20
+death: 1970-03-23
+wikidata_id: Q5360268
+metadata:
+  sources: [Wikidata Q5360268 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q5360268
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q5360268
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q5360268

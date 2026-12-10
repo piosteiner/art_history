@@ -1,0 +1,25 @@
+public_id: 134705
+name: Philippe Wolfers
+given_name: Philippe
+family_name: Wolfers
+birth: 1858-04-16
+death: 1929-12-13
+wikidata_id: Q2057733
+metadata:
+  sources: [Wikidata Q2057733 (retrieved 2026-12-09)]
+relationships:
+  - type: student_of
+    to: artist/eugene-grasset
+    sources:
+      - accessed: 2026-12-09
+        property: P802
+        wikidata: Q524154
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q2057733
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q2057733

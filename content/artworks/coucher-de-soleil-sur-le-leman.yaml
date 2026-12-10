@@ -1,0 +1,49 @@
+public_id: 136305
+title: Coucher de soleil sur le Léman
+names:
+  - lang: de
+    role: translation
+    text: Sonnenuntergang auf Léman
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q83312090
+creator: gustave-courbet
+created: 1874
+materials: [oil paint, canvas]
+dimensions: [54.5, 65.5]
+institution: musee-jenisch
+inventory_number: 1914-005
+web_url: https://www.sikart.ch/werke.aspx?id=16148375
+wikidata_id: Q83312090
+metadata:
+  sources: [Wikidata Q83312090 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Courbet_L%C3%A9man.jpg/1280px-Courbet_L%C3%A9man.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Courbet_L%C3%A9man.jpg
+    license: CC BY-SA 4.0
+    credit: Volpato
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q83312090
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q83312090
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q83312090
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q83312090
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q83312090
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q83312090

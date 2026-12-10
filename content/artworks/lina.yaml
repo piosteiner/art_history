@@ -1,0 +1,37 @@
+public_id: 135766
+title: Lina
+creator: chaim-soutine
+created: 1928
+materials: [oil paint, canvas]
+dimensions: [38, 46]
+institution: kunstmuseum-luzern
+inventory_number: 367x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2165
+wikidata_id: Q135646523
+metadata:
+  sources: [Wikidata Q135646523 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135646523
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135646523
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135646523
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135646523
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135646523
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135646523

@@ -1,0 +1,58 @@
+public_id: 135689
+title_lang: fr
+title: Portrait d'homme (l'Oncle Dominique)
+names:
+  - lang: en
+    role: translation
+    text: Portrait d'homme (Man's portrait)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q63695874
+  - lang: fr
+    role: original
+    text: Portrait de Dominique Aubert
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q63695874
+creator: paul-cezanne
+created: 1866/1867
+created_label: c. 1866
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [81.5, 66]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1938.8
+web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=121
+wikidata_id: Q63695874
+metadata:
+  sources: [Wikidata Q63695874 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Portrait_d%27homme%2C_par_Paul_C%C3%A9zanne%2C_FWN_413.jpg/1280px-Portrait_d%27homme%2C_par_Paul_C%C3%A9zanne%2C_FWN_413.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_d%27homme,_par_Paul_C%C3%A9zanne,_FWN_413.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q63695874
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q63695874
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q63695874
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q63695874
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q63695874
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q63695874

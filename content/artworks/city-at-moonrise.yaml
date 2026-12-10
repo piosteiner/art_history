@@ -1,0 +1,61 @@
+public_id: 135677
+title: City at Moonrise
+names:
+  - lang: fr
+    role: translation
+    text: Ville au lever de Lune
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18603114
+  - lang: de
+    role: translation
+    text: Stadt bei Mondaufgang
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18603114
+  - lang: ru
+    role: translation
+    text: Город у восхода Луны
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18603114
+creator: borsch-supan-jahnig-1973
+created: 1810s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [45, 33]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: "161"
+wikidata_id: Q18603114
+metadata:
+  sources: [Wikidata Q18603114 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e8/Caspar_David_Friedrich_-_Stadt_bei_Mondaufgang_%28ca.1817%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Stadt_bei_Mondaufgang_(ca.1817).jpg
+    license: Public domain
+    credit: Caspar David Friedrich
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q18603114
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q18603114
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q18603114
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q18603114
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q18603114
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q18603114

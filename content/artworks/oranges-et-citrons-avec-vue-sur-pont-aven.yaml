@@ -1,0 +1,56 @@
+public_id: 135474
+title_lang: fr
+title: Oranges et citrons avec vue sur Pont-Aven
+names:
+  - lang: en
+    role: translation
+    text: Still Life with Bowl of Fruit and Lemons
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609618
+  - lang: de
+    role: translation
+    text: Stillleben mit Fruchtschale und Zitronen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609618
+creator: paul-gauguin
+created: 1890
+materials: [oil paint, canvas]
+dimensions: [50, 61]
+institution: museum-langmatt
+inventory_number: "145"
+web_url: https://www.langmatt.ch/en/collection/paul-gauguin-still-life-with-bowl-of-fruit-and-lemons-circa-1889/90
+wikidata_id: Q67609618
+metadata:
+  sources: [Wikidata Q67609618 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/23/Gauguin_Stillleben_mit_Fruchtschale_und_Zitronen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gauguin_Stillleben_mit_Fruchtschale_und_Zitronen.jpg
+    license: Public domain
+    credit: Paul Gauguin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67609618
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67609618
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67609618
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67609618
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67609618
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67609618

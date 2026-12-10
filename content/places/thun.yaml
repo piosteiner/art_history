@@ -1,0 +1,16 @@
+public_id: 134660
+name: Thun
+kind: settlement
+location: [7.63, 46.759]
+wikidata_id: Q68978
+metadata:
+  sources: [Wikidata Q68978 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q68978
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q68978

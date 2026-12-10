@@ -1,0 +1,16 @@
+public_id: 135633
+name: Canal Saint-Martin
+kind: site
+location: [2.36667, 48.84722]
+wikidata_id: Q860172
+metadata:
+  sources: [Wikidata Q860172 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q860172
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q860172

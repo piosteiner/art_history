@@ -1,0 +1,48 @@
+public_id: 135572
+title: Porträt der Ottilia Giacometti
+names:
+  - lang: de
+    role: translation
+    text: Bildnis Ottilia Giacometti
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133279103
+creator: giovanni-giacometti
+created: 1912
+materials: [oil paint, canvas]
+dimensions: [61, 50]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: "177"
+wikidata_id: Q133279103
+metadata:
+  sources: [Wikidata Q133279103 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Bildnis_Ottilia_Giacometti%2C_1912.jpg/1280px-Bildnis_Ottilia_Giacometti%2C_1912.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bildnis_Ottilia_Giacometti,_1912.jpg
+    license: Public domain
+    credit: Giovanni Giacometti
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133279103
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133279103
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133279103
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133279103
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133279103
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133279103

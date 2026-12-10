@@ -1,0 +1,42 @@
+public_id: 135438
+title: La Décollation de saint Jean-Baptiste
+creator: eugene-delacroix
+created: 1858
+materials: [oil paint, canvas]
+dimensions: [55.5, 46]
+institution: kunstmuseum-bern
+inventory_number: G 1759
+web_url: https://www.akg-images.com/archive/-2UMDHUN9ODU4.html
+wikidata_id: Q92787530
+metadata:
+  sources: [Wikidata Q92787530 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ef/Delacroix_-_The_Beheading_of_John_the_Baptist%2C_1856-1858.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Delacroix_-_The_Beheading_of_John_the_Baptist,_1856-1858.jpg
+    license: CC BY-SA 4.0
+    credit: Eugène Delacroix
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92787530
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92787530
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92787530
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92787530
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92787530
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q92787530

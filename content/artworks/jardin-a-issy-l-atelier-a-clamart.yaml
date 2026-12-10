@@ -1,0 +1,51 @@
+public_id: 135305
+title_lang: fr
+title: Jardin à Issy (L'atelier à Clamart)
+names:
+  - lang: fr
+    role: original
+    text: Jardin à Issy
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q74425866
+creator: henri-matisse
+created: c. 1917
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [130.5, 89.5]
+institution: fondation-beyeler
+inventory_number: "88.3"
+web_url: https://www.fondationbeyeler.ch/fr/collection/oeuvre/detail/275/
+wikidata_id: Q74425866
+metadata:
+  sources: [Wikidata Q74425866 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/24/Matisse_-_Carra%2C_282.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Matisse_-_Carra,_282.jpg
+    license: Public domain
+    credit: Henri Matisse
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q74425866
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q74425866
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q74425866
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q74425866
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q74425866
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q74425866

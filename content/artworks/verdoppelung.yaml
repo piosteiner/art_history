@@ -1,0 +1,44 @@
+public_id: 135414
+title_lang: de
+title: Verdoppelung
+names:
+  - lang: en
+    role: translation
+    text: Verdoppelung (sculpture)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q123942655
+creator: roman-signer
+created: 2021
+materials: [stainless steel]
+web_url: https://regio-kunstwege.eu/kunstwerk/verdoppelung-von-roman-signer
+location: [8.63619, 47.69544]
+wikidata_id: Q123942655
+metadata:
+  sources: [Wikidata Q123942655 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/schaffhausen
+    period: 2021
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Roman_Signer_-_Verdoppelung.jpg/1280px-Roman_Signer_-_Verdoppelung.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Roman_Signer_-_Verdoppelung.jpg
+    license: CC0
+    credit: Tinux
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q123942655
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q123942655
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q123942655
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q123942655

@@ -1,0 +1,69 @@
+public_id: 135644
+title_lang: de
+title: Bildnis Gustave Mathieu
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Gustave Matthieu
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q91932373
+  - lang: fr
+    role: translation
+    text: Portrait de Gustave Matthieu
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q91932373
+  - lang: de
+    role: original
+    text: Porträt von Gustave Matthieu
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q91932373
+creator: gustave-courbet
+created: 1869
+materials: [oil paint, canvas]
+dimensions: [73, 60]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1963.2
+web_url: https://www.bundessammlungen.ch/de/collection/item/11338/
+wikidata_id: Q91932373
+metadata:
+  sources: [Wikidata Q91932373 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/gustave-mathieu
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q91932373
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f8/Portrait_de_Gustave_Mathieu_by_Courbet.png
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_de_Gustave_Mathieu_by_Courbet.png
+    license: Public domain
+    credit: Gustave Courbet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q91932373
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q91932373
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q91932373
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q91932373
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q91932373
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q91932373

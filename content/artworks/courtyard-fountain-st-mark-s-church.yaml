@@ -1,0 +1,61 @@
+public_id: 135428
+title: courtyard fountain St. Mark's church
+names:
+  - text: Hofbrunnen St. Mark's Church
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q55726055
+  - text: courtyard fountain Markuskirche
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q55726055
+  - lang: de
+    role: translation
+    text: Hofbrunnen Markuskirche
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q55726055
+creator: max-fueter
+created: 1956
+materials: [limestone]
+dimensions: [200, 70]
+location: [7.45659, 46.96316]
+wikidata_id: Q55726055
+metadata:
+  sources: [Wikidata Q55726055 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/bern
+    period: 1956
+  - type: co_creator
+    to: artist/bernhard-luginbuhl
+    sources:
+      - accessed: 2026-12-09
+        property: P170
+        wikidata: Q55726055
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Zierbrunnen_Markuskirche_06.jpg/1280px-Zierbrunnen_Markuskirche_06.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Zierbrunnen_Markuskirche_06.jpg
+    license: CC BY-SA 4.0
+    credit: AnBuKu
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q55726055
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q55726055
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q55726055
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q55726055
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q55726055

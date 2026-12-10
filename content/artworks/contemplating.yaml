@@ -1,0 +1,37 @@
+public_id: 135251
+title_lang: en
+title: Contemplating
+creator: paul-klee
+created: 1938
+materials: [pastel crayon, newsprint]
+dimensions: [47.2, 65.8]
+institution: fondation-beyeler
+wikidata_id: Q138500421
+metadata:
+  sources: [Wikidata Q138500421 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Contemplating_%281938%29_-_Paul_Klee_%28Fondation_Beyeler%29.jpg/1280px-Contemplating_%281938%29_-_Paul_Klee_%28Fondation_Beyeler%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Contemplating_(1938)_-_Paul_Klee_(Fondation_Beyeler).jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q138500421
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q138500421
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q138500421
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q138500421
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q138500421

@@ -1,0 +1,51 @@
+public_id: 135925
+title: Fleurs des champs
+names:
+  - lang: de
+    role: translation
+    text: Feldblumen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116025737
+creator: odilon-redon
+created: 1900/1909
+created_label: 1900s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [65, 50]
+institution: kunstmuseum-winterthur
+inventory_number: KV 449
+web_url: https://kmw.zetcom.net/de/collection/item/6306/
+wikidata_id: Q116025737
+metadata:
+  sources: [Wikidata Q116025737 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Odilon_Redon_-_Feldblumen.jpeg/1280px-Odilon_Redon_-_Feldblumen.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Feldblumen.jpeg
+    license: Public domain
+    credit: Odilon Redon
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116025737
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116025737
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116025737
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116025737
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116025737
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q116025737

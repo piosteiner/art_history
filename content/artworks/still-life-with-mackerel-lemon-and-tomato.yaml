@@ -1,0 +1,57 @@
+public_id: 135638
+title: Still Life with mackerel, lemon and tomato
+names:
+  - lang: nl
+    role: translation
+    text: Stilleven met makrelen, citroenen en tomaten
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26220215
+  - lang: de
+    role: translation
+    text: Stillleben mit Makrelen, Zitronen und Tomaten
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26220215
+creator: vincent-van-gogh
+created: 1886
+materials: [oil paint, canvas]
+dimensions: [39, 56.5]
+institution: sammlung-oskar-reinhart-am-romerholz
+web_url: https://www.theartnewspaper.com/2019/11/29/a-good-catch-the-mackerels-now-looks-set-to-be-authenticated-as-a-genuine-van-gogh
+wikidata_id: Q26220215
+metadata:
+  sources: [Wikidata Q26220215 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q26220215
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Van_Gogh_-_Stillleben_mit_Makrelen%2C_Zitronen_und_Tomaten.jpeg/1280px-Van_Gogh_-_Stillleben_mit_Makrelen%2C_Zitronen_und_Tomaten.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Stillleben_mit_Makrelen,_Zitronen_und_Tomaten.jpeg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q26220215
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q26220215
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q26220215
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q26220215
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q26220215

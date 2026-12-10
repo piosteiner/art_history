@@ -1,0 +1,98 @@
+public_id: 136106
+title_lang: nl
+title: David met het hoofd van Goliat  voor Saul (1 Samuel 17:57-58)
+names:
+  - lang: en
+    role: original
+    text: David with Goliath's head before Saul  (1 Samuel 17:57-58)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21406179
+  - lang: en
+    role: original
+    text: David with the Head of Goliath before Saul
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21406179
+  - lang: nl
+    role: original
+    text: David met het hoofd van Goliat voor Saul
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21406179
+  - lang: fr
+    role: translation
+    text: David présentant la tête de Goliath au roi Saül
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21406179
+  - lang: de
+    role: translation
+    text: David übergibt Goliaths Haupt dem König Saul
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21406179
+  - lang: es
+    role: translation
+    text: David con la cabeza de Goliat delante de Saúl
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21406179
+  - lang: ru
+    role: translation
+    text: Давид с головой Голиафа перед Саулом
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21406179
+creator: rembrandt
+created: 1627
+materials: [oil paint, oak panel]
+dimensions: [27.5, 39.5]
+institution: kunstmuseum-basel
+inventory_number: G 1958.37
+wikidata_id: Q21406179
+metadata:
+  sources: [Wikidata Q21406179 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/david
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q21406179
+  - type: depicts_person
+    to: person/saul
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q21406179
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/David_con_la_cabeza_de_Goliat_delante_de_Sa%C3%BAl%2C_por_Rembrandt.jpg/1280px-David_con_la_cabeza_de_Goliat_delante_de_Sa%C3%BAl%2C_por_Rembrandt.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:David_con_la_cabeza_de_Goliat_delante_de_Sa%C3%BAl,_por_Rembrandt.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q21406179
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q21406179
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q21406179
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q21406179
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q21406179
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q21406179

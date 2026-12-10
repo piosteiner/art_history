@@ -1,0 +1,44 @@
+public_id: 135423
+title: Champagne school house
+names:
+  - lang: fr
+    role: translation
+    text: École Champagne
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114036051
+  - lang: de
+    role: translation
+    text: Schulhaus Champagne
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114036051
+creator: bernhard-luginbuhl
+created: 1962
+web_url: https://www.denkmalpflege.apps.be.ch/de/collection/item/8025/
+location: [7.26022, 47.14586]
+wikidata_id: Q114036051
+metadata:
+  sources: [Wikidata Q114036051 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/biel-bienne
+    period: 1962
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Champagne-1.jpg/1280px-Champagne-1.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Champagne-1.jpg
+    license: CC BY-SA 4.0
+    credit: Andreas59Mathys
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114036051
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114036051
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q114036051

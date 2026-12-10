@@ -1,0 +1,76 @@
+public_id: 134672
+name_lang: fr
+name: Musée Ariana
+names:
+  - text: Musee Ariana
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q671822
+  - lang: es
+    role: translation
+    text: Museo Ariana
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q671822
+  - lang: ja
+    role: translation
+    text: アリアナ美術館
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q671822
+  - lang: zh
+    role: translation
+    text: 阿里亞娜博物館
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q671822
+  - lang: ru
+    role: translation
+    text: Музей Ариана
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q671822
+  - lang: en
+    role: translation
+    text: Ariana Museum
+kind: museum
+founded: 1884
+place: geneva
+location: [6.13884, 46.2254]
+address: Avenue de la Paix 10, 1202 Genève
+website_url: https://musee-ariana.ch
+wikidata_id: Q671822
+metadata:
+  sources: [Wikidata Q671822 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Musee_Ariana_3_Geneve.JPG/1280px-Musee_Ariana_3_Geneve.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Musee_Ariana_3_Geneve.JPG
+    license: CC BY-SA 3.0
+    credit: Gfuerst
+identifiers:
+  bnf: 12509919c
+  gnd: 1038600-2
+  idref: "034333649"
+  lc: n81071449
+  viaf: "138319348"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q671822
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q671822
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q671822
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q671822
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q671822

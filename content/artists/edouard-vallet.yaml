@@ -26,6 +26,9 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q3580056
+      - url: https://recherche.sik-isea.ch/sik:person-4023429/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/0/08/Autoportrait_au_tableau%2C_1919.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Autoportrait_au_tableau,_1919.jpg
@@ -47,7 +50,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q3580056
+    - url: https://recherche.sik-isea.ch/sik:person-4023429/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q3580056
+    - url: https://recherche.sik-isea.ch/sik:person-4023429/in/sikart
+      source: sikart
+      accessed: 2026-12-09

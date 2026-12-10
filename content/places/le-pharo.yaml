@@ -1,0 +1,16 @@
+public_id: 136268
+name: Le Pharo
+kind: site
+location: [5.35949, 43.2913]
+wikidata_id: Q1810056
+metadata:
+  sources: [Wikidata Q1810056 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1810056
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q1810056

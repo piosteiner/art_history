@@ -1,0 +1,43 @@
+public_id: 135424
+title_lang: fr
+title: Nature morte
+creator: fernand-leger
+created: 1924
+materials: [oil paint, canvas]
+dimensions: [92, 60]
+institution: fondation-beyeler
+inventory_number: "71.1"
+web_url: https://www.fondationbeyeler.ch/en/beyeler-collection/work?tx_wmdbbasefbey_pi5%5Bartwork%5D=215&cHash=4bcf54a09c77ee603495e85d23a2e4fd
+wikidata_id: Q133262855
+metadata:
+  sources: [Wikidata Q133262855 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/cf/Nature_morte%2C_1924_-_Fernand_L%C3%A9ger.png
+    source_url: https://commons.wikimedia.org/wiki/File:Nature_morte,_1924_-_Fernand_L%C3%A9ger.png
+    license: Public domain
+    credit: Fernand Léger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133262855
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133262855
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133262855
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133262855
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133262855
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133262855

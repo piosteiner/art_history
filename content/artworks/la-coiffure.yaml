@@ -1,0 +1,33 @@
+public_id: 135668
+title_lang: fr
+title: La coiffure
+creator: pablo-picasso
+created: 1954-03-07
+materials: [oil paint, canvas]
+dimensions: [130, 97]
+institution: sammlung-rosengart
+web_url: https://picasso.shsu.edu/PDF/Catalogue%20of%201954%20-%20On-line%20Picasso%20Project.pdf
+wikidata_id: Q135404478
+metadata:
+  sources: [Wikidata Q135404478 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135404478
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135404478
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135404478
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135404478
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135404478

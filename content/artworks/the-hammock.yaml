@@ -1,0 +1,62 @@
+public_id: 135619
+title_lang: en
+title: The Hammock
+names:
+  - lang: fr
+    role: original
+    text: Le Rêve or Le Rêve de jeune fille
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q91932353
+  - lang: fr
+    role: original
+    text: Le hamac
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q91932353
+  - lang: de
+    role: translation
+    text: Die Hängematte
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q91932353
+creator: gustave-courbet
+created: 1844
+materials: [oil paint, canvas]
+dimensions: [71, 97]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: "1924.11"
+web_url: https://www.bundessammlungen.ch/de/collection/item/11330/
+wikidata_id: Q91932353
+metadata:
+  sources: [Wikidata Q91932353 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Courbet_-_Le_hamac_-_Am_R%C3%B6merholz.jpg/1280px-Courbet_-_Le_hamac_-_Am_R%C3%B6merholz.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Courbet_-_Le_hamac_-_Am_R%C3%B6merholz.jpg
+    license: Public domain
+    credit: Gustave Courbet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q91932353
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q91932353
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q91932353
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q91932353
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q91932353
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q91932353

@@ -1,0 +1,23 @@
+public_id: 135579
+name: Claude Renoir
+given_name: Claude
+family_name: Renoir
+kind: person
+birth: 1901-08-04
+death: 1969-10-09
+wikidata_id: Q2978048
+metadata:
+  sources: [Wikidata Q2978048 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q2978048
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q2978048
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q2978048

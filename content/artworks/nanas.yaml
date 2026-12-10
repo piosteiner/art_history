@@ -1,0 +1,23 @@
+public_id: 135197
+title: nanas
+names:
+  - lang: nl
+    role: translation
+    text: Nana
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q439104
+creator: niki-de-saint-phalle
+wikidata_id: Q439104
+metadata:
+  sources: [Wikidata Q439104 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/2021-04-26_Nanas_Hannover_02.jpg/1280px-2021-04-26_Nanas_Hannover_02.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:2021-04-26_Nanas_Hannover_02.jpg
+    license: CC BY-SA 4.0
+    credit: Bärbel Miemietz
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q439104

@@ -1,0 +1,16 @@
+public_id: 134799
+name: Bacău
+kind: settlement
+location: [26.91667, 46.58333]
+wikidata_id: Q10737004
+metadata:
+  sources: [Wikidata Q10737004 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q10737004
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q10737004

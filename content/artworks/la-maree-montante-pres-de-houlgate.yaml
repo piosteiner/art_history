@@ -1,0 +1,39 @@
+public_id: 135837
+title: La marée montante près de Houlgate
+names:
+  - lang: de
+    role: translation
+    text: Marée montante, Houlgate
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47543600
+creator: felix-vallotton
+created: 1913
+materials: [oil paint, canvas]
+institution: kunstmuseum-solothurn
+web_url: https://www.kunstmuseum-so.ch/de/sammlung/werke/27400-mare-montante-houlgate
+wikidata_id: Q47543600
+metadata:
+  sources: [Wikidata Q47543600 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/9f/F%C3%A9lix_Vallotton%2C_1913_-_La_mar%C3%A9e_montante_pr%C3%A8s_de_Houlgate.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1913_-_La_mar%C3%A9e_montante_pr%C3%A8s_de_Houlgate.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47543600
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47543600
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47543600
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47543600

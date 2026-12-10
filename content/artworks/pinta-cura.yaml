@@ -1,0 +1,52 @@
+public_id: 136336
+title_lang: es
+title: Pinta Cura
+creator: frederic-post
+created: 2016
+materials: [light-emitting diode, wood, metal]
+dimensions: [1320, 1400]
+institution: fmac-geneve
+inventory_number: 2016-201
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=519993&page=detail&collections=&table=libre&critere=Montbrillant&x=0&y=0
+location: [6.14054, 46.21001]
+wikidata_id: Q124362637
+metadata:
+  sources: [Wikidata Q124362637 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 2016
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Fr%C3%A9d%C3%A9ric_Post%2C_Pinta_Cura%2C_2016_%2829581629437%29.jpg/1280px-Fr%C3%A9d%C3%A9ric_Post%2C_Pinta_Cura%2C_2016_%2829581629437%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Fr%C3%A9d%C3%A9ric_Post,_Pinta_Cura,_2016_(29581629437).jpg
+    license: CC BY 2.0
+    credit: art_inthecity from Montréal, CA
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q124362637
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q124362637
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q124362637
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q124362637
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q124362637
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q124362637
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q124362637

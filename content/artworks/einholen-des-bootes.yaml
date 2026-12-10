@@ -1,0 +1,37 @@
+public_id: 135736
+title: Einholen des Bootes
+creator: max-pechstein
+created: 1925
+materials: [oil paint, canvas]
+dimensions: [81, 100.5]
+institution: kunstmuseum-luzern
+inventory_number: 358x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1686
+wikidata_id: Q135642023
+metadata:
+  sources: [Wikidata Q135642023 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135642023
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135642023
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135642023
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135642023
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135642023
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135642023

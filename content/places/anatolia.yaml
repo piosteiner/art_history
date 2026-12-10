@@ -1,0 +1,16 @@
+public_id: 136133
+name: Anatolia
+kind: natural
+location: [35, 39]
+wikidata_id: Q51614
+metadata:
+  sources: [Wikidata Q51614 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q51614
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q51614

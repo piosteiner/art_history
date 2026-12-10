@@ -1,0 +1,34 @@
+public_id: 135436
+title: Penis Landscape
+names:
+  - text: "Work 219: Landscape XX"
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7163005
+  - lang: ru
+    role: translation
+    text: Пенисный пейзаж
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7163005
+creator: h-r-giger
+created: 1973
+wikidata_id: Q7163005
+metadata:
+  sources: [Wikidata Q7163005 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/surrealism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q7163005
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q7163005
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q7163005

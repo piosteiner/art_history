@@ -1,0 +1,43 @@
+public_id: 135999
+title: The Jew in Red
+names:
+  - lang: fr
+    role: translation
+    text: Le Juif en rouge
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94637005
+creator: marc-chagall
+created: 1914
+materials: [oil paint, cardboard]
+dimensions: [101, 81]
+institution: sammlung-im-obersteg
+inventory_number: Im 1082
+wikidata_id: Q94637005
+metadata:
+  sources: [Wikidata Q94637005 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94637005
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94637005
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q94637005
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q94637005
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94637005
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q94637005

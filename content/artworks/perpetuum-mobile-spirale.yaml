@@ -1,0 +1,47 @@
+public_id: 136389
+title_lang: la
+title: Perpetuum mobile (Spirale)
+creator: antonio-chezzi
+created: 1979
+materials: [stainless steel]
+institution: fmac-geneve
+inventory_number: 1979-005
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=168227&page=detail&collections=&table=annee&lettre=1979&critere=all
+location: [6.15095, 46.2138]
+wikidata_id: Q122173207
+metadata:
+  sources: [Wikidata Q122173207 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1979
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Fointaine-sculpture_d%27Antinio_Ghezzi_%282%29.jpg/1280px-Fointaine-sculpture_d%27Antinio_Ghezzi_%282%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Fointaine-sculpture_d%27Antinio_Ghezzi_(2).jpg
+    license: CC BY-SA 4.0
+    credit: Sylvain Vuilleumier
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122173207
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122173207
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122173207
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122173207
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122173207
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122173207

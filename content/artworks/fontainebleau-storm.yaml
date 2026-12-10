@@ -1,0 +1,55 @@
+public_id: 136273
+title: Fontainebleau - Storm
+names:
+  - lang: fr
+    role: translation
+    text: Fontainebleau – Orage sur les plaines
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67895954
+  - lang: de
+    role: translation
+    text: Fontainebleau - Sturm über den Ebenen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67895954
+creator: jean-baptiste-camille-corot
+created: 1822
+materials: [oil paint, paper, canvas]
+dimensions: [20, 33]
+institution: mcba-lausanne
+inventory_number: 1997-011
+web_url: https://www.mcba.ch/collection/fontainebleau-orage-sur-les-plaines/
+wikidata_id: Q67895954
+metadata:
+  sources: [Wikidata Q67895954 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Corot_-_Fontainebleau_%E2%80%93_Orage_sur_les_plaines%2C_1822%2C_Inv._1997-011.jpg/1280px-Corot_-_Fontainebleau_%E2%80%93_Orage_sur_les_plaines%2C_1822%2C_Inv._1997-011.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Corot_-_Fontainebleau_%E2%80%93_Orage_sur_les_plaines,_1822,_Inv._1997-011.jpg
+    license: Public domain
+    credit: Jean-Baptiste Camille Corot
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67895954
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67895954
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67895954
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67895954
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67895954
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67895954

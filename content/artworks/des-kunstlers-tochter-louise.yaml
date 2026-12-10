@@ -1,0 +1,50 @@
+public_id: 135505
+title_lang: de
+title: Des Künstlers Tochter Louise
+names:
+  - lang: en
+    role: translation
+    text: The artist's daughter Louise
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111153293
+creator: albert-anker
+created: 1874
+materials: [oil paint, canvas]
+dimensions: [80.5, 65]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: OR22
+web_url: https://kmw.zetcom.net/de/collection/item/15451/
+wikidata_id: Q111153293
+metadata:
+  sources: [Wikidata Q111153293 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/The_Artist%E2%80%99s_Daughter_Louise.jpg/1280px-The_Artist%E2%80%99s_Daughter_Louise.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:The_Artist%E2%80%99s_Daughter_Louise.jpg
+    license: Public domain
+    credit: Albert Anker
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111153293
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111153293
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111153293
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111153293
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111153293
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111153293

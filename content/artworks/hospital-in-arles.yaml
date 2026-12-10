@@ -1,0 +1,62 @@
+public_id: 135600
+title: Hospital in Arles
+names:
+  - lang: nl
+    role: translation
+    text: Ziekenhuis van Arles
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3694590
+  - lang: fr
+    role: translation
+    text: L'Hôpital d'Arles
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3694590
+  - lang: de
+    role: translation
+    text: Hospital von Arles
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3694590
+  - lang: it
+    role: translation
+    text: Corsia dell'ospedale di Arles
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3694590
+  - lang: ko
+    role: translation
+    text: 아를의 병원
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3694590
+creator: vincent-van-gogh
+created: 1889
+dimensions: [74, 92]
+institution: sammlung-oskar-reinhart-am-romerholz
+wikidata_id: Q3694590
+metadata:
+  sources: [Wikidata Q3694590 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Van_Gogh_-_Garten_des_Hospitals_in_Arles1.jpeg/1280px-Van_Gogh_-_Garten_des_Hospitals_in_Arles1.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Garten_des_Hospitals_in_Arles1.jpeg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q3694590
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q3694590
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q3694590
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q3694590

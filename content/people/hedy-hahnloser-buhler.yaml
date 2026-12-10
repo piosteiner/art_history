@@ -1,0 +1,70 @@
+public_id: 135003
+name: Hedy Hahnloser-Bühler
+given_name: Hedy
+family_name: Hahnloser-Bühler
+names:
+  - text: Hedy Bühler
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q40164798
+  - text: Hedy Hahnloser
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q40164798
+kind: person
+occupations: [painter, art collector]
+birth: 1873-02-05
+death: 1952-05-09
+wikidata_id: Q40164798
+metadata:
+  sources: [Wikidata Q40164798 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q40164798
+  - type: born_in
+    to: place/winterthur
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q40164798
+  - type: died_in
+    to: place/winterthur
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q40164798
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/7c/Vallotton_-_Hedy_Hahnloser%2C_1908%2C_AKG8427730.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Hedy_Hahnloser,_1908,_AKG8427730.jpg
+    license: Public domain
+    credit: Félix Vallotton
+identifiers:
+  bnf: 13603917j
+  gnd: "119304821"
+  hls: "027723"
+  idref: "076541908"
+  lc: nr97037971
+  sikart: "10614643"
+  ulan: "500073343"
+  viaf: "95182511"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q40164798
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q40164798
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q40164798
+  occupations:
+    - accessed: 2026-12-09
+      property: P106
+      wikidata: Q40164798

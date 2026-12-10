@@ -1,0 +1,23 @@
+public_id: 135511
+name: Publius Decius Mus
+given_name: Publius Decius
+family_name: Mus
+kind: person
+birth: c. 340 BCE
+death: -295
+wikidata_id: Q504145
+metadata:
+  sources: [Wikidata Q504145 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q504145
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q504145
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q504145

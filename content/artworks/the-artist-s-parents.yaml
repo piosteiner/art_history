@@ -1,0 +1,26 @@
+public_id: 136235
+title: The Artist's Parents
+creator: felix-vallotton
+created: 1886
+institution: mcba-lausanne
+wikidata_id: Q49019417
+metadata:
+  sources: [Wikidata Q49019417 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/cc/F%C3%A9lix_Vallotton%2C_1886_-_The_Artist%27s_Parents.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1886_-_The_Artist%27s_Parents.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q49019417
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q49019417
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q49019417

@@ -1,0 +1,57 @@
+public_id: 134893
+name: Beat Streuli
+given_name: Beat
+family_name: Streuli
+names:
+  - text: Beat Christoph Streuli
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q376770
+birth: 1957-08-19
+wikidata_id: Q376770
+metadata:
+  sources: [Wikidata Q376770 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q376770
+  - type: born_in
+    to: place/altdorf
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q376770
+      - url: https://recherche.sik-isea.ch/sik:person-4002907/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/brussels
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q376770
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f1/1999chicago1A01.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:1999chicago1A01.jpg
+    license: CC BY-SA 4.0
+    credit: Beat Streuli
+identifiers:
+  bnf: "125122356"
+  gnd: "119136856"
+  idref: 03435882X
+  lc: n94076492
+  rkd: "224795"
+  sikart: "4002907"
+  ulan: "500347126"
+  viaf: "279196712"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q376770
+    - url: https://recherche.sik-isea.ch/sik:person-4002907/in/sikart
+      source: sikart
+      accessed: 2026-12-09

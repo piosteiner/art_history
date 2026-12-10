@@ -1,0 +1,27 @@
+public_id: 136034
+title: Martyrium der 10'000 Ritter
+created: c. 1508
+created_span: uncertain
+materials: [tempera, panel]
+institution: swiss-national-museum
+wikidata_id: Q125187851
+metadata:
+  sources: [Wikidata Q125187851 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Altartafel_10000_Ritter_Z%C3%BCrich_Kappelerhof.jpg/1280px-Altartafel_10000_Ritter_Z%C3%BCrich_Kappelerhof.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Altartafel_10000_Ritter_Z%C3%BCrich_Kappelerhof.jpg
+    license: Public domain
+    credit: Nelkenmeister
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q125187851
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q125187851
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q125187851

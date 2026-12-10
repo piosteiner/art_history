@@ -1,0 +1,61 @@
+public_id: 136168
+title: Portrait of Leonhard Euler (1707-1783)
+names:
+  - lang: de
+    role: translation
+    text: Porträt des Leonhard Euler (1707-1783)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q113080531
+  - lang: ru
+    role: translation
+    text: Портрет Леонарда Эйлера
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q113080531
+creator: jakob-emanuel-handmann
+created: 1753
+materials: [pastel crayon, paper]
+dimensions: [57, 44]
+institution: kunstmuseum-basel
+inventory_number: "276"
+wikidata_id: Q113080531
+metadata:
+  sources: [Wikidata Q113080531 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/leonhard-euler
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q113080531
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Leonhard_Euler.jpg/1280px-Leonhard_Euler.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Leonhard_Euler.jpg
+    license: Public domain
+    credit: Jakob Emanuel Handmann
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q113080531
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q113080531
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q113080531
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q113080531
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q113080531
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q113080531

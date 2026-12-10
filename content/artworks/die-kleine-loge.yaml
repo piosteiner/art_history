@@ -1,0 +1,57 @@
+public_id: 135510
+title_lang: de
+title: Die kleine Loge
+names:
+  - lang: en
+    role: original
+    text: The Small Theater Box
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609597
+  - lang: fr
+    role: original
+    text: La petite loge
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67609597
+creator: pierre-auguste-renoir
+created: c. 1873
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [27, 21]
+institution: museum-langmatt
+inventory_number: "179"
+web_url: https://www.langmatt.ch/en/collection/pierre-auguste-renoir-the-small-theater-box-circa-1873/74
+wikidata_id: Q67609597
+metadata:
+  sources: [Wikidata Q67609597 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f9/Renoir_-_Die_kleine_Loge%2C_Um_1873-74.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Renoir_-_Die_kleine_Loge,_Um_1873-74.jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67609597
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67609597
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67609597
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67609597
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67609597
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67609597

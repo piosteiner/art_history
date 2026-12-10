@@ -1,0 +1,52 @@
+public_id: 136435
+title_lang: it
+title: Portatore di zucche
+creator: michelangelo-pistoletto
+created: 1984
+materials: [marble]
+dimensions: [367, 223, 106]
+institution: fmac-geneve
+inventory_number: 1985-020
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=231126&page=detail&collections=&table=libre&critere=portatore&x=0&y=0
+location: [6.14721, 46.22574]
+wikidata_id: Q121031539
+metadata:
+  sources: [Wikidata Q121031539 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1984
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/CJB-10-Sculpture-All%C3%A9e_centrale.jpg/1280px-CJB-10-Sculpture-All%C3%A9e_centrale.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:CJB-10-Sculpture-All%C3%A9e_centrale.jpg
+    license: CC BY-SA 4.0
+    credit: MHM55
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121031539
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q121031539
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q121031539
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121031539
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q121031539
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121031539
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q121031539

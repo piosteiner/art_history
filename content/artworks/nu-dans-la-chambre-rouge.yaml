@@ -1,0 +1,39 @@
+public_id: 135793
+title: Nu dans la chambre rouge
+names:
+  - lang: de
+    role: translation
+    text: Akt im roten Salon
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92640510
+creator: felix-vallotton
+created: 1897
+materials: [oil paint, cardboard]
+dimensions: [43, 60]
+institution: villa-flora
+web_url: https://web.archive.org/web/20250115101635/https://www.akg-images.com/archive/-2UMDHUWPXJJ55.html
+wikidata_id: Q92640510
+metadata:
+  sources: [Wikidata Q92640510 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640510
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640510
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92640510
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640510
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640510

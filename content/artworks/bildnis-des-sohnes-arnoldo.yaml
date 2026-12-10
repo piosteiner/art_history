@@ -1,0 +1,42 @@
+public_id: 135699
+title: Bildnis des Sohnes Arnoldo
+creator: arnold-bocklin
+created: 1861
+materials: [oil paint, canvas]
+dimensions: [47.5, 47]
+institution: kunstmuseum-luzern
+inventory_number: M 41x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2222
+wikidata_id: Q135642129
+metadata:
+  sources: [Wikidata Q135642129 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/7e/B%C3%B6cklin_-_Bildnis_des_Sohnes_Arnoldo%2C_1861%2C_M_41x.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:B%C3%B6cklin_-_Bildnis_des_Sohnes_Arnoldo,_1861,_M_41x.jpg
+    license: Public domain
+    credit: Arnold Böcklin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135642129
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135642129
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135642129
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135642129
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135642129
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135642129

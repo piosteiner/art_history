@@ -1,0 +1,56 @@
+public_id: 135495
+title_lang: de
+title: Das Meer bei l’Estaque
+names:
+  - lang: fr
+    role: translation
+    text: La Mer à l'Estaque
+creator: paul-cezanne
+created: 1878/1879
+created_label: c. 1878
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [38, 46]
+institution: museum-langmatt
+inventory_number: "120"
+web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=388
+wikidata_id: Q64157176
+metadata:
+  sources: [Wikidata Q64157176 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/l-estaque
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q64157176
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/La_Mer_%C3%A0_l%27Estaque%2C_par_Paul_C%C3%A9zanne%2C_FWN_122.jpg/1280px-La_Mer_%C3%A0_l%27Estaque%2C_par_Paul_C%C3%A9zanne%2C_FWN_122.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:La_Mer_%C3%A0_l%27Estaque,_par_Paul_C%C3%A9zanne,_FWN_122.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64157176
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64157176
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q64157176
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q64157176
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64157176
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q64157176

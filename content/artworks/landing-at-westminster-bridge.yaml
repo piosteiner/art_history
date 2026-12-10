@@ -1,0 +1,43 @@
+public_id: 135552
+title: Landing at Westminster Bridge
+names:
+  - lang: de
+    role: translation
+    text: Landung bei der Westminsterbrücke
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124341474
+creator: jacques-laurent-agasse
+created: 1818
+materials: [oil paint, canvas]
+dimensions: [35, 53.5]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+wikidata_id: Q124341474
+metadata:
+  sources: [Wikidata Q124341474 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Landing_at_Westminster_Bridge.jpg/1280px-Landing_at_Westminster_Bridge.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Landing_at_Westminster_Bridge.jpg
+    license: Public domain
+    credit: Jacques-Laurent Agasse
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q124341474
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q124341474
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q124341474
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q124341474
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q124341474

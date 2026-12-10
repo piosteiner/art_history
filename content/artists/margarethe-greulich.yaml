@@ -18,12 +18,21 @@ relationships:
       - accessed: 2026-11-12
         property: P27
         wikidata: Q63485296
+  - type: born_in
+    to: place/zurich
+    sources:
+      - url: https://recherche.sik-isea.ch/sik:person-4026693/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/zurich
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q63485296
+      - url: https://recherche.sik-isea.ch/sik:person-4026693/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 identifiers:
   gnd: 108959724X
   sikart: "4026693"
@@ -33,7 +42,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q63485296
+    - url: https://recherche.sik-isea.ch/sik:person-4026693/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q63485296
+    - url: https://recherche.sik-isea.ch/sik:person-4026693/in/sikart
+      source: sikart
+      accessed: 2026-12-09

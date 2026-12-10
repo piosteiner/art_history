@@ -1,0 +1,46 @@
+public_id: 135168
+title: Vue de la tour Montalban, Amsterdam
+names:
+  - text: Total view of Amsterdam
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q131534975
+  - text: City view / Harbour
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q131534975
+  - text: Lost Art-ID616396
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q131534975
+  - lang: de
+    role: translation
+    text: Totalansicht von Amsterdam
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q131534975
+creator: claude-monet
+created: 1874
+institution: foundation-e-g-buhrle-collection
+web_url: https://www.sothebys.com/en/buy/auction/2024/modern-evening-auction/claude-monet-vue-de-la-tour-montalban-amsterdam
+wikidata_id: Q131534975
+metadata:
+  sources: [Wikidata Q131534975 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/95/Vue_de_la_tour_Montalban%2C_Amsterdam_%281874%29_Claude_Monet_%28W_307%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vue_de_la_tour_Montalban,_Amsterdam_(1874)_Claude_Monet_(W_307).jpg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q131534975
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q131534975
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q131534975

@@ -1,0 +1,26 @@
+public_id: 135791
+title: Notre-Dame de Grâce, Honfleur
+creator: felix-vallotton
+created: 1910
+dimensions: [22, 27]
+institution: villa-flora
+wikidata_id: Q92640506
+metadata:
+  sources: [Wikidata Q92640506 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640506
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640506
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640506
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640506

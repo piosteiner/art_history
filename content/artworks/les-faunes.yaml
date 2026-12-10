@@ -1,0 +1,36 @@
+public_id: 135767
+title: Les faunes
+creator: pierre-bonnard
+created: 1905
+materials: [oil paint, canvas]
+dimensions: [129, 146]
+institution: villa-flora
+wikidata_id: Q92640562
+metadata:
+  sources: [Wikidata Q92640562 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ed/Pierre_Bonnard_The_Fauns.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_The_Fauns.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640562
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640562
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92640562
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640562
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640562

@@ -1,0 +1,43 @@
+public_id: 136287
+title: Madame Vuillard cousant, rue Truffaut
+creator: edouard-vuillard
+created: c. 1900
+created_span: uncertain
+materials: [oil paint, cardboard]
+dimensions: [50, 37]
+institution: mcba-lausanne
+inventory_number: "401"
+web_url: https://www.mcba.ch/collection/madame-vuillard-cousant-rue-truffaut/
+wikidata_id: Q67896188
+metadata:
+  sources: [Wikidata Q67896188 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Vuillard_-_Madame_Vuillard_cousant%2C_rue_Truffaut%2C_vers_1900.jpg/1280px-Vuillard_-_Madame_Vuillard_cousant%2C_rue_Truffaut%2C_vers_1900.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vuillard_-_Madame_Vuillard_cousant,_rue_Truffaut,_vers_1900.jpg
+    license: Public domain
+    credit: Édouard Vuillard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67896188
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67896188
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67896188
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67896188
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67896188
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67896188

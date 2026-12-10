@@ -1,0 +1,38 @@
+public_id: 135745
+title: Das Breithorn
+creator: ferdinand-hodler
+created: c. 1911
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [67, 89]
+institution: kunstmuseum-luzern
+inventory_number: M 46x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2503
+wikidata_id: Q135642676
+metadata:
+  sources: [Wikidata Q135642676 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135642676
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135642676
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135642676
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135642676
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135642676
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135642676

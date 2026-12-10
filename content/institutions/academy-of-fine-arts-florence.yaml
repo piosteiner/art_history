@@ -1,0 +1,16 @@
+public_id: 134713
+name: Academy of Fine Arts, Florence
+kind: art academy
+founded: 1784
+wikidata_id: Q4585397
+metadata:
+  sources: [Wikidata Q4585397 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q4585397
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q4585397

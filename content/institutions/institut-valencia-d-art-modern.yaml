@@ -1,0 +1,16 @@
+public_id: 135389
+name: Institut Valencià d'Art Modern
+kind: museum
+founded: 1986-12-30
+wikidata_id: Q1600831
+metadata:
+  sources: [Wikidata Q1600831 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1600831
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1600831

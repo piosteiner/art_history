@@ -1,0 +1,16 @@
+public_id: 134859
+name: La Jolla
+kind: site
+location: [-117.27694, 32.84]
+wikidata_id: Q840668
+metadata:
+  sources: [Wikidata Q840668 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q840668
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q840668

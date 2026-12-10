@@ -1,0 +1,107 @@
+public_id: 134790
+name: Hugo Ball
+given_name: Hugo
+family_name: Ball
+names:
+  - lang: ja
+    role: translation
+    text: フーゴ・バル
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q70989
+  - lang: zh
+    role: translation
+    text: 雨果·鲍尔
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q70989
+  - lang: ko
+    role: translation
+    text: 후고 발
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q70989
+  - lang: ru
+    role: translation
+    text: Хуго Балль
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q70989
+birth: 1886-02-22
+death: 1927-09-14
+wikidata_id: Q70989
+metadata:
+  sources: [Wikidata Q70989 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/germany
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q70989
+  - type: born_in
+    to: place/pirmasens
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q70989
+      - url: https://recherche.sik-isea.ch/sik:person-4023637/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/gentilino
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q70989
+      - url: https://recherche.sik-isea.ch/sik:person-4023637/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/sant-abbondio
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q70989
+  - type: worked_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q70989
+  - type: associated_with
+    to: movement/dada
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q70989
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/92/Hugoball.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hugoball.jpg
+    license: Public domain
+    credit: Anonymous
+identifiers:
+  bnf: 12139866j
+  gnd: "118506234"
+  hls: "011545"
+  idref: "029860911"
+  lc: n50019958
+  rkd: "214187"
+  sikart: "4023637"
+  ulan: "500313817"
+  viaf: "46649"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q70989
+    - url: https://recherche.sik-isea.ch/sik:person-4023637/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q70989
+    - url: https://recherche.sik-isea.ch/sik:person-4023637/in/sikart
+      source: sikart
+      accessed: 2026-12-09

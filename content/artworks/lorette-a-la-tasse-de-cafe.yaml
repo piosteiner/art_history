@@ -1,0 +1,37 @@
+public_id: 135902
+title: Lorette à la tasse de café
+creator: henri-matisse
+created: c. 1917
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [65, 53]
+institution: kunstmuseum-solothurn
+inventory_number: C 80.8
+wikidata_id: Q114067222
+metadata:
+  sources: [Wikidata Q114067222 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114067222
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114067222
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114067222
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q114067222
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114067222
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q114067222

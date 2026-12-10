@@ -1,0 +1,18 @@
+public_id: 134747
+name: Walker Evans
+given_name: Walker
+family_name: Evans
+birth: 1903-11-03
+death: 1975-04-10
+wikidata_id: Q363308
+metadata:
+  sources: [Wikidata Q363308 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q363308
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q363308

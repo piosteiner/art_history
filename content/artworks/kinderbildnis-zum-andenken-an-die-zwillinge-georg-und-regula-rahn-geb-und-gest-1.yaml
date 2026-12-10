@@ -1,0 +1,31 @@
+public_id: 136031
+title: Kinderbildnis zum Andenken an die Zwillinge Georg und Regula Rahn (geb. und gest. 1752), Kinder des Chorherrn und Archidiakons Johann Rudolf Rahn (1712-1775) und der Anna Catharina Rahn geb. Hess (1713-1781)
+created: 1752
+materials: [oil paint, canvas]
+dimensions: [62.5, 78.5]
+institution: swiss-national-museum
+wikidata_id: Q122237881
+metadata:
+  sources: [Wikidata Q122237881 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/85/Zwillinge_Georg_und_Regula_Rahn_Z%C3%BCrich_1752.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Zwillinge_Georg_und_Regula_Rahn_Z%C3%BCrich_1752.jpg
+    license: Public domain
+    credit: Unidentified painter
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122237881
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122237881
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122237881
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122237881

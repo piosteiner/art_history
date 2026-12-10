@@ -1,0 +1,48 @@
+public_id: 136138
+title: Le Portrait du père Tanguy
+creator: emile-bernard
+created: 1887
+materials: [oil paint, canvas]
+dimensions: [36, 31]
+institution: kunstmuseum-basel
+inventory_number: "2237"
+wikidata_id: Q94636867
+metadata:
+  sources: [Wikidata Q94636867 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/julien-francois-tanguy
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q94636867
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Bernard_-_Portrait_du_P%C3%A8re_Tanguy%2C_1887.jpg/1280px-Bernard_-_Portrait_du_P%C3%A8re_Tanguy%2C_1887.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bernard_-_Portrait_du_P%C3%A8re_Tanguy,_1887.jpg
+    license: Public domain
+    credit: Émile Bernard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94636867
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94636867
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q94636867
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q94636867
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94636867
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q94636867

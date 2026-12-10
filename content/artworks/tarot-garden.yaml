@@ -1,0 +1,76 @@
+public_id: 135193
+title: Tarot Garden
+names:
+  - lang: nl
+    role: translation
+    text: Giardino dei Tarocchi
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q949846
+  - lang: fr
+    role: translation
+    text: jardin des Tarots
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q949846
+  - lang: de
+    role: translation
+    text: Tarot Garten
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q949846
+  - lang: es
+    role: translation
+    text: Jardín del Tarot
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q949846
+  - lang: ja
+    role: translation
+    text: タロット・ガーデン
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q949846
+  - lang: zh
+    role: translation
+    text: 塔羅公園
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q949846
+  - lang: ru
+    role: translation
+    text: Сад Таро
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q949846
+creator: niki-de-saint-phalle
+created: 1979
+location: [11.46639, 42.4259]
+wikidata_id: Q949846
+metadata:
+  sources: [Wikidata Q949846 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/capalbio
+    period: 1979
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Niki_de_saint-phalle%2C_giardino_dei_tarocchi%2C_ingresso_02.JPG/1280px-Niki_de_saint-phalle%2C_giardino_dei_tarocchi%2C_ingresso_02.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Niki_de_saint-phalle,_giardino_dei_tarocchi,_ingresso_02.JPG
+    license: CC BY-SA 3.0
+    credit: Sailko
+identifiers:
+  gnd: 4553385-4
+  viaf: "245832708"
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q949846
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q949846
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q949846

@@ -1,0 +1,43 @@
+public_id: 136320
+title: Paysage, le lac
+creator: pierre-auguste-renoir
+created: c. 1890
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [29, 39.5]
+institution: mcba-lausanne
+inventory_number: "376"
+web_url: https://www.mcba.ch/collection/paysage-le-lac/
+wikidata_id: Q124734233
+metadata:
+  sources: [Wikidata Q124734233 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/48/Renoir_-_Paysage%2C_le_lac%2C_vers_1890.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Renoir_-_Paysage,_le_lac,_vers_1890.jpg
+    license: CC BY-SA 4.0
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q124734233
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q124734233
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q124734233
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q124734233
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q124734233
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q124734233

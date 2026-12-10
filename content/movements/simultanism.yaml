@@ -1,0 +1,16 @@
+public_id: 136156
+name: simultanism
+kind: movement
+period: 1910
+wikidata_id: Q3484823
+metadata:
+  sources: [Wikidata Q3484823 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q3484823
+  period:
+    - accessed: 2026-12-09
+      property: P580
+      wikidata: Q3484823

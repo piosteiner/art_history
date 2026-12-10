@@ -1,0 +1,16 @@
+public_id: 135458
+name: Jasmund National Park
+kind: site
+location: [13.65, 54.55]
+wikidata_id: Q679173
+metadata:
+  sources: [Wikidata Q679173 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q679173
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q679173

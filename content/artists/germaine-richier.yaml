@@ -20,6 +20,12 @@ relationships:
       - accessed: 2026-11-03
         property: P27
         wikidata: Q435149
+  - type: died_in
+    to: place/montpellier
+    sources:
+      - url: https://recherche.sik-isea.ch/sik:person-4000073/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Buste_de_Germaine_Richier%2C_par_D%C3%A9lie_Duparc.jpg/1280px-Buste_de_Germaine_Richier%2C_par_D%C3%A9lie_Duparc.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Buste_de_Germaine_Richier,_par_D%C3%A9lie_Duparc.jpg
@@ -41,7 +47,13 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q435149
+    - url: https://recherche.sik-isea.ch/sik:person-4000073/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q435149
+    - url: https://recherche.sik-isea.ch/sik:person-4000073/in/sikart
+      source: sikart
+      accessed: 2026-12-09

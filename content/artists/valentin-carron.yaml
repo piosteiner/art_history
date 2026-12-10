@@ -1,0 +1,39 @@
+public_id: 134886
+name: Valentin Carron
+given_name: Valentin
+family_name: Carron
+birth: 1977-02-17
+wikidata_id: Q3553569
+metadata:
+  sources: [Wikidata Q3553569 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q3553569
+  - type: born_in
+    to: place/martigny
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q3553569
+      - url: https://recherche.sik-isea.ch/sik:person-10337103/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+identifiers:
+  gnd: "129444944"
+  idref: "120878380"
+  lc: n2005023792
+  sikart: "10337103"
+  ulan: "500348417"
+  viaf: "65086535"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q3553569
+    - url: https://recherche.sik-isea.ch/sik:person-10337103/in/sikart
+      source: sikart
+      accessed: 2026-12-09

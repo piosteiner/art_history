@@ -1,0 +1,23 @@
+public_id: 135386
+name: Karl Meyer
+given_name: Karl
+family_name: Meyer
+kind: person
+birth: 1888-02-26
+death: 1971-12-18
+wikidata_id: Q21078232
+metadata:
+  sources: [Wikidata Q21078232 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q21078232
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q21078232
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q21078232

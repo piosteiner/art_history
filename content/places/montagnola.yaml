@@ -1,0 +1,16 @@
+public_id: 134782
+name: Montagnola
+kind: district
+location: [8.91667, 45.96667]
+wikidata_id: Q694086
+metadata:
+  sources: [Wikidata Q694086 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q694086
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q694086

@@ -1,0 +1,56 @@
+public_id: 135915
+title_lang: fr
+title: Les deux femmes et la nature morte
+names:
+  - lang: fr
+    role: original
+    text: Les deux femmes et la nature morte (1° état)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116025721
+  - lang: de
+    role: translation
+    text: Zwei Frauen mit Stillleben (1. Version)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116025721
+creator: fernand-leger
+created: 1920
+materials: [oil paint, canvas]
+dimensions: [54, 65]
+institution: kunstmuseum-winterthur
+inventory_number: KV 1196
+web_url: https://kmw.zetcom.net/de/collection/item/3991/
+wikidata_id: Q116025721
+metadata:
+  sources: [Wikidata Q116025721 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/3f/Les_deux_femmes_et_la_nature_morte_%281er_%C3%A9tat%29_-_Fernand_L%C3%A9ger.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Les_deux_femmes_et_la_nature_morte_(1er_%C3%A9tat)_-_Fernand_L%C3%A9ger.jpg
+    license: Public domain
+    credit: Fernand Léger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116025721
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116025721
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116025721
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116025721
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116025721
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q116025721

@@ -1,0 +1,42 @@
+public_id: 135479
+title_lang: de
+title: Bildnis Sidney W. Brown
+creator: max-oppenheimer
+created: 1917
+materials: [oil paint, canvas]
+dimensions: [89, 69]
+institution: museum-langmatt
+inventory_number: "756"
+wikidata_id: Q133584281
+metadata:
+  sources: [Wikidata Q133584281 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Bildnis_Sidney_W._Brown%2C_Max_Oppenheimer_-_3124_%28cropped%29.jpg/1280px-Bildnis_Sidney_W._Brown%2C_Max_Oppenheimer_-_3124_%28cropped%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bildnis_Sidney_W._Brown,_Max_Oppenheimer_-_3124_(cropped).jpg
+    license: Public domain
+    credit: Max Oppenheimer
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133584281
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133584281
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133584281
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133584281
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133584281
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133584281

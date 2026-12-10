@@ -1,0 +1,50 @@
+public_id: 136200
+title_lang: fr
+title: Torse de femme, de profil
+names:
+  - lang: en
+    role: translation
+    text: Torso of woman, profile
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47037390
+creator: pierre-bonnard
+created: 1918
+materials: [oil paint, canvas]
+dimensions: [61.5, 37]
+institution: fondation-planque
+inventory_number: FJSP-998-046
+web_url: https://fondationplanque.ch/bonnard/
+wikidata_id: Q47037390
+metadata:
+  sources: [Wikidata Q47037390 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Pierre_Bonnard_-_torse_de_femme.jpg/1280px-Pierre_Bonnard_-_torse_de_femme.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_-_torse_de_femme.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47037390
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47037390
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47037390
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q47037390
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47037390
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q47037390

@@ -1,0 +1,68 @@
+public_id: 134676
+name_lang: de
+name: Sammlung Rosengart
+names:
+  - text: Galerie Rosengart
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2217420
+  - text: Rosengart gallery
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2217420
+  - lang: fr
+    role: translation
+    text: Collection Rosengart
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2217420
+  - lang: ja
+    role: translation
+    text: ローゼンガルト・コレクション
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2217420
+  - lang: en
+    role: translation
+    text: Rosengart Collection
+kind: museum
+founded: 2002
+place: lucerne
+location: [8.3074, 47.04956]
+address: Pilatusstrasse 10, 6003 Luzern
+website_url: https://www.rosengart.ch
+wikidata_id: Q2217420
+metadata:
+  sources: [Wikidata Q2217420 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sammlung_Rosengart%2C_Luzern_IMG_4912.jpg/1280px-Sammlung_Rosengart%2C_Luzern_IMG_4912.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Sammlung_Rosengart,_Luzern_IMG_4912.jpg
+    license: CC BY-SA 3.0
+    credit: WES1947
+identifiers:
+  gnd: 5539431-0
+  idref: "110823532"
+  lc: nr2002023533
+  ulan: "500434175"
+  viaf: "142852942"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q2217420
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q2217420
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q2217420
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q2217420
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q2217420

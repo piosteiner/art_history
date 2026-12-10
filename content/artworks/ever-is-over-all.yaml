@@ -1,0 +1,38 @@
+public_id: 135343
+title: Ever Is Over All
+creator: pipilotti-rist
+created: 1997
+institution: museum-of-modern-art
+inventory_number: 241.2000.a-c
+wikidata_id: Q20741464
+metadata:
+  sources: [Wikidata Q20741464 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/contemporary-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q20741464
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d3/Ever_Is_Over_All_Still.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ever_Is_Over_All_Still.jpg
+    license: CC BY-SA 4.0
+    credit: Pipilotti Rist
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q20741464
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q20741464
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q20741464
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q20741464

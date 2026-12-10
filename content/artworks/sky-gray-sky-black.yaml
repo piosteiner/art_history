@@ -1,0 +1,59 @@
+public_id: 135712
+title: Sky gray, sky black
+names:
+  - text: Gray Sky, Black Sky
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q135642879
+  - lang: fr
+    role: translation
+    text: Ciel gris, ciel noir
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q135642879
+  - lang: de
+    role: translation
+    text: Grauer Himmel, schwarzer Himmel
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q135642879
+creator: felix-vallotton
+created: 1911
+materials: [oil paint, canvas]
+dimensions: [82.5, 95.5]
+institution: kunstmuseum-luzern
+inventory_number: M 96.1x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4231
+wikidata_id: Q135642879
+metadata:
+  sources: [Wikidata Q135642879 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d9/Vallotton_-_Ciel_gris%2C_ciel_noir%2C_1911%2C_Inv.-Nr._M_96.1x.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Ciel_gris,_ciel_noir,_1911,_Inv.-Nr._M_96.1x.jpeg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135642879
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135642879
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135642879
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135642879
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135642879
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135642879

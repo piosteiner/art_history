@@ -1,0 +1,50 @@
+public_id: 136004
+title_lang: fr
+title: Femme dans la loge
+names:
+  - lang: en
+    role: translation
+    text: Woman in the Loge
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133825545
+  - lang: de
+    role: translation
+    text: Frau in der Loge
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133825545
+creator: pablo-picasso
+created: 1901
+materials: [oil paint, canvas]
+dimensions: [81, 60]
+institution: sammlung-im-obersteg
+inventory_number: Im 1412
+wikidata_id: Q133825545
+metadata:
+  sources: [Wikidata Q133825545 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133825545
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133825545
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133825545
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133825545
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133825545
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133825545

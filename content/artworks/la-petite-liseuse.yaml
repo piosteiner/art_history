@@ -1,0 +1,42 @@
+public_id: 135706
+title: La Petite Liseuse
+creator: jean-baptiste-camille-corot
+created: 1855
+materials: [oil paint, canvas]
+dimensions: [46, 39]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1938.4
+web_url: https://www.bundessammlungen.ch/de/collection/item/11326/
+wikidata_id: Q91932186
+metadata:
+  sources: [Wikidata Q91932186 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Camille_Corot%2C_Lesendes_M%C3%A4dchen%2C_um_1850.jpg/1280px-Camille_Corot%2C_Lesendes_M%C3%A4dchen%2C_um_1850.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Camille_Corot,_Lesendes_M%C3%A4dchen,_um_1850.jpg
+    license: CC BY-SA 4.0
+    credit: Jean-Baptiste Camille Corot
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q91932186
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q91932186
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q91932186
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q91932186
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q91932186
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q91932186

@@ -1,0 +1,27 @@
+public_id: 135608
+title: The Tuileries
+creator: edouard-vuillard
+created: 1894
+institution: sammlung-rosengart
+web_url: http://www.rosengart.ch/en/artists#V
+wikidata_id: Q67959140
+metadata:
+  sources: [Wikidata Q67959140 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a7/Edouard_Vuillard_-_The_Tuileries_-_Rosengart_collection.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Edouard_Vuillard_-_The_Tuileries_-_Rosengart_collection.jpg
+    license: Public domain
+    credit: Édouard Vuillard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67959140
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67959140
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67959140

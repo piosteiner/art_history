@@ -1,0 +1,16 @@
+public_id: 135805
+name: Hampton Court Bridge
+kind: site
+location: [-0.3425, 51.40389]
+wikidata_id: Q21333965
+metadata:
+  sources: [Wikidata Q21333965 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q21333965
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q21333965

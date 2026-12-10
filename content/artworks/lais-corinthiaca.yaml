@@ -1,0 +1,87 @@
+public_id: 135248
+title_lang: de
+title: Laïs Corinthiaca
+names:
+  - lang: en
+    role: translation
+    text: Lais of Corinth
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q6474124
+  - lang: nl
+    role: translation
+    text: Lais van Korinte
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q6474124
+  - lang: fr
+    role: translation
+    text: Laïs de Corinthe
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q6474124
+  - lang: es
+    role: translation
+    text: Lais de Corinto
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q6474124
+  - lang: ja
+    role: translation
+    text: コリントの遊女ライス
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q6474124
+  - lang: zh
+    role: translation
+    text: 科林斯的Lais
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q6474124
+creator: hans-holbein-the-younger
+created: 1526
+materials: [mixed media, lime panel]
+dimensions: [35.6, 26.7]
+institution: kunstmuseum-basel
+inventory_number: "322"
+web_url: http://sammlungonline.kunstmuseumbasel.ch/eMuseumPlus?service=ExternalInterface&module=collection&objectId=980
+wikidata_id: Q6474124
+metadata:
+  sources: [Wikidata Q6474124 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/lais-of-corinth
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q6474124
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Lais_of_Corinth%2C_by_Hans_Holbein_the_Younger.jpg/1280px-Lais_of_Corinth%2C_by_Hans_Holbein_the_Younger.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lais_of_Corinth,_by_Hans_Holbein_the_Younger.jpg
+    license: Public domain
+    credit: Hans Holbein the Younger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q6474124
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q6474124
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q6474124
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q6474124
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q6474124
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q6474124

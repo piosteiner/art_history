@@ -1,0 +1,31 @@
+public_id: 136449
+title: Oranges
+creator: pierre-bonnard
+created: 1912
+materials: [oil paint, canvas]
+institution: villa-flora
+wikidata_id: Q92640577
+metadata:
+  sources: [Wikidata Q92640577 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a7/Pierre_Bonnard_Oranges.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_Oranges.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640577
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640577
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92640577
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640577

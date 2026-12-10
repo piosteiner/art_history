@@ -1,0 +1,41 @@
+public_id: 135418
+title: Projet pour un jardin
+creator: roman-signer
+created: 2016
+institution: middelheim-museum
+inventory_number: MID.B.614
+web_url: http://search.middelheimmuseum.be/Details/collect/374082
+location: [4.41282, 51.17988]
+wikidata_id: Q55717622
+metadata:
+  sources: [Wikidata Q55717622 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/antwerp
+    period: 2016
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Projet_pour_un_jardin%2C_Roman_Signer%2C_2016.jpg/1280px-Projet_pour_un_jardin%2C_Roman_Signer%2C_2016.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Projet_pour_un_jardin,_Roman_Signer,_2016.jpg
+    license: CC BY-SA 4.0
+    credit: Funkyxian
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q55717622
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q55717622
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q55717622
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q55717622
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q55717622

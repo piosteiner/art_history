@@ -1,0 +1,42 @@
+public_id: 136324
+title: Fortifs
+creator: theophile-steinlen
+created: 1886
+materials: [oil paint, cardboard]
+dimensions: [25.5, 35]
+institution: mcba-lausanne
+inventory_number: "999"
+web_url: https://www.mcba.ch/collection/fortifs/
+wikidata_id: Q124734244
+metadata:
+  sources: [Wikidata Q124734244 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Fortifs_%281886%29_-_Th%C3%A9ophile_Alexandre_Steinlein_%28MCBA%2C_Lausanne%29.jpg/1280px-Fortifs_%281886%29_-_Th%C3%A9ophile_Alexandre_Steinlein_%28MCBA%2C_Lausanne%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Fortifs_(1886)_-_Th%C3%A9ophile_Alexandre_Steinlein_(MCBA,_Lausanne).jpg
+    license: Public domain
+    credit: Paradise Chronicle
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q124734244
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q124734244
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q124734244
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q124734244
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q124734244
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q124734244

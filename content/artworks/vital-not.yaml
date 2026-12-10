@@ -1,0 +1,59 @@
+public_id: 135411
+title_lang: en
+title: Vital, Not
+names:
+  - lang: en
+    role: original
+    text: Moon (Not Vital)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q115640319
+creator: not-vital
+created: 2019-10-01
+materials: [steel]
+dimensions: [320, 320]
+institution: fmac-geneve
+inventory_number: D 2019-042
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=1016197&page=detail&pageaffich=2&collections=&table=libre&critere=plainpalais&x=0&y=0
+location: [6.1403, 46.2005]
+wikidata_id: Q115640319
+metadata:
+  sources: [Wikidata Q115640319 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 2019-10-01
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Moon-5_%28Not_Vital%29.jpg/1280px-Moon-5_%28Not_Vital%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Moon-5_(Not_Vital).jpg
+    license: CC BY-SA 4.0
+    credit: MHM55
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q115640319
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q115640319
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q115640319
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q115640319
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q115640319
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q115640319
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q115640319

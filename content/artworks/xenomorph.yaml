@@ -1,0 +1,75 @@
+public_id: 135434
+title: Xenomorph
+names:
+  - text: extraterrestrial monster
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q209758
+  - text: alien monster
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q209758
+  - text: 👾
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q209758
+  - text: Internecivus raptus
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q209758
+  - text: Linguafoeda acheronsis
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q209758
+  - lang: nl
+    role: translation
+    text: Alien
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q209758
+  - lang: it
+    role: translation
+    text: Xenomorfo
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q209758
+  - lang: ja
+    role: translation
+    text: エイリアン
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q209758
+  - lang: zh
+    role: translation
+    text: 异形
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q209758
+  - lang: ko
+    role: translation
+    text: 에일리언
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q209758
+  - lang: ru
+    role: translation
+    text: Чужие
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q209758
+creator: ridley-scott
+wikidata_id: Q209758
+metadata:
+  sources: [Wikidata Q209758 (retrieved 2026-12-09)]
+relationships:
+  - type: co_creator
+    to: artist/h-r-giger
+    sources:
+      - accessed: 2026-12-09
+        property: P170
+        wikidata: Q209758
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q209758

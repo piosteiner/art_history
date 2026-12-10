@@ -1,0 +1,55 @@
+public_id: 135419
+title_lang: fr
+title: La Seine près d'Argenteuil
+names:
+  - lang: en
+    role: translation
+    text: The Seine near Argenteuil
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92787520
+  - lang: de
+    role: translation
+    text: Die Seine nahe Argenteuil
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92787520
+creator: claude-monet
+created: 1874
+materials: [oil paint, canvas]
+dimensions: [55, 65.2]
+institution: kunstmuseum-bern
+inventory_number: G 96.014
+wikidata_id: Q92787520
+metadata:
+  sources: [Wikidata Q92787520 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/0f/Claude_Monet_-_La_Seine_pr%C3%A8s_d%E2%80%99Argenteuil.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_La_Seine_pr%C3%A8s_d%E2%80%99Argenteuil.jpg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92787520
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92787520
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92787520
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92787520
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92787520
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q92787520

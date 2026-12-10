@@ -1,0 +1,16 @@
+public_id: 134766
+name: State Academy of Fine Arts Stuttgart
+kind: art academy
+founded: 1761
+wikidata_id: Q2324294
+metadata:
+  sources: [Wikidata Q2324294 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q2324294
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q2324294

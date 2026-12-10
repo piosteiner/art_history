@@ -1,0 +1,42 @@
+public_id: 136221
+title_lang: fr
+title: Paysage de l'Estaque
+creator: raoul-dufy
+created: 1908
+materials: [oil paint, canvas]
+dimensions: [65.3, 54.5]
+institution: fondation-planque
+inventory_number: FJSP-998-085
+wikidata_id: Q129263000
+metadata:
+  sources: [Wikidata Q129263000 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Raoul_Dufy_-_Paysage_de_l%27Estaque_02.jpg/1280px-Raoul_Dufy_-_Paysage_de_l%27Estaque_02.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Raoul_Dufy_-_Paysage_de_l%27Estaque_02.jpg
+    license: Public domain
+    credit: Raoul Dufy
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q129263000
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q129263000
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q129263000
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q129263000
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q129263000
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q129263000

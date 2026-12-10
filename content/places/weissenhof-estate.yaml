@@ -1,0 +1,16 @@
+public_id: 134763
+name: Weissenhof Estate
+kind: site
+location: [9.1775, 48.8006]
+wikidata_id: Q704665
+metadata:
+  sources: [Wikidata Q704665 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q704665
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q704665

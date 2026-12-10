@@ -1,0 +1,50 @@
+public_id: 135708
+title: Enchanted Boy
+names:
+  - lang: de
+    role: translation
+    text: Bezauberter Knabe
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q135642609
+creator: ferdinand-hodler
+created: c. 1905
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [72, 56]
+institution: kunstmuseum-luzern
+inventory_number: KGL.2016/254.x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1785
+wikidata_id: Q135642609
+metadata:
+  sources: [Wikidata Q135642609 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/6d/Enchanted_boy_%28ca._1909%29_-_Ferdinand_Hodler_%28Kunstmuseum_Luzern%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Enchanted_boy_(ca._1909)_-_Ferdinand_Hodler_(Kunstmuseum_Luzern).jpg
+    license: Public domain
+    credit: Paradise Chronicle
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135642609
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135642609
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135642609
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135642609
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135642609
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135642609

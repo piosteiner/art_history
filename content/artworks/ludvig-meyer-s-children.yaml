@@ -1,0 +1,68 @@
+public_id: 135382
+title_lang: en
+title: Ludvig Meyer's Children
+names:
+  - lang: fr
+    role: translation
+    text: Les Enfants de Ludvig Meyer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18890418
+creator: edvard-munch
+created: 1894
+materials: [oil paint, canvas]
+dimensions: [105, 124.2]
+institution: kunstmuseum-bern
+inventory_number: G 88.008
+wikidata_id: Q18890418
+metadata:
+  sources: [Wikidata Q18890418 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/eli-krog
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q18890418
+  - type: depicts_person
+    to: person/hakon-meyer
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q18890418
+  - type: depicts_person
+    to: person/karl-meyer
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q18890418
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d2/Ludvig_Meyer%27s_Children.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ludvig_Meyer%27s_Children.jpg
+    license: Public domain
+    credit: Edvard Munch
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q18890418
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q18890418
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q18890418
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q18890418
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q18890418
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q18890418

@@ -1,0 +1,16 @@
+public_id: 135366
+name: Tate Liverpool
+kind: museum
+founded: 1988
+wikidata_id: Q517612
+metadata:
+  sources: [Wikidata Q517612 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q517612
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q517612

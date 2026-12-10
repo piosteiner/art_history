@@ -1,0 +1,74 @@
+public_id: 136100
+title_lang: de
+title: Bildnis des Bonifacius Amerbach
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Bonifacius Amerbach
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q106687973
+  - lang: nl
+    role: translation
+    text: Portret van Bonifacius Amerbach
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q106687973
+  - lang: es
+    role: translation
+    text: Retrato de Bonifacio Amerbach
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q106687973
+  - lang: ja
+    role: translation
+    text: ボニファシウス・アメルバッハの肖像
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q106687973
+creator: hans-holbein-the-younger
+created: 1519
+materials: [mixed technique, fir panel]
+dimensions: [29.9, 28.3]
+institution: kunstmuseum-basel
+inventory_number: "314"
+wikidata_id: Q106687973
+metadata:
+  sources: [Wikidata Q106687973 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/bonifacius-amerbach
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q106687973
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/bd/Portrait_of_Bonifacius_Amerbach_by_Hans_Holbein_the_Younger_%281519%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_Bonifacius_Amerbach_by_Hans_Holbein_the_Younger_(1519).jpg
+    license: Public domain
+    credit: Hans Holbein the Younger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q106687973
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q106687973
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q106687973
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q106687973
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q106687973
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q106687973

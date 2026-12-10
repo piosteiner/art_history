@@ -1,0 +1,16 @@
+public_id: 134730
+name: Steinen
+kind: site
+location: [7.74028, 47.64528]
+wikidata_id: Q62014
+metadata:
+  sources: [Wikidata Q62014 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q62014
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q62014

@@ -1,0 +1,204 @@
+public_id: 134853
+name: Dieter Roth
+given_name: Dieter
+family_name: Roth
+names:
+  - text: Dieter Rot
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Karl-Dietrich Rot
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Carl Dieterich Roth
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Diterrot Roth
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Diterrot Rot
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Diter Roth
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Diter Rot
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Ditterot
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Karl-Dietrich Roth
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: D. Roth
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Karl-Dieterich Roth
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: D.R. Künstler
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Künstler D. R.
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Otto Hase
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Max Plunderbaum
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Fax Hundetraum
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Wix Studenschaum
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Karl D. Roth
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Ratz Hundefutter
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Karl Dieterich Roth
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Karl Dieterich Rot
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Dieterich Roth
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Rainer-Roth
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - text: Diether Roth
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - lang: ja
+    role: translation
+    text: ディーター・ロス
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+  - lang: ru
+    role: translation
+    text: Рот Дитер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25591768
+birth: 1930-04-21
+death: 1998-06-05
+wikidata_id: Q25591768
+metadata:
+  sources: [Wikidata Q25591768 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/germany
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q25591768
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q25591768
+  - type: born_in
+    to: place/hanover
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q25591768
+      - url: https://recherche.sik-isea.ch/sik:person-4000336/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q25591768
+      - url: https://recherche.sik-isea.ch/sik:person-4000336/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/hanover
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q25591768
+  - type: worked_in
+    to: place/iceland
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q25591768
+  - type: student_of
+    to: artist/eugen-jordi
+    sources:
+      - accessed: 2026-12-09
+        property: P1066
+        wikidata: Q25591768
+  - type: associated_with
+    to: movement/fluxus
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q25591768
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/6d/Dieter_Roth-by_Lothar_Wolleh.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Dieter_Roth-by_Lothar_Wolleh.jpg
+    license: CC BY-SA 3.0
+    credit: Lothar Wolleh
+identifiers:
+  bnf: "127629314"
+  dodis: P48555
+  gnd: "118603086"
+  hls: "022096"
+  idref: "028963636"
+  lc: n50049746
+  rkd: "68456"
+  sikart: "4000336"
+  ulan: "500023079"
+  viaf: "118476147"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q25591768
+    - url: https://recherche.sik-isea.ch/sik:person-4000336/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q25591768
+    - url: https://recherche.sik-isea.ch/sik:person-4000336/in/sikart
+      source: sikart
+      accessed: 2026-12-09

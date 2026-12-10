@@ -1,0 +1,59 @@
+public_id: 134844
+name: Olivier Mosset
+given_name: Olivier
+family_name: Mosset
+names:
+  - lang: ja
+    role: translation
+    text: オリヴィエ・モセ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q669030
+  - lang: ru
+    role: translation
+    text: Оливье Моссе
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q669030
+birth: 1944-11-05
+wikidata_id: Q669030
+metadata:
+  sources: [Wikidata Q669030 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q669030
+  - type: born_in
+    to: place/bern
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q669030
+      - url: https://recherche.sik-isea.ch/sik:person-4002296/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/99/Olivier_Mosset_%282003%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Olivier_Mosset_(2003).png
+    license: CC BY-SA 3.0
+    credit: Pantalaskas
+identifiers:
+  bnf: 12403315q
+  gnd: "119013576"
+  idref: "033136165"
+  lc: nr91017532
+  rkd: "57971"
+  sikart: "4002296"
+  ulan: "500027550"
+  viaf: "95851534"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q669030
+    - url: https://recherche.sik-isea.ch/sik:person-4002296/in/sikart
+      source: sikart
+      accessed: 2026-12-09

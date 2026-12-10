@@ -1,0 +1,55 @@
+public_id: 135836
+title: Villa by the Sea
+names:
+  - lang: de
+    role: translation
+    text: Villa am Meer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q86248351
+  - lang: ru
+    role: translation
+    text: Вилла у моря
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q86248351
+creator: arnold-bocklin
+created: 1878
+materials: [oil paint, canvas]
+dimensions: [110, 160]
+institution: kunstmuseum-winterthur
+inventory_number: KV 1102
+web_url: https://kmw.zetcom.net/de/collection/item/1338/
+wikidata_id: Q86248351
+metadata:
+  sources: [Wikidata Q86248351 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/40/B%C3%B6cklin_Villa_am_Meer_%281878%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:B%C3%B6cklin_Villa_am_Meer_(1878).jpg
+    license: Public domain
+    credit: Arnold Böcklin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q86248351
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q86248351
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q86248351
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q86248351
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q86248351
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q86248351

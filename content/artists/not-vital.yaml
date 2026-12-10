@@ -1,0 +1,58 @@
+public_id: 134884
+name: Not Vital
+given_name: Not
+family_name: Vital
+names:
+  - text: Vital Not
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2001713
+birth: 1948-02-15
+wikidata_id: Q2001713
+metadata:
+  sources: [Wikidata Q2001713 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q2001713
+  - type: nationality
+    to: polity/united-states
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q2001713
+  - type: born_in
+    to: place/sent
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q2001713
+      - url: https://recherche.sik-isea.ch/sik:person-4004342/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/new-york-city
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q2001713
+identifiers:
+  bnf: 12248010v
+  gnd: "120523531"
+  idref: "087455501"
+  lc: n86853254
+  rkd: "126809"
+  sikart: "4004342"
+  ulan: "500067365"
+  viaf: "96146961"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q2001713
+    - url: https://recherche.sik-isea.ch/sik:person-4004342/in/sikart
+      source: sikart
+      accessed: 2026-12-09

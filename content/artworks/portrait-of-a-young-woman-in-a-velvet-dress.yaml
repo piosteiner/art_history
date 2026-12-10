@@ -1,0 +1,23 @@
+public_id: 135980
+title: Portrait of a young woman in a velvet dress
+names:
+  - lang: fr
+    role: translation
+    text: Portrait d'une jeune femme en robe de velours
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94663006
+creator: felix-vallotton
+institution: kunstmuseum-st-gallen
+wikidata_id: Q94663006
+metadata:
+  sources: [Wikidata Q94663006 (retrieved 2026-12-09)]
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94663006
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94663006

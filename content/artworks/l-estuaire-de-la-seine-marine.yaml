@@ -1,0 +1,49 @@
+public_id: 136226
+title_lang: fr
+title: L'Estuaire de la Seine (Marine)
+names:
+  - lang: fr
+    role: original
+    text: L'Estuaire de la Seine
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133254266
+creator: felix-vallotton
+created: 1901
+materials: [tempera, cardboard]
+dimensions: [23, 41]
+institution: fondation-planque
+inventory_number: FJSP-998-180
+wikidata_id: Q133254266
+metadata:
+  sources: [Wikidata Q133254266 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c0/Vallotton_-_The_Seine_Estuary%2C_1901%2C_AKG1567683.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_The_Seine_Estuary,_1901,_AKG1567683.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133254266
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133254266
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133254266
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133254266
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133254266
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133254266

@@ -1,0 +1,43 @@
+public_id: 135662
+title_lang: fr
+title: Portrait de Nusch Éluard
+names:
+  - text: Portrait of Nusch Éluard
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133885995
+  - lang: en
+    role: translation
+    text: Buste de femme (Nusch Éluard)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133885995
+creator: pablo-picasso
+created: 1938-08-24
+materials: [oil paint, canvas]
+dimensions: [55, 46]
+institution: sammlung-rosengart
+wikidata_id: Q133885995
+metadata:
+  sources: [Wikidata Q133885995 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133885995
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133885995
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133885995
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133885995
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133885995

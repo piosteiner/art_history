@@ -1,0 +1,46 @@
+public_id: 136136
+title: Unguentarium-candlestick-Inv 001326
+names:
+  - lang: fr
+    role: translation
+    text: Unguentarium-chandelier-Inv 001326
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q89084133
+created: 3rd century
+created_span: uncertain
+materials: [glass]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "001326"
+wikidata_id: Q89084133
+metadata:
+  sources: [Wikidata Q89084133 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/palestine
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q89084133
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Unguentarium-candlestick-Inv_001326-P8190161-gradient.jpg/1280px-Unguentarium-candlestick-Inv_001326-P8190161-gradient.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Unguentarium-candlestick-Inv_001326-P8190161-gradient.jpg
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q89084133
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q89084133
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q89084133
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q89084133

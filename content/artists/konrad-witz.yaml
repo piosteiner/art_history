@@ -1,0 +1,121 @@
+public_id: 134677
+name: Konrad Witz
+given_name: Konrad
+family_name: Witz
+names:
+  - text: Conrad Witz
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q313183
+  - text: Conradus Sapientis Witz
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q313183
+  - text: Conradus Sapientis
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q313183
+  - text: school of Konrad witz
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q313183
+  - text: witz
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q313183
+  - lang: ja
+    role: translation
+    text: コンラート・ヴィッツ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q313183
+  - lang: ko
+    role: translation
+    text: 콘라트 비츠
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q313183
+  - lang: ru
+    role: translation
+    text: Конрад Виц
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q313183
+birth: c. 1400
+death: 1445
+wikidata_id: Q313183
+metadata:
+  sources: [Wikidata Q313183 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/germany
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q313183
+  - type: nationality
+    to: polity/holy-roman-empire
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q313183
+  - type: nationality
+    to: polity/prince-bishopric-of-basel
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q313183
+  - type: born_in
+    to: place/rottweil
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q313183
+      - url: https://recherche.sik-isea.ch/sik:person-4024238/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q313183
+  - type: worked_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q313183
+  - type: associated_with
+    to: movement/renaissance
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q313183
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Konrad_Witz_008.jpg/1280px-Konrad_Witz_008.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Konrad_Witz_008.jpg
+    license: Public domain
+    credit: Konrad Witz
+identifiers:
+  bnf: 16662793h
+  gnd: "118769677"
+  hls: "018305"
+  idref: "101870388"
+  lc: n88065773
+  rkd: "85244"
+  sikart: "4024238"
+  ulan: "500024010"
+  viaf: "95829321"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q313183
+    - url: https://recherche.sik-isea.ch/sik:person-4024238/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q313183

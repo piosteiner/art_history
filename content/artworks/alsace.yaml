@@ -1,0 +1,50 @@
+public_id: 135923
+title: Alsace
+names:
+  - lang: de
+    role: translation
+    text: Elsass oder Lesender Mönch
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116025736
+creator: odilon-redon
+created: c. 1914
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [68.5, 54]
+institution: kunstmuseum-winterthur
+inventory_number: KV 450
+web_url: https://kmw.zetcom.net/de/collection/item/6325/
+wikidata_id: Q116025736
+metadata:
+  sources: [Wikidata Q116025736 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Odilon_Redon_-_Elsass_oder_Lesender_M%C3%B6nch.jpeg/1280px-Odilon_Redon_-_Elsass_oder_Lesender_M%C3%B6nch.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Elsass_oder_Lesender_M%C3%B6nch.jpeg
+    license: Public domain
+    credit: Odilon Redon
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116025736
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116025736
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116025736
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116025736
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116025736
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q116025736

@@ -1,0 +1,57 @@
+public_id: 135674
+title: Landscape in the Riesengebirge
+names:
+  - lang: fr
+    role: translation
+    text: Paysage dans les Monts des Géants
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18602449
+  - lang: de
+    role: translation
+    text: Landschaft im Riesengebirge
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18602449
+creator: borsch-supan-jahnig-1973
+created: 1798
+materials: [watercolor paint]
+institution: sammlung-oskar-reinhart-am-romerholz
+wikidata_id: Q18602449
+metadata:
+  sources: [Wikidata Q18602449 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/giant-mountains
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q18602449
+  - type: associated_with
+    to: movement/romanticism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q18602449
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/1e/Friedrich12.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Friedrich12.jpg
+    license: Public domain
+    credit: Caspar David Friedrich
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q18602449
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q18602449
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q18602449
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q18602449

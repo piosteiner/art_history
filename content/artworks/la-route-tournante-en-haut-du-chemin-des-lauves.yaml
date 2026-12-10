@@ -1,0 +1,52 @@
+public_id: 135214
+title_lang: fr
+title: La Route tournante en haut du chemin des Lauves
+names:
+  - lang: en
+    role: translation
+    text: Bend Of The Road At The Top Of The Chemin Des Lauves
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64349770
+creator: paul-cezanne
+created: 1904/1906
+created_label: c. 1900s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [65, 81]
+institution: fondation-beyeler
+inventory_number: "01.3"
+web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=919
+wikidata_id: Q64349770
+metadata:
+  sources: [Wikidata Q64349770 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Paul_C%C3%A9zanne_-_Bend_Of_The_Road_At_The_Top_Of_The_Chemin_Des_Lauves_-_Google_Art_Project.jpg/1280px-Paul_C%C3%A9zanne_-_Bend_Of_The_Road_At_The_Top_Of_The_Chemin_Des_Lauves_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Bend_Of_The_Road_At_The_Top_Of_The_Chemin_Des_Lauves_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64349770
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64349770
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q64349770
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q64349770
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64349770
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q64349770

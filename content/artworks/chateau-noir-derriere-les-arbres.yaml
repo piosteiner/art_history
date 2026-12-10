@@ -1,0 +1,58 @@
+public_id: 135691
+title_lang: fr
+title: Château Noir derrière les arbres
+names:
+  - lang: de
+    role: translation
+    text: Das »Château Noir« hinter Bäumen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64246968
+creator: paul-cezanne
+created: c. 1885
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [73, 92]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1926.5
+web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=511
+wikidata_id: Q64246968
+metadata:
+  sources: [Wikidata Q64246968 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/chateau-noir-du-tholonet
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q64246968
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ch%C3%A2teau_Noir_derri%C3%A8re_les_arbres%2C_par_Paul_C%C3%A9zanne%2C_FWN_237.jpg/1280px-Ch%C3%A2teau_Noir_derri%C3%A8re_les_arbres%2C_par_Paul_C%C3%A9zanne%2C_FWN_237.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Noir_derri%C3%A8re_les_arbres,_par_Paul_C%C3%A9zanne,_FWN_237.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64246968
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64246968
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q64246968
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q64246968
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64246968
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q64246968

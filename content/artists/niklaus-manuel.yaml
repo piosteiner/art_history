@@ -1,0 +1,127 @@
+public_id: 134681
+name: Niklaus Manuel
+given_name: Niklaus
+family_name: Manuel
+names:
+  - text: Niklaus Manuel Alemand
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q670805
+  - text: Niklaus Manuel-Deutsch
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q670805
+  - text: Schweizer Mahler Manuelli
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q670805
+  - text: Alemand Alamann Alleman
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q670805
+  - text: Niklaus Manuel I Deutsch
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q670805
+  - text: Niklaus Manuel Alleman
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q670805
+  - text: Niklaus Manuel Deutsch
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q670805
+  - text: Niklaus Manuel Alamann
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q670805
+  - text: Niclaus Manuel
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q670805
+  - text: Niklaus Manuel I
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q670805
+  - text: Alleman
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q670805
+  - text: Alamand
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q670805
+  - text: Alamann
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q670805
+  - lang: zh
+    role: translation
+    text: 尼克勞斯·曼努埃爾
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q670805
+  - lang: ru
+    role: translation
+    text: Никлаус Мануэль
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q670805
+birth: 1484
+death: 1530-04-28
+wikidata_id: Q670805
+metadata:
+  sources: [Wikidata Q670805 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q670805
+  - type: born_in
+    to: place/bern
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q670805
+      - url: https://recherche.sik-isea.ch/sik:person-4022816/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/bern
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q670805
+      - url: https://recherche.sik-isea.ch/sik:person-4022816/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/b1/%D0%9D%D0%B8%D0%BA%D0%BB%D0%B0%D1%83%D1%81_%D0%9C%D0%B0%D0%BD%D1%83%D1%8D%D0%BB%D1%8C_%D0%94%D0%BE%D0%B9%D1%87._%D0%90%D0%B2%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D0%B5%D1%82_%281520%2C_%D0%91%D0%B0%D0%B7%D0%B5%D0%BB%D1%8C%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B8%D0%BA%D0%BB%D0%B0%D1%83%D1%81_%D0%9C%D0%B0%D0%BD%D1%83%D1%8D%D0%BB%D1%8C_%D0%94%D0%BE%D0%B9%D1%87._%D0%90%D0%B2%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D0%B5%D1%82_(1520,_%D0%91%D0%B0%D0%B7%D0%B5%D0%BB%D1%8C).jpg
+    license: Public domain
+    credit: Niklaus Manuel
+identifiers:
+  bnf: 12185386v
+  gnd: "118577379"
+  hls: "010747"
+  idref: "030439647"
+  kulturnav: 82f085f0-9df2-4f67-9ce1-6cb9c7bd25b8
+  lc: nr91003610
+  rkd: "22345"
+  sikart: "4022816"
+  ulan: "500012934"
+  viaf: "19722427"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q670805
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q670805
+    - url: https://recherche.sik-isea.ch/sik:person-4022816/in/sikart
+      source: sikart
+      accessed: 2026-12-09

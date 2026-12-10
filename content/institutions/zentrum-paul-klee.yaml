@@ -1,0 +1,77 @@
+public_id: 134641
+name_lang: de
+name: Zentrum Paul Klee
+names:
+  - text: Zentrum Paul Klee - Maurice E. and Martha Müller Foundation
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q191189
+  - text: ZPK
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q191189
+  - lang: fr
+    role: translation
+    text: Centre Paul-Klee
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q191189
+  - lang: ja
+    role: translation
+    text: パウル・クレー・センター
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q191189
+  - lang: zh
+    role: translation
+    text: 保罗·克利中心
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q191189
+  - lang: ru
+    role: translation
+    text: Центр Пауля Клее
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q191189
+kind: museum
+founded: 2005
+place: bern
+location: [7.47389, 46.94917]
+address: Monument im Fruchtland 3, 3006 Bern
+website_url: https://www.zpk.org
+wikidata_id: Q191189
+metadata:
+  sources: [Wikidata Q191189 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Le_centre_Paul_Klee_%28Berne%2C_Suisse%29_%2828648115807%29.jpg/1280px-Le_centre_Paul_Klee_%28Berne%2C_Suisse%29_%2828648115807%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Le_centre_Paul_Klee_(Berne,_Suisse)_(28648115807).jpg
+    license: CC BY 2.0
+    credit: Jean-Pierre Dalbéra from Paris, France
+identifiers:
+  bnf: 15070250d
+  gnd: 10079910-3
+  idref: "095013555"
+  lc: nb2005009303
+  viaf: "130556150"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q191189
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q191189
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q191189
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q191189
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q191189

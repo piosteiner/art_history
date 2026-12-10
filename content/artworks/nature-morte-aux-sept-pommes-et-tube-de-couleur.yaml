@@ -1,0 +1,43 @@
+public_id: 136275
+title: Nature morte aux sept pommes et tube de couleur
+creator: paul-cezanne
+created: c. 1878
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [17, 24]
+institution: mcba-lausanne
+inventory_number: "311"
+web_url: https://www.mcba.ch/collection/nature-morte-aux-sept-pommes-et-tube-de-couleur-1878-1879/
+wikidata_id: Q67895957
+metadata:
+  sources: [Wikidata Q67895957 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/C%C3%A9zanne_-_FWN_759.jpg/1280px-C%C3%A9zanne_-_FWN_759.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:C%C3%A9zanne_-_FWN_759.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67895957
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67895957
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67895957
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67895957
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67895957
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67895957

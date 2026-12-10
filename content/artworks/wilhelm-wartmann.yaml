@@ -1,0 +1,51 @@
+public_id: 135933
+title_lang: en
+title: Wilhelm Wartmann
+names:
+  - lang: ru
+    role: translation
+    text: Портрет Вильгельма Вартманна
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18891394
+creator: edvard-munch
+created: 1923
+materials: [oil paint, canvas]
+dimensions: [100.5, 73.5]
+institution: kunstmuseum-st-gallen
+wikidata_id: Q18891394
+metadata:
+  sources: [Wikidata Q18891394 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/wilhelm-wartmann
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q18891394
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Portrait_of_Dr._Wilhelm_Wartmann_by_Edvard_Munch.jpg/1280px-Portrait_of_Dr._Wilhelm_Wartmann_by_Edvard_Munch.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_Dr._Wilhelm_Wartmann_by_Edvard_Munch.jpg
+    license: Public domain
+    credit: Edvard Munch
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q18891394
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q18891394
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q18891394
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q18891394
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q18891394

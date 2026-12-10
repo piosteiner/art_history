@@ -1,0 +1,55 @@
+public_id: 135476
+title: Washingwomen on the shore of the Touques
+names:
+  - lang: fr
+    role: translation
+    text: Laveuses au bord de la Touques
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q123786590
+  - lang: de
+    role: translation
+    text: Wäscherinnen am Ufer der Touques
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q123786590
+creator: eugene-boudin
+created: 1884
+materials: [oil paint, panel]
+dimensions: [24, 35]
+institution: museum-langmatt
+inventory_number: "106"
+web_url: https://www.langmatt.ch/en/collection/eugene-boudin-washerwomen-on-the-bank-of-the-touqes-1895-1
+wikidata_id: Q123786590
+metadata:
+  sources: [Wikidata Q123786590 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c3/Wascherinnen_am_Ufer_der_Touques_Kopie_9e16c88768.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Wascherinnen_am_Ufer_der_Touques_Kopie_9e16c88768.jpg
+    license: Public domain
+    credit: Eugène Louis Boudin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q123786590
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q123786590
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q123786590
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q123786590
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q123786590
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q123786590

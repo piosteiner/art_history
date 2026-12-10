@@ -1,0 +1,69 @@
+public_id: 136084
+title_lang: fr
+title: Portrait de Germaine de Staël en Corinne au Cap Misène
+names:
+  - text: Madame de Staël as Corinne
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q62571116
+  - lang: en
+    role: translation
+    text: Portrait of Madame de Staël as Corinne on Cape Misenum
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q62571116
+  - lang: es
+    role: translation
+    text: Madame de Staël como Corinne en cabo Miseno
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q62571116
+creator: elisabeth-louise-vigee-le-brun
+created: 1808/1809
+created_label: c. 1800s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [140, 118]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: 1841-0003
+web_url: https://collections.geneve.ch/mah/oeuvre/portrait-de-germaine-de-stael-en-corinne-au-cap-misene/1841-0003
+wikidata_id: Q62571116
+metadata:
+  sources: [Wikidata Q62571116 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/germaine-de-stael
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q62571116
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e1/Elisabeth_Vig%C3%A9e-Lebrun_-_Portrait_of_Madame_de_Sta%C3%ABl_as_Corinne_on_Cape_Misenum_-_WGA25074.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Elisabeth_Vig%C3%A9e-Lebrun_-_Portrait_of_Madame_de_Sta%C3%ABl_as_Corinne_on_Cape_Misenum_-_WGA25074.jpg
+    license: Public domain
+    credit: Élisabeth Louise Vigée Le Brun
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q62571116
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q62571116
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q62571116
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q62571116
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q62571116
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q62571116

@@ -1,0 +1,55 @@
+public_id: 134892
+name: Hans Danuser
+given_name: Hans
+family_name: Danuser
+birth: 1953-03-19
+death: 2024-08-30
+wikidata_id: Q1579102
+metadata:
+  sources: [Wikidata Q1579102 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q1579102
+  - type: born_in
+    to: place/chur
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q1579102
+      - url: https://recherche.sik-isea.ch/sik:person-4000221/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q1579102
+      - url: https://recherche.sik-isea.ch/sik:person-4000221/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+identifiers:
+  bnf: "148853521"
+  gnd: "119165570"
+  idref: "103958436"
+  lc: n94082270
+  rkd: "237611"
+  sikart: "4000221"
+  ulan: "500236359"
+  viaf: "115525374"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q1579102
+    - url: https://recherche.sik-isea.ch/sik:person-4000221/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q1579102

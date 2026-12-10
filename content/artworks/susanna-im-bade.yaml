@@ -1,0 +1,49 @@
+public_id: 135958
+title_lang: de
+title: Susanna im Bade
+names:
+  - lang: en
+    role: original
+    text: Susanna in the bath
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111182415
+creator: franz-von-stuck
+created: 1904
+materials: [oil paint, canvas]
+dimensions: [56.6, 19.2]
+institution: kunstmuseum-st-gallen
+inventory_number: "25953"
+wikidata_id: Q111182415
+metadata:
+  sources: [Wikidata Q111182415 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Stuck_Susanna_2.jpg/1280px-Stuck_Susanna_2.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Stuck_Susanna_2.jpg
+    license: Public domain
+    credit: Franz von Stuck
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111182415
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111182415
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111182415
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111182415
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111182415
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111182415

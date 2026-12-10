@@ -1,0 +1,50 @@
+public_id: 135538
+title_lang: de
+title: Auf dem Boulevard
+names:
+  - lang: fr
+    role: original
+    text: Sur le boulevard
+  - lang: en
+    role: translation
+    text: On the Boulevard
+creator: pierre-bonnard
+created: 1895
+materials: [oil paint, canvas]
+dimensions: [35.3, 35.3]
+institution: museum-langmatt
+inventory_number: "102"
+web_url: https://www.langmatt.ch/en/collection/pierre-bonnard-on-the-boulevard-1895
+wikidata_id: Q124419537
+metadata:
+  sources: [Wikidata Q124419537 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c6/Bonnard_Auf_dem_Boulevard_Kopie_9e584b496c.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bonnard_Auf_dem_Boulevard_Kopie_9e584b496c.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q124419537
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q124419537
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q124419537
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q124419537
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q124419537
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q124419537

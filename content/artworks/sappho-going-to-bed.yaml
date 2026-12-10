@@ -1,0 +1,56 @@
+public_id: 136243
+title: Sappho Going to Bed
+names:
+  - text: Le coucher de Sappho
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111660478
+  - text: Sapho
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111660478
+  - lang: it
+    role: translation
+    text: La camera di Saffo
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111660478
+creator: charles-gleyre
+created: 1867
+materials: [oil paint, canvas]
+dimensions: [108, 72]
+institution: mcba-lausanne
+inventory_number: "1332"
+wikidata_id: Q111660478
+metadata:
+  sources: [Wikidata Q111660478 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Charles_Gleyre_002.jpg/1280px-Charles_Gleyre_002.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Charles_Gleyre_002.jpg
+    license: Public domain
+    credit: Charles Gleyre
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111660478
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111660478
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111660478
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111660478
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111660478
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111660478

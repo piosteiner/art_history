@@ -1,0 +1,61 @@
+public_id: 136081
+title_lang: fr
+title: Orphée dépecé par les Ménades
+names:
+  - lang: en
+    role: translation
+    text: Orpheus dismembered
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q62334163
+  - lang: it
+    role: translation
+    text: Orfeo squartato dalle Menadi
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q62334163
+  - lang: es
+    role: translation
+    text: Orfeo descuartizado por las Ménades
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q62334163
+creator: felix-vallotton
+created: 1914
+materials: [oil paint, canvas]
+dimensions: [250, 200]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: BA 2001-0026
+wikidata_id: Q62334163
+metadata:
+  sources: [Wikidata Q62334163 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Orph%C3%A9e_d%C3%A9pec%C3%A9.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Orph%C3%A9e_d%C3%A9pec%C3%A9.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q62334163
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q62334163
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q62334163
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q62334163
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q62334163
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q62334163

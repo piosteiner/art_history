@@ -1,0 +1,25 @@
+public_id: 134810
+name: Ora Lahav Chaaltiel
+given_name: Ora Lahav
+family_name: Chaaltiel
+birth: 1936
+death: 2017
+wikidata_id: Q55292472
+metadata:
+  sources: [Wikidata Q55292472 (retrieved 2026-12-09)]
+relationships:
+  - type: student_of
+    to: artist/marcel-janco
+    sources:
+      - accessed: 2026-12-09
+        property: P802
+        wikidata: Q366217
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q55292472
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q55292472

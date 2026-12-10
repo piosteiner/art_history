@@ -1,0 +1,13 @@
+public_id: 135232
+name: Blanche Dorival
+given_name: Blanche
+family_name: Dorival
+kind: person
+wikidata_id: Q124841115
+metadata:
+  sources: [Wikidata Q124841115 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q124841115

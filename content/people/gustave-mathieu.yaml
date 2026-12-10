@@ -1,0 +1,23 @@
+public_id: 135645
+name: Gustave Mathieu
+given_name: Gustave
+family_name: Mathieu
+kind: person
+birth: 1808-09-09
+death: 1877-10-14
+wikidata_id: Q3121259
+metadata:
+  sources: [Wikidata Q3121259 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q3121259
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q3121259
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q3121259

@@ -1,0 +1,63 @@
+public_id: 134836
+name: Ugo Rondinone
+given_name: Ugo
+family_name: Rondinone
+names:
+  - lang: ja
+    role: translation
+    text: ウーゴ・ロンディノーネ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q599273
+  - lang: ru
+    role: translation
+    text: Уго Рондиноне
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q599273
+birth: 1962-11-30
+wikidata_id: Q599273
+metadata:
+  sources: [Wikidata Q599273 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q599273
+  - type: born_in
+    to: place/brunnen
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q599273
+  - type: worked_in
+    to: place/new-york-city
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q599273
+  - type: worked_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q599273
+identifiers:
+  bnf: 14406149g
+  gnd: "120500280"
+  idref: "081792751"
+  lc: n97115277
+  rkd: "202382"
+  sikart: "4005902"
+  ulan: "500123760"
+  viaf: "96595056"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q599273
+    - url: https://recherche.sik-isea.ch/sik:person-4005902/in/sikart
+      source: sikart
+      accessed: 2026-12-09

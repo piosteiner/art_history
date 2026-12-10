@@ -1,0 +1,39 @@
+public_id: 135913
+title: Gérard Edelinck, graveur
+created: c. 1680
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [32, 25]
+institution: kunstmuseum-solothurn
+inventory_number: A I 180
+wikidata_id: Q114067228
+metadata:
+  sources: [Wikidata Q114067228 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/gerard-edelinck
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q114067228
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114067228
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114067228
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q114067228
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114067228
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q114067228

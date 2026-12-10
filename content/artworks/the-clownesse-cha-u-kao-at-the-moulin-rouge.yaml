@@ -1,0 +1,68 @@
+public_id: 135647
+title: The clownesse Cha-U-Kao at the Moulin Rouge
+names:
+  - lang: fr
+    role: translation
+    text: "Au Moulin-Rouge : La clownesse Cha-U-Kao"
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q91932382
+  - lang: de
+    role: translation
+    text: Die Clownesse Cha-U-Kao im »Moulin Rouge«
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q91932382
+creator: henri-de-toulouse-lautrec
+created: 1895
+materials: [oil paint]
+dimensions: [64, 49]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1922.12
+web_url: https://www.bundessammlungen.ch/de/collection/item/11233/
+wikidata_id: Q91932382
+metadata:
+  sources: [Wikidata Q91932382 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/moulin-rouge
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q91932382
+  - type: depicts_person
+    to: person/cha-u-kao
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q91932382
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Henri_de_Toulouse-Lautrec_036.jpg/1280px-Henri_de_Toulouse-Lautrec_036.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_036.jpg
+    license: Public domain
+    credit: Henri de Toulouse-Lautrec
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q91932382
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q91932382
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q91932382
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q91932382
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q91932382
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q91932382

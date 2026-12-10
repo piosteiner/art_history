@@ -1,0 +1,50 @@
+public_id: 135237
+title: Water Lilies
+names:
+  - lang: fr
+    role: translation
+    text: Nymphéas
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q74425855
+creator: claude-monet
+created: c. 1917
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [200, 180]
+institution: fondation-beyeler
+inventory_number: "03.2"
+web_url: https://www.fondationbeyeler.ch/fr/collection/oeuvre/detail/203/
+wikidata_id: Q74425855
+metadata:
+  sources: [Wikidata Q74425855 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Water_Lilies_by_Claude_Monet%2C_Fondation_Beyeler_03.2.JPG/1280px-Water_Lilies_by_Claude_Monet%2C_Fondation_Beyeler_03.2.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Water_Lilies_by_Claude_Monet,_Fondation_Beyeler_03.2.JPG
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q74425855
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q74425855
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q74425855
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q74425855
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q74425855
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q74425855

@@ -1,0 +1,56 @@
+public_id: 135921
+title: Wiesen bridge
+names:
+  - lang: fr
+    role: translation
+    text: Le Pont près de Wiesen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q27062267
+  - lang: de
+    role: translation
+    text: Die Brücke bei Wiesen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q27062267
+creator: ernst-ludwig-kirchner
+created: 1926
+materials: [oil paint, canvas]
+dimensions: [120, 120]
+institution: kirchner-museum-davos
+wikidata_id: Q27062267
+metadata:
+  sources: [Wikidata Q27062267 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/wiesen-viaduct
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q27062267
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Br%C3%BCcke_bei_Wiesen.jpg/1280px-Br%C3%BCcke_bei_Wiesen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Br%C3%BCcke_bei_Wiesen.jpg
+    license: Public domain
+    credit: Ernst Ludwig Kirchner
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q27062267
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q27062267
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q27062267
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q27062267
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q27062267

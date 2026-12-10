@@ -26,6 +26,9 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q122382
+      - url: https://recherche.sik-isea.ch/sik:person-4022806/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: worked_in
     to: place/london
     sources:
@@ -91,3 +94,6 @@ sources:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q122382
+    - url: https://recherche.sik-isea.ch/sik:person-4022806/in/sikart
+      source: sikart
+      accessed: 2026-12-09

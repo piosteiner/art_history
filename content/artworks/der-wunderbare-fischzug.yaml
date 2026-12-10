@@ -1,0 +1,105 @@
+public_id: 136074
+title_lang: de
+title: Der Wunderbare Fischzug
+names:
+  - lang: en
+    role: original
+    text: The Miraculous Draught of Fishes
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9019507
+  - lang: en
+    role: original
+    text: The Miraculous Draft of Fishes
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9019507
+  - lang: fr
+    role: translation
+    text: La Pêche miraculeuse
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9019507
+  - lang: es
+    role: translation
+    text: La pesca milagrosa
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9019507
+  - lang: ja
+    role: translation
+    text: 奇跡の漁り (ヴィッツ)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9019507
+  - lang: ru
+    role: translation
+    text: Чудесный улов (картина Вица)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9019507
+creator: konrad-witz
+created: 1444
+materials: [oil paint, wood]
+dimensions: [132, 151]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: 1843-0011
+web_url: https://collections.geneve.ch/mah/oeuvre/la-peche-miraculeuse/1843-0011
+wikidata_id: Q9019507
+metadata:
+  sources: [Wikidata Q9019507 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/le-mole
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q9019507
+  - type: depicts
+    to: place/mont-blanc
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q9019507
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q9019507
+  - type: associated_with
+    to: movement/northern-renaissance
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q9019507
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Konrad_Witz._Der_Wunderbare_Fischzug_%281444%29.jpg/1280px-Konrad_Witz._Der_Wunderbare_Fischzug_%281444%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Konrad_Witz._Der_Wunderbare_Fischzug_(1444).jpg
+    license: Public domain
+    credit: Konrad Witz
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q9019507
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q9019507
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q9019507
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q9019507
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q9019507
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q9019507

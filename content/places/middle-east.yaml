@@ -1,0 +1,16 @@
+public_id: 136128
+name: Middle East
+kind: site
+location: [45, 28]
+wikidata_id: Q7204
+metadata:
+  sources: [Wikidata Q7204 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q7204
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q7204

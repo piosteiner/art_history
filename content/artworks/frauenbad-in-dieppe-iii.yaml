@@ -1,0 +1,45 @@
+public_id: 135971
+title_lang: de
+title: Frauenbad in Dieppe III
+names:
+  - lang: en
+    role: translation
+    text: Woman bath in Dieppe III
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q123704266
+creator: carl-spitzweg
+created: c. 1857
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [38, 66]
+institution: kunstmuseum-st-gallen
+wikidata_id: Q123704266
+metadata:
+  sources: [Wikidata Q123704266 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Carl_Spitzweg_051.jpg/1280px-Carl_Spitzweg_051.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_051.jpg
+    license: Public domain
+    credit: Carl Spitzweg
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q123704266
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q123704266
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q123704266
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q123704266
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q123704266

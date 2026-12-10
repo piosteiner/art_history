@@ -1,0 +1,49 @@
+public_id: 136253
+title_lang: fr
+title: Les Romains passant sous le joug
+names:
+  - lang: en
+    role: translation
+    text: Romans Under the Yoke
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q117266257
+creator: charles-gleyre
+created: 1858
+materials: [oil paint, canvas]
+dimensions: [240, 192]
+institution: mcba-lausanne
+inventory_number: "1392"
+wikidata_id: Q117266257
+metadata:
+  sources: [Wikidata Q117266257 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/22/Charles_Gleyre_Les_Romans_p.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Charles_Gleyre_Les_Romans_p.jpg
+    license: Public domain
+    credit: Charles Gleyre
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q117266257
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q117266257
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q117266257
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q117266257
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q117266257
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q117266257

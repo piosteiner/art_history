@@ -1,0 +1,44 @@
+public_id: 136187
+title_lang: fr
+title: François-Marie Arouet, dit Voltaire
+names:
+  - lang: en
+    role: translation
+    text: Bust of Voltaire-MAHG 1967-108
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q120907427
+creator: jean-baptiste-lemoyne-the-younger
+created: 1744
+materials: [marble]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: 1967-108
+wikidata_id: Q120907427
+metadata:
+  sources: [Wikidata Q120907427 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Bust_of_Voltaire-MAHG_1967-108-IMG_2696-gradient.jpg/1280px-Bust_of_Voltaire-MAHG_1967-108-IMG_2696-gradient.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bust_of_Voltaire-MAHG_1967-108-IMG_2696-gradient.jpg
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q120907427
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q120907427
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q120907427
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q120907427
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q120907427

@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q3126967
+      - url: https://recherche.sik-isea.ch/sik:person-4023196/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/8/8d/Hans_Jakob_Oeri_%E2%80%93_Selbstportr%C3%A4t_1810-1820.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Hans_Jakob_Oeri_%E2%80%93_Selbstportr%C3%A4t_1810-1820.jpg
@@ -40,7 +43,13 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q3126967
+    - url: https://recherche.sik-isea.ch/sik:person-4023196/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q3126967
+    - url: https://recherche.sik-isea.ch/sik:person-4023196/in/sikart
+      source: sikart
+      accessed: 2026-12-09

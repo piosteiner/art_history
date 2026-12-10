@@ -1,0 +1,80 @@
+public_id: 135194
+title_lang: de
+title: Die Pest
+names:
+  - lang: en
+    role: translation
+    text: The Plague
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7200559
+  - lang: nl
+    role: translation
+    text: De Pest
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7200559
+  - lang: fr
+    role: translation
+    text: La Peste
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7200559
+  - lang: es
+    role: translation
+    text: La peste (pintura)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7200559
+  - lang: ko
+    role: translation
+    text: 페스트 (뵈클린)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7200559
+  - lang: ru
+    role: translation
+    text: Чума
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q7200559
+creator: arnold-bocklin
+created: 1898
+materials: [tempera, fir panel]
+dimensions: [105.1, 149.5]
+institution: kunstmuseum-basel
+inventory_number: "114"
+web_url: http://sammlungonline.kunstmuseumbasel.ch/eMuseumPlus?service=ExternalInterface&module=collection&objectId=1121
+wikidata_id: Q7200559
+metadata:
+  sources: [Wikidata Q7200559 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Arnold_B%C3%B6cklin_-_Die_Pest.jpg/1280px-Arnold_B%C3%B6cklin_-_Die_Pest.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Die_Pest.jpg
+    license: Public domain
+    credit: Arnold Böcklin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q7200559
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q7200559
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q7200559
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q7200559
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q7200559
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q7200559

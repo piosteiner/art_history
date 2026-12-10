@@ -1,0 +1,76 @@
+public_id: 135833
+title: Madonna enthroned with child and two figures
+names:
+  - lang: fr
+    role: translation
+    text: Solothurner Madonna
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1661697
+  - lang: es
+    role: translation
+    text: Virgen de Solothurn
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1661697
+  - lang: ru
+    role: translation
+    text: Золотурнская мадонна
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1661697
+creator: hans-holbein-the-younger
+created: 1522
+materials: [wood, oil paint]
+dimensions: [140.5, 102]
+institution: kunstmuseum-solothurn
+inventory_number: A I 134
+wikidata_id: Q1661697
+metadata:
+  sources: [Wikidata Q1661697 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q1661697
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q1661697
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Hans_Holbein_d._J._010.jpg/1280px-Hans_Holbein_d._J._010.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hans_Holbein_d._J._010.jpg
+    license: Public domain
+    credit: Hans Holbein the Younger
+identifiers:
+  gnd: 4524588-5
+  viaf: "179148732"
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1661697
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q1661697
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q1661697
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q1661697
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q1661697
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q1661697

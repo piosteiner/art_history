@@ -1,0 +1,62 @@
+public_id: 135719
+title_lang: en
+title: The violet hat
+names:
+  - lang: fr
+    role: original
+    text: Le chapeau violet
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47611894
+  - lang: de
+    role: translation
+    text: Der lila Hut
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47611894
+  - lang: it
+    role: translation
+    text: Il cappello viola
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47611894
+  - lang: es
+    role: translation
+    text: El sombrero morado
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47611894
+creator: felix-vallotton
+created: 1907
+materials: [oil paint, canvas]
+dimensions: [81, 65.5]
+institution: villa-flora
+wikidata_id: Q47611894
+metadata:
+  sources: [Wikidata Q47611894 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f9/F%C3%A9lix_Vallotton%2C_1907_-_Le_Chapeau_violet.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1907_-_Le_Chapeau_violet.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47611894
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47611894
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47611894
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q47611894
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47611894

@@ -1,0 +1,27 @@
+public_id: 135606
+title: "La Grande Jatte: the White Dog"
+creator: georges-seurat
+created: c. 1884
+created_span: uncertain
+institution: sammlung-rosengart
+wikidata_id: Q67959133
+metadata:
+  sources: [Wikidata Q67959133 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Georges_Seurat_-_La_Grande_Jatte%2C_the_White_Dog_-_Rosengart_collection.jpg/1280px-Georges_Seurat_-_La_Grande_Jatte%2C_the_White_Dog_-_Rosengart_collection.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_La_Grande_Jatte,_the_White_Dog_-_Rosengart_collection.jpg
+    license: Public domain
+    credit: Georges Seurat
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67959133
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67959133
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67959133

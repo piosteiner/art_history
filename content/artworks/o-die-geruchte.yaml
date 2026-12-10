@@ -1,0 +1,56 @@
+public_id: 135365
+title_lang: de
+title: O! die Gerüchte!
+names:
+  - lang: en
+    role: translation
+    text: Oh! These Rumors!
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133256006
+  - lang: de
+    role: original
+    text: O! These Gerüchte!
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133256006
+creator: paul-klee
+created: 1939
+materials: [distemper, oil paint, canvas]
+dimensions: [75.5, 55]
+institution: fondation-beyeler
+inventory_number: "59.6"
+web_url: https://artsandculture.google.com/asset/qwF37hS7nvQaPg
+wikidata_id: Q133256006
+metadata:
+  sources: [Wikidata Q133256006 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Paul_Klee_-_Oh%21_These_Rumors%21_-_Google_Art_Project.jpg/1280px-Paul_Klee_-_Oh%21_These_Rumors%21_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Oh!_These_Rumors!_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133256006
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133256006
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133256006
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133256006
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133256006
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133256006

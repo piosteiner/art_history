@@ -1,0 +1,16 @@
+public_id: 134745
+name: Inverness
+kind: settlement
+location: [-61.3064, 46.2303]
+wikidata_id: Q749228
+metadata:
+  sources: [Wikidata Q749228 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q749228
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q749228

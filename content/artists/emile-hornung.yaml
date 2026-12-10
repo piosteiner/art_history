@@ -1,0 +1,31 @@
+public_id: 134698
+name: Emile Hornung
+given_name: Emile
+family_name: Hornung
+birth: 1883-12-16
+death: 1956-06-02
+wikidata_id: Q112687458
+metadata:
+  sources: [Wikidata Q112687458 (retrieved 2026-12-09)]
+relationships:
+  - type: student_of
+    to: artist/eugene-grasset
+    sources:
+      - accessed: 2026-12-09
+        property: P802
+        wikidata: Q524154
+  - type: student_of
+    to: artist/theophile-steinlen
+    sources:
+      - accessed: 2026-12-09
+        property: P802
+        wikidata: Q706041
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q112687458
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q112687458

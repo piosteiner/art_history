@@ -1,0 +1,40 @@
+public_id: 136424
+title: L'adolescent et le cheval
+creator: heinz-schwarz
+created: 1978
+materials: [bronze]
+institution: fmac-geneve
+location: [6.15162, 46.2164]
+wikidata_id: Q117317485
+metadata:
+  sources: [Wikidata Q117317485 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1978
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Horseman_Statue.JPG/1280px-Horseman_Statue.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Horseman_Statue.JPG
+    license: CC BY-SA 3.0
+    credit: Pawankumar Suryawanshi
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q117317485
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q117317485
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q117317485
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q117317485
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q117317485

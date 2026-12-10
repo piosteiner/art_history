@@ -1,0 +1,50 @@
+public_id: 135790
+title_lang: de
+title: Schwankendes Gleichgewicht
+names:
+  - lang: en
+    role: translation
+    text: Unstable Equilibrium
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111262632
+  - lang: fr
+    role: translation
+    text: Équilibre chancelant
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111262632
+creator: paul-klee
+created: 1922
+materials: [watercolor paint, pencil, paper, cardboard]
+dimensions: [31.4, 15.7]
+institution: zentrum-paul-klee
+wikidata_id: Q111262632
+metadata:
+  sources: [Wikidata Q111262632 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/48/Schwankendes_Gleichgewicht%2C_Paul_Klee_%281922%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Schwankendes_Gleichgewicht,_Paul_Klee_(1922).jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111262632
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111262632
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111262632
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111262632
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111262632

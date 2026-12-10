@@ -1,0 +1,55 @@
+public_id: 135284
+title_lang: de
+title: Gartenrestaurant
+names:
+  - lang: en
+    role: translation
+    text: Garden Restaurant
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q81750531
+  - lang: nl
+    role: translation
+    text: Restaurant in het park
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q81750531
+creator: august-macke
+created: 1912
+materials: [oil paint, canvas]
+dimensions: [81, 105]
+institution: kunstmuseum-bern
+inventory_number: Ge 053
+wikidata_id: Q81750531
+metadata:
+  sources: [Wikidata Q81750531 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/August_Macke_012.jpg/1280px-August_Macke_012.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:August_Macke_012.jpg
+    license: Public domain
+    credit: August Macke
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q81750531
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q81750531
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q81750531
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q81750531
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q81750531
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q81750531

@@ -1,0 +1,72 @@
+public_id: 134665
+name_lang: fr
+name: Collection de l'Art Brut
+names:
+  - lang: de
+    role: translation
+    text: Art Brut Sammlung
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2982900
+  - lang: ja
+    role: translation
+    text: アール・ブリュット美術館
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2982900
+  - lang: zh
+    role: translation
+    text: 域外艺术美术馆
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2982900
+  - lang: ru
+    role: translation
+    text: Коллекция Ар-брют в Лозанне
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2982900
+  - lang: en
+    role: translation
+    text: Collection de l'art brut
+kind: museum
+founded: 1976
+place: lausanne
+location: [6.62472, 46.5275]
+address: Avenue des Bergières 11, 1004 Lausanne
+website_url: https://www.artbrut.ch
+collection_url: https://museris.lausanne.ch
+wikidata_id: Q2982900
+metadata:
+  sources: [Wikidata Q2982900 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Losanna%2C_collection_de_l%27art_brut%2C_03.JPG/1280px-Losanna%2C_collection_de_l%27art_brut%2C_03.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Losanna,_collection_de_l%27art_brut,_03.JPG
+    license: CC BY 3.0
+    credit: Sailko
+identifiers:
+  gnd: 50793-3
+  idref: "027991105"
+  lc: n87809520
+  viaf: "127469347"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q2982900
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q2982900
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q2982900
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q2982900
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q2982900

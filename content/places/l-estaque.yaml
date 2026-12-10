@@ -1,0 +1,16 @@
+public_id: 135496
+name: L'Estaque
+kind: site
+location: [5.31619, 43.36451]
+wikidata_id: Q1229951
+metadata:
+  sources: [Wikidata Q1229951 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1229951
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q1229951

@@ -1,0 +1,16 @@
+public_id: 136157
+name: Orphism
+kind: movement
+period: 1912
+wikidata_id: Q519443
+metadata:
+  sources: [Wikidata Q519443 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q519443
+  period:
+    - accessed: 2026-12-09
+      property: P580
+      wikidata: Q519443

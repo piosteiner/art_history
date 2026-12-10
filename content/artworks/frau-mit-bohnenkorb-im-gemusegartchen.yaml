@@ -1,0 +1,73 @@
+public_id: 135180
+title_lang: de
+title: Frau mit Bohnenkorb im Gemüsegärtchen
+names:
+  - lang: en
+    role: translation
+    text: A Woman with a Basket of Beans in a Garden
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1451497
+  - lang: nl
+    role: translation
+    text: Vrouw in een tuin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1451497
+  - lang: fr
+    role: translation
+    text: Femme dans un jardin
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1451497
+  - lang: es
+    role: translation
+    text: Mujer con una cesta de judías en un huerto
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1451497
+  - lang: ru
+    role: translation
+    text: Женщина с корзиной фасоли в огороде
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1451497
+creator: pieter-de-hooch
+created: 1651
+materials: [oil paint]
+dimensions: [69.5, 59]
+institution: kunstmuseum-basel
+inventory_number: G 1958.22
+wikidata_id: Q1451497
+metadata:
+  sources: [Wikidata Q1451497 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Pieter_de_Hooch_-_Frau_mit_Bohnenkorb_im_Gem%C3%BCseg%C3%A4rtchen.jpg/1280px-Pieter_de_Hooch_-_Frau_mit_Bohnenkorb_im_Gem%C3%BCseg%C3%A4rtchen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pieter_de_Hooch_-_Frau_mit_Bohnenkorb_im_Gem%C3%BCseg%C3%A4rtchen.jpg
+    license: Public domain
+    credit: Pieter de Hooch
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1451497
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q1451497
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q1451497
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q1451497
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q1451497
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q1451497

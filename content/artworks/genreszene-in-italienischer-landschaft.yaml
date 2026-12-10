@@ -1,0 +1,51 @@
+public_id: 135688
+title_lang: de
+title: Genreszene in italienischer Landschaft
+names:
+  - lang: en
+    role: translation
+    text: Genre scene in Italian landscape
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116432761
+creator: ludwig-vogel
+created: 19th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [36.2, 45.3]
+institution: kunstmuseum-luzern
+inventory_number: M 57x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2774
+wikidata_id: Q116432761
+metadata:
+  sources: [Wikidata Q116432761 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/de/Genre_Scene_in_Italian_Landscape_by_Ludwig_Vogel.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Genre_Scene_in_Italian_Landscape_by_Ludwig_Vogel.jpg
+    license: Public domain
+    credit: Ludwig Vogel
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116432761
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116432761
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116432761
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116432761
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116432761
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q116432761

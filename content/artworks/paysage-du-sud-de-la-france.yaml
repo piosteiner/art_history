@@ -1,0 +1,51 @@
+public_id: 135565
+title_lang: fr
+title: Paysage du Sud de la France
+names:
+  - lang: de
+    role: translation
+    text: Südfranzösische Landschaft
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133419155
+creator: pierre-auguste-renoir
+created: 1900/1902
+created_label: c. 1900s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [32.5, 41]
+institution: museum-langmatt
+inventory_number: 188/GZ
+wikidata_id: Q133419155
+metadata:
+  sources: [Wikidata Q133419155 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Paysage_du_Sud_de_la_France_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8651_%28without_frame%29.jpg/1280px-Paysage_du_Sud_de_la_France_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8651_%28without_frame%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paysage_du_Sud_de_la_France_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8651_(without_frame).jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133419155
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133419155
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133419155
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133419155
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133419155
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133419155

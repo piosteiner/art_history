@@ -1,0 +1,52 @@
+public_id: 136340
+title_lang: fr
+title: Traces de récréation
+creator: magdalena-gerber
+created: 2006
+materials: [ceramic]
+dimensions: [32, 12, 3]
+institution: fmac-geneve
+inventory_number: 2007-007
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=389920&page=detail&collections=&table=libre&critere=beaulieu&x=0&y=0
+location: [6.1374, 46.2144]
+wikidata_id: Q121839650
+metadata:
+  sources: [Wikidata Q121839650 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 2006
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Traces_de_r%C3%A9cr%C3%A9ation-Magdalena_Gerber-FMAC_2007-007-IMG_9845.JPG/1280px-Traces_de_r%C3%A9cr%C3%A9ation-Magdalena_Gerber-FMAC_2007-007-IMG_9845.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Traces_de_r%C3%A9cr%C3%A9ation-Magdalena_Gerber-FMAC_2007-007-IMG_9845.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121839650
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q121839650
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q121839650
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121839650
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q121839650
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121839650
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q121839650

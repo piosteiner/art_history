@@ -1,0 +1,31 @@
+public_id: 136296
+title: Baigneuses aux oiseaux
+creator: alice-bailly
+created: 1922
+dimensions: [73.5, 93.2]
+institution: mcba-lausanne
+wikidata_id: Q112135785
+metadata:
+  sources: [Wikidata Q112135785 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Alice_Bailly_-_Baigneuses_aux_oiseaux.jpg/1280px-Alice_Bailly_-_Baigneuses_aux_oiseaux.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Alice_Bailly_-_Baigneuses_aux_oiseaux.jpg
+    license: Public domain
+    credit: Alice Bailly
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q112135785
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q112135785
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q112135785
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q112135785

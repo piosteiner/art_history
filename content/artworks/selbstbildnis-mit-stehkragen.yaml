@@ -1,0 +1,37 @@
+public_id: 135539
+title_lang: de
+title: Selbstbildnis mit Stehkragen
+creator: ferdinand-hodler
+created: 1879
+materials: [oil paint, canvas]
+dimensions: [102, 72]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+wikidata_id: Q117599091
+metadata:
+  sources: [Wikidata Q117599091 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Hodler_-_Selbstbildnis_mit_Stehkragen_-_1879.jpeg/1280px-Hodler_-_Selbstbildnis_mit_Stehkragen_-_1879.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Selbstbildnis_mit_Stehkragen_-_1879.jpeg
+    license: Public domain
+    credit: Ferdinand Hodler
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q117599091
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q117599091
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q117599091
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q117599091
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q117599091

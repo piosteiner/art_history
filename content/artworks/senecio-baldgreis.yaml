@@ -1,0 +1,57 @@
+public_id: 135220
+title_lang: de
+title: Senecio (Baldgreis)
+names:
+  - lang: en
+    role: translation
+    text: Senecio
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q60497141
+creator: paul-klee
+created: 1922
+materials: [oil paint, canvas, marouflage]
+dimensions: [40.3, 37.4]
+institution: kunstmuseum-basel
+inventory_number: "1569"
+web_url: https://www.paulklee.net/senecio.jsp
+wikidata_id: Q60497141
+metadata:
+  sources: [Wikidata Q60497141 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/cubism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q60497141
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Paul_Klee%2C_1922%2C_Senecio%2C_oil_on_gauze%2C_40.3_%C3%97_37.4_cm%2C_Kunstmuseum_Basel.jpg/1280px-Paul_Klee%2C_1922%2C_Senecio%2C_oil_on_gauze%2C_40.3_%C3%97_37.4_cm%2C_Kunstmuseum_Basel.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee,_1922,_Senecio,_oil_on_gauze,_40.3_%C3%97_37.4_cm,_Kunstmuseum_Basel.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q60497141
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q60497141
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q60497141
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q60497141
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q60497141
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q60497141

@@ -1,0 +1,26 @@
+public_id: 135562
+title: Bildnis eines Knaben mit Mütze
+creator: albert-anker
+materials: [oil paint, canvas]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+wikidata_id: Q125967547
+metadata:
+  sources: [Wikidata Q125967547 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d8/Albert_Anker_-_Bildnis_eines_Knaben_mit_M%C3%BCtze.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Anker_-_Bildnis_eines_Knaben_mit_M%C3%BCtze.jpg
+    license: Public domain
+    credit: Albert Anker
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q125967547
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q125967547
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q125967547

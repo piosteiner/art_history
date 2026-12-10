@@ -1,0 +1,20 @@
+public_id: 134883
+name: Melanie Wiora
+given_name: Melanie
+family_name: Wiora
+birth: 1969
+wikidata_id: Q47110232
+metadata:
+  sources: [Wikidata Q47110232 (retrieved 2026-12-09)]
+relationships:
+  - type: student_of
+    to: artist/silvia-bachli
+    sources:
+      - accessed: 2026-12-09
+        property: P802
+        wikidata: Q2286681
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q47110232

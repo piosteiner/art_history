@@ -1,0 +1,109 @@
+public_id: 134866
+name: Leiko Ikemura
+names:
+  - lang: ja
+    role: original
+    text: イケムラレイコ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q271251
+  - text: Reiko Ikemura
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q271251
+  - lang: ko
+    role: translation
+    text: 이케무라 레이코
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q271251
+  - lang: ru
+    role: translation
+    text: Лэйко Икэмура
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q271251
+birth: 1951-08-22
+wikidata_id: Q271251
+metadata:
+  sources: [Wikidata Q271251 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/japan
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q271251
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q271251
+  - type: born_in
+    to: place/tsu
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q271251
+      - url: https://recherche.sik-isea.ch/sik:person-4005312/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/berlin
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q271251
+  - type: worked_in
+    to: place/cologne
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q271251
+  - type: worked_in
+    to: place/s-hertogenbosch
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q271251
+  - type: studied_at
+    to: institution/osaka-university-of-foreign-studies
+    period: 1970/1972
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q271251
+  - type: studied_at
+    to: institution/royal-academy-of-fine-arts-of-saint-isabel-of-hungary
+    period: 1973/1978
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q271251
+  - type: studied_at
+    to: institution/european-ceramics-work-center
+    period: 1995-09-04/1995-12-01
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q271251
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/FM-2019-1-3-5-52_Niggl-Radloff-B-Leiko-Ikemura-ONLINE.jpg/1280px-FM-2019-1-3-5-52_Niggl-Radloff-B-Leiko-Ikemura-ONLINE.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:FM-2019-1-3-5-52_Niggl-Radloff-B-Leiko-Ikemura-ONLINE.jpg
+    license: CC BY-SA 4.0
+    credit: Barbara Niggl Radloff
+identifiers:
+  bnf: 14969737z
+  gnd: "118907549"
+  idref: "061183741"
+  lc: n83136744
+  rkd: "40954"
+  sikart: "4005312"
+  ulan: "500106330"
+  viaf: "96474344"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q271251

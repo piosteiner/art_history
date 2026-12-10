@@ -1,0 +1,149 @@
+public_id: 134738
+name: Jean Tinguely
+given_name: Jean
+family_name: Tinguely
+names:
+  - text: Jean Charles Tinguely
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q163938
+  - lang: ja
+    role: translation
+    text: ジャン・ティンゲリー
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q163938
+  - lang: zh
+    role: translation
+    text: 尚·丁格利
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q163938
+  - lang: ko
+    role: translation
+    text: 장 팅겔리
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q163938
+  - lang: ru
+    role: translation
+    text: Жан Тэнгли
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q163938
+birth: 1925-05-22
+death: 1991-08-30
+wikidata_id: Q163938
+metadata:
+  sources: [Wikidata Q163938 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q163938
+  - type: born_in
+    to: place/fribourg-2
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q163938
+  - type: died_in
+    to: place/bern
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q163938
+      - url: https://recherche.sik-isea.ch/sik:person-4022334/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q163938
+  - type: worked_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q163938
+  - type: worked_in
+    to: place/neyruz
+    period: 1986
+    period_label: from 1986
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q163938
+  - type: studied_at
+    to: institution/basel-school-of-design
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q163938
+  - type: member_of
+    to: movement/zero
+    sources:
+      - accessed: 2026-12-09
+        property: P463
+        wikidata: Q163938
+  - type: member_of
+    to: movement/nouveau-realisme
+    period: 1960
+    period_label: from 1960
+    sources:
+      - accessed: 2026-12-09
+        property: P463
+        wikidata: Q163938
+  - type: associated_with
+    to: movement/dada
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q163938
+  - type: associated_with
+    to: movement/kinetic-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q163938
+  - type: associated_with
+    to: movement/nouveau-realisme
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q163938
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/8a/Portrait_of_Jean_Tinguely%2C_1961.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_Jean_Tinguely,_1961.jpg
+    license: CC0
+    credit: Jack de Nijs for Anefo
+identifiers:
+  bnf: 12108295m
+  dodis: P47362
+  gnd: "118622838"
+  hls: "021966"
+  idref: "029460301"
+  lc: n50011850
+  rkd: "77598"
+  sikart: "4022334"
+  ulan: "500010804"
+  viaf: "12338336"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q163938
+    - url: https://recherche.sik-isea.ch/sik:person-4022334/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q163938
+    - url: https://recherche.sik-isea.ch/sik:person-4022334/in/sikart
+      source: sikart
+      accessed: 2026-12-09

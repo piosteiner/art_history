@@ -1,0 +1,108 @@
+public_id: 134710
+name: Antonio Ciseri
+given_name: Antonio
+family_name: Ciseri
+names:
+  - lang: ja
+    role: translation
+    text: アントニオ・チゼリ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q601609
+  - lang: zh
+    role: translation
+    text: 安東尼奧·奇塞里
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q601609
+  - lang: ko
+    role: translation
+    text: 안토니오 치세리
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q601609
+  - lang: ru
+    role: translation
+    text: Антонио Чизери
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q601609
+birth: 1821-10-25
+death: 1891-03-08
+wikidata_id: Q601609
+metadata:
+  sources: [Wikidata Q601609 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/konigreich-italien
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q601609
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q601609
+  - type: born_in
+    to: place/ronco-sopra-ascona
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q601609
+      - url: https://recherche.sik-isea.ch/sik:person-4022829/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/florence
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q601609
+      - url: https://recherche.sik-isea.ch/sik:person-4022829/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/florence
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q601609
+  - type: studied_at
+    to: institution/academy-of-fine-arts-florence
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q601609
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/42/Self-portrait_of_Antonio_Ciseri.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Self-portrait_of_Antonio_Ciseri.jpg
+    license: Public domain
+    credit: Antonio Ciseri
+identifiers:
+  bnf: "122442600"
+  dodis: P33423
+  gnd: "122461878"
+  hls: "021880"
+  idref: "031176623"
+  lc: n93023875
+  rkd: "16914"
+  sikart: "4022829"
+  ulan: "500030859"
+  viaf: "55030004"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q601609
+    - url: https://recherche.sik-isea.ch/sik:person-4022829/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q601609
+    - url: https://recherche.sik-isea.ch/sik:person-4022829/in/sikart
+      source: sikart
+      accessed: 2026-12-09

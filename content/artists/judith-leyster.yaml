@@ -1,0 +1,18 @@
+public_id: 135473
+name: Judith Leyster
+given_name: Judith
+family_name: Leyster
+birth: 1609-07-28
+death: 1660-02-10
+wikidata_id: Q232423
+metadata:
+  sources: [Wikidata Q232423 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q232423
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q232423

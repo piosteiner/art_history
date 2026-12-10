@@ -1,0 +1,49 @@
+public_id: 136327
+title: Portrait du docteur Auguste Tissot
+creator: angelika-kauffmann
+created: 1783
+materials: [oil paint, canvas]
+dimensions: [94.6, 79.7]
+institution: mcba-lausanne
+inventory_number: "763"
+web_url: https://www.mcba.ch/collection/portrait-du-docteur-auguste-tissot/
+wikidata_id: Q130861693
+metadata:
+  sources: [Wikidata Q130861693 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/samuel-auguste-tissot
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q130861693
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Auguste_Tissot_painted_by_Angelika_Kauffmann.jpg/1280px-Auguste_Tissot_painted_by_Angelika_Kauffmann.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Auguste_Tissot_painted_by_Angelika_Kauffmann.jpg
+    license: Public domain
+    credit: Angelica Kauffmann
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q130861693
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q130861693
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q130861693
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q130861693
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q130861693
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q130861693

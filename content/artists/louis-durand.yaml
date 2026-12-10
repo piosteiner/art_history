@@ -1,0 +1,25 @@
+public_id: 134696
+name: Louis Durand
+given_name: Louis
+family_name: Durand
+birth: 1817-04-23
+death: 1890-06-25
+wikidata_id: Q52726880
+metadata:
+  sources: [Wikidata Q52726880 (retrieved 2026-12-09)]
+relationships:
+  - type: student_of
+    to: artist/theophile-steinlen
+    sources:
+      - accessed: 2026-12-09
+        property: P802
+        wikidata: Q706041
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q52726880
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q52726880

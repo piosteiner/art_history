@@ -1,0 +1,13 @@
+public_id: 134935
+name_lang: de
+name: Karawane
+wikidata_id: Q10543559
+metadata:
+  sources: [Wikidata Q10543559 (retrieved 2026-12-09)]
+relationships:
+  - type: written_by
+    to: artist/hugo-ball
+    sources:
+      - accessed: 2026-12-09
+        property: P50
+        wikidata: Q10543559

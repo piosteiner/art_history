@@ -1,0 +1,63 @@
+public_id: 134985
+name: Hildy Beyeler
+given_name: Hildy
+family_name: Beyeler
+names:
+  - text: Hilda Beyeler
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1296917
+kind: person
+occupations: [art dealer, gallerist, art collector]
+birth: 1921-07-19
+death: 2008-07-18
+wikidata_id: Q1296917
+metadata:
+  sources: [Wikidata Q1296917 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q1296917
+  - type: born_in
+    to: place/basel
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q1296917
+  - type: died_in
+    to: place/riehen
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q1296917
+  - type: founded
+    to: institution/fondation-beyeler
+    sources:
+      - accessed: 2026-12-09
+        property: P112
+        wikidata: Q673833
+identifiers:
+  gnd: "119136996"
+  idref: 12468775X
+  lc: n93089210
+  viaf: "63224576"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1296917
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q1296917
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q1296917
+  occupations:
+    - accessed: 2026-12-09
+      property: P106
+      wikidata: Q1296917

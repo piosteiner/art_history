@@ -1,0 +1,67 @@
+public_id: 134767
+name: Clara von Rappard
+given_name: Clara
+family_name: von Rappard
+names:
+  - text: Rappard, Clara (Klara) Julia Elisa von
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q17285487
+  - text: Clara Julia Elisa von Rappard
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q17285487
+birth: 1857-05-19
+death: 1912-01-12
+wikidata_id: Q17285487
+metadata:
+  sources: [Wikidata Q17285487 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q17285487
+  - type: born_in
+    to: place/wabern-bei-bern
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q17285487
+  - type: died_in
+    to: place/bern
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q17285487
+      - url: https://recherche.sik-isea.ch/sik:person-4022941/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Clara_von_Rappard_-_Selbstbildnis_%281894%29.jpg/1280px-Clara_von_Rappard_-_Selbstbildnis_%281894%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Clara_von_Rappard_-_Selbstbildnis_(1894).jpg
+    license: Public domain
+    credit: Clara von Rappard
+identifiers:
+  gnd: "120656086"
+  hls: "022581"
+  lc: n2001046218
+  rkd: "126429"
+  sikart: "4022941"
+  viaf: "62384491"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q17285487
+    - url: https://recherche.sik-isea.ch/sik:person-4022941/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q17285487
+    - url: https://recherche.sik-isea.ch/sik:person-4022941/in/sikart
+      source: sikart
+      accessed: 2026-12-09

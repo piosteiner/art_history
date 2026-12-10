@@ -1,0 +1,57 @@
+public_id: 136207
+title: Portrait of Johannes Oecolampadius
+names:
+  - lang: fr
+    role: translation
+    text: Portrait de Johannes Oecolampade
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64683292
+creator: hans-asper
+created: 1531/1550
+created_label: c. 16th century
+created_span: uncertain
+materials: [mixed media, wood]
+dimensions: [62, 51.5]
+institution: kunstmuseum-basel
+inventory_number: "12"
+wikidata_id: Q64683292
+metadata:
+  sources: [Wikidata Q64683292 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/johannes-oecolampadius
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q64683292
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bildnis_des_Johannes_Oekolampad.jpg/1280px-Bildnis_des_Johannes_Oekolampad.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bildnis_des_Johannes_Oekolampad.jpg
+    license: CC0
+    credit: Hans Asper
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64683292
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64683292
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q64683292
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q64683292
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64683292
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q64683292

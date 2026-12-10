@@ -1,0 +1,39 @@
+public_id: 136118
+title: Ring-Inv MF 3665
+names:
+  - lang: fr
+    role: translation
+    text: bague-Inv MF 3665
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q88975448
+created: 4th century
+created_span: uncertain
+materials: [glass]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: MF 3665
+wikidata_id: Q88975448
+metadata:
+  sources: [Wikidata Q88975448 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ring-Inv_MF_3665-P8190083.JPG/1280px-Ring-Inv_MF_3665-P8190083.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Ring-Inv_MF_3665-P8190083.JPG
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q88975448
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q88975448
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q88975448
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q88975448

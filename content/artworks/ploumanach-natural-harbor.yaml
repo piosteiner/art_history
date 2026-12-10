@@ -1,0 +1,48 @@
+public_id: 135432
+title: Ploumanach Natural Harbor
+names:
+  - lang: fr
+    role: translation
+    text: Rade de Ploumanach
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92787525
+creator: felix-vallotton
+created: 1917
+materials: [oil paint, canvas]
+dimensions: [55, 82]
+institution: kunstmuseum-bern
+inventory_number: G 15.002
+wikidata_id: Q92787525
+metadata:
+  sources: [Wikidata Q92787525 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Vallotton_-_Rade_de_Ploumanach%2C_1917%2C_5889507.jpg/1280px-Vallotton_-_Rade_de_Ploumanach%2C_1917%2C_5889507.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Rade_de_Ploumanach,_1917,_5889507.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92787525
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92787525
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92787525
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92787525
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92787525
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q92787525

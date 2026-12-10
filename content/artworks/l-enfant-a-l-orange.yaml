@@ -1,0 +1,70 @@
+public_id: 135713
+title_lang: fr
+title: L'Enfant à l'orange
+names:
+  - lang: en
+    role: translation
+    text: Child with Orange
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9248356
+  - lang: de
+    role: translation
+    text: Kind mit Orange
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9248356
+  - lang: es
+    role: translation
+    text: Niño con naranja
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9248356
+  - lang: ko
+    role: translation
+    text: 오렌지를 든 아이
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9248356
+creator: vincent-van-gogh
+created: 1890-06
+materials: [oil paint, canvas]
+dimensions: [50, 51]
+institution: villa-flora
+web_url: http://www.vggallery.com/painting/p_0785.htm
+wikidata_id: Q9248356
+metadata:
+  sources: [Wikidata Q9248356 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/auvers-sur-oise
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q9248356
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Van_Gogh_Kind_mit_Orange.jpeg/1280px-Van_Gogh_Kind_mit_Orange.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_Kind_mit_Orange.jpeg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q9248356
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q9248356
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q9248356
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q9248356
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q9248356

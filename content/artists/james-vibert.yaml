@@ -1,0 +1,18 @@
+public_id: 136192
+name: James Vibert
+given_name: James
+family_name: Vibert
+birth: 1872-08-15
+death: 1942-04-30
+wikidata_id: Q686485
+metadata:
+  sources: [Wikidata Q686485 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q686485
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q686485

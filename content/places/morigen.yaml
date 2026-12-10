@@ -1,0 +1,16 @@
+public_id: 134830
+name: Mörigen
+kind: settlement
+location: [7.21333, 47.085]
+wikidata_id: Q69467
+metadata:
+  sources: [Wikidata Q69467 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q69467
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q69467

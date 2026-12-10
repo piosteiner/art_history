@@ -1,0 +1,31 @@
+public_id: 136037
+title: Porträt des Franz Konrad von Rodt (1706-1775)
+creator: angelika-kauffmann
+created: 1757
+materials: [oil paint, canvas]
+institution: swiss-national-museum
+wikidata_id: Q135102772
+metadata:
+  sources: [Wikidata Q135102772 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Franz_Konrad_von_Rodt_by_Angelica_Kauffmann.jpg/1280px-Franz_Konrad_von_Rodt_by_Angelica_Kauffmann.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Franz_Konrad_von_Rodt_by_Angelica_Kauffmann.jpg
+    license: Public domain
+    credit: Angelica Kauffmann
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135102772
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135102772
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135102772
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135102772

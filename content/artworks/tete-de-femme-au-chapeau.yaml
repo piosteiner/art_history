@@ -1,0 +1,37 @@
+public_id: 136248
+title_lang: fr
+title: Tête de femme au chapeau
+creator: pablo-picasso
+created: 1939-03-19
+materials: [oil paint, canvas]
+dimensions: [27, 22]
+institution: fondation-planque
+inventory_number: FJSP-998-122
+wikidata_id: Q133187541
+metadata:
+  sources: [Wikidata Q133187541 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133187541
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133187541
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133187541
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133187541
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133187541
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133187541

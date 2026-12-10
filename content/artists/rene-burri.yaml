@@ -1,0 +1,120 @@
+public_id: 134874
+name: René Burri
+given_name: René
+family_name: Burri
+names:
+  - text: Rene Burri
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q671527
+  - lang: ja
+    role: translation
+    text: ルネ・ブリ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q671527
+  - lang: zh
+    role: translation
+    text: 勒内·布里
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q671527
+  - lang: ru
+    role: translation
+    text: Рене Бурри
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q671527
+birth: 1933-04-09
+death: 2014-10-20
+wikidata_id: Q671527
+metadata:
+  sources: [Wikidata Q671527 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q671527
+  - type: born_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q671527
+      - url: https://recherche.sik-isea.ch/sik:person-4004174/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q671527
+      - url: https://recherche.sik-isea.ch/sik:person-4004174/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: lived_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P551
+        wikidata: Q671527
+  - type: lived_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P551
+        wikidata: Q671527
+  - type: student_of
+    to: artist/hans-finsler
+    sources:
+      - accessed: 2026-12-09
+        property: P1066
+        wikidata: Q671527
+  - type: studied_at
+    to: institution/kunstgewerbeschule-zurich
+    period: 1949/1953
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q671527
+  - type: member_of
+    to: institution/magnum-photos
+    period: 1959
+    period_label: from 1959
+    sources:
+      - accessed: 2026-12-09
+        property: P463
+        wikidata: Q671527
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Ren%C3%A9_Burri_%282010%29_by_Erling_Mandelmann.jpg/1280px-Ren%C3%A9_Burri_%282010%29_by_Erling_Mandelmann.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ren%C3%A9_Burri_(2010)_by_Erling_Mandelmann.jpg
+    license: CC BY-SA 3.0
+    credit: Erling mandelmann
+identifiers:
+  bnf: 11894614v
+  gnd: "118517783"
+  hls: "027199"
+  idref: 02675990X
+  lc: n84106741
+  rkd: "247521"
+  sikart: "4004174"
+  ulan: "500115621"
+  viaf: "96539121"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q671527
+    - url: https://recherche.sik-isea.ch/sik:person-4004174/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q671527
+    - url: https://recherche.sik-isea.ch/sik:person-4004174/in/sikart
+      source: sikart
+      accessed: 2026-12-09

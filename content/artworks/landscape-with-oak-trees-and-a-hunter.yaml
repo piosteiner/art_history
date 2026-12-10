@@ -1,0 +1,61 @@
+public_id: 135465
+title: Landscape with Oak Trees and a Hunter
+names:
+  - lang: fr
+    role: translation
+    text: Paysage avec chênes et un chasseur
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18602471
+  - lang: de
+    role: translation
+    text: Landschaft mit Eichen und einem Jäger
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q18602471
+creator: borsch-supan-jahnig-1973
+created: 1811
+materials: [oil paint, canvas]
+dimensions: [32, 44.5]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: OR%20160
+wikidata_id: Q18602471
+metadata:
+  sources: [Wikidata Q18602471 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q18602471
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/9f/Caspar_David_Friedrich_Landscape_with_Oak_Trees_and_a_Hunter.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_Landscape_with_Oak_Trees_and_a_Hunter.jpg
+    license: Public domain
+    credit: Caspar David Friedrich
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q18602471
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q18602471
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q18602471
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q18602471
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q18602471
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q18602471

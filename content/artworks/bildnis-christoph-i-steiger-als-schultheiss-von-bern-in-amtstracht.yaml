@@ -1,0 +1,33 @@
+public_id: 136027
+title_lang: de
+title: Bildnis Christoph I. Steiger als Schultheiss von Bern in Amtstracht
+created: 18th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [122, 97]
+institution: swiss-national-museum
+wikidata_id: Q121775892
+metadata:
+  sources: [Wikidata Q121775892 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/3b/Christoph_Steiger_SLM.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Christoph_Steiger_SLM.jpg
+    license: Public domain
+    credit: Jakob Emanuel Handmann / After Johann Rudolf Huber
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121775892
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121775892
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q121775892
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121775892

@@ -1,0 +1,33 @@
+public_id: 136177
+title: Ayikya dem elza
+names:
+  - lang: fr
+    role: translation
+    text: La Femme au miroir
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138733185
+creator: gustave-courbet
+created: 1860
+institution: kunstmuseum-basel
+wikidata_id: Q138733185
+metadata:
+  sources: [Wikidata Q138733185 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/96/La_Femme_au_miroir_by_Courbet_%28Basel%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:La_Femme_au_miroir_by_Courbet_(Basel).png
+    license: Public domain
+    credit: Gustave Courbet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q138733185
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q138733185
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q138733185

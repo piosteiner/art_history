@@ -14,6 +14,12 @@ relationships:
       - accessed: 2026-11-12
         property: P27
         wikidata: Q983222
+  - type: died_in
+    to: place/kriens
+    sources:
+      - url: https://recherche.sik-isea.ch/sik:person-4022967/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: lived_in
     to: place/munich
     sources:
@@ -54,7 +60,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q983222
+    - url: https://recherche.sik-isea.ch/sik:person-4022967/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q983222
+    - url: https://recherche.sik-isea.ch/sik:person-4022967/in/sikart
+      source: sikart
+      accessed: 2026-12-09

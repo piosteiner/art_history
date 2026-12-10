@@ -1,0 +1,56 @@
+public_id: 135421
+title: Peasant Woman, Interior
+names:
+  - lang: fr
+    role: translation
+    text: Paysanne, intérieur
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92787521
+  - lang: de
+    role: translation
+    text: Interieur auf dem Land
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92787521
+creator: camille-pissarro
+created: c. 1882
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [38, 46]
+institution: kunstmuseum-bern
+inventory_number: G 1872
+web_url: https://www.akg-images.com/archive/-2UMEBMY5GXT8G.html
+wikidata_id: Q92787521
+metadata:
+  sources: [Wikidata Q92787521 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c5/Pissarro_-_Pissarro_and_Durand-Ruel_Snollaerts%2C_689.png
+    source_url: https://commons.wikimedia.org/wiki/File:Pissarro_-_Pissarro_and_Durand-Ruel_Snollaerts,_689.png
+    license: Public domain
+    credit: Camille Pissarro
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92787521
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92787521
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92787521
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92787521
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92787521
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q92787521

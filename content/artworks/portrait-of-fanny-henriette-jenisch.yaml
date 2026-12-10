@@ -1,0 +1,55 @@
+public_id: 136314
+title: Portrait of Fanny Henriette Jenisch
+names:
+  - lang: de
+    role: translation
+    text: Porträt von Fanny Henriette Jenisch
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q142194466
+creator: martin-rehder
+created: 1897
+materials: [oil paint, canvas]
+dimensions: [60.5, 48]
+institution: musee-jenisch
+inventory_number: INV 1897-0003
+wikidata_id: Q142194466
+metadata:
+  sources: [Wikidata Q142194466 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/fanny-henriette-jenisch
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q142194466
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c2/Fanny_Henriette_Jenisch%2C_by_Martin_Rehder.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Fanny_Henriette_Jenisch,_by_Martin_Rehder.jpg
+    license: Public domain
+    credit: Martin Rehder (1858–1935)
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q142194466
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q142194466
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q142194466
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q142194466
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q142194466
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q142194466

@@ -1,0 +1,63 @@
+public_id: 135582
+title_lang: de
+title: Trouville, in der Fahrrinne gestrandete Fischerboote (Robaut 232)
+names:
+  - lang: fr
+    role: original
+    text: Trouville, bateaux de pêche échoués dans le chenal (Robaut 232)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133454757
+  - lang: fr
+    role: original
+    text: Trouville, bateaux de pêche échoués dans le chenal
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133454757
+  - lang: de
+    role: original
+    text: Trouville, in der Fahrrinne gestrandete Fischerboote
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133454757
+creator: jean-baptiste-camille-corot
+created: 1830/1840
+created_label: c. 1830s
+created_span: uncertain
+materials: [oil paint, paper, canvas]
+dimensions: [19.5, 31.5]
+institution: museum-langmatt
+inventory_number: "128"
+wikidata_id: Q133454757
+metadata:
+  sources: [Wikidata Q133454757 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Trouville%2C_bateaux_de_p%C3%AAche_%C3%A9chou%C3%A9s_dans_le_chenal_-_Jean-Baptiste_Camille_Corot_-_Museum_Langmatt-8532_%28cropped%29.jpg/1280px-Trouville%2C_bateaux_de_p%C3%AAche_%C3%A9chou%C3%A9s_dans_le_chenal_-_Jean-Baptiste_Camille_Corot_-_Museum_Langmatt-8532_%28cropped%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Trouville,_bateaux_de_p%C3%AAche_%C3%A9chou%C3%A9s_dans_le_chenal_-_Jean-Baptiste_Camille_Corot_-_Museum_Langmatt-8532_(cropped).jpg
+    license: Public domain
+    credit: Jean-Baptiste Camille Corot
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133454757
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133454757
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133454757
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133454757
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133454757
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133454757

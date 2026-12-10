@@ -1,0 +1,55 @@
+public_id: 135577
+title: Pan in the Reed
+names:
+  - lang: de
+    role: translation
+    text: Pan im Schilf
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q134234330
+  - lang: ru
+    role: translation
+    text: Пан в тростнике
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q134234330
+creator: arnold-bocklin
+created: 1850s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [136, 99.5]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: "87"
+wikidata_id: Q134234330
+metadata:
+  sources: [Wikidata Q134234330 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c2/Arnold_B%C3%B6cklin_-_Pan_im_Schilf.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Pan_im_Schilf.jpg
+    license: Public domain
+    credit: Arnold Böcklin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q134234330
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q134234330
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q134234330
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q134234330
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q134234330
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q134234330

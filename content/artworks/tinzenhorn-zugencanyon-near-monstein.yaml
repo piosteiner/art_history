@@ -1,0 +1,49 @@
+public_id: 135926
+title: Tinzenhorn - Zügencanyon near Monstein
+names:
+  - lang: fr
+    role: translation
+    text: Tinzenhorn, Zügenschlucht près de Monstein
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21693172
+  - lang: de
+    role: translation
+    text: Tinzenhorn – Zügenschlucht bei Monstein
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21693172
+creator: ernst-ludwig-kirchner
+created: 1919
+materials: [oil paint, canvas]
+institution: kirchner-museum-davos
+inventory_number: Gordon 578
+wikidata_id: Q21693172
+metadata:
+  sources: [Wikidata Q21693172 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Ernst_Ludwig_Kirchner_Tinzenhorn.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner_Tinzenhorn.jpg
+    license: Public domain
+    credit: Ernst Ludwig Kirchner
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q21693172
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q21693172
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q21693172
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q21693172
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q21693172

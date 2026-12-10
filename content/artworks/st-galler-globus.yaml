@@ -1,0 +1,18 @@
+public_id: 136008
+title: St. Galler Globus
+institution: swiss-national-museum
+wikidata_id: Q2318292
+metadata:
+  sources: [Wikidata Q2318292 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f2/St._Galler_globus_view.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:St._Galler_globus_view.JPG
+    license: CC BY-SA 3.0
+    credit: SLM
+identifiers:
+  gnd: 7691531-1
+sources:
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q2318292

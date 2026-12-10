@@ -1,0 +1,63 @@
+public_id: 135613
+title_lang: fr
+title: La Baigneuse endormie
+names:
+  - lang: en
+    role: translation
+    text: Sleeping woman
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q15877651
+  - lang: de
+    role: translation
+    text: Schlafender Badegast
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q15877651
+creator: pierre-auguste-renoir
+created: 1897
+materials: [oil paint, canvas]
+dimensions: [81, 65]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1931.5
+web_url: https://www.bundessammlungen.ch/de/collection/item/11222/
+wikidata_id: Q15877651
+metadata:
+  sources: [Wikidata Q15877651 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/amelie-dieterle
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q15877651
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/La_baigneuse_endormie_%281897%29_par_Auguste_Renoir_%28B%29.jpg/1280px-La_baigneuse_endormie_%281897%29_par_Auguste_Renoir_%28B%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:La_baigneuse_endormie_(1897)_par_Auguste_Renoir_(B).jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q15877651
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q15877651
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q15877651
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q15877651
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q15877651
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q15877651

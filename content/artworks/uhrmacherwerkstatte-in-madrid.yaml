@@ -1,0 +1,43 @@
+public_id: 135690
+title_lang: de
+title: Uhrmacherwerkstätte in Madrid
+creator: ferdinand-hodler
+created: 1879
+materials: [oil paint, canvas]
+dimensions: [82, 93]
+institution: gottfried-keller-stiftung
+inventory_number: E 58x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4532
+wikidata_id: Q117535916
+metadata:
+  sources: [Wikidata Q117535916 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Hodler_-_Uhrmacherwerkst%C3%A4tte_in_Madrid_-_1879.jpeg/1280px-Hodler_-_Uhrmacherwerkst%C3%A4tte_in_Madrid_-_1879.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Uhrmacherwerkst%C3%A4tte_in_Madrid_-_1879.jpeg
+    license: Public domain
+    credit: Ferdinand Hodler
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q117535916
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q117535916
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q117535916
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q117535916
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q117535916
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q117535916

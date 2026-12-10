@@ -1,0 +1,43 @@
+public_id: 135693
+title_lang: de
+title: Der Salève im Herbst
+creator: ferdinand-hodler
+created: 1891
+materials: [oil paint, canvas]
+dimensions: [88.4, 68]
+institution: kunstmuseum-luzern
+inventory_number: L 93.26x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3742
+wikidata_id: Q117536847
+metadata:
+  sources: [Wikidata Q117536847 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Hodler_-_Der_Sal%C3%A8ve_im_Herbst_-_1891.jpeg/1280px-Hodler_-_Der_Sal%C3%A8ve_im_Herbst_-_1891.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Der_Sal%C3%A8ve_im_Herbst_-_1891.jpeg
+    license: Public domain
+    credit: Ferdinand Hodler
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q117536847
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q117536847
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q117536847
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q117536847
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q117536847
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q117536847

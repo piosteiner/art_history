@@ -1,0 +1,68 @@
+public_id: 136196
+title_lang: fr
+title: Leicester Square
+names:
+  - lang: en
+    role: translation
+    text: Leicester Square, by night
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q60389924
+  - lang: fr
+    role: original
+    text: Leicester Square, la nuit
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q60389924
+  - lang: ru
+    role: translation
+    text: Лестер-сквер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q60389924
+creator: claude-monet
+created: 1901
+materials: [oil paint, canvas]
+dimensions: [80.5, 64.8]
+institution: fondation-planque
+inventory_number: FJSP-998-116
+wikidata_id: Q60389924
+metadata:
+  sources: [Wikidata Q60389924 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/leicester-square
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q60389924
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Claude_Monet_-_Leicester_Square.jpg/1280px-Claude_Monet_-_Leicester_Square.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Leicester_Square.jpg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q60389924
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q60389924
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q60389924
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q60389924
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q60389924
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q60389924

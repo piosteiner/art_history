@@ -1,0 +1,16 @@
+public_id: 134798
+name: Moinești
+kind: site
+location: [26.49639, 46.48472]
+wikidata_id: Q476226
+metadata:
+  sources: [Wikidata Q476226 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q476226
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q476226

@@ -1,0 +1,96 @@
+public_id: 136119
+title: Judgement of Paris by Niklaus Manuel
+names:
+  - text: The Judgment of Paris
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q62593974
+  - lang: nl
+    role: translation
+    text: Het oordeel van Paris
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q62593974
+  - lang: fr
+    role: translation
+    text: Le Jugement de Pâris
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q62593974
+  - lang: de
+    role: translation
+    text: Das Urteil des Paris
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q62593974
+  - lang: it
+    role: translation
+    text: Il giudizio di Paride
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q62593974
+  - lang: es
+    role: translation
+    text: El juicio de Paris
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q62593974
+  - lang: ja
+    role: translation
+    text: パリスの審判
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q62593974
+  - lang: zh
+    role: translation
+    text: 帕里斯的评判
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q62593974
+  - lang: ru
+    role: translation
+    text: Суд Париса
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q62593974
+creator: niklaus-manuel
+created: 1517/1518
+created_label: c. 1510s
+created_span: uncertain
+materials: [tempera, canvas]
+dimensions: [223, 160]
+institution: kunstmuseum-basel
+inventory_number: "422"
+wikidata_id: Q62593974
+metadata:
+  sources: [Wikidata Q62593974 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Niklaus_Manuel_Deutsch_002.jpg/1280px-Niklaus_Manuel_Deutsch_002.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Niklaus_Manuel_Deutsch_002.jpg
+    license: Public domain
+    credit: Niklaus Manuel
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q62593974
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q62593974
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q62593974
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q62593974
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q62593974
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q62593974

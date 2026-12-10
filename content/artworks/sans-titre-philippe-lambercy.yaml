@@ -1,0 +1,55 @@
+public_id: 136355
+title_lang: fr
+title: Sans titre
+creator: philippe-lambercy
+created: 1971/1972
+created_label: c. 1971
+created_span: uncertain
+materials: [sandstone, ceramic]
+dimensions: [350, 1610]
+institution: fmac-geneve
+inventory_number: 1972-005
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=345932&page=detail&pageaffich=28&collections=&table=categorie&lettre=5&critere=all#
+location: [6.13191, 46.19883]
+wikidata_id: Q122159157
+metadata:
+  sources: [Wikidata Q122159157 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1971/1972
+    period_label: c. 1971
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Ecole_Cite-Jonction-L1001464.JPG/1280px-Ecole_Cite-Jonction-L1001464.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Ecole_Cite-Jonction-L1001464.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122159157
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122159157
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122159157
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122159157
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122159157
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122159157
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122159157

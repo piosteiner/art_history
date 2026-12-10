@@ -1,0 +1,59 @@
+public_id: 134647
+name_lang: de
+name: Abegg-Stiftung
+names:
+  - text: Abegg-Stiftung museum
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q318289
+  - lang: fr
+    role: translation
+    text: Fondation Abegg
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q318289
+  - lang: en
+    role: translation
+    text: Abegg foundation
+kind: museum
+founded: 1961
+place: riggisberg
+location: [7.49472, 46.81556]
+address: Werner Abeggstrasse 67, 3132 Riggisberg
+website_url: https://www.abegg-stiftung.ch
+wikidata_id: Q318289
+metadata:
+  sources: [Wikidata Q318289 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d0/Weyden-tripticAbegg.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Weyden-tripticAbegg.jpg
+    license: Public domain
+    credit: Rogier van der Weyden
+identifiers:
+  bnf: 12141613p
+  gnd: 2003483-0
+  idref: "032435290"
+  lc: n00014703
+  ulan: "500310736"
+  viaf: "122628243"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q318289
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q318289
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q318289
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q318289
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q318289

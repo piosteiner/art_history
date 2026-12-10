@@ -1,0 +1,52 @@
+public_id: 136060
+title_lang: de
+title: "Albert Müller: Häuser in Obino"
+names:
+  - lang: en
+    role: translation
+    text: Houses in Obino
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124415704
+  - lang: de
+    role: original
+    text: Häuser in Obino
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124415704
+creator: albert-muller
+created: 1924/1925
+created_label: c. 1920s
+created_span: uncertain
+materials: [oil paint, canvas]
+institution: bundner-kunstmuseum
+inventory_number: 7417.000.1995
+wikidata_id: Q124415704
+metadata:
+  sources: [Wikidata Q124415704 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/cd/Albert_M%C3%BCller_-_H%C3%A4user_in_Obino.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_M%C3%BCller_-_H%C3%A4user_in_Obino.jpg
+    license: Public domain
+    credit: Albert Müller
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q124415704
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q124415704
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q124415704
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q124415704
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q124415704

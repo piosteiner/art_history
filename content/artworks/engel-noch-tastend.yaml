@@ -1,0 +1,50 @@
+public_id: 135772
+title_lang: de
+title: Engel, noch tastend
+names:
+  - lang: en
+    role: translation
+    text: Angel, Still Groping
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q29784159
+  - lang: fr
+    role: translation
+    text: Ange, encore tâtonnant
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q29784159
+creator: paul-klee
+created: 1939
+materials: [watercolor paint, paper]
+dimensions: [29.4, 20.8]
+institution: zentrum-paul-klee
+wikidata_id: Q29784159
+metadata:
+  sources: [Wikidata Q29784159 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Paul_Klee_~_Engel%2C_noch_tastend_~_1939.jpg/1280px-Paul_Klee_~_Engel%2C_noch_tastend_~_1939.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_~_Engel,_noch_tastend_~_1939.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q29784159
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q29784159
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q29784159
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q29784159
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q29784159

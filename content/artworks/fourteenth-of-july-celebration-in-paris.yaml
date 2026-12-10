@@ -1,0 +1,67 @@
+public_id: 135721
+title: Fourteenth of July Celebration in Paris
+names:
+  - text: The Fourteenth of July Celebration in Paris
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26220182
+  - lang: fr
+    role: translation
+    text: La Fête du 14 juillet à Paris
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26220182
+  - lang: de
+    role: translation
+    text: Der 14. Juli in Paris
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26220182
+creator: vincent-van-gogh
+created: 1886
+materials: [oil paint, canvas]
+dimensions: [44, 39]
+institution: villa-flora
+web_url: http://www.vggallery.com/painting/p_0222.htm
+wikidata_id: Q26220182
+metadata:
+  sources: [Wikidata Q26220182 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q26220182
+  - type: associated_with
+    to: movement/impressionism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q26220182
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Van_Gogh_-_Der_14._Juli_in_Paris.jpeg/1280px-Van_Gogh_-_Der_14._Juli_in_Paris.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Der_14._Juli_in_Paris.jpeg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q26220182
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q26220182
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q26220182
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q26220182
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q26220182

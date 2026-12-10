@@ -1,0 +1,40 @@
+public_id: 136015
+title: portrait of Huldrych Zwingli
+names:
+  - lang: de
+    role: translation
+    text: Porträt von Huldrych Zwingli
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64691662
+creator: hans-asper
+created: 1549
+institution: swiss-national-museum
+wikidata_id: Q64691662
+metadata:
+  sources: [Wikidata Q64691662 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/huldrych-zwingli
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q64691662
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Zwingli_Hans_Asper.jpeg/1280px-Zwingli_Hans_Asper.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Zwingli_Hans_Asper.jpeg
+    license: Public domain
+    credit: Hans Asper
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64691662
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64691662
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64691662

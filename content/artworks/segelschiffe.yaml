@@ -1,0 +1,45 @@
+public_id: 135813
+title_lang: de
+title: Segelschiffe
+names:
+  - lang: fr
+    role: translation
+    text: Bateaux à voile
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q138553234
+creator: paul-klee
+created: 1927
+materials: [pencil, watercolor paint, paper, cardboard]
+dimensions: [22.8, 30.2]
+institution: zentrum-paul-klee
+web_url: https://journals.openedition.org/genesis/125
+wikidata_id: Q138553234
+metadata:
+  sources: [Wikidata Q138553234 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Segelschiffe%2C_1927_-_Paul_Klee.jpg/1280px-Segelschiffe%2C_1927_-_Paul_Klee.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Segelschiffe,_1927_-_Paul_Klee.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q138553234
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q138553234
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q138553234
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q138553234
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q138553234

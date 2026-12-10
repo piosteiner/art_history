@@ -1,0 +1,18 @@
+public_id: 136443
+name: André Bucher
+given_name: André
+family_name: Bucher
+birth: 1924-03-07
+death: 2009-06-06
+wikidata_id: Q117762
+metadata:
+  sources: [Wikidata Q117762 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q117762
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q117762

@@ -1,0 +1,16 @@
+public_id: 134885
+name: Sent
+kind: settlement
+location: [10.33333, 46.81667]
+wikidata_id: Q69709
+metadata:
+  sources: [Wikidata Q69709 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q69709
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q69709

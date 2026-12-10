@@ -1,0 +1,63 @@
+public_id: 135199
+title_lang: fr
+title: Champ aux meules de blé
+names:
+  - lang: en
+    role: translation
+    text: Field with Wheat Stacks
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26221240
+  - lang: de
+    role: translation
+    text: Feld mit Korngarben
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q26221240
+creator: vincent-van-gogh
+created: 1890-07
+materials: [oil paint, canvas]
+dimensions: [50, 100]
+institution: fondation-beyeler
+inventory_number: "98.1"
+web_url: http://www.vggallery.com/painting/p_0809.htm
+wikidata_id: Q26221240
+metadata:
+  sources: [Wikidata Q26221240 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/auvers-sur-oise
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q26221240
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Van_Gogh_-_Feld_mit_Korngarben.jpeg/1280px-Van_Gogh_-_Feld_mit_Korngarben.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Feld_mit_Korngarben.jpeg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q26221240
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q26221240
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q26221240
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q26221240
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q26221240
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q26221240

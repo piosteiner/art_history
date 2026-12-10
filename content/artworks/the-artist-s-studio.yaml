@@ -1,0 +1,44 @@
+public_id: 135936
+title: The Artist's Studio
+names:
+  - lang: fr
+    role: translation
+    text: L'Atelier de l'artiste
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19963616
+  - lang: de
+    role: translation
+    text: Das Atelier des Künstlers
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19963616
+creator: max-liebermann
+created: 1902
+materials: [oil paint, canvas]
+institution: kunstmuseum-st-gallen
+wikidata_id: Q19963616
+metadata:
+  sources: [Wikidata Q19963616 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Das_Atelier_des_K%C3%BCnstlers.jpg/1280px-Das_Atelier_des_K%C3%BCnstlers.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Das_Atelier_des_K%C3%BCnstlers.jpg
+    license: Public domain
+    credit: Max Liebermann
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q19963616
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q19963616
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q19963616
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q19963616

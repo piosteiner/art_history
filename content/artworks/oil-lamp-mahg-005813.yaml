@@ -1,0 +1,39 @@
+public_id: 136154
+title: Oil lamp-MAHG 005813
+names:
+  - lang: fr
+    role: translation
+    text: lampe à huile-MAHG 005813
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q89186656
+created: 1st century
+created_span: uncertain
+materials: [terracotta]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "005813"
+wikidata_id: Q89186656
+metadata:
+  sources: [Wikidata Q89186656 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Oil_lamp-MAHG_005813-P8050451-gradient.jpg/1280px-Oil_lamp-MAHG_005813-P8050451-gradient.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Oil_lamp-MAHG_005813-P8050451-gradient.jpg
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q89186656
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q89186656
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q89186656
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q89186656

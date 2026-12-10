@@ -1,0 +1,150 @@
+public_id: 134772
+name: Karl Bodmer
+given_name: Karl
+family_name: Bodmer
+names:
+  - kind: birth
+    lang: fr
+    role: alternative
+    text: Jean-Charles Bodmer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124099
+  - kind: birth
+    lang: de-CH
+    role: alternative
+    text: Johann Carl Bodmer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124099
+  - text: Carl Bodmer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124099
+  - text: Charles Bodmer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124099
+  - text: Bodmer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124099
+  - text: K. Bodmer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124099
+  - lang: ja
+    role: translation
+    text: カール・ボドマー
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124099
+  - lang: zh
+    role: translation
+    text: 卡尔·博德默
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124099
+  - lang: ko
+    role: translation
+    text: 카를 보트머
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124099
+  - lang: ru
+    role: translation
+    text: Карл Бодмер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q124099
+birth: 1809-02-11
+death: 1893-10-30
+wikidata_id: Q124099
+metadata:
+  sources: [Wikidata Q124099 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/france
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q124099
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q124099
+  - type: born_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q124099
+      - url: https://recherche.sik-isea.ch/sik:person-4022826/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q124099
+      - url: https://recherche.sik-isea.ch/sik:person-4022826/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: influenced_by
+    to: artist/charles-jacque
+    sources:
+      - accessed: 2026-12-09
+        property: P737
+        wikidata: Q124099
+  - type: influenced_by
+    to: artist/jean-francois-millet
+    sources:
+      - accessed: 2026-12-09
+        property: P737
+        wikidata: Q124099
+  - type: member_of
+    to: movement/barbizon-school
+    sources:
+      - accessed: 2026-12-09
+        property: P463
+        wikidata: Q124099
+  - type: associated_with
+    to: movement/barbizon-school
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q124099
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/60/Photograph_of_Karl_Bodmer_%281877%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Photograph_of_Karl_Bodmer_(1877).jpg
+    license: Public domain
+    credit: Published in G. Schéfer (ed.), Galerie contemporaine, littéraire, artistique (1877), OCLC 504207887.
+identifiers:
+  bnf: "118925174"
+  gnd: "118512323"
+  hls: "021986"
+  idref: "026734605"
+  kulturnav: 51c463f1-ce5f-4bb0-88f8-7fbfbaa8661b
+  lc: n50010061
+  rkd: "9570"
+  sikart: "4022826"
+  ulan: "500006745"
+  viaf: "71387631"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q124099
+    - url: https://recherche.sik-isea.ch/sik:person-4022826/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q124099
+    - url: https://recherche.sik-isea.ch/sik:person-4022826/in/sikart
+      source: sikart
+      accessed: 2026-12-09

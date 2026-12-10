@@ -1,0 +1,51 @@
+public_id: 135581
+title_lang: fr
+title: Sapins à la Handeck
+names:
+  - lang: de
+    role: translation
+    text: Tannen an der Handeck
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q135907480
+creator: alexandre-calame
+created: 1851/1852
+created_label: c. 1850s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [64.5, 54]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: KV 699
+wikidata_id: Q135907480
+metadata:
+  sources: [Wikidata Q135907480 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Tannen_an_der_Handeck_von_Alexandre_Calame.jpg/1280px-Tannen_an_der_Handeck_von_Alexandre_Calame.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Tannen_an_der_Handeck_von_Alexandre_Calame.jpg
+    license: Public domain
+    credit: Paradise Chronicle
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135907480
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135907480
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135907480
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135907480
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135907480
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135907480

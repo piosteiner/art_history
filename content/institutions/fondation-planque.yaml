@@ -1,0 +1,27 @@
+public_id: 134663
+name_lang: fr
+name: Fondation Jean et Suzanne Planque
+names:
+  - text: FJSP
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q63284794
+kind: collection
+place: lausanne
+website_url: http://fondationplanque.ch
+wikidata_id: Q63284794
+metadata:
+  sources: [Wikidata Q63284794 (retrieved 2026-12-09)]
+identifiers:
+  idref: "059051973"
+  lc: no2001088819
+  viaf: "157214662"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q63284794
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q63284794

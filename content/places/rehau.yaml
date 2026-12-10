@@ -1,0 +1,16 @@
+public_id: 134818
+name: Rehau
+kind: site
+location: [12.0354, 50.2486]
+wikidata_id: Q49814
+metadata:
+  sources: [Wikidata Q49814 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q49814
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q49814

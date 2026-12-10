@@ -1,0 +1,51 @@
+public_id: 135792
+title_lang: de
+title: Mit dem Adler
+names:
+  - lang: en
+    role: translation
+    text: With the Eagle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111467277
+  - lang: fr
+    role: translation
+    text: Avec l’aigle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111467277
+creator: paul-klee
+created: 1918
+materials: [watercolor paint]
+dimensions: [17.3, 25.6]
+institution: zentrum-paul-klee
+web_url: https://youtube.com/watch?v=dRgZx--RDH4
+wikidata_id: Q111467277
+metadata:
+  sources: [Wikidata Q111467277 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/00/Mit_dem_Adler%2C_Paul_Klee_%281918%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Mit_dem_Adler,_Paul_Klee_(1918).jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111467277
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111467277
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111467277
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111467277
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111467277

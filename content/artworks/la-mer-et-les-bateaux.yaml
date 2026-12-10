@@ -1,0 +1,43 @@
+public_id: 136218
+title_lang: fr
+title: La Mer et les Bateaux
+creator: raoul-dufy
+created: 1922
+materials: [oil paint, canvas]
+dimensions: [47.5, 56.5]
+institution: fondation-planque
+inventory_number: FJSP-998-086
+web_url: https://fondationplanque.ch/dufy/
+wikidata_id: Q129262450
+metadata:
+  sources: [Wikidata Q129262450 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Raoul_Dufy_-_La_Mer_et_les_Bateaux_02.jpg/1280px-Raoul_Dufy_-_La_Mer_et_les_Bateaux_02.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Raoul_Dufy_-_La_Mer_et_les_Bateaux_02.jpg
+    license: Public domain
+    credit: Raoul Dufy
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q129262450
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q129262450
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q129262450
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q129262450
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q129262450
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q129262450

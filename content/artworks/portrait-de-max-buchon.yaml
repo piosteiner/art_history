@@ -1,0 +1,44 @@
+public_id: 136302
+title: Portrait de Max Buchon
+creator: gustave-courbet
+created: c. 1855
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [155, 110.5]
+institution: musee-jenisch
+wikidata_id: Q83312087
+metadata:
+  sources: [Wikidata Q83312087 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/max-buchon
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q83312087
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Portrait_de_Max_Buchon_by_Gustave_Courbet.png
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_de_Max_Buchon_by_Gustave_Courbet.png
+    license: Public domain
+    credit: Gustave Courbet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q83312087
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q83312087
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q83312087
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q83312087
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q83312087

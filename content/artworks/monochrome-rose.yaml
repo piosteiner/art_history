@@ -1,0 +1,38 @@
+public_id: 135340
+title_lang: fr
+title: Monochrome rose
+creator: pipilotti-rist
+created: 2016
+materials: [lacquer, textile, varnish]
+institution: fonds-cantonal-d-art-contemporain-geneve
+inventory_number: CP 2016-1
+web_url: https://www.art-et-tram.ch/?p=109
+wikidata_id: Q123644470
+metadata:
+  sources: [Wikidata Q123644470 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ec/Monochrome_Rose_Tram.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Monochrome_Rose_Tram.jpg
+    license: CC BY-SA 4.0
+    credit: Pipilotti Rist
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q123644470
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q123644470
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q123644470
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q123644470
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q123644470

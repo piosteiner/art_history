@@ -1,0 +1,64 @@
+public_id: 135230
+title_lang: fr
+title: Portrait de madame Dorival
+names:
+  - lang: nl
+    role: translation
+    text: Madame Dorival
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3842237
+  - lang: de
+    role: translation
+    text: Porträt der Madame Dorival
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3842237
+creator: amedeo-modigliani
+created: c. 1916
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [61, 38]
+institution: kunstmuseum-basel
+inventory_number: Im 1361
+web_url: https://secretmodigliani.com/1916-w-30.html
+wikidata_id: Q3842237
+metadata:
+  sources: [Wikidata Q3842237 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/blanche-dorival
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q3842237
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/29/Madame_Dorival_1916_Amedeo_Modigliani.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Madame_Dorival_1916_Amedeo_Modigliani.jpg
+    license: Public domain
+    credit: Amedeo Modigliani
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q3842237
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q3842237
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q3842237
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q3842237
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q3842237
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q3842237

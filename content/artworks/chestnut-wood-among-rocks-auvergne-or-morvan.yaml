@@ -1,0 +1,51 @@
+public_id: 135704
+title: Chestnut Wood among Rocks (Auvergne or Morvan)
+names:
+  - lang: fr
+    role: translation
+    text: Châtaigneraie rocheuse (Morvan ou Auvergne)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q91932175
+creator: jean-baptiste-camille-corot
+created: 1831/1836
+created_label: c. 1830s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [54, 84]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1923.5
+web_url: https://www.bundessammlungen.ch/de/collection/item/11294/
+wikidata_id: Q91932175
+metadata:
+  sources: [Wikidata Q91932175 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/01/Corot_-_Ch%C3%A2taigneraie_rocheuse_%28Auvergne_ou_Morvan%29%2C_vers_1831-1836.png
+    source_url: https://commons.wikimedia.org/wiki/File:Corot_-_Ch%C3%A2taigneraie_rocheuse_(Auvergne_ou_Morvan),_vers_1831-1836.png
+    license: CC BY-SA 4.0
+    credit: Jean-Baptiste Camille Corot
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q91932175
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q91932175
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q91932175
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q91932175
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q91932175
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q91932175

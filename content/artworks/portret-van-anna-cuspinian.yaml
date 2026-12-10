@@ -1,0 +1,103 @@
+public_id: 135605
+title_lang: nl
+title: Portret van Anna Cuspinian
+names:
+  - lang: en
+    role: original
+    text: Portrait of Anna Cuspinian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16590328
+  - text: The Wedding Portrait of Dr. Johannes Cuspinian and Anna Cuspinian-Putsch
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16590328
+  - lang: en
+    role: original
+    text: Portraits of Johannes and Anna Cuspinian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16590328
+  - lang: nl
+    role: original
+    text: Portretten van Johannes en Anna Cuspinian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16590328
+  - lang: fr
+    role: translation
+    text: Portraits de Johannes et Anna Cuspinian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16590328
+  - lang: de
+    role: translation
+    text: Porträts von Johannes und Anna Cuspinian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16590328
+  - lang: it
+    role: translation
+    text: Ritratti di Johannes e Anna Cuspinian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16590328
+  - lang: es
+    role: translation
+    text: Retrato de Johannes y Anna Cuspinian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16590328
+creator: lucas-cranach-the-elder
+created: 1502
+materials: [spruce]
+dimensions: [60.3, 45]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1925.1
+web_url: https://www.bundessammlungen.ch/de/collection/item/11340/
+wikidata_id: Q16590328
+metadata:
+  sources: [Wikidata Q16590328 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/anna-putsch
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q16590328
+  - type: depicts_person
+    to: person/johannes-cuspinian
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q16590328
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Lucas_Cranach_d.%C3%84._-_Johannes_und_Anna_Cuspinian_%28Sammlung_Oskar_Reinhart%29.jpg/1280px-Lucas_Cranach_d.%C3%84._-_Johannes_und_Anna_Cuspinian_%28Sammlung_Oskar_Reinhart%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Johannes_und_Anna_Cuspinian_(Sammlung_Oskar_Reinhart).jpg
+    license: Public domain
+    credit: Lucas Cranach the Elder
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q16590328
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q16590328
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q16590328
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q16590328
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q16590328
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q16590328

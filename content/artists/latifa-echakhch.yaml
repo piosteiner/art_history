@@ -1,0 +1,51 @@
+public_id: 134851
+name: Latifa Echakhch
+given_name: Latifa
+family_name: Echakhch
+names:
+  - lang: ru
+    role: translation
+    text: Латифа Эшак
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q11931203
+birth: 1974-09-01
+wikidata_id: Q11931203
+metadata:
+  sources: [Wikidata Q11931203 (retrieved 2026-12-09)]
+relationships:
+  - type: born_in
+    to: place/morocco
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q11931203
+  - type: worked_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q11931203
+  - type: associated_with
+    to: movement/conceptual-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q11931203
+identifiers:
+  bnf: "167061498"
+  gnd: "139366679"
+  idref: "169710106"
+  lc: no2013135540
+  rkd: "336986"
+  sikart: "12950080"
+  ulan: "500355857"
+  viaf: "101115183"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q11931203
+    - url: https://recherche.sik-isea.ch/sik:person-12950080/in/sikart
+      source: sikart
+      accessed: 2026-12-09

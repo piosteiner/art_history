@@ -1,0 +1,42 @@
+public_id: 135347
+name: Saint-Nazaire
+names:
+  - lang: ja
+    role: translation
+    text: サン＝ナゼール
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q152027
+  - lang: zh
+    role: translation
+    text: 圣纳泽尔
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q152027
+  - lang: ko
+    role: translation
+    text: 생나제르
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q152027
+  - lang: ru
+    role: translation
+    text: Сен-Назер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q152027
+kind: settlement
+country_code: FR
+location: [-2.21389, 47.27361]
+wikidata_id: Q152027
+metadata:
+  sources: [Wikidata Q152027 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q152027
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q152027

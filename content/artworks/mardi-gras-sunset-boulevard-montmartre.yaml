@@ -1,0 +1,80 @@
+public_id: 135868
+title_lang: en
+title: Mardi Gras, Sunset, Boulevard Montmartre
+names:
+  - lang: fr
+    role: original
+    text: Le Boulevard Montmartre, mardi gras, soleil couchant
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21336862
+  - lang: nl
+    role: translation
+    text: Der Boulevard Montmartre, Faschingdienstag, bei Sonnenuntergang
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21336862
+  - lang: fr
+    role: original
+    text: Boulevard Montmartre, Mardi Gras, au coucher du soleil
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21336862
+  - lang: de
+    role: translation
+    text: Faschingsdienstag auf dem Boulevard Montmartre bei Sonnenuntergang
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q21336862
+parent: boulevard-montmartre
+creator: camille-pissarro
+created: 1897
+materials: [canvas, oil paint]
+dimensions: [54, 65]
+institution: kunstmuseum-winterthur
+inventory_number: KV 756
+web_url: http://kmw.zetcom.net/de/collection/item/9320/
+wikidata_id: Q21336862
+metadata:
+  sources: [Wikidata Q21336862 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/boulevard-montmartre
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q21336862
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Pissarro_-_Der_Boulevard_Montmartre%2C_Faschingdienstag%2C_bei_Sonnenuntergang.jpeg/1280px-Pissarro_-_Der_Boulevard_Montmartre%2C_Faschingdienstag%2C_bei_Sonnenuntergang.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Pissarro_-_Der_Boulevard_Montmartre,_Faschingdienstag,_bei_Sonnenuntergang.jpeg
+    license: Public domain
+    credit: Camille Pissarro
+sources:
+  parent:
+    - accessed: 2026-12-09
+      property: P179
+      wikidata: Q21336862
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q21336862
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q21336862
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q21336862
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q21336862
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q21336862
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q21336862

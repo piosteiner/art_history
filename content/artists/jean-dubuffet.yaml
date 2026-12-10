@@ -101,6 +101,12 @@ relationships:
       - accessed: 2026-11-02
         property: P463
         wikidata: Q170076
+  - type: founded
+    to: institution/collection-de-l-art-brut
+    sources:
+      - accessed: 2026-12-09
+        property: P112
+        wikidata: Q2982900
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/c8/Paolo_Monti_-_Serie_fotografica_%28Italia%2C_1960%29_-_BEIC_6363665_dettaglio.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Serie_fotografica_(Italia,_1960)_-_BEIC_6363665_dettaglio.jpg

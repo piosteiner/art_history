@@ -1,0 +1,33 @@
+public_id: 136016
+title: Portrait of Cleophea Lavater
+creator: conrad-meyer
+created: 1686
+institution: swiss-national-museum
+wikidata_id: Q64764207
+metadata:
+  sources: [Wikidata Q64764207 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/cleophea-lavater
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q64764207
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/7f/Cleophea_Lavater_1686.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Cleophea_Lavater_1686.jpg
+    license: Public domain
+    credit: Conrad Meyer
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64764207
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64764207
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64764207

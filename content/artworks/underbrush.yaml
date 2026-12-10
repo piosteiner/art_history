@@ -1,0 +1,43 @@
+public_id: 135866
+title: Underbrush
+names:
+  - lang: fr
+    role: translation
+    text: Un sous-bois
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19913549
+creator: felix-vallotton
+created: 1920
+materials: [chalk stick, tracing paper, paper]
+dimensions: [22.5, 14.2]
+institution: kunstmuseum-winterthur
+wikidata_id: Q19913549
+metadata:
+  sources: [Wikidata Q19913549 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Vallotton_-_Sous-bois.jpeg/1280px-Vallotton_-_Sous-bois.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Sous-bois.jpeg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q19913549
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q19913549
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q19913549
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q19913549
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q19913549

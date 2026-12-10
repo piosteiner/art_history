@@ -1,0 +1,56 @@
+public_id: 135416
+title_lang: de
+title: Die Kapelle
+names:
+  - lang: en
+    role: translation
+    text: The Chapel
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133256177
+  - lang: fr
+    role: translation
+    text: La chapelle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133256177
+creator: paul-klee
+created: 1917
+materials: [watercolor paint, distemper, paper, cardboard]
+dimensions: [29.5, 15]
+institution: fondation-beyeler
+inventory_number: "64.3"
+web_url: https://www.fondationbeyeler.ch/sammlung/werk?tx_wmdbbasefbey_pi5%5Bartwork%5D=194&cHash=83784a5d5bcd2de8131dd3ed7a0c6611
+wikidata_id: Q133256177
+metadata:
+  sources: [Wikidata Q133256177 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/50/Paul_Klee_Die_Kapelle_1917.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_Die_Kapelle_1917.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133256177
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133256177
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133256177
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133256177
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133256177
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133256177

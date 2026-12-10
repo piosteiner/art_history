@@ -1,0 +1,26 @@
+public_id: 135728
+title: Fête nationale au Havre
+creator: albert-marquet
+created: 1906
+institution: villa-flora
+wikidata_id: Q47467146
+metadata:
+  sources: [Wikidata Q47467146 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/71/National_Holiday_at_Le_Havre_Albert_Marquet_%281906%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:National_Holiday_at_Le_Havre_Albert_Marquet_(1906).jpg
+    license: Public domain
+    credit: Albert Marquet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47467146
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47467146
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47467146

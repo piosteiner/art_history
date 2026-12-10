@@ -1,0 +1,49 @@
+public_id: 135798
+title_lang: de
+title: Scheidung Abends
+names:
+  - lang: fr
+    role: original
+    text: Séparation, le soir
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q115675962
+creator: paul-klee
+created: 1922
+materials: [watercolor paint, pencil, paper]
+dimensions: [33.5, 23.5]
+institution: zentrum-paul-klee
+inventory_number: 1922, 79
+wikidata_id: Q115675962
+metadata:
+  sources: [Wikidata Q115675962 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Scheidung_Abends%2C_Paul_Klee_%281922%29.jpg/1280px-Scheidung_Abends%2C_Paul_Klee_%281922%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Scheidung_Abends,_Paul_Klee_(1922).jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q115675962
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q115675962
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q115675962
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q115675962
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q115675962
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q115675962

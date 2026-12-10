@@ -1,0 +1,57 @@
+public_id: 136294
+title_lang: fr
+title: Brigand de la campagne Romaine
+names:
+  - lang: en
+    role: translation
+    text: Brigant in the Roman Campagna
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q109996646
+  - lang: de
+    role: translation
+    text: Brigant in der römischen Campagna
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q109996646
+  - lang: it
+    role: translation
+    text: Brigante della Campagna Romana
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q109996646
+creator: leopold-robert
+created: 1821
+materials: [oil paint, canvas]
+dimensions: [33, 27]
+institution: mcba-lausanne
+web_url: https://www.akg-images.de/archive/Brigand-de-la-campagne-Romaine-2UMDHUN8E9G1.html
+wikidata_id: Q109996646
+metadata:
+  sources: [Wikidata Q109996646 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c0/Louis-Leopold_Robert_Brigand_de_la_campagne_Romaine.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Louis-Leopold_Robert_Brigand_de_la_campagne_Romaine.jpg
+    license: Public domain
+    credit: Léopold Robert
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q109996646
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q109996646
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q109996646
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q109996646
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q109996646

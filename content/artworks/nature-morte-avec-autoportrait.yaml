@@ -1,0 +1,50 @@
+public_id: 135829
+title: Nature morte avec autoportrait
+names:
+  - lang: de
+    role: translation
+    text: Stillleben mit Selbstportrait
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47543837
+creator: felix-vallotton
+created: 1906
+materials: [oil paint, canvas]
+institution: kunstmuseum-winterthur
+inventory_number: KV 1551
+wikidata_id: Q47543837
+metadata:
+  sources: [Wikidata Q47543837 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/felix-vallotton
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q47543837
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/F%C3%A9lix_Vallotton_-_Stillleben_mit_Selbstportrait.jpeg/1280px-F%C3%A9lix_Vallotton_-_Stillleben_mit_Selbstportrait.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_-_Stillleben_mit_Selbstportrait.jpeg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47543837
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47543837
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47543837
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47543837
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q47543837

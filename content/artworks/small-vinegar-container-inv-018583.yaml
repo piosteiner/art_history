@@ -1,0 +1,39 @@
+public_id: 136122
+title: Small vinegar container-Inv 018583
+names:
+  - lang: fr
+    role: translation
+    text: petit balsamaire à dépressions-Inv 018583
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q88976894
+created: 4th century
+created_span: uncertain
+materials: [glass]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "018583"
+wikidata_id: Q88976894
+metadata:
+  sources: [Wikidata Q88976894 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Small_vinegar_container-Inv_018583-P8190148-gradient.jpg/1280px-Small_vinegar_container-Inv_018583-P8190148-gradient.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Small_vinegar_container-Inv_018583-P8190148-gradient.jpg
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q88976894
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q88976894
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q88976894
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q88976894

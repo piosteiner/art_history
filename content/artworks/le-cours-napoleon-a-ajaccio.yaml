@@ -1,0 +1,37 @@
+public_id: 135904
+title: Le cours Napoléon à Ajaccio
+creator: maurice-utrillo
+created: c. 1912
+created_span: uncertain
+materials: [oil paint, cardboard]
+dimensions: [37.5, 55]
+institution: kunstmuseum-solothurn
+inventory_number: C 80.16
+wikidata_id: Q114067223
+metadata:
+  sources: [Wikidata Q114067223 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114067223
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114067223
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114067223
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q114067223
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114067223
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q114067223

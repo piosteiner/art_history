@@ -20,6 +20,15 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q47522955
+      - url: https://recherche.sik-isea.ch/sik:person-4000075/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/mannedorf
+    sources:
+      - url: https://recherche.sik-isea.ch/sik:person-4000075/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 identifiers:
   gnd: "128961554"
   hls: "022614"
@@ -33,7 +42,13 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q47522955
+    - url: https://recherche.sik-isea.ch/sik:person-4000075/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q47522955
+    - url: https://recherche.sik-isea.ch/sik:person-4000075/in/sikart
+      source: sikart
+      accessed: 2026-12-09

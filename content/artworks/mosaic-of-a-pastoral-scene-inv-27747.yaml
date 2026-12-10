@@ -1,0 +1,34 @@
+public_id: 136105
+title: Mosaic of a pastoral scene-Inv 27747
+names:
+  - lang: fr
+    role: translation
+    text: Mosaïque de scène pastorale-Inv 27747
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q88961274
+created: 3rd century
+created_span: uncertain
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "27747"
+wikidata_id: Q88961274
+metadata:
+  sources: [Wikidata Q88961274 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Mosaic_of_a_pastoral_scene-Inv_27747-P8190048.JPG/1280px-Mosaic_of_a_pastoral_scene-Inv_27747-P8190048.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Mosaic_of_a_pastoral_scene-Inv_27747-P8190048.JPG
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q88961274
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q88961274
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q88961274

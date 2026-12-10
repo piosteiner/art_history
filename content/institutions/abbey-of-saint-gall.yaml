@@ -1,0 +1,16 @@
+public_id: 135055
+name: Abbey of Saint Gall
+kind: abbey
+founded: 720
+wikidata_id: Q155699
+metadata:
+  sources: [Wikidata Q155699 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q155699
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q155699

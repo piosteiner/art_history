@@ -1,0 +1,25 @@
+public_id: 134703
+name: Anthony Selmersheim
+given_name: Anthony
+family_name: Selmersheim
+birth: 1871-06-02
+death: 1971-08-16
+wikidata_id: Q2852952
+metadata:
+  sources: [Wikidata Q2852952 (retrieved 2026-12-09)]
+relationships:
+  - type: student_of
+    to: artist/eugene-grasset
+    sources:
+      - accessed: 2026-12-09
+        property: P802
+        wikidata: Q524154
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q2852952
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q2852952

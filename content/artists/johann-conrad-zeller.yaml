@@ -14,12 +14,21 @@ relationships:
       - accessed: 2026-11-12
         property: P27
         wikidata: Q51494382
+  - type: born_in
+    to: place/zurich
+    sources:
+      - url: https://recherche.sik-isea.ch/sik:person-4023335/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/zurich
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q51494382
+      - url: https://recherche.sik-isea.ch/sik:person-4023335/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: worked_in
     to: place/rome
     sources:
@@ -44,7 +53,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q51494382
+    - url: https://recherche.sik-isea.ch/sik:person-4023335/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q51494382
+    - url: https://recherche.sik-isea.ch/sik:person-4023335/in/sikart
+      source: sikart
+      accessed: 2026-12-09

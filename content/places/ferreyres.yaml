@@ -1,0 +1,16 @@
+public_id: 134998
+name: Ferreyres
+kind: settlement
+location: [6.48333, 46.66667]
+wikidata_id: Q68500
+metadata:
+  sources: [Wikidata Q68500 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q68500
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q68500

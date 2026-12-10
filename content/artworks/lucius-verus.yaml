@@ -1,0 +1,54 @@
+public_id: 136178
+title_lang: la
+title: Lucius Verus
+names:
+  - lang: en
+    role: translation
+    text: Bust of Lucius Verus-MF 1346
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q119968576
+  - lang: fr
+    role: translation
+    text: Bust de Lucius Verus-MF 1346
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q119968576
+created: 150/160
+created_label: c. 150
+created_span: uncertain
+materials: [marble]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: MF 1346
+wikidata_id: Q119968576
+metadata:
+  sources: [Wikidata Q119968576 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/lucius-verus
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q119968576
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ritratto_di_lucio_vero%2C_atelier_di_roma%2C_150-160_dc_ca-gradient.jpg/1280px-Ritratto_di_lucio_vero%2C_atelier_di_roma%2C_150-160_dc_ca-gradient.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ritratto_di_lucio_vero,_atelier_di_roma,_150-160_dc_ca-gradient.jpg
+    license: Public domain
+    credit: Sailko
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q119968576
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q119968576
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q119968576
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q119968576

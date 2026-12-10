@@ -1,0 +1,66 @@
+public_id: 136210
+title_lang: de
+title: Fünf Figuren im Raum, Römisches
+names:
+  - text: Interior with Five Figures, Roman
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q83980078
+  - lang: en
+    role: translation
+    text: Interior with Four Figures, Roman
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q83980078
+  - lang: fr
+    role: translation
+    text: Quatre figures dans l'espace (Romain)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q83980078
+  - lang: de
+    role: original
+    text: "Römisches (oder: Vier Figuren im Raum)"
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q83980078
+creator: oskar-schlemmer
+created: 1925
+materials: [oil paint, canvas]
+dimensions: [97.1, 62.2]
+institution: kunstmuseum-basel
+inventory_number: "1752"
+web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=123650&viewType=detailView
+wikidata_id: Q83980078
+metadata:
+  sources: [Wikidata Q83980078 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/ac/Oskar_Schlemmer_-_Vier_Figuren_im_Raum_1925.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Oskar_Schlemmer_-_Vier_Figuren_im_Raum_1925.jpg
+    license: Public domain
+    credit: Oskar Schlemmer
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q83980078
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q83980078
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q83980078
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q83980078
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q83980078
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q83980078

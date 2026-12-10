@@ -1,0 +1,18 @@
+public_id: 136083
+name: Élisabeth Louise Vigée Le Brun
+given_name: Élisabeth Louise Vigée
+family_name: Le Brun
+birth: 1755-04-16
+death: 1842-03-30
+wikidata_id: Q213163
+metadata:
+  sources: [Wikidata Q213163 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q213163
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q213163

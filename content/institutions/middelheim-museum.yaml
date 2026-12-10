@@ -1,0 +1,16 @@
+public_id: 135417
+name: Middelheim Museum
+kind: museum
+founded: 1950
+wikidata_id: Q2098074
+metadata:
+  sources: [Wikidata Q2098074 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q2098074
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q2098074

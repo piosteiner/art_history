@@ -1,0 +1,51 @@
+public_id: 135889
+title: Ulrich Zwingli, um 1531
+names:
+  - lang: es
+    role: translation
+    text: Retrato de Ulrico Zwinglio
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q64691690
+creator: hans-asper
+created: c. 1531
+created_span: uncertain
+materials: [oil paint, parchment]
+dimensions: [35, 24.5]
+institution: kunstmuseum-winterthur
+wikidata_id: Q64691690
+metadata:
+  sources: [Wikidata Q64691690 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/huldrych-zwingli
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q64691690
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/df/Ulrich-Zwingli-1.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ulrich-Zwingli-1.jpg
+    license: Public domain
+    credit: Hans Asper
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64691690
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64691690
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q64691690
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q64691690
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64691690

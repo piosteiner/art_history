@@ -1,0 +1,36 @@
+public_id: 135599
+title: Vernon Church, Fog
+creator: claude-monet
+created: 1894
+materials: [oil paint, canvas]
+dimensions: [65, 92]
+institution: sammlung-rosengart
+wikidata_id: Q67959124
+metadata:
+  sources: [Wikidata Q67959124 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Claude_Monet_-_Church_of_Vernon%2C_Fog_-_Rosengart_collection.jpg/1280px-Claude_Monet_-_Church_of_Vernon%2C_Fog_-_Rosengart_collection.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Church_of_Vernon,_Fog_-_Rosengart_collection.jpg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67959124
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67959124
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67959124
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67959124
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67959124

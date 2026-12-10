@@ -1,0 +1,43 @@
+public_id: 135371
+title_lang: de
+title: Flora am Felsen
+creator: paul-klee
+created: 1940
+materials: [oil paint, tempera, jute, stretcher]
+dimensions: [90.7, 70.5]
+institution: kunstmuseum-bern
+inventory_number: G 1622
+web_url: https://recherche.sik-isea.ch/sik:work-12806983
+wikidata_id: Q138558518
+metadata:
+  sources: [Wikidata Q138558518 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Flora_am_Felsen%2C_1940_-_Paul_Klee%2C_94868D1.jpg/1280px-Flora_am_Felsen%2C_1940_-_Paul_Klee%2C_94868D1.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Flora_am_Felsen,_1940_-_Paul_Klee,_94868D1.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q138558518
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q138558518
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q138558518
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q138558518
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q138558518
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q138558518

@@ -1,0 +1,16 @@
+public_id: 135504
+name: Lütschine
+kind: natural
+location: [7.89828, 46.69106]
+wikidata_id: Q572425
+metadata:
+  sources: [Wikidata Q572425 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q572425
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q572425

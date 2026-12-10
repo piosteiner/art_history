@@ -1,0 +1,49 @@
+public_id: 134638
+name_lang: de
+name: Villa Flora
+names:
+  - lang: ja
+    role: translation
+    text: ヴィラ・フロラ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q684556
+kind: museum
+founded: 1846
+place: winterthur
+location: [8.73524, 47.49649]
+address: Tösstalstrasse 42
+website_url: https://www.kmw.ch/villaflora/
+wikidata_id: Q684556
+metadata:
+  sources: [Wikidata Q684556 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Winterthur_Villa_Flora.jpg/1280px-Winterthur_Villa_Flora.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Winterthur_Villa_Flora.jpg
+    license: CC BY-SA 3.0
+    credit: Ikiwaner
+identifiers:
+  gnd: 5336325-5
+  lc: nr97040441
+  viaf: "131079892"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q684556
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q684556
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q684556
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q684556
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q684556

@@ -1,0 +1,37 @@
+public_id: 135758
+title: Bildnis Vize-Konsul Emil Haering
+creator: ferdinand-hodler
+created: 1878
+materials: [oil paint, canvas]
+dimensions: [70, 55]
+institution: kunstmuseum-luzern
+inventory_number: M 2x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3557
+wikidata_id: Q135646015
+metadata:
+  sources: [Wikidata Q135646015 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135646015
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135646015
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135646015
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135646015
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135646015
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135646015

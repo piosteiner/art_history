@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-10-18
         property: P19
         wikidata: Q123071
+      - url: https://recherche.sik-isea.ch/sik:person-4022825/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/convent-of-san-domenico
     sources:
@@ -97,7 +100,13 @@ sources:
     - accessed: 2026-10-18
       property: P569
       wikidata: Q123071
+    - url: https://recherche.sik-isea.ch/sik:person-4022825/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-10-18
       property: P570
       wikidata: Q123071
+    - url: https://recherche.sik-isea.ch/sik:person-4022825/in/sikart
+      source: sikart
+      accessed: 2026-12-09

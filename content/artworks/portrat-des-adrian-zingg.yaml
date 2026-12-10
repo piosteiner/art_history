@@ -1,0 +1,48 @@
+public_id: 135969
+title: Porträt des Adrian Zingg
+names:
+  - lang: de
+    role: translation
+    text: Bildnis Adrian Zingg
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q122309401
+creator: jakob-emanuel-handmann
+created: 1767
+materials: [oil paint, canvas]
+dimensions: [78.2, 62.2]
+institution: kunstmuseum-st-gallen
+inventory_number: G 21
+wikidata_id: Q122309401
+metadata:
+  sources: [Wikidata Q122309401 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/2f/Handmann%2C_Adrian_Zingg.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Handmann,_Adrian_Zingg.jpg
+    license: Public domain
+    credit: Jakob Emanuel Handmann
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122309401
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122309401
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122309401
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122309401
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122309401
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122309401

@@ -1,0 +1,18 @@
+public_id: 135460
+name: Albrecht Kauw
+given_name: Albrecht
+family_name: Kauw
+birth: 1616-11-26
+death: 1681
+wikidata_id: Q580452
+metadata:
+  sources: [Wikidata Q580452 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q580452
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q580452

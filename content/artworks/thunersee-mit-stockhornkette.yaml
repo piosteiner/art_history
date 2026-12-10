@@ -1,0 +1,34 @@
+public_id: 135346
+title_lang: de
+title: Thunersee mit Stockhornkette
+names:
+  - lang: en
+    role: translation
+    text: Lake Thun and Stockhorn mountains
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q135174070
+creator: ferdinand-hodler
+institution: kunstmuseum-bern
+inventory_number: G 1791
+wikidata_id: Q135174070
+metadata:
+  sources: [Wikidata Q135174070 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Hodler_-_Thunersee_mit_Stockhornkette%2C1904.jpg/1280px-Hodler_-_Thunersee_mit_Stockhornkette%2C1904.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Thunersee_mit_Stockhornkette,1904.jpg
+    license: Public domain
+    credit: Ferdinand Hodler
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135174070
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135174070
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135174070

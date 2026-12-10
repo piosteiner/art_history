@@ -1,0 +1,56 @@
+public_id: 136459
+title_lang: fr
+title: Nature morte
+names:
+  - lang: en
+    role: translation
+    text: Still Life (1927)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116025722
+  - lang: fr
+    role: original
+    text: Nature morte (1927)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116025722
+creator: fernand-leger
+created: 1927
+materials: [oil paint, canvas]
+dimensions: [147, 114]
+institution: kunstmuseum-winterthur
+inventory_number: KV 1197
+web_url: https://kmw.zetcom.net/de/collection/item/3701/
+wikidata_id: Q116025722
+metadata:
+  sources: [Wikidata Q116025722 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/50/Nature_morte%2C_1927_-_Fernand_L%C3%A9ger.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nature_morte,_1927_-_Fernand_L%C3%A9ger.jpg
+    license: Public domain
+    credit: Fernand Léger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116025722
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116025722
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116025722
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116025722
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116025722
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q116025722

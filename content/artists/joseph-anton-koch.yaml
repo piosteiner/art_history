@@ -1,0 +1,18 @@
+public_id: 135541
+name: Joseph Anton Koch
+given_name: Joseph Anton
+family_name: Koch
+birth: 1768-07-27
+death: 1839-01-12
+wikidata_id: Q263569
+metadata:
+  sources: [Wikidata Q263569 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q263569
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q263569

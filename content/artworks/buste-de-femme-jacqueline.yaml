@@ -1,0 +1,42 @@
+public_id: 135634
+title_lang: fr
+title: Buste de femme (Jacqueline)
+names:
+  - text: Buste de femme (Jacqueline), Notre-Dame de Vie
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133885917
+  - text: Jeune femme
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133885917
+creator: pablo-picasso
+created: 1963
+materials: [oil paint, canvas]
+dimensions: [92, 60]
+institution: sammlung-rosengart
+web_url: https://www.rosengart.ch/images/content/EG-PicassoRauminfofranzoesisch.pdf
+wikidata_id: Q133885917
+metadata:
+  sources: [Wikidata Q133885917 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133885917
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133885917
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133885917
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133885917
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133885917

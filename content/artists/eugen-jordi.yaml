@@ -1,0 +1,18 @@
+public_id: 134854
+name: Eugen Jordi
+given_name: Eugen
+family_name: Jordi
+birth: 1894-04-03
+death: 1983-11-13
+wikidata_id: Q43379799
+metadata:
+  sources: [Wikidata Q43379799 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q43379799
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q43379799

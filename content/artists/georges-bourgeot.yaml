@@ -1,0 +1,25 @@
+public_id: 134704
+name: Georges Bourgeot
+given_name: Georges
+family_name: Bourgeot
+birth: 1876-10-25
+death: 1955-07-25
+wikidata_id: Q56524349
+metadata:
+  sources: [Wikidata Q56524349 (retrieved 2026-12-09)]
+relationships:
+  - type: student_of
+    to: artist/eugene-grasset
+    sources:
+      - accessed: 2026-12-09
+        property: P802
+        wikidata: Q524154
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q56524349
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q56524349

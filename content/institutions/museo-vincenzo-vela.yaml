@@ -1,0 +1,57 @@
+public_id: 134675
+name_lang: it
+name: Museo Vincenzo Vela
+names:
+  - lang: fr
+    role: translation
+    text: Musée Vincenzo Vela
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q29527382
+  - lang: de
+    role: translation
+    text: Museum Vincenzo Vela
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q29527382
+kind: museum
+founded: 1898
+place: mendrisio
+location: [8.95012, 45.86403]
+address: Largo Vincenzo Vela 11, 6853 Ligornetto
+website_url: https://www.museo-vela.ch
+wikidata_id: Q29527382
+metadata:
+  sources: [Wikidata Q29527382 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/be/MuseoVela.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:MuseoVela.jpg
+    license: CC BY-SA 3.0
+    credit: Berger at German Wikipedia
+identifiers:
+  gnd: 5048024-8
+  hls: "059944"
+  idref: "069189870"
+  lc: nr91002764
+  viaf: "135584140"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q29527382
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q29527382
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q29527382
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q29527382
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q29527382

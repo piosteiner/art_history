@@ -1,0 +1,44 @@
+public_id: 136236
+title_lang: fr
+title: Compotier avec fruits et couverts
+creator: pablo-picasso
+created: 1924
+materials: [oil paint, canvas]
+dimensions: [46, 38]
+institution: fondation-planque
+inventory_number: FJSP-998-124
+wikidata_id: Q133160438
+metadata:
+  sources: [Wikidata Q133160438 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: artwork/yablonska-bread
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q133160438
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133160438
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133160438
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133160438
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133160438
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133160438
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133160438

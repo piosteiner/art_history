@@ -1,0 +1,42 @@
+public_id: 136311
+title: La Terrasse de Bon-Port
+creator: gustave-courbet
+created: 1876
+materials: [oil paint, canvas]
+dimensions: [47, 56.5]
+institution: musee-jenisch
+inventory_number: 1914-006
+web_url: https://www.sikart.ch/werke.aspx?id=16148344
+wikidata_id: Q114949948
+metadata:
+  sources: [Wikidata Q114949948 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c9/Courbet_-_La_Terrasse_de_Bon-Port%2C_1876%2C_2112060009.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Courbet_-_La_Terrasse_de_Bon-Port,_1876,_2112060009.jpg
+    license: Public domain
+    credit: Gustave Courbet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114949948
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114949948
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114949948
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q114949948
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114949948
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q114949948

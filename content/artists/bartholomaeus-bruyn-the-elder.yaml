@@ -1,0 +1,18 @@
+public_id: 135953
+name: Bartholomaeus Bruyn the Elder
+given_name: Bartholomaeus, the Elder
+family_name: Bruyn
+birth: 1493
+death: 1555-04-22
+wikidata_id: Q698115
+metadata:
+  sources: [Wikidata Q698115 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q698115
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q698115

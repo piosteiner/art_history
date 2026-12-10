@@ -1,0 +1,47 @@
+public_id: 135451
+title_lang: de
+title: Zweiter Staubbachfall im Winter
+names:
+  - lang: en
+    role: translation
+    text: Second Staubbach Falls during the Winter
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q106810827
+creator: caspar-wolf
+created: c. 1775
+created_span: uncertain
+materials: [oil paint, canvas]
+institution: kunstmuseum-bern
+wikidata_id: Q106810827
+metadata:
+  sources: [Wikidata Q106810827 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/staubbach-falls
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q106810827
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Horror_und_Delight-Wolf-Second_Staubbach_Falls_during_the_Winter_DSC2119.jpg/1280px-Horror_und_Delight-Wolf-Second_Staubbach_Falls_during_the_Winter_DSC2119.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Horror_und_Delight-Wolf-Second_Staubbach_Falls_during_the_Winter_DSC2119.jpg
+    license: Public domain
+    credit: Caspar Wolf
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q106810827
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q106810827
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q106810827
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q106810827

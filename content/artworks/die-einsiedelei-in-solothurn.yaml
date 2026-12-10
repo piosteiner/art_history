@@ -1,0 +1,37 @@
+public_id: 135909
+title: Die Einsiedelei in Solothurn
+creator: maurice-utrillo
+created: c. 1923
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [54.5, 64.5]
+institution: kunstmuseum-solothurn
+inventory_number: C I 744
+wikidata_id: Q114067225
+metadata:
+  sources: [Wikidata Q114067225 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114067225
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114067225
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114067225
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q114067225
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114067225
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q114067225

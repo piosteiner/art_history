@@ -1,0 +1,23 @@
+public_id: 135614
+name: Amélie Diéterle
+given_name: Amélie
+family_name: Diéterle
+kind: person
+birth: 1871-02-20
+death: 1941-01-20
+wikidata_id: Q2844750
+metadata:
+  sources: [Wikidata Q2844750 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q2844750
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q2844750
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q2844750

@@ -1,0 +1,62 @@
+public_id: 135888
+title: landscape
+names:
+  - lang: nl
+    role: translation
+    text: landschap
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114067208
+  - lang: fr
+    role: translation
+    text: Paysage
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114067208
+  - lang: de
+    role: translation
+    text: Landschaft
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114067208
+  - lang: it
+    role: translation
+    text: paesaggio
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114067208
+creator: jean-baptiste-camille-corot
+created: 1820s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [14.5, 21.5]
+institution: kunstmuseum-solothurn
+inventory_number: C 80.11
+wikidata_id: Q114067208
+metadata:
+  sources: [Wikidata Q114067208 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114067208
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114067208
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114067208
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q114067208
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114067208
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q114067208

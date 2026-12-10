@@ -1,0 +1,33 @@
+public_id: 136018
+title: Portrait of Hans Conrad Lavater
+creator: conrad-meyer
+created: 1686
+institution: swiss-national-museum
+wikidata_id: Q64764209
+metadata:
+  sources: [Wikidata Q64764209 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/johann-konrad-lavater
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q64764209
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/8a/Hans_Conrad_Lavater_1686.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hans_Conrad_Lavater_1686.jpg
+    license: Public domain
+    credit: Attributed to Conrad Meyer
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64764209
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64764209
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64764209

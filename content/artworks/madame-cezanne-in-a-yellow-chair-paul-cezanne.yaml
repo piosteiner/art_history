@@ -1,0 +1,83 @@
+public_id: 136473
+title_lang: en
+title: Madame Cézanne in a Yellow Chair
+names:
+  - lang: nl
+    role: translation
+    text: Madame Cézanne sur une chaise jaune
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q63989252
+  - lang: fr
+    role: translation
+    text: Madame Cézanne dans un fauteuil jaune
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q63989252
+  - lang: de
+    role: translation
+    text: Porträt der Mme Cézanne im gelben Lehnstuhl
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q63989252
+  - lang: it
+    role: translation
+    text: Ritratto di Madame Cézanne nella poltrona gialla
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q63989252
+creator: paul-cezanne
+created: 1893/1895
+created_label: c. 1890s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [80.3, 64.3]
+institution: fondation-beyeler
+inventory_number: "97.11"
+web_url: https://www.fondationbeyeler.ch/fr/collection/oeuvre/detail/180-madame-cezanne-a-la-chaise-jaune/
+wikidata_id: Q63989252
+metadata:
+  sources: [Wikidata Q63989252 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/marie-hortense-fiquet
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q63989252
+  - type: associated_with
+    to: movement/post-impressionism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q63989252
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Paul_C%C3%A9zanne_-_Madame_C%C3%A9zanne_In_A_Yellow_Armchair_-_Google_Art_Project.jpg/1280px-Paul_C%C3%A9zanne_-_Madame_C%C3%A9zanne_In_A_Yellow_Armchair_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Madame_C%C3%A9zanne_In_A_Yellow_Armchair_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q63989252
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q63989252
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q63989252
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q63989252
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q63989252
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q63989252

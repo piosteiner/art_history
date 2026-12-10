@@ -1,0 +1,37 @@
+public_id: 135751
+title: Hagar
+creator: max-pechstein
+created: 1920
+materials: [oil paint, canvas]
+dimensions: [91.5, 117]
+institution: kunstmuseum-luzern
+inventory_number: 355x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1848
+wikidata_id: Q135645792
+metadata:
+  sources: [Wikidata Q135645792 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135645792
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135645792
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135645792
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135645792
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135645792
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135645792

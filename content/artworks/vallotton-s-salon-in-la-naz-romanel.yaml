@@ -1,0 +1,55 @@
+public_id: 135435
+title: Vallotton's Salon in La Naz/Romanel
+names:
+  - lang: fr
+    role: translation
+    text: La salle à manger de Félix Vallotton à La Naz
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92787528
+  - lang: de
+    role: translation
+    text: Vallottons Salon in La Naz/Romanel
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q92787528
+creator: edouard-vuillard
+created: 1900
+materials: [oil paint, cardboard]
+dimensions: [50.5, 48]
+institution: kunstmuseum-bern
+inventory_number: G 83.011
+web_url: https://www.akg-images.com/archive/-2UMDHUQ07B3V.html
+wikidata_id: Q92787528
+metadata:
+  sources: [Wikidata Q92787528 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/bd/Vuillard_-_Salomon_and_Cogeval%2C_VIII-011.png
+    source_url: https://commons.wikimedia.org/wiki/File:Vuillard_-_Salomon_and_Cogeval,_VIII-011.png
+    license: Public domain
+    credit: Édouard Vuillard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92787528
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92787528
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92787528
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92787528
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92787528
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q92787528

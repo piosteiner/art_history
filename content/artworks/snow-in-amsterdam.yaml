@@ -1,0 +1,43 @@
+public_id: 135601
+title: Snow in Amsterdam
+names:
+  - lang: de
+    role: translation
+    text: Schnee in Amsterdam
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67959125
+creator: claude-monet
+created: 1874
+materials: [oil paint, canvas]
+dimensions: [56, 73]
+institution: sammlung-rosengart
+wikidata_id: Q67959125
+metadata:
+  sources: [Wikidata Q67959125 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/59/Claude_Monet_-_Snow_in_Amsterdam_-_Rosengart_collection.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Snow_in_Amsterdam_-_Rosengart_collection.jpg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67959125
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67959125
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67959125
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67959125
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67959125

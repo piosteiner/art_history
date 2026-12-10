@@ -1,0 +1,49 @@
+public_id: 135852
+title: Christ Blessing
+names:
+  - text: Der segnende Christus
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q132528828
+creator: jan-matsys
+created: c. 1529
+created_span: uncertain
+materials: [oil paint]
+institution: kunstmuseum-winterthur
+inventory_number: KV 63
+wikidata_id: Q132528828
+metadata:
+  sources: [Wikidata Q132528828 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q132528828
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e7/Quinten_Massys_-_Jan_Massys_-_Der_segnende_Christus%2C_um_1529%2C_KV_63.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Quinten_Massys_-_Jan_Massys_-_Der_segnende_Christus,_um_1529,_KV_63.jpg
+    license: Public domain
+    credit: Jan Matsys
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q132528828
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q132528828
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q132528828
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q132528828
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q132528828

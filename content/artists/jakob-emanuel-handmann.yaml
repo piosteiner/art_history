@@ -1,0 +1,18 @@
+public_id: 135968
+name: Jakob Emanuel Handmann
+given_name: Jakob Emanuel
+family_name: Handmann
+birth: 1718-08-16
+death: 1781-11-03
+wikidata_id: Q360438
+metadata:
+  sources: [Wikidata Q360438 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q360438
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q360438

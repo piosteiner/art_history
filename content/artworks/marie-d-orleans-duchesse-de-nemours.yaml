@@ -1,0 +1,62 @@
+public_id: 136284
+title: Marie d’Orléans, duchesse de Nemours
+names:
+  - lang: nl
+    role: translation
+    text: Maria van Orléans
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67896187
+  - lang: es
+    role: translation
+    text: María de Orléans
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q67896187
+creator: hyacinthe-rigaud
+created: 1705
+materials: [oil paint, canvas]
+dimensions: [147.5, 115]
+institution: mcba-lausanne
+inventory_number: 1955-003
+web_url: https://www.mcba.ch/collection/marie-d-orleans-duchesse-de-nemours-1705/
+wikidata_id: Q67896187
+metadata:
+  sources: [Wikidata Q67896187 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/marie-d-orleans-longueville
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q67896187
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/b1/1705_Portrait_of_the_widowed_Marie_d%27Orl%C3%A9ans%2C_Duchess_of_Nemours_by_Hyacinthe_Rigaud_%28Lausanne%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:1705_Portrait_of_the_widowed_Marie_d%27Orl%C3%A9ans,_Duchess_of_Nemours_by_Hyacinthe_Rigaud_(Lausanne).jpg
+    license: Public domain
+    credit: Hyacinthe Rigaud
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67896187
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67896187
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67896187
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67896187
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67896187
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67896187

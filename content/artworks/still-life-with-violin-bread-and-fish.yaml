@@ -1,0 +1,49 @@
+public_id: 135986
+title: Still Life with Violin, Bread, and Fish
+names:
+  - lang: fr
+    role: translation
+    text: Nature morte au violon, pain et poisson
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94636828
+creator: chaim-soutine
+created: c. 1922
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [65, 54]
+institution: sammlung-im-obersteg
+inventory_number: Im 1523
+wikidata_id: Q94636828
+metadata:
+  sources: [Wikidata Q94636828 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/2b/%27Still_Life_with_Violin%2C_Bread%2C_and_Fish%27_by_Cha%C3%AFm_Soutine%2C_c._1922.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:%27Still_Life_with_Violin,_Bread,_and_Fish%27_by_Cha%C3%AFm_Soutine,_c._1922.jpg
+    license: Public domain
+    credit: Chaïm Soutine
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94636828
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94636828
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q94636828
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q94636828
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94636828
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q94636828

@@ -1,0 +1,69 @@
+public_id: 136249
+title_lang: fr
+title: La Vie pensive
+names:
+  - lang: en
+    role: original
+    text: Pensive life
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q117259765
+  - lang: es
+    role: translation
+    text: La vida pensativa
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q117259765
+creator: louise-catherine-breslau
+created: 1908
+materials: [oil paint, canvas]
+dimensions: [175.7, 160]
+institution: mcba-lausanne
+inventory_number: "1081"
+web_url: https://www.mcba.ch/en/collection/la-vie-pensive-pensive-life/
+wikidata_id: Q117259765
+metadata:
+  sources: [Wikidata Q117259765 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/louise-catherine-breslau
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q117259765
+  - type: depicts_person
+    to: artist/madeleine-zillhardt
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q117259765
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Louise_Breslau_-_La_vie_pensive_%281908%291536x1694.jpg/1280px-Louise_Breslau_-_La_vie_pensive_%281908%291536x1694.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Louise_Breslau_-_La_vie_pensive_(1908)1536x1694.jpg
+    license: Public domain
+    credit: Louise Catherine Breslau
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q117259765
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q117259765
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q117259765
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q117259765
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q117259765
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q117259765

@@ -1,0 +1,55 @@
+public_id: 136358
+title_lang: fr
+title: Contrepoint et fugue
+creator: albert-gaeng
+created: 1972/1974
+created_label: c. 1972
+created_span: uncertain
+materials: [aluminium]
+dimensions: [227, 1500, 600]
+institution: fmac-geneve
+inventory_number: 1974-004
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=150168&page=detail&collections=&table=annee&lettre=1974&critere=all
+location: [6.15733, 46.19759]
+wikidata_id: Q122166568
+metadata:
+  sources: [Wikidata Q122166568 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1972/1974
+    period_label: c. 1972
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Contrepoint_et_fugue-Albert_Gaeng-FMAC_1974-004-IMG_0526.JPG/1280px-Contrepoint_et_fugue-Albert_Gaeng-FMAC_1974-004-IMG_0526.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Contrepoint_et_fugue-Albert_Gaeng-FMAC_1974-004-IMG_0526.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122166568
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122166568
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122166568
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122166568
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122166568
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122166568
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122166568

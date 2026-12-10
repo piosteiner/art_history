@@ -1,0 +1,23 @@
+public_id: 136208
+name: Johannes Oecolampadius
+given_name: Johannes
+family_name: Oecolampadius
+kind: person
+birth: 1482
+death: 1531-12-04
+wikidata_id: Q123450
+metadata:
+  sources: [Wikidata Q123450 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q123450
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q123450
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q123450

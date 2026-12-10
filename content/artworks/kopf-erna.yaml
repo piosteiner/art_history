@@ -1,0 +1,33 @@
+public_id: 135949
+title_lang: de
+title: Kopf Erna
+creator: ernst-ludwig-kirchner
+materials: [oil paint, canvas]
+dimensions: [70.5, 60.5]
+institution: kirchner-museum-davos
+inventory_number: "16016"
+web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=117558&viewType=detailView
+wikidata_id: Q111798889
+metadata:
+  sources: [Wikidata Q111798889 (retrieved 2026-12-09)]
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111798889
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111798889
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111798889
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111798889
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111798889

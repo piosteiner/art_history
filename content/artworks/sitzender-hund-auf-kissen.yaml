@@ -1,0 +1,55 @@
+public_id: 135534
+title_lang: de
+title: Sitzender Hund auf Kissen
+names:
+  - lang: en
+    role: translation
+    text: Sitting dog on pillow
+  - lang: de
+    role: original
+    text: Studie eines Hundes
+  - lang: es
+    role: translation
+    text: Perro sentado en la almohada
+  - lang: fr
+    role: translation
+    text: Étude de chien
+creator: gustave-courbet
+created: 1855
+materials: [oil paint, canvas]
+dimensions: [38, 46]
+institution: museum-langmatt
+inventory_number: 132/GZ
+wikidata_id: Q67609617
+metadata:
+  sources: [Wikidata Q67609617 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a8/Courbet_Sitzender_Hund_auf_Kissen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Courbet_Sitzender_Hund_auf_Kissen.jpg
+    license: Public domain
+    credit: Gustave Courbet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67609617
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67609617
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67609617
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67609617
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67609617
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67609617

@@ -1,0 +1,84 @@
+public_id: 136082
+title_lang: fr
+title: Portrait des amies
+names:
+  - lang: en
+    role: original
+    text: Conversation at the table
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q24089333
+  - lang: fr
+    role: original
+    text: Portrait des amis
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q24089333
+  - lang: de
+    role: original
+    text: Porträt der Freunde
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q24089333
+  - text: Portrait of friends
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q24089333
+  - lang: en
+    role: original
+    text: Friends' portrait
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q24089333
+  - lang: nl
+    role: translation
+    text: A Portrait-Group of Friends
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q24089333
+  - lang: es
+    role: translation
+    text: Cuadrado de las amigas
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q24089333
+creator: louise-catherine-breslau
+created: 1881
+materials: [oil paint, canvas]
+dimensions: [84.3, 160.5]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: 1883-0002
+web_url: https://www.mahmah.ch/collection/oeuvres/portrait-des-amies/1883-0002
+wikidata_id: Q24089333
+metadata:
+  sources: [Wikidata Q24089333 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Louise_Breslau_-_Conversation_at_the_Table.jpg/1280px-Louise_Breslau_-_Conversation_at_the_Table.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Louise_Breslau_-_Conversation_at_the_Table.jpg
+    license: Public domain
+    credit: Louise Catherine Breslau
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q24089333
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q24089333
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q24089333
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q24089333
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q24089333
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q24089333

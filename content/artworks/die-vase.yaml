@@ -1,0 +1,56 @@
+public_id: 135403
+title_lang: de
+title: Die Vase
+names:
+  - lang: en
+    role: translation
+    text: The Vase
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133256123
+  - lang: fr
+    role: translation
+    text: Le Vase
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133256123
+creator: paul-klee
+created: 1938
+materials: [oil paint, hessian]
+dimensions: [88, 54.5]
+institution: fondation-beyeler
+inventory_number: "94.6"
+web_url: https://www.fondationbeyeler.ch/en/beyeler-collection/work?tx_wmdbbasefbey_pi5%5Bartwork%5D=235&cHash=dd49dd535563eca306245e4268327bc4
+wikidata_id: Q133256123
+metadata:
+  sources: [Wikidata Q133256123 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Paul_Klee_-_The_Vase_-_Google_Art_Project.jpg/1280px-Paul_Klee_-_The_Vase_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_-_The_Vase_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133256123
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133256123
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133256123
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133256123
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133256123
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133256123

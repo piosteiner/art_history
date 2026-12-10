@@ -1,0 +1,43 @@
+public_id: 135441
+title_lang: fr
+title: Nature morte aux cylindres colorés
+creator: fernand-leger
+created: 1913
+materials: [oil paint, canvas]
+dimensions: [90, 72.5]
+institution: fondation-beyeler
+inventory_number: "77.2"
+web_url: https://www.fondationbeyeler.ch/en/beyeler-collection/work?tx_wmdbbasefbey_pi5%5Bartwork%5D=153&cHash=da204ab7e21205d034f23e90ca49062f
+wikidata_id: Q133262889
+metadata:
+  sources: [Wikidata Q133262889 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/35/Nature_morte_aux_cylindres_color%C3%A9s%2C_1913_-_Fernand_L%C3%A9ger.png
+    source_url: https://commons.wikimedia.org/wiki/File:Nature_morte_aux_cylindres_color%C3%A9s,_1913_-_Fernand_L%C3%A9ger.png
+    license: Public domain
+    credit: Fernand Léger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133262889
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133262889
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133262889
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133262889
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133262889
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133262889

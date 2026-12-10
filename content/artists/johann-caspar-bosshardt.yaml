@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q23000544
+      - url: https://recherche.sik-isea.ch/sik:person-4022999/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/5f/Bosshardt-selfportrait.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Bosshardt-selfportrait.jpg
@@ -39,6 +42,9 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q23000544
+    - url: https://recherche.sik-isea.ch/sik:person-4022999/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570

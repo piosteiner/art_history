@@ -1,0 +1,38 @@
+public_id: 136265
+title_lang: fr
+title: Paysage biblique (Automne)
+creator: georges-rouault
+created: 20th century
+created_span: uncertain
+materials: [oil paint, paper, canvas]
+dimensions: [22.1, 15.5]
+institution: fondation-planque
+inventory_number: FJSP-998-146
+wikidata_id: Q133253959
+metadata:
+  sources: [Wikidata Q133253959 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133253959
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133253959
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133253959
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133253959
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133253959
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133253959

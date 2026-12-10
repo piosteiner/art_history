@@ -1,0 +1,23 @@
+public_id: 134805
+name: Ferruccio Busoni
+given_name: Ferruccio
+family_name: Busoni
+kind: person
+birth: 1866-04-01
+death: 1924-07-27
+wikidata_id: Q219551
+metadata:
+  sources: [Wikidata Q219551 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q219551
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q219551
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q219551

@@ -1,0 +1,80 @@
+public_id: 136191
+title_lang: de
+title: Bildnis des Pietro Aretino
+names:
+  - text: Portrait of Pietro Aretino (Kunstmuseum Basel)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q105518134
+  - lang: en
+    role: translation
+    text: Portrait of Pietro Aretino
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q105518134
+  - lang: fr
+    role: translation
+    text: Portrait de Pietro Aretino
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q105518134
+creator: titian
+created: c. 1527
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [58.5, 46.5]
+institution: kunstmuseum-basel
+inventory_number: "1351"
+web_url: https://www.apollo-magazine.com/an-important-work-by-titian-has-been-hiding-in-plain-sight/
+wikidata_id: Q105518134
+metadata:
+  sources: [Wikidata Q105518134 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/pietro-aretino
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q105518134
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q105518134
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q105518134
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Titian_Portrait_of_Pietro_Aretino_Kunstmuseum_Basel_inv1351_cropped.jpg/1280px-Titian_Portrait_of_Pietro_Aretino_Kunstmuseum_Basel_inv1351_cropped.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Titian_Portrait_of_Pietro_Aretino_Kunstmuseum_Basel_inv1351_cropped.jpg
+    license: Public domain
+    credit: Attributed to Titian
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q105518134
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q105518134
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q105518134
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q105518134
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q105518134
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q105518134

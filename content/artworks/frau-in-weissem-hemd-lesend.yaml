@@ -1,0 +1,47 @@
+public_id: 135850
+title_lang: de
+title: Frau in weißem Hemd (lesend)
+names:
+  - lang: en
+    role: translation
+    text: Woman in White Chemise (Reading)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q131913852
+creator: max-beckmann
+created: 1947
+materials: [oil paint, canvas]
+institution: kunstmuseum-winterthur
+web_url: https://beckmann-gemaelde.org/753-frau-weissem-hemd-lesend
+wikidata_id: Q131913852
+metadata:
+  sources: [Wikidata Q131913852 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/st-louis
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q131913852
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/00/Beckmann_-_Tiedemann%2C_0753.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Beckmann_-_Tiedemann,_0753.jpg
+    license: Public domain
+    credit: Max Beckmann
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q131913852
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q131913852
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q131913852
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q131913852

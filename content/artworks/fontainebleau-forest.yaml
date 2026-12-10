@@ -1,0 +1,55 @@
+public_id: 135879
+title: Fontainebleau Forest
+names:
+  - lang: fr
+    role: translation
+    text: Forêt de Fontainebleau
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q50807667
+  - lang: de
+    role: translation
+    text: Wald von Fontainbleau
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q50807667
+creator: claude-monet
+created: 1865
+materials: [oil paint, canvas]
+dimensions: [50, 65]
+institution: kunstmuseum-winterthur
+inventory_number: KV 632
+web_url: https://kmw.zetcom.net/de/collection/item/42/
+wikidata_id: Q50807667
+metadata:
+  sources: [Wikidata Q50807667 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Monet_-_Wald_von_Fontainbleau.jpeg/1280px-Monet_-_Wald_von_Fontainbleau.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Monet_-_Wald_von_Fontainbleau.jpeg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q50807667
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q50807667
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q50807667
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q50807667
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q50807667
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q50807667

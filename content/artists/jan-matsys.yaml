@@ -1,0 +1,18 @@
+public_id: 135851
+name: Jan Matsys
+given_name: Jan
+family_name: Matsys
+birth: 1509
+death: 1575-10-18
+wikidata_id: Q431137
+metadata:
+  sources: [Wikidata Q431137 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q431137
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q431137

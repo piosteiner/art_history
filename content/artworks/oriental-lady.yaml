@@ -1,0 +1,56 @@
+public_id: 136261
+title: Oriental Lady
+names:
+  - lang: fr
+    role: translation
+    text: Dame orientale
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19923979
+creator: charles-gleyre
+created: 1865
+materials: [oil paint, canvas]
+dimensions: [40, 32]
+institution: mcba-lausanne
+inventory_number: "1347"
+web_url: https://www.mcba.ch/collection/femme-turque-dudo-narikos/
+wikidata_id: Q19923979
+metadata:
+  sources: [Wikidata Q19923979 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/orientalism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q19923979
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Gleyre%2C_Charles_-_Oriental_Lady_-_1865.jpg/1280px-Gleyre%2C_Charles_-_Oriental_Lady_-_1865.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gleyre,_Charles_-_Oriental_Lady_-_1865.jpg
+    license: Public domain
+    credit: Charles Gleyre
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q19923979
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q19923979
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q19923979
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q19923979
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q19923979
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q19923979

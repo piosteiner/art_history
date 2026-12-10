@@ -1,0 +1,50 @@
+public_id: 136224
+title: Cloud in Romanel
+names:
+  - lang: fr
+    role: translation
+    text: Nuage à Romanel
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19913534
+creator: felix-vallotton
+created: 1900
+materials: [oil paint, cardboard]
+dimensions: [35, 46]
+institution: mcba-lausanne
+wikidata_id: Q19913534
+metadata:
+  sources: [Wikidata Q19913534 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/romanel-sur-lausanne
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q19913534
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/9a/Nuage_%C3%A0_Romanel.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nuage_%C3%A0_Romanel.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q19913534
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q19913534
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q19913534
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q19913534
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q19913534

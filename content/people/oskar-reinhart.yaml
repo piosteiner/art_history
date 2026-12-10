@@ -18,6 +18,12 @@ metadata:
   sources: [Wikidata Q120588 (retrieved 2026-11-13)]
 relationships:
   - type: founded
+    to: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    sources:
+      - accessed: 2026-12-09
+        property: P112
+        wikidata: Q689829
+  - type: founded
     to: institution/sammlung-oskar-reinhart-am-romerholz
     sources:
       - source: bundessammlungen-sor1923-15

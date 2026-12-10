@@ -1,0 +1,18 @@
+public_id: 136172
+name: Nikolaos Tzafouris
+given_name: Nikolaos
+family_name: Tzafouris
+birth: 1468
+death: 1501
+wikidata_id: Q18210625
+metadata:
+  sources: [Wikidata Q18210625 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q18210625
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q18210625

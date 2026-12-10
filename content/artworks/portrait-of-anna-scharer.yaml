@@ -1,0 +1,38 @@
+public_id: 136013
+title: Portrait of Anna Schärer
+creator: hans-asper
+created: 1538
+institution: swiss-national-museum
+inventory_number: LM-4766
+wikidata_id: Q64683215
+metadata:
+  sources: [Wikidata Q64683215 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/anna-scharer
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q64683215
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/3c/AnnaRegulaSch%C3%A4rer.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:AnnaRegulaSch%C3%A4rer.jpg
+    license: Public domain
+    credit: Hans Asper
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q64683215
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q64683215
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q64683215
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q64683215

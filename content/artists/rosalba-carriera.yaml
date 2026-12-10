@@ -1,0 +1,18 @@
+public_id: 136158
+name: Rosalba Carriera
+given_name: Rosalba
+family_name: Carriera
+birth: 1675-10-07
+death: 1757-04-15
+wikidata_id: Q237726
+metadata:
+  sources: [Wikidata Q237726 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q237726
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q237726

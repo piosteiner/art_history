@@ -1,0 +1,70 @@
+public_id: 136194
+title_lang: de
+title: Bildnis des schreibenden Erasmus von Rotterdam
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Erasmus of Rotterdam writing
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q105684225
+  - lang: nl
+    role: translation
+    text: Portret van Desiderius Erasmus (1466-1536)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q105684225
+  - lang: fr
+    role: translation
+    text: Portrait d'Erasme de Rotterdam écrivant
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q105684225
+  - lang: es
+    role: translation
+    text: Retrato de Erasmo de Rotterdam
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q105684225
+creator: hans-holbein-the-younger
+created: 1523
+dimensions: [37.1, 30.8]
+institution: kunstmuseum-basel
+inventory_number: "319"
+web_url: http://sammlungonline.kunstmuseumbasel.ch/eMuseumPlus?service=ExternalInterface&module=collection&objectId=977&viewType=detailView
+wikidata_id: Q105684225
+metadata:
+  sources: [Wikidata Q105684225 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/erasmus
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q105684225
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/3b/Hans_Holbein_d._J._-_Portrait_of_Erasmus_of_Rotterdam_Writing_-_WGA11498.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hans_Holbein_d._J._-_Portrait_of_Erasmus_of_Rotterdam_Writing_-_WGA11498.jpg
+    license: Public domain
+    credit: Hans Holbein the Younger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q105684225
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q105684225
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q105684225
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q105684225
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q105684225

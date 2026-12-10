@@ -1,0 +1,42 @@
+public_id: 135701
+title: Federigo
+creator: arnold-bocklin
+created: 1855
+materials: [oil paint, cardboard]
+dimensions: [15.5, 15]
+institution: gottfried-keller-stiftung
+inventory_number: E 57x
+web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1584
+wikidata_id: Q135642159
+metadata:
+  sources: [Wikidata Q135642159 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/B%C3%B6cklin_-_Federigo%2C_GKS811%2C_Kunstmuseum_Luzern.jpg/1280px-B%C3%B6cklin_-_Federigo%2C_GKS811%2C_Kunstmuseum_Luzern.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:B%C3%B6cklin_-_Federigo,_GKS811,_Kunstmuseum_Luzern.jpg
+    license: Public domain
+    credit: Arnold Böcklin
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q135642159
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q135642159
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q135642159
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q135642159
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q135642159
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q135642159

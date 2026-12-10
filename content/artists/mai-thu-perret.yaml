@@ -1,0 +1,57 @@
+public_id: 134887
+name: Mai-Thu Perret
+given_name: Mai-Thu
+family_name: Perret
+names:
+  - text: Mai. Thu Perret
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q3277929
+birth: 1976-09-17
+wikidata_id: Q3277929
+metadata:
+  sources: [Wikidata Q3277929 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/france
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q3277929
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q3277929
+  - type: born_in
+    to: place/geneva
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q3277929
+      - url: https://recherche.sik-isea.ch/sik:person-10623079/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: studied_at
+    to: institution/university-of-cambridge
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q3277929
+identifiers:
+  gnd: "129174432"
+  idref: "057770107"
+  lc: no2001099781
+  rkd: "241658"
+  sikart: "10623079"
+  ulan: "500355907"
+  viaf: "262905894"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q3277929
+    - url: https://recherche.sik-isea.ch/sik:person-10623079/in/sikart
+      source: sikart
+      accessed: 2026-12-09

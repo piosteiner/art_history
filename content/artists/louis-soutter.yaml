@@ -1,0 +1,94 @@
+public_id: 134723
+name: Louis Soutter
+given_name: Louis
+family_name: Soutter
+names:
+  - text: Louis Adolphe Soutter
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q689650
+  - lang: ja
+    role: translation
+    text: ルイ・ステール
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q689650
+  - lang: ru
+    role: translation
+    text: Луи Суттер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q689650
+birth: 1871-06-04
+death: 1942-02-20
+wikidata_id: Q689650
+metadata:
+  sources: [Wikidata Q689650 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q689650
+  - type: born_in
+    to: place/morges
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q689650
+      - url: https://recherche.sik-isea.ch/sik:person-4022841/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/ballaigues
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q689650
+      - url: https://recherche.sik-isea.ch/sik:person-4022841/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: studied_at
+    to: institution/academie-colarossi
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q689650
+  - type: studied_at
+    to: institution/royal-conservatory-of-brussels
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q689650
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/4b/Louis_Soutter_2.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Louis_Soutter_2.jpg
+    license: Public domain
+    credit: Unknown author
+identifiers:
+  bnf: 11925280h
+  dodis: P52110
+  gnd: "118751654"
+  hls: "022105"
+  idref: "027697959"
+  lc: n83010832
+  rkd: "74052"
+  sikart: "4022841"
+  ulan: "500030990"
+  viaf: "27071841"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q689650
+    - url: https://recherche.sik-isea.ch/sik:person-4022841/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q689650
+    - url: https://recherche.sik-isea.ch/sik:person-4022841/in/sikart
+      source: sikart
+      accessed: 2026-12-09

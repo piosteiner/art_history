@@ -1,0 +1,55 @@
+public_id: 136003
+title: flood
+names:
+  - lang: nl
+    role: translation
+    text: overstroming
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94637051
+  - lang: fr
+    role: translation
+    text: L'inondation
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94637051
+  - lang: de
+    role: translation
+    text: Überschwemmung
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q94637051
+creator: maurice-de-vlaminck
+created: 1910
+materials: [oil paint, canvas]
+dimensions: [60, 81]
+institution: sammlung-im-obersteg
+inventory_number: Im 1601
+wikidata_id: Q94637051
+metadata:
+  sources: [Wikidata Q94637051 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94637051
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94637051
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q94637051
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q94637051
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94637051
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q94637051

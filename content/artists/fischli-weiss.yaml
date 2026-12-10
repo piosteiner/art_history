@@ -1,0 +1,68 @@
+public_id: 134825
+name: Fischli/Weiss
+names:
+  - text: Fischli & Weiss
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q568809
+  - text: Fischli and Weiss
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q568809
+  - text: Peter Fischli & David Weiss
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q568809
+  - lang: nl
+    role: translation
+    text: Peter Fischli en David Weiss
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q568809
+  - lang: fr
+    role: translation
+    text: Peter Fischli et David Weiss
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q568809
+  - lang: it
+    role: translation
+    text: Peter Fischli e David Weiss
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q568809
+  - lang: es
+    role: translation
+    text: Peter Fischli y David Weiss
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q568809
+  - lang: ja
+    role: translation
+    text: ペーター・フィッシュリ&ダヴィッド・ヴァイス
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q568809
+  - lang: ru
+    role: translation
+    text: Фишли и Вайс
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q568809
+wikidata_id: Q568809
+metadata:
+  sources: [Wikidata Q568809 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/conceptual-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q568809
+identifiers:
+  gnd: "1104198398"
+  lc: nr2006032624
+  rkd: "378073"
+  sikart: "9722363"
+  ulan: "500124629"
+  viaf: "121294891"

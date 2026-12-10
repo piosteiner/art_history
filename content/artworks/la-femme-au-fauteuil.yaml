@@ -1,0 +1,43 @@
+public_id: 135337
+title_lang: fr
+title: La femme au fauteuil
+creator: fernand-leger
+created: 1913
+materials: [oil paint, canvas]
+dimensions: [130.5, 97.5]
+institution: fondation-beyeler
+inventory_number: "90.5"
+web_url: https://www.fondationbeyeler.ch/en/beyeler-collection/work?tx_wmdbbasefbey_pi5%5Bartwork%5D=186&cHash=c1e57935e326f21401315155657ab2d0
+wikidata_id: Q133254001
+metadata:
+  sources: [Wikidata Q133254001 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/98/La_femme_au_fauteuil%2C_1913_-_Fernand_L%C3%A9ger.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:La_femme_au_fauteuil,_1913_-_Fernand_L%C3%A9ger.jpg
+    license: Public domain
+    credit: Fernand Léger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133254001
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133254001
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133254001
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133254001
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133254001
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133254001

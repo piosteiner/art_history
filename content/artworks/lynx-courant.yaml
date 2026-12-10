@@ -1,0 +1,59 @@
+public_id: 136426
+title_lang: fr
+title: Lynx courant
+names:
+  - lang: en
+    role: translation
+    text: Running Lynx
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q120691693
+creator: robert-hainard
+created: 1971
+materials: [bronze]
+dimensions: [50, 18]
+institution: fmac-geneve
+inventory_number: 1979-009
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=364344&page=detail&collections=&lettre=H&table=auteur&critere=Hainard+Robert
+location: [6.12593, 46.21207]
+wikidata_id: Q120691693
+metadata:
+  sources: [Wikidata Q120691693 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1971
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Running_Lynx_by_Robert_Hainard_at_Avenue_Ernest-Pictet-IMG_1935.JPG/1280px-Running_Lynx_by_Robert_Hainard_at_Avenue_Ernest-Pictet-IMG_1935.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Running_Lynx_by_Robert_Hainard_at_Avenue_Ernest-Pictet-IMG_1935.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q120691693
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q120691693
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q120691693
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q120691693
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q120691693
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q120691693
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q120691693

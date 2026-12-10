@@ -1,0 +1,165 @@
+public_id: 134701
+name: Eugène Grasset
+given_name: Eugène
+family_name: Grasset
+names:
+  - kind: birth
+    lang: fr
+    role: alternative
+    text: Eugène Samuel Grasset
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q524154
+  - text: Samuel Grasset
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q524154
+  - text: Eugène-Samuel Grasset
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q524154
+  - text: Eugene Samuel Grasset
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q524154
+  - text: Eugene Grasset
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q524154
+  - text: Eugene-Samuel Grasset
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q524154
+  - text: Grasset
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q524154
+  - text: Émile Grasset
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q524154
+  - lang: ja
+    role: translation
+    text: ウジェーヌ・グラッセ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q524154
+  - lang: zh
+    role: translation
+    text: 欧仁·格拉塞
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q524154
+  - lang: ko
+    role: translation
+    text: 외젠 그라세
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q524154
+  - lang: ru
+    role: translation
+    text: Эжен Грассе
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q524154
+birth: 1845-05-25
+death: 1917-10-23
+wikidata_id: Q524154
+metadata:
+  sources: [Wikidata Q524154 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/france
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q524154
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q524154
+  - type: born_in
+    to: place/lausanne
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q524154
+      - url: https://recherche.sik-isea.ch/sik:person-4022818/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/sceaux
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q524154
+      - url: https://recherche.sik-isea.ch/sik:person-4022818/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: lived_in
+    to: place/paris
+    period: 1871
+    period_label: from 1871
+    sources:
+      - accessed: 2026-12-09
+        property: P551
+        wikidata: Q524154
+  - type: worked_in
+    to: place/paris
+    period: 1871
+    period_label: from 1871
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q524154
+  - type: student_of
+    to: artist/francois-bocion
+    sources:
+      - accessed: 2026-12-09
+        property: P1066
+        wikidata: Q524154
+  - type: associated_with
+    to: movement/art-nouveau
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q524154
+  - type: associated_with
+    to: movement/symbolism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q524154
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/ce/Eug%C3%A8ne_Grasset_-_Album_Mariani_-_portrait.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Grasset_-_Album_Mariani_-_portrait.jpg
+    license: Public domain
+    credit: Unknown author
+identifiers:
+  bnf: "120798008"
+  gnd: "123520002"
+  hls: "021884"
+  idref: "027382109"
+  kulturnav: 1b3a4b6f-5019-4f77-905c-d437dbed00eb
+  lc: n79007017
+  rkd: "33380"
+  sikart: "4022818"
+  ulan: "500029865"
+  viaf: "95179440"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q524154
+    - url: https://recherche.sik-isea.ch/sik:person-4022818/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q524154
+    - url: https://recherche.sik-isea.ch/sik:person-4022818/in/sikart
+      source: sikart
+      accessed: 2026-12-09

@@ -1,0 +1,44 @@
+public_id: 135530
+title_lang: de
+title: Mädchen in der Küche / Lesendes Mädchen mit Katze
+names:
+  - lang: en
+    role: translation
+    text: A reading Girl with a cat
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116757178
+creator: fritz-von-uhde
+created: 1885
+materials: [oil paint, panel]
+dimensions: [59.5, 46.5]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+wikidata_id: Q116757178
+metadata:
+  sources: [Wikidata Q116757178 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/72/A_reading_Girl_with_a_cat%2C_1885.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:A_reading_Girl_with_a_cat,_1885.jpg
+    license: Public domain
+    credit: Fritz von Uhde
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116757178
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116757178
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116757178
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116757178
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116757178

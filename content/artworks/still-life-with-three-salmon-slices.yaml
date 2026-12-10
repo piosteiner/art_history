@@ -1,0 +1,44 @@
+public_id: 135626
+title: Still Life with Three Salmon Slices
+names:
+  - lang: de
+    role: translation
+    text: Stilleben mit drei Lachsscheiben
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q11770766
+creator: francisco-goya
+created: 19th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [45, 62]
+institution: sammlung-oskar-reinhart-am-romerholz
+wikidata_id: Q11770766
+metadata:
+  sources: [Wikidata Q11770766 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/3c/Francisco_de_Goya_y_Lucientes_-_Still-Life_Three_Salmon_Steaks_-_WGA10065.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_y_Lucientes_-_Still-Life_Three_Salmon_Steaks_-_WGA10065.jpg
+    license: Public domain
+    credit: Francisco Goya
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q11770766
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q11770766
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q11770766
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q11770766
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q11770766

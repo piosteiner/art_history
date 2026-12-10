@@ -1,0 +1,46 @@
+public_id: 135954
+title: Portrait of Chancellor Balthasar von Kerpen
+names:
+  - lang: de
+    role: translation
+    text: Porträt des Kanzlers Balthasar von Kerpen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q98843289
+creator: bartholomaeus-bruyn-the-elder
+created: c. 1535
+created_span: uncertain
+materials: [oil paint]
+institution: kunstmuseum-st-gallen
+wikidata_id: Q98843289
+metadata:
+  sources: [Wikidata Q98843289 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/balthasar-von-kerpen
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q98843289
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c7/Barthel_Bruyn_-_Portrait_of_Chancellor_Balthasar_von_Kerpen%2C_St_Gallen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Barthel_Bruyn_-_Portrait_of_Chancellor_Balthasar_von_Kerpen,_St_Gallen.jpg
+    license: Public domain
+    credit: Bartholomaeus Bruyn the Elder
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q98843289
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q98843289
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q98843289
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q98843289

@@ -1,0 +1,37 @@
+public_id: 136318
+title_lang: de
+title: Der Marabout von Temacin
+creator: oskar-kokoschka
+created: 1928
+materials: [oil paint, canvas]
+dimensions: [98.5, 130.5]
+institution: musee-jenisch
+web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+wikidata_id: Q111799044
+metadata:
+  sources: [Wikidata Q111799044 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111799044
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111799044
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111799044
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111799044
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111799044
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111799044

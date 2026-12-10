@@ -1,0 +1,43 @@
+public_id: 135412
+title: La famille Claude Terrace
+creator: pierre-bonnard
+created: c. 1909
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [47, 61]
+institution: villa-flora
+inventory_number: Lg 2778
+web_url: https://www.akg-images.com/archive/-2UMDHU48N0DU.html
+wikidata_id: Q92640726
+metadata:
+  sources: [Wikidata Q92640726 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a0/Pierre_Bonnard_The_Claude_Terrasse_Family.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_The_Claude_Terrasse_Family.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640726
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640726
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92640726
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640726
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640726
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q92640726

@@ -1,0 +1,18 @@
+public_id: 136250
+name: Madeleine Zillhardt
+given_name: Madeleine
+family_name: Zillhardt
+birth: 1863-06-10
+death: 1950-04-16
+wikidata_id: Q20859053
+metadata:
+  sources: [Wikidata Q20859053 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q20859053
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q20859053

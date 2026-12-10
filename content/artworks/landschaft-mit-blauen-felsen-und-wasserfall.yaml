@@ -1,0 +1,38 @@
+public_id: 135945
+title_lang: de
+title: Landschaft mit blauen Felsen und Wasserfall
+creator: ernst-ludwig-kirchner
+created: 1919
+materials: [oil paint, canvas]
+dimensions: [70, 60.5]
+institution: kirchner-museum-davos
+inventory_number: "3636"
+web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=117525&viewType=detailView
+wikidata_id: Q111798851
+metadata:
+  sources: [Wikidata Q111798851 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111798851
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111798851
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111798851
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111798851
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111798851
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111798851

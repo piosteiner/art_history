@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q55191839
+      - url: https://recherche.sik-isea.ch/sik:person-4022903/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/zurich
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q55191839
+      - url: https://recherche.sik-isea.ch/sik:person-4022903/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: child_of
     to: person/salomon-gessner
     sources:
@@ -50,7 +56,13 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q55191839
+    - url: https://recherche.sik-isea.ch/sik:person-4022903/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q55191839
+    - url: https://recherche.sik-isea.ch/sik:person-4022903/in/sikart
+      source: sikart
+      accessed: 2026-12-09

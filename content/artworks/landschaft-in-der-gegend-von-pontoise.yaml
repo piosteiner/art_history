@@ -1,0 +1,54 @@
+public_id: 135522
+title_lang: de
+title: Landschaft in der Gegend von Pontoise
+names:
+  - lang: fr
+    role: original
+    text: Rue du Fond-de-l’Hermitage, quartier del’Hermitage
+  - lang: fr
+    role: original
+    text: Paysage, environs de Pontoise
+  - lang: en
+    role: translation
+    text: Landscape near Pontoise
+creator: paul-cezanne
+created: c. 1875
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [60, 73]
+institution: museum-langmatt
+inventory_number: "116"
+web_url: https://www.langmatt.ch/en/collection/paul-cezanne-landscape-near-pontoise-circa-1875
+wikidata_id: Q67609608
+metadata:
+  sources: [Wikidata Q67609608 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/C%C3%A9zanne_-_FWN_108.jpg/1280px-C%C3%A9zanne_-_FWN_108.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:C%C3%A9zanne_-_FWN_108.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q67609608
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q67609608
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q67609608
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q67609608
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q67609608
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q67609608

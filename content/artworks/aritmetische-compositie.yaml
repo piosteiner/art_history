@@ -1,0 +1,38 @@
+public_id: 135818
+title: Aritmetische compositie
+names:
+  - lang: de
+    role: translation
+    text: Arithmetische Komposition
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2835865
+creator: theo-van-doesburg
+created: 1929
+materials: [oil paint]
+institution: kunstmuseum-winterthur
+wikidata_id: Q2835865
+metadata:
+  sources: [Wikidata Q2835865 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ef/Theo_van_Doesburg_Arithmetic_Composition_%281930%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Theo_van_Doesburg_Arithmetic_Composition_(1930).jpg
+    license: Public domain
+    credit: Theo van Doesburg
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q2835865
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q2835865
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q2835865
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q2835865

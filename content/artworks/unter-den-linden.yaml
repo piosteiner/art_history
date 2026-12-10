@@ -1,0 +1,68 @@
+public_id: 135545
+title_lang: de
+title: Unter den Linden
+creator: eduard-gaertner
+created: 1853
+materials: [oil paint, canvas]
+dimensions: [38.5, 77.5]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: OR 172
+web_url: https://kmw.zetcom.net/de/collection/item/15918/
+wikidata_id: Q121603263
+metadata:
+  sources: [Wikidata Q121603263 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/berlin-state-opera
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q121603263
+  - type: depicts
+    to: artwork/berliner-stadtschloss
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q121603263
+  - type: depicts
+    to: place/equestrian-statue-of-frederick-the-great
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q121603263
+  - type: depicts
+    to: place/unter-den-linden
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q121603263
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Eduard_Gaertner_Unter_den_Linden_mit_Oper.jpg/1280px-Eduard_Gaertner_Unter_den_Linden_mit_Oper.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Eduard_Gaertner_Unter_den_Linden_mit_Oper.jpg
+    license: Public domain
+    credit: Eduard Gaertner
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121603263
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q121603263
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121603263
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q121603263
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121603263
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q121603263

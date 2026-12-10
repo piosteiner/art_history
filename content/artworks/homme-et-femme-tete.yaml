@@ -1,0 +1,37 @@
+public_id: 136234
+title_lang: fr
+title: Homme et Femme. Tête
+creator: pablo-picasso
+created: 1969-12-14
+materials: [oil paint, canvas]
+dimensions: [130, 97]
+institution: fondation-planque
+inventory_number: FJSP-998-138
+wikidata_id: Q133160308
+metadata:
+  sources: [Wikidata Q133160308 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133160308
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133160308
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133160308
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133160308
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133160308
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133160308

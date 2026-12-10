@@ -1,0 +1,44 @@
+public_id: 135967
+title_lang: de
+title: Selbstporträt mit schwarzem Hut und Stock
+creator: lovis-corinth
+created: 1911
+materials: [oil paint, canvas]
+dimensions: [110, 90]
+institution: kunstmuseum-st-gallen
+wikidata_id: Q117865381
+metadata:
+  sources: [Wikidata Q117865381 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/lovis-corinth
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q117865381
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Lovis_Corinth_Selbstportr%C3%A4t_mit_schwarzem_Hut_und_Stock_1911.jpg/1280px-Lovis_Corinth_Selbstportr%C3%A4t_mit_schwarzem_Hut_und_Stock_1911.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lovis_Corinth_Selbstportr%C3%A4t_mit_schwarzem_Hut_und_Stock_1911.jpg
+    license: Public domain
+    credit: Lovis Corinth
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q117865381
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q117865381
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q117865381
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q117865381
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q117865381

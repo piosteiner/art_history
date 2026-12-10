@@ -1,0 +1,55 @@
+public_id: 136346
+title_lang: fr
+title: Sans Titre
+names:
+  - text: 1986-022
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q121852141
+creator: charles-francois-philippe
+created: 1984/1986
+created_label: c. 1984
+created_span: uncertain
+materials: [stainless steel, aluminium]
+institution: fmac-geneve
+inventory_number: 1986-022/2
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=191682&page=detail&collections=&table=libre&critere=lissignol&x=0&y=0
+location: [6.14346, 46.20737]
+wikidata_id: Q121852141
+metadata:
+  sources: [Wikidata Q121852141 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1984/1986
+    period_label: c. 1984
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Sans_titre-Charles-Fran%C3%A7ois_Philippe-FMAC_1986-022-IMG_8004.JPG/1280px-Sans_titre-Charles-Fran%C3%A7ois_Philippe-FMAC_1986-022-IMG_8004.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Sans_titre-Charles-Fran%C3%A7ois_Philippe-FMAC_1986-022-IMG_8004.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121852141
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q121852141
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q121852141
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121852141
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121852141
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q121852141

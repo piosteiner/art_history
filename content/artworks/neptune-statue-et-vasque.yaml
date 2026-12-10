@@ -1,0 +1,61 @@
+public_id: 136356
+title_lang: fr
+title: Neptune, statue et vasque
+names:
+  - lang: en
+    role: translation
+    text: fountain with statue of a triton
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q122166491
+  - lang: fr
+    role: original
+    text: Triton, statue et vasque
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q122166491
+created: 18th century
+created_span: uncertain
+materials: [marble]
+dimensions: [272, 150, 143]
+institution: fmac-geneve
+inventory_number: 1973-007
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=358127&page=detail&collections=&table=annee&lettre=1973&critere=all
+location: [6.13504, 46.2152]
+wikidata_id: Q122166491
+metadata:
+  sources: [Wikidata Q122166491 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 18th century
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Fountain_with_statue_of_a_triton-Unknown_author-FMAC_1973-007-IMG_0437.JPG/1280px-Fountain_with_statue_of_a_triton-Unknown_author-FMAC_1973-007-IMG_0437.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Fountain_with_statue_of_a_triton-Unknown_author-FMAC_1973-007-IMG_0437.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122166491
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122166491
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122166491
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122166491
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122166491
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122166491

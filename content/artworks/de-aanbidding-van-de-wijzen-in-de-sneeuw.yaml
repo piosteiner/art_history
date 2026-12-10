@@ -1,0 +1,104 @@
+public_id: 135598
+title_lang: nl
+title: De aanbidding van de Wijzen in de sneeuw
+names:
+  - lang: en
+    role: original
+    text: The adoration of the Magi in the snow
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1211030
+  - text: Adoration of the Kings in the Snow
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1211030
+  - text: Adoration of the Magi in the Snow
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1211030
+  - lang: en
+    role: original
+    text: Adoration of the Magi in a Winter Landscape
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1211030
+  - lang: fr
+    role: translation
+    text: L'Adoration des mages dans un paysage d'hiver
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1211030
+  - lang: de
+    role: translation
+    text: Die Anbetung der Könige im Schnee
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1211030
+  - lang: it
+    role: translation
+    text: Adorazione dei Magi nella neve
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1211030
+  - lang: es
+    role: translation
+    text: Adoración de los Magos en la nieve
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1211030
+  - lang: ja
+    role: translation
+    text: 雪中の東方三博士の礼拝
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1211030
+  - lang: ru
+    role: translation
+    text: Pokloneniye volkhvov v zimnem peyzazhe
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1211030
+creator: pieter-brueghel-the-elder
+created: 1563
+materials: [oil paint, panel]
+dimensions: [35, 55]
+institution: sammlung-oskar-reinhart-am-romerholz
+web_url: https://www.roemerholz.ch/sor/de/home/museum/die-sammlung/kuenstler/pieter-bruegel-d--ae---die-anbetung-der-heiligen-drei-koenige-im.html
+wikidata_id: Q1211030
+metadata:
+  sources: [Wikidata Q1211030 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q1211030
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Winterthur_The_Adoration_of_the_Magi_in_the_Snow_027_4f_ZS_Breugel_EKP_crop.jpg/1280px-Winterthur_The_Adoration_of_the_Magi_in_the_Snow_027_4f_ZS_Breugel_EKP_crop.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Winterthur_The_Adoration_of_the_Magi_in_the_Snow_027_4f_ZS_Breugel_EKP_crop.jpg
+    license: Public domain
+    credit: Pieter Bruegel the Elder
+identifiers:
+  gnd: "1228300062"
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1211030
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q1211030
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q1211030
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q1211030
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q1211030

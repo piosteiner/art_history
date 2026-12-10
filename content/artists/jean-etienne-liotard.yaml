@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q123757
+      - url: https://recherche.sik-isea.ch/sik:person-4023353/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/geneva
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q123757
+      - url: https://recherche.sik-isea.ch/sik:person-4023353/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Jean-Etienne_Liotard_-_Self-portrait%2C_known_as_the_hand_on_the_chin.jpg/1280px-Jean-Etienne_Liotard_-_Self-portrait%2C_known_as_the_hand_on_the_chin.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jean-Etienne_Liotard_-_Self-portrait,_known_as_the_hand_on_the_chin.jpg
@@ -47,7 +53,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q123757
+    - url: https://recherche.sik-isea.ch/sik:person-4023353/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q123757
+    - url: https://recherche.sik-isea.ch/sik:person-4023353/in/sikart
+      source: sikart
+      accessed: 2026-12-09

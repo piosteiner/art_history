@@ -1,0 +1,44 @@
+public_id: 135312
+title_lang: de
+title: Marina schminkt Luciano
+creator: franz-gertsch
+created: 1975
+materials: [acrylic paint, cotton fabric]
+dimensions: [234, 346.5]
+institution: museum-ludwig
+inventory_number: ML 01264
+wikidata_id: Q1898316
+metadata:
+  sources: [Wikidata Q1898316 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/luciano-castelli
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q1898316
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1898316
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q1898316
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q1898316
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q1898316
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q1898316
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q1898316

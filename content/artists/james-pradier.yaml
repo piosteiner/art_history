@@ -1,0 +1,18 @@
+public_id: 136412
+name: James Pradier
+given_name: James
+family_name: Pradier
+birth: 1790-05-23
+death: 1852-06-04
+wikidata_id: Q1362889
+metadata:
+  sources: [Wikidata Q1362889 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q1362889
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q1362889

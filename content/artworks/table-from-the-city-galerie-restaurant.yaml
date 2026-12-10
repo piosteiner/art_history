@@ -1,0 +1,46 @@
+public_id: 135217
+title: Table from the City Galerie Restaurant
+names:
+  - lang: fr
+    role: translation
+    text: Table du restaurant de la City Galerie
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2145952
+  - lang: de
+    role: translation
+    text: Restaurant de la City-Galerie
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q2145952
+creator: daniel-spoerri
+created: 1965
+dimensions: [42.5, 122]
+wikidata_id: Q2145952
+metadata:
+  sources: [Wikidata Q2145952 (retrieved 2026-12-09)]
+sources:
+  parent:
+    - accessed: 2026-12-09
+      property: P179
+      wikidata: Q2145952
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q2145952
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q2145952
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q2145952
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q2145952
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q2145952

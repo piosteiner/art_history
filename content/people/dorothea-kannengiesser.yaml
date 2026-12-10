@@ -1,0 +1,23 @@
+public_id: 136116
+name: Dorothea Kannengiesser
+given_name: Dorothea
+family_name: Kannengiesser
+kind: person
+birth: 1489
+death: 1549
+wikidata_id: Q94774824
+metadata:
+  sources: [Wikidata Q94774824 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q94774824
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q94774824
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q94774824

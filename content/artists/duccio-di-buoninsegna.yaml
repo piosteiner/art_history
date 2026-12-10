@@ -1,0 +1,18 @@
+public_id: 135377
+name: Duccio di Buoninsegna
+given_name: Duccio
+family_name: di Buoninsegna
+birth: c. 1255
+death: 1319
+wikidata_id: Q15792
+metadata:
+  sources: [Wikidata Q15792 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q15792
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q15792

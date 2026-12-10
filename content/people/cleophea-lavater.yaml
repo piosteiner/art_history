@@ -1,0 +1,23 @@
+public_id: 136017
+name: Cleophea Lavater
+given_name: Cleophea
+family_name: Lavater
+kind: person
+birth: 1628
+death: 1690/1699
+wikidata_id: Q64764205
+metadata:
+  sources: [Wikidata Q64764205 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q64764205
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q64764205
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q64764205

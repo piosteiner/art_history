@@ -1,0 +1,33 @@
+public_id: 136026
+title_lang: de
+title: Mädchenporträt aus der Familie Manuel.
+created: c. 1670
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [106.5, 73]
+institution: swiss-national-museum
+wikidata_id: Q121539782
+metadata:
+  sources: [Wikidata Q121539782 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d5/M%C3%A4dchenportrait_Familie_Manuel_Bern_um_1670.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:M%C3%A4dchenportrait_Familie_Manuel_Bern_um_1670.jpg
+    license: Public domain
+    credit: anonymous / Unidentified painter
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121539782
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121539782
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q121539782
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121539782

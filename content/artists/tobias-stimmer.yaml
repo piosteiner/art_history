@@ -1,0 +1,92 @@
+public_id: 134682
+name: Tobias Stimmer
+given_name: Tobias
+family_name: Stimmer
+names:
+  - text: Tobias Timmer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q677071
+  - text: Tob. Stimmer
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q677071
+  - lang: zh
+    role: translation
+    text: 斯蒂默
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q677071
+birth: 1539-04-07
+death: 1584-01-04
+wikidata_id: Q677071
+metadata:
+  sources: [Wikidata Q677071 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/france
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q677071
+  - type: nationality
+    to: polity/germany
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q677071
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q677071
+  - type: born_in
+    to: place/schaffhausen
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q677071
+      - url: https://recherche.sik-isea.ch/sik:person-4022845/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/strasbourg
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q677071
+      - url: https://recherche.sik-isea.ch/sik:person-4022845/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/strasbourg
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q677071
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/4c/Tobias_Stimmer_Selbstbildnis_c1563.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Tobias_Stimmer_Selbstbildnis_c1563.jpg
+    license: Public domain
+    credit: Tobias Stimmer
+identifiers:
+  bnf: 14803021s
+  gnd: "118755366"
+  hls: "012326"
+  idref: "033013381"
+  kulturnav: 50efff48-2617-4869-9e2a-35ef5fecbccb
+  lc: n85095029
+  rkd: "75281"
+  sikart: "4022845"
+  ulan: "500012932"
+  viaf: "71658491"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q677071
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q677071

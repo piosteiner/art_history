@@ -1,0 +1,75 @@
+public_id: 135480
+title_lang: nl
+title: Portret van Johannes Cuspinian
+names:
+  - lang: en
+    role: original
+    text: Portrait of Johannes Cuspinian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116945218
+  - lang: fr
+    role: translation
+    text: Portrait de Johannes Cuspinian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116945218
+  - lang: de
+    role: translation
+    text: Bildnis Johannes Cuspinians
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116945218
+  - lang: it
+    role: translation
+    text: Ritratto di Johannes Cuspinian
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q116945218
+creator: lucas-cranach-the-elder
+created: 1502
+materials: [spruce, oil paint]
+dimensions: [59, 54]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: SOR1925.1
+web_url: https://www.bundessammlungen.ch/de/collection/item/11340/
+wikidata_id: Q116945218
+metadata:
+  sources: [Wikidata Q116945218 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/johannes-cuspinian
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q116945218
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Cranach%2C_Lucas_I_-_Dr._Johannes_Cuspinian_-_Sammlung_Oskar_Reinhart_%C2%ABAm_R%C3%B6merholz%C2%BB%2C_Winterthur.jpeg/1280px-Cranach%2C_Lucas_I_-_Dr._Johannes_Cuspinian_-_Sammlung_Oskar_Reinhart_%C2%ABAm_R%C3%B6merholz%C2%BB%2C_Winterthur.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Cranach,_Lucas_I_-_Dr._Johannes_Cuspinian_-_Sammlung_Oskar_Reinhart_%C2%ABAm_R%C3%B6merholz%C2%BB,_Winterthur.jpeg
+    license: Public domain
+    credit: Lucas Cranach the Elder
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q116945218
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116945218
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116945218
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116945218
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116945218
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q116945218

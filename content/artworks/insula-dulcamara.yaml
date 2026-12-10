@@ -1,0 +1,42 @@
+public_id: 135782
+title_lang: de
+title: Insula dulcamara
+creator: paul-klee
+created: 1938
+materials: [oil paint, wallpaper paste, newsprint, jute, stretcher]
+dimensions: [88, 176]
+institution: zentrum-paul-klee
+inventory_number: 481 (C 1)
+wikidata_id: Q85769566
+metadata:
+  sources: [Wikidata Q85769566 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Paul_Klee%2C_Insula_dulcamara.jpg/1280px-Paul_Klee%2C_Insula_dulcamara.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee,_Insula_dulcamara.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q85769566
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q85769566
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q85769566
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q85769566
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q85769566
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q85769566

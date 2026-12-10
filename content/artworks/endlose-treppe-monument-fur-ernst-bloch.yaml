@@ -1,0 +1,47 @@
+public_id: 135352
+title_lang: de
+title: Endlose Treppe (Monument für Ernst Bloch)
+names:
+  - text: Endlose Treppe
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1340600
+creator: max-bill
+created: 1991
+materials: [granite]
+location: [8.4438, 49.4803]
+wikidata_id: Q1340600
+metadata:
+  sources: [Wikidata Q1340600 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/ludwigshafen-am-rhein
+    period: 1991
+  - type: associated_with
+    to: movement/concrete-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q1340600
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Endlose_Treppe_in_Ludwigshafen_02.jpg/1280px-Endlose_Treppe_in_Ludwigshafen_02.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Endlose_Treppe_in_Ludwigshafen_02.jpg
+    license: Public domain
+    credit: Immanuel Giel
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1340600
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q1340600
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q1340600
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q1340600

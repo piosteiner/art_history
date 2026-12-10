@@ -1,0 +1,18 @@
+public_id: 135978
+name: Eugène Isabey
+given_name: Eugène
+family_name: Isabey
+birth: 1803-07-22
+death: 1886-04-25
+wikidata_id: Q714341
+metadata:
+  sources: [Wikidata Q714341 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q714341
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q714341

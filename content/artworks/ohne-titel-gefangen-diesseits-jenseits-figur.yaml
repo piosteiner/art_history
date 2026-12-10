@@ -1,0 +1,43 @@
+public_id: 135376
+title_lang: de
+title: Ohne Titel (Gefangen/Diesseits-Jenseits/Figur)
+creator: paul-klee
+created: c. 1940
+created_span: uncertain
+materials: [oil paint, hessian]
+dimensions: [55.2, 50.1]
+institution: fondation-beyeler
+inventory_number: "73.3"
+wikidata_id: Q133256019
+metadata:
+  sources: [Wikidata Q133256019 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c4/Paul_Klee_Ohne_Titel_%28Gefangen%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_Ohne_Titel_(Gefangen).jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133256019
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133256019
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133256019
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133256019
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133256019
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133256019

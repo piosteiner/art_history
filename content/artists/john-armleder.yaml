@@ -1,0 +1,98 @@
+public_id: 134840
+name: John Armleder
+given_name: John
+family_name: Armleder
+names:
+  - text: John M. Armleder
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q475516
+  - text: John Michael Armleder
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q475516
+  - lang: ja
+    role: translation
+    text: ジョン・アムレーダー
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q475516
+  - lang: ru
+    role: translation
+    text: Джон Армледер
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q475516
+birth: 1948-06-24
+wikidata_id: Q475516
+metadata:
+  sources: [Wikidata Q475516 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q475516
+  - type: born_in
+    to: place/geneva
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q475516
+      - url: https://recherche.sik-isea.ch/sik:person-4000428/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/geneva
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q475516
+  - type: worked_in
+    to: place/new-york-city
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q475516
+  - type: studied_at
+    to: institution/university-of-glamorgan
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q475516
+  - type: studied_at
+    to: institution/ecole-superieure-des-beaux-arts-geneve
+    period: 1966/1967
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q475516
+  - type: associated_with
+    to: movement/fluxus
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q475516
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/20230614John_Armleder.jpg/1280px-20230614John_Armleder.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:20230614John_Armleder.jpg
+    license: CC BY 4.0
+    credit: Haemmerli
+identifiers:
+  bnf: "124033162"
+  gnd: 11909696X
+  idref: "033136173"
+  lc: n83035965
+  rkd: "2477"
+  sikart: "4000428"
+  ulan: "500053923"
+  viaf: "121907723"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q475516
+    - url: https://recherche.sik-isea.ch/sik:person-4000428/in/sikart
+      source: sikart
+      accessed: 2026-12-09

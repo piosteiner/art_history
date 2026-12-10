@@ -1,0 +1,43 @@
+public_id: 135186
+title: Carnival Fountain
+names:
+  - lang: fr
+    role: translation
+    text: fontaine du carnaval
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q683514
+  - lang: de
+    role: translation
+    text: Fasnachts-Brunnen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q683514
+  - lang: ja
+    role: translation
+    text: ティンゲリーの噴水
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q683514
+creator: jean-tinguely
+location: [7.5906, 47.5537]
+wikidata_id: Q683514
+metadata:
+  sources: [Wikidata Q683514 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/basel
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d2/Basel2004_img_3157.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Basel2004_img_3157.jpg
+    license: CC BY-SA 3.0
+    credit: Gürkan Sengün
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q683514
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q683514

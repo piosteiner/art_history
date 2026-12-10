@@ -1,0 +1,49 @@
+public_id: 135342
+title_lang: fr
+title: Composition suprématiste
+names:
+  - lang: en
+    role: translation
+    text: Suprematist Composition
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133254057
+creator: kazimir-malevich
+created: 1915
+materials: [oil paint, canvas]
+dimensions: [80.4, 80.6]
+institution: fondation-beyeler
+inventory_number: "06.2"
+wikidata_id: Q133254057
+metadata:
+  sources: [Wikidata Q133254057 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/b3/%D0%9A%D0%B0%D0%B7%D0%B8%D0%BC%D0%B8%D1%80_%D0%9C%D0%B0%D0%BB%D0%B5%D0%B2%D0%B8%D1%87%2C_%D0%A1%D1%83%D0%BF%D1%80%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F%2C_1915.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B8%D0%BC%D0%B8%D1%80_%D0%9C%D0%B0%D0%BB%D0%B5%D0%B2%D0%B8%D1%87,_%D0%A1%D1%83%D0%BF%D1%80%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F,_1915.jpg
+    license: Public domain
+    credit: Kazimir Malevich
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133254057
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133254057
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133254057
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133254057
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133254057
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133254057

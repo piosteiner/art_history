@@ -28,12 +28,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q3163927
+      - url: https://recherche.sik-isea.ch/sik:person-4000514/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/geneva
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q3163927
+      - url: https://recherche.sik-isea.ch/sik:person-4000514/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: student_of
     to: artist/alexandre-calame
     sources:
@@ -62,7 +68,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q3163927
+    - url: https://recherche.sik-isea.ch/sik:person-4000514/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q3163927
+    - url: https://recherche.sik-isea.ch/sik:person-4000514/in/sikart
+      source: sikart
+      accessed: 2026-12-09

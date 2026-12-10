@@ -1,0 +1,37 @@
+public_id: 136036
+title_lang: de
+title: Knabenporträt Joseph von Orelli, mit Wappen
+creator: conrad-meyer
+created: 1657
+materials: [oil paint, canvas]
+dimensions: [92.5, 57]
+institution: swiss-national-museum
+wikidata_id: Q133746417
+metadata:
+  sources: [Wikidata Q133746417 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c9/Conrad_Meyer_001.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Conrad_Meyer_001.jpg
+    license: Public domain
+    credit: Conrad Meyer
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133746417
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133746417
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133746417
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133746417
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133746417

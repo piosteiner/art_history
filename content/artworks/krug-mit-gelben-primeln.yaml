@@ -1,0 +1,48 @@
+public_id: 135875
+title: Krug mit gelben Primeln
+names:
+  - lang: fr
+    role: translation
+    text: Burette et coucous
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q49023997
+creator: felix-vallotton
+created: 1915
+materials: [oil paint, canvas]
+dimensions: [65, 54]
+institution: kunstmuseum-winterthur
+inventory_number: KV 451
+wikidata_id: Q49023997
+metadata:
+  sources: [Wikidata Q49023997 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/F%C3%A9lix_Vallotton_-_Krug_mit_gelben_Primeln.jpeg/1280px-F%C3%A9lix_Vallotton_-_Krug_mit_gelben_Primeln.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_-_Krug_mit_gelben_Primeln.jpeg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q49023997
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q49023997
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q49023997
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q49023997
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q49023997
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q49023997

@@ -1,0 +1,56 @@
+public_id: 135834
+title_lang: fr
+title: Varengeville, marée basse
+names:
+  - lang: en
+    role: translation
+    text: Varengeville, Low Tide
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q50818932
+  - lang: de
+    role: translation
+    text: Varengeville, Ebbe
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q50818932
+creator: claude-monet
+created: 1882
+materials: [oil paint, canvas]
+dimensions: [60, 70]
+institution: kunstmuseum-winterthur
+inventory_number: G.2000.14
+web_url: https://kmw.zetcom.net/de/collection/item/6043/
+wikidata_id: Q50818932
+metadata:
+  sources: [Wikidata Q50818932 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Monet_-_Varengeville%2C_Ebbe.jpeg/1280px-Monet_-_Varengeville%2C_Ebbe.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Monet_-_Varengeville,_Ebbe.jpeg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q50818932
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q50818932
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q50818932
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q50818932
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q50818932
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q50818932

@@ -1,0 +1,222 @@
+public_id: 134858
+name: Niki de Saint Phalle
+given_name: Niki de Saint
+family_name: Phalle
+names:
+  - kind: birth
+    lang: fr
+    role: alternative
+    text: Catherine Marie-Agnès Fal de Saint-Phalle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+  - text: Niki De St. Phalle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+  - text: Marie Fal de Saint-Phalle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+  - text: Niki de Saint- Phalle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+  - text: Niki de Saint-Phalle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+  - text: Niki Mathews
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+  - text: Catherine Marie-Agnes Fal de Saint Phalle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+  - text: Catherine Marie-Agnès Fal de Saint Phalle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+  - text: Niki de St.-Phalle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+  - text: Niki de Saint-Phall
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+  - text: Niki De E
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+  - text: De Saint-Phall Mathews
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+  - text: Catherine Marie-Agnes Fal de Saint-Phalle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+  - text: Niki De St. Phall
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+  - lang: ja
+    role: translation
+    text: ニキ・ド・サンファール
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+  - lang: zh
+    role: translation
+    text: 妮基·桑法勒
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+  - lang: ko
+    role: translation
+    text: 니키 드 생팔
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+  - lang: ru
+    role: translation
+    text: Ники де Сен-Фалль
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q168704
+birth: 1930-10-29
+death: 2002-05-21
+wikidata_id: Q168704
+metadata:
+  sources: [Wikidata Q168704 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/france
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q168704
+  - type: nationality
+    to: polity/united-states
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q168704
+  - type: nationality
+    to: polity/switzerland
+    period: 1971
+    period_label: from 1971
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q168704
+  - type: born_in
+    to: place/neuilly-sur-seine
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q168704
+      - url: https://recherche.sik-isea.ch/sik:person-4021948/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: born_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q168704
+  - type: died_in
+    to: place/la-jolla
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q168704
+  - type: worked_in
+    to: place/boston
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q168704
+  - type: worked_in
+    to: place/capalbio
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q168704
+  - type: worked_in
+    to: place/hanover
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q168704
+  - type: worked_in
+    to: place/la-jolla
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q168704
+  - type: worked_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q168704
+  - type: studied_at
+    to: institution/brearley-school
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q168704
+  - type: member_of
+    to: movement/nouveau-realisme
+    period: 1961
+    period_label: from 1961
+    sources:
+      - accessed: 2026-12-09
+        property: P463
+        wikidata: Q168704
+  - type: associated_with
+    to: movement/feminist-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q168704
+  - type: associated_with
+    to: movement/nouveau-realisme
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q168704
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/2a/Niki_de_Saint_Phalle_%281964%29_by_Erling_Mandelmann.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Niki_de_Saint_Phalle_(1964)_by_Erling_Mandelmann.jpg
+    license: CC BY-SA 3.0
+    credit: Erling Mandelmann
+identifiers:
+  bnf: 12095568h
+  gnd: 11879406X
+  hls: "046247"
+  idref: "029299810"
+  lc: n50027110
+  nlk: KAC202283926
+  rkd: "108497"
+  sikart: "4021948"
+  ulan: "500024269"
+  viaf: "108439932"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q168704
+    - url: https://recherche.sik-isea.ch/sik:person-4021948/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q168704
+    - url: https://recherche.sik-isea.ch/sik:person-4021948/in/sikart
+      source: sikart
+      accessed: 2026-12-09

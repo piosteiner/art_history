@@ -1,0 +1,23 @@
+public_id: 136115
+name: Jakob Meyer zum Hasen
+given_name: Jakob Meyer zum
+family_name: Hasen
+kind: person
+birth: 1482
+death: 1531
+wikidata_id: Q869981
+metadata:
+  sources: [Wikidata Q869981 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q869981
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q869981
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q869981

@@ -1,0 +1,48 @@
+public_id: 135864
+title: Une baigneuse à Étretat
+names:
+  - lang: de
+    role: translation
+    text: Badende in Étretat
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q114067215
+creator: felix-vallotton
+created: 1899
+materials: [oil paint, canvas]
+dimensions: [27, 34]
+institution: kunstmuseum-solothurn
+inventory_number: C 2006.26
+wikidata_id: Q114067215
+metadata:
+  sources: [Wikidata Q114067215 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/13/Vallotton_-_Baigneuse%2C_1899%2C_Inv.-Nr._C_2006.26.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Baigneuse,_1899,_Inv.-Nr._C_2006.26.jpg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q114067215
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q114067215
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q114067215
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q114067215
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q114067215
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q114067215

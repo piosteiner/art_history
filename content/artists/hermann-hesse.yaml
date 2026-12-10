@@ -1,0 +1,147 @@
+public_id: 134780
+name: Hermann Hesse
+given_name: Hermann
+family_name: Hesse
+names:
+  - kind: birth
+    lang: de
+    role: alternative
+    text: Hermann Karl Hesse
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25973
+  - text: Hh. Hesse
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25973
+  - lang: ja
+    role: translation
+    text: ヘルマン・ヘッセ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25973
+  - lang: zh
+    role: translation
+    text: 赫尔曼·黑塞
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25973
+  - lang: ko
+    role: translation
+    text: 헤르만 헤세
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25973
+  - lang: ru
+    role: translation
+    text: Герман Гессе
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q25973
+birth: 1877-07-02
+death: 1962-08-09
+wikidata_id: Q25973
+metadata:
+  sources: [Wikidata Q25973 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/germany
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q25973
+  - type: nationality
+    to: polity/german-empire
+    period: 1890
+    period_label: from 1890
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q25973
+  - type: nationality
+    to: polity/switzerland
+    period: 1924
+    period_label: from 1924
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q25973
+  - type: born_in
+    to: place/calw
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q25973
+      - url: https://recherche.sik-isea.ch/sik:person-4025371/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/montagnola
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q25973
+      - url: https://recherche.sik-isea.ch/sik:person-4025371/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/bern
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q25973
+  - type: worked_in
+    to: place/montagnola
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q25973
+  - type: studied_at
+    to: institution/evangelical-seminaries-of-maulbronn-and-blaubeuren
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q25973
+  - type: studied_at
+    to: institution/johannes-kepler-gymnasium
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q25973
+  - type: associated_with
+    to: movement/art-nouveau
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q25973
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Hermann_Hesse_2.jpg/1280px-Hermann_Hesse_2.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hermann_Hesse_2.jpg
+    license: CC BY-SA 3.0 nl
+    credit: Unknown author
+identifiers:
+  bnf: "119074490"
+  dodis: P31636
+  gnd: 11855042X
+  hls: "011946"
+  idref: "028345614"
+  lc: n79006698
+  rkd: "218786"
+  sikart: "4025371"
+  ulan: "500018217"
+  viaf: "41841418"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q25973
+    - url: https://recherche.sik-isea.ch/sik:person-4025371/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q25973
+    - url: https://recherche.sik-isea.ch/sik:person-4025371/in/sikart
+      source: sikart
+      accessed: 2026-12-09

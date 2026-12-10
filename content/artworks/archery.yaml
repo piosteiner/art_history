@@ -1,0 +1,44 @@
+public_id: 135916
+title: Archery
+names:
+  - lang: fr
+    role: translation
+    text: Archers
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q27062154
+  - lang: de
+    role: translation
+    text: Bogenschützen
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q27062154
+creator: ernst-ludwig-kirchner
+created: 1935
+dimensions: [195, 150]
+institution: kirchner-museum-davos
+wikidata_id: Q27062154
+metadata:
+  sources: [Wikidata Q27062154 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ernst_Ludwig_Kirchner_-_Bogensch%C3%BCtzen_-1935-37.jpg/1280px-Ernst_Ludwig_Kirchner_-_Bogensch%C3%BCtzen_-1935-37.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner_-_Bogensch%C3%BCtzen_-1935-37.jpg
+    license: Public domain
+    credit: Ernst Ludwig Kirchner
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q27062154
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q27062154
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q27062154
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q27062154

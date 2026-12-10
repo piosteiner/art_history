@@ -1,0 +1,23 @@
+public_id: 136101
+name: Bonifacius Amerbach
+given_name: Bonifacius
+family_name: Amerbach
+kind: person
+birth: 1495-10-11
+death: 1562-04-24
+wikidata_id: Q892504
+metadata:
+  sources: [Wikidata Q892504 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q892504
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q892504
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q892504

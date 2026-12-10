@@ -1,0 +1,53 @@
+public_id: 135422
+name: Biel/Bienne
+names:
+  - lang: ko
+    role: translation
+    text: 빌/비엔
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1034
+  - lang: fr
+    role: translation
+    text: Bienne
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1034
+  - lang: de
+    role: translation
+    text: Biel
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1034
+  - lang: it
+    role: translation
+    text: Bienna
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1034
+  - lang: ru
+    role: translation
+    text: Биль
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1034
+kind: settlement
+parent: canton-of-berne
+country_code: CH
+location: [7.24722, 47.13722]
+wikidata_id: Q1034
+metadata:
+  sources: [Wikidata Q1034 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1034
+  parent:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q1034
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q1034

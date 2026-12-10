@@ -1,0 +1,37 @@
+public_id: 135927
+title: Port breton
+creator: odilon-redon
+materials: [oil paint, paper, cardboard]
+dimensions: [25, 31.5]
+institution: kunstmuseum-winterthur
+inventory_number: G.2000.15
+web_url: https://kmw.zetcom.net/de/collection/item/6533/
+wikidata_id: Q116025738
+metadata:
+  sources: [Wikidata Q116025738 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Odilon_Redon_-_Bretonischer_Hafen.jpeg/1280px-Odilon_Redon_-_Bretonischer_Hafen.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Bretonischer_Hafen.jpeg
+    license: Public domain
+    credit: Odilon Redon
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q116025738
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q116025738
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q116025738
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q116025738
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q116025738

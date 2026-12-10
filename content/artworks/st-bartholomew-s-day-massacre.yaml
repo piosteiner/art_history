@@ -1,0 +1,64 @@
+public_id: 136240
+title: St. Bartholomew's Day massacre
+names:
+  - lang: fr
+    role: translation
+    text: Le Massacre de la Saint-Barthélemy
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q66730229
+  - lang: es
+    role: translation
+    text: La masacre de San Bartolomé
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q66730229
+creator: francois-dubois
+created: 1572/1584
+created_label: c. 16th century
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [93.5, 151.4]
+institution: mcba-lausanne
+inventory_number: "729"
+web_url: https://www.mcba.ch/collection/le-massacre-de-la-saint-barthelemy-vers-1572-1584/
+wikidata_id: Q66730229
+metadata:
+  sources: [Wikidata Q66730229 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: event/st-bartholomew-s-day-massacre
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q66730229
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Fran%C3%A7ois_Dubois_-_Le_massacre_de_la_Saint-Barth%C3%A9lemy_-_729_-DUBOIS_num4000_nr.jpg/1280px-Fran%C3%A7ois_Dubois_-_Le_massacre_de_la_Saint-Barth%C3%A9lemy_-_729_-DUBOIS_num4000_nr.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Dubois_-_Le_massacre_de_la_Saint-Barth%C3%A9lemy_-_729_-DUBOIS_num4000_nr.jpg
+    license: Public domain
+    credit: François Dubois
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q66730229
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q66730229
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q66730229
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q66730229
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q66730229
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q66730229

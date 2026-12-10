@@ -1,0 +1,47 @@
+public_id: 135311
+title: Intérieur à la fougère noire
+parent: interiors-of-vence
+creator: henri-matisse
+created: 1948
+materials: [oil paint, canvas]
+dimensions: [116.5, 89.5]
+institution: fondation-beyeler
+inventory_number: "79.1"
+web_url: https://www.fondationbeyeler.ch/fr/collection/oeuvre/detail/136/
+wikidata_id: Q74425870
+metadata:
+  sources: [Wikidata Q74425870 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/8b/Matisse_-_Carra%2C_517.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Matisse_-_Carra,_517.jpg
+    license: Public domain
+    credit: Henri Matisse
+sources:
+  parent:
+    - accessed: 2026-12-09
+      property: P179
+      wikidata: Q74425870
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q74425870
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q74425870
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q74425870
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q74425870
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q74425870
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q74425870

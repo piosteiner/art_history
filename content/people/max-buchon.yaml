@@ -1,0 +1,23 @@
+public_id: 136303
+name: Max Buchon
+given_name: Max
+family_name: Buchon
+kind: person
+birth: 1818-05-08
+death: 1869-12-15
+wikidata_id: Q1683172
+metadata:
+  sources: [Wikidata Q1683172 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1683172
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q1683172
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q1683172

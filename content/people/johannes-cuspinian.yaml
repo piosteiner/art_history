@@ -1,0 +1,23 @@
+public_id: 135481
+name: Johannes Cuspinian
+given_name: Johannes
+family_name: Cuspinian
+kind: person
+birth: 1473-12
+death: 1529-04-19
+wikidata_id: Q688647
+metadata:
+  sources: [Wikidata Q688647 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q688647
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q688647
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q688647

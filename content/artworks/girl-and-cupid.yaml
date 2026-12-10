@@ -1,0 +1,28 @@
+public_id: 136301
+title: Girl and Cupid
+names:
+  - lang: de
+    role: translation
+    text: Madchen und Amor
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q117266148
+creator: charles-gleyre
+institution: mcba-lausanne
+wikidata_id: Q117266148
+metadata:
+  sources: [Wikidata Q117266148 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/06/Gleyre_Charles_Madchen_und_Amor.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gleyre_Charles_Madchen_und_Amor.jpg
+    license: Public domain
+    credit: Charles Gleyre
+sources:
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q117266148
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q117266148

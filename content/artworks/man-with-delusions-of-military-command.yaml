@@ -1,0 +1,56 @@
+public_id: 135617
+title: Man with Delusions of Military Command
+names:
+  - lang: fr
+    role: translation
+    text: Le Monomane du commandement militaire
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47538327
+  - lang: de
+    role: translation
+    text: Geisteskranker mit militärischem Größenwahn
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47538327
+creator: theodore-gericault
+created: 19th century
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [81, 65]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1924.7
+web_url: https://www.bundessammlungen.ch/de/collection/item/11374/
+wikidata_id: Q47538327
+metadata:
+  sources: [Wikidata Q47538327 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Jean_Louis_Th%C3%A9odore_G%C3%A9ricault_-_Man_with_Delusions_of_Military_Command.jpg/1280px-Jean_Louis_Th%C3%A9odore_G%C3%A9ricault_-_Man_with_Delusions_of_Military_Command.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jean_Louis_Th%C3%A9odore_G%C3%A9ricault_-_Man_with_Delusions_of_Military_Command.jpg
+    license: Public domain
+    credit: Unknown author
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47538327
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47538327
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q47538327
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q47538327
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47538327
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q47538327

@@ -1,0 +1,16 @@
+public_id: 136140
+name: Ashkelon
+kind: settlement
+location: [34.56639, 31.66583]
+wikidata_id: Q60956
+metadata:
+  sources: [Wikidata Q60956 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q60956
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q60956

@@ -1,0 +1,39 @@
+public_id: 135586
+title_lang: de
+title: Vedute I
+created: 1743/1744
+created_label: c. 1740s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [47, 73]
+institution: museum-langmatt
+inventory_number: "85"
+wikidata_id: Q133583997
+metadata:
+  sources: [Wikidata Q133583997 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Vedute_I_-_Museum_Langmatt-7291_%28cropped%29.jpg/1280px-Vedute_I_-_Museum_Langmatt-7291_%28cropped%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vedute_I_-_Museum_Langmatt-7291_(cropped).jpg
+    license: Public domain
+    credit: Possibly Apollonio Domenichini
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133583997
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133583997
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133583997
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133583997
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133583997

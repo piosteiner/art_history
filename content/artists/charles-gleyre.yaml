@@ -36,12 +36,21 @@ relationships:
       - accessed: 2026-10-13
         property: P19
         wikidata: Q452119
+      - url: https://recherche.sik-isea.ch/sik:person-4022808/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/palais-bourbon
     sources:
       - accessed: 2026-10-13
         property: P20
         wikidata: Q452119
+  - type: died_in
+    to: place/paris
+    sources:
+      - url: https://recherche.sik-isea.ch/sik:person-4022808/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: lived_in
     to: place/rue-du-bac
     sources:
@@ -93,7 +102,13 @@ sources:
     - accessed: 2026-10-13
       property: P569
       wikidata: Q452119
+    - url: https://recherche.sik-isea.ch/sik:person-4022808/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-10-13
       property: P570
       wikidata: Q452119
+    - url: https://recherche.sik-isea.ch/sik:person-4022808/in/sikart
+      source: sikart
+      accessed: 2026-12-09

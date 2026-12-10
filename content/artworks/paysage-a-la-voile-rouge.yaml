@@ -1,0 +1,31 @@
+public_id: 135997
+title: Paysage à la voile rouge
+creator: georges-rouault
+created: 1939
+dimensions: [50, 84]
+institution: sammlung-im-obersteg
+inventory_number: Im 1484
+wikidata_id: Q94636909
+metadata:
+  sources: [Wikidata Q94636909 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q94636909
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q94636909
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q94636909
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q94636909
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q94636909

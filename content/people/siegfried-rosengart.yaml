@@ -1,0 +1,54 @@
+public_id: 134989
+name: Siegfried Rosengart
+given_name: Siegfried
+family_name: Rosengart
+kind: person
+occupations: [art dealer]
+birth: 1894-04-11
+death: 1985-12-14
+wikidata_id: Q52156822
+metadata:
+  sources: [Wikidata Q52156822 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q52156822
+  - type: born_in
+    to: place/munich
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q52156822
+  - type: died_in
+    to: place/lucerne
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q52156822
+identifiers:
+  gnd: "118840649"
+  hls: "030218"
+  idref: "075688425"
+  lc: nr89001716
+  rkd: "439155"
+  viaf: "57411816"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q52156822
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q52156822
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q52156822
+  occupations:
+    - accessed: 2026-12-09
+      property: P106
+      wikidata: Q52156822

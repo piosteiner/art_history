@@ -1,0 +1,16 @@
+public_id: 134693
+name: 18th arrondissement of Paris
+kind: district
+location: [2.34445, 48.89215]
+wikidata_id: Q200126
+metadata:
+  sources: [Wikidata Q200126 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q200126
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q200126

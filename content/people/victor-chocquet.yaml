@@ -1,0 +1,23 @@
+public_id: 135642
+name: Victor Chocquet
+given_name: Victor
+family_name: Chocquet
+kind: person
+birth: 1821-12-19
+death: 1891-04-07
+wikidata_id: Q2522240
+metadata:
+  sources: [Wikidata Q2522240 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q2522240
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q2522240
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q2522240

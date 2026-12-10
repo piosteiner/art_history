@@ -1,0 +1,75 @@
+public_id: 136413
+title_lang: fr
+title: Buste d'Augustin Pyrame de Candolle (1778-1841)
+names:
+  - text: Augustin Pyramus de Candolle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q51954823
+  - lang: en
+    role: translation
+    text: bust of Augustin Pyramus de Candolle, Geneva
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q51954823
+  - lang: fr
+    role: original
+    text: statue de Augustin Pyramus de Candolle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q51954823
+creator: james-pradier
+created: 1980
+materials: [bronze]
+dimensions: [82, 45, 45]
+institution: fmac-geneve
+inventory_number: 1980-007
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=308741&page=detail&pageaffich=2&collections=&table=libre&critere=Conservatoire+et+Jardin+botaniques&x=0&y=0
+location: [6.14665, 46.22747]
+wikidata_id: Q51954823
+metadata:
+  sources: [Wikidata Q51954823 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1980
+  - type: depicts_person
+    to: person/augustin-pyramus-de-candolle
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q51954823
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Genf-Botanik_24_Candolle.JPG/1280px-Genf-Botanik_24_Candolle.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Genf-Botanik_24_Candolle.JPG
+    license: CC BY-SA 3.0
+    credit: Traumrune
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q51954823
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q51954823
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q51954823
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q51954823
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q51954823
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q51954823
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q51954823

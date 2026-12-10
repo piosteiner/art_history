@@ -14,12 +14,21 @@ relationships:
       - accessed: 2026-11-12
         property: P27
         wikidata: Q28927469
+  - type: born_in
+    to: place/enge
+    sources:
+      - url: https://recherche.sik-isea.ch/sik:person-4000045/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/ruschlikon
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q28927469
+      - url: https://recherche.sik-isea.ch/sik:person-4000045/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 identifiers:
   dome: "11667"
   gnd: "1018068198"
@@ -33,7 +42,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q28927469
+    - url: https://recherche.sik-isea.ch/sik:person-4000045/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q28927469
+    - url: https://recherche.sik-isea.ch/sik:person-4000045/in/sikart
+      source: sikart
+      accessed: 2026-12-09

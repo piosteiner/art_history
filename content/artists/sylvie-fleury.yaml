@@ -1,0 +1,52 @@
+public_id: 134839
+name: Sylvie Fleury
+given_name: Sylvie
+family_name: Fleury
+names:
+  - text: Silvie Fleury
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q528083
+birth: 1961-06-24
+wikidata_id: Q528083
+metadata:
+  sources: [Wikidata Q528083 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q528083
+  - type: born_in
+    to: place/geneva
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q528083
+      - url: https://recherche.sik-isea.ch/sik:person-4026970/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/geneva
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q528083
+identifiers:
+  bnf: 14444935b
+  gnd: "119153165"
+  idref: "071468420"
+  lc: nr97011878
+  rkd: "125277"
+  sikart: "4026970"
+  ulan: "500116132"
+  viaf: "96542333"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q528083
+    - url: https://recherche.sik-isea.ch/sik:person-4026970/in/sikart
+      source: sikart
+      accessed: 2026-12-09

@@ -1,0 +1,52 @@
+public_id: 136400
+title_lang: fr
+title: Lockheed
+creator: hanswalter-graf
+created: 1998
+materials: [glass, metal]
+dimensions: [85, 89.8, 80.2]
+institution: fmac-geneve
+inventory_number: 1999-044
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=336032&page=detail&pageaffich=2&collections=&table=annee&lettre=1999&critere=all#
+location: [6.13668, 46.20387]
+wikidata_id: Q122179063
+metadata:
+  sources: [Wikidata Q122179063 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1998
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Lockheed-Hanswalter_Graf-FMAC_1999-044-L1003322.jpg/1280px-Lockheed-Hanswalter_Graf-FMAC_1999-044-L1003322.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lockheed-Hanswalter_Graf-FMAC_1999-044-L1003322.jpg
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122179063
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122179063
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q122179063
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122179063
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122179063
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122179063
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q122179063

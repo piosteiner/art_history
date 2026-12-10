@@ -1,0 +1,37 @@
+public_id: 136257
+title_lang: fr
+title: Souvenir du Havre
+creator: georges-braque
+created: 1912
+materials: [oil paint, canvas]
+dimensions: [27, 27]
+institution: fondation-planque
+inventory_number: FJSP-998-048
+wikidata_id: Q133253869
+metadata:
+  sources: [Wikidata Q133253869 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133253869
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133253869
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133253869
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133253869
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133253869
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133253869

@@ -1,0 +1,16 @@
+public_id: 134648
+name: Aarau
+kind: settlement
+location: [8.0446, 47.3923]
+wikidata_id: Q14274
+metadata:
+  sources: [Wikidata Q14274 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q14274
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q14274

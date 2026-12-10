@@ -1,0 +1,16 @@
+public_id: 134770
+name: Root
+kind: settlement
+location: [8.39139, 47.11583]
+wikidata_id: Q14575
+metadata:
+  sources: [Wikidata Q14575 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q14575
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q14575

@@ -1,0 +1,57 @@
+public_id: 135962
+title_lang: nl
+title: Stilleven met oesters, citroen, brood en een konische roemer
+names:
+  - lang: en
+    role: translation
+    text: Still Life with Oysters, circa 1630
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q112597250
+  - lang: de
+    role: translation
+    text: Stilleben mit Austern, um 1630
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q112597250
+creator: franchoys-elaut
+created: 1633
+materials: [oil paint, panel]
+dimensions: [31, 44.5]
+institution: kunstmuseum-st-gallen
+wikidata_id: Q112597250
+metadata:
+  sources: [Wikidata Q112597250 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: artwork/yablonska-bread
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q112597250
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Franchoys_Elaut_-_Still_Life_with_Oysters%2C_1633.jpg/1280px-Franchoys_Elaut_-_Still_Life_with_Oysters%2C_1633.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Franchoys_Elaut_-_Still_Life_with_Oysters,_1633.jpg
+    license: Public domain
+    credit: Franchoys Elaut
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q112597250
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q112597250
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q112597250
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q112597250
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q112597250

@@ -1,0 +1,39 @@
+public_id: 136183
+title: Bathing Gypsies
+names:
+  - lang: de
+    role: translation
+    text: Fluss mit badenden Zigeunern bei italienischer Stadt
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q141962752
+creator: johannes-lingelbach
+created: 17th century
+created_span: uncertain
+institution: kunstmuseum-basel
+inventory_number: "1148"
+wikidata_id: Q141962752
+metadata:
+  sources: [Wikidata Q141962752 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a0/Johannes_Lingelbach_-_Bathing_Gypsies_-_WGA13051.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johannes_Lingelbach_-_Bathing_Gypsies_-_WGA13051.jpg
+    license: Public domain
+    credit: Johannes Lingelbach
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q141962752
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q141962752
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q141962752
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q141962752

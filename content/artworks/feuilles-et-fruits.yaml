@@ -1,0 +1,48 @@
+public_id: 135426
+title_lang: fr
+title: Feuilles et fruits
+names:
+  - text: Leaves and Fruits
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133262863
+creator: fernand-leger
+created: 1927
+materials: [oil paint, canvas]
+dimensions: [65, 54]
+institution: fondation-beyeler
+inventory_number: "69.2"
+web_url: https://www.fondationbeyeler.ch/en/beyeler-collection/work?tx_wmdbbasefbey_pi5%5Bartwork%5D=269&cHash=13ebd80786bd1ec9d1e590e6ad65288a
+wikidata_id: Q133262863
+metadata:
+  sources: [Wikidata Q133262863 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/4a/Feuilles_et_fruits%2C_1927_-_Fernand_L%C3%A9ger.png
+    source_url: https://commons.wikimedia.org/wiki/File:Feuilles_et_fruits,_1927_-_Fernand_L%C3%A9ger.png
+    license: Public domain
+    credit: Fernand Léger
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133262863
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133262863
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133262863
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133262863
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133262863
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133262863

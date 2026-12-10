@@ -1,0 +1,50 @@
+public_id: 136329
+title_lang: fr
+title: La Danse des bacchantes
+names:
+  - lang: en
+    role: translation
+    text: The Dance of the Bacchantes
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q131286757
+creator: charles-gleyre
+created: 1849
+materials: [oil paint, canvas]
+dimensions: [147, 243]
+institution: mcba-lausanne
+inventory_number: 1995-093
+web_url: https://www.mcba.ch/collection/la-danse-des-bacchantes/
+wikidata_id: Q131286757
+metadata:
+  sources: [Wikidata Q131286757 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/73/Bacantes_gleyre-charles-danse-des-bacchantes0.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bacantes_gleyre-charles-danse-des-bacchantes0.jpg
+    license: CC BY-SA 4.0
+    credit: Charles Gleyre
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q131286757
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q131286757
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q131286757
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q131286757
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q131286757
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q131286757

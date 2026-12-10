@@ -1,0 +1,54 @@
+public_id: 135824
+title: Sunset, Orange Sky
+names:
+  - lang: fr
+    role: translation
+    text: Coucher de soleil, ciel orange
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19913517
+  - lang: de
+    role: translation
+    text: Sonnenuntergang, orangefarbener Himmel
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q19913517
+creator: felix-vallotton
+created: 1910
+materials: [oil paint, canvas]
+dimensions: [54, 73]
+institution: kunstmuseum-winterthur
+inventory_number: KV 1258
+wikidata_id: Q19913517
+metadata:
+  sources: [Wikidata Q19913517 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/F%C3%A9lix_Vallotton_-_Sonnenuntergang%2C_orangefarbener_Himmel.jpeg/1280px-F%C3%A9lix_Vallotton_-_Sonnenuntergang%2C_orangefarbener_Himmel.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_-_Sonnenuntergang,_orangefarbener_Himmel.jpeg
+    license: Public domain
+    credit: Félix Vallotton
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q19913517
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q19913517
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q19913517
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q19913517
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q19913517
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q19913517

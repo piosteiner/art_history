@@ -1,0 +1,39 @@
+public_id: 136227
+title: Notre Dame under Snow
+names:
+  - lang: fr
+    role: translation
+    text: Notre-Dame sous la neige
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q47351578
+creator: albert-marquet
+created: 1905
+institution: mcba-lausanne
+inventory_number: "326"
+web_url: https://www.mcba.ch/collection/notre-dame-temps-de-neige/
+wikidata_id: Q47351578
+metadata:
+  sources: [Wikidata Q47351578 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c7/Notre_Dame_under_Snow_Albert_Marquet_%281905%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Notre_Dame_under_Snow_Albert_Marquet_(1905).jpg
+    license: Public domain
+    credit: Albert Marquet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q47351578
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q47351578
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q47351578
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q47351578

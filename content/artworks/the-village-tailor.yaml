@@ -1,0 +1,48 @@
+public_id: 135877
+title: The village tailor
+names:
+  - lang: de
+    role: translation
+    text: Der Dorfschneider
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q125965307
+creator: albert-anker
+created: 1894
+materials: [oil paint, canvas]
+dimensions: [53, 42]
+institution: kunstmuseum-solothurn
+inventory_number: B 25
+wikidata_id: Q125965307
+metadata:
+  sources: [Wikidata Q125965307 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Albert_Anker_-_Der_Dorfschneider.jpg/1280px-Albert_Anker_-_Der_Dorfschneider.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Anker_-_Der_Dorfschneider.jpg
+    license: Public domain
+    credit: Albert Anker
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q125965307
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q125965307
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q125965307
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q125965307
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q125965307
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q125965307

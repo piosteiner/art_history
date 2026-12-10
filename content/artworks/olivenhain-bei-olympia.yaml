@@ -1,0 +1,39 @@
+public_id: 135515
+title_lang: de
+title: Olivenhain bei Olympia
+creator: frank-buchser
+created: 1884/1885
+created_label: c. 1880s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [20, 32]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+wikidata_id: Q111911271
+metadata:
+  sources: [Wikidata Q111911271 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c9/345_Frank_Buchser_-_Olive_grove_at_Olympia_1885.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:345_Frank_Buchser_-_Olive_grove_at_Olympia_1885.jpg
+    license: Public domain
+    credit: Frank Buchser
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111911271
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111911271
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111911271
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111911271
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111911271

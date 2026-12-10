@@ -1,0 +1,70 @@
+public_id: 135808
+title_lang: nl
+title: Soir d'été
+names:
+  - lang: en
+    role: translation
+    text: Summer evening in Arles
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9385636
+  - lang: fr
+    role: translation
+    text: Champ de blé au soleil couchant
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9385636
+  - lang: de
+    role: translation
+    text: Sommerabend in Arles
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9385636
+  - lang: it
+    role: translation
+    text: "Tramonto: campi di grano vicino ad Arles"
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q9385636
+creator: vincent-van-gogh
+created: 1888-06
+materials: [oil paint, canvas]
+dimensions: [74, 91]
+institution: kunstmuseum-winterthur
+web_url: http://www.vggallery.com/painting/p_0465.htm
+wikidata_id: Q9385636
+metadata:
+  sources: [Wikidata Q9385636 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/arles
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q9385636
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Van_Gogh_-_Weizenfeld_bei_Sonnenuntergang.jpeg/1280px-Van_Gogh_-_Weizenfeld_bei_Sonnenuntergang.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Weizenfeld_bei_Sonnenuntergang.jpeg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q9385636
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q9385636
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q9385636
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q9385636
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q9385636

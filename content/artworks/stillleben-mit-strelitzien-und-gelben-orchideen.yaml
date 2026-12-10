@@ -1,0 +1,52 @@
+public_id: 135848
+title_lang: de
+title: Stillleben mit Strelitzien und gelben Orchideen
+names:
+  - lang: en
+    role: translation
+    text: Still Life with Bird of Paradise and Yellow Orchids
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q131913537
+creator: max-beckmann
+created: 1937
+materials: [oil paint, canvas]
+institution: kunstmuseum-winterthur
+inventory_number: "865"
+web_url: https://beckmann-gemaelde.org/480-stillleben-mit-strelitzien-und-gelben-orchideen
+wikidata_id: Q131913537
+metadata:
+  sources: [Wikidata Q131913537 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q131913537
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e0/Beckmann_-_Tiedemann%2C_0480.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Beckmann_-_Tiedemann,_0480.jpg
+    license: Public domain
+    credit: Max Beckmann
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q131913537
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q131913537
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q131913537
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q131913537
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q131913537

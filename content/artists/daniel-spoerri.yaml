@@ -1,0 +1,158 @@
+public_id: 134855
+name: Daniel Spoerri
+given_name: Daniel
+family_name: Spoerri
+names:
+  - kind: birth
+    lang: fr
+    role: former
+    text: Daniel Isaak Feinstein
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q123487
+  - text: Daniel Isaac Feinstein
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q123487
+  - text: Daniel Isaac Spoerri
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q123487
+  - text: Daniel Isaac Spoerri-Feinstein
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q123487
+  - text: Daniel Spörri
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q123487
+  - text: Daniel Feinstein
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q123487
+  - text: Daniel Isaac Spoerri- Feinstein
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q123487
+  - lang: ja
+    role: translation
+    text: ダニエル・スペーリ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q123487
+  - lang: zh
+    role: translation
+    text: 丹枇爾·史波利
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q123487
+  - lang: ru
+    role: translation
+    text: Даниэль Спёрри
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q123487
+birth: 1930-03-27
+death: 2024-11-06
+wikidata_id: Q123487
+metadata:
+  sources: [Wikidata Q123487 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q123487
+  - type: born_in
+    to: place/galati
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q123487
+      - url: https://recherche.sik-isea.ch/sik:person-4001639/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/vienna
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q123487
+      - url: https://recherche.sik-isea.ch/sik:person-4001639/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/munich
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q123487
+  - type: worked_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q123487
+  - type: worked_in
+    to: place/vienna
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q123487
+  - type: member_of
+    to: institution/academy-of-arts-berlin
+    sources:
+      - accessed: 2026-12-09
+        property: P463
+        wikidata: Q123487
+  - type: member_of
+    to: movement/zero
+    sources:
+      - accessed: 2026-12-09
+        property: P463
+        wikidata: Q123487
+  - type: member_of
+    to: movement/nouveau-realisme
+    period: 1960
+    period_label: from 1960
+    sources:
+      - accessed: 2026-12-09
+        property: P463
+        wikidata: Q123487
+  - type: associated_with
+    to: movement/fluxus
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q123487
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Daniel_Spoerri_Seggiano_Giardino_142-1-2.jpg/1280px-Daniel_Spoerri_Seggiano_Giardino_142-1-2.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Daniel_Spoerri_Seggiano_Giardino_142-1-2.jpg
+    license: CC BY-SA 4.0
+    credit: Dromedar61
+identifiers:
+  bnf: 12153175j
+  gnd: "118752197"
+  hls: "044907"
+  idref: "030033209"
+  lc: n82000968
+  rkd: "74389"
+  sikart: "4001639"
+  ulan: "500031201"
+  viaf: "95873909"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q123487
+    - url: https://recherche.sik-isea.ch/sik:person-4001639/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q123487
+    - url: https://recherche.sik-isea.ch/sik:person-4001639/in/sikart
+      source: sikart
+      accessed: 2026-12-09

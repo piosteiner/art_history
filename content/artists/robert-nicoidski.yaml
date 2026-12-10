@@ -1,0 +1,18 @@
+public_id: 136417
+name: Robert Nicoïdski
+given_name: Robert
+family_name: Nicoïdski
+birth: 1931-12-05
+death: 1996-10-23
+wikidata_id: Q21091573
+metadata:
+  sources: [Wikidata Q21091573 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q21091573
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q21091573

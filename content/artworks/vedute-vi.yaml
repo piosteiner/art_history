@@ -1,0 +1,39 @@
+public_id: 135593
+title_lang: de
+title: Vedute VI
+created: 1743/1744
+created_label: c. 1740s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [47, 73]
+institution: museum-langmatt
+inventory_number: "80"
+wikidata_id: Q133584008
+metadata:
+  sources: [Wikidata Q133584008 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Vedute_VI_-_Museum_Langmatt-7301_%28cropped%29.jpg/1280px-Vedute_VI_-_Museum_Langmatt-7301_%28cropped%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vedute_VI_-_Museum_Langmatt-7301_(cropped).jpg
+    license: Public domain
+    credit: Possibly Apollonio Domenichini
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133584008
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133584008
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133584008
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133584008
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133584008

@@ -1,0 +1,18 @@
+public_id: 136427
+name: Henri Paquet
+given_name: Henri
+family_name: Paquet
+birth: 1898-02-09
+death: 1975-08-05
+wikidata_id: Q64759945
+metadata:
+  sources: [Wikidata Q64759945 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q64759945
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q64759945

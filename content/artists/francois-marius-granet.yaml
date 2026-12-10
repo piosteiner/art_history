@@ -1,0 +1,18 @@
+public_id: 136308
+name: François Marius Granet
+given_name: François Marius
+family_name: Granet
+birth: 1775-12-17
+death: 1849-11-21
+wikidata_id: Q964812
+metadata:
+  sources: [Wikidata Q964812 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q964812
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q964812

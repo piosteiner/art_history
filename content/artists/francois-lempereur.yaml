@@ -1,0 +1,18 @@
+public_id: 136431
+name: François Lempereur
+given_name: François
+family_name: Lempereur
+birth: 1832
+death: 1904
+wikidata_id: Q117043338
+metadata:
+  sources: [Wikidata Q117043338 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q117043338
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q117043338

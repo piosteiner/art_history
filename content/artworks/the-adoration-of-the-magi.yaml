@@ -1,0 +1,30 @@
+public_id: 135566
+title: The Adoration of the Magi
+names:
+  - lang: de
+    role: translation
+    text: Anbetung der Könige
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q131907637
+created: c. 1495
+created_span: uncertain
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+web_url: https://www.roemerholz.ch/sor/de/home/museum/die-sammlung/kuenstler/geertgen-tot-sint-jans--nachfolge--die-anbetung-der-koenige--um-.html
+wikidata_id: Q131907637
+metadata:
+  sources: [Wikidata Q131907637 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/22/Geertgen_tot_Sint_Jans%2C_Nachfolge%2C_Die_Anbetung_der_K%C3%B6nige%2C_um_1495.png
+    source_url: https://commons.wikimedia.org/wiki/File:Geertgen_tot_Sint_Jans,_Nachfolge,_Die_Anbetung_der_K%C3%B6nige,_um_1495.png
+    license: Public domain
+    credit: Follower of Geertgen tot Sint Jans
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q131907637
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q131907637

@@ -1,0 +1,18 @@
+public_id: 136437
+name: Alexandre Meylan
+given_name: Alexandre
+family_name: Meylan
+birth: 1925-02-16
+death: 2006-10-04
+wikidata_id: Q85100307
+metadata:
+  sources: [Wikidata Q85100307 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q85100307
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q85100307

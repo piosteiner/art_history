@@ -1,0 +1,50 @@
+public_id: 135292
+title: The Japanese Bridge
+names:
+  - lang: fr
+    role: translation
+    text: Le pont japonais
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q74425851
+creator: claude-monet
+created: c. 1921
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [89, 115.5]
+institution: fondation-beyeler
+inventory_number: "90.15"
+web_url: https://www.fondationbeyeler.ch/fr/collection/oeuvre/detail/111/
+wikidata_id: Q74425851
+metadata:
+  sources: [Wikidata Q74425851 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Claude_Monet_-_The_Japanese_Bridge_-_Google_Art_Project.jpg/1280px-Claude_Monet_-_The_Japanese_Bridge_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Japanese_Bridge_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q74425851
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q74425851
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q74425851
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q74425851
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q74425851
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q74425851

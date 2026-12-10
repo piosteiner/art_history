@@ -1,0 +1,48 @@
+public_id: 134644
+name_lang: de
+name: Segantini Museum
+names:
+  - lang: de
+    role: translation
+    text: Segantini Museum (Sammlung)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q56219612
+  - lang: it
+    role: translation
+    text: Museo Segantini (collezione)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q56219612
+  - lang: en
+    role: translation
+    text: Segantini Museum (Collection)
+kind: museum
+place: st-moritz
+location: [9.83333, 46.4925]
+address: Via Somplaz 30, 7500 St. Moritz
+wikidata_id: Q56219612
+metadata:
+  sources: [Wikidata Q56219612 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Segantini_B%C3%BCnderin_am_Brunnen_1887.jpg/1280px-Segantini_B%C3%BCnderin_am_Brunnen_1887.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Segantini_B%C3%BCnderin_am_Brunnen_1887.jpg
+    license: Public domain
+    credit: Giovanni Segantini
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q56219612
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q56219612
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q56219612
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q56219612

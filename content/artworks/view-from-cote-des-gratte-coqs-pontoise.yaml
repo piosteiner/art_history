@@ -1,0 +1,49 @@
+public_id: 135709
+title: View from Côte des Gratte-Coqs, Pontoise
+names:
+  - lang: fr
+    role: translation
+    text: Vue depuis la côte des Gratte-Coqs, Pontoise
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q91932193
+creator: camille-pissarro
+created: 1878
+materials: [oil paint, canvas]
+dimensions: [39, 56]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1938.7
+web_url: https://www.bundessammlungen.ch/de/collection/item/11208/
+wikidata_id: Q91932193
+metadata:
+  sources: [Wikidata Q91932193 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/50/Pissarro_-_Pissarro_and_Durand-Ruel_Snollaerts%2C_561.png
+    source_url: https://commons.wikimedia.org/wiki/File:Pissarro_-_Pissarro_and_Durand-Ruel_Snollaerts,_561.png
+    license: Public domain
+    credit: Camille Pissarro
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q91932193
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q91932193
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q91932193
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q91932193
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q91932193
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q91932193

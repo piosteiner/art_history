@@ -1,0 +1,59 @@
+public_id: 136440
+title_lang: fr
+title: Le vieux pugiliste
+names:
+  - lang: en
+    role: translation
+    text: The old pugilist
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q121033195
+creator: otto-bindschedler
+created: 1970
+materials: [bronze]
+dimensions: [173, 88]
+institution: fmac-geneve
+inventory_number: 1971-001
+web_url: https://www.ville-ge.ch/musinfo/bd/fmac/?id=190884&page=detail&collections=&table=libre&critere=Asters&x=0&y=0
+location: [6.1309, 46.21385]
+wikidata_id: Q121033195
+metadata:
+  sources: [Wikidata Q121033195 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/geneva
+    period: 1970
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/The_old_pugilist-Otto_Bindschedler-1971-001-IMG_3236.JPG/1280px-The_old_pugilist-Otto_Bindschedler-1971-001-IMG_3236.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:The_old_pugilist-Otto_Bindschedler-1971-001-IMG_3236.JPG
+    license: CC BY-SA 3.0 fr
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q121033195
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q121033195
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q121033195
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q121033195
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q121033195
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q121033195
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q121033195

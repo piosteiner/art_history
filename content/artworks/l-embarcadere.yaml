@@ -1,0 +1,31 @@
+public_id: 135765
+title: L'embarcadère
+creator: pierre-bonnard
+created: 1938
+dimensions: [38, 46]
+institution: villa-flora
+wikidata_id: Q92640554
+metadata:
+  sources: [Wikidata Q92640554 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/b1/Landing-stage-1939.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Landing-stage-1939.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640554
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640554
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640554
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640554

@@ -1,0 +1,49 @@
+public_id: 135654
+title: Portrait de Mme Henriot
+names:
+  - lang: de
+    role: translation
+    text: Porträt von Mme Henriot
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q91932642
+creator: pierre-auguste-renoir
+created: 1876
+materials: [oil paint, canvas]
+dimensions: [55, 46]
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1924.13
+web_url: https://www.bundessammlungen.ch/de/collection/item/11217/
+wikidata_id: Q91932642
+metadata:
+  sources: [Wikidata Q91932642 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/0e/Renoir_-_Portrait_of_Henriette_Henriot_c._1876.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Renoir_-_Portrait_of_Henriette_Henriot_c._1876.jpg
+    license: CC BY-SA 4.0
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q91932642
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q91932642
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q91932642
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q91932642
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q91932642
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q91932642

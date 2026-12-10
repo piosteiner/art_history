@@ -1,0 +1,58 @@
+public_id: 134645
+name_lang: de
+name: Kirchner Museum Davos
+names:
+  - lang: fr
+    role: translation
+    text: musée Kirchner
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1743358
+  - lang: it
+    role: translation
+    text: museo Kirchner
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q1743358
+kind: museum
+founded: 1982
+place: davos
+location: [9.82675, 46.80015]
+address: Promenade 82, 7270 Davos Platz
+website_url: http://www.kirchnermuseum.ch
+wikidata_id: Q1743358
+metadata:
+  sources: [Wikidata Q1743358 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Kirchnermuseum2.jpg/1280px-Kirchnermuseum2.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Kirchnermuseum2.jpg
+    license: CC BY-SA 3.0
+    credit: upload by Adrian Michael
+identifiers:
+  bnf: "131772024"
+  gnd: 2111859-0
+  idref: "035255706"
+  lc: n90617392
+  ulan: "500249187"
+  viaf: "152481567"
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q1743358
+  place:
+    - accessed: 2026-12-09
+      property: P131
+      wikidata: Q1743358
+  address:
+    - accessed: 2026-12-09
+      property: P6375
+      wikidata: Q1743358
+  founded:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q1743358
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q1743358

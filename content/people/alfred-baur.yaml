@@ -1,0 +1,30 @@
+public_id: 135075
+name: Alfred Baur
+given_name: Alfred
+family_name: Baur
+kind: person
+birth: 1865-06-09
+death: 1951-12-09
+wikidata_id: Q4722307
+metadata:
+  sources: [Wikidata Q4722307 (retrieved 2026-12-09)]
+relationships:
+  - type: founded
+    to: institution/fondation-baur
+    sources:
+      - accessed: 2026-12-09
+        property: P112
+        wikidata: Q27481219
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q4722307
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q4722307
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q4722307

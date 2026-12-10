@@ -1,0 +1,105 @@
+public_id: 134847
+name: Christian Marclay
+given_name: Christian
+family_name: Marclay
+names:
+  - text: Christian Ernest Marclay
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q923306
+  - lang: ja
+    role: translation
+    text: クリスチャン・マークレー
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q923306
+  - lang: zh
+    role: translation
+    text: 克里斯蒂安·马克雷
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q923306
+  - lang: ru
+    role: translation
+    text: Кристиан Марклей
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q923306
+birth: 1955-01-11
+wikidata_id: Q923306
+metadata:
+  sources: [Wikidata Q923306 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q923306
+  - type: nationality
+    to: polity/united-states
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q923306
+  - type: born_in
+    to: place/san-rafael
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q923306
+      - url: https://recherche.sik-isea.ch/sik:person-4006606/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/greater-london
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q923306
+  - type: worked_in
+    to: place/london
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q923306
+  - type: worked_in
+    to: place/new-york-city
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q923306
+  - type: studied_at
+    to: institution/massachusetts-college-of-art-and-design
+    sources:
+      - accessed: 2026-12-09
+        property: P69
+        wikidata: Q923306
+  - type: associated_with
+    to: movement/contemporary-art
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q923306
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Christian_Marclay_2012_Shankbone.JPG/1280px-Christian_Marclay_2012_Shankbone.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Christian_Marclay_2012_Shankbone.JPG
+    license: CC BY 3.0
+    credit: David Shankbone
+identifiers:
+  bnf: "140314778"
+  gnd: "119199815"
+  idref: "077103750"
+  lc: nr91004686
+  rkd: "240710"
+  sikart: "4006606"
+  ulan: "500116487"
+  viaf: "96545088"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q923306
+    - url: https://recherche.sik-isea.ch/sik:person-4006606/in/sikart
+      source: sikart
+      accessed: 2026-12-09

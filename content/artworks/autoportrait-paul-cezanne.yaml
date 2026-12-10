@@ -1,0 +1,44 @@
+public_id: 136452
+title: Autoportrait
+creator: paul-cezanne
+created: 1877
+materials: [oil paint, canvas]
+dimensions: [24, 18]
+institution: villa-flora
+web_url: https://www.pubhist.com/w22028
+wikidata_id: Q92640652
+metadata:
+  sources: [Wikidata Q92640652 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: artist/paul-cezanne
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q92640652
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/2f/C%C3%A9zanne_-_FWN_445.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:C%C3%A9zanne_-_FWN_445.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640652
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640652
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92640652
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640652
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640652

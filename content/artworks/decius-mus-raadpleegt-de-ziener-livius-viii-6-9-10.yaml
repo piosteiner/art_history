@@ -1,0 +1,51 @@
+public_id: 135509
+title_lang: nl
+title: Decius Mus raadpleegt de ziener (Livius VIII, 6-9-10)
+names:
+  - lang: en
+    role: original
+    text: Decius Mus consulting the soothsayer (Livy VIII, 6-9/10)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q111817139
+creator: peter-paul-rubens
+created: 1617
+materials: [oil paint, panel]
+dimensions: [74, 103.5]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+wikidata_id: Q111817139
+metadata:
+  sources: [Wikidata Q111817139 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts_person
+    to: person/publius-decius-mus
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q111817139
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Rubens_-_Decius_Mus_consulting_the_Auspices%2C_1617.jpg/1280px-Rubens_-_Decius_Mus_consulting_the_Auspices%2C_1617.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rubens_-_Decius_Mus_consulting_the_Auspices,_1617.jpg
+    license: Public domain
+    credit: Peter Paul Rubens
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111817139
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111817139
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111817139
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111817139
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111817139

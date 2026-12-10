@@ -1,0 +1,55 @@
+public_id: 136171
+title: Portrait of Jakob Meyer zum Pfeil of Basel
+names:
+  - lang: nl
+    role: translation
+    text: Portret van Jakob Meyer zum Pfeil uit Bazel
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q126689363
+  - lang: fr
+    role: translation
+    text: Portrait de Jakob Meyer zum Pfeil de Bâle
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q126689363
+  - lang: de
+    role: translation
+    text: Bildnis des Basler Junkers Jakob Meyer zum Pfeil
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q126689363
+created: 1511
+materials: [oil paint, lime panel]
+dimensions: [38.5, 26.5]
+institution: kunstmuseum-basel
+inventory_number: "21"
+wikidata_id: Q126689363
+metadata:
+  sources: [Wikidata Q126689363 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Jakob_Meyer_zum_Pfeil_%281511%29.jpg/1280px-Jakob_Meyer_zum_Pfeil_%281511%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jakob_Meyer_zum_Pfeil_(1511).jpg
+    license: Public domain
+    credit: Unknown author
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q126689363
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q126689363
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q126689363
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q126689363
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q126689363

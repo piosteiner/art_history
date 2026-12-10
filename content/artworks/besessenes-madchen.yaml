@@ -1,0 +1,42 @@
+public_id: 135345
+title_lang: de
+title: Besessenes Mädchen
+creator: paul-klee
+created: 1924
+materials: [watercolor paint, oil paint, paper, cardboard]
+dimensions: [44.2, 29.2]
+institution: fondation-beyeler
+inventory_number: "61.5"
+wikidata_id: Q133255994
+metadata:
+  sources: [Wikidata Q133255994 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/60/Paul_Klee_Besessenes_M%C3%A4dchen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_Besessenes_M%C3%A4dchen.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133255994
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133255994
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133255994
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133255994
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133255994
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q133255994

@@ -1,0 +1,63 @@
+public_id: 136174
+title_lang: en-US
+title: Pietà
+names:
+  - text: Painting by Niccolò Zafuri
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q113156778
+  - lang: en
+    role: translation
+    text: Pietà (Tzafouris)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q113156778
+creator: nikolaos-tzafouris
+created: 1481/1501
+created_label: c. 15th century
+created_span: uncertain
+materials: [tempera, gold leaf, panel]
+dimensions: [53, 64]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "4004"
+web_url: https://www.google.com/books/edition/The_Origins_of_El_Greco/yPwkAQAAMAAJ?hl=en&gbpv=1&bsq=geneve
+wikidata_id: Q113156778
+metadata:
+  sources: [Wikidata Q113156778 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/cretan-school
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q113156778
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Nicolaos_zafuris%2C_imago_pietatis_%28da_bellini%29%2C_1500_ca..JPG/1280px-Nicolaos_zafuris%2C_imago_pietatis_%28da_bellini%29%2C_1500_ca..JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Nicolaos_zafuris,_imago_pietatis_(da_bellini),_1500_ca..JPG
+    license: CC BY 3.0
+    credit: Sailko
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q113156778
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q113156778
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q113156778
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q113156778
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q113156778
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q113156778

@@ -1,0 +1,35 @@
+public_id: 135408
+title: Schlafendes Haus
+creator: not-vital
+created: 2009
+materials: [steel]
+location: [13.03841, 47.80054]
+wikidata_id: Q109771667
+metadata:
+  sources: [Wikidata Q109771667 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/salzburg
+    period: 2009
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/SchlafendesHaus1.jpg/1280px-SchlafendesHaus1.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:SchlafendesHaus1.jpg
+    license: CC BY 3.0
+    credit: Anton-kurt
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q109771667
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q109771667
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q109771667
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q109771667

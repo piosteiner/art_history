@@ -1,0 +1,18 @@
+public_id: 135472
+name: Nicolaes Hals
+given_name: Nicolaes
+family_name: Hals
+birth: 1628
+death: 1686
+wikidata_id: Q7029350
+metadata:
+  sources: [Wikidata Q7029350 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q7029350
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q7029350

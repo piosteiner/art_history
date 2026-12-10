@@ -1,0 +1,171 @@
+public_id: 134797
+name: Tristan Tzara
+given_name: Tristan
+family_name: Tzara
+names:
+  - kind: birth
+    lang: fr
+    role: former
+    text: Samuel Rosenstock
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16409
+  - text: Tristan Ruia
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16409
+  - text: Rosenstock Tristan Samuel
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16409
+  - text: Tr. Tzara
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16409
+  - text: S. Samyro
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16409
+  - text: Tristan Samuel Rosenstock
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16409
+  - text: Tristan
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16409
+  - text: Samy Rosenstock
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16409
+  - lang: ja
+    role: translation
+    text: トリスタン・ツァラ
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16409
+  - lang: zh
+    role: translation
+    text: 卓斯坦·查拉
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16409
+  - lang: ko
+    role: translation
+    text: 트리스탕 차라
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16409
+  - lang: ru
+    role: translation
+    text: Тристан Тцара
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q16409
+birth: 1896-04-16
+death: 1963-12-24
+wikidata_id: Q16409
+metadata:
+  sources: [Wikidata Q16409 (retrieved 2026-12-09)]
+relationships:
+  - type: nationality
+    to: polity/france
+    period: 1947-04-12
+    period_label: from 12 April 1947
+    sources:
+      - accessed: 2026-12-09
+        property: P27
+        wikidata: Q16409
+  - type: born_in
+    to: place/bacau
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q16409
+  - type: born_in
+    to: place/moinesti
+    sources:
+      - accessed: 2026-12-09
+        property: P19
+        wikidata: Q16409
+      - url: https://recherche.sik-isea.ch/sik:person-13161760/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: died_in
+    to: place/7th-arrondissement-of-paris
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q16409
+  - type: died_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P20
+        wikidata: Q16409
+      - url: https://recherche.sik-isea.ch/sik:person-13161760/in/sikart
+        source: sikart
+        accessed: 2026-12-09
+  - type: worked_in
+    to: place/bucharest
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q16409
+  - type: worked_in
+    to: place/geneva
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q16409
+  - type: worked_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-09
+        property: P937
+        wikidata: Q16409
+  - type: influenced_by
+    to: person/jules-laforgue
+    sources:
+      - accessed: 2026-12-09
+        property: P737
+        wikidata: Q16409
+  - type: associated_with
+    to: movement/dada
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q16409
+  - type: associated_with
+    to: movement/surrealism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q16409
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/dc/Tristan_Tzara.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Tristan_Tzara.jpg
+    license: CC BY-SA 4.0
+    credit: "original author: unknown; cropped and retouched by: Rlevente"
+identifiers:
+  bnf: "119273045"
+  gnd: "118624938"
+  hls: "046853"
+  idref: "027172058"
+  lc: n79111430
+  rkd: "105573"
+  sikart: "13161760"
+  ulan: "500175780"
+  viaf: "27072443"
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q16409
+    - url: https://recherche.sik-isea.ch/sik:person-13161760/in/sikart
+      source: sikart
+      accessed: 2026-12-09
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q16409

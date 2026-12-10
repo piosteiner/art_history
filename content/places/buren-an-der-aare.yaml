@@ -1,0 +1,16 @@
+public_id: 134833
+name: Büren an der Aare
+kind: settlement
+location: [7.37222, 47.14028]
+wikidata_id: Q66360
+metadata:
+  sources: [Wikidata Q66360 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q66360
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q66360

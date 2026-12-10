@@ -1,0 +1,78 @@
+public_id: 135492
+title_lang: de
+title: Herbst in Eragny
+names:
+  - lang: fr
+    role: original
+    text: Automne á Eragny
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q22666437
+  - text: Autoumn Meadow in Éragny
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q22666437
+  - lang: en
+    role: translation
+    text: Autumn in the Meadow at Éragny
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q22666437
+  - lang: fr
+    role: original
+    text: Automne dans le pré à Éragny
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q22666437
+  - lang: de
+    role: original
+    text: Herbst in Éragny
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q22666437
+creator: camille-pissarro
+created: 1899
+materials: [canvas, oil paint]
+dimensions: [50, 65]
+institution: museum-langmatt
+inventory_number: "172"
+wikidata_id: Q22666437
+metadata:
+  sources: [Wikidata Q22666437 (retrieved 2026-12-09)]
+relationships:
+  - type: depicts
+    to: place/camille-pissarro-s-studio-and-garden
+    sources:
+      - accessed: 2026-12-09
+        property: P180
+        wikidata: Q22666437
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Camille_Pissarro_-_Automne_dans_le_pr%C3%A9_%C3%A0_%C3%89ragny_-_1294.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Automne_dans_le_pr%C3%A9_%C3%A0_%C3%89ragny_-_1294.jpg
+    license: Public domain
+    credit: Camille Pissarro
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q22666437
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q22666437
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q22666437
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q22666437
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q22666437
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q22666437

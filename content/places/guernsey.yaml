@@ -1,0 +1,16 @@
+public_id: 135855
+name: Guernsey
+kind: site
+location: [-2.58333, 49.45]
+wikidata_id: Q25230
+metadata:
+  sources: [Wikidata Q25230 (retrieved 2026-12-09)]
+sources:
+  kind:
+    - accessed: 2026-12-09
+      property: P31
+      wikidata: Q25230
+  location:
+    - accessed: 2026-12-09
+      property: P625
+      wikidata: Q25230

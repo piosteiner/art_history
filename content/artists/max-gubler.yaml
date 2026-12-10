@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q1912614
+      - url: https://recherche.sik-isea.ch/sik:person-4000053/in/sikart
+        source: sikart
+        accessed: 2026-12-09
   - type: died_in
     to: place/zurich
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q1912614
+      - url: https://recherche.sik-isea.ch/sik:person-4000053/in/sikart
+        source: sikart
+        accessed: 2026-12-09
 identifiers:
   bnf: 13194922c
   dodis: P40554
@@ -42,7 +48,13 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q1912614
+    - url: https://recherche.sik-isea.ch/sik:person-4000053/in/sikart
+      source: sikart
+      accessed: 2026-12-09
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q1912614
+    - url: https://recherche.sik-isea.ch/sik:person-4000053/in/sikart
+      source: sikart
+      accessed: 2026-12-09

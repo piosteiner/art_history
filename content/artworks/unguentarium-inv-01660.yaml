@@ -1,0 +1,39 @@
+public_id: 136132
+title: Unguentarium-Inv 01660
+created: 3rd century
+created_span: uncertain
+materials: [glass]
+institution: musee-d-art-et-d-histoire-de-geneve
+inventory_number: "01660"
+wikidata_id: Q89083468
+metadata:
+  sources: [Wikidata Q89083468 (retrieved 2026-12-09)]
+relationships:
+  - type: created_in
+    to: place/anatolia
+    sources:
+      - accessed: 2026-12-09
+        property: P1071
+        wikidata: Q89083468
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Unguentarium-Inv_01660-P8190164-gradient.jpg/1280px-Unguentarium-Inv_01660-P8190164-gradient.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Unguentarium-Inv_01660-P8190164-gradient.jpg
+    license: Public domain
+    credit: Rama
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q89083468
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q89083468
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q89083468
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q89083468

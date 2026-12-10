@@ -1,0 +1,42 @@
+public_id: 135513
+title_lang: en
+title: Artist's Mother in a Little Room
+creator: hans-thoma
+created: 1870
+materials: [oil paint, canvas]
+dimensions: [105, 77.5]
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: OR 397
+wikidata_id: Q111821646
+metadata:
+  sources: [Wikidata Q111821646 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/3c/Hans_Thoma_-_Portr%C3%A4t_der_Mutter_des_K%C3%BCnstlers.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hans_Thoma_-_Portr%C3%A4t_der_Mutter_des_K%C3%BCnstlers.jpg
+    license: Public domain
+    credit: Hans Thoma
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111821646
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111821646
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111821646
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111821646
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111821646
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111821646

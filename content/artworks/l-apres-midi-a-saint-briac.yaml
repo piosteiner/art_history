@@ -1,0 +1,55 @@
+public_id: 135952
+title: L'Après-midi à Saint-Briac
+creator: emile-bernard
+created: 1887
+materials: [oil paint, canvas]
+dimensions: [46.5, 55.5]
+institution: aargauer-kunsthaus
+inventory_number: "1097"
+web_url: https://aargauerkunsthaus.ch/werk/apres-midi-a-saint-briac/
+wikidata_id: Q68188276
+metadata:
+  sources: [Wikidata Q68188276 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/cloisonnism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q68188276
+  - type: associated_with
+    to: movement/synthetism
+    sources:
+      - accessed: 2026-12-09
+        property: P135
+        wikidata: Q68188276
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/59/BERNARD_Emile%2C1887_-_Apr%C3%A8s-midi_%C3%A0_Saint-Briac.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:BERNARD_Emile,1887_-_Apr%C3%A8s-midi_%C3%A0_Saint-Briac.jpg
+    license: Public domain
+    credit: L'artauprésent
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q68188276
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q68188276
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q68188276
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q68188276
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q68188276
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q68188276

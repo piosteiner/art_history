@@ -1,0 +1,38 @@
+public_id: 135883
+title_lang: de
+title: Chrysanthemen und Äpfel
+creator: cuno-amiet
+created: 1909
+materials: [oil paint, canvas]
+dimensions: [73, 59]
+institution: kunstmuseum-solothurn
+inventory_number: "13908"
+web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=109665&viewType=detailView
+wikidata_id: Q111796952
+metadata:
+  sources: [Wikidata Q111796952 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111796952
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111796952
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111796952
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111796952
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111796952
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111796952

@@ -1,0 +1,18 @@
+public_id: 135811
+name: Charles Cottet
+given_name: Charles
+family_name: Cottet
+birth: 1863-07-12
+death: 1925-09-20
+wikidata_id: Q1574250
+metadata:
+  sources: [Wikidata Q1574250 (retrieved 2026-12-09)]
+sources:
+  birth:
+    - accessed: 2026-12-09
+      property: P569
+      wikidata: Q1574250
+  death:
+    - accessed: 2026-12-09
+      property: P570
+      wikidata: Q1574250

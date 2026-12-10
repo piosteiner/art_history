@@ -1,0 +1,42 @@
+public_id: 136323
+title: La Vigneronne de Montreux
+creator: gustave-courbet
+created: 1874
+materials: [oil paint, canvas]
+dimensions: [100, 81.5]
+institution: mcba-lausanne
+inventory_number: "664"
+web_url: https://www.mcba.ch/collection/la-vigneronne-de-montreux/
+wikidata_id: Q124734236
+metadata:
+  sources: [Wikidata Q124734236 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/ff/Courbet_vigneronnemontreux-lausanne.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Courbet_vigneronnemontreux-lausanne.jpg
+    license: Public domain
+    credit: Gustave Courbet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q124734236
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q124734236
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q124734236
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q124734236
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q124734236
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q124734236

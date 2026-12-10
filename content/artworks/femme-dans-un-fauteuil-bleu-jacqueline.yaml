@@ -1,0 +1,38 @@
+public_id: 135659
+title_lang: fr
+title: Femme dans un Fauteuil bleu (Jacqueline)
+names:
+  - text: Woman in a Blue Armchair (Jacqueline)
+    sources:
+      - accessed: 2026-12-09
+        wikidata: Q133885980
+creator: pablo-picasso
+created: 1960-04-03
+materials: [oil paint, canvas]
+dimensions: [129.5, 97]
+institution: sammlung-rosengart
+web_url: https://www.rosengart.ch/images/content/EG-PicassoRauminfofranzoesisch.pdf
+wikidata_id: Q133885980
+metadata:
+  sources: [Wikidata Q133885980 (retrieved 2026-12-09)]
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q133885980
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q133885980
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q133885980
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q133885980
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q133885980

@@ -1,0 +1,43 @@
+public_id: 136309
+title: Vue du Colisée
+creator: francois-marius-granet
+created: c. 1814
+created_span: uncertain
+materials: [oil paint, cardboard]
+dimensions: [21, 29]
+institution: musee-jenisch
+inventory_number: 2011-205
+web_url: https://www.fondationcustodia.fr/65-Francois-Marius-Granet
+wikidata_id: Q111194055
+metadata:
+  sources: [Wikidata Q111194055 (retrieved 2026-12-09)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Fran%C3%A7ois-Marius_Granet_-_Vue_du_Colis%C3%A9e%2C_vers_1814_%28%3F%29_-_Jenisch_Vevey.jpg/1280px-Fran%C3%A7ois-Marius_Granet_-_Vue_du_Colis%C3%A9e%2C_vers_1814_%28%3F%29_-_Jenisch_Vevey.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois-Marius_Granet_-_Vue_du_Colis%C3%A9e,_vers_1814_(%3F)_-_Jenisch_Vevey.jpg
+    license: Public domain
+    credit: François Marius Granet
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q111194055
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q111194055
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q111194055
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q111194055
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q111194055
+  inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q111194055

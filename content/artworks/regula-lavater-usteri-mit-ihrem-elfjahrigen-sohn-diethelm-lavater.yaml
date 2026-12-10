@@ -1,0 +1,37 @@
+public_id: 136032
+title_lang: de
+title: Regula Lavater-Usteri mit ihrem elfjährigen Sohn Diethelm Lavater.
+creator: felix-maria-diogg
+created: 1792
+materials: [oil paint, canvas]
+dimensions: [104.5, 82.5]
+institution: swiss-national-museum
+wikidata_id: Q122834621
+metadata:
+  sources: [Wikidata Q122834621 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/bf/Regula_Lavater-Usteri_mit_Sohn_1792.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Regula_Lavater-Usteri_mit_Sohn_1792.jpg
+    license: Public domain
+    credit: Felix Maria Diogg
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q122834621
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q122834621
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q122834621
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q122834621
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q122834621

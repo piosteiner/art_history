@@ -1,0 +1,36 @@
+public_id: 135780
+title: Nature morte aux pommes
+creator: pierre-bonnard
+created: 1924
+materials: [oil paint, canvas]
+dimensions: [32, 49]
+institution: villa-flora
+wikidata_id: Q92640912
+metadata:
+  sources: [Wikidata Q92640912 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a8/Pierre_Bonnard_Still_Life_with_Apples.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_Still_Life_with_Apples.jpg
+    license: Public domain
+    credit: Pierre Bonnard
+sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q92640912
+  creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q92640912
+  materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q92640912
+  dimensions:
+    - accessed: 2026-12-09
+      property: P2048
+      wikidata: Q92640912
+  institution:
+    - accessed: 2026-12-09
+      property: P195
+      wikidata: Q92640912
