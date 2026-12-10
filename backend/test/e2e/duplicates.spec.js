@@ -119,6 +119,20 @@ test('different inventory numbers in one collection: two objects, however alike 
   sql("DELETE FROM artworks WHERE slug IN ('wl-test-a', 'wl-test-b')");
 });
 
+// 266: two artworks with the same material — the duplicate's row would collide with the kept one's
+test('merge two artworks that share a material: the material stays once, the merge goes through', async () => {
+  sql(`INSERT INTO artworks (slug, title) VALUES ('mat-merge-a', 'Material merge A'), ('mat-merge-b', 'Material merge B');
+       INSERT INTO glossary (slug, name, category) VALUES ('mat-merge-term', 'Merge test material', 'material');
+       INSERT INTO artwork_materials (artwork_id, term_id, position) VALUES
+         (entity_id('artwork', 'mat-merge-a'), entity_id('term', 'mat-merge-term'), 0),
+         (entity_id('artwork', 'mat-merge-b'), entity_id('term', 'mat-merge-term'), 0)`);
+  sql(`SELECT merge_entries('artwork', entity_id('artwork', 'mat-merge-a'), entity_id('artwork', 'mat-merge-b'))`);
+  expect(sql(`SELECT count(*) FROM artwork_materials WHERE term_id = entity_id('term', 'mat-merge-term')`)).toBe('1');
+  expect(sql(`SELECT count(*) FROM artworks WHERE slug = 'mat-merge-b'`)).toBe('0');
+  sql(`DELETE FROM artwork_materials WHERE term_id = entity_id('term', 'mat-merge-term');
+       DELETE FROM artworks WHERE slug = 'mat-merge-a'; DELETE FROM glossary WHERE slug = 'mat-merge-term'`);
+});
+
 // 151: institutions too — editor_scopes (094) points at them and the admin role may not change it
 test('merge an institution: its provenance steps and name move to the kept one', async ({ userA }) => {
   sql(`INSERT INTO institutions (slug, name) VALUES ('met-museum-dup', 'Met Museum');

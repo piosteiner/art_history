@@ -2,6 +2,39 @@
 
 Format: date — what — why — how to revert.
 
+## 2026-12-10
+
+### Provenance for the Swiss import from the museums' own records (data, migration 266)
+- **What:** (production, source import, as user pio) 2,222 provenance steps on 659 of the 901 works imported on
+  2026-12-09, each citing the exact museum record or report page with the museum's words as the note — 39 new sources
+  (one per collection database or report). Researched per museum (records read through the sites' own search endpoints,
+  the Internet Archive where a site refuses servers), drafted as JSON, converted to YAML (export → provenance appended →
+  import of only those files; converter in the session's scratchpad): Am Römerholz (bundessammlungen.ch "Provenienz"),
+  Kunstmuseum Basel and Bern (online collection + Bern's provenance reports 2016–2024, the Gurlitt database), Fondation
+  Beyeler (work pages, provenance tab), Sammlung Im Obersteg, Kunstmuseum Luzern (Sammlungskatalog), Langmatt (2024 report),
+  Bührle (the foundation's list of purchases), Kirchner Museum, St. Gallen and Bündner Kunstmuseum (provenance reports,
+  collection API), the FU Berlin "Entartete Kunst" database for the 1937 seizures; elsewhere (Kunst Museum Winterthur,
+  MAH, MCBA, FMAC, Solothurn, Tinguely, Rosengart, Planque) only the acquisition is published — one step. Not found
+  online: Zentrum Paul Klee (no provenance published), 38 Langmatt works (printed catalogue only), the Rosengart Picassos.
+  Conventions: unnamed private owners are gaps, firms are institutions, seizures `possessor` (084), deposits = lender as
+  owner + museum as custodian and `on_loan` (≈ 100 works); dates as the source writes them in the label ("1886?", "[1936]",
+  "mid-1970s"); facts the source doesn't state left out (acquisition years read off inventory numbers, dates of life
+  from memory). New owners: 329 people, 116 institutions (`auto_created` via provenance — on the Quality page; namesakes
+  checked by dates and context, e.g. Cornelius Gurlitt the grandfather 1850–1938 is a person of his own).
+- Corrections found on the way: holders — 7 works at Am Römerholz (not Reinhart am Stadtgarten), ≈ 25 moved between the
+  Winterthur collections, 3 Im Obersteg works, Manet's *Sailing Ships at Sea* now at the National Museum of Western Art,
+  Tokyo (sold by Bern 2019; "gurlitt-hoard" removed), no public holder for Signac's *Quai de Clichy* (restituted 2019),
+  Liebermann's *Seamstresses* (restituted 2000), Cézanne's *La Mer à l'Estaque* (sold by Langmatt 2023) and three works
+  that stayed with Bührle's heirs in 1960; ≈ 60 inventory numbers in the museums' form (seizure numbers, Lost Art ids and
+  URL-encoded numbers removed); six Friedrich works had the "artist" Borsch Supan Jahnig 1973 — the catalogue raisonné
+  carried Friedrich's Wikidata id (removed); FU Berlin seizure records moved from `web_url` to the other web page; two
+  Tinzenhorn entries merged; a Turner exhibition and the Alien creature deleted; the HR Giger Museum an institution.
+- Migration `266_merge_shared_materials.sql`: `merge_entries()` failed when both artworks list the same material
+  (primary key of `artwork_materials`) — the duplicate's shared rows are deleted first. E2E test in duplicates.spec.js.
+- **Why:** owner (2026-12-10): "add the provenance steps to the artworks. check the museums websites for the steps".
+- **Revert:** data — History → change sets of 2026-12-10 (source import / sql). Migration — re-create the function from
+  246's state (`git show` the previous definition) and delete `266_…` from `schema_migrations`.
+
 ## 2026-12-09
 
 ### Swiss art: museums, artists, collectors and works imported from Wikidata, facts cited from SIKART (content + scripts)
