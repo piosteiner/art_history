@@ -4,6 +4,17 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-11
 
+### Grimoire's login: pm2 started with a clean environment (other project, owner's request)
+- **What:** pm2 process `grimoire` deleted and started again from `/var/www/grimoire/ecosystem.config.js` without
+  `ADMIN_PASSWORD_HASH`, `ADMIN_USERNAME`, `GRIMOIRE_PROJECT_KEYS` in its environment; `pm2 save`. The values now come
+  only from `/var/www/grimoire/server/.env` (dotenv) — username and project keys were the same there, only the password
+  hash differed.
+- **Why:** the owner reset the grimoire password (`npm run set-password`) and still couldn't log in: an earlier start had
+  stored the old hash in pm2's saved environment, and dotenv never overrides a variable already set, so every restart
+  brought the old password back.
+- **Revert:** nothing to revert; if it happens again, `pm2 delete grimoire` and start it from a shell without those
+  variables (`env -u ADMIN_PASSWORD_HASH … pm2 start ecosystem.config.js && pm2 save`).
+
 ### Boards, step 2: related entries laid out, cards connected, timelines (frontend + piogino-shared/board; backend accepts timelines)
 - **What:** "Add related…" on a card now also offers an artwork's **provenance in order** (one card per owner, joined
   one to the next with when and how it passed — custodians, loans and other readings left out — starting under the work
