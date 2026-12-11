@@ -36,7 +36,7 @@ const nav = document.getElementById('nav')!;
   new ResizeObserver(setHeight).observe(header);
 }
 // "Sets": the shared study sets for visitors, the account's own once it is known to be logged in (account.ts)
-render(nav, html`<span class="nav-group"><a href="/">Explore</a><a href="/graph">Network</a><a href="/periods">Periods</a><a href="/quiz">Quiz</a><a href="/sets/shared" data-section="sets" class="nav-sets">Sets</a></span>
+render(nav, html`<span class="nav-group"><a href="/">Explore</a><a href="/graph">Network</a><a href="/periods">Periods</a><a href="/quiz">Quiz</a><a href="/sets/shared" data-section="sets" class="nav-sets">Sets</a><a href="/boards" data-section="boards">Boards</a></span>
   ${NAV.map((g) => html`<span class="nav-group" title="${g.title}">${g.plurals.map((p) => html`<a href="/${p}">${PLURAL_LABEL[p]}</a>`)}</span>`)}`);
 // phones: the menu folds behind a "Menu" button (style.css, ≤ 640 px) — opened and closed here, closed again after a link
 {
@@ -132,7 +132,7 @@ function onRoute(route: Route) {
   if (typeof cleanup === 'function') cleanup();
   cleanup = undefined;
   document.title = 'Art History';
-  const section = route.name === 'list' || route.name === 'detail' ? route.plural : route.name === 'explore' ? '' : route.name === 'graph' ? 'graph' : route.name === 'periods' ? 'periods' : route.name === 'quiz' ? 'quiz' : route.name === 'sets' ? 'sets' : null;
+  const section = route.name === 'list' || route.name === 'detail' ? route.plural : route.name === 'explore' ? '' : route.name === 'graph' ? 'graph' : route.name === 'periods' ? 'periods' : route.name === 'quiz' ? 'quiz' : route.name === 'sets' ? 'sets' : route.name === 'boards' ? 'boards' : null;
   nav.querySelectorAll('a').forEach((a) => a.classList.toggle('current', (a.dataset.section ? `/${a.dataset.section}` : a.getAttribute('href')) === `/${section ?? '-'}`));
 
   if (!firstRoute) queueMicrotask(focusHeading); // after the view's first render
@@ -185,6 +185,10 @@ function onRoute(route: Route) {
     case 'friends':
       document.title = 'Friends · Art History';
       cleanup = lazyView(() => import('./views/friends').then((m) => () => m.friendsPage(main, route)));
+      break;
+    case 'boards':
+      document.title = 'Boards · Art History';
+      cleanup = lazyView(() => import('./views/boards').then((m) => () => m.boardsPage(main, route)));
       break;
     case 'sets':
       document.title = 'Your study sets · Art History';

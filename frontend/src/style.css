@@ -1983,3 +1983,30 @@ a.tag.friend-shared:hover { border-color: var(--accent); }
 .selection-bar .set-menu-many { position: relative; }
 .my-set-form { display: flex; flex-wrap: wrap; gap: .4rem .6rem; align-items: center; margin: .4rem 0; }
 .sets-map { margin: .2rem 0 .8rem; }
+
+/* ---- boards (backend 268, src/views/boards.ts; the canvas: src/vendor/piogino-board) ---- */
+main.main-wide { max-width: none; padding-bottom: .75rem; }
+body.board-open .site-footer { display: none; }
+.boards-new { display: flex; gap: .5rem; flex-wrap: wrap; margin: 1rem 0 .25rem; }
+.boards-new input { flex: 1 1 320px; }
+.boards-list { list-style: none; padding: 0; margin: 1rem 0; }
+.boards-item { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .75rem; padding: .7rem 0; border-top: 1px solid var(--line); }
+.boards-name { font-weight: 600; font-size: 1.05rem; }
+.boards-actions { margin-left: auto; display: flex; gap: .75rem; }
+.board-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; margin-bottom: .6rem; }
+.board-title { font: 600 1.25rem/1.3 var(--serif); border: 1px solid transparent; background: transparent; color: var(--text);
+  padding: .15rem .4rem; border-radius: 6px; min-width: 12ch; flex: 0 1 34ch; }
+.board-title:hover, .board-title:focus { border-color: var(--line); background: var(--surface); }
+.board-title-shown { font-size: 1.25rem; margin: 0; }
+.board-bar-end { margin-left: auto; display: flex; gap: .5rem; align-items: center; }
+.board-full { display: inline-flex; align-items: center; padding: .45rem .7rem; }
+.board-share fieldset { border: 1px solid var(--line); border-radius: var(--radius); padding: .5rem 1rem .75rem; margin: 0 0 .6rem; background: var(--surface); }
+.board-vis { display: block; padding: .2rem 0; }
+.board-link { display: flex; gap: .5rem; margin: .5rem 0 0; }
+.board-link input { flex: 1; }
+.board-stage { position: relative; height: 70vh; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.board-stage:fullscreen { border: 0; border-radius: 0; height: 100vh; }
+/* the board in the site's colours (its own variables, set where it is mounted; two classes to come after its stylesheet) */
+.board-stage .pb-root.pb-root { --pb-bg: var(--bg); --pb-fg: var(--text); --pb-muted: var(--muted); --pb-panel: var(--surface);
+  --pb-card: var(--surface); --pb-border: var(--line); --pb-accent: var(--accent); --pb-shadow: var(--shadow); font-family: var(--sans); }
+.board-stage .pb-root.pb-root .pb-entry-title { font-family: var(--serif); }

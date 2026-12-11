@@ -4,6 +4,30 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-11
 
+### Boards: an endless canvas for logged-in accounts (migration 268, site /boards, piogino-shared/board)
+- **What:** a whiteboard on the site — `/boards` (own boards), `/boards/<id>` (the editor), `/boards/shared` (public
+  ones), `/boards/s/<code>` (one shared by link, read only; "Save a copy" when logged in). Texts, notes, shapes, images
+  (by address), frames, lines (solid / dashed / dotted, curved / angled / straight, arrowheads at either end, labels),
+  a 20 px grid with snapping, undo, copy/paste, light/dark (follows the site's theme), PNG/JSON export. The art history
+  part: a search over all entries (`/v1/search/text`) puts entries on as cards; a card's "Add related…" lists its
+  relationships, creators and holder by kind — the chosen ones come on around it with labelled arrows. The board itself
+  is a separate package, `/var/www/piogino-shared/board` (React Flow 13 / @xyflow/react, React 19, one ES module built
+  by esbuild), so the other sites can use it with their own adapter; the built files are vendored in
+  `frontend/src/vendor/piogino-board/` and loaded only on /boards. Backend: table `account_boards` (one owner, doc as
+  jsonb ≤ 2 MB, `version` for stale saves → 409, visibility private/link/public + `share_code`, `copied_from`; no API
+  grant, not audited, emptied in the test copy by `scripts/test-env.sh`), routes `src/admin/routes/site-boards.js` on the
+  admin host (`/site/boards…`, `/site/shared/boards…`; the doc is checked: known node kinds, ≤ 3,000 elements, picture
+  and link addresses http(s) only). Boards never change the database's entries (owner). Tests: `test/e2e/site-boards.spec.js`,
+  `frontend/tests/boards.spec.ts`.
+- **Why:** owner — "a miro board or similar … for the art history project an omni search from which a database entry
+  can be added, then clicking that entry choose relationships to create a curated map of objects, people, events";
+  the same tool later for Adenai (an NPC timeline) and the grimoire (mood boards); only logged-in accounts make boards,
+  and they can be shared.
+- **Revert:** drop the nav/menu links (`frontend/src/main.ts`, `account.ts`), the `boards` route (`router.ts`),
+  `views/boards.ts`, `board-adapter.ts`, `vendor/piogino-board/`, the board functions in `api.ts` and the boards part of
+  `style.css`; remove the two `router.use` lines for boards in `src/admin/routes/site-account.js` and the
+  `/site/boards` body parser in `src/admin/index.js`; `DROP TABLE account_boards` (migration stays applied).
+
 ### Search: words written together or apart (migration 267)
 - **What:** the full-text search (`/v1/search/text`, the site's /search) also tries the query's other spellings —
   `search_spellings()` / `search_spelling_query()`: two neighbouring words joined ("furu ike" → furuike, "kunst haus" →

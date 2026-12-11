@@ -1,0 +1,150 @@
+// Boards on the site (views/boards.ts, board-adapter.ts; backend routes/site-boards.js, 268): the admin host is a
+// stand-in (playwright.config.ts: VITE_ADMIN_BASE=http://admin.test) answered here by a small in-memory account; the
+// database's search and entries come from the live API through the dev server's proxy, read only.
+import type { Page, Route } from '@playwright/test';
+import { expect, test } from './fixtures';
+
+interface FakeBoard { id: string; title: string; doc: { v: 1; nodes: { type: string; data: Record<string, unknown> }[]; edges: unknown[] }; version: number; visibility: 'private' | 'link' | 'public'; share_code: string | null }
+const CODE = 'BoArD0123456';
+
+async function account(page: Page, { login = true, clash = false } = {}) {
+  const boards: FakeBoard[] = [];
+  const saves: FakeBoard['doc'][] = [];
+  let conflict = clash;
+  let next = 1;
+  const others: FakeBoard = { id: '90', title: 'Arles 1888', version: 3, visibility: 'link', share_code: CODE,
+    doc: { v: 1, nodes: [{ id: 'n', type: 'note', position: { x: 0, y: 0 }, width: 200, height: 200, data: { text: 'The yellow house' } }] as never, edges: [] } };
+  const json = (route: Route, body: unknown, status = 200) => route.fulfill({ status, contentType: 'application/json', body: JSON.stringify(body),
+    headers: { 'access-control-allow-origin': new URL(page.url() || 'http://localhost:5180').origin, 'access-control-allow-credentials': 'true' } });
+  const meta = (b: FakeBoard) => ({ id: b.id, title: b.title, node_count: b.doc.nodes.length, visibility: b.visibility, share_code: b.share_code, created_at: '2026-12-11T10:00:00Z', updated_at: '2026-12-11T10:00:00Z' });
+  await page.route(/^http:\/\/admin\.test\/site\//, async (route) => {
+    const req = route.request();
+    if (req.method() === 'OPTIONS') return route.fulfill({ status: 204, headers: { 'access-control-allow-origin': new URL(page.url()).origin, 'access-control-allow-credentials': 'true' } });
+    const path = new URL(req.url()).pathname.replace(/^\/site/, '');
+    const form = new URLSearchParams(req.postData() ?? '');
+    if (path.startsWith('/shared/boards/')) {
+      const code = path.split('/')[3];
+      if (code !== CODE) return json(route, { error: 'not_found' }, 404);
+      if (path.endsWith('/copy')) {
+        if (!login) return json(route, { error: 'not_logged_in' }, 401);
+        const b: FakeBoard = { ...others, id: String(next++), title: `${others.title} (copy)`, visibility: 'private', share_code: null };
+        boards.push(b);
+        return json(route, { board: { ...meta(b), doc: b.doc, version: 1 } }, 201);
+      }
+      return json(route, { board: { title: others.title, owner: 'Hanna', doc: others.doc, node_count: 1, updated_at: '2026-12-10T10:00:00Z', mine: false } });
+    }
+    if (!login) return json(route, { error: 'not_logged_in' }, 401);
+    if (path === '/me') return json(route, { username: 'tester', role: 'member', cms: false, public_name: 'Tester' });
+    if (path === '/boards' && req.method() === 'GET') return json(route, { boards: boards.map(meta) });
+    if (path === '/boards' && req.method() === 'POST') {
+      const b: FakeBoard = { id: String(next++), title: form.get('title')!, doc: { v: 1, nodes: [], edges: [] }, version: 1, visibility: 'private', share_code: null };
+      boards.push(b);
+      return json(route, { board: { ...meta(b), doc: b.doc, version: 1 } }, 201);
+    }
+    const m = /^\/boards\/(\d+)(\/share|\/delete|\/copy)?$/.exec(path);
+    const b = m ? boards.find((x) => x.id === m[1]) : undefined;
+    if (!m || !b) return json(route, { error: 'not_found' }, 404);
+    if (m[2] === '/share') { b.visibility = form.get('visibility') as FakeBoard['visibility']; b.share_code = b.visibility === 'private' ? null : CODE; return json(route, { visibility: b.visibility, share_code: b.share_code }); }
+    if (m[2] === '/delete') { boards.splice(boards.indexOf(b), 1); return route.fulfill({ status: 204, headers: { 'access-control-allow-origin': new URL(page.url()).origin, 'access-control-allow-credentials': 'true' } }); }
+    if (req.method() === 'GET') return json(route, { board: { ...meta(b), doc: b.doc, version: b.version } });
+    if (form.has('title')) b.title = form.get('title')!;
+    if (form.has('doc')) {
+      if (conflict) { conflict = false; b.version += 5; return json(route, { error: 'changed_elsewhere', board: { version: b.version, updated_at: '2026-12-11T11:00:00Z' } }, 409); }
+      if (form.get('version') !== String(b.version)) return json(route, { error: 'changed_elsewhere', board: { version: b.version } }, 409);
+      b.doc = JSON.parse(form.get('doc')!) as FakeBoard['doc'];
+      b.version++;
+      saves.push(b.doc);
+    }
+    return json(route, { board: { id: b.id, title: b.title, version: b.version, updated_at: '2026-12-11T11:00:00Z', node_count: b.doc.nodes.length } });
+  });
+  return { boards, saves };
+}
+
+test('logged out: what boards are, and a log-in', async ({ page }) => {
+  await account(page, { login: false });
+  await page.goto('/boards');
+  await expect(page.locator('h1')).toHaveText('Boards');
+  await expect(page.locator('.boards-page')).toContainText('endless canvas');
+  await expect(page.getByRole('link', { name: 'Log in' }).first()).toBeVisible();
+});
+
+test('a board: made, an entry found and added with its relationships, a note — saved as it changes', async ({ page }) => {
+  const { boards, saves } = await account(page);
+  await page.goto('/boards');
+  await page.getByLabel('Name of a new board').fill('Van Gogh in Arles');
+  await page.getByRole('button', { name: 'Create' }).click();
+  await expect(page).toHaveURL(/\/boards\/1$/);
+  await expect(page.locator('.board-title')).toHaveValue('Van Gogh in Arles');
+  await expect(page.locator('.pb-root')).toBeVisible();
+  // the database's search on the board (live API)
+  await page.getByRole('button', { name: 'Add from the database (Ctrl+K)' }).click();
+  await page.locator('.pb-search input').fill('Vincent van Gogh');
+  await expect(page.locator('.pb-hits li').first()).toContainText('Gogh');
+  await page.locator('.pb-search input').press('Enter');
+  await page.keyboard.press('Escape');
+  const card = page.locator('.pb-entry').first();
+  await expect(card).toContainText('Artist');
+  // its relationships, grouped; two of them onto the board with labelled lines
+  await card.getByRole('button', { name: /Add related/ }).click();
+  const drawer = page.locator('.pb-related');
+  await expect(drawer.locator('li').first()).toBeVisible();
+  await drawer.locator('li input[type=checkbox]').nth(0).check();
+  await drawer.locator('li input[type=checkbox]').nth(1).check();
+  await drawer.getByRole('button', { name: 'Add (2)' }).click();
+  await expect(page.locator('.pb-entry')).toHaveCount(3);
+  await expect(page.locator('.pb-line-label')).toHaveCount(2);
+  await drawer.getByRole('button', { name: 'Cancel' }).click();
+  // a note of one's own
+  await page.locator('.react-flow__pane').click({ position: { x: 60, y: 60 } });
+  await page.keyboard.press('n');
+  await page.locator('.react-flow__pane').click({ position: { x: 120, y: 120 } });
+  await page.keyboard.type('Gauguin arrives in October');
+  await page.keyboard.press('Escape');   // ends the writing
+  // saved a moment later, with the version it was based on
+  await expect.poll(() => saves.at(-1)?.nodes.length ?? 0).toBe(4);
+  const last = saves.at(-1)!;
+  expect(last.nodes.filter((n) => n.type === 'entry')).toHaveLength(3);
+  expect(JSON.stringify(last)).toContain('Gauguin arrives in October');
+  expect(last.edges).toHaveLength(2);
+  await expect(page.locator('.board-status')).toHaveText('Saved');
+  // the name
+  await page.locator('.board-title').fill('Arles, 1888');
+  await page.locator('.board-title').press('Enter');
+  await expect.poll(() => boards[0].title).toBe('Arles, 1888');
+});
+
+test('sharing: by link, the link shown; a shared board read only, "Save a copy" for another account', async ({ page }) => {
+  await account(page);
+  await page.goto('/boards');
+  await page.getByLabel('Name of a new board').fill('To share');
+  await page.getByRole('button', { name: 'Create' }).click();
+  await page.getByRole('button', { name: /^Share/ }).click();
+  await page.getByLabel(/Anyone with the link/).check();
+  await expect(page.getByLabel('Link to the board')).toHaveValue(new RegExp(`/boards/s/${CODE}$`));
+  // someone else's board by its link: to look at, no tools
+  await page.goto(`/boards/s/${CODE}`);
+  await expect(page.locator('.board-title-shown')).toHaveText('Arles 1888');
+  await expect(page.locator('.pb-note')).toContainText('The yellow house');
+  await expect(page.locator('.pb-toolbar')).toHaveCount(0);
+  await expect(page.locator('.pb-badge')).toHaveText('View only');
+  await page.getByRole('button', { name: 'Save a copy' }).click();
+  await expect(page).toHaveURL(/\/boards\/\d+$/);
+  await expect(page.locator('.board-title')).toHaveValue('Arles 1888 (copy)');
+  await expect(page.locator('.pb-toolbar')).toBeVisible();
+});
+
+test('saved in another window meanwhile: asked, and "Load the other version" shows it', async ({ page }) => {
+  await account(page, { clash: true });
+  await page.addLocatorHandler(page.locator('dialog.site-dialog[open]'), async (d) => { await d.locator('.site-dialog-ok').click(); });
+  await page.goto('/boards');
+  await page.getByLabel('Name of a new board').fill('Clash');
+  await page.getByRole('button', { name: 'Create' }).click();
+  await expect(page.locator('.pb-root')).toBeVisible();
+  await page.keyboard.press('n');
+  await page.locator('.react-flow__pane').click({ position: { x: 200, y: 200 } });
+  await page.keyboard.type('mine');
+  await page.keyboard.press('Escape');   // ends the writing
+  // the stand-in refuses the first save (409); loading the other version brings the board as stored — empty
+  await expect(page.locator('.board-status')).toHaveText('Saved');
+  await expect(page.locator('.pb-note')).toHaveCount(0);
+});

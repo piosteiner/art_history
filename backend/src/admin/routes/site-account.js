@@ -19,6 +19,7 @@
 //   GET  /site/thumbs                           {images: {slug: address}} — works with only this account's images
 //   /site/sets/…                                study sets and their index cards (routes/site-sets.js, 218)
 //   /site/shared/…                              shared study sets — no login needed to look and learn (219)
+//   /site/boards/…, /site/shared/boards/…       the account's boards and shared ones (routes/site-boards.js, 268)
 //   POST /site/logout                           ends the session (the CMS's too: it is the same one)
 // The images themselves: GET /private-images/:id (routes/private-images.js), owner-only as before.
 const express = require('express');
@@ -54,9 +55,11 @@ router.use(passwordGate(['/me', '/logout', '/account/password'], (req, res) => r
 // study sets (218): the account's own lists of entries and their index cards (routes/site-sets.js)
 router.use('/sets', require('./site-sets'));
 // shared sets (219): anyone with the link, logged in or not
+router.use('/shared/boards', require('./site-boards').shared);   // shared boards (268): anyone with the link
 router.use('/shared', require('./site-sets').shared);
 router.use('/friends', require('./site-friends'));   // friends and chat (224)
 router.use('/views', require('./site-views'));       // the account's own start-map views (227)
+router.use('/boards', require('./site-boards'));     // the account's boards (268)
 
 // emotes in the chats (240): name → picture, the same for everyone; kept a minute in memory
 let emoteCache = null;

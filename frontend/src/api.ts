@@ -394,6 +394,27 @@ export const updateMyView = (id: string, data: { name?: string; description?: st
   account<{ view: MyView }>(`/views/${id}`, form(Object.fromEntries(Object.entries(data).filter(([, v]) => v !== undefined)) as Record<string, string>)).then((r) => r?.view ?? null);
 export const deleteMyView = (id: string) => account<null>(`/views/${id}/delete`, form({}));
 export const copyOwnSet = (id: string) => account<{ set: { id: string; name: string } }>(`/sets/${id}/copy`, form({})).then((r) => r?.set ?? null);
+// an account's boards (backend 268, routes/site-boards.js): the piogino-board doc as JSON, saved whole with its version
+export interface BoardMeta { id: string; title: string; node_count: number; visibility: 'private' | 'link' | 'public'; share_code: string | null; created_at: string; updated_at: string }
+export interface BoardFull extends BoardMeta { doc: unknown; version: number }
+export interface SharedBoard { id?: string; title: string; owner: string | null; doc: unknown; node_count: number; updated_at: string; mine: boolean }
+export interface PublicBoard { title: string; owner: string | null; node_count: number; updated_at: string; share_code: string }
+export const getBoards = () => account<{ boards: BoardMeta[] }>('/boards').then((r) => r?.boards ?? null);
+export const createBoard = (title: string) => account<{ board: BoardFull }>('/boards', form({ title })).then((r) => r?.board ?? null);
+export const getBoard = (id: string) => account<{ board: BoardFull }>(`/boards/${id}`).then((r) => r?.board ?? null);
+/** `doc` with the version it was based on; a 409 (ApiError, body.board.version) = another window saved meanwhile */
+export const saveBoard = (id: string, data: { title?: string; doc?: string; version?: number }) =>
+  account<{ board: { id: string; title: string; version: number; updated_at: string; node_count: number } }>(`/boards/${id}`,
+    form(Object.fromEntries(Object.entries(data).filter(([, v]) => v !== undefined).map(([k, v]) => [k, String(v)])))).then((r) => r?.board ?? null);
+/** The last changes when the page is closed: sent without waiting for an answer (refused if another window saved meanwhile). */
+export const saveBoardBeacon = (id: string, doc: string, version: number) =>
+  (ADMIN && navigator.sendBeacon ? navigator.sendBeacon(`${ADMIN}/site/boards/${id}`, new URLSearchParams({ doc, version: String(version) })) : false);
+export const shareBoard = (id: string, visibility: BoardMeta['visibility']) => account<{ visibility: BoardMeta['visibility']; share_code: string | null }>(`/boards/${id}/share`, form({ visibility }));
+export const copyBoard = (id: string) => account<{ board: BoardFull }>(`/boards/${id}/copy`, form({})).then((r) => r?.board ?? null);
+export const deleteBoard = (id: string) => account<null>(`/boards/${id}/delete`, form({}));
+export const getSharedBoard = (code: string) => account<{ board: SharedBoard }>(`/shared/boards/${code}`).then((r) => r?.board ?? null);
+export const getPublicBoards = () => account<{ boards: PublicBoard[] }>('/shared/boards').then((r) => r?.boards ?? []);
+export const copySharedBoard = (code: string) => account<{ board: BoardFull }>(`/shared/boards/${code}/copy`, form({})).then((r) => r?.board ?? null);
 /** Whether "Create an account" is offered (asked only where an account is the point: /sets, /account). */
 export const getSignup = () => account<{ open: boolean; url: string }>('/signup');
 /** The admin host's sign-up form, back to `next` (an address of this site) afterwards. */

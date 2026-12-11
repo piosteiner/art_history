@@ -310,6 +310,18 @@ The address keeps them (`?has=born_in:places/switzerland,nationality:polities/sw
 the list keeps the slugs `/v1/relations/<plural>` lets through, the text search works within them
 (`src/relation-filter.ts`, mounted by `views/list.ts`).
 
+## Boards (268, 2026-12-11)
+- `/boards` (logged in): the account's boards — new, copy, delete; `/boards/shared` the public ones; `/boards/<id>` the
+  editor; `/boards/s/<code>` a board shared by link or public, read only ("Edit" for its owner, "Save a copy" for others).
+- The canvas is the shared package `/var/www/piogino-shared/board` (React Flow); its build (`npm run build` there) goes
+  to `src/vendor/piogino-board/` — copy all three files after every change and commit them here. `src/views/boards.ts`
+  mounts it lazily (only /boards loads React), passes the theme and saves the board 1.2 s after a change (8 s when only
+  the view moved; the last change by `sendBeacon` when the page is left); a save based on an older version is refused
+  (409) and asks "Load the other version" / "Keep mine".
+- `src/board-adapter.ts` = what the board knows of this site: search (`/v1/search/text`), an entry's relationships for
+  "Add related…" (`getEntity` + previews), type names and colours. Boards don't change entries.
+- The site's base button and input styles reach into the board — `board.css` sets every control's look itself.
+
 ## A selection into a study set or onto the start map (265, 2026-12-09)
 - A list narrowed by a search or a filter shows a bar above it: "These 41:" · **Show on the start map →** (the
   entries as the pickers' choices, `mapAddress()` — a short `/?v=` address above 300 characters) · **+ Add to a set**
