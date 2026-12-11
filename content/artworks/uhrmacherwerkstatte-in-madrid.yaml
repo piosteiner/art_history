@@ -16,6 +16,82 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Uhrmacherwerkst%C3%A4tte_in_Madrid_-_1879.jpeg
     license: Public domain
     credit: Ferdinand Hodler
+provenance:
+  - owner: person/ch-laderach
+    place: bern
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4532
+        note: '"Ch. Läderach, Bern"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/galerie-moos
+    role: dealer
+    acquired: 1911-05
+    method: purchase
+    place: geneva
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4532
+        note: '"Galerie Moos, Genf, Ankauf 5-1911"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/galerie-thannhauser
+    role: dealer
+    acquired: 1911
+    place: munich
+    label: Moderne Galerie Thannhauser, Munich; documented 1911
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4532
+        note: '"Moderne Galerie Thannhauser, München, nachgewiesen 1911"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: person/willy-russ
+    acquired: 1923 or earlier
+    place: neuchatel
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4532
+        note: '"Willy Russ-Young, Neuenburg, nachgewiesen 1923 … Dort ist als Vorbesitzer Willy Russ-Young genannt, der das Bild seit 1923 besessen hatte."'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/galerie-fischer
+    role: agent
+    acquired: 1931-08-19
+    ended: 1931-08-19
+    method: auction
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4532
+        note: '"Galerie Fischer, Luzern, 19.08.1931 (Auktion)"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/galerie-fischer
+    role: agent
+    acquired: 1935-09-07
+    ended: 1935-09-07
+    method: auction
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4532
+        note: '"Galerie Fischer, Luzern, 07.09.1935 (Auktion)"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/gottfried-keller-stiftung
+    acquired: 1935/1936
+    method: purchase
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4532
+        note: '"Gottfried Keller-Stiftung, 1936 … Das Gemälde wurde 1935 von der Gottfried Keller-Stiftung bei der Galerie Fischer erworben"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 1936
+    place: lucerne
+    label: deposit of the Gottfried Keller-Stiftung
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4532
+        note: '"Kunstmuseum Luzern, Eigentum der Schweizerischen Eidgenossenschaft, Gottfried Keller-Stiftung, Bern | Eingangsjahr:1936"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -4,6 +4,8 @@ creator: pierre-bonnard
 created: 1914
 dimensions: [36, 45]
 institution: villa-flora
+inventory_number: HJS 11
+on_loan: true
 wikidata_id: Q92640895
 metadata:
   sources: [Wikidata Q92640895 (retrieved 2026-12-09)]
@@ -12,6 +14,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_Flowers_1914_3.jpg
     license: Public domain
     credit: Pierre Bonnard
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93101/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -23,6 +23,71 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Enchanted_boy_(ca._1909)_-_Ferdinand_Hodler_(Kunstmuseum_Luzern).jpg
     license: Public domain
     credit: Paradise Chronicle
+provenance:
+  - owner: person/henry-b-simms
+    acquired: 1918
+    ended: 1922
+    place: hamburg
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1785
+        note: '"Henry B. Simms, Hamburg, 1918-1922"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: person/henry-b-simms
+    role: estate
+    acquired: 1922
+    ended: 1930
+    method: inheritance
+    place: hamburg
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1785
+        note: '"Erben Henry B. Simms, Hamburg, 1922-1930"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-cassirer
+    role: agent
+    numbers:
+      - kind: lot
+        number: "50"
+    acquired: 1930-11-14
+    ended: 1930-11-14
+    method: auction
+    place: berlin
+    label: joint sale Paul Cassirer and Hugo Helbing (as 'Stehender Knabe'); also institution/hugo-helbing
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1785
+        note: '"Paul Cassirer und Hugo Helbing, Berlin, 14.11.1930, Lot 50 (Stehender Knabe)"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/galerie-thannhauser
+    role: dealer
+    acquired: 1932
+    ended: 1932
+    place: lucerne
+    label: Lucerne branch (Moderne Galerie Heinrich Thannhauser)
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1785
+        note: '"Moderne Galerie Heinrich Thannhauser, Luzern, [1932] … In diesem Jahr wurde das Bild bei der Luzerner Galerie Thannhauser angeboten und in Privatbesitz verkauft"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: person/monica-widmer
+    acquired: 1998 or earlier
+    ended: 2012
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1785
+        note: '"Monica Widmer, Luzern, spätestens seit 1998 … aus dem Nachlass der 2012 verstorbenen Luzernerin Monica Widmer"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    acquired: 2016
+    method: gift
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1785
+        note: '"Kunstmuseum Luzern, Schenkung Monica Widmer 2016"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

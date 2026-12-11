@@ -33,8 +33,9 @@ created_span: uncertain
 materials: [oil paint, canvas]
 dimensions: [116.5, 299]
 institution: kunstmuseum-bern
-inventory_number: G 248, 1901
+inventory_number: G 0248
 web_url: https://archive.kunstmuseumbern.ch/en/see/collection/videos-higlights-collection/ferdinand-hodler-the-night-271.html
+on_loan: true
 wikidata_id: Q46352560
 metadata:
   sources: [Wikidata Q46352560 (retrieved 2026-12-09)]
@@ -56,6 +57,32 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Ferdinand_Hodler_005.jpg
     license: Public domain
     credit: Ferdinand Hodler
+provenance:
+  - owner: artist/ferdinand-hodler
+    acquired: 1889/1890
+    ended: 1901
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/82434/
+        note: '"1889/1890 – 1901 Ferdinand Hodler (...) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/staat-bern-kanton-bern
+    acquired: 1901
+    method: purchase
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/82434/
+        note: '"seit 1901 Staat Bern, Bern [Staat], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    role: custodian
+    acquired: 1901
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/82434/
+        note: '"seit 1901 Kunstmuseum Bern, Bern [Museum], Verwahrung/Depositum"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

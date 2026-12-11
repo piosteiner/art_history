@@ -20,6 +20,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Sous-bois.jpeg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1926
+    method: purchase
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/5861/
+        note: '"Kunst Museum Winterthur, Ankauf, 1926"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

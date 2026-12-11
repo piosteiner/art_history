@@ -11,6 +11,68 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:%27Eurydike_bitten_by_a_snake%27_by_Angelika_Kaufmann.jpg
     license: Public domain
     credit: Paradise Chronicle
+provenance:
+  - owner: person/james-birchall
+    acquired: 1788-02-02
+    ended: 1794 or earlier
+    method: commission
+    place: london
+    certainty: probable
+    price:
+      amount: 30
+      currency: GBP
+      note: 30 guineas
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9658
+        note: '"Mögl. James Birchall (o. D.–1794), London, wohl als Auftragswerk von der Künstlerin für 30 Guineas erworben, 2. Februar 1788-spätestens 1794"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9658, Inv. 13208.000.2021
+        accessed: 2026-12-10
+  - owner: person/edward-george-spencer-churchill
+    acquired: 1924
+    acquired_label: "[1924]"
+    certainty: probable
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9658
+        note: '"Ev. Edward George Spencer-Churchill (1876–1964), Blockley, Transaktion unbekannt, [1924]"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9658, Inv. 13208.000.2021
+        accessed: 2026-12-10
+  - owner: institution/phillips-de-pury-luxembourg
+    role: agent
+    numbers:
+      - kind: lot
+        number: "1"
+    acquired: 2002-03-18
+    ended: 2002-03-18
+    method: auction
+    place: zurich
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9658
+        note: '"Auktion Phillips, de Pury & Luxembourg, Zürich, eingeliefert von unbekannt, London (Lot 1 «Eurydike»), 18. März 2002"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9658, Inv. 13208.000.2021
+        accessed: 2026-12-10
+  - owner: person/johannes-fulda
+    acquired: 2002-03-18
+    ended: 2021
+    method: auction
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9658
+        note: '"Dr. Johannes Fulda (*1937), Kilchberg/Maienfeld, erworben auf der Auktion … 2002-03-18-2021"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9658, Inv. 13208.000.2021
+        accessed: 2026-12-10
+  - owner: institution/bundner-kunstmuseum
+    acquired: 2021
+    method: gift
+    place: chur
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9658
+        note: '"Bündner Kunstmuseum, Chur, erhalten als Schenkung von Dr. Johannes Fulda, Maienfeld/Kilchberg, seit 2021"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9658, Inv. 13208.000.2021
+        accessed: 2026-12-10
 sources:
   creator:
     - accessed: 2026-12-09

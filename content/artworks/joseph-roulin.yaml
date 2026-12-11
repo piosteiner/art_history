@@ -19,6 +19,7 @@ created: 1888
 materials: [oil paint, canvas]
 dimensions: [65, 54]
 institution: kunstmuseum-winterthur
+inventory_number: KV 868
 wikidata_id: Q26220271
 metadata:
   sources: [Wikidata Q26220271 (retrieved 2026-12-09)]
@@ -40,6 +41,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Bildnis_Joseph_Roulin.jpeg
     license: Public domain
     credit: Vincent van Gogh
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1955
+    method: gift
+    label: Schenkung der Erben von Georg Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/1098/
+        note: '"Kunst Museum Winterthur, Schenkung der Erben von Georg Reinhart, 1955"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

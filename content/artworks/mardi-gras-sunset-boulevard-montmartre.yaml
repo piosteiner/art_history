@@ -49,6 +49,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Pissarro_-_Der_Boulevard_Montmartre,_Faschingdienstag,_bei_Sonnenuntergang.jpeg
     license: Public domain
     credit: Camille Pissarro
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1947
+    method: purchase
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/9320/
+        note: '"Kunst Museum Winterthur, Ankauf, 1947"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   parent:
     - accessed: 2026-12-09

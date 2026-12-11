@@ -10,6 +10,74 @@ web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?wer
 wikidata_id: Q135642539
 metadata:
   sources: [Wikidata Q135642539 (retrieved 2026-12-09)]
+provenance:
+  - owner: person/jerome-friedmann
+    acquired: 1912
+    ended: 1916
+    place: hamburg
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1850
+        note: '"1912-1916 Jérôme Friedmann, Hamburg [1]"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/rudolph-lepke-s-kunst-auctions-haus
+    role: agent
+    not_sold: true
+    numbers:
+      - kind: lot
+        number: "82"
+    acquired: 1912-10-29
+    ended: 1912-10-29
+    method: auction
+    place: berlin
+    certainty: probable
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1850
+        note: "\"29.10.1912 Rudolph Lepke's Kunst-Auction-Haus, Berlin, Lot 82 [2] … [2] … Wahrscheinlich nicht verkauft und zurück an Friedmann\""
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/rudolph-lepke-s-kunst-auctions-haus
+    role: agent
+    numbers:
+      - kind: lot
+        number: "44"
+    acquired: 1916-10-10
+    ended: 1916-10-10
+    method: auction
+    place: berlin
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1850
+        note: "\"10.10.1916 Rudolph Lepke's Kunst-Auctions-Haus, Berlin, Lot 44 [3]\""
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: person/julius-gugger
+    ended: 1950
+    method: purchase
+    place: basel
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1850
+        note: '"Bis 1950 Julius Gugger, Basel, erworben aus deutschem Privatbesitz [5]"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/gottfried-keller-stiftung
+    acquired: 1950
+    method: purchase
+    direct: true
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1850
+        note: '"Seit 1950 Schweizerische Eidgenossenschaft, Sammlung der Gottfried Keller-Stiftung, erworben von Julius Gugger, Basel [6]"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 1950
+    place: lucerne
+    label: deposit of the Gottfried Keller-Stiftung
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1850
+        note: '"Eingangsjahr Kunstmuseum Luzern 1950"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -4,8 +4,8 @@ creator: ferdinand-hodler
 created: 1887
 materials: [oil paint, canvas]
 dimensions: [128]
-institution: kunst-museum-winterthur-reinhart-am-stadtgarten
-inventory_number: Inv. 307
+institution: kunstmuseum-winterthur
+inventory_number: KV 307
 web_url: https://recherche.sik-isea.ch/it/sik:work-6008348/in/catalogues.hodler/work/tiles?0.0.type=work&0.0.sikapi:is_part_of_work_group=sik:work-12770175&0.type=work
 wikidata_id: Q132858793
 metadata:
@@ -15,6 +15,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Hodler,_Ferdinand_-_Der_Lebensm%C3%BCde.jpg
     license: Public domain
     credit: Ferdinand Hodler
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1899
+    method: purchase
+    label: Ankauf mit Bundessubvention
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/3085/
+        note: '"Kunst Museum Winterthur, Ankauf mit Bundessubvention, 1899"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

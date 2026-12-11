@@ -19,6 +19,7 @@ created: 1642
 materials: [oil paint, panel]
 dimensions: [38.5, 30]
 institution: kunstmuseum-winterthur
+inventory_number: G.2021.2
 wikidata_id: Q56144871
 metadata:
   sources: [Wikidata Q56144871 (retrieved 2026-12-09)]
@@ -27,6 +28,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Pieter_Verbeeck_-_A_Rider_in_Oriental_Dress_halting_in_a_Grotto_with_his_Horse_and_his_Dog.jpg
     license: Public domain
     credit: Pieter Cornelisz Verbeeck
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 2021
+    method: purchase
+    label: Ankauf mit Mitteln des Jakob Briner-Fonds
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/76495/
+        note: '"Kunst Museum Winterthur, Ankauf mit Mitteln des Jakob Briner-Fonds, 2021"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

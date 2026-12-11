@@ -3,6 +3,8 @@ title: Fête nationale au Havre
 creator: albert-marquet
 created: 1906
 institution: villa-flora
+inventory_number: HJS 45
+on_loan: true
 wikidata_id: Q47467146
 metadata:
   sources: [Wikidata Q47467146 (retrieved 2026-12-09)]
@@ -11,6 +13,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:National_Holiday_at_Le_Havre_Albert_Marquet_(1906).jpg
     license: Public domain
     credit: Albert Marquet
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93133/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

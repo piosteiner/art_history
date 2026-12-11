@@ -13,6 +13,7 @@ dimensions: [155, 212]
 institution: mcba-lausanne
 inventory_number: 2016-067
 web_url: https://www.mcba.ch/collection/la-tarentelle-1799
+on_loan: true
 wikidata_id: Q141401466
 metadata:
   sources: [Wikidata Q141401466 (retrieved 2026-12-09)]
@@ -21,6 +22,42 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Tarentelle_-_Jacques_Sablet.jpg
     license: Public domain
     credit: Jacques Sablet
+provenance:
+  - owner: artist/jacques-sablet
+    acquired: 1799
+    method: creation
+    sources:
+      - url: https://www.mcba.ch/collection/la-tarentelle-1799
+        note: "\"acquiert La tarentelle après le décès de l'artiste\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: person/joseph-fesch
+    acquired: 1803 or later
+    method: purchase
+    price:
+      amount: 6000
+      currency: FRF
+      note: six mille francs
+    sources:
+      - url: https://www.mcba.ch/collection/la-tarentelle-1799
+        note: "\"le cardinal Joseph Fesch, oncle de Napoléon Bonaparte et l'un des plus grands collectionneurs de son temps, acquiert La tarentelle après le décès de l'artiste, pour la somme – astronomique à l'époque – de six mille francs.\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/gottfried-keller-stiftung
+    acquired: 2016 or earlier
+    sources:
+      - url: https://www.mcba.ch/collection/la-tarentelle-1799
+        note: '"Dépôt de la Fondation Gottfried Keller, Office fédéral de la culture, Berne, 2016"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    role: custodian
+    acquired: 2016
+    sources:
+      - url: https://www.mcba.ch/collection/la-tarentelle-1799
+        note: '"Dépôt de la Fondation Gottfried Keller, Office fédéral de la culture, Berne, 2016"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

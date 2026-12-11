@@ -16,6 +16,66 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Matisse_-_Carra,_517.jpg
     license: Public domain
     credit: Henri Matisse
+provenance:
+  - owner: artist/henri-matisse
+    ended: 1949
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/interieur-mit-schwarzem-farn
+        note: '"Pierre Matisse Gallery, New York (vom Künstler) (seit 1949)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.79.1
+        accessed: 2026-12-10
+  - owner: institution/pierre-matisse-gallery
+    role: dealer
+    acquired: 1949
+    direct: true
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/interieur-mit-schwarzem-farn
+        note: '"Pierre Matisse Gallery, New York (vom Künstler) (seit 1949)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.79.1
+        accessed: 2026-12-10
+  - owner: person/otto-preminger
+    acquired: 1966 or earlier
+    ended: 1970 or later
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/interieur-mit-schwarzem-farn
+        note: '"Otto Preminger, New York (spätestens seit 1966 bis mindestens 1970)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.79.1
+        accessed: 2026-12-10
+  - owner: institution/richard-l-feigen-co
+    role: dealer
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/interieur-mit-schwarzem-farn
+        note: '"Richard L. Feigen & Co., New York (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.79.1
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1979
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/interieur-mit-schwarzem-farn
+        note: '"Sammlung Beyeler, Basel (seit 1979)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.79.1
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1991
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/interieur-mit-schwarzem-farn
+        note: '"Beyeler-Stiftung, Basel (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.79.1
+        accessed: 2026-12-10
 sources:
   parent:
     - accessed: 2026-12-09

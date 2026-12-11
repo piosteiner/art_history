@@ -16,6 +16,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vuillard_-_Salomon_and_Cogeval,_XII-194.png
     license: Public domain
     credit: Édouard Vuillard
+provenance:
+  - owner: person/laure-rochat
+    ended: 1999
+    sources:
+      - url: https://www.mcba.ch/collection/madame-hessel-et-lulu-a-la-porte-fenetre/
+        note: '"Legs de Laure Rochat, 1999"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    acquired: 1999
+    method: bequest
+    sources:
+      - url: https://www.mcba.ch/collection/madame-hessel-et-lulu-a-la-porte-fenetre/
+        note: '"Legs de Laure Rochat, 1999"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

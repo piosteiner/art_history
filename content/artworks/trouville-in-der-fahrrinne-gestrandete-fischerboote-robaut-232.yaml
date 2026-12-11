@@ -36,6 +36,95 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Trouville,_bateaux_de_p%C3%AAche_%C3%A9chou%C3%A9s_dans_le_chenal_-_Jean-Baptiste_Camille_Corot_-_Museum_Langmatt-8532_(cropped).jpg
     license: Public domain
     credit: Jean-Baptiste Camille Corot
+provenance:
+  - owner: artist/jean-baptiste-camille-corot
+    acquired: 1830/1840
+    method: creation
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"1830–1840 Jean-Baptiste Camille Corot"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 30 (Anhang 1, Inv. Nr. 128)
+        accessed: 2026-12-10
+  - owner: person/alfred-ernest-robaut
+    ended: 1907-12-18
+    place: paris
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"(?)–18.12.1907 Alfred Robaut, Paris"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 30 (Anhang 1, Inv. Nr. 128)
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "23"
+    acquired: 1907-12-18
+    ended: 1907-12-18
+    method: auction
+    place: paris
+    label: Alfred Robaut sale
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"18.12.1907 Hôtel Drouot, Paris, Auktion Sammlung Alfred Robaut, Nr. 23, S. 19 „Trouville: Bateaux de pêche échoués dans le chenal“"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 30 (Anhang 1, Inv. Nr. 128)
+        accessed: 2026-12-10
+  - owner: person/jacques-warnier
+    place: reims
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"(?) Jacques Warnier (1901–1966), Reims"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 30 (Anhang 1, Inv. Nr. 128)
+        accessed: 2026-12-10
+  - owner: person/andre-schoeller
+    role: dealer
+    ended: 1935-03-11
+    place: paris
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"(?)–11.03.1935 André Schoeller (1879–1955), Paris"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 30 (Anhang 1, Inv. Nr. 128)
+        accessed: 2026-12-10
+  - owner: person/sidney-brown
+    co_owners: [person/jenny-brown]
+    acquired: 1935-03-11
+    method: purchase
+    place: baden
+    label: Sidney and Jenny Brown, via Galerie Moos, Geneva
+    price:
+      amount: 33000
+      currency: FRF
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 11.03.1935 Sidney und Jenny Brown, Baden, über die Galerie Moos, Genf, erworben bei André Scholler (33 000 FF)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 30 (Anhang 1, Inv. Nr. 128)
+        accessed: 2026-12-10
+  - owner: person/john-a-brown
+    ended: 1987
+    method: inheritance
+    place: baden
+    certainty: probable
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 1988 Stiftung Langmatt Sidney und Jenny Brown, Baden (testamentar. Vermächtnis John A. Brown, 1900–1987)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 30 (Anhang 1, Inv. Nr. 128)
+        accessed: 2026-12-10
+  - owner: institution/museum-langmatt
+    acquired: 1988
+    method: bequest
+    place: baden
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 1988 Stiftung Langmatt Sidney und Jenny Brown, Baden (testamentar. Vermächtnis von John A. Brown, 1987)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 30 (Anhang 1, Inv. Nr. 128)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

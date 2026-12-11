@@ -55,6 +55,26 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Gw11_0001031_20170619_001_Baldung_Der_Tod_und_das_Maedchen.jpg
     license: Public domain
     credit: "Hans Baldung: Der Tod und das Mädchen, 1517 (Kunstmuseum Basel, Museum Faesch 1823_Inv. 18) MIT freundlicher Genehmigung des Kunstmuseums Basel zur Verwendung. Merci Vielmals"
+provenance:
+  - owner: institution/museum-faesch
+    ended: 1823
+    place: basel
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1031/
+        note: '"Kunstmuseum Basel, Museum Faesch, 1823"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 18
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1823
+    place: basel
+    label: with the Museum Faesch
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1031/
+        note: '"Kunstmuseum Basel, Museum Faesch, 1823"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 18
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

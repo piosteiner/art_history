@@ -5,6 +5,7 @@ created: 1870
 materials: [oil paint, canvas]
 dimensions: [62.5, 49.5]
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: OR 159
 wikidata_id: Q126721521
 metadata:
   sources: [Wikidata Q126721521 (retrieved 2026-12-09)]
@@ -13,6 +14,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:AnselmFeuerbach_Iphigenia_II.jpg
     license: Public domain
     credit: Anselm Feuerbach
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1952
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/16354/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1952"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

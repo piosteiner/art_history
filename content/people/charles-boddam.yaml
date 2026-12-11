@@ -1,0 +1,17 @@
+public_id: 137393
+name: Charles Boddam
+given_name: Charles
+family_name: Boddam
+birth: 1762
+death: 1811
+sources:
+  birth:
+    - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9664
+      source: bundner-kunstmuseum-chur-sammlungskatalog-online
+      locator: assetID 9664, Inv. 13219.000.2021
+      accessed: 2026-12-10
+  death:
+    - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9664
+      source: bundner-kunstmuseum-chur-sammlungskatalog-online
+      locator: assetID 9664, Inv. 13219.000.2021
+      accessed: 2026-12-10

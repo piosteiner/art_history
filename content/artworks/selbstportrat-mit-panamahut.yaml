@@ -16,6 +16,41 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Lovis_Corinth_Selbstportr%C3%A4t_mit_Panamahut_1912.jpg
     license: Public domain
     credit: Lovis Corinth
+provenance:
+  - owner: person/oskar-hermes
+    place: munich
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4697
+        note: '"Oskar Hermes, München"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: person/alfred-faller
+    acquired: 1936 or earlier
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4697
+        note: '"Dr. Alfred Faller, mind. seit 1936"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: person/berta-faller-lorenz
+    ended: 1953
+    method: inheritance
+    place: lucerne
+    certainty: probable
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4697
+        note: '"Dr. Berta-Faller-Lorenz, Luzern … Frau Faller-Lorenz war die Witwe des Luzerner Zahnarztes, Dr. Alfred Faller Lorenz"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    acquired: 1953
+    method: bequest
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4697
+        note: '"gelangte 1953 als Legat der Frau Dr. Berta-Faller-Lorenz aus Luzern in die Sammlung des Kunstmuseums Luzern"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

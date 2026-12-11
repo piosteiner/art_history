@@ -14,6 +14,7 @@ dimensions: [109, 93]
 institution: kunstmuseum-luzern
 inventory_number: M 27x
 web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1898
+on_loan: true
 wikidata_id: Q135642928
 metadata:
   sources: [Wikidata Q135642928 (retrieved 2026-12-09)]
@@ -22,6 +23,25 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Femme_au_ch%C3%A2le_noir,_1909,_Inv.-Nr._M_27x.jpeg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/bernhard-eglin-stiftung
+    acquired: 1934
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1898
+        note: '"Kunstmuseum Luzern, Depositum der Stiftung BEST Art Collection Luzern, vormals Bernhard Eglin-Stiftung | Eingangsjahr:1934"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 1934
+    place: lucerne
+    label: deposit of the Bernhard Eglin-Stiftung
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1898
+        note: '"Kunstmuseum Luzern, Depositum der Stiftung BEST Art Collection Luzern, vormals Bernhard Eglin-Stiftung | Eingangsjahr:1934"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

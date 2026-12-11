@@ -33,6 +33,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1897_-_Femmes_nues_jouant_dames.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1971
+    method: purchase
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/femmes-nues-jouant-aux-dames/1971-0010
+        note: '"Achat, 1971"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -1,0 +1,9 @@
+public_id: 138484
+name: Galerie Julius Stern
+place: berlin
+sources:
+  place:
+    - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80229/
+      source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+      locator: FU Berlin "Entartete Kunst" database record http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=111931&viewType=detailView
+      accessed: 2026-12-10

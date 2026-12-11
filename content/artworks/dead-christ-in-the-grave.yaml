@@ -24,6 +24,22 @@ relationships:
       - accessed: 2026-12-09
         property: P180
         wikidata: Q22994514
+provenance:
+  - owner: institution/kunstverein-solothurn
+    ended: 1879
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/26020-toter-christus-im-grabe-kopie-nach-hans-holbein-der-juengere
+        note: '"Übernommen vom Kunstverein Solothurn, 1879"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    acquired: 1879
+    method: transfer
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/26020-toter-christus-im-grabe-kopie-nach-hans-holbein-der-juengere
+        note: '"Übernommen vom Kunstverein Solothurn, 1879"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 identifiers:
   gnd: 4753644-5
   viaf: "207949495"

@@ -1,0 +1,8 @@
+public_id: 137034
+name: Stadt Luzern
+place: lucerne
+sources:
+  place:
+    - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1208
+      source: kunstmuseum-luzern-sammlungskatalog-online
+      accessed: 2026-12-10

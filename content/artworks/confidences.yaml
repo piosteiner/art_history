@@ -22,6 +22,86 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Confidences.jpg
     license: Public domain
     credit: Pierre-Auguste Renoir
+provenance:
+  - owner: person/eugene-murer
+    place: auvers-sur-oise
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11220/
+        note: '"Sammlung Eugène Murer, Auvers-sur-Oise"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/georges-viau
+    ended: 1907-03-04
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11220/
+        note: '"Sammlung Georges Viau, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/durand-ruel
+    role: agent
+    numbers:
+      - kind: lot
+        number: "57"
+    acquired: 1907-03-04
+    ended: 1907-03-04
+    method: auction
+    place: paris
+    label: Auktion Viau, Galeries Durand-Ruel ('Confidence')
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11220/
+        note: '"Auktion Viau, Galeries Durand-Ruel, Paris, 4. März 1907, Nr. 57 (Confidence)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/durand-ruel
+    role: dealer
+    acquired: 1907-03-04
+    method: auction
+    direct: true
+    place: paris
+    price:
+      amount: 13000
+      currency: FRF
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11220/
+        note: '"an Durand-Ruel, für 13 000 Francs; Durand-Ruel, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/wilhelm-hansen
+    place: copenhagen
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11220/
+        note: '"Sammlung Wilhelm Hansen, Kopenhagen"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1923
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11220/
+        note: '"ebenda erworben 1923"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11220/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

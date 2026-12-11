@@ -34,6 +34,100 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Corot_Ariccia_Palazzo_Chigi.jpg
     license: Public domain
     credit: Jean-Baptiste Camille Corot
+provenance:
+  - owner: artist/jean-baptiste-camille-corot
+    acquired: 1826/1827
+    ended: 1875
+    method: creation
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"1826/1827–1875 Jean-Baptiste Camille Corot"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 27 (Anhang 1, Inv. Nr. 126)
+        accessed: 2026-12-10
+  - owner: artist/jean-baptiste-camille-corot
+    role: estate
+    acquired: 1875
+    method: inheritance
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"1875– Atelier Corot … Nachlassstempel in Rot: „VENTE / COROT“"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 27 (Anhang 1, Inv. Nr. 126)
+        accessed: 2026-12-10
+  - owner: person/armand-doria
+    numbers:
+      - kind: lot
+        number: "77"
+    acquired: 1875
+    ended: 1899-05-05
+    method: auction
+    place: paris
+    label: Doria sale 4/5 May 1899, lot 77 (sold for 3,800 fr per Robaut); identification with this work queried (?)
+    certainty: probable
+    price:
+      amount: 100
+      currency: FRF
+      note: bought at the Vente Corot
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"1875–4./5.05.1899 Auktion A. Doria, Paris,1899 Nr. 77, unter dem Titel „Marino près Albano“ (?),100 fr auf der Vente Corot gekauft"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 27 (Anhang 1, Inv. Nr. 126)
+        accessed: 2026-12-10
+  - owner: artist/claude-monet
+    place: giverny
+    certainty: probable
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"(?) Claude Monet (1840–1926), Giverny (?)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 27 (Anhang 1, Inv. Nr. 126)
+        accessed: 2026-12-10
+  - owner: institution/wildenstein-co
+    role: dealer
+    ended: 1938-11-05
+    place: paris
+    label: Galerie Wildenstein
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"(?)–05.11.1938 Galerie Wildenstein, Paris"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 27 (Anhang 1, Inv. Nr. 126)
+        accessed: 2026-12-10
+  - owner: person/sidney-brown
+    co_owners: [person/jenny-brown]
+    acquired: 1938-11-05
+    method: purchase
+    place: baden
+    label: Sidney and Jenny Brown
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 05.11.1938 Sidney und Jenny Brown, Baden, bei der Galerie Wildenstein erworben, Rechnung vom 7.11.1938"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 27 (Anhang 1, Inv. Nr. 126)
+        accessed: 2026-12-10
+  - owner: person/john-a-brown
+    ended: 1987
+    method: inheritance
+    place: baden
+    certainty: probable
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 1988 Stiftung Langmatt Sidney und Jenny Brown, Baden (testamentar. Vermächtnis John A. Brown, 1900–1987)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 27 (Anhang 1, Inv. Nr. 126)
+        accessed: 2026-12-10
+  - owner: institution/museum-langmatt
+    acquired: 1988
+    method: bequest
+    place: baden
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 1988 Stiftung Langmatt Sidney und Jenny Brown, Baden (testamentar. Vermächtnis von John A. Brown, 1900–1987)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 27 (Anhang 1, Inv. Nr. 126)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

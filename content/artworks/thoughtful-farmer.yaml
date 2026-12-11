@@ -23,6 +23,7 @@ creator: giovanni-giacometti
 created: 1922
 materials: [oil paint, canvas]
 institution: bundner-kunstmuseum
+on_loan: true
 wikidata_id: Q138943930
 metadata:
   sources: [Wikidata Q138943930 (retrieved 2026-12-09)]
@@ -31,6 +32,25 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Contadino_pensieroso,_1922,_Giovanni_Giacometti.jpg
     license: Public domain
     credit: Paradise Chronicle
+provenance:
+  - owner: institution/schweizerische-eidgenossenschaft
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=2009
+        note: '"Depositum der Schweizerischen Eidgenossenschaft"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 2009, Inv. 26.000.1925
+        accessed: 2026-12-10
+  - owner: institution/bundner-kunstmuseum
+    role: custodian
+    acquired: 1925
+    method: transfer
+    place: chur
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=2009
+        note: '"Bündner Kunstmuseum Chur, Depositum der Schweizerischen Eidgenossenschaft"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 2009, Inv. 26.000.1925
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

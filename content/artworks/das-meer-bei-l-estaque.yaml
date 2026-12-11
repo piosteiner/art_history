@@ -11,8 +11,6 @@ created_label: c. 1878
 created_span: uncertain
 materials: [oil paint, canvas]
 dimensions: [38, 46]
-institution: museum-langmatt
-inventory_number: "120"
 web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=388
 wikidata_id: Q64157176
 metadata:
@@ -29,6 +27,90 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:La_Mer_%C3%A0_l%27Estaque,_par_Paul_C%C3%A9zanne,_FWN_122.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: artist/paul-cezanne
+    acquired: c. 1883
+    ended: c. 1899
+    method: creation
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Ca. 1883–um 1899 Paul Cézanne"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 24 (Anhang 1, Inv. Nr. 120)
+        accessed: 2026-12-10
+  - owner: person/ambroise-vollard
+    role: dealer
+    numbers:
+      - kind: stock
+        number: "3402"
+    acquired: c. 1899
+    ended: 1933-04-06
+    method: purchase
+    direct: true
+    place: paris
+    label: Galerie Ambroise Vollard
+    price:
+      amount: 100
+      currency: FRF
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Um 1899–06.04.1933 Galerie Ambroise Vollard, Paris, direkt von Cézanne erworben, für 100 FF … Stock book A, 1899–1904 … „No. 3402 / Provenance: Cézanne …“"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 24 (Anhang 1, Inv. Nr. 120)
+        accessed: 2026-12-10
+  - owner: person/sidney-brown
+    co_owners: [person/jenny-brown]
+    acquired: 1933-04-06
+    method: purchase
+    direct: true
+    place: baden
+    label: Sidney and Jenny Brown
+    price:
+      amount: 110000
+      currency: FRF
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"06.04.1933 Sidney und Jenny Brown, Baden, bei Ambroise Vollard für 110 000 FF erworben"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 24 (Anhang 1, Inv. Nr. 120)
+        accessed: 2026-12-10
+  - owner: person/john-a-brown
+    ended: 1987
+    method: inheritance
+    place: baden
+    certainty: probable
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 1988 Stiftung Langmatt Sidney und Jenny Brown, Baden (testamentar. Vermächtnis John A. Brown, 1900–1987)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 24 (Anhang 1, Inv. Nr. 120)
+        accessed: 2026-12-10
+  - owner: institution/museum-langmatt
+    acquired: 1988
+    ended: 2023-11-09
+    method: bequest
+    place: baden
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"1988–2023 Stiftung Langmatt Sidney und Jenny Brown, Baden (testamentar. Vermächtnis von John A. Brown, 1900–1987)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 24 (Anhang 1, Inv. Nr. 120)
+        accessed: 2026-12-10
+  - owner: institution/christie-s
+    role: agent
+    numbers:
+      - kind: lot
+        number: 43 B
+    acquired: 2023-11-09
+    ended: 2023-11-09
+    method: auction
+    place: new-york
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"09.11.2023 Auktion 20th Century Evening Sale, Auktionshaus Christie’s, New York, Los Nr. 43 B, Verkauf"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 24 (Anhang 1, Inv. Nr. 120)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

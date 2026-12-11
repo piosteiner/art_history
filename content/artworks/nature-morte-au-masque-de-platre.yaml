@@ -23,6 +23,62 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Nature_morte_au_masque_de_pl%C3%A2tre,_1927_-_Fernand_L%C3%A9ger.png
     license: Public domain
     credit: Fernand Léger
+provenance:
+  - owner: artist/fernand-leger
+    ended: 1927
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben-mit-gipsmaske
+        note: '"Galerie L’Effort Moderne (Léonce Rosenberg), Paris (vom Künstler erworben) (seit 1927)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.69.1
+        accessed: 2026-12-10
+  - owner: institution/galerie-l-effort-moderne
+    role: dealer
+    acquired: 1927
+    method: purchase
+    direct: true
+    place: paris
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben-mit-gipsmaske
+        note: '"Galerie L’Effort Moderne (Léonce Rosenberg), Paris (vom Künstler erworben) (seit 1927)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.69.1
+        accessed: 2026-12-10
+  - owner: institution/galerie-louis-carre
+    role: dealer
+    acquired: 1938
+    ended: 1964 or later
+    place: paris
+    label: Galerie Balaÿ et Carré (from 1941 Galerie Louis Carré)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben-mit-gipsmaske
+        note: '"Galerie Balaÿ et Carré (ab 1941 Galerie Louis Carré), Paris (seit 1938 bis mindestens 1964)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.69.1
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1969
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben-mit-gipsmaske
+        note: '"Sammlung Beyeler, Basel (seit 1969)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.69.1
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1993
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben-mit-gipsmaske
+        note: '"Beyeler-Stiftung, Basel (seit 1993)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.69.1
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

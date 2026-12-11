@@ -35,6 +35,118 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Zwei_abgeschnittene_Sonnenblumen1.jpeg
     license: Public domain
     credit: Vincent van Gogh
+provenance:
+  - owner: artist/vincent-van-gogh
+    acquired: 1887
+    ended: 1887-12
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76254/
+        note: '"1887 – vermutlich 12.1887 Vincent van Gogh (*30.03.1853, Groot Zundert, †29.07.1890, Auvers-sur-Oise) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: artist/paul-gauguin
+    acquired: 1887-12
+    ended: c. 1894–1895
+    method: exchange
+    certainty: probable
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76254/
+        note: '"vermutlich 12.1887 – um 1894/95 Paul Gauguin (* 07.06.1848 Paris, † 09.05.1903 Fatu-Iwa) [Sammler:in], Tausch"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/ambroise-vollard
+    role: dealer
+    acquired: c. 1894–1895
+    ended: 1895-10-29
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76254/
+        note: '"um 1894/95 – 29.10.1895 Ambroise Vollard (* 03.07.1866 Saint-Denis (Insel Réunion), † 22.07.1939 Versailles), Paris [Sammler:in], Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: artist/edgar-degas
+    acquired: 1895-10-29
+    ended: 1917-09-27
+    method: exchange
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76254/
+        note: '"29.10.1895 – 27.09.1917 Edgar Degas (* 19.07.1834 Paris, † 27.09.1917 Paris), Paris [Sammler:in], Tausch"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: artist/edgar-degas
+    role: estate
+    acquired: 1917-09-27
+    ended: 1918-03-26
+    method: inheritance
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76254/
+        note: '"27.09.1917 – 26.03.1918 Nachlass Edgar Degas [Nachlass], Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/galerie-georges-petit
+    role: agent
+    numbers:
+      - kind: lot
+        number: "93"
+    acquired: 1918-03-26
+    method: auction
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76254/
+        note: '"26.03.1918 Galerie Georges Petit, Paris, "Tableaux Modernes et Anciens […] composant la collection de Edgar Degas"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-rosenberg
+    role: dealer
+    acquired: 1918-03-26
+    ended: 1920-05-17 or earlier
+    method: auction
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76254/
+        note: "\"26.03.1918 – spätestens 17.05.1920 Galerie d'art Paul Rosenberg, Paris [Kunsthandel], Kauf\""
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/arthur-hahnloser
+    acquired: 1920-05-17 or earlier
+    ended: 1936-05-17
+    method: purchase
+    place: winterthur
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76254/
+        note: '"spätestens 17.05.1920 – 17.05.1936 Arthur Hahnloser-Bühler (* 12.04.1870 Winterthur, † 17.05.1936 Cannes) [Sammler:in], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/hedy-hahnloser-buhler
+    acquired: 1936-05-17
+    ended: 1952-05-09
+    method: inheritance
+    place: winterthur
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76254/
+        note: '"17.05.1936 – 09.05.1952 Hedy Hahnloser-Bühler (* 05.02.1873 Winterthur, † 09.05.1952 Winterthur) [Sammler:in], Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/hans-r-hahnloser
+    acquired: 1952-05-09
+    ended: 1971-01
+    method: inheritance
+    place: bern
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76254/
+        note: '"09.05.1952 – 01.1971 Hans R. Hahnloser (* 13.12.1899 Winterthur, † 07.11.1974 Bern), Bern [Sammler:in], Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1971-01
+    method: gift
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76254/
+        note: '"seit 01.1971 Kunstmuseum Bern, Bern [Museum], Schenkung"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

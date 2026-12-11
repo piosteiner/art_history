@@ -27,6 +27,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Three_vase-shaped_pearls-MF_3666-MF_3667-MF_3668-P8190086.JPG
     license: Public domain
     credit: Rama
+provenance:
+  - owner: person/walther-fol
+    ended: 1871
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/pendentif/mf-3666
+        note: '"Don de Walther Fol à la Ville de Genève, 1871"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1871
+    method: gift
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/pendentif/mf-3666
+        note: '"Don de Walther Fol à la Ville de Genève, 1871"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

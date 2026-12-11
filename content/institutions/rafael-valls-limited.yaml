@@ -1,0 +1,9 @@
+public_id: 137460
+name: Rafael Valls Limited
+place: london
+sources:
+  place:
+    - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9764
+      source: bundner-kunstmuseum-chur-sammlungskatalog-online
+      locator: assetID 9764, Inv. 13216.000.2021
+      accessed: 2026-12-10

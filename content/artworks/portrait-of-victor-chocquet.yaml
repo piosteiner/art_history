@@ -29,6 +29,72 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Renoir_Chocquet.jpg
     license: CC BY-SA 4.0
     credit: Pierre-Auguste Renoir
+provenance:
+  - owner: person/victor-chocquet
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11219/
+        note: '"Victor Chocquet, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/galerie-georges-petit
+    role: agent
+    numbers:
+      - kind: lot
+        number: "106"
+    acquired: 1899-07/1899-07-04
+    acquired_label: 1 July – 4 July 1899
+    ended: 1899-07/1899-07-04
+    ended_label: 1 July – 4 July 1899
+    method: auction
+    place: paris
+    label: Auktion Chocquet
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11219/
+        note: '"Auktion Chocquet, Galerie Georges Petit, Paris, 1.–4. Juli 1899, Nr. 106, an Durand-Ruel, für 3675 Francs"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/durand-ruel
+    role: dealer
+    acquired: 1899-07/1899-07-04
+    acquired_label: 1 July – 4 July 1899
+    method: auction
+    direct: true
+    place: paris
+    price:
+      amount: 3675
+      currency: FRF
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11219/
+        note: '"an Durand-Ruel, für 3675 Francs; Durand-Ruel, Paris/New York"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1925
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11219/
+        note: '"ebenda erworben 1925"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11219/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

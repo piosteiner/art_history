@@ -14,6 +14,95 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Gauguin_-_Wildenstein_2002,_176.png
     license: Public domain
     credit: Paul Gauguin
+provenance:
+  - owner: artist/paul-gauguin
+    acquired: 1885
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78143/
+        note: '"1885 – o. D. Paul Gauguin (* 07.06.1848 Paris, † 09.05.1903 Fatu-Iwa) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/leon-paul-amedee-schuffenecker
+    role: dealer
+    ended: c. 1899
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78143/
+        note: '"o. D. – um 1899 Léon Paul Amédée Schuffenecker (* 1854, † 1936) [Kunsthändler:in], Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/ambroise-vollard
+    role: dealer
+    acquired: c. 1899
+    ended: 1899-11
+    method: purchase
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78143/
+        note: '"um 1899 – 11.1899 Ambroise Vollard (...), Paris [Kunsthändler:in], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/maurice-fabre
+    acquired: 1899-11
+    method: purchase
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78143/
+        note: '"11.1899 – o. D. Maurice Fabre (* 1861 Boutenac, † 1939 Boutenac), Paris [Sammler:in], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/emile-emmanuel-bernheim
+    ended: 1928-03-26
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78143/
+        note: '"o. D. – 26.03.1928 Émile Emmanuel Bernheim (* 1865) [Sammler:in], Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/bernheim-jeune
+    role: dealer
+    acquired: 1928-03-26
+    ended: 1928-05-04
+    method: purchase
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78143/
+        note: '"26.03.1928 – 04.05.1928 Galerie Bernheim-Jeune, Paris [Kunsthandel], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/herr-turner
+    acquired: 1928-05-04
+    method: purchase
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78143/
+        note: '"04.05.1928 – o. D. Herr Turner [Rolle unbekannt], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/robert-werner-vatter
+    acquired: March 1966 or earlier
+    ended: 1992-07-28
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78143/
+        note: '"spätestens 03.1966 – 28.07.1992 Robert Werner Vatter (* 19.07.1914, † 28.07.1992), Muri b. Bern [Sammler:in], Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/robert-werner-vatter
+    role: estate
+    acquired: 1992-07-28
+    ended: 1994-02-23
+    method: inheritance
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78143/
+        note: '"28.07.1992 – 23.02.1994 Nachlass Robert Werner Vatter [Nachlass], Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1994-02-23
+    method: bequest
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78143/
+        note: '"seit 23.02.1994 Kunstmuseum Bern, Bern [Museum], Legat"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

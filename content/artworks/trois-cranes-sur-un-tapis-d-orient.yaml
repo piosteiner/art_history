@@ -15,6 +15,7 @@ dimensions: [54.5, 65]
 institution: kunstmuseum-solothurn
 inventory_number: C 80.2
 web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=800
+on_loan: true
 wikidata_id: Q64409342
 metadata:
   sources: [Wikidata Q64409342 (retrieved 2026-12-09)]
@@ -23,6 +24,20 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Trois_cr%C3%A2nes_sur_un_tapis_d%27Orient,_par_Paul_C%C3%A9zanne,_1904.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: institution/dubi-muller-stiftung
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/26314-drei-totenkoepfe-auf-einem-orientteppich
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/26314-drei-totenkoepfe-auf-einem-orientteppich
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

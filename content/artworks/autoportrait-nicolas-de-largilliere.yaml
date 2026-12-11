@@ -22,6 +22,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Selfportrait_Nicolas_de_Largilliere.jpg
     license: Public domain
     credit: Paradise Chronicle
+provenance:
+  - owner: person/arlaud
+    ended: 1841
+    sources:
+      - url: https://www.mcba.ch/collection/autoportrait-3/
+        note: '"Don de Arlaud, 1841"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    acquired: 1841
+    method: gift
+    sources:
+      - url: https://www.mcba.ch/collection/autoportrait-3/
+        note: '"Don de Arlaud, 1841"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

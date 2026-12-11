@@ -19,7 +19,7 @@ created: c. 1916
 created_span: uncertain
 materials: [oil paint, canvas]
 dimensions: [61, 38]
-institution: kunstmuseum-basel
+institution: sammlung-im-obersteg
 inventory_number: Im 1361
 web_url: https://secretmodigliani.com/1916-w-30.html
 wikidata_id: Q3842237
@@ -37,6 +37,47 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Madame_Dorival_1916_Amedeo_Modigliani.jpg
     license: Public domain
     credit: Amedeo Modigliani
+provenance:
+  - owner: institution/galerie-m-rousso
+    role: dealer
+    ended: 1949
+    place: paris
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/amedeo-modigliani/werk?bid=122
+        note: '"1949 erworben bei der Galerie M. Rousso, Paris, von Karl Im Obersteg"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1361
+        accessed: 2026-12-10
+  - owner: person/karl-im-obersteg
+    acquired: 1949
+    method: purchase
+    direct: true
+    place: paris
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/amedeo-modigliani/werk?bid=122
+        note: '"1949 erworben bei der Galerie M. Rousso, Paris, von Karl Im Obersteg"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1361
+        accessed: 2026-12-10
+  - owner: institution/sammlung-im-obersteg
+    label: Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/amedeo-modigliani/werk?bid=122
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1361
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 2004
+    method: transfer
+    label: deposit (Depositum) of the Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/amedeo-modigliani/werk?bid=122
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel, 2004"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1361
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

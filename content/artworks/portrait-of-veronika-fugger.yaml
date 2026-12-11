@@ -13,6 +13,7 @@ materials: [oil paint, canvas]
 dimensions: [87, 70]
 institution: kunstmuseum-bern
 inventory_number: G1817
+on_loan: true
 wikidata_id: Q58211543
 metadata:
   sources: [Wikidata Q58211543 (retrieved 2026-12-09)]
@@ -21,6 +22,20 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Joseph_Heintz_d._%C3%84._-_Bildnis_von_Veronika_Fugger_(1598).jpg
     license: Public domain
     credit: Joseph Heintz the Elder
+provenance:
+  - owner: institution/gottfried-keller-stiftung
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/83741/
+        note: '"Kunstmuseum Bern, Depositum der Schweizerischen Eidgenossenschaft, Bundesamt für Kultur, Gottfried Keller-Stiftung, Bern"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    role: custodian
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/83741/
+        note: '"Kunstmuseum Bern, Depositum der Schweizerischen Eidgenossenschaft, Bundesamt für Kultur, Gottfried Keller-Stiftung, Bern"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

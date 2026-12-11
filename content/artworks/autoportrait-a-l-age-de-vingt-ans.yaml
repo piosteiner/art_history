@@ -46,6 +46,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_Mon_portrait_1885.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/mcba-lausanne
+    acquired: 1896
+    method: purchase
+    sources:
+      - url: https://www.mcba.ch/collection/autoportrait-a-lage-de-vingt-ans-1885-2/
+        note: '"Acquisition, 1896"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -31,6 +31,7 @@ created: 1888-06
 materials: [oil paint, canvas]
 dimensions: [74, 91]
 institution: kunstmuseum-winterthur
+inventory_number: KV 469
 web_url: http://www.vggallery.com/painting/p_0465.htm
 wikidata_id: Q9385636
 metadata:
@@ -47,6 +48,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Weizenfeld_bei_Sonnenuntergang.jpeg
     license: Public domain
     credit: Vincent van Gogh
+provenance:
+  - owner: person/emil-hahnloser
+    ended: 1922
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/3274/
+        note: '"Kunst Museum Winterthur, Schenkung von Dr. Emil Hahnloser, 1922"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1922
+    method: gift
+    direct: true
+    label: Schenkung von Dr. Emil Hahnloser
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/3274/
+        note: '"Kunst Museum Winterthur, Schenkung von Dr. Emil Hahnloser, 1922"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

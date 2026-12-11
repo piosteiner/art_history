@@ -8,6 +8,7 @@ dimensions: [100, 126]
 institution: kunstmuseum-bern
 inventory_number: G 1427
 web_url: https://guide.kunstmuseumbern.ch/en/artwork/1055
+on_loan: true
 wikidata_id: Q16487556
 metadata:
   sources: [Wikidata Q16487556 (retrieved 2026-12-09)]
@@ -16,6 +17,34 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Ad_Parnassum_(originaler,_gefasster_Holzrahmen),_Paul_Klee_(1932).jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: artist/paul-klee
+    acquired: 1932
+    ended: 1935-03
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/68665/
+        note: '"1932 – 03.1935 Paul Klee (* 18.12.1879 Münchenbuchsee, † 29.06.1940 Muralto (Locarno)) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/verein-der-freunde-kunstmuseum-bern
+    acquired: 1935-03
+    method: purchase
+    place: bern
+    label: bought after the Kunsthalle Bern Klee exhibition (23.02.–24.03.1935, no. 67)
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/68665/
+        note: '"seit 03.1935 Kunstmuseum Bern, Verein der Freunde, Bern [Vereinigung], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    role: custodian
+    acquired: 1935-03
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/68665/
+        note: '"seit 03.1935 Kunstmuseum Bern, Bern [Museum], Verwahrung/Depositum"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

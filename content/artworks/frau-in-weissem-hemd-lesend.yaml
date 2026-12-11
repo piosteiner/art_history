@@ -12,6 +12,7 @@ creator: max-beckmann
 created: 1947
 materials: [oil paint, canvas]
 institution: kunstmuseum-winterthur
+inventory_number: KV 1383
 web_url: https://beckmann-gemaelde.org/753-frau-weissem-hemd-lesend
 wikidata_id: Q131913852
 metadata:
@@ -28,6 +29,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Beckmann_-_Tiedemann,_0753.jpg
     license: Public domain
     credit: Max Beckmann
+provenance:
+  - owner: institution/volkart-stiftung
+    ended: 2009
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/4746/
+        note: '"Kunst Museum Winterthur, Schenkung der Volkart Stiftung, 2009"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 2009
+    method: gift
+    direct: true
+    label: Schenkung der Volkart Stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/4746/
+        note: '"Kunst Museum Winterthur, Schenkung der Volkart Stiftung, 2009"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

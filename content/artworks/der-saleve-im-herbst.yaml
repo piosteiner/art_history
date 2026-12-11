@@ -8,6 +8,7 @@ dimensions: [88.4, 68]
 institution: kunstmuseum-luzern
 inventory_number: L 93.26x
 web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3742
+on_loan: true
 wikidata_id: Q117536847
 metadata:
   sources: [Wikidata Q117536847 (retrieved 2026-12-09)]
@@ -16,6 +17,23 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Der_Sal%C3%A8ve_im_Herbst_-_1891.jpeg
     license: Public domain
     credit: Ferdinand Hodler
+provenance:
+  - owner: person/uli-sigg
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3742
+        note: '"Kunstmuseum Luzern, Leihgabe aus Privatbesitz, 1993 Leihgabe Dr. Uli Sigg, Hergiswil"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 1993
+    place: lucerne
+    label: loan
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3742
+        note: '"1993 Leihgabe Dr. Uli Sigg, Hergiswil | Eingangsjahr:1993"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

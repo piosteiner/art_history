@@ -28,6 +28,14 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Fanny_Henriette_Jenisch,_by_Martin_Rehder.jpg
     license: Public domain
     credit: Martin Rehder (1858–1935)
+provenance:
+  - owner: institution/musee-jenisch
+    acquired: 1897
+    sources:
+      - url: https://collection.museejenisch.ch/fr/collection/item/84382
+        note: '"Musée Jenisch Vevey; ObjAcquisitionDateLnu 1897"'
+        source: musee-jenisch-vevey-collection-en-ligne
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

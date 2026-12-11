@@ -13,6 +13,7 @@ materials: [oil paint, canvas]
 dimensions: [27, 34]
 institution: kunstmuseum-solothurn
 inventory_number: C 2006.26
+on_loan: true
 wikidata_id: Q114067215
 metadata:
   sources: [Wikidata Q114067215 (retrieved 2026-12-09)]
@@ -21,6 +22,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Baigneuse,_1899,_Inv.-Nr._C_2006.26.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    acquired: 2006
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/28794-baigneuse
+        note: '"Leihgabe aus Privatbesitz, 2006"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

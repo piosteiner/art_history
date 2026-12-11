@@ -15,6 +15,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:B%C3%B6cklin_-_Federigo,_GKS811,_Kunstmuseum_Luzern.jpg
     license: Public domain
     credit: Arnold Böcklin
+provenance:
+  - owner: institution/gottfried-keller-stiftung
+    acquired: 1935
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1584
+        note: '"Kunstmuseum Luzern, Eigentum der Schweizerischen Eidgenossenschaft, Gottfried Keller-Stiftung, Bern, 1935 | Eingangsjahr:1935"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 1935
+    place: lucerne
+    label: deposit of the Gottfried Keller-Stiftung
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1584
+        note: '"Kunstmuseum Luzern, Eigentum der Schweizerischen Eidgenossenschaft, Gottfried Keller-Stiftung, Bern, 1935 | Eingangsjahr:1935"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

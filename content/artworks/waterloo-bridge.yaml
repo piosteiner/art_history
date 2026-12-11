@@ -12,7 +12,7 @@ created: 1903
 materials: [oil paint, canvas]
 dimensions: [65, 101.5]
 institution: kunstmuseum-bern
-inventory_number: Lost Art-ID 532967
+inventory_number: G 21.058
 web_url: https://gurlitt.kunstmuseumbern.ch/en/collection/item/157371
 wikidata_id: Q92787519
 metadata:
@@ -22,6 +22,101 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Monet_w1562.jpg
     license: Public domain
     credit: Claude Monet
+provenance:
+  - owner: artist/claude-monet
+    acquired: 1903
+    ended: 1906-02-24
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157371/
+        note: '"1903 – 24.02.1906 Claude Monet (* 14.11.1840 Paris, † 05.12.1926 Giverny) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/paul-durand-ruel
+    role: dealer
+    acquired: 1906-02-24
+    ended: 1906-12-28
+    place: paris
+    certainty: probable
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157371/
+        note: '"24.02.1906 – vermutlich 28.12.1906 Paul Durand-Ruel (* 31.10.1831 Paris, † 05.02.1922 Paris), Paris [Kunsthändler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/paul-cassirer
+    role: dealer
+    acquired: 1907-12-28
+    method: purchase
+    place: berlin
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157371/
+        note: '"28.12.1907 – o. D. Paul Cassirer (* 21.02.1871 Görlitz, † 07.01.1926 Berlin), Berlin [Kunsthändler:in], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/paul-durand-ruel
+    role: dealer
+    acquired: 1909-10-18
+    ended: 1914-04-20
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157371/
+        note: '"18.10.1909 – 20.04.1914 Paul Durand-Ruel (* 31.10.1831 Paris, † 05.02.1922 Paris), Paris [Kunsthändler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/paul-cassirer
+    role: dealer
+    acquired: 1914-04-20
+    method: purchase
+    place: berlin
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157371/
+        note: '"20.04.1914 – o. D. Paul Cassirer (* 21.02.1871 Görlitz, † 07.01.1926 Berlin), Berlin, Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/cornelius-gurlitt-2
+    ended: 1923-08-19
+    place: dresden
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157371/
+        note: '"o. D. – 19.08.1923 Cornelius Gurlitt (* 01.01.1850 Nischwitz, † 25.03.1938 Dresden), Dresden"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/hildebrand-gurlitt
+    acquired: 1923-08-19
+    ended: 1956-11-09
+    method: gift
+    label: art dealer
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157371/
+        note: '"19.08.1923 – 09.11.1956 Hildebrand Gurlitt (* 15.09.1895 Dresden, † 09.11.1956 Oberhausen), Hamburg/Dresden/Aschbach/Düsseldorf [Kunsthändler:in], Schenkung"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/helene-gurlitt
+    acquired: 1956-11-09
+    ended: 1968-01-31
+    method: inheritance
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157371/
+        note: '"09.11.1956 – 31.01.1968 Helene Gurlitt (* 01.08.1895 Dresden, † 31.01.1968 München), Düsseldorf/München [Kunsthändler:in], Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/cornelius-gurlitt
+    acquired: 1968-01-31
+    ended: 2014-05-06
+    method: inheritance
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157371/
+        note: '"31.01.1968 – 06.05.2014 Cornelius Gurlitt (* 28.12.1932 Hamburg, † 06.05.2014 München), München/Salzburg [Privatbesitz], Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 2014-05-06
+    method: bequest
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157371/
+        note: '"seit 06.05.2014 Kunstmuseum Bern, Bern [Museum], Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

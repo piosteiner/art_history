@@ -33,6 +33,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Two_bracelets-Inv_010667-Inv_008701-P8190081.JPG
     license: Public domain
     credit: Rama
+provenance:
+  - owner: person/beatrix-de-candolle
+    ended: 1923
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/bracelet/010667
+        note: '"collection réunie à Smyrne par Béatrix de Candolle"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1923
+    method: gift
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/bracelet/010667
+        note: '"Don de Beatrix de Candolle, 1923"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

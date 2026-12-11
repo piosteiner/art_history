@@ -45,6 +45,7 @@ dimensions: [132, 151]
 institution: musee-d-art-et-d-histoire-de-geneve
 inventory_number: 1843-0011
 web_url: https://collections.geneve.ch/mah/oeuvre/la-peche-miraculeuse/1843-0011
+on_loan: true
 wikidata_id: Q9019507
 metadata:
   sources: [Wikidata Q9019507 (retrieved 2026-12-09)]
@@ -78,6 +79,41 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Konrad_Witz._Der_Wunderbare_Fischzug_(1444).jpg
     license: Public domain
     credit: Konrad Witz
+provenance:
+  - owner: person/francois-de-metz
+    acquired: 1444
+    method: commission
+    place: geneva
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/la-peche-miraculeuse/1843-0011
+        note: "\"les volets d'un retable commandé par François de Metz, évêque de Genève, pour le maître-autel de la cathédrale Saint-Pierre\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/cathedrale-saint-pierre-geneve
+    acquired: 1444
+    place: geneva
+    label: high altar of the cathedral
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/la-peche-miraculeuse/1843-0011
+        note: '"Réalisé en 1444 pour la cathédrale Saint-Pierre de Genève"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/bibliotheque-de-geneve
+    acquired: 1843 or earlier
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/la-peche-miraculeuse/1843-0011
+        note: '"Dépôt de la Bibliothèque de Genève, 1843"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    role: custodian
+    acquired: 1843
+    label: deposit (via the earlier Geneva museums)
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/la-peche-miraculeuse/1843-0011
+        note: '"Dépôt de la Bibliothèque de Genève, 1843"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

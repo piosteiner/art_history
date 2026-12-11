@@ -57,6 +57,26 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Louise_Breslau_-_Conversation_at_the_Table.jpg
     license: Public domain
     credit: Louise Catherine Breslau
+provenance:
+  - owner: artist/louise-catherine-breslau
+    acquired: 1881
+    method: creation
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/portrait-des-amies/1883-0002
+        note: "\"Achat auprès de l'artiste\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1883
+    method: purchase
+    direct: true
+    place: zurich
+    label: bought at the Swiss National Exhibition, Zurich, with the help of the Fondation Diday
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/portrait-des-amies/1883-0002
+        note: "\"Achat auprès de l'artiste avec l'aide de la Fondation Diday, 1883\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

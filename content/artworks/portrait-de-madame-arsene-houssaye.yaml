@@ -31,6 +31,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Houssaye,_Fannie_(Gleyre,_v._1845-1850).png
     license: Public domain
     credit: Charles Gleyre
+provenance:
+  - owner: person/mathilde-gleyre
+    ended: 1917
+    sources:
+      - url: https://www.mcba.ch/collection/portrait-de-madame-arsene-houssaye/
+        note: '"Don de Mathilde Gleyre, 1917"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    acquired: 1917
+    method: gift
+    sources:
+      - url: https://www.mcba.ch/collection/portrait-de-madame-arsene-houssaye/
+        note: '"Don de Mathilde Gleyre, 1917"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

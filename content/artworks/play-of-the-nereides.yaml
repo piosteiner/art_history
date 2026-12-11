@@ -50,6 +50,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Play_of_the_Nereides_by_Arnold_B%C3%B6cklin.jpg
     license: Public domain
     credit: Arnold Böcklin
+provenance:
+  - owner: institution/kunstmuseum-basel
+    acquired: 1886
+    method: purchase
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/3046/
+        note: '"Kunstmuseum Basel, Ankauf mit Mitteln aus dem Birmann-Fonds und einer Aufzahlung des Kunstmuseums Basel, 1886"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 111
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

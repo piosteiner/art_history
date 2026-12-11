@@ -25,6 +25,37 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Angelika_Kauffmann_Drei_S%C3%A4ngerinnen_1795.jpg
     license: Public domain
     credit: Angelica Kauffmann
+provenance:
+  - owner: person/r-paris
+    ended: 1937
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=380
+        note: '"Ehem. Sammlung R. Paris, vor 1937"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 380, Inv. 3426.000.1977
+        accessed: 2026-12-10
+  - owner: institution/galerie-fischer
+    role: agent
+    acquired: 1937-08-30
+    ended: 1937-09-04
+    method: auction
+    place: lucerne
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=380
+        note: '"Galerie Fischer, Luzern, 1937, Auktion 30.8.-4.9.1937"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 380, Inv. 3426.000.1977
+        accessed: 2026-12-10
+  - owner: institution/bundner-kunstmuseum
+    acquired: 1977
+    method: purchase
+    place: chur
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=380
+        note: '"Bündner Kunstmuseum, 1977, Ankauf aus Privatbesitz, Aarau"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 380, Inv. 3426.000.1977
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

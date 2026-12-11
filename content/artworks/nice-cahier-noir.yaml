@@ -5,7 +5,9 @@ creator: henri-matisse
 created: 1918
 dimensions: [33, 40.7]
 institution: villa-flora
+inventory_number: HJS 48
 web_url: https://kmw.zetcom.net/de/collection/item/93137/
+on_loan: true
 wikidata_id: Q92640522
 metadata:
   sources: [Wikidata Q92640522 (retrieved 2026-12-09)]
@@ -14,6 +16,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Matisse_-_Carra,_270.jpg
     license: Public domain
     credit: Henri Matisse
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93137/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

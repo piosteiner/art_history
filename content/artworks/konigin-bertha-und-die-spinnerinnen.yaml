@@ -41,6 +41,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Reine_Berthe_et_les_fileueses,_1888.jpg
     license: Public domain
     credit: Albert Anker
+provenance:
+  - owner: institution/mcba-lausanne
+    acquired: 1890
+    method: purchase
+    label: by public subscription
+    sources:
+      - url: https://www.mcba.ch/collection/la-reine-berthe-et-les-fileuses/
+        note: '"Acquisition par souscription publique, 1890"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -16,6 +16,133 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Nature_morte_aux_cylindres_color%C3%A9s,_1913_-_Fernand_L%C3%A9ger.png
     license: Public domain
     credit: Fernand Léger
+provenance:
+  - owner: artist/fernand-leger
+    ended: 1914
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben-mit-bunten-trichterformen
+        note: '"Galerie Kahnweiler, Paris (vom Künstler erworben) (seit 1914)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.2
+        accessed: 2026-12-10
+  - owner: institution/galerie-kahnweiler
+    role: dealer
+    acquired: 1914
+    method: purchase
+    direct: true
+    place: paris
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben-mit-bunten-trichterformen
+        note: '"Galerie Kahnweiler, Paris (vom Künstler erworben) (seit 1914)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.2
+        accessed: 2026-12-10
+  - owner: institution/sequestered-kahnweiler-stock
+    role: possessor
+    acquired: 1914
+    ended: 1921-11-18
+    method: confiscation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben-mit-bunten-trichterformen
+        note: '"beschlagnahmter Kahnweiler-Bestand 17./18. Nov. 1921: Auktion beim Hôtel Drouot, Paris (2e vente Kahnweiler; Lot 153) (seit 1914)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.2
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "153"
+    acquired: 1921-11-17/1921-11-18
+    ended: 1921-11-17/1921-11-18
+    method: auction
+    place: paris
+    label: 2e vente Kahnweiler
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben-mit-bunten-trichterformen
+        note: '"beschlagnahmter Kahnweiler-Bestand 17./18. Nov. 1921: Auktion beim Hôtel Drouot, Paris (2e vente Kahnweiler; Lot 153) (seit 1914)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.2
+        accessed: 2026-12-10
+  - owner: institution/galerie-simon
+    role: dealer
+    acquired: 1921
+    method: auction
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben-mit-bunten-trichterformen
+        note: '"Galerie Simon (Daniel-Henry Kahnweiler), Paris (seit 1921)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.2
+        accessed: 2026-12-10
+  - owner: person/alfred-flechtheim
+    role: dealer
+    acquired: 1922
+    place: berlin
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben-mit-bunten-trichterformen
+        note: '"Alfred Flechtheim, Berlin/London (seit 1922)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.2
+        accessed: 2026-12-10
+  - owner: institution/galerie-simon
+    role: dealer
+    acquired: 1935
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben-mit-bunten-trichterformen
+        note: '"Galerie Simon (Daniel-Henry Kahnweiler), Paris (seit 1935)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.2
+        accessed: 2026-12-10
+  - owner: institution/galerie-louis-carre
+    role: dealer
+    acquired: 1938
+    place: paris
+    label: Galerie Balaÿ et Carré (from 1941 Galerie Louis Carré)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben-mit-bunten-trichterformen
+        note: '"Galerie Balaÿ et Carré (ab 1941 Galerie Louis Carré), Paris (seit 1938)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.2
+        accessed: 2026-12-10
+  - owner: person/walter-ross
+    acquired: 1959
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben-mit-bunten-trichterformen
+        note: '"Mr. und Mrs. Walter Ross, New York (seit 1959)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.2
+        accessed: 2026-12-10
+  - owner: person/charles-stachelberg
+    acquired: 1964
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben-mit-bunten-trichterformen
+        note: '"Mr. und Mrs. Charles Stachelberg, New York (seit 1964)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.2
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1977
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben-mit-bunten-trichterformen
+        note: '"Sammlung Beyeler, Basel (seit 1977)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.2
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1991
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben-mit-bunten-trichterformen
+        note: '"Beyeler-Stiftung, Basel (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.2
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

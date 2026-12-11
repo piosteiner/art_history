@@ -22,6 +22,57 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Arum-and-conservatory-plants-1864.jpg
     license: Public domain
     credit: Pierre-Auguste Renoir
+provenance:
+  - owner: institution/galerie-barbazanges
+    role: dealer
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11213/
+        note: '"Galerie Barbazanges, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/christian-tetzen-lund
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11213/
+        note: '"Sammlung Tetzen-Lund, Kopenhagen"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/graphisches-kabinett-bremen
+    role: agent
+    place: bremen
+    label: Peter Voigt; on consignment?
+    certainty: probable
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11213/
+        note: '"Peter Voigt, Graphisches Kabinett GmbH, Bremen (in Kommission?)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1927
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11213/
+        note: '"ebenda erworben 1927"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11213/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

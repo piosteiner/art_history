@@ -18,7 +18,6 @@ creator: jan-van-der-heyden
 created: 1670
 materials: [oil paint, panel]
 dimensions: [48, 60]
-institution: foundation-e-g-buhrle-collection
 wikidata_id: Q57551537
 metadata:
   sources: [Wikidata Q57551537 (retrieved 2026-12-09)]
@@ -33,6 +32,35 @@ images:
   - url: https://upload.wikimedia.org/wikipedia/commons/3/33/HUA-201263-Gezicht_op_de_achtergevel_van_het_huis_Goudestein_in_zijn_omgeving_te_Maarssen.jpg
     source_url: https://commons.wikimedia.org/wiki/File:HUA-201263-Gezicht_op_de_achtergevel_van_het_huis_Goudestein_in_zijn_omgeving_te_Maarssen.jpg
     license: Public domain
+provenance:
+  - owner: institution/marlborough-fine-art-ltd
+    role: dealer
+    ended: 1953-10-02
+    place: london
+    sources:
+      - url: https://buehrle.ch/wp-content/uploads/2024/08/Extrakt_Gesamtkatalog_Bu__hrle_DE.pdf
+        note: '"316 Jan van der Heyden, Schloss Goudestein an der Vecht, um 1660 / 1665, Öl auf Holz, 48 × 60 cm MFA Ltd. L (2. 10. 1953) £ 5’500*"'
+        source: lukas-gloor-der-bestand-der-sammlung-emil-buhrle-illustriert
+        locator: PDF p. 11 (printed pp. 272–273), no. 316
+        accessed: 2026-12-10
+  - owner: person/emil-georg-buhrle
+    numbers:
+      - kind: other
+        number: Bührle purchase no. 316
+    acquired: 1953-10-02
+    ended: 1956-11-28
+    method: purchase
+    place: zurich
+    price:
+      amount: 5500
+      currency: GBP
+      note: part of a group purchase from Marlborough (marked *)
+    sources:
+      - url: https://buehrle.ch/wp-content/uploads/2024/08/Extrakt_Gesamtkatalog_Bu__hrle_DE.pdf
+        note: '"MFA Ltd. L (2. 10. 1953) £ 5’500*, 1960: PB"'
+        source: lukas-gloor-der-bestand-der-sammlung-emil-buhrle-illustriert
+        locator: PDF p. 11 (printed pp. 272–273), no. 316
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

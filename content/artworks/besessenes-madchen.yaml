@@ -15,6 +15,74 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_Besessenes_M%C3%A4dchen.jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: artist/paul-klee
+    ended: 1940
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/besessenes-mdchen
+        note: '"beim Künstler (bis 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.5
+        accessed: 2026-12-10
+  - owner: person/lily-klee
+    acquired: 1940
+    method: inheritance
+    place: bern
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/besessenes-mdchen
+        note: '"Lily Klee, Bern (seit 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.5
+        accessed: 2026-12-10
+  - owner: institution/klee-gesellschaft
+    acquired: 1946
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/besessenes-mdchen
+        note: '"Klee-Gesellschaft, Bern (seit 1946)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.5
+        accessed: 2026-12-10
+  - owner: person/rolf-burgi
+    acquired: 1949 or earlier
+    place: bern
+    label: Rolf Bürgi, Klee-Gesellschaft, Bern
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/besessenes-mdchen
+        note: '"Rolf Bürgi, Klee-Gesellschaft, Bern (spätestens seit 1949)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.5
+        accessed: 2026-12-10
+  - owner: person/rolf-burgi
+    acquired: 1953
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/besessenes-mdchen
+        note: '"Rolf Bürgi, Belp (seit 1953)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.5
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1961
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/besessenes-mdchen
+        note: '"Sammlung Beyeler, Basel (seit 1961)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.5
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1991
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/besessenes-mdchen
+        note: '"Beyeler-Stiftung, Basel (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.5
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

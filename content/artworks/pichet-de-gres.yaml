@@ -30,6 +30,95 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Stoneware_Pitcher_-_Google_Art_Project.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: person/denys-cochin
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/steingutkrug
+        note: '"Baron Denys Cochin, Paris"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.99.7
+        accessed: 2026-12-10
+  - owner: person/ambroise-vollard
+    role: dealer
+    acquired: 1900
+    place: paris
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/steingutkrug
+        note: '"Ambroise Vollard, Paris (seit 1900)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.99.7
+        accessed: 2026-12-10
+  - owner: person/henri-jean-laroche
+    acquired: c. 1911
+    ended: 1924 or later
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/steingutkrug
+        note: '"Henri-Jean Laroche, Paris (seit etwa 1911 bis mindestens 1924)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.99.7
+        accessed: 2026-12-10
+  - owner: person/louis-hodebert
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/steingutkrug
+        note: '"Louis Hodebert, Paris (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.99.7
+        accessed: 2026-12-10
+  - owner: institution/alex-reid-lefevre
+    role: dealer
+    place: london
+    label: Reid & Lefevre, jointly with Knoedler
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/steingutkrug
+        note: '"Reid & Lefevre, London, und Knoedler Galleries, New York (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.99.7
+        accessed: 2026-12-10
+  - owner: institution/m-knoedler-co
+    role: dealer
+    place: new-york
+    label: jointly with Reid & Lefevre
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/steingutkrug
+        note: '"Reid & Lefevre, London, und Knoedler Galleries, New York (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.99.7
+        accessed: 2026-12-10
+  - owner: person/william-a-clark
+    acquired: 1928
+    ended: 1948 or later
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/steingutkrug
+        note: '"William A. Clark, Santa Barbara (seit 1928 bis mindestens 1948)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.99.7
+        accessed: 2026-12-10
+  - owner: institution/sotheby-s
+    role: agent
+    numbers:
+      - kind: lot
+        number: "120"
+    acquired: 1999-11-11
+    ended: 1999-11-11
+    method: auction
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/steingutkrug
+        note: '"Privatsammlung 11. Nov. 1999: Auktion bei Sotheby’s, New York (Lot 120) (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.99.7
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1999
+    method: auction
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/steingutkrug
+        note: '"Beyeler-Stiftung, Basel (seit 1999)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.99.7
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

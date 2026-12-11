@@ -31,6 +31,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_-_Das_bl%C3%BChende_Feld.jpeg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 2003
+    method: bequest
+    label: Legat Dr. Werner und Regina Bühler-Eberhard
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/11863/
+        note: '"Kunst Museum Winterthur, Legat Dr. Werner und Regina Bühler-Eberhard, 2003"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

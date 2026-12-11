@@ -37,6 +37,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Dubois_-_Le_massacre_de_la_Saint-Barth%C3%A9lemy_-_729_-DUBOIS_num4000_nr.jpg
     license: Public domain
     credit: François Dubois
+provenance:
+  - owner: institution/ville-de-lausanne-municipalite
+    ended: 1862
+    sources:
+      - url: https://www.mcba.ch/collection/le-massacre-de-la-saint-barthelemy-vers-1572-1584/
+        note: '"Don de la Municipalité de Lausanne, 1862"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    acquired: 1862
+    method: gift
+    sources:
+      - url: https://www.mcba.ch/collection/le-massacre-de-la-saint-barthelemy-vers-1572-1584/
+        note: '"Don de la Municipalité de Lausanne, 1862"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

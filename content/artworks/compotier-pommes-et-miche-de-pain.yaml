@@ -18,6 +18,103 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Cezanne_-_Stilleben_mit_Obstschale_und_%C3%84pfeln.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: person/ambroise-vollard
+    role: dealer
+    place: paris
+    label: Galerie Ambroise Vollard
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11344/
+        note: '"Galerie Ambroise Vollard, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: artist/mary-cassatt
+    role: agent
+    label: via Mary Cassatt
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11344/
+        note: '"durch Mary Cassatt zu Durand-Ruel"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/durand-ruel
+    role: dealer
+    acquired: 1905-04
+    ended: 1907-01-31
+    place: paris
+    label: April bis Juni 1905
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11344/
+        note: '"zu Durand-Ruel Paris/New York, April bis Juni 1905"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/bernheim-jeune
+    role: dealer
+    numbers:
+      - kind: inventory
+        number: "15633"
+    acquired: 1907-01-31
+    method: purchase
+    place: paris
+    label: inv. no. on the frame
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11344/
+        note: '"an Bernheim-Jeune, Paris, 31. Januar 1907 (Inv. Nr.15633 auf Rahmen)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/familie-dreyfus
+    method: inheritance
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11344/
+        note: '"als Erbschaft an Familie Dreyfus, Basel"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/durand-ruel
+    role: dealer
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11344/
+        note: '"Durand-Ruel, Paris/New York"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/paul-rosenberg
+    role: dealer
+    place: paris
+    label: Galerie Paul Rosenberg
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11344/
+        note: '"Galerie Paul Rosenberg, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1921
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11344/
+        note: '"ebenda erworben 1921"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11344/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

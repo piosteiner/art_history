@@ -22,6 +22,40 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Renoir_-_Landschaft_bei_Noirmoutiers,_1892.png
     license: CC BY-SA 4.0
     credit: Pierre-Auguste Renoir
+provenance:
+  - owner: person/ambroise-vollard
+    role: dealer
+    place: paris
+    label: Galerie Ambroise Vollard
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11223/
+        note: '"Galerie Ambroise Vollard, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1923
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11223/
+        note: '"ebenda erworben 1923"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11223/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

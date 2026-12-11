@@ -34,6 +34,14 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Image_de_Gen%C3%A8ve_(Suisse)_-_2018-08-17_-_en_ao%C3%BBt_2018_-_5.JPG
     license: CC0
     credit: Benoît Prieur
+provenance:
+  - owner: institution/fmac-geneve
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20230814070334/https://www.ville-ge.ch/musinfo/bd/fmac/?id=464888&page=detail&pageaffich=2&collections=&table=libre&critere=plainpalais&x=0&y=0
+        note: "\"[n° inv 2014-015] Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

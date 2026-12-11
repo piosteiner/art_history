@@ -22,6 +22,45 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_The_Seine_Estuary,_1901,_AKG1567683.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/galerie-beyeler
+    role: dealer
+    ended: 1956
+    place: basel
+    label: Ernst Beyeler / Galerie Beyeler
+    sources:
+      - url: https://web.archive.org/web/20250118071504/https://fondationplanque.ch/vallotton/
+        note: '"le paysage que Beyeler lui offre en 1956"'
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
+  - owner: person/jean-planque
+    acquired: 1956
+    method: gift
+    direct: true
+    sources:
+      - url: https://web.archive.org/web/20250118071504/https://fondationplanque.ch/vallotton/
+        note: "\"le paysage que Beyeler lui offre en 1956, pour le remercier d'avoir facilité la vente d'un important Matisse au MoMA de New York\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
+  - owner: institution/fondation-planque
+    acquired: 1998
+    method: bequest
+    label: heir of the collection on Jean Planque's death (August 1998)
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20250118071504/https://fondationplanque.ch/vallotton/
+        note: '"En instituant héritière de sa collection une fondation qui porte son nom"'
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
+  - owner: institution/musee-granet-granet-xxe-collection-jean-planque
+    role: custodian
+    acquired: 2010
+    place: aix-en-provence
+    sources:
+      - url: https://web.archive.org/web/20250118071504/https://fondationplanque.ch/vallotton/
+        note: "\"En 2010 la Fondation décide de déposer pour une durée de quinze années l'ensemble des tableaux, dessins et peintures au Musée Granet d'Aix-en-Provence.\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

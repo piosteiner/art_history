@@ -20,6 +20,7 @@ materials: [oil paint, canvas]
 dimensions: [112, 86]
 institution: kunstmuseum-bern
 inventory_number: G 79.046
+on_loan: true
 wikidata_id: Q52086906
 metadata:
   sources: [Wikidata Q52086906 (retrieved 2026-12-09)]
@@ -28,6 +29,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Franz_Marc,_Blaues_Pferd_II,_1911.jpg
     license: Public domain
     credit: Franz Marc
+provenance:
+  - owner: institution/stiftung-othmar-huber
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/83402/
+        note: '"Kunstmuseum Bern, Stiftung Othmar Huber, Bern"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

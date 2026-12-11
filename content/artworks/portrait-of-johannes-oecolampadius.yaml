@@ -30,6 +30,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Bildnis_des_Johannes_Oekolampad.jpg
     license: CC0
     credit: Hans Asper
+provenance:
+  - owner: institution/kunstmuseum-basel
+    acquired: 1903
+    method: purchase
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1074/
+        note: '"Kunstmuseum Basel, Ankauf mit Mitteln aus dem Birmann-Fonds und baselstädtischen Beiträgen, 1903"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 12
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

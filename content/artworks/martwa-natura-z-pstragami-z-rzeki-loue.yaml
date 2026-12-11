@@ -22,6 +22,90 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Courbet_-_Les_trois_truites_de_la_Loue_1873_Bern.jpg
     license: Public domain
     credit: Gustave Courbet
+provenance:
+  - owner: artist/gustave-courbet
+    acquired: 1873
+    method: creation
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"1873 - o. D. Gustave Courbet (*10.06.1819, Ornans, †31.12.1877, La Tour de Peilz) [1]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 337-339 (Courbet, inv. G 1894)
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "21"
+    acquired: 1876-04-06
+    method: auction
+    place: paris
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"06.04.1876 Hôtel Drouot, Paris, Nr. 21 (Auktion) [2]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 337-339 (Courbet, inv. G 1894)
+        accessed: 2026-12-10
+  - owner: person/paul-pia
+    role: dealer
+    ended: 1877 or later
+    place: geneva
+    certainty: probable
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"o. D. - mind. 1877 Paul Pia (o. A.) Genf (Kunsthandel?) [2]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 337-339 (Courbet, inv. G 1894)
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "11"
+    acquired: 1902-06-12
+    method: auction
+    place: paris
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"12.06.1902 Hôtel Drouot, Paris, Nr. 11 (Auktion) [2, 3]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 337-339 (Courbet, inv. G 1894)
+        accessed: 2026-12-10
+  - owner: person/k-groesbeek
+    place: amsterdam
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"o. D. K. Groesbeek, Amsterdam [2]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 337-339 (Courbet, inv. G 1894)
+        accessed: 2026-12-10
+  - owner: person/a-groesbeek-assenbroek
+    certainty: probable
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"o. D. A. Groesbeek-Assenbroek (?) [2]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 337-339 (Courbet, inv. G 1894)
+        accessed: 2026-12-10
+  - owner: institution/galerie-alfred-daber
+    role: dealer
+    ended: 1962
+    place: paris
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"o. D. - 1962 Galerie Daber, Paris [1, 2, 3, 4]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 337-339 (Courbet, inv. G 1894)
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1962
+    method: purchase
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"seit 1962 Kunstmuseum Bern  Kauf [1]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 337-339 (Courbet, inv. G 1894)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

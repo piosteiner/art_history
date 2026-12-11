@@ -21,6 +21,14 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Fr%C3%A9d%C3%A9ric_Post,_Pinta_Cura,_2016_(29581629437).jpg
     license: CC BY 2.0
     credit: art_inthecity from Montréal, CA
+provenance:
+  - owner: institution/fmac-geneve
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20240127094716/https://www.ville-ge.ch/musinfo/bd/fmac/?id=519993&page=detail&collections=&table=libre&critere=Montbrillant&x=0&y=0
+        note: "\"[n° inv 2016-201] Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -33,6 +33,17 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Parc_des_Franchises-2019-1.jpg
     license: CC BY-SA 4.0
     credit: MHM55
+provenance:
+  - owner: institution/fmac-geneve
+    acquired: 1982
+    method: purchase
+    label: "'Acquis' — purchase assumed"
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20230825125005/https://www.ville-ge.ch/musinfo/bd/fmac/?id=149662&page=detail&collections=&table=libre&critere=pied+bless%C3%A9&x=0&y=0
+        note: "\"Acquis en 1982. Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

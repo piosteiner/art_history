@@ -20,6 +20,23 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Early_bayonet-Arm_B_260-P8050286-gradient.jpg
     license: Public domain
     credit: Rama
+provenance:
+  - owner: institution/arsenal-de-berne-zeughaus-bern
+    ended: 1873
+    place: bern
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/baionnette-manche/b-0260
+        note: "\"Échange avec l'Arsenal de Berne, 1873\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1873
+    method: exchange
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/baionnette-manche/b-0260
+        note: "\"Échange avec l'Arsenal de Berne, 1873\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

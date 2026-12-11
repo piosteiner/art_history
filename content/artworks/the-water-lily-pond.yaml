@@ -23,6 +23,70 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Water-lily_Pond_-_Google_Art_Project.jpg
     license: Public domain
     credit: Claude Monet
+provenance:
+  - owner: person/michel-monet
+    method: inheritance
+    place: giverny
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-seerosenweiher
+        note: '"Michel Monet, Giverny"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.3
+        accessed: 2026-12-10
+  - owner: institution/galerie-katia-granoff
+    role: dealer
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-seerosenweiher
+        note: '"Galerie Katia Granoff, Paris (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.3
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1977
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-seerosenweiher
+        note: '"Sammlung Beyeler, Basel 1977–1980 und 1988–1997 Dauerleihgabe an das Kunstmuseum Basel (seit 1977)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.3
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 1977
+    ended: 1980
+    method: transfer
+    label: long-term loan
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-seerosenweiher
+        note: '"Sammlung Beyeler, Basel 1977–1980 und 1988–1997 Dauerleihgabe an das Kunstmuseum Basel (seit 1977)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.3
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 1988
+    ended: 1997
+    method: transfer
+    label: long-term loan
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-seerosenweiher
+        note: '"Sammlung Beyeler, Basel 1977–1980 und 1988–1997 Dauerleihgabe an das Kunstmuseum Basel (seit 1977)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.3
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1991
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-seerosenweiher
+        note: '"Beyeler-Stiftung, Basel (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.77.3
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

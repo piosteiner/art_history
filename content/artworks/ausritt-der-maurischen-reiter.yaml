@@ -15,6 +15,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:B%C3%B6cklin_-_Ausritt_der_maurischen_Reiter,_1873,_C_6x.jpg
     license: Public domain
     credit: Arnold Böcklin
+provenance:
+  - owner: institution/kunstmuseum-luzern
+    acquired: 1874
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2695
+        note: '"Kunstmuseum Luzern | Eingangsjahr:1874"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

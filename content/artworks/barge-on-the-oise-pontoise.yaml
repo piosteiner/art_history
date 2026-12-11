@@ -27,6 +27,138 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Flussufer_bei_Pontoise.jpg
     license: Public domain
     credit: Camille Pissarro
+provenance:
+  - owner: person/emile-zola
+    ended: 1903
+    place: paris
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Collection Émile Zola, Paris"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 1936.12 (also BAK 2017-18 Werkliste p. 68, "Provenienz nach Hedinger/Diers 2013")
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "129"
+    acquired: 1903-03-09
+    ended: 1903-03-13
+    method: auction
+    place: paris
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Vente succession de M. Émile Zola, Hôtel Drouot, Paris, 9.–13.3.1903, Nr. 129"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 1936.12 (also BAK 2017-18 Werkliste p. 68, "Provenienz nach Hedinger/Diers 2013")
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-cassirer
+    role: agent
+    acquired: 1903
+    ended: 1903
+    method: auction
+    place: berlin
+    label: bought on behalf of Max Liebermann
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Ankauf durch Paul Cassirer, Berlin, für Max Liebermann, Berlin, 1903"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 1936.12 (also BAK 2017-18 Werkliste p. 68, "Provenienz nach Hedinger/Diers 2013")
+        accessed: 2026-12-10
+  - owner: artist/max-liebermann
+    acquired: 1903
+    ended: 1935 or earlier
+    method: purchase
+    place: berlin
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Sammlung Max Liebermann, Berlin, 1903–19??"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 1936.12 (also BAK 2017-18 Werkliste p. 68, "Provenienz nach Hedinger/Diers 2013")
+        accessed: 2026-12-10
+  - owner: person/kathe-and-kurt-riezler
+    acquired: 1933 or earlier
+    ended: 1936
+    place: berlin
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Käthe und Kurt Riezler, Berlin, spätestens 1933"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 1936.12 (also BAK 2017-18 Werkliste p. 68, "Provenienz nach Hedinger/Diers 2013")
+        accessed: 2026-12-10
+  - owner: person/leonie-katzenellenbogen-marcuse
+    acquired: 1936
+    acquired_label: "[1936]"
+    ended: 1936-08
+    place: berlin
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Leonie Katzenellenbogen-Marcuse Berlin, [1936]"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 1936.12 (also BAK 2017-18 Werkliste p. 68, "Provenienz nach Hedinger/Diers 2013")
+        accessed: 2026-12-10
+  - owner: institution/paul-cassirer-co-amsterdam
+    role: dealer
+    acquired: 1936-08
+    ended: 1936
+    place: amsterdam
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Paul Cassirer, Amsterdam/Berlin, August 1936"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 1936.12 (also BAK 2017-18 Werkliste p. 68, "Provenienz nach Hedinger/Diers 2013")
+        accessed: 2026-12-10
+  - owner: institution/ludwigs-galerie
+    role: agent
+    acquired: 1936
+    ended: 1936
+    method: purchase
+    place: munich
+    label: intermediary
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"über Ludwigs Galerie, München"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 1936.12 (also BAK 2017-18 Werkliste p. 68, "Provenienz nach Hedinger/Diers 2013")
+        accessed: 2026-12-10
+  - owner: person/xaver-scheidwimmer
+    role: agent
+    acquired: 1936
+    ended: 1936
+    method: purchase
+    place: munich
+    label: payment through Scheidwimmer
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Bezahlung über Xaver Scheidwimmer, München"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 1936.12 (also BAK 2017-18 Werkliste p. 68, "Provenienz nach Hedinger/Diers 2013")
+        accessed: 2026-12-10
+  - owner: institution/sturzeneggersche-gemaldesammlung-stadt-st-gallen
+    acquired: 1936
+    ended: 1940
+    method: purchase
+    place: st-gallen
+    price:
+      amount: 8000
+      currency: RM
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Ankauf bei Paul Cassirer, Berlin/Amsterdam, über Ludwigs Galerie, München, Bezahlung über Xaver Scheidwimmer, München, 1936, RM 8000; Sturzeneggersche Gemäldesammlung (Stadt St.Gallen), seit 1936"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 1936.12 (also BAK 2017-18 Werkliste p. 68, "Provenienz nach Hedinger/Diers 2013")
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-st-gallen
+    acquired: 1940
+    method: transfer
+    place: st-gallen
+    label: the Sturzenegger collection placed in the Kunstmuseum
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Kunstmuseum St.Gallen, seit 1940"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 1936.12 (also BAK 2017-18 Werkliste p. 68, "Provenienz nach Hedinger/Diers 2013")
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

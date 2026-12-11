@@ -28,6 +28,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Boudin_-_Kanal_an_der_All%C3%A8e_Verte_in_Br%C3%BCssel.jpg
     license: Public domain
     credit: Eugène Louis Boudin
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 2000
+    method: gift
+    label: Schenkung von Beat Wolfer, Marianne Wolfer und Silvia Largo-Wolfer
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/7516/
+        note: '"Kunst Museum Winterthur, Schenkung von Beat Wolfer, Marianne Wolfer und Silvia Largo-Wolfer, 2000"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

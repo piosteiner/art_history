@@ -11,6 +11,63 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paris_and_Helen_escape_from_the_palace_of_Menelaos_by_Angelica_Kauffmann.jpg
     license: Public domain
     credit: Paradise Chronicle
+provenance:
+  - owner: person/george-herbert-5th-earl-of-carnarvon
+    ended: 1918
+    certainty: probable
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9661
+        note: '"Ev. George Herbert, 5th Earl of Carnarvon (1866–1923), Highclere, Transaktion unbekannt, o. D. - 1918"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9661, Inv. 13211.000.2021
+        accessed: 2026-12-10
+  - owner: institution/gooden-and-fox
+    role: dealer
+    acquired: 1918
+    method: purchase
+    place: london
+    certainty: probable
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9661
+        note: '"Ev. Gooden and Fox, London, angekauft von George Herbert, 5th Earl of Carnarvon, 1918"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9661, Inv. 13211.000.2021
+        accessed: 2026-12-10
+  - owner: institution/dorotheum
+    role: agent
+    numbers:
+      - kind: lot
+        number: "273"
+    acquired: 2000-03-30
+    ended: 2000-03-30
+    method: auction
+    place: vienna
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9661
+        note: '"Auktion Dorotheum, Wien, eingeliefert aus italienischem Privateigentum (Lot 273 «Paris und Helena fliehen vom Hof des Menelaos»), 30. März 2000"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9661, Inv. 13211.000.2021
+        accessed: 2026-12-10
+  - owner: person/johannes-fulda
+    acquired: 2000-03-30
+    ended: 2021
+    method: auction
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9661
+        note: '"Dr. Johannes Fulda (*1937), Kilchberg/Maienfeld, angekauft auf der Auktion des Dorotheums, Wien, 30. März 2000-2021"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9661, Inv. 13211.000.2021
+        accessed: 2026-12-10
+  - owner: institution/bundner-kunstmuseum
+    acquired: 2021
+    method: gift
+    place: chur
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9661
+        note: '"Bündner Kunstmuseum, Chur, erhalten als Schenkung von Dr. Johannes Fulda, Maienfeld/Kilchberg, seit 2021"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9661, Inv. 13211.000.2021
+        accessed: 2026-12-10
 sources:
   creator:
     - accessed: 2026-12-09

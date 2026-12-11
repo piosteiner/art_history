@@ -41,6 +41,40 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Leicester_Square.jpg
     license: Public domain
     credit: Claude Monet
+provenance:
+  - owner: person/michel-monet
+    sources:
+      - url: https://web.archive.org/web/20241210043216/https://fondationplanque.ch/monet/
+        note: '"offertes au collectionneur par Michel Monet"'
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
+  - owner: person/jean-planque
+    method: gift
+    direct: true
+    sources:
+      - url: https://web.archive.org/web/20241210043216/https://fondationplanque.ch/monet/
+        note: '"ont été offertes au collectionneur par Michel Monet en reconnaissance de ses conseils pertinents"'
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
+  - owner: institution/fondation-planque
+    acquired: 1998
+    method: bequest
+    label: heir of the collection on Jean Planque's death (August 1998)
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20241210043216/https://fondationplanque.ch/monet/
+        note: '"En instituant héritière de sa collection une fondation qui porte son nom"'
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
+  - owner: institution/musee-granet-granet-xxe-collection-jean-planque
+    role: custodian
+    acquired: 2010
+    place: aix-en-provence
+    sources:
+      - url: https://web.archive.org/web/20241210043216/https://fondationplanque.ch/monet/
+        note: "\"En 2010 la Fondation décide de déposer pour une durée de quinze années l'ensemble des tableaux, dessins et peintures au Musée Granet d'Aix-en-Provence.\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

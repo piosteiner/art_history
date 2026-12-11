@@ -7,6 +7,27 @@ institution: kunstmuseum-st-gallen
 wikidata_id: Q94663014
 metadata:
   sources: [Wikidata Q94663014 (retrieved 2026-12-09)]
+provenance:
+  - owner: person/ernst-schurpf-von-schantz
+    acquired: 1939 or earlier
+    ended: 1945
+    place: st-gallen
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Sammlung Ernst Schürpf-von Schantz, St.Gallen, vor 1939–1945"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 68, G 1945.6
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-st-gallen
+    acquired: 1945
+    method: bequest
+    place: st-gallen
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Kunstmuseum St.Gallen, Vermächtnis Ernst Schürpf, seit 1945"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 68, G 1945.6
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

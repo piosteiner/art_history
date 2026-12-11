@@ -12,7 +12,8 @@ created: 1894
 materials: [oil paint, canvas]
 dimensions: [53, 42]
 institution: kunstmuseum-solothurn
-inventory_number: B 25
+inventory_number: B I 25
+on_loan: true
 wikidata_id: Q125965307
 metadata:
   sources: [Wikidata Q125965307 (retrieved 2026-12-09)]
@@ -21,6 +22,21 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Albert_Anker_-_Der_Dorfschneider.jpg
     license: Public domain
     credit: Albert Anker
+provenance:
+  - owner: institution/kunstverein-solothurn
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/25752-der-dorfschneider
+        note: '"Depositum des Kunstvereins Solothurn, 1894"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    acquired: 1894
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/25752-der-dorfschneider
+        note: '"Depositum des Kunstvereins Solothurn, 1894"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

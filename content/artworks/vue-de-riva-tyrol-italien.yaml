@@ -20,6 +20,82 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Corot_-_Bei_Riva_am_Gardasee,_1834.jpg
     license: CC BY-SA 4.0
     credit: Jean-Baptiste Camille Corot
+provenance:
+  - owner: person/m-marion
+    numbers:
+      - kind: lot
+        number: "415"
+    acquired: 1875
+    method: auction
+    place: paris
+    label: bought at the Corot posthumous sale (1875)
+    price:
+      amount: 1450
+      currency: FRF
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Vente posthume Corot, Nr. 415, 1450 fr. À M. Marion, Paris"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Corot, G 1936.3
+        accessed: 2026-12-10
+  - owner: person/m-dezermaux
+    acquired: 1905
+    acquired_label: "[1905]"
+    place: paris
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Sammlung M. Dézermaux, Paris [1905]"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Corot, G 1936.3
+        accessed: 2026-12-10
+  - owner: institution/bignou-gallery
+    role: dealer
+    ended: 1930-03-14
+    place: paris
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Galerie Bignou, Paris 19??–14.3.1930"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Corot, G 1936.3
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-cassirer
+    role: dealer
+    acquired: 1930-03-14
+    ended: 1936-08
+    method: purchase
+    label: sold in Amsterdam 1936 (Paul Cassirer & Co., Amsterdam)
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Verkauf Galerie Bignou an Paul Cassirer, 14.3.1930"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Corot, G 1936.3
+        accessed: 2026-12-10
+  - owner: institution/sturzeneggersche-gemaldesammlung-stadt-st-gallen
+    acquired: 1936-08
+    ended: 1940
+    method: purchase
+    place: st-gallen
+    price:
+      amount: 15000
+      currency: CHF
+      note: together with Sisley, Le Jardin
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Ankauf bei Paul Cassirer, zusammen mit Sisley Le Jardin, Amsterdam, August 1936, sFr. 15000; Sturzeneggersche Gemäldesammlung (Stadt St.Gallen), seit 1936"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Corot, G 1936.3
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-st-gallen
+    acquired: 1940
+    method: transfer
+    place: st-gallen
+    label: the Sturzenegger collection placed in the Kunstmuseum
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Kunstmuseum St.Gallen, seit 1940"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Corot, G 1936.3
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

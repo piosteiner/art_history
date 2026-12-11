@@ -30,6 +30,60 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Coco_en_costume_rouge,_Pierre-Auguste_Renoir_-_3209_(cropped).jpg
     license: Public domain
     credit: Pierre-Auguste Renoir
+provenance:
+  - owner: artist/pierre-auguste-renoir
+    acquired: c. 1905
+    method: creation
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Um 1905 Pierre-Auguste Renoir"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 34 (Anhang 1, Inv. Nr. 192)
+        accessed: 2026-12-10
+  - owner: person/ambroise-vollard
+    role: dealer
+    ended: 1939
+    place: paris
+    label: Galerie Ambroise Vollard
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"(?)–1939 Galerie Ambroise Vollard, Paris"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 34 (Anhang 1, Inv. Nr. 192)
+        accessed: 2026-12-10
+  - owner: person/sidney-brown
+    co_owners: [person/jenny-brown]
+    acquired: 1939/1940
+    method: purchase
+    place: baden
+    label: Sidney and Jenny Brown, through Charles (Carl) Montag
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 1939/1940 Sidney und Jenny Brown, Baden, erworben von der Galerie Vollard durch Vermittlung von Charles Montag, Preis und Zahlungsmodus sind nicht bekannt"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 34 (Anhang 1, Inv. Nr. 192)
+        accessed: 2026-12-10
+  - owner: person/john-a-brown
+    ended: 1987
+    method: inheritance
+    place: baden
+    certainty: probable
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 1988 Stiftung Langmatt Sidney und Jenny Brown, Baden (testamentar. Vermächtnis John A. Brown, 1900–1987)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 34 (Anhang 1, Inv. Nr. 192)
+        accessed: 2026-12-10
+  - owner: institution/museum-langmatt
+    acquired: 1988
+    method: bequest
+    place: baden
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 1988 Stiftung Langmatt Sidney und Jenny Brown, Baden (testamentar. Vermächtnis von John A. Brown, 1900–1987)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 34 (Anhang 1, Inv. Nr. 192)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

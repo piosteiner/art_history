@@ -21,6 +21,14 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Traces_de_r%C3%A9cr%C3%A9ation-Magdalena_Gerber-FMAC_2007-007-IMG_9845.JPG
     license: CC BY-SA 3.0 fr
     credit: Rama
+provenance:
+  - owner: institution/fmac-geneve
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20230825123426/https://www.ville-ge.ch/musinfo/bd/fmac/?id=389920&page=detail&collections=&table=libre&critere=beaulieu&x=0&y=0
+        note: "\"[n° inv 2007-007] Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

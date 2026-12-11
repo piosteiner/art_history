@@ -30,6 +30,7 @@ created_span: uncertain
 materials: [oil paint, canvas]
 institution: kunstmuseum-st-gallen
 web_url: https://kunstmuseumsg.ch/fileadmin/daten/downloads/sammlung_frick/Zur_Herkunft_des_Gemaeldes_Thunersee_mit_Stockhornkette_von_Ferdinand_Hodler.pdf
+on_loan: true
 wikidata_id: Q113696881
 metadata:
   sources: [Wikidata Q113696881 (retrieved 2026-12-09)]
@@ -38,6 +39,66 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Ferdinand_Hodler_-_Stockhornkette_mit_Thunersee.jpg
     license: Public domain
     credit: Ferdinand Hodler
+provenance:
+  - owner: person/max-silberberg
+    ended: 1935-03-23
+    place: wroc-aw
+    sources:
+      - url: https://web.archive.org/web/20250917014927id_/https://kunstmuseumsg.ch/fileadmin/daten/downloads/sammlung_frick/Zur_Herkunft_des_Gemaeldes_Thunersee_mit_Stockhornkette_von_Ferdinand_Hodler.pdf
+        note: '"identisch ist mit einem Gemälde aus der bedeutenden Kollektion des Breslauer Unternehmers Max Silberberg"'
+        source: zur-herkunft-des-gemaldes-thunersee-mit-stockhornkette-von-f
+        accessed: 2026-12-10
+  - owner: institution/paul-graupe
+    role: agent
+    acquired: 1935-03-23
+    ended: 1935-03-23
+    method: forced_sale
+    place: berlin
+    label: sale forced by persecution
+    price:
+      amount: 3800
+      currency: RM
+    sources:
+      - url: https://web.archive.org/web/20250917014927id_/https://kunstmuseumsg.ch/fileadmin/daten/downloads/sammlung_frick/Zur_Herkunft_des_Gemaeldes_Thunersee_mit_Stockhornkette_von_Ferdinand_Hodler.pdf
+        note: '"das am 23. März 1935 in Berlin im Auktionshaus Graupe zur Auktion gebracht wurde. Das Bild erreichte einen Preis von 3.800,00 RM."'
+        source: zur-herkunft-des-gemaldes-thunersee-mit-stockhornkette-von-f
+        accessed: 2026-12-10
+  - owner: person/fritz-nathan
+    role: dealer
+    ended: 1946
+    sources:
+      - url: https://web.archive.org/web/20250917014927id_/https://kunstmuseumsg.ch/fileadmin/daten/downloads/sammlung_frick/Zur_Herkunft_des_Gemaeldes_Thunersee_mit_Stockhornkette_von_Ferdinand_Hodler.pdf
+        note: '"bis Bernhard Walthard das Werk 1946 vom Kunsthändler Dr. Fritz Nathan erwarb"'
+        source: zur-herkunft-des-gemaldes-thunersee-mit-stockhornkette-von-f
+        accessed: 2026-12-10
+  - owner: person/bernhard-walthard
+    acquired: 1946
+    ended: 1985
+    method: purchase
+    sources:
+      - url: https://web.archive.org/web/20250917014927id_/https://kunstmuseumsg.ch/fileadmin/daten/downloads/sammlung_frick/Zur_Herkunft_des_Gemaeldes_Thunersee_mit_Stockhornkette_von_Ferdinand_Hodler.pdf
+        note: '"Bernhard Walthard das Werk 1946 vom Kunsthändler Dr. Fritz Nathan erwarb"'
+        source: zur-herkunft-des-gemaldes-thunersee-mit-stockhornkette-von-f
+        accessed: 2026-12-10
+  - owner: institution/galerie-kornfeld
+    role: agent
+    acquired: 1985
+    ended: 1985
+    method: auction
+    place: bern
+    sources:
+      - url: https://web.archive.org/web/20250917014927id_/https://kunstmuseumsg.ch/fileadmin/daten/downloads/sammlung_frick/Zur_Herkunft_des_Gemaeldes_Thunersee_mit_Stockhornkette_von_Ferdinand_Hodler.pdf
+        note: '"1985 erwarben Simon und Charlotte Frick … an einer Auktion der renommierten Galerie Kornfeld in Bern"'
+        source: zur-herkunft-des-gemaldes-thunersee-mit-stockhornkette-von-f
+        accessed: 2026-12-10
+  - owner: person/simon-and-charlotte-frick
+    acquired: 1985
+    method: auction
+    sources:
+      - url: https://web.archive.org/web/20250917014927id_/https://kunstmuseumsg.ch/fileadmin/daten/downloads/sammlung_frick/Zur_Herkunft_des_Gemaeldes_Thunersee_mit_Stockhornkette_von_Ferdinand_Hodler.pdf
+        note: '"1985 erwarben Simon und Charlotte Frick als abschliessendes Glanzlicht ihrer Sammlung an einer Auktion der renommierten Galerie Kornfeld"'
+        source: zur-herkunft-des-gemaldes-thunersee-mit-stockhornkette-von-f
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

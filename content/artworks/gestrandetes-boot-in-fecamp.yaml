@@ -29,6 +29,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Monet_-_Gestrandetes_Boot_in_F%C3%A9camp.jpeg
     license: Public domain
     credit: Claude Monet
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 2000
+    method: gift
+    label: Schenkung von Beat Wolfer, Marianne Wolfer und Silvia Largo-Wolfer
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/7627/
+        note: '"Kunst Museum Winterthur, Schenkung von Beat Wolfer, Marianne Wolfer und Silvia Largo-Wolfer, 2000"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -16,6 +16,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:C%C3%A9zanne_-_FWN_759.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: person/henri-auguste-widmer
+    ended: 1936
+    sources:
+      - url: https://www.mcba.ch/collection/nature-morte-aux-sept-pommes-et-tube-de-couleur-1878-1879/
+        note: "\"Legs d'Henri-Auguste Widmer, 1936\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    acquired: 1936
+    method: bequest
+    sources:
+      - url: https://www.mcba.ch/collection/nature-morte-aux-sept-pommes-et-tube-de-couleur-1878-1879/
+        note: "\"Legs d'Henri-Auguste Widmer, 1936\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

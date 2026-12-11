@@ -1,0 +1,17 @@
+public_id: 137415
+name: Johann Dolder
+given_name: Johann
+family_name: Dolder
+birth: 1836
+death: 1913
+sources:
+  birth:
+    - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100084664
+      source: schweizerisches-nationalmuseum-sammlung-online
+      locator: LM-20101
+      accessed: 2026-12-10
+  death:
+    - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100084664
+      source: schweizerisches-nationalmuseum-sammlung-online
+      locator: LM-20101
+      accessed: 2026-12-10

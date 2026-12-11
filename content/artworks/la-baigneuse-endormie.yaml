@@ -36,6 +36,69 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:La_baigneuse_endormie_(1897)_par_Auguste_Renoir_(B).jpg
     license: Public domain
     credit: Pierre-Auguste Renoir
+provenance:
+  - owner: person/amelie-dieterle
+    acquired: before 1904
+    ended: 1920
+    place: paris
+    label: Mlle A. Diéterle
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11222/
+        note: '"Sammlung Mlle A. Diéterle, Paris, vor 1904 bis 1920"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/jorgen-breder-stang
+    place: oslo
+    label: J. B. Stang
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11222/
+        note: '"Sammlung J. B. Stang, Oslo"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/galerie-georges-petit
+    role: dealer
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11222/
+        note: '"Galerie Georges Petit, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/alfred-gold
+    role: agent
+    place: berlin
+    label: intermediary acting for Oskar Reinhart
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11222/
+        note: '"durch Vermittlung von Dr. Alfred Gold, Berlin, im Auftrag von Oskar Reinhart"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1931
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11222/
+        note: '"im Auftrag von Oskar Reinhart ebenda erworben 1931"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11222/
+        note: "\"(record's collection: «Sammlung Oskar Reinhart «Am Römerholz», Winterthur»; the provenance text itself ends with Reinhart's purchase)\""
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

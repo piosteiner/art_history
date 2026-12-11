@@ -22,6 +22,63 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Pissarro_-_Pissarro_and_Durand-Ruel_Snollaerts,_561.png
     license: Public domain
     credit: Camille Pissarro
+provenance:
+  - owner: artist/camille-pissarro
+    method: creation
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11208/
+        note: '"Von Pissarro an Paul Gauguin"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: artist/paul-gauguin
+    direct: true
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11208/
+        note: '"Von Pissarro an Paul Gauguin, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/ellen-heyman
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11208/
+        note: '"Sammlung Ellen Heyman, Kopenhagen"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/fritz-nathan
+    role: dealer
+    place: zurich
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11208/
+        note: '"Dr. Fritz Nathan, Zürich"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1938
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11208/
+        note: '"ebenda erworben 1938"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11208/
+        note: "\"(record's collection: «Sammlung Oskar Reinhart «Am Römerholz», Winterthur»; the provenance text itself ends with Reinhart's purchase)\""
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

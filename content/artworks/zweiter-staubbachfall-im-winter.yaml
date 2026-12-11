@@ -13,6 +13,7 @@ created: c. 1775
 created_span: uncertain
 materials: [oil paint, canvas]
 institution: kunstmuseum-bern
+on_loan: true
 wikidata_id: Q106810827
 metadata:
   sources: [Wikidata Q106810827 (retrieved 2026-12-09)]
@@ -28,6 +29,41 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Horror_und_Delight-Wolf-Second_Staubbach_Falls_during_the_Winter_DSC2119.jpg
     license: Public domain
     credit: Caspar Wolf
+provenance:
+  - owner: artist/caspar-wolf
+    acquired: c. 1775
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/67380/
+        note: '"um 1775 – o. D. Caspar Wolf (* 03.05.1735 Muri AG, † 06.10.1783 Heidelberg) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/john-mitchell-fine-paintings
+    role: dealer
+    ended: 1953-03
+    place: london
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/67380/
+        note: '"o. D. – 03.1953 John Mitchell Fine Paintings, London [Kunsthandel], Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/verein-der-freunde-kunstmuseum-bern
+    acquired: 1953-03
+    method: purchase
+    label: with funds from the bequest of Anna Adele Burkhart-Gruner
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/67380/
+        note: '"seit 03.1953 Kunstmuseum Bern, Verein der Freunde [Vereinigung], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    role: custodian
+    acquired: 1953-03
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/67380/
+        note: '"seit 03.1953 Kunstmuseum Bern, Bern [Museum], Verwahrung/Depositum"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

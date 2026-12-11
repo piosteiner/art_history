@@ -22,7 +22,8 @@ names:
 creator: francisco-goya
 created: 1827
 materials: [oil paint]
-institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1925.3
 wikidata_id: Q16563693
 metadata:
   sources: [Wikidata Q16563693 (retrieved 2026-12-09)]
@@ -31,6 +32,47 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_Jose_Pio_de_Molina_Goya.JPG
     license: Public domain
     credit: Francisco Goya
+provenance:
+  - owner: person/eduardo-alvarez-rodenas
+    acquired: 1921
+    label: recorded 1921
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11385/
+        note: '"Eduardo Álvarez Ródenas, Madrid, 1921"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/julius-meier-graefe
+    role: agent
+    label: intermediary, with his friend Rudolf Tewes
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11385/
+        note: '"durch Vermittlung von Julius Meier-Graefe und dessen Freund Rudolf Tewes"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1925
+    ended: 1958/1965
+    method: purchase
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11385/
+        note: '"erworben 1925"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11385/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

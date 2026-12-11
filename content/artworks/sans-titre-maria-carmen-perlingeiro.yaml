@@ -21,6 +21,14 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Sans_titre-Maria_Carmen_Perlingeiro-FMAC_1974-007_2-IMG_0474.JPG
     license: CC BY-SA 3.0 fr
     credit: Rama
+provenance:
+  - owner: institution/fmac-geneve
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20230901075530/https://www.ville-ge.ch/musinfo/bd/fmac/?id=2918&page=detail&pageaffich=2&collections=&table=annee&lettre=1975&critere=all
+        note: "\"[n° inv 1974-007/2] Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

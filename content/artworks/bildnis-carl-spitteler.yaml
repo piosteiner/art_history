@@ -7,9 +7,36 @@ dimensions: [65, 80]
 institution: kunstmuseum-luzern
 inventory_number: G 777x
 web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1208
+on_loan: true
 wikidata_id: Q135642550
 metadata:
   sources: [Wikidata Q135642550 (retrieved 2026-12-09)]
+provenance:
+  - owner: person/frau-spitteler
+    ended: 1962
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1208
+        note: '"1962 Schenkung Frau Spitteler"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/stadt-luzern
+    acquired: 1962
+    method: gift
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1208
+        note: '"Kunstmuseum Luzern, Depositum der Stadt Luzern, 1962 Schenkung Frau Spitteler"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 1936
+    place: lucerne
+    label: in the museum since 1936; deposit of the City of Lucerne after 1962
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1208
+        note: '"Kunstmuseum Luzern, Depositum der Stadt Luzern, 1962 Schenkung Frau Spitteler | Eingangsjahr:1936"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -24,6 +24,169 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Seven_Bathers_-_Google_Art_Project.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: person/ambroise-vollard
+    role: dealer
+    acquired: 1904 or earlier
+    place: paris
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/sieben-badende
+        note: '"Ambroise Vollard, Paris (spätestens seit 1904)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.1
+        accessed: 2026-12-10
+  - owner: person/denys-cochin
+    acquired: 1904
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/sieben-badende
+        note: '"Baron Denys Cochin, Paris (seit 1904)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.1
+        accessed: 2026-12-10
+  - owner: institution/bernheim-jeune
+    role: dealer
+    acquired: 1907
+    place: paris
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/sieben-badende
+        note: '"Bernheim-Jeune, Paris (seit 1907)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.1
+        accessed: 2026-12-10
+  - owner: person/werner-ducker
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/sieben-badende
+        note: '"Werner Dücker, Düsseldorf (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.1
+        accessed: 2026-12-10
+  - owner: person/hermann
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/sieben-badende
+        note: '"Hermann (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.1
+        accessed: 2026-12-10
+  - owner: institution/bernheim-jeune
+    role: dealer
+    acquired: 1921
+    place: paris
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/sieben-badende
+        note: '"Bernheim-Jeune, Paris (seit 1921)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.1
+        accessed: 2026-12-10
+  - owner: institution/galerie-thannhauser
+    role: dealer
+    acquired: 1921
+    place: munich
+    label: Moderne Galerie (Heinrich Thannhauser), München
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/sieben-badende
+        note: '"Moderne Galerie (Heinrich Thannhauser), München 1921 in Kommission bei der Galerie Thannhauser, Luzern (seit 1921)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.1
+        accessed: 2026-12-10
+  - owner: institution/galerie-thannhauser
+    role: agent
+    acquired: 1921
+    ended: 1921
+    place: lucerne
+    label: Galerie Thannhauser, Luzern (on commission)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/sieben-badende
+        note: '"Moderne Galerie (Heinrich Thannhauser), München 1921 in Kommission bei der Galerie Thannhauser, Luzern (seit 1921)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.1
+        accessed: 2026-12-10
+  - owner: person/margarete-oppenheim
+    ended: 1936
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/sieben-badende
+        note: '"Margarete Oppenheim, Berlin 18.–22. Mai 1936: Versteigerung des Nachlasses von Margarete Oppenheim beim Kunstauktionshaus Julius Böhler, München (Lot 1226) (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.1
+        accessed: 2026-12-10
+  - owner: person/margarete-oppenheim
+    role: estate
+    ended: 1936-05
+    method: inheritance
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/sieben-badende
+        note: '"Margarete Oppenheim, Berlin 18.–22. Mai 1936: Versteigerung des Nachlasses von Margarete Oppenheim beim Kunstauktionshaus Julius Böhler, München (Lot 1226) (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.1
+        accessed: 2026-12-10
+  - owner: institution/kunsthandlung-julius-bohler
+    role: agent
+    numbers:
+      - kind: lot
+        number: "1226"
+    acquired: 1936-05-18/1936-05-22
+    ended: 1936-05-18/1936-05-22
+    method: auction
+    place: munich
+    label: sale of the estate of Margarete Oppenheim
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/sieben-badende
+        note: '"Margarete Oppenheim, Berlin 18.–22. Mai 1936: Versteigerung des Nachlasses von Margarete Oppenheim beim Kunstauktionshaus Julius Böhler, München (Lot 1226) (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.1
+        accessed: 2026-12-10
+  - owner: institution/galerie-ernst-buck
+    role: dealer
+    acquired: 1936
+    method: auction
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/sieben-badende
+        note: '"Galerie Ernst Buck, Mannheim (seit 1936)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.1
+        accessed: 2026-12-10
+  - owner: person/otto-c-boehringer
+    acquired: 1936
+    ended: 1975-07-02
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/sieben-badende
+        note: '"Konsul Otto C. Boehringer, Mannheim 2. Juli 1975: Auktion bei Sotheby’s, London (seit 1936)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.1
+        accessed: 2026-12-10
+  - owner: institution/sotheby-s
+    role: agent
+    acquired: 1975-07-02
+    ended: 1975-07-02
+    method: auction
+    place: london
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/sieben-badende
+        note: '"Konsul Otto C. Boehringer, Mannheim 2. Juli 1975: Auktion bei Sotheby’s, London (seit 1936)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.1
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1975
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/sieben-badende
+        note: '"Sammlung Beyeler, Basel (seit 1975)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.1
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1991
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/sieben-badende
+        note: '"Beyeler-Stiftung, Basel (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.1
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

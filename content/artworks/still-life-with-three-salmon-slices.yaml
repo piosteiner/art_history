@@ -13,6 +13,7 @@ created_span: uncertain
 materials: [oil paint, canvas]
 dimensions: [45, 62]
 institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1937.3
 wikidata_id: Q11770766
 metadata:
   sources: [Wikidata Q11770766 (retrieved 2026-12-09)]
@@ -21,6 +22,79 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_y_Lucientes_-_Still-Life_Three_Salmon_Steaks_-_WGA10065.jpg
     license: Public domain
     credit: Francisco Goya
+provenance:
+  - owner: artist/francisco-goya
+    method: creation
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11384/
+        note: '"Francisco José de Goya y Lucientes"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/javier-de-goya-y-bayeu
+    acquired: 1812
+    method: inheritance
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11384/
+        note: '"Javier de Goya y Bayeu, Madrid, 1812"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/francisco-javier-de-mariategui
+    acquired: 1845
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11384/
+        note: '"Francisco Javier de Mariátegui, Madrid, 1845"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/maria-de-la-concepcion-de-mariategui
+    acquired: 1845
+    ended: 1851
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11384/
+        note: '"María de la Concepción de Mariátegui und Mariano de Goya y Goicoechea, Madrid, 1845–1851"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/francisco-antonio-de-narvaez-y-bordese-conde-de-yumuri
+    acquired: 1851
+    ended: 1865
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11384/
+        note: '"Francisco Antonio de Narváez y Bordese, Conde de Yumuri, Carabanchel Alto, Madrid, 1851–1865"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/francisco-antonio-de-narvaez-y-larrinaga-conde-de-yumuri
+    acquired: 1866
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11384/
+        note: '"Francisco Antonio de Narváez y Larrinaga, Conde de Yumuri, Carabanchel Alto, Madrid, 1866"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/paul-rosenberg
+    role: dealer
+    acquired: 1937
+    place: paris
+    label: Galerie Paul Rosenberg
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11384/
+        note: '"Galerie Paul Rosenberg, Paris, 1937"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11384/
+        note: '"Schweizerische Eidgenossenschaft (seit 1958/1965)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

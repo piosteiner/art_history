@@ -19,8 +19,8 @@ created: c. 1648
 created_span: uncertain
 materials: [oil paint, panel]
 dimensions: [25.5, 20]
-institution: kunst-museum-winterthur-reinhart-am-stadtgarten
-inventory_number: "132"
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1924.3
 wikidata_id: Q33001617
 metadata:
   sources: [Wikidata Q33001617 (retrieved 2026-12-09)]
@@ -29,6 +29,118 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch_(II)_-_Card-Players_-_WGA22115.jpg
     license: Public domain
     credit: Gerard ter Borch
+provenance:
+  - owner: institution/auktion-jan-danser-nijman-amsterdam
+    role: agent
+    numbers:
+      - kind: lot
+        number: "276"
+    acquired: 1797-08-16
+    ended: 1797-08-16
+    method: auction
+    price:
+      amount: 285
+      currency: FIOR
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11305/
+        note: '"Auktion Jan Danser Nijman, Amsterdam, 16. August 1797, Nr. 276, für 285 Florin"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/auktion-a-de-lange-amsterdam
+    role: agent
+    numbers:
+      - kind: lot
+        number: "95"
+    acquired: 1803-12-12
+    ended: 1803-12-12
+    method: auction
+    price:
+      amount: 225
+      currency: FIOR
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11305/
+        note: '"Auktion A. de Lange, Amsterdam, 12. Dezember 1803, Nr. 95, für 225 Florin"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/herzog-von-ascoli
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11305/
+        note: '"Sammlung Herzog von Ascoli, Neapel"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/galerie-f-kleinberger
+    role: dealer
+    place: paris
+    label: F. Kleinberger
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11305/
+        note: '"F. Kleinberger, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/august-de-ridder
+    place: kronberg-im-taunus
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11305/
+        note: '"Sammlung August de Ridder, Kronberg im Taunus"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/auktion-ridder-paris
+    role: agent
+    numbers:
+      - kind: lot
+        number: "77"
+    acquired: 1924-06-02
+    ended: 1924-06-02
+    method: auction
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11305/
+        note: '"Auktion Ridder, Paris, 2. Juni 1924, Nr. 77, an P. & D. Colnaghi & Co., London, für 86 000 Francs"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/p-d-colnaghi-co-ltd
+    role: dealer
+    acquired: 1924-06-02
+    method: auction
+    direct: true
+    place: london
+    price:
+      amount: 86000
+      currency: FRF
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11305/
+        note: '"an P. & D. Colnaghi & Co., London, für 86 000 Francs"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1924
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11305/
+        note: '"ebenda erworben 1924"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11305/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

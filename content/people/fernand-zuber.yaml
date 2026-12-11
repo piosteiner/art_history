@@ -1,0 +1,17 @@
+public_id: 137185
+name: Fernand Zuber
+given_name: Fernand
+family_name: Zuber
+birth: 1925
+death: 2014
+sources:
+  birth:
+    - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1097/
+      source: kunstmuseum-basel-sammlung-online
+      locator: Inv. 2237
+      accessed: 2026-12-10
+  death:
+    - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1097/
+      source: kunstmuseum-basel-sammlung-online
+      locator: Inv. 2237
+      accessed: 2026-12-10

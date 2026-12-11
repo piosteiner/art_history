@@ -28,6 +28,14 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Femme_agenouill%C3%A9e-1985-016-IMG_3036.JPG
     license: Public domain
     credit: Rama
+provenance:
+  - owner: institution/fmac-geneve
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20230728180235/https://www.ville-ge.ch/musinfo/bd/fmac/?id=148146&page=detail&collections=&lettre=P&table=auteur&critere=P%C3%A2quet+Henri
+        note: "\"[n° inv 1985-016] Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

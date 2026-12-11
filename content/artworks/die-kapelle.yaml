@@ -29,6 +29,54 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_Die_Kapelle_1917.jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: artist/paul-klee
+    ended: 1917
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-kapelle
+        note: '"beim Künstler (bis 1917)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.63.4
+        accessed: 2026-12-10
+  - owner: person/hermann-probst
+    acquired: 1917
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-kapelle
+        note: '"Hermann Probst, München (seit 1917)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.63.4
+        accessed: 2026-12-10
+  - owner: person/ella-winter
+    acquired: 1956 or earlier
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-kapelle
+        note: '"Mrs. Donald Ogden Stewart (Ella Winter), London (spätestens seit 1956)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.63.4
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1963
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-kapelle
+        note: '"Sammlung Beyeler, Basel (seit 1963)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.63.4
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1991
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-kapelle
+        note: '"Beyeler-Stiftung, Basel (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.63.4
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

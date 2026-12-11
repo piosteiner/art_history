@@ -21,6 +21,47 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Lovis_Corinth_Selbstportr%C3%A4t_mit_schwarzem_Hut_und_Stock_1911.jpg
     license: Public domain
     credit: Lovis Corinth
+provenance:
+  - owner: person/karl-steinbarth
+    place: berlin
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Sammlung Karl Steinbarth, Berlin"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 63, G 1955.1
+        accessed: 2026-12-10
+  - owner: person/de-la-roche-rinwald
+    ended: 1955
+    place: rheinfelden
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Sammlung Dr. de la Roche-Rinwald, Rheinfelden, bis 1955"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 63, G 1955.1
+        accessed: 2026-12-10
+  - owner: person/lucas-lichtenhan
+    role: dealer
+    ended: 1955
+    place: basel
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Ankauf Ernst Schürpf-Stiftung bei Lucas Lichtenhan, Basel, 1955"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 63, G 1955.1
+        accessed: 2026-12-10
+  - owner: institution/ernst-schurpf-stiftung
+    acquired: 1955
+    method: purchase
+    place: st-gallen
+    price:
+      amount: 27500
+      currency: CHF
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: "\"Ankauf Ernst Schürpf-Stiftung bei Lucas Lichtenhan, Basel, 1955, CHF 27'500\""
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 63, G 1955.1
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -21,6 +21,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_de_Max_Buchon_by_Gustave_Courbet.png
     license: Public domain
     credit: Gustave Courbet
+provenance:
+  - owner: person/edouard-baer-monnet
+    ended: 1896
+    sources:
+      - url: https://collection.museejenisch.ch/fr/collection/item/82976
+        note: '"donation Édouard Baer-Monnet"'
+        source: musee-jenisch-vevey-collection-en-ligne
+        accessed: 2026-12-10
+  - owner: institution/musee-jenisch
+    acquired: 1896
+    method: gift
+    sources:
+      - url: https://collection.museejenisch.ch/fr/collection/item/82976
+        note: '"Musée Jenisch Vevey, donation Édouard Baer-Monnet"'
+        source: musee-jenisch-vevey-collection-en-ligne
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

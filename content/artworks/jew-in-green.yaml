@@ -16,6 +16,46 @@ inventory_number: Im 1083
 wikidata_id: Q94637010
 metadata:
   sources: [Wikidata Q94637010 (retrieved 2026-12-09)]
+provenance:
+  - owner: artist/marc-chagall
+    ended: 1936
+    method: creation
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/marc-chagall/werk?bid=1
+        note: '"1936 eingetauscht beim Künstler gegen das Bild Die Hochzeit, 1910, das Karl Im Obersteg 1927 erworben hatte."'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1083
+        accessed: 2026-12-10
+  - owner: person/karl-im-obersteg
+    acquired: 1936
+    method: exchange
+    direct: true
+    label: exchanged for Chagall's "Die Hochzeit" (1910), which Karl Im Obersteg had acquired in 1927
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/marc-chagall/werk?bid=1
+        note: '"1936 eingetauscht beim Künstler gegen das Bild Die Hochzeit, 1910, das Karl Im Obersteg 1927 erworben hatte."'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1083
+        accessed: 2026-12-10
+  - owner: institution/sammlung-im-obersteg
+    label: Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/marc-chagall/werk?bid=1
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1083
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 2004
+    method: transfer
+    label: deposit (Depositum) of the Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/marc-chagall/werk?bid=1
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel, 2004"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1083
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

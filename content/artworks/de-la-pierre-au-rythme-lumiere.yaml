@@ -24,6 +24,14 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:De_la_pierre_au_rythme_lumi%C3%A8re-Andr%C3%A9_Suter-FMAC_1987-043-IMG_0969.JPG
     license: CC BY-SA 3.0 fr
     credit: Rama
+provenance:
+  - owner: institution/fmac-geneve
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20230902072546/https://www.ville-ge.ch/musinfo/bd/fmac/?id=168587&page=detail&collections=&table=auteur&critere=Suter+Andr%C3%A9&lettre=S
+        note: "\"[n° inv 1987-043] Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -42,12 +42,12 @@ names:
     sources:
       - accessed: 2026-12-09
         wikidata: Q1787143
-creator: borsch-supan-jahnig-1973
+creator: caspar-david-friedrich
 created: 1818
 materials: [oil paint, canvas]
 dimensions: [90.5, 71]
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
-inventory_number: "165"
+inventory_number: OR 165
 web_url: https://kmw.zetcom.net/de/collection/item/15182/
 wikidata_id: Q1787143
 metadata:
@@ -82,6 +82,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Friedrich,_Caspar_David_-_Kreidefelsen_auf_R%C3%BCgen.jpg
     license: Public domain
     credit: Caspar David Friedrich
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1930
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/15182/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1930"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 identifiers:
   gnd: 4623995-9
   viaf: "206868352"

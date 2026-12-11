@@ -6,10 +6,191 @@ created: 1928
 materials: [oil paint, canvas]
 dimensions: [98.5, 130.5]
 institution: musee-jenisch
-web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+other_web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+other_web_name: Datenbank zum Beschlagnahmeinventar der Aktion "Entartete Kunst" (FU Berlin)
+other_web_note: Record of the 1937 seizure
+on_loan: true
 wikidata_id: Q111799044
 metadata:
   sources: [Wikidata Q111799044 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/galerie-paul-cassirer
+    role: dealer
+    ended: 1931-04-20
+    place: berlin
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+        note: '"Erwerb durch Kauf in der Galerie Paul Cassirer, Berlin, RM 12.000,-"'
+        source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+        accessed: 2026-12-10
+  - owner: institution/stadtisches-museum-fur-kunst-und-kunstgewerbe-halle-saale
+    numbers:
+      - kind: inventory
+        number: I 466
+    acquired: 1931-04-20
+    ended: 1937-07-08
+    method: purchase
+    place: halle-saale
+    price:
+      amount: 12000
+      currency: RM
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+        note: '"20.04.1931 - 08.07.1937: Halle/S, Städtisches Museum für Kunst und Kunstgewerbe. Erwerb durch Kauf in der Galerie Paul Cassirer, Berlin, RM 12.000,-, Beschlagnahme"'
+        source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+        accessed: 2026-12-10
+  - owner: institution/reichsministerium-fur-volksaufklarung-und-propaganda
+    role: possessor
+    numbers:
+      - kind: ek
+        number: "14191"
+    acquired: 1937-07-08
+    ended: 1941-03-06
+    method: confiscation
+    place: berlin
+    label: German Reich; EK title "Marabout"
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+        note: '"08.07.1937 - 06.03.1941: Deutsches Reich / Reichsministerium für Volksaufklärung und Propaganda, Berlin. Beschlagnahme, Tausch. Note: Per „Gesetz über Einziehung von Produkten entarteter Kunst“ vom 31.05.1938 entschädigungslose Einziehung zugunsten des Deutschen Reiches"'
+        source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+        accessed: 2026-12-10
+  - owner: institution/depot-schloss-schonhausen-berlin
+    role: custodian
+    acquired: 1938-08
+    ended: 1939-03-11
+    method: transfer
+    place: berlin
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+        note: '"08.1938 - 11.03.1939: Berlin, Depot Schloß Schönhausen. Lagerung "international verwertbarer" Kunstwerke"'
+        source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+        accessed: 2026-12-10
+  - owner: person/bernhard-a-bohmer
+    role: agent
+    acquired: 1939-03-11
+    ended: 1941-03-06
+    label: on commission
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+        note: '"11.03.1939: Güstrow, Kunsthändler Bernhard A. Böhmer. in Kommission"'
+        source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+        accessed: 2026-12-10
+  - owner: person/bernhard-a-bohmer
+    role: dealer
+    acquired: 1941-03-06
+    method: exchange
+    label: exchanged for F. G. Weitsch, Portrait of his wife
+    price:
+      amount: 200
+      currency: USD
+      note: valued at $ 200 in the exchange
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+        note: '"06.03.1941 Erwerb durch Tausch gegen Weitsch "Porträt seiner Frau", $ 200, Verkauf"'
+        source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+        accessed: 2026-12-10
+  - owner: person/hugo-kortzinger
+    ended: 1945-05-03
+    method: purchase
+    label: bought, but the painting stayed with Böhmer in Güstrow
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+        note: '"unbekannt - 03.05.1945: Schnega, Hugo Körtzinger. Erwerb durch Kauf. Note: Verbleib bei Böhmer in Güstrow"'
+        source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+        accessed: 2026-12-10
+  - owner: person/bernhard-a-bohmer
+    role: estate
+    acquired: 1945-05-03
+    method: inheritance
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+        note: '"03.05.1945: Güstrow, Böhmer - Nachlass. Übergang in den Nachlass Böhmer"'
+        source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+        accessed: 2026-12-10
+  - owner: person/sybille-rienacker
+    acquired: 1945-05
+    ended: 1950
+    label: recovered at the Heidberg in Güstrow
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+        note: '"05.1945 - 1950: Güstrow, Bad Aibling Sybille Rienäcker. Bergung auf dem Heidberg in Güstrow, Verkauf"'
+        source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+        accessed: 2026-12-10
+  - owner: institution/stuttgarter-kunstkabinett-roman-norbert-ketterer
+    role: dealer
+    acquired: 1950
+    ended: 1950-10-24
+    method: purchase
+    place: stuttgart
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+        note: '"1950 - 24.10.1950: Stuttgart, Stuttgarter Kunstkabinett Roman Norbert Ketterer. Erwerb durch Kauf, Verkauf"'
+        source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+        accessed: 2026-12-10
+  - owner: person/willy-hahn
+    acquired: 1950-10-24
+    method: purchase
+    price:
+      amount: 10600
+      currency: DEM
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+        note: '"24.10.1950: Berlin/Bad Aussee/Tutzing, Sammlung Willy Hahn. Erwerb durch Kauf, DM 10.600,-"'
+        source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+        accessed: 2026-12-10
+  - owner: person/edgar-horstmann
+    ended: 1965
+    place: hamburg
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+        note: '"unbekannt - 1965: Hamburg, Sammlung Edgar Horstmann"'
+        source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+        accessed: 2026-12-10
+  - owner: institution/kunsthandel-rainer-horstmann
+    acquired: 1965
+    method: inheritance
+    place: cologne
+    label: inherited (by Rainer Horstmann)
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+        note: '"1965: Köln, Kunsthandel Rainer Horstmann. Erbe"'
+        source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+        accessed: 2026-12-10
+  - owner: institution/hauswedell-nolte
+    role: agent
+    not_sold: true
+    acquired: 1982
+    ended: 1982
+    method: auction
+    place: hamburg
+    label: withdrawn before the sale
+    price:
+      amount: 310000
+      currency: DEM
+      note: estimate/limit as given
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+        note: '"1982: Hamburg, Hauswedell & Nolte. Versteigerung, Auktion xx, Nr. xx (vor Auktion zurückgezogen), DM 310.000,-"'
+        source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+        accessed: 2026-12-10
+  - owner: institution/fondation-oskar-kokoschka
+    acquired: 1992
+    place: vevey
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+        note: '"1992: Vevey, Musée Jenisch. Fondation Oskar Kokoschka"'
+        source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+        accessed: 2026-12-10
+  - owner: institution/musee-jenisch
+    role: custodian
+    acquired: 1992
+    place: vevey
+    label: the foundation is housed at the Musée Jenisch
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+        note: '"1992: Vevey, Musée Jenisch. Fondation Oskar Kokoschka"'
+        source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

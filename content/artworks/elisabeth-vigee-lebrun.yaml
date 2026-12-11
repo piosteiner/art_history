@@ -12,6 +12,26 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Angelika_Kauffmann_%E2%80%93_Marie-Louise_Elisabeth_Vig%C3%A9e_Lebrun.jpg
     license: Public domain
     credit: Paradise Chronicle
+provenance:
+  - owner: person/anita-caviezel-camenisch
+    ended: 1989
+    place: chur
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=1958
+        note: '"Schenkung Anita Caviezel-Camenisch, Chur"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 1958, Inv. 6380.000.1989
+        accessed: 2026-12-10
+  - owner: institution/bundner-kunstmuseum
+    acquired: 1989
+    method: gift
+    place: chur
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=1958
+        note: '"Bündner Kunstmuseum Chur, Schenkung Anita Caviezel-Camenisch, Chur"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 1958, Inv. 6380.000.1989
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

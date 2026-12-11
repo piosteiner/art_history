@@ -18,6 +18,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Premiere_messe_en_kabylie_horace_vernet.jpg
     license: Public domain
     credit: Horace Vernet
+provenance:
+  - owner: person/e-kaufmann
+    ended: 1959
+    sources:
+      - url: https://www.mcba.ch/collection/premiere-messe-en-kabylie/
+        note: '"Don de E. Kaufmann, 1959"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    acquired: 1959
+    method: gift
+    sources:
+      - url: https://www.mcba.ch/collection/premiere-messe-en-kabylie/
+        note: '"Don de E. Kaufmann, 1959"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

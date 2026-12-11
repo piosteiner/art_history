@@ -18,7 +18,7 @@ created: 1067
 materials: [oil paint, canvas]
 dimensions: [47.5, 37]
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
-inventory_number: "232"
+inventory_number: OR 232
 wikidata_id: Q70020046
 metadata:
   sources: [Wikidata Q70020046 (retrieved 2026-12-09)]
@@ -27,6 +27,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Georg_Friedrich_Kersting_-_Man_Reading_at_Lamplight_-_WGA12122.jpg
     license: Public domain
     credit: Georg Friedrich Kersting
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1948
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/17191/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1948"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -15,6 +15,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Hans_Thoma_-_Portr%C3%A4t_der_Mutter_des_K%C3%BCnstlers.jpg
     license: Public domain
     credit: Hans Thoma
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1927
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/15677/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1927"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

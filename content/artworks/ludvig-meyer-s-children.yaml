@@ -41,6 +41,94 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Ludvig_Meyer%27s_Children.jpg
     license: Public domain
     credit: Edvard Munch
+provenance:
+  - owner: artist/edvard-munch
+    acquired: 1894
+    ended: 1895
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/91443/
+        note: '"1894 – 1895 Edvard Munch (...) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/ludvig-meyer
+    acquired: 1895
+    ended: 1897
+    method: purchase
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/91443/
+        note: '"1895 – 1897 Ludvig Meyer (*22.04.1861, Horten, †03.01.1938, Asker) [Sammler:in], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/emma-wilhelmine-louise-meyer
+    acquired: 1897
+    method: transfer
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/91443/
+        note: '"1897 – o. D. Emma Wilhelmine Louise Meyer (...) [Privatbesitz], Eigentumsübergabe"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/trygve-jacob-brooch-hoff
+    ended: 1982-01-04
+    method: purchase
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/91443/
+        note: '"o. D. – 04.01.1982 Trygve Jacob Brooch Hoff (...) [Privatbesitz], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/per-reinhardt-hoff
+    acquired: 1982-01-04
+    ended: 1988-06-17
+    method: inheritance
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/91443/
+        note: '"04.01.1982 – 17.06.1988 Per Reinhardt Hoff (*1922, †2001) [Privatbesitz], Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/sotheby-s
+    role: agent
+    not_sold: true
+    numbers:
+      - kind: lot
+        number: "45"
+    acquired: 1986-12-02
+    method: auction
+    place: london
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/91443/
+        note: "\"02.12.1986 Sotheby's (London), London, \"Impressionist and modern Paintings and Sculpture, Part I\" [Auktion], Los 45, Kommission; 2022 report: [Auktion, unverkauft]\""
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/galerie-kornfeld
+    role: agent
+    numbers:
+      - kind: lot
+        number: "93"
+    acquired: 1988-06-17
+    method: auction
+    place: bern
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/91443/
+        note: '"17.06.1988 Galerie Kornfeld Auktionen AG, Bern, "Moderne Kunst des 19. und 20. Jahrhunderts, Teil I" [Auktion], Los 93, Kommission"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/stiftung-gemaldesammlung-emil-bretschger
+    acquired: 1988-06-17
+    ended: 2005-06-30
+    method: auction
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/91443/
+        note: '"17.06.1988 – 30.06.2005 Stiftung Gemäldesammlung Emil Bretschger [Stiftung], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 2005-06-30
+    method: gift
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/91443/
+        note: '"seit 30.06.2005 Kunstmuseum Bern, Bern [Museum], Schenkung"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

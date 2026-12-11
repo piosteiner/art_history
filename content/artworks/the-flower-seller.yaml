@@ -12,7 +12,7 @@ created: 1822
 materials: [oil paint, canvas]
 dimensions: [35, 43.5]
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
-inventory_number: "11"
+inventory_number: OR 11
 wikidata_id: Q115057406
 metadata:
   sources: [Wikidata Q115057406 (retrieved 2026-12-09)]
@@ -21,6 +21,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Jacques-Laurent_Agasse_-_The_Flower_Seller.jpg
     license: Public domain
     credit: Jacques-Laurent Agasse
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1954
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/16011/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1954"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

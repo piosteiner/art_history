@@ -7,9 +7,63 @@ dimensions: [70, 55]
 institution: kunstmuseum-luzern
 inventory_number: M 2x
 web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3557
+on_loan: true
 wikidata_id: Q135646015
 metadata:
   sources: [Wikidata Q135646015 (retrieved 2026-12-09)]
+provenance:
+  - owner: person/felix-haering
+    acquired: 1926 or earlier
+    place: madrid
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3557
+        note: '"Felix Haering, Madrid, 1926"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: person/willy-russ
+    acquired: 1931-09-18 or earlier
+    place: neuchatel
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3557
+        note: '"Willy Russ-Young, Neuenburg, nachgewiesen 18.09.1931"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/galerie-fischer
+    role: dealer
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3557
+        note: '"Galerie Fischer, Luzern"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/galerie-neupert
+    role: dealer
+    acquired: 18 September 1933 or later
+    place: zurich
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3557
+        note: '"Galerie Neupert, Zürich, frühestens seit 18.09.1933 … von der Zürcher Galerie Neupert, die es wiederum von der Galerie Fischer erhalten hatte"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/bernhard-eglin-stiftung
+    acquired: 1933-10-15
+    method: purchase
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3557
+        note: '"Kunstmuseum Luzern, Depositum der Stiftung BEST Art Collection Luzern, vormals Bernhard Eglin-Stiftung, 1933 Ankauf | Eingangsjahr:1933"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 1933
+    place: lucerne
+    label: deposit of the Bernhard Eglin-Stiftung
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3557
+        note: '"Kunstmuseum Luzern, Depositum der Stiftung BEST Art Collection Luzern, vormals Bernhard Eglin-Stiftung | Eingangsjahr:1933"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

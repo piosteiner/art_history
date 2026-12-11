@@ -19,7 +19,7 @@ created: 1666
 materials: [oil paint, oak panel]
 dimensions: [47.3, 40.7]
 institution: sammlung-oskar-reinhart-am-romerholz
-inventory_number: "1922.3"
+inventory_number: SOR1922.3
 wikidata_id: Q21528774
 metadata:
   sources: [Wikidata Q21528774 (retrieved 2026-12-09)]
@@ -28,6 +28,73 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_Portrait_of_Jan_Boursse,_Sitting_by_a_Stove.jpg
     license: Public domain
     credit: Rembrandt
+provenance:
+  - owner: person/jan-maurits-quinkhard
+    ended: 1773-03-14
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11212/
+        note: '"Sammlung Jan Maurits Quinkhard, Amsterdam"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/auktion-quinkhard-amsterdam
+    role: agent
+    numbers:
+      - kind: lot
+        number: "12"
+    acquired: 1773-03-14
+    ended: 1773-03-14
+    method: auction
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11212/
+        note: '"Auktion Quinkhard, Amsterdam, 14. März 1773, Nr. 12"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/kunsthandlung-julius-bohler
+    role: dealer
+    acquired: 1921
+    place: munich
+    label: Julius H. Böhler; lost from 1773 until 1921
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11212/
+        note: '"danach bis 1921 verschollen; Kunsthandel Julius H. Böhler, München, 1921"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/kunsthandel-ag
+    role: dealer
+    place: lucerne
+    label: Julius W. Böhler
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11212/
+        note: '"Kunsthandel A.-G., Luzern, Julius W. Böhler"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1922
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11212/
+        note: '"ebenda erworben 1922"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11212/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

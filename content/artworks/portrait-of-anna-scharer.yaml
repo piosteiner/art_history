@@ -19,6 +19,23 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:AnnaRegulaSch%C3%A4rer.jpg
     license: Public domain
     credit: Hans Asper
+provenance:
+  - owner: person/werdmuller-sammlung
+    place: zurich
+    sources:
+      - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100062839
+        note: '"Herkunft: Werdmüller (Sammlung), Zürich."'
+        source: schweizerisches-nationalmuseum-sammlung-online
+        locator: LM-4766
+        accessed: 2026-12-10
+  - owner: institution/swiss-national-museum
+    label: inventory number LM-4766
+    sources:
+      - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100062839
+        note: '"LM-4766"'
+        source: schweizerisches-nationalmuseum-sammlung-online
+        locator: LM-4766
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

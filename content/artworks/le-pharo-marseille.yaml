@@ -20,6 +20,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Le_Pharo,_Marseille,_1901,_Inv._1987-053.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: person/madeleine-leresche-amaudruz
+    ended: 1987
+    sources:
+      - url: https://www.mcba.ch/collection/le-pharo-marseille/
+        note: '"Legs de Madeleine Leresche-Amaudruz, 1987"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    acquired: 1987
+    method: bequest
+    sources:
+      - url: https://www.mcba.ch/collection/le-pharo-marseille/
+        note: '"Legs de Madeleine Leresche-Amaudruz, 1987"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

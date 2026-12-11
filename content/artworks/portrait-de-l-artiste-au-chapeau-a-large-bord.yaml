@@ -48,6 +48,126 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_de_l%27artiste_au_chapeau_%C3%A0_large_bord,_par_Paul_C%C3%A9zanne,_Yorck.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: artist/paul-cezanne
+    acquired: 1879
+    ended: 1904-10-15 or earlier
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78464/
+        note: '"1879 – spätestens 15.10.1904 Paul Cezanne (*19.01.1839, Aix-en-Provence, †22.10.1906, Aix-en-Provence) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/ambroise-vollard
+    role: dealer
+    acquired: 1904-10-15 or earlier
+    place: paris
+    label: jointly with Galerie Bernheim-Jeune
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78464/
+        note: '"spätestens 15.10.1904 – o. D. Ambroise Vollard und Galerie Bernheim-Jeune, Paris [Kunsthandel], Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/bernheim-jeune
+    role: dealer
+    acquired: 1904-10-15 or earlier
+    place: paris
+    label: jointly with Ambroise Vollard
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78464/
+        note: '"spätestens 15.10.1904 – o. D. Ambroise Vollard und Galerie Bernheim-Jeune, Paris [Kunsthandel], Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/auguste-pellerin
+    acquired: 1907-02-27
+    ended: 1911-04-22
+    place: paris
+    certainty: probable
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78464/
+        note: '"vermutlich 27.02.1907 – vermutlich 22.04.1911 Auguste Pellerin (* 20.02.1853 Paris, † 18.10.1929 Neuilly-sur-Seine), Paris [Sammler:in], Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/bernheim-jeune
+    role: agent
+    acquired: 1911-04-22
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78464/
+        note: '"22.04.1911 Galerie Bernheim-Jeune, Paris [Kunsthandel], Kommission"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/alphonse-kann
+    acquired: 1911-04-22
+    ended: 14 November 1917 or later
+    method: purchase
+    place: saint-germain-en-laye
+    certainty: probable
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78464/
+        note: '"vermutlich 22.04.1911 – frühestens 14.11.1917 Alphonse Kann (* 14.03.1870 Wien, † 1948 London), St. Germain-en-Laye [Sammler:in], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/marcel-kapferer
+    acquired: 1926-02-20 or earlier
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78464/
+        note: '"spätestens 20.02.1926 – o. D. Marcel Kapferer (* 30.12.1872 Paris, † 1966), Paris [Sammler:in], Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/lord-ivor-spencer-churchill
+    acquired: November 1929 or earlier
+    ended: 1939 or later
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78464/
+        note: '"spätestens 11.1929 – frühestens 1939 Lord Ivor Spencer-Churchill (* 14.10.1898 London, † 17.09.1956 London) [Sammler:in], Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/georges-f-keller
+    role: dealer
+    acquired: 1948 or earlier
+    ended: 1950-04-25
+    place: new-york
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78464/
+        note: '"spätestens 1948 – vermutlich 25.04.1950 Georges F. Keller (* 16.08.1899 Paris, † 06.04.1981 Lugano), New York [Kunsthändler:in], Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/max-kaganovitch
+    role: agent
+    acquired: 1949
+    acquired_label: end of 1949
+    ended: 1950-04-25
+    place: paris
+    certainty: probable
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78464/
+        note: '"wohl vermutlich Ende 1949 – 25.04.1950 Max Kaganovitch (* 07.11.1891 Beroichev, † 30.03.1978 Neuilly-sur-Seine), Paris [Kunsthändler:in], Kommission"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/emil-georg-buhrle
+    numbers:
+      - kind: inventory
+        number: "4"
+    acquired: 1950-04-25
+    ended: 1950-12-22
+    method: purchase
+    place: zurich
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78464/
+        note: '"25.04.1950 – 22.12.1950 Emil Georg Bührle (* 31.08.1890 Pforzheim, † 28.11.1956 Zürich), Zürich [Sammler:in], Nr. 4, Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1950-12-22
+    method: purchase
+    label: with contributions of the Verein der Freunde KMB and several private persons
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78464/
+        note: '"seit 22.12.1950 Kunstmuseum Bern, Bern [Museum], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

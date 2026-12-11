@@ -66,6 +66,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Konrad_Witz_-_Der_hl._Christophorus_(Kunstmuseum_Basel).jpg
     license: Public domain
     credit: Konrad Witz
+provenance:
+  - owner: person/august-la-roche-burckhardt
+    ended: 1868
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/901/
+        note: '"Kunstmuseum Basel, Geschenk von August La Roche-Burckhardt, 1868"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 646
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1868
+    method: gift
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/901/
+        note: '"Kunstmuseum Basel, Geschenk von August La Roche-Burckhardt, 1868"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 646
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

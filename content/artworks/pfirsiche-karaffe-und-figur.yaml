@@ -24,6 +24,27 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:C%C3%A9zanne_-_FWN_879.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: person/ambroise-vollard
+    role: dealer
+    ended: 1908-11
+    place: paris
+    sources:
+      - url: https://www.langmatt.ch/sammlung/paul-cezanne-pfirsiche-karaffe-und-person-um-1900
+        note: '"im November 1908 bei Ambroise Vollard in Paris"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        accessed: 2026-12-10
+  - owner: person/sidney-brown
+    co_owners: [person/jenny-brown]
+    acquired: 1908-11
+    method: purchase
+    place: baden
+    label: Sidney and Jenny Brown
+    sources:
+      - url: https://www.langmatt.ch/sammlung/paul-cezanne-pfirsiche-karaffe-und-person-um-1900
+        note: '"dass sich Sidney und Jenny Brown ausgerechnet dieses Bild als erstes für ihre Sammlung französischer Impressionisten im November 1908 bei Ambroise Vollard in Paris aussuchten"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

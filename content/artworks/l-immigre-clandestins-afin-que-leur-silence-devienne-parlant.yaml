@@ -28,6 +28,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:L%27Immigr%C3%A9_by_Ousmane_Sow-IMG_3040.JPG
     license: CC BY-SA 3.0 fr
     credit: Rama
+provenance:
+  - owner: institution/fmac-geneve
+    acquired: 2007/2008
+    method: commission
+    sources:
+      - url: https://web.archive.org/web/20230728185403/https://www.ville-ge.ch/musinfo/bd/fmac/?id=212073&page=detail&collections=&table=annee&lettre=2008&critere=all
+        note: "\"Sculpture unique réalisée pour Genève, \"L'Immigré\" est le fruit d'une commande destinée à rendre visibles les quelques 10'000 travailleurs clandestins œuvrant dans l'ombre de notre cité.\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -29,6 +29,94 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Aufgehender_Stern,_1931_-_Paul_Klee.jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: artist/paul-klee
+    ended: 1940
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/aufgehender-stern
+        note: '"beim Künstler 1933–1938 in Kommission bei Emmy (Galka) Scheyer, Repräsentantin der Künstlergruppe „The Blue Four / Die Blaue Vier“, Hollywood; 1938 in Kommission bei der Galerie Simon (Daniel-Henry Kahnweiler), Paris (bis 1938)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.4
+        accessed: 2026-12-10
+  - owner: person/emmy-galka-scheyer
+    role: agent
+    acquired: 1933
+    ended: 1938
+    label: on commission
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/aufgehender-stern
+        note: '"beim Künstler 1933–1938 in Kommission bei Emmy (Galka) Scheyer, Repräsentantin der Künstlergruppe „The Blue Four / Die Blaue Vier“, Hollywood; 1938 in Kommission bei der Galerie Simon (Daniel-Henry Kahnweiler), Paris (bis 1938)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.4
+        accessed: 2026-12-10
+  - owner: institution/galerie-simon
+    role: agent
+    acquired: 1938
+    ended: 1938
+    label: on commission
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/aufgehender-stern
+        note: '"beim Künstler 1933–1938 in Kommission bei Emmy (Galka) Scheyer, Repräsentantin der Künstlergruppe „The Blue Four / Die Blaue Vier“, Hollywood; 1938 in Kommission bei der Galerie Simon (Daniel-Henry Kahnweiler), Paris (bis 1938)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.4
+        accessed: 2026-12-10
+  - owner: institution/nierendorf-gallery
+    role: dealer
+    acquired: 1938
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/aufgehender-stern
+        note: '"Nierendorf Gallery, New York (seit 1938)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.4
+        accessed: 2026-12-10
+  - owner: person/g-david-thompson
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/aufgehender-stern
+        note: '"G. David Thompson, Pittsburgh (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.4
+        accessed: 2026-12-10
+  - owner: institution/galerie-beyeler
+    role: dealer
+    acquired: 1959
+    place: basel
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/aufgehender-stern
+        note: '"Galerie Beyeler, Basel (seit 1959)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.4
+        accessed: 2026-12-10
+  - owner: person/josef-steegmann
+    acquired: 1960
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/aufgehender-stern
+        note: '"Josef Steegmann, Köln/Vaduz (seit 1960)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.4
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1967
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/aufgehender-stern
+        note: '"Sammlung Beyeler, Basel (seit 1967)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.4
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1991
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/aufgehender-stern
+        note: '"Beyeler-Stiftung, Basel (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.4
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

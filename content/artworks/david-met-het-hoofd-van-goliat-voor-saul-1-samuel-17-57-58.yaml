@@ -71,6 +71,25 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:David_con_la_cabeza_de_Goliat_delante_de_Sa%C3%BAl,_por_Rembrandt.jpg
     license: Public domain
     credit: Rembrandt
+provenance:
+  - owner: person/max-geldner
+    ended: 1958
+    place: basel
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1078/
+        note: '"Kunstmuseum Basel, Vermächtnis Max Geldner, Basel, 1958"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1958.37
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1958
+    method: bequest
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1078/
+        note: '"Kunstmuseum Basel, Vermächtnis Max Geldner, Basel, 1958"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1958.37
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

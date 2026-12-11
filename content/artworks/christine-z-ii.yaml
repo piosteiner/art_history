@@ -21,6 +21,17 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Christine_Z_II-statue.jpg
     license: CC BY-SA 4.0
     credit: MHM55
+provenance:
+  - owner: institution/fmac-geneve
+    acquired: 1986
+    method: purchase
+    label: "'Acquis' — purchase assumed"
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20231017081534/https://www.ville-ge.ch/musinfo/bd/fmac/?id=6098&page=detail&collections=&lettre=S&table=auteur&critere=Schwarz+Heinz
+        note: "\"Acquis en 1986. Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

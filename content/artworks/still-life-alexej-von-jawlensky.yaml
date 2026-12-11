@@ -3,7 +3,7 @@ title: Still Life
 creator: alexej-von-jawlensky
 created: 1915
 dimensions: [51.44, 37.47]
-institution: kunstmuseum-basel
+institution: sammlung-im-obersteg
 inventory_number: Im 1252
 wikidata_id: Q118233414
 metadata:
@@ -13,6 +13,45 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:%27Still_Life%27_by_Alexej_von_Jawlensky,_1915,_Basel.jpg
     license: Public domain
     credit: Alexej von Jawlensky
+provenance:
+  - owner: artist/alexej-von-jawlensky
+    ended: 1919
+    method: creation
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/alexej-von-jawlensky/werk?bid=94
+        note: '"1919 erworben beim Künstler von Karl Im Obersteg"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1252
+        accessed: 2026-12-10
+  - owner: person/karl-im-obersteg
+    acquired: 1919
+    method: purchase
+    direct: true
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/alexej-von-jawlensky/werk?bid=94
+        note: '"1919 erworben beim Künstler von Karl Im Obersteg"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1252
+        accessed: 2026-12-10
+  - owner: institution/sammlung-im-obersteg
+    label: Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/alexej-von-jawlensky/werk?bid=94
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1252
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 2004
+    method: transfer
+    label: deposit (Depositum) of the Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/alexej-von-jawlensky/werk?bid=94
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel, 2004"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1252
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

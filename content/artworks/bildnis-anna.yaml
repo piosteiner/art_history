@@ -15,6 +15,17 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Albert_M%C3%BCller_-_Bildnis_Anna.jpg
     license: Public domain
     credit: Albert Müller
+provenance:
+  - owner: institution/bundner-kunstmuseum
+    acquired: 1982
+    method: purchase
+    place: chur
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=209
+        note: '"Bündner Kunstmuseum Chur, Ankauf"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 209, Inv. 5304.000.1982
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

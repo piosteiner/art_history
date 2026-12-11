@@ -22,6 +22,49 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Renoir_-_Portrait_of_Henriette_Henriot_c._1876.jpg
     license: CC BY-SA 4.0
     credit: Pierre-Auguste Renoir
+provenance:
+  - owner: institution/durand-ruel
+    role: dealer
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11217/
+        note: '"Durand-Ruel, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/paul-rosenberg
+    role: dealer
+    place: paris
+    label: Galerie Paul Rosenberg
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11217/
+        note: '"Galerie Paul Rosenberg, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1924
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11217/
+        note: '"ebenda erworben 1924"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11217/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

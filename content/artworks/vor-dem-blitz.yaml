@@ -15,6 +15,75 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_Vor_dem_Blitz.jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: artist/paul-klee
+    ended: 1940
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/vor-dem-blitz
+        note: '"beim Künstler (bis 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.4
+        accessed: 2026-12-10
+  - owner: person/lily-klee
+    acquired: 1940
+    method: inheritance
+    place: bern
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/vor-dem-blitz
+        note: '"Lily Klee, Bern (seit 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.4
+        accessed: 2026-12-10
+  - owner: institution/klee-gesellschaft
+    acquired: 1946
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/vor-dem-blitz
+        note: '"Klee-Gesellschaft, Bern (seit 1946)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.4
+        accessed: 2026-12-10
+  - owner: person/werner-allenbach
+    acquired: c. 1950
+    label: Werner Allenbach, Klee-Gesellschaft
+    certainty: probable
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/vor-dem-blitz
+        note: '"höchstwahrscheinlich Werner Allenbach, Klee-Gesellschaft, Bern (um 1950)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.4
+        accessed: 2026-12-10
+  - owner: person/werner-allenbach
+    acquired: 1953
+    certainty: probable
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/vor-dem-blitz
+        note: '"Werner Allenbach, Bern (höchstwahrscheinlich seit 1953)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.4
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1961
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/vor-dem-blitz
+        note: '"Sammlung Beyeler, Basel (seit 1961)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.4
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1993
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/vor-dem-blitz
+        note: '"Beyeler-Stiftung, Basel (seit 1993)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.4
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

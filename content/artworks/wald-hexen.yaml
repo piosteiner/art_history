@@ -23,6 +23,44 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Forest_Witches_-_Google_Art_Project.jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: artist/paul-klee
+    ended: 1940
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/wald-hexen
+        note: '"beim Künstler (bis 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.99.1
+        accessed: 2026-12-10
+  - owner: person/fritz-gygi
+    acquired: 1940
+    direct: true
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/wald-hexen
+        note: '"Fritz und Camille Gygi, Bern (vom Künstler) (seit 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.99.1
+        accessed: 2026-12-10
+  - owner: person/heirs-of-fritz-and-camille-gygi
+    method: inheritance
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/wald-hexen
+        note: '"Erben nach Fritz und Camille Gygi (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.99.1
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1999
+    method: purchase
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/wald-hexen
+        note: '"Beyeler-Stiftung, Basel (seit 1999)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.99.1
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

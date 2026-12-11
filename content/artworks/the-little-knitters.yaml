@@ -11,6 +11,7 @@ creator: albert-anker
 created: 1850/1900
 materials: [oil paint, panel]
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: OR 30
 wikidata_id: Q114763842
 metadata:
   sources: [Wikidata Q114763842 (retrieved 2026-12-09)]
@@ -19,6 +20,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Albert_Anker_Die_kleinen_Strickerinnen.jpg
     license: Public domain
     credit: Albert Anker
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1930
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/15561/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1930"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

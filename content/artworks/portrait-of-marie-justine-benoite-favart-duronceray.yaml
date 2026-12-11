@@ -35,6 +35,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Liotard_-_Bildnis_Marie-Justine-Beno%C3%AEte_Favart-Duronceray,_1757,_OR_276.jpg
     license: Public domain
     credit: Jean-Étienne Liotard
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1935
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/17833/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1935"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

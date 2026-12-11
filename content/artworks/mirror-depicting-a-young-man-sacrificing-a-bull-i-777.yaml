@@ -25,6 +25,23 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Miror-I_777-IMG_6779-gradient.jpg
     license: Public domain
     credit: Rama
+provenance:
+  - owner: person/henri-cohen
+    ended: 1891
+    label: jointly with Agostino Armadio
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/miroir/i-0777
+        note: "\"Don d'Henri Cohen et Agostino Armadio, 1891\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1891
+    method: gift
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/miroir/i-0777
+        note: "\"Don d'Henri Cohen et Agostino Armadio, 1891\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   materials:
     - accessed: 2026-12-09

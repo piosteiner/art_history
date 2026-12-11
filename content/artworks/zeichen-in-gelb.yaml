@@ -23,6 +23,84 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Signs_In_Yellow_-_Google_Art_Project.jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: artist/paul-klee
+    ended: 1940
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/zeichen-in-gelb
+        note: '"beim Künstler (bis 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.68.1
+        accessed: 2026-12-10
+  - owner: person/lily-klee
+    acquired: 1940
+    method: inheritance
+    place: bern
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/zeichen-in-gelb
+        note: '"Lily Klee, Bern (seit 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.68.1
+        accessed: 2026-12-10
+  - owner: institution/klee-gesellschaft
+    acquired: 1946
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/zeichen-in-gelb
+        note: '"Klee-Gesellschaft, Bern (seit 1946)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.68.1
+        accessed: 2026-12-10
+  - owner: person/rolf-burgi
+    acquired: 1950 or earlier
+    place: bern
+    label: Rolf Bürgi, Klee-Gesellschaft
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/zeichen-in-gelb
+        note: '"Rolf Bürgi, Klee-Gesellschaft, Bern (spätestens seit 1950)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.68.1
+        accessed: 2026-12-10
+  - owner: person/rolf-burgi
+    acquired: 1953
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/zeichen-in-gelb
+        note: '"Rolf Bürgi, Belp (seit 1953)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.68.1
+        accessed: 2026-12-10
+  - owner: person/rolf-burgi
+    role: estate
+    acquired: 1967
+    method: inheritance
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/zeichen-in-gelb
+        note: '"Nachlass Rolf Bürgi (seit 1967)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.68.1
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1968
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/zeichen-in-gelb
+        note: '"Sammlung Beyeler, Basel (seit 1968)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.68.1
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1992
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/zeichen-in-gelb
+        note: '"Beyeler-Stiftung, Basel (seit 1992)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.68.1
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

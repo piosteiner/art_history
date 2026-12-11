@@ -13,12 +13,12 @@ names:
     sources:
       - accessed: 2026-12-09
         wikidata: Q18602472
-creator: borsch-supan-jahnig-1973
+creator: caspar-david-friedrich
 created: 1811
 materials: [oil paint, canvas]
 dimensions: [24, 36.5]
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
-inventory_number: OR%20161
+inventory_number: OR 161
 wikidata_id: Q18602472
 metadata:
   sources: [Wikidata Q18602472 (retrieved 2026-12-09)]
@@ -34,6 +34,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Hafen_bei_Mondschein.jpg
     license: Public domain
     credit: Caspar David Friedrich
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1934
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/15161/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1934"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

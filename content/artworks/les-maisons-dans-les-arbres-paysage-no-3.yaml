@@ -36,6 +36,25 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Les_maisons_dans_les_arbres._Paysage_No_3_-_Fernand_L%C3%A9ger.jpg
     license: Public domain
     credit: Fernand Léger
+provenance:
+  - owner: person/raoul-la-roche
+    ended: 1952
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1772/
+        note: '"1952 – heute: Kunstmuseum Basel, Schenkung Raoul La Roche"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 2301
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1952
+    method: gift
+    direct: true
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1772/
+        note: '"1952 – heute: Kunstmuseum Basel, Schenkung Raoul La Roche"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 2301
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

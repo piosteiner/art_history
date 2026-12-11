@@ -21,6 +21,70 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Marc_-_Traum.jpg
     license: Public domain
     credit: Franz Marc
+provenance:
+  - owner: artist/franz-marc
+    acquired: 1913
+    method: creation
+    place: munich
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/2016_2017_kmb_provenienzberichte.pdf
+        note: '"1913 Franz Marc (1880–1916), München"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 61 (Franz Marc, Traum, 1913, inv. G 1642)
+        accessed: 2026-12-10
+  - owner: institution/neuer-kunstsalon
+    role: agent
+    acquired: 1913-02-17
+    place: munich
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/2016_2017_kmb_provenienzberichte.pdf
+        note: '"17. Februar 1913 ... Neuer Kunstsalon, München [1]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 61 (Franz Marc, Traum, 1913, inv. G 1642)
+        accessed: 2026-12-10
+  - owner: person/a-siemsen
+    acquired: 1918/1919
+    place: essen
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/2016_2017_kmb_provenienzberichte.pdf
+        note: '"1918/1919–XXXX ... A. Siemsen (XXXX–XXXX), Essen [1, 2]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 61 (Franz Marc, Traum, 1913, inv. G 1642)
+        accessed: 2026-12-10
+  - owner: institution/galerie-ludwig-schames
+    role: dealer
+    place: frankfurt
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/2016_2017_kmb_provenienzberichte.pdf
+        note: '"Kunstsalon Schames, Frankfurt a. M. [1]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 61 (Franz Marc, Traum, 1913, inv. G 1642)
+        accessed: 2026-12-10
+  - owner: person/alfred-hess
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/2016_2017_kmb_provenienzberichte.pdf
+        note: '"Alfred Hess (1879–1931) und Thekla Hess (1884–1968), Erfurt"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 61 (Franz Marc, Traum, 1913, inv. G 1642)
+        accessed: 2026-12-10
+  - owner: person/edith-mendelssohn-bartholdy
+    acquired: c. 1947
+    place: london
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/2016_2017_kmb_provenienzberichte.pdf
+        note: '"Um 1947 Edith Mendelsohn Bartholdy (1882–1969), London [1]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 61 (Franz Marc, Traum, 1913, inv. G 1642)
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1948-01
+    method: purchase
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/2016_2017_kmb_provenienzberichte.pdf
+        note: '"Seit Januar 1948 Kunstmuseum Bern [1]; Kunstmuseum Bern, Ankauf von Edith Mendelssohn-Bartholdy, London, 1948"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 61 (Franz Marc, Traum, 1913, inv. G 1642)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

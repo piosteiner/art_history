@@ -13,11 +13,162 @@ created: 1921
 materials: [oil paint, canvas]
 dimensions: [72.5, 65]
 institution: kirchner-museum-davos
-inventory_number: "13662"
-web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=124283&viewType=detailView
+other_web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=124283&viewType=detailView
+other_web_name: Datenbank zum Beschlagnahmeinventar der Aktion "Entartete Kunst" (FU Berlin)
+other_web_note: Record of the 1937 seizure
 wikidata_id: Q111801296
 metadata:
   sources: [Wikidata Q111801296 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/matthiesen-gallery-berlin
+    role: dealer
+    place: berlin
+    label: label on the stretcher (Matthiesen at this address 1926–1931)
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"N. d. Probably Galerie Matthiesen, Berlin, Bellevuestr. 14"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 17 (Category A); FU Berlin objectId 124283
+        accessed: 2026-12-10
+  - owner: institution/galerie-ferdinand-moller
+    role: dealer
+    ended: 1928-01-30
+    place: berlin
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"N. d. – 30 January 1928 Galerie Ferdinand Möller, Berlin"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 17 (Category A); FU Berlin objectId 124283
+        accessed: 2026-12-10
+  - owner: institution/staatliche-gemaldegalerie-dresden
+    numbers:
+      - kind: inventory
+        number: 2621 A
+    acquired: 1928-01-30
+    ended: 1937-08-12
+    method: purchase
+    place: dresden
+    price:
+      amount: 2500
+      currency: RM
+      note: FU Berlin database
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"30 January 1928 – 12 August 1937 Staatliche Gemäldegalerie, Dresden"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 17 (Category A); FU Berlin objectId 124283
+        accessed: 2026-12-10
+  - owner: institution/reichsministerium-fur-volksaufklarung-und-propaganda
+    role: possessor
+    numbers:
+      - kind: ek
+        number: "13662"
+    acquired: 1937-08-12
+    ended: 1939-07
+    method: confiscation
+    place: berlin
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"confiscated as "degenerate art" at the Staatliche Gemäldegalerie, Dresden (EK no. 13662)"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 17 (Category A); FU Berlin objectId 124283
+        accessed: 2026-12-10
+  - owner: institution/schloss-schonhausen-depot-of-internationally-exploitable-works
+    role: custodian
+    acquired: 1938-08
+    ended: 1939-04-25
+    method: transfer
+    place: berlin
+    label: "FU Berlin: Bl. 49 Nr. 748"
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"August 1938 – 25 April 1939 Storage at depot of "internationally exploitable" works of art at Schönhausen Palace in Berlin"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 17 (Category A); FU Berlin objectId 124283
+        accessed: 2026-12-10
+  - owner: institution/galerie-fischer
+    role: agent
+    not_sold: true
+    numbers:
+      - kind: lot
+        number: "122"
+    acquired: 1939-06-30
+    ended: 1939-06-30
+    method: auction
+    place: lucerne
+    label: Fischer auction Lucerne 30 June 1939; estimate SFr. 400 (FU Berlin)
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"Galerie Fischer, Lucerne 1939, auction of "Paintings and Sculptures by Modern Masters from German Museums," lot no. 122, no bid"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 17 (Category A); FU Berlin objectId 124283
+        accessed: 2026-12-10
+  - owner: person/hans-fehr
+    acquired: 1939-07
+    method: purchase
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"July 1939 – n. d. Hans Fehr, Muri near Bern, acquired through purchase from Galerie Fischer, Lucerne"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 17 (Category A); FU Berlin objectId 124283
+        accessed: 2026-12-10
+  - owner: institution/stuttgarter-kunstkabinett-roman-norbert-ketterer
+    role: agent
+    numbers:
+      - kind: lot
+        number: "1622"
+    acquired: 1954
+    ended: 1954
+    method: auction
+    place: stuttgart
+    label: entered for auction by Hans Fehr
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"Stuttgarter Kunstkabinett, Roman Norbert Ketterer, Stuttgart 1954, 19th auction, lot no. 1622"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 17 (Category A); FU Berlin objectId 124283
+        accessed: 2026-12-10
+  - owner: person/ferdinand-moller
+    role: dealer
+    acquired: 1954
+    ended: 1956
+    method: auction
+    place: cologne
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"1954 – 1956 Ferdinand Möller, Art Dealer, Cologne, acquired through purchase at the Stuttgarter Kunstkabinett auction"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 17 (Category A); FU Berlin objectId 124283
+        accessed: 2026-12-10
+  - owner: person/maria-moller-garny
+    acquired: 1956
+    method: inheritance
+    place: cologne
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"1956 – n. d. Maria Möller-Garny, Cologne, acquired through inheritance from her husband"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 17 (Category A); FU Berlin objectId 124283
+        accessed: 2026-12-10
+  - owner: person/rosemarie-baumgart-moller
+    ended: 2000
+    label: donation or inheritance from her mother
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"N. d. – 2000 Rosemarie Baumgart-Möller, acquired through donation or inheritance from her mother"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 17 (Category A); FU Berlin objectId 124283
+        accessed: 2026-12-10
+  - owner: institution/kirchner-museum-davos
+    acquired: 2000
+    method: gift
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"2000 Kirchner Museum Davos, acquired through donation"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 17 (Category A); FU Berlin objectId 124283
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

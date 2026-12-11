@@ -23,6 +23,23 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Bacantes_gleyre-charles-danse-des-bacchantes0.jpg
     license: CC BY-SA 4.0
     credit: Charles Gleyre
+provenance:
+  - owner: person/francisco-de-asis-duke-of-cadiz
+    acquired: 1849
+    method: purchase
+    sources:
+      - url: https://www.mcba.ch/collection/la-danse-des-bacchantes/
+        note: "\"Acquis par François d'Assise de Bourbon, roi consort d'Espagne, ce tableau est montré au Salon à Paris en 1849.\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    acquired: 1995
+    method: purchase
+    sources:
+      - url: https://www.mcba.ch/collection/la-danse-des-bacchantes/
+        note: "\"Acquisition avec un crédit extraordinaire de l'État de Vaud et la participation de la Fondation Gottfried Keller, Gonset Holding S.A., Fondation Ernst Göhner, Association des Amis du Musée, ATAG Ernst & Young, 1995\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

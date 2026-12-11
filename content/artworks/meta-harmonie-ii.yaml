@@ -3,9 +3,28 @@ title: Méta-Harmonie II
 creator: jean-tinguely
 created: 1979
 institution: museum-tinguely
+on_loan: true
 wikidata_id: Q1957730
 metadata:
   sources: [Wikidata Q1957730 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/emanuel-hoffmann-stiftung
+    sources:
+      - url: https://www.tinguely.ch/de/tinguely-sammlung-restaurierung/sammlung.html?period=&material=&detail=2720ef75-db36-48a5-af04-59e96f34cd18
+        note: '"Creditline: Emanuel Hoffmann-Stiftung, Dauerleihgabe im Museum Tinguely"'
+        source: museum-tinguely-sammlung-online
+        locator: Inv. 016646
+        accessed: 2026-12-10
+  - owner: institution/museum-tinguely
+    role: custodian
+    method: transfer
+    label: long-term loan (Dauerleihgabe)
+    sources:
+      - url: https://www.tinguely.ch/de/tinguely-sammlung-restaurierung/sammlung.html?period=&material=&detail=2720ef75-db36-48a5-af04-59e96f34cd18
+        note: '"Creditline: Emanuel Hoffmann-Stiftung, Dauerleihgabe im Museum Tinguely"'
+        source: museum-tinguely-sammlung-online
+        locator: Inv. 016646
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

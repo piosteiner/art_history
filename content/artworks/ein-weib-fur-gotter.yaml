@@ -23,6 +23,214 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_-_A_Woman_For_Gods_-_Google_Art_Project.jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: artist/paul-klee
+    ended: 1940
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: '"beim Künstler 1939–1940 in Kommission bei der Galerie Simon (ab 1940 Galerie Louise Leiris; Daniel-Henry Kahnweiler), Paris; 1939–1946 in Kommission bei der Nierendorf Gallery, New York (bis 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: institution/galerie-simon
+    role: agent
+    acquired: 1939
+    ended: 1940
+    label: on commission (from 1940 Galerie Louise Leiris)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: '"beim Künstler 1939–1940 in Kommission bei der Galerie Simon (ab 1940 Galerie Louise Leiris; Daniel-Henry Kahnweiler), Paris; 1939–1946 in Kommission bei der Nierendorf Gallery, New York (bis 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: institution/nierendorf-gallery
+    role: agent
+    acquired: 1939
+    ended: 1946
+    label: on commission
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: '"beim Künstler 1939–1940 in Kommission bei der Galerie Simon (ab 1940 Galerie Louise Leiris; Daniel-Henry Kahnweiler), Paris; 1939–1946 in Kommission bei der Nierendorf Gallery, New York (bis 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: person/lily-klee
+    acquired: 1940
+    method: inheritance
+    place: bern
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: '"Lily Klee, Bern (seit 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: person/clifford-odets
+    acquired: 1946
+    ended: 1952 or later
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: '"Clifford Odets, Los Angeles (seit 1946 bis mindestens 1952)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: institution/buchholz-gallery-curt-valentin
+    role: dealer
+    acquired: 1953 or earlier
+    place: new-york
+    label: Curt Valentin Gallery
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: '"Curt Valentin Gallery, New York (spätestens seit 1953)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: institution/frank-perls-gallery
+    role: dealer
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: '"Frank Perls Gallery, Los Angeles (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: institution/dalzell-hatfield-galleries
+    role: dealer
+    place: los-angeles
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: '"Dalzell Hatfield Galleries, Los Angeles 15. Apr. 1959: Auktion bei Parke-Bernet, New York (Lot 46) (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: institution/parke-bernet
+    role: agent
+    numbers:
+      - kind: lot
+        number: "46"
+    acquired: 1959-04-15
+    ended: 1959-04-15
+    method: auction
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: '"Dalzell Hatfield Galleries, Los Angeles 15. Apr. 1959: Auktion bei Parke-Bernet, New York (Lot 46) (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: institution/saidenberg-gallery-inc
+    role: dealer
+    acquired: 1959
+    method: auction
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: '"Saidenberg Gallery, Inc., New York (seit 1959)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: person/james-wise
+    acquired: 1961
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: "\"James Wise, Genf / New York / Nizza 28. Juni 1972: Auktion bei Sotheby's, London (Lot 58); 12. Apr. 1973: Auktion bei Finarte, Mailand (Lot 75) (seit 1961)\""
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: institution/sotheby-s
+    role: agent
+    numbers:
+      - kind: lot
+        number: "58"
+    acquired: 1972-06-28
+    ended: 1972-06-28
+    method: auction
+    place: london
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: "\"James Wise, Genf / New York / Nizza 28. Juni 1972: Auktion bei Sotheby's, London (Lot 58); 12. Apr. 1973: Auktion bei Finarte, Mailand (Lot 75) (seit 1961)\""
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: institution/finarte-casa-d-aste
+    role: agent
+    numbers:
+      - kind: lot
+        number: "75"
+    acquired: 1973-04-12
+    ended: 1973-04-12
+    method: auction
+    place: milan
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: "\"James Wise, Genf / New York / Nizza 28. Juni 1972: Auktion bei Sotheby's, London (Lot 58); 12. Apr. 1973: Auktion bei Finarte, Mailand (Lot 75) (seit 1961)\""
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: person/giuseppe-nahmad
+    acquired: 1970/1979
+    acquired_label: mid-1970s
+    ended: 1994
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: "\"Giuseppe Nahmad, Marbella 28. Juni 1994: Auktion bei Sotheby's, London (Lot 44; unverkauft) (seit Mitte der 1970er Jahre bis 1994)\""
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: institution/sotheby-s
+    role: agent
+    not_sold: true
+    numbers:
+      - kind: lot
+        number: "44"
+    acquired: 1994-06-28
+    ended: 1994-06-28
+    method: auction
+    place: london
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: "\"Giuseppe Nahmad, Marbella 28. Juni 1994: Auktion bei Sotheby's, London (Lot 44; unverkauft) (seit Mitte der 1970er Jahre bis 1994)\""
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: institution/arrow-fine-arts
+    role: dealer
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: '"Arrow Fine Arts, Cheyenne, USA (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: institution/galerie-natalie-seroussi
+    role: dealer
+    acquired: 2000
+    label: jointly with Galerie Beyeler
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: '"Galerie Natalie Seroussi, Paris, und Galerie Beyeler, Basel (seit 2000)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: institution/galerie-beyeler
+    role: dealer
+    acquired: 2000
+    place: basel
+    label: jointly with Galerie Natalie Seroussi
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: '"Galerie Natalie Seroussi, Paris, und Galerie Beyeler, Basel (seit 2000)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 2003
+    method: purchase
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-weib-fr-gtter
+        note: '"Beyeler-Stiftung, Basel (seit 2003)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.3
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -6,6 +6,7 @@ created: 1917
 materials: [oil paint, canvas]
 dimensions: [65, 81]
 institution: kunstmuseum-solothurn
+on_loan: true
 wikidata_id: Q117599077
 metadata:
   sources: [Wikidata Q117599077 (retrieved 2026-12-09)]
@@ -14,6 +15,20 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Genfersee_von_Caux_aus_-_1917.jpg
     license: Public domain
     credit: Ferdinand Hodler
+provenance:
+  - owner: institution/dubi-muller-stiftung
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/25957-genfersee-von-caux-aus
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/25957-genfersee-von-caux-aus
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

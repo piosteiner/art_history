@@ -13,7 +13,7 @@ created: 1774
 materials: [oil paint, canvas]
 dimensions: [53.5, 81]
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
-inventory_number: "478"
+inventory_number: OR 478
 web_url: https://recherche.sik-isea.ch/de/sik:work-9879731/in/sikart/work/tiles
 wikidata_id: Q106810707
 metadata:
@@ -42,6 +42,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Horror_und_Delight-Wolf-The_Lower_Grindelwald_Glacier_with_L%C3%BCtschine_and_the_Mettenberg_DSC2091.jpg
     license: Public domain
     credit: Caspar Wolf
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1947
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/17572/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1947"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -6,11 +6,132 @@ created: 1919
 materials: [oil paint, canvas]
 dimensions: [70, 60.5]
 institution: kirchner-museum-davos
-inventory_number: "3636"
-web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=117525&viewType=detailView
+other_web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=117525&viewType=detailView
+other_web_name: Datenbank zum Beschlagnahmeinventar der Aktion "Entartete Kunst" (FU Berlin)
+other_web_note: Record of the 1937 seizure
 wikidata_id: Q111798851
 metadata:
   sources: [Wikidata Q111798851 (retrieved 2026-12-09)]
+provenance:
+  - owner: person/karl-ernst-osthaus
+    acquired: 1918
+    ended: 1922
+    method: purchase
+    direct: true
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"Acquired by Karl Ernst Osthaus directly from E. L. Kirchner"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 29 (Category A); FU Berlin objectId 117525
+        accessed: 2026-12-10
+  - owner: institution/museum-folkwang
+    acquired: 1922
+    ended: 1937-08-25
+    method: transfer
+    place: essen
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"1922 – 25 August 1937 Museum Folkwang, Essen, acquired with the collection of the Museum Folkwang in Hagen"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 29 (Category A); FU Berlin objectId 117525
+        accessed: 2026-12-10
+  - owner: institution/reichsministerium-fur-volksaufklarung-und-propaganda
+    role: possessor
+    numbers:
+      - kind: ek
+        number: "3636"
+    acquired: 1937-08-25
+    ended: 1941-03-05
+    method: confiscation
+    place: berlin
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"confiscated as "degenerate art" from the Museum Folkwang, Essen (EK no. 3636)"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 29 (Category A); FU Berlin objectId 117525
+        accessed: 2026-12-10
+  - owner: institution/schloss-schonhausen-depot-of-internationally-exploitable-works
+    role: custodian
+    acquired: 1938
+    ended: 1941-03-05
+    method: transfer
+    place: berlin
+    label: "FU Berlin: Gurlitt Händlerakte R55/21015 Bl. 35 Nr. 312"
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"1938 – 5 March 1941 Storage at depot of "internationally exploitable" works of art at Schönhausen Palace in Berlin"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 29 (Category A); FU Berlin objectId 117525
+        accessed: 2026-12-10
+  - owner: institution/galerie-ferdinand-moller
+    role: dealer
+    acquired: 1941-03-05
+    ended: 1943
+    method: exchange
+    place: berlin
+    label: "FU Berlin: \"Tausch gegen 'Gewitterlandschaft' von F.E. Oehme, RM 125,-\""
+    price:
+      amount: 125
+      currency: RM
+      note: value of the exchange (FU Berlin)
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"5 March 1941 – 1943 Galerie Ferdinand Möller, Berlin, acquired through exchange"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 29 (Category A); FU Berlin objectId 117525
+        accessed: 2026-12-10
+  - owner: person/ferdinand-moller
+    role: dealer
+    acquired: 1943
+    ended: 1949
+    method: transfer
+    label: inventoried by Kurt Reutti 11.1946
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"1943 – 1949 Ferdinand Möller, Art Dealer, Zermützel"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 29 (Category A); FU Berlin objectId 117525
+        accessed: 2026-12-10
+  - owner: institution/galerie-ferdinand-moller
+    role: dealer
+    acquired: 1949
+    ended: 1956
+    method: transfer
+    place: cologne
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"1949 – 1956 Galerie Ferdinand Möller, Cologne"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 29 (Category A); FU Berlin objectId 117525
+        accessed: 2026-12-10
+  - owner: person/maria-moller-garny
+    acquired: 1956
+    method: inheritance
+    place: cologne
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"1956 – n. d. Maria Möller-Garny, Cologne, acquired through inheritance from her husband"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 29 (Category A); FU Berlin objectId 117525
+        accessed: 2026-12-10
+  - owner: person/rosemarie-baumgart-moller
+    ended: 2000
+    label: donation or inheritance from her mother
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"N. d. – 2000 Rosemarie Baumgart-Möller, acquired through donation or inheritance from her mother"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 29 (Category A); FU Berlin objectId 117525
+        accessed: 2026-12-10
+  - owner: institution/kirchner-museum-davos
+    acquired: 2000
+    method: gift
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"2000 Kirchner Museum Davos, acquired through donation"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 29 (Category A); FU Berlin objectId 117525
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

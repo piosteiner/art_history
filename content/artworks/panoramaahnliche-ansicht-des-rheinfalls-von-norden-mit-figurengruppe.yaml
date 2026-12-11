@@ -6,10 +6,48 @@ materials: [oil paint, canvas]
 dimensions: [88, 130]
 institution: swiss-national-museum
 inventory_number: LM-73944
-web_url: https://permalink.nationalmuseum.ch/100159593
+web_url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100102434
 wikidata_id: Q113959653
 metadata:
   sources: [Wikidata Q113959653 (retrieved 2026-12-09)]
+provenance:
+  - owner: person/jean-girardot-de-marigny
+    place: paris
+    sources:
+      - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100102434
+        note: '"Jean Girardot de Marigny, Paris"'
+        source: schweizerisches-nationalmuseum-sammlung-online
+        locator: LM-73944
+        accessed: 2026-12-10
+  - owner: person/dimitri-sursock
+    sources:
+      - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100102434
+        note: '"Dimitri Sursock (Sammlung)"'
+        source: schweizerisches-nationalmuseum-sammlung-online
+        locator: LM-73944
+        accessed: 2026-12-10
+  - owner: institution/headington-house-sammlung
+    sources:
+      - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100102434
+        note: '"Headington House (Sammlung)"'
+        source: schweizerisches-nationalmuseum-sammlung-online
+        locator: LM-73944
+        accessed: 2026-12-10
+  - owner: person/henry-tiarks
+    sources:
+      - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100102434
+        note: '"Henry Tiarks (Sammlung)"'
+        source: schweizerisches-nationalmuseum-sammlung-online
+        locator: LM-73944
+        accessed: 2026-12-10
+  - owner: institution/swiss-national-museum
+    label: inventory number LM-73944
+    sources:
+      - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100102434
+        note: '"LM-73944"'
+        source: schweizerisches-nationalmuseum-sammlung-online
+        locator: LM-73944
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -4,7 +4,7 @@ creator: pieter-lastman
 created: 1611
 materials: [oil paint, panel]
 dimensions: [122.5, 200]
-institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+institution: kunstmuseum-winterthur
 inventory_number: G.2018.49
 web_url: https://kmw.zetcom.net/de/collection/item/14313/
 wikidata_id: Q112702005
@@ -22,6 +22,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Lastman,_Pieter_-_Jephta_und_seine_Tochter_-_Kunst_Museum_Winterthur.jpg
     license: Public domain
     credit: Pieter Lastman
+provenance:
+  - owner: institution/stiftung-jakob-briner
+    ended: 2018
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/14313/
+        note: '"Kunst Museum Winterthur, Schenkung der Stiftung Jakob Briner, 2018"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 2018
+    method: gift
+    direct: true
+    label: Schenkung der Stiftung Jakob Briner
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/14313/
+        note: '"Kunst Museum Winterthur, Schenkung der Stiftung Jakob Briner, 2018"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

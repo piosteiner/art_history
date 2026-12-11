@@ -4,7 +4,7 @@ creator: jean-etienne-liotard
 created: 1760
 materials: [pastel crayon, paper]
 dimensions: [70, 58]
-institution: kunstmuseum-winterthur
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
 inventory_number: OR 278
 web_url: https://kmw.zetcom.net/de/collection/item/16104/
 wikidata_id: Q116025728
@@ -15,6 +15,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Liotard_-_Bildnis_Julie_de_Thellusson-Ployard,_1760,_OR_278.jpg
     license: Public domain
     credit: Jean-Étienne Liotard
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1935
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/16104/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1935"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

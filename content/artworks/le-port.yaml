@@ -7,6 +7,49 @@ institution: kunstmuseum-st-gallen
 wikidata_id: Q94662996
 metadata:
   sources: [Wikidata Q94662996 (retrieved 2026-12-09)]
+provenance:
+  - owner: person/marcel-nemes
+    place: munich
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Sammlung Marczell von Nemes, Budapest/München"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Daubigny, G 1926.5
+        accessed: 2026-12-10
+  - owner: person/fritz-nathan
+    role: dealer
+    acquired: 1936
+    acquired_label: "[1936]"
+    ended: 1937
+    place: st-gallen
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Fritz Nathan, München/St.Gallen, [1936]"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Daubigny, G 1926.5
+        accessed: 2026-12-10
+  - owner: institution/sturzeneggersche-gemaldesammlung-stadt-st-gallen
+    acquired: 1936/1937
+    ended: 1940
+    method: exchange
+    place: st-gallen
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Erwerbung durch Tausch bei Fritz Nathan, St.Gallen, gegen Liebermann Judengasse und Lier Am Wehr, 1936/37"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Daubigny, G 1926.5
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-st-gallen
+    acquired: 1940
+    method: transfer
+    place: st-gallen
+    label: the Sturzenegger collection placed in the Kunstmuseum
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Kunstmuseum St.Gallen, seit 1940"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Daubigny, G 1926.5
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

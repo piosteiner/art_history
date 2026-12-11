@@ -26,6 +26,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Quinten_Massys_-_Jan_Massys_-_Der_segnende_Christus,_um_1529,_KV_63.jpg
     license: Public domain
     credit: Jan Matsys
+provenance:
+  - owner: institution/kanton-zurich
+    ended: 1864
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/6909/
+        note: '"Kunst Museum Winterthur, Schenkung des Kantons Zürich, 1864"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1864
+    method: gift
+    direct: true
+    label: Schenkung des Kantons Zürich
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/6909/
+        note: '"Kunst Museum Winterthur, Schenkung des Kantons Zürich, 1864"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -5,6 +5,8 @@ created: 1905
 materials: [oil paint, canvas]
 dimensions: [129, 146]
 institution: villa-flora
+inventory_number: HJS 5
+on_loan: true
 wikidata_id: Q92640562
 metadata:
   sources: [Wikidata Q92640562 (retrieved 2026-12-09)]
@@ -13,6 +15,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_The_Fauns.jpg
     license: Public domain
     credit: Pierre Bonnard
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93096/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

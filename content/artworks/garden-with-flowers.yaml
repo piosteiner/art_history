@@ -11,6 +11,7 @@ creator: vincent-van-gogh
 created: 1888
 dimensions: [49, 61]
 institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1926.6
 web_url: https://www.bundessammlungen.ch/de/collection/item/11261/
 wikidata_id: Q26221314
 metadata:
@@ -20,6 +21,57 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Gogh_-_Garten_in_der_Provence,_1888.png
     license: Public domain
     credit: Vincent van Gogh
+provenance:
+  - owner: person/johanna-van-gogh-bonger
+    ended: 1907-12
+    place: amsterdam
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11261/
+        note: '"Sammlung Johanna van Gogh-Bonger, Amsterdam"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/margarete-mauthner
+    acquired: 1907-12
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11261/
+        note: '"Margarete Mauthner, Berlin, Dezember 1907"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/bruno-cassirer
+    role: agent
+    place: berlin
+    label: Verlagsbuchhandlung Bruno Cassirer, intermediary
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11261/
+        note: '"durch Vermittlung von Bruno Cassirer (Verlagsbuchhandlung Berlin)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1926
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11261/
+        note: '"ebenda erworben 1926"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11261/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

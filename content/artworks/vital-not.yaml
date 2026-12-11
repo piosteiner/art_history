@@ -28,6 +28,23 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Moon-5_(Not_Vital).jpg
     license: CC BY-SA 4.0
     credit: MHM55
+provenance:
+  - owner: institution/groupe-mirabaud
+    ended: 2019
+    sources:
+      - url: https://web.archive.org/web/20230814064340/https://www.ville-ge.ch/musinfo/bd/fmac/?id=1016197&page=detail&pageaffich=2&collections=&table=libre&critere=plainpalais&x=0&y=0
+        note: "\"Offerte par le Groupe Mirabaud à l'occasion de son Bicentenaire en 2019\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
+  - owner: institution/fmac-geneve
+    acquired: 2019
+    method: gift
+    direct: true
+    sources:
+      - url: https://web.archive.org/web/20230814064340/https://www.ville-ge.ch/musinfo/bd/fmac/?id=1016197&page=detail&pageaffich=2&collections=&table=libre&critere=plainpalais&x=0&y=0
+        note: "\"Offerte par le Groupe Mirabaud à l'occasion de son Bicentenaire en 2019, « Moon » de l'artiste suisse Not Vital, a rejoint la collection du FMAC en 2019.\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

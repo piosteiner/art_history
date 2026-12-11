@@ -23,6 +23,30 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_La_biblioth%C3%A8que,_1915,_Inv._2004-055.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: person/gaston-frey
+    acquired: 1922
+    method: purchase
+    sources:
+      - url: https://www.mcba.ch/collection/la-bibliotheque/
+        note: "\"1922, date à laquelle l'œuvre trouvera un acquéreur en la personne de l'industriel mulhousien Gaston Frey\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: person/odette-frey-besson
+    ended: 2004
+    sources:
+      - url: https://www.mcba.ch/collection/la-bibliotheque/
+        note: "\"Collection Gaston et Suzanne Frey. Don d'Odette Frey-Besson, 2004\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    acquired: 2004
+    method: gift
+    sources:
+      - url: https://www.mcba.ch/collection/la-bibliotheque/
+        note: "\"Don d'Odette Frey-Besson, 2004\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

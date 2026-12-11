@@ -1,0 +1,8 @@
+public_id: 137028
+name: Galerie Bodenschatz
+place: basel
+sources:
+  place:
+    - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=6874
+      source: kunstmuseum-luzern-sammlungskatalog-online
+      accessed: 2026-12-10

@@ -43,6 +43,7 @@ materials: [Carrara marble]
 dimensions: [180, 80, 60]
 institution: musee-d-art-et-d-histoire-de-geneve
 inventory_number: LG 4929
+on_loan: true
 wikidata_id: Q23642601
 metadata:
   sources: [Wikidata Q23642601 (retrieved 2026-12-09)]
@@ -51,6 +52,56 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Antonio_Canova-Venus_and_Adonis-LG_4929-IMG_9116-gradient.jpg
     license: Public domain
     credit: Rama
+provenance:
+  - owner: artist/antonio-canova
+    acquired: 1789/1794
+    method: creation
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/venus-et-adonis/lg-4929
+        note: '"Antonio Canova entreprit de sculpter le marbre Vénus et Adonis en juillet 1789"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: person/francesco-berio-marchese-di-salza
+    acquired: 1794
+    method: purchase
+    direct: true
+    place: naples
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/venus-et-adonis/lg-4929
+        note: "\"Dès son achèvement en 1794, il est acheté par Francesco Berio, marquis de Salza, qui fait construire un petit temple pour l'abriter dans le jardin de son palais napolitain.\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: person/guillaume-favre
+    acquired: 1820
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/venus-et-adonis/lg-4929
+        note: "\"Acquise en 1820 par le Genevois Guillaume Favre, l'œuvre transite alors par l'atelier du sculpteur à Rome\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: person/william-favre
+    ended: 1918
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/venus-et-adonis/lg-4929
+        note: '"Legs William Favre, 1918"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/ville-de-geneve-villa-la-grange
+    acquired: 1918
+    method: bequest
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/venus-et-adonis/lg-4929
+        note: '"Villa La Grange, Ville de Genève. Legs William Favre, 1918"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    role: custodian
+    acquired: 1995
+    method: transfer
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/venus-et-adonis/lg-4929
+        note: "\"Dépôt MAH Musée d'art et d'histoire, 1995\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

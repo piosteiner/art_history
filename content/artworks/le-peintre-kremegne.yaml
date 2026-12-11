@@ -29,6 +29,62 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Modigliani_-_Ceroni,_142.jpg
     license: Public domain
     credit: Amedeo Modigliani
+provenance:
+  - owner: artist/amedeo-modigliani
+    acquired: 1916
+    method: creation
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/20201207_provenienzbericht-bak-gemalde-ill.pdf
+        note: '"1916 – o.D. Amedeo Modigliani (*12.07.1884, Livorno, † 24.01.1920, Paris)[Künstler]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 97-99 (inv. G 81.036)
+        accessed: 2026-12-10
+  - owner: person/louis-libaude
+    role: dealer
+    ended: 1922-03-15
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/20201207_provenienzbericht-bak-gemalde-ill.pdf
+        note: '"o.D. Louis Libaude (*1869, Paris, † 15.03.1922, Paris)[Kunsthändler]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 97-99 (inv. G 81.036)
+        accessed: 2026-12-10
+  - owner: person/germaine-mareuse-libaude
+    acquired: 1922
+    method: inheritance
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/20201207_provenienzbericht-bak-gemalde-ill.pdf
+        note: '"1922 – o.D. Germaine Mareuse Libaude (*o.A., Paris, † 1971, Neuilly sur Seine) u. Paul Mareuse [Sammler][Erbgang]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 97-99 (inv. G 81.036)
+        accessed: 2026-12-10
+  - owner: person/georges-f-keller
+    role: dealer
+    ended: 1954 or earlier
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/20201207_provenienzbericht-bak-gemalde-ill.pdf
+        note: '"o.D. – spätestens 1954 Georges F. Keller (*16.08.1899, Paris, † 06.04.1981, Davos)[Kunsthändler]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 97-99 (inv. G 81.036)
+        accessed: 2026-12-10
+  - owner: institution/serena-stiftung
+    acquired: 1954 or earlier
+    ended: 1981
+    method: transfer
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/20201207_provenienzbericht-bak-gemalde-ill.pdf
+        note: '"spätestens 1954– 1981 Serena-Stiftung, Vaduz [Überführung in Stiftungsbesitz]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 97-99 (inv. G 81.036)
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1981
+    method: gift
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/20201207_provenienzbericht-bak-gemalde-ill.pdf
+        note: '"seit 1981 Kunstmuseum Bern [Schenkung]; credit line: Legat Georges F. Keller 1981"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 97-99 (inv. G 81.036)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

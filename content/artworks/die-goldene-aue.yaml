@@ -6,6 +6,7 @@ created: 1890
 materials: [oil paint, canvas]
 dimensions: [70.5, 52]
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: OR 207
 wikidata_id: Q117536875
 metadata:
   sources: [Wikidata Q117536875 (retrieved 2026-12-09)]
@@ -14,6 +15,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Die_goldene_Aue_-_1890.jpeg
     license: Public domain
     credit: Ferdinand Hodler
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1931
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/15063/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1931"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

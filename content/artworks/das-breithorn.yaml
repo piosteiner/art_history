@@ -8,9 +8,29 @@ dimensions: [67, 89]
 institution: kunstmuseum-luzern
 inventory_number: M 46x
 web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2503
+on_loan: true
 wikidata_id: Q135642676
 metadata:
   sources: [Wikidata Q135642676 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/bernhard-eglin-stiftung
+    acquired: 1935
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2503
+        note: '"Kunstmuseum Luzern, Depositum der Stiftung BEST Art Collection Luzern, vormals Bernhard Eglin-Stiftung | Eingangsjahr:1935"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 1935
+    place: lucerne
+    label: deposit of the Bernhard Eglin-Stiftung
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2503
+        note: '"Kunstmuseum Luzern, Depositum der Stiftung BEST Art Collection Luzern, vormals Bernhard Eglin-Stiftung | Eingangsjahr:1935"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -15,6 +15,111 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Camille_Corot,_Lesendes_M%C3%A4dchen,_um_1850.jpg
     license: CC BY-SA 4.0
     credit: Jean-Baptiste Camille Corot
+provenance:
+  - owner: person/alfred-sensier
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11326/
+        note: '"Sammlung Alfred Sensier, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/e-carlin
+    label: M. Carlin; inscription on the back
+    certainty: probable
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11326/
+        note: '"möglicherweise Sammlung M. Carlin (Bezeichnung rückseitig)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "11"
+    acquired: 1872-04-29
+    ended: 1872-04-29
+    method: auction
+    place: paris
+    label: Auktion Carlin (?)
+    certainty: probable
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11326/
+        note: '"Auktion Carlin, Hôtel Drouot, 29. April 1872, Nr. 11 (?)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/charles-kapferer
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11326/
+        note: '"Sammlung Charles Kapferer, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/vicomte-de-curel
+    ended: 1918-11-25
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11326/
+        note: '"Sammlung Vicomte de Curel, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/galerie-georges-petit
+    role: agent
+    numbers:
+      - kind: lot
+        number: "3"
+    acquired: 1918-11-25
+    ended: 1918-11-25
+    method: auction
+    place: paris
+    label: Auktion Curel ('Bergère lisante')
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11326/
+        note: '"Auktion Curel, Galerie Georges Petit, Paris, 25. November 1918, Nr. 3 (Bergère lisante)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/robin
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11326/
+        note: '"Sammlung Robin"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/paul-rosenberg
+    role: dealer
+    place: paris
+    label: Galerie Paul Rosenberg
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11326/
+        note: '"Galerie Paul Rosenberg, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1938
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11326/
+        note: '"ebenda erworben 1938"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11326/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

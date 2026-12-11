@@ -13,6 +13,7 @@ created: 1815
 materials: [oil paint, canvas]
 dimensions: [103, 128]
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: OR 7
 wikidata_id: Q124340494
 metadata:
   sources: [Wikidata Q124340494 (retrieved 2026-12-09)]
@@ -21,6 +22,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Jacques-Laurent_Agasse_-_The_Last_Stage_on_the_Portsmouth_Road.jpg
     license: Public domain
     credit: Jacques-Laurent Agasse
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1947
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/17544/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1947"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

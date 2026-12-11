@@ -31,6 +31,56 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_d%27homme,_par_Paul_C%C3%A9zanne,_FWN_413.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: artist/claude-monet
+    place: giverny
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11333/
+        note: '"Sammlung Claude Monet, Giverny"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/michel-monet
+    method: inheritance
+    place: giverny
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11333/
+        note: '"Michel Monet, Giverny"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/wildenstein-co
+    role: dealer
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11333/
+        note: '"Wildenstein & Cie., Paris/New York"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1938
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11333/
+        note: '"ebenda erworben 1938"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11333/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

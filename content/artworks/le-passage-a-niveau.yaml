@@ -30,6 +30,47 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:The_Level_Crossing_(Le_Passage_%C3%A0_niveau).png
     license: Public domain
     credit: Fernand Léger
+provenance:
+  - owner: artist/fernand-leger
+    ended: 1955
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-bahnbergang
+        note: '"beim Künstler (bis 1955)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.80.1
+        accessed: 2026-12-10
+  - owner: person/nadia-leger
+    acquired: 1956 or earlier
+    method: inheritance
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-bahnbergang
+        note: '"Nadia Léger, Paris (spätestens seit 1956)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.80.1
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1980
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-bahnbergang
+        note: '"Sammlung Beyeler, Basel (seit 1980)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.80.1
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1991
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-bahnbergang
+        note: '"Beyeler-Stiftung, Basel (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.80.1
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

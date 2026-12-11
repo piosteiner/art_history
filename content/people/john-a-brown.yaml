@@ -1,0 +1,17 @@
+public_id: 136976
+name: John A. Brown
+given_name: John A.
+family_name: Brown
+birth: 1900
+death: 1987
+sources:
+  birth:
+    - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+      source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+      locator: PDF pp. 20–21 (Anhang 1, Inv. Nr. 105); p. 17 (Spezialfall 2)
+      accessed: 2026-12-10
+  death:
+    - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+      source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+      locator: PDF pp. 20–21 (Anhang 1, Inv. Nr. 105); p. 17 (Spezialfall 2)
+      accessed: 2026-12-10

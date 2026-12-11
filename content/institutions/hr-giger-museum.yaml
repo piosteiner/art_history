@@ -1,0 +1,59 @@
+public_id: 136689
+name: HR Giger Museum
+names:
+  - lang: fr
+    role: translation
+    text: musée HR Giger
+    sources:
+      - accessed: 2026-12-10
+        wikidata: Q26208486
+  - lang: de
+    role: translation
+    text: Museum H.R. Giger
+    sources:
+      - accessed: 2026-12-10
+        wikidata: Q26208486
+  - lang: ja
+    role: translation
+    text: ハンス・ルドルフ・ギーガー美術館
+    sources:
+      - accessed: 2026-12-10
+        wikidata: Q26208486
+kind: museum
+founded: 1998-06-20
+place: gruyeres
+location: [7.08236, 46.58409]
+address: Rue du Château 2, 1663 Gruyères
+website_url: https://www.hrgigermuseum.com/
+wikidata_id: Q26208486
+metadata:
+  sources: [Wikidata Q26208486 (retrieved 2026-12-10)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Giger_Gruy%C3%A8res2.JPG/1280px-Giger_Gruy%C3%A8res2.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Giger_Gruy%C3%A8res2.JPG
+    license: CC BY-SA 3.0
+    credit: Adrian Michael
+identifiers:
+  gnd: 7739189-5
+  viaf: "233950569"
+sources:
+  kind:
+    - accessed: 2026-12-10
+      property: P31
+      wikidata: Q26208486
+  place:
+    - accessed: 2026-12-10
+      property: P131
+      wikidata: Q26208486
+  address:
+    - accessed: 2026-12-10
+      property: P6375
+      wikidata: Q26208486
+  founded:
+    - accessed: 2026-12-10
+      property: P571
+      wikidata: Q26208486
+  location:
+    - accessed: 2026-12-10
+      property: P625
+      wikidata: Q26208486

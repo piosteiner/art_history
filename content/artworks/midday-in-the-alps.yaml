@@ -24,6 +24,7 @@ created: 1891
 materials: [oil paint, canvas]
 dimensions: [78, 71.5]
 institution: segantini-museum
+on_loan: true
 wikidata_id: Q121070299
 metadata:
   sources: [Wikidata Q121070299 (retrieved 2026-12-09)]
@@ -32,6 +33,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Segantini_-_Midday_in_the_Alps,_1891.jpg
     license: Public domain
     credit: Giovanni Segantini
+provenance:
+  - owner: institution/otto-fischbacher-giovanni-segantini-stiftung
+    sources:
+      - url: https://segantini-museum.ch/bildbestand/
+        note: '"Depositum der Otto Fischbacher Giovanni Segantini Stiftung"'
+        source: segantini-museum-st-moritz-bildbestand
+        accessed: 2026-12-10
+  - owner: institution/segantini-museum
+    role: custodian
+    acquired: 2001
+    method: transfer
+    place: st-moritz
+    label: the foundation's nine paintings came as a deposit in 2001 (collection page)
+    sources:
+      - url: https://segantini-museum.ch/bildbestand/
+        note: '"Depositum der Otto Fischbacher Giovanni Segantini Stiftung"'
+        source: segantini-museum-st-moritz-bildbestand
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

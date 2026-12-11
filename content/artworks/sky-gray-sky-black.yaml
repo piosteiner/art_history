@@ -24,6 +24,7 @@ dimensions: [82.5, 95.5]
 institution: kunstmuseum-luzern
 inventory_number: M 96.1x
 web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4231
+on_loan: true
 wikidata_id: Q135642879
 metadata:
   sources: [Wikidata Q135642879 (retrieved 2026-12-09)]
@@ -32,6 +33,45 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Ciel_gris,_ciel_noir,_1911,_Inv.-Nr._M_96.1x.jpeg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: person/hildegard-und-raimund-stierli-kronenberger
+    ended: 1996-06-13
+    certainty: probable
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4231
+        note: '"Hildegard und Raimund Stierli-Kronenberger, Oberwil BL"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/koller-auktionen
+    role: agent
+    acquired: 1996-06-13
+    ended: 1996-06-13
+    method: auction
+    place: zurich
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4231
+        note: '"Auktion vom 13.6.1996, Galerie Koller"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/bernhard-eglin-stiftung
+    acquired: 1996-06-13
+    method: auction
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4231
+        note: '"Kunstmuseum Luzern, Depositum der Stiftung BEST Art Collection Luzern, vormals Bernhard Eglin-Stiftung, Hildegard und Raimund Stierli-Kronenberger, Oberwil BL. Die Taxe wurde von Christoph Engelhorn, Meggen, bezahlt.; Auktion vom 13.6.1996, Galerie Koller | Eingangsjahr:1996"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 1996
+    place: lucerne
+    label: deposit of the Bernhard Eglin-Stiftung
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4231
+        note: '"Kunstmuseum Luzern, Depositum der Stiftung BEST Art Collection Luzern, vormals Bernhard Eglin-Stiftung | Eingangsjahr:1996"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

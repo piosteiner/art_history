@@ -12,7 +12,9 @@ created: 1908
 materials: [oil paint, canvas]
 dimensions: [81, 63]
 institution: villa-flora
+inventory_number: HJS 80
 web_url: https://arthive.com/felixvallotton/works/386923
+on_loan: true
 wikidata_id: Q92640517
 metadata:
   sources: [Wikidata Q92640517 (retrieved 2026-12-09)]
@@ -28,6 +30,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Hedy_Hahnloser,_1908,_AKG8427730.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93167/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

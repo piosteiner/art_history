@@ -20,6 +20,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Notre_Dame_under_Snow_Albert_Marquet_(1905).jpg
     license: Public domain
     credit: Albert Marquet
+provenance:
+  - owner: person/henri-auguste-widmer
+    ended: 1936
+    sources:
+      - url: https://www.mcba.ch/collection/notre-dame-temps-de-neige/
+        note: "\"Legs d'Henri-Auguste Widmer, 1936\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    acquired: 1936
+    method: bequest
+    sources:
+      - url: https://www.mcba.ch/collection/notre-dame-temps-de-neige/
+        note: "\"Legs d'Henri-Auguste Widmer, 1936\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

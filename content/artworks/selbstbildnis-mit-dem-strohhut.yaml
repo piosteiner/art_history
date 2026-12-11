@@ -60,7 +60,10 @@ materials: [oil paint, cardboard]
 dimensions: [68.5, 84]
 institution: kunstmuseum-bern
 inventory_number: G 1488
-web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=111931&viewType=detailView
+other_web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=111931&viewType=detailView
+other_web_name: Datenbank zum Beschlagnahmeinventar der Aktion "Entartete Kunst" (FU Berlin)
+other_web_note: Record of the 1937 seizure
+on_loan: true
 wikidata_id: Q41668919
 metadata:
   sources: [Wikidata Q41668919 (retrieved 2026-12-09)]
@@ -76,6 +79,100 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Lovis_Corinth_Selbstbildnis_mit_dem_Strohhut.jpg
     license: Public domain
     credit: Lovis Corinth
+provenance:
+  - owner: artist/lovis-corinth
+    acquired: 1923-07-21
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80229/
+        note: '"21.07.1923 – o. D. Lovis Corinth (* 21.07.1858 Tapiau, † 17.07.1925 Zandvoort) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: FU Berlin "Entartete Kunst" database record http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=111931&viewType=detailView
+        accessed: 2026-12-10
+  - owner: institution/galerie-julius-stern
+    role: dealer
+    ended: 1923-08-27
+    place: berlin
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80229/
+        note: '"o. D. – 27.08.1923 Galerie Julius Stern, Berlin [Kunsthandel], Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: FU Berlin "Entartete Kunst" database record http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=111931&viewType=detailView
+        accessed: 2026-12-10
+  - owner: institution/alte-nationalgalerie
+    numbers:
+      - kind: inventory
+        number: A II 409
+    acquired: 1923-08-27
+    ended: 1937-08-16
+    method: exchange
+    place: berlin
+    label: Nationalgalerie Berlin
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80229/
+        note: '"27.08.1923 – 16.08.1937 Nationalgalerie, Berlin [Museum], Inv.-Nr. A II 409, Tausch"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: FU Berlin "Entartete Kunst" database record http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=111931&viewType=detailView
+        accessed: 2026-12-10
+  - owner: institution/reichsministerium-fur-volksaufklarung-und-propaganda
+    role: possessor
+    numbers:
+      - kind: ek
+        number: "12087"
+    acquired: 1937-08-16
+    ended: 1939-06-30
+    method: confiscation
+    place: berlin
+    label: '"Entartete Kunst" seizure'
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80229/
+        note: '"16.08.1937 – 30.06.1939 Deutsches Reich, Berlin [Staat], EK-Nr. 12087, Beschlagnahme"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: FU Berlin "Entartete Kunst" database record http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=111931&viewType=detailView
+        accessed: 2026-12-10
+  - owner: institution/depot-schloss-schonhausen
+    role: custodian
+    acquired: 1938-08
+    ended: 1939-04-25
+    place: berlin
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80229/
+        note: '"08.1938 – 25.04.1939 Depot Schloss Schönhausen, Berlin [Depot], Verwahrung"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: FU Berlin "Entartete Kunst" database record http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=111931&viewType=detailView
+        accessed: 2026-12-10
+  - owner: institution/galerie-fischer
+    role: agent
+    numbers:
+      - kind: lot
+        number: "19"
+    acquired: 1939-06-30
+    method: auction
+    place: lucerne
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80229/
+        note: '"30.06.1939 Galerie Fischer (Luzern), Luzern, "Gemälde und Plastiken moderner Meister aus deutschen Museen" [Auktion], Nr. 19, Kommission"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: FU Berlin "Entartete Kunst" database record http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=111931&viewType=detailView
+        accessed: 2026-12-10
+  - owner: institution/staat-bern-kanton-bern
+    acquired: 1939-06-30
+    method: auction
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80229/
+        note: '"seit 30.06.1939 Staat Bern, Bern [Museum], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: FU Berlin "Entartete Kunst" database record http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=111931&viewType=detailView
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    role: custodian
+    acquired: 1939-06-30
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80229/
+        note: '"seit 30.06.1939 Kunstmuseum Bern, Bern [Museum], Verwahrung/Depositum"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: FU Berlin "Entartete Kunst" database record http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=111931&viewType=detailView
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

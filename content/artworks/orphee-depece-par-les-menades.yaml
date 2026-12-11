@@ -34,6 +34,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Orph%C3%A9e_d%C3%A9pec%C3%A9.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 2001
+    method: purchase
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/orphee-depece-par-les-menades/ba-2001-0026
+        note: '"Achat, 2001"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

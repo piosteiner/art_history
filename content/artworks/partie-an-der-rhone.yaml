@@ -14,6 +14,26 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Partie_an_der_Rhone_-_ca1891.jpeg
     license: Public domain
     credit: Ferdinand Hodler
+provenance:
+  - owner: person/fritz-meyer-fierz
+    ended: 1917
+    place: zurich
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=47
+        note: '"Fritz Meyer-Fierz, Zürich, bis 1917"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 47, Inv. 745.000.1968
+        accessed: 2026-12-10
+  - owner: institution/bundner-kunstmuseum
+    acquired: 1968
+    method: gift
+    place: chur
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=47
+        note: '"Bündner Kunstmuseum Chur, 1968, Dauerleihgabe und Schenkung aus Privatbesitz"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 47, Inv. 745.000.1968
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

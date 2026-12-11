@@ -34,6 +34,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Louis-Leopold_Robert_Brigand_de_la_campagne_Romaine.jpg
     license: Public domain
     credit: Léopold Robert
+provenance:
+  - owner: institution/mcba-lausanne
+    acquired: 1902
+    method: purchase
+    sources:
+      - url: https://www.mcba.ch/collection/brigand-de-la-campagne-romaine/
+        note: '"Acquisition, 1902"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

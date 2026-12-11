@@ -36,6 +36,121 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Gauguin_012.jpg
     license: Public domain
     credit: Paul Gauguin
+provenance:
+  - owner: person/paul-durand-ruel
+    role: custodian
+    acquired: 1884-04-09
+    label: deposited
+    certainty: probable
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11370/
+        note: '"Wahrscheinlich bei Paul Durand-Ruel am 9. April 1884 deponiert"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/bernheim-jeune
+    role: dealer
+    numbers:
+      - kind: stock
+        number: "15056"
+    acquired: 1903
+    ended: 1904
+    label: label on the stretcher
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11370/
+        note: '"Bernheim-Jeune 1903, Nr. 15056 (Etikette auf dem Chassis)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/ambroise-vollard
+    role: dealer
+    acquired: 1904
+    ended: 1904-10-12
+    method: purchase
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11370/
+        note: '"an Ambroise Vollard, Paris, 1904"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/bernheim-jeune
+    role: dealer
+    acquired: 1904-10-12
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11370/
+        note: '"Bernheim-Jeune, Paris, 12. Oktober 1904"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/bernheim-jeune
+    role: dealer
+    numbers:
+      - kind: stock
+        number: "15056"
+    acquired: 1906-06-14
+    ended: 1906-12-28
+    place: paris
+    label: again; sold 28 December 1906 to an unknown buyer
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11370/
+        note: '"an Bernheim-Jeune, Paris, 14. Juni 1906; an unbekannt, 28. Dezember 1906, Nr. 15056"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/leopold-biermann
+    acquired: 1918
+    place: bremen
+    label: recorded 1918
+    certainty: probable
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11370/
+        note: '"wahrscheinlich Sammlung Leopold Biermann, Bremen, 1918"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/alix-biermann-ruete
+    acquired: 1928
+    label: recorded 1928
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11370/
+        note: '"Sammlung Alix Biermann-Ruete, Bremen, 1928"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/graphisches-kabinett-bremen
+    role: agent
+    place: bremen
+    label: Peter Voigt, Graphisches Kabinett GmbH, intermediary
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11370/
+        note: '"durch Vermittlung von Peter Voigt, Graphisches Kabinett GmbH, Bremen"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1931
+    ended: 1958/1965
+    method: purchase
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11370/
+        note: '"erworben 1931"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11370/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

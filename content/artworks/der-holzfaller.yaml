@@ -14,6 +14,7 @@ materials: [oil paint, canvas]
 dimensions: [260, 211]
 institution: kunstmuseum-bern
 inventory_number: "252"
+on_loan: true
 wikidata_id: Q137798591
 metadata:
   sources: [Wikidata Q137798591 (retrieved 2026-12-09)]
@@ -22,6 +23,32 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Le_B%C3%BBcheron,_par_Ferdinand_Hodler.jpg
     license: Public domain
     credit: Ferdinand Hodler
+provenance:
+  - owner: artist/ferdinand-hodler
+    acquired: 1910
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76293/
+        note: '"1910 Ferdinand Hodler (...) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/schweizerische-eidgenossenschaft
+    acquired: 1910
+    method: purchase
+    label: Bundesamt für Kultur
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76293/
+        note: '"1910 Schweizerische Eidgenossenschaft, Bundesamt für Kultur, Bern [Staat], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    role: custodian
+    acquired: 1911
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76293/
+        note: '"seit 1911 Kunstmuseum Bern, Bern [Museum], Verwahrung/Depositum"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

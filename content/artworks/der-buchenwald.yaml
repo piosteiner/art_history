@@ -13,6 +13,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Der_Buchenwald_-_1885.jpg
     license: Public domain
     credit: Ferdinand Hodler
+provenance:
+  - owner: person/erica-peters
+    ended: 1971
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/25933-der-buchenwald
+        note: '"Schenkung Frau Erica Peters im Andenken an Herrn Dr. Rudolf Schmidt, 1971"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    acquired: 1971
+    method: gift
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/25933-der-buchenwald
+        note: '"Schenkung Frau Erica Peters im Andenken an Herrn Dr. Rudolf Schmidt, 1971"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

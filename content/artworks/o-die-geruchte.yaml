@@ -29,6 +29,73 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Oh!_These_Rumors!_-_Google_Art_Project.jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: artist/paul-klee
+    ended: 1940
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/o-die-gerchte
+        note: '"beim Künstler (bis 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.6
+        accessed: 2026-12-10
+  - owner: person/lily-klee
+    acquired: 1940
+    method: inheritance
+    place: bern
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/o-die-gerchte
+        note: '"Lily Klee, Bern (seit 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.6
+        accessed: 2026-12-10
+  - owner: institution/klee-gesellschaft
+    acquired: 1946
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/o-die-gerchte
+        note: '"Klee-Gesellschaft, Bern (seit 1946)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.6
+        accessed: 2026-12-10
+  - owner: institution/buchholz-gallery-curt-valentin
+    role: dealer
+    acquired: 1948
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/o-die-gerchte
+        note: '"Buchholz Gallery (Curt Valentin), New York (seit 1948)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.6
+        accessed: 2026-12-10
+  - owner: person/g-david-thompson
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/o-die-gerchte
+        note: '"G. David Thompson, Pittsburgh (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.6
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1959
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/o-die-gerchte
+        note: '"Sammlung Beyeler, Basel (seit 1959)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.6
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1991
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/o-die-gerchte
+        note: '"Beyeler-Stiftung, Basel (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.6
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

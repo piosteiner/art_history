@@ -87,6 +87,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Self-Portrait_with_easel%E2%80%93Catharina_van_Hemessen.jpg
     license: Public domain
     credit: Paradise Chronicle
+provenance:
+  - owner: institution/prof-j-j-bachofen-burckhardt-stiftung
+    ended: 2015
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1077/
+        note: '"Kunstmuseum Basel, Schenkung der Prof. J.J. Bachofen-Burckhardt-Stiftung, 2015"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1361
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 2015
+    method: gift
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1077/
+        note: '"Kunstmuseum Basel, Schenkung der Prof. J.J. Bachofen-Burckhardt-Stiftung, 2015"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1361
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

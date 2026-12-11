@@ -16,6 +16,28 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Renoir_-_Paysage_du_Midi,_vers_1910.jpg
     license: CC BY-SA 4.0
     credit: Pierre-Auguste Renoir
+provenance:
+  - owner: person/gaston-frey
+    sources:
+      - url: https://www.mcba.ch/collection/paysage-du-midi/
+        note: '"Collection Gaston et Suzanne Frey"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: person/odette-frey-besson
+    ended: 2004
+    sources:
+      - url: https://www.mcba.ch/collection/paysage-du-midi/
+        note: "\"Don d'Odette Frey-Besson, 2004\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    acquired: 2004
+    method: gift
+    sources:
+      - url: https://www.mcba.ch/collection/paysage-du-midi/
+        note: "\"Don d'Odette Frey-Besson, 2004\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

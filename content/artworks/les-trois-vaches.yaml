@@ -23,6 +23,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Gauguin_1884_Les_Trois_vaches.jpg
     license: Public domain
     credit: Paul Gauguin
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 2000
+    method: gift
+    label: Schenkung von Beat Wolfer, Marianne Wolfer und Silvia Largo-Wolfer
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/8942/
+        note: '"Kunst Museum Winterthur, Schenkung von Beat Wolfer, Marianne Wolfer und Silvia Largo-Wolfer, 2000"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

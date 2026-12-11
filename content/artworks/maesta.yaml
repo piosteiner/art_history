@@ -19,6 +19,21 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_-_Maest%C3%A0_-_WGA06713.jpg
     license: Public domain
     credit: Duccio di Buoninsegna
+provenance:
+  - owner: person/adolf-von-sturler
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80057/
+        note: '"Kunstmuseum Bern, Legat Adolf von Stürler, Versailles"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1902
+    method: bequest
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80057/
+        note: '"seit 1902 Kunstmuseum Bern, Legat"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   creator:
     - accessed: 2026-12-09

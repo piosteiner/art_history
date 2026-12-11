@@ -42,6 +42,30 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Elisabeth_Vig%C3%A9e-Lebrun_-_Portrait_of_Madame_de_Sta%C3%ABl_as_Corinne_on_Cape_Misenum_-_WGA25074.jpg
     license: Public domain
     credit: Élisabeth Louise Vigée Le Brun
+provenance:
+  - owner: person/germaine-de-stael
+    acquired: 1808/1809
+    method: commission
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/germaine-de-stael-en-corinne-au-cap-misene/1841-0003
+        note: '"La première, fille du Genevois Jacques Necker, ministre des finances de Louis XVI, passe commande de son portrait à la seconde"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: person/albertine-adrienne-necker-de-saussure
+    ended: 1841
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/germaine-de-stael-en-corinne-au-cap-misene/1841-0003
+        note: "\"Don d'Albertine-Adrienne Necker-de-Saussure, 1841\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1841
+    method: gift
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/germaine-de-stael-en-corinne-au-cap-misene/1841-0003
+        note: "\"Don d'Albertine-Adrienne Necker-de-Saussure, 1841\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

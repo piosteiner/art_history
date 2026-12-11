@@ -27,6 +27,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_-_%C3%84pfel.jpeg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1973
+    method: gift
+    label: Schenkung von Dr. Herbert und Charlotte Wolfer-de Armas
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/1719/
+        note: '"Kunst Museum Winterthur, Schenkung von Dr. Herbert und Charlotte Wolfer-de Armas, 1973"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

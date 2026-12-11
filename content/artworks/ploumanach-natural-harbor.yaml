@@ -21,6 +21,85 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Rade_de_Ploumanach,_1917,_5889507.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: artist/felix-vallotton
+    acquired: 1917
+    ended: 1925-12-29
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/98728/
+        note: '"1917 – 29.12.1925 Félix Vallotton (* 28.12.1865 Lausanne, † 29.12.1925 Neuilly-sur-Seine) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/paul-vallotton
+    role: dealer
+    numbers:
+      - kind: stock
+        number: "341"
+    acquired: 1925-12-29
+    ended: 1927-02-24
+    method: inheritance
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/98728/
+        note: '"29.12.1925 – 24.02.1927 Paul Vallotton (* 10.06.1864 Lausanne, † 23.01.1936 Pully) [Kunsthändler:in], Nr. 341, Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-vallotton
+    role: dealer
+    numbers:
+      - kind: stock
+        number: "1015"
+    acquired: 1927-02-24
+    ended: 1940
+    method: transfer
+    place: lausanne
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/98728/
+        note: '"24.02.1927 – 1940 Galerie Paul Vallotton, Lausanne [Kunsthandel], Nr. 1015 , Eigentumsübergabe"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/walter-kottmann
+    acquired: 1940
+    ended: 1958
+    method: purchase
+    place: solothurn
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/98728/
+        note: '"1940 – 1958 Walter Kottmann (*1873, †1936) und Margrit Kottmann-Müller (*1884, †1958), Solothurn [Sammler:in], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/margrit-kottmann-muller
+    role: estate
+    acquired: 1958
+    ended: 2015-05-05
+    method: inheritance
+    label: Erbengemeinschaft Kottmann
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/98728/
+        note: '"1958 – 05.05.2015 Erbengemeinschaft Kottmann [Nachlass], Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/christie-s-zurich
+    role: agent
+    numbers:
+      - kind: lot
+        number: "64"
+    acquired: 2015-05-05
+    method: auction
+    place: zurich
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/98728/
+        note: "\"05.05.2015 Christie's (Zürich), Zürich, \"Auktion 2004 Swiss Art\" [Auktion], Los 64, Kommission\""
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 2015-05-05
+    method: purchase
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/98728/
+        note: '"seit 05.05.2015 Kunstmuseum Bern, Bern [Museum], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

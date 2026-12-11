@@ -36,6 +36,84 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Feld_mit_Korngarben.jpeg
     license: Public domain
     credit: Vincent van Gogh
+provenance:
+  - owner: person/johanna-van-gogh-bonger
+    acquired: 1905 or earlier
+    place: amsterdam
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/feld-mit-getreideschobern
+        note: '"Johanna van Gogh-Bonger, Amsterdam (spätestens seit 1905)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.98.1
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-vallotton
+    role: dealer
+    place: lausanne
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/feld-mit-getreideschobern
+        note: '"Galerie Paul Vallotton, Lausanne (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.98.1
+        accessed: 2026-12-10
+  - owner: institution/bernheim-jeune
+    role: dealer
+    place: paris
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/feld-mit-getreideschobern
+        note: '"Galerie Bernheim Jeune, Paris (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.98.1
+        accessed: 2026-12-10
+  - owner: person/arthur-hahnloser
+    acquired: 1924 or earlier
+    ended: 1938 or later
+    place: winterthur
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/feld-mit-getreideschobern
+        note: '"Dr. Arthur Hahnloser, Winterthur (spätestens seit 1924 bis mindestens 1938)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.98.1
+        accessed: 2026-12-10
+  - owner: person/hans-r-hahnloser
+    acquired: 1960 or earlier
+    ended: 1989 or later
+    place: bern
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/feld-mit-getreideschobern
+        note: '"Prof. Hans R. Hahnloser, Bern (spätestens seit 1960 bis mindestens 1989)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.98.1
+        accessed: 2026-12-10
+  - owner: person/paul-hahnloser
+    place: fribourg
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/feld-mit-getreideschobern
+        note: '"Prof. Paul Hahnloser, Fribourg (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.98.1
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1996
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/feld-mit-getreideschobern
+        note: '"Sammlung Beyeler, Basel (seit 1996)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.98.1
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1998
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/feld-mit-getreideschobern
+        note: '"Beyeler-Stiftung, Basel (seit 1998)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.98.1
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

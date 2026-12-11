@@ -28,6 +28,23 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:BERNARD_Emile,1887_-_Apr%C3%A8s-midi_%C3%A0_Saint-Briac.jpg
     license: Public domain
     credit: L'artauprésent
+provenance:
+  - owner: person/max-fretz
+    ended: 1958
+    sources:
+      - url: https://aargauerkunsthaus.ch/werk/apres-midi-a-saint-briac/
+        note: '"Aargauer Kunsthaus / Legat Dr. Max Fretz, 1958"'
+        source: aargauer-kunsthaus-werk-pages
+        accessed: 2026-12-10
+  - owner: institution/aargauer-kunsthaus
+    acquired: 1958
+    method: bequest
+    place: aarau
+    sources:
+      - url: https://aargauerkunsthaus.ch/werk/apres-midi-a-saint-briac/
+        note: '"Aargauer Kunsthaus / Legat Dr. Max Fretz, 1958 … gelangt das Bild 1958 als eines der wichtigsten und umfangreichsten Legate aus dem Nachlass von Dr. Max Fretz in die Sammlung des Aargauer Kunsthauses"'
+        source: aargauer-kunsthaus-werk-pages
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

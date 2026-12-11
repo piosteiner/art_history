@@ -15,6 +15,106 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Renoir_-_La_Grenouill%C3%A8re_-_Am_R%C3%B6merholz.jpg
     license: Public domain
     credit: Pierre-Auguste Renoir
+provenance:
+  - owner: institution/durand-ruel
+    role: dealer
+    acquired: 1880
+    place: paris
+    label: recorded 1880
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11214/
+        note: '"Durand-Ruel, Paris, 1880"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/adrien-aurelien-hebrard
+    acquired: 1905
+    place: paris
+    label: A. Hébrard; recorded 1905
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11214/
+        note: '"A. Hébrard, Paris, 1905"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/alexandre-berthier-prince-de-wagram
+    ended: 1908
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11214/
+        note: '"Sammlung Alexandre Berthier, Prince de Wagram, Paris, bis 1908"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/durand-ruel
+    role: dealer
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11214/
+        note: '"Durand-Ruel, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-cassirer
+    role: dealer
+    acquired: 1909
+    place: berlin
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11214/
+        note: '"Galerie Paul Cassirer, Berlin, 1909"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/theodor-ernst-behrens
+    acquired: 1911
+    place: hamburg
+    label: recorded 1911, 1927
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11214/
+        note: '"Sammlung Theodor Behrens, Hamburg, 1911, 1927"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/esther-behrens
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11214/
+        note: '"Esther Behrens"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/galerie-alfred-flechtheim
+    role: agent
+    place: berlin
+    label: Alfred Flechtheim, intermediary acting for Oskar Reinhart
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11214/
+        note: '"durch Vermittlung von Alfred Flechtheim, Galerie Alfred Flechtheim, Berlin, im Auftrag von Oskar Reinhart"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1931
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11214/
+        note: '"ebenda erworben 1931"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11214/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

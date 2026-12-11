@@ -14,6 +14,7 @@ dimensions: [96.5, 80.5]
 institution: kunstmuseum-luzern
 inventory_number: M 96.2x
 web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2950
+on_loan: true
 wikidata_id: Q135642920
 metadata:
   sources: [Wikidata Q135642920 (retrieved 2026-12-09)]
@@ -22,6 +23,26 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_La_Seine_%C3%A0_Tournedos,_1922,_Inv.-Nr._M_96.2x.jpeg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/bernhard-eglin-stiftung
+    acquired: 1996
+    method: purchase
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2950
+        note: '"Kunstmuseum Luzern, Depositum der Stiftung BEST Art Collection Luzern, vormals Bernhard Eglin-Stiftung, Ankauf ermöglicht durch Herrn und Frau Dr. Felix von Schumacher-Nager, Luzern/Zürich | Eingangsjahr:1996"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 1996
+    place: lucerne
+    label: deposit of the Bernhard Eglin-Stiftung
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2950
+        note: '"Kunstmuseum Luzern, Depositum der Stiftung BEST Art Collection Luzern, vormals Bernhard Eglin-Stiftung | Eingangsjahr:1996"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

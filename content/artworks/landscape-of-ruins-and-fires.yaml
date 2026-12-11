@@ -28,6 +28,58 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1915_-_Paysage_de_ruines_et_d%27incendies.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: artist/felix-vallotton
+    acquired: 1914
+    ended: 1925-12-29
+    method: creation
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"1914 - 29.12.1925 Félix Vallotton (...)"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 888-890 (inv. G 83.010)
+        accessed: 2026-12-10
+  - owner: person/paul-vallotton
+    acquired: 1925-12-29
+    ended: 1936-01-23
+    method: inheritance
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"29.12.1925 - 23.01.1936 Paul Vallotton (*10.06.1864, Lausanne, †23.01.1936, Pully), (Kunsthändler) , Erbgang"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 888-890 (inv. G 83.010)
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-vallotton
+    role: dealer
+    acquired: 1936-01-23
+    ended: 1983-06
+    place: lausanne
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"23.01.1936 - 06.1983 Galerie Paul Vallotton, Lausanne"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 888-890 (inv. G 83.010)
+        accessed: 2026-12-10
+  - owner: institution/stiftung-gemaldesammlung-emil-bretschger
+    acquired: 1983-06
+    ended: 2005-06-30
+    method: purchase
+    place: bern
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"06.1983 - 30.06.2005 Stiftung Gemäldesammlung Emil Bretschger, Bern, Kauf"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 888-890 (inv. G 83.010)
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 2005-06-30
+    method: gift
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"seit 30.06.2005 Kunstmuseum Bern, Schenkung der Stiftung Gemäldesammlung Emil Bretschger, 1983"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 888-890 (inv. G 83.010)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

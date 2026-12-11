@@ -20,6 +20,77 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Courbet_-_Paysage_du_Jura_-_St-Gallen.jpg
     license: Public domain
     credit: Gustave Courbet
+provenance:
+  - owner: person/charles-sedelmeyer
+    place: paris
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Collection Ch. Sedelmeyer, Paris"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Courbet, G 7
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "50"
+    acquired: 1933-02-17
+    ended: 1933-02-17
+    method: auction
+    place: paris
+    price:
+      amount: 7500
+      currency: CHF
+      note: as given (sFr.)
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Vente Hôtel Drouot, Paris, 17.2.1933, Nr. 50, sFr. 7500"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Courbet, G 7
+        accessed: 2026-12-10
+  - owner: person/georges-bernheim
+    role: dealer
+    acquired: 1933
+    method: auction
+    place: paris
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Georges Bernheim, Paris, 1933–[?]"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Courbet, G 7
+        accessed: 2026-12-10
+  - owner: person/fritz-nathan
+    role: dealer
+    ended: 1937
+    place: st-gallen
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Ankauf bei Fritz Nathan, St.Gallen, 1937"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Courbet, G 7
+        accessed: 2026-12-10
+  - owner: institution/sturzeneggersche-gemaldesammlung-stadt-st-gallen
+    acquired: 1937
+    ended: 1940
+    method: purchase
+    place: st-gallen
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Ankauf bei Fritz Nathan, St.Gallen, 1937; Sturzeneggersche Gemäldesammlung (Stadt St.Gallen), seit 1937"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Courbet, G 7
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-st-gallen
+    acquired: 1940
+    method: transfer
+    place: st-gallen
+    label: the Sturzenegger collection placed in the Kunstmuseum
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Kunstmuseum St.Gallen, seit 1940"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Courbet, G 7
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

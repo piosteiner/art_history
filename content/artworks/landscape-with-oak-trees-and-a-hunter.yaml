@@ -13,12 +13,12 @@ names:
     sources:
       - accessed: 2026-12-09
         wikidata: Q18602471
-creator: borsch-supan-jahnig-1973
+creator: caspar-david-friedrich
 created: 1811
 materials: [oil paint, canvas]
 dimensions: [32, 44.5]
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
-inventory_number: OR%20160
+inventory_number: OR 160
 wikidata_id: Q18602471
 metadata:
   sources: [Wikidata Q18602471 (retrieved 2026-12-09)]
@@ -34,6 +34,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_Landscape_with_Oak_Trees_and_a_Hunter.jpg
     license: Public domain
     credit: Caspar David Friedrich
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1961
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/15562/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1961"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

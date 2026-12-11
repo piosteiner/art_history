@@ -1,0 +1,9 @@
+public_id: 137290
+name: Svensk-Franska Konstgalleriet
+place: stockholm
+sources:
+  place:
+    - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-vase
+      source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+      locator: Inv.94.6
+      accessed: 2026-12-10

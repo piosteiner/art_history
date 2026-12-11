@@ -21,6 +21,14 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Sans_titre-Pierre-Alain_Zuber-FMAC_1974-007_1-IMG_0477.JPG
     license: CC BY-SA 3.0 fr
     credit: Rama
+provenance:
+  - owner: institution/fmac-geneve
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20230901080324/https://www.ville-ge.ch/musinfo/bd/fmac/?id=226876&page=detail&pageaffich=2&collections=&table=annee&lettre=1975&critere=all
+        note: "\"[n° inv 1974-007/1] Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

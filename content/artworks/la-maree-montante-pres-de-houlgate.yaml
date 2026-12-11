@@ -12,6 +12,7 @@ created: 1913
 materials: [oil paint, canvas]
 institution: kunstmuseum-solothurn
 web_url: https://www.kunstmuseum-so.ch/de/sammlung/werke/27400-mare-montante-houlgate
+on_loan: true
 wikidata_id: Q47543600
 metadata:
   sources: [Wikidata Q47543600 (retrieved 2026-12-09)]
@@ -20,6 +21,20 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1913_-_La_mar%C3%A9e_montante_pr%C3%A8s_de_Houlgate.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/dubi-muller-stiftung
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/27400-mare-montante-houlgate
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/27400-mare-montante-houlgate
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

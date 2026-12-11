@@ -14,6 +14,7 @@ materials: [pastel crayon, cardboard]
 dimensions: [94.5, 80.5]
 institution: kunstmuseum-solothurn
 inventory_number: C 80.6
+on_loan: true
 wikidata_id: Q114067209
 metadata:
   sources: [Wikidata Q114067209 (retrieved 2026-12-09)]
@@ -22,6 +23,20 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_Apr%C3%A8s_le_bain_(Solothurn).jpg
     license: Public domain
     credit: Edgar Degas
+provenance:
+  - owner: institution/dubi-muller-stiftung
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/26398-beim-verlassen-des-bades
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/26398-beim-verlassen-des-bades
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

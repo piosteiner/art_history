@@ -11,6 +11,68 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:%27The_nymphs_extinguish_the_fire_of_love%27_by_Angelica_Kauffmann_and_Jakob_Philipp_Hackert.jpg
     license: Public domain
     credit: Paradise Chronicle
+provenance:
+  - owner: person/andrei-kirillovich-razumovsky
+    acquired: 1787-02
+    method: purchase
+    direct: true
+    certainty: probable
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9762
+        note: '"Graf Rossomersky (o. D.–o. D.) wohl Graf Andreij Kirillovic Rasumofskij (1752–1836), Neapel/Wien, erworben von der Künstlerin, ab Februar 1787"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9762, Inv. 13212.000.2021
+        accessed: 2026-12-10
+  - owner: institution/christie-s
+    role: agent
+    numbers:
+      - kind: lot
+        number: "130"
+    acquired: 1998-05-22
+    ended: 1998-05-22
+    method: auction
+    place: new-york
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9762
+        note: '"Auktion Christie`s, New York, eingeliefert von unbekannt (Lot 130 Diana`s Nymphs extinguishing Cupid`s Torch", 22. Mai 1998"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9762, Inv. 13212.000.2021
+        accessed: 2026-12-10
+  - owner: institution/dorotheum
+    role: agent
+    numbers:
+      - kind: lot
+        number: "327"
+    acquired: 1999-10-06
+    ended: 1999-10-06
+    method: auction
+    place: vienna
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9762
+        note: '"Auktion Dorotheum, Wien, eingeliefert aus amerikanischen Privatbesitz (Lot 327 «Drei Nymphen löschen das Feuer der Liebe»), 6. Oktober 1999"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9762, Inv. 13212.000.2021
+        accessed: 2026-12-10
+  - owner: person/johannes-fulda
+    acquired: 1999-10-06
+    ended: 2021
+    method: auction
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9762
+        note: '"Dr. Johannes Fulda (*1938), Kilchberg/Maienfeld, angekauft auf der Auktion des Dorotheums, Wien, 6. Oktober 1999-2021"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9762, Inv. 13212.000.2021
+        accessed: 2026-12-10
+  - owner: institution/bundner-kunstmuseum
+    acquired: 2021
+    method: gift
+    place: chur
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9762
+        note: '"Bündner Kunstmuseum, Chur, erhalten als Schenkung von Dr. Johannes Fulda, Maienfeld/Kilchberg, seit 2021"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9762, Inv. 13212.000.2021
+        accessed: 2026-12-10
 sources:
   creator:
     - accessed: 2026-12-09

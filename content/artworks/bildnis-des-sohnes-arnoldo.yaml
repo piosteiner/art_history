@@ -7,6 +7,7 @@ dimensions: [47.5, 47]
 institution: kunstmuseum-luzern
 inventory_number: M 41x
 web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2222
+on_loan: true
 wikidata_id: Q135642129
 metadata:
   sources: [Wikidata Q135642129 (retrieved 2026-12-09)]
@@ -15,6 +16,34 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:B%C3%B6cklin_-_Bildnis_des_Sohnes_Arnoldo,_1861,_M_41x.jpg
     license: Public domain
     credit: Arnold Böcklin
+provenance:
+  - owner: person/carlo-bocklin
+    ended: 1935
+    label: the artist's son
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2222
+        note: '"1935 Ankauf Provenienz: bei Carlo Böcklin"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/bernhard-eglin-stiftung
+    acquired: 1935
+    method: purchase
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2222
+        note: '"Kunstmuseum Luzern, Depositum der Stiftung BEST Art Collection Luzern, vormals Bernhard Eglin-Stiftung, 1935 Ankauf Provenienz: bei Carlo Böcklin | Eingangsjahr:1935"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 1935
+    place: lucerne
+    label: deposit of the Bernhard Eglin-Stiftung
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2222
+        note: '"Kunstmuseum Luzern, Depositum der Stiftung BEST Art Collection Luzern, vormals Bernhard Eglin-Stiftung | Eingangsjahr:1935"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

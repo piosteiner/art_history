@@ -64,6 +64,81 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Henri_Rousseau_%E2%80%94_The_Hungry_Lion_Throws_Itself_on_the_Antelope.jpg
     license: CC0
     credit: Gsimonov
+provenance:
+  - owner: artist/henri-rousseau
+    ended: 1906
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-hungrige-lwe-wirft-sich-auf-die-antilope
+        note: '"Ambroise Vollard, Paris (vom Künstler erworben) (seit 1906)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.4
+        accessed: 2026-12-10
+  - owner: person/ambroise-vollard
+    role: dealer
+    acquired: 1906
+    method: purchase
+    direct: true
+    place: paris
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-hungrige-lwe-wirft-sich-auf-die-antilope
+        note: '"Ambroise Vollard, Paris (vom Künstler erworben) (seit 1906)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.4
+        accessed: 2026-12-10
+  - owner: person/franz-meyer
+    acquired: 1936
+    place: zurich
+    label: Franz Meyer Sr.
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-hungrige-lwe-wirft-sich-auf-die-antilope
+        note: '"Franz Meyer Sr., Zürich (seit 1936)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.4
+        accessed: 2026-12-10
+  - owner: person/franz-meyer-jr
+    acquired: 1962
+    method: inheritance
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-hungrige-lwe-wirft-sich-auf-die-antilope
+        note: '"Franz Meyer Jr., Basel, und Marian von Castelberg-Meyer, Zürich 1969–1997 Dauerleihgabe an das Kunstmuseum Basel (seit 1962)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.4
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 1969
+    ended: 1997
+    method: transfer
+    label: long-term loan
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-hungrige-lwe-wirft-sich-auf-die-antilope
+        note: '"Franz Meyer Jr., Basel, und Marian von Castelberg-Meyer, Zürich 1969–1997 Dauerleihgabe an das Kunstmuseum Basel (seit 1962)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.4
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1985/1988
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-hungrige-lwe-wirft-sich-auf-die-antilope
+        note: '"Sammlung Beyeler, Basel (seit 1985 bzw. 1988)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.4
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1992
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-hungrige-lwe-wirft-sich-auf-die-antilope
+        note: '"Beyeler-Stiftung, Basel (seit 1992)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.4
+        accessed: 2026-12-10
 sources:
   parent:
     - accessed: 2026-12-09

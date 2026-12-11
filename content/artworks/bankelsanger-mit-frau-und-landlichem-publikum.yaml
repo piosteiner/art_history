@@ -10,6 +10,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:B%C3%A4nkels%C3%A4nger_Hinterglasbild.jpg
     license: Public domain
     credit: Cornelius Suter d. J., Beromünster
+provenance:
+  - owner: person/johann-dolder
+    sources:
+      - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100084664
+        note: '"Herkunft: Johann Dolder (1836 - 1913)."'
+        source: schweizerisches-nationalmuseum-sammlung-online
+        locator: LM-20101
+        accessed: 2026-12-10
+  - owner: institution/swiss-national-museum
+    label: inventory number LM-20101
+    sources:
+      - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100084664
+        note: '"LM-20101"'
+        source: schweizerisches-nationalmuseum-sammlung-online
+        locator: LM-20101
+        accessed: 2026-12-10
 sources:
   dimensions:
     - accessed: 2026-12-09

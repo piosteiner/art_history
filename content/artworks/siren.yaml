@@ -32,6 +32,26 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Redon_-_La_sir%C3%A8ne,_um_1900.jpg
     license: Public domain
     credit: Odilon Redon
+provenance:
+  - owner: institution/sammlung-im-obersteg
+    label: Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/odilon-redon/werk?bid=144
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1441
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 2004
+    method: transfer
+    label: deposit (Depositum) of the Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/odilon-redon/werk?bid=144
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel, 2004"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1441
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

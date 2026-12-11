@@ -27,6 +27,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Triton_und_Nereide.jpg
     license: Public domain
     credit: Arnold Böcklin
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1932
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/17242/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1932"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -1,0 +1,9 @@
+public_id: 137265
+name: Galerie d'art moderne
+place: basel
+sources:
+  place:
+    - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1519/
+      source: kunstmuseum-basel-sammlung-online
+      locator: Inv. G 1962.6
+      accessed: 2026-12-10

@@ -1,0 +1,8 @@
+public_id: 138502
+name: Städtisches Museum für Kunst und Kunstgewerbe, Halle (Saale)
+place: halle-saale
+sources:
+  place:
+    - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+      source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+      accessed: 2026-12-10

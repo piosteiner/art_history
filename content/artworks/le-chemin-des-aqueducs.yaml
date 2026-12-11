@@ -15,6 +15,113 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Le_Chemin_des_aqueducs.jpg
     license: Public domain
     credit: Alfred Sisley
+provenance:
+  - owner: artist/alfred-sisley
+    ended: 1876
+    method: creation
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11230/
+        note: '"Von Sisley 1876 an Paul Durand-Ruel"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/paul-durand-ruel
+    role: dealer
+    acquired: 1876
+    method: purchase
+    direct: true
+    place: paris
+    price:
+      amount: 400
+      currency: FRF
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11230/
+        note: '"Von Sisley 1876 an Paul Durand-Ruel, Paris, für 400 Francs"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/paul-louis-chevallier
+    ended: 1903
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11230/
+        note: '"Sammlung Paul-Louis Chevallier, Paris, bis 1903"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "112"
+    acquired: 1903-05-04
+    ended: 1903-05-04
+    method: auction
+    place: paris
+    label: Auktion Divers
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11230/
+        note: '"Auktion Divers, Hôtel Drouot, Paris, 4. Mai 1903, Nr. 112, an Paul Durand-Ruel, für 1400 Francs"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/paul-durand-ruel
+    role: dealer
+    acquired: 1903-05-04
+    ended: 1912-01-10
+    method: auction
+    direct: true
+    place: paris
+    price:
+      amount: 1400
+      currency: FRF
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11230/
+        note: '"an Paul Durand-Ruel, für 1400 Francs"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-cassirer
+    role: dealer
+    acquired: 1912-01-10
+    method: purchase
+    direct: true
+    place: berlin
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11230/
+        note: '"an Galerie Paul Cassirer, Berlin, am 10. Januar 1912"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/theodor-reinhart
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11230/
+        note: '"Sammlung Theodor Reinhart, Winterthur"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1919/1920
+    ended: 1958/1965
+    method: inheritance
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11230/
+        note: '"aus Erbschaft 1919/1920"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11230/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

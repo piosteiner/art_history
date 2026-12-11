@@ -27,6 +27,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Head_of_Minerva-MAHG_6130-IMG_9155-gradient.jpg
     license: CC BY-SA 3.0 fr
     credit: Rama
+provenance:
+  - owner: institution/societe-auxiliaire-du-musee-d-art-et-d-histoire
+    ended: 1905
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/statue-fragment/006130
+        note: "\"Don de la Société auxiliaire du Musée (aujourd'hui Société des Amis du Musée d'art et d'histoire), 1905\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1905
+    method: gift
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/statue-fragment/006130
+        note: "\"Don de la Société auxiliaire du Musée (aujourd'hui Société des Amis du Musée d'art et d'histoire), 1905\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -12,7 +12,7 @@ creator: max-beckmann
 created: 1937
 materials: [oil paint, canvas]
 institution: kunstmuseum-winterthur
-inventory_number: "865"
+inventory_number: KV 865
 web_url: https://beckmann-gemaelde.org/480-stillleben-mit-strelitzien-und-gelben-orchideen
 wikidata_id: Q131913537
 metadata:
@@ -29,6 +29,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Beckmann_-_Tiedemann,_0480.jpg
     license: Public domain
     credit: Max Beckmann
+provenance:
+  - owner: institution/galerieverein
+    ended: 1956
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/4029/
+        note: '"Kunst Museum Winterthur, Schenkung des Galerievereins, 1956"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1956
+    method: gift
+    direct: true
+    label: Schenkung des Galerievereins
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/4029/
+        note: '"Kunst Museum Winterthur, Schenkung des Galerievereins, 1956"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

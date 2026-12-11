@@ -22,6 +22,73 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Femme_assise_de_dos,_1915,_Inv.-Nr._KGL.2016279.x.jpeg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: artist/felix-vallotton
+    role: estate
+    numbers:
+      - kind: other
+        number: Succession F. Vallotton 197
+    method: inheritance
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=6874
+        note: '"Succession F. Vallotton Nr. 197"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-vallotton
+    role: dealer
+    numbers:
+      - kind: stock
+        number: "931"
+    place: lausanne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=6874
+        note: '"Galerie Vallotton, Lausanne, Nr. 931"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: person/marianne-vallotton
+    place: pully
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=6874
+        note: '"Marianne Vallotton, Pully"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: person/claude-vallotton
+    ended: 1996
+    place: pully
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=6874
+        note: '"Claude Vallotton, Pully … Die Werke in dieser Ausstellung kamen sämtlich aus dem Eigentum von Claude Vallotton."'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/galerie-bodenschatz
+    role: agent
+    acquired: 1996
+    ended: 1996
+    method: purchase
+    place: basel
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=6874
+        note: '"Ausstellung «Felix Edouard Vallotton», Galerie Bodenschatz, Basel 1996"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: person/christof-und-ursula-engelhorn
+    acquired: 1996
+    method: purchase
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=6874
+        note: '"Christof und Ursula Engelhorn, Luzern, seit 1996"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    acquired: 2016
+    method: gift
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=6874
+        note: '"Kunstmuseum Luzern, Schenkung Christof und Ursula Engelhorn, Art Mentor Foundation Lucerne, 2016 … bestimmten zahlreiche Werke ihrer Privatsammlung als Schenkungen auf den Todesfall … Nach dem Tod von Ursula Engelhorn gelangte das Werk als Schenkung"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

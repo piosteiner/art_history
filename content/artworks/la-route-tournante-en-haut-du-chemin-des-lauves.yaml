@@ -25,6 +25,42 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Bend_Of_The_Road_At_The_Top_Of_The_Chemin_Des_Lauves_-_Google_Art_Project.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: person/ambroise-vollard
+    place: paris
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/biegung-des-chemin-des-lauves
+        note: '"Ambroise Vollard, Paris"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.01.3
+        accessed: 2026-12-10
+  - owner: person/ambroise-vollard
+    role: estate
+    method: inheritance
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/biegung-des-chemin-des-lauves
+        note: '"Nachlass von Ambroise Vollard, Paris (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.01.3
+        accessed: 2026-12-10
+  - owner: person/robert-de-galea
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/biegung-des-chemin-des-lauves
+        note: '"Robert de Galéa, Paris (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.01.3
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 2001
+    method: purchase
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/biegung-des-chemin-des-lauves
+        note: '"Beyeler-Stiftung, Basel (seit 2001)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.01.3
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

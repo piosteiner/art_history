@@ -28,6 +28,109 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Alfred_Sisley_013.jpg
     license: Public domain
     credit: Alfred Sisley
+provenance:
+  - owner: artist/alfred-sisley
+    acquired: 1897
+    ended: 1899-01-29
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76050/
+        note: '"1897 – 29.01.1899 Alfred Sisley (* 30.10.1839 Paris, † 29.01.1899 Moret-sur-Loing) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/jeanne-sisley
+    acquired: 1899-01-29
+    ended: 1919
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76050/
+        note: '"29.01.1899 – 1919 Jeanne Adèle Dietsh-Sisley (* 29.01.1869 Paris, † 04.02.1919 Paris), Paris [Privatbesitz], Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "7"
+    acquired: 1919-06-03
+    method: auction
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76050/
+        note: '"03.06.1919 Hôtel Drouot, Paris, "Vente de tableaux, pastels et dessins par Alfred Sisley dépendant de la succession M. Dietsh-Sisley" [Auktion], Los 7, Kommission"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/gustave-danthon
+    acquired: 1919-06-03
+    method: auction
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76050/
+        note: '"03.06.1919 – o. D. Gustave Danthon (* 1858), Paris [Privatbesitz], Erwerbsart unbekannt; 2023-24 report: «Galerie Danthon, Paris (acquis à la vente précédente)»"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/marquis-de-gramont
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76050/
+        note: '"o. D. Marquis de Gramont, Paris [Rolle unbekannt], Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/edouard-mortier-de-trevise
+    ended: 1936
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76050/
+        note: '"o. D. – 1936 Édouard Napoléon César Edmond Mortier, Duc de Trévise (* 11.01.1883 Paris, † 09.09.1946 Paris), Paris [Sammler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/sotheby-s
+    role: agent
+    numbers:
+      - kind: lot
+        number: "114"
+    acquired: 1936-07-09
+    method: auction
+    place: london
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76050/
+        note: "\"09.07.1936 Sotheby's (London), London, \"Vente Duc de Trévise et autres collectionneurs\" [Auktion], Los 114, Kommission\""
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/g-david-thompson
+    acquired: 1936
+    place: pittsburgh
+    certainty: probable
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76050/
+        note: '"vermutlich 1936 – o. D. G. David Thompson (*20.03.1899, Newark, OH, †26.06.1965, Pittsburgh, PA), Pittsburgh, PA"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/e-a-silberman-galleries
+    role: dealer
+    place: new-york
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76050/
+        note: '"o. D. E. & A. Silbermann Galleries, New York [Kunsthandel]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/galerie-beyeler
+    role: dealer
+    ended: 1958
+    place: basel
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76050/
+        note: '"o. D. – 1958 Galerie Beyeler, Basel [Kunsthandel]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1958
+    method: purchase
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76050/
+        note: '"seit 1958 Kunstmuseum Bern, Bern [Museum], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

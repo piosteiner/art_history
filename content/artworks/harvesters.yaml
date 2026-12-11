@@ -21,7 +21,6 @@ creator: pierre-auguste-renoir
 created: 1873
 materials: [oil paint, canvas]
 dimensions: [60, 74]
-institution: foundation-e-g-buhrle-collection
 wikidata_id: Q131364532
 metadata:
   sources: [Wikidata Q131364532 (retrieved 2026-12-09)]
@@ -30,6 +29,34 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_The_Reapers.jpg
     license: Public domain
     credit: Pierre-Auguste Renoir
+provenance:
+  - owner: person/fritz-nathan
+    role: dealer
+    ended: 1952-02-23
+    place: zurich
+    sources:
+      - url: https://buehrle.ch/wp-content/uploads/2024/08/Extrakt_Gesamtkatalog_Bu__hrle_DE.pdf
+        note: '"225 Auguste Renoir, Les Moissonneurs, 1873 … D.175, Nathan ZH (23. 2. 1952)"'
+        source: lukas-gloor-der-bestand-der-sammlung-emil-buhrle-illustriert
+        locator: PDF p. 9 (printed pp. 268–269), no. 225
+        accessed: 2026-12-10
+  - owner: person/emil-georg-buhrle
+    numbers:
+      - kind: other
+        number: Bührle purchase no. 225
+    acquired: 1952-02-23
+    ended: 1956-11-28
+    method: purchase
+    place: zurich
+    price:
+      amount: 171000
+      currency: CHF
+    sources:
+      - url: https://buehrle.ch/wp-content/uploads/2024/08/Extrakt_Gesamtkatalog_Bu__hrle_DE.pdf
+        note: '"Nathan ZH (23. 2. 1952) CHF 171’000, 1960: PB"'
+        source: lukas-gloor-der-bestand-der-sammlung-emil-buhrle-illustriert
+        locator: PDF p. 9 (printed pp. 268–269), no. 225
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -31,6 +31,17 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Babel_dans_la_nuit-Yvo_Mariotti-FMAC_1985-013-IMG_0590.JPG
     license: CC BY-SA 3.0 fr
     credit: Rama
+provenance:
+  - owner: institution/fmac-geneve
+    acquired: 1985
+    method: purchase
+    label: "'Acquis' — purchase assumed"
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20230902081957/https://www.ville-ge.ch/musinfo/bd/fmac/?id=354042&page=detail&pageaffich=30&collections=&table=categorie&lettre=5&critere=all
+        note: "\"Acquis en 1985. Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

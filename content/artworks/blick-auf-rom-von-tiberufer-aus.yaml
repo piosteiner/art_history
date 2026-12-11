@@ -24,6 +24,77 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vue_de_Rome_prise_des_bords_du_Tibre_-_Edgar_Degas_-_Museum_Langmatt-8571_(without_frame).jpg
     license: Public domain
     credit: Edgar Degas
+provenance:
+  - owner: artist/edgar-degas
+    method: creation
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"1857/1858–(?) Edgar Degas"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 31 (Anhang 1, Inv. Nr. 134)
+        accessed: 2026-12-10
+  - owner: person/jeanne-fevre
+    ended: 1934-06-12
+    method: inheritance
+    place: nice
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"(?)–12.06.1934 Sammlung Jeanne Fèvre, Nizza, Familienerbe"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 31 (Anhang 1, Inv. Nr. 134)
+        accessed: 2026-12-10
+  - owner: institution/galerie-charpentier
+    role: agent
+    numbers:
+      - kind: lot
+        number: "140"
+    acquired: 1934-06-12
+    ended: 1934-06-12
+    method: auction
+    place: paris
+    label: sale Mlle Jeanne Fèvre
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"12.06.1934 Galerie Charpentier, Paris, Auktion Mlle Jeanne Fèvre, Nr. 140"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 31 (Anhang 1, Inv. Nr. 134)
+        accessed: 2026-12-10
+  - owner: person/sidney-brown
+    co_owners: [person/jenny-brown]
+    acquired: 1934-06-12
+    method: auction
+    place: baden
+    label: Sidney and Jenny Brown
+    price:
+      amount: 4500
+      currency: FRF
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 12.06.1934 Sidney und Jenny Brown, Baden, erworben für 4 500 FF an der Auktion Mlle J. Fèvre, Galerie Charpentier, Paris, Nr. 140"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 31 (Anhang 1, Inv. Nr. 134)
+        accessed: 2026-12-10
+  - owner: person/john-a-brown
+    ended: 1987
+    method: inheritance
+    place: baden
+    certainty: probable
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 1988 Stiftung Langmatt Sidney und Jenny Brown, Baden (testamentar. Vermächtnis John A. Brown, 1900–1987)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 31 (Anhang 1, Inv. Nr. 134)
+        accessed: 2026-12-10
+  - owner: institution/museum-langmatt
+    acquired: 1988
+    method: bequest
+    place: baden
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 1988 Stiftung Langmatt Sidney und Jenny Brown, Baden (testamentar. Vermächtnis von John A. Brown, 1900–1987)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 31 (Anhang 1, Inv. Nr. 134)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

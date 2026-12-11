@@ -35,6 +35,23 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Ritratto_di_lucio_vero,_atelier_di_roma,_150-160_dc_ca-gradient.jpg
     license: Public domain
     credit: Sailko
+provenance:
+  - owner: person/walther-fol
+    ended: 1871
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/buste/mf-1346
+        note: '"Don de Walther Fol à la Ville de Genève, 1871"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1871
+    method: gift
+    label: gift to the City of Geneva (Musée Fol)
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/buste/mf-1346
+        note: '"Don de Walther Fol à la Ville de Genève, 1871"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

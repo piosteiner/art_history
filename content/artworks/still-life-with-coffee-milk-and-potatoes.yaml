@@ -28,6 +28,41 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Albert_Anker_-_Kaffee,_Milch_und_Kartoffeln_(ca._1896).jpg
     license: Public domain
     credit: Albert Anker
+provenance:
+  - owner: artist/albert-anker
+    acquired: 1896
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76128/
+        note: '"1896 – o. D. Albert Anker (* 01.04.1831 Ins, † 16.07.1910 Ins) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/hermann-burki
+    ended: 1943-10-29
+    method: purchase
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76128/
+        note: '"o. D. – 29.10.1943 Hermann Bürki (* 28.01.1873, † 29.10.1943 Siders, VS) [Sammler:in], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/hermann-burki
+    role: estate
+    acquired: 1943-10-29
+    ended: 1943-11-22
+    method: inheritance
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76128/
+        note: '"29.10.1943 – 22.11.1943 Nachlass Hermann Bürki [Nachlass], Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1943-11-22
+    method: bequest
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76128/
+        note: '"seit 22.11.1943 Kunstmuseum Bern, Bern [Museum], Legat"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

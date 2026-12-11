@@ -13,6 +13,7 @@ created_span: uncertain
 materials: [oil paint, parchment]
 dimensions: [35, 24.5]
 institution: kunstmuseum-winterthur
+inventory_number: KV 133
 wikidata_id: Q64691690
 metadata:
   sources: [Wikidata Q64691690 (retrieved 2026-12-09)]
@@ -28,6 +29,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Ulrich-Zwingli-1.jpg
     license: Public domain
     credit: Hans Asper
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1868
+    method: gift
+    label: Schenkung von Heinrich von Sulzer-Wart im Andenken an seinen verstorbenen Sohn Karl Friedrich von Sulzer-Wart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/3520/
+        note: '"Kunst Museum Winterthur, Schenkung von Heinrich von Sulzer-Wart im Andenken an seinen verstorbenen Sohn Karl Friedrich von Sulzer-Wart, 1868"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

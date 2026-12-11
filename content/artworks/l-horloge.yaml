@@ -16,6 +16,66 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:L%27horloge,_1918_-_Fernand_L%C3%A9ger.png
     license: Public domain
     credit: Fernand Léger
+provenance:
+  - owner: institution/galerie-l-effort-moderne
+    role: dealer
+    acquired: 1918
+    ended: 1926 or later
+    place: paris
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-uhr
+        note: '"Galerie l’Effort Moderne (Léonce Rosenberg), Paris (seit 1918 bis mindestens 1926)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.2
+        accessed: 2026-12-10
+  - owner: person/rose-valland
+    acquired: 1938 or earlier
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-uhr
+        note: '"Rose Valland, Paris (spätestens seit 1938)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.2
+        accessed: 2026-12-10
+  - owner: person/solomon-r-guggenheim
+    acquired: 1938
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-uhr
+        note: '"Solomon R. Guggenheim, New York (seit 1938)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.2
+        accessed: 2026-12-10
+  - owner: institution/guggenheim-museum
+    acquired: 1938
+    method: gift
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-uhr
+        note: '"Solomon R. Guggenheim Museum, New York (Schenkung) (seit 1938)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.2
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1988
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-uhr
+        note: '"Sammlung Beyeler, Basel (seit 1988)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.2
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1992
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-uhr
+        note: '"Beyeler-Stiftung, Basel (seit 1992)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.2
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

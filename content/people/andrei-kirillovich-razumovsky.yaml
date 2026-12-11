@@ -1,0 +1,17 @@
+public_id: 137387
+name: Andrei Kirillovich Razumovsky
+given_name: Andrei Kirillovich
+family_name: Razumovsky
+birth: 1752
+death: 1836
+sources:
+  birth:
+    - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9762
+      source: bundner-kunstmuseum-chur-sammlungskatalog-online
+      locator: assetID 9762, Inv. 13212.000.2021
+      accessed: 2026-12-10
+  death:
+    - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9762
+      source: bundner-kunstmuseum-chur-sammlungskatalog-online
+      locator: assetID 9762, Inv. 13212.000.2021
+      accessed: 2026-12-10

@@ -21,6 +21,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_-_Krug_mit_gelben_Primeln.jpeg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: person/e-richard-buhler
+    ended: 1919
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/2151/
+        note: '"Kunst Museum Winterthur, Schenkung von E. Richard Bühler, 1919"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1919
+    method: gift
+    direct: true
+    label: Schenkung von E. Richard Bühler
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/2151/
+        note: '"Kunst Museum Winterthur, Schenkung von E. Richard Bühler, 1919"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

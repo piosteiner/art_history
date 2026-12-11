@@ -46,6 +46,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani_062.jpg
     license: Public domain
     credit: Amedeo Modigliani
+provenance:
+  - owner: institution/kunstmuseum-bern
+    acquired: 1977
+    method: gift
+    label: gift of Gertrud and Walter Hadorn, Bern
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/79146/
+        note: '"Kunstmuseum Bern, Schenkung von Gertrud und Walter Hadorn, Bern, 1977"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -1,0 +1,9 @@
+public_id: 137279
+name: Kunsthandlung Karl Buchholz
+place: berlin
+sources:
+  place:
+    - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1562/
+      source: kunstmuseum-basel-sammlung-online
+      locator: Inv. 1752
+      accessed: 2026-12-10

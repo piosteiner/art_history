@@ -16,6 +16,7 @@ names:
 creator: louise-catherine-breslau
 created: 1888
 institution: kunstmuseum-bern
+on_loan: true
 wikidata_id: Q134773263
 metadata:
   sources: [Wikidata Q134773263 (retrieved 2026-12-09)]
@@ -24,6 +25,23 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Breslau_-_Il_t%C3%A8_delle_cinque.jpg
     license: Public domain
     credit: Louise Catherine Breslau
+provenance:
+  - owner: institution/schweizerische-eidgenossenschaft
+    acquired: 1896
+    label: Bundesamt für Kultur
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/77728/
+        note: '"1896 Schweizerische Eidgenossenschaft, Bundesamt für Kultur [Staat], Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    role: custodian
+    acquired: 1896
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/77728/
+        note: '"seit 1896 Kunstmuseum Bern, Bern [Museum], Verwahrung/Depositum"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

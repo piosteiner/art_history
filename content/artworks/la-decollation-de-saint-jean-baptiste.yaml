@@ -15,6 +15,92 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Delacroix_-_The_Beheading_of_John_the_Baptist,_1856-1858.jpg
     license: CC BY-SA 4.0
     credit: Eugène Delacroix
+provenance:
+  - owner: artist/eugene-delacroix
+    acquired: 1858
+    method: creation
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"1858 - o. D. Eugène Delacroix (...)"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 346-348 (inv. G 1759)
+        accessed: 2026-12-10
+  - owner: person/robert
+    certainty: probable
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"o. D. Sammlung Robert, Sèvres (?)"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 346-348 (inv. G 1759)
+        accessed: 2026-12-10
+  - owner: person/charles-lambert-de-sainte-croix
+    acquired: 1885 or earlier
+    certainty: probable
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"spät. 1885 - o. D. wohl Charles Lambert de Saint-Croix (*12.11.1827, Paris, †27.10 1889, Paris)"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 346-348 (inv. G 1759)
+        accessed: 2026-12-10
+  - owner: person/joseph-louis-isidore-montaignac
+    role: dealer
+    ended: 1903-08-26
+    certainty: probable
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"o. D. - 26.08.1903 wohl Joseph Louis Isidore Montainac (*1851, †1924 ) (Kunsthändler)"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 346-348 (inv. G 1759)
+        accessed: 2026-12-10
+  - owner: institution/boussod-valadon-cie
+    role: dealer
+    acquired: 1903-08-26
+    ended: 1907-10-31
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"26.08.1903 - 31.10.1907 Boussod, Valadon & Cie. (Kunsthändler)"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 346-348 (inv. G 1759)
+        accessed: 2026-12-10
+  - owner: person/g-camentron
+    role: dealer
+    acquired: 1907-10-31
+    certainty: probable
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"31.10.1907 - o. D. G. Camentron (?), (wohl Kunsthändler)"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 346-348 (inv. G 1759)
+        accessed: 2026-12-10
+  - owner: person/leon-henri-salavin
+    ended: 1946 or earlier
+    place: paris
+    certainty: probable
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"o. D. - spät. 1946 wohl Léon Salavin (*o.A., †1976), Paris, (Sammler)"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 346-348 (inv. G 1759)
+        accessed: 2026-12-10
+  - owner: person/etienne-bignou
+    role: dealer
+    acquired: 1946 or earlier
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"spät. 1946 - o. D. Etienne Bignou (*1891, Paris, †1950, Paris), (Kunsthändler)"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 346-348 (inv. G 1759)
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1953
+    method: purchase
+    label: with a contribution of the Verein der Freunde KMB
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"seit 1953 Kunstmuseum Bern, Ankauf mit Beitrag von Verein der Freunde KMB"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 346-348 (inv. G 1759)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -35,6 +35,145 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vue_de_Naples_-_Jean-Baptiste_Camille_Corot_-_Museum_Langmatt-8519_(without_frame).jpg
     license: Public domain
     credit: Jean-Baptiste Camille Corot
+provenance:
+  - owner: artist/jean-baptiste-camille-corot
+    acquired: 1828
+    ended: 1875
+    method: creation
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"1828–1875 Atelier Jean-Baptiste Camille Corot"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 28–29 (Anhang 1, Inv. Nr. 127)
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "42"
+    acquired: 1875-05-26
+    ended: 1875-05-26
+    method: auction
+    place: paris
+    label: Vente Corot
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"1875 Vente Corot, Paris, 26. Mai 1875, Nr. 42"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 28–29 (Anhang 1, Inv. Nr. 127)
+        accessed: 2026-12-10
+  - owner: person/alfred-ernest-robaut
+    acquired: 1875-05-26
+    method: auction
+    place: paris
+    price:
+      amount: 1400
+      currency: FRF
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"1875–(?) Alfred Robaut (1830–1909), Paris, auf der Vente Corot für 1 400 FF gekauft"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 28–29 (Anhang 1, Inv. Nr. 127)
+        accessed: 2026-12-10
+  - owner: person/henri-rouart
+    acquired: 1885-12-31 or earlier
+    acquired_label: before 1886?
+    ended: 1912-12-11
+    place: paris
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: "\"Vor 1886?–11.12.1912 Henri Rouart (1833–1902), Paris … 1889: Exposition centennale de l'art français, Paris, Nr. 189, ausgestellt („App[artient] à M. H. Rouart“)\""
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 28–29 (Anhang 1, Inv. Nr. 127)
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "144"
+    acquired: 1912-12-11
+    ended: 1912-12-11
+    method: auction
+    place: paris
+    label: Henri Rouart sale
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"11.12.1912 Hôtel Drouot, Paris, Auktion Henri Rouart, Nr. 144"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 28–29 (Anhang 1, Inv. Nr. 127)
+        accessed: 2026-12-10
+  - owner: person/m-rouart
+    acquired: 1912-12-11
+    method: auction
+    place: paris
+    price:
+      amount: 29500
+      currency: FRF
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"11.12.1912–(?) M. Rouart, erworben bei der Henri Rouart-Auktion für 29 500 FF"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 28–29 (Anhang 1, Inv. Nr. 127)
+        accessed: 2026-12-10
+  - owner: person/m-et-mme-jean-rey
+    acquired: 1925
+    acquired_label: 1925?
+    ended: 1928 or later
+    place: paris
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"(?)1925–min. 1928 M. et Mme Jean Rey"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 28–29 (Anhang 1, Inv. Nr. 127)
+        accessed: 2026-12-10
+  - owner: person/paul-rosenberg
+    role: dealer
+    ended: 1938-05-21
+    place: paris
+    label: Galerie Paul Rosenberg (owner or only intermediary – unclear)
+    certainty: probable
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 21.05.1938 Sidney und Jenny Brown, Baden, erworben bei der Galerie Rosenberg … Es ist jedoch nicht klar, ob die Galerie Paul Rosenberg zu einem bestimmten Zeitpunkt Eigentümerin des Werks wurde, oder, ob sie nur als Zwischenhändlerin auftrat"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 28–29 (Anhang 1, Inv. Nr. 127)
+        accessed: 2026-12-10
+  - owner: person/sidney-brown
+    co_owners: [person/jenny-brown]
+    acquired: 1938-05-21
+    method: purchase
+    place: baden
+    label: Sidney and Jenny Brown
+    price:
+      amount: 11000
+      currency: USD
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: "\"Seit 21.05.1938 Sidney und Jenny Brown, Baden, erworben bei der Galerie Rosenberg für 11'000 US dollars.\""
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 28–29 (Anhang 1, Inv. Nr. 127)
+        accessed: 2026-12-10
+  - owner: person/john-a-brown
+    ended: 1987
+    method: inheritance
+    place: baden
+    certainty: probable
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 1988 Stiftung Langmatt Sidney und Jenny Brown, Baden (testamentar. Vermächtnis John A. Brown, 1900–1987)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 28–29 (Anhang 1, Inv. Nr. 127)
+        accessed: 2026-12-10
+  - owner: institution/museum-langmatt
+    acquired: 1988
+    method: bequest
+    place: baden
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 1988 Stiftung Langmatt Sidney und Jenny Brown, Baden (testamentar. Vermächtnis von John A. Brown, 1900–1987)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 28–29 (Anhang 1, Inv. Nr. 127)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

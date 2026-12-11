@@ -40,6 +40,60 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Jean_Auguste_Dominique_Ingres_-_Venus,_Injured_by_Diomedes,_Returns_to_OlympusFXD.jpg
     license: Public domain
     credit: Jean-Auguste-Dominique Ingres
+provenance:
+  - owner: person/adolphe-asseline
+    ended: 1850
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1454/
+        note: '"Datum unbekannt – 1850: Adolphe Asseline (1806 – 1891)"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1977.38
+        accessed: 2026-12-10
+  - owner: person/mme-l-heriller
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1454/
+        note: "\"Datum unbekannt: Mme l'Hériller\""
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1977.38
+        accessed: 2026-12-10
+  - owner: institution/sammlung-wildenstein
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1454/
+        note: '"Datum unbekannt: Sammlung Wildenstein"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1977.38
+        accessed: 2026-12-10
+  - owner: person/paul-rosenberg
+    role: dealer
+    acquired: 1921
+    ended: before 1943
+    place: paris
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1454/
+        note: '"1921 - vor 1943: Paul Rosenberg (1881 – 1959), Paris"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1977.38
+        accessed: 2026-12-10
+  - owner: person/robert-von-hirsch
+    acquired: before 1943
+    ended: 1977
+    method: purchase
+    place: basel
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1454/
+        note: '"vor 1943 - 1977: Robert von Hirsch (1883–1977), Basel, bei Paul Rosenberg erworben"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1977.38
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1977
+    method: gift
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1454/
+        note: '"1977 - heute: Kunstmuseum Basel, als Schenkung von Robert und Martha Hirsch erhalten"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1977.38
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -1,0 +1,9 @@
+public_id: 137017
+name: Auktion Arosa, Paris
+place: paris
+sources:
+  place:
+    - url: https://www.bundessammlungen.ch/de/collection/item/11328/
+      source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+      locator: Provenienz
+      accessed: 2026-12-10

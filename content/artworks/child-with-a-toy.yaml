@@ -29,6 +29,49 @@ inventory_number: Im 1521
 wikidata_id: Q94636814
 metadata:
   sources: [Wikidata Q94636814 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/hotel-drouot
+    role: agent
+    acquired: 1926
+    ended: 1926
+    method: auction
+    place: paris
+    label: Paul Guillaume auction
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=160
+        note: '"1926 (Herbst) erworben an der Auktion Paul Guillaume bei Drouot, Paris, von Karl Im Obersteg"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1521
+        accessed: 2026-12-10
+  - owner: person/karl-im-obersteg
+    acquired: 1926
+    method: auction
+    place: paris
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=160
+        note: '"1926 (Herbst) erworben an der Auktion Paul Guillaume bei Drouot, Paris, von Karl Im Obersteg"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1521
+        accessed: 2026-12-10
+  - owner: institution/sammlung-im-obersteg
+    label: Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=160
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1521
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 2004
+    method: transfer
+    label: deposit (Depositum) of the Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=160
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel, 2004"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1521
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

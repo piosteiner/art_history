@@ -21,6 +21,14 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Totem_ou_Ambigu%C3%AB-Alain_Schaller-1978-011-L1002569.jpg
     license: CC BY-SA 3.0 fr
     credit: Rama
+provenance:
+  - owner: institution/fmac-geneve
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20230731120924/https://www.ville-ge.ch/musinfo/bd/fmac/?id=337664&page=detail&collections=&table=libre&critere=totem&x=0&y=0
+        note: "\"[n° inv 1978-011] Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

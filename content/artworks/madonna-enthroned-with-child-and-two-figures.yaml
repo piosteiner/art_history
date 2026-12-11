@@ -46,6 +46,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Hans_Holbein_d._J._010.jpg
     license: Public domain
     credit: Hans Holbein the Younger
+provenance:
+  - owner: institution/kunstverein-solothurn
+    ended: 1879
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/27478-solothurner-madonna
+        note: '"Übernommen vom Kunstverein Solothurn, 1879"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    acquired: 1879
+    method: transfer
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/27478-solothurner-madonna
+        note: '"Übernommen vom Kunstverein Solothurn, 1879"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 identifiers:
   gnd: 4524588-5
   viaf: "179148732"

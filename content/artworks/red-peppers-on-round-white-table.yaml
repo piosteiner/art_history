@@ -19,6 +19,7 @@ materials: [oil paint, canvas]
 dimensions: [63.5, 72.5]
 institution: kunstmuseum-solothurn
 inventory_number: C 80.15
+on_loan: true
 wikidata_id: Q49023952
 metadata:
   sources: [Wikidata Q49023952 (retrieved 2026-12-09)]
@@ -27,6 +28,20 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Felix_Vallotton_-_Pfefferfr%C3%BCchte.jpg
     license: Public domain
     credit: Unknown author
+provenance:
+  - owner: institution/dubi-muller-stiftung
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/26016-poivrons-rouges
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/26016-poivrons-rouges
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

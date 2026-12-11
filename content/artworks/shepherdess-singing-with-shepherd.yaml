@@ -20,6 +20,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Singende_Sch%C3%A4ferin_mit_Sch%C3%A4fer.jpg
     license: Public domain
     credit: möglicherweise Johann Moreelse
+provenance:
+  - owner: institution/kunstmuseum-basel
+    acquired: 1865
+    method: purchase
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/2702/
+        note: '"Kunstmuseum Basel, Ankauf, 1865"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 535
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

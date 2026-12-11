@@ -20,6 +20,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Monumental_sarcophage-Inv_26003-P8190018.JPG
     license: Public domain
     credit: Rama
+provenance:
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1984
+    method: purchase
+    label: with the help of Giuseppe Porcu and Yves Sabolo
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/sarcophage-monumental/026003
+        note: "\"Achat avec l'aide de Messieurs G. Porcu et Y. Sabolo, 1984\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

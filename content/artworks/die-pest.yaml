@@ -45,6 +45,7 @@ dimensions: [105.1, 149.5]
 institution: kunstmuseum-basel
 inventory_number: "114"
 web_url: http://sammlungonline.kunstmuseumbasel.ch/eMuseumPlus?service=ExternalInterface&module=collection&objectId=1121
+on_loan: true
 wikidata_id: Q7200559
 metadata:
   sources: [Wikidata Q7200559 (retrieved 2026-12-09)]
@@ -53,6 +54,25 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Die_Pest.jpg
     license: Public domain
     credit: Arnold Böcklin
+provenance:
+  - owner: institution/gottfried-keller-stiftung
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1121/
+        note: '"Kunstmuseum Basel, Depositum der Gottfried Keller-Stiftung, Bundesamt für Kultur, Bern, 1902"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 114
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 1902
+    method: transfer
+    label: deposit (Depositum)
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1121/
+        note: '"Kunstmuseum Basel, Depositum der Gottfried Keller-Stiftung, Bundesamt für Kultur, Bern, 1902"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 114
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

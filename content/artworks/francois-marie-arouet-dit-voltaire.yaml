@@ -21,6 +21,23 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Bust_of_Voltaire-MAHG_1967-108-IMG_2696-gradient.jpg
     license: Public domain
     credit: Rama
+provenance:
+  - owner: person/cesar-mange-de-hauke
+    ended: 1965
+    place: paris
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/francois-marie-arouet-dit-voltaire-1694-1778/1967-0108
+        note: '"Legs César Mange de Hauke, Paris, 1967"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1967
+    method: bequest
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/francois-marie-arouet-dit-voltaire-1694-1778/1967-0108
+        note: '"Legs César Mange de Hauke, Paris, 1967"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

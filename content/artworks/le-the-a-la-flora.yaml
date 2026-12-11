@@ -3,6 +3,8 @@ title: Le Thé à la Flora
 creator: henri-manguin
 created: 1912
 institution: villa-flora
+inventory_number: HJS 37
+on_loan: true
 wikidata_id: Q108889342
 metadata:
   sources: [Wikidata Q108889342 (retrieved 2026-12-09)]
@@ -18,6 +20,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Le_Th%C3%A9_%C3%A0_la_Flora.jpg
     license: Public domain
     credit: Henri Manguin
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93129/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

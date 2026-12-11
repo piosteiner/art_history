@@ -22,6 +22,43 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B8%D0%BC%D0%B8%D1%80_%D0%9C%D0%B0%D0%BB%D0%B5%D0%B2%D0%B8%D1%87,_%D0%A1%D1%83%D0%BF%D1%80%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F,_1915.jpg
     license: Public domain
     credit: Kazimir Malevich
+provenance:
+  - owner: artist/kazimir-malevich
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/suprematistische-komposition
+        note: '"Nikolai I. Khardzhiev, Moskau (vom Künstler) (spätestens seit 1935)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.06.2
+        accessed: 2026-12-10
+  - owner: person/nikolai-i-khardzhiev
+    acquired: 1935 or earlier
+    direct: true
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/suprematistische-komposition
+        note: '"Nikolai I. Khardzhiev, Moskau (vom Künstler) (spätestens seit 1935)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.06.2
+        accessed: 2026-12-10
+  - owner: person/bengt-jangfeldt
+    acquired: 1977 or earlier
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/suprematistische-komposition
+        note: '"Bengt Jangfeldt, Stockholm (spätestens seit 1977)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.06.2
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 2006
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/suprematistische-komposition
+        note: '"Sammlung Beyeler, Basel (seit 2006)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.06.2
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -26,6 +26,138 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Pissarro_-_Pissarro_and_Durand-Ruel_Snollaerts,_1230.png
     license: Public domain
     credit: Camille Pissarro
+provenance:
+  - owner: artist/camille-pissarro
+    acquired: 1898-08
+    ended: 1898-10-21
+    method: creation
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"08.1898 - 21.10.1898 Camille Pissarro (*10.07.1830, Saint Thomas (Antillen), †13.11.1903, Paris)"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 833-836 (Pissarro, Le Quai de la Bourse, Rouen, inv. G 94.005)
+        accessed: 2026-12-10
+  - owner: institution/durand-ruel
+    role: dealer
+    acquired: 1898-10-21
+    method: purchase
+    place: paris
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"21.10.1898 - o. D. Galeries Durand-Ruel, Paris  Kauf [2]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 833-836 (Pissarro, Le Quai de la Bourse, Rouen, inv. G 94.005)
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-cassirer
+    role: custodian
+    acquired: 1912
+    ended: 1914
+    place: berlin
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"1912 - 1914 Galerie Paul Cassirer, Berlin, Leihgabe [2]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 833-836 (Pissarro, Le Quai de la Bourse, Rouen, inv. G 94.005)
+        accessed: 2026-12-10
+  - owner: institution/deutsches-reich
+    role: possessor
+    acquired: 1914
+    method: confiscation
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"1914 - o. D.   Deutsches Reich, Beschlagnahme [2]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 833-836 (Pissarro, Le Quai de la Bourse, Rouen, inv. G 94.005)
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-cassirer
+    role: dealer
+    ended: 1917-07-27
+    place: berlin
+    label: ownership unclear
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"o. D. - 27.07.1917 Galerie Paul Cassirer, Berlin, Besitzverhältnisse ungeklärt [2]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 833-836 (Pissarro, Le Quai de la Bourse, Rouen, inv. G 94.005)
+        accessed: 2026-12-10
+  - owner: person/hugo-nathan
+    acquired: 1917-07-27
+    ended: 1922
+    method: purchase
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"27.07.1917 - 1922 Hugo Nathan (*1861, †1922), (Sammler), Kauf [2]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 833-836 (Pissarro, Le Quai de la Bourse, Rouen, inv. G 94.005)
+        accessed: 2026-12-10
+  - owner: institution/stedelijk-museum-amsterdam
+    role: custodian
+    acquired: 1918
+    ended: 1920
+    place: amsterdam
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"1918 – 1920 Stedeljik Museum Amsterdam, Leihgabe [2]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 833-836 (Pissarro, Le Quai de la Bourse, Rouen, inv. G 94.005)
+        accessed: 2026-12-10
+  - owner: person/martha-nathan
+    acquired: 1922
+    method: inheritance
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"1922 - o. D. Martha Nathan (*28.11.1874, Frankfurt a. Main, †09.12.1958, Genf), (Sammlerin), Erbgang [2]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 833-836 (Pissarro, Le Quai de la Bourse, Rouen, inv. G 94.005)
+        accessed: 2026-12-10
+  - owner: institution/galerie-dr-fritz-nathan
+    role: dealer
+    ended: 1946 or earlier
+    place: st-gallen
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"o. D. - spät. 1946 Galerie Dr. Fritz Nathan, St. Gallen [2]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 833-836 (Pissarro, Le Quai de la Bourse, Rouen, inv. G 94.005)
+        accessed: 2026-12-10
+  - owner: person/hedwig-martha-vatter-steiger
+    acquired: 1946 or earlier
+    ended: 1972
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"spät. 1946 - 1972 Mina Hedwig Martha Vatter-Steiger (*1890, †1972) (Sammlerin) [2]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 833-836 (Pissarro, Le Quai de la Bourse, Rouen, inv. G 94.005)
+        accessed: 2026-12-10
+  - owner: person/robert-werner-vatter
+    acquired: 1972
+    ended: 1992-07-28
+    method: inheritance
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"1972 -  28.07.1992 Robert Werner Vatter (*19.07.1914, †28.07.1992), (Sammler), Erbgang [2]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 833-836 (Pissarro, Le Quai de la Bourse, Rouen, inv. G 94.005)
+        accessed: 2026-12-10
+  - owner: person/eva-christine-vatter-salzmann
+    acquired: 1992-07-28
+    ended: 1994-03-26
+    method: inheritance
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"28.07.1992 - 26. 03.1994 Eva-Christine Vatter-Salzmann (*1913, †15.11.1996), (Sammlerin), Erbgang"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 833-836 (Pissarro, Le Quai de la Bourse, Rouen, inv. G 94.005)
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1994-03-26
+    method: bequest
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"seit 26.03.1994 Kunstmuseum Bern, Legat von Robert Vatter, Bern, 1991 [1]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 833-836 (Pissarro, Le Quai de la Bourse, Rouen, inv. G 94.005)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

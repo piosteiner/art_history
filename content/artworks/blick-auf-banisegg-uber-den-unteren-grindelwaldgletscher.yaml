@@ -3,6 +3,7 @@ title_lang: de
 title: Blick auf Bänisegg über den unteren Grindelwaldgletscher
 creator: caspar-wolf
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: OR 479
 wikidata_id: Q134067231
 metadata:
   sources: [Wikidata Q134067231 (retrieved 2026-12-09)]
@@ -11,6 +12,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Blick_auf_B%C3%A4nisegg_%C3%BCber_den_unteren_Grindelwaldgletscher_-_Caspar_Wolf.jpg
     license: Public domain
     credit: Caspar Wolf
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1949
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/16130/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1949"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   creator:
     - accessed: 2026-12-09

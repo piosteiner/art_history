@@ -62,6 +62,74 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Cezanne_-_Self-portrait_-_1879-80.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: person/ambroise-vollard
+    role: dealer
+    place: paris
+    label: Galerie Ambroise Vollard
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11355/
+        note: '"Galerie Ambroise Vollard, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: artist/edgar-degas
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11355/
+        note: '"Edgar Degas, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/galerie-georges-petit
+    role: agent
+    numbers:
+      - kind: lot
+        number: "11"
+    acquired: 1918-03-26/1918-03-27
+    ended: 1918-03-26/1918-03-27
+    method: auction
+    place: paris
+    label: Auktion Degas
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11355/
+        note: '"Auktion Degas, Galerie Georges Petit, Paris, 26.–27. März 1918, Nr. 11"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/carl-montag
+    role: agent
+    place: winterthur
+    label: intermediary acting for Oskar Reinhart
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11355/
+        note: '"durch Vermittlung von Carl Montag, Winterthur/Paris, im Auftrag von Oskar Reinhart"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1918
+    ended: 1958/1965
+    method: auction
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11355/
+        note: '"im Auftrag von Oskar Reinhart ebenda erworben 1918"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11355/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

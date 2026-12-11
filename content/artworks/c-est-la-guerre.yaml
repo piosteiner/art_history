@@ -11,6 +11,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_C%27EST_LA_GUERRE,_Epor_0006.jpeg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: person/lucien-archinard
+    ended: 1979
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/cest-la-guerre/epor-0006
+        note: '"Don de Lucien Archinard, 1979"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1979
+    method: gift
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/cest-la-guerre/epor-0006
+        note: '"Don de Lucien Archinard, 1979"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

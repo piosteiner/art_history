@@ -27,6 +27,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Unguent_container-Inv_012862-P8190160-gradient.jpg
     license: Public domain
     credit: Rama
+provenance:
+  - owner: person/m-panagistou
+    ended: 1928
+    place: alexandria
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/balsamaire-fusiforme/012862
+        note: '"012862, achat 1928 (M. Panagistou, Alexandrie)"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1928
+    method: purchase
+    direct: true
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/balsamaire-fusiforme/012862
+        note: '"Achat, 1928"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

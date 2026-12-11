@@ -28,6 +28,107 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Corot_-_D%C3%BCnkirchen,_Blick_von_einem_Fischereibecken_aus,_1873.png
     license: Public domain
     credit: Jean-Baptiste Camille Corot
+provenance:
+  - owner: artist/jean-baptiste-camille-corot
+    method: creation
+    label: Atelier Corot
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11329/
+        note: '"Atelier Corot"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/gredelue
+    role: dealer
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11329/
+        note: '"Kunsthändler Grédelue"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/clerc-kayser
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11329/
+        note: '"Sammlung Clerc Kayser"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/ernest-may
+    acquired: before 1890
+    ended: 1900 or later
+    label: before 1890, at least until 1900
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11329/
+        note: '"Sammlung Ernest May, vor 1890, mindestens bis 1900"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/auktion-may-paris
+    role: agent
+    not_sold: true
+    numbers:
+      - kind: lot
+        number: "25"
+    acquired: 1890-06-04
+    ended: 1890-06-04
+    method: auction
+    label: as 'Port de Bordeaux'; withdrawn at a bid of 10,000 francs
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11329/
+        note: '"Auktion May, Paris, 4. Juni 1890, Nr. 25 (Port de Bordeaux), beim Gebot von 10 000 Francs zurückgezogen"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/antoine-may
+    acquired: 1934
+    label: from 1934
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11329/
+        note: '"Sammlung Antoine May, Le Perray (Seine-et-Oise), ab 1934"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/mme-antoine-may
+    label: label on the stretcher
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11329/
+        note: '"Sammlung Mme Antoine May (Etikette rückseitig auf Chassis)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/paul-rosenberg
+    role: dealer
+    place: new-york
+    label: Galerie Paul Rosenberg, New York
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11329/
+        note: '"Galerie Paul Rosenberg, New York"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1949
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11329/
+        note: '"ebenda erworben 1949"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11329/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -29,6 +29,17 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Albert_M%C3%BCller_-_H%C3%A4user_in_Obino.jpg
     license: Public domain
     credit: Albert Müller
+provenance:
+  - owner: institution/bundner-kunstmuseum
+    acquired: 1995
+    method: purchase
+    place: chur
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=2897
+        note: '"Bündner Kunstmuseum Chur, Ankauf"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 2897, Inv. 7417.000.1995
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

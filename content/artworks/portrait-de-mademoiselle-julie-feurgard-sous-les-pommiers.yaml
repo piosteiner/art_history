@@ -50,6 +50,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Breslau_Julie_Feurgard.jpg
     license: Public domain
     credit: Louise Breslau (1856 - 1927)
+provenance:
+  - owner: institution/mcba-lausanne
+    acquired: 1889
+    method: purchase
+    sources:
+      - url: https://www.mcba.ch/collection/portrait-de-mlle-julie-feurgard-sous-les-pommiers-1886-2/
+        note: '"Acquisition, 1889"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -8,10 +8,69 @@ names:
       - accessed: 2026-12-09
         wikidata: Q140460519
 creator: max-liebermann
-institution: bundner-kunstmuseum
 wikidata_id: Q140460519
 metadata:
   sources: [Wikidata Q140460519 (retrieved 2026-12-09)]
+provenance:
+  - owner: person/max-silberberg
+    acquired: 1927
+    ended: 1934
+    place: wroc-aw
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/Provenienzforschung/Seiten/Max-Liebermann.aspx
+        note: '"Zuvor, seit 1927, war es Bestandteil der Sammlung von Max Silberberg (1878–1942 oder 1943) aus Breslau"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: person/bruno-cassirer
+    role: dealer
+    ended: 1934
+    place: berlin
+    label: sale during persecution; Silberberg named as previous owner in Cassirer's letter of 7 August
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/Provenienzforschung/Seiten/Max-Liebermann.aspx
+        note: '"von Adolf Jöhr bei Bruno Cassirer in Berlin … erworben"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: person/adolf-johr
+    acquired: 1934
+    method: purchase
+    place: zurich
+    price:
+      amount: 16000
+      currency: RM
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/Provenienzforschung/Seiten/Max-Liebermann.aspx
+        note: "\"Die Nähschule von Liebermann wurde im Sommer 1934 von Adolf Jöhr bei Bruno Cassirer in Berlin für 16'000 Reichsmark erworben.\""
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: person/marianne-kruger-johr
+    ended: 1992
+    method: inheritance
+    place: zurich
+    label: method of her acquisition not stated
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/Provenienzforschung/Seiten/Max-Liebermann.aspx
+        note: '"Nachlass von Frau Marianne Krüger-Jöhr in Zürich, deren Vater – Dr. Adolf Jöhr – es 1934 erworben hatte"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/stiftung-bundner-kunstsammlung
+    acquired: 1992
+    ended: 2000-05
+    method: bequest
+    place: chur
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/Provenienzforschung/Seiten/Max-Liebermann.aspx
+        note: '"1992 erhielt die Stiftung Bündner Kunstsammlung das Gemälde … als Legat aus einem Zürcher Nachlass."'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: person/gerta-silberberg-bartnitzki
+    acquired: 2000-05
+    method: restitution
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/Provenienzforschung/Seiten/Max-Liebermann.aspx
+        note: '"entschied sich die Stiftung Bündner Kunstsammlung im Mai 2000, das Werk an die Erbin nach Max Silberberg zu restituieren"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   creator:
     - accessed: 2026-12-09

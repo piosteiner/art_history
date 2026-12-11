@@ -15,6 +15,93 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Piet_Mondriaan_-_Tableau_no._II_-_B121.154_(first_state)_-_Piet_Mondrian,_catalogue_raisonn%C3%A9.jpg
     license: Public domain
     credit: Piet Mondrian
+provenance:
+  - owner: person/sophie-kuppers
+    role: agent
+    acquired: 1925
+    place: hanover
+    label: on commission
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/bild-nr-i
+        note: '"in Kommission bei Sophie Küppers, Hannover seit 1927 in Kommission bei der Kunstausstellung Kühl, Dresden (seit 1925)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.3
+        accessed: 2026-12-10
+  - owner: institution/kunstausstellung-kuhl
+    role: agent
+    acquired: 1927
+    label: on commission
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/bild-nr-i
+        note: '"in Kommission bei Sophie Küppers, Hannover seit 1927 in Kommission bei der Kunstausstellung Kühl, Dresden (seit 1925)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.3
+        accessed: 2026-12-10
+  - owner: person/werner-m-moser
+    acquired: 1929
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/bild-nr-i
+        note: '"Werner M. Moser und Silvia Moser-Schindler, Zürich (seit 1929)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.3
+        accessed: 2026-12-10
+  - owner: person/heirs-of-werner-m-moser-and-silvia-moser-schindler
+    ended: 1987
+    method: inheritance
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/bild-nr-i
+        note: '"Erben von Werner M. Moser und Silvia Moser-Schindler 1972–1987 Dauerleihgabe an das Kunsthaus Zürich 30. März 1987: Auktion bei Christie’s, London (Lot 33) (danach bis 1987)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.3
+        accessed: 2026-12-10
+  - owner: institution/kunsthaus-zurich
+    role: custodian
+    acquired: 1972
+    ended: 1987
+    method: transfer
+    label: long-term loan
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/bild-nr-i
+        note: '"Erben von Werner M. Moser und Silvia Moser-Schindler 1972–1987 Dauerleihgabe an das Kunsthaus Zürich 30. März 1987: Auktion bei Christie’s, London (Lot 33) (danach bis 1987)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.3
+        accessed: 2026-12-10
+  - owner: institution/christie-manson-woods-ltd
+    role: agent
+    numbers:
+      - kind: lot
+        number: "33"
+    acquired: 1987-03-30
+    ended: 1987-03-30
+    method: auction
+    place: london
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/bild-nr-i
+        note: '"Erben von Werner M. Moser und Silvia Moser-Schindler 1972–1987 Dauerleihgabe an das Kunsthaus Zürich 30. März 1987: Auktion bei Christie’s, London (Lot 33) (danach bis 1987)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.3
+        accessed: 2026-12-10
+  - owner: institution/thomas-ammann-fine-art
+    role: dealer
+    acquired: 1987
+    method: auction
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/bild-nr-i
+        note: '"Thomas Ammann Fine Art, Zürich (seit 1987)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.3
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1994
+    method: purchase
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/bild-nr-i
+        note: '"Beyeler-Stiftung, Basel (seit 1994)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.3
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

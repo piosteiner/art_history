@@ -16,6 +16,63 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:C%C3%A9zanne_-_FWN_927.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: person/auguste-pellerin
+    place: paris
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/paul-cezanne/werk?bid=37
+        note: '"Auguste Pellerin, Paris"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1071
+        accessed: 2026-12-10
+  - owner: institution/galerie-tanner
+    role: dealer
+    place: zurich
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/paul-cezanne/werk?bid=37
+        note: '"Galerie Tanner, Zürich"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1071
+        accessed: 2026-12-10
+  - owner: person/paul-guillaume
+    role: dealer
+    place: paris
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/paul-cezanne/werk?bid=37
+        note: '"Paul Guillaume, Paris"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1071
+        accessed: 2026-12-10
+  - owner: person/karl-im-obersteg
+    acquired: 1930/1936
+    method: purchase
+    direct: true
+    place: paris
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/paul-cezanne/werk?bid=37
+        note: '"Zwischen 1930 und 1936 erworben bei Paul Guillaume, Paris, von Karl Im Obersteg"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1071
+        accessed: 2026-12-10
+  - owner: institution/sammlung-im-obersteg
+    label: Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/paul-cezanne/werk?bid=37
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1071
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 2004
+    method: transfer
+    label: deposit (Depositum) of the Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/paul-cezanne/werk?bid=37
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel, 2004"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1071
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -16,6 +16,83 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_Ohne_Titel_(Gefangen).jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: artist/paul-klee
+    ended: 1940
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ohne-titel-gefangen-diesseits-jenseitsfigur
+        note: '"beim Künstler (bis 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.73.3
+        accessed: 2026-12-10
+  - owner: person/lily-klee
+    acquired: 1940
+    method: inheritance
+    place: bern
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ohne-titel-gefangen-diesseits-jenseitsfigur
+        note: '"Lily Klee, Bern (seit 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.73.3
+        accessed: 2026-12-10
+  - owner: institution/klee-gesellschaft
+    acquired: 1946
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ohne-titel-gefangen-diesseits-jenseitsfigur
+        note: '"Klee-Gesellschaft, Bern (seit 1946)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.73.3
+        accessed: 2026-12-10
+  - owner: institution/buchholz-gallery-curt-valentin
+    role: dealer
+    acquired: 1948
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ohne-titel-gefangen-diesseits-jenseitsfigur
+        note: '"Buchholz Gallery (Curt Valentin), New York (seit 1948)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.73.3
+        accessed: 2026-12-10
+  - owner: person/frederick-zimmermann
+    acquired: 1952 or earlier
+    ended: 1957 or later
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ohne-titel-gefangen-diesseits-jenseitsfigur
+        note: '"Frederick und Dorothy Zimmermann, New York (spätestens seit 1952 bis mindestens 1957)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.73.3
+        accessed: 2026-12-10
+  - owner: institution/galerie-daniel-varenne
+    role: dealer
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ohne-titel-gefangen-diesseits-jenseitsfigur
+        note: '"Galerie Daniel Varenne, Paris (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.73.3
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1973
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ohne-titel-gefangen-diesseits-jenseitsfigur
+        note: '"Sammlung Beyeler, Basel (seit 1973)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.73.3
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1992
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ohne-titel-gefangen-diesseits-jenseitsfigur
+        note: '"Beyeler-Stiftung, Basel (seit 1992)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.73.3
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

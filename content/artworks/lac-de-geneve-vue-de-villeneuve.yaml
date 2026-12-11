@@ -9,6 +9,22 @@ inventory_number: A I 412
 wikidata_id: Q114067207
 metadata:
   sources: [Wikidata Q114067207 (retrieved 2026-12-09)]
+provenance:
+  - owner: person/greti-studer-schild
+    ended: 1973
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/26103-lac-de-genve-vue-de-villeneuve
+        note: '"Schenkung Frau Greti Studer-Schild im Andenken an ihre Eltern Ernst und Alice Schild-Petri, 1973"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    acquired: 1973
+    method: gift
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/26103-lac-de-genve-vue-de-villeneuve
+        note: '"Schenkung Frau Greti Studer-Schild im Andenken an ihre Eltern Ernst und Alice Schild-Petri, 1973"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

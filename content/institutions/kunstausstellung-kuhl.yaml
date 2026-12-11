@@ -1,0 +1,9 @@
+public_id: 137278
+name: Kunstausstellung Kühl
+place: dresden
+sources:
+  place:
+    - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/bild-nr-i
+      source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+      locator: Inv.94.3
+      accessed: 2026-12-10

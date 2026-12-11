@@ -42,7 +42,9 @@ materials: [oil paint, canvas]
 dimensions: [196, 266]
 institution: kunstmuseum-basel
 inventory_number: "1739"
-web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=119228&viewType=detailView
+other_web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=119228&viewType=detailView
+other_web_name: Datenbank zum Beschlagnahmeinventar der Aktion "Entartete Kunst" (FU Berlin)
+other_web_note: Record of the 1937 seizure
 wikidata_id: Q2432407
 metadata:
   sources: [Wikidata Q2432407 (retrieved 2026-12-09)]
@@ -58,6 +60,90 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Franz_Marc-The_fate_of_the_animals-1913.jpg
     license: Public domain
     credit: Franz Marc
+provenance:
+  - owner: person/maria-marc
+    acquired: 1916
+    ended: 1930
+    label: second wife of the artist
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1516/
+        note: '"1916 – 1930: Maria Marc (1876–1955), Ried, 2. Ehefrau des Künstlers"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1739
+        accessed: 2026-12-10
+  - owner: institution/stadtisches-museum-fur-kunst-und-kunstgewerbe-halle
+    role: custodian
+    acquired: 1929
+    ended: 1930
+    method: transfer
+    label: loan from Maria Marc
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1516/
+        note: '"von 1929–1930 als Leihgabe im Städtischen Museum für Kunst und Gewerbe Halle"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1739
+        accessed: 2026-12-10
+  - owner: institution/stadtisches-museum-fur-kunst-und-kunstgewerbe-halle
+    acquired: 1930
+    ended: 1937-08-21
+    method: purchase
+    direct: true
+    place: halle-saale
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1516/
+        note: '"1930 – 1937: Städtisches Museum für Kunst und Kunstgewerbe, Halle, angekauft von Maria Marc"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1739
+        accessed: 2026-12-10
+  - owner: institution/reichsministerium-fur-volksaufklarung-und-propaganda
+    role: possessor
+    numbers:
+      - kind: ek
+        number: "16529"
+    acquired: 1937-08-21
+    ended: 1939
+    method: confiscation
+    place: berlin
+    label: confiscated as "entartete Kunst"
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1516/
+        note: '"21.08.1937: Reichsministerium für Volksaufklärung und Propaganda, Berlin, beschlagnahmt als "entartete Kunst" aus dem Städtischen Museum (Inv. EK 16529)"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1739
+        accessed: 2026-12-10
+  - owner: institution/depot-schloss-schonhausen
+    role: custodian
+    acquired: 1938-08
+    ended: 1939
+    method: transfer
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1516/
+        note: '"August 1938 – 1939: Depot Schloß Schönhausen, Berlin, Lagerung "international verwertbarer" Kunstwerke"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1739
+        accessed: 2026-12-10
+  - owner: person/hildebrand-gurlitt
+    role: agent
+    acquired: 1939
+    ended: 1939
+    method: purchase
+    place: hamburg
+    label: bought from the Reichsministerium for the Kunstmuseum Basel
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1516/
+        note: '"1939: Hildebrand Gurlitt (1895-1956), Hamburg, vom Reichsministerium für das Kunstmuseum Basel angekauft"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1739
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1939
+    method: purchase
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1516/
+        note: '"1939 – heute: Kunstmuseum Basel, angekauft über Hildebrand Gurlitt"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1739
+        accessed: 2026-12-10
 identifiers:
   gnd: 4341619-6
   viaf: "181165402"

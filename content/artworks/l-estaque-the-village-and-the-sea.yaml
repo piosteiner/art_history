@@ -28,6 +28,18 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_L%27Estaque,_the_Village_and_the_Sea_-_Rosengart_collection.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: institution/sammlung-rosengart
+    acquired: 1992
+    method: gift
+    place: lucerne
+    label: Stiftung Rosengart, from Angela Rosengart (collection-level statement)
+    certainty: probable
+    sources:
+      - url: https://www.rosengart.ch/de/Museum/Angela-Rosengart-und-die-Stiftung
+        note: '"1992 gründete Angela Rosengart die Stiftung Rosengart. Deren Zweck ist es, die der Stiftung von der Stifterin überlassene Kunstsammlung zu erhalten und in Luzern dauerhaft der Öffentlichkeit zugänglich zu machen."'
+        source: sammlung-rosengart-luzern-angela-rosengart-und-die-stiftung
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -7,6 +7,63 @@ institution: kunstmuseum-st-gallen
 wikidata_id: Q94663004
 metadata:
   sources: [Wikidata Q94663004 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/hugo-helbing
+    role: agent
+    numbers:
+      - kind: lot
+        number: "41"
+    acquired: 1922-05-29
+    ended: 1922-05-29
+    method: auction
+    place: munich
+    label: with F.A.C. Prestel, Frankfurt
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: "\"Auktion Hugo Helbing, München, und F.A.C. Prestel, Frankfurt a.M., … 29.5.1922, Lot 41, Taf. 16, Zuschlag RM 68'000 = sFr. 1320 + 10 % Aufgeld sFr. 1452\""
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Isabey, G 1926.18
+        accessed: 2026-12-10
+  - owner: person/eduard-sturzenegger
+    acquired: 1922-05-29
+    ended: 1926-02-19
+    method: auction
+    place: st-gallen
+    price:
+      amount: 1452
+      currency: CHF
+      note: RM 68'000 = sFr. 1320 + 10 % = sFr. 1452
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Privatsammlung Eduard Sturzenegger, St.Gallen, 29.5.1922–19.2.1926"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Isabey, G 1926.18
+        accessed: 2026-12-10
+  - owner: institution/sturzeneggersche-gemaldesammlung-stadt-st-gallen
+    numbers:
+      - kind: other
+        number: Schenkung Nr. 66
+    acquired: 1926-02-19
+    ended: 1940
+    method: gift
+    place: st-gallen
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Schenkung Eduard Sturzenegger, 1926, Nr. 66; Sturzeneggersche Gemäldesammlung (Stadt St.Gallen), seit 1926"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Isabey, G 1926.18
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-st-gallen
+    acquired: 1940
+    method: transfer
+    place: st-gallen
+    label: the Sturzenegger collection placed in the Kunstmuseum
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Kunstmuseum St.Gallen, seit 1940"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Isabey, G 1926.18
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -20,6 +20,92 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Pissarro_-_Pissarro_and_Durand-Ruel_Snollaerts,_308.jpg
     license: Public domain
     credit: Camille Pissarro
+provenance:
+  - owner: institution/durand-ruel
+    role: dealer
+    ended: 1897
+    place: paris
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Galerie Durand-Ruel, Paris, bis 1897"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 34 (also BAK 2017-18 Werkliste p. 68 and Fallbeispiel 4)
+        accessed: 2026-12-10
+  - owner: person/oscar-huldschinsky
+    role: agent
+    acquired: 1897
+    ended: 1897
+    method: purchase
+    place: berlin
+    label: donor who paid for the purchase
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Schenkung eines Berliner Kunstfreundes (Oskar Huldschinsky), 1897"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 34 (also BAK 2017-18 Werkliste p. 68 and Fallbeispiel 4)
+        accessed: 2026-12-10
+  - owner: institution/alte-nationalgalerie
+    numbers:
+      - kind: inventory
+        number: A I 613
+    acquired: 1897
+    ended: 1936
+    method: gift
+    place: berlin
+    label: Nationalgalerie Berlin; inv. A I 613 (2018 list)
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Erwerbung von Durand-Ruel, Paris, für die Nationalgalerie Berlin, Schenkung eines Berliner Kunstfreundes (Oskar Huldschinsky), 1897; Nationalgalerie Berlin, 1897-1936"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 34 (also BAK 2017-18 Werkliste p. 68 and Fallbeispiel 4)
+        accessed: 2026-12-10
+  - owner: person/fritz-nathan
+    role: dealer
+    acquired: 1936
+    ended: 1936
+    method: exchange
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Verkauf (mit anderen Werken) an Fritz Nathan im Tausch gegen Friedrich Mann und Frau in Betrachtung des Mondes (heute Nationalgalerie Berlin), plus zusätzliche Zahlung, 1936"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 34 (also BAK 2017-18 Werkliste p. 68 and Fallbeispiel 4)
+        accessed: 2026-12-10
+  - owner: institution/ludwigs-galerie
+    role: dealer
+    acquired: 1936
+    ended: 1936
+    place: munich
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Ankauf bei Ludwigs Galerie, München, 1936, sFr. 7000"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 34 (also BAK 2017-18 Werkliste p. 68 and Fallbeispiel 4)
+        accessed: 2026-12-10
+  - owner: institution/sturzeneggersche-gemaldesammlung-stadt-st-gallen
+    acquired: 1936
+    ended: 1940
+    method: purchase
+    place: st-gallen
+    price:
+      amount: 7000
+      currency: CHF
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Ankauf bei Ludwigs Galerie, München, 1936, sFr. 7000; Sturzeneggersche Gemäldesammlung (Stadt St.Gallen), seit 1936"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 34 (also BAK 2017-18 Werkliste p. 68 and Fallbeispiel 4)
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-st-gallen
+    acquired: 1940
+    method: transfer
+    place: st-gallen
+    label: the Sturzenegger collection placed in the Kunstmuseum
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Kunstmuseum St.Gallen, seit 1940"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Pissarro, G 34 (also BAK 2017-18 Werkliste p. 68 and Fallbeispiel 4)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

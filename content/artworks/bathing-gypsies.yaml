@@ -20,6 +20,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Johannes_Lingelbach_-_Bathing_Gypsies_-_WGA13051.jpg
     license: Public domain
     credit: Johannes Lingelbach
+provenance:
+  - owner: institution/prof-j-j-bachofen-burckhardt-stiftung
+    ended: 2015
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/2612/
+        note: '"Kunstmuseum Basel, Schenkung der Prof. J.J. Bachofen-Burckhardt-Stiftung, 2015"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1148
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 2015
+    method: gift
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/2612/
+        note: '"Kunstmuseum Basel, Schenkung der Prof. J.J. Bachofen-Burckhardt-Stiftung, 2015"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1148
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

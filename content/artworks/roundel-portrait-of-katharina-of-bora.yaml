@@ -46,6 +46,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Katharina_von_Bora,_Remember_Me_exhibition,_Rijksmuseum_122_(cropped).jpg
     license: Public domain
     credit: Jane023
+provenance:
+  - owner: person/johann-rudolf-thurneysen-faesch
+    ended: 1762
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/3916/
+        note: '"Kunstmuseum Basel, Geschenk von Prof. Johann Rudolf Thurneysen-Faesch (Quelle: UB, AN II 26, p.27), 1762"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 177 a
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1762
+    method: gift
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/3916/
+        note: '"Kunstmuseum Basel, Geschenk von Prof. Johann Rudolf Thurneysen-Faesch (Quelle: UB, AN II 26, p.27), 1762"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 177 a
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -1,21 +1,170 @@
 public_id: 135947
 title_lang: de
 title: Tinzenhorn; Zügenschlucht bei Monstein
+names:
+  - lang: fr
+    role: translation
+    text: Tinzenhorn, Zügenschlucht près de Monstein
+  - lang: de
+    role: translation
+    text: Tinzenhorn – Zügenschlucht bei Monstein
+  - Tinzenhorn - Zügencanyon near Monstein
 creator: ernst-ludwig-kirchner
+created: 1919
 materials: [oil paint, canvas]
 dimensions: [119, 119]
 institution: kirchner-museum-davos
-inventory_number: "8740"
-web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=117536&viewType=detailView
+other_web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=117536&viewType=detailView
+other_web_name: Datenbank zum Beschlagnahmeinventar der Aktion "Entartete Kunst" (FU Berlin)
+other_web_note: Record of the 1937 seizure
 wikidata_id: Q111798865
 metadata:
   sources: [Wikidata Q111798865 (retrieved 2026-12-09)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Ernst_Ludwig_Kirchner_Tinzenhorn.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner_Tinzenhorn.jpg
+    license: Public domain
+    credit: Ernst Ludwig Kirchner
+provenance:
+  - owner: institution/galerie-ludwig-schames
+    role: dealer
+    ended: 1924
+    place: frankfurt
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"N. d. – 1924 Galerie Ludwig Schames, Frankfurt am Main"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 57 (Category A); FU Berlin objectId 117536
+        accessed: 2026-12-10
+  - owner: person/willy-hahn
+    acquired: 1924
+    ended: 1929
+    method: purchase
+    place: berlin
+    label: "FU Berlin: bought at Schames"
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"1924 – 1929 Willy Hahn, Berlin"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 57 (Category A); FU Berlin objectId 117536
+        accessed: 2026-12-10
+  - owner: institution/nassauisches-landesmuseum
+    acquired: 1929
+    ended: 1937-08-26
+    method: purchase
+    place: wiesbaden
+    label: probably bought 1931 by the Bezirksverband Nassau
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"1929 – 26 August 1937 Nassauisches Landesmuseum, Wiesbaden, probably purchased from Willy Hahn, Berlin, in 1931 by the Bezirksverband Nassau"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 57 (Category A); FU Berlin objectId 117536
+        accessed: 2026-12-10
+  - owner: institution/reichsministerium-fur-volksaufklarung-und-propaganda
+    role: possessor
+    numbers:
+      - kind: ek
+        number: "8740"
+    acquired: 1937-08-26
+    ended: 1940-03-07
+    method: confiscation
+    place: berlin
+    label: EK title "Staffelalp" (FU Berlin)
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"confiscated as "degenerate art" from the Nassauisches Landesmuseum, Wiesbaden (EK no. 8740)"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 57 (Category A); FU Berlin objectId 117536
+        accessed: 2026-12-10
+  - owner: institution/schloss-schonhausen-depot-of-internationally-exploitable-works
+    role: custodian
+    acquired: 1938-08
+    ended: 1940-03-07
+    method: transfer
+    place: berlin
+    label: "FU Berlin: Bl. 36 Nr. 323"
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"August 1938 – 7 March 1940 Storage at depot of "internationally exploitable" works of art at Schönhausen Palace in Berlin"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 57 (Category A); FU Berlin objectId 117536
+        accessed: 2026-12-10
+  - owner: institution/galerie-ferdinand-moller
+    role: dealer
+    acquired: 1940-03-07
+    ended: 1943
+    method: exchange
+    place: berlin
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"7 March 1940 – 1943 Galerie Ferdinand Möller, Berlin, acquired through exchange"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 57 (Category A); FU Berlin objectId 117536
+        accessed: 2026-12-10
+  - owner: person/ferdinand-moller
+    role: dealer
+    acquired: 1943
+    ended: 1949
+    method: transfer
+    label: inventoried by Kurt Reutti 11.1946
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"1943 – 1949 Ferdinand Möller, Art Dealer, Zermützel"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 57 (Category A); FU Berlin objectId 117536
+        accessed: 2026-12-10
+  - owner: institution/galerie-ferdinand-moller
+    role: dealer
+    acquired: 1949
+    ended: 1953
+    method: transfer
+    place: cologne
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"1949 – 1953 Galerie Ferdinand Möller, Cologne"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 57 (Category A); FU Berlin objectId 117536
+        accessed: 2026-12-10
+  - owner: person/josef-steegmann-and-lea-steegmann-morosani
+    acquired: 1953
+    ended: 1991
+    method: purchase
+    place: davos
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"1953 – 1991 Josef Steegmann and Lea Steegmann-Morosani, Davos, acquired at the Galerie Ferdinand Möller in Cologne"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 57 (Category A); FU Berlin objectId 117536
+        accessed: 2026-12-10
+  - owner: institution/kirchner-museum-davos
+    acquired: 1991
+    method: gift
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"1991 Kirchner Museum Davos, acquired through donation"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: p. 57 (Category A); FU Berlin objectId 117536
+        accessed: 2026-12-10
+numbers:
+  - number: Gordon 578
+    institution: kirchner-museum-davos
+    label: from a merged entry
 sources:
+  created:
+    - accessed: 2026-12-09
+      property: P571
+      wikidata: Q21693172
   creator:
+    - accessed: 2026-12-09
+      property: P170
+      wikidata: Q21693172
     - accessed: 2026-12-09
       property: P170
       wikidata: Q111798865
   materials:
+    - accessed: 2026-12-09
+      property: P186
+      wikidata: Q21693172
     - accessed: 2026-12-09
       property: P186
       wikidata: Q111798865
@@ -26,8 +175,14 @@ sources:
   institution:
     - accessed: 2026-12-09
       property: P195
+      wikidata: Q21693172
+    - accessed: 2026-12-09
+      property: P195
       wikidata: Q111798865
   inventory_number:
+    - accessed: 2026-12-09
+      property: P217
+      wikidata: Q21693172
     - accessed: 2026-12-09
       property: P217
       wikidata: Q111798865

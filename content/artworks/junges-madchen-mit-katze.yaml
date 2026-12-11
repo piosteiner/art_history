@@ -24,6 +24,28 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Fragonard_194_ohne_Farbstreifen_bb5c1380c2.jpg
     license: Public domain
     credit: Jean-Honoré Fragonard
+provenance:
+  - owner: institution/wildenstein-co
+    role: dealer
+    ended: 1919
+    place: paris
+    label: Galerie Wildenstein
+    sources:
+      - url: https://www.langmatt.ch/sammlung/jean-honore-fragonard-junges-maedchen-mit-katze-um-1770
+        note: '"als sie es 1919 in der Galerie Wildenstein erwarben"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        accessed: 2026-12-10
+  - owner: person/sidney-brown
+    co_owners: [person/jenny-brown]
+    acquired: 1919
+    method: exchange
+    place: baden
+    label: Sidney and Jenny Brown
+    sources:
+      - url: https://www.langmatt.ch/sammlung/jean-honore-fragonard-junges-maedchen-mit-katze-um-1770
+        note: '"als sie es 1919 in der Galerie Wildenstein erwarben. … dass Sidney und Jenny Brown nicht weniger als acht impressionistische Bilder (darunter auch mehrere Werke von Cézanne und Renoir) veräusserten, um jenes von Fragonard zu erwerben"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

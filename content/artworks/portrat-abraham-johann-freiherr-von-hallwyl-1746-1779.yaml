@@ -14,6 +14,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Bildnis_Abraham_Johann_Freiherr_von_Hallwyl_-_Jakob_Emmanuel_Handmann.jpg
     license: Public domain
     credit: Jakob Emanuel Handmann
+provenance:
+  - owner: person/familie-von-hallwyl
+    method: inheritance
+    label: family ownership
+    sources:
+      - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100067459
+        note: '"Herkunft: Familie von Hallwyl."'
+        source: schweizerisches-nationalmuseum-sammlung-online
+        locator: SH-94
+        accessed: 2026-12-10
+  - owner: institution/swiss-national-museum
+    label: SH = Schloss Hallwyl collection
+    sources:
+      - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100067459
+        note: '"SH-94"'
+        source: schweizerisches-nationalmuseum-sammlung-online
+        locator: SH-94
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

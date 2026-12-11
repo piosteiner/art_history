@@ -21,6 +21,7 @@ materials: [oil paint, canvas]
 dimensions: [108, 72]
 institution: mcba-lausanne
 inventory_number: "1332"
+on_loan: true
 wikidata_id: Q111660478
 metadata:
   sources: [Wikidata Q111660478 (retrieved 2026-12-09)]
@@ -29,6 +30,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Charles_Gleyre_002.jpg
     license: Public domain
     credit: Charles Gleyre
+provenance:
+  - owner: institution/gottfried-keller-stiftung
+    acquired: 1909 or earlier
+    sources:
+      - url: https://www.mcba.ch/collection/le-coucher-de-sapho-jeune-fille-dans-un-interieur-pompeien/
+        note: '"Dépôt de la Fondation Gottfried Keller, Office fédéral de la culture, Berne, 1909"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    role: custodian
+    acquired: 1909
+    sources:
+      - url: https://www.mcba.ch/collection/le-coucher-de-sapho-jeune-fille-dans-un-interieur-pompeien/
+        note: '"Dépôt de la Fondation Gottfried Keller, Office fédéral de la culture, Berne, 1909"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

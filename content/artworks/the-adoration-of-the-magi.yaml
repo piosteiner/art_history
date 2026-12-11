@@ -9,7 +9,8 @@ names:
         wikidata: Q131907637
 created: c. 1495
 created_span: uncertain
-institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1923.1
 web_url: https://www.roemerholz.ch/sor/de/home/museum/die-sammlung/kuenstler/geertgen-tot-sint-jans--nachfolge--die-anbetung-der-koenige--um-.html
 wikidata_id: Q131907637
 metadata:
@@ -19,6 +20,75 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Geertgen_tot_Sint_Jans,_Nachfolge,_Die_Anbetung_der_K%C3%B6nige,_um_1495.png
     license: Public domain
     credit: Follower of Geertgen tot Sint Jans
+provenance:
+  - owner: person/frisian-stadtholder-royal-palace-leeuwarden
+    certainty: probable
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11371/
+        note: '"Angeblich im Königlichen Palast des friesischen Statthalters in Leeuwarden"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/baroness-rengers
+    method: inheritance
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11371/
+        note: '"durch Erbschaft an die Baroness Rengers"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/m-c-t-de-bordes
+    acquired: 1905
+    label: her husband; recorded 1905
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11371/
+        note: '"1905 in der Sammlung von deren Ehemann M. C. T. de Bordes, Velp"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/nicolaas-beets
+    role: dealer
+    acquired: 1921
+    label: recorded 1921
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11371/
+        note: '"1921 Nicolaas Beets, Amsterdam"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/paul-cassirer-co-amsterdam
+    role: dealer
+    place: amsterdam
+    label: Galerie Paul Cassirer, Amsterdam
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11371/
+        note: '"Galerie Paul Cassirer, Amsterdam"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1923
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11371/
+        note: '"ebenda erworben 1923"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11371/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

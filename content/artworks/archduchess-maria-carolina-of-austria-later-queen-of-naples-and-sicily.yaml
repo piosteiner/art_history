@@ -14,6 +14,7 @@ dimensions: [32, 24.5]
 institution: musee-d-art-et-d-histoire-de-geneve
 inventory_number: 1947-0041
 web_url: https://collections.geneve.ch/mah/oeuvre/portrait-de-maria-caroline-archiduchesse-dautriche-future-reine-de-naples-sicile-sans
+on_loan: true
 wikidata_id: Q109933487
 metadata:
   sources: [Wikidata Q109933487 (retrieved 2026-12-09)]
@@ -29,6 +30,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Liotard_-_Portrait_de_Maria_Caroline,_archiduchesse_d%27Autriche,_future_reine_de_Naples-Sicile,_sans_activit%C3%A9_(1752-1814),_1762,_1947-0041.jpeg
     license: Public domain
     credit: Jean-Étienne Liotard
+provenance:
+  - owner: institution/gottfried-keller-stiftung
+    acquired: 1947 or earlier
+    label: Gottfried Keller Foundation (property of the Swiss Confederation, Federal Office of Culture)
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/portrait-de-maria-caroline-marie-caroline-1752-1814-archiduchesse-dautriche
+        note: '"Dépôt de la Confédération suisse, Office fédéral de la culture, Fondation Gottfried Keller, Berne, 1947"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    role: custodian
+    acquired: 1947
+    label: deposit
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/portrait-de-maria-caroline-marie-caroline-1752-1814-archiduchesse-dautriche
+        note: '"Dépôt de la Confédération suisse, Office fédéral de la culture, Fondation Gottfried Keller, Berne, 1947"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

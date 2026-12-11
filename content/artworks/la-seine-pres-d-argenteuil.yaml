@@ -28,6 +28,135 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_La_Seine_pr%C3%A8s_d%E2%80%99Argenteuil.jpg
     license: Public domain
     credit: Claude Monet
+provenance:
+  - owner: artist/claude-monet
+    acquired: 1874
+    ended: 1876 or earlier
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80810/
+        note: '"1874 – spätestens 1876 Claude Monet (...) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/gustave-manet
+    acquired: 1876 or earlier
+    method: exchange
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80810/
+        note: '"spätestens 1876 – o. D. Gustave Manet (...) [Privatbesitz], Tausch"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/jean-baptiste-faure
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80810/
+        note: '"o. D. Jean-Baptiste Faure (* 15.01.1830 Moulins, † 09.11.1914 Paris), Paris [Sammler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/durand-ruel
+    role: dealer
+    acquired: 1901
+    ended: 1920
+    place: paris
+    certainty: probable
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80810/
+        note: '"vermutlich 1901 – vermutlich 1920 Galerie Durand-Ruel, Paris [Kunsthandel]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/alexander-lewin
+    acquired: 1938-09-17 or earlier
+    ended: 18 March 1942 or later
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80810/
+        note: '"spätestens 17.09.1938 – frühestens 18.03.1942 Alexander Lewin (* 18.08.1879 Wien, † 1942 Schweiz) [Sammler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/paul-cassirer-co-amsterdam
+    role: custodian
+    acquired: 1938-09-17
+    ended: 1940-03-18
+    place: amsterdam
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80810/
+        note: '"17.09.1938 – 18.03.1940 B.V. Amsterdamsche Kunsthandel Paul Cassirer, Amsterdam [Depot], Verwahrung/Depositum"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/port-franc-cornavin
+    role: custodian
+    acquired: 1940-03-18
+    ended: 26 November 1943 or later
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80810/
+        note: '"18.03.1940 – frühestens 26.11.1943 Port-Franc, Cornavin [Depot], Verwahrung/Depositum"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/grafin-hedwig-mathilde-alice-bopp-von-oberstadt
+    acquired: 18 March 1942 or later
+    ended: 1945-08-03
+    method: gift
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80810/
+        note: '"frühestens 18.03.1942 – 03.08.1945 Hedwig Gräfin Bopp von Oberstadt (* 31.10.1892 Koblenz, † 1979 Middlesex), Monte Carlo [Sammler:in], Schenkung"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/emil-georg-buhrle
+    acquired: 1945-08-03
+    ended: 1946-08-28
+    method: purchase
+    place: zurich
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80810/
+        note: '"03.08.1945 – 28.08.1946 Emil Georg Bührle (...), Zürich [Sammler:in], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/fritz-nathan
+    role: agent
+    ended: 1946-08-28
+    place: st-gallen
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80810/
+        note: '"o. D. – 28.08.1946 Fritz Nathan (...), St. Gallen [Vermittler:in], Kommission"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/hedwig-martha-vatter-steiger
+    acquired: 1946-08-28
+    ended: 1972-09
+    method: purchase
+    place: bern
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80810/
+        note: '"28.08.1946 – 09.1972 Hedwig Martha Vatter-Steiger (* 1890, † 1972), Bern [Sammler:in], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/robert-werner-vatter
+    acquired: 1972-09
+    ended: 1992-07-28
+    method: inheritance
+    place: bern
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80810/
+        note: '"09.1972 – 28.07.1992 Robert Werner Vatter (...), Bern [Sammler:in], Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/robert-werner-vatter
+    role: estate
+    acquired: 1992-07-28
+    ended: 1996-12-03
+    method: inheritance
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80810/
+        note: '"28.07.1992 – 03.12.1996 Nachlass Robert Werner Vatter [Nachlass], Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1996-12-03
+    method: bequest
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/80810/
+        note: '"seit 03.12.1996 Kunstmuseum Bern, Bern [Museum], Legat"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

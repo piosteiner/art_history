@@ -12,6 +12,83 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Cleone_mourns_her_son_(1781)_by_Angelica_Kauffmann.jpg
     license: Public domain
     credit: Paradise Chronicle
+provenance:
+  - owner: person/james-birchall
+    acquired: 1788-02-02
+    ended: 1794 or earlier
+    method: commission
+    place: london
+    certainty: probable
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9764
+        note: '"Wohl James Birchall (o. D.–1794), London, wohl als Auftragswerk von der Künstlerin , 2. Februar 1788-spätestens 1794"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9764, Inv. 13216.000.2021
+        accessed: 2026-12-10
+  - owner: institution/phillips
+    role: agent
+    numbers:
+      - kind: lot
+        number: "41"
+    acquired: 1996-06-18
+    ended: 1996-06-18
+    method: auction
+    place: london
+    certainty: probable
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9764
+        note: '"Ev. Auktion Phillips, London, eingeliefert von unbekannt (Lot 41), 18. Juni 1996"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9764, Inv. 13216.000.2021
+        accessed: 2026-12-10
+  - owner: institution/rafael-valls-limited
+    role: dealer
+    acquired: c. 1996
+    ended: 1996-07-01 or earlier
+    method: purchase
+    place: london
+    certainty: probable
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9764
+        note: '"Wohl Rafael Valls Limited, London, erworben von unbekannt/erworben auf der Auktion von Phillips, o. D. [wohl ca. 1996]-frühestens 18. Juni 1996 oder spätestens 1. Juli 1996"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9764, Inv. 13216.000.2021
+        accessed: 2026-12-10
+  - owner: institution/dorotheum
+    role: agent
+    numbers:
+      - kind: lot
+        number: "181"
+    acquired: 1996-10-15
+    ended: 1996-10-15
+    method: auction
+    place: vienna
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9764
+        note: '"Auktion Dorotheum, Wien, eingeliefert aus englischem Privatbesitz (Lot 181 «Cleone trauert um ihren Sohn»), 15. Oktober 1996"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9764, Inv. 13216.000.2021
+        accessed: 2026-12-10
+  - owner: person/johannes-fulda
+    acquired: 1996-11-27
+    ended: 2021
+    method: purchase
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9764
+        note: '"Dr. Johannes Fulda (*1937), Kilchberg/Maienfeld, erworben von Dorotheum, Wien, 27. November 1996-2021"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9764, Inv. 13216.000.2021
+        accessed: 2026-12-10
+  - owner: institution/bundner-kunstmuseum
+    acquired: 2021
+    method: gift
+    place: chur
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9764
+        note: '"Bündner Kunstmuseum, Chur, erhalten als Schenkung von Dr. Johannes Fulda, Maienfeld/Kilchberg, seit 2021"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9764, Inv. 13216.000.2021
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

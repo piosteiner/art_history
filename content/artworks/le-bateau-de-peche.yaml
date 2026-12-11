@@ -15,6 +15,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vuillard_-_Salomon_and_Cogeval,_VIII-257.png
     license: Public domain
     credit: Édouard Vuillard
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1946
+    method: gift
+    label: Schenkung von Hedy Hahnloser-Bühler, Lisa Jäggli-Hahnloser und Prof. Dr. Hans R. Hahnloser
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/4373/
+        note: '"Kunst Museum Winterthur, Schenkung von Hedy Hahnloser-Bühler, Lisa Jäggli-Hahnloser und Prof. Dr. Hans R. Hahnloser, 1946"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

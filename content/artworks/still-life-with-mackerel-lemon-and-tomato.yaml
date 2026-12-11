@@ -18,6 +18,7 @@ created: 1886
 materials: [oil paint, canvas]
 dimensions: [39, 56.5]
 institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1919.5
 web_url: https://www.theartnewspaper.com/2019/11/29/a-good-catch-the-mackerels-now-looks-set-to-be-authenticated-as-a-genuine-van-gogh
 wikidata_id: Q26220215
 metadata:
@@ -34,6 +35,114 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Stillleben_mit_Makrelen,_Zitronen_und_Tomaten.jpeg
     license: Public domain
     credit: Vincent van Gogh
+provenance:
+  - owner: person/ambroise-vollard
+    role: dealer
+    numbers:
+      - kind: stock
+        number: "4101"
+    ended: 1899-11-17
+    place: paris
+    label: Galerie Ambroise Vollard; Livre de raison
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11375/
+        note: '"Galerie Ambroise Vollard, Paris (Livre de raison, Inv. Nr. 4101)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/adolphe-tavernier
+    acquired: 1899-11-17
+    ended: 1900-03-06
+    method: purchase
+    direct: true
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11375/
+        note: '"an Adolphe Tavernier, Paris, 17. November 1899"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    acquired: 1900-03-06
+    ended: 1900-03-06
+    method: auction
+    place: paris
+    label: Auktion Adolphe Tavernier
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11375/
+        note: '"Auktion Adolphe Tavernier, Hôtel Drouot, Paris, 6. März 1900"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/octave-mirbeau
+    acquired: 1901 or earlier
+    label: first recorded 1901
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11375/
+        note: '"Sammlung Octave Mirbeau, Paris, erstmals nachweisbar 1901"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/durand-ruel
+    role: agent
+    method: auction
+    place: paris
+    label: Auktion Mirbeau, Galerie Durand-Ruel (date not given)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11375/
+        note: '"Auktion Mirbeau, Galerie Durand-Ruel, Paris, an Paul Rosenberg"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/paul-rosenberg
+    role: dealer
+    numbers:
+      - kind: stock
+        number: "118"
+    ended: 1919-02-24
+    method: auction
+    direct: true
+    place: paris
+    label: Inv. Nr. 118, Neg. 678
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11375/
+        note: '"an Paul Rosenberg, Paris (Inv. Nr. 118, Neg. 678)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/carl-montag
+    role: agent
+    place: winterthur
+    label: bought on behalf of Oskar Reinhart
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11375/
+        note: '"von Carl Montag, Winterthur/Paris, im Auftrag von Oskar Reinhart"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1919-02-24
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11375/
+        note: '"im Auftrag von Oskar Reinhart ebenda erworben am 24. Februar 1919"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11375/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

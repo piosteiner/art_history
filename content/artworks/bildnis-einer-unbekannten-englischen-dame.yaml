@@ -24,6 +24,73 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:English_Lady,_by_Hans_Holbein_the_Younger.jpg
     license: Public domain
     credit: Hans Holbein the Younger
+provenance:
+  - owner: person/thomas-howard-21st-earl-of-arundel
+    certainty: probable
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/30711/
+        note: '"Vermutlich Thomas Howard, Earl of Arundel"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/marquess-of-zetland
+    ended: 1934-04-27
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/30711/
+        note: '"Sammlung Marquess of Zetland"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/christie-manson-woods-ltd
+    role: agent
+    numbers:
+      - kind: lot
+        number: "117"
+    acquired: 1934-04-27
+    ended: 1934-04-27
+    method: auction
+    place: london
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/30711/
+        note: "\"Auktion Christie's London, 27. April 1934, Nr. 117, an P. & D. Colnaghi & Co., London\""
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/p-d-colnaghi-co-ltd
+    role: dealer
+    acquired: 1934-04-27
+    method: auction
+    direct: true
+    place: london
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/30711/
+        note: '"an P. & D. Colnaghi & Co., London"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1934
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/30711/
+        note: '"ebenda erworben 1934"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/30711/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

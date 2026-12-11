@@ -29,6 +29,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Oberrheinischer_Meister_-_Madonna_mit_den_Erdbeeren.png
     license: Public domain
     credit: Upper Rhenish Master
+provenance:
+  - owner: institution/kunstverein-solothurn
+    ended: 1879
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/28409-madonna-in-den-erdbeeren
+        note: '"Übernommen vom Kunstverein Solothurn, 1879"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    acquired: 1879
+    method: transfer
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/28409-madonna-in-den-erdbeeren
+        note: '"Übernommen vom Kunstverein Solothurn, 1879"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

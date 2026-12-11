@@ -1,0 +1,11 @@
+public_id: 137416
+name: Johannes Fulda
+given_name: Johannes
+family_name: Fulda
+birth: 1937
+sources:
+  birth:
+    - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9664
+      source: bundner-kunstmuseum-chur-sammlungskatalog-online
+      locator: assetID 9664, Inv. 13219.000.2021
+      accessed: 2026-12-10

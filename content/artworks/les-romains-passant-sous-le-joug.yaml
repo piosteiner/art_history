@@ -22,6 +22,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Charles_Gleyre_Les_Romans_p.jpg
     license: Public domain
     credit: Charles Gleyre
+provenance:
+  - owner: institution/etat-de-vaud
+    acquired: 1850
+    method: commission
+    sources:
+      - url: https://www.mcba.ch/collection/les-romains-passant-sous-le-joug-ou-la-bataille-du-leman/
+        note: "\"Commande de l'État de Vaud, 1850\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

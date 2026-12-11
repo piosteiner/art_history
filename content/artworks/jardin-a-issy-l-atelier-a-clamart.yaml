@@ -24,6 +24,59 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Matisse_-_Carra,_282.jpg
     license: Public domain
     credit: Henri Matisse
+provenance:
+  - owner: artist/henri-matisse
+    ended: 1954
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-garten-des-knstlers-in-issy
+        note: '"Amélie Matisse-Parayre, Paris/Aix-en-Provence (vom Künstler geerbt) (seit 1954)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.3
+        accessed: 2026-12-10
+  - owner: person/amelie-matisse-parayre
+    acquired: 1954
+    method: inheritance
+    direct: true
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-garten-des-knstlers-in-issy
+        note: '"Amélie Matisse-Parayre, Paris/Aix-en-Provence (vom Künstler geerbt) (seit 1954)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.3
+        accessed: 2026-12-10
+  - owner: person/pierre-matisse
+    acquired: 1958
+    method: inheritance
+    direct: true
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-garten-des-knstlers-in-issy
+        note: '"Pierre Matisse, New York (von Amélie Matisse-Parayre geerbt) (seit 1958)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.3
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1988
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-garten-des-knstlers-in-issy
+        note: '"Beyeler-Stiftung, Basel 1988–1997 Dauerleihgabe an das Kunstmuseum Basel (seit 1988)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.3
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 1988
+    ended: 1997
+    method: transfer
+    label: long-term loan
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/der-garten-des-knstlers-in-issy
+        note: '"Beyeler-Stiftung, Basel 1988–1997 Dauerleihgabe an das Kunstmuseum Basel (seit 1988)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.88.3
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

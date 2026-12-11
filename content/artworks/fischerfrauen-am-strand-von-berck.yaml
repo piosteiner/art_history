@@ -30,6 +30,150 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Femmes_de_p%C3%AAcheurs_au_repos_-_Eug%C3%A8ne_Boudin_-_Museum_Langmatt-8541_(without_frame).jpg
     license: Public domain
     credit: Eugène Louis Boudin
+provenance:
+  - owner: artist/eugene-boudin
+    acquired: 1875/1878
+    method: creation
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"1875/1878–(?) Eugène Boudin"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 20–21 (Anhang 1, Inv. Nr. 105); p. 17 (Spezialfall 2)
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    acquired: 1877-02-28
+    ended: 1877-02-28
+    method: auction
+    place: paris
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"28.02.1877 Verkauf Boudin, Hôtel Drouot, Tableaux, aquarelles et pastels par Eugène Boudin, Paris"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 20–21 (Anhang 1, Inv. Nr. 105); p. 17 (Spezialfall 2)
+        accessed: 2026-12-10
+  - owner: person/jean-dollfus
+    acquired: 1877
+    ended: 1911
+    method: auction
+    place: paris
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"1877–1911 Sammlung Jean Dollfus (1823–1911), erworben beim Verkauf im Hôtel Drouot Paris, Titel: „Berck (À l’abri des barques)“"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 20–21 (Anhang 1, Inv. Nr. 105); p. 17 (Spezialfall 2)
+        accessed: 2026-12-10
+  - owner: institution/galerie-georges-petit
+    role: agent
+    acquired: 1912-03-02
+    ended: 1912-03-02
+    method: auction
+    place: paris
+    label: Dollfus sale
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"02.03.1912 Galerie Georges Petit, Verkauf Jean Dollfus und André Michel: Catalogue de tableaux modernes (…), Paris"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 20–21 (Anhang 1, Inv. Nr. 105); p. 17 (Spezialfall 2)
+        accessed: 2026-12-10
+  - owner: institution/galerie-f-j-tempelaere
+    role: dealer
+    acquired: 1912-03-02
+    method: auction
+    place: paris
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"1912–(?) Galerie F. & J. Tempelaere, erworben beim Verkauf Jean Dollfus und André Michel: (…) Paris, Galerie Georges Petit, 2 mars 1912"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 20–21 (Anhang 1, Inv. Nr. 105); p. 17 (Spezialfall 2)
+        accessed: 2026-12-10
+  - owner: person/richard-semmel
+    ended: 1933
+    place: berlin
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"(?)–1933 Richard Semmel (1875–1950)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 20–21 (Anhang 1, Inv. Nr. 105); p. 17 (Spezialfall 2)
+        accessed: 2026-12-10
+  - owner: institution/mensing-fils
+    role: agent
+    not_sold: true
+    numbers:
+      - kind: lot
+        number: "1"
+    acquired: 1933-06-13
+    ended: 1933-06-13
+    method: auction
+    place: amsterdam
+    label: Mensing & Fils (Frederik Muller & Cie), sale 'Collection d’un amateur'
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"13.06.1933 Auktion Collection d’un amateur. Tableaux modernes de l’école française, Mensing & Fils (Frederik Muller & Cie), Amsterdam, Nr. 1, Femmes de pêcheurs au repos, S. 1, nicht verkauft"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 20–21 (Anhang 1, Inv. Nr. 105); p. 17 (Spezialfall 2)
+        accessed: 2026-12-10
+  - owner: institution/galerie-moos
+    role: agent
+    numbers:
+      - kind: lot
+        number: "36"
+    ended: 1936-05-23
+    method: auction
+    place: geneva
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"(?)–23.05.1936 Galerie Moos, Genf, Auktion Tableaux des écoles … provenant des collections de M. le Dr. C. T. van Valkenburg, Amsterdam, de M. F. Uhlenbroek, Arnehm et de M. R. S..., Amsterdam … le samedi 23 mai 1936, Lot Nr. 36"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 20–21 (Anhang 1, Inv. Nr. 105); p. 17 (Spezialfall 2)
+        accessed: 2026-12-10
+  - owner: person/sidney-brown
+    co_owners: [person/jenny-brown]
+    acquired: 1936-05-23
+    method: purchase
+    place: baden
+    label: Sidney and Jenny Brown
+    price:
+      amount: 1200
+      currency: CHF
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 23.05.1936 Sidney und Jenny Brown, Baden, erworben von der Galerie Moos, Genf, für 1 200 CHF."'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 20–21 (Anhang 1, Inv. Nr. 105); p. 17 (Spezialfall 2)
+        accessed: 2026-12-10
+  - owner: person/john-a-brown
+    ended: 1987
+    method: inheritance
+    place: baden
+    certainty: probable
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 1988 Stiftung Langmatt Sidney und Jenny Brown, Baden (testamentar. Vermächtnis John A. Brown, 1900–1987)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 20–21 (Anhang 1, Inv. Nr. 105); p. 17 (Spezialfall 2)
+        accessed: 2026-12-10
+  - owner: institution/museum-langmatt
+    acquired: 1988
+    method: bequest
+    place: baden
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 1988 Stiftung Langmatt Sidney und Jenny Brown, Baden (testamentar. Vermächtnis John A. Brown, 1900–1987)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 20–21 (Anhang 1, Inv. Nr. 105); p. 17 (Spezialfall 2)
+        accessed: 2026-12-10
+  - owner: institution/museum-langmatt
+    acquired: 2023-07-04
+    method: settlement
+    place: baden
+    label: fair and just solution with the heirs of Richard Semmel; the painting stays with the Stiftung
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"In Zusammenarbeit mit der Rechtsvertretung der Erbinnen von Richard Semmel wurde am 4. Juli 2023 vertraglich eine faire und gerechte Lösung erzielt. … Erfreulicherweise verbleibt das Bild weiterhin im Eigentum der Stiftung Langmatt"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF pp. 20–21 (Anhang 1, Inv. Nr. 105); p. 17 (Spezialfall 2)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -23,6 +23,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Autumn_landscape_in_Solothurn_by_Ferdinand_Hodler.jpg
     license: Public domain
     credit: Paradise Chronicle
+provenance:
+  - owner: institution/kunstmuseum-luzern
+    acquired: 1930
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4820
+        note: '"Kunstmuseum Luzern | Eingangsjahr:1930"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

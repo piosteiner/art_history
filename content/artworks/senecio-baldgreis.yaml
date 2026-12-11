@@ -30,6 +30,49 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee,_1922,_Senecio,_oil_on_gauze,_40.3_%C3%97_37.4_cm,_Kunstmuseum_Basel.jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: person/alfred-flechtheim
+    role: dealer
+    ended: 1927
+    place: dusseldorf
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1207/
+        note: '"Datum unbekannt – 1927: Alfred Flechtheim (1878-1937), Düsseldorf/Berlin"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1569
+        accessed: 2026-12-10
+  - owner: institution/galerie-neue-kunst-fides
+    role: dealer
+    acquired: 1927
+    place: dresden
+    label: "Rudolf Probst (person/rudolf-probst): Galerie Neue Kunst Fides; Das Kunsthaus"
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1207/
+        note: '"1927 – Datum unbekannt: Rudolf Probst (Galerie Neue Kunst Fides; Das Kunsthaus), Dresden / Mannheim"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1569
+        accessed: 2026-12-10
+  - owner: institution/graphisches-kabinett-gunther-franke
+    role: dealer
+    ended: 1931
+    place: munich
+    label: Günther und Sophie Franke (Graphisches Kabinett / Galerie / Kunstsalon)
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1207/
+        note: '"Datum unbekannt – 1931: Günther und Sophie Franke (Graphisches Kabinett / Galerie / Kunstsalon), München"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1569
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1931
+    method: purchase
+    direct: true
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1207/
+        note: '"1931 – heute: Kunstmuseum Basel, bei Günther und Sophie Franke angekauft"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1569
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

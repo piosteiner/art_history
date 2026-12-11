@@ -21,6 +21,17 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:CJB-10-Sculpture-All%C3%A9e_centrale.jpg
     license: CC BY-SA 4.0
     credit: MHM55
+provenance:
+  - owner: institution/fmac-geneve
+    acquired: 1985
+    method: purchase
+    label: "'Acquis' — purchase assumed"
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20230730234850/https://www.ville-ge.ch/musinfo/bd/fmac/?id=231126&page=detail&collections=&table=libre&critere=portatore&x=0&y=0
+        note: "\"Acquis en 1985. Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

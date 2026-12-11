@@ -20,6 +20,7 @@ materials: [oil paint, canvas]
 dimensions: [81, 105]
 institution: kunstmuseum-bern
 inventory_number: Ge 053
+on_loan: true
 wikidata_id: Q81750531
 metadata:
   sources: [Wikidata Q81750531 (retrieved 2026-12-09)]
@@ -28,6 +29,104 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:August_Macke_012.jpg
     license: Public domain
     credit: August Macke
+provenance:
+  - owner: artist/august-macke
+    acquired: 1912
+    ended: 1913
+    method: creation
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/2016_2017_kmb_provenienzberichte.pdf
+        note: '"1912–1913 August Macke (1887–1914), Pertes-les-Hurlus"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 54 (Macke, Gartenrestaurant, inv. Ge 053)
+        accessed: 2026-12-10
+  - owner: person/herwarth-walden
+    acquired: 1913
+    place: berlin
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/2016_2017_kmb_provenienzberichte.pdf
+        note: '"1913 Herwarth Walden (1878–1941), Berlin"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 54 (Macke, Gartenrestaurant, inv. Ge 053)
+        accessed: 2026-12-10
+  - owner: person/emma-gottschalk
+    acquired: 1913
+    ended: 1926
+    place: dusseldorf
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/2016_2017_kmb_provenienzberichte.pdf
+        note: '"1913–1926 Emma Gottschalk (XXXX–XXXX), Düsseldorf"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 54 (Macke, Gartenrestaurant, inv. Ge 053)
+        accessed: 2026-12-10
+  - owner: institution/suermondt-ludwig-museum
+    acquired: 1926 or later
+    ended: 1937
+    place: aachen
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/2016_2017_kmb_provenienzberichte.pdf
+        note: '"Frühestens seit 1926–XXXX Suermondt-Ludwig-Museum, Aachen"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 54 (Macke, Gartenrestaurant, inv. Ge 053)
+        accessed: 2026-12-10
+  - owner: institution/reichsministerium-fur-volksaufklarung-und-propaganda
+    role: possessor
+    numbers:
+      - kind: ek
+        number: "13261"
+    acquired: 1937
+    ended: 1939-06-30
+    method: confiscation
+    place: berlin
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/2016_2017_kmb_provenienzberichte.pdf
+        note: '"1937–1939 Reichsministerium für Volksaufklärung und Propaganda, Berlin, Beschlagnahme [1]; 1941/1942, Bd. I, S. 8, Nr. 13261"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 54 (Macke, Gartenrestaurant, inv. Ge 053)
+        accessed: 2026-12-10
+  - owner: institution/galerie-fischer
+    role: agent
+    numbers:
+      - kind: lot
+        number: "80"
+    acquired: 1939-06-30
+    method: auction
+    place: lucerne
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/2016_2017_kmb_provenienzberichte.pdf
+        note: '"30. Juni 1939 Galerie Fischer, Luzern, Versteigerung; [3] Gemälde und Plastiken moderner Meister aus deutschen Museen, Aukt.Kat., Galerie Fischer, Luzern 1939, Nr. 80"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 54 (Macke, Gartenrestaurant, inv. Ge 053)
+        accessed: 2026-12-10
+  - owner: person/hermann-rupf
+    acquired: 1939-06-30
+    ended: 1954
+    method: auction
+    place: bern
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/2016_2017_kmb_provenienzberichte.pdf
+        note: '"1939–1954 Hermann Rupf (1880–1962) und Margrit Rupf (1987–1961), Bern; [2] Versteigerungsschein von 30.6.1939"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 54 (Macke, Gartenrestaurant, inv. Ge 053)
+        accessed: 2026-12-10
+  - owner: institution/hermann-und-margrit-rupf-stiftung
+    acquired: 1954
+    method: gift
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/2016_2017_kmb_provenienzberichte.pdf
+        note: '"Seit 1954 Hermann und Margrit Rupf-Stiftung, Bern"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 54 (Macke, Gartenrestaurant, inv. Ge 053)
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    role: custodian
+    acquired: 1962
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/2016_2017_kmb_provenienzberichte.pdf
+        note: '"Seit 1962 Kunstmuseum, Dauerleihgabe der Hermann und Margrit Rupf-Stiftung"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: p. 54 (Macke, Gartenrestaurant, inv. Ge 053)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

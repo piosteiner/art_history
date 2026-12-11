@@ -28,6 +28,45 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_Dr._Wilhelm_Wartmann_by_Edvard_Munch.jpg
     license: Public domain
     credit: Edvard Munch
+provenance:
+  - owner: person/wilhelm-wartmann
+    acquired: 1923
+    ended: 1970
+    method: gift
+    direct: true
+    place: zurich
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Wilhelm Wartmann, Zürich, Geschenk des Künstlers, 1923–1970"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 70, G 1978.28
+        accessed: 2026-12-10
+  - owner: person/heirs-of-wilhelm-wartmann
+    role: estate
+    acquired: 1970
+    ended: 1985
+    method: inheritance
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Erben Wilhelm Wartmann, Paris/Zürich, 1970–1985"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 70, G 1978.28
+        accessed: 2026-12-10
+  - owner: institution/marie-muller-guarnieri-stiftung
+    acquired: 1985
+    method: purchase
+    place: st-gallen
+    label: "co-owner: Ernst Schürpf-Stiftung"
+    price:
+      amount: 400000
+      currency: CHF
+      note: joint purchase; Ernst Schürpf-Stiftung's share CHF 50'000
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: "\"gemeinsamer Ankauf Ernst Schürpf-Stiftung und Marie Müller-Guarnieri-Stiftung mit Unterstützung der Geberit AG und privater Mäzene, 1985, CHF 400'000 (Anteil ESS CHF 50'000)\""
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 70, G 1978.28
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

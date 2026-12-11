@@ -20,6 +20,25 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Venus_Italica-Antonio_Canova-MAHG_1846-0003-IMG_8876.JPG
     license: CC BY-SA 3.0 fr
     credit: Rama
+provenance:
+  - owner: artist/antonio-canova
+    acquired: 1807/1810
+    method: creation
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/venus-italica-ou-venus-sortant-du-bain/1846-0003
+        note: "\"Don de l'artiste, 1813\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1813
+    method: gift
+    direct: true
+    label: gift to the city of Geneva (before the MAH existed)
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/venus-italica-ou-venus-sortant-du-bain/1846-0003
+        note: "\"Don de l'artiste, 1813\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

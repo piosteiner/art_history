@@ -23,6 +23,64 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Water_Lilies_by_Claude_Monet,_Fondation_Beyeler_03.2.JPG
     license: Public domain
     credit: Claude Monet
+provenance:
+  - owner: person/michel-monet
+    method: inheritance
+    place: giverny
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/seerosen-2
+        note: '"Michel Monet, Giverny"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.2
+        accessed: 2026-12-10
+  - owner: institution/wildenstein-co
+    role: dealer
+    method: purchase
+    direct: true
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/seerosen-2
+        note: '"Wildenstein & Co., New York (von Michel Monet erworben) (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.2
+        accessed: 2026-12-10
+  - owner: institution/christie-manson-woods-ltd
+    role: agent
+    numbers:
+      - kind: lot
+        number: "19"
+    acquired: 2001-05-09
+    ended: 2001-05-09
+    method: auction
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/seerosen-2
+        note: '"Privatsammlung, USA 9. Mai 2001: Auktion bei Christie’s, New York (Lot 19) (seit 1983)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.2
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 2001
+    method: auction
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/seerosen-2
+        note: '"Sammlung Beyeler, Basel (seit 2001)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.2
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 2003
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/seerosen-2
+        note: '"Beyeler-Stiftung, Basel (seit 2003)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.03.2
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -29,6 +29,121 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_-_The_Vase_-_Google_Art_Project.jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: artist/paul-klee
+    ended: 1940
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-vase
+        note: '"beim Künstler seit 1938 bis mindestens 1947 in Kommission bei der Galerie Simon (ab 1940 Galerie Louise Leiris; Daniel-Henry Kahnweiler), Paris (bis 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.6
+        accessed: 2026-12-10
+  - owner: institution/galerie-simon
+    role: agent
+    acquired: 1938
+    ended: 1947 or later
+    label: on commission (from 1940 Galerie Louise Leiris)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-vase
+        note: '"beim Künstler seit 1938 bis mindestens 1947 in Kommission bei der Galerie Simon (ab 1940 Galerie Louise Leiris; Daniel-Henry Kahnweiler), Paris (bis 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.6
+        accessed: 2026-12-10
+  - owner: person/lily-klee
+    acquired: 1940
+    method: inheritance
+    place: bern
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-vase
+        note: '"Lily Klee, Bern (seit 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.6
+        accessed: 2026-12-10
+  - owner: institution/klee-gesellschaft
+    acquired: 1946
+    ended: 1947 or later
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-vase
+        note: '"Klee-Gesellschaft, Bern 1946–1949 in Kommission bei der Svensk-Franska Konstgalleriet, Stockholm (seit 1946 bis mindestens 1947)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.6
+        accessed: 2026-12-10
+  - owner: institution/svensk-franska-konstgalleriet
+    role: agent
+    acquired: 1946
+    ended: 1949
+    label: on commission
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-vase
+        note: '"Klee-Gesellschaft, Bern 1946–1949 in Kommission bei der Svensk-Franska Konstgalleriet, Stockholm (seit 1946 bis mindestens 1947)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.6
+        accessed: 2026-12-10
+  - owner: institution/buchholz-gallery-curt-valentin
+    role: dealer
+    acquired: 1951
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-vase
+        note: '"Buchholz Gallery (Curt Valentin), New York (seit 1951)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.6
+        accessed: 2026-12-10
+  - owner: person/gertrude-lenart-bernoudy
+    acquired: 1953
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-vase
+        note: '"Gertrude Lenart Bernoudy, St. Louis (seit 1953)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.6
+        accessed: 2026-12-10
+  - owner: institution/the-gertrude-bernoudy-trust
+    acquired: 1994
+    method: bequest
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-vase
+        note: '"The Gertrude Bernoudy Trust 9. Nov. 1994: Auktion bei Christie’s, New York (Lot 31) (seit 1994)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.6
+        accessed: 2026-12-10
+  - owner: institution/christie-manson-woods-ltd
+    role: agent
+    numbers:
+      - kind: lot
+        number: "31"
+    acquired: 1994-11-09
+    ended: 1994-11-09
+    method: auction
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-vase
+        note: '"The Gertrude Bernoudy Trust 9. Nov. 1994: Auktion bei Christie’s, New York (Lot 31) (seit 1994)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.6
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1994
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-vase
+        note: '"Sammlung Beyeler, Basel (seit 1994)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.6
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1997
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-vase
+        note: '"Beyeler-Stiftung, Basel (seit 1997)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.6
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

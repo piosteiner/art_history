@@ -12,7 +12,8 @@ creator: peter-paul-rubens
 created: 1617
 materials: [oil paint, panel]
 dimensions: [74, 103.5]
-institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1954.1
 wikidata_id: Q111817139
 metadata:
   sources: [Wikidata Q111817139 (retrieved 2026-12-09)]
@@ -28,6 +29,212 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Rubens_-_Decius_Mus_consulting_the_Auspices,_1617.jpg
     license: Public domain
     credit: Peter Paul Rubens
+provenance:
+  - owner: person/elliger-hollingius
+    ended: 1775-07-26
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"Sammlung Elliger & Hollingius"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/de-winter-s
+    role: agent
+    numbers:
+      - kind: lot
+        number: "268"
+    acquired: 1775-07-26
+    ended: 1775-07-26
+    method: auction
+    label: Auktion Elliger & Hollingius
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: "\"Auktion Elliger & Hollingius, De Winter's, Amsterdam, 26. Juli 1775, Nr. 268\""
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/reverend-j-gurbell
+    ended: 1833
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"Sammlung Reverend J. Gurbell, London"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/christie-manson-woods-ltd
+    role: agent
+    acquired: 1833
+    ended: 1833
+    method: auction
+    place: london
+    label: Auktion Gurbell, Christie and Mason
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"Auktion Gurbell, Christie and Mason, London, 1833"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/lane-davis
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"Sammlung Lane Davis, London"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oscar-huldschinsky
+    ended: 1928-05-10/1928-05-11
+    place: berlin
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"Sammlung Oscar Huldschinsky, Berlin"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/cassirer-helbing
+    role: agent
+    numbers:
+      - kind: lot
+        number: "27"
+    acquired: 1928-05-10/1928-05-11
+    ended: 1928-05-10/1928-05-11
+    method: auction
+    label: Auktion Huldschinsky
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"Auktion Huldschinsky, Cassirer & Helbing, Berlin, 10.–11. Mai 1928, Nr. 27"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/frederik-muller-cie
+    role: agent
+    numbers:
+      - kind: lot
+        number: "20"
+    acquired: 1930-12-09
+    ended: 1930-12-09
+    method: auction
+    place: amsterdam
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"Auktion Frederik Muller, Amsterdam, 9. Dezember 1930, Nr. 20, an Dr. Alexander von Frey, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/alexander-von-frey
+    role: agent
+    acquired: 1930-12-09
+    method: auction
+    direct: true
+    place: paris
+    label: probably on behalf of Ludolf Rosenheim, Berlin
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"an Dr. Alexander von Frey, Paris, wahrscheinlich im Auftrag von Ludolf Rosenheim, Berlin"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/ludolf-rosenheim
+    acquired: 1930-12-09
+    certainty: probable
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"wahrscheinlich im Auftrag von Ludolf Rosenheim, Berlin"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/graphisches-kabinett-bremen
+    role: agent
+    acquired: 1931
+    place: bremen
+    label: on consignment? (source's question mark)
+    certainty: probable
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"Graphisches Kabinett Bremen, 1931 (in Kommission?)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/hamburger-kunsthalle
+    role: custodian
+    acquired: 1931
+    ended: 1931
+    label: on loan, offered for sale in vain
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"Leihgabe in der Hamburger Kunsthalle, vergeblich zum Kauf angeboten, 1931"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/wilhelm-kisskalt
+    acquired: 1932
+    label: Geheimrat; recorded 1932
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"Geheimrat Wilhelm Kisskalt, München, 1932"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/allianz-versicherungsgesellschaft
+    ended: 1933
+    label: gave it to Reich Minister of Economics Kurt Schmitt
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"Versicherungsgesellschaft Allianz, als Geschenk an den Reichswirtschaftsminister Kurt Schmitt, 1933"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/kurt-schmitt
+    acquired: 1933
+    method: gift
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"als Geschenk an den Reichswirtschaftsminister Kurt Schmitt, 1933"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/frederic-a-stern
+    acquired: 1940
+    label: 1940 (?)
+    certainty: probable
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"Frederic A. Stern, New York, 1940 (?)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/kunsthandel-ag
+    role: dealer
+    place: lucerne
+    label: Julius W. Böhler
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"Kunsthandel A.-G., Luzern, Julius W. Böhler"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1954
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"ebenda erworben 1954"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11226/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

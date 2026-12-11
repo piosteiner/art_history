@@ -10,6 +10,47 @@ inventory_number: Im 1524
 wikidata_id: Q94636817
 metadata:
   sources: [Wikidata Q94636817 (retrieved 2026-12-09)]
+provenance:
+  - owner: person/paul-guillaume
+    role: dealer
+    ended: 1933
+    place: paris
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=163
+        note: '"1933 Erworben bei Paul Guillaume, Paris, von Karl Im Obersteg"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1524
+        accessed: 2026-12-10
+  - owner: person/karl-im-obersteg
+    acquired: 1933
+    method: purchase
+    direct: true
+    place: paris
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=163
+        note: '"1933 Erworben bei Paul Guillaume, Paris, von Karl Im Obersteg"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1524
+        accessed: 2026-12-10
+  - owner: institution/sammlung-im-obersteg
+    label: Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=163
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1524
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 2004
+    method: transfer
+    label: deposit (Depositum) of the Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=163
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel, 2004"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1524
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

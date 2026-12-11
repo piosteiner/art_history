@@ -28,6 +28,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Sisley_-_Die_Kirche_von_Moret_im_Morgengrauen.jpeg
     license: Public domain
     credit: Alfred Sisley
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1973
+    method: gift
+    label: Schenkung von Dr. Herbert und Charlotte Wolfer-de Armas
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/10837/
+        note: '"Kunst Museum Winterthur, Schenkung von Dr. Herbert und Charlotte Wolfer-de Armas, 1973"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   parent:
     - accessed: 2026-12-09

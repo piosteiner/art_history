@@ -6,6 +6,68 @@ institution: kunstmuseum-st-gallen
 wikidata_id: Q94663002
 metadata:
   sources: [Wikidata Q94663002 (retrieved 2026-12-09)]
+provenance:
+  - owner: person/de-carcenac
+    numbers:
+      - kind: lot
+        number: "164"
+    acquired: 1864
+    method: auction
+    place: paris
+    price:
+      amount: 655
+      currency: FRF
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Nachlassverkauf Eugène Delacroix, Nr. 164, 1864; Sammlung de Carcenac, Paris, aus dem Nachlassverkauf erworben, 1864, Ffr. 655"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 64, G 1974.1
+        accessed: 2026-12-10
+  - owner: person/vautier
+    acquired: 1926
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Sammlung Vautier, 1926"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 64, G 1974.1
+        accessed: 2026-12-10
+  - owner: person/carl-werner
+    acquired: 1963
+    acquired_label: "[1963]"
+    place: lugano
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Sammlung Dr. Carl Werner, Lugano-Castagnola, [1963]"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 64, G 1974.1
+        accessed: 2026-12-10
+  - owner: institution/kunsthandlung-fritz-und-peter-nathan
+    role: dealer
+    acquired: 1972
+    acquired_label: "[1972]"
+    ended: 1973
+    place: zurich
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Galerie Fritz und Peter Nathan, Zürich, [1972]–1973"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 64, G 1974.1
+        accessed: 2026-12-10
+  - owner: institution/ernst-schurpf-stiftung
+    acquired: 1973
+    method: purchase
+    place: st-gallen
+    label: "co-owner: Marie Müller-Guarnieri-Stiftung (half)"
+    price:
+      amount: 153000
+      currency: CHF
+      note: half each with the Marie Müller-Guarnieri-Stiftung
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: "\"Ankauf Ernst Schürpf Stiftung und Marie Müller-Guarnieri-Stiftung bei Dr. Peter Nathan, Zürich, 1973, CHF 153'000 (je hälftiger Anteil)\""
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 64, G 1974.1
+        accessed: 2026-12-10
 sources:
   creator:
     - accessed: 2026-12-09

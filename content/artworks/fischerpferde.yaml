@@ -10,6 +10,15 @@ web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?wer
 wikidata_id: Q135645786
 metadata:
   sources: [Wikidata Q135645786 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/kunstmuseum-luzern
+    acquired: 1936
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=1274
+        note: '"Kunstmuseum Luzern | Eingangsjahr:1936"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

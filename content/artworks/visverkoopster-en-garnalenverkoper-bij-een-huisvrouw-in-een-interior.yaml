@@ -20,6 +20,7 @@ materials: [oil paint, panel]
 dimensions: [53, 43.5]
 institution: kunstmuseum-st-gallen
 web_url: https://archive.org/details/gri_33125001303870/page/n73
+on_loan: true
 wikidata_id: Q80410450
 metadata:
   sources: [Wikidata Q80410450 (retrieved 2026-12-09)]
@@ -28,6 +29,133 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Quirijn_van_Brekelenkam_-_Fish_seller_and_shrimp_seller_with_a_housewife_in_an_interior.jpg
     license: Public domain
     credit: Quirijn van Brekelenkam
+provenance:
+  - owner: person/m-v-noort
+    numbers:
+      - kind: lot
+        number: "1"
+    ended: 1845-04-29
+    place: leiden
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Werkliste_Schenkung_Krueppel-Staerk__Gemaelde__23.4.2023.pdf
+        note: '"M. v. Noort sale, Leiden, 29.4.1845, Lot 1"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste Krüppel-Stärk 2023, p. 11, Nachlassinventar KGEM 14 (BAK-Kategorie B)
+        accessed: 2026-12-10
+  - owner: person/john-charles-robinson
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Werkliste_Schenkung_Krueppel-Staerk__Gemaelde__23.4.2023.pdf
+        note: '"Sir J. Charles Robinson collection"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste Krüppel-Stärk 2023, p. 11, Nachlassinventar KGEM 14 (BAK-Kategorie B)
+        accessed: 2026-12-10
+  - owner: person/richmond
+    acquired: 1876 or later
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Werkliste_Schenkung_Krueppel-Staerk__Gemaelde__23.4.2023.pdf
+        note: '"Collection Richmond, nach 1876"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste Krüppel-Stärk 2023, p. 11, Nachlassinventar KGEM 14 (BAK-Kategorie B)
+        accessed: 2026-12-10
+  - owner: institution/h-katz-gallery
+    role: dealer
+    acquired: 1956
+    place: the-hague
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Werkliste_Schenkung_Krueppel-Staerk__Gemaelde__23.4.2023.pdf
+        note: '"H. Katz Gallery, Den Haag, 1956"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste Krüppel-Stärk 2023, p. 11, Nachlassinventar KGEM 14 (BAK-Kategorie B)
+        accessed: 2026-12-10
+  - owner: institution/sotheby-s
+    role: agent
+    numbers:
+      - kind: lot
+        number: "109"
+    acquired: 1960-03-23
+    ended: 1960-03-23
+    method: auction
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Werkliste_Schenkung_Krueppel-Staerk__Gemaelde__23.4.2023.pdf
+        note: "\"Auktion Sotheby's, 23.3.1960, Lot 109\""
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste Krüppel-Stärk 2023, p. 11, Nachlassinventar KGEM 14 (BAK-Kategorie B)
+        accessed: 2026-12-10
+  - owner: institution/kunsthandel-j-r-bier
+    role: dealer
+    acquired: 1962
+    place: haarlem
+    label: "check: Kunsthandel J. R. Bier = De Bier Gallery, Haarlem?"
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Werkliste_Schenkung_Krueppel-Staerk__Gemaelde__23.4.2023.pdf
+        note: '"De Bier Gallery, Haarlem, 1962"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste Krüppel-Stärk 2023, p. 11, Nachlassinventar KGEM 14 (BAK-Kategorie B)
+        accessed: 2026-12-10
+  - owner: institution/brod-gallery
+    role: dealer
+    acquired: 1966
+    place: london
+    label: "check: Brod Gallery = Alfred Brod Gallery, London?"
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Werkliste_Schenkung_Krueppel-Staerk__Gemaelde__23.4.2023.pdf
+        note: '"Alfred Brod Gallery, London, 1966"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste Krüppel-Stärk 2023, p. 11, Nachlassinventar KGEM 14 (BAK-Kategorie B)
+        accessed: 2026-12-10
+  - owner: institution/kunsthaus-lempertz
+    role: agent
+    numbers:
+      - kind: lot
+        number: "17"
+      - kind: other
+        number: Auktion 509
+    acquired: 1970-05-21
+    ended: 1970-05-23
+    method: auction
+    place: cologne
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Werkliste_Schenkung_Krueppel-Staerk__Gemaelde__23.4.2023.pdf
+        note: '"Auktion Lempertz, Köln, Auktion 509, Alte Kunst […], 21.–23.5.1970, Lot 17, Taf. 27, Gesamtpreis DM 60’662.50"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste Krüppel-Stärk 2023, p. 11, Nachlassinventar KGEM 14 (BAK-Kategorie B)
+        accessed: 2026-12-10
+  - owner: person/maria-and-johannes-kruppel-stark
+    acquired: 1970-05-21
+    ended: 2018-05-02
+    method: auction
+    price:
+      amount: 60662.5
+      currency: DEM
+      note: Gesamtpreis
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Werkliste_Schenkung_Krueppel-Staerk__Gemaelde__23.4.2023.pdf
+        note: '"Sammlung Maria und Johannes Krüppel‐Stärk, Vilters, 21.5.1970 –2.5.2018"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste Krüppel-Stärk 2023, p. 11, Nachlassinventar KGEM 14 (BAK-Kategorie B)
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-st-gallen
+    role: custodian
+    acquired: 2016-05-23
+    ended: 2018-05-02
+    method: transfer
+    place: st-gallen
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Werkliste_Schenkung_Krueppel-Staerk__Gemaelde__23.4.2023.pdf
+        note: '"Überführung ins Kunstmuseum St.Gallen, 23.5.2016"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste Krüppel-Stärk 2023, p. 11, Nachlassinventar KGEM 14 (BAK-Kategorie B)
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-st-gallen
+    acquired: 2018-05-02
+    method: gift
+    place: st-gallen
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Werkliste_Schenkung_Krueppel-Staerk__Gemaelde__23.4.2023.pdf
+        note: '"Schenkung Maria und Johannes Krüppel‐Stärk an das Kunstmuseum St.Gallen, 2.5.2018"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste Krüppel-Stärk 2023, p. 11, Nachlassinventar KGEM 14 (BAK-Kategorie B)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

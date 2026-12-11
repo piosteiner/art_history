@@ -14,6 +14,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Genfersee_von_Chexbres_aus_-_1904.jpeg
     license: Public domain
     credit: Ferdinand Hodler
+provenance:
+  - owner: institution/mcba-lausanne
+    acquired: 1904
+    method: purchase
+    sources:
+      - url: https://www.mcba.ch/collection/le-lac-leman-vu-de-chexbres/
+        note: '"Acquisition, 1904"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

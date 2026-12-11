@@ -20,6 +20,23 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Cycladic_idole-MAHG_6148-P8050415-gradient.jpg
     license: Public domain
     credit: Rama
+provenance:
+  - owner: person/daniel-baud-bovy
+    acquired: 1911
+    method: find
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/statuette/006148
+        note: '"trouvé à Amorgos par M. D. Baud-Bovy; Daniel Baud-Bovy; 1911"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1912
+    method: purchase
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/statuette/006148
+        note: '"Achat, 1912"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

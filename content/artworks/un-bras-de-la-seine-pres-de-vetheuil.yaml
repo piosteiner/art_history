@@ -13,6 +13,85 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Un_Bras_de_la_Seine_pr%C3%A8s_de_V%C3%A9theuil.jpg
     license: Public domain
     credit: Claude Monet
+provenance:
+  - owner: artist/claude-monet
+    ended: 1878
+    method: creation
+    place: vetheuil
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/BAK_Projekt_Hendel_Werkliste_2020.pdf
+        note: '"Atelier Claude Monet, Vétheuil, Verkauf durch Künstler, 1878"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Hendel Werkliste 2020, Monet, G 2001.4 (also Sturzenegger Werkliste 2021)
+        accessed: 2026-12-10
+  - owner: person/alexandre-berthier-prince-de-wagram
+    ended: 1918
+    method: purchase
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/BAK_Projekt_Hendel_Werkliste_2020.pdf
+        note: '"Sammlung Alexandre Berthier, 4e Prince de Wagram, bis 1918"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Hendel Werkliste 2020, Monet, G 2001.4 (also Sturzenegger Werkliste 2021)
+        accessed: 2026-12-10
+  - owner: person/pearson
+    ended: 1927-10-18
+    place: paris
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/BAK_Projekt_Hendel_Werkliste_2020.pdf
+        note: '"Sammlung Pearson, Paris, bis 18.10.1927"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Hendel Werkliste 2020, Monet, G 2001.4 (also Sturzenegger Werkliste 2021)
+        accessed: 2026-12-10
+  - owner: institution/cassirer-helbing
+    role: agent
+    numbers:
+      - kind: lot
+        number: "50"
+    acquired: 1927-10-18
+    ended: 1927-10-18
+    method: auction
+    place: berlin
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/BAK_Projekt_Hendel_Werkliste_2020.pdf
+        note: "\"Auktion Kunstsalon Paul Cassirer, Berlin / Hugo Helbing, München, Sammlung Pearson, Paris: französische Meister, Berlin, 18.10.1927, Lot 50, Taf. XXXVII, Zuschlag RM 20'000 + 15 % Aufgeld\""
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Hendel Werkliste 2020, Monet, G 2001.4 (also Sturzenegger Werkliste 2021)
+        accessed: 2026-12-10
+  - owner: person/eduard-sturzenegger
+    acquired: 1927-10-18
+    ended: 1932
+    method: auction
+    place: st-gallen
+    price:
+      amount: 20000
+      currency: RM
+      note: hammer price + 15 % premium
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/BAK_Projekt_Hendel_Werkliste_2020.pdf
+        note: '"Privatsammlung Eduard Sturzenegger, 18.10.1927–1932"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Hendel Werkliste 2020, Monet, G 2001.4 (also Sturzenegger Werkliste 2021)
+        accessed: 2026-12-10
+  - owner: person/emma-lina-hendel
+    acquired: 1932
+    ended: 1999
+    method: inheritance
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/BAK_Projekt_Hendel_Werkliste_2020.pdf
+        note: '"Sammlung Emma Lina Hendel [durch Erbgang frühestens] seit 1932–1999"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Hendel Werkliste 2020, Monet, G 2001.4 (also Sturzenegger Werkliste 2021)
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-st-gallen
+    acquired: 1999
+    method: bequest
+    place: st-gallen
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/BAK_Projekt_Hendel_Werkliste_2020.pdf
+        note: '"Vermächtnis Emma Lina Hendel an das Kunstmuseum St.Gallen, 1999"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Hendel Werkliste 2020, Monet, G 2001.4 (also Sturzenegger Werkliste 2021)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

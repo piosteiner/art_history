@@ -13,7 +13,7 @@ created: 1874
 materials: [oil paint, canvas]
 dimensions: [80.5, 65]
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
-inventory_number: OR22
+inventory_number: OR 22
 web_url: https://kmw.zetcom.net/de/collection/item/15451/
 wikidata_id: Q111153293
 metadata:
@@ -23,6 +23,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:The_Artist%E2%80%99s_Daughter_Louise.jpg
     license: Public domain
     credit: Albert Anker
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1929
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/15451/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1929"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

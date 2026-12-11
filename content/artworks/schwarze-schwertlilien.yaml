@@ -13,6 +13,7 @@ created: 1928
 materials: [oil paint, canvas]
 institution: kirchner-museum-davos
 web_url: https://beckmann-gemaelde.org/285-schwarze-schwertlilien
+on_loan: true
 wikidata_id: Q131913342
 metadata:
   sources: [Wikidata Q131913342 (retrieved 2026-12-09)]
@@ -28,6 +29,78 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Beckmann_-_Tiedemann,_0285.jpg
     license: Public domain
     credit: Max Beckmann
+provenance:
+  - owner: artist/max-beckmann
+    acquired: 1928
+    method: creation
+    place: berlin
+    sources:
+      - url: https://kirchnermuseum.ch/fileadmin/user_upload/kirchnermuseum.ch/web/Provenienzforschung/PDF_AnhaengeSchlussbericht_Provenienzforschung__Deutsch_.pdf
+        note: '"Ab 1928 Atelier Max Beckmann, Berlin"'
+        source: kirchner-museum-davos-schlussbericht-provenienzforschung-201
+        locator: Anhang 1, no. 1 (KMD Id. 76801, Kategorie A)
+        accessed: 2026-12-10
+  - owner: person/minna-beckmann-tube
+    acquired: 1930 or earlier
+    ended: 1950
+    sources:
+      - url: https://kirchnermuseum.ch/fileadmin/user_upload/kirchnermuseum.ch/web/Provenienzforschung/PDF_AnhaengeSchlussbericht_Provenienzforschung__Deutsch_.pdf
+        note: '"Mind. 1930-1949, wahrscheinlich 1950 Minna Beckmann-Tube, Gauting/Berlin"'
+        source: kirchner-museum-davos-schlussbericht-provenienzforschung-201
+        locator: Anhang 1, no. 1 (KMD Id. 76801, Kategorie A)
+        accessed: 2026-12-10
+  - owner: person/mathilde-quappi-beckmann
+    acquired: 1950
+    ended: 1953-03-30
+    sources:
+      - url: https://kirchnermuseum.ch/fileadmin/user_upload/kirchnermuseum.ch/web/Provenienzforschung/PDF_AnhaengeSchlussbericht_Provenienzforschung__Deutsch_.pdf
+        note: '"1950-30.03.1953 Mathilde "Quappi" Beckmann"'
+        source: kirchner-museum-davos-schlussbericht-provenienzforschung-201
+        locator: Anhang 1, no. 1 (KMD Id. 76801, Kategorie A)
+        accessed: 2026-12-10
+  - owner: institution/stuttgarter-kunstkabinett-roman-norbert-ketterer
+    role: dealer
+    acquired: 1953-03-30
+    ended: 2002
+    method: purchase
+    place: stuttgart
+    label: Roman Norbert Ketterer (person/roman-norbert-ketterer) and his firm
+    sources:
+      - url: https://kirchnermuseum.ch/fileadmin/user_upload/kirchnermuseum.ch/web/Provenienzforschung/PDF_AnhaengeSchlussbericht_Provenienzforschung__Deutsch_.pdf
+        note: "\"30.03.1953-2002 Roman Norbert Ketterer/Stuttgarter Kunstkabinett, Stuttgart/Campione d'Italia/Lugano\""
+        source: kirchner-museum-davos-schlussbericht-provenienzforschung-201
+        locator: Anhang 1, no. 1 (KMD Id. 76801, Kategorie A)
+        accessed: 2026-12-10
+  - owner: person/rosemarie-ketterer
+    acquired: 2002
+    ended: 2011
+    method: inheritance
+    label: method not stated
+    sources:
+      - url: https://kirchnermuseum.ch/fileadmin/user_upload/kirchnermuseum.ch/web/Provenienzforschung/PDF_AnhaengeSchlussbericht_Provenienzforschung__Deutsch_.pdf
+        note: '"2002-2011 Rosemarie Ketterer, Lugano/Thun"'
+        source: kirchner-museum-davos-schlussbericht-provenienzforschung-201
+        locator: Anhang 1, no. 1 (KMD Id. 76801, Kategorie A)
+        accessed: 2026-12-10
+  - owner: institution/rosemarie-ketterer-stiftung
+    acquired: 2011
+    sources:
+      - url: https://kirchnermuseum.ch/fileadmin/user_upload/kirchnermuseum.ch/web/Provenienzforschung/PDF_AnhaengeSchlussbericht_Provenienzforschung__Deutsch_.pdf
+        note: '"Dauerleihgabe Rosemarie Ketterer-Stiftung"'
+        source: kirchner-museum-davos-schlussbericht-provenienzforschung-201
+        locator: Anhang 1, no. 1 (KMD Id. 76801, Kategorie A)
+        accessed: 2026-12-10
+  - owner: institution/kirchner-museum-davos
+    role: custodian
+    acquired: 2011
+    method: transfer
+    label: permanent loan
+    sources:
+      - url: https://kirchnermuseum.ch/fileadmin/user_upload/kirchnermuseum.ch/web/Provenienzforschung/PDF_AnhaengeSchlussbericht_Provenienzforschung__Deutsch_.pdf
+        note: '"Seit 2011 Kirchner Museum Davos, Stiftung Rosemarie Ketterer"'
+        source: kirchner-museum-davos-schlussbericht-provenienzforschung-201
+        locator: Anhang 1, no. 1 (KMD Id. 76801, Kategorie A)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

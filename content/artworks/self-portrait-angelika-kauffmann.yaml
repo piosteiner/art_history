@@ -41,6 +41,7 @@ creator: angelika-kauffmann
 created: 1780
 materials: [oil paint, canvas]
 institution: bundner-kunstmuseum
+on_loan: true
 wikidata_id: Q23037312
 metadata:
   sources: [Wikidata Q23037312 (retrieved 2026-12-09)]
@@ -56,6 +57,56 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Angelika_Kauffmann_Selbstbildnis_mit_B%C3%BCste_der_Minerva_1780.jpg
     license: Public domain
     credit: Angelica Kauffmann
+provenance:
+  - owner: artist/angelika-kauffmann
+    acquired: c. 1784
+    method: creation
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=5
+        note: '"Angelika Kauffmann, ca. 1784"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 5, Inv. 321.000.1945
+        accessed: 2026-12-10
+  - owner: person/landammann-seiler
+    acquired: c. 1845 or earlier
+    certainty: probable
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=5
+        note: '"Landammann Seiler in Wil, ggf. um oder vor 1845"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 5, Inv. 321.000.1945
+        accessed: 2026-12-10
+  - owner: person/bertsch
+    ended: 1940-01/1945-05
+    ended_label: c. 1945 – 3 – May 1945
+    place: lausanne
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=5
+        note: '"Bertsch, Lausanne, bis etwa März/Mai 1945"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 5, Inv. 321.000.1945
+        accessed: 2026-12-10
+  - owner: institution/gottfried-keller-stiftung
+    acquired: 1945
+    method: purchase
+    label: method not stated
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=5
+        note: '"Depositum der Gottfried Keller-Stiftung, Bundesamt für Kultur, Bern"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 5, Inv. 321.000.1945
+        accessed: 2026-12-10
+  - owner: institution/bundner-kunstmuseum
+    role: custodian
+    acquired: 1945
+    method: transfer
+    place: chur
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=5
+        note: '"Bündner Kunstmuseum, 1945, Depositum der Gottfried Keller-Stiftung, Bundesamt für Kultur, Bern"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 5, Inv. 321.000.1945
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

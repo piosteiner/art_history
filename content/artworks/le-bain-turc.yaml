@@ -23,6 +23,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Le_Bain_turc_-_F%C3%A9lix_Edouard_Vallotton.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1977
+    method: purchase
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/le-bain-turc/1977-0329
+        note: '"Achat, 1977"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

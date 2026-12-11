@@ -12,6 +12,7 @@ created: 1881
 materials: [oil paint, canvas]
 dimensions: [56, 42.5]
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: OR 28
 web_url: https://kmw.zetcom.net/de/collection/item/17667/
 wikidata_id: Q125966249
 metadata:
@@ -21,6 +22,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Albert_Anker_-_Schulknabe.jpg
     license: Public domain
     credit: Albert Anker
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1940
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/17667/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1940"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

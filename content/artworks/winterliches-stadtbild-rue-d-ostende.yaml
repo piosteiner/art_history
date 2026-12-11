@@ -7,9 +7,37 @@ dimensions: [47.5, 42.5]
 institution: kunstmuseum-luzern
 inventory_number: G 725x
 web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3858
+on_loan: true
 wikidata_id: Q135646576
 metadata:
   sources: [Wikidata Q135646576 (retrieved 2026-12-09)]
+provenance:
+  - owner: person/albert-goffin
+    ended: 1958
+    place: brussels
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3858
+        note: '"Albert Goffin, Brüssel"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/stadt-luzern
+    acquired: 1958
+    method: bequest
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3858
+        note: '"Stadt Luzern 1958 … gelangte 1958 mit den anderen Werken seiner Kunstsammlung als Erbschaft des Albert Goffin (1877-1958) in den Besitz der Stadt Luzern"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 1961-02
+    place: lucerne
+    label: deposit of the City of Lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=3858
+        note: '"Depositum im Kunstmuseum Luzern, Februar 1961"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

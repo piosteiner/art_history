@@ -19,13 +19,13 @@ names:
     sources:
       - accessed: 2026-12-09
         wikidata: Q18603114
-creator: borsch-supan-jahnig-1973
+creator: caspar-david-friedrich
 created: 1810s
 created_span: uncertain
 materials: [oil paint, canvas]
 dimensions: [45, 33]
-institution: sammlung-oskar-reinhart-am-romerholz
-inventory_number: "161"
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: OR 164
 wikidata_id: Q18603114
 metadata:
   sources: [Wikidata Q18603114 (retrieved 2026-12-09)]
@@ -34,6 +34,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Stadt_bei_Mondaufgang_(ca.1817).jpg
     license: Public domain
     credit: Caspar David Friedrich
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1931
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/17237/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1931"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

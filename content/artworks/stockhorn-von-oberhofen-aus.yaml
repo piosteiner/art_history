@@ -7,9 +7,21 @@ dimensions: [85.5, 109.4]
 institution: kunstmuseum-luzern
 inventory_number: L 2003.20x
 web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=9570
+on_loan: true
 wikidata_id: Q135646033
 metadata:
   sources: [Wikidata Q135646033 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 2003
+    place: lucerne
+    label: loan from an unnamed private collection
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=9570
+        note: '"Kunstmuseum Luzern, Leihgabe aus Privatbesitz | Eingangsjahr:2003"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

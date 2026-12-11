@@ -29,6 +29,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Sarcophage_for_a_child-MF_1361-P8190032.JPG
     license: Public domain
     credit: Rama
+provenance:
+  - owner: person/walther-fol
+    ended: 1871
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/cuve-de-sarcophage-denfant/mf-1361
+        note: '"Don de Walther Fol, 1871"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1871
+    method: gift
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/cuve-de-sarcophage-denfant/mf-1361
+        note: '"Don de Walther Fol, 1871"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

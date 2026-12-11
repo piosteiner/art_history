@@ -10,6 +10,7 @@ names:
 creator: arnold-bocklin
 dimensions: [103, 150]
 institution: kunstmuseum-bern
+inventory_number: G 0052
 wikidata_id: Q135688757
 metadata:
   sources: [Wikidata Q135688757 (retrieved 2026-12-09)]
@@ -18,6 +19,34 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:B%C3%B6cklin_Die_Meerestille.jpg
     license: Public domain
     credit: Arnold Böcklin
+provenance:
+  - owner: artist/arnold-bocklin
+    acquired: 1886
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/79237/
+        note: '"1886 Arnold Böcklin (...) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/fritz-gurlitt
+    role: dealer
+    acquired: 1886
+    ended: 1892
+    method: purchase
+    place: berlin
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/79237/
+        note: '"1886 – 1892 Fritz Gurlitt (*03.10.1854, Wien, †08.02.1893, Thonberg bei Leipzig), Berlin [Kunsthändler:in], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1892
+    method: purchase
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/79237/
+        note: '"seit 1892 Kunstmuseum Bern, Bern [Museum], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   creator:
     - accessed: 2026-12-09

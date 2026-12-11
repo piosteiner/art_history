@@ -22,6 +22,149 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Corot_-_Die_Br%C3%BCcke_von_Mantes,_um_1855-60.png
     license: Public domain
     credit: Jean-Baptiste Camille Corot
+provenance:
+  - owner: person/jules-paton
+    ended: 1883-04-24
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11324/
+        note: '"Sammlung Jules Paton"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "37"
+    acquired: 1883-04-24
+    ended: 1883-04-24
+    method: auction
+    place: paris
+    label: Auktion Paton ('Le pont')
+    price:
+      amount: 2050
+      currency: FRF
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11324/
+        note: '"Auktion Paton, Hôtel Drouot, Paris, 24. April 1883, Nr. 37 (Le pont), für 2050 Francs"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/bernheim-jeune
+    role: dealer
+    label: still in 1892
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11324/
+        note: '"Galerie Bernheim-Jeune, noch 1892"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/gustave-gouspy
+    ended: 1898-03-30
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11324/
+        note: '"Sammlung Gustave Gouspy"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "4"
+    acquired: 1898-03-30
+    ended: 1898-03-30
+    method: auction
+    place: paris
+    label: Auktion Gouspy ('Le pont de Poissy')
+    price:
+      amount: 3950
+      currency: FRF
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11324/
+        note: '"Auktion Gouspy, Hôtel Drouot, Paris, 30. März 1898, Nr. 4 (Le pont de Poissy), für 3950 Francs"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/f-gerard
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11324/
+        note: '"F. Gérard"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: artist/edgar-degas
+    acquired: before 1905
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11324/
+        note: '"Sammlung Edgar Degas, Paris, vor 1905"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/galerie-georges-petit
+    role: agent
+    numbers:
+      - kind: lot
+        number: "16"
+    acquired: 1918-03-26/1918-03-27
+    ended: 1918-03-26/1918-03-27
+    method: auction
+    place: paris
+    label: Auktion Degas
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11324/
+        note: '"Auktion Degas, Galerie Georges Petit, Paris, 26.–27. März 1918, Nr. 16, an Kunsthandlung Trotti et Cie, Paris, für 20 500 Francs"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/trotti-co
+    role: dealer
+    acquired: 1918-03-26/1918-03-27
+    method: auction
+    direct: true
+    place: paris
+    price:
+      amount: 20500
+      currency: FRF
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11324/
+        note: '"an Kunsthandlung Trotti et Cie, Paris, für 20 500 Francs"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/wilhelm-hansen
+    acquired: 1918
+    place: copenhagen
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11324/
+        note: '"Sammlung Wilhelm Hansen, Kopenhagen, ab 1918"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1923
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11324/
+        note: '"ebenda erworben 1923"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11324/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

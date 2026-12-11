@@ -19,6 +19,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Mosaic_of_a_pastoral_scene-Inv_27747-P8190048.JPG
     license: Public domain
     credit: Rama
+provenance:
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1989
+    method: purchase
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/mosaique/027747
+        note: '"Achat, 1989"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

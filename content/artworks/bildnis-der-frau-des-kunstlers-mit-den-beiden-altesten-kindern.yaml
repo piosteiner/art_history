@@ -53,6 +53,26 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Retrato_de_la_esposa_del_artista_con_sus_dos_hijos,_por_Hans_Holbein_el_Joven.jpg
     license: Public domain
     credit: Hans Holbein the Younger
+provenance:
+  - owner: institution/amerbach-kabinett
+    ended: 1662
+    place: basel
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/979/
+        note: '"Kunstmuseum Basel, Amerbach-Kabinett, 1662"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 325
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1662
+    place: basel
+    label: with the Amerbach-Kabinett
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/979/
+        note: '"Kunstmuseum Basel, Amerbach-Kabinett, 1662"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 325
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

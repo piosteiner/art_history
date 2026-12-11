@@ -5,7 +5,6 @@ creator: paul-signac
 created: 1887
 materials: [oil paint, canvas]
 dimensions: [46, 65.5]
-institution: kunstmuseum-bern
 web_url: https://gurlitt.kunstmuseumbern.ch/en/collection/item/157346
 wikidata_id: Q110038400
 metadata:
@@ -15,6 +14,143 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Signac_-_Quai_de_Clichy._Temps_gris,_lot.13.jpg
     license: Public domain
     credit: Paul Signac
+provenance:
+  - owner: artist/paul-signac
+    acquired: 1887
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157346/
+        note: '"1887 – o. D. Paul Signac (*11.11.1863, Paris, †15.08.1935, Paris) (Künstler/-in)"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: also archived Gurlitt database page https://web.archive.org/web/https://gurlitt.kunstmuseumbern.ch/de/collection/item/157346/
+        accessed: 2026-12-10
+  - owner: person/marie
+    method: exchange
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157346/
+        note: '"o. D. Marié, Tausch"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: also archived Gurlitt database page https://web.archive.org/web/https://gurlitt.kunstmuseumbern.ch/de/collection/item/157346/
+        accessed: 2026-12-10
+  - owner: person/delaporte
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157346/
+        note: '"o. D. Delaporte, Malmaison"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: also archived Gurlitt database page https://web.archive.org/web/https://gurlitt.kunstmuseumbern.ch/de/collection/item/157346/
+        accessed: 2026-12-10
+  - owner: person/felix-feneon
+    acquired: 1925
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157346/
+        note: '"1925 – o. D. Félix Fénéon (*22.06.1861, Turin, †29.02.1944, Châtenay-Malabry), Paris"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: also archived Gurlitt database page https://web.archive.org/web/https://gurlitt.kunstmuseumbern.ch/de/collection/item/157346/
+        accessed: 2026-12-10
+  - owner: institution/galerie-george-bernheim
+    role: dealer
+    ended: 1927
+    ended_label: 1927 [1929]
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157346/
+        note: '"o. D. – 1927 [1929] Galerie George Bernheim, Paris (Kunsthandel)"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: also archived Gurlitt database page https://web.archive.org/web/https://gurlitt.kunstmuseumbern.ch/de/collection/item/157346/
+        accessed: 2026-12-10
+  - owner: person/gaston-prosper-levy
+    acquired: 1927
+    ended: October 1940 or later
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157346/
+        note: '"1927 – frühestens 10.1940 Gaston Prosper Lévy (*1893, Tours, †1977, San Remo) (Sammler/-in)"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: also archived Gurlitt database page https://web.archive.org/web/https://gurlitt.kunstmuseumbern.ch/de/collection/item/157346/
+        accessed: 2026-12-10
+  - owner: institution/deutsches-reich-militarverwaltung-frankreich-1940-1944
+    role: possessor
+    acquired: October 1940 or later
+    method: confiscation
+    certainty: probable
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157346/
+        note: '"wohl frühestens 10.1940 – o. D. Deutsches Reich. Militärverwaltung Frankreich 1940 - 1944 , Beschlagnahme"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: also archived Gurlitt database page https://web.archive.org/web/https://gurlitt.kunstmuseumbern.ch/de/collection/item/157346/
+        accessed: 2026-12-10
+  - owner: institution/galerie-raphael-gerard
+    role: dealer
+    numbers:
+      - kind: stock
+        number: "22093"
+    acquired: 1943-08-24
+    ended: 1943-11-20
+    method: purchase
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157346/
+        note: '"24.08.1943 – 20.11.1943 Galerie Raphaël Gérard (*1932, †1946), Paris (Kunsthandel), Inv.-Nr. 22093, Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: also archived Gurlitt database page https://web.archive.org/web/https://gurlitt.kunstmuseumbern.ch/de/collection/item/157346/
+        accessed: 2026-12-10
+  - owner: person/marguerite-proton-de-la-chapelle
+    acquired: 1943-11-20
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157346/
+        note: '"20.11.1943 – o. D. Marguerite Proton de la Chapelle (*21.09.1893, Paris, †14.01.1976, Champdor), Paris"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: also archived Gurlitt database page https://web.archive.org/web/https://gurlitt.kunstmuseumbern.ch/de/collection/item/157346/
+        accessed: 2026-12-10
+  - owner: person/hildebrand-gurlitt
+    acquired: 1947-09-12 or earlier
+    ended: 1956-11-09
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157346/
+        note: '"spätestens 12.09.1947 – 09.11.1956 Hildebrand Gurlitt (*15.09.1895, Dresden, †09.11.1956, Oberhausen), Aschbach/Düsseldorf (Kunsthändler/-in)"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: also archived Gurlitt database page https://web.archive.org/web/https://gurlitt.kunstmuseumbern.ch/de/collection/item/157346/
+        accessed: 2026-12-10
+  - owner: person/helene-gurlitt
+    acquired: 1956-11-09
+    ended: 1968-01-31
+    method: inheritance
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157346/
+        note: '"09.11.1956 – 31.01.1968 Helene Gurlitt (*01.08.1895, Dresden, †31.01.1968, München), Düsseldorf/München (Kunsthändler/-in), Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: also archived Gurlitt database page https://web.archive.org/web/https://gurlitt.kunstmuseumbern.ch/de/collection/item/157346/
+        accessed: 2026-12-10
+  - owner: person/cornelius-gurlitt
+    acquired: 1968-01-31
+    ended: 2014-05-06
+    method: inheritance
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157346/
+        note: '"31.01.1968 – 06.05.2014 Cornelius Gurlitt (*28.12.1932, Hamburg, †06.05.2014, München), München/Salzburg (Erbe des Kunstbesitzes), Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: also archived Gurlitt database page https://web.archive.org/web/https://gurlitt.kunstmuseumbern.ch/de/collection/item/157346/
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 2014-05-06
+    ended: 2019-07-03
+    method: bequest
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157346/
+        note: '"06.05.2014 – 03.07.2019 Stiftung Kunstmuseum Bern (*1879), Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: also archived Gurlitt database page https://web.archive.org/web/https://gurlitt.kunstmuseumbern.ch/de/collection/item/157346/
+        accessed: 2026-12-10
+  - owner: person/heirs-of-gaston-prosper-levy
+    acquired: 2019-07-03
+    method: restitution
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157346/
+        note: '"03.07.2019 Erben nach Gaston Prosper Lévy, Restitution"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        locator: also archived Gurlitt database page https://web.archive.org/web/https://gurlitt.kunstmuseumbern.ch/de/collection/item/157346/
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

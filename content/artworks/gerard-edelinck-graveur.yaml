@@ -16,6 +16,22 @@ relationships:
       - accessed: 2026-12-09
         property: P180
         wikidata: Q114067228
+provenance:
+  - owner: person/f-a-zetter-collin
+    ended: 1916
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/28240-der-kupferstecher-grard-edelinck
+        note: '"Vermächtnis F.A. Zetter-Collin, 1916"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    acquired: 1916
+    method: bequest
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/28240-der-kupferstecher-grard-edelinck
+        note: '"Vermächtnis F.A. Zetter-Collin, 1916"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

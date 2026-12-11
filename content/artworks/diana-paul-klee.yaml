@@ -15,6 +15,133 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Diana,1931_-_Paul_Klee.jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: artist/paul-klee
+    ended: 1940
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/diana
+        note: '"beim Künstler 1939 in Kommission bei der Galerie Simon (Daniel-Henry Kahnweiler), Paris; seit 1939 bis mindestens 1941 in Kommission bei der Nierendorf Gallery, New York (bis 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.2
+        accessed: 2026-12-10
+  - owner: institution/galerie-simon
+    role: agent
+    acquired: 1939
+    ended: 1939
+    label: on commission
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/diana
+        note: '"beim Künstler 1939 in Kommission bei der Galerie Simon (Daniel-Henry Kahnweiler), Paris; seit 1939 bis mindestens 1941 in Kommission bei der Nierendorf Gallery, New York (bis 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.2
+        accessed: 2026-12-10
+  - owner: institution/nierendorf-gallery
+    role: agent
+    acquired: 1939
+    ended: 1941 or later
+    label: on commission
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/diana
+        note: '"beim Künstler 1939 in Kommission bei der Galerie Simon (Daniel-Henry Kahnweiler), Paris; seit 1939 bis mindestens 1941 in Kommission bei der Nierendorf Gallery, New York (bis 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.2
+        accessed: 2026-12-10
+  - owner: person/lily-klee
+    acquired: 1940
+    method: inheritance
+    place: bern
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/diana
+        note: '"Lily Klee, Bern (seit 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.2
+        accessed: 2026-12-10
+  - owner: person/henry-clifford
+    acquired: 1944 or earlier
+    ended: 1950 or later
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/diana
+        note: '"Mr. und Mrs. Henry Clifford, Radnor 1948 Dauerleihgabe an das Philadelphia Museum of Art (spätestens seit 1944 bis mindestens 1950)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.2
+        accessed: 2026-12-10
+  - owner: institution/philadelphia-museum-of-art
+    role: custodian
+    acquired: 1948
+    method: transfer
+    label: long-term loan
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/diana
+        note: '"Mr. und Mrs. Henry Clifford, Radnor 1948 Dauerleihgabe an das Philadelphia Museum of Art (spätestens seit 1944 bis mindestens 1950)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.2
+        accessed: 2026-12-10
+  - owner: institution/buchholz-gallery-curt-valentin
+    role: dealer
+    acquired: 1953 or earlier
+    place: new-york
+    label: Curt Valentin Gallery
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/diana
+        note: '"Curt Valentin Gallery, New York (spätestens seit 1953)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.2
+        accessed: 2026-12-10
+  - owner: person/gertrude-lenart-bernoudy
+    acquired: 1955
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/diana
+        note: '"Gertrude Lenart Bernoudy, St. Louis (seit 1955)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.2
+        accessed: 2026-12-10
+  - owner: institution/the-gertrude-bernoudy-trust
+    acquired: 1994
+    method: bequest
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/diana
+        note: '"The Gertrude Bernoudy Trust 9. Nov. 1994: Auktion bei Christie’s, New York (Lot 31) (seit 1994)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.2
+        accessed: 2026-12-10
+  - owner: institution/christie-manson-woods-ltd
+    role: agent
+    numbers:
+      - kind: lot
+        number: "31"
+    acquired: 1994-11-09
+    ended: 1994-11-09
+    method: auction
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/diana
+        note: '"The Gertrude Bernoudy Trust 9. Nov. 1994: Auktion bei Christie’s, New York (Lot 31) (seit 1994)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.2
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1994
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/diana
+        note: '"Sammlung Beyeler, Basel (seit 1994)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.2
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1994
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/diana
+        note: '"Beyeler-Stiftung, Basel (seit 1994)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.94.2
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

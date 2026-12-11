@@ -25,7 +25,7 @@ created: 1844
 materials: [oil paint, canvas]
 dimensions: [71, 97]
 institution: sammlung-oskar-reinhart-am-romerholz
-inventory_number: "1924.11"
+inventory_number: SOR1924.11
 web_url: https://www.bundessammlungen.ch/de/collection/item/11330/
 wikidata_id: Q91932353
 metadata:
@@ -35,6 +35,100 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Courbet_-_Le_hamac_-_Am_R%C3%B6merholz.jpg
     license: Public domain
     credit: Gustave Courbet
+provenance:
+  - owner: artist/gustave-courbet
+    method: creation
+    label: Atelier Gustave Courbet
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11330/
+        note: '"Atelier Gustave Courbet, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "2"
+    acquired: 1881-12-09
+    ended: 1881-12-09
+    method: auction
+    place: paris
+    label: Auktion Courbet
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11330/
+        note: '"Auktion Courbet, Hôtel Drouot, Paris, 9. Dezember 1881, Nr. 2, an Cusenier jeune"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/cusenier-jeune
+    acquired: 1881-12-09
+    ended: 1885-06-12
+    method: auction
+    direct: true
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11330/
+        note: '"an Cusenier jeune; Sammlung Cusenier, Doubs"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "8"
+    acquired: 1885-06-12
+    ended: 1885-06-12
+    method: auction
+    place: paris
+    label: anonymous sale
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11330/
+        note: '"anonyme Auktion, Hôtel Drouot, Paris, 12. Juni 1885, Nr. 8"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/alexandre-berthier-prince-de-wagram
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11330/
+        note: '"Sammlung Alexandre Berthier, Prince de Wagram, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/paul-rosenberg
+    role: dealer
+    place: paris
+    label: Galerie Paul Rosenberg
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11330/
+        note: '"Galerie Paul Rosenberg, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1924
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11330/
+        note: '"ebenda erworben 1924"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11330/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -29,6 +29,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Corot_-_Ouchy,_pr%C3%A8s_de_Lausanne,_juillet_1842,_Inv._2008-130.jpg
     license: Public domain
     credit: Jean-Baptiste Camille Corot
+provenance:
+  - owner: institution/mcba-lausanne
+    acquired: 2008
+    method: purchase
+    sources:
+      - url: https://www.mcba.ch/collection/ouchy-pres-de-lausanne/
+        note: '"Acquisition, 2008"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

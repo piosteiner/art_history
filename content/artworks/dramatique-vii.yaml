@@ -10,6 +10,32 @@ inventory_number: FJSP-998-083
 wikidata_id: Q133268548
 metadata:
   sources: [Wikidata Q133268548 (retrieved 2026-12-09)]
+provenance:
+  - owner: person/jean-planque
+    sources:
+      - url: https://web.archive.org/web/20241108023711/https://fondationplanque.ch/dubuffet/
+        note: '"Les tableaux de Dubuffet que Jean Planque a conservés dans sa collection reflètent le travail des années où ils se sont connus"'
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
+  - owner: institution/fondation-planque
+    acquired: 1998
+    method: bequest
+    label: heir of the collection on Jean Planque's death (August 1998)
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20241108023711/https://fondationplanque.ch/dubuffet/
+        note: '"En instituant héritière de sa collection une fondation qui porte son nom"'
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
+  - owner: institution/musee-granet-granet-xxe-collection-jean-planque
+    role: custodian
+    acquired: 2010
+    place: aix-en-provence
+    sources:
+      - url: https://web.archive.org/web/20241108023711/https://fondationplanque.ch/dubuffet/
+        note: "\"En 2010 la Fondation décide de déposer pour une durée de quinze années l'ensemble des tableaux, dessins et peintures au Musée Granet d'Aix-en-Provence.\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

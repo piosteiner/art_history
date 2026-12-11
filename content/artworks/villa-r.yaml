@@ -16,7 +16,9 @@ materials: [oil paint, cardboard]
 dimensions: [26.5, 22.4]
 institution: kunstmuseum-basel
 inventory_number: "1744"
-web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=117745&viewType=detailView
+other_web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=117745&viewType=detailView
+other_web_name: Datenbank zum Beschlagnahmeinventar der Aktion "Entartete Kunst" (FU Berlin)
+other_web_note: Record of the 1937 seizure
 wikidata_id: Q41696660
 metadata:
   sources: [Wikidata Q41696660 (retrieved 2026-12-09)]
@@ -25,6 +27,82 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Villa_R,_1919_-_Paul_Klee.jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: person/pauline-kowarzik
+    acquired: 1919-10/1919-11
+    ended: 1926
+    place: frankfurt
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1209/
+        note: '"Okt./Nov. 1919 – 1926: Pauline Kowarzik (1852-1930), Frankfurt a. M."'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1744
+        accessed: 2026-12-10
+  - owner: institution/stadtische-galerie-frankfurt
+    acquired: 1926
+    ended: 1937-08-25
+    method: purchase
+    direct: true
+    place: frankfurt
+    label: Städtische Galerie im Städelschen Kunstinstitut
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1209/
+        note: '"1926 – 1937: Städtische Galerie Frankfurt a. M. im Städelschen Kunstinstitut, angekauft von Pauline Kowarzik"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1744
+        accessed: 2026-12-10
+  - owner: institution/reichsministerium-fur-volksaufklarung-und-propaganda
+    role: possessor
+    numbers:
+      - kind: ek
+        number: "396"
+    acquired: 1937-08-25
+    ended: 1939-06-30
+    method: confiscation
+    place: berlin
+    label: confiscated as "entartete Kunst"
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1209/
+        note: '"25.08.1937: Reichsministerium für Volksaufklärung und Propaganda, Berlin, beschlagnahmt als "entartete Kunst" aus der Städtischen Galerie (Inv. EK 396)"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1744
+        accessed: 2026-12-10
+  - owner: institution/depot-schloss-schonhausen
+    role: custodian
+    acquired: 1938-08
+    ended: 1939-04-25
+    method: transfer
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1209/
+        note: '"August 1938 – 25.04.1939: Depot Schloß Schönhausen, Berlin, Lagerung "international verwertbarer" Kunstwerke"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1744
+        accessed: 2026-12-10
+  - owner: institution/galerie-fischer
+    role: agent
+    numbers:
+      - kind: lot
+        number: "59"
+    acquired: 1939-06-30
+    ended: 1939-06-30
+    method: auction
+    place: lucerne
+    label: auction "Gemälde und Plastiken moderner Meister aus deutschen Museen"
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1209/
+        note: '"30.06.1939: Auktion "Gemälde und Plastiken moderner Meister aus deutschen Museen", Galerie Theodor Fischer, Luzern, Los 59"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1744
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1939-09-30
+    method: auction
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1209/
+        note: '"30.09.1939 – heute: Kunstmuseum Basel, angekauft bei der Auktion der Galerie Fischer"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1744
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

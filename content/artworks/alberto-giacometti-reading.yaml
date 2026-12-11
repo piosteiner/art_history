@@ -32,6 +32,17 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Alberto_reading_(ca._1914)_-_Giovanni_Giacometti_(B%C3%BCndner_Kunstmuseum,_Chur).jpg
     license: Public domain
     credit: Paradise Chronicle
+provenance:
+  - owner: institution/bundner-kunstmuseum
+    acquired: 1968
+    method: gift
+    place: chur
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=321
+        note: '"Bündner Kunstmuseum Chur, Schenkung aus Privatbesitz"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 321, Inv. 750.000.1968
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

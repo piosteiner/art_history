@@ -14,7 +14,7 @@ created_label: c. 1850s
 created_span: uncertain
 materials: [oil paint, canvas]
 dimensions: [64.5, 54]
-institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+institution: kunstmuseum-winterthur
 inventory_number: KV 699
 wikidata_id: Q135907480
 metadata:
@@ -24,6 +24,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Tannen_an_der_Handeck_von_Alexandre_Calame.jpg
     license: Public domain
     credit: Paradise Chronicle
+provenance:
+  - owner: institution/galerieverein
+    ended: 1941
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/5726/
+        note: '"Kunst Museum Winterthur, Schenkung des Galerievereins, 1941"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1941
+    method: gift
+    direct: true
+    label: Schenkung des Galerievereins
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/5726/
+        note: '"Kunst Museum Winterthur, Schenkung des Galerievereins, 1941"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

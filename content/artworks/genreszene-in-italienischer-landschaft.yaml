@@ -16,6 +16,7 @@ dimensions: [36.2, 45.3]
 institution: kunstmuseum-luzern
 inventory_number: M 57x
 web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2774
+on_loan: true
 wikidata_id: Q116432761
 metadata:
   sources: [Wikidata Q116432761 (retrieved 2026-12-09)]
@@ -24,6 +25,26 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Genre_Scene_in_Italian_Landscape_by_Ludwig_Vogel.jpg
     license: Public domain
     credit: Ludwig Vogel
+provenance:
+  - owner: institution/bernhard-eglin-stiftung
+    acquired: 1937
+    method: purchase
+    place: lucerne
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2774
+        note: '"Kunstmuseum Luzern, Depositum der Stiftung BEST Art Collection Luzern, vormals Bernhard Eglin-Stiftung, Ankauf | Eingangsjahr:1937"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 1937
+    place: lucerne
+    label: deposit of the Bernhard Eglin-Stiftung
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=2774
+        note: '"Kunstmuseum Luzern, Depositum der Stiftung BEST Art Collection Luzern, vormals Bernhard Eglin-Stiftung | Eingangsjahr:1937"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

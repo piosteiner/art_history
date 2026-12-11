@@ -11,6 +11,51 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:%27The_beauty_tied_up_by_love_and_abandoned_by_wisdom%27_by_Angelika_Kaufmann.jpg
     license: Public domain
     credit: Paradise Chronicle
+provenance:
+  - owner: person/sir-f-c
+    ended: 1960 or earlier
+    certainty: probable
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9659
+        note: '"Wohl Sir F. C., o. D. - spätestens 1960"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9659, Inv. 13209.000.2021
+        accessed: 2026-12-10
+  - owner: institution/christie-s
+    role: agent
+    numbers:
+      - kind: lot
+        number: "1"
+    acquired: 2001-06-19
+    ended: 2001-06-19
+    method: auction
+    place: zurich
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9659
+        note: '"Auktion Christie`s, Zürich, wohl eingeliefert aus einer Schweizer Privatsammlung (1 «Die Schönheit, gefesselt von der Liebe, verlassen von der Klugheit (c.1782–1792)»), 19. Juni 2001"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9659, Inv. 13209.000.2021
+        accessed: 2026-12-10
+  - owner: person/johannes-fulda
+    acquired: 2001-06-19
+    ended: 2021
+    method: auction
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9659
+        note: '"Dr. Johannes Fulda (*1937), Kilchberg/Maienfeld, erworben auf der Auktion … 2001-06-19-2021"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9659, Inv. 13209.000.2021
+        accessed: 2026-12-10
+  - owner: institution/bundner-kunstmuseum
+    acquired: 2021
+    method: gift
+    place: chur
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9659
+        note: '"Bündner Kunstmuseum, Chur, erhalten als Schenkung von Dr. Johannes Fulda, Maienfeld/Kilchberg, seit 2021"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9659, Inv. 13209.000.2021
+        accessed: 2026-12-10
 sources:
   creator:
     - accessed: 2026-12-09

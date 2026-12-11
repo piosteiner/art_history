@@ -53,6 +53,47 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Ingres-Delphine-Ramel-1859.jpg
     license: Public domain
     credit: Jean-Auguste-Dominique Ingres
+provenance:
+  - owner: person/mme-albert-ramel
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11392/
+        note: '"Sammlung Mme Albert Ramel (Schwägerin von Mme Ingres)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/paul-rosenberg
+    role: dealer
+    place: new-york
+    label: Galerie Paul Rosenberg, New York
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11392/
+        note: '"Galerie Paul Rosenberg, New York"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1924
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11392/
+        note: '"ebenda erworben 1924"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11392/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -20,6 +20,31 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Two_small_cruches-Inv_018593-Inv_018594-P8190105.JPG
     license: Public domain
     credit: Rama
+provenance:
+  - owner: person/l-hotz
+    ended: 1947
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/cruchette-decor-applique-bleu-turquoise/018593
+        note: "\"collection de verres antiques rassemblés par M. L. Hotz, consul d'Angleterre en Syrie; avant 1947\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: person/lucy-hotz
+    ended: 1947
+    method: inheritance
+    certainty: probable
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/cruchette-decor-applique-bleu-turquoise/018593
+        note: "\"Quant aux verres syriens, la plupart ont été achetés en 1947 à Lucy Hotz, veuve d'Albertus, entrepreneur hollandais établi en Perse puis consul à Beyrouth, collectionneur et photographe, ayant fini ses jours à Cologny (Genève).\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1947
+    method: purchase
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/cruchette-decor-applique-bleu-turquoise/018593
+        note: '"Achat, 1947"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -13,6 +13,7 @@ materials: [oil paint, canvas]
 dimensions: [65, 46]
 institution: kunstmuseum-solothurn
 inventory_number: C 2005.151
+on_loan: true
 wikidata_id: Q114067216
 metadata:
   sources: [Wikidata Q114067216 (retrieved 2026-12-09)]
@@ -21,6 +22,21 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Rue_%C3%A0_Perouse,_1913,_Inv.-Nr._C_2005.151.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/robert-bosch-gmbh
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/28611-rue-perouse
+        note: '"Leihgabe der Robert Bosch GmbH, 2005"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    acquired: 2005
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/28611-rue-perouse
+        note: '"Leihgabe der Robert Bosch GmbH, 2005"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

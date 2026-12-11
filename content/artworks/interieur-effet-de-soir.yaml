@@ -15,6 +15,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vuillard_-_Salomon_and_Cogeval,_IV-090.png
     license: Public domain
     credit: Édouard Vuillard
+provenance:
+  - owner: institution/galerieverein
+    ended: 1935
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/4555/
+        note: '"Kunst Museum Winterthur, Schenkung des Galerievereins, 1935"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1935
+    method: gift
+    direct: true
+    label: Schenkung des Galerievereins
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/4555/
+        note: '"Kunst Museum Winterthur, Schenkung des Galerievereins, 1935"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

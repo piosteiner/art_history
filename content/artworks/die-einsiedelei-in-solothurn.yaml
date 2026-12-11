@@ -7,9 +7,24 @@ materials: [oil paint, canvas]
 dimensions: [54.5, 64.5]
 institution: kunstmuseum-solothurn
 inventory_number: C I 744
+on_loan: true
 wikidata_id: Q114067225
 metadata:
   sources: [Wikidata Q114067225 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/josef-muller-stiftung
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/28797-die-einsiedelei-in-solothurn
+        note: '"Josef Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/28797-die-einsiedelei-in-solothurn
+        note: '"Josef Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

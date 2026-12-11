@@ -22,6 +22,102 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Sleeping_by_the_sea.jpg
     license: Public domain
     credit: Pierre-Auguste Renoir
+provenance:
+  - owner: artist/pierre-auguste-renoir
+    ended: 1892-03-14
+    method: creation
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11221/
+        note: '"Von Renoir am 14. März 1892 an Durand-Ruel"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/durand-ruel
+    role: dealer
+    acquired: 1892-03-14
+    ended: 1898-03-28
+    method: purchase
+    direct: true
+    place: paris
+    price:
+      amount: 1200
+      currency: FRF
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11221/
+        note: '"Von Renoir am 14. März 1892 an Durand-Ruel, Paris, für 1200 Francs"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/georges-viau
+    acquired: 1898-03-28
+    ended: 1907-03-04
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11221/
+        note: '"Georges Viau, Paris, 28. März 1898"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/auktion-viau
+    role: agent
+    numbers:
+      - kind: lot
+        number: "59"
+    acquired: 1907-03-04
+    ended: 1907-03-04
+    method: auction
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11221/
+        note: '"Auktion Viau, 4. März 1907, Nr. 59, an Durand-Ruel, für 10 500 Francs"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/durand-ruel
+    role: dealer
+    acquired: 1907-03-04
+    method: auction
+    direct: true
+    place: paris
+    price:
+      amount: 10500
+      currency: FRF
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11221/
+        note: '"an Durand-Ruel, für 10 500 Francs; Durand-Ruel, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/wilhelm-hansen
+    place: copenhagen
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11221/
+        note: '"Sammlung Wilhelm Hansen, Kopenhagen"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1923
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11221/
+        note: '"ebenda erworben 1923"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11221/
+        note: "\"(record's collection: «Sammlung Oskar Reinhart «Am Römerholz», Winterthur»; the provenance text itself ends with Reinhart's purchase)\""
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -1,0 +1,9 @@
+public_id: 137450
+name: Gooden and Fox
+place: london
+sources:
+  place:
+    - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9661
+      source: bundner-kunstmuseum-chur-sammlungskatalog-online
+      locator: assetID 9661, Inv. 13211.000.2021
+      accessed: 2026-12-10

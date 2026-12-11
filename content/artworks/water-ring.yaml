@@ -21,6 +21,14 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Fontaine_Water_Ring.jpg
     license: CC BY-SA 4.0
     credit: Sylvain Vuilleumier
+provenance:
+  - owner: institution/fmac-geneve
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20230821155447/https://www.ville-ge.ch/musinfo/bd/fmac/?id=375383&page=detail&pageaffich=2&collections=&table=libre&critere=water&x=0&y=0
+        note: "\"[n° inv 1977-002] Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

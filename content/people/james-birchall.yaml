@@ -1,0 +1,11 @@
+public_id: 137413
+name: James Birchall
+given_name: James
+family_name: Birchall
+death: 1794
+sources:
+  death:
+    - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9764
+      source: bundner-kunstmuseum-chur-sammlungskatalog-online
+      locator: assetID 9764, Inv. 13216.000.2021
+      accessed: 2026-12-10

@@ -5,7 +5,8 @@ created: 1882
 materials: [oil paint, canvas]
 dimensions: [114, 86]
 institution: villa-flora
-inventory_number: Lg 2710
+inventory_number: HJS 32
+on_loan: true
 wikidata_id: Q68716638
 metadata:
   sources: [Wikidata Q68716638 (retrieved 2026-12-09)]
@@ -14,6 +15,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Amazone_(RW_396).jpg
     license: Public domain
     credit: Édouard Manet
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93123/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -15,6 +15,59 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_Tropische_D%C3%A4mmerung.jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: artist/paul-klee
+    ended: 1940
+    method: creation
+    certainty: probable
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/tropische-dmmerung
+        note: '"vermutlich beim Künstler (bis 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.3
+        accessed: 2026-12-10
+  - owner: artist/paul-klee
+    role: estate
+    acquired: 1940
+    method: inheritance
+    label: Nachlass Paul Klee
+    certainty: probable
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/tropische-dmmerung
+        note: '"vermutlich Nachlass Paul Klee (seit 1940)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.3
+        accessed: 2026-12-10
+  - owner: person/rolf-burgi
+    acquired: 1953 or earlier
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/tropische-dmmerung
+        note: '"Rolf Bürgi, Belp (spätestens seit 1953)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.3
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1961
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/tropische-dmmerung
+        note: '"Sammlung Beyeler, Basel (seit 1961)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.3
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1991
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/tropische-dmmerung
+        note: '"Beyeler-Stiftung, Basel (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.61.3
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

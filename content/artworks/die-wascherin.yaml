@@ -10,6 +10,24 @@ web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?wer
 wikidata_id: Q135645972
 metadata:
   sources: [Wikidata Q135645972 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/gottfried-keller-stiftung
+    acquired: 2008
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=5487
+        note: '"Kunstmuseum Luzern, Eigentum der Schweizerischen Eidgenossenschaft, Gottfried Keller-Stiftung, Bern | Eingangsjahr:2008"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 2008
+    place: lucerne
+    label: deposit of the Gottfried Keller-Stiftung
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=5487
+        note: '"Kunstmuseum Luzern, Eigentum der Schweizerischen Eidgenossenschaft, Gottfried Keller-Stiftung, Bern | Eingangsjahr:2008"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

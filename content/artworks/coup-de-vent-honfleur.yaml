@@ -13,6 +13,7 @@ materials: [oil paint, canvas]
 dimensions: [73, 60]
 institution: kunstmuseum-solothurn
 inventory_number: C 2009.36
+on_loan: true
 wikidata_id: Q114067210
 metadata:
   sources: [Wikidata Q114067210 (retrieved 2026-12-09)]
@@ -21,6 +22,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Coup_de_vent,_Honfleur,_1917,_Inv.-Nr._C_2009.36.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    acquired: 2009
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/29334-coup-de-vent-honfleur
+        note: '"Leihgabe aus Privatbesitz, 2009"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

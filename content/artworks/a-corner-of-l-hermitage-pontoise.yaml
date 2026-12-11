@@ -35,6 +35,71 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Camille_Pissarro_023.jpg
     license: Public domain
     credit: Camille Pissarro
+provenance:
+  - owner: person/mme-bernard
+    ended: 1900
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11407/
+        note: '"Sammlung Mme Bernard, Paris, bis 1900"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/auktion-paris
+    role: agent
+    numbers:
+      - kind: lot
+        number: "33"
+    acquired: 1900-06-23
+    ended: 1900-06-23
+    method: auction
+    label: auction, auction house not named
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11407/
+        note: '"Auktion, Paris, 23. Juni 1900, Nr. 33"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/paul-rosenberg
+    role: dealer
+    place: paris
+    label: Galerie Paul Rosenberg
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11407/
+        note: '"Galerie Paul Rosenberg, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/wilhelm-hansen
+    place: copenhagen
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11407/
+        note: '"Sammlung Wilhelm Hansen, Kopenhagen"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1923
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11407/
+        note: '"ebenda erworben 1923"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11407/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

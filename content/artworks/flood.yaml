@@ -28,6 +28,48 @@ inventory_number: Im 1601
 wikidata_id: Q94637051
 metadata:
   sources: [Wikidata Q94637051 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/galerie-moos
+    role: dealer
+    ended: 1944
+    place: geneva
+    label: Galerie Georges Moos
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/maurice-de-vlaminck/werk?bid=175
+        note: '"1944 erworben bei der Galerie Georges Moos, Genf, von Karl Im Obersteg"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1601
+        accessed: 2026-12-10
+  - owner: person/karl-im-obersteg
+    acquired: 1944
+    method: purchase
+    direct: true
+    place: geneva
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/maurice-de-vlaminck/werk?bid=175
+        note: '"1944 erworben bei der Galerie Georges Moos, Genf, von Karl Im Obersteg"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1601
+        accessed: 2026-12-10
+  - owner: institution/sammlung-im-obersteg
+    label: Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/maurice-de-vlaminck/werk?bid=175
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1601
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 2004
+    method: transfer
+    label: deposit (Depositum) of the Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/maurice-de-vlaminck/werk?bid=175
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel, 2004"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1601
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

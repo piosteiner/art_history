@@ -27,6 +27,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Plate-Inv_018564-P8190120-gradient.jpg
     license: Public domain
     credit: Rama
+provenance:
+  - owner: person/l-hotz
+    ended: 1947
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/assiette/018564
+        note: "\"collection de verres antiques rassemblés par M. L. Hotz, consul d'Angleterre en Syrie; avant 1947\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1947
+    method: purchase
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/assiette/018564
+        note: '"Achat, 1947"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

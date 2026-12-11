@@ -12,6 +12,7 @@ creator: quinten-massijs
 created: 1509
 materials: [oil paint, panel]
 institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1924.1
 wikidata_id: Q121503818
 metadata:
   sources: [Wikidata Q121503818 (retrieved 2026-12-09)]
@@ -20,6 +21,46 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Quentin_Massys,_Bildnis_eines_einundf%C3%BCnfzigj%C3%A4hrigen_Mannes,_um_1509-12.png
     license: Public domain
     credit: Quinten Massijs
+provenance:
+  - owner: person/jacques-goudstikker
+    place: amsterdam
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11402/
+        note: '"Sammlung Jacques Goudstikker, Amsterdam"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/p-d-colnaghi-co-ltd
+    role: dealer
+    place: london
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11402/
+        note: '"P. & D. Colnaghi & Co., London"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1924
+    ended: 1958/1965
+    method: purchase
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11402/
+        note: '"Dr. h.c. Oskar Reinhart, Winterthur (1924–1958/1965)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11402/
+        note: '"Schweizerische Eidgenossenschaft (seit 1958/1965)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

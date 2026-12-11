@@ -29,6 +29,70 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Rentr%C3%A9e_des_bateaux_sur_la_plage_de_Trouville_-_Eug%C3%A8ne_Boudin_-_Museum_Langmatt-8534_(without_frame).jpg
     license: Public domain
     credit: Eugène Louis Boudin
+provenance:
+  - owner: artist/eugene-boudin
+    method: creation
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"1875/1878–(?) Eugène Boudin"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 22 (Anhang 1, Inv. Nr. 107)
+        accessed: 2026-12-10
+  - owner: person/u-maitre
+    place: versailles
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"(?) Sammlung U. Maître, Versailles"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 22 (Anhang 1, Inv. Nr. 107)
+        accessed: 2026-12-10
+  - owner: institution/galerie-max-kaganovitch
+    role: dealer
+    acquired: 1938
+    ended: 1938
+    place: paris
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"1938 Galerie Max Kaganovitch, Paris"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 22 (Anhang 1, Inv. Nr. 107)
+        accessed: 2026-12-10
+  - owner: person/sidney-brown
+    co_owners: [person/jenny-brown]
+    acquired: 1938
+    method: purchase
+    place: baden
+    label: Sidney and Jenny Brown
+    price:
+      amount: 5800
+      currency: FRF
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 1938 Sidney und Jenny Brown, Baden, erworben 1938 für 5 800 FF."'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 22 (Anhang 1, Inv. Nr. 107)
+        accessed: 2026-12-10
+  - owner: person/john-a-brown
+    ended: 1987
+    method: inheritance
+    place: baden
+    certainty: probable
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 1988 Stiftung Langmatt Sidney und Jenny Brown, Baden (testamentar. Vermächtnis John A. Brown, 1900–1987)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 22 (Anhang 1, Inv. Nr. 107)
+        accessed: 2026-12-10
+  - owner: institution/museum-langmatt
+    acquired: 1988
+    method: bequest
+    place: baden
+    sources:
+      - url: https://www.langmatt.ch/fileadmin/seiteninhalt/Rubrik_Sammlung/03_BAK-Schlussbericht_Provenienzforschung_Museum_Langmatt_extern_28.10.24.pdf
+        note: '"Seit 1988 Stiftung Langmatt Sidney und Jenny Brown, Baden (testamentar. Vermächtnis von John A. Brown, 1900–1987)"'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        locator: PDF p. 22 (Anhang 1, Inv. Nr. 107)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

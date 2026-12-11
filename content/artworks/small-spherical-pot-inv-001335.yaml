@@ -20,6 +20,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Small_spherical_pot-Inv_001335-P8190123-gradient.jpg
     license: Public domain
     credit: Rama
+provenance:
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1903
+    method: purchase
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/pot-ovoide-trois-pieds-et-decor-applique/001335
+        note: '"Achat, 1903"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

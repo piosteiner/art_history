@@ -29,6 +29,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_Pers%C3%A9e_tuant_le_dragon_1910.JPG
     license: CC BY-SA 4.0
     credit: Félix Vallotton
+provenance:
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1974
+    method: purchase
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/persee-tuant-le-dragon/1974-0012
+        note: '"Achat, 1974"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

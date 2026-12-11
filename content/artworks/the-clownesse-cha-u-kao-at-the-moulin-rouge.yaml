@@ -41,6 +41,63 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_036.jpg
     license: Public domain
     credit: Henri de Toulouse-Lautrec
+provenance:
+  - owner: institution/bernheim-jeune
+    role: dealer
+    ended: 1896
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11233/
+        note: '"Bernheim-Jeune, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/milan-i-of-serbia
+    acquired: 1896
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11233/
+        note: '"Exkönig Milan von Serbien, 1896"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/mme-bernheim-jeune
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11233/
+        note: '"Mme Bernheim-Jeune, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/bernheim-jeune
+    role: dealer
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11233/
+        note: '"Bernheim-Jeune, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1922
+    ended: 1958/1965
+    method: purchase
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11233/
+        note: '"erworben 1922"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11233/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

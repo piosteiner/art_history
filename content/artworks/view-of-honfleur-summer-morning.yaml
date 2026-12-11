@@ -33,6 +33,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_-_Ansicht_von_Honfleur,_Sommermorgen.jpeg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1911
+    method: purchase
+    label: Ankauf mit Mitteln aus dem Legat Albert und Rosa Sulzer-Grossmann
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/4203/
+        note: '"Kunst Museum Winterthur, Ankauf mit Mitteln aus dem Legat Albert und Rosa Sulzer-Grossmann, 1911"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

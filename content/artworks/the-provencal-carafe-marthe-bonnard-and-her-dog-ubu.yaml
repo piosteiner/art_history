@@ -12,8 +12,9 @@ created: 1915
 materials: [oil paint, canvas]
 dimensions: [63, 66]
 institution: villa-flora
-inventory_number: Lg 2697
+inventory_number: HJS 13
 web_url: https://www.akg-images.com/archive/-2UMDHU275LHD.html
+on_loan: true
 wikidata_id: Q68716647
 metadata:
   sources: [Wikidata Q68716647 (retrieved 2026-12-09)]
@@ -29,6 +30,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_The_Proven%C3%A7al_Carafe,_Marthe_Bonnard_and_Her_Dog_Ubu.jpg
     license: Public domain
     credit: Pierre Bonnard
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93102/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -28,6 +28,18 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Wascherinnen_am_Ufer_der_Touques_Kopie_9e16c88768.jpg
     license: Public domain
     credit: Eugène Louis Boudin
+provenance:
+  - owner: person/sidney-brown
+    co_owners: [person/jenny-brown]
+    acquired: 1896
+    method: purchase
+    place: paris
+    label: Sidney and Jenny Brown
+    sources:
+      - url: https://www.langmatt.ch/langmatt/geschichte/sammlung
+        note: '"Die Besitzer der Villa Langmatt, Sidney William Brown und Jenny Brown-Sulzer, kauften die ersten beiden Bilder auf ihrer Hochzeitsreise 1896 in Paris, darunter Eugène Boudins Wäscherinnen am Ufer der Touques von 1895."'
+        source: lange-schmutz-provenienzrecherchen-for-museum-langmatt-schlu
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

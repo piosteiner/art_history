@@ -23,6 +23,95 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_Breakfast_After_The_Bath_(The_Bath)_-_Google_Art_Project.jpg
     license: Public domain
     credit: Edgar Degas
+provenance:
+  - owner: artist/edgar-degas
+    role: estate
+    ended: 1918-05
+    method: inheritance
+    label: Atelier Degas
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/das-frhstck-nach-dem-bad-das-bad
+        note: '"Atelier Degas 6.–8. Mai 1918: Auktion bei der Galerie Georges Petit, Paris (1ère vente Atelier Degas; Lot 303)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.95.4
+        accessed: 2026-12-10
+  - owner: institution/galerie-georges-petit
+    role: agent
+    numbers:
+      - kind: lot
+        number: "303"
+    acquired: 1918-05-06/1918-05-08
+    ended: 1918-05-06/1918-05-08
+    method: auction
+    place: paris
+    label: 1ère vente Atelier Degas
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/das-frhstck-nach-dem-bad-das-bad
+        note: '"Atelier Degas 6.–8. Mai 1918: Auktion bei der Galerie Georges Petit, Paris (1ère vente Atelier Degas; Lot 303)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.95.4
+        accessed: 2026-12-10
+  - owner: institution/durand-ruel
+    role: dealer
+    acquired: 1918
+    method: auction
+    place: paris
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/das-frhstck-nach-dem-bad-das-bad
+        note: '"Durand-Ruel, Paris (seit 1918)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.95.4
+        accessed: 2026-12-10
+  - owner: institution/durand-ruel
+    role: dealer
+    acquired: 1920
+    ended: 1949 or later
+    method: transfer
+    place: new-york
+    label: New York
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/das-frhstck-nach-dem-bad-das-bad
+        note: '"Durand-Ruel, New York (seit 1920 bis mindestens 1949)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.95.4
+        accessed: 2026-12-10
+  - owner: institution/christie-manson-woods-ltd
+    role: agent
+    numbers:
+      - kind: lot
+        number: "11"
+    acquired: 1995-11-28
+    ended: 1995-11-28
+    method: auction
+    place: london
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/das-frhstck-nach-dem-bad-das-bad
+        note: '"Privatsammlung 28. Nov. 1995: Auktion bei Christie’s, London (Lot 11) (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.95.4
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1995
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/das-frhstck-nach-dem-bad-das-bad
+        note: '"Sammlung Beyeler, Basel (seit 1995)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.95.4
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1996
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/das-frhstck-nach-dem-bad-das-bad
+        note: '"Beyeler-Stiftung, Basel (seit 1996)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.95.4
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

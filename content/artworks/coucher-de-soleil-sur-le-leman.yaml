@@ -22,6 +22,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Courbet_L%C3%A9man.jpg
     license: CC BY-SA 4.0
     credit: Volpato
+provenance:
+  - owner: person/juliette-courbet
+    method: inheritance
+    label: the artist's sister
+    certainty: probable
+    sources:
+      - url: https://collection.museejenisch.ch/fr/collection/item/82977
+        note: "\"donation Juliette Courbet, sœur de l'artiste\""
+        source: musee-jenisch-vevey-collection-en-ligne
+        accessed: 2026-12-10
+  - owner: institution/musee-jenisch
+    acquired: 1914
+    method: gift
+    sources:
+      - url: https://collection.museejenisch.ch/fr/collection/item/82977
+        note: "\"Musée Jenisch Vevey, donation Juliette Courbet, sœur de l'artiste\""
+        source: musee-jenisch-vevey-collection-en-ligne
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

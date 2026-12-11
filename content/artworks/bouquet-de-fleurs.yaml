@@ -48,6 +48,44 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Granet_II_01_Van_Gogh.jpg
     license: CC BY-SA 4.0
     credit: Finoskov
+provenance:
+  - owner: institution/galerie-beyeler
+    role: dealer
+    acquired: 1959
+    method: purchase
+    place: basel
+    sources:
+      - url: https://web.archive.org/web/20250118065225/https://fondationplanque.ch/van-gogh/
+        note: '"Il achète le tableau pour le compte de la galerie Beyeler"'
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
+  - owner: person/jean-planque
+    acquired: 1959 or later
+    method: purchase
+    sources:
+      - url: https://web.archive.org/web/20250118065225/https://fondationplanque.ch/van-gogh/
+        note: "\"Jean Planque réussit à obtenir son authentification de l'œuvre puis à s'offrir cette toile atypique, unique Van Gogh qui fut alors dans ses moyens\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
+  - owner: institution/fondation-planque
+    acquired: 1998
+    method: bequest
+    label: heir of the collection on Jean Planque's death (August 1998)
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20250118065225/https://fondationplanque.ch/van-gogh/
+        note: '"En instituant héritière de sa collection une fondation qui porte son nom"'
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
+  - owner: institution/musee-granet-granet-xxe-collection-jean-planque
+    role: custodian
+    acquired: 2010
+    place: aix-en-provence
+    sources:
+      - url: https://web.archive.org/web/20250118065225/https://fondationplanque.ch/van-gogh/
+        note: "\"En 2010 la Fondation décide de déposer pour une durée de quinze années l'ensemble des tableaux, dessins et peintures au Musée Granet d'Aix-en-Provence.\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

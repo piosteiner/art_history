@@ -55,6 +55,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_008.jpg
     license: Public domain
     credit: Arnold Böcklin
+provenance:
+  - owner: institution/kunstmuseum-basel
+    acquired: 1895
+    method: purchase
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1120/
+        note: '"Kunstmuseum Basel, erworben mit Mitteln aus dem Birmann-Fonds, des Freiwilligen Museumsvereins und einiger Kunstfreunde, 1895"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 108
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

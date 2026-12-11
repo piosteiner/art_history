@@ -21,6 +21,17 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Sphinges_of_Hotel_de_Russie_by_Francois_Lempereur-IMG_3098.JPG
     license: CC BY-SA 3.0 fr
     credit: Rama
+provenance:
+  - owner: institution/fmac-geneve
+    acquired: 1982
+    method: purchase
+    label: "'Acquis' — purchase assumed"
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20230728201616/https://www.ville-ge.ch/musinfo/bd/fmac/?id=312076&page=detail&collections=&lettre=1982&table=annee&critere=Lempereur+Fran%C3%A7ois
+        note: "\"Acquis en 1982. Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

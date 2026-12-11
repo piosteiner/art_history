@@ -12,6 +12,8 @@ created: 1919
 materials: [oil paint, canvas]
 dimensions: [92, 73]
 institution: villa-flora
+inventory_number: HJS 98
+on_loan: true
 wikidata_id: Q92640490
 metadata:
   sources: [Wikidata Q92640490 (retrieved 2026-12-09)]
@@ -20,6 +22,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:%C3%89douard_Vuillard_-_Madeleine_Descorps_et_son_fils_Bernard.jpg
     license: Public domain
     credit: Édouard Vuillard
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93178/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

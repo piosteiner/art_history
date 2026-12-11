@@ -6,9 +6,24 @@ materials: [oil paint, canvas]
 dimensions: [38, 45.5]
 institution: kunstmuseum-solothurn
 inventory_number: C 80.9
+on_loan: true
 wikidata_id: Q114067218
 metadata:
   sources: [Wikidata Q114067218 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/dubi-muller-stiftung
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/26052-stillleben-mit-fruechten
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/26052-stillleben-mit-fruechten
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

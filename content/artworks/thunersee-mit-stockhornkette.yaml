@@ -19,6 +19,86 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Thunersee_mit_Stockhornkette,1904.jpg
     license: Public domain
     credit: Ferdinand Hodler
+provenance:
+  - owner: artist/ferdinand-hodler
+    acquired: 1904
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76028/
+        note: '"1904 – o. D. Ferdinand Hodler (* 14.03.1853 Bern, † 19.05.1918 Genève) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/galerie-fritz-gurlitt
+    role: dealer
+    numbers:
+      - kind: stock
+        number: "1561"
+    acquired: 1911-03-03
+    place: berlin
+    label: jointly with Kunstsalon Paul Cassirer
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76028/
+        note: '"03.03.1911 – o. D. Galerie Fritz Gurlitt, Berlin und Kunstsalon Paul Cassirer, Berlin, Berlin [Kunsthandel], Nr. 1561, Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-cassirer
+    role: dealer
+    numbers:
+      - kind: stock
+        number: "1561"
+    acquired: 1911-03-03
+    place: berlin
+    label: jointly with Galerie Fritz Gurlitt
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76028/
+        note: '"03.03.1911 – o. D. Galerie Fritz Gurlitt, Berlin und Kunstsalon Paul Cassirer, Berlin, Berlin [Kunsthandel], Nr. 1561, Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunsthandlung-victor-rheins
+    role: agent
+    acquired: 1932-11-04
+    place: berlin
+    certainty: probable
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76028/
+        note: '"04.11.1932 Kunsthandlung Victor Rheins, Berlin [Kunsthandel], vermutlich Kommission"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/galerie-neupert
+    role: dealer
+    ended: 1933-01-13
+    place: zurich
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76028/
+        note: '"o. D. – 13.01.1933 Galerie Neupert, Zürich [Kunsthandel], Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/walter-scherz
+    acquired: 1933-01-13
+    ended: 1953-11-16
+    method: purchase
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76028/
+        note: '"13.01.1933 – 16.11.1953 Walter Scherz (* 15.06.1886 Bern, † 16.11.1953 Muri b. Bern), Muri [Sammler:in], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/hedwig-scherz-kernen
+    acquired: 1953-11-16
+    ended: 1982-03-14
+    method: inheritance
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76028/
+        note: '"16.11.1953 – 14.03.1982 Hedwig Scherz-Kernen (* 1886, † 14.03.1982) [Sammler:in], Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1982-03-14
+    method: bequest
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76028/
+        note: '"seit 14.03.1982 Kunstmuseum Bern, Bern [Museum], Legat"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   creator:
     - accessed: 2026-12-09

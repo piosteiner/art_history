@@ -10,6 +10,8 @@ names:
 creator: albert-marquet
 created: 1905
 institution: villa-flora
+inventory_number: HJS 44
+on_loan: true
 wikidata_id: Q139665576
 metadata:
   sources: [Wikidata Q139665576 (retrieved 2026-12-09)]
@@ -18,6 +20,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:The_Port_of_Saint-Tropez_Albert_Marquet_(1905).jpg
     license: Public domain
     credit: Albert Marquet
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93132/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

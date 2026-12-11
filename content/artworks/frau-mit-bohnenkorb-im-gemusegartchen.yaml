@@ -46,6 +46,25 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Pieter_de_Hooch_-_Frau_mit_Bohnenkorb_im_Gem%C3%BCseg%C3%A4rtchen.jpg
     license: Public domain
     credit: Pieter de Hooch
+provenance:
+  - owner: person/max-geldner
+    ended: 1958
+    place: basel
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1079/
+        note: '"Kunstmuseum Basel, Vermächtnis Max Geldner, Basel, 1958"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1958.22
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1958
+    method: bequest
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1079/
+        note: '"Kunstmuseum Basel, Vermächtnis Max Geldner, Basel, 1958"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1958.22
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

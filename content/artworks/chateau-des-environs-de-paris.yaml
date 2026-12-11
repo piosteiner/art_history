@@ -15,6 +15,7 @@ dimensions: [73, 92]
 institution: kunstmuseum-bern
 inventory_number: G 95.025
 web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=612
+on_loan: true
 wikidata_id: Q64231470
 metadata:
   sources: [Wikidata Q64231470 (retrieved 2026-12-09)]
@@ -30,6 +31,82 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_des_environs_de_Paris,_par_Paul_C%C3%A9zanne,_Yorck.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: artist/paul-cezanne
+    acquired: 1890
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/83245/
+        note: '"1890 – o. D. Paul Cezanne (...) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/ambroise-vollard
+    role: dealer
+    ended: 1929-10-29
+    method: purchase
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/83245/
+        note: '"o. D. – 29.10.1929 Ambroise Vollard (...), Paris [Kunsthändler:in], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/galerie-thannhauser
+    role: dealer
+    acquired: 1929-10-29
+    ended: July 1938 or earlier
+    method: purchase
+    place: lucerne
+    label: Lucerne branch
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/83245/
+        note: '"29.10.1929 – spätestens 07.1938 Galerie Thannhauser, Luzern [Kunsthandel], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/justin-k-thannhauser
+    acquired: July 1938 or earlier
+    ended: 1976-12-26
+    method: transfer
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/83245/
+        note: '"spätestens 07.1938 – 26.12.1976 Justin Thannhauser (* 07.05.1892 Hürben, † 26.12.1976 Bern), Paris/New York/Bern [Sammler:in], Eigentumsübergabe"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/hilde-thannhauser
+    acquired: 1976-12-26
+    ended: 1991-07-25
+    method: inheritance
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/83245/
+        note: '"26.12.1976 – 25.07.1991 Hilde Thannhauser (* 29.10.1919 Köln, † 25.07.1991 Bern) [Sammler:in], Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/hilde-thannhauser
+    role: estate
+    acquired: 1991-07-25
+    ended: 1995-10-11
+    method: inheritance
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/83245/
+        note: '"25.07.1991 – 11.10.1995 Nachlass Hilde Thannhauser"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/staat-bern-kanton-bern
+    acquired: 1995-10-11
+    method: transfer
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/83245/
+        note: '"seit 11.10.1995 Staat Bern, Bern [Staat], Eigentumsübergabe"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    role: custodian
+    acquired: 1994-03-25
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/83245/
+        note: '"25.03.1994 – 11.10.1995 Kunstmuseum Bern, Bern [Museum], Verwahrung/Depositum; seit 11.10.1995 Kunstmuseum Bern, Bern [Museum], Verwahrung/Depositum"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

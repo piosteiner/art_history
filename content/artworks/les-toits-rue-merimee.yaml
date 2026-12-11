@@ -26,6 +26,7 @@ created_span: uncertain
 materials: [oil paint, canvas]
 dimensions: [60, 42]
 institution: mcba-lausanne
+on_loan: true
 wikidata_id: Q115136671
 metadata:
   sources: [Wikidata Q115136671 (retrieved 2026-12-09)]
@@ -34,6 +35,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1903_ca_-_Les_toits,_rue_M%C3%A9rim%C3%A9e.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: person/dr-m-bahro
+    acquired: 2007 or earlier
+    sources:
+      - url: https://www.mcba.ch/collection/les-toits-rue-merimee/
+        note: '"Dépôt à long terme de la Collection du Dr M. Bahro, 2007"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    role: custodian
+    acquired: 2007
+    sources:
+      - url: https://www.mcba.ch/collection/les-toits-rue-merimee/
+        note: '"Dépôt à long terme de la Collection du Dr M. Bahro, 2007"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

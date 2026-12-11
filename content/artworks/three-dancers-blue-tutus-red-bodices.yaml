@@ -23,6 +23,85 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_Three_Dancers_(Blue_Tutus,_Red_Bodices)_-_Google_Art_Project.jpg
     license: Public domain
     credit: Edgar Degas
+provenance:
+  - owner: artist/edgar-degas
+    role: estate
+    ended: 1918-05-06
+    method: inheritance
+    label: Atelier Degas
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/drei-tnzerinnen-blaue-rcke-rote-mieder
+        note: '"Atelier Degas 6. Mai 1918: Auktion bei der Galerie Georges Petit, Paris (1ère vente Atelier Degas; Lot 297)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.96.5
+        accessed: 2026-12-10
+  - owner: institution/galerie-georges-petit
+    role: agent
+    numbers:
+      - kind: lot
+        number: "297"
+    acquired: 1918-05-06
+    ended: 1918-05-06
+    method: auction
+    place: paris
+    label: 1ère vente Atelier Degas
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/drei-tnzerinnen-blaue-rcke-rote-mieder
+        note: '"Atelier Degas 6. Mai 1918: Auktion bei der Galerie Georges Petit, Paris (1ère vente Atelier Degas; Lot 297)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.96.5
+        accessed: 2026-12-10
+  - owner: person/gustave-danthon
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/drei-tnzerinnen-blaue-rcke-rote-mieder
+        note: '"Gustave Danthon, Paris (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.96.5
+        accessed: 2026-12-10
+  - owner: person/edouard-riche
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/drei-tnzerinnen-blaue-rcke-rote-mieder
+        note: '"M. und Mme. Edouard Riché, Neuilly-sur-Seine / La Baule / Paris (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.96.5
+        accessed: 2026-12-10
+  - owner: institution/sotheby-s
+    role: agent
+    numbers:
+      - kind: lot
+        number: "21"
+    acquired: 1996-12-03
+    ended: 1996-12-03
+    method: auction
+    place: london
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/drei-tnzerinnen-blaue-rcke-rote-mieder
+        note: '"Privatsammlung, Europa 3. Dez. 1996: Auktion bei Sotheby’s, London (Lot 21) (seit den 1930er Jahren)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.96.5
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1996
+    method: auction
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/drei-tnzerinnen-blaue-rcke-rote-mieder
+        note: '"Sammlung Beyeler, Basel (seit 1996)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.96.5
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1997
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/drei-tnzerinnen-blaue-rcke-rote-mieder
+        note: '"Beyeler-Stiftung, Basel (seit 1997)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.96.5
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

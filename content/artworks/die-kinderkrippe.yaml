@@ -17,7 +17,7 @@ created: 1890
 materials: [oil paint, canvas]
 dimensions: [79.5, 142]
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
-inventory_number: "31"
+inventory_number: OR 31
 web_url: http://www.sikart.ch/werke.aspx?id=6002631
 wikidata_id: Q111821783
 metadata:
@@ -27,6 +27,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:The_Cr%C3%A8che.jpg
     license: Public domain
     credit: Albert Anker
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1950
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/15384/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1950"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

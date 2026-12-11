@@ -25,6 +25,75 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_Palais_Contarini_(W_1767).jpg
     license: Public domain
     credit: Claude Monet
+provenance:
+  - owner: artist/claude-monet
+    ended: 1912-05
+    method: creation
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Atelier Claude Monet, bis Mai 1912"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 70, G 1950.5
+        accessed: 2026-12-10
+  - owner: institution/bernheim-jeune
+    role: dealer
+    acquired: 1912-05
+    ended: 1912-12
+    method: purchase
+    direct: true
+    label: jointly with Durand-Ruel
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Bernheim-Jeune und Durand-Ruel, Ankauf beim Künstler, Mai 1912"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 70, G 1950.5
+        accessed: 2026-12-10
+  - owner: institution/durand-ruel
+    role: dealer
+    acquired: 1912-05
+    ended: 1912-12
+    method: purchase
+    direct: true
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Bernheim-Jeune und Durand-Ruel, Ankauf beim Künstler, Mai 1912; Verkauf durch Durand-Ruel an Arthur Meeker, Chicago, Dezember 1912"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 70, G 1950.5
+        accessed: 2026-12-10
+  - owner: person/arthur-meeker
+    acquired: 1912-12
+    method: purchase
+    place: chicago
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Sammlung Arthur Meeker, Chicago, seit Dezember 1912"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 70, G 1950.5
+        accessed: 2026-12-10
+  - owner: person/christoph-bernoulli
+    role: dealer
+    acquired: 1949/1950
+    ended: 1950
+    place: basel
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Kunsthandlung Dr. Christoph Bernoulli, Basel, 1949/1950"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 70, G 1950.5
+        accessed: 2026-12-10
+  - owner: institution/ernst-schurpf-stiftung
+    acquired: 1950
+    method: purchase
+    place: st-gallen
+    price:
+      amount: 33000
+      currency: CHF
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: "\"Ankauf Ernst Schürpf-Stiftung bei Bernoulli/Nathan, 1950, CHF 33'000\""
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 70, G 1950.5
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

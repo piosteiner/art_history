@@ -22,6 +22,95 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Compositie_nr.9_Blue_Fa%C3%A7ade.jpg
     license: Public domain
     credit: Piet Mondrian
+provenance:
+  - owner: person/jon-nicholas-streep
+    acquired: c. 1950
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/komposition-nr-vi-komposition-9-blaue-fassade
+        note: '"Jon Nicholas Streep, Amsterdam / New York (um 1950)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.89.8
+        accessed: 2026-12-10
+  - owner: institution/sidney-janis-gallery
+    role: dealer
+    acquired: c. 1950
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/komposition-nr-vi-komposition-9-blaue-fassade
+        note: '"Sidney Janis Gallery, New York (um 1950)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.89.8
+        accessed: 2026-12-10
+  - owner: person/john-l-senior-jr
+    acquired: 1951
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/komposition-nr-vi-komposition-9-blaue-fassade
+        note: '"John L. Senior jr., New York / Greenwich (Connecticut) (seit 1951)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.89.8
+        accessed: 2026-12-10
+  - owner: institution/sidney-janis-gallery
+    role: dealer
+    acquired: 1956
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/komposition-nr-vi-komposition-9-blaue-fassade
+        note: '"Sidney Janis Gallery, New York (seit 1956)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.89.8
+        accessed: 2026-12-10
+  - owner: institution/museum-of-modern-art
+    numbers:
+      - kind: inventory
+        number: "153.57"
+    acquired: 1957
+    ended: 1989-11-15
+    method: gift
+    place: new-york
+    label: gift of Mr. and Mrs. Armand P. Bartos, New York
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/komposition-nr-vi-komposition-9-blaue-fassade
+        note: '"Museum of Modern Art, New York (Schenkung von Mr. und Mrs. Armand P. Bartos, New York; Inv./Kat.-Nr. 153.57) 15. Nov. 1989: Auktion bei Sotheby’s, New York (Lot 53) (seit 1957)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.89.8
+        accessed: 2026-12-10
+  - owner: institution/sotheby-s
+    role: agent
+    numbers:
+      - kind: lot
+        number: "53"
+    acquired: 1989-11-15
+    ended: 1989-11-15
+    method: auction
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/komposition-nr-vi-komposition-9-blaue-fassade
+        note: '"Museum of Modern Art, New York (Schenkung von Mr. und Mrs. Armand P. Bartos, New York; Inv./Kat.-Nr. 153.57) 15. Nov. 1989: Auktion bei Sotheby’s, New York (Lot 53) (seit 1957)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.89.8
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1989
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/komposition-nr-vi-komposition-9-blaue-fassade
+        note: '"Sammlung Beyeler, Basel (seit 1989)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.89.8
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1993
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/komposition-nr-vi-komposition-9-blaue-fassade
+        note: '"Beyeler-Stiftung, Basel (seit 1993)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.89.8
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

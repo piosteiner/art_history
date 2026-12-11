@@ -15,6 +15,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Gerome_la_plaine_de_th%C3%A8bes_en_haute_egypte_74.2.jpg
     license: Public domain
     credit: jean león gerome
+provenance:
+  - owner: institution/mcba-lausanne
+    acquired: 2015
+    method: purchase
+    sources:
+      - url: https://www.mcba.ch/collection/caravane-passant-pres-des-colosses-de-memnon-thebes/
+        note: '"Acquisition, 2015"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

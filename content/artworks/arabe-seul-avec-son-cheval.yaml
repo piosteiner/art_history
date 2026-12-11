@@ -15,6 +15,107 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Chass%C3%A9riau_-_Arabe_et_chaval_blanc,_AKG894076.jpg
     license: Public domain
     credit: Théodore Chassériau
+provenance:
+  - owner: artist/theodore-chasseriau
+    ended: 1856
+    method: creation
+    label: Atelier Chassériau
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11262/
+        note: '"Atelier Chassériau bis zu dessen Tod 1856"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    acquired: 1857-03-16/1857-03-17
+    ended: 1857-03-16/1857-03-17
+    method: auction
+    place: paris
+    label: Auktion Chassériau
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11262/
+        note: '"Auktion Chassériau, Hôtel Drouot, Paris, 16.–17. März 1857"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/mme-gras
+    ended: 1917
+    label: recorded 1917
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11262/
+        note: '"Sammlung Mme Gras, Paris, 1917"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "7"
+    acquired: 1917-05-22
+    ended: 1917-05-22
+    method: auction
+    place: paris
+    label: Auktion Succession de Mme X [Mme Gras] (catalogued as dated 1850)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11262/
+        note: '"Auktion Succession de Mme X [Mme Gras], Hôtel Drouot, Paris, 22. Mai 1917, Nr. 7 (datiert 1850), an Baron François de Hatvany"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/ferenc-von-hatvany
+    acquired: 1917-05-22
+    method: auction
+    direct: true
+    place: budapest
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11262/
+        note: '"an Baron François de Hatvany; Sammlung Hatvany, Budapest"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/bernheim-jeune
+    role: dealer
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11262/
+        note: '"Galerie Bernheim-Jeune, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/fritz-nathan
+    role: dealer
+    place: zurich
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11262/
+        note: '"Dr. Fritz Nathan, Zürich"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1949
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11262/
+        note: '"ebenda erworben 1949"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11262/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

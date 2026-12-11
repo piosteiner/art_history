@@ -27,6 +27,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Une_tour_Martello_%C3%A0_Guernesey.jpeg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1926
+    method: purchase
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/5896/
+        note: '"Kunst Museum Winterthur, Ankauf, 1926"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

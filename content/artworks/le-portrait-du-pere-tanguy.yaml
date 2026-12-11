@@ -21,6 +21,48 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Bernard_-_Portrait_du_P%C3%A8re_Tanguy,_1887.jpg
     license: Public domain
     credit: Émile Bernard
+provenance:
+  - owner: artist/emile-bernard
+    acquired: 1887
+    ended: 1941
+    method: creation
+    certainty: probable
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1097/
+        note: '"1887 – vermutlich 1941: Im Besitz des Künstlers"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 2237
+        accessed: 2026-12-10
+  - owner: person/michel-ange-bernard-fort
+    acquired: 1941
+    method: inheritance
+    place: paris
+    certainty: probable
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1097/
+        note: '"vermutlich 1941 – Datum unbekannt: Michel-Ange Bernard-Fort (1907–1992), Paris, Sohn des Künstlers, vermutlich geerbt von seinem Vater"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 2237
+        accessed: 2026-12-10
+  - owner: person/fernand-zuber
+    ended: 1950
+    place: basel
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1097/
+        note: '"Datum unbekannt – 1950: Fernand Zuber (1925–2014), Basel"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 2237
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1950
+    method: purchase
+    direct: true
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1097/
+        note: '"1950 – heute: Kunstmuseum Basel, angekauft bei Fernand Zuber"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 2237
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

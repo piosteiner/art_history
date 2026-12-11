@@ -22,6 +22,44 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Monet_w571.jpg
     license: Public domain
     credit: Claude Monet
+provenance:
+  - owner: artist/claude-monet
+    acquired: 1882
+    method: creation
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"1882 - o. D. Claude Monet (*14.11.1840, Paris, †05.12.1926, Giverny)"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 812-814 (inv. G 1870)
+        accessed: 2026-12-10
+  - owner: person/max-kaganovitch
+    role: dealer
+    ended: 1951-04-04 or earlier
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"o.D. - spät. 04.04.1951 Max Kaganovitch (*07.11.1891, †30.03.1978, Neuilly-sur-Seine) (Kunsthändler)"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 812-814 (inv. G 1870)
+        accessed: 2026-12-10
+  - owner: person/eugen-loeb
+    acquired: 1951-05-04 or earlier
+    ended: 1959-11-22
+    method: purchase
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"spät. 04.05.1951 - 22.11.1959 Eugen Loeb (*1877, †22.11.1959, Muri b. Bern)(Sammler) Kauf"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 812-814 (inv. G 1870)
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1959-11-22
+    method: bequest
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"seit 22.11.1959 Kunstmuseum Bern, Legat von Eugen Loeb, Muri b. Bern"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 812-814 (inv. G 1870)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

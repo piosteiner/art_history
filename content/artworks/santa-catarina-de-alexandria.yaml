@@ -18,6 +18,21 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Alvaro_pirez_d%27evora,_santa_caterina_d%27alessandria,_1428.JPG
     license: Public domain
     credit: Sailko
+provenance:
+  - owner: person/adolf-von-sturler
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/77191/
+        note: '"Kunstmuseum Bern, Legat Adolf von Stürler, Versailles"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1902
+    method: bequest
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/77191/
+        note: '"seit 1902 Kunstmuseum Bern, Bern [Museum], Legat"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

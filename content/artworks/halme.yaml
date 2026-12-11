@@ -16,6 +16,76 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_Halme_1938.jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: artist/paul-klee
+    ended: 1939 or later
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/halme
+        note: '"beim Künstler 1939 in Kommission bei der Galerie Simon (Daniel-Henry Kahnweiler), Paris; seit 1939 in Kommission bei der Nierendorf Gallery, New York (bis mindestens 1939)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.5
+        accessed: 2026-12-10
+  - owner: institution/galerie-simon
+    role: agent
+    acquired: 1939
+    ended: 1939
+    label: on commission
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/halme
+        note: '"beim Künstler 1939 in Kommission bei der Galerie Simon (Daniel-Henry Kahnweiler), Paris; seit 1939 in Kommission bei der Nierendorf Gallery, New York (bis mindestens 1939)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.5
+        accessed: 2026-12-10
+  - owner: institution/nierendorf-gallery
+    role: agent
+    acquired: 1939
+    label: on commission
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/halme
+        note: '"beim Künstler 1939 in Kommission bei der Galerie Simon (Daniel-Henry Kahnweiler), Paris; seit 1939 in Kommission bei der Nierendorf Gallery, New York (bis mindestens 1939)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.5
+        accessed: 2026-12-10
+  - owner: institution/buchholz-gallery-curt-valentin
+    role: dealer
+    place: new-york
+    certainty: probable
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/halme
+        note: '"vermutlich Buchholz Gallery (Curt Valentin), New York (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.5
+        accessed: 2026-12-10
+  - owner: person/g-david-thompson
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/halme
+        note: '"G. David Thompson, Pittsburgh (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.5
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1959
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/halme
+        note: '"Sammlung Beyeler, Basel (seit 1959)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.5
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1991
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/halme
+        note: '"Beyeler-Stiftung, Basel (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.5
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -19,6 +19,23 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Andreasschmid.jpg
     license: CC BY-SA 4.0
     credit: "upload VonSchmid; author/painter: Asper, Hans (I.)"
+provenance:
+  - owner: person/werdmuller-sammlung
+    place: zurich
+    sources:
+      - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100062838
+        note: '"Herkunft: Werdmüller (Sammlung), Zürich."'
+        source: schweizerisches-nationalmuseum-sammlung-online
+        locator: LM-3716
+        accessed: 2026-12-10
+  - owner: institution/swiss-national-museum
+    label: inventory number LM-3716
+    sources:
+      - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100062838
+        note: '"LM-3716"'
+        source: schweizerisches-nationalmuseum-sammlung-online
+        locator: LM-3716
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

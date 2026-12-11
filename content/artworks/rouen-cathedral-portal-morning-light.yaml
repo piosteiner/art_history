@@ -36,6 +36,88 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Rouen_Cathedral,_Facade_and_Tour_d%27AlbaneI.JPG
     license: Public domain
     credit: Claude Monet
+provenance:
+  - owner: artist/claude-monet
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-kathedrale-von-rouen-das-portal-morgenstimmung
+        note: '"Edmond Decap, Paris (vom Künstler erworben) (um 1906)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.82.2
+        accessed: 2026-12-10
+  - owner: person/edmond-decap
+    acquired: c. 1906
+    method: purchase
+    direct: true
+    place: paris
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-kathedrale-von-rouen-das-portal-morgenstimmung
+        note: '"Edmond Decap, Paris (vom Künstler erworben) (um 1906)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.82.2
+        accessed: 2026-12-10
+  - owner: person/maurice-barret-decap
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-kathedrale-von-rouen-das-portal-morgenstimmung
+        note: '"Maurice Barret-Decap, Paris (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.82.2
+        accessed: 2026-12-10
+  - owner: person/robert-kahn-sriber
+    acquired: 1960 or earlier
+    ended: 1975-07-01
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-kathedrale-von-rouen-das-portal-morgenstimmung
+        note: '"Robert Kahn-Sriber, Paris 1. Juli 1975: Auktion bei Sotheby’s, London (Lot 19) (spätestens seit 1960)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.82.2
+        accessed: 2026-12-10
+  - owner: institution/sotheby-s
+    role: agent
+    numbers:
+      - kind: lot
+        number: "19"
+    acquired: 1975-07-01
+    ended: 1975-07-01
+    method: auction
+    place: london
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-kathedrale-von-rouen-das-portal-morgenstimmung
+        note: '"Robert Kahn-Sriber, Paris 1. Juli 1975: Auktion bei Sotheby’s, London (Lot 19) (spätestens seit 1960)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.82.2
+        accessed: 2026-12-10
+  - owner: institution/norton-simon-foundation
+    acquired: 1975
+    method: auction
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-kathedrale-von-rouen-das-portal-morgenstimmung
+        note: '"Norton Simon Foundation, Los Angeles (seit 1975)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.82.2
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1982
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-kathedrale-von-rouen-das-portal-morgenstimmung
+        note: '"Sammlung Beyeler, Basel (seit 1982)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.82.2
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1991
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-kathedrale-von-rouen-das-portal-morgenstimmung
+        note: '"Beyeler-Stiftung, Basel (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.82.2
+        accessed: 2026-12-10
 sources:
   parent:
     - accessed: 2026-12-09

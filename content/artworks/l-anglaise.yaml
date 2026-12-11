@@ -13,6 +13,7 @@ materials: [oil paint, canvas]
 dimensions: [116, 81]
 institution: kunstmuseum-solothurn
 inventory_number: C I 745
+on_loan: true
 wikidata_id: Q114067212
 metadata:
   sources: [Wikidata Q114067212 (retrieved 2026-12-09)]
@@ -21,6 +22,20 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Engl%C3%A4nderin,_1905,_Inv.-Nr._C_I_745.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/josef-muller-stiftung
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/28803-englaenderin
+        note: '"Josef Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/28803-englaenderin
+        note: '"Josef Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

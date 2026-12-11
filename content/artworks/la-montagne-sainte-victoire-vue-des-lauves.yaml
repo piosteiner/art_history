@@ -43,6 +43,48 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Mont_Sainte-Victoire_Seen_from_Les_Lauves_(Basel)_1904-1906_Paul_Cezzane.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: person/ambroise-vollard
+    acquired: 1936 or earlier
+    ended: 1939
+    place: paris
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1138/
+        note: '"mindestens 1936 – 1939: Sammlung Ambroise Vollard (1866-1939), Paris"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1955.12
+        accessed: 2026-12-10
+  - owner: person/ambroise-vollard
+    role: estate
+    acquired: 1939
+    method: inheritance
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1138/
+        note: '"1939 – Datum unbekannt: Nachlass Ambroise Vollard"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1955.12
+        accessed: 2026-12-10
+  - owner: institution/e-a-silberman-galleries
+    role: dealer
+    acquired: 1955 or earlier
+    ended: 1955
+    place: new-york
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1138/
+        note: '"Spätestens 1955: E. & A. Silberman Galleries, New York"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1955.12
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1955
+    method: purchase
+    direct: true
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1138/
+        note: '"1955 – heute: Kunstmuseum Basel, Basel, bei E. & A. Silberman Galleries angekauft"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1955.12
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

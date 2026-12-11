@@ -34,6 +34,17 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Colonne_avec_des_sections_triangulaires_%C3%A0_octogonale-Max_Bill-FMAC_1972-009-L1002868.jpg
     license: CC BY-SA 3.0 fr
     credit: Rama
+provenance:
+  - owner: institution/fmac-geneve
+    acquired: 1972
+    method: purchase
+    label: "'Acquis' — purchase assumed"
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20230820205151/https://www.ville-ge.ch/musinfo/bd/fmac/?id=9800&page=detail&collections=&table=libre&critere=triangulaire&x=0&y=0
+        note: '"Acquis en 1972. — Elle est acquise par la Ville pour être installée au bord du lac"'
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

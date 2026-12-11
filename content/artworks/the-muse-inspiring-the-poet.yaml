@@ -58,6 +58,75 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:La_muse_inspirant_le_po%C3%A8te.jpg
     license: Public domain
     credit: Henri Rousseau
+provenance:
+  - owner: person/guillaume-apollinaire
+    acquired: 1909
+    ended: 1912/1913
+    place: paris
+    certainty: probable
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1294/
+        note: '"1909 - wohl 1912/1913: Guillaume Apollinaire (1880–1918), Guillaume Apollinaire, Paris"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1774
+        accessed: 2026-12-10
+  - owner: person/paul-rosenberg
+    role: dealer
+    acquired: 1912/1913
+    ended: 1913-07
+    place: paris
+    certainty: probable
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1294/
+        note: '"wohl 1912 / 1913 - Juli 1913: Paul Rosenberg (1881–1959), Paris"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1774
+        accessed: 2026-12-10
+  - owner: person/paul-von-mendelssohn-bartholdy
+    acquired: 1913-07
+    ended: 1927
+    method: purchase
+    place: berlin
+    label: Paul and Charlotte von Mendelssohn-Bartholdy (Charlotte = person/charlotte-von-wesdehlen)
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1294/
+        note: '"Juli 1913 - 1927: Paul  von Mendelssohn-Bartholdy  (1875–1935) und Charlotte  von Mendelssohn-Bartholdy  (1877–1946), Berlin, angekauft bei Paul Rosenberg"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1774
+        accessed: 2026-12-10
+  - owner: person/charlotte-von-wesdehlen
+    acquired: 1927
+    ended: 1940-09-02
+    method: settlement
+    place: berlin
+    label: taken over after her divorce
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1294/
+        note: '"1927 – 2. 9. 1940: Charlotte  von Mendelssohn-Bartholdy  (1877–1946), ab 1930 Gräfin von Wesdehlen, Berlin/Genf, nach der Scheidung von ihrem ersten Ehemann übernommen"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1774
+        accessed: 2026-12-10
+  - owner: person/christoph-bernoulli
+    role: agent
+    acquired: 1940-09-02
+    ended: 1940-09-02
+    method: purchase
+    place: basel
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1294/
+        note: '"durch Vermittlung von Christoph Bernoulli, Basel"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1774
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1940-09-02
+    method: purchase
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1294/
+        note: '"2.9.1940 - heute : Kunstmuseum Basel, Basel, angekauft bei Charlotte Gräfin von Wesdehlen, Genf, durch Vermittlung von Christoph Bernoulli, Basel"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1774
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

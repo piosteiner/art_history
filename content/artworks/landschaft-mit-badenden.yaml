@@ -19,6 +19,77 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Otto_Mueller_-_Landschaft_mit_Badenden_-_ca_1915.jpeg
     license: Public domain
     credit: Otto Mueller
+provenance:
+  - owner: institution/galerie-ernst-arnold-breslau-branch
+    role: dealer
+    ended: 1917
+    place: wroc-aw
+    label: label on the stretcher
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"Before 1917 Galerie Ernst Arnold, Breslau (present-day Wroclaw), Tauentzienplatz"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: pp. 18–22 (Category C)
+        accessed: 2026-12-10
+  - owner: person/berthold-nothmann
+    place: dusseldorf
+    label: Jewish collector, emigrated to London 1939; exhibited as his loan 1929 (Flechtheim) and 1932 (Kunstverein Düsseldorf)
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"N. d. Berthold Nothmann (1865 – 1942), industrialist and art collector, Düsseldorf / Berlin-Wannsee"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: pp. 18–22 (Category C)
+        accessed: 2026-12-10
+  - owner: institution/galerie-ferdinand-moller
+    role: dealer
+    ended: 1938-03
+    place: berlin
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"N. d. – March 1938 Galerie Ferdinand Möller, Berlin"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: pp. 18–22 (Category C)
+        accessed: 2026-12-10
+  - owner: institution/detroit-institute-of-arts
+    role: custodian
+    acquired: 1938-03
+    ended: 1958
+    method: transfer
+    place: detroit
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"March 1938 – 1958 Institute of Arts, Detroit, USA, Wilhelm R. Valentiner, Director; sent there from Berlin by Ferdinand Möller"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: pp. 18–22 (Category C)
+        accessed: 2026-12-10
+  - owner: person/maria-moller-garny
+    acquired: 1957/1958
+    method: inheritance
+    place: cologne
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: "\"1957/58 – n. d. Maria Möller-Garny, Cologne, return of the work from the U.S. secured by Ferdinand Möller's widow and her daughter, Angelika\""
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: pp. 18–22 (Category C)
+        accessed: 2026-12-10
+  - owner: person/rosemarie-baumgart-moller
+    ended: 2000
+    label: donation or inheritance from her mother
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"N. d. – 2000 Rosemarie Baumgart-Möller, acquired through donation or inheritance from her mother"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: pp. 18–22 (Category C)
+        accessed: 2026-12-10
+  - owner: institution/kirchner-museum-davos
+    acquired: 2000
+    method: gift
+    sources:
+      - url: https://web.archive.org/web/2026/https://www.kirchnermuseum.ch/fileadmin/Inhalte_Redaktoren/Bilder_Inhalt/Sammlung/Provenienzforschung/Provenienzforschung_2016-17_Schlussbericht_EN_01.pdf
+        note: '"2000 Kirchner Museum Davos, acquired through donation"'
+        source: kirchner-museum-davos-provenance-research-on-the-baumgart-mo
+        locator: pp. 18–22 (Category C)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

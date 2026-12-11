@@ -1,0 +1,9 @@
+public_id: 137285
+name: Regierung der Stadt Basel
+place: basel
+sources:
+  place:
+    - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/970/
+      source: kunstmuseum-basel-sammlung-online
+      locator: Inv. 315
+      accessed: 2026-12-10

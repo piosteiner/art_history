@@ -7,7 +7,8 @@ created_label: c. 1880s
 created_span: uncertain
 materials: [oil paint, panel]
 dimensions: [20, 32]
-institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+institution: kunstmuseum-winterthur
+inventory_number: KV 367
 wikidata_id: Q111911271
 metadata:
   sources: [Wikidata Q111911271 (retrieved 2026-12-09)]
@@ -16,6 +17,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:345_Frank_Buchser_-_Olive_grove_at_Olympia_1885.jpg
     license: Public domain
     credit: Frank Buchser
+provenance:
+  - owner: institution/galerieverein
+    ended: 1913
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/6753/
+        note: '"Kunst Museum Winterthur, Schenkung des Galerievereins, 1913"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1913
+    method: gift
+    direct: true
+    label: Schenkung des Galerievereins
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/6753/
+        note: '"Kunst Museum Winterthur, Schenkung des Galerievereins, 1913"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -35,6 +35,7 @@ materials: [oil paint, canvas]
 dimensions: [181, 67]
 institution: kunstmuseum-solothurn
 inventory_number: C 80.22
+on_loan: true
 wikidata_id: Q104120179
 metadata:
   sources: [Wikidata Q104120179 (retrieved 2026-12-09)]
@@ -43,6 +44,53 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Klimt_-_Goldfische_-_1901-02.jpeg
     license: Public domain
     credit: Gustav Klimt
+provenance:
+  - owner: artist/gustav-klimt
+    acquired: 1901/1902
+    method: creation
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/27545-goldfische-an-meine-kritiker
+        note: '"Gustav Klimt 1862–1918 Goldfische (An meine Kritiker) , 1901/1902"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/galerie-arnot
+    role: dealer
+    method: purchase
+    place: vienna
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/27545-goldfische-an-meine-kritiker
+        note: '"Das in der Galerie Arnot in Wien erworbene Gemälde"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: person/otto-dubi
+    ended: 1919
+    method: purchase
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/27545-goldfische-an-meine-kritiker
+        note: '"Das in der Galerie Arnot in Wien erworbene Gemälde war 1919 das Verlobungsgeschenk von Otto Dübi an Gertrud Müller"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: person/gertrud-dubi-muller
+    acquired: 1919
+    method: gift
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/27545-goldfische-an-meine-kritiker
+        note: '"war 1919 das Verlobungsgeschenk von Otto Dübi an Gertrud Müller und hing zeitlebens in ihrem Schlafzimmer"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/dubi-muller-stiftung
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/27545-goldfische-an-meine-kritiker
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/27545-goldfische-an-meine-kritiker
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

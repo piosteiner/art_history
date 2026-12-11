@@ -30,7 +30,9 @@ materials: [oil paint, canvas]
 dimensions: [97.1, 62.2]
 institution: kunstmuseum-basel
 inventory_number: "1752"
-web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=123650&viewType=detailView
+other_web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=123650&viewType=detailView
+other_web_name: Datenbank zum Beschlagnahmeinventar der Aktion "Entartete Kunst" (FU Berlin)
+other_web_note: Record of the 1937 seizure
 wikidata_id: Q83980078
 metadata:
   sources: [Wikidata Q83980078 (retrieved 2026-12-09)]
@@ -39,6 +41,65 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Oskar_Schlemmer_-_Vier_Figuren_im_Raum_1925.jpg
     license: Public domain
     credit: Oskar Schlemmer
+provenance:
+  - owner: artist/oskar-schlemmer
+    ended: 1927
+    method: creation
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1562/
+        note: '"1927 – 1937: Folkwang Museum, Essen, beim Künstler angekauft"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1752
+        accessed: 2026-12-10
+  - owner: institution/museum-folkwang
+    acquired: 1927
+    ended: 1937-07-06
+    method: purchase
+    direct: true
+    place: essen
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1562/
+        note: '"1927 – 1937: Folkwang Museum, Essen, beim Künstler angekauft"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1752
+        accessed: 2026-12-10
+  - owner: institution/reichsministerium-fur-volksaufklarung-und-propaganda
+    role: possessor
+    numbers:
+      - kind: ek
+        number: "16177"
+    acquired: 1937-07-06
+    ended: 1939-04-18
+    method: confiscation
+    place: berlin
+    label: confiscated as "entartete Kunst"
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1562/
+        note: '"06.07.1937: Reichsministerium für Volksaufklärung und Propaganda, Berlin, beschlagnahmt als "entartete Kunst" vom Folkwang Museum (Inv. EK 16177)"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1752
+        accessed: 2026-12-10
+  - owner: institution/kunsthandlung-karl-buchholz
+    role: agent
+    acquired: 1939-04-18
+    ended: 1939
+    method: purchase
+    label: bought from the Reichsministerium for the Kunstmuseum Basel
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1562/
+        note: '"18.04.1939: Kunsthandlung Karl Buchholz, Berlin, vom Reichsministerium für das Kunstmuseum Basel angekauf"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1752
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1939
+    method: purchase
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1562/
+        note: '"1939 – heute: Kunstmuseum Basel, angekauft über Karl Buchholz"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1752
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

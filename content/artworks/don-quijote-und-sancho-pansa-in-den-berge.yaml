@@ -5,6 +5,7 @@ created: 1865/1870
 created_label: c. 19th century
 created_span: uncertain
 institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1923.14
 wikidata_id: Q140194748
 metadata:
   sources: [Wikidata Q140194748 (retrieved 2026-12-09)]
@@ -13,6 +14,46 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Daumier_-_Don_Quijote_und_Sancho_Pansa_in_den_Berge,_um_1865-70.png
     license: Public domain
     credit: Honoré Daumier
+provenance:
+  - owner: person/georges-viau
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11347/
+        note: '"Sammlung Georges Viau, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/wilhelm-hansen
+    place: copenhagen
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11347/
+        note: '"Sammlung Wilhelm Hansen, Kopenhagen"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1923
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11347/
+        note: '"ebenda erworben 1923"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11347/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

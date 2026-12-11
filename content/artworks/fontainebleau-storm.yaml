@@ -28,6 +28,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Corot_-_Fontainebleau_%E2%80%93_Orage_sur_les_plaines,_1822,_Inv._1997-011.jpg
     license: Public domain
     credit: Jean-Baptiste Camille Corot
+provenance:
+  - owner: institution/mcba-lausanne
+    acquired: 1997
+    method: purchase
+    sources:
+      - url: https://www.mcba.ch/collection/fontainebleau-orage-sur-les-plaines/
+        note: '"Acquisition, 1997"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

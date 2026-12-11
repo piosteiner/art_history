@@ -37,6 +37,30 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Death_mask_of_Napoleon-MAHG_002793-IMG_8871.JPG
     license: CC BY-SA 3.0 fr
     credit: Rama
+provenance:
+  - owner: person/mme-diodati-eynard
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/masque-mortuaire-de-napoleon-1769-1821/002793
+        note: '"Don des héritiers de Mme Diodati-Eynard, 1905"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: person/heirs-of-mme-diodati-eynard
+    role: estate
+    ended: 1905
+    method: inheritance
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/masque-mortuaire-de-napoleon-1769-1821/002793
+        note: '"Don des héritiers de Mme Diodati-Eynard, 1905"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1905
+    method: gift
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/masque-mortuaire-de-napoleon-1769-1821/002793
+        note: '"Don des héritiers de Mme Diodati-Eynard, 1905"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -4,9 +4,18 @@ creator: felix-vallotton
 created: 1901
 dimensions: [67, 52]
 institution: villa-flora
+inventory_number: HJS 74
+on_loan: true
 wikidata_id: Q92640515
 metadata:
   sources: [Wikidata Q92640515 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93162/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

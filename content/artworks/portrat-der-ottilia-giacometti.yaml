@@ -12,7 +12,7 @@ created: 1912
 materials: [oil paint, canvas]
 dimensions: [61, 50]
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
-inventory_number: "177"
+inventory_number: OR 177
 wikidata_id: Q133279103
 metadata:
   sources: [Wikidata Q133279103 (retrieved 2026-12-09)]
@@ -21,6 +21,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Bildnis_Ottilia_Giacometti,_1912.jpg
     license: Public domain
     credit: Giovanni Giacometti
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1936
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/16774/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1936"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

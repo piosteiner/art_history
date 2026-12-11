@@ -22,6 +22,54 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Piet_Mondriaan_-_Eucalyptus_(authentiek)_-_B22_-_Piet_Mondrian,_catalogue_raisonn%C3%A9.jpg
     license: Public domain
     credit: Piet Mondrian
+provenance:
+  - owner: artist/piet-mondrian
+    role: estate
+    acquired: 1944
+    method: inheritance
+    place: new-york
+    label: Piet Mondrian Estate (Harry Holtzman)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/eukalyptus
+        note: '"Piet Mondrian Estate (Harry Holtzman), New York (seit 1944)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.7
+        accessed: 2026-12-10
+  - owner: institution/sidney-janis-gallery
+    role: dealer
+    numbers:
+      - kind: stock
+        number: "5546"
+    acquired: 1956
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/eukalyptus
+        note: '"Sidney Janis Gallery, New York (Inv.-Nr. 5546) (seit 1956)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.7
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1959
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/eukalyptus
+        note: '"Sammlung Beyeler, Basel (seit 1959)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.7
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1991
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/eukalyptus
+        note: '"Beyeler-Stiftung, Basel (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.59.7
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

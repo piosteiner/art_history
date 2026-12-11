@@ -11,6 +11,7 @@ names:
 creator: niklaus-manuel
 created: 1515
 institution: kunstmuseum-bern
+on_loan: true
 wikidata_id: Q123686536
 metadata:
   sources: [Wikidata Q123686536 (retrieved 2026-12-09)]
@@ -19,6 +20,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:20170808_016_berne.jpg
     license: CC BY-SA 4.0
     credit: Jean Housen
+provenance:
+  - owner: institution/staat-bern-kanton-bern
+    acquired: 1846
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/82566/
+        note: '"seit 1846 Staat Bern, Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    role: custodian
+    acquired: 1879
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/82566/
+        note: '"seit 1879 Kunstmuseum Bern, Bern [Museum], Verwahrung/Depositum"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

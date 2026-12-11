@@ -24,6 +24,113 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Corot_-_Ch%C3%A2taigneraie_rocheuse_(Auvergne_ou_Morvan),_vers_1831-1836.png
     license: CC BY-SA 4.0
     credit: Jean-Baptiste Camille Corot
+provenance:
+  - owner: person/eugene-ducasse
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11294/
+        note: '"Sammlung Eugène Ducasse, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/paul-cheramy
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11294/
+        note: '"Sammlung Paul Arthur Cheramy, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/bernheim-jeune
+    role: dealer
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11294/
+        note: '"Galerie Bernheim-Jeune, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/durand-ruel
+    role: agent
+    place: paris
+    label: via Durand-Ruel
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11294/
+        note: '"durch Kunsthändler Durand-Ruel, Paris, an Edgar Degas"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: artist/edgar-degas
+    acquired: 1899-12
+    method: purchase
+    place: paris
+    price:
+      amount: 6500
+      currency: FRF
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11294/
+        note: '"an Edgar Degas, Paris, Dezember 1899, für 6500 Francs"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/galerie-georges-petit
+    role: agent
+    numbers:
+      - kind: lot
+        number: "18"
+    acquired: 1918-03-26/1918-03-27
+    ended: 1918-03-26/1918-03-27
+    method: auction
+    place: paris
+    label: Auktion Degas
+    price:
+      amount: 23500
+      currency: FRF
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11294/
+        note: '"Auktion Degas, Galerie Georges Petit, Paris, 26.–27. März 1918, Nr. 18, für 23 500 Francs"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/trotti-co
+    role: dealer
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11294/
+        note: '"Kunsthandlung Trotti et Cie, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/wilhelm-hansen
+    place: copenhagen
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11294/
+        note: '"Sammlung Wilhelm Hansen, Kopenhagen"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1923
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11294/
+        note: '"ebenda erworben 1923"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11294/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -5,6 +5,7 @@ creator: joseph-anton-koch
 created: 1824
 materials: [oil paint, canvas]
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: OR 236
 wikidata_id: Q117819802
 metadata:
   sources: [Wikidata Q117819802 (retrieved 2026-12-09)]
@@ -13,6 +14,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Joseph_Anton_Koch_003.jpg
     license: Public domain
     credit: Joseph Anton Koch
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1950
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/17166/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1950"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

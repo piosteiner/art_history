@@ -41,6 +41,61 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Foret_vierge_au_soleil_couchant.jpg
     license: Public domain
     credit: Henri Rousseau
+provenance:
+  - owner: person/paul-von-mendelssohn-bartholdy
+    acquired: 1914 or earlier
+    ended: 1935
+    label: with his first wife Charlotte, née Reichenheim (person/charlotte-von-wesdehlen), divorced 1927
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1506/
+        note: '"mindestens 1914 – 1935: Paul von Mendelssohn-Bartholdy (1875–1935) und seine 1. Ehefrau Charlotte von Mendelssohn-Bartholdy, geb. Reichenheim (1877–1946), geschieden 1927"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 2225
+        accessed: 2026-12-10
+  - owner: person/elsa-von-mendelssohn-bartholdy
+    acquired: 1935
+    ended: 1948
+    method: inheritance
+    label: sole heir; from 1940 Gräfin von Kesselstatt
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1506/
+        note: '"1935 – 1948: Elsa von Lavergne-Peguilhen (1899–1986), ab 1927 2. Ehefrau von Paul v. Mendelssohn-Bartholdy und Alleinerbin der Kunstsammlung / ab 1940 Gräfin von Kesselstatt, in 2. Ehe verheiratet mit Maximilian Reichsgraf v. Kesselstatt, Börnicke/ab 1945 Ascona"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 2225
+        accessed: 2026-12-10
+  - owner: person/christoph-bernoulli
+    role: agent
+    acquired: 1948
+    ended: 1948
+    method: purchase
+    place: basel
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1506/
+        note: '"angekauft über Christoph Bernoulli (1897–1981), Basel"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 2225
+        accessed: 2026-12-10
+  - owner: person/walter-feilchenfeldt
+    role: agent
+    acquired: 1948
+    ended: 1948
+    method: purchase
+    place: zurich
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1506/
+        note: '"vermittelt durch Walter Feilchenfeldt (1894–1953), Zürich"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 2225
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1948
+    method: purchase
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1506/
+        note: '"1948 – heute: Kunstmuseum Basel, angekauft über Christoph Bernoulli (1897–1981), Basel, vermittelt durch Walter Feilchenfeldt (1894–1953), Zürich"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 2225
+        accessed: 2026-12-10
 sources:
   parent:
     - accessed: 2026-12-09

@@ -6,11 +6,109 @@ created: 1909
 materials: [oil paint, canvas]
 dimensions: [73, 59]
 institution: kunstmuseum-solothurn
-inventory_number: "13908"
-web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=109665&viewType=detailView
+inventory_number: C 80.84
+other_web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=109665&viewType=detailView
+other_web_name: Datenbank zum Beschlagnahmeinventar der Aktion "Entartete Kunst" (FU Berlin)
+other_web_note: Record of the 1937 seizure
+on_loan: true
 wikidata_id: Q111796952
 metadata:
   sources: [Wikidata Q111796952 (retrieved 2026-12-09)]
+provenance:
+  - owner: artist/cuno-amiet
+    acquired: 1909
+    method: creation
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=109665&viewType=detailView
+        note: '"Cuno Amiet 1868–1961 Chrysanthemen , 1909"'
+        source: freie-universitat-berlin-beschlagnahmeinventar-entartete-kun
+        locator: FU Berlin EK database object 109665, Provenance tab; museum page https://www.kunstmuseum-so.ch/de/sammlung/werke/25503-chrysanthemen
+        accessed: 2026-12-10
+  - owner: institution/kunstverein-jena
+    acquired: 1914
+    ended: 1937
+    method: gift
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=109665&viewType=detailView
+        note: '"1914 - 1937: Jena, Kunstverein / Erwerb durch Schenkung des Künstlers, Beschlagnahme"'
+        source: freie-universitat-berlin-beschlagnahmeinventar-entartete-kun
+        locator: FU Berlin EK database object 109665, Provenance tab; museum page https://www.kunstmuseum-so.ch/de/sammlung/werke/25503-chrysanthemen
+        accessed: 2026-12-10
+  - owner: institution/reichsministerium-fur-volksaufklarung-und-propaganda
+    role: possessor
+    numbers:
+      - kind: ek
+        number: "13908"
+    acquired: 1937
+    ended: 1939-06-30
+    method: confiscation
+    place: berlin
+    label: '"Entartete Kunst" seizure'
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=109665&viewType=detailView
+        note: '"1937 - 30.06.1939: Deutsches Reich / Reichsministerium für Volksaufklärung und Propaganda, Berlin / Beschlagnahme, Versteigerung; NS Inventar EK-Nr.: 13908"'
+        source: freie-universitat-berlin-beschlagnahmeinventar-entartete-kun
+        locator: FU Berlin EK database object 109665, Provenance tab; museum page https://www.kunstmuseum-so.ch/de/sammlung/werke/25503-chrysanthemen
+        accessed: 2026-12-10
+  - owner: institution/depot-schloss-schonhausen
+    role: custodian
+    acquired: 1938-08
+    ended: 1939-04-25
+    place: berlin
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=109665&viewType=detailView
+        note: '"08.1938 - 25.04.1939: Berlin, Depot Schloß Schönhausen / Lagerung "international verwertbarer" Kunstwerke"'
+        source: freie-universitat-berlin-beschlagnahmeinventar-entartete-kun
+        locator: FU Berlin EK database object 109665, Provenance tab; museum page https://www.kunstmuseum-so.ch/de/sammlung/werke/25503-chrysanthemen
+        accessed: 2026-12-10
+  - owner: institution/galerie-fischer
+    role: agent
+    numbers:
+      - kind: lot
+        number: "1"
+    acquired: 1939-06-30
+    method: auction
+    place: lucerne
+    price:
+      amount: 850
+      currency: CHF
+      note: hammer price; estimate SFr. 2500
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=109665&viewType=detailView
+        note: '"30.06.1939: Luzern, Galerie Fischer / 30.06.1939, Versteigerung, Auktion "Gemälde und Plastiken moderner Meister aus deutschen Museen", Nr. 1, SFr. 2500,- (Schätzpreis); SFr. 850,- (Zuschlag)"'
+        source: freie-universitat-berlin-beschlagnahmeinventar-entartete-kun
+        locator: FU Berlin EK database object 109665, Provenance tab; museum page https://www.kunstmuseum-so.ch/de/sammlung/werke/25503-chrysanthemen
+        accessed: 2026-12-10
+  - owner: person/gertrud-dubi-muller
+    acquired: 1939-06-30
+    method: auction
+    place: solothurn
+    price:
+      amount: 850
+      currency: CHF
+      note: hammer price
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=109665&viewType=detailView
+        note: '"30.06.1939: Gertrud Dübi-Müller, Solothurn / Erwerb durch Ersteigerung, Stiftung"'
+        source: freie-universitat-berlin-beschlagnahmeinventar-entartete-kun
+        locator: FU Berlin EK database object 109665, Provenance tab; museum page https://www.kunstmuseum-so.ch/de/sammlung/werke/25503-chrysanthemen
+        accessed: 2026-12-10
+  - owner: institution/dubi-muller-stiftung
+    method: gift
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=109665&viewType=detailView
+        note: '"unbekannt: Solothurn, Kunstmuseum / Stiftung Dübi-Müller"'
+        source: freie-universitat-berlin-beschlagnahmeinventar-entartete-kun
+        locator: FU Berlin EK database object 109665, Provenance tab; museum page https://www.kunstmuseum-so.ch/de/sammlung/werke/25503-chrysanthemen
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    sources:
+      - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=109665&viewType=detailView
+        note: '"unbekannt: Solothurn, Kunstmuseum / Stiftung Dübi-Müller"'
+        source: freie-universitat-berlin-beschlagnahmeinventar-entartete-kun
+        locator: FU Berlin EK database object 109665, Provenance tab; museum page https://www.kunstmuseum-so.ch/de/sammlung/werke/25503-chrysanthemen
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -6,9 +6,24 @@ materials: [oil paint, paper, canvas]
 dimensions: [66, 100.5]
 institution: kunstmuseum-solothurn
 inventory_number: C I 739
+on_loan: true
 wikidata_id: Q114067220
 metadata:
   sources: [Wikidata Q114067220 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/josef-muller-stiftung
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/30223-zwei-akte
+        note: '"Josef Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/30223-zwei-akte
+        note: '"Josef Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

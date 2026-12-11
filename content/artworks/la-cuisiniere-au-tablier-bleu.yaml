@@ -10,6 +10,63 @@ inventory_number: Im 1525
 wikidata_id: Q94636819
 metadata:
   sources: [Wikidata Q94636819 (retrieved 2026-12-09)]
+provenance:
+  - owner: person/leonardo-benatov
+    place: paris
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=164
+        note: '"Leonardo Benatov, Paris"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1525
+        accessed: 2026-12-10
+  - owner: person/h-bing-bodmer
+    place: paris
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=164
+        note: '"H. Bing-Bodmer, Paris"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1525
+        accessed: 2026-12-10
+  - owner: institution/galerie-bing
+    role: dealer
+    ended: 1951
+    place: paris
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=164
+        note: '"1951 erworben bei der Galerie Bing, Paris, von Karl Im Obersteg"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1525
+        accessed: 2026-12-10
+  - owner: person/karl-im-obersteg
+    acquired: 1951
+    method: purchase
+    direct: true
+    place: paris
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=164
+        note: '"1951 erworben bei der Galerie Bing, Paris, von Karl Im Obersteg"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1525
+        accessed: 2026-12-10
+  - owner: institution/sammlung-im-obersteg
+    label: Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=164
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1525
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 2004
+    method: transfer
+    label: deposit (Depositum) of the Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=164
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel, 2004"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1525
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

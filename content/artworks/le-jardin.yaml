@@ -13,6 +13,72 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Sisley_-_Jardin_-_St-Gallen.jpg
     license: Public domain
     credit: Alfred Sisley
+provenance:
+  - owner: institution/durand-ruel
+    role: dealer
+    acquired: 1877
+    method: purchase
+    direct: true
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Durand-Ruel, Ankauf bei Alfred Sisley 1877"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Sisley, G 1936.15
+        accessed: 2026-12-10
+  - owner: person/lucien-demotte
+    place: paris
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Lucien Demotte, Paris"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Sisley, G 1936.15
+        accessed: 2026-12-10
+  - owner: person/hein-m
+    ended: 1929
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Erwerbung bei Hein[m?], 1929"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Sisley, G 1936.15
+        accessed: 2026-12-10
+  - owner: institution/paul-cassirer-co-amsterdam
+    role: dealer
+    acquired: 1929
+    ended: 1936
+    method: purchase
+    place: amsterdam
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Paul Cassirer, Berlin/Amsterdam, Erwerbung bei Hein[m?], 1929"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Sisley, G 1936.15
+        accessed: 2026-12-10
+  - owner: institution/sturzeneggersche-gemaldesammlung-stadt-st-gallen
+    acquired: 1936-08
+    ended: 1940
+    method: purchase
+    place: st-gallen
+    price:
+      amount: 15000
+      currency: CHF
+      note: together with Corot, Vue de Riva
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Ankauf bei Paul Cassirer, Amsterdam, 1936; Sturzeneggersche Gemäldesammlung (Stadt St.Gallen), seit 1936"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Sisley, G 1936.15
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-st-gallen
+    acquired: 1940
+    method: transfer
+    place: st-gallen
+    label: the Sturzenegger collection placed in the Kunstmuseum
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Kunstmuseum St.Gallen, seit 1940"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Sisley, G 1936.15
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

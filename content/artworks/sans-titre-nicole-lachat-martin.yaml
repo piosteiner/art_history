@@ -21,6 +21,14 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Sans_titre-Nicole_Lachat-Martin-FMAC_1971-009-IMG_0484.JPG
     license: CC BY-SA 3.0 fr
     credit: Rama
+provenance:
+  - owner: institution/fmac-geneve
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20230831214235/https://www.ville-ge.ch/musinfo/bd/fmac/?id=188916&page=detail&pageaffich=2&collections=&table=annee&lettre=1971&critere=all
+        note: "\"[n° inv 1971-009/1 et 2] Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -10,6 +10,25 @@ web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?wer
 wikidata_id: Q135645997
 metadata:
   sources: [Wikidata Q135645997 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/gottfried-keller-stiftung
+    acquired: 1945
+    label: jointly owned by the Gottfried Keller-Stiftung and the Bernhard Eglin-Stiftung
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=763
+        note: '"Kunstmuseum Luzern, Eigentum der Schweizerischen Eidgenossenschaft, Gottfried Keller-Stiftung, Bern und der Stiftung BEST Art Collection Luzern, vormals Bernhard Eglin-Stiftung | Eingangsjahr:1945"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 1945
+    place: lucerne
+    label: deposit
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=763
+        note: '"Eingangsjahr:1945"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

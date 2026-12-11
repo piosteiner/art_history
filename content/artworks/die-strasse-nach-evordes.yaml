@@ -7,6 +7,7 @@ created_span: uncertain
 materials: [oil paint, canvas]
 dimensions: [62.5, 44.5]
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+inventory_number: OR 206
 wikidata_id: Q117536880
 metadata:
   sources: [Wikidata Q117536880 (retrieved 2026-12-09)]
@@ -15,6 +16,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Ferdinand_Hodler_Die_Strasse_nach_Evordes.jpg
     license: Public domain
     credit: Ferdinand Hodler
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1931
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/18043/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1931"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -15,6 +15,7 @@ dimensions: [142.5, 117.5]
 institution: kunstmuseum-luzern
 inventory_number: M 72x
 web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4931
+on_loan: true
 wikidata_id: Q135642568
 metadata:
   sources: [Wikidata Q135642568 (retrieved 2026-12-09)]
@@ -23,6 +24,51 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Der_Holzf%C3%A4ller_CR_1431.jpg
     license: Public domain
     credit: Marc Latzel
+provenance:
+  - owner: person/martin-flersheim
+    co_owners: [person/florence-flersheim]
+    ended: 1940
+    place: frankfurt
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4931
+        note: '"Martin und Florence Flersheim, Frankfurt am Main … dass das Gemälde 1940 aus dem Besitz der Familie Flersheim erworben wird"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/galerie-rosengart
+    role: agent
+    acquired: 1940
+    ended: 1940-01-10
+    method: purchase
+    place: lucerne
+    label: intermediary (Vermittler)
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4931
+        note: '"Galerie Rosengart, Luzern, 1940 (Verkauf) … Siegfried Rosengart – der beim Kauf als Vermittler involviert ist"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/bernhard-eglin-stiftung
+    acquired: 1940-01-10
+    method: purchase
+    place: lucerne
+    price:
+      amount: 8250
+      currency: CHF
+      note: including Siegfried Rosengart's fee of CHF 250
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4931
+        note: '"Kunstmuseum Luzern, Depositum der Stiftung BEST Art Collection Luzern, vormals Bernhard Eglin-Stiftung, ex Galerie Rosengart, 10.1.1940 | Eingangsjahr:1940"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 1940
+    place: lucerne
+    label: deposit of the Bernhard Eglin-Stiftung
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=4931
+        note: '"Kunstmuseum Luzern, Depositum der Stiftung BEST Art Collection Luzern, vormals Bernhard Eglin-Stiftung | Eingangsjahr:1940"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

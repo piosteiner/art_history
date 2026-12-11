@@ -42,6 +42,105 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_-_Wheatfield_With_Cornflowers_-_Google_Art_Project.jpg
     license: Public domain
     credit: Vincent van Gogh
+provenance:
+  - owner: person/theo-van-gogh
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/weizenfeld-mit-kornblumen
+        note: '"Theo van Gogh"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.1
+        accessed: 2026-12-10
+  - owner: person/johanna-van-gogh-bonger
+    method: inheritance
+    place: amsterdam
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/weizenfeld-mit-kornblumen
+        note: '"Johanna van Gogh-Bonger, Amsterdam (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.1
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-cassirer
+    role: dealer
+    acquired: 1907
+    place: berlin
+    label: Paul Cassirer
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/weizenfeld-mit-kornblumen
+        note: '"Paul Cassirer, Berlin (seit 1907)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.1
+        accessed: 2026-12-10
+  - owner: artist/max-liebermann
+    acquired: 1907
+    method: purchase
+    place: berlin
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/weizenfeld-mit-kornblumen
+        note: '"Max Liebermann, Berlin (seit 1907)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.1
+        accessed: 2026-12-10
+  - owner: person/kathe-riezler-liebermann
+    acquired: 1928 or earlier
+    ended: 1943 or later
+    method: inheritance
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/weizenfeld-mit-kornblumen
+        note: '"Käthe Riezler-Liebermann und Kurt Riezler, Berlin / New York (spätestens seit 1928 bis mindestens 1943)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.1
+        accessed: 2026-12-10
+  - owner: person/marie-white-riezler
+    acquired: 1954 or earlier
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/weizenfeld-mit-kornblumen
+        note: '"Marie White-Riezler, New York seit 1954 in Kommission bei Justin K. Thannhauser, New York (spätestens seit 1954)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.1
+        accessed: 2026-12-10
+  - owner: person/justin-k-thannhauser
+    role: agent
+    acquired: 1954
+    place: new-york
+    label: on commission
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/weizenfeld-mit-kornblumen
+        note: '"Marie White-Riezler, New York seit 1954 in Kommission bei Justin K. Thannhauser, New York (spätestens seit 1954)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.1
+        accessed: 2026-12-10
+  - owner: institution/thomas-ammann-fine-art
+    role: dealer
+    acquired: 1986
+    label: jointly with Galerie Beyeler
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/weizenfeld-mit-kornblumen
+        note: '"Thomas Ammann Fine Art, Zürich, und Galerie Beyeler, Basel (seit 1986)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.1
+        accessed: 2026-12-10
+  - owner: institution/galerie-beyeler
+    role: dealer
+    acquired: 1986
+    place: basel
+    label: jointly with Thomas Ammann Fine Art
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/weizenfeld-mit-kornblumen
+        note: '"Thomas Ammann Fine Art, Zürich, und Galerie Beyeler, Basel (seit 1986)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.1
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1996
+    method: purchase
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/weizenfeld-mit-kornblumen
+        note: '"Beyeler-Stiftung, Basel (seit 1996)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.1
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

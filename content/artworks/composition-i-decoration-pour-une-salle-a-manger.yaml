@@ -16,6 +16,49 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Composition_I_(D%C3%A9coration_pour_une_salle_%C3%A0_manger),_1930_-_Fernand_L%C3%A9ger.png
     license: Public domain
     credit: Fernand Léger
+provenance:
+  - owner: artist/fernand-leger
+    ended: 1930
+    method: creation
+    sources:
+      - url: https://web.archive.org/web/20190720224442/https://www.fondationbeyeler.ch/sammlung/werk/detail/91-composition-i-decoration-pour-une-salle-a-manger/
+        note: '"seit 1930 Dr. Gottlieb Friedrich Reber, Lausanne (beim Künstler in Auftrag gegeben)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.12
+        accessed: 2026-12-10
+  - owner: person/gottlieb-friedrich-reber
+    acquired: 1930
+    method: commission
+    direct: true
+    place: lausanne
+    sources:
+      - url: https://web.archive.org/web/20190720224442/https://www.fondationbeyeler.ch/sammlung/werk/detail/91-composition-i-decoration-pour-une-salle-a-manger/
+        note: '"seit 1930 Dr. Gottlieb Friedrich Reber, Lausanne (beim Künstler in Auftrag gegeben)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.12
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1958
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://web.archive.org/web/20190720224442/https://www.fondationbeyeler.ch/sammlung/werk/detail/91-composition-i-decoration-pour-une-salle-a-manger/
+        note: '"seit 1958 Sammlung Beyeler, Basel"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.12
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1997
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://web.archive.org/web/20190720224442/https://www.fondationbeyeler.ch/sammlung/werk/detail/91-composition-i-decoration-pour-une-salle-a-manger/
+        note: '"seit 1997 Beyeler Stiftung, Basel"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.12
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

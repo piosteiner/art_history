@@ -17,7 +17,7 @@ creator: leopold-robert
 created: 1822
 materials: [oil paint, canvas]
 dimensions: [82.5, 68.5]
-institution: kunstmuseum-winterthur
+institution: kunst-museum-winterthur-reinhart-am-stadtgarten
 inventory_number: OR 335
 web_url: https://www.akg-images.com/archive/Girl-from-Procida-2UMDHUHHPOGL.html
 wikidata_id: Q66041127
@@ -28,6 +28,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Portr%C3%A4t_eines_M%C3%A4dchen_aus_Procida_-_L%C3%A9opold_Robert_001.jpg
     license: Public domain
     credit: Léopold Robert
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1949
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/18044/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1949"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

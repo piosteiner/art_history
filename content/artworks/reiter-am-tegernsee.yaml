@@ -13,7 +13,7 @@ created: 1825
 materials: [oil paint, panel]
 dimensions: [34.5, 26]
 institution: kunst-museum-winterthur-reinhart-am-stadtgarten
-inventory_number: "234"
+inventory_number: OR 234
 wikidata_id: Q113602057
 metadata:
   sources: [Wikidata Q113602057 (retrieved 2026-12-09)]
@@ -22,6 +22,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Kobell_Reiter_am_Tegernsee.jpg
     license: Public domain
     credit: Wilhelm von Kobell
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1920
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/16967/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1920"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

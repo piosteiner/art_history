@@ -25,7 +25,7 @@ created: 1918
 materials: [oil paint, canvas]
 dimensions: [51, 39.5]
 institution: kunstmuseum-winterthur
-inventory_number: "1170"
+inventory_number: KV 1170
 wikidata_id: Q2045994
 metadata:
   sources: [Wikidata Q2045994 (retrieved 2026-12-09)]
@@ -41,6 +41,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Theo_van_Doesburg_Composition_XIII_(woman_in_studio).jpg
     license: Public domain
     credit: Theo van Doesburg
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1973
+    method: bequest
+    label: Legat Dr. Emil und Clara Friedrich-Jezler
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/1866/
+        note: '"Kunst Museum Winterthur, Legat Dr. Emil und Clara Friedrich-Jezler, 1973"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

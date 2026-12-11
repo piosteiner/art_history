@@ -19,6 +19,25 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Delacroix_-_Studie_zur_L%C3%B6wenjagd_-_St-Gallen.jpg
     license: Public domain
     credit: Eugène Delacroix
+provenance:
+  - owner: person/emma-lina-hendel
+    ended: 1999
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/BAK_Projekt_Hendel_Werkliste_2020.pdf
+        note: '"Sammlung Emma Lina Hendel, 19??–1999"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Hendel Werkliste 2020, Delacroix, G 2001.3
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-st-gallen
+    acquired: 1999
+    method: bequest
+    place: st-gallen
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/BAK_Projekt_Hendel_Werkliste_2020.pdf
+        note: '"Vermächtnis Emma Lina Hendel an das Kunstmuseum St.Gallen, 1999"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Hendel Werkliste 2020, Delacroix, G 2001.3
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

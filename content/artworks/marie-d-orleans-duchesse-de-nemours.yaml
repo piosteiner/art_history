@@ -35,6 +35,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:1705_Portrait_of_the_widowed_Marie_d%27Orl%C3%A9ans,_Duchess_of_Nemours_by_Hyacinthe_Rigaud_(Lausanne).jpg
     license: Public domain
     credit: Hyacinthe Rigaud
+provenance:
+  - owner: person/germaine-sevastopoulo
+    ended: 1955
+    sources:
+      - url: https://www.mcba.ch/collection/marie-d-orleans-duchesse-de-nemours-1705/
+        note: '"Don de Germaine Sevastopoulo, 1955"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    acquired: 1955
+    method: gift
+    sources:
+      - url: https://www.mcba.ch/collection/marie-d-orleans-duchesse-de-nemours-1705/
+        note: '"Don de Germaine Sevastopoulo, 1955"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

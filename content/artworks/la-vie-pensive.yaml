@@ -21,6 +21,7 @@ dimensions: [175.7, 160]
 institution: mcba-lausanne
 inventory_number: "1081"
 web_url: https://www.mcba.ch/en/collection/la-vie-pensive-pensive-life/
+on_loan: true
 wikidata_id: Q117259765
 metadata:
   sources: [Wikidata Q117259765 (retrieved 2026-12-09)]
@@ -42,6 +43,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Louise_Breslau_-_La_vie_pensive_(1908)1536x1694.jpg
     license: Public domain
     credit: Louise Catherine Breslau
+provenance:
+  - owner: institution/schweizerische-eidgenossenschaft
+    acquired: 1908 or earlier
+    sources:
+      - url: https://www.mcba.ch/collection/la-vie-pensive/
+        note: '"Propriété de la Confédération suisse, Office fédéral de la culture, Berne"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    role: custodian
+    acquired: 1908
+    sources:
+      - url: https://www.mcba.ch/collection/la-vie-pensive/
+        note: '"Prêt à long terme, 1908"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

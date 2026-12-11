@@ -6,6 +6,7 @@ created: 1914
 materials: [oil paint, canvas]
 dimensions: [63, 86]
 institution: kunstmuseum-solothurn
+on_loan: true
 wikidata_id: Q117532917
 metadata:
   sources: [Wikidata Q117532917 (retrieved 2026-12-09)]
@@ -21,6 +22,20 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Valentine_God%C3%A9-Darel_im_Krankenbett_-_1914.jpeg
     license: Public domain
     credit: Ferdinand Hodler
+provenance:
+  - owner: institution/dubi-muller-stiftung
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/25934-valentine-god-darel-im-krankenbett
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/25934-valentine-god-darel-im-krankenbett
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -20,6 +20,28 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Serapis-Inv_8945-P8190055-gradient.jpg
     license: Public domain
     credit: Rama
+provenance:
+  - owner: person/ludwig-pollak
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/statue/019569
+        note: '"ancienne collection Ludwig Pollak"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: person/marguerite-nicod-sussmann
+    ended: 1957
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/statue/019569
+        note: '"Don de Marguerite Nicod-Süssmann, 1957"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1957
+    method: gift
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/statue/019569
+        note: '"Don de Marguerite Nicod-Süssmann, 1957"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -22,6 +22,96 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Corot_italienne_mandoline.jpg
     license: Public domain
     credit: Jean-Baptiste Camille Corot
+provenance:
+  - owner: person/gustave-tempelaere
+    role: dealer
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11328/
+        note: '"Kunsthändler Gustave Tempelaere, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/gustave-arosa
+    ended: 1878-05
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11328/
+        note: '"Sammlung Gustave Arosa, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/auktion-arosa-paris
+    role: agent
+    numbers:
+      - kind: lot
+        number: "14"
+    acquired: 1878-05
+    ended: 1878-05
+    method: auction
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11328/
+        note: '"Auktion Arosa, Paris, Mai 1878, Nr. 14, an Kunsthändler Hector Brame, Paris, für 2500 Francs"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/hector-brame
+    role: dealer
+    acquired: 1878-05
+    method: auction
+    direct: true
+    place: paris
+    price:
+      amount: 2500
+      currency: FRF
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11328/
+        note: '"an Kunsthändler Hector Brame, Paris, für 2500 Francs"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/durand-ruel
+    role: dealer
+    place: paris
+    label: inscription on the back
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11328/
+        note: '"Durand-Ruel, Paris/New York (Bezeichnung rückseitig)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/kunsthandel-ag
+    role: dealer
+    place: lucerne
+    label: Julius W. Böhler
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11328/
+        note: '"Kunsthandel A.-G., Luzern, Julius W. Böhler"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1924
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11328/
+        note: '"ebenda erworben 1924"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11328/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

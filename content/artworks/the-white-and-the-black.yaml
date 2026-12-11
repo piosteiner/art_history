@@ -36,8 +36,9 @@ created: 1913
 materials: [oil paint, canvas]
 dimensions: [114, 147]
 institution: villa-flora
-inventory_number: Lg 2739
+inventory_number: HJS 89
 web_url: https://web.archive.org/web/20161228124754/http://www.stiftung-moritzburg.de/sonderausstellungen/einzelansicht/?tx_ttnews%5Btt_news%5D=888&cHash=0ded015fb18e0c462ed4ed2058945333
+on_loan: true
 wikidata_id: Q18331571
 metadata:
   sources: [Wikidata Q18331571 (retrieved 2026-12-09)]
@@ -46,6 +47,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:La_Blanche_et_la_Noire_-_F%C3%A9lix_Vallotton_-_1913.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93174/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -22,6 +22,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Frau_aus_Algier_mit_Windhund.jpeg
     license: Public domain
     credit: Eugène Delacroix
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 2000
+    method: gift
+    label: Schenkung von Beat Wolfer, Marianne Wolfer und Silvia Largo-Wolfer
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/9136/
+        note: '"Kunst Museum Winterthur, Schenkung von Beat Wolfer, Marianne Wolfer und Silvia Largo-Wolfer, 2000"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -55,6 +55,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_La_chambre_rouge,_1898,_Inv._1983-067.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/mcba-lausanne
+    acquired: 1983
+    method: purchase
+    sources:
+      - url: https://www.mcba.ch/collection/felix-vallotton-la-chambre-rouge-1898/
+        note: '"Acquisition, 1983"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   parent:
     - accessed: 2026-12-09

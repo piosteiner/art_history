@@ -34,6 +34,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Leonhard_Euler.jpg
     license: Public domain
     credit: Jakob Emanuel Handmann
+provenance:
+  - owner: person/rudolf-bischoff-merian
+    ended: 1849
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1429/
+        note: '"Kunstmuseum Basel, Geschenk von Rudolf Bischoff-Merian, 1849"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 276
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1849
+    method: gift
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1429/
+        note: '"Kunstmuseum Basel, Geschenk von Rudolf Bischoff-Merian, 1849"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 276
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -1,0 +1,8 @@
+public_id: 138491
+name: Kunsthandel Rainer Horstmann
+place: cologne
+sources:
+  place:
+    - url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=118277&viewType=detailView
+      source: beschlagnahmeinventar-entartete-kunst-forschungsstelle-entar
+      accessed: 2026-12-10

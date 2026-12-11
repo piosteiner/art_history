@@ -26,6 +26,21 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Angelico,_madonna_col_bambino,_1450_ca..JPG
     license: CC BY-SA 3.0
     credit: Sailko
+provenance:
+  - owner: person/adolf-von-sturler
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/77199/
+        note: '"Kunstmuseum Bern, Legat Adolf von Stürler, Versailles"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1902
+    method: bequest
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/77199/
+        note: '"seit 1902 Kunstmuseum Bern, Legat"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

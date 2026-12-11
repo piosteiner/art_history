@@ -16,6 +16,98 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:La_femme_au_fauteuil,_1913_-_Fernand_L%C3%A9ger.jpg
     license: Public domain
     credit: Fernand Léger
+provenance:
+  - owner: institution/galerie-simon
+    role: dealer
+    label: Daniel-Henry Kahnweiler
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/frau-im-lehnstuhl-3
+        note: '"Galerie Simon (Daniel-Henry Kahnweiler), Paris"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.90.5
+        accessed: 2026-12-10
+  - owner: person/alphonse-kann
+    acquired: 1928 or earlier
+    place: paris
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/frau-im-lehnstuhl-3
+        note: '"Alphonse Kann, Paris (spätestens seit 1928)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.90.5
+        accessed: 2026-12-10
+  - owner: person/meric-callery
+    acquired: 1939 or earlier
+    method: purchase
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/frau-im-lehnstuhl-3
+        note: '"Meric Callery, New York (spätestens seit 1939)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.90.5
+        accessed: 2026-12-10
+  - owner: person/theodore-schempp
+    role: dealer
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/frau-im-lehnstuhl-3
+        note: '"Theodore Schempp, Paris / New York (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.90.5
+        accessed: 2026-12-10
+  - owner: person/earl-l-stendahl
+    role: dealer
+    acquired: c. 1945
+    place: hollywood
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/frau-im-lehnstuhl-3
+        note: '"Earl L. Stendahl, Hollywood (um 1945)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.90.5
+        accessed: 2026-12-10
+  - owner: person/lydia-winston-malbin
+    acquired: 1950
+    ended: 1990-05-16
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/frau-im-lehnstuhl-3
+        note: '"Lydia Winston Malbin und Harry Lewis Winston, Birmingham/Michigan 16. Mai 1990: Auktion bei Sotheby’s, New York (Lot 52) (seit 1950)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.90.5
+        accessed: 2026-12-10
+  - owner: institution/sotheby-s
+    role: agent
+    numbers:
+      - kind: lot
+        number: "52"
+    acquired: 1990-05-16
+    ended: 1990-05-16
+    method: auction
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/frau-im-lehnstuhl-3
+        note: '"Lydia Winston Malbin und Harry Lewis Winston, Birmingham/Michigan 16. Mai 1990: Auktion bei Sotheby’s, New York (Lot 52) (seit 1950)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.90.5
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1990
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/frau-im-lehnstuhl-3
+        note: '"Sammlung Beyeler, Basel (seit 1990)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.90.5
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1993
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/frau-im-lehnstuhl-3
+        note: '"Beyeler-Stiftung, Basel (seit 1993)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.90.5
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -24,6 +24,92 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Piet_Mondriaan_-_Composition_No._XVI,_Compositie_1_(Arbres),_1912_-_1913_-_Fondation_Beyeler.jpg
     license: Public domain
     credit: Piet Mondrian
+provenance:
+  - owner: person/helene-kroller-muller
+    acquired: 1917
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/komposition-nr-xvi-komposition-i-bume
+        note: '"Helene Kröller-Müller, Wassenaar / Den Haag / Otterlo (seit 1917)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.3
+        accessed: 2026-12-10
+  - owner: person/anthony-george-kroller
+    acquired: 1939
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/komposition-nr-xvi-komposition-i-bume
+        note: '"Anthony George Kröller, Hoenderloo/Otterlo (seit 1939)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.3
+        accessed: 2026-12-10
+  - owner: person/heirs-of-anthony-george-kroller
+    acquired: 1941
+    method: inheritance
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/komposition-nr-xvi-komposition-i-bume
+        note: '"Erben von Anthony George Kröller, Hoge Veluwe (Nationalpark) (seit 1941)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.3
+        accessed: 2026-12-10
+  - owner: person/jan-hudig-j-lzn
+    acquired: 1945
+    direct: true
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/komposition-nr-xvi-komposition-i-bume
+        note: '"Jan Hudig J. Lzn., Rotterdam (direkt von Anthony George Kröllers Erben) (seit 1945)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.3
+        accessed: 2026-12-10
+  - owner: person/heirs-of-jan-hudig-j-lzn
+    acquired: 1973
+    method: inheritance
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/komposition-nr-xvi-komposition-i-bume
+        note: '"Erben von Jan Hudig J. Lzn. 1973–1975 Dauerleihgabe an das Museum Boymans-van Beunungen, Rotterdam (seit 1973)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.3
+        accessed: 2026-12-10
+  - owner: institution/museum-boijmans-van-beuningen
+    role: custodian
+    acquired: 1973
+    ended: 1975
+    method: transfer
+    label: long-term loan (Dauerleihgabe)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/komposition-nr-xvi-komposition-i-bume
+        note: '"Erben von Jan Hudig J. Lzn. 1973–1975 Dauerleihgabe an das Museum Boymans-van Beunungen, Rotterdam (seit 1973)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.3
+        accessed: 2026-12-10
+  - owner: person/joop-p-smid
+    acquired: 1975
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/komposition-nr-xvi-komposition-i-bume
+        note: '"Joop P. Smid, Amsterdam (seit 1975)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.3
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1975
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/komposition-nr-xvi-komposition-i-bume
+        note: '"Sammlung Beyeler, Basel (seit 1975)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.3
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1991
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/komposition-nr-xvi-komposition-i-bume
+        note: '"Beyeler-Stiftung, Basel (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.75.3
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

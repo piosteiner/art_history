@@ -19,6 +19,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Les_Fen%C3%AAtres_sur_la_Ville_no._3_-_1912_-_Kunstmuseum_Winterthur.jpg
     license: Public domain
     credit: Robert Delaunay
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1973
+    method: bequest
+    label: Legat Dr. Emil und Clara Friedrich-Jezler
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/1201/
+        note: '"Kunst Museum Winterthur, Legat Dr. Emil und Clara Friedrich-Jezler, 1973"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

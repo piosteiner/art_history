@@ -20,6 +20,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_-_Le_Pont-Neuf.jpeg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: person/emil-hahnloser
+    ended: 1915
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/4857/
+        note: '"Kunst Museum Winterthur, Schenkung von Dr. Emil Hahnloser, 1915"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1915
+    method: gift
+    direct: true
+    label: Schenkung von Dr. Emil Hahnloser
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/4857/
+        note: '"Kunst Museum Winterthur, Schenkung von Dr. Emil Hahnloser, 1915"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

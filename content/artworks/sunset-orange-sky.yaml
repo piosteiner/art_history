@@ -27,6 +27,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_-_Sonnenuntergang,_orangefarbener_Himmel.jpeg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1976
+    method: purchase
+    label: Ankauf mit einem Beitrag von Charles und Lisa Jäggli-Hahnloser
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/3855/
+        note: '"Kunst Museum Winterthur, Ankauf mit einem Beitrag von Charles und Lisa Jäggli-Hahnloser, 1976"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

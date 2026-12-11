@@ -29,6 +29,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Nature_morte,_1927_-_Fernand_L%C3%A9ger.jpg
     license: Public domain
     credit: Fernand Léger
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1973
+    method: bequest
+    label: Legat Dr. Emil und Clara Friedrich-Jezler
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/3701/
+        note: '"Kunst Museum Winterthur, Legat Dr. Emil und Clara Friedrich-Jezler, 1973"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

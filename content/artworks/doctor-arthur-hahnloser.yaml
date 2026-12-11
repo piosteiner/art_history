@@ -12,6 +12,8 @@ created: 1909
 materials: [oil paint, canvas]
 dimensions: [80, 62]
 institution: villa-flora
+inventory_number: HJS 81
+on_loan: true
 wikidata_id: Q49019568
 metadata:
   sources: [Wikidata Q49019568 (retrieved 2026-12-09)]
@@ -27,6 +29,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton,_1909_-_Le_Docteur_Arthur_Hahnloser.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93168/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

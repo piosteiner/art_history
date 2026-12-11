@@ -11,10 +11,18 @@ creator: felix-vallotton
 created: 1910
 dimensions: [89, 117]
 institution: villa-flora
-inventory_number: Lg 2735
+inventory_number: HJS 83
+on_loan: true
 wikidata_id: Q92640520
 metadata:
   sources: [Wikidata Q92640520 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93170/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

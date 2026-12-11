@@ -24,6 +24,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:L%27Avenir-James_Vibert-MAHG_1922-0316-IMG_9113.JPG
     license: CC BY-SA 3.0 fr
     credit: Rama
+provenance:
+  - owner: artist/james-vibert
+    acquired: 1919/1922
+    method: creation
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/lavenir/1922-0316
+        note: "\"Achat auprès de l'artiste, 1922\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1922
+    method: purchase
+    direct: true
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/lavenir/1922-0316
+        note: "\"Achat auprès de l'artiste, 1922\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

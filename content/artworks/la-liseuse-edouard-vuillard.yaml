@@ -16,6 +16,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vuillard_-_Salomon_and_Cogeval,_IX-025.png
     license: Public domain
     credit: Édouard Vuillard
+provenance:
+  - owner: person/hans-reinhart
+    ended: 1958
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/4766/
+        note: '"Kunst Museum Winterthur, Schenkung von Hans Reinhart, 1958"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1958
+    method: gift
+    direct: true
+    label: Schenkung von Hans Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/4766/
+        note: '"Kunst Museum Winterthur, Schenkung von Hans Reinhart, 1958"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

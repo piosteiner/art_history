@@ -56,6 +56,185 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Madame_C%C3%A9zanne_In_A_Yellow_Armchair_-_Google_Art_Project.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: person/ambroise-vollard
+    role: dealer
+    place: paris
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"Ambroise Vollard, Paris"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-cassirer
+    role: dealer
+    place: berlin
+    label: Paul Cassirer
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"Paul Cassirer, Berlin (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
+  - owner: person/lucie-ceconi
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"Lucie Ceconi (Lucie Cassirer-Oberwart), Berlin (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
+  - owner: institution/bernheim-jeune
+    role: dealer
+    acquired: 1912
+    place: paris
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"Bernheim-Jeune, Paris (seit 1912)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
+  - owner: institution/galerie-thannhauser
+    role: dealer
+    acquired: 1912
+    ended: 1916 or later
+    place: munich
+    label: Moderne Galerie (Heinrich Thannhauser)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"Moderne Galerie (Heinrich Thannhauser), München (seit 1912 bis mindestens 1916)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
+  - owner: person/h-pollak
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"H. Pollak, Frankfurt (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
+  - owner: institution/galerie-thannhauser
+    role: dealer
+    acquired: 1923
+    place: lucerne
+    label: Galerie Thannhauser, Luzern (jointly with Paul Rosenberg)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"Galerie Thannhauser, Luzern, und Paul Rosenberg, Paris (seit 1923)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
+  - owner: person/paul-rosenberg
+    role: dealer
+    acquired: 1923
+    place: paris
+    label: jointly with Galerie Thannhauser
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"Galerie Thannhauser, Luzern, und Paul Rosenberg, Paris (seit 1923)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
+  - owner: person/adolph-lewisohn
+    acquired: 1926 or earlier
+    ended: 1934 or later
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"Adolph Lewisohn, New York (spätestens seit 1926 bis mindestens 1934)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
+  - owner: person/samuel-a-lewisohn
+    acquired: 1939 or earlier
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"Samuel A. Lewisohn, New York (spätestens seit 1939)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
+  - owner: institution/wildenstein-co
+    role: dealer
+    place: new-york
+    label: Wildenstein Galleries
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"Wildenstein Galleries, New York (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
+  - owner: person/h-huttleston-rogers
+    acquired: 1947 or earlier
+    ended: 1948 or later
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"H. Huttleston Rogers, New York (spätestens seit 1947 bis mindestens 1948)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
+  - owner: person/peter-a-salm
+    acquired: 1953
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"Peter A. Salm, New York seit 1955 in Kommission bei den Knoedler Galleries, New York (seit 1953)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
+  - owner: institution/m-knoedler-co
+    role: agent
+    acquired: 1955
+    label: Knoedler Galleries; on commission
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"Peter A. Salm, New York seit 1955 in Kommission bei den Knoedler Galleries, New York (seit 1953)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
+  - owner: person/john-l-loeb
+    acquired: 1956
+    ended: 1997-05-12
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"John L. und Frances Loeb, New York 12. Mai 1997: Auktion der Loeb Collection bei Christie’s, New York (Lot 115) (seit 1956)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
+  - owner: institution/christie-manson-woods-ltd
+    role: agent
+    numbers:
+      - kind: lot
+        number: "115"
+    acquired: 1997-05-12
+    ended: 1997-05-12
+    method: auction
+    place: new-york
+    label: sale of the Loeb Collection
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"John L. und Frances Loeb, New York 12. Mai 1997: Auktion der Loeb Collection bei Christie’s, New York (Lot 115) (seit 1956)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1997
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"Sammlung Beyeler, Basel (seit 1997)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1997
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/madame-czanne-auf-dem-gelben-stuhl
+        note: '"Beyeler-Stiftung, Basel (seit 1997)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.97.11
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

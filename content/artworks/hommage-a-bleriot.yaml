@@ -47,6 +47,59 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Robert_Delaunay,_Hommage_%C3%A0_Bl%C3%A9riot,_1914.jpg
     license: Public domain
     credit: Robert Delaunay
+provenance:
+  - owner: artist/robert-delaunay
+    acquired: 1914
+    ended: 1931
+    method: creation
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1519/
+        note: '"1914 – 1931: im Besitz des Künstlers"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1962.6
+        accessed: 2026-12-10
+  - owner: person/rene-delhumeau
+    acquired: 1931
+    ended: 1962
+    method: transfer
+    label: pledge (Darlehenspfand) left by Robert and Sonia Delaunay, with Mme Gazel
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1519/
+        note: '"1931 – 1962: René Delhumeau (1889-1977), Nantes und Mme. Gazel (geb. 1886), Paris, Schwester von Delhumeau, von Robert und Sonja Delaunay überlassener Darlehenspfand"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1962.6
+        accessed: 2026-12-10
+  - owner: institution/galerie-d-art-moderne
+    role: agent
+    acquired: 1962
+    ended: 1962
+    method: purchase
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1519/
+        note: "\"vermittelt durch die Galérie d'art moderne, Basel sowie Sonia Delaunay\""
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1962.6
+        accessed: 2026-12-10
+  - owner: person/sonia-delaunay
+    role: agent
+    acquired: 1962
+    ended: 1962
+    method: purchase
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1519/
+        note: "\"vermittelt durch die Galérie d'art moderne, Basel sowie Sonia Delaunay\""
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1962.6
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1962
+    method: purchase
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1519/
+        note: "\"1962 – heute: Kunstmuseum Basel, angekauft bei Mme Gazel, Paris, vermittelt durch die Galérie d'art moderne, Basel sowie Sonia Delaunay\""
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1962.6
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

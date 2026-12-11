@@ -7,6 +7,14 @@ institution: museum-tinguely
 wikidata_id: Q55560277
 metadata:
   sources: [Wikidata Q55560277 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/museum-tinguely
+    sources:
+      - url: https://www.tinguely.ch/de/tinguely-sammlung-restaurierung/sammlung.html?period=&material=&detail=ac19747d-dc9b-411a-9b88-c33b4717cfd9
+        note: '"Creditline: Museum Tinguely, Basel"'
+        source: museum-tinguely-sammlung-online
+        locator: Inv. 11122
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

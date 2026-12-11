@@ -25,6 +25,106 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Das_Atelier_des_K%C3%BCnstlers.jpg
     license: Public domain
     credit: Max Liebermann
+provenance:
+  - owner: person/adolph-rothermundt
+    acquired: 1911
+    acquired_label: "[1911]"
+    ended: 1924-02-25
+    place: dresden
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Sammlung Adolf Wasilieff Ernst Rothermundt, Dresden, [1911]–25.2.1924"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 66, G 1951.5
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-cassirer
+    role: dealer
+    acquired: 1924-02-25
+    ended: 1924
+    method: purchase
+    place: berlin
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Kunstsalon Paul Cassirer, Berlin, 25.2.1924–1924"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 66, G 1951.5
+        accessed: 2026-12-10
+  - owner: person/max-bohm
+    acquired: 1924
+    ended: 1931-01-28
+    method: purchase
+    place: berlin
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Sammlung Max Böhm, Berlin, 1924–1931"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 66, G 1951.5
+        accessed: 2026-12-10
+  - owner: institution/rudolph-lepke-s-kunst-auctions-haus
+    role: agent
+    numbers:
+      - kind: lot
+        number: "28"
+    acquired: 1931-01-28
+    ended: 1931-01-28
+    method: auction
+    place: berlin
+    price:
+      amount: 13500
+      currency: RM
+      note: hammer price
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: "\"Auktion Rudolph Lepke, Berlin, Sammlung Max Böhm, 28.1.1931, Lot 28, Zuschlag RM 13'500\""
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 66, G 1951.5
+        accessed: 2026-12-10
+  - owner: institution/ludwigs-galerie
+    role: dealer
+    acquired: December 1932 or earlier
+    ended: 1951
+    place: munich
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Ludwigs Galerie München, [spätestens Dezember 1932] –1951"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 66, G 1951.5
+        accessed: 2026-12-10
+  - owner: person/lily-nathan
+    role: custodian
+    acquired: 1948
+    acquired_label: "[1948]"
+    label: bracketed in the source — role unclear
+    certainty: probable
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"[Lily Nathan, Paisley (Schottland)], [1948]"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 66, G 1951.5
+        accessed: 2026-12-10
+  - owner: person/fritz-nathan
+    role: dealer
+    ended: 1951
+    place: st-gallen
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Ankauf Ernst Schürpf-Stiftung bei Dr. Fritz Nathan, St.Gallen, 1951"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 66, G 1951.5
+        accessed: 2026-12-10
+  - owner: institution/ernst-schurpf-stiftung
+    acquired: 1951
+    method: purchase
+    place: st-gallen
+    price:
+      amount: 10000
+      currency: CHF
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/06DEF_Schuerpf_Schlussbericht_Aufschaltung_Webseite.pdf
+        note: '"Ankauf Ernst Schürpf-Stiftung bei Dr. Fritz Nathan, St.Gallen, 1951, CHF 10’000"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schürpf Schlussbericht 2024, VI.2 Werkliste, p. 66, G 1951.5
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

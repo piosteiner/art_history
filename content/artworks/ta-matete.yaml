@@ -51,6 +51,98 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Gauguin,_1892,_Ta_matete_(Le_March%C3%A9),_oil_on_canvas,_73.2_x_91.5_cm,_Kunstmuseum_Basel.jpg
     license: Public domain
     credit: Paul Gauguin
+provenance:
+  - owner: institution/galerie-ambroise-vollard
+    role: dealer
+    ended: 1903
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1162/
+        note: '"Ende 1903: Galerie Ambroise Vollard"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1849
+        accessed: 2026-12-10
+  - owner: person/karl-ernst-osthaus
+    acquired: 1903
+    ended: 1917
+    method: purchase
+    place: hagen
+    certainty: probable
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1162/
+        note: '"wohl Ende 1903 – 1917: Karl Ernst Osthaus (1874–1921), Hagen, Begründer des Museum Folkwang, gekauft bei Vollard"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1849
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-cassirer
+    role: agent
+    numbers:
+      - kind: lot
+        number: "34"
+    acquired: 1917-03-08
+    ended: 1917-03-08
+    method: auction
+    place: berlin
+    label: auction "Moderne Gemälde aus dem Nachlaß A. W. von Heymel, Sammlung M. Pickenpack u.a."
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1162/
+        note: '"08.03.1917: Auktion bei Paul Cassirer, Berlin: Moderne Gemälde aus dem Nachlaß A. W. von Heymel, Sammlung M. Pickenpack u.a., Lot 34"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1849
+        accessed: 2026-12-10
+  - owner: person/sally-falk
+    acquired: 1917-03-08
+    ended: 1918-04-11
+    method: auction
+    place: mannheim
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1162/
+        note: '"08.03.1917 – 11.04.1918: Sally Falk (1888–1962), Mannheim, ersteigert bei Cassirer"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1849
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-cassirer
+    role: dealer
+    acquired: 1918-04-11
+    ended: 1918-04-22
+    place: berlin
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1162/
+        note: '"11.04.1918 – 22.04.1918: Paul Cassirer, Berlin"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1849
+        accessed: 2026-12-10
+  - owner: institution/galerie-thannhauser
+    role: dealer
+    acquired: 1918-04-22
+    place: munich
+    label: taken over from Cassirer; the transaction was reversed shortly after
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1162/
+        note: '"22.04.1918: Galerie Thannhauser, München, übernommen von Cassirer, Transaktion jedoch kurz darauf rückgängig gemacht"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1849
+        accessed: 2026-12-10
+  - owner: person/robert-von-hirsch
+    acquired: 1918-09-16
+    ended: 1941
+    method: purchase
+    place: frankfurt
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1162/
+        note: '"16.09.1918 – 1941: Robert von Hirsch (1883–1977), Frankfurt a. M./ab 1933 Basel, gekauft bei Cassirer"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1849
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1941
+    method: gift
+    direct: true
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1162/
+        note: '"1941 – heute: Kunstmuseum Basel, geschenkt von Robert von Hirsch zum Dank für seine Einbürgerung"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1849
+        accessed: 2026-12-10
 identifiers:
   wpi: "71652"
 sources:

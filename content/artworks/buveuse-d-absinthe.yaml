@@ -23,6 +23,57 @@ inventory_number: Im 1411
 wikidata_id: Q133825555
 metadata:
   sources: [Wikidata Q133825555 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/galerie-thannhauser
+    role: dealer
+    place: munich
+    label: Galerie Justin Thannhauser
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/pablo-picasso/werk?bid=139
+        note: '"Galerie Justin Thannhauser, München"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1411
+        accessed: 2026-12-10
+  - owner: institution/galerie-bollag
+    role: dealer
+    ended: 1925
+    place: zurich
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/pablo-picasso/werk?bid=139
+        note: '"bis 1925 Galerie Bollag, Zürich"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1411
+        accessed: 2026-12-10
+  - owner: person/karl-im-obersteg
+    acquired: 1925
+    method: purchase
+    direct: true
+    place: zurich
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/pablo-picasso/werk?bid=139
+        note: '"1925 erworben bei der Galerie Bollag, Zürich, von Karl Im Obersteg"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1411
+        accessed: 2026-12-10
+  - owner: institution/sammlung-im-obersteg
+    label: Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/pablo-picasso/werk?bid=139
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1411
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 2004
+    method: transfer
+    label: deposit (Depositum) of the Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/pablo-picasso/werk?bid=139
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel, 2004"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1411
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

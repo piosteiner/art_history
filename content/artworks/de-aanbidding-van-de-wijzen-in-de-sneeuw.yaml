@@ -63,6 +63,7 @@ created: 1563
 materials: [oil paint, panel]
 dimensions: [35, 55]
 institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1930.2
 web_url: https://www.roemerholz.ch/sor/de/home/museum/die-sammlung/kuenstler/pieter-bruegel-d--ae---die-anbetung-der-heiligen-drei-koenige-im.html
 wikidata_id: Q1211030
 metadata:
@@ -79,6 +80,61 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Winterthur_The_Adoration_of_the_Magi_in_the_Snow_027_4f_ZS_Breugel_EKP_crop.jpg
     license: Public domain
     credit: Pieter Bruegel the Elder
+provenance:
+  - owner: person/everhard-jabach
+    numbers:
+      - kind: inventory
+        number: "243"
+    ended: 1696
+    label: estate inventory of 17 July 1696, no. 243
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11315/
+        note: '"Sammlung Eberhard Jabach, im Nachlassverzeichnis vom 17. Juli 1696, Nr. 243"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/johann-moritz-graf-saurma
+    numbers:
+      - kind: other
+        number: "31"
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11315/
+        note: '"Sammlung Johann Moritz Graf Saurma, Schlesien, Nr. 31"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-cassirer
+    role: dealer
+    place: berlin
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11315/
+        note: '"Galerie Paul Cassirer, Berlin"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1930
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11315/
+        note: '"ebenda erworben 1930"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11315/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 identifiers:
   gnd: "1228300062"
 sources:

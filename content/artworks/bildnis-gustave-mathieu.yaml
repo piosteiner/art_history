@@ -42,6 +42,86 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_de_Gustave_Mathieu_by_Courbet.png
     license: Public domain
     credit: Gustave Courbet
+provenance:
+  - owner: person/cheremeteff
+    ended: 1908-12-10/1908-12-11
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11338/
+        note: '"Sammlung Chéréméteff"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "9"
+    acquired: 1908-12-10/1908-12-11
+    ended: 1908-12-10/1908-12-11
+    method: auction
+    place: paris
+    label: Auktion Chéréméteff ('Portrait présumé de Gustave Mathieu, poète chansonnier')
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11338/
+        note: '"Auktion Chéréméteff, Hôtel Drouot, Paris, 10.–11. Dezember 1908, Nr. 9 (Portrait présumé de Gustave Mathieu, poète chansonnier)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/otto-gerstenberg
+    acquired: 1929 or earlier
+    ended: 1935
+    place: berlin
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11338/
+        note: '"Sammlung Otto Gerstenberg, Berlin, 1929 bis 1935"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/margarethe-scharf
+    acquired: 1935
+    ended: 1963
+    method: inheritance
+    place: berlin
+    label: Margarethe Scharf-Gerstenberg, daughter
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11338/
+        note: '"Sammlung Margarethe Scharf-Gerstenberg, Tochter, Berlin/Oberstdorf (Allgäu)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/fritz-nathan
+    role: agent
+    place: zurich
+    label: intermediary acting for Oskar Reinhart
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11338/
+        note: '"durch Vermittlung von Dr. Fritz Nathan, Zürich, im Auftrag von Oskar Reinhart"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1963
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11338/
+        note: '"im Auftrag von Oskar Reinhart ebenda erworben 1963"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11338/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

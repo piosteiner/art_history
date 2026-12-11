@@ -17,6 +17,74 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:The_bacchants_by_Angelica_Kauffmann.jpg
     license: Public domain
     credit: Paradise Chronicle
+provenance:
+  - owner: person/charles-boddam
+    acquired: 1784 or earlier
+    method: commission
+    direct: true
+    certainty: probable
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9664
+        note: '"Charles Boddam (1762-1811), wohl direkt von der Künstlerin als Auftragsarbeit erworben, spätestens 1784"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9664, Inv. 13219.000.2021
+        accessed: 2026-12-10
+  - owner: institution/christie-manson-woods-ltd
+    role: agent
+    acquired: 1922-12-15
+    ended: 1922-12-15
+    method: auction
+    place: london
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9664
+        note: '"Auktion Christie, Manson & Woods, London, eingeliefert von unbekannt, 15. Dezember 1922"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9664, Inv. 13219.000.2021
+        accessed: 2026-12-10
+  - owner: person/de-fascei
+    certainty: probable
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9664
+        note: '"Ev. De Fascei, Transaktion unbekannt, o. D."'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9664, Inv. 13219.000.2021
+        accessed: 2026-12-10
+  - owner: institution/christie-s
+    role: agent
+    numbers:
+      - kind: lot
+        number: "190"
+    acquired: 1991-06-17
+    ended: 1991-06-17
+    method: auction
+    place: zurich
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9664
+        note: '"Auktion Christie`s, Zürich, eingeliefert von unbekannt (Lot 190 «Eine Bacchantin»), 17. Juni 1991"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9664, Inv. 13219.000.2021
+        accessed: 2026-12-10
+  - owner: person/johannes-fulda
+    acquired: 1991-06-17
+    ended: 2021
+    method: auction
+    certainty: probable
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9664
+        note: '"Dr. Johannes Fulda (*1937), Kilchberg, Maienfeld, wohl erworben auf der Auktion von Christie`s, Zürich, wohl 17. Juni 1991-2021"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9664, Inv. 13219.000.2021
+        accessed: 2026-12-10
+  - owner: institution/bundner-kunstmuseum
+    acquired: 2021
+    method: gift
+    place: chur
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9664
+        note: '"Bündner Kunstmuseum, Chur, erhalten als Schenkung von Dr. Johannes Fulda, Maienfeld/Kilchberg, seit 2021"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9664, Inv. 13219.000.2021
+        accessed: 2026-12-10
 sources:
   creator:
     - accessed: 2026-12-09

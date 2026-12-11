@@ -15,6 +15,92 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1914_-_Fugue.jpg
     license: Public domain
     credit: Wassily Kandinsky
+provenance:
+  - owner: artist/wassily-kandinsky
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/fuge
+        note: '"Herwarth Walden (Galerie Der Sturm), Berlin (vom Künstler erworben) (spätestens seit 1916)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.90.4
+        accessed: 2026-12-10
+  - owner: institution/galerie-der-sturm
+    role: dealer
+    acquired: 1916 or earlier
+    method: purchase
+    direct: true
+    label: Herwarth Walden
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/fuge
+        note: '"Herwarth Walden (Galerie Der Sturm), Berlin (vom Künstler erworben) (spätestens seit 1916)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.90.4
+        accessed: 2026-12-10
+  - owner: institution/galerie-ferdinand-moller
+    role: dealer
+    acquired: 1930 or earlier
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/fuge
+        note: '"Galerie Ferdinand Möller, Berlin (spätestens seit 1930)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.90.4
+        accessed: 2026-12-10
+  - owner: person/solomon-r-guggenheim
+    acquired: 1936
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/fuge
+        note: '"Solomon R. Guggenheim, New York (seit 1936)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.90.4
+        accessed: 2026-12-10
+  - owner: institution/guggenheim-museum
+    acquired: 1937
+    ended: 1990-05-17
+    method: gift
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/fuge
+        note: '"Solomon R. Guggenheim Museum, New York (Schenkung) 17. Mai 1990: Auktion bei Sotheby’s, New York (Lot 40) (seit 1937)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.90.4
+        accessed: 2026-12-10
+  - owner: institution/sotheby-s
+    role: agent
+    numbers:
+      - kind: lot
+        number: "40"
+    acquired: 1990-05-17
+    ended: 1990-05-17
+    method: auction
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/fuge
+        note: '"Solomon R. Guggenheim Museum, New York (Schenkung) 17. Mai 1990: Auktion bei Sotheby’s, New York (Lot 40) (seit 1937)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.90.4
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1990
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/fuge
+        note: '"Sammlung Beyeler, Basel (seit 1990)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.90.4
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1993
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/fuge
+        note: '"Beyeler-Stiftung, Basel (seit 1993)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.90.4
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

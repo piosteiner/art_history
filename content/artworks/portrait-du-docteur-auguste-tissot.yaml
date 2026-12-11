@@ -22,6 +22,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Auguste_Tissot_painted_by_Angelika_Kauffmann.jpg
     license: Public domain
     credit: Angelica Kauffmann
+provenance:
+  - owner: institution/mcba-lausanne
+    acquired: 1928
+    method: purchase
+    sources:
+      - url: https://www.mcba.ch/collection/portrait-du-docteur-auguste-tissot/
+        note: '"Acquisition avec de nombreux concours, 1928"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

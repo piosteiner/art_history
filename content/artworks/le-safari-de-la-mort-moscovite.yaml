@@ -13,6 +13,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Fribourg_celebrates_Tinguely_Safari_de_la_mort_moscovite_01.jpg
     license: CC BY-SA 4.0
     credit: Martin Thurnherr
+provenance:
+  - owner: artist/niki-de-saint-phalle
+    sources:
+      - url: https://www.tinguely.ch/de/tinguely-sammlung-restaurierung/sammlung.html?period=&material=&detail=5f792708-eac1-4d3c-b027-b56c2c691ae8
+        note: '"Creditline: Museum Tinguely, Basel, Donation Niki de Saint Phalle"'
+        source: museum-tinguely-sammlung-online
+        locator: Inv. 11351
+        accessed: 2026-12-10
+  - owner: institution/museum-tinguely
+    method: gift
+    sources:
+      - url: https://www.tinguely.ch/de/tinguely-sammlung-restaurierung/sammlung.html?period=&material=&detail=5f792708-eac1-4d3c-b027-b56c2c691ae8
+        note: '"Creditline: Museum Tinguely, Basel, Donation Niki de Saint Phalle"'
+        source: museum-tinguely-sammlung-online
+        locator: Inv. 11351
+        accessed: 2026-12-10
 sources:
   creator:
     - accessed: 2026-12-09

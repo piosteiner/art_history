@@ -24,6 +24,43 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner_Davos_im_Sommer.jpg
     license: Public domain
     credit: Ernst Ludwig Kirchner
+provenance:
+  - owner: institution/kur-und-verkehrsverein-davos
+    acquired: 1927-04/1927-05
+    ended: 1982-05-04
+    method: purchase
+    direct: true
+    place: davos
+    price:
+      amount: 3000
+      currency: CHF
+      note: Fr. 3000.– (Kirchner first asked Fr. 5000.–)
+    sources:
+      - url: https://kirchnermuseum.ch/fileadmin/user_upload/kirchnermuseum.ch/web/Provenienzforschung/PDF_AnhaengeSchlussbericht_Provenienzforschung__Deutsch_.pdf
+        note: '"1927 vom Verkehrsverein Davos direkt vom Künstler angekauft"'
+        source: kirchner-museum-davos-schlussbericht-provenienzforschung-201
+        locator: Anhang 1, no. 88 (Inv. Nr. 1982/KVD-1/00008/G, Kategorie A)
+        accessed: 2026-12-10
+  - owner: institution/kunsthaus-zurich
+    role: custodian
+    ended: 1934 or later
+    method: transfer
+    place: zurich
+    sources:
+      - url: https://kirchnermuseum.ch/fileadmin/user_upload/kirchnermuseum.ch/web/Provenienzforschung/PDF_AnhaengeSchlussbericht_Provenienzforschung__Deutsch_.pdf
+        note: '"bis mind. 1934 im Kunsthaus Zürich als Leihgabe"'
+        source: kirchner-museum-davos-schlussbericht-provenienzforschung-201
+        locator: Anhang 1, no. 88 (Inv. Nr. 1982/KVD-1/00008/G, Kategorie A)
+        accessed: 2026-12-10
+  - owner: institution/kirchner-museum-davos
+    acquired: 1982-05-04
+    method: gift
+    sources:
+      - url: https://kirchnermuseum.ch/fileadmin/user_upload/kirchnermuseum.ch/web/Provenienzforschung/PDF_AnhaengeSchlussbericht_Provenienzforschung__Deutsch_.pdf
+        note: '"Schenkung Kur- und Verkehrsverein Davos, 1982"'
+        source: kirchner-museum-davos-schlussbericht-provenienzforschung-201
+        locator: Anhang 1, no. 88 (Inv. Nr. 1982/KVD-1/00008/G, Kategorie A)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

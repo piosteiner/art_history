@@ -35,6 +35,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Jean-%C3%89tienne_Liotard_-_Empress_Maria_Theresia_of_Austria.jpg
     license: Public domain
     credit: Jean-Étienne Liotard
+provenance:
+  - owner: person/jeanne-marie-madeleine-sales
+    ended: 1839
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/portrait-de-limperatrice-marie-therese-dautriche-1717-1780/1839-0010
+        note: '"Don de Jeanne Marie Madeleine Sales, 1839"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1839
+    method: gift
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/portrait-de-limperatrice-marie-therese-dautriche-1717-1780/1839-0010
+        note: '"Don de Jeanne Marie Madeleine Sales, 1839"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

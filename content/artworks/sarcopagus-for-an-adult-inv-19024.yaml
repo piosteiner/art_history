@@ -20,6 +20,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Sarcopage_for_an_adult-Inv_19024-P8190008-gradient.jpg
     license: Public domain
     credit: Rama
+provenance:
+  - owner: person/bonaparte-family-villa-napoleon-prangins
+    ended: 1949
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/cuve-de-sarcophage-dadulte/019024
+        note: "\"Ancienne collection de la famille Bonaparte (1949), qui l'exposait dans le parc de la Villa Napoléon à Prangins (Vaud).\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1949
+    method: purchase
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/cuve-de-sarcophage-dadulte/019024
+        note: '"Achat, 1949"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

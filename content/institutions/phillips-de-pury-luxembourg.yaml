@@ -1,0 +1,9 @@
+public_id: 137459
+name: Phillips, de Pury & Luxembourg
+place: zurich
+sources:
+  place:
+    - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9658
+      source: bundner-kunstmuseum-chur-sammlungskatalog-online
+      locator: assetID 9658, Inv. 13208.000.2021
+      accessed: 2026-12-10

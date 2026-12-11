@@ -32,6 +32,14 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Les_Orgues_(Nico%C3%AFdski)-01-c.jpg
     license: CC BY-SA 4.0
     credit: MHM55
+provenance:
+  - owner: institution/fmac-geneve
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20230805165926/https://www.ville-ge.ch/musinfo/bd/fmac/?id=7948&page=detail&collections=&table=libre&critere=les+orgues&x=0&y=0
+        note: "\"[n° inv 1968-002] Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -30,8 +30,7 @@ creator: lucas-cranach-the-elder
 created: 1502
 materials: [spruce, oil paint]
 dimensions: [59, 54]
-institution: kunst-museum-winterthur-reinhart-am-stadtgarten
-inventory_number: SOR1925.1
+institution: sammlung-oskar-reinhart-am-romerholz
 web_url: https://www.bundessammlungen.ch/de/collection/item/11340/
 wikidata_id: Q116945218
 metadata:
@@ -48,6 +47,61 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Cranach,_Lucas_I_-_Dr._Johannes_Cuspinian_-_Sammlung_Oskar_Reinhart_%C2%ABAm_R%C3%B6merholz%C2%BB,_Winterthur.jpeg
     license: Public domain
     credit: Lucas Cranach the Elder
+provenance:
+  - owner: person/charles-i-of-england
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11340/
+        note: '"Sammlung Charles I. König von England"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/familie-locker-lampson
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11340/
+        note: '"Familie Locker-Lampson, England"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/baron-of-sandys
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11340/
+        note: '"Baron of Sandys, England"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/kunsthandel-ag
+    role: dealer
+    place: lucerne
+    label: Julius W. Böhler
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11340/
+        note: '"Kunsthandel A.-G., Luzern, Julius W. Böhler"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1925
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11340/
+        note: '"ebenda erworben 1925"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11340/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

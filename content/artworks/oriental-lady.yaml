@@ -29,6 +29,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Gleyre,_Charles_-_Oriental_Lady_-_1865.jpg
     license: Public domain
     credit: Charles Gleyre
+provenance:
+  - owner: person/mathilde-gleyre
+    ended: 1911
+    sources:
+      - url: https://www.mcba.ch/collection/femme-turque-dudo-narikos/
+        note: '"Don Mathilde Gleyre, 1911"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    acquired: 1911
+    method: gift
+    sources:
+      - url: https://www.mcba.ch/collection/femme-turque-dudo-narikos/
+        note: '"Don Mathilde Gleyre, 1911"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -18,7 +18,9 @@ materials: [oil paint, canvas]
 dimensions: [120, 140]
 institution: fondation-beyeler
 inventory_number: "16057"
-web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=116846&viewType=detailView
+other_web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=116846&viewType=detailView
+other_web_name: Datenbank zum Beschlagnahmeinventar der Aktion "Entartete Kunst" (FU Berlin)
+other_web_note: Record of the 1937 seizure
 wikidata_id: Q111798796
 metadata:
   sources: [Wikidata Q111798796 (retrieved 2026-12-09)]
@@ -27,6 +29,123 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Kandinsky,_Improvisation_10,_1910.jpg
     license: Public domain
     credit: Wassily Kandinsky
+provenance:
+  - owner: artist/wassily-kandinsky
+    ended: 1913
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/improvisation-10
+        note: '"Franz Kluxen, Münster (vom Künstler erworben) (seit 1913)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.55.1
+        accessed: 2026-12-10
+  - owner: person/franz-kluxen
+    acquired: 1913
+    method: purchase
+    direct: true
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/improvisation-10
+        note: '"Franz Kluxen, Münster (vom Künstler erworben) (seit 1913)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.55.1
+        accessed: 2026-12-10
+  - owner: institution/galerie-der-sturm
+    role: dealer
+    acquired: c. 1918
+    label: Herwarth Walden
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/improvisation-10
+        note: '"Herwarth Walden (Galerie Der Sturm), Berlin (um 1918)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.55.1
+        accessed: 2026-12-10
+  - owner: person/sophie-kuppers
+    acquired: 1919
+    ended: 1937
+    place: hanover
+    label: Paul Erich and Sophie Küppers
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/improvisation-10
+        note: '"Paul Erich und Sophie Küppers, Hannover 1926–1937 Dauerleihgabe im Provinzial-Museum der Stadt Hannover (seit 1919)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.55.1
+        accessed: 2026-12-10
+  - owner: institution/landesmuseum-hannover
+    role: custodian
+    acquired: 1926
+    ended: 1937
+    method: transfer
+    label: Provinzial-Museum der Stadt Hannover; long-term loan
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/improvisation-10
+        note: '"Paul Erich und Sophie Küppers, Hannover 1926–1937 Dauerleihgabe im Provinzial-Museum der Stadt Hannover (seit 1919)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.55.1
+        accessed: 2026-12-10
+  - owner: institution/deutsches-reich
+    role: possessor
+    acquired: 1937
+    method: confiscation
+    label: unrechtmässige Beschlagnahmung im Rahmen der Aktion "Entartete Kunst"
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/improvisation-10
+        note: '"Deutsches Reich (unrechtmässige Beschlagnahmung im Rahmen der Aktion „Entartete Kunst“) (seit 1937)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.55.1
+        accessed: 2026-12-10
+  - owner: person/ferdinand-moller
+    role: dealer
+    acquired: 1939
+    place: dresden
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/improvisation-10
+        note: '"Ferdinand Möller, Dresden/Köln (seit 1939)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.55.1
+        accessed: 2026-12-10
+  - owner: institution/galerie-beyeler
+    role: dealer
+    acquired: 1951
+    place: basel
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/improvisation-10
+        note: '"Galerie Beyeler, Basel (seit 1951)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.55.1
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1955
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/improvisation-10
+        note: '"Sammlung Beyeler, Basel (seit 1955)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.55.1
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1991
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung; 2002 settlement with the heirs of Sophie Lissitzky-Küppers
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/improvisation-10
+        note: '"Beyeler-Stiftung, Basel 2002 Einigung der Beyeler-Stiftung mit den Erben von Sophie Lissitzky-Küppers über den Verbleib des Werkes im Eigentum der Beyeler-Stiftung (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.55.1
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 2002
+    method: settlement
+    place: basel
+    label: agreement with the heirs of Sophie Lissitzky-Küppers that the work stays with the Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/improvisation-10
+        note: '"Beyeler-Stiftung, Basel 2002 Einigung der Beyeler-Stiftung mit den Erben von Sophie Lissitzky-Küppers über den Verbleib des Werkes im Eigentum der Beyeler-Stiftung (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.55.1
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

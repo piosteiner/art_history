@@ -17,7 +17,8 @@ created_label: c. 1860s
 created_span: uncertain
 materials: [oil paint, canvas]
 dimensions: [55, 72.5]
-institution: gurlitt-hoard
+institution: national-museum-of-western-art
+inventory_number: P.2019-0002
 web_url: https://archive.kunstmuseumbern.ch/en/service/media/media-releases-2019/08-11-19-gurlitt-sale-of-edouard-manet-2226.html
 wikidata_id: Q20746066
 metadata:
@@ -27,6 +28,141 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Marine,_temps_d%E2%80%99orage_(RW_200).jpg
     license: Public domain
     credit: Édouard Manet
+provenance:
+  - owner: artist/edouard-manet
+    acquired: 1873
+    ended: 1883-04-30
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157344/
+        note: '"1873 – 30.04.1883 Edouard Manet (*23.01.1832, Paris, †30.04.1883, Paris) (Künstler/-in)"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: artist/edouard-manet
+    role: estate
+    numbers:
+      - kind: inventory
+        number: "71"
+    acquired: 1883-04-30
+    ended: 1884-02-05 or earlier
+    method: inheritance
+    label: Manet's estate
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157344/
+        note: '"30.04.1883 – spätestens 05.02.1884 Edouard Manet (...) (Nachlass), Inv.-Nr. 71"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "80"
+    acquired: 1884-02-04
+    ended: 1884-02-05
+    method: auction
+    place: paris
+    label: Vente Manet
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157344/
+        note: '"04.02.1884 – 05.02.1884 Hôtel Drouot (*1852), Paris (Auktion), Los 80"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/leon-leenhoff
+    acquired: 1884-02-05 or earlier
+    method: purchase
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157344/
+        note: '"spätestens 05.02.1884 – o. D. Léon Leenhoff (*29.01.1852, Paris, †03.09.1927, Vernon), Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/charles-deudon
+    acquired: 1899 or earlier
+    ended: 1914-05-09
+    method: purchase
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157344/
+        note: '"spätestens 1899 – 09.05.1914 Charles Deudon (*23.09.1832, Le Cateau-Cambrésis, †09.05.1914, Nizza) (Sammler/-in), Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/paul-rosenberg
+    role: dealer
+    acquired: 9 May 1914 or later
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157344/
+        note: '"frühestens 09.05.1914 – o. D. Paul Rosenberg (*29.12.1881, Paris, †29.06.1959, Neuilly-sur-Seine) (Kunsthändler/-in)"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/kojiro-matsukata
+    acquired: 1923 or earlier
+    ended: 1944
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157344/
+        note: '"spätestens 1923 – 1944 Kôjirô Matsukata (*17.01.1865, Satsuma, †24.06.1950, Osaka), Paris (Sammler/-in)"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/hildebrand-gurlitt
+    ended: 1956-11-09
+    method: purchase
+    label: art dealer
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157344/
+        note: '"o. D. – 09.11.1956 Hildebrand Gurlitt (*15.09.1895, Dresden, †09.11.1956, Oberhausen), Dresden/Aschbach/Düsseldorf (Kunsthändler/-in), Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/raphael-gerard
+    role: custodian
+    acquired: 1944-04-28 or earlier
+    ended: September 1953 or later
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157344/
+        note: '"spätestens 28.04.1944 – frühestens 09.1953 Raphaël Louis Félix Gérard (*04.03.1886, Colombes, †06.05.1963, Paris), Paris [Kunsthändler:in], Verwahrung"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/helene-gurlitt
+    acquired: 1956-11-09
+    ended: 1968-01-31
+    method: inheritance
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157344/
+        note: '"09.11.1956 – 31.01.1968 Helene Gurlitt (*01.08.1895, Dresden, †31.01.1968, München), Düsseldorf/München (Kunsthändler/-in), Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/cornelius-gurlitt
+    acquired: 1968-01-31
+    ended: 2014-05-06
+    method: inheritance
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157344/
+        note: '"31.01.1968 – 06.05.2014 Cornelius Gurlitt (*28.12.1932, Hamburg, †06.05.2014, München), München/Salzburg (Erbe des Kunstbesitzes), Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 2014-05-06
+    ended: 2019-11
+    method: bequest
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157344/
+        note: '"06.05.2014 – 11.2019 Stiftung Kunstmuseum Bern (*1879), Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/national-museum-of-western-art
+    numbers:
+      - kind: inventory
+        number: P.2019-0002
+    acquired: 2019-11
+    method: purchase
+    place: tokyo
+    price:
+      amount: 4000000
+      currency: USD
+      note: agreed sum per KMB media release 08.11.2019
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/157344/
+        note: '"11.2019 The National Museum of Western Art (*1959), Tokio, Inv.-Nr. P.2019-0002, Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

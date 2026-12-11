@@ -16,6 +16,7 @@ created: 1888
 materials: [ink, pen]
 dimensions: [43, 60]
 institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1933.8
 web_url: https://www.bundessammlungen.ch/de/collection/item/11260/
 wikidata_id: Q26221309
 metadata:
@@ -25,6 +26,56 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Gogh_-_Ansicht_von_Les_Saintes-Maries-de-la-Mer,_1888.png
     license: Public domain
     credit: Vincent van Gogh
+provenance:
+  - owner: person/johanna-van-gogh-bonger
+    ended: 1906-12
+    place: amsterdam
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11260/
+        note: '"Sammlung Johanna van Gogh-Bonger, Amsterdam"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/margarete-mauthner
+    acquired: 1906-12
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11260/
+        note: '"Margarete Mauthner, Berlin, Dezember 1906"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/erich-hancke
+    role: agent
+    label: of Verlagsbuchhandlung Bruno Cassirer, intermediary
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11260/
+        note: '"durch Vermittlung von Erich Hancke (Verlagsbuchhandlung Bruno Cassirer, Berlin)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1933
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11260/
+        note: '"ebenda erworben 1933"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11260/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

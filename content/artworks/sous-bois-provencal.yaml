@@ -25,6 +25,131 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Forest_Scene_(Path_from_Mas_Jolie_to_Ch%C3%A2teau_noir)_-_Google_Art_Project.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: person/ambroise-vollard
+    acquired: 1904 or earlier
+    ended: 1936 or later
+    place: paris
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/unterholz-weg-vom-gehft-mas-jolie-zum-chteau-noir
+        note: '"Ambroise Vollard, Paris (spätestens seit 1904 bis mindestens 1936)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.1
+        accessed: 2026-12-10
+  - owner: person/ambroise-vollard
+    role: estate
+    method: inheritance
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/unterholz-weg-vom-gehft-mas-jolie-zum-chteau-noir
+        note: '"Nachlass Ambroise Vollard, Paris in Kommission bei Rosenberg & Stiebel, New York (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.1
+        accessed: 2026-12-10
+  - owner: institution/rosenberg-stiebel-inc
+    role: agent
+    place: new-york
+    label: on commission
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/unterholz-weg-vom-gehft-mas-jolie-zum-chteau-noir
+        note: '"Nachlass Ambroise Vollard, Paris in Kommission bei Rosenberg & Stiebel, New York (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.1
+        accessed: 2026-12-10
+  - owner: institution/fine-arts-associates
+    role: dealer
+    place: new-york
+    label: Fine Arts Associates (Otto Gerson)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/unterholz-weg-vom-gehft-mas-jolie-zum-chteau-noir
+        note: '"Fine Arts Associates (Otto Gerson), New York (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.1
+        accessed: 2026-12-10
+  - owner: institution/m-knoedler-co
+    role: dealer
+    acquired: 1957
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/unterholz-weg-vom-gehft-mas-jolie-zum-chteau-noir
+        note: '"Knoedler Galleries, New York (seit 1957)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.1
+        accessed: 2026-12-10
+  - owner: person/zannis-l-cambanis
+    acquired: 1957
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/unterholz-weg-vom-gehft-mas-jolie-zum-chteau-noir
+        note: '"Zannis L. Cambanis, London (seit 1957)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.1
+        accessed: 2026-12-10
+  - owner: institution/m-knoedler-co
+    role: dealer
+    acquired: 1958
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/unterholz-weg-vom-gehft-mas-jolie-zum-chteau-noir
+        note: '"Knoedler Galleries, New York (seit 1958)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.1
+        accessed: 2026-12-10
+  - owner: institution/galerie-beyeler
+    role: dealer
+    acquired: 1959
+    place: basel
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/unterholz-weg-vom-gehft-mas-jolie-zum-chteau-noir
+        note: '"Galerie Beyeler, Basel (seit 1959)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.1
+        accessed: 2026-12-10
+  - owner: person/g-david-thompson
+    acquired: 1959
+    ended: 1967-04-26
+    method: purchase
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/unterholz-weg-vom-gehft-mas-jolie-zum-chteau-noir
+        note: '"G. David Thompson, Pittsburgh 26. Apr. 1967: Auktion bei Sotheby’s, London (Lot 26) (seit 1959)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.1
+        accessed: 2026-12-10
+  - owner: institution/sotheby-s
+    role: agent
+    numbers:
+      - kind: lot
+        number: "26"
+    acquired: 1967-04-26
+    ended: 1967-04-26
+    method: auction
+    place: london
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/unterholz-weg-vom-gehft-mas-jolie-zum-chteau-noir
+        note: '"G. David Thompson, Pittsburgh 26. Apr. 1967: Auktion bei Sotheby’s, London (Lot 26) (seit 1959)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.1
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1967
+    method: auction
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/unterholz-weg-vom-gehft-mas-jolie-zum-chteau-noir
+        note: '"Sammlung Beyeler, Basel (seit 1967)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.1
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1991
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/unterholz-weg-vom-gehft-mas-jolie-zum-chteau-noir
+        note: '"Beyeler-Stiftung, Basel (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.67.1
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -7,6 +7,7 @@ dimensions: [43.5, 35.5]
 institution: swiss-national-museum
 inventory_number: DEP-2935
 web_url: https://hyacinthe-rigaud.com/catalogue-raisonne-hyacinthe-rigaud/portraits/405-keller-hans-basthasar-2
+on_loan: true
 wikidata_id: Q113959617
 metadata:
   sources: [Wikidata Q113959617 (retrieved 2026-12-09)]
@@ -22,6 +23,36 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Erzgiesser_Johann_Balthasar_Keller_vom_Steinbock.jpg
     license: Public domain
     credit: Hyacinthe Rigaud
+provenance:
+  - owner: person/familie-keller-vom-steinbock
+    method: inheritance
+    label: family ownership
+    sources:
+      - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100063616
+        note: '"Herkunft: Familie Keller vom Steinbock."'
+        source: schweizerisches-nationalmuseum-sammlung-online
+        locator: DEP-2935
+        accessed: 2026-12-10
+  - owner: institution/gottfried-keller-stiftung
+    acquired: 1916 or earlier
+    label: DEP = deposit; GKS acquisition inferred from the cited GKS report
+    certainty: probable
+    sources:
+      - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100063616
+        note: '"Bericht der Gottfried Keller-Stiftung 1916, S. 7-9"'
+        source: schweizerisches-nationalmuseum-sammlung-online
+        locator: DEP-2935
+        accessed: 2026-12-10
+  - owner: institution/swiss-national-museum
+    role: custodian
+    method: transfer
+    label: deposit (DEP number)
+    sources:
+      - url: https://sammlung.nationalmuseum.ch/de/list/collection?detailID=100063616
+        note: '"DEP-2935"'
+        source: schweizerisches-nationalmuseum-sammlung-online
+        locator: DEP-2935
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

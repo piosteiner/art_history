@@ -22,6 +22,19 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Stuck_Susanna_2.jpg
     license: Public domain
     credit: Franz von Stuck
+provenance:
+  - owner: institution/kunstmuseum-st-gallen
+    acquired: 1913
+    method: gift
+    place: st-gallen
+    label: bought with funds of Eduard Sturzenegger, Christian Fischbacher-Anderes, Arnold Mettler-Specker, Hans Mettler and Leopold Iklé
+    certainty: probable
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Schlussbericht_2021.pdf
+        note: '"Im folgenden Jahr gehörte Eduard Sturzenegger zu einer Gruppe von Donatoren, die Mittel zusammenlegten und Stucks Susanna im Bade für die Sammlung des Kunstmuseums erwarben."'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Schlussbericht 2021, pp. 47–48
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

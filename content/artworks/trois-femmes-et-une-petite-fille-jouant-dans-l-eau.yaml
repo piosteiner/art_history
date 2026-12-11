@@ -34,6 +34,40 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Trois_femmes_et_une_petite_fille_jouant_dans_l%27eau,_1907,_G_1957.2.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/galerie-paul-vallotton
+    role: dealer
+    acquired: 1907
+    ended: 1917
+    place: lausanne
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/3434/
+        note: '"1907 – 1917: Galerie Paul Vallotton (1864-1936), Lausanne, Bruder des Künstlers"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1957.2
+        accessed: 2026-12-10
+  - owner: person/richard-buhler
+    acquired: 1917
+    ended: 1957
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/3434/
+        note: '"1917 – 1957: Richard Bühler (1879-1967), Winterthur, angekauft bei Paul Vallotton"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1957.2
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1957
+    method: purchase
+    direct: true
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/3434/
+        note: '"1957 – heute: Kunstmuseum Basel, angekauft bei Richard Bühler"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. G 1957.2
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

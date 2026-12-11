@@ -20,6 +20,7 @@ created_span: uncertain
 institution: musee-d-art-et-d-histoire-de-geneve
 inventory_number: BA 2004-0003-D
 web_url: https://collections.geneve.ch/mah/oeuvre/portrait-de-felicita-sartori-en-costume-turc/ba-2004-0003-d
+on_loan: true
 wikidata_id: Q106765662
 metadata:
   sources: [Wikidata Q106765662 (retrieved 2026-12-09)]
@@ -35,6 +36,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Rosalba_carriera,_ritratto_di_felicita_sartori_in_vestito_turco,_1740_ca..JPG
     license: CC BY 3.0
     credit: Sailko
+provenance:
+  - owner: institution/fondation-jean-louis-prevost
+    acquired: 2002 or earlier
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/portrait-de-femme-en-costume-turc/ba-2004-0003-d
+        note: '"Dépôt de la Fondation Jean-Louis Prevost, 2002"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    role: custodian
+    acquired: 2002
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/portrait-de-femme-en-costume-turc/ba-2004-0003-d
+        note: '"Dépôt de la Fondation Jean-Louis Prevost, 2002"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

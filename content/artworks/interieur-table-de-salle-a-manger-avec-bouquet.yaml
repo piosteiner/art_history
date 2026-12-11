@@ -14,6 +14,7 @@ materials: [oil paint, canvas]
 dimensions: [67, 55]
 institution: kunstmuseum-solothurn
 inventory_number: C 80.14
+on_loan: true
 wikidata_id: Q114067213
 metadata:
   sources: [Wikidata Q114067213 (retrieved 2026-12-09)]
@@ -22,6 +23,20 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Int%C3%A9rieur_Esszimmertisch_mit_Blumenstrauss,_1904,_Inv.-Nr._C_80.14.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/dubi-muller-stiftung
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/27399-intrieur-esszimmertisch-mit-blumenstrauss
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/27399-intrieur-esszimmertisch-mit-blumenstrauss
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

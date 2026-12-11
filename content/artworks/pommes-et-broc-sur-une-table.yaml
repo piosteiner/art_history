@@ -24,6 +24,74 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Cezanne_-_Stilleben_mit_Vaijencekrug.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: person/ambroise-vollard
+    role: dealer
+    ended: 1912-10-31
+    place: paris
+    label: Galerie Ambroise Vollard
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11207/
+        note: '"Galerie Ambroise Vollard, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/galerie-paul-cassirer
+    role: dealer
+    numbers:
+      - kind: stock
+        number: 11731-5137
+    acquired: 1912-10-31
+    method: purchase
+    direct: true
+    place: berlin
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11207/
+        note: '"an Galerie Paul Cassirer, Berlin, 31. Oktober 1912 (Lagerkat. 11731-5137)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/gottlieb-friedrich-reber
+    place: lausanne
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11207/
+        note: '"Sammlung Gottfried Friedrich Reber, Lausanne"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/paul-rosenberg
+    role: dealer
+    place: paris
+    label: Galerie Paul Rosenberg
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11207/
+        note: '"Galerie Paul Rosenberg, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1925
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11207/
+        note: '"ebenda erworben 1925"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11207/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

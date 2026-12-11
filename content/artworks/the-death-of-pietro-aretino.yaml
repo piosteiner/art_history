@@ -26,6 +26,7 @@ materials: [oil paint, canvas]
 dimensions: [267.5, 176.5]
 institution: kunstmuseum-basel
 inventory_number: "209"
+on_loan: true
 wikidata_id: Q1197436
 metadata:
   sources: [Wikidata Q1197436 (retrieved 2026-12-09)]
@@ -41,6 +42,25 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:La_muerte_de_Pietro_Aretino,_por_Anselm_Feuerbach.jpg
     license: Public domain
     credit: Anselm Feuerbach
+provenance:
+  - owner: institution/gottfried-keller-stiftung
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1153/
+        note: '"Kunstmuseum Basel, Depositum der Gottfried Keller-Stiftung, Bundesamt für Kultur, Bern, 1895"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 209
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 1895
+    method: transfer
+    label: deposit (Depositum)
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1153/
+        note: '"Kunstmuseum Basel, Depositum der Gottfried Keller-Stiftung, Bundesamt für Kultur, Bern, 1895"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 209
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

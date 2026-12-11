@@ -15,6 +15,75 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_Ein_Tor_1939.jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: artist/paul-klee
+    ended: 1939
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-tor
+        note: '"Richard Doetsch-Benziger, Basel (vom Künstler) (seit 1939)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.66.1
+        accessed: 2026-12-10
+  - owner: person/richard-doetsch-benziger
+    acquired: 1939
+    direct: true
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-tor
+        note: '"Richard Doetsch-Benziger, Basel (vom Künstler) (seit 1939)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.66.1
+        accessed: 2026-12-10
+  - owner: person/richard-doetsch-benziger
+    role: estate
+    acquired: 1958
+    method: inheritance
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-tor
+        note: '"Nachlass Richard Doetsch-Benziger (seit 1958)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.66.1
+        accessed: 2026-12-10
+  - owner: person/heir-of-richard-doetsch-benziger
+    acquired: 1960
+    method: inheritance
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-tor
+        note: '"Erbe nach Richard Doetsch-Benziger (seit 1960)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.66.1
+        accessed: 2026-12-10
+  - owner: institution/galerie-roman-norbert-ketterer
+    role: dealer
+    acquired: 1966 or earlier
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-tor
+        note: '"Galerie Roman Norbert Ketterer, Campione d’Italia (spätestens seit 1966)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.66.1
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1966
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-tor
+        note: '"Sammlung Beyeler, Basel (seit 1966)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.66.1
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1991
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/ein-tor
+        note: '"Beyeler-Stiftung, Basel (seit 1991)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.66.1
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -23,6 +23,65 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Les_trois_femmes_et_la_nature_morte,_1921_-_Fernand_L%C3%A9ger.png
     license: Public domain
     credit: Fernand Léger
+provenance:
+  - owner: institution/galerie-louis-carre
+    role: dealer
+    place: paris
+    label: label on the stretcher
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-drei-frauen-und-das-stillleben
+        note: '"Galerie Louis Carré, Paris (Etikett auf dem Keilrahmen)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.98.2
+        accessed: 2026-12-10
+  - owner: person/gustav-zumsteg
+    place: zurich
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-drei-frauen-und-das-stillleben
+        note: '"Gustav Zumsteg, Zürich (danach)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.98.2
+        accessed: 2026-12-10
+  - owner: institution/galerie-beyeler
+    role: dealer
+    acquired: 1954
+    place: basel
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-drei-frauen-und-das-stillleben
+        note: '"Galerie Beyeler, Basel (seit 1954)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.98.2
+        accessed: 2026-12-10
+  - owner: person/georges-daelemans
+    acquired: 1955
+    method: purchase
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-drei-frauen-und-das-stillleben
+        note: '"Georges Daelemans, Uccle/Brüssel (seit 1955)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.98.2
+        accessed: 2026-12-10
+  - owner: institution/galerie-beyeler
+    role: dealer
+    acquired: 1980
+    place: basel
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-drei-frauen-und-das-stillleben
+        note: '"Galerie Beyeler, Basel (seit 1980)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.98.2
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1998
+    method: purchase
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/die-drei-frauen-und-das-stillleben
+        note: '"Beyeler-Stiftung, Basel (seit 1998)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.98.2
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

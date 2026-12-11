@@ -28,6 +28,7 @@ created_span: uncertain
 materials: [oil paint, canvas]
 dimensions: [55, 65]
 institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1925.11
 wikidata_id: Q26221130
 metadata:
   sources: [Wikidata Q26221130 (retrieved 2026-12-09)]
@@ -49,6 +50,70 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Bildnis_Augustine_Roulin.jpeg
     license: Public domain
     credit: Vincent van Gogh
+provenance:
+  - owner: person/joseph-roulin
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11376/
+        note: '"Joseph und Augustine Roulin, Arles/Marseille"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/ambroise-vollard
+    role: dealer
+    acquired: c. 1900
+    place: paris
+    label: Galerie Ambroise Vollard
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11376/
+        note: '"Galerie Ambroise Vollard, Paris, um 1900"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/theodore-duret
+    acquired: 1901 or earlier
+    ended: 1924
+    place: paris
+    label: recorded 1901, until 1924 (?)
+    certainty: probable
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11376/
+        note: '"Sammlung Théodore Duret, Paris,1901 nachweisbar, bis 1924 (?)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/kunsthandel-ag
+    role: dealer
+    place: lucerne
+    label: Julius W. Böhler
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11376/
+        note: '"Kunsthandel A.-G., Luzern, Julius W. Böhler"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1925
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11376/
+        note: '"ebenda erworben 1925"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11376/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

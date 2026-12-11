@@ -41,6 +41,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Eduard_Gaertner_Unter_den_Linden_mit_Oper.jpg
     license: Public domain
     credit: Eduard Gaertner
+provenance:
+  - owner: institution/kunst-museum-winterthur-reinhart-am-stadtgarten
+    acquired: 1952
+    method: purchase
+    label: Stiftung Oskar Reinhart
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/15918/
+        note: '"Kunst Museum Winterthur, Stiftung Oskar Reinhart, Ankauf, 1952"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

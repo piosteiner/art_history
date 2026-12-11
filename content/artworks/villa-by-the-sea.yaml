@@ -28,6 +28,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:B%C3%B6cklin_Villa_am_Meer_(1878).jpg
     license: Public domain
     credit: Arnold Böcklin
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1970
+    method: gift
+    label: Schenkung der Erben von Olga Reinhart-Schwarzenbach
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/1338/
+        note: '"Kunst Museum Winterthur, Schenkung der Erben von Olga Reinhart-Schwarzenbach, 1970"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

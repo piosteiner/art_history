@@ -14,6 +14,7 @@ materials: [oil paint, cardboard]
 dimensions: [43, 56.5]
 institution: villa-flora
 inventory_number: HJS 17
+on_loan: true
 wikidata_id: Q68716650
 metadata:
   sources: [Wikidata Q68716650 (retrieved 2026-12-09)]
@@ -22,6 +23,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_The_Jetty_at_Cannes.jpg
     license: Public domain
     credit: Pierre Bonnard
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93106/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

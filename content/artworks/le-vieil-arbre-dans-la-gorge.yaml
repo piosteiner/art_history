@@ -15,6 +15,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Courbet_757.jpg
     license: Public domain
     credit: Gustave Courbet
+provenance:
+  - owner: person/henri-auguste-widmer
+    ended: 1939
+    sources:
+      - url: https://www.mcba.ch/collection/le-vieil-arbre-dans-la-gorge/
+        note: "\"Legs d'Henri-Auguste Widmer, 1939\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
+  - owner: institution/mcba-lausanne
+    acquired: 1939
+    method: bequest
+    sources:
+      - url: https://www.mcba.ch/collection/le-vieil-arbre-dans-la-gorge/
+        note: "\"Legs d'Henri-Auguste Widmer, 1939\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

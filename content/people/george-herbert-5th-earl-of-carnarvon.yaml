@@ -1,0 +1,15 @@
+public_id: 137407
+name: George Herbert, 5th Earl of Carnarvon
+birth: 1866
+death: 1923
+sources:
+  birth:
+    - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9661
+      source: bundner-kunstmuseum-chur-sammlungskatalog-online
+      locator: assetID 9661, Inv. 13211.000.2021
+      accessed: 2026-12-10
+  death:
+    - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9661
+      source: bundner-kunstmuseum-chur-sammlungskatalog-online
+      locator: assetID 9661, Inv. 13211.000.2021
+      accessed: 2026-12-10

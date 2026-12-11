@@ -15,6 +15,23 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Courbet_-_La_Terrasse_de_Bon-Port,_1876,_2112060009.jpg
     license: Public domain
     credit: Gustave Courbet
+provenance:
+  - owner: person/juliette-courbet
+    method: inheritance
+    certainty: probable
+    sources:
+      - url: https://collection.museejenisch.ch/fr/collection/item/82978
+        note: "\"donation Juliette Courbet, sœur de l'artiste\""
+        source: musee-jenisch-vevey-collection-en-ligne
+        accessed: 2026-12-10
+  - owner: institution/musee-jenisch
+    acquired: 1914
+    method: gift
+    sources:
+      - url: https://collection.museejenisch.ch/fr/collection/item/82978
+        note: "\"Musée Jenisch Vevey, donation Juliette Courbet, sœur de l'artiste\""
+        source: musee-jenisch-vevey-collection-en-ligne
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

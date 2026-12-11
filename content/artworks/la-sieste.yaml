@@ -12,6 +12,8 @@ created: 1905
 materials: [oil paint, canvas]
 dimensions: [89, 117]
 institution: villa-flora
+inventory_number: HJS 33
+on_loan: true
 wikidata_id: Q60832192
 metadata:
   sources: [Wikidata Q60832192 (retrieved 2026-12-09)]
@@ -27,6 +29,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Henri_Manguin,_1905,_La_Sieste_(Le_repos,_Jeanne),_oil_on_canvas,_88.9_x_116.84_cm,_Villa_Flora,_Winterthur.jpg
     license: Public domain
     credit: Henri Manguin
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93125/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

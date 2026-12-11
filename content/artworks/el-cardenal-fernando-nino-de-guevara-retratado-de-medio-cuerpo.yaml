@@ -37,7 +37,8 @@ created: c. 1600
 created_span: uncertain
 materials: [oil paint, canvas]
 dimensions: [74, 51]
-institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1924.2
 wikidata_id: Q67574097
 metadata:
   sources: [Wikidata Q67574097 (retrieved 2026-12-09)]
@@ -53,6 +54,122 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_a_Cardinal_by_El_Greco.jpg
     license: Public domain
     credit: El Greco
+provenance:
+  - owner: person/marques-de-la-vega-inclan
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11386/
+        note: '"Marqués de la Vega Inclán, Madrid"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/rodolphe-kann
+    ended: 1905
+    place: paris
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11386/
+        note: '"Rodolphe Kann, Paris, bis 1905"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/sohne-kann
+    acquired: 1905
+    ended: 1907
+    method: inheritance
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11386/
+        note: '"durch Erbschaft an Söhne Kann"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/duveen-brothers
+    role: dealer
+    acquired: 1907
+    method: purchase
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11386/
+        note: '"an Duveen Brothers, 1907"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/archer-milton-huntington
+    acquired: 1908 or earlier
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11386/
+        note: '"an Archer Milton Huntington, New York, spätestens 1908"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/marcel-nemes
+    acquired: before 1911
+    ended: 1924
+    place: budapest
+    label: Marczell von Nemes
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11386/
+        note: '"Marczell von Nemes, Budapest, vor 1911"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/galerie-manzi-joyant
+    role: agent
+    not_sold: true
+    numbers:
+      - kind: lot
+        number: "32"
+    acquired: 1913-06-17/1913-06-18
+    ended: 1913-06-17/1913-06-18
+    method: auction
+    place: paris
+    label: Auktion Nemes
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11386/
+        note: '"Auktion Nemes, Galerie Manzi, Joyant, Paris, 17.–18. Juni 1913, Nr. 32 (nicht verkauft)"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/alte-pinakothek
+    role: custodian
+    ended: 1924
+    place: munich
+    label: loan from the Nemes collection
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11386/
+        note: '"Alte Pinakothek, München, Leihgabe der Sammlung Nemes, bis 1924"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/kunsthandlung-julius-bohler
+    role: agent
+    place: munich
+    label: Julius H. Böhler, with Kunsthandel A.-G., Luzern
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11386/
+        note: '"durch Vermittlung von Julius H. Böhler, München, und Kunsthandel A.-G., Luzern, Julius W. Böhler"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1924
+    ended: 1958/1965
+    method: purchase
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11386/
+        note: '"erworben 1924"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11386/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

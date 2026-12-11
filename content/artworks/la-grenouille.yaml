@@ -14,6 +14,45 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:%27The_Frog%27_by_Suzanne_Valadon,_1910.jpg
     license: Public domain
     credit: Suzanne Valadon
+provenance:
+  - owner: person/louis-broder
+    ended: 1955
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/suzanne-valadon/werk?bid=173
+        note: '"Louis Broder"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1591
+        accessed: 2026-12-10
+  - owner: person/karl-im-obersteg
+    acquired: 1955
+    method: purchase
+    place: geneva
+    label: bought at the exhibition «La femme par quelques artistes français et suisses», Musée de l'Athénée, Geneva
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/suzanne-valadon/werk?bid=173
+        note: "\"1955 erworben in der Ausstellung «La femme par quelques artistes français et suisses», Musée de l'Athénée, Genf, von Karl Im Obersteg\""
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1591
+        accessed: 2026-12-10
+  - owner: institution/sammlung-im-obersteg
+    label: Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/suzanne-valadon/werk?bid=173
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1591
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 2004
+    method: transfer
+    label: deposit (Depositum) of the Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/suzanne-valadon/werk?bid=173
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel, 2004"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1591
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

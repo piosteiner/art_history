@@ -29,6 +29,65 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Pissarro_-_Pissarro_and_Durand-Ruel_Snollaerts,_689.png
     license: Public domain
     credit: Camille Pissarro
+provenance:
+  - owner: artist/camille-pissarro
+    acquired: 1882
+    ended: 1903-11-13
+    method: creation
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"1882 - 13.11.1903 Camille Pissarro (*10.07.1830, Saint Thomas (Antillen), †13.11.1903, Paris)"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 830-832 (Pissarro, inv. G 1872)
+        accessed: 2026-12-10
+  - owner: person/julie-pissarro
+    acquired: 1903-11-13
+    ended: 1921
+    method: inheritance
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"13.11.1930 - 1921 Julie Pissarro (*02.10.1838, Grancey-sur.Ource, †16.05.1926, Eragny), Erbgang [3]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 830-832 (Pissarro, inv. G 1872)
+        accessed: 2026-12-10
+  - owner: person/ludovic-rodolphe-pissarro
+    acquired: 1921
+    method: gift
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"1921 - o. D. Ludovic- Rodolphe Pissarro (*21.11.1878, Paris, †1952) Schenkung [3]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 830-832 (Pissarro, inv. G 1872)
+        accessed: 2026-12-10
+  - owner: institution/galerie-max-kaganovitch
+    role: dealer
+    ended: 1937-05-08
+    place: paris
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"o. D. - 08.05.1937 Galerie Max Kaganovitch, Paris [2, 3, 4]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 830-832 (Pissarro, inv. G 1872)
+        accessed: 2026-12-10
+  - owner: person/eugen-loeb
+    acquired: 1937-05-08
+    ended: 1959-11-22
+    method: purchase
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"08.05.1937 - 22.11.1959 Eugen Loeb (*1877, †22.11.1959, Muri b. Bern) (Sammler), Kauf"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 830-832 (Pissarro, inv. G 1872)
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1959-11-22
+    method: bequest
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"seit 22.11.1959 Kunstmuseum Bern, Legat von Eugen Loeb, Muri bei Bern, 1960 [1]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 830-832 (Pissarro, inv. G 1872)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

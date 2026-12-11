@@ -1,0 +1,9 @@
+public_id: 137021
+name: Auktion Quinkhard, Amsterdam
+place: amsterdam
+sources:
+  place:
+    - url: https://www.bundessammlungen.ch/de/collection/item/11212/
+      source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+      locator: Provenienz
+      accessed: 2026-12-10

@@ -1,0 +1,9 @@
+public_id: 137264
+name: Galerie Bollag
+place: zurich
+sources:
+  place:
+    - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/pablo-picasso/werk?bid=139
+      source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+      locator: Inv. Im 1411
+      accessed: 2026-12-10

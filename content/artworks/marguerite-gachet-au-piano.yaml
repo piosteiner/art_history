@@ -60,6 +60,57 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Mademoiselle_Gachet_au_piano.jpg
     license: Public domain
     credit: Vincent van Gogh
+provenance:
+  - owner: artist/vincent-van-gogh
+    ended: 1890-06
+    method: creation
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1174/
+        note: '"Juni 1890: Marguerite Gachet (1869-1949), Auvers-sur-Oise, vom Künstler erhalten"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1635
+        accessed: 2026-12-10
+  - owner: person/marguerite-gachet
+    acquired: 1890-06
+    method: gift
+    direct: true
+    place: auvers-sur-oise
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1174/
+        note: '"Juni 1890: Marguerite Gachet (1869-1949), Auvers-sur-Oise, vom Künstler erhalten"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1635
+        accessed: 2026-12-10
+  - owner: person/gachet-family
+    ended: 1934-11
+    place: auvers-sur-oise
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1174/
+        note: '"bis November 1934: Familie Gachet, Auvers-sur-Oise"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1635
+        accessed: 2026-12-10
+  - owner: person/alfred-gold
+    role: agent
+    acquired: 1934-11
+    ended: 1934-11
+    method: purchase
+    place: paris
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1174/
+        note: '"vermittelt durch Dr. Alfred Gold, Paris"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1635
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1934-11
+    method: purchase
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/1174/
+        note: '"November 1934 – heute: Kunstmuseum Basel, angekauft bei der Familie Gachet, vermittelt durch Dr. Alfred Gold, Paris"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 1635
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

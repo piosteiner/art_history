@@ -13,6 +13,7 @@ materials: [oil paint, canvas]
 dimensions: [61, 46]
 institution: kunstmuseum-solothurn
 inventory_number: C 80.1
+on_loan: true
 wikidata_id: Q26221173
 metadata:
   sources: [Wikidata Q26221173 (retrieved 2026-12-09)]
@@ -28,6 +29,20 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_093.jpg
     license: Public domain
     credit: Vincent van Gogh
+provenance:
+  - owner: institution/dubi-muller-stiftung
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/26751-portraet-charles-elzard-trabuc
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-solothurn
+    role: custodian
+    sources:
+      - url: https://www.kunstmuseum-so.ch/de/sammlung/werke/26751-portraet-charles-elzard-trabuc
+        note: '"Dübi-Müller-Stiftung"'
+        source: kunstmuseum-solothurn-sammlung-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

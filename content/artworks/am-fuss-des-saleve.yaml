@@ -13,6 +13,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Am_Fuss_des_Sal%C3%A8ve_-_1890.jpg
     license: Public domain
     credit: Ferdinand Hodler
+provenance:
+  - owner: institution/mcba-lausanne
+    acquired: 1894
+    method: purchase
+    sources:
+      - url: https://www.mcba.ch/collection/au-pied-du-saleve/
+        note: "\"Acquisition, 1894 … cet achat marque, en 1894, une étape dans la consécration de l'artiste\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

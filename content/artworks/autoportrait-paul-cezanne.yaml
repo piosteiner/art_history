@@ -5,7 +5,9 @@ created: 1877
 materials: [oil paint, canvas]
 dimensions: [24, 18]
 institution: villa-flora
+inventory_number: HJS 18
 web_url: https://www.pubhist.com/w22028
+on_loan: true
 wikidata_id: Q92640652
 metadata:
   sources: [Wikidata Q92640652 (retrieved 2026-12-09)]
@@ -21,6 +23,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:C%C3%A9zanne_-_FWN_445.jpg
     license: Public domain
     credit: Paul Cézanne
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93109/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

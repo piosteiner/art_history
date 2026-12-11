@@ -22,6 +22,147 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_051.jpg
     license: Public domain
     credit: Carl Spitzweg
+provenance:
+  - owner: person/eduard-schleich-d-a
+    ended: 1874
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Eduard Schleich d. Ä., bis 1874"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Spitzweg, G 1926.36
+        accessed: 2026-12-10
+  - owner: person/eduard-schleich-d-j
+    acquired: 1874
+    ended: 1893
+    method: inheritance
+    label: method not stated
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Eduard Schleich d. J., 1874−1893"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Spitzweg, G 1926.36
+        accessed: 2026-12-10
+  - owner: person/joseph-meder
+    acquired: 1893
+    ended: 1912-06-11
+    place: munich
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Joseph Meder, München, seit 1893"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Spitzweg, G 1926.36
+        accessed: 2026-12-10
+  - owner: institution/hugo-helbing
+    role: agent
+    numbers:
+      - kind: lot
+        number: "147"
+    acquired: 1912-06-11
+    ended: 1912-06-11
+    method: auction
+    place: munich
+    price:
+      amount: 6100
+      currency: RM
+      note: hammer price (as printed "RM"; Mark in 1912)
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Auktion Hugo Helbing, München, … 11.6.1912, Lot 147, Taf. 34, Zuschlag RM 6100"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Spitzweg, G 1926.36
+        accessed: 2026-12-10
+  - owner: institution/kunsthandlung-seidenader
+    role: dealer
+    acquired: 1912-06-11
+    method: auction
+    place: munich
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Kunsthandlung Seidenader, München, ab 11.6.1912"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Spitzweg, G 1926.36
+        accessed: 2026-12-10
+  - owner: person/schmeil
+    acquired: June 1912 or later
+    ended: 1916-10-17
+    place: dresden
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Sammlung Schmeil, Dresden, nach Juni 1912"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Spitzweg, G 1926.36
+        accessed: 2026-12-10
+  - owner: institution/cassirer-helbing
+    role: agent
+    numbers:
+      - kind: lot
+        number: "108"
+    acquired: 1916-10-17
+    ended: 1916-10-17
+    method: auction
+    place: berlin
+    price:
+      amount: 10000
+      currency: RM
+      note: as printed
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Auktion Cassirer, Berlin / Hugo Helbing, München, Sammlung Schmeil, Dresden, Berlin, 17.10.1916, Lot 108, RM 10’000"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Spitzweg, G 1926.36
+        accessed: 2026-12-10
+  - owner: institution/carl-raiser
+    role: agent
+    acquired: 1922-04-06
+    ended: 1922-04-06
+    method: purchase
+    place: munich
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Ankauf über Carl Raiser, Hoflieferant Spezial-Geschäft für Wäsche- Stickereien, München, 6.4.1922, RM 140’00"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Spitzweg, G 1926.36
+        accessed: 2026-12-10
+  - owner: person/eduard-sturzenegger
+    acquired: 1922-04-06
+    ended: 1926-02-19
+    method: purchase
+    place: st-gallen
+    price:
+      amount: 14000
+      currency: RM
+      note: printed "RM 140’00" — apostrophe misplaced (14,000 or 140,000 inflation marks?)
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Privatsammlung Eduard Sturzenegger, St.Gallen, 6.4.1922–19.2.1926"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Spitzweg, G 1926.36
+        accessed: 2026-12-10
+  - owner: institution/sturzeneggersche-gemaldesammlung-stadt-st-gallen
+    numbers:
+      - kind: other
+        number: Schenkung Nr. 127
+    acquired: 1926-02-19
+    ended: 1940
+    method: gift
+    place: st-gallen
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Schenkung Eduard Sturzenegger, 1926, Nr. 127; Sturzeneggersche Gemäldesammlung (Stadt St.Gallen), seit 1926"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Spitzweg, G 1926.36
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-st-gallen
+    acquired: 1940
+    method: transfer
+    place: st-gallen
+    label: the Sturzenegger collection placed in the Kunstmuseum
+    sources:
+      - url: https://www.kunstmuseumsg.ch/assets/downloads/Lotteriefondsprojekt_Sturzenegger_Werkliste_2021.pdf
+        note: '"Kunstmuseum St.Gallen, seit 1940"'
+        source: kunstmuseum-st-gallen-provenienzforschung-reports-and-werkli
+        locator: Werkliste 2021, Spitzweg, G 1926.36
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

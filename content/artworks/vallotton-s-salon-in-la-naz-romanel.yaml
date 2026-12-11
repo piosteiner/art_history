@@ -28,6 +28,47 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vuillard_-_Salomon_and_Cogeval,_VIII-011.png
     license: Public domain
     credit: Édouard Vuillard
+provenance:
+  - owner: artist/edouard-vuillard
+    acquired: 1900
+    ended: c. 1900–1901
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76016/
+        note: '"1900 – um 1900/1901  Édouard Vuillard (* 11.11.1868 Cuiseaux, † 21.06.1940 La Baule-Escoublac) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/paul-vallotton
+    acquired: c. 1900–1901
+    ended: 1936-01-23
+    method: purchase
+    place: lausanne
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76016/
+        note: '"um 1900/1901– 23.01.1936  Paul Vallotton (* 10.06.1864 Lausanne, † 23.01.1936 Pully), Lausanne [Sammler:in], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/paul-vallotton
+    role: estate
+    acquired: 1936-01-23
+    ended: 1983-06
+    method: inheritance
+    place: lausanne
+    label: Erben Paul Vallotton
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76016/
+        note: '"23.01.1936 – 06.1983 Erben Paul Vallotton, Lausanne [Nachlass], Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1983-06
+    method: purchase
+    label: bought with the bequest of Charles Edmond von Steiger-Pinson
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/76016/
+        note: '"seit 06.1983 Kunstmuseum Bern, Bern [Museum], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -27,6 +27,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Nuage_%C3%A0_Romanel.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/mcba-lausanne
+    acquired: 1952
+    method: purchase
+    sources:
+      - url: https://www.mcba.ch/collection/le-grand-nuage/
+        note: '"Acquisition, avec la participation de la Société vaudoise des beaux-arts, 1952"'
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

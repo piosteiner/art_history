@@ -11,6 +11,42 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Calypso_abandoned_by_Odysseus_by_Angelica_Kauffmann.jpg
     license: Public domain
     credit: Paradise Chronicle
+provenance:
+  - owner: institution/dorotheum
+    role: agent
+    numbers:
+      - kind: lot
+        number: "194"
+    acquired: 1997-10-14
+    ended: 1997-10-14
+    method: auction
+    place: vienna
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9663
+        note: '"Auktion Dorotheum, Wien, eingeliefert aus ausländischer Privatsammlung (Lot 194 «Kalypso verlassen von Odysseus»), 14. Oktober 1997"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9663, Inv. 13215.000.2021
+        accessed: 2026-12-10
+  - owner: person/johannes-fulda
+    acquired: 1997-10-14
+    ended: 2021
+    method: auction
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9663
+        note: '"Dr. Johannes Fulda (*1937), Kilchberg/Maienfeld, erworben auf der Auktion … 1997-10-14-2021"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9663, Inv. 13215.000.2021
+        accessed: 2026-12-10
+  - owner: institution/bundner-kunstmuseum
+    acquired: 2021
+    method: gift
+    place: chur
+    sources:
+      - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9663
+        note: '"Bündner Kunstmuseum, Chur, erhalten als Schenkung von Dr. Johannes Fulda, Maienfeld/Kilchberg, seit 2021"'
+        source: bundner-kunstmuseum-chur-sammlungskatalog-online
+        locator: assetID 9663, Inv. 13215.000.2021
+        accessed: 2026-12-10
 sources:
   creator:
     - accessed: 2026-12-09

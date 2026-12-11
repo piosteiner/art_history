@@ -7,9 +7,29 @@ dimensions: [102, 152]
 institution: kunstmuseum-luzern
 inventory_number: D 85.35x
 web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=589
+on_loan: true
 wikidata_id: Q135641955
 metadata:
   sources: [Wikidata Q135641955 (retrieved 2026-12-09)]
+provenance:
+  - owner: institution/schweizerische-eidgenossenschaft
+    acquired: 1983
+    label: Federal Office of Culture (Bundesamt für Kultur)
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=589
+        note: '"Kunstmuseum Luzern, Eigentum der Schweizerischen Eidgenossenschaft, Bundesamt für Kultur, Bern | Eingangsjahr:1983"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-luzern
+    role: custodian
+    acquired: 1983
+    place: lucerne
+    label: federal deposit
+    sources:
+      - url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?werke-detail=589
+        note: '"Eingangsjahr:1983"'
+        source: kunstmuseum-luzern-sammlungskatalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -7,6 +7,8 @@ created_span: uncertain
 materials: [oil paint, canvas]
 dimensions: [56, 76]
 institution: kunstmuseum-winterthur
+inventory_number: KV 1125
+on_loan: true
 wikidata_id: Q106591001
 metadata:
   sources: [Wikidata Q106591001 (retrieved 2026-12-09)]
@@ -22,6 +24,22 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Felix_Meyer_-_Unterer_Grindelwaldgletscher.jpg
     license: Public domain
     credit: Felix Meyer
+provenance:
+  - owner: institution/kunstsammlung-der-stadt-winterthur
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/16566/
+        note: '"Kunst Museum Winterthur, Dauerleihgabe der Kunstsammlung der Stadt Winterthur, 2017"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-winterthur
+    role: custodian
+    acquired: 2017
+    label: permanent loan (Dauerleihgabe)
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/16566/
+        note: '"Kunst Museum Winterthur, Dauerleihgabe der Kunstsammlung der Stadt Winterthur, 2017"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

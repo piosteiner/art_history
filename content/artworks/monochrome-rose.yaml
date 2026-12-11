@@ -15,6 +15,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Monochrome_Rose_Tram.jpg
     license: CC BY-SA 4.0
     credit: Pipilotti Rist
+provenance:
+  - owner: institution/fonds-cantonal-d-art-contemporain-geneve
+    acquired: 2016
+    method: commission
+    label: art&tram public commission
+    sources:
+      - url: https://www.art-et-tram.ch/?p=109
+        note: "\"Ce projet d'art public, piloté par le canton de Genève … une série de six interventions artistiques permanentes le long de la ligne du 14, soit une par commune traversée plus une rame de tramway … dans le domaine de la commande publique\""
+        source: art-tram-fcac-geneve-archived-project-site
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

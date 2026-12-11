@@ -16,6 +16,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vuillard_-_Femme_se_d%C3%A9shabillant,_um_1900%E2%80%931901,_KV_1553.jpg
     license: Public domain
     credit: Édouard Vuillard
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1973
+    method: gift
+    label: Schenkung von Dr. Herbert und Charlotte Wolfer-de Armas
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/2162/
+        note: '"Kunst Museum Winterthur, Schenkung von Dr. Herbert und Charlotte Wolfer-de Armas, 1973"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

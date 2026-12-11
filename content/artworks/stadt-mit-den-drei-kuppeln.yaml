@@ -24,7 +24,7 @@ creator: paul-klee
 created: 1914
 materials: [watercolor paint, gouache paint]
 dimensions: [16.5, 18.5]
-institution: kunstmuseum-basel
+institution: sammlung-im-obersteg
 inventory_number: Im 1301
 web_url: https://sammlungonline.kunstmuseumbasel.ch/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=15678
 wikidata_id: Q111480744
@@ -35,6 +35,57 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Stadt_mit_den_drei_Kuppeln,_Paul_Klee_(1914).jpg
     license: Public domain
     credit: Paul Klee
+provenance:
+  - owner: person/herwarth-walden
+    role: dealer
+    acquired: 1916
+    place: berlin
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/paul-klee/werk?bid=187
+        note: '"1916 Herwarth Walden, Berlin"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1301
+        accessed: 2026-12-10
+  - owner: institution/galerie-neue-kunst-hans-goltz
+    role: dealer
+    ended: 1929
+    place: munich
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/paul-klee/werk?bid=187
+        note: '"bis 1929 Galerie Neue Kunst Hans Goltz, München"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1301
+        accessed: 2026-12-10
+  - owner: person/karl-im-obersteg
+    acquired: 1929
+    method: purchase
+    direct: true
+    place: munich
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/paul-klee/werk?bid=187
+        note: '"1929 erworben bei der Galerie Neue Kunst Hans Goltz, München, von Karl Im Obersteg"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1301
+        accessed: 2026-12-10
+  - owner: institution/sammlung-im-obersteg
+    label: Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/paul-klee/werk?bid=187
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1301
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 2004
+    method: transfer
+    label: deposit (Depositum) of the Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/paul-klee/werk?bid=187
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel, 2004"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1301
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

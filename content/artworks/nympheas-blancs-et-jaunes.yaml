@@ -23,6 +23,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Monet_-_Wei%C3%9Fe_und_gelbe_Seerosen.jpeg
     license: Public domain
     credit: Claude Monet
+provenance:
+  - owner: institution/galerieverein
+    ended: 1952
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/3266/
+        note: '"Kunst Museum Winterthur, Schenkung des Galerievereins, 1952"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1952
+    method: gift
+    direct: true
+    label: Schenkung des Galerievereins
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/3266/
+        note: '"Kunst Museum Winterthur, Schenkung des Galerievereins, 1952"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

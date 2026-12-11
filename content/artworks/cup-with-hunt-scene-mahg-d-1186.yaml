@@ -14,6 +14,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Cup_with_hunt_scene-MAHG_D_1186-IMG_9790-gradient.jpg
     license: Public domain
     credit: Rama
+provenance:
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1898
+    method: purchase
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/coupe/d-1186
+        note: '"Achat, 1898"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

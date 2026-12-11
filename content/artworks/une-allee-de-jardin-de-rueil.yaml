@@ -39,6 +39,115 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Une_all%C3%A9e_de_jardin_de_Rueil_(RW_402).jpg
     license: Public domain
     credit: Édouard Manet
+provenance:
+  - owner: artist/edouard-manet
+    acquired: 1882
+    ended: 1883-04-30
+    method: creation
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"1882 - 30.04.1883 Edouard Manet (*23.01.1832, Paris, †30.04.1883, Paris) [1]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 788-790 (Manet, inv. G 1823)
+        accessed: 2026-12-10
+  - owner: artist/edouard-manet
+    role: estate
+    acquired: 1883-04-30
+    ended: 1884-02-05
+    method: inheritance
+    certainty: probable
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"30.04.1883 - wohl 05.02.1884 Nachlass Edouard Manet, Paris [2, 3, 4, 7]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 788-790 (Manet, inv. G 1823)
+        accessed: 2026-12-10
+  - owner: institution/hotel-drouot
+    role: agent
+    numbers:
+      - kind: lot
+        number: "72"
+    acquired: 1884-02-05
+    method: auction
+    place: paris
+    certainty: probable
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"05.02.1884  Hotel Drouot, Tableaux, Pastrels, Études , Dessins, Gravures par"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 788-790 (Manet, inv. G 1823)
+        accessed: 2026-12-10
+  - owner: person/paul-durand-ruel
+    role: dealer
+    acquired: 1884-02-05
+    method: purchase
+    certainty: probable
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"05.02.1884 - o. D. wohl Paul Durand-Ruel (*31.10.1831, Paris, †05.02.1922, Paris)"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 788-790 (Manet, inv. G 1823)
+        accessed: 2026-12-10
+  - owner: person/jean-baptiste-faure
+    acquired: 1884
+    certainty: probable
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"wohl 1884 - o. D. Jean-Baptiste Faure (*15.01.1830, Moulins, †09.11.1914, Paris) (Sammler)"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 788-790 (Manet, inv. G 1823)
+        accessed: 2026-12-10
+  - owner: institution/durand-ruel
+    role: dealer
+    acquired: 1900 or earlier
+    ended: 1902 or later
+    place: paris
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"spätestens 1900 - mindestens 1902 Galerie Durand-Ruel, Paris [2, 5, 7]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 788-790 (Manet, inv. G 1823)
+        accessed: 2026-12-10
+  - owner: person/otto-gerstenberg
+    acquired: 1911-12-08 or earlier
+    ended: 1935-04-24
+    place: berlin
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"spät. 08.12.1911 - 24.04.1935 Otto Gerstenberg (*11.09.1848, Pyritz, †24.04.1935, Berlin) (Sammler)"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 788-790 (Manet, inv. G 1823)
+        accessed: 2026-12-10
+  - owner: person/margarethe-scharf
+    acquired: 1935
+    ended: 1938 or later
+    method: inheritance
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"1935 – min. 1938 Margarethe Scharf (*1895, †1961) (Privatbesitz), Erbgang [5]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 788-790 (Manet, inv. G 1823)
+        accessed: 2026-12-10
+  - owner: institution/galerie-fritz-nathan
+    role: dealer
+    ended: 1955-03
+    place: zurich
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"spät. 03.1955   Galerie Fritz Nathan, Zürich [2, 5, 7]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 788-790 (Manet, inv. G 1823)
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1955-03
+    method: purchase
+    label: with a contribution of the Verein der Freunde KMB
+    sources:
+      - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/provenienzberichte-zu-297-werken-aus-dem-sammlungsbestand.pdf
+        note: '"seit 03.1955 Kunstmuseum Bern, Ankauf mit Beitrag von Verein der Freunde KMB [1]"'
+        source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+        locator: report p. 788-790 (Manet, inv. G 1823)
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

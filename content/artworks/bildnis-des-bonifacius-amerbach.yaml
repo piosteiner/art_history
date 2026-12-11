@@ -47,6 +47,26 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_Bonifacius_Amerbach_by_Hans_Holbein_the_Younger_(1519).jpg
     license: Public domain
     credit: Hans Holbein the Younger
+provenance:
+  - owner: institution/amerbach-kabinett
+    ended: 1662
+    place: basel
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/975/
+        note: '"Kunstmuseum Basel, Amerbach-Kabinett, 1662"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 314
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    acquired: 1662
+    place: basel
+    label: with the Amerbach-Kabinett
+    sources:
+      - url: https://sammlung.kunstmuseumbasel.ch/de/collection/item/975/
+        note: '"Kunstmuseum Basel, Amerbach-Kabinett, 1662"'
+        source: kunstmuseum-basel-sammlung-online
+        locator: Inv. 314
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -15,6 +15,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Courbet_vigneronnemontreux-lausanne.jpg
     license: Public domain
     credit: Gustave Courbet
+provenance:
+  - owner: institution/mcba-lausanne
+    acquired: 1935
+    method: purchase
+    sources:
+      - url: https://www.mcba.ch/collection/la-vigneronne-de-montreux/
+        note: "\"Acquisition avec le concours d'Ernest Wilczek, 1935\""
+        source: mcba-lausanne-uvres-commentees
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

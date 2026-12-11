@@ -27,6 +27,15 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Unguentarium-candlestick-Inv_001326-P8190161-gradient.jpg
     license: Public domain
     credit: Rama
+provenance:
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1903
+    method: purchase
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/balsamaire/001326
+        note: '"Achat, 1903"'
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

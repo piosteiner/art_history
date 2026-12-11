@@ -31,6 +31,7 @@ created: 1908
 materials: [oil paint, canvas]
 dimensions: [130, 162]
 institution: kunstmuseum-bern
+on_loan: true
 wikidata_id: Q16943480
 metadata:
   sources: [Wikidata Q16943480 (retrieved 2026-12-09)]
@@ -39,6 +40,85 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Felix_Vallotton_The_Rape_of_Europa.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: artist/felix-vallotton
+    acquired: 1908
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/77236/
+        note: '"1908 Félix Vallotton (...) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/galerie-eugene-druet
+    role: dealer
+    numbers:
+      - kind: stock
+        number: "7390"
+    acquired: 1908
+    method: purchase
+    place: paris
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/77236/
+        note: '"1908 Galerie Eugène Druet, Paris [Kunsthandel], Nr. 7390, Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/joachim-gasquet
+    acquired: 1908
+    ended: 22 January 1910 or later
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/77236/
+        note: '"1908 – frühestens 22.01.1910 Joachim Gasquet (* 31.03.1873 Aix-en-Provence, † 06.05.1921 Paris) [Privatbesitz]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/galerie-eugene-druet
+    role: dealer
+    acquired: June 1913 or earlier
+    ended: 1914-05-12
+    place: paris
+    certainty: probable
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/77236/
+        note: '"wohl spätestens 06.1913 – 12.05.1914 Galerie Eugène Druet, Paris [Kunsthandel]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/arthur-hahnloser
+    acquired: 1914-05-12
+    ended: 1936-05-12
+    place: winterthur
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/77236/
+        note: '"12.05.1914 – 12.05.1936 Arthur Hahnloser-Bühler (* 12.04.1870 Winterthur, † 17.05.1936 Cannes), Winterthur [Privatbesitz]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/arthur-hahnloser
+    role: estate
+    acquired: 1936-05-12
+    ended: 1946-10-05
+    method: inheritance
+    label: Erbengemeinschaft Arthur Hahnloser-Bühler
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/77236/
+        note: '"12.05.1936 – 05.10.1946 Erbengemeinschaft Arthur Hahnloser-Bühler [Nachlass], Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    role: custodian
+    acquired: 1936
+    ended: 1946-10-05
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/77236/
+        note: '"1936 – 05.10.1946 Kunstmuseum Bern, Bern [Museum], Verwahrung/Depositum"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1946-10-05
+    method: gift
+    label: gift of Prof. Hans R. Hahnloser
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/77236/
+        note: '"seit 05.10.1946 Kunstmuseum Bern, Bern [Museum], Schenkung; credit: Geschenk Prof. Hans R. Hahnloser, Bern"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

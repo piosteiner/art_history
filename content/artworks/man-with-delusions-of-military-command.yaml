@@ -29,6 +29,62 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Jean_Louis_Th%C3%A9odore_G%C3%A9ricault_-_Man_with_Delusions_of_Military_Command.jpg
     license: Public domain
     credit: Unknown author
+provenance:
+  - owner: person/dr-etienne-jean-georget
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11374/
+        note: '"Sammlung Dr. Etienne-Jean Georget, Paris"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/dr-lacheze
+    acquired: 1828
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11374/
+        note: '"Sammlung Dr. Lachèze, 1828"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/charles-emile-jacque
+    acquired: 1866
+    ended: 1878
+    label: 1866? to 1878
+    certainty: probable
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11374/
+        note: '"Sammlung Charles-Emile Jacque, 1866? bis 1878"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/otto-ackermann
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11374/
+        note: '"Sammlung Otto Ackermann, Zürich"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1924/1926
+    ended: 1958/1965
+    method: purchase
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11374/
+        note: '"erworben zwischen 1924 und 1926"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11374/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

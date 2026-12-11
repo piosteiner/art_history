@@ -17,6 +17,7 @@ creator: felix-vallotton
 created: 1917
 materials: [oil paint, canvas]
 institution: musee-jenisch
+on_loan: true
 wikidata_id: Q114950085
 metadata:
   sources: [Wikidata Q114950085 (retrieved 2026-12-09)]
@@ -25,6 +26,29 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Vallotton_-_Rochers_%C3%A0_mar%C3%A9e_basse,_MuseeJenisch.jpg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: person/daniel-bornand
+    sources:
+      - url: https://collection.museejenisch.ch/fr/collection/item/90467
+        note: '"legs Daniel Bornand"'
+        source: musee-jenisch-vevey-collection-en-ligne
+        accessed: 2026-12-10
+  - owner: institution/fondation-pour-les-arts-et-les-lettres
+    acquired: 2007 or earlier
+    method: bequest
+    sources:
+      - url: https://collection.museejenisch.ch/fr/collection/item/90467
+        note: '"Fondation pour les Arts et les Lettres, legs Daniel Bornand"'
+        source: musee-jenisch-vevey-collection-en-ligne
+        accessed: 2026-12-10
+  - owner: institution/musee-jenisch
+    role: custodian
+    acquired: 2007
+    sources:
+      - url: https://collection.museejenisch.ch/fr/collection/item/90467
+        note: '"Dépôt (2007)"'
+        source: musee-jenisch-vevey-collection-en-ligne
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -11,7 +11,8 @@ creator: frans-hals
 created: 1638
 materials: [oil paint, canvas]
 dimensions: [76, 63]
-institution: kunst-museum-winterthur-reinhart-am-stadtgarten
+institution: sammlung-oskar-reinhart-am-romerholz
+inventory_number: SOR1933.2
 wikidata_id: Q18756301
 metadata:
   sources: [Wikidata Q18756301 (retrieved 2026-12-09)]
@@ -39,6 +40,63 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Frans_Hals_023.jpg
     license: Public domain
     credit: Frans Hals / Judith Leyster
+provenance:
+  - owner: person/t-lowrie
+    role: dealer
+    label: recorded 1903
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11389/
+        note: '"Kunsthändler T. Lowrie, London, 1903"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/f-fleischmann
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11389/
+        note: '"Sammlung F. Fleischmann, London"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/mrs-fleischmann
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11389/
+        note: '"Mrs. Fleischmann, London"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/kunsthandel-ag
+    role: dealer
+    place: lucerne
+    label: Julius W. Böhler
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11389/
+        note: '"Kunsthandel A.-G., Luzern, Julius W. Böhler"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: person/oskar-reinhart
+    acquired: 1933
+    ended: 1958/1965
+    method: purchase
+    direct: true
+    place: winterthur
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11389/
+        note: '"ebenda erworben 1933"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
+  - owner: institution/sammlung-oskar-reinhart-am-romerholz
+    acquired: 1958/1965
+    method: gift
+    direct: true
+    label: Schweizerische Eidgenossenschaft (gift of Oskar Reinhart)
+    sources:
+      - url: https://www.bundessammlungen.ch/de/collection/item/11389/
+        note: '"Schenkung Dr. h.c. Oskar Reinhart an die Schweizerische Eidgenossenschaft 1958/1965"'
+        source: bundessammlungen-federal-office-of-culture-sammlung-oskar-re
+        locator: Provenienz
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -34,6 +34,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Tragic_Muse-Auguste_Rodin-MAHG_1896-0010-IMG_8580.JPG
     license: CC BY-SA 3.0 fr
     credit: Rama
+provenance:
+  - owner: artist/auguste-rodin
+    acquired: 1895
+    method: creation
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/femme-accroupie/1896-0010
+        note: "\"Don de l'artiste, 1896\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
+  - owner: institution/musee-d-art-et-d-histoire-de-geneve
+    acquired: 1896
+    method: gift
+    direct: true
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/femme-accroupie/1896-0010
+        note: "\"Don de l'artiste, 1896\""
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

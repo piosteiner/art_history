@@ -23,6 +23,24 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Elsass_oder_Lesender_M%C3%B6nch.jpeg
     license: Public domain
     credit: Odilon Redon
+provenance:
+  - owner: institution/galerieverein
+    ended: 1919
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/6325/
+        note: '"Kunst Museum Winterthur, Schenkung des Galerievereins, 1919"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1919
+    method: gift
+    direct: true
+    label: Schenkung des Galerievereins
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/6325/
+        note: '"Kunst Museum Winterthur, Schenkung des Galerievereins, 1919"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

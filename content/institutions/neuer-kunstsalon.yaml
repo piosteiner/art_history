@@ -1,0 +1,9 @@
+public_id: 138496
+name: Neuer Kunstsalon
+place: munich
+sources:
+  place:
+    - url: https://kmbzpk.nodehive.app/sites/default/files/2024-03/2016_2017_kmb_provenienzberichte.pdf
+      source: kunstmuseum-bern-provenienzberichte-zu-297-werken-aus-dem-sa
+      locator: p. 61 (Franz Marc, Traum, 1913, inv. G 1642)
+      accessed: 2026-12-10

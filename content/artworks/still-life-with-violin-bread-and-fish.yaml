@@ -22,6 +22,47 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:%27Still_Life_with_Violin,_Bread,_and_Fish%27_by_Cha%C3%AFm_Soutine,_c._1922.jpg
     license: Public domain
     credit: Chaïm Soutine
+provenance:
+  - owner: person/paul-guillaume
+    role: dealer
+    ended: before 1933
+    place: paris
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=161
+        note: '"vor 1933 erworben bei Paul Guillaume, Paris, von Karl Im Obersteg"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1523
+        accessed: 2026-12-10
+  - owner: person/karl-im-obersteg
+    acquired: before 1933
+    method: purchase
+    direct: true
+    place: paris
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=161
+        note: '"vor 1933 erworben bei Paul Guillaume, Paris, von Karl Im Obersteg"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1523
+        accessed: 2026-12-10
+  - owner: institution/sammlung-im-obersteg
+    label: Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=161
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1523
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-basel
+    role: custodian
+    acquired: 2004
+    method: transfer
+    label: deposit (Depositum) of the Stiftung Im Obersteg
+    sources:
+      - url: https://www.sammlung-im-obersteg.ch/de/kuenstler-und-werke/chaim-soutine/werk?bid=161
+        note: '"Stiftung Im Obersteg, Depositum im Kunstmuseum Basel, 2004"'
+        source: sammlung-im-obersteg-im-kunstmuseum-basel-kunstler-und-werke
+        locator: Inv. Im 1523
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

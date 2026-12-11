@@ -62,6 +62,42 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Albrecht_Kauw_001.jpg
     license: Public domain
     credit: Albrecht Kauw
+provenance:
+  - owner: artist/albrecht-kauw
+    acquired: 1678
+    method: creation
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78860/
+        note: '"1678 – o. D. Albrecht Kauw (* 26.11.1616  (getauft) Strassburg, † 1681 Bern) [Künstler:in]"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/hans-albert-von-wattenwyl
+    acquired: June 1941 or earlier
+    ended: 1946
+    place: bern
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78860/
+        note: '"spätestens 06.1941 – 1946 Hans Albert von Wattenwyl (* 06.01.1873 Bern, † 1946 Bern), Bern [Privatbesitz], Erwerbsart unbekannt"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: person/hans-albert-von-wattenwyl
+    role: estate
+    acquired: 1946
+    ended: 1947-06
+    method: inheritance
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78860/
+        note: '"1946 – 06.1947 Nachlass Hans Albert von Wattenwyl, Bern [Nachlass], Erbgang"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
+  - owner: institution/kunstmuseum-bern
+    acquired: 1947-06
+    method: purchase
+    sources:
+      - url: https://kunstmuseumbern.zetcom.net/de/collection/item/78860/
+        note: '"seit 06.1947 Kunstmuseum Bern, Bern [Museum], Kauf"'
+        source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -56,6 +56,16 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_-_Die_f%C3%BCnf_Maler.jpeg
     license: Public domain
     credit: Félix Vallotton
+provenance:
+  - owner: institution/kunstmuseum-winterthur
+    acquired: 1946
+    method: gift
+    label: Schenkung von Lisa Jäggli-Hahnloser und Prof. Dr. Hans R. Hahnloser
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/3969/
+        note: '"Kunst Museum Winterthur, Schenkung von Lisa Jäggli-Hahnloser und Prof. Dr. Hans R. Hahnloser, 1946"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -28,6 +28,17 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:The_old_pugilist-Otto_Bindschedler-1971-001-IMG_3236.JPG
     license: CC BY-SA 3.0 fr
     credit: Rama
+provenance:
+  - owner: institution/fmac-geneve
+    acquired: 1971
+    method: purchase
+    label: "'Acquis' — purchase assumed"
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20230730205521/https://www.ville-ge.ch/musinfo/bd/fmac/?id=190884&page=detail&collections=&table=libre&critere=Asters&x=0&y=0
+        note: "\"Acquis en 1971. Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -1,0 +1,17 @@
+public_id: 137401
+name: Edward George Spencer-Churchill
+given_name: Edward George
+family_name: Spencer-Churchill
+birth: 1876
+death: 1964
+sources:
+  birth:
+    - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9658
+      source: bundner-kunstmuseum-chur-sammlungskatalog-online
+      locator: assetID 9658, Inv. 13208.000.2021
+      accessed: 2026-12-10
+  death:
+    - url: https://kunstmuseum.gr.ch/de/Sammlung/sammlung-online/_vti_bin/Museum/DataProvider.svc/GetAsset?assetID=9658
+      source: bundner-kunstmuseum-chur-sammlungskatalog-online
+      locator: assetID 9658, Inv. 13208.000.2021
+      accessed: 2026-12-10

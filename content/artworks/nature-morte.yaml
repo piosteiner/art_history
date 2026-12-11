@@ -16,6 +16,69 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Nature_morte,_1924_-_Fernand_L%C3%A9ger.png
     license: Public domain
     credit: Fernand Léger
+provenance:
+  - owner: artist/fernand-leger
+    ended: 1925
+    method: creation
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben
+        note: '"Galerie L’Effort Moderne (Léonce Rosenberg), Paris (vom Künstler erworben) (seit 1925)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.71.1
+        accessed: 2026-12-10
+  - owner: institution/galerie-l-effort-moderne
+    role: dealer
+    acquired: 1925
+    method: purchase
+    direct: true
+    place: paris
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben
+        note: '"Galerie L’Effort Moderne (Léonce Rosenberg), Paris (vom Künstler erworben) (seit 1925)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.71.1
+        accessed: 2026-12-10
+  - owner: person/helen-landsdowne-resor
+    acquired: 1938
+    method: purchase
+    label: acquired through Alfred H. Barr
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben
+        note: '"Mrs. Stanley Resor (Helen Landsdowne Resor), New York (durch Alfred H. Barr erworben) (seit 1938)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.71.1
+        accessed: 2026-12-10
+  - owner: institution/museum-of-modern-art
+    acquired: 1954
+    place: new-york
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben
+        note: '"Museum of Modern Art, New York (seit 1954)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.71.1
+        accessed: 2026-12-10
+  - owner: person/ernst-beyeler
+    acquired: 1971
+    method: purchase
+    place: basel
+    label: Sammlung Beyeler (Ernst and Hildy Beyeler)
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben
+        note: '"Sammlung Beyeler, Basel (seit 1971)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.71.1
+        accessed: 2026-12-10
+  - owner: institution/fondation-beyeler
+    acquired: 1992
+    method: gift
+    place: basel
+    label: Beyeler-Stiftung
+    sources:
+      - url: https://www.fondationbeyeler.ch/de/sammlung/digitale-sammlung/stillleben
+        note: '"Beyeler-Stiftung, Basel (seit 1992)"'
+        source: fondation-beyeler-digitale-sammlung-work-pages-tab-provenien
+        locator: Inv.71.1
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -28,6 +28,17 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Running_Lynx_by_Robert_Hainard_at_Avenue_Ernest-Pictet-IMG_1935.JPG
     license: CC BY-SA 3.0 fr
     credit: Rama
+provenance:
+  - owner: institution/fmac-geneve
+    acquired: 1979
+    method: purchase
+    label: "'Acquis' — purchase assumed"
+    certainty: probable
+    sources:
+      - url: https://web.archive.org/web/20230728182544/https://www.ville-ge.ch/musinfo/bd/fmac/?id=364344&page=detail&collections=&lettre=H&table=auteur&critere=Hainard+Robert
+        note: "\"Acquis en 1979. Collection du Fonds d'art contemporain de la Ville de Genève (FMAC)\""
+        source: kunstmuseum-bern-legat-cornelius-gurlitt-online-database-gur
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09

@@ -5,7 +5,8 @@ created: 1916
 materials: [oil paint, canvas]
 dimensions: [48, 41]
 institution: villa-flora
-inventory_number: Lg 2698
+inventory_number: HJS 14
+on_loan: true
 wikidata_id: Q68716645
 metadata:
   sources: [Wikidata Q68716645 (retrieved 2026-12-09)]
@@ -14,6 +15,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_Small_Nude_Leaning_Forward.jpg
     license: Public domain
     credit: Pierre Bonnard
+provenance:
+  - owner: institution/hahnloser-jaeggli-stiftung
+    sources:
+      - url: https://kmw.zetcom.net/de/collection/item/93103/
+        note: '"Kunst Museum Winterthur, Hahnloser/Jaeggli Stiftung"'
+        source: kunst-museum-winterthur-katalog-online
+        accessed: 2026-12-10
 sources:
   created:
     - accessed: 2026-12-09
