@@ -10,9 +10,29 @@ export interface BoardEntry {
   image?: string | null;
   /** the entry's own page: an http(s) address or a path of the site */
   url?: string | null;
+  /** when it was, in years (1889.4; negative = BCE) — timelines place cards by it */
+  start?: number | null;
+  end?: number | null;
 }
-export interface RelatedEntry { label: string; direction: 'out' | 'in' | 'both'; entry: BoardEntry }
-export interface RelatedGroup { label: string; items: RelatedEntry[] }
+export interface RelatedEntry {
+  label: string;
+  direction: 'out' | 'in' | 'both';
+  entry: BoardEntry;
+  /** layout "rows": 0 = beside the card, −1 above, 1 below; order within the row */
+  row?: number;
+  order?: number;
+  /** false: no line to the card asked */
+  link?: boolean;
+}
+export interface RelatedLink { from: string; to: string; label?: string; arrow?: boolean; dash?: 'solid' | 'dashed' | 'dotted' }
+export interface RelatedGroup {
+  label: string;
+  items: RelatedEntry[];
+  layout?: 'ring' | 'rows' | 'grid' | 'chain';
+  /** lines among the group's entries (refs), drawn when both ends are on the board */
+  links?: RelatedLink[];
+  note?: string;
+}
 
 export interface BoardAdapter {
   searchPlaceholder?: string;
@@ -22,6 +42,10 @@ export interface BoardAdapter {
   typeLabel?(type: string): string;
   typeColor?(type: string): string;
   upload?(file: File): Promise<string>;
+  /** years of entries without `start` (a timeline's "Arrange") */
+  dates?(entries: BoardEntry[]): Promise<Record<string, { start: number | null; end: number | null }>>;
+  /** the links known between these entries ("Connect the cards") */
+  links?(entries: BoardEntry[]): Promise<RelatedLink[]>;
 }
 
 /** The saved board: plain JSON, the same on every site. */

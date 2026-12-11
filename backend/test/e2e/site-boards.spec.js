@@ -31,6 +31,12 @@ test('own boards: made, saved with a version, conflicting save refused, unsafe a
   await call(userA, 'post', `/${board.id}`, { doc: doc([{ id: 'i', type: 'image', position: { x: 0, y: 0 }, data: { src: 'data:image/png;base64,AAAA' } }]), version: '2' }, 422);
   await call(userA, 'post', `/${board.id}`, { doc: doc([note('b')], [{ id: 'l', source: 'b', target: 'gone' }]), version: '2' }, 422);
   await call(userA, 'post', `/${board.id}`, { doc: '{"nodes": 1}', version: '2' }, 422);
+  // a timeline (step 2): kept with its years and rows, refused without years
+  const tl = { id: 't', type: 'timeline', position: { x: 0, y: 0 }, width: 1600, height: 480, data: { title: 'Arles', from: 1885, to: 1891, lanes: ['Vincent', 'Paul'] } };
+  await call(userA, 'post', `/${board.id}`, { doc: doc([{ ...tl, data: { title: 'x', from: 'soon', to: 1891 } }]), version: '2' }, 422);
+  const withTl = (await call(userA, 'post', `/${board.id}`, { doc: doc([card('a', 0), note('b'), tl], [{ id: 'l', type: 'line', source: 'a', target: 'b', data: { label: 'idea' } }]), version: '2' }, 200)).board;
+  expect(withTl).toEqual(expect.objectContaining({ version: 3, node_count: 3 }));
+  expect((await call(userA, 'get', `/${board.id}`, null, 200)).board.doc.nodes[2].data).toEqual(tl.data);
   // only the owner's: another account doesn't see, change or delete it; no login: nothing
   expect((await call(userB, 'get', '', null, 200)).boards.map((b) => b.id)).not.toContain(board.id);
   await call(userB, 'get', `/${board.id}`, null, 404);
@@ -41,7 +47,7 @@ test('own boards: made, saved with a version, conflicting save refused, unsafe a
   await call(userA, 'post', '', { title: ' ' }, 422);
   // a copy of one's own
   const copy = (await call(userA, 'post', `/${board.id}/copy`, {}, 201)).board;
-  expect(copy).toEqual(expect.objectContaining({ title: 'Test board Arles 1888 (copy)', node_count: 2 }));
+  expect(copy).toEqual(expect.objectContaining({ title: 'Test board Arles 1888 (copy)', node_count: 3 }));
   expect((await call(userA, 'get', '', null, 200)).boards.map((b) => b.id)).toEqual(expect.arrayContaining([board.id, copy.id]));
   await call(userA, 'post', `/${copy.id}/delete`, {}, 204);
   await call(userA, 'post', `/${board.id}/delete`, {}, 204);

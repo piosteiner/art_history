@@ -24,7 +24,7 @@ const MAX_BOARDS = 200;
 const MAX_NODES = 3000;
 const MAX_EDGES = 6000;
 const MAX_DOC = 1500000;   // characters of JSON (the form parser takes 2 MB)
-const NODE_TYPES = new Set(['entry', 'text', 'note', 'shape', 'image', 'frame']);
+const NODE_TYPES = new Set(['entry', 'text', 'note', 'shape', 'image', 'frame', 'timeline']);
 const newCode = () => crypto.randomBytes(9).toString('base64url');   // 12 characters, 72 bits: not guessed
 const title = (v) => String(v ?? '').replace(/\s+/g, ' ').trim().slice(0, 120);
 const LIST = `id::text AS id, title, node_count, visibility, share_code, created_at, updated_at`;
@@ -45,6 +45,7 @@ function readDoc(text) {
     if (!n || typeof n.id !== 'string' || n.id.length > 64 || !NODE_TYPES.has(n.type) || !n.position || !finite(n.position.x) || !finite(n.position.y)
       || typeof n.data !== 'object' || n.data === null) return { error: 'not a board' };
     if (n.type === 'image' && !safeUrl(n.data.src)) return { error: 'a picture\'s address must begin with https://' };
+    if (n.type === 'timeline' && (!finite(n.data.from) || !finite(n.data.to) || (n.data.lanes !== undefined && !Array.isArray(n.data.lanes)))) return { error: 'not a board' };
     if (n.type === 'entry' && (typeof n.data.entry !== 'object' || n.data.entry === null || !safeUrl(n.data.entry.url) || !safeUrl(n.data.entry.image))) return { error: 'not a board' };
     ids.add(n.id);
   }

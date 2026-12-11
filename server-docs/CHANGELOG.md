@@ -4,6 +4,26 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-11
 
+### Boards, step 2: related entries laid out, cards connected, timelines (frontend + piogino-shared/board; backend accepts timelines)
+- **What:** "Add related…" on a card now also offers an artwork's **provenance in order** (one card per owner, joined
+  one to the next with when and how it passed — custodians, loans and other readings left out — starting under the work
+  as a chain), a person's or artist's **family tree** (two generations up and down from `/v1/family/…`: parents above,
+  children below, siblings and spouses beside, ties as plain lines; replaces the Family group), and an artist's or
+  museum's **works** as a grid (the first 300). "Connect the cards" (link button in the toolbar) draws the relationships
+  the database knows among the cards on the board (or the selected ones) — once per relationship, worded from its
+  outgoing side, never twice. **Timeline** (L): a frame with a year axis and optional named rows; "Arrange" places the
+  dated cards inside by their dates (left edge = start, a bar to the end, packed so none overlap, each staying in its
+  row; the years widen to take every date; ≥ 24 px a year; cards shown without their pictures), "+ all dated" takes
+  every dated card on the board. Dates come from the entries (life, else active years; making; period; an institution
+  from its founding to its dissolution or today; a place's existence; writing) and are saved on the cards. Cards: picture
+  on/off. Backend: `site-boards.js` accepts the `timeline` element (years must be numbers). Tests: the backend board spec
+  saves a timeline; `frontend/tests/boards.spec.ts` two new tests (chain + connect + timeline, family tree).
+- **Why:** step 2 of the board plan agreed with the owner (2026-12-11): richer relationship expansion and a timeline
+  frame — Adenai's NPC timeline will use the same timeline with sessions as its unit.
+- **Revert:** the previous build of piogino-shared/board (its git history) copied into `frontend/src/vendor/piogino-board/`,
+  `frontend/src/board-adapter.ts` from the previous commit; `'timeline'` out of `NODE_TYPES` in `site-boards.js` only
+  once no saved board holds one (`SELECT count(*) FROM account_boards WHERE doc->'nodes' @> '[{"type":"timeline"}]'`).
+
 ### Boards: an endless canvas for logged-in accounts (migration 268, site /boards, piogino-shared/board)
 - **What:** a whiteboard on the site — `/boards` (own boards), `/boards/<id>` (the editor), `/boards/shared` (public
   ones), `/boards/s/<code>` (one shared by link, read only; "Save a copy" when logged in). Texts, notes, shapes, images

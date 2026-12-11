@@ -148,3 +148,75 @@ test('saved in another window meanwhile: asked, and "Load the other version" sho
   await expect(page.locator('.board-status')).toHaveText('Saved');
   await expect(page.locator('.pb-note')).toHaveCount(0);
 });
+
+test('step 2: a provenance as a chain, the cards connected, a timeline arranged by the cards\' dates', async ({ page }) => {
+  const { saves } = await account(page);
+  await page.goto('/boards');
+  await page.getByLabel('Name of a new board').fill('Starry Night');
+  await page.getByRole('button', { name: 'Create' }).click();
+  await expect(page.locator('.pb-root')).toBeVisible();
+  await page.getByRole('button', { name: 'Add from the database (Ctrl+K)' }).click();
+  await page.locator('.pb-search input').fill('The Starry Night Gogh');
+  await expect(page.locator('.pb-hits li').first()).toContainText('Starry Night');
+  await page.locator('.pb-search input').press('Enter');
+  await page.keyboard.press('Escape');
+  // its owners in order: one card each, joined one to the next, the first to the work (dashed "provenance")
+  await page.locator('.pb-entry').first().getByRole('button', { name: /Add related/ }).click();
+  const drawer = page.locator('.pb-related');
+  const chain = drawer.locator('section', { hasText: 'Provenance, in order' });
+  await expect(chain).toContainText('Theo van Gogh');
+  await chain.getByRole('button', { name: 'all' }).click();
+  await drawer.getByRole('button', { name: /^Add \(\d+\)$/ }).click();
+  await drawer.getByRole('button', { name: 'Cancel' }).click();
+  await expect.poll(() => page.locator('.pb-entry').count()).toBeGreaterThan(5);
+  await expect(page.locator('.pb-line-label', { hasText: 'provenance' })).toHaveCount(1);
+  await expect(page.locator('.pb-line-label', { hasText: 'inheritance' }).first()).toBeVisible();
+  // the database's links among the cards: drawn once, not twice
+  await page.getByRole('button', { name: /Connect the cards/ }).click();
+  await expect(page.locator('.pb-toast')).toContainText(/link/);
+  const lines = await page.locator('.react-flow__edge').count();
+  await page.getByRole('button', { name: /Connect the cards/ }).click();
+  await expect(page.locator('.pb-toast')).toContainText('No further links');
+  expect(await page.locator('.react-flow__edge').count()).toBe(lines);
+  // a timeline that takes every dated card: years widened to them, a bar per card
+  await page.mouse.move(640, 600);
+  await page.mouse.wheel(0, 3000);   // to an empty part of the board
+  await page.keyboard.press('l');
+  await page.locator('.react-flow__pane').click({ position: { x: 200, y: 200 } });
+  await expect(page.locator('.pb-timeline')).toBeVisible();
+  await page.locator('.pb-timeline').click({ position: { x: 300, y: 10 } });
+  await page.getByRole('button', { name: '+ all dated' }).click();
+  await expect.poll(() => page.locator('.pb-tl-bar').count()).toBeGreaterThan(2);
+  await expect.poll(() => {
+    const tl = saves.at(-1)?.nodes.find((n) => n.type === 'timeline');
+    return tl ? (tl.data.from as number) <= 1853 && (tl.data.to as number) >= 1889 : false;
+  }).toBe(true);
+  // the dates came along into the saved cards
+  expect(saves.at(-1)!.nodes.filter((n) => n.type === 'entry' && typeof (n.data.entry as { start?: number }).start === 'number').length).toBeGreaterThan(2);
+});
+
+test('step 2: a family as a tree — the same generation beside, children below, ties as plain lines', async ({ page }) => {
+  await account(page);
+  await page.goto('/boards');
+  await page.getByLabel('Name of a new board').fill('Theo');
+  await page.getByRole('button', { name: 'Create' }).click();
+  await page.getByRole('button', { name: 'Add from the database (Ctrl+K)' }).click();
+  await page.locator('.pb-search input').fill('Theo van Gogh');
+  await expect(page.locator('.pb-hits li').first()).toContainText('Theo van Gogh');
+  await page.locator('.pb-search input').press('Enter');
+  await page.keyboard.press('Escape');
+  await page.locator('.pb-entry').first().getByRole('button', { name: /Add related/ }).click();
+  const drawer = page.locator('.pb-related');
+  const tree = drawer.locator('section', { hasText: 'Family tree' });
+  await expect(tree).toContainText('Johanna van Gogh-Bonger');
+  await expect(drawer.locator('section h4', { hasText: /^Family\b(?! tree)/ })).toHaveCount(0);   // not twice
+  await tree.getByRole('button', { name: 'all' }).click();
+  await drawer.getByRole('button', { name: /^Add \(\d+\)$/ }).click();
+  await drawer.getByRole('button', { name: 'Cancel' }).click();
+  await expect(page.locator('.pb-entry')).toHaveCount(4);
+  await expect(page.locator('.pb-line-label', { hasText: 'married' })).toHaveCount(1);
+  // the son below his parents, his uncle beside his father
+  const y = async (name: string) => (await page.locator('.pb-entry', { hasText: name }).first().boundingBox())!.y;
+  expect(await y('Vincent Willem')).toBeGreaterThan(await y('Theo van Gogh') + 50);
+  expect(Math.abs(await y('Johanna') - await y('Theo van Gogh'))).toBeLessThan(5);
+});

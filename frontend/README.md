@@ -321,6 +321,11 @@ the list keeps the slugs `/v1/relations/<plural>` lets through, the text search 
 - `src/board-adapter.ts` = what the board knows of this site: search (`/v1/search/text`), an entry's relationships for
   "Add related…" (`getEntity` + previews), type names and colours. Boards don't change entries.
 - The site's base button and input styles reach into the board — `board.css` sets every control's look itself.
+- Step 2 (2026-12-11): the adapter's groups say how they are laid out — `chain` (an artwork's provenance in order, from
+  under the work), `rows` (a family: `row` = generation), `grid` (an artist's or museum's works), else a ring — and carry
+  their own `links` (owner → next owner, family ties). `links()` = the relationships among cards ("Connect the cards"),
+  one per relationship type and direction; `dates()` = years for timelines (`datesOf()`: life, making, period, founding …,
+  as fractional years from the API's dates).
 
 ## A selection into a study set or onto the start map (265, 2026-12-09)
 - A list narrowed by a search or a filter shows a bar above it: "These 41:" · **Show on the start map →** (the
