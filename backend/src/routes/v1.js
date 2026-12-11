@@ -120,7 +120,7 @@ router.get('/search/text', searchLimit, async (req, res) => {
     JOIN institutions i ON i.id = w.current_institution_id LEFT JOIN places pl ON pl.id = i.place_id WHERE w.id = e.id)`;
   const has = () => `coalesce((SELECT bool_and(strpos(coalesce(${coll}, ''), x) > 0) FROM regexp_split_to_table(ph, '\\s+') x), false)`;
   const { rows } = await apiPool.query(`
-    WITH q AS (SELECT search_query($1) AS q),
+    WITH q AS (SELECT search_query($1) AS q, search_spelling_query($1) AS spellings),   -- other spellings: 267
     -- the documents that match: one per entry, one per provenance step (GIN indexes, 087)
     hits AS (
       SELECT d.type, d.id, d.part, d.provenance_id, d.body, ts_rank_cd(d.doc, q.q, 32) AS rank,
@@ -148,7 +148,7 @@ router.get('/search/text', searchLimit, async (req, res) => {
            coalesce(p.provenance_ids, '{}') AS provenance_ids,
            round((coalesce(p.rank, 0) + 0.5 * greatest(word_similarity(f_unaccent($1), f_unaccent(e.name)),
                                                       0.9 * word_similarity(f_unaccent($1), f_unaccent(coalesce(e.alt_text, '')))))::numeric, 3) AS score,
-           search_headline(p.body, $1) AS headline,
+           search_headline(p.body, $1, (SELECT spellings FROM q)) AS headline,
            count(*) OVER () AS total,
            count(*) FILTER (WHERE e.type = 'source') OVER () AS source_total   -- the site heads them "In the bibliography"
     -- the candidates first, then the view for them only: with "p.id IS NOT NULL OR … IN (near)" the OR kept the filter

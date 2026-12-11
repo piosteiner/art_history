@@ -54,6 +54,10 @@
       "path": "/search/text?q=goya",
       "budget": 2000
     },
+    "full-text search, long words tried joined and split (267)": {
+      "path": "/search/text?q=rijksmuseum%20amsterdam%20zelfportret",
+      "budget": 2000
+    },
     "did you mean": {
       "path": "/search/suggest?q=goyya",
       "budget": 200

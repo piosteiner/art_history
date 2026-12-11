@@ -121,3 +121,30 @@ test('sources come after every other entry, however well their name matches (the
     sql(`DELETE FROM artists WHERE slug = 'testkleomenes'; DELETE FROM bibliography WHERE slug = 'testkleomenes-lexicon'`);
   }
 });
+
+// Words written together or apart (267, owner 2026-12-11: "furu ike" didn't find Bashō's "Furuike ya …").
+test('words written together or apart find each other; the passage marks them; "did you mean" leaves them alone', async ({ request }) => {
+  sql(`DELETE FROM artworks WHERE slug IN ('test-sp-joined', 'test-sp-apart');
+       INSERT INTO artworks (slug, title, description_md) VALUES
+         ('test-sp-joined', 'Test Qorvike Pond', 'Qorvike ya kawazu tobikomu.'),
+         ('test-sp-apart', 'Test Society Hall', 'Built for the Zelm Haus society in a later year.');
+       UPDATE quality_refresh SET words_at = NULL; SELECT refresh_quality();`);
+  try {
+    const slugs = async (q) => (await search(request, q)).data.map((h) => h.slug);
+    // apart in the query, together in the text
+    const joined = (await search(request, 'qorv ike')).data.find((h) => h.slug === 'test-sp-joined');
+    expect(joined).toBeTruthy();
+    expect(joined.headline_html).toContain('<mark>Qorvike</mark>');
+    // together in the query, apart in the text (a word found nowhere as typed): only as neighbours
+    const apart = (await search(request, 'zelmhaus')).data.find((h) => h.slug === 'test-sp-apart');
+    expect(apart).toBeTruthy();
+    expect((await search(request, 'zelmhaus', '&type=artwork')).data.find((h) => h.slug === 'test-sp-apart').headline_html).toContain('<mark>Zelm</mark> <mark>Haus</mark>');
+    expect(await slugs('laterye')).not.toContain('test-sp-apart');   // "later year" are neighbours, but "laterye" ≠ "later ye…"
+    // a quoted phrase is meant as typed
+    expect(await slugs('"qorv ike"')).not.toContain('test-sp-joined');
+    // "qorv" is no word of ours, but "qorv ike" written together is: no correction offered
+    expect(await api(request, '/search/suggest?q=qorv%20ike')).toEqual({ query: null, words: [] });
+  } finally {
+    sql(`DELETE FROM artworks WHERE slug IN ('test-sp-joined', 'test-sp-apart')`);
+  }
+});

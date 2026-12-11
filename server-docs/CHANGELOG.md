@@ -2,6 +2,23 @@
 
 Format: date — what — why — how to revert.
 
+## 2026-12-11
+
+### Search: words written together or apart (migration 267)
+- **What:** the full-text search (`/v1/search/text`, the site's /search) also tries the query's other spellings —
+  `search_spellings()` / `search_spelling_query()`: two neighbouring words joined ("furu ike" → furuike, "kunst haus" →
+  kunsthaus), always; a word found nowhere as typed split into a phrase of two neighbouring words ("furuike" → 'furu' <->
+  'ike'; 6–20 letters, ≥ 3 on each side). Through the `search_simple` configuration only (no stemming or stop words:
+  a split "an other" must not shrink to "other"). Not for queries with quotes, minus words or "or". `search_query()`
+  includes them; a new `search_headline(text, text, tsquery)` marks their words in the passage (spellings computed once
+  per search; the two-argument version unchanged). "Did you mean" (`search_suggest()`) leaves a word alone when it and its
+  neighbour written together are a known word. E2E test in `search-text.spec.js`; perf budget "full-text search, long words".
+- **Why:** owner — "furu ike" (old pond) didn't find Bashō's "Furuike ya …" and was corrected to "für ike"; romanised
+  Japanese, German compounds and Dutch names are written both ways. Splits only for unfound words: phrases need positions,
+  and "kunsthaus" (found anyway) cost +0.4 s on 10× data with them; now +0.04 s, every search < 0.85 s there.
+- **Revert:** restore `search_query()` from migration 102 and `search_suggest()` from 113 (re-created unchanged by 205), drop `search_headline(text, text, tsquery)`, `search_spelling_query(text)`,
+  `search_spellings(text)`; in `src/routes/v1.js` call `search_headline(p.body, $1)` again.
+
 ## 2026-12-10
 
 ### Provenance for the Swiss import from the museums' own records (data, migration 266)
