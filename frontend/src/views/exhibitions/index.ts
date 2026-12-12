@@ -22,7 +22,7 @@ import { FLOOR_TOOLS, mountPlanEditor, newFloorItem, type PlanEditor, type Selec
 import {
   besides, CENTRE_HEIGHT, CEILING_COLOR, checks, defaultFrame, EMPTY, eraseWall, hangAll, type ToHang, NARROW, PASSAGE, FLOOR_COLOR, FRAME_NAME, frameOf, GAP, isWallItem, labelText, layoutVitrine, len,
   LIGHT, LUX, luxOf, metaOf, outerOf, preset, routePath, routeRooms, scatterVisitors, SENS_NAME, sensOf, sensOfItem, sizeOf, snap, standsFree,
-  sunHours, uid, VISITOR_COLORS, WALL_COLOR, wallColour, wallHeight, worksOf,
+  sunHours, turnOf, uid, VISITOR_COLORS, WALL_COLOR, wallColour, wallHeight, worksOf,
   type EntryMeta, type FrameStyle, type Issue, type Item, type Outside, type Plan, type PlanEntry, type Sensitivity, type WallItem,
 } from './plan';
 import type { Hit, Scene3D } from './scene';
@@ -162,7 +162,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       ${ro ? '' : html`<button type="button" class="xp-undo secondary" title="Undo (Ctrl+Z)" aria-label="Undo">↶</button><button type="button" class="xp-redo secondary" title="Redo (Ctrl+Shift+Z)" aria-label="Redo">↷</button>`}
     </div>
     <div class="xp-body">
-      ${ro ? '' : html`<nav class="xp-tools xp-plan-only" aria-label="Drawing tools">${TOOLS.map((x) => html`<button type="button" class="xp-tool" data-tool="${x.t}" title="${x.hint} (${x.key.toUpperCase()})" aria-pressed="${x.t === 'select' ? 'true' : 'false'}">${x.label}</button>`)}</nav>
+      ${ro ? '' : html`<nav class="xp-tools xp-plan-only" aria-label="Drawing tools">${TOOLS.map((x) => html`<button type="button" class="xp-tool" data-tool="${x.t}" title="${x.hint} (${x.key.toUpperCase()})" aria-keyshortcuts="${x.key}" aria-pressed="${x.t === 'select' ? 'true' : 'false'}">${x.label} <kbd class="xp-key" aria-hidden="true">${x.key.toUpperCase()}</kbd></button>`)}</nav>
         <nav class="xp-tools xp-3d-only" aria-label="Add" hidden>
           <button type="button" class="xp-add" data-add="work">+ Artwork</button>
           <button type="button" class="xp-add" data-add="text">+ Room text</button>
@@ -263,7 +263,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     stage.querySelectorAll<HTMLElement>('.xp-3d-only').forEach((x) => { x.hidden = v !== '3d'; });
     showEmpty();
     if (v === '3d') {
-      hint.textContent = ro ? 'Drag to look around; Walk: W A S D or the arrow keys, Space to jump, drag to look.' : 'Click a work, text or object to change it; drag it to move it. Walk: W A S D, Space to jump, drag to look.';
+      hint.textContent = ro ? 'Drag to look around; Walk: W A S D or the arrow keys, Space to jump, drag to look, double-click a bench to sit.' : 'Click a work, text or object to change it; drag it to move it. Walk: W A S D, Space to jump, drag to look, double-click a bench to sit.';
       if (!scene) {
         hint.textContent = 'Loading 3D…';
         const { mountScene } = await import('./scene');
@@ -276,6 +276,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
             else plan.items = plan.items.filter((x) => x.id !== what.id);
             sel = null; scene!.select(null); changed(true); scene!.rebuild(); drawPanel();
           },
+          onSeat: (bench) => { hint.textContent = bench ? 'Sitting on the bench — look around by dragging; W A S D or Space to stand up.' : ''; },
           onPlace: (hit) => {
             if (!pending) return;
             const it = pending.make(hit);
@@ -323,9 +324,20 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     if ((e.key === 'Delete' || e.key === 'Backspace') && sel) { e.preventDefault(); remove(); return; }
     if (e.key === 'Escape' && pending) { pending = null; scene?.arm(null); hint.textContent = ''; return; }
     if (e.key === 'Escape' && erasing3d) { setErasing3d(false); return; }
-    if (view === 'plan' && !mod && !e.altKey && !(scene && scene.mode() === 'walk')) {
+    // the tools' letters (V select, W wall, …): also when nothing has the focus — a click on the floor plan leaves it
+    // on the page, and the keys used to go unheard then
+    const here = stage.contains(t) || t === document.body || t === document.documentElement;
+    if (view === 'plan' && here && !mod && !e.altKey && !(scene && scene.mode() === 'walk')) {
+      // arrow keys nudge the selected object or room name: 5 cm, with Shift 50 cm
+      const step = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key as 'ArrowLeft'];
+      if (step && sel && (sel.kind === 'item' || sel.kind === 'room')) {
+        const d = e.shiftKey ? 0.5 : 0.05;
+        const o = sel.kind === 'room' ? plan.rooms.find((x) => x.id === sel!.id) : plan.items.find((x) => x.id === sel!.id && !isWallItem(x)) as { x: number; y: number } | undefined;
+        if (o) { e.preventDefault(); o.x = snap(o.x + step[0] * d, 0.01); o.y = snap(o.y + step[1] * d, 0.01); changed(true); ed.redraw(); drawPanel(); }
+        return;
+      }
       const tool = TOOLS.find((x) => x.key === e.key.toLowerCase());
-      if (tool && stage.contains(t)) ed.setTool(tool.t);
+      if (tool) { e.preventDefault(); ed.setTool(tool.t); }
     }
   };
   document.addEventListener('keydown', onKey);
@@ -660,7 +672,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         <label class="xp-field xp-block"><span>Text</span><textarea data-txt="text" rows="6" maxlength="8000"${ro ? ' disabled' : ''}>${it.text ?? ''}</textarea></label>
         ${colour('Panel', 'color', it.color ?? '#ffffff')}${spot}${del}`;
     }
-    const turned = num('Turned', 'rot', it.rot ?? 0, 15, '°', -360);
+    const turned = num('Turned', 'rot', turnOf(it.rot ?? 0), 15, '°', -360);
     if (it.kind === 'visitor') {
       return html`<h3>Visitor</h3>${num('Height', 'h', it.h, 0.01)}${turned}${colour('Clothes', 'color', it.color ?? VISITOR_COLORS[0], VISITOR_COLORS)}
         <p class="muted small">A scale figure to judge the rooms by; drag it, or turn it to face a work.</p>${del}`;
@@ -734,7 +746,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       // an emptied optional field (a wall's or room's own height, a spotlight's lux) goes back to the default
       if (inp.value === '' && ['h', 'lux'].includes(key) && (wall || room || key === 'lux')) { delete target[key]; changed(true); ed.redraw(); return; }
       const v = Number(inp.value); if (!Number.isFinite(v)) return;
-      if (key === 'rot') setKey(key, v);
+      if (key === 'rot') { setKey(key, turnOf(v)); inp.value = String(turnOf(v)); }
       else if (key === 'lux') setKey(key, Math.max(0, v));
       else setKey(key, Math.max(key === 'y' ? 0 : 0.02, v));
       changed(true); ed.redraw();

@@ -2032,6 +2032,8 @@ body.board-open .site-footer { display: none; }
 .xp-tools { display: flex; flex-direction: column; gap: .3rem; padding: .5rem; border-right: 1px solid var(--line); overflow-y: auto; width: 8.2rem; flex: none; }
 .xp-tools[hidden] { display: none; }
 .xp-tool, .xp-add { text-align: left; }
+.xp-tool { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+.xp-key { font: 600 .7rem/1 var(--mono, ui-monospace, monospace); padding: .15rem .3rem; border: 1px solid currentColor; border-radius: 4px; opacity: .55; }
 .xp-view { position: relative; flex: 1; min-width: 0; }
 .xp-plan-host, .xp-3d-host { position: absolute; inset: 0; }
 .xp-plan-host[hidden], .xp-3d-host[hidden] { display: none; }
@@ -2109,6 +2111,8 @@ line.xp-op-hit.xp-sel-op { stroke: var(--accent); stroke-opacity: .35; }
 .xp-preview-op { stroke: var(--accent); stroke-opacity: .5; pointer-events: none; }
 .xp-cursor { fill: var(--accent); pointer-events: none; }
 .xp-end { fill: var(--surface); stroke: var(--accent); stroke-width: 2; cursor: move; }
+.xp-turn { fill: var(--accent); stroke: var(--surface); stroke-width: 2; cursor: grab; }
+.xp-turn-arm { stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 3 3; pointer-events: none; }
 .xp-item { stroke: #b4572e; stroke-width: 5; stroke-linecap: butt; cursor: grab; }
 .xp-item-text { stroke: #3d7a52; }
 .xp-item-label { stroke: #8a8a8a; stroke-width: 3; }

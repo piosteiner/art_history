@@ -440,3 +440,55 @@ test('boards, sets and exhibitions lead into each other: a board\'s works planne
   await page.goto('/exhibitions/1');
   await expect(page.locator('select[data-fromset] optgroup[label="Boards"] option')).toHaveText('Hodler board');
 });
+
+test('a bench turned at any angle by its handle; arrow keys nudge it; the tools\' letters work after a click on the plan', async ({ page }) => {
+  const W = (id: string, ax: number, ay: number, bx: number, by: number) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2 });
+  const seed = {
+    v: 1, wallHeight: 5, rooms: [], openings: [],
+    walls: [W('n', 0, 0, 12, 0), W('e', 12, 0, 12, 8), W('s', 12, 8, 0, 8), W('w', 0, 8, 0, 0)],
+    items: [{ id: 'b1', kind: 'bench', x: 6, y: 0.8, w: 1.8, d: 0.5, h: 0.45 }],
+  };
+  const { saves } = await account(page, seed);
+  await page.goto('/exhibitions/1');
+  const bench = page.locator('.xp-plan-svg [data-item="b1"]');
+  await bench.click();
+  await expect(page.locator('.xp-panel h3').first()).toHaveText('Bench');
+  const handle = page.locator('.xp-plan-svg .xp-turn');
+  const bb = (await bench.boundingBox())!; const hb = (await handle.boundingBox())!;
+  const c = { x: bb.x + bb.width / 2, y: bb.y + bb.height / 2 }; const h = { x: hb.x + hb.width / 2, y: hb.y + hb.height / 2 };
+  const k = Math.hypot(h.x - c.x, h.y - c.y);
+  await page.mouse.move(h.x, h.y); await page.mouse.down();
+  await page.mouse.move(c.x + k * Math.sin(Math.PI / 6), c.y - k * Math.cos(Math.PI / 6), { steps: 8 });   // 30°
+  await page.mouse.up();
+  await expect.poll(() => (last(saves)?.items.find((i) => i.id === 'b1') as { rot?: number } | undefined)?.rot).toBeCloseTo(30, -0.5);
+  await expect(page.locator('.xp-panel input[data-num="rot"]')).toHaveValue(/^(29|30|31)$/);
+  // angles stay between 0° and 359°: 400° is 40°
+  await page.locator('.xp-panel input[data-num="rot"]').fill('400');
+  await page.locator('.xp-panel input[data-num="rot"]').press('Enter');
+  await expect(page.locator('.xp-panel input[data-num="rot"]')).toHaveValue('40');
+  await expect.poll(() => (last(saves)?.items.find((i) => i.id === 'b1') as { rot?: number } | undefined)?.rot).toBe(40);
+  await page.locator('.xp-plan-svg').focus();
+  // nudged: 5 cm, with Shift 50 cm
+  await page.keyboard.press('ArrowRight'); await page.keyboard.press('Shift+ArrowDown');
+  await expect.poll(() => { const b = last(saves)?.items.find((i) => i.id === 'b1') as { x: number; y: number } | undefined; return b && [b.x, b.y]; }).toEqual([6.05, 1.3]);
+  // the letters: W the wall tool, V back to select — with the focus on the page, not on a field
+  await page.locator('body').evaluate(() => (document.activeElement as HTMLElement | null)?.blur());
+  await page.keyboard.press('w');
+  await expect(page.locator('.xp-tool[data-tool="wall"]')).toHaveAttribute('aria-pressed', 'true');
+  await page.keyboard.press('v');
+  await expect(page.locator('.xp-tool[data-tool="select"]')).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('.xp-tool[data-tool="wall"] .xp-key')).toHaveText('W');
+  // 3D, walking from the middle of the room (6, 4) towards the bench: a double click sits down on it, a step stands up
+  await page.getByRole('tab', { name: '3D' }).click();
+  const canvas = page.locator('.xp-3d-host canvas');
+  await expect(canvas).toBeVisible({ timeout: 20000 });
+  await page.waitForTimeout(500);
+  await page.getByRole('button', { name: 'Walk', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Walk', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  const cb = (await canvas.boundingBox())!;
+  // the seat's top (0.45 m) 2.8 m ahead — a little behind its middle line —, 1.15 m below the eyes, in a 55° view
+  await canvas.dblclick({ position: { x: cb.width / 2, y: cb.height / 2 + (cb.height / 2) * (1.15 / 2.8) / Math.tan((27.5 * Math.PI) / 180) } });
+  await expect(page.locator('.xp-hint')).toContainText('Sitting on the bench');
+  await page.keyboard.press('w');
+  await expect(page.locator('.xp-hint')).not.toContainText('Sitting');
+});

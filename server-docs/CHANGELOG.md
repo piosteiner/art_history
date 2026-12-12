@@ -4,6 +4,17 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Exhibition planner: turning handle, shortcuts, sitting on benches, angles 0–359° (frontend)
+- **What:** a selected floor object has a handle in the floor plan — drag it round to turn it (Shift: 15° steps; a
+  visitor's handle in front of them). Angles always 0–359° (`turnOf()`: 360° = 0°, 400° = 40°). The tools' letters
+  (V select, W wall, …) work also when the focus is on the page, and show on the buttons; arrow keys nudge the selected
+  object or room name (5 cm, Shift 50 cm). In 3D "Walk", a double click on a bench sits down on it (seated eye height,
+  facing the side one looked towards); a step or Space stands up. Picking in 3D updates positions first (a click that
+  rebuilt the scene made the next click miss).
+- **Why:** owner: benches only turned by 90° (the field was easy to miss) — "an interface in the floor plan to turn
+  elements", "common shortcuts … like v for select", "sit on benches", "360° should be 0°".
+- **Revert:** `git revert` the commit.
+
 ### Exhibition planner: a colour for all the walls (frontend + backend)
 - **What:** plan setting `wallColor` (the whole plan's panel, beside floor and ceiling; `wallColour()` in `plan.ts`): every
   wall side without its own colour takes it — walls painted one by one keep theirs; "Back to the walls' colour" on a

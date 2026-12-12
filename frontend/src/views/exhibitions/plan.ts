@@ -66,6 +66,8 @@ export const LIGHT: Required<Light> = { ambient: 1, kelvin: 3500, daylight: 1, h
 export const WALL_COLOR = '#f4f2ee';
 export const FLOOR_COLOR = '#9a8f80';
 export const CEILING_COLOR = '#fbfbfa';
+/** an angle in whole degrees from 0 to 359 (owner 2026-12-12: 360° is 0°, 400° is 40°, −30° is 330°) */
+export const turnOf = (deg: number) => ((Math.round(deg) % 360) + 360) % 360;
 /** a wall side's colour: its own, else the plan's colour for walls */
 export const wallColour = (p: Plan, w?: Wall, side: 1 | -1 = 1) => (w ? (side === 1 ? w.color : w.color2) : undefined) ?? p.wallColor ?? WALL_COLOR;
 export const GAP = 0.6;
@@ -866,7 +868,7 @@ export function visitorAt(p: Plan, it: WallItem, dist: number, shift: number, h:
   const f = frame(w); const nx = f.nx * it.side; const ny = f.ny * it.side;
   const q = along(w, it.at + shift, it.side, w.t / 2 + dist);
   const rot = (Math.atan2(nx, -ny) * 180) / Math.PI;
-  return { id: uid(), kind: 'visitor', x: snap(q.x, 0.01), y: snap(q.y, 0.01), rot: Math.round(rot), w: 0.48, d: 0.3, h, color };
+  return { id: uid(), kind: 'visitor', x: snap(q.x, 0.01), y: snap(q.y, 0.01), rot: turnOf(rot), w: 0.48, d: 0.3, h, color };
 }
 /** n visitors in front of the plan's works (or in the rooms when there are none), never in each other */
 export function scatterVisitors(p: Plan, n: number): FloorItem[] {
@@ -881,7 +883,7 @@ export function scatterVisitors(p: Plan, n: number): FloorItem[] {
       v = visitorAt(p, it, Math.max(1.2, outerOf(it).w * 0.9) + Math.random() * 1.2, (Math.random() - 0.5) * Math.min(1.6, outerOf(it).w + 0.6), snap(h, 0.01), color);
     } else if (p.rooms.length) {
       const r = p.rooms[Math.floor(Math.random() * p.rooms.length)];
-      v = { id: uid(), kind: 'visitor', x: snap(r.x + (Math.random() - 0.5) * 4, 0.01), y: snap(r.y + (Math.random() - 0.5) * 3, 0.01), rot: Math.round(Math.random() * 360), w: 0.48, d: 0.3, h: snap(h, 0.01), color };
+      v = { id: uid(), kind: 'visitor', x: snap(r.x + (Math.random() - 0.5) * 4, 0.01), y: snap(r.y + (Math.random() - 0.5) * 3, 0.01), rot: turnOf(Math.random() * 360), w: 0.48, d: 0.3, h: snap(h, 0.01), color };
     }
     if (!v) break;
     const blocked = [...p.items, ...out].some((x) => !isWallItem(x) && x.kind !== 'skylight' && overlaps(corners({ ...v!, w: 0.6, d: 0.6 }), corners(x as FloorItem)))

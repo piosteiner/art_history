@@ -2,7 +2,7 @@
 // doors / windows / openings clicked onto a wall, free-standing walls, plinths and vitrines, room names. A wall's ends
 // move by dragging (every wall ending there moves along); objects drag; the wheel zooms, dragging the empty floor pans.
 import {
-  along, besides, corners, frame, isWallItem, len, OPENING_SIZE, outerOf, project, roomWalls, routePath, routeRooms, snap, uid, VISITOR_COLORS, wallPolygon, addWalls, connect, eraseWall, lyingOn,
+  turnOf, along, besides, corners, frame, isWallItem, len, OPENING_SIZE, outerOf, project, roomWalls, routePath, routeRooms, snap, uid, VISITOR_COLORS, wallPolygon, addWalls, connect, eraseWall, lyingOn,
   type FloorItem, type Item, type Opening, type Plan, type Pt, type Wall,
 } from './plan';
 
@@ -52,7 +52,7 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
   let chain: Pt | null = null;                   // the wall tool's start
   let hover: Pt | null = null;                   // the pointer on the plan (metres)
   let rect: { a: Pt; b: Pt } | null = null;      // the room tool's rectangle
-  let drag: null | { kind: 'pan' | 'vertex' | 'item' | 'room' | 'opening' | 'erase'; from: Pt; px: number; py: number; ref?: string; pts?: { w: Wall; end: 'a' | 'b'; was: Pt }[]; moved: boolean; start?: Pt; erased?: number } = null;
+  let drag: null | { kind: 'pan' | 'vertex' | 'item' | 'room' | 'opening' | 'erase' | 'turn'; from: Pt; px: number; py: number; ref?: string; pts?: { w: Wall; end: 'a' | 'b'; was: Pt }[]; moved: boolean; start?: Pt; erased?: number } = null;
 
   const P = () => o.plan();
   const toPlan = (e: { clientX: number; clientY: number }): Pt => {
@@ -134,6 +134,14 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
     }
     // what hangs on the walls: a bar on the wall's face; on the floor: plinths and vitrines
     for (const it of p.items) out.push(itemSvg(p, it));
+    // the selected object's turning handle (owner 2026-12-12: benches turned at any angle): drag it round
+    if (sel?.kind === 'item' && !o.readOnly) {
+      const it = p.items.find((x) => x.id === sel!.id);
+      if (it && !isWallItem(it)) {
+        const h = turnHandle(it);
+        out.push(`<line class="xp-turn-arm" x1="${X(it.x)}" y1="${Y(it.y)}" x2="${X(h.x)}" y2="${Y(h.y)}"/><circle class="xp-turn" data-turn="${it.id}" cx="${X(h.x)}" cy="${Y(h.y)}" r="7"><title>Drag to turn (Shift: in steps of 15°)</title></circle>`);
+      }
+    }
     // the selected wall's ends
     if (sel?.kind === 'wall' && !o.readOnly) {
       const w = p.walls.find((x) => x.id === sel!.id);
@@ -192,6 +200,13 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
     svg.innerHTML = `<defs><marker id="xp-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" class="xp-arrow"/></marker></defs>${out.join('')}`;
   }
 
+  /** where an object's turning handle sits: beyond its far edge, in the direction it is turned towards */
+  /** (a visitor's in front of them, where they look) */
+  const faceTurn = (it: { kind: string }) => (it.kind === 'visitor' ? 180 : 0);
+  function turnHandle(it: { kind: string; x: number; y: number; d: number; rot?: number }): Pt {
+    const a = (((it.rot ?? 0) + faceTurn(it)) * Math.PI) / 180; const k = it.d / 2 + 0.45;
+    return { x: it.x + k * Math.sin(a), y: it.y - k * Math.cos(a) };
+  }
   function itemSvg(p: Plan, it: Item): string {
     const s = (sel?.kind === 'item' && sel.id === it.id ? ' xp-sel-item' : '') + (o.warned?.().has(it.id) ? ' xp-warn' : '');
     if (isWallItem(it)) {
@@ -263,8 +278,10 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
       return;
     }
     // select: a wall's end, an object, an opening, a room name, a wall — else pan
-    const el = t.closest('[data-end],[data-item],[data-opening],[data-room],[data-wall]');
-    if (el instanceof SVGElement && el.dataset.end) {
+    const el = t.closest('[data-turn],[data-end],[data-item],[data-opening],[data-room],[data-wall]');
+    if (el instanceof SVGElement && el.dataset.turn) {
+      drag = { kind: 'turn', from: at, px: e.clientX, py: e.clientY, ref: el.dataset.turn, moved: false };
+    } else if (el instanceof SVGElement && el.dataset.end) {
       const w = P().walls.find((x) => x.id === el.dataset.wall)!;
       const q = w[el.dataset.end as 'a' | 'b'];
       const pts = P().walls.flatMap((x) => (['a', 'b'] as const).filter((k) => Math.abs(x[k].x - q.x) < 1e-6 && Math.abs(x[k].y - q.y) < 1e-6).map((k) => ({ w: x, end: k, was: { ...x[k] } })));
@@ -307,6 +324,15 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
       const pt = snapPt(at, null, false, moving);
       for (const { w, end } of drag.pts!) w[end] = { ...pt };
       clampOpenings(); o.onChange(false); draw(); return;
+    }
+    if (drag.kind === 'turn') {
+      const it = P().items.find((x) => x.id === drag!.ref);
+      if (!it || isWallItem(it)) return;
+      // the angle from the object's centre to the pointer; the handle sits straight "up" in the object's own frame
+      const deg = (Math.atan2(at.x - it.x, -(at.y - it.y)) * 180) / Math.PI - faceTurn(it);
+      const step = e.shiftKey ? 15 : 1;
+      it.rot = turnOf(Math.round(deg / step) * step);
+      o.onChange(false); draw(); return;
     }
     if (drag.kind === 'item') {
       const it = P().items.find((x) => x.id === drag!.ref); if (!it) return;

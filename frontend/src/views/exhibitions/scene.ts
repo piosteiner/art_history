@@ -25,6 +25,8 @@ export interface SceneOptions {
   onSelect(id: string | null): void;
   /** a click on a wall or the floor while something waits to be placed */
   onPlace(hit: Hit): void;
+  /** sat down on a bench (its id) or stood up (null) */
+  onSeat?(bench: string | null): void;
 }
 export interface Scene3D {
   rebuild(): void; setMode(m: 'orbit' | 'walk'): void; select(id: string | null): void; arm(what: 'wall' | 'floor' | 'erase' | null): void;
@@ -38,6 +40,7 @@ export interface Scene3D {
 const EYE = 1.6;
 const JUMP = 3.1;      // m/s up: Space jumps about half a metre (owner 2026-12-12)
 const GRAVITY = 9.81;
+const SEATED_EYE = 0.75;   // eyes above the seat, sitting (owner 2026-12-12: "sit on benches")
 const textures = new Map<string, THREE.Texture>();
 const loader = new THREE.TextureLoader();
 loader.setCrossOrigin('anonymous');
@@ -545,6 +548,27 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   const look = () => { camera.rotation.set(0, 0, 0); camera.rotation.order = 'YXZ'; camera.rotation.y = yaw; camera.rotation.x = pitch; };
   const keys = new Set<string>();
   let rise = 0;          // vertical speed while in a jump
+  let seat: { id: string; stand: Pt } | null = null;   // the bench sat on, and where one stands up again
+  /** sit on a bench: on its middle line where one is nearest, facing the side one looks towards */
+  function sit(id: string) {
+    const it = P().items.find((x) => x.id === id);
+    if (!it || isWallItem(it) || it.kind !== 'bench') return;
+    const a = ((it.rot ?? 0) * Math.PI) / 180; const ux = Math.cos(a); const uy = Math.sin(a);
+    const nx = -uy; const ny = ux;
+    const along = Math.max(-(it.w / 2 - 0.3), Math.min(it.w / 2 - 0.3, (camera.position.x - it.x) * ux + (camera.position.z - it.y) * uy));
+    const fx = -Math.sin(yaw); const fz = -Math.cos(yaw);
+    const k = fx * nx + fz * ny >= 0 ? 1 : -1;     // facing the side one looks towards
+    const px = it.x + ux * along; const pz = it.y + uy * along;
+    camera.position.set(px, floorY(P(), it) + it.h + SEATED_EYE, pz);
+    yaw = Math.atan2(-nx * k, -ny * k); pitch = 0; rise = 0; keys.clear(); look(); dirty = true;
+    seat = { id, stand: { x: px + nx * k * (it.d / 2 + 0.35), y: pz + ny * k * (it.d / 2 + 0.35) } };
+    o.onSeat?.(id);
+  }
+  function standUp() {
+    if (!seat) return;
+    camera.position.set(seat.stand.x, EYE, seat.stand.y); look(); dirty = true;
+    seat = null; o.onSeat?.(null);
+  }
   /** a step that would pass through a wall stops at it — except through a door or an opening */
   function walkTo(from: Pt, to: Pt): Pt {
     const p = P();
@@ -585,7 +609,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     raf = requestAnimationFrame(tick);
     const now = performance.now(); const dt = Math.min(0.05, (now - last) / 1000); last = now;
     if (touring) tourStep(dt);
-    if (mode === 'walk' && keys.size) {
+    if (mode === 'walk' && keys.size && !seat) {
       const v = 2.2 * dt * (keys.has('shift') ? 2 : 1);
       let fx = 0; let fz = 0;
       if (keys.has('w') || keys.has('arrowup')) fz -= 1;
@@ -599,7 +623,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       const to = walkTo({ x: camera.position.x, y: camera.position.z }, { x: camera.position.x + dx, y: camera.position.z + dz });
       camera.position.x = to.x; camera.position.z = to.y; look(); dirty = true;
     }
-    if (mode === 'walk' && (rise !== 0 || camera.position.y > EYE)) {
+    if (mode === 'walk' && !seat && (rise !== 0 || camera.position.y > EYE)) {
       camera.position.y += rise * dt; rise -= GRAVITY * dt;
       if (camera.position.y <= EYE) { camera.position.y = EYE; rise = 0; }
       dirty = true;
@@ -619,6 +643,8 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   function pick(e: PointerEvent): { obj: THREE.Intersection | null } {
     const r = renderer.domElement.getBoundingClientRect();
     ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+    // a rebuild (a click selecting something) may come before the next frame: positions as they are now
+    scene.updateMatrixWorld();
     ray.setFromCamera(ndc, camera);
     const hits = ray.intersectObjects(world.children, true).filter((h) => h.object.userData?.kind && h.object.visible);
     return { obj: hits[0] ?? null };
@@ -703,10 +729,19 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     if (mode !== 'walk' || e.ctrlKey || e.metaKey || e.altKey) { keys.clear(); return; }
     const k = e.key.toLowerCase();
     if (WALK_KEYS.has(k)) { keys.add(k); e.preventDefault(); e.stopPropagation(); }
-    if (k === ' ' && !e.repeat && camera.position.y <= EYE + 1e-3) rise = JUMP;   // only from the floor
+    if (seat && WALK_KEYS.has(k) && k !== 'shift') { standUp(); if (k === ' ') keys.delete(' '); return; }   // a step or Space: up again
+    if (k === ' ' && !e.repeat && !seat && camera.position.y <= EYE + 1e-3) rise = JUMP;   // only from the floor (seated: Space stands up)
   };
   const onKeyUp = (e: KeyboardEvent) => { const k = e.key.toLowerCase(); keys.delete(k); if (k === 'shift') keys.delete('shift'); if (WALK_KEYS.has(k)) e.preventDefault(); };
+  // a double click on a bench while walking: sit down on it
+  const onDbl = (e: MouseEvent) => {
+    if (mode !== 'walk' || armed || touring) return;
+    const { obj } = pick(e as PointerEvent);
+    const id = obj && obj.object.userData.kind === 'item' ? (obj.object.userData.id as string) : null;
+    if (id) sit(id);
+  };
   const el = renderer.domElement;
+  el.addEventListener('dblclick', onDbl);
   el.addEventListener('pointerdown', onDown); el.addEventListener('pointermove', onMove); el.addEventListener('pointerup', onUp);
   el.addEventListener('keydown', onKeyDown); el.addEventListener('keyup', onKeyUp); el.addEventListener('blur', () => keys.clear());
   // the right button looks around too: no context menu; the middle button doesn't start the browser's autoscroll
@@ -719,12 +754,13 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   rebuild(); resize(); home(); tick();
   return {
     rebuild, mode: () => mode,
-    setMode(m) { mode = m; rise = 0; controls.enabled = m === 'orbit'; host.dataset.mode = m; keys.clear(); home(); dirty = true; if (m === 'walk') renderer.domElement.focus(); },
+    setMode(m) { mode = m; rise = 0; if (seat) { seat = null; o.onSeat?.(null); } controls.enabled = m === 'orbit'; host.dataset.mode = m; keys.clear(); home(); dirty = true; if (m === 'walk') renderer.domElement.focus(); },
     select(id) { selected = id; rebuild(); },
     warn(ids) { const same = ids.size === warned.size && [...ids].every((x) => warned.has(x)); warned = ids; if (!same) rebuild(); },
     tour(pts, stops = [], onEnd) {
       if (!pts || pts.length < 1) { stopTour(); return; }
       mode = 'walk'; controls.enabled = false; host.dataset.mode = 'walk';
+      if (seat) { seat = null; o.onSeat?.(null); }
       camera.position.set(pts[0].x, EYE, pts[0].y); yaw = 0; pitch = 0; look();
       touring = { pts, stops: new Set(stops), i: 1, look: stops.includes(0) ? Math.PI * 2 : 0, onEnd }; dirty = true;
     },
