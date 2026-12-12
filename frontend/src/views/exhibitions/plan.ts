@@ -47,7 +47,7 @@ export type Item = WallItem | FloorItem;
 export interface Light { ambient?: number; kelvin?: number; daylight?: number; hour?: number; spots?: number }
 export type Outside = 'park' | 'city' | 'court' | 'sky';
 export interface Plan {
-  v: 1; wallHeight: number; light?: Light; floorColor?: string; ceilingColor?: string;
+  v: 1; wallHeight: number; light?: Light; floorColor?: string; ceilingColor?: string; /** every wall side not painted on its own */ wallColor?: string;
   /** the least space between two works on a wall (m) */
   gap?: number;
   /** the least clear width between two walls for visitors (m), and how long a stretch may be narrower — a passage
@@ -66,6 +66,8 @@ export const LIGHT: Required<Light> = { ambient: 1, kelvin: 3500, daylight: 1, h
 export const WALL_COLOR = '#f4f2ee';
 export const FLOOR_COLOR = '#9a8f80';
 export const CEILING_COLOR = '#fbfbfa';
+/** a wall side's colour: its own, else the plan's colour for walls */
+export const wallColour = (p: Plan, w?: Wall, side: 1 | -1 = 1) => (w ? (side === 1 ? w.color : w.color2) : undefined) ?? p.wallColor ?? WALL_COLOR;
 export const GAP = 0.6;
 /** the least clear width between walls: 1.8 m lets two wheelchairs or a wheelchair and a group pass (SIA 500 asks
  *  1.2 m for a corridor, 1.8 m where wheelchairs pass); narrower is fine for up to 2 m — a passage, a doorway */
@@ -571,7 +573,7 @@ export function reflectance(hex: string): number {
 export const BOUNCE = 0.35;
 export function bounce(p: Plan): { e: number; floor: number; wall: number; ceiling: number } {
   const floor = reflectance(p.floorColor ?? FLOOR_COLOR); const ceiling = reflectance(p.ceilingColor ?? CEILING_COLOR);
-  const wall = reflectance(WALL_COLOR);
+  const wall = reflectance(wallColour(p));
   const flux = lamps(p).reduce((s, l) => s + 4 * Math.PI * l.i, 0);
   if (!flux || !p.walls.length) return { e: 0, floor, wall, ceiling };
   const b = bounds(p); const area = Math.max(1, (b.x1 - b.x0) * (b.y1 - b.y0));

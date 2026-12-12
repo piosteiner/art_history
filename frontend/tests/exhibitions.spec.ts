@@ -70,7 +70,7 @@ async function account(page: Page, seed?: Record<string, unknown>) {
   return { xs, saves, made };
 }
 type SavedPlan = {
-  wallHeight: number; walls: { id: string; color?: string }[]; openings: { kind: string }[]; rooms: unknown[]; light?: { hour?: number };
+  wallHeight: number; wallColor?: string; walls: { id: string; color?: string }[]; openings: { kind: string }[]; rooms: unknown[]; light?: { hour?: number };
   items: { id: string; kind: string; entry?: { ref: string; meta?: { lender?: string } }; w: number; h: number; frame?: { style: string; w: number; mat?: number }; sens?: string }[];
 };
 const last = (saves: Record<string, unknown>[]) => saves.at(-1) as unknown as SavedPlan | undefined;
@@ -99,6 +99,14 @@ test('an exhibition: two rooms from a preset, a window, a wall painted; in 3D a 
   await expect(page.locator('.xp-panel h3')).toHaveText('Wall 1');
   await page.locator('.xp-panel button.xp-swatch[data-col="color"][data-val="#a33b2b"]').click();
   await expect.poll(() => last(saves)?.walls.some((w) => w.color === '#a33b2b')).toBe(true);
+  await expect(page.getByRole('button', { name: 'Back to the walls\' colour' })).toBeVisible();
+  // a colour for all the walls (the whole plan's panel): the wall painted on its own keeps red
+  await page.keyboard.press('Escape');
+  await page.locator('.xp-plan-svg').click({ position: { x: 5, y: 5 } });
+  await page.locator('.xp-panel button.xp-swatch[data-col="wallColor"][data-val="#d8c3a5"]').click();
+  await expect.poll(() => last(saves)?.wallColor).toBe('#d8c3a5');
+  expect(last(saves)!.walls.filter((w) => w.color === '#a33b2b')).toHaveLength(1);
+  await expect(page.getByRole('button', { name: 'Give every wall this colour' })).toBeVisible();
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/plan.png` });
   // 3D: walk in the first room, look at its top wall, hang The Starry Night there
   await page.getByRole('tab', { name: '3D' }).click();

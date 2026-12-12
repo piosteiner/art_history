@@ -4,6 +4,14 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Exhibition planner: a colour for all the walls (frontend + backend)
+- **What:** plan setting `wallColor` (the whole plan's panel, beside floor and ceiling; `wallColour()` in `plan.ts`): every
+  wall side without its own colour takes it — walls painted one by one keep theirs; "Back to the walls' colour" on a
+  wall, "Give every wall this colour" on the plan. Backend `readPlan()` checks it, `exhibitions-live.js` SETTINGS carries it.
+- **Why:** owner: floor and ceiling could be coloured but not the walls as a whole (each wall could already be painted
+  on each side).
+- **Revert:** `git revert` the commit, `backend/deploy.sh`.
+
 ### Exhibition planner: light bounces between the surfaces (frontend)
 - **What:** `bounce()` in `views/exhibitions/plan.ts` estimates the light reflected between floor, walls and ceiling
   (split-flux: E = Φ·ρ̄ / (A·(1 − ρ̄)) from the lamps' flux, the surfaces' area and their colours' reflectance, scaled by

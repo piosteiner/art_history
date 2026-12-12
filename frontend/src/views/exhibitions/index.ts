@@ -22,7 +22,7 @@ import { FLOOR_TOOLS, mountPlanEditor, newFloorItem, type PlanEditor, type Selec
 import {
   besides, CENTRE_HEIGHT, CEILING_COLOR, checks, defaultFrame, EMPTY, eraseWall, hangAll, type ToHang, NARROW, PASSAGE, FLOOR_COLOR, FRAME_NAME, frameOf, GAP, isWallItem, labelText, layoutVitrine, len,
   LIGHT, LUX, luxOf, metaOf, outerOf, preset, routePath, routeRooms, scatterVisitors, SENS_NAME, sensOf, sensOfItem, sizeOf, snap, standsFree,
-  sunHours, uid, VISITOR_COLORS, WALL_COLOR, wallHeight, worksOf,
+  sunHours, uid, VISITOR_COLORS, WALL_COLOR, wallColour, wallHeight, worksOf,
   type EntryMeta, type FrameStyle, type Issue, type Item, type Outside, type Plan, type PlanEntry, type Sensitivity, type WallItem,
 } from './plan';
 import type { Hit, Scene3D } from './scene';
@@ -574,7 +574,8 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       body = html`<h3>${wall.free ? 'Free-standing wall' : 'Wall'} ${plan.walls.indexOf(wall) + 1}</h3>
         <p class="muted small">${(Math.round(len(wall) * 100) / 100).toFixed(2)} m long — drag its ends in the floor plan.</p>
         ${num('Thickness', 't', wall.t, 0.01)}${num('Height', 'h', wall.h, 0.1, 'm', 0, `${wallHeight(plan, { ...wall, h: undefined }).toFixed(2)} (rooms)`)}
-        ${colour('Colour, one side', 'color', wall.color ?? WALL_COLOR)}${colour('Colour, other side', 'color2', wall.color2 ?? WALL_COLOR)}
+        ${colour('Colour, one side', 'color', wallColour(plan, wall, 1))}${colour('Colour, other side', 'color2', wallColour(plan, wall, -1))}
+        ${!ro && (wall.color || wall.color2) ? html`<p class="small"><button type="button" class="link-button xp-wall-default">Back to the walls' colour</button> <span class="muted">(set for the whole plan)</span></p>` : ''}
         ${ro ? '' : html`<p><button type="button" class="secondary xp-paint-room">Paint the whole room this colour</button></p>`}
         ${check('A picture rail (works hang on wires)', 'rail', wall.rail)}
         ${issueList(mine)}${del}`;
@@ -600,6 +601,8 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         ${passageChoice() === 'own' ? num('Own width', 'passage', plan.passage ?? PASSAGE, 0.1) : ''}
         ${num('Narrower only for', 'narrow', plan.narrow ?? NARROW, 0.1)}
         <p class="muted small">Where walls, plinths, vitrines, benches or barriers leave less space than that for longer than a passage — a corridor, a free wall too near another, a vitrine too near a wall —, the checks warn. SIA 500: 1.8 m lets wheelchairs pass each other; a busy exhibition with groups needs about 3 m.</p>
+        ${colour('Walls', 'wallColor', plan.wallColor ?? WALL_COLOR)}
+        ${!ro && plan.walls.some((w) => w.color || w.color2) ? html`<p class="small muted">Walls painted on their own keep their colour (a wall's panel: “Back to the walls' colour”). <button type="button" class="link-button xp-walls-all">Give every wall this colour</button></p>` : ''}
         ${colour('Floor', 'floorColor', plan.floorColor ?? FLOOR_COLOR)}${colour('Ceiling', 'ceilingColor', plan.ceilingColor ?? CEILING_COLOR)}
         ${select('Outside the windows', 'outside', plan.outside ?? 'park', OUTSIDE)}
         <h3>Light</h3>
@@ -776,10 +779,19 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       changed(true); ed.redraw();
     });
     panel.querySelector('.xp-del')?.addEventListener('click', remove);
+    panel.querySelector('.xp-walls-all')?.addEventListener('click', () => {
+      for (const w of plan.walls) { delete w.color; delete w.color2; }
+      changed(true); drawPanel();
+    });
+    panel.querySelector('.xp-wall-default')?.addEventListener('click', () => {
+      if (!wall) return;
+      delete wall.color; delete wall.color2;
+      changed(true); drawPanel();
+    });
     panel.querySelector('.xp-paint-room')?.addEventListener('click', () => {
       if (!wall) return;
       // every wall joined to this one (the room's ring), the same side
-      const c = wall.color ?? WALL_COLOR;
+      const c = wallColour(plan, wall, 1);
       for (const w of connected(wall)) w.color = c;
       changed(true);
     });

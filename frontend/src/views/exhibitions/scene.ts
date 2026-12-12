@@ -10,8 +10,8 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import {
-  along, bounce, bounds, ceilings, CEILING_COLOR, corners, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
-  LIGHT, LUX_K, outerOf, roomAt, roomHeight, routePath, snap, spotLux, sunDir, WALL_COLOR, wallEnds, wallHeight,
+  along, bounce, bounds, wallColour, ceilings, CEILING_COLOR, corners, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
+  LIGHT, LUX_K, outerOf, roomAt, roomHeight, routePath, snap, spotLux, sunDir, wallEnds, wallHeight,
   type FloorItem, type Item, type Plan, type Pt, type Wall, type WallItem,
 } from './plan';
 
@@ -187,7 +187,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       };
       for (const side of [1, -1] as const) {
         const face = new THREE.Mesh(mitre(new THREE.ShapeGeometry(shape), () => [ends.a[side], ends.b[side]]),
-          new THREE.MeshStandardMaterial({ color: (side === 1 ? w.color : w.color2) ?? WALL_COLOR, roughness: 0.92, side: side === 1 ? THREE.FrontSide : THREE.BackSide }));
+          new THREE.MeshStandardMaterial({ color: wallColour(p, w, side as 1 | -1), roughness: 0.92, side: side === 1 ? THREE.FrontSide : THREE.BackSide }));
         face.applyMatrix4(wallMatrix(w, (side * w.t) / 2));
         face.castShadow = true; face.receiveShadow = true; face.userData = { kind: 'wall', wall: w.id, side };
         world.add(face);
@@ -222,7 +222,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     // the light: soft overall light, a lamp per room, the sun
     const warm = kelvinColor(L.kelvin);
     // from below: the floor and the walls around (a ceiling sees mostly walls) — the floor's colour alone left ceilings dark
-    const below = new THREE.Color(p.floorColor ?? FLOOR_COLOR).multiplyScalar(0.35).add(new THREE.Color(WALL_COLOR).multiplyScalar(0.65));
+    const below = new THREE.Color(p.floorColor ?? FLOOR_COLOR).multiplyScalar(0.35).add(new THREE.Color(wallColour(p)).multiplyScalar(0.65));
     world.add(new THREE.HemisphereLight(warm, below.multiply(warm), 0.55 * L.ambient));
     // light bounced between the surfaces (plan.ts bounce()): a ceiling gets what floor and walls send up, a floor what
     // ceiling and walls send down — in their colours, so no surface away from a lamp goes black
@@ -230,7 +230,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     if (bo.e > 0) {
       // what a ceiling or a floor sees is mostly walls (two thirds in rooms as high as these)
       const mean = (a: THREE.Color, b: THREE.Color, rho: number) => a.clone().multiplyScalar(0.35).add(b.clone().multiplyScalar(0.65)).multiplyScalar(1 / Math.max(0.05, rho)).multiply(warm);
-      const wallC = new THREE.Color(WALL_COLOR); const rho = (bo.floor + bo.wall + bo.ceiling) / 3;
+      const wallC = new THREE.Color(wallColour(p)); const rho = (bo.floor + bo.wall + bo.ceiling) / 3;
       world.add(new THREE.HemisphereLight(mean(new THREE.Color(p.ceilingColor ?? CEILING_COLOR), wallC, rho),
         mean(new THREE.Color(p.floorColor ?? FLOOR_COLOR), wallC, rho), bo.e));
     }

@@ -98,14 +98,14 @@ test('the planner\'s further fields (271): frames, light, visitors, benches, sky
     { id: 'p1', kind: 'visitor', x: 3, y: 2, rot: 180, w: 0.48, d: 0.3, h: 1.72, color: '#3c4a63' },
     { id: 'r1', kind: 'barrier', x: 5, y: 1, w: 2, d: 0.3, h: 0.9 },
   ], { walls: [wall('w1', { x: 0, y: 0 }, { x: 8, y: 0 }, { rail: true }), wall('w2', { x: 8, y: 0 }, { x: 8, y: 6 })],
-    rooms: [{ id: 'r1', name: 'Room 1', x: 4, y: 3, h: 7 }], route: ['r1'], showRoute: true, outside: 'city', gap: 0.8, passage: 2.4, narrow: 3 });
+    rooms: [{ id: 'r1', name: 'Room 1', x: 4, y: 3, h: 7 }], route: ['r1'], showRoute: true, outside: 'city', gap: 0.8, passage: 2.4, narrow: 3, wallColor: '#d9cbb3' });
   const saved = (await call(userA, 'post', `/${x.id}`, { plan: full, version: '1' }, 200)).exhibition;
   expect(saved.work_count).toBe(1);
   const read = (await call(userA, 'get', `/${x.id}`, null, 200)).exhibition.plan;
   expect(read.items[0].frame.style).toBe('gold');
   expect(read.rooms[0].h).toBe(7);
   expect(read.outside).toBe('city');
-  expect([read.passage, read.narrow]).toEqual([2.4, 3]);
+  expect([read.passage, read.narrow, read.wallColor]).toEqual([2.4, 3, '#d9cbb3']);
   for (const bad of [
     plan([{ ...work('a'), frame: { style: 'plastic', w: 0.05 } }]),
     plan([{ ...work('a'), sens: 'extreme' }]),
@@ -114,6 +114,7 @@ test('the planner\'s further fields (271): frames, light, visitors, benches, sky
     plan([], { outside: 'moon' }),
     plan([], { passage: 0.1 }),
     plan([], { narrow: 'long' }),
+    plan([], { wallColor: 'red; x' }),
     plan([], { route: 'r1' }),
     plan([], { rooms: [{ id: 'r1', name: 'Room', x: 1, y: 1, h: 900 }] }),
   ]) await call(userA, 'post', `/${x.id}`, { plan: bad, version: '2' }, 422);
