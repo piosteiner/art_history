@@ -4,6 +4,14 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Boards: timelines in months or days; adding entries easier to find (frontend, piogino-shared/board)
+- **What:** a timeline's panel has Auto · Years · Months · Days — the axis ticks months (year at January) or days (month
+  at the 1st), the frame widens until they fit (≤ 30,000 px) with the cards inside keeping their dates; From/To take
+  dates (1889, 1889-03, 1889-03-12). Adding from the database is now a labelled button at the top left ("Add artworks,
+  artists, places…", adapter `addLabel`), and an empty board shows what to do.
+- **Why:** owner 2026-12-12: months and days, not only years; the search was a small magnifier icon they didn't find.
+- **Revert:** copy the previous build into `frontend/src/vendor/piogino-board/`.
+
 ### Board timelines fit their dates (frontend, piogino-shared/board 4357364)
 - **What:** a timeline's years now pad by 4 % of the cards' span (months when it is under two years) instead of a whole
   year; Arrange takes the cards' span when the frame's years are far wider, scales for the busiest row (≥ 30 px a day

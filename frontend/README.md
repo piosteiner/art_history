@@ -334,6 +334,9 @@ the list keeps the slugs `/v1/relations/<plural>` lets through, the text search 
   nothing itself — the server keeps and saves the board (status "Live · saved as you go", "N others here"; offline, the
   changes go out when it reconnects); a page that never gets a connection saves over HTTP as before. Tests:
   `tests/boards.spec.ts` plays the board's server with `page.routeWebSocket`.
+- Timelines show years, months or days (`data.scale`; moments are fractional years, day d of month m =
+  y + (m − 1)/12 + (d − 1)/365.25 — `yearOf()` in the adapter follows that). The adapter's `addLabel` names the
+  labelled search button.
 
 ## A selection into a study set or onto the start map (265, 2026-12-09)
 - A list narrowed by a search or a filter shows a bar above it: "These 41:" · **Show on the start map →** (the

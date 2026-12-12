@@ -89,6 +89,10 @@ test('a board: made, an entry found and added with its relationships, a note —
   await expect(page).toHaveURL(/\/boards\/1$/);
   await expect(page.locator('.board-title')).toHaveValue('Van Gogh in Arles');
   await expect(page.locator('.pb-root')).toBeVisible();
+  // an empty board says what to do; adding from the database is a labelled button, not only an icon
+  await expect(page.locator('.pb-empty-board')).toContainText('An empty board');
+  await expect(page.locator('.pb-add-db')).toHaveText('Add artworks, artists, places…');
+  if (process.env.BOARD_SHOTS) await page.screenshot({ path: `${process.env.BOARD_SHOTS}/empty.png` });
   // the database's search on the board (live API)
   await page.getByRole('button', { name: 'Add from the database (Ctrl+K)' }).click();
   await page.locator('.pb-search input').fill('Vincent van Gogh');
@@ -206,6 +210,19 @@ test('step 2: a provenance as a chain, the cards connected, a timeline arranged 
   }).toBe(true);
   // the dates came along into the saved cards
   expect(saves.at(-1)!.nodes.filter((n) => n.type === 'entry' && typeof (n.data.entry as { start?: number }).start === 'number').length).toBeGreaterThan(2);
+  // the axis in months, then a stretch of 1889 in days (From/To take dates)
+  const labels = () => page.locator('.pb-timeline .pb-tl-label').allTextContents();
+  await page.getByRole('button', { name: 'Months', exact: true }).click();
+  await expect.poll(async () => (await labels()).some((l) => /^(Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)/.test(l))).toBe(true);
+  await page.getByRole('textbox', { name: 'From', exact: true }).fill('1889-05-01');
+  await page.getByRole('textbox', { name: 'From', exact: true }).press('Enter');
+  await page.getByRole('textbox', { name: 'To', exact: true }).fill('1889-06-15');
+  await page.getByRole('textbox', { name: 'To', exact: true }).press('Enter');
+  await page.getByRole('button', { name: 'Days', exact: true }).click();
+  await expect.poll(async () => (await labels()).includes('15')).toBe(true);
+  await expect.poll(async () => (await labels()).includes('Jun')).toBe(true);
+  await expect(page.getByRole('textbox', { name: 'From', exact: true })).toHaveValue('1889-05-01');
+  if (process.env.BOARD_SHOTS) await page.screenshot({ path: `${process.env.BOARD_SHOTS}/days.png` });
 });
 
 test('step 2: a family as a tree — the same generation beside, children below, ties as plain lines', async ({ page }) => {

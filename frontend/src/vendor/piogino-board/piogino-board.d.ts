@@ -38,6 +38,8 @@ export interface RelatedGroup {
 
 export interface BoardAdapter {
   searchPlaceholder?: string;
+  /** the label of the button that opens the search ("Add artworks, artists, places…") */
+  addLabel?: string;
   search?(q: string): Promise<BoardEntry[]>;
   related?(entry: BoardEntry): Promise<RelatedGroup[]>;
   refresh?(entries: BoardEntry[]): Promise<BoardEntry[]>;

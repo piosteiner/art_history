@@ -149,6 +149,7 @@ function worksGroup(type: EntityType, d: Detail): RelatedGroup | null {
 
 export const artHistoryAdapter: BoardAdapter = {
   searchPlaceholder: 'Search artists, works, places, events…',
+  addLabel: 'Add artworks, artists, places…',
   async search(q) {
     const r = await searchText(q, null, 15, 0);
     return r.data.map(fromHit);
