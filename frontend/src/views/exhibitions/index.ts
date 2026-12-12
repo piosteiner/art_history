@@ -263,7 +263,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     stage.querySelectorAll<HTMLElement>('.xp-3d-only').forEach((x) => { x.hidden = v !== '3d'; });
     showEmpty();
     if (v === '3d') {
-      hint.textContent = ro ? 'Drag to look around; Walk: W A S D or the arrow keys, drag to look.' : 'Click a work, text or object to change it; drag it to move it. Walk: W A S D, drag to look.';
+      hint.textContent = ro ? 'Drag to look around; Walk: W A S D or the arrow keys, Space to jump, drag to look.' : 'Click a work, text or object to change it; drag it to move it. Walk: W A S D, Space to jump, drag to look.';
       if (!scene) {
         hint.textContent = 'Loading 3D…';
         const { mountScene } = await import('./scene');

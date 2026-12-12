@@ -36,6 +36,8 @@ export interface Scene3D {
 }
 
 const EYE = 1.6;
+const JUMP = 3.1;      // m/s up: Space jumps about half a metre (owner 2026-12-12)
+const GRAVITY = 9.81;
 const textures = new Map<string, THREE.Texture>();
 const loader = new THREE.TextureLoader();
 loader.setCrossOrigin('anonymous');
@@ -530,6 +532,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   let yaw = 0; let pitch = 0;
   const look = () => { camera.rotation.set(0, 0, 0); camera.rotation.order = 'YXZ'; camera.rotation.y = yaw; camera.rotation.x = pitch; };
   const keys = new Set<string>();
+  let rise = 0;          // vertical speed while in a jump
   /** a step that would pass through a wall stops at it — except through a door or an opening */
   function walkTo(from: Pt, to: Pt): Pt {
     const p = P();
@@ -583,6 +586,11 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       const dx = (fx * cos + fz * sin) * v; const dz = (-fx * sin + fz * cos) * v;
       const to = walkTo({ x: camera.position.x, y: camera.position.z }, { x: camera.position.x + dx, y: camera.position.z + dz });
       camera.position.x = to.x; camera.position.z = to.y; look(); dirty = true;
+    }
+    if (mode === 'walk' && (rise !== 0 || camera.position.y > EYE)) {
+      camera.position.y += rise * dt; rise -= GRAVITY * dt;
+      if (camera.position.y <= EYE) { camera.position.y = EYE; rise = 0; }
+      dirty = true;
     }
     if (mode === 'orbit' && controls.update()) dirty = true;
     if (dirty) { sky.position.copy(camera.position); renderer.render(scene, camera); dirty = false; }
@@ -679,10 +687,11 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   // walking keys belong to the view: the browser doesn't get them (find-as-you-type, scrolling, a focused button)
   const WALK_KEYS = new Set(['w', 'a', 's', 'd', 'arrowup', 'arrowdown', 'arrowleft', 'arrowright', 'shift', ' ']);
   const onKeyDown = (e: KeyboardEvent) => {
-    if (touring) stopTour();
+    if (touring) { stopTour(); if (e.key === ' ') { e.preventDefault(); return; } }   // Space ends a tour without a jump
     if (mode !== 'walk' || e.ctrlKey || e.metaKey || e.altKey) { keys.clear(); return; }
     const k = e.key.toLowerCase();
     if (WALK_KEYS.has(k)) { keys.add(k); e.preventDefault(); e.stopPropagation(); }
+    if (k === ' ' && !e.repeat && camera.position.y <= EYE + 1e-3) rise = JUMP;   // only from the floor
   };
   const onKeyUp = (e: KeyboardEvent) => { const k = e.key.toLowerCase(); keys.delete(k); if (k === 'shift') keys.delete('shift'); if (WALK_KEYS.has(k)) e.preventDefault(); };
   const el = renderer.domElement;
@@ -698,7 +707,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   rebuild(); resize(); home(); tick();
   return {
     rebuild, mode: () => mode,
-    setMode(m) { mode = m; controls.enabled = m === 'orbit'; host.dataset.mode = m; keys.clear(); home(); dirty = true; if (m === 'walk') renderer.domElement.focus(); },
+    setMode(m) { mode = m; rise = 0; controls.enabled = m === 'orbit'; host.dataset.mode = m; keys.clear(); home(); dirty = true; if (m === 'walk') renderer.domElement.focus(); },
     select(id) { selected = id; rebuild(); },
     warn(ids) { const same = ids.size === warned.size && [...ids].every((x) => warned.has(x)); warned = ids; if (!same) rebuild(); },
     tour(pts, stops = [], onEnd) {

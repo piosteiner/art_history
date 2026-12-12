@@ -346,6 +346,15 @@ test('walls join, never lie on each other; a wall into a door closes it; the era
     return [k.defaultPrevented, m.defaultPrevented, document.activeElement === c];
   });
   expect(prevented).toEqual([true, true, true]);
+  // Space jumps: the view rises and comes down where it was
+  const canvas = page.locator('.xp-3d-host canvas');
+  await page.waitForTimeout(300);
+  const before = await canvas.screenshot();
+  await page.keyboard.press('Space');
+  await page.waitForTimeout(200);
+  expect((await canvas.screenshot()).equals(before)).toBe(false);
+  await page.waitForTimeout(1200);
+  expect((await canvas.screenshot()).equals(before)).toBe(true);
 });
 
 test('works from a study set: opened from the set, hung along the walls at their real size in one go', async ({ page }) => {

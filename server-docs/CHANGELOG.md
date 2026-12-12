@@ -4,6 +4,12 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Exhibition planner: Space jumps while walking (frontend)
+- **What:** in 3D "Walk", Space jumps about half a metre (`JUMP`/`GRAVITY` in `views/exhibitions/scene.ts`, only from
+  the floor, no repeat while held); during "Walk the route" Space still just ends the tour. Hints name it.
+- **Why:** owner — Space did nothing while walking (it only kept the page from scrolling).
+- **Revert:** `git revert` the commit.
+
 ### Boards, study sets and exhibitions lead into each other (frontend)
 - **What:** `frontend/src/connect.ts`: a board's new "Use it…" menu plans an exhibition with its works (`/exhibitions/<id>?board=`,
   the artwork cards waiting in the planner's panel — which now offers boards beside study sets) or makes a study set of
