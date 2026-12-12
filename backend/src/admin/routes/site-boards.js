@@ -11,12 +11,22 @@
 //   GET  /site/shared/boards              {boards: [public ones: {title, owner, node_count, updated_at, share_code}]}
 //   GET  /site/shared/boards/:code        {board: {title, owner, doc, updated_at, mine}}  (link or public)
 //   POST /site/shared/boards/:code/copy   (logged in) → 201 {board}
+// Editing together (269): the owner opens an invitation (edit_code); whoever accepts it is an editor — opens, saves and
+// renames the board (live through src/admin/boards-live.js); sharing, the invitation, editors and deleting stay the owner's.
+//   GET  /site/boards                     + {editing: [boards others invited me to: …, owner]}
+//   GET  /site/boards/:id                 {board: {…, role: owner | editor, edit_code (owner)}}
+//   POST /site/boards/:id/invite          on=1 → a new invitation {edit_code}; on=0 → none
+//   GET  /site/boards/:id/editors         {owner, editors: [{id, name}]}  (owner and editors)
+//   POST /site/boards/:id/editors/:uid/remove  (owner) → 204;  POST /site/boards/:id/leave (editor) → 204
+//   GET  /site/shared/boards/join/:code   (logged in) {board: {title, owner, node_count}, role: owner | editor | null}
+//   POST /site/shared/boards/join/:code   (logged in) → {id}  (now an editor)
 // The doc is the piogino-board's JSON ({v: 1, nodes, edges, viewport, grid}); what is checked here is what could harm
 // another viewer of a shared board: addresses (only http(s) or the site's own paths — no javascript:, no data:) and size.
 const crypto = require('crypto');
 const express = require('express');
 const { adminPool } = require('../../db');
 const { fail, needLogin, ID } = require('../site-http');
+const { live } = require('../boards-live');
 
 const router = express.Router();
 const shared = express.Router();
@@ -60,7 +70,12 @@ router.use((req, res, next) => (req.user ? (res.set('Cache-Control', 'no-store')
 
 router.get('/', async (req, res) => {
   const { rows } = await adminPool.query(`SELECT ${LIST} FROM account_boards WHERE owner_id = $1 ORDER BY updated_at DESC, id DESC`, [req.user.id]);
-  res.json({ boards: rows });
+  const { rows: editing } = await adminPool.query(`SELECT b.id::text AS id, b.title, b.node_count, b.updated_at,
+      (SELECT u.public_name FROM admin_users u WHERE u.id = b.owner_id) AS owner
+    FROM account_boards b JOIN account_board_editors e ON e.board_id = b.id AND e.user_id = $1
+    WHERE EXISTS (SELECT 1 FROM admin_users u WHERE u.id = b.owner_id AND u.deleted_at IS NULL AND u.disabled_at IS NULL)
+    ORDER BY b.updated_at DESC, b.id DESC`, [req.user.id]);
+  res.json({ boards: rows, editing });
 });
 
 async function create(req, res, name, doc = null, from = null) {
@@ -83,14 +98,24 @@ const own = async (req, cols = `${LIST}, doc, version`) => {
   const { rows: [b] } = await adminPool.query(`SELECT ${cols} FROM account_boards WHERE id = $1 AND owner_id = $2`, [req.params.id, req.user.id]);
   return b ?? null;
 };
+/** the owner's or an editor's (269): the board with `role` */
+const mine = async (req, cols = `${LIST}, doc, version`) => {
+  if (!ID.test(req.params.id)) return null;
+  const { rows: [b] } = await adminPool.query(`SELECT ${cols}, CASE WHEN b.owner_id = $2 THEN 'owner' ELSE 'editor' END AS role,
+      CASE WHEN b.owner_id = $2 THEN b.edit_code END AS edit_code,
+      (SELECT u.public_name FROM admin_users u WHERE u.id = b.owner_id) AS owner
+    FROM account_boards b WHERE b.id = $1 AND (b.owner_id = $2 OR EXISTS (SELECT 1 FROM account_board_editors e WHERE e.board_id = b.id AND e.user_id = $2))
+      AND EXISTS (SELECT 1 FROM admin_users u WHERE u.id = b.owner_id AND u.deleted_at IS NULL AND u.disabled_at IS NULL)`, [req.params.id, req.user.id]);
+  return b ?? null;
+};
 
 router.get('/:id', async (req, res) => {
-  const b = await own(req);
+  const b = await mine(req);
   return b ? res.json({ board: b }) : fail(res, 404, 'not_found');
 });
 
 router.post('/:id', async (req, res) => {
-  const b = await own(req, `${LIST}, version`);
+  const b = await mine(req, `b.id::text AS id, b.title, b.version`);
   if (!b) return fail(res, 404, 'not_found');
   const name = req.body.title === undefined ? b.title : title(req.body.title);
   if (!name) return fail(res, 422, 'a board needs a name');
@@ -104,11 +129,12 @@ router.post('/:id', async (req, res) => {
       return res.status(409).json({ error: 'changed_elsewhere', board: { version: b.version, updated_at: b.updated_at } });
     }
   }
-  const { rows: [u] } = await adminPool.query(`UPDATE account_boards SET title = $3,
-      doc = coalesce($4::jsonb, doc), node_count = coalesce(jsonb_array_length($4::jsonb -> 'nodes'), node_count),
-      version = version + CASE WHEN $4::jsonb IS NULL THEN 0 ELSE 1 END
-    WHERE id = $1 AND owner_id = $2 RETURNING id::text AS id, title, version, updated_at, node_count`,
-  [b.id, req.user.id, name, doc === null ? null : JSON.stringify(doc)]);
+  const { rows: [u] } = await adminPool.query(`UPDATE account_boards SET title = $2,
+      doc = coalesce($3::jsonb, doc), node_count = coalesce(jsonb_array_length($3::jsonb -> 'nodes'), node_count),
+      version = version + CASE WHEN $3::jsonb IS NULL THEN 0 ELSE 1 END
+    WHERE id = $1 RETURNING id::text AS id, title, version, updated_at, node_count`,
+  [b.id, name, doc === null ? null : JSON.stringify(doc)]);
+  if (doc) live.replace(b.id, doc);   // others editing it live get this version, their unsent changes on top
   res.json({ board: u });
 });
 
@@ -124,13 +150,49 @@ router.post('/:id/share', async (req, res) => {
 });
 
 router.post('/:id/copy', async (req, res) => {
-  const b = await own(req);
+  const b = await mine(req);
   if (!b) return fail(res, 404, 'not_found');
   return create(req, res, title(`${b.title} (copy)`), JSON.stringify(b.doc), b.id);
 });
 
 router.post('/:id/delete', async (req, res) => {
-  if (ID.test(req.params.id)) await adminPool.query('DELETE FROM account_boards WHERE id = $1 AND owner_id = $2', [req.params.id, req.user.id]);
+  if (ID.test(req.params.id)) {
+    const { rowCount } = await adminPool.query('DELETE FROM account_boards WHERE id = $1 AND owner_id = $2', [req.params.id, req.user.id]);
+    if (rowCount) await live.close(req.params.id, { discard: true });
+  }
+  res.status(204).end();
+});
+
+// ---- editing together (269) -----------------------------------------------------------------------------------
+const newEditCode = () => crypto.randomBytes(12).toString('base64url');   // 16 characters, 96 bits
+
+router.post('/:id/invite', async (req, res) => {
+  if (!ID.test(req.params.id)) return fail(res, 404, 'not_found');
+  const on = String(req.body.on ?? '1') === '1';
+  const { rows: [b] } = await adminPool.query(`UPDATE account_boards SET edit_code = $3 WHERE id = $1 AND owner_id = $2 RETURNING edit_code`,
+    [req.params.id, req.user.id, on ? newEditCode() : null]);
+  return b ? res.json(b) : fail(res, 404, 'not_found');
+});
+
+router.get('/:id/editors', async (req, res) => {
+  const b = await mine(req, 'b.id::text AS id');
+  if (!b) return fail(res, 404, 'not_found');
+  const { rows } = await adminPool.query(`SELECT u.id::text AS id, coalesce(u.public_name, 'Someone') AS name, e.added_at
+    FROM account_board_editors e JOIN admin_users u ON u.id = e.user_id
+    WHERE e.board_id = $1 AND u.deleted_at IS NULL AND u.disabled_at IS NULL ORDER BY e.added_at`, [b.id]);
+  res.json({ owner: b.owner, editors: rows });
+});
+
+router.post('/:id/editors/:uid/remove', async (req, res) => {
+  if (!ID.test(req.params.id) || !ID.test(req.params.uid)) return fail(res, 404, 'not_found');
+  const { rowCount } = await adminPool.query(`DELETE FROM account_board_editors e USING account_boards b
+    WHERE e.board_id = b.id AND b.id = $1 AND b.owner_id = $2 AND e.user_id = $3`, [req.params.id, req.user.id, req.params.uid]);
+  if (rowCount) await live.close(req.params.id);   // everyone reconnects; the one removed can't any more
+  res.status(204).end();
+});
+
+router.post('/:id/leave', async (req, res) => {
+  if (ID.test(req.params.id)) await adminPool.query('DELETE FROM account_board_editors WHERE board_id = $1 AND user_id = $2', [req.params.id, req.user.id]);
   res.status(204).end();
 });
 
@@ -159,6 +221,27 @@ shared.get('/:code', async (req, res) => {
   if (!b) return fail(res, 404, 'not_found');
   const { id, ...rest } = b;
   res.json({ board: { ...rest, id: b.mine ? id : undefined } });   // the board's own id only for its owner
+});
+
+// an invitation to edit: what it is, then joining (logged in)
+const EDIT_CODE = /^[A-Za-z0-9_-]{16}$/;
+const byEditCode = async (code, userId) => {
+  if (!EDIT_CODE.test(code)) return null;
+  const { rows: [b] } = await adminPool.query(`SELECT b.id::text AS id, b.title, ${OWNER} AS owner, b.node_count,
+      CASE WHEN b.owner_id = $2 THEN 'owner' WHEN EXISTS (SELECT 1 FROM account_board_editors e WHERE e.board_id = b.id AND e.user_id = $2) THEN 'editor' END AS role
+    FROM account_boards b WHERE b.edit_code = $1 AND ${ALIVE}`, [code, userId]);
+  return b ?? null;
+};
+shared.get('/join/:code', needLogin, async (req, res) => {
+  const b = await byEditCode(req.params.code, req.user.id);
+  if (!b) return fail(res, 404, 'not_found');
+  res.json({ board: { title: b.title, owner: b.owner, node_count: b.node_count, id: b.role ? b.id : undefined }, role: b.role });
+});
+shared.post('/join/:code', needLogin, async (req, res) => {
+  const b = await byEditCode(req.params.code, req.user.id);
+  if (!b) return fail(res, 404, 'not_found');
+  if (!b.role) await adminPool.query('INSERT INTO account_board_editors (board_id, user_id) VALUES ($1, $2) ON CONFLICT DO NOTHING', [b.id, req.user.id]);
+  res.json({ id: b.id });
 });
 
 shared.post('/:code/copy', needLogin, async (req, res) => {

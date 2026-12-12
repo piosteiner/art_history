@@ -27,8 +27,8 @@ export type Route =
   /** Study sets (218/219/220): /sets, /sets/<id>[/study], /sets/shared (public ones), /sets/s/<code>[/study] (shared),
    *  /sets/join/<code> (a link to join a set, 228), /sets/results (every round with the set as it was, 229) */
   | { name: 'sets'; id: string | null; code: string | null; study: boolean; browse: boolean; join: string | null; results?: boolean; params: URLSearchParams }
-  /** Boards (268): /boards, /boards/<id>, /boards/s/<code> (shared, to look at), /boards/shared (public ones) */
-  | { name: 'boards'; id: string | null; code: string | null; browse: boolean }
+  /** Boards (268): /boards, /boards/<id>, /boards/s/<code> (shared, to look at), /boards/shared (public ones), /boards/join/<code> (invitation to edit, 269) */
+  | { name: 'boards'; id: string | null; code: string | null; browse: boolean; join?: string }
   /** The logged-in account's own settings (220): public name, password, sessions, deleting it */
   | { name: 'account'; params: URLSearchParams }
   /** Friends and chat (224): /friends, /friends/<id> (a chat), /friends/<id>/profile (public name, sets in common, public
@@ -65,6 +65,7 @@ export function parse(pathname: string, search: string): Route {
     if (parts.length === 2 && parts[1] === 'shared') return { ...boards, browse: true };
     if (parts.length === 2 && /^[1-9][0-9]{0,17}$/.test(parts[1])) return { ...boards, id: parts[1] };
     if (parts.length === 3 && parts[1] === 's' && /^[A-Za-z0-9_-]{12}$/.test(parts[2])) return { ...boards, code: parts[2] };
+    if (parts.length === 3 && parts[1] === 'join' && /^[A-Za-z0-9_-]{16}$/.test(parts[2])) return { ...boards, join: parts[2] };
     return { name: 'not-found' };
   }
   if (parts[0] === 'sets' && parts.length <= 4) {

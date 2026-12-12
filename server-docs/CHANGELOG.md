@@ -2,6 +2,24 @@
 
 Format: date — what — why — how to revert.
 
+## 2026-12-12
+
+### Boards edited together, live (migration 269, nginx, frontend, piogino-shared/board)
+- **What:** a board's owner makes an invitation link (`account_boards.edit_code`, 16 characters); a logged-in account
+  that accepts it becomes an editor (`account_board_editors`: open, change, rename, copy — sharing, the invitation, the
+  editors and deleting stay the owner's; the owner removes editors, editors leave). Owner and editors edit the board live:
+  a WebSocket on the admin host, `/site/boards/live?board=<id>` (owner/editor, by session cookie) or `?code=<share code>`
+  (anyone who may look at a shared board: watches, can't change), Origin must be the site or the admin host.
+  `src/admin/boards-live.js` checks access and loads/saves `account_boards`; the room logic is the shared package's
+  `server/board-live.js` (copied unchanged to `src/admin/board-live.js`): one server order per element change, everyone's
+  pointers, saved 1.5 s after changes and when the last person leaves, flushed when the process stops. The site saves
+  nothing itself while live. New nginx `location = /site/boards/live` on the admin host with the Upgrade headers (copy
+  in `server-docs/config/nginx/arthistory`). `account_board_editors` emptied in the test copy (`scripts/test-env.sh`),
+  no API grant.
+- **Why:** step 4 of the boards plan (owner 2026-12-11: boards shared; "do all remaining steps", 2026-12-12).
+- **Revert:** remove the nginx location and reload; `DROP TABLE account_board_editors; ALTER TABLE account_boards DROP
+  COLUMN edit_code;`; revert the commit (the site then saves over HTTP again).
+
 ## 2026-12-11
 
 ### Grimoire's login: pm2 started with a clean environment (other project, owner's request)

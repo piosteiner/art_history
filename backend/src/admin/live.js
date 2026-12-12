@@ -27,7 +27,10 @@ function attach(server) {
   server.on('upgrade', async (req, socket, head) => {
     try {
       const host = String(req.headers.host || '').split(':')[0];
-      if (new URL(req.url, 'http://x').pathname !== '/live' || host !== config.adminHost) return reject(socket, 404, 'Not Found');
+      const url = new URL(req.url, 'http://x');
+      // boards edited together (269): the site's own socket, with its own checks (src/admin/boards-live.js)
+      if (url.pathname === '/site/boards/live' && host === config.adminHost) return await require('./boards-live').upgrade(req, socket, head, url);
+      if (url.pathname !== '/live' || host !== config.adminHost) return reject(socket, 404, 'Not Found');
       if (req.headers.origin !== adminOrigin(req)) return reject(socket, 403, 'Forbidden');
       const user = await userFromRequest(req);
       if (!user || !user.cms) return reject(socket, 401, 'Unauthorized');   // site-only accounts (220) have no live connection
@@ -52,6 +55,7 @@ function attach(server) {
 // On shutdown (pm2 reload): tell browsers to reconnect (1012 = service restart) instead of waiting for a timeout.
 async function close() {
   await collab.flush().catch(() => {});  // working copies to Postgres first
+  await require('./boards-live').live.flushAll().catch(() => {});   // boards being edited together (269)
   for (const c of clients) c.ws.close(1012, 'restart');
 }
 

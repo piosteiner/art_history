@@ -13,6 +13,8 @@ export interface BoardEntry {
   /** when it was, in years (1889.4; negative = BCE) — timelines place cards by it */
   start?: number | null;
   end?: number | null;
+  /** a timeline row it belongs in ("Avery" for Avery's stops); else its kind */
+  lane?: string | null;
 }
 export interface RelatedEntry {
   label: string;
@@ -57,6 +59,13 @@ export interface BoardDoc {
   grid?: { show: boolean; snap: boolean };
 }
 export type Theme = 'light' | 'dark';
+export interface Peer { id: string; name: string; color: string }
+export type LiveStatus = 'connecting' | 'live' | 'offline' | 'closed';
+export interface LiveOptions {
+  /** the site's WebSocket address for this board (its server runs board-live.js) */
+  url: string;
+  onStatus?(status: LiveStatus, peers: Peer[]): void;
+}
 
 export interface MountOptions {
   doc?: BoardDoc | null;
@@ -67,6 +76,8 @@ export interface MountOptions {
   strings?: Record<string, unknown>;
   /** the file name of exports, without extension */
   name?: string;
+  /** editing together; while live, the server saves the board — the site's own saving should rest */
+  live?: LiveOptions;
 }
 export interface BoardHandle {
   getDoc(): BoardDoc;

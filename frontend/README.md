@@ -326,6 +326,14 @@ the list keeps the slugs `/v1/relations/<plural>` lets through, the text search 
   their own `links` (owner → next owner, family ties). `links()` = the relationships among cards ("Connect the cards"),
   one per relationship type and direction; `dates()` = years for timelines (`datesOf()`: life, making, period, founding …,
   as fractional years from the API's dates).
+- Editing together (269, 2026-12-12): the owner's Share panel makes an **invitation link** (`/boards/join/<code>`,
+  16 characters; "End the link" stops new joins, joined editors stay) and lists the editors (Remove); an editor's bar
+  shows "People" instead of Share (who edits it, "Leave the board"), `/boards` lists "Shared with you to edit". The
+  board opens a WebSocket to the admin host (`boardLiveUrl()` in `api.ts`: `?board=<id>` for owner and editors,
+  `?code=<share code>` for a shared board's viewers, who watch changes arrive): once it has been live the page saves
+  nothing itself — the server keeps and saves the board (status "Live · saved as you go", "N others here"; offline, the
+  changes go out when it reconnects); a page that never gets a connection saves over HTTP as before. Tests:
+  `tests/boards.spec.ts` plays the board's server with `page.routeWebSocket`.
 
 ## A selection into a study set or onto the start map (265, 2026-12-09)
 - A list narrowed by a search or a filter shows a bar above it: "These 41:" · **Show on the start map →** (the

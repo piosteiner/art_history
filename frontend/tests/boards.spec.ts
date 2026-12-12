@@ -4,8 +4,9 @@
 import type { Page, Route } from '@playwright/test';
 import { expect, test } from './fixtures';
 
-interface FakeBoard { id: string; title: string; doc: { v: 1; nodes: { type: string; data: Record<string, unknown> }[]; edges: unknown[] }; version: number; visibility: 'private' | 'link' | 'public'; share_code: string | null }
+interface FakeBoard { edit_code?: string | null; editors?: { id: string; name: string; added_at: string }[]; id: string; title: string; doc: { v: 1; nodes: { type: string; data: Record<string, unknown> }[]; edges: unknown[] }; version: number; visibility: 'private' | 'link' | 'public'; share_code: string | null }
 const CODE = 'BoArD0123456';
+const INVITE = 'InViTe0123456789';
 
 async function account(page: Page, { login = true, clash = false } = {}) {
   const boards: FakeBoard[] = [];
@@ -22,6 +23,13 @@ async function account(page: Page, { login = true, clash = false } = {}) {
     if (req.method() === 'OPTIONS') return route.fulfill({ status: 204, headers: { 'access-control-allow-origin': new URL(page.url()).origin, 'access-control-allow-credentials': 'true' } });
     const path = new URL(req.url()).pathname.replace(/^\/site/, '');
     const form = new URLSearchParams(req.postData() ?? '');
+    if (path.startsWith('/shared/boards/join/')) {
+      if (path.split('/')[4] !== INVITE) return json(route, { error: 'not_found' }, 404);
+      if (!login) return json(route, { error: 'not_logged_in' }, 401);
+      const theirs = boards.find((x) => x.id === '90');
+      if (req.method() === 'POST') { if (!theirs) boards.push({ ...others, editors: [{ id: '7', name: 'Tester', added_at: '2026-12-12T10:00:00Z' }] }); return json(route, { id: '90' }); }
+      return json(route, { board: { title: others.title, owner: 'Hanna', node_count: 1, id: theirs ? '90' : undefined }, role: theirs ? 'editor' : null });
+    }
     if (path.startsWith('/shared/boards/')) {
       const code = path.split('/')[3];
       if (code !== CODE) return json(route, { error: 'not_found' }, 404);
@@ -35,18 +43,23 @@ async function account(page: Page, { login = true, clash = false } = {}) {
     }
     if (!login) return json(route, { error: 'not_logged_in' }, 401);
     if (path === '/me') return json(route, { username: 'tester', role: 'member', cms: false, public_name: 'Tester' });
-    if (path === '/boards' && req.method() === 'GET') return json(route, { boards: boards.map(meta) });
+    if (path === '/boards' && req.method() === 'GET') return json(route, { boards: boards.filter((x) => x.id !== '90').map(meta),
+      editing: boards.filter((x) => x.id === '90').map((x) => ({ id: x.id, title: x.title, node_count: x.doc.nodes.length, updated_at: '2026-12-11T10:00:00Z', owner: 'Hanna' })) });
     if (path === '/boards' && req.method() === 'POST') {
       const b: FakeBoard = { id: String(next++), title: form.get('title')!, doc: { v: 1, nodes: [], edges: [] }, version: 1, visibility: 'private', share_code: null };
       boards.push(b);
       return json(route, { board: { ...meta(b), doc: b.doc, version: 1 } }, 201);
     }
-    const m = /^\/boards\/(\d+)(\/share|\/delete|\/copy)?$/.exec(path);
+    const m = /^\/boards\/(\d+)(\/share|\/delete|\/copy|\/invite|\/editors|\/leave)?$/.exec(path);
     const b = m ? boards.find((x) => x.id === m[1]) : undefined;
     if (!m || !b) return json(route, { error: 'not_found' }, 404);
+    if (m[2] === '/invite') { b.edit_code = form.get('on') === '1' ? INVITE : null; return json(route, { edit_code: b.edit_code }); }
+    if (m[2] === '/editors') return json(route, { owner: b.id === '90' ? 'Hanna' : 'Tester', editors: b.editors ?? [] });
+    if (m[2] === '/leave') { boards.splice(boards.indexOf(b), 1); return route.fulfill({ status: 204, headers: { 'access-control-allow-origin': new URL(page.url()).origin, 'access-control-allow-credentials': 'true' } }); }
     if (m[2] === '/share') { b.visibility = form.get('visibility') as FakeBoard['visibility']; b.share_code = b.visibility === 'private' ? null : CODE; return json(route, { visibility: b.visibility, share_code: b.share_code }); }
     if (m[2] === '/delete') { boards.splice(boards.indexOf(b), 1); return route.fulfill({ status: 204, headers: { 'access-control-allow-origin': new URL(page.url()).origin, 'access-control-allow-credentials': 'true' } }); }
-    if (req.method() === 'GET') return json(route, { board: { ...meta(b), doc: b.doc, version: b.version } });
+    if (req.method() === 'GET') return json(route, { board: { ...meta(b), doc: b.doc, version: b.version, role: b.id === '90' ? 'editor' : 'owner',
+      edit_code: b.id === '90' ? null : b.edit_code ?? null, owner: b.id === '90' ? 'Hanna' : 'Tester' } });
     if (form.has('title')) b.title = form.get('title')!;
     if (form.has('doc')) {
       if (conflict) { conflict = false; b.version += 5; return json(route, { error: 'changed_elsewhere', board: { version: b.version, updated_at: '2026-12-11T11:00:00Z' } }, 409); }
@@ -218,5 +231,49 @@ test('step 2: a family as a tree — the same generation beside, children below,
   // the son below his parents, his uncle beside his father
   const y = async (name: string) => (await page.locator('.pb-entry', { hasText: name }).first().boundingBox())!.y;
   expect(await y('Vincent Willem')).toBeGreaterThan(await y('Theo van Gogh') + 50);
-  expect(Math.abs(await y('Johanna') - await y('Theo van Gogh'))).toBeLessThan(5);
+  // (polled: the view may still be gliding to fit the new cards between two measurements)
+  await expect.poll(async () => Math.abs(await y('Johanna') - await y('Theo van Gogh'))).toBeLessThan(5);
+});
+
+test('editing together: an invitation link made, accepted by another account, the board live with the others', async ({ page }) => {
+  const { boards, saves } = await account(page);
+  // the board's server, played here: the board as it is, someone else here, their note arriving
+  const sockets: string[] = [];
+  await page.routeWebSocket(/^ws:\/\/admin\.test\/site\/boards\/live/, (ws) => {
+    sockets.push(ws.url());
+    const you = { id: 'u7', name: 'Tester', color: '#2a6' };
+    const hanna = { id: 'u3', name: 'Hanna', color: '#a26' };
+    ws.send(JSON.stringify({ t: 'init', doc: boards.find((x) => x.id === '90')?.doc ?? { nodes: [], edges: [] }, canEdit: true, you, peers: [you, hanna] }));
+    setTimeout(() => ws.send(JSON.stringify({ t: 'ops', from: 'u3', seq: 1, ops: [{ k: 'n', id: 'h1', v: { id: 'h1', type: 'note', position: { x: 300, y: 0 }, width: 200, height: 200, data: { text: 'From Hanna', color: 'pink' } } }] })), 300);
+  });
+  // the owner's side: an invitation link in the Share panel
+  await page.goto('/boards');
+  await page.getByLabel('Name of a new board').fill('Arles together');
+  await page.getByRole('button', { name: 'Create' }).click();
+  await expect(page).toHaveURL(/\/boards\/1$/);
+  await page.getByRole('button', { name: /^Share/ }).click();
+  await page.getByRole('button', { name: 'Make an invitation link' }).click();
+  await expect(page.locator('.board-invite-url')).toHaveValue(/\/boards\/join\/InViTe0123456789$/);
+  await expect(page.locator('.board-together')).toContainText('Nobody else edits it yet.');
+  await page.getByRole('button', { name: 'End the link' }).click();
+  await page.locator('dialog.site-dialog[open] .site-dialog-ok').click();
+  await expect(page.getByRole('button', { name: 'Make an invitation link' })).toBeVisible();
+  // the other account opens the invitation and joins
+  await page.goto(`/boards/join/${INVITE}`);
+  await expect(page.locator('h1')).toHaveText('Edit “Arles 1888” together?');
+  await page.getByRole('button', { name: 'Join the board' }).click();
+  await expect(page).toHaveURL(/\/boards\/90$/);
+  await expect.poll(() => sockets.at(-1)).toContain('board=90');
+  await expect(page.locator('.board-status')).toHaveText(/Live/);
+  await expect(page.locator('.board-peers')).toHaveText('1 other here');
+  await expect(page.locator('.pb-root')).toContainText('From Hanna');
+  await expect(page.getByRole('button', { name: 'People' })).toBeVisible();
+  // live: nothing saved by the page itself
+  expect(saves).toHaveLength(0);
+  // listed under "Shared with you", left from there
+  await page.goto('/boards');
+  await expect(page.locator('.boards-editing')).toContainText('Arles 1888');
+  await page.getByRole('button', { name: 'Leave' }).click();
+  await page.locator('dialog.site-dialog[open] .site-dialog-ok').click();
+  await expect(page.locator('.boards-editing')).toHaveCount(0);
 });

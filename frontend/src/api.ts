@@ -396,7 +396,7 @@ export const deleteMyView = (id: string) => account<null>(`/views/${id}/delete`,
 export const copyOwnSet = (id: string) => account<{ set: { id: string; name: string } }>(`/sets/${id}/copy`, form({})).then((r) => r?.set ?? null);
 // an account's boards (backend 268, routes/site-boards.js): the piogino-board doc as JSON, saved whole with its version
 export interface BoardMeta { id: string; title: string; node_count: number; visibility: 'private' | 'link' | 'public'; share_code: string | null; created_at: string; updated_at: string }
-export interface BoardFull extends BoardMeta { doc: unknown; version: number }
+export interface BoardFull extends BoardMeta { doc: unknown; version: number; role?: 'owner' | 'editor'; edit_code?: string | null; owner?: string | null }
 export interface SharedBoard { id?: string; title: string; owner: string | null; doc: unknown; node_count: number; updated_at: string; mine: boolean }
 export interface PublicBoard { title: string; owner: string | null; node_count: number; updated_at: string; share_code: string }
 export const getBoards = () => account<{ boards: BoardMeta[] }>('/boards').then((r) => r?.boards ?? null);
@@ -415,6 +415,18 @@ export const deleteBoard = (id: string) => account<null>(`/boards/${id}/delete`,
 export const getSharedBoard = (code: string) => account<{ board: SharedBoard }>(`/shared/boards/${code}`).then((r) => r?.board ?? null);
 export const getPublicBoards = () => account<{ boards: PublicBoard[] }>('/shared/boards').then((r) => r?.boards ?? []);
 export const copySharedBoard = (code: string) => account<{ board: BoardFull }>(`/shared/boards/${code}/copy`, form({})).then((r) => r?.board ?? null);
+// editing together (backend 269): an invitation link makes editors; live changes over a WebSocket on the admin host
+export interface BoardEditing { id: string; title: string; node_count: number; updated_at: string; owner: string | null }
+export interface BoardEditors { owner: string | null; editors: { id: string; name: string; added_at: string }[] }
+export const getBoardLists = () => account<{ boards: BoardMeta[]; editing: BoardEditing[] }>('/boards');
+export const inviteBoard = (id: string, on: boolean) => account<{ edit_code: string | null }>(`/boards/${id}/invite`, form({ on: on ? '1' : '0' }));
+export const getBoardEditors = (id: string) => account<BoardEditors>(`/boards/${id}/editors`);
+export const removeBoardEditor = (id: string, uid: string) => account<null>(`/boards/${id}/editors/${uid}/remove`, form({}));
+export const leaveBoard = (id: string) => account<null>(`/boards/${id}/leave`, form({}));
+export const getBoardInvite = (code: string) => account<{ board: { title: string; owner: string | null; node_count: number; id?: string }; role: 'owner' | 'editor' | null }>(`/shared/boards/join/${code}`);
+export const joinBoard = (code: string) => account<{ id: string }>(`/shared/boards/join/${code}`, form({}));
+/** the board's live address: ?board=<id> (owner, editors) or ?code=<share code> (anyone, to watch) */
+export const boardLiveUrl = (q: string) => (ADMIN ? `${ADMIN.replace(/^http/, 'ws')}/site/boards/live?${q}` : null);
 /** Whether "Create an account" is offered (asked only where an account is the point: /sets, /account). */
 export const getSignup = () => account<{ open: boolean; url: string }>('/signup');
 /** The admin host's sign-up form, back to `next` (an address of this site) afterwards. */
