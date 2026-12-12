@@ -129,10 +129,26 @@ async function familyGroup(type: EntityType, slug: string): Promise<RelatedGroup
     direction: 'both', row: p.generation, order: i, link: false,
     entry: { ref: p.id, type: p.type, title: p.name, subtitle: [p.born, p.died].some(Boolean) ? `${p.born ?? '?'} – ${p.died ?? ''}` : p.active, url: url(p.type, p.slug) },
   }));
-  // child_of goes from the child to the parent: drawn parent → child, as a family tree reads
-  const links: RelatedLink[] = (t?.links ?? []).map((l) => (l.type === 'child_of'
-    ? { from: l.to, to: l.from, label: '', arrow: false }
-    : { from: l.from, to: l.to, label: FAMILY_LABEL[l.type], arrow: false, dash: l.type === 'married_to' ? 'solid' : 'dotted' }));
+  // child_of goes from the child to the parent: drawn parent → child, as a family tree reads; a child with two parents
+  // from the middle of their line (`via`), tagged when both ties are of one kind (born outside marriage, adopted)
+  const all = t?.links ?? [];
+  const ups = new Map<string, typeof all>();
+  for (const l of all) if (l.type === 'child_of') { if (!ups.has(l.from)) ups.set(l.from, []); ups.get(l.from)!.push(l); }
+  const links: RelatedLink[] = [];
+  for (const [child, ps] of ups) {
+    if (ps.length >= 2) {
+      const kinds = new Set(ps.slice(0, 2).map((l) => l.kinship?.code ?? 'biological'));
+      const k = ps[0].kinship;
+      links.push({ from: child, to: ps[0].to, via: ps[1].to, label: kinds.size === 1 && k && k.code !== 'biological' ? k.tag : '', arrow: false });
+      for (const l of ps.slice(2)) links.push({ from: l.to, to: child, label: l.kinship && l.kinship.code !== 'biological' ? l.kinship.tag : '', arrow: false });
+    } else links.push({ from: ps[0].to, to: child, label: '', arrow: false });
+  }
+  for (const l of all) {
+    if (l.type === 'child_of') continue;
+    // a marriage reads "married"; partners, a morganatic marriage … by their kind, drawn as the family tree draws them
+    const kind = l.type === 'married_to' && l.kinship && l.kinship.code !== 'marriage' ? l.kinship.tag : FAMILY_LABEL[l.type];
+    links.push({ from: l.from, to: l.to, label: kind, arrow: false, dash: l.type === 'married_to' ? (l.kinship?.line ?? 'solid') as RelatedLink['dash'] : 'dotted' });
+  }
   return { label: 'Family tree', items, layout: 'rows', links, note: 'Parents above, children below, the same generation beside.' };
 }
 
@@ -199,7 +215,7 @@ export const artHistoryAdapter: BoardAdapter = {
     const on = new Set(refs);
     const got = await details(refs);
     // one line per relationship: keyed by its type and its ends in their own direction, worded from the outgoing side
-    type Line = RelatedLink & { out: boolean; kind: 'made' | 'own' | 'other' };
+    type Line = RelatedLink & { out: boolean; kind: 'made' | 'own' | 'other'; tag?: string };
     const lines = new Map<string, Line>();
     const put = (key: string, l: RelatedLink, out: boolean, kind: Line['kind'] = 'other') => { const had = lines.get(key); if (!had || (out && !had.out)) lines.set(key, { ...l, out, kind }); };
     for (const [r, d] of got) {
@@ -212,8 +228,19 @@ export const artHistoryAdapter: BoardAdapter = {
         const kind: Line['kind'] = rel.type === 'creator' || rel.type === 'co_creator' ? 'made' : rel.category === 'provenance' ? 'own' : 'other';
         if (rel.direction === 'mutual') { const [a, b] = r < o ? [r, o] : [o, r]; put(`${rel.type}|${a}|${b}`, { from: r, to: o, label: rel.label, arrow: false }, true, kind); continue; }
         const [from, to] = rel.direction === 'incoming' ? [o, r] : [r, o];
-        put(`${rel.type}|${from}|${to}`, { from, to, label: rel.label }, rel.direction !== 'incoming', kind);
+        const tag = rel.type === 'child_of' && rel.kinship && rel.kinship.code !== 'biological' ? rel.kinship.tag : rel.type === 'child_of' ? '' : undefined;
+        put(`${rel.type}|${from}|${to}`, { from, to, label: rel.label, ...(tag !== undefined ? { tag } : {}) } as RelatedLink, rel.direction !== 'incoming', kind);
       }
+    }
+    // a child with both parents here: one line from the middle of their line (`via`) instead of one to each
+    const parentLines = new Map<string, Line[]>();
+    for (const [k, l] of lines) if (k.startsWith('child_of|')) { if (!parentLines.has(l.from)) parentLines.set(l.from, []); parentLines.get(l.from)!.push(l); }
+    for (const [child, ps] of parentLines) {
+      if (ps.length < 2) continue;
+      const [p1, p2] = ps;
+      for (const [k, l] of lines) if (l === p1 || l === p2) lines.delete(k);
+      const same = p1.tag !== undefined && p1.tag === p2.tag;
+      lines.set(`child_of|${child}|${p1.to}+${p2.to}`, { from: child, to: p1.to, via: p2.to, label: same ? p1.tag! : '', arrow: false, out: true, kind: 'other' });
     }
     // one line between two cards (lines on top of each other show one label only): its makers' line first, the rest
     // of its words after it; an artist owning their own work (a provenance beginning with them) goes unsaid
@@ -224,7 +251,7 @@ export const artHistoryAdapter: BoardAdapter = {
       const keep = made.length ? [made.find((l) => l.out) ?? made[0], ...list.filter((l) => l.kind === 'other')] : list;
       const first = keep[0];
       const words = [...new Set(keep.map((l) => l.label).filter(Boolean))];
-      const { out: _o, kind: _k, ...line } = first;
+      const { out: _o, kind: _k, tag: _t, ...line } = first;
       return { ...line, label: words.join(' · ') };
     });
   },

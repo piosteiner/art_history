@@ -4,6 +4,16 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Boards: a child's line from its parents' line; partners named as partners (frontend, piogino-shared/board)
+- **What:** a line may end in the middle of the line between two cards (`via`, piogino-shared/board `edges.tsx`): a
+  child with both parents on the board gets one line rising into their line instead of one to each (family tree
+  from "Add related…" and "Connect the cards", which also replaces the child's two plain lines); one parent on the
+  board = a line to that one. A couple's line says what the tie is ("partners", "morganatic", …) and is drawn like the
+  family tree draws it (dashed for partners); a child's line carries a tie both parents share ("born outside
+  marriage"). Board build vendored again (`frontend/src/vendor/piogino-board/`).
+- **Why:** owner 2026-12-12 (Hector Hodler's board: lines to each parent, "married" for partners).
+- **Revert:** previous adapter and vendored build; piogino-shared commit "board: a line can end in the middle…".
+
 ### Family tree: one tag for a tie both parents share, kept inside the box (frontend)
 - **What:** a child's box showed a tag per parent link ("born outside marriage" twice for Hector Hodler, wrapped and
   cut off by the box); now a kind of tie once when all parent links share it, else named after the parent (tooltip),

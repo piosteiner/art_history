@@ -26,7 +26,8 @@ export interface RelatedEntry {
   /** false: no line to the card asked */
   link?: boolean;
 }
-export interface RelatedLink { from: string; to: string; label?: string; arrow?: boolean; dash?: 'solid' | 'dashed' | 'dotted' }
+/** `via`: a second entry — the line runs from `from` to the middle of the line between `to` and `via` (a child to its two parents) */
+export interface RelatedLink { from: string; to: string; label?: string; arrow?: boolean; dash?: 'solid' | 'dashed' | 'dotted'; via?: string }
 export interface RelatedGroup {
   label: string;
   items: RelatedEntry[];

@@ -226,7 +226,7 @@ test('step 2: a provenance as a chain, the cards connected, a timeline arranged 
 });
 
 test('step 2: a family as a tree — the same generation beside, children below, ties as plain lines', async ({ page }) => {
-  await account(page);
+  const { saves } = await account(page);
   await page.goto('/boards');
   await page.getByLabel('Name of a new board').fill('Theo');
   await page.getByRole('button', { name: 'Create' }).click();
@@ -245,6 +245,12 @@ test('step 2: a family as a tree — the same generation beside, children below,
   await drawer.getByRole('button', { name: 'Cancel' }).click();
   await expect(page.locator('.pb-entry')).toHaveCount(4);
   await expect(page.locator('.pb-line-label', { hasText: 'married' })).toHaveCount(1);
+  // their son: one line, from the middle of his parents' line (not one to each of them)
+  await expect.poll(() => {
+    const doc = saves.at(-1) as { edges?: { data?: { via?: string } }[] } | undefined;
+    return (doc?.edges ?? []).filter((e) => e.data?.via).length;
+  }).toBe(1);
+  if (process.env.BOARD_SHOT) { await page.waitForTimeout(800); await page.screenshot({ path: process.env.BOARD_SHOT }); }
   // the son below his parents, his uncle beside his father
   const y = async (name: string) => (await page.locator('.pb-entry', { hasText: name }).first().boundingBox())!.y;
   expect(await y('Vincent Willem')).toBeGreaterThan(await y('Theo van Gogh') + 50);
