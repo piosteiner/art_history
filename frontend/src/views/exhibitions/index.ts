@@ -42,7 +42,7 @@ const KIND_LABEL: Record<Item['kind'], string> = { work: 'a work', text: 'a text
 const shareUrl = (code: string) => `${location.origin}/exhibitions/s/${code}`;
 const PLURAL: Partial<Record<EntityType, string>> = { artwork: 'artworks' };
 /** a touch screen: the 3D view's hints speak of the stick and taps */
-const TOUCH = typeof navigator !== 'undefined' && navigator.maxTouchPoints > 0;
+const TOUCH = typeof window !== 'undefined' && !!window.matchMedia?.('(pointer: coarse)').matches;
 
 export function exhibitionsPage(main: HTMLElement, route: ExhibitionsRoute): () => void {
   const cleanups: (() => void)[] = [];

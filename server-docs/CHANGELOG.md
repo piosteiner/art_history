@@ -4,6 +4,11 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Exhibition planner: the walking stick and Jump button only on touch (frontend only)
+- **What:** the 3D view's touch pad shows when the main pointer is a finger (`pointer: coarse`) or after a touch; a mouse click hides it again. The hint text follows the same rule.
+- **Why:** owner — on a PC the stick and Jump showed (`maxTouchPoints > 0` on many Windows PCs and touch laptops).
+- **Revert:** `git revert` the commit.
+
 ### Site test: the start map's events in a time window retried until the window is applied (frontend tests only)
 - **What:** `tests/site.spec.ts` "explore: an events layer…" types the window and submits it inside `expect().toPass()`.
 - **Why:** the Pages build of 7618c9b6 failed on it (the window not taken on the slower runner, twice); it passes locally — the page could still be filling in its own years.

@@ -689,7 +689,8 @@ test('3D: walls in front lowered, measuring, a link to a view, walking on a touc
   await page.mouse.click(c.x + c.width * 0.6, c.y + c.height * 0.5);
   await expect.poll(async () => Number(await page.locator('.xp-hint').getAttribute('data-measured') ?? 0)).toBeGreaterThan(0.2);
   await page.getByRole('button', { name: 'Measure' }).click();
-  // a touch screen: the stick appears; pushing it up walks forward
+  // with a mouse (a PC, owner 2026-12-12) no stick; a touch: the stick appears; pushing it up walks forward
+  await expect(host.locator('.xp-joy')).toBeHidden();
   await host.locator('canvas').dispatchEvent('pointerdown', { pointerId: 5, pointerType: 'touch', clientX: c.x + 20, clientY: c.y + 20, button: 0, buttons: 1 });
   await host.locator('canvas').dispatchEvent('pointerup', { pointerId: 5, pointerType: 'touch', clientX: c.x + 20, clientY: c.y + 20, button: 0 });
   const stick = host.locator('.xp-joy');

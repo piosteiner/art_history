@@ -804,13 +804,19 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   }
   // ---- touch (owner 2026-12-12: phones and tablets): a stick to walk with, a jump button; a tap on the floor walks
   // there (a double click with a mouse), dragging looks around
-  const touchy = typeof window !== 'undefined' && (navigator.maxTouchPoints > 0 || window.matchMedia?.('(pointer: coarse)').matches);
+  // (owner 2026-12-12: not on a PC) — shown when the main pointer is a finger, else from the first touch on; a mouse
+  // hides it again (touch laptops: maxTouchPoints > 0 even while the mouse is used)
+  let touchy = typeof window !== 'undefined' && !!window.matchMedia?.('(pointer: coarse)').matches;
   const joy = { on: false, x: 0, y: 0, id: -1 };
   const pad = document.createElement('div'); pad.className = 'xp-touchpad'; pad.hidden = true;
   pad.innerHTML = '<div class="xp-joy" aria-label="Walk: drag the stick" role="application"><div class="xp-joy-knob"></div></div><button type="button" class="xp-jump">Jump</button>';
   host.appendChild(pad);
+  host.addEventListener('pointerdown', (e) => {
+    const t = e.pointerType === 'touch' || e.pointerType === 'pen' ? true : e.pointerType === 'mouse' ? false : touchy;
+    if (t !== touchy) { touchy = t; showPad(); }
+  }, true);
   const stick = pad.querySelector<HTMLElement>('.xp-joy')!; const knob = pad.querySelector<HTMLElement>('.xp-joy-knob')!;
-  const showPad = () => { pad.hidden = !(touchy || host.dataset.touch === '1') || mode !== 'walk' || !!touring; };
+  const showPad = () => { host.dataset.touch = touchy ? '1' : ''; pad.hidden = !touchy || mode !== 'walk' || !!touring; };
   const joyMove = (e: PointerEvent) => {
     const r = stick.getBoundingClientRect(); const R = r.width / 2;
     let dx = e.clientX - (r.left + R); let dy = e.clientY - (r.top + R); const d = Math.hypot(dx, dy);
@@ -939,7 +945,6 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   let down: { x: number; y: number; id: string | null; plane?: THREE.Plane; moved: boolean; lx: number; ly: number; touch: boolean } | null = null;
   const onDown = (e: PointerEvent) => {
     renderer.domElement.focus();
-    if (e.pointerType === 'touch' && host.dataset.touch !== '1') { host.dataset.touch = '1'; showPad(); }
     if (touring) { stopTour(); return; }
     const touch = e.pointerType === 'touch';
     if (e.button !== 0) { down = { x: e.clientX, y: e.clientY, id: null, moved: true, lx: e.clientX, ly: e.clientY, touch }; capture(renderer.domElement, e.pointerId); return; }   // other buttons only look
