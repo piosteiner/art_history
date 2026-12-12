@@ -4,6 +4,13 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Board timelines fit their dates (frontend, piogino-shared/board 4357364)
+- **What:** a timeline's years now pad by 4 % of the cards' span (months when it is under two years) instead of a whole
+  year; Arrange takes the cards' span when the frame's years are far wider, scales for the busiest row (≥ 30 px a day
+  under a year), and gives each row its own height (`laneHeights`). Same build vendored in Adenai and the grimoire.
+- **Why:** Adenai's NPC timeline (a few months of in-game dates) came out 1,600 × 21,780 px over four years.
+- **Revert:** copy the previous build (git history of `frontend/src/vendor/piogino-board/`).
+
 ### Boards edited together, live (migration 269, nginx, frontend, piogino-shared/board)
 - **What:** a board's owner makes an invitation link (`account_boards.edit_code`, 16 characters); a logged-in account
   that accepts it becomes an editor (`account_board_editors`: open, change, rename, copy — sharing, the invitation, the
