@@ -550,3 +550,19 @@ export function previewImg(url: string | null | undefined, slug: string | null, 
   // data-full / data-own: the hover preview shows it larger like any other (hoverimage.ts)
   return own ? html`<img class="${cls ? `${cls} own-image` : 'own-image'}" src="${own}" alt="" loading="lazy" title="your reference image (private)" data-full="${ownThumbs[slug!]}" data-own="1">` : null;
 }
+
+/** A text field as wide as what is in it (a board's or an exhibition's name, owner 2026-12-12: "not shown fully even
+ *  when there would be enough space"): measured in its own font, kept within the CSS's min/max width. */
+export function autoWidth(input: HTMLInputElement) {
+  const g = document.createElement('canvas').getContext('2d');
+  const fit = () => {
+    if (!g) return;
+    const cs = getComputedStyle(input);
+    g.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+    const extra = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight) + parseFloat(cs.borderLeftWidth) + parseFloat(cs.borderRightWidth);
+    input.style.width = `${Math.ceil(g.measureText(input.value || input.placeholder).width + extra + 8)}px`;
+  };
+  input.addEventListener('input', fit);
+  input.addEventListener('change', fit);
+  fit(); void document.fonts?.ready.then(fit);   // again once the web font is in
+}

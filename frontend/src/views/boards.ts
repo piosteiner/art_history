@@ -18,7 +18,7 @@ import { artHistoryAdapter } from '../board-adapter';
 import { boardEntries, toExhibition, toSet } from '../connect';
 import { ask } from '../dialog';
 import { day, plural } from '../format';
-import { html, render } from '../html';
+import { autoWidth, html, render } from '../html';
 import { isDark, THEME_EVENT } from '../theme';
 import { loggedOutPage } from './account';
 
@@ -270,6 +270,7 @@ function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
 
     // the name
     const titleInput = main.querySelector<HTMLInputElement>('.board-title')!;
+    autoWidth(titleInput);
     titleInput.addEventListener('change', () => {
       const t = titleInput.value.trim();
       if (!t) { titleInput.value = b.title; return; }

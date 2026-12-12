@@ -470,7 +470,21 @@ export function eraseWall(p: Plan, id: string): void {
 }
 
 // ---- hanging a whole list of works -----------------------------------------------------------------------------------
-export interface ToHang { entry: PlanEntry; size: { w: number; h: number; d: number; guessed?: boolean }; standing: boolean }
+export interface ToHang {
+  entry: PlanEntry; size: { w: number; h: number; d: number; guessed?: boolean }; standing: boolean;
+  /** not an artwork (a person, an institution, an event …): a panel about it — its picture, name and a few lines */
+  panel?: { title: string; text: string };
+}
+/** a panel about an entry that is not an artwork (owner 2026-12-12: people, institutions, events in an exhibition) */
+export const PANEL_SIZE = { w: 0.8, h: 1.1, d: 0.01 };
+/** the panel's lines: what the entry is, then the start of its text, cut at a sentence */
+export function panelText(subtitle: string | null | undefined, excerpt: string | null | undefined): string {
+  let ex = (excerpt ?? '').replace(/\s+/g, ' ').trim();
+  if (ex.length > 420) { const cut = ex.slice(0, 420); const dot = cut.lastIndexOf('. '); ex = dot > 160 ? cut.slice(0, dot + 1) : `${cut.replace(/\s+\S*$/, '')} …`; }
+  return [subtitle?.trim(), ex].filter(Boolean).join('\n\n');
+}
+/** the entries' panels in the plan (texts with an entry), in the order they were added */
+export const panelsOf = (p: Plan) => p.items.filter((x): x is WallItem => x.kind === 'text' && !!x.entry);
 /** Works hung along the walls in the route's order of rooms, room by room and wall by wall, each at its real size with
  *  its default frame, centred at 1.55 m; around doors, windows and what hangs already, the plan's space between works
  *  at least, spread evenly over each free stretch. Sculptures and works too large for any wall come back in `left`. */
@@ -479,7 +493,7 @@ export function hangAll(p: Plan, works: ToHang[]): { items: WallItem[]; left: { 
   const left: { entry: PlanEntry; why: string }[] = [];
   const queue = works.filter((x) => (x.standing ? (left.push({ entry: x.entry, why: 'stands on the floor — put it on a plinth' }), false) : true))
     .map((x) => {
-      const sens = x.entry.sens ?? 'medium'; const frame = defaultFrame(sens);
+      const sens = x.entry.sens ?? 'medium'; const frame: Frame = x.panel ? { style: 'none', w: 0 } : defaultFrame(sens);
       const add = 2 * (frame.w + (frame.mat ?? 0));
       return { ...x, sens, frame, ow: x.size.w + add, oh: x.size.h + add };
     });
@@ -518,7 +532,8 @@ export function hangAll(p: Plan, works: ToHang[]): { items: WallItem[]; left: { 
       const space = even >= gap ? even : gap;
       let u = a + (even >= gap ? even : (spare - (here.length - 1) * gap) / 2);
       for (const x of here) {
-        items.push({ id: uid(), kind: 'work', wall: w.id, side, at: u + x.ow / 2, y: Math.max(CENTRE_HEIGHT, x.oh / 2 + 0.3), w: x.size.w, h: x.size.h,
+        if (x.panel) items.push({ id: uid(), kind: 'text', wall: w.id, side, at: u + x.ow / 2, y: Math.max(CENTRE_HEIGHT, x.oh / 2 + 0.3), w: x.size.w, h: x.size.h, entry: x.entry, title: x.panel.title, text: x.panel.text });
+        else items.push({ id: uid(), kind: 'work', wall: w.id, side, at: u + x.ow / 2, y: Math.max(CENTRE_HEIGHT, x.oh / 2 + 0.3), w: x.size.w, h: x.size.h,
           entry: x.entry, spot: true, frame: x.frame, sens: x.sens, ...(x.size.guessed ? { guessed: true } : {}) });
         u += x.ow + space;
       }

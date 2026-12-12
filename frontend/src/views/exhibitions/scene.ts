@@ -110,37 +110,55 @@ function wallMatrix(w: Wall, off: number): THREE.Matrix4 {
     .setPosition(w.a.x + f.nx * off, 0, w.a.y + f.ny * off);
 }
 
-/** a panel of text (a room text or a label) drawn onto a canvas */
-function textTexture(it: WallItem): THREE.CanvasTexture {
+/** a panel of text (a room text or a label) drawn onto a canvas; a panel about an entry (a person, an institution, an
+ *  event …) shows its picture above the text once it has loaded (`onLoad`: draw again) */
+function textTexture(it: WallItem, onLoad?: () => void): THREE.CanvasTexture {
   // pixels per metre: 5,000 (a label 20 cm wide = 1,000 px, sharp from a step away), the longer side at most 2,048
   const ppm = Math.min(5000, 2048 / Math.max(it.w, it.h));
   const c = document.createElement('canvas');
   c.width = Math.max(64, Math.round(it.w * ppm)); c.height = Math.max(64, Math.round(it.h * ppm));
   const g = c.getContext('2d')!;
-  g.fillStyle = it.color ?? '#ffffff'; g.fillRect(0, 0, c.width, c.height);
-  const pad = c.width * 0.06; const small = it.kind === 'label';
-  let y = pad;
-  const lines = (s: string, px: number, weight: string) => {
-    g.font = `${weight} ${px}px Georgia, 'Times New Roman', serif`; g.fillStyle = '#1d1d1f'; g.textBaseline = 'top';
-    for (const para of s.split('\n')) {
-      let line = '';
-      for (const word of para.split(/\s+/)) {
-        const t = line ? `${line} ${word}` : word;
-        if (g.measureText(t).width > c.width - 2 * pad && line) { g.fillText(line, pad, y); y += px * 1.3; line = word; } else line = t;
-      }
-      g.fillText(line, pad, y); y += px * 1.3;
-    }
-  };
-  const base = c.width / (small ? 16 : 24);
-  if (it.title) { lines(it.title, base * (small ? 1.1 : 1.7), '600'); y += base * 0.5; }
-  if (it.text) lines(it.text, base, '400');
-  if (it.draft) {
-    // a text written from the records and not yet checked: marked as a draft in the corner
-    const px = base * 0.8; g.font = `700 ${px}px system-ui, sans-serif`; const label = 'DRAFT';
-    const tw = g.measureText(label).width + px; g.fillStyle = '#c0392b'; g.fillRect(c.width - tw - pad / 2, pad / 3, tw, px * 1.5);
-    g.fillStyle = '#ffffff'; g.textBaseline = 'middle'; g.fillText(label, c.width - tw - pad / 2 + px / 2, pad / 3 + px * 0.78);
-  }
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 16;   // three.js keeps to what the GPU allows
+  const draw = (img: HTMLImageElement | null) => {
+    g.fillStyle = it.color ?? '#ffffff'; g.fillRect(0, 0, c.width, c.height);
+    const pad = c.width * 0.06; const small = it.kind === 'label';
+    let y = pad;
+    if (it.entry?.image) {
+      // the picture's place: the upper part (at most 45 % of the panel), the picture fitted into it, centred
+      const boxW = c.width - 2 * pad; const boxH = c.height * 0.45;
+      if (img && img.naturalWidth) {
+        const k = Math.min(boxW / img.naturalWidth, boxH / img.naturalHeight); const iw = img.naturalWidth * k; const ih = img.naturalHeight * k;
+        g.drawImage(img, pad + (boxW - iw) / 2, y, iw, ih); y += ih + pad * 0.6;
+      } else { g.fillStyle = '#ecebe8'; g.fillRect(pad, y, boxW, boxH); y += boxH + pad * 0.6; }
+    }
+    const lines = (s: string, px: number, weight: string) => {
+      g.font = `${weight} ${px}px Georgia, 'Times New Roman', serif`; g.fillStyle = '#1d1d1f'; g.textBaseline = 'top';
+      for (const para of s.split('\n')) {
+        let line = '';
+        for (const word of para.split(/\s+/)) {
+          const t = line ? `${line} ${word}` : word;
+          if (g.measureText(t).width > c.width - 2 * pad && line) { g.fillText(line, pad, y); y += px * 1.3; line = word; } else line = t;
+        }
+        g.fillText(line, pad, y); y += px * 1.3;
+      }
+    };
+    const base = c.width / (small ? 16 : 24);
+    if (it.title) { lines(it.title, base * (small ? 1.1 : 1.7), '600'); y += base * 0.5; }
+    if (it.text) lines(it.text, base, '400');
+    if (it.draft) {
+      // a text written from the records and not yet checked: marked as a draft in the corner
+      const px = base * 0.8; g.font = `700 ${px}px system-ui, sans-serif`; const label = 'DRAFT';
+      const tw = g.measureText(label).width + px; g.fillStyle = '#c0392b'; g.fillRect(c.width - tw - pad / 2, pad / 3, tw, px * 1.5);
+      g.fillStyle = '#ffffff'; g.textBaseline = 'middle'; g.fillText(label, c.width - tw - pad / 2 + px / 2, pad / 3 + px * 0.78);
+    }
+    t.needsUpdate = true;
+  };
+  draw(null);
+  if (it.entry?.image) {
+    const img = new Image(); img.crossOrigin = 'anonymous';
+    img.onload = () => { draw(img); onLoad?.(); };
+    img.src = it.entry.image;
+  }
   return t;
 }
 
@@ -465,7 +483,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         g.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color: '#8d8d8d' })));
       }
     } else {
-      const panel = new THREE.Mesh(new THREE.BoxGeometry(it.w, it.h, 0.01), [greyMat, greyMat, greyMat, greyMat, new THREE.MeshStandardMaterial({ map: textTexture(it), roughness: 0.9 }), greyMat]);
+      const panel = new THREE.Mesh(new THREE.BoxGeometry(it.w, it.h, 0.01), [greyMat, greyMat, greyMat, greyMat, new THREE.MeshStandardMaterial({ map: textTexture(it, () => { dirty = true; }), roughness: 0.9 }), greyMat]);
       panel.position.z = 0.005;
       g.add(panel);
     }

@@ -85,6 +85,9 @@ type SavedPlan = {
 };
 const last = (saves: Record<string, unknown>[]) => saves.at(-1) as unknown as SavedPlan | undefined;
 
+/** the planner panel's tabs (owner 2026-12-12) */
+const tabTo = (page: Page, name: string) => page.locator('.xp-ptab', { hasText: name }).click();
+
 test('an exhibition: two rooms from a preset, a window, a wall painted; in 3D a work hung at its real size by walking up to a wall; the light changed', async ({ page }) => {
   test.setTimeout(120000);
   const { saves } = await account(page);
@@ -122,8 +125,9 @@ test('an exhibition: two rooms from a preset, a window, a wall painted; in 3D a 
   await page.getByRole('tab', { name: '3D' }).click();
   await expect(page.locator('.xp-3d-host canvas')).toBeVisible({ timeout: 20000 });
   await page.getByRole('button', { name: 'Walk', exact: true }).click();
-  await page.getByRole('button', { name: '+ Artwork' }).click();
-  await page.locator('.xp-search input').fill('The Starry Night Gogh');
+  await page.getByRole('button', { name: '+ From the database' }).click();
+  await expect(page.locator('.xp-find-q')).toBeFocused();
+  await page.locator('.xp-find-q').fill('The Starry Night Gogh');
   await expect(page.locator('.xp-hit').first()).toContainText('Starry Night', { timeout: 15000 });
   await page.locator('.xp-hit').first().click();
   await expect(page.locator('.xp-hint')).toContainText('Click a wall to hang', { timeout: 15000 });
@@ -149,6 +153,7 @@ test('an exhibition: two rooms from a preset, a window, a wall painted; in 3D a 
   await page.keyboard.press('Escape');
   await page.getByRole('button', { name: 'Look around' }).click();
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/3d.png` });
+  await tabTo(page, 'Rooms');
   await expect(page.locator('.xp-panel')).toContainText('Light');
   await page.locator('.xp-panel input[data-light="hour"]').fill('18');
   await expect.poll(() => last(saves)?.light?.hour).toBe(18);
@@ -198,6 +203,7 @@ test('the curator\'s checks: spacing, too much light, the sun through a window, 
   const { saves } = await account(page, structuredClone(SEED));
   await page.goto('/exhibitions/1');
   await expect(page.locator('.xp-plan-svg .xp-wall')).toHaveCount(4);
+  await tabTo(page, 'Checks');
   const checks = page.locator('.xp-panel .xp-issues');
   await expect(checks).toContainText('“Work 2”: only 20 cm from “Work 1” (the plan asks for 60 cm)');
   await expect(checks).toContainText(/“Work 2”: ≈ \d+ lux on it — it should get at most 50 lux/);
@@ -223,6 +229,7 @@ test('the curator\'s checks: spacing, too much light, the sun through a window, 
   // visitors in front of the works
   await page.keyboard.press('Escape');
   await page.locator('.xp-plan-svg').click({ position: { x: 5, y: 5 } });
+  await tabTo(page, 'Visitors & route');
   await page.getByRole('button', { name: 'Add visitors…' }).first().click();
   await page.locator('dialog.site-dialog[open] input').fill('4');
   await page.locator('dialog.site-dialog[open] .site-dialog-ok').click();
@@ -232,6 +239,7 @@ test('the curator\'s checks: spacing, too much light, the sun through a window, 
   await page.getByLabel('Show the route').check();
   await expect(page.locator('.xp-plan-svg .xp-room')).toHaveText('1 · Hodler');
   // the print-out: floor plan, the north wall's elevation, the checklist with lenders
+  await tabTo(page, 'Works');
   await page.getByRole('button', { name: 'Print or save as PDF' }).click();
   const doc = page.locator('iframe[aria-hidden="true"]');
   await expect(doc).toHaveCount(1);
@@ -269,6 +277,7 @@ test('editing together: the live link brings others\' changes in and sends one\'
   await expect(page.locator('.board-status')).toHaveText('Live · saved as you go');
   await expect(page.locator('.xp-peers')).toContainText('Hanna is here');
   await expect(page.locator('.xp-plan-svg .xp-wall')).toHaveCount(5);   // Hanna's free-standing wall
+  await tabTo(page, 'Rooms');
   await page.locator('.xp-panel button.xp-swatch[data-col="floorColor"][data-val="#3d3d3f"]').click();
   await expect.poll(() => sent.flatMap((m) => m.ops ?? []).find((o) => o.id === 'floorColor')).toEqual({ c: 'set', id: 'floorColor', v: '#3d3d3f' });
   // only what changed went out
@@ -287,6 +296,7 @@ test('too little space for visitors: a corridor and a row of vitrines warned and
   };
   const { saves } = await account(page, seed);
   await page.goto('/exhibitions/1');
+  await tabTo(page, 'Checks');
   const checks = page.locator('.xp-panel .xp-issues');
   await expect(checks.locator('li')).toHaveCount(2);
   await expect(checks).toContainText('Walls 1 and 5: only 1.20 m apart over 6.00 m — the plan asks for 1.80 m for visitors');
@@ -300,12 +310,16 @@ test('too little space for visitors: a corridor and a row of vitrines warned and
   // a busy exhibition: 3 m — then a width of one's own, 70 cm: nothing left to point out
   await page.keyboard.press('Escape');
   await page.locator('.xp-plan-svg').click({ position: { x: 5, y: 5 } });
+  await tabTo(page, 'Visitors & route');
   await page.locator('.xp-panel select[data-passage]').selectOption('busy');
+  await tabTo(page, 'Checks');
   await expect(checks).toContainText('the plan asks for 3.00 m for visitors');
+  await tabTo(page, 'Visitors & route');
   await page.locator('.xp-panel select[data-passage]').selectOption('own');
   const own = page.locator('.xp-panel input[data-num="passage"]');
   await own.fill('0.7'); await own.press('Enter');
   await expect(page.locator('.xp-plan-svg .xp-narrow')).toHaveCount(0);
+  await tabTo(page, 'Checks');
   await expect(page.locator('.xp-panel')).toContainText('Nothing to point out');
   await expect.poll(() => (saves.at(-1) as { passage?: number } | undefined)?.passage).toBe(0.7);
 });
@@ -384,22 +398,80 @@ test('works from a study set: opened from the set, hung along the walls at their
   await page.goto('/exhibitions/1?set=7');
   await expect(page).toHaveURL(/\/exhibitions\/1$/);   // the set's address taken off again
   const panel = page.locator('.xp-panel');
-  await expect(panel.locator('h3', { hasText: 'Works from “Hodler and friends”' })).toBeVisible();
-  await expect(panel).toContainText('2 works, 2 still to hang · 1 other entry (artists, places …) can\'t be hung');
-  await panel.getByRole('button', { name: 'Hang the 2 works along the walls' }).click();
-  await expect(panel.locator('.xp-set-msg')).toHaveText('Hung 2 works.', { timeout: 20000 });
-  await expect(panel.locator('.xp-set-work.xp-hung')).toHaveCount(2);
-  const items = await expect.poll(() => ((saves.at(-1) as { items?: { kind: string; entry?: { ref: string }; w: number; y: number; frame?: unknown }[] } | undefined)?.items ?? []).length).toBe(2).then(() =>
-    (saves.at(-1) as unknown as { items: { kind: string; entry: { ref: string }; w: number; y: number; frame?: unknown; wall: string }[] }).items);
+  await expect(panel.locator('h3', { hasText: 'From “Hodler and friends”' })).toBeVisible();
+  await expect(panel).toContainText('2 works, 1 other entry (as panels) — 3 still to hang');
+  await panel.getByRole('button', { name: 'Hang the 3 entries along the walls' }).click();
+  await expect(panel.locator('.xp-set-msg')).toHaveText('Hung 3 entries.', { timeout: 20000 });
+  await expect(panel.locator('.xp-set-work.xp-hung')).toHaveCount(3);
+  const all = await expect.poll(() => ((saves.at(-1) as { items?: unknown[] } | undefined)?.items ?? []).length).toBe(3).then(() =>
+    (saves.at(-1) as unknown as { items: { kind: string; entry: { ref: string }; w: number; y: number; frame?: unknown; wall: string; title?: string; text?: string }[] }).items);
+  // the artist: a panel about them (owner 2026-12-12: people, institutions, events in an exhibition)
+  const hodler = all.find((i) => i.kind === 'text')!;
+  expect(hodler.entry.ref).toBe('artist/ferdinand-hodler');
+  expect(hodler.title).toBe('Ferdinand Hodler');
+  const items = all.filter((i) => i.kind === 'work');
   expect(items.map((i) => i.entry.ref).sort()).toEqual(['artwork/bildnis-augustine-dupin', 'artwork/the-starry-night']);
   const dupin = items.find((i) => i.entry.ref === 'artwork/bildnis-augustine-dupin')!;
   expect(dupin.w).toBeCloseTo(0.315, 2);   // 40.5 × 31.5 cm
   expect(dupin.y).toBe(1.55);
   expect(dupin.frame).toBeTruthy();
+  await expect(panel).toContainText('Panels about entries (1)');
   // hung apart as the plan asks: no finding about spacing
+  await tabTo(page, 'Checks');
   await expect(panel).toContainText('Nothing to point out');
 });
 
+
+test('the panel\'s tabs; an artist from the search hung as a panel with picture and text, a work placed by a click; the set chooser fits the panel', async ({ page }) => {
+  test.setTimeout(90000);
+  const W = (id: string, ax: number, ay: number, bx: number, by: number) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2 });
+  const seed = { v: 1, wallHeight: 5, openings: [], items: [], rooms: [{ id: 'r', name: 'Gogh', x: 4, y: 3 }],
+    walls: [W('n', 0, 0, 8, 0), W('e', 8, 0, 8, 6), W('s', 8, 6, 0, 6), W('w', 0, 6, 0, 0)] };
+  const { saves } = await account(page, seed);
+  await page.goto('/exhibitions/1');
+  const panel = page.locator('.xp-panel');
+  // a long name shown whole while there is room for it
+  const title = page.locator('.board-title');
+  await title.fill('Blaquier-Arrieta Collection sold at Sotheby\'s, London, 1985');
+  expect(await title.evaluate((el: HTMLInputElement) => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+  // Works first: the search on top, the set chooser within the panel's width
+  await expect(page.locator('.xp-ptab[aria-selected="true"]')).toHaveText('Works');
+  await expect(page.locator('.xp-find-q')).toBeVisible();
+  const pb = (await panel.boundingBox())!; const sb = (await page.locator('select[data-fromset]').boundingBox())!;
+  expect(sb.x + sb.width).toBeLessThanOrEqual(pb.x + pb.width);
+  // the other tabs: the search only under Works
+  await tabTo(page, 'Rooms');
+  await expect(page.locator('.xp-find')).toBeHidden();
+  await expect(panel.locator('input[data-light="hour"]')).toBeVisible();
+  await tabTo(page, 'Visitors & route');
+  await expect(panel.getByRole('button', { name: 'Add visitors…' })).toBeVisible();
+  await tabTo(page, 'Works');
+  // an artist: only artists, "Hang" — a panel at the next free place, in the plan view
+  await page.locator('.xp-chip', { hasText: 'Artists' }).click();
+  await page.locator('.xp-find-q').fill('Vincent van Gogh');
+  const hit = page.locator('.xp-find-hit', { hasText: 'Vincent van Gogh' }).first();
+  await expect(hit).toContainText('Artist', { timeout: 15000 });
+  await hit.locator('.xp-hang1').click();
+  await expect(page.locator('.xp-find-msg')).toContainText('Hung “Vincent van Gogh” on wall', { timeout: 15000 });
+  const pan = await expect.poll(() => (last(saves)?.items ?? []).find((i) => i.kind === 'text')?.entry?.ref).toBe('artist/vincent-van-gogh')
+    .then(() => last(saves)!.items.find((i) => i.kind === 'text')! as unknown as { title: string; text: string; w: number; h: number });
+  expect(pan.title).toBe('Vincent van Gogh');
+  expect(pan.text.length).toBeGreaterThan(10);
+  await expect(panel).toContainText('Panels about entries (1)');
+  await expect(hit).toContainText('in the exhibition');
+  // its panel: "Panel", the entry linked
+  await panel.locator('.xp-works button', { hasText: 'Vincent van Gogh' }).click();
+  await expect(panel.locator('h3').first()).toHaveText('Panel');
+  await expect(panel.locator('.xp-entry a')).toHaveText('Vincent van Gogh');
+  await expect(page.locator('.xp-ptab[aria-selected="true"]')).toHaveText('Works');
+  // a work: a click on the hit — 3D, then a click on a wall
+  await tabTo(page, 'Works');
+  await page.locator('.xp-chip', { hasText: 'Artworks' }).click();
+  await page.locator('.xp-find-q').fill('The Starry Night Gogh');
+  await page.locator('.xp-find-hit .xp-hit', { hasText: 'Starry Night' }).first().click({ timeout: 15000 });
+  await expect(page.locator('.xp-hint')).toContainText('Click a wall to hang', { timeout: 15000 });
+  await expect(page.locator('.xp-3d-host canvas')).toBeVisible();
+});
 
 test('a browser that refuses the live socket (Firefox throws in the constructor): the planner still opens and saves over HTTP', async ({ page }) => {
   const { saves } = await account(page);
@@ -425,27 +497,27 @@ test('boards, sets and exhibitions lead into each other: a board\'s works planne
   await page.locator('.board-use summary').click();
   await page.getByRole('button', { name: 'Plan an exhibition with its works' }).click();
   await expect(page).toHaveURL(/\/exhibitions\/1$/);
-  await expect(page.locator('.xp-panel')).toContainText('Works from “Hodler board”');
-  await expect(page.locator('.xp-panel')).toContainText('2 works, 2 still to hang · 1 other entry');
+  await expect(page.locator('.xp-panel')).toContainText('From “Hodler board”');
+  await expect(page.locator('.xp-panel')).toContainText('2 works, 1 other entry (as panels) — 3 still to hang');
   await page.getByRole('button', { name: 'Two rooms with a passage' }).click();
-  await page.getByRole('button', { name: 'Hang the 2 works along the walls' }).click();
-  await expect(page.locator('.xp-set-msg')).toContainText('Hung 2 works.', { timeout: 30000 });
+  await page.getByRole('button', { name: 'Hang the 3 entries along the walls' }).click();
+  await expect(page.locator('.xp-set-msg')).toContainText('Hung 3 entries.', { timeout: 30000 });
   await expect.poll(() => last(saves)?.items.filter((i) => i.kind === 'work').length).toBe(2);
   // the exhibition → a board: a frame per room with its works
   await page.locator('.board-use summary').click();
-  await page.getByRole('button', { name: 'Put its works on a board' }).click();
+  await page.getByRole('button', { name: 'Put its works and entries on a board' }).click();
   await expect(page).toHaveURL(/\/boards\/8$/);
   const doc = made.find((m) => m.kind === 'board')!.doc as { nodes: { type: string; data: { title?: string; entry?: { ref: string } } }[] };
-  expect(doc.nodes.filter((n) => n.type === 'entry').map((n) => n.data.entry!.ref).sort()).toEqual(['artwork/bildnis-augustine-dupin', 'artwork/the-starry-night']);
+  expect(doc.nodes.filter((n) => n.type === 'entry').map((n) => n.data.entry!.ref).sort()).toEqual(['artist/ferdinand-hodler', 'artwork/bildnis-augustine-dupin', 'artwork/the-starry-night']);
   expect(doc.nodes.filter((n) => n.type === 'frame').length).toBeGreaterThan(0);
   expect(doc.nodes.filter((n) => n.type === 'frame').every((n) => /^Room \d$/.test(n.data.title ?? ''))).toBe(true);
   // … and a study set of its works
   await page.goto('/exhibitions/1');
   await page.locator('.board-use summary').click();
-  await page.getByRole('button', { name: 'Make a study set of its works' }).click();
+  await page.getByRole('button', { name: 'Make a study set of its works and entries' }).click();
   await expect(page).toHaveURL(/\/sets\/9$/);
   const set = made.find((m) => m.kind === 'set')!;
-  expect(set.entries!.split(',').sort()).toEqual(['artwork:bildnis-augustine-dupin', 'artwork:the-starry-night']);
+  expect(set.entries!.split(',').sort()).toEqual(['artist:ferdinand-hodler', 'artwork:bildnis-augustine-dupin', 'artwork:the-starry-night']);
   // the planner's own choice offers boards beside sets
   await page.goto('/exhibitions/1');
   await expect(page.locator('select[data-fromset] optgroup[label="Boards"] option')).toHaveText('Hodler board');
@@ -550,6 +622,7 @@ test('children and wheelchair users: their figures, the heights checked for them
   };
   await account(page, seed);
   await page.goto('/exhibitions/1');
+  await tabTo(page, 'Checks');
   const checks = page.locator('.xp-panel .xp-issues');
   await expect(checks).toContainText('“Vitrine”: its top is 1.10 m high — a wheelchair user or a child sees into a case only up to about 90 cm');
   await expect(checks).toContainText('“High label”: reaches up to 1.90 m — read from a wheelchair, a text should stay between 1.00 m and 1.70 m');
@@ -636,6 +709,7 @@ test('the floor plan: measuring, a floor plan image scaled by two points, two fi
   expect(after).toBeGreaterThan(before > 0 ? before * 1.5 : 60);
   // a floor plan image: chosen, laid under the walls, then scaled by two points 10 m apart
   const chooser = page.waitForEvent('filechooser');
+  await tabTo(page, 'Plan image');
   await page.locator('.xp-panel .xp-upick').click();
   await (await chooser).setFiles({ name: 'plan.png', mimeType: 'image/png', buffer: PNG });
   await expect(svg.locator('image.xp-underlay')).toHaveCount(1, { timeout: 10000 });
@@ -666,6 +740,7 @@ test('the floor plan: measuring, a floor plan image scaled by two points, two fi
   const lxOf = async () => Number((await yearLine.textContent())!.match(/≈ ([\d,]+) lx·h/)![1].replace(/,/g, ''));
   const full = await lxOf();
   await svg.click({ position: { x: 5, y: 5 } });
+  await tabTo(page, 'Rooms');
   await page.locator('.xp-days').fill('100'); await page.locator('.xp-days').press('Enter');
   await svg.locator('[data-item="pr"]').click({ force: true });
   expect(await lxOf()).toBeLessThan(full / 2);
@@ -712,6 +787,7 @@ test('3D: walls in front lowered, measuring, a link to a view, walking on a touc
   await expect(page.locator('.xp-3d-host')).toHaveAttribute('data-at', where!);
   await expect(page.getByRole('button', { name: 'Walk', exact: true })).toHaveAttribute('aria-pressed', 'true');
   // playing the day: the hour runs on, the works in the sun named
+  await tabTo(page, 'Rooms');
   await page.getByRole('button', { name: '▶ Play the day' }).click();
   await expect(page.locator('.xp-day-now')).toContainText(/1\d:\d\d — /);
   await page.getByRole('button', { name: '■ Stop' }).click();

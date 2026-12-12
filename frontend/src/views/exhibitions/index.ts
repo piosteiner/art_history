@@ -10,11 +10,11 @@ import {
   ApiError, copyExhibition, copySharedExhibition, createExhibition, deleteExhibition, exhibitionLiveUrl, getAccount, getEntity, getExhibition,
   getExhibitionEditors, getExhibitionInvite, getExhibitionLists, getPublicExhibitions, getSharedExhibition, inviteExhibition, joinExhibition,
   leaveExhibition, loginUrl, removeExhibitionEditor, saveExhibition, saveExhibitionBeacon, searchText, shareExhibition, type ExhibitionMeta,
-  getBoard, getBoards, getSet, getSets, type SetRef, type StudyItem, uploadExhibitionUnderlay, removeExhibitionUnderlay, exhibitionUnderlayUrl,
+  getBoard, getBoards, getPreviews, PLURAL, getSet, getSets, type SetRef, type StudyItem, uploadExhibitionUnderlay, removeExhibitionUnderlay, exhibitionUnderlayUrl,
 } from '../../api';
 import { ask, askText } from '../../dialog';
 import { day, plural } from '../../format';
-import { html, render, thumb, type Html } from '../../html';
+import { autoWidth, html, render, thumb, type Html } from '../../html';
 import type { Artwork, EntityType, TextHit } from '../../types';
 import { boardEntries, toBoard, toSet, type Held } from '../../connect';
 import { loggedOutPage } from '../account';
@@ -22,7 +22,7 @@ import { FLOOR_TOOLS, mountPlanEditor, newFloorItem, type PlanEditor, type Selec
 import {
   besides, CENTRE_HEIGHT, CEILING_COLOR, checks, defaultFrame, EMPTY, eraseWall, hangAll, type ToHang, NARROW, PASSAGE, FLOOR_COLOR, FRAME_NAME, frameOf, GAP, isWallItem, labelText, layoutVitrine, len,
   LIGHT, LUX, luxOf, metaOf, outerOf, preset, routePath, routeRooms, scatterVisitors, SENS_NAME, sensOf, sensOfItem, sizeOf, snap, standsFree,
-  sunHours, turnOf, uid, exposure, lxh, inSunAt, OPEN, DAYS, roomTextDraft, sideRoom, bounds, ROOF, type DraftWork, WHO, whoOf, type Who, VISITOR_COLORS, WALL_COLOR, wallColour, wallHeight, worksOf,
+  sunHours, turnOf, uid, exposure, lxh, inSunAt, OPEN, DAYS, roomTextDraft, sideRoom, bounds, ROOF, type DraftWork, PANEL_SIZE, panelText, panelsOf, WHO, whoOf, type Who, VISITOR_COLORS, WALL_COLOR, wallColour, wallHeight, worksOf,
   type EntryMeta, type FrameStyle, type Issue, type Item, type Outside, type Plan, type PlanEntry, type Sensitivity, type WallItem,
 } from './plan';
 import type { Hit, Scene3D } from './scene';
@@ -40,7 +40,6 @@ const VIS_HELP: Record<ExhibitionMeta['visibility'], string> = {
 const SWATCHES = ['#f4f2ee', '#ffffff', '#e4e0d8', '#c9c5bd', '#8c8a86', '#3d3d3f', '#7a2e2a', '#a33b2b', '#2f4a3a', '#5d7a64', '#23395b', '#4f6d8f', '#c9a96e', '#d8c3a5'];
 const KIND_LABEL: Record<Item['kind'], string> = { work: 'a work', text: 'a text', label: 'a label', plinth: 'a plinth', vitrine: 'a vitrine', bench: 'a bench', barrier: 'a barrier', skylight: 'a skylight', visitor: 'a visitor' };
 const shareUrl = (code: string) => `${location.origin}/exhibitions/s/${code}`;
-const PLURAL: Partial<Record<EntityType, string>> = { artwork: 'artworks' };
 /** a touch screen: the 3D view's hints speak of the stick and taps */
 const TOUCH = typeof window !== 'undefined' && !!window.matchMedia?.('(pointer: coarse)').matches;
 
@@ -180,7 +179,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     <div class="xp-body">
       ${ro ? '' : html`<nav class="xp-tools xp-plan-only" aria-label="Drawing tools">${TOOLS.map((x) => html`<button type="button" class="xp-tool" data-tool="${x.t}" title="${x.hint} (${x.key.toUpperCase()})" aria-keyshortcuts="${x.key}" aria-pressed="${x.t === 'select' ? 'true' : 'false'}">${x.label} <kbd class="xp-key" aria-hidden="true">${x.key.toUpperCase()}</kbd></button>`)}</nav>
         <nav class="xp-tools xp-3d-only" aria-label="Add" hidden>
-          <button type="button" class="xp-add" data-add="work">+ Artwork</button>
+          <button type="button" class="xp-add" data-add="work" title="Artworks, people, institutions, events … — search them in the panel on the right">+ From the database</button>
           <button type="button" class="xp-add" data-add="text">+ Room text</button>
           <button type="button" class="xp-add" data-add="label">+ Label</button>
           <button type="button" class="xp-add" data-add="plinth">+ Plinth</button>
@@ -196,16 +195,22 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         <div class="xp-hint" role="status"></div>
         <div class="xp-empty" hidden></div>
         <div class="xp-search" hidden></div></div>
-      <aside class="xp-panel" aria-label="Details"></aside>
+      <aside class="xp-panel" aria-label="Details"><div class="xp-ptabs" role="tablist" aria-label="Parts of the plan"></div><div class="xp-find" hidden></div><div class="xp-pbody"></div></aside>
     </div>`);
   const planHost = stage.querySelector<HTMLElement>('.xp-plan-host')!;
   const host3d = stage.querySelector<HTMLElement>('.xp-3d-host')!;
   const panel = stage.querySelector<HTMLElement>('.xp-panel')!;
+  const ptabs = panel.querySelector<HTMLElement>('.xp-ptabs')!;
+  const pbody = panel.querySelector<HTMLElement>('.xp-pbody')!;
+  const findBox = panel.querySelector<HTMLElement>('.xp-find')!;
   const hint = stage.querySelector<HTMLElement>('.xp-hint')!;
   const empty = stage.querySelector<HTMLElement>('.xp-empty')!;
   const searchBox = stage.querySelector<HTMLElement>('.xp-search')!;
   let view: 'plan' | '3d' = 'plan';
   let sel: Selection = null;
+  /** the panel's tab while nothing is selected (owner 2026-12-12: rooms, the floor plan image, works, visitors and route) */
+  type PanelTab = 'rooms' | 'image' | 'works' | 'visitors' | 'checks';
+  let tab: PanelTab = 'works';
   let scene: Scene3D | null = null;
   /** what waits for a click on a wall or the floor in 3D */
   let pending: null | { what: 'wall' | 'floor'; make(hit: Hit): Item | null; say: string } = null;
@@ -475,7 +480,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   stage.querySelectorAll<HTMLButtonElement>('.xp-add').forEach((b) => b.addEventListener('click', () => {
     const k = b.dataset.add!;
     if (!plan.walls.length) { hint.textContent = 'Draw the walls in the floor plan first.'; return; }
-    if (k === 'work') { openSearch('artwork', (e, a) => placeWork(e, a)); return; }
+    if (k === 'work') { openFind(); return; }
     if (k === 'text') {
       arm('wall', 'Click a wall for the room text', (hit) => {
         const s = wallSpot(hit, 1.2, 0.9); if (!s) return null;
@@ -501,10 +506,16 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       arm('floor', kind === 'skylight' ? 'Click the floor under where the skylight goes' : `Click the floor for the ${kind}`, (hit) => (hit.kind === 'floor' ? newFloorItem(kind, hit.x, hit.y) : null));
     }
   }));
+  /** a panel about an entry that is no artwork (a person, an institution, an event …): onto the wall clicked */
+  function placePanel(x: ToHang) {
+    arm('wall', `Click a wall for the panel about “${x.entry.title}”`, (hit) => {
+      const s = wallSpot(hit, x.size.w, x.size.h); if (!s) return null;
+      return { id: uid(), kind: 'text', ...s, y: Math.max(CENTRE_HEIGHT, x.size.h / 2 + 0.3), w: x.size.w, h: x.size.h, entry: x.entry, title: x.panel!.title, text: x.panel!.text } satisfies WallItem;
+    });
+  }
   /** a work from the database: on a wall at its real size — sculpture onto a new plinth */
-  function placeWork(e: PlanEntry, a: Artwork | null) {
-    const size = a ? sizeOf(a) : { w: 0.6, h: 0.75, d: 0.04, guessed: true };
-    if (a && standsFree(a)) {
+  function placeSized(e: PlanEntry, size: ToHang['size'], standing: boolean) {
+    if (standing) {
       arm('floor', `Click the floor where “${e.title}” stands`, (hit) => {
         const at = hit.kind === 'floor' ? hit : null; if (!at) return null;
         const w = Math.max(0.4, Math.min(2, size.w + 0.2)); const d = Math.max(0.4, Math.min(2, size.d + 0.2));
@@ -591,7 +602,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   const hungRefs = () => new Set(plan.items.flatMap((x) => [x.entry?.ref, ...('entries' in x && x.entries ? x.entries.map((e) => e.ref) : [])]).filter(Boolean));
   async function loadSet(src: WorkSource) {
     const what = 'board' in src ? 'board' : 'set';
-    setMsg = `Loading the ${what}…`; drawPanel();
+    tab = 'works'; setMsg = `Loading the ${what}…`; drawPanel();
     try {
       if ('board' in src) {
         const b = await getBoard(src.board);
@@ -608,6 +619,89 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     drawPanel();
   }
   const asHit = (i: SrcItem) => ({ type: i.type, slug: i.slug, name: i.name, subtitle: i.subtitle, image_url: i.image, path: '' }) as unknown as TextHit;
+  const KIND: Record<EntityType, string> = { artwork: 'Artwork', artist: 'Artist', person: 'Person', institution: 'Institution', event: 'Event', place: 'Place',
+    movement: 'Movement', literature: 'Literary work', term: 'Glossary', polity: 'State', source: 'Source' };
+  // ---- an entry into the plan: an artwork at its real size; anything else as a panel about it (owner 2026-12-12) --------
+  /** what an entry needs to be hung: an artwork's size, or a panel's picture, name and lines from its record */
+  async function toHang(h: TextHit): Promise<ToHang> {
+    if (h.type === 'artwork') {
+      const { entry, artwork } = await entryOf(h);
+      return { entry, size: artwork ? sizeOf(artwork) : { w: 0.6, h: 0.75, d: 0.04, guessed: true }, standing: artwork ? standsFree(artwork) : false };
+    }
+    const ref = `${h.type}/${h.slug}`;
+    const p = (await getPreviews([ref]).catch(() => ({} as Record<string, undefined>)))[ref];
+    const img = p?.image_url ?? h.image_url ?? null;
+    const subtitle = p?.subtitle ?? h.subtitle ?? null;
+    const entry: PlanEntry = { ref, title: h.name, subtitle, image: img ? thumb(img, 960) : null, url: h.path || (PLURAL[h.type] ? `/${PLURAL[h.type]}/${h.slug}` : null) };
+    return { entry, size: { ...PANEL_SIZE, h: img ? PANEL_SIZE.h : 0.75 }, standing: false, panel: { title: h.name, text: panelText(subtitle ?? KIND[h.type], p?.excerpt) } };
+  }
+  /** a click on an entry: placed by clicking a wall (or the floor, for sculpture) in 3D */
+  async function placeEntry(h: TextHit) {
+    if (!plan.walls.length) { say('Draw the walls in the floor plan first — or start from one of the shapes.'); return; }
+    say(`Looking up “${h.name}”…`);
+    const x = await toHang(h); say('');
+    if (view !== '3d') await show('3d');
+    if (x.panel) placePanel(x); else placeSized(x.entry, x.size, x.standing);
+  }
+  /** "Hang": at the next free place along the walls, in the route's order — in the floor plan as well as in 3D */
+  async function hangEntry(h: TextHit) {
+    if (!plan.walls.length) { say('Draw the walls in the floor plan first — or start from one of the shapes.'); return; }
+    say(`Looking up “${h.name}”…`);
+    const r = hangAll(plan, [await toHang(h)]);
+    if (!r.items.length) { say(`Not hung: “${h.name}” — ${r.left[0]?.why ?? 'no place for it'}.`); return; }
+    plan.items.push(...r.items);
+    changed(true); ed.redraw(); if (scene && view === '3d') scene.rebuild();
+    const it = r.items[0]; const w = plan.walls.find((x) => x.id === it.wall);
+    say(`Hung “${h.name}” on wall ${w ? plan.walls.indexOf(w) + 1 : '?'}${w ? ` (${sideRoom(plan, w, it.side)?.name ?? 'outside'})` : ''} — drag it where it should go.`);
+    drawFindHits();
+  }
+  /** the messages of the search and the sets, under the search box */
+  function say(t: string) { const m = findBox.querySelector<HTMLElement>('.xp-find-msg'); if (m) m.textContent = t; }
+
+  // ---- the search in the panel (Works tab): built once, so typing survives the panel being drawn again ------------------
+  const FIND_TYPES: [EntityType | '', string][] = [['', 'All'], ['artwork', 'Artworks'], ['artist', 'Artists'], ['person', 'People'], ['institution', 'Institutions'], ['event', 'Events'], ['place', 'Places']];
+  let findType: EntityType | '' = ''; let findHits: TextHit[] = []; let findN = 0;
+  if (!ro) {
+    render(findBox, html`<p class="xp-find-title"><b>Add from the database</b> <span class="muted small">— artworks at their real size; people, institutions, events … as a panel with picture and text</span></p>
+      <input type="search" class="xp-find-q" placeholder="Search by name, title, artist, museum…" aria-label="Search the database">
+      <div class="xp-chips" role="group" aria-label="Only">${FIND_TYPES.map(([k, l]) => html`<button type="button" class="xp-chip" data-ft="${k}" aria-pressed="${k === '' ? 'true' : 'false'}">${l}</button>`)}</div>
+      <ul class="xp-hits xp-find-hits"></ul>
+      <p class="small xp-find-msg" role="status"></p>`);
+    const q = findBox.querySelector<HTMLInputElement>('.xp-find-q')!;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    q.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(runFind, 220); });
+    q.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); findBox.querySelector<HTMLButtonElement>('.xp-hit')?.click(); } if (e.key === 'Escape') { q.value = ''; runFind(); } });
+    findBox.querySelectorAll<HTMLButtonElement>('[data-ft]').forEach((b) => b.addEventListener('click', () => {
+      findType = (b.dataset.ft ?? '') as EntityType | '';
+      findBox.querySelectorAll<HTMLButtonElement>('[data-ft]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      runFind(); q.focus();
+    }));
+  }
+  function runFind() {
+    const q = findBox.querySelector<HTMLInputElement>('.xp-find-q')!.value.trim(); const mine = ++findN;
+    if (q.length < 2) { findHits = []; drawFindHits(); return; }
+    searchText(q, findType || null, 12, 0).then((r) => { if (mine !== findN) return; findHits = r.data; drawFindHits(true); })
+      .catch(() => { if (mine === findN) say('The search failed — try again.'); });
+  }
+  function drawFindHits(searched = false) {
+    const ul = findBox.querySelector<HTMLUListElement>('.xp-find-hits'); if (!ul) return;
+    const hung = hungRefs();
+    render(ul, html`${findHits.length ? findHits.map((h, i) => html`<li class="xp-find-hit"><button type="button" class="xp-hit" data-i="${String(i)}" title="Place it: click a wall in 3D">
+        ${h.image_url ? html`<img src="${thumb(h.image_url, 120)}" alt="" loading="lazy" crossorigin="anonymous">` : html`<span class="xp-noimg"></span>`}
+        <span><b>${h.name}</b><span class="muted small">${KIND[h.type] ?? h.type}${h.subtitle ? ` · ${h.subtitle}` : ''}${h.institution ? ` · ${h.institution}` : ''}${hung.has(`${h.type}/${h.slug}`) ? ' · in the exhibition' : ''}</span></span></button>
+        <button type="button" class="secondary xp-hang1" data-i="${String(i)}" title="Hang it at the next free place on the walls">Hang</button></li>`)
+      : searched ? html`<li class="muted small">Nothing found.</li>` : ''}`);
+    ul.querySelectorAll<HTMLButtonElement>('.xp-hit').forEach((b) => b.addEventListener('click', () => { const h = findHits[Number(b.dataset.i)]; if (h) void placeEntry(h); }));
+    ul.querySelectorAll<HTMLButtonElement>('.xp-hang1').forEach((b) => b.addEventListener('click', () => { const h = findHits[Number(b.dataset.i)]; if (h) void hangEntry(h); }));
+  }
+  /** "+ From the database" (3D) and the empty plan's hint: the Works tab with the search focused */
+  function openFind() {
+    tab = 'works';
+    if (sel) { sel = null; ed.select(null); scene?.select(null); }
+    drawPanel();
+    const q = findBox.querySelector<HTMLInputElement>('.xp-find-q'); q?.focus(); q?.scrollIntoView({ block: 'nearest' });
+  }
+
   function setSection(): Html {
     if (!fromSet) {
       if (setList === null) {
@@ -619,23 +713,23 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         });
       }
       const sets = setList.filter((x) => x.kind === 'set'); const boards = setList.filter((x) => x.kind === 'board');
-      return html`<h3>Works from a set or board</h3>
-        ${setList.length ? html`<label class="xp-field"><span>From</span><select data-fromset><option value="">Choose one of your sets or boards…</option>
+      return html`<h3>From a study set or board</h3>
+        ${setList.length ? html`<label class="xp-field xp-block"><span class="muted small">Everything in it — works, people, institutions, events …</span><select data-fromset><option value="">Choose a set or board…</option>
           ${sets.length ? html`<optgroup label="Study sets">${sets.map((x) => html`<option value="set:${x.id}">${x.name} (${String(x.count)})</option>`)}</optgroup>` : ''}
           ${boards.length ? html`<optgroup label="Boards">${boards.map((x) => html`<option value="board:${x.id}">${x.name}</option>`)}</optgroup>` : ''}</select></label>`
-          : html`<p class="muted small">The works of your study sets and boards can be hung from here — make a set of artworks first (“+ Set” on an artwork's page) or put them on a board.</p>`}
+          : html`<p class="muted small">The entries of your study sets and boards can be hung from here — make a set first (“+ Set” on an entry's page) or put them on a board.</p>`}
         ${setMsg ? html`<p class="muted small">${setMsg}</p>` : ''}`;
     }
-    const works = fromSet.items.filter((i) => i.type === 'artwork');
-    const others = fromSet.items.length - works.length;
+    const items = fromSet.items;
+    const works = items.filter((i) => i.type === 'artwork').length;
     const hung = hungRefs();
-    const waiting = works.filter((i) => !hung.has(`artwork/${i.slug}`)).length;
-    return html`<h3>Works from “${fromSet.name}”</h3>
-      <p class="muted small">${plural(works.length, 'work')}${works.length ? `, ${waiting} still to hang` : ''}${others ? ` · ${plural(others, 'other entry', 'other entries')} (artists, places …) can't be hung` : ''}. Click a work to hang it in 3D, or hang them all at once.</p>
-      ${works.length ? html`<ul class="xp-set-works">${works.map((i, n) => html`<li><button type="button" class="xp-set-work${hung.has(`artwork/${i.slug}`) ? ' xp-hung' : ''}" data-setwork="${String(n)}">
+    const waiting = items.filter((i) => !hung.has(`${i.type}/${i.slug}`)).length;
+    return html`<h3>From “${fromSet.name}”</h3>
+      <p class="muted small">${plural(works, 'work')}${items.length > works ? `, ${plural(items.length - works, 'other entry', 'other entries')} (as panels)` : ''}${items.length ? ` — ${waiting} still to hang` : ''}. Click one to place it in 3D, or hang them all at once.</p>
+      ${items.length ? html`<ul class="xp-set-works">${items.map((i, n) => { const isHung = hung.has(`${i.type}/${i.slug}`); return html`<li><button type="button" class="xp-set-work${isHung ? ' xp-hung' : ''}" data-setwork="${String(n)}">
         ${i.image ? html`<img src="${thumb(i.image, 120)}" alt="" loading="lazy" crossorigin="anonymous">` : html`<span class="xp-noimg"></span>`}
-        <span><b>${i.name}</b>${i.subtitle ? html`<span class="muted small">${i.subtitle}</span>` : ''}</span>${hung.has(`artwork/${i.slug}`) ? html`<span class="muted small">hung</span>` : ''}</button></li>`)}</ul>
-        <p>${waiting ? html`<button type="button" class="secondary xp-hang-all">Hang the ${plural(waiting, 'work')} along the walls</button>` : ''}
+        <span><b>${i.name}</b><span class="muted small">${KIND[i.type] ?? i.type}${i.subtitle ? ` · ${i.subtitle}` : ''}</span></span>${isHung ? html`<span class="muted small">hung</span>` : ''}</button></li>`; })}</ul>
+        <p>${waiting ? html`<button type="button" class="secondary xp-hang-all">Hang the ${plural(waiting, 'entry', 'entries')} along the walls</button>` : ''}
         <button type="button" class="link-button xp-other-set">Another set or board</button></p>` : html`<p><button type="button" class="link-button xp-other-set">Another set or board</button></p>`}
       ${setMsg ? html`<p class="small xp-set-msg" role="status">${setMsg}</p>` : ''}`;
   }
@@ -643,19 +737,14 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     if (!fromSet) return;
     if (!plan.walls.length) { setMsg = 'Draw the walls first — or start from one of the shapes.'; drawPanel(); return; }
     const hung = hungRefs();
-    const todo = fromSet.items.filter((i) => i.type === 'artwork' && !hung.has(`artwork/${i.slug}`));
-    setMsg = `Looking up ${plural(todo.length, 'work')} — their sizes…`; drawPanel();
+    const todo = fromSet.items.filter((i) => !hung.has(`${i.type}/${i.slug}`));
+    setMsg = `Looking up ${plural(todo.length, 'entry', 'entries')} — sizes, pictures, texts…`; drawPanel();
     const got: ToHang[] = [];
-    for (let k = 0; k < todo.length; k += 6) {
-      const part = await Promise.all(todo.slice(k, k + 6).map(async (i) => {
-        const { entry, artwork } = await entryOf(asHit(i));
-        return { entry, size: artwork ? sizeOf(artwork) : { w: 0.6, h: 0.75, d: 0.04, guessed: true }, standing: artwork ? standsFree(artwork) : false };
-      }));
-      got.push(...part);
-    }
-    const r = hangAll(plan, got);
+    for (let k = 0; k < todo.length; k += 6) got.push(...await Promise.all(todo.slice(k, k + 6).map((i) => toHang(asHit(i)))));
+    // the works first, in the set's order, then the panels about the other entries
+    const r = hangAll(plan, [...got.filter((x) => !x.panel), ...got.filter((x) => x.panel)]);
     plan.items.push(...r.items);
-    setMsg = `Hung ${plural(r.items.length, 'work')}.${r.left.length ? ` Not hung: ${r.left.map((x) => `“${x.entry.title}” (${x.why})`).join('; ')}.` : ''}`;
+    setMsg = `Hung ${plural(r.items.length, 'entry', 'entries')}.${r.left.length ? ` Not hung: ${r.left.map((x) => `“${x.entry.title}” (${x.why})`).join('; ')}.` : ''}`;
     changed(true); ed.redraw(); if (scene && view === '3d') scene.rebuild(); drawPanel();
   }
   if (opts.from) { const ref = opts.from; queueMicrotask(() => { void loadSet(ref); }); }   // once the planner is set up
@@ -715,28 +804,32 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     } else if (item) {
       body = itemPanel(item, del);
     } else {
-      const L = { ...LIGHT, ...plan.light };
-      const works = worksOf(plan);
-      const order = routeRooms(plan);
-      const visitors = plan.items.filter((x) => x.kind === 'visitor').length;
-      body = html`<h3>Rooms</h3>
+      body = tabBody(tab);
+    }
+    // the tabs: always there; with something selected the tab it belongs to is marked, and a click on a tab leaves it
+    const tabs: [PanelTab, string][] = [['rooms', 'Rooms'], ...(!ro && opts.id ? [['image', 'Plan image'] as [PanelTab, string]] : []), ['works', 'Works'], ['visitors', 'Visitors & route'], ['checks', `Checks${issues.length ? ` (${issues.length})` : ''}`]];
+    const shownTab: PanelTab = item ? (item.kind === 'visitor' || item.kind === 'bench' || item.kind === 'barrier' ? 'visitors' : item.kind === 'skylight' ? 'rooms' : 'works') : sel ? 'rooms' : tab;
+    tab = shownTab;   // a click beside it then opens the tab the selection belonged to
+    render(ptabs, html`${tabs.map(([k, l]) => html`<button type="button" role="tab" class="xp-ptab${k === 'checks' && issues.length ? ' xp-ptab-warn' : ''}" data-ptab="${k}" aria-selected="${k === shownTab ? 'true' : 'false'}"${sel ? ' data-left="1"' : ''}>${l}</button>`)}`);
+    ptabs.querySelectorAll<HTMLButtonElement>('[data-ptab]').forEach((b) => b.addEventListener('click', () => {
+      tab = b.dataset.ptab as PanelTab;
+      if (sel) { sel = null; ed.select(null); scene?.select(null); }
+      drawPanel();
+    }));
+    findBox.hidden = ro || !!sel || tab !== 'works';
+    render(pbody, body);
+    wirePanel(item, wall, op, room);
+  }
+  function tabBody(t: PanelTab): Html {
+    const L = { ...LIGHT, ...plan.light };
+    if (t === 'rooms') {
+      return html`<h3>Rooms</h3>
         ${num('Room height', 'wallHeight', plan.wallHeight, 0.1)}${num('Roof thickness', 'roof', plan.roof ?? ROOF, 0.05, 'm', 0)}
-        ${num('Space between works', 'gap', plan.gap ?? GAP, 0.05)}
-        <label class="xp-field"><span>Space for visitors</span><select data-passage${ro ? ' disabled' : ''}>${PASSAGE_CHOICES.map((c) => html`<option value="${c.key}"${c.key === passageChoice() ? ' selected' : ''}>${c.label}</option>`)}</select></label>
-        ${passageChoice() === 'own' ? num('Own width', 'passage', plan.passage ?? PASSAGE, 0.1) : ''}
-        ${num('Narrower only for', 'narrow', plan.narrow ?? NARROW, 0.1)}
-        <p class="muted small">Where walls, plinths, vitrines, benches or barriers leave less space than that for longer than a passage — a corridor, a free wall too near another, a vitrine too near a wall —, the checks warn. SIA 500: 1.8 m lets wheelchairs pass each other; a busy exhibition with groups needs about 3 m.</p>
         ${colour('Walls', 'wallColor', plan.wallColor ?? WALL_COLOR)}
         ${!ro && plan.walls.some((w) => w.color || w.color2) ? html`<p class="small muted">Walls painted on their own keep their colour (a wall's panel: “Back to the walls' colour”). <button type="button" class="link-button xp-walls-all">Give every wall this colour</button></p>` : ''}
         ${colour('Floor', 'floorColor', plan.floorColor ?? FLOOR_COLOR)}${colour('Ceiling', 'ceilingColor', plan.ceilingColor ?? CEILING_COLOR)}
         ${select('Outside the windows', 'outside', plan.outside ?? 'park', OUTSIDE)}
-        ${!ro && opts.id ? html`<h3>Floor plan image</h3>
-          ${plan.underlay ? html`<label class="xp-field xp-slider"><span>Faintness</span><input type="range" class="xp-uop" min="0.05" max="1" step="0.05" value="${plan.underlay.opacity ?? 0.5}"><span class="xp-val">${Math.round((plan.underlay.opacity ?? 0.5) * 100)} %</span></label>
-            <p class="small muted">${plan.underlay.w.toFixed(1)} × ${plan.underlay.h.toFixed(1)} m as it lies now.</p>
-            <p class="xp-buttons"><button type="button" class="secondary xp-ucal">Set the scale…</button> <button type="button" class="secondary xp-umove">Move it</button>
-              <button type="button" class="link-button xp-upick">Another image…</button> <button type="button" class="link-button danger xp-uoff">Remove</button></p>`
-            : html`<p class="small muted">A scan or a photo of a real building's plan, faint under the drawing: set its scale with two points whose distance you know, then draw the walls over it.</p>
-              <p><button type="button" class="secondary xp-upick">Trace over a floor plan image…</button></p>`}` : ''}
+        <p class="muted small">Click a wall, a door or a room's name in the floor plan for its own settings.</p>
         <h3>Light</h3>
         ${slider('Brightness', 'ambient', L.ambient, 0, 2.5, 0.05, `${Math.round(L.ambient * 100)} %`)}
         ${slider('Warmth', 'kelvin', L.kelvin, 2200, 6500, 100, `${L.kelvin} K`)}
@@ -748,24 +841,50 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         <h4>Opening hours</h4>
         <div class="xp-field"><span>Open</span><input type="number" class="xp-open" data-open="0" min="0" max="24" step="0.5" value="${(plan.open ?? OPEN)[0]}"${ro ? ' disabled' : ''} aria-label="Opens at (hour)">–<input type="number" class="xp-open" data-open="1" min="0" max="24" step="0.5" value="${(plan.open ?? OPEN)[1]}"${ro ? ' disabled' : ''} aria-label="Closes at (hour)"><span class="muted">h</span></div>
         <label class="xp-field"><span>Days a year</span><input type="number" class="xp-days" min="1" max="366" step="1" value="${plan.days ?? DAYS}"${ro ? ' disabled' : ''}></label>
-        <p class="muted small">For the light each work gets in a year (lux hours, in its panel and the checks): works on paper, textiles and photographs at most 150,000 lx·h — the most fugitive only 15,000 —, paintings 600,000 (CIE 157:2004).</p>
-        ${ro ? '' : setSection()}
-        <h3>Checks <span class="muted">(${issues.length})</span></h3>
-        ${issues.length ? issueList(issues) : html`<p class="muted small">Nothing to point out: spacing, walls, doors, light and sun are fine.</p>`}
-        ${plan.rooms.length ? html`<h3>Route</h3>
-          <ol class="xp-route-list">${order.map((r, i) => html`<li><span>${r.name}</span>${ro ? '' : html`<span><button type="button" class="link-button" data-up="${r.id}"${i === 0 ? ' disabled' : ''} aria-label="Earlier">↑</button><button type="button" class="link-button" data-down="${r.id}"${i === order.length - 1 ? ' disabled' : ''} aria-label="Later">↓</button></span>`}</li>`)}</ol>
-          ${check('Show the route', 'showRoute', plan.showRoute)}
-          <p><button type="button" class="secondary xp-tour-start">Walk the route in 3D</button></p>` : ''}
-        <h3>Visitors <span class="muted">(${visitors})</span></h3>
-        ${ro ? '' : html`<p><button type="button" class="secondary xp-crowd">Add visitors…</button>${visitors ? html` <button type="button" class="link-button danger xp-crowd-off">Remove all</button>` : ''}</p>`}
-        <h3>Works <span class="muted">(${works.length})</span></h3>
-        ${works.length ? html`<ol class="xp-works">${works.map((w) => html`<li><a href="${w.entry.url ?? '#'}" target="_blank" rel="noopener">${w.entry.title}</a><span class="muted small">${w.entry.meta?.artist ?? w.entry.subtitle ?? ''} · ${w.where}</span></li>`)}</ol>
-          <p><button type="button" class="secondary xp-csv">Download the checklist (CSV)</button></p>` : html`<p class="muted small">None yet — in 3D: “+ Artwork”.</p>`}
-        <p><button type="button" class="secondary xp-print">Print or save as PDF</button></p>
-        <p class="muted small">Floor plan, an elevation of every wall with measurements for hanging, and the checklist with lenders.</p>`;
+        <p class="muted small">For the light each work gets in a year (lux hours, in its panel and the checks): works on paper, textiles and photographs at most 150,000 lx·h — the most fugitive only 15,000 —, paintings 600,000 (CIE 157:2004).</p>`;
     }
-    render(panel, body);
-    wirePanel(item, wall, op, room);
+    if (t === 'image') {
+      return html`<h3>Floor plan image</h3>
+        ${plan.underlay ? html`<label class="xp-field xp-slider"><span>Faintness</span><input type="range" class="xp-uop" min="0.05" max="1" step="0.05" value="${plan.underlay.opacity ?? 0.5}"><span class="xp-val">${Math.round((plan.underlay.opacity ?? 0.5) * 100)} %</span></label>
+          <p class="small muted">${plan.underlay.w.toFixed(1)} × ${plan.underlay.h.toFixed(1)} m as it lies now.</p>
+          <p class="xp-buttons"><button type="button" class="secondary xp-ucal">Set the scale…</button> <button type="button" class="secondary xp-umove">Move it</button>
+            <button type="button" class="link-button xp-upick">Another image…</button> <button type="button" class="link-button danger xp-uoff">Remove</button></p>`
+          : html`<p class="small muted">A scan or a photo of a real building's plan, faint under the drawing: set its scale with two points whose distance you know, then draw the walls over it.</p>
+            <p><button type="button" class="secondary xp-upick">Trace over a floor plan image…</button></p>`}`;
+    }
+    if (t === 'visitors') {
+      const order = routeRooms(plan);
+      const visitors = plan.items.filter((x) => x.kind === 'visitor').length;
+      return html`<h3>Space for visitors</h3>
+        <label class="xp-field xp-block"><span>Passages at least</span><select data-passage${ro ? ' disabled' : ''}>${PASSAGE_CHOICES.map((c) => html`<option value="${c.key}"${c.key === passageChoice() ? ' selected' : ''}>${c.label}</option>`)}</select></label>
+        ${passageChoice() === 'own' ? num('Own width', 'passage', plan.passage ?? PASSAGE, 0.1) : ''}
+        ${num('Narrower only for', 'narrow', plan.narrow ?? NARROW, 0.1)}
+        <p class="muted small">Where walls, plinths, vitrines, benches or barriers leave less space than that for longer than a passage — a corridor, a free wall too near another, a vitrine too near a wall —, the checks warn. SIA 500: 1.8 m lets wheelchairs pass each other; a busy exhibition with groups needs about 3 m.</p>
+        <h3>Route</h3>
+        ${plan.rooms.length ? html`<ol class="xp-route-list">${order.map((r, i) => html`<li><span>${r.name}</span>${ro ? '' : html`<span><button type="button" class="link-button" data-up="${r.id}"${i === 0 ? ' disabled' : ''} aria-label="Earlier">↑</button><button type="button" class="link-button" data-down="${r.id}"${i === order.length - 1 ? ' disabled' : ''} aria-label="Later">↓</button></span>`}</li>`)}</ol>
+          ${check('Show the route', 'showRoute', plan.showRoute)}
+          <p><button type="button" class="secondary xp-tour-start">Walk the route in 3D</button></p>` : html`<p class="muted small">Name the rooms in the floor plan (the Room tool) — the route leads through them in an order you set here.</p>`}
+        <h3>Visitors <span class="muted">(${visitors})</span></h3>
+        <p class="muted small">Scale figures — adults, children, wheelchair users — to judge the rooms by; in 3D they stroll from work to work.</p>
+        ${ro ? '' : html`<p><button type="button" class="secondary xp-crowd">Add visitors…</button>${visitors ? html` <button type="button" class="link-button danger xp-crowd-off">Remove all</button>` : ''}</p>`}`;
+    }
+    if (t === 'checks') {
+      return html`<h3>Checks <span class="muted">(${issues.length})</span></h3>
+        ${issues.length ? issueList(issues) : html`<p class="muted small">Nothing to point out: spacing, walls, doors, light and sun are fine.</p>`}`;
+    }
+    const works = worksOf(plan);
+    const panels = panelsOf(plan);
+    const whereOf = (it: WallItem) => { const w = plan.walls.find((x) => x.id === it.wall); return w ? `${sideRoom(plan, w, it.side, it.at)?.name ?? 'Outside'} · wall ${plan.walls.indexOf(w) + 1}` : ''; };
+    return html`${ro ? '' : setSection()}
+      <h3>Works <span class="muted">(${works.length})</span></h3>
+      ${works.length ? html`<ol class="xp-works">${works.map((w) => html`<li><button type="button" class="link-button" data-goto="${w.item.id}">${w.entry.title}</button><span class="muted small">${w.entry.meta?.artist ?? w.entry.subtitle ?? ''} · ${w.where}</span></li>`)}</ol>`
+        : html`<p class="muted small">None yet — search above, or pick a study set or board.</p>`}
+      ${panels.length ? html`<h3>Panels about entries <span class="muted">(${panels.length})</span></h3>
+        <ol class="xp-works">${panels.map((p) => html`<li><button type="button" class="link-button" data-goto="${p.id}">${p.entry!.title}</button><span class="muted small">${KIND[p.entry!.ref.split('/')[0] as EntityType] ?? ''} · ${whereOf(p)}</span></li>`)}</ol>` : ''}
+      ${num('Space between works', 'gap', plan.gap ?? GAP, 0.05)}
+      ${works.length ? html`<p><button type="button" class="secondary xp-csv">Download the checklist (CSV)</button></p>` : ''}
+      <p><button type="button" class="secondary xp-print">Print or save as PDF</button></p>
+      <p class="muted small">Floor plan, an elevation of every wall with measurements for hanging, and the checklist with lenders.</p>`;
   }
   function itemPanel(it: Item, del: Html | string): Html {
     const NAME: Record<Item['kind'], string> = { work: 'Work', text: 'Room text', label: 'Label', plinth: 'Plinth', vitrine: 'Vitrine', bench: 'Bench', barrier: 'Barrier', skylight: 'Skylight', visitor: 'Visitor' };
@@ -791,10 +910,11 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
           ${!ro ? html`<p><button type="button" class="secondary xp-label-for">Add its label beside it</button>
             <button type="button" class="secondary xp-centre">Centre at ${CENTRE_HEIGHT.toFixed(2)} m</button></p>` : ''}${del}`;
       }
-      const draftBox = it.kind !== 'text' ? '' : it.draft
+      let draftBox: Html | string = it.kind !== 'text' ? '' : it.draft
         ? html`<div class="xp-draft"><b>Draft</b> — written from the records of the works in this room. Read it, change what it needs, then: ${ro ? '' : html`<button type="button" class="secondary xp-draft-ok">Checked — not a draft any more</button>`}</div>`
         : ro ? '' : html`<p><button type="button" class="secondary xp-draft-make">Draft it from the works in this room</button></p>`;
-      return html`<h3>${NAME[it.kind]}</h3>${mine}${draftBox}
+      if (it.kind === 'text' && it.entry) draftBox = html`${entryLine}<p class="muted small">A panel about this entry: its picture, name and a few lines from its record — change the text as it should read.</p>`;
+      return html`<h3>${it.kind === 'text' && it.entry ? 'Panel' : NAME[it.kind]}</h3>${mine}${draftBox}
         ${numCm('Width', 'w', it.w)}${numCm('Height', 'h', it.h)}${num('Centre above the floor', 'y', it.y, 0.01)}
         <label class="xp-field xp-block"><span>Heading</span><input type="text" data-txt="title" value="${it.title ?? ''}" maxlength="300"${ro ? ' disabled' : ''}></label>
         <label class="xp-field xp-block"><span>Text</span><textarea data-txt="text" rows="6" maxlength="8000"${ro ? ' disabled' : ''}>${it.text ?? ''}</textarea></label>
@@ -814,7 +934,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     }
     if (it.kind === 'skylight') {
       return html`<h3>Skylight</h3>${num('Width', 'w', it.w)}${num('Depth', 'd', it.d)}${turned}
-        <p class="muted small">An opening in the ceiling above: daylight falls in through it (Daylight and Time of day in the overview).</p>${del}`;
+        <p class="muted small">An opening in the ceiling above: daylight falls in through it (Daylight and Time of day under Rooms).</p>${del}`;
     }
     const v = it.kind === 'vitrine' ? layoutVitrine(it) : null;
     return html`<h3>${NAME[it.kind]}</h3>${entryLine}${mine}
@@ -840,9 +960,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     panel.querySelector('.xp-other-set')?.addEventListener('click', () => { fromSet = null; setMsg = ''; drawPanel(); });
     panel.querySelector('.xp-hang-all')?.addEventListener('click', () => { void hangSet(); });
     panel.querySelectorAll<HTMLButtonElement>('[data-setwork]').forEach((b) => b.addEventListener('click', () => {
-      const i = fromSet?.items.filter((x) => x.type === 'artwork')[Number(b.dataset.setwork)]; if (!i) return;
-      if (!plan.walls.length) { hint.textContent = 'Draw the walls in the floor plan first.'; return; }
-      void entryOf(asHit(i)).then(async ({ entry, artwork }) => { if (view !== '3d') await show('3d'); placeWork(entry, artwork); });
+      const i = fromSet?.items[Number(b.dataset.setwork)]; if (i) void placeEntry(asHit(i));
     }));
     panel.querySelector('.xp-print')?.addEventListener('click', (e) => {
       const b = e.target as HTMLButtonElement; b.disabled = true; b.textContent = 'Preparing…';
@@ -1225,8 +1343,8 @@ function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
         <span class="xp-peers" aria-label="Who is here"></span>
         <span class="board-bar-end">
           <details class="board-use"><summary class="secondary">Use it…</summary><div class="board-use-menu">
-            <button type="button" class="link-button xp-to-board">Put its works on a board</button>
-            <button type="button" class="link-button xp-to-set">Make a study set of its works</button></div></details>
+            <button type="button" class="link-button xp-to-board">Put its works and entries on a board</button>
+            <button type="button" class="link-button xp-to-set">Make a study set of its works and entries</button></div></details>
           ${owner ? html`<button type="button" class="secondary board-share-toggle" aria-expanded="false">Share${x.visibility !== 'private' ? html` <span class="tag">${x.visibility === 'public' ? 'public' : 'link'}</span>` : ''}</button>`
             : html`<button type="button" class="secondary board-share-toggle" aria-expanded="false">People</button>`}
           <button type="button" class="secondary board-full" title="Full screen" aria-label="Full screen">${fullIcon}</button>
@@ -1320,15 +1438,22 @@ function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
 
     // its works into a board (one frame per room, in the route's order) or a study set (connect.ts) — copies
     const use = main.querySelector<HTMLDetailsElement>('.board-use')!;
+    // the works, then the panels about people, institutions, events … (owner 2026-12-12: a set's entries go round in full)
     const placed = () => {
       const seen = new Set<string>();
-      return worksOf(plan).filter((w) => !seen.has(w.entry.ref) && !!seen.add(w.entry.ref) && w.entry.ref.startsWith('artwork/'))
-        .map((w) => ({ room: w.room?.name ?? 'Not in a room', e: { type: 'artwork', slug: w.entry.ref.slice(8), name: w.entry.title, subtitle: w.entry.subtitle ?? null, image: w.entry.image ?? null } as Held }));
+      const roomOf = (it: WallItem) => { const w = plan.walls.find((v) => v.id === it.wall); return (w && sideRoom(plan, w, it.side, it.at)?.name) || 'Not in a room'; };
+      const all = [...worksOf(plan).map((w) => ({ entry: w.entry, room: w.room?.name ?? 'Not in a room' })), ...panelsOf(plan).map((p) => ({ entry: p.entry!, room: roomOf(p) }))];
+      return all.flatMap(({ entry, room }) => {
+        const [type, ...rest] = entry.ref.split('/'); const slug = rest.join('/');
+        if (!(type in PLURAL) || !slug || seen.has(entry.ref)) return [];
+        seen.add(entry.ref);
+        return [{ room, e: { type: type as EntityType, slug, name: entry.title, subtitle: entry.subtitle ?? null, image: entry.image ?? null } as Held }];
+      });
     };
     main.querySelector('.xp-to-board')!.addEventListener('click', () => {
       use.open = false;
       const ws = placed();
-      if (!ws.length) { status.textContent = 'No works in this exhibition yet.'; return; }
+      if (!ws.length) { status.textContent = 'Nothing in this exhibition yet.'; return; }
       const groups = new Map<string, Held[]>();
       for (const w of ws) groups.set(w.room, [...(groups.get(w.room) ?? []), w.e]);
       status.textContent = 'Making the board…';
@@ -1338,12 +1463,13 @@ function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
     main.querySelector('.xp-to-set')!.addEventListener('click', () => {
       use.open = false;
       const ws = placed();
-      if (!ws.length) { status.textContent = 'No works in this exhibition yet.'; return; }
+      if (!ws.length) { status.textContent = 'Nothing in this exhibition yet.'; return; }
       status.textContent = 'Making the set…';
       toSet(x.title, ws.map((w) => w.e)).then((sid) => { if (sid) location.assign(`/sets/${sid}`); }).catch((e: Error) => { status.textContent = e.message; });
     });
 
     const titleInput = main.querySelector<HTMLInputElement>('.board-title')!;
+    autoWidth(titleInput);
     titleInput.addEventListener('change', () => {
       const t = titleInput.value.trim();
       if (!t) { titleInput.value = x.title; return; }

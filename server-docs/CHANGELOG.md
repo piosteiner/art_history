@@ -4,6 +4,11 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Exhibition planner: the panel in tabs; people, institutions and events as panels; whole names; Jump centred (frontend only)
+- **What:** the planner's right-hand panel has tabs — Rooms (with light and opening hours), Plan image, Works, Visitors & route, Checks. Works opens with a search of the whole database (type chips; click = place in 3D, "Hang" = next free place) and the set/board chooser (full width now). A person, artist, institution, event, place … goes in as a panel with its picture, name and the start of its record's text (`kind: 'text'` + `entry`, no schema change — `readPlan()` already accepts any entry); a set's or board's entries all hang, and "Use it…" hands the panels' entries on to boards and sets. The panel is 21rem wide. Boards' and exhibitions' names are as wide as the name (`autoWidth()` in `html.ts`). The Jump button's label is centred (its `font` shorthand with `inherit` was invalid and dropped).
+- **Why:** owner — adding works felt hidden and clumsy, the set chooser was cut off, and study sets with people, institutions and events could not be shown as an exhibition; long names were cut although there was room; Jump was off-centre.
+- **Revert:** `git revert` the commit (plans with entry panels keep them as ordinary room texts).
+
 ### Exhibition planner: the walking stick and Jump button only on touch (frontend only)
 - **What:** the 3D view's touch pad shows when the main pointer is a finger (`pointer: coarse`) or after a touch; a mouse click hides it again. The hint text follows the same rule.
 - **Why:** owner — on a PC the stick and Jump showed (`maxTouchPoints > 0` on many Windows PCs and touch laptops).

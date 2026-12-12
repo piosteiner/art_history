@@ -385,6 +385,15 @@ the list keeps the slugs `/v1/relations/<plural>` lets through, the text search 
   ("Copy a link to this view" — the shared link when there is one); "Record a video of the route" = MediaRecorder on
   `scene.stream()` during the tour. Supersampling at 1.5× (back to 1× when frames get slow); shadows cast from both
   sides of walls (no light through corners); near plane 0.1.
+- The panel in tabs (2026-12-12, owner): Rooms (heights, colours, light, opening hours) · Plan image · Works · Visitors
+  & route (passage width, route, visitors) · Checks (n) — `tabBody()`; with something selected the tab it belongs to is
+  marked and stays open after it. Works opens with "Add from the database" (`.xp-find`, built once so typing survives
+  redraws; type chips; a hit = place it by a click in 3D, "Hang" = the next free place via `hangAll()`), then a study
+  set or board. Anything not an artwork — a person, an institution, an event, a place … — becomes a panel about it
+  (`kind: 'text'` with `entry`: picture from `/v1/previews`, name, subtitle and the start of its text — `toHang()`,
+  `panelText()`, `PANEL_SIZE`; the 3D texture draws the picture once loaded); a set's or board's entries all hang, works
+  first. "Use it…" passes the panels' entries on to boards and sets too. The stick and Jump only when the main pointer
+  is a finger or after a touch (a mouse hides them).
 
 ## A selection into a study set or onto the start map (265, 2026-12-09)
 - A list narrowed by a search or a filter shows a bar above it: "These 41:" · **Show on the start map →** (the
