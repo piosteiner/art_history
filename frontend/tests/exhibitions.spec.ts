@@ -360,3 +360,19 @@ test('works from a study set: opened from the set, hung along the walls at their
   await expect(panel).toContainText('Nothing to point out');
 });
 
+
+test('a browser that refuses the live socket (Firefox throws in the constructor): the planner still opens and saves over HTTP', async ({ page }) => {
+  const { saves } = await account(page);
+  await page.addInitScript(() => {
+    window.WebSocket = class { constructor() { throw new DOMException('The operation is insecure.', 'SecurityError'); } } as unknown as typeof WebSocket;
+  });
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.goto('/exhibitions');
+  await page.getByLabel('Name of a new exhibition').fill('No sockets here');
+  await page.getByRole('button', { name: 'Create' }).click();
+  await expect(page.locator('.xp-empty')).toContainText('An empty floor');
+  await page.getByRole('button', { name: 'Two rooms with a passage' }).click();
+  await expect.poll(() => last(saves)?.walls.length).toBe(7);
+  expect(errors).toEqual([]);
+});

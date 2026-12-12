@@ -61,7 +61,16 @@ export function openLive(url: string, h: LiveHandlers): LiveLink {
   const connect = () => {
     if (closed) return;
     h.status('connecting');
-    const s = new WebSocket(url); ws = s;
+    // a browser may refuse the socket outright (Firefox throws here, e.g. under privacy settings or an add-on):
+    // the plan then keeps saving over HTTP and the link tries again later — the editor must never stop on it
+    let s: WebSocket;
+    try { s = new WebSocket(url); } catch (err) {
+      console.warn('Live editing unavailable:', err);
+      h.status('offline');
+      timer = setTimeout(connect, wait); wait = Math.min(30000, wait * 2);
+      return;
+    }
+    ws = s;
     s.addEventListener('message', (e) => {
       let m: { t: string; plan?: Plan; canEdit?: boolean; you?: Peer; peers?: Peer[]; ops?: LiveOp[]; refused?: LiveOp[] };
       try { m = JSON.parse(String(e.data)); } catch { return; }

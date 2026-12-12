@@ -4,6 +4,14 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Exhibition planner: opens even where the browser refuses the live socket (frontend)
+- **What:** `openLive()` (`views/exhibitions/live.ts`) catches a WebSocket constructor that throws (Firefox does,
+  e.g. under privacy settings or an add-on), warns in the console and tries again later; the plan keeps saving over HTTP.
+  E2E test with a throwing `WebSocket`.
+- **Why:** owner, Firefox: an exhibition opened blank under "Saved" — the uncaught exception stopped the editor before
+  it drew. The board package already caught it.
+- **Revert:** `git revert` the commit.
+
 ### Boards: a child's line from its parents' line; partners named as partners (frontend, piogino-shared/board)
 - **What:** a line may end in the middle of the line between two cards (`via`, piogino-shared/board `edges.tsx`): a
   child with both parents on the board gets one line rising into their line instead of one to each (family tree
