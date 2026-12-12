@@ -4,6 +4,16 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Exhibition planner: petting the museum cat; the 3D view no longer opens at eye height (frontend)
+- **What:** `cat.ts` `pet()`: a click on the cat from close by (≤ 1.7 m while walking, anywhere in the orbit view)
+  strokes it — it turns to you, sits up into the hand with its eyes shut, rubs its head, kneads with its front paws,
+  purrs (a quiver), tail high with the tip trembling, hearts rising; stroked again it stays longer (≤ 12 s), then lies
+  down content or grooms. Farther away while walking a click calls it over. More than six strokes in eight seconds and
+  it has had enough, walks off and won't be petted for 20 s. Hints "Prrrr…", "Pspsps…", "That was enough…". Fixed on
+  the way: `walkAs()` (run when the 3D view opens) dropped the orbit camera to eye height — only walking does now.
+- **Why:** owner: "you should be able to pet the cat".
+- **Revert:** `git revert` the commit.
+
 ### Exhibition planner: the museum cat (frontend, easter egg)
 - **What:** `views/exhibitions/cat.ts`: in the 3D view a cat (coat from the plan's name) goes its own ways — through
   doors, openings and windows with a sill up to 1.3 m (`catCanGo()`, `catDoors()` in `plan.ts`), out on the grass, under

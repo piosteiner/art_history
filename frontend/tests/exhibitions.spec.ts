@@ -558,3 +558,27 @@ test('children and wheelchair users: their figures, the heights checked for them
   await page.waitForTimeout(4000);
   expect(errors).toEqual([]);
 });
+
+test('the museum cat can be petted: it purrs; too much and it walks off', async ({ page }) => {
+  const W = (id: string, ax: number, ay: number, bx: number, by: number) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2 });
+  const seed = {
+    v: 1, wallHeight: 2.2, rooms: [{ id: 'r1', name: 'Room 1', x: 4, y: 3, h: 2.2 }], items: [],   // low walls: the orbit view sees in
+    walls: [W('n', 0, 0, 8, 0), W('e', 8, 0, 8, 6), W('s', 8, 6, 0, 6), W('w', 0, 6, 0, 0)], openings: [],
+  };
+  await account(page, seed);
+  await page.goto('/exhibitions/1');
+  await page.getByRole('tab', { name: '3D' }).click();
+  const host = page.locator('.xp-3d-host');
+  await expect(host.locator('canvas')).toBeVisible({ timeout: 20000 });
+  // the cat lies as a loaf at first: click it in the orbit view (the hand reaches everywhere)
+  const pet = async () => {
+    await expect.poll(async () => (await host.getAttribute('data-cat')) ?? '', { timeout: 10000 }).toMatch(/,1$/);
+    const box = (await host.boundingBox())!;
+    const [cx, cy] = (await host.getAttribute('data-cat'))!.split(',').map(Number);
+    await page.mouse.click(box.x + cx, box.y + cy);
+  };
+  await pet();
+  await expect(page.locator('[data-cat="pet"]')).toHaveText(/Prr|Purr/);
+  for (let i = 0; i < 6; i++) { await pet(); await page.waitForTimeout(120); }
+  await expect(page.locator('[data-cat="enough"]')).toHaveText(/That was enough/);
+});

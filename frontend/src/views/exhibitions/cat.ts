@@ -1,11 +1,15 @@
 // The museum cat (owner 2026-12-12: "a museum cat as an easter egg … walk around the exhibition and outside … sit down,
 // lay down and do other actions periodically"). Not announced anywhere: in the 3D view a cat goes its own ways — through
 // doors and openings, leaping through low windows, under benches and onto them — and between walks sits, lies down as
-// a loaf, grooms, stretches, looks around or sleeps. A click makes it stop and look at you. It never changes the plan.
+// a loaf, grooms, stretches, looks around or sleeps. It never changes the plan.
+// Petting (owner 2026-12-12: "you should be able to pet the cat"): a click on it from close by (or from above in the
+// orbit view) strokes it — it sits up into the hand with its eyes shut, purrs, kneads, tail high, a heart rising; from
+// farther away while walking it comes over. Too much at once and it has had enough and walks off.
 import * as THREE from 'three';
 import { bounds, catCanGo, catDoors, corners, isWallItem, roomAt, type FloorItem, type Plan, type Pt } from './plan';
 
-type Act = 'walk' | 'sit' | 'loaf' | 'sleep' | 'groom' | 'stretch' | 'look';
+type Act = 'walk' | 'sit' | 'loaf' | 'sleep' | 'groom' | 'stretch' | 'look' | 'pet';
+export type PetResult = 'pet' | 'come' | 'look' | 'enough';
 interface Pose { y: number; pitch: number; front: number; hind: number; fold: number; head: number; headYaw: number; tail: number; curl: number }
 const POSES: Record<Exclude<Act, 'walk'> | 'stand', Pose> = {
   stand: { y: 0, pitch: 0, front: 0, hind: 0, fold: 0, head: 0, headYaw: 0, tail: 0.6, curl: 0 },
@@ -15,10 +19,16 @@ const POSES: Record<Exclude<Act, 'walk'> | 'stand', Pose> = {
   groom: { y: -0.05, pitch: -0.55, front: -0.55, hind: 1.5, fold: 0, head: 0.35, headYaw: 0.5, tail: 0.1, curl: 1 },
   stretch: { y: -0.03, pitch: 0.28, front: 1.0, hind: 0, fold: 0, head: -0.25, headYaw: 0, tail: 1.0, curl: 0 },
   look: { y: 0, pitch: -0.1, front: 0, hind: 0, fold: 0, head: -0.3, headYaw: 0, tail: 0.7, curl: 0 },
+  pet: { y: -0.04, pitch: -0.5, front: -0.5, hind: 1.5, fold: 0, head: -0.75, headYaw: 0, tail: 1.1, curl: 0 },
 };
 const FUR = [['#c8813f', '#e6b27a'], ['#6f6a64', '#a9a39b'], ['#222222', '#3a3a3a'], ['#d9cbb7', '#f2ebe0']];
 
-export interface MuseumCat { group: THREE.Group; step(dt: number, viewer: THREE.Vector3): boolean; poke(): void; reset(): void }
+export interface MuseumCat {
+  group: THREE.Group; step(dt: number, viewer: THREE.Vector3): boolean; reset(): void;
+  /** a click on the cat; reach = the hand can get to it wherever it is (the orbit view) */
+  pet(reach: boolean): PetResult;
+}
+const REACH = 1.7;   // m from the eye to the cat, on the floor plan: close enough to stroke it
 
 export function museumCat(P: () => Plan, seed: string): MuseumCat {
   let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0;
@@ -38,9 +48,10 @@ export function museumCat(P: () => Plan, seed: string): MuseumCat {
   const head = mesh(new THREE.SphereGeometry(0.072, 16, 12), fur); head.scale.set(1, 0.9, 0.95); head.position.set(0, 0.04, 0.03); neck.add(head);
   const muzzle = mesh(new THREE.SphereGeometry(0.035, 10, 8), light); muzzle.position.set(0, 0.015, 0.085); muzzle.scale.set(1.2, 0.8, 0.8); neck.add(muzzle);
   const nose = mesh(new THREE.SphereGeometry(0.009, 8, 6), pink); nose.position.set(0, 0.03, 0.108); neck.add(nose);
+  const eyes: THREE.Mesh[] = [];
   for (const s of [-1, 1]) {
     const ear = mesh(new THREE.ConeGeometry(0.03, 0.06, 4), fur); ear.position.set(s * 0.04, 0.11, 0.01); ear.rotation.z = -s * 0.25; neck.add(ear);
-    const eye = mesh(new THREE.SphereGeometry(0.011, 8, 6), dark); eye.position.set(s * 0.028, 0.055, 0.085); neck.add(eye);
+    const eye = mesh(new THREE.SphereGeometry(0.011, 8, 6), dark); eye.position.set(s * 0.028, 0.055, 0.085); neck.add(eye); eyes.push(eye);
   }
   // legs: a pivot at the top of each, the leg hanging from it
   const legs: { pivot: THREE.Group; front: boolean; side: number }[] = [];
@@ -65,6 +76,26 @@ export function museumCat(P: () => Plan, seed: string): MuseumCat {
   let act: Act = 'look'; let left = 2; let t = 0;
   let to: { x: number; y: number; up: number } | null = null; let then: Act = 'sit';
   let viewer = new THREE.Vector3();
+  let pets: number[] = [];   // when it was stroked lately (t)
+  let sulk = 0;              // seconds it won't be petted again after having had enough
+
+  // hearts rising from it while it is stroked: billboards, never hit by clicks
+  const heartTex = (() => {
+    const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d');
+    if (g) {
+      g.fillStyle = '#e0607e'; g.beginPath(); g.moveTo(32, 56);
+      g.bezierCurveTo(4, 36, 6, 10, 22, 10); g.bezierCurveTo(28, 10, 32, 15, 32, 20);
+      g.bezierCurveTo(32, 15, 36, 10, 42, 10); g.bezierCurveTo(58, 10, 60, 36, 32, 56); g.fill();
+    }
+    return new THREE.CanvasTexture(c);
+  })();
+  const hearts: { s: THREE.Sprite; age: number }[] = [];
+  function heart() {
+    const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: heartTex, transparent: true, depthWrite: false }));
+    s.scale.setScalar(0.12); s.raycast = () => {};
+    s.position.set(x + (Math.random() - 0.5) * 0.12, lift + 0.42, z + (Math.random() - 0.5) * 0.12);
+    hearts.push({ s, age: 0 }); group.parent?.add(s);
+  }
 
   const free = (p: Plan, q: Pt) => !p.walls.some((w) => {
     const dx = w.b.x - w.a.x; const dy = w.b.y - w.a.y; const l = Math.hypot(dx, dy) || 1;
@@ -107,11 +138,16 @@ export function museumCat(P: () => Plan, seed: string): MuseumCat {
   }
   function settle(next: Act) {
     act = next === 'walk' ? 'look' : next;
-    left = { sit: 5 + Math.random() * 6, loaf: 8 + Math.random() * 10, sleep: 18 + Math.random() * 20, groom: 4 + Math.random() * 4, stretch: 1.8, look: 2 + Math.random() * 3, walk: 1 }[act];
+    left = { sit: 5 + Math.random() * 6, loaf: 8 + Math.random() * 10, sleep: 18 + Math.random() * 20, groom: 4 + Math.random() * 4, stretch: 1.8, look: 2 + Math.random() * 3, walk: 1, pet: 4 }[act];
   }
 
   function step(dt: number, eye: THREE.Vector3): boolean {
-    viewer = eye; t += dt;
+    viewer = eye; t += dt; sulk = Math.max(0, sulk - dt);
+    for (let i = hearts.length - 1; i >= 0; i--) {
+      const hh = hearts[i]; hh.age += dt; hh.s.position.y += dt * 0.22; hh.s.position.x += Math.sin(hh.age * 5 + i) * dt * 0.05;
+      (hh.s.material as THREE.SpriteMaterial).opacity = Math.max(0, 1 - hh.age / 1.6);
+      if (hh.age > 1.6) { hh.s.removeFromParent(); hh.s.material.dispose(); hearts.splice(i, 1); }
+    }
     if (act === 'walk' && to) {
       const dx = to.x - x; const dz = to.y - z; const d = Math.hypot(dx, dz);
       const want = Math.atan2(dx, dz); let turn = Math.atan2(Math.sin(want - a), Math.cos(want - a));
@@ -123,7 +159,12 @@ export function museumCat(P: () => Plan, seed: string): MuseumCat {
       if (d <= 0.04) { lift = to.up; to = null; settle(then); }
     } else {
       left -= dt;
-      if (left <= 0) { if (lift > 0) lift = Math.max(0, lift); if (!pickTarget()) settle('sit'); }
+      if (act === 'pet' && Math.random() < dt * 0.9) heart();
+      if (left <= 0) {
+        // after being stroked it stays a while, content, before it goes its way
+        if (act === 'pet') { settle(Math.random() < 0.6 ? 'loaf' : 'groom'); left += 4; }
+        else if (!pickTarget()) settle('sit');
+      }
     }
     // the pose: towards what it does, the legs walking, the tail swaying, breathing when asleep
     const goal = act === 'walk' ? POSES.stand : POSES[act];
@@ -132,7 +173,8 @@ export function museumCat(P: () => Plan, seed: string): MuseumCat {
     const stride = act === 'walk' ? Math.sin(t * 9) * 0.55 : 0;
     for (const l of legs) {
       const phase = (l.front ? 1 : -1) * l.side;
-      l.pivot.rotation.x = (l.front ? -pose.front : pose.hind) + stride * phase;
+      const knead = act === 'pet' && l.front ? Math.max(0, Math.sin(t * 5 + (l.side > 0 ? 0 : Math.PI))) * 0.25 : 0;   // treading with the front paws
+      l.pivot.rotation.x = (l.front ? -pose.front : pose.hind) + stride * phase - knead;
       l.pivot.scale.y = 1 - 0.75 * pose.fold;
     }
     hips.position.y = 0.2 + pose.y + (act === 'walk' ? Math.abs(Math.sin(t * 9)) * 0.008 : 0);
@@ -140,6 +182,7 @@ export function museumCat(P: () => Plan, seed: string): MuseumCat {
     neck.rotation.x = pose.head - pose.pitch + (act === 'groom' ? Math.sin(t * 6) * 0.25 : 0);
     let yaw = pose.headYaw * (act === 'sleep' ? 1 : act === 'groom' ? Math.sin(t * 0.7) : 0);
     if (act === 'look') yaw = Math.sin(t * 0.9) * 0.8;
+    if (act === 'pet') yaw = Math.sin(t * 1.6) * 0.35;   // rubbing its head against the hand
     if (act === 'sit' && left > 0) {
       // sitting near the viewer: it watches them
       const vx = viewer.x - x; const vz = viewer.z - z;
@@ -151,17 +194,41 @@ export function museumCat(P: () => Plan, seed: string): MuseumCat {
       seg.rotation.x = i === 0 ? -(1.2 + pose.tail) + pose.curl * 0.9 : (0.18 - pose.curl * 0.05) * (1 - pose.tail * 0.5);
       seg.rotation.z = i === 0 ? 0 : sway / 3 + pose.curl * 0.32;
     });
-    body.scale.y = 0.1 * (act === 'sleep' ? 1 + Math.sin(t * 2.2) * 0.04 : 1);
+    body.scale.y = 0.1 * (act === 'sleep' ? 1 + Math.sin(t * 2.2) * 0.04 : act === 'pet' ? 1 + Math.sin(t * 160) * 0.012 : 1);   // breathing; purring
+    if (act === 'pet') seg0Quiver(t);
+    const shut = act === 'pet' ? 0.15 : act === 'sleep' ? 0.08 : 1;
+    for (const e of eyes) e.scale.y += (shut - e.scale.y) * k;
     group.position.set(x, lift, z); group.rotation.y = a;
     return true;
   }
-  function poke() {
-    // it stops and looks at whoever clicked
-    to = null; act = 'sit'; left = 6;
-    a = Math.atan2(viewer.x - x, viewer.z - z);
+  // the tip of a happy tail held high quivers
+  function seg0Quiver(time: number) { const tip = tailSegs[tailSegs.length - 1]; tip.rotation.x += Math.sin(time * 30) * 0.12; }
+  const face = () => { a = Math.atan2(viewer.x - x, viewer.z - z); };
+
+  function pet(reach: boolean): PetResult {
+    const d = Math.hypot(viewer.x - x, viewer.z - z);
+    if (sulk > 0) { face(); return 'look'; }
+    if (!reach && d > REACH) {
+      // too far for a hand: it comes over (if it can get there), else it just looks
+      const p = P(); const k = Math.max(0, d - 0.55) / d;
+      const q = { x: x + (viewer.x - x) * k, y: z + (viewer.z - z) * k };
+      if (d < 14 && free(p, q) && catCanGo(p, { x, y: z }, q)) { to = { x: q.x, y: q.y, up: 0 }; then = 'sit'; act = 'walk'; return 'come'; }
+      to = null; act = 'sit'; left = 6; face(); return 'look';
+    }
+    pets = pets.filter((p) => t - p < 8); pets.push(t);
+    if (pets.length > 6) {
+      // had enough: off it goes, and no more for a while
+      pets = []; sulk = 20; act = 'look'; left = 0.6;
+      return 'enough';
+    }
+    // stroked again while purring: it stays longer (up to 12 s)
+    left = act === 'pet' ? Math.min(12, left + 3) : 4;
+    to = null; act = 'pet'; face();
+    heart();
+    return 'pet';
   }
   reset();
-  return { group, step, poke, reset };
+  return { group, step, reset, pet };
 }
 
 function pointIn(q: Pt, poly: Pt[]): boolean {

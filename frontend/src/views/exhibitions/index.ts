@@ -279,7 +279,12 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
             else plan.items = plan.items.filter((x) => x.id !== what.id);
             sel = null; scene!.select(null); changed(true); scene!.rebuild(); drawPanel();
           },
-          seed: opts.title?.() ?? 'cat', onCat: () => { hint.textContent = 'Mrrp. — the museum cat'; },
+          seed: opts.title?.() ?? 'cat', onCat: (what) => {
+            const purr = ['Prrrr… — the museum cat likes that', 'Purr purr — it leans into your hand', 'Prrrrrr… — eyes shut, tail up'];
+            hint.textContent = what === 'pet' ? purr[Math.floor(Math.random() * purr.length)]
+              : what === 'come' ? 'Pspsps — the museum cat is coming over' : what === 'enough' ? 'That was enough — the museum cat walks off' : 'Mrrp. — the museum cat';
+            hint.dataset.cat = what;
+          },
           onSeat: (bench) => { hint.textContent = bench ? 'Sitting on the bench — look around by dragging; W A S D or Space to stand up.' : ''; },
           onPlace: (hit) => {
             if (!pending) return;

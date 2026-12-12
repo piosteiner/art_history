@@ -8,7 +8,7 @@
 // walls, or follow the visitors' route. A click on a wall or the floor places what is waiting to be placed; works on
 // walls drag along their wall, objects across the floor.
 import * as THREE from 'three';
-import { museumCat, type MuseumCat } from './cat';
+import { museumCat, type MuseumCat, type PetResult } from './cat';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import {
   along, bounce, bounds, wallColour, whoOf, WHO, strollSpots, walkable, project, type Who, ceilings, CEILING_COLOR, corners, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
@@ -28,8 +28,8 @@ export interface SceneOptions {
   onPlace(hit: Hit): void;
   /** sat down on a bench (its id) or stood up (null) */
   onSeat?(bench: string | null): void;
-  /** the museum cat was clicked */
-  onCat?(): void;
+  /** the museum cat was clicked: stroked, called over, had enough, or it just looks */
+  onCat?(what: PetResult): void;
   /** the plan's id: the cat's coat */
   seed?: string;
 }
@@ -728,12 +728,20 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       placeStroller(id, st); dirty = true;
     }
   }
+  let catSeen = 0;
   function tick() {
     raf = requestAnimationFrame(tick);
     const now = performance.now(); const dt = Math.min(0.05, (now - last) / 1000); last = now;
     if (touring) tourStep(dt);
     if (strolling && strollers.size) strollStep(dt);
-    if (cat && cat.step(dt, camera.position)) dirty = true;
+    if (cat && cat.step(dt, camera.position)) {
+      dirty = true;
+      // where the cat is on the screen, now and then (for the tests: they click it to pet it)
+      if ((catSeen += dt) > 0.2) {
+        catSeen = 0; const v = new THREE.Vector3(0, 0.25, 0).applyMatrix4(cat.group.matrixWorld).project(camera);
+        host.dataset.cat = `${Math.round((v.x + 1) / 2 * host.clientWidth)},${Math.round((1 - v.y) / 2 * host.clientHeight)},${v.z < 1 ? 1 : 0}`;
+      }
+    }
     if (mode === 'walk' && keys.size && !seat) {
       const v = 2.2 * dt * (keys.has('shift') ? 2 : 1);
       let fx = 0; let fz = 0;
@@ -845,7 +853,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       if (hit && (armed === 'wall' ? hit.kind === 'wall' : true)) { o.onPlace(hit); return; }
       return;
     }
-    if (obj?.object.userData.kind === 'cat') { cat?.poke(); o.onCat?.(); return; }
+    if (obj?.object.userData.kind === 'cat' && cat) { o.onCat?.(cat.pet(mode !== 'walk')); return; }
     const id = obj && obj.object.userData.kind === 'item' ? (obj.object.userData.id as string) : null;
     o.onSelect(id);
   };
@@ -892,7 +900,8 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     walkAs(w) {
       walker = w; eye = w === 'adult' ? EYE : WHO[w].eye;
       if (seat && w === 'wheelchair') standUp();
-      if (!seat) { camera.position.y = eye; rise = 0; look(); dirty = true; }
+      if (!seat && mode === 'walk') {   // the orbit view stays where it is (it used to drop to eye height on opening)
+        camera.position.y = eye; rise = 0; look(); dirty = true; }
     },
     tour(pts, stops = [], onEnd) {
       if (!pts || pts.length < 1) { stopTour(); return; }
