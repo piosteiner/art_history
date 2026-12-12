@@ -22,7 +22,7 @@ import { FLOOR_TOOLS, mountPlanEditor, newFloorItem, type PlanEditor, type Selec
 import {
   besides, CENTRE_HEIGHT, CEILING_COLOR, checks, defaultFrame, EMPTY, eraseWall, hangAll, type ToHang, NARROW, PASSAGE, FLOOR_COLOR, FRAME_NAME, frameOf, GAP, isWallItem, labelText, layoutVitrine, len,
   LIGHT, LUX, luxOf, metaOf, outerOf, preset, routePath, routeRooms, scatterVisitors, SENS_NAME, sensOf, sensOfItem, sizeOf, snap, standsFree,
-  sunHours, turnOf, uid, VISITOR_COLORS, WALL_COLOR, wallColour, wallHeight, worksOf,
+  sunHours, turnOf, uid, WHO, whoOf, type Who, VISITOR_COLORS, WALL_COLOR, wallColour, wallHeight, worksOf,
   type EntryMeta, type FrameStyle, type Issue, type Item, type Outside, type Plan, type PlanEntry, type Sensitivity, type WallItem,
 } from './plan';
 import type { Hit, Scene3D } from './scene';
@@ -158,7 +158,10 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       <span class="xp-tab-gap"></span>
       <span class="xp-3d-only xp-modes" hidden><button type="button" class="xp-mode" data-mode="orbit" aria-pressed="true">Look around</button>
         <button type="button" class="xp-mode" data-mode="walk" aria-pressed="false">Walk</button>
-        <button type="button" class="xp-mode xp-tour" aria-pressed="false" title="Walk from room to room in the route's order; any key or click stops">Walk the route</button></span>
+        <button type="button" class="xp-mode xp-tour" aria-pressed="false" title="Walk from room to room in the route's order; any key or click stops">Walk the route</button>
+        <label class="xp-walker" title="Whose eyes: an adult's (1.6 m), a child's (about 1.1 m) or a wheelchair user's (about 1.2 m)"><span>as</span>
+          <select class="xp-walk-as" aria-label="Walk as">${(Object.keys(WHO) as Who[]).map((k) => html`<option value="${k}">${WHO[k].name.toLowerCase()}</option>`)}</select></label>
+        <label class="xp-walker" title="Placed visitors walk from work to work and look at them (in 3D only — the plan keeps where they stand)"><input type="checkbox" class="xp-stroll" checked> visitors move</label></span>
       ${ro ? '' : html`<button type="button" class="xp-undo secondary" title="Undo (Ctrl+Z)" aria-label="Undo">↶</button><button type="button" class="xp-redo secondary" title="Redo (Ctrl+Shift+Z)" aria-label="Redo">↷</button>`}
     </div>
     <div class="xp-body">
@@ -286,6 +289,8 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         });
         cleanups.push(() => scene?.destroy());
         scene.warn(warned());
+        scene.walkAs(stage.querySelector<HTMLSelectElement>('.xp-walk-as')!.value as Who);
+        if (!stage.querySelector<HTMLInputElement>('.xp-stroll')!.checked) scene.stroll(false);
         hint.textContent = '';
       } else scene.rebuild();
     } else { ed.redraw(); hint.textContent = ''; }
@@ -306,6 +311,13 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     host3d.querySelector('canvas')?.focus();
   }
   stage.querySelector('.xp-tour')?.addEventListener('click', () => { void tour(); });
+  stage.querySelector<HTMLInputElement>('.xp-stroll')?.addEventListener('change', (e) => { scene?.stroll((e.target as HTMLInputElement).checked); });
+  stage.querySelector<HTMLSelectElement>('.xp-walk-as')?.addEventListener('change', (e) => {
+    const w = (e.target as HTMLSelectElement).value as Who;
+    scene?.walkAs(w);
+    if (scene?.mode() === 'walk') hint.textContent = w === 'adult' ? '' : `Walking as ${w === 'child' ? 'a child — eyes at about 1.1 m' : 'a wheelchair user — eyes at about 1.2 m; no jumping, no benches'}.`;
+    host3d.querySelector('canvas')?.focus();
+  });
   stage.querySelectorAll<HTMLButtonElement>('.xp-mode[data-mode]').forEach((b) => b.addEventListener('click', () => {
     scene?.tour(null);
     scene?.setMode(b.dataset.mode as 'orbit' | 'walk');
@@ -674,8 +686,11 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     }
     const turned = num('Turned', 'rot', turnOf(it.rot ?? 0), 15, '°', -360);
     if (it.kind === 'visitor') {
-      return html`<h3>Visitor</h3>${num('Height', 'h', it.h, 0.01)}${turned}${colour('Clothes', 'color', it.color ?? VISITOR_COLORS[0], VISITOR_COLORS)}
-        <p class="muted small">A scale figure to judge the rooms by; drag it, or turn it to face a work.</p>${del}`;
+      const who = whoOf(it);
+      return html`<h3>Visitor</h3>
+        <label class="xp-field xp-block"><span>Who</span><select data-who${ro ? ' disabled' : ''}>${(Object.keys(WHO) as Who[]).map((k) => html`<option value="${k}"${k === who ? ' selected' : ''}>${WHO[k].name}</option>`)}</select></label>
+        ${num(who === 'wheelchair' ? 'Height, seated' : 'Height', 'h', it.h, 0.01)}${turned}${colour('Clothes', 'color', it.color ?? VISITOR_COLORS[0], VISITOR_COLORS)}
+        <p class="muted small">A scale figure to judge the rooms by; drag it, or turn it to face a work.${who !== 'adult' ? ` With ${who === 'child' ? 'a child' : 'a wheelchair user'} in the plan, the checks look at the heights of vitrines${who === 'wheelchair' ? ' and of texts and labels' : ''} for them; “Walk as” in 3D shows the rooms from their eye height.` : ''}</p>${del}`;
     }
     if (it.kind === 'bench' || it.kind === 'barrier') {
       return html`<h3>${NAME[it.kind]}</h3>${num(it.kind === 'barrier' ? 'Length' : 'Width', 'w', it.w)}${it.kind === 'bench' ? num('Depth', 'd', it.d) : ''}${num('Height', 'h', it.h)}${turned}
@@ -791,6 +806,13 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       changed(true); ed.redraw();
     });
     panel.querySelector('.xp-del')?.addEventListener('click', remove);
+    panel.querySelector<HTMLSelectElement>('[data-who]')?.addEventListener('change', (e) => {
+      if (!item || item.kind !== 'visitor') return;
+      const w = (e.target as HTMLSelectElement).value as Who; const d = WHO[w];
+      if (w === 'adult') delete item.who; else item.who = w;
+      item.w = d.w; item.d = d.d; item.h = snap((d.h[0] + d.h[1]) / 2, 0.01);
+      changed(true); ed.redraw(); drawPanel();
+    });
     panel.querySelector('.xp-walls-all')?.addEventListener('click', () => {
       for (const w of plan.walls) { delete w.color; delete w.color2; }
       changed(true); drawPanel();

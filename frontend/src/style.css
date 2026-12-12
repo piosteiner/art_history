@@ -2026,7 +2026,9 @@ body.board-open .site-footer { display: none; }
   background: var(--bg); color: var(--text); cursor: pointer; }
 .xp-tab[aria-selected="true"], .xp-mode[aria-pressed="true"], .xp-tool[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
 .xp-tab-gap { flex: 1; }
-.xp-modes { display: inline-flex; gap: .25rem; }
+.xp-modes { display: inline-flex; gap: .25rem; align-items: center; }
+.xp-walker { display: inline-flex; align-items: center; gap: .3rem; font-size: .88rem; margin-left: .2rem; }
+.xp-walker select { font-size: .88rem; padding: .3rem .5rem; }
 .xp-undo, .xp-redo { padding: .3rem .6rem; }
 .xp-body { flex: 1; display: flex; min-height: 0; }
 .xp-tools { display: flex; flex-direction: column; gap: .3rem; padding: .5rem; border-right: 1px solid var(--line); overflow-y: auto; width: 8.2rem; flex: none; }
@@ -2130,6 +2132,7 @@ rect.xp-floor-skylight { fill: #4f86c6; fill-opacity: .08; stroke: #4f86c6; stro
 line.xp-floor-barrier { stroke: #7a1f1f; stroke-linecap: round; cursor: grab; }
 g.xp-floor-visitor { cursor: grab; } g.xp-floor-visitor circle { stroke: var(--surface); stroke-width: 1.5; opacity: .85; }
 g.xp-floor-visitor line { stroke: var(--text); stroke-width: 1.5; }
+g.xp-floor-visitor .xp-chair { fill: none; stroke: var(--text); stroke-width: 1.5; stroke-dasharray: 4 2; opacity: .7; }
 g.xp-floor-visitor.xp-sel-item circle { stroke: var(--accent); stroke-width: 3; }
 .xp-warn { stroke: #d0342c !important; }
 .xp-narrow { fill: rgba(208, 52, 44, 0.18); stroke: #d0342c; stroke-width: 1; stroke-dasharray: 4 3; pointer-events: none; }

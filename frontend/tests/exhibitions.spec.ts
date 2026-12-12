@@ -519,3 +519,42 @@ test('out of a window with a jump: walking into it stops at the wall, jumping go
   await expect.poll(y, { timeout: 10000 }).toBeLessThan(-0.2);
   await page.keyboard.up('w');
 });
+
+test('children and wheelchair users: their figures, the heights checked for them, walking as one; visitors stroll to the works', async ({ page }) => {
+  test.setTimeout(90000);
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  const W = (id: string, ax: number, ay: number, bx: number, by: number) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2 });
+  const seed = {
+    v: 1, wallHeight: 5, openings: [], rooms: [{ id: 'r1', name: 'Room 1', x: 6, y: 4 }],
+    walls: [W('n', 0, 0, 12, 0), W('e', 12, 0, 12, 8), W('s', 12, 8, 0, 8), W('w', 0, 8, 0, 0)],
+    items: [
+      { id: 'a', kind: 'work', wall: 'n', side: 1, at: 3, y: 1.55, w: 0.8, h: 1, entry: { ref: 'artwork/x', title: 'X' } },
+      { id: 'b', kind: 'work', wall: 's', side: 1, at: 6, y: 1.55, w: 0.8, h: 1, entry: { ref: 'artwork/y', title: 'Y' } },
+      { id: 't', kind: 'label', wall: 'n', side: 1, at: 4, y: 1.8, w: 0.2, h: 0.2, title: 'High label' },
+      { id: 'v', kind: 'vitrine', x: 8, y: 4, w: 1.6, d: 0.8, h: 1.1, entries: [] },
+      { id: 'p1', kind: 'visitor', x: 4, y: 3, w: 0.7, d: 1.2, h: 1.3, who: 'wheelchair' },
+      { id: 'p2', kind: 'visitor', x: 5, y: 5, w: 0.36, d: 0.24, h: 1.2, who: 'child' },
+      { id: 'p3', kind: 'visitor', x: 7, y: 5, w: 0.48, d: 0.3, h: 1.75 },
+    ],
+  };
+  await account(page, seed);
+  await page.goto('/exhibitions/1');
+  const checks = page.locator('.xp-panel .xp-issues');
+  await expect(checks).toContainText('“Vitrine”: its top is 1.10 m high — a wheelchair user or a child sees into a case only up to about 90 cm');
+  await expect(checks).toContainText('“High label”: reaches up to 1.90 m — read from a wheelchair, a text should stay between 1.00 m and 1.70 m');
+  await expect(page.locator('.xp-plan-svg .xp-who-wheelchair .xp-chair')).toHaveCount(1);
+  // a visitor's panel: who it is
+  await page.locator('.xp-plan-svg [data-item="p3"]').click({ force: true });
+  await page.locator('.xp-panel select[data-who]').selectOption('child');
+  await expect(page.locator('.xp-panel input[data-num="h"]')).toHaveValue('1.2');
+  // 3D: walk as a wheelchair user; the visitors stroll meanwhile
+  await page.keyboard.press('Escape');
+  await page.getByRole('tab', { name: '3D' }).click();
+  await expect(page.locator('.xp-3d-host canvas')).toBeVisible({ timeout: 20000 });
+  await page.getByRole('button', { name: 'Walk', exact: true }).click();
+  await page.getByLabel('Walk as').selectOption('wheelchair');
+  await expect(page.locator('.xp-hint')).toContainText('Walking as a wheelchair user');
+  await page.waitForTimeout(4000);
+  expect(errors).toEqual([]);
+});

@@ -36,6 +36,7 @@ const MAX_PLANS = 100;
 const MAX_WALLS = 600;
 const MAX_ITEMS = 2000;
 const MAX_PLAN = 1500000;   // characters of JSON
+const WHO = new Set(['adult', 'child', 'wheelchair']);
 const ITEM_KINDS = new Set(['work', 'text', 'label', 'plinth', 'vitrine', 'bench', 'barrier', 'skylight', 'visitor']);
 const FRAME_STYLES = new Set(['none', 'black', 'gold', 'wood', 'white', 'silver']);
 const SENS = new Set(['high', 'medium', 'low']);
@@ -100,7 +101,8 @@ function readPlan(raw) {
   let works = 0;
   for (const it of items) {
     if (!it || !id(it.id) || !ITEM_KINDS.has(it.kind) || !entryOk(it.entry) || !text(it.title, 300) || !text(it.text, 8000) || !color(it.color)
-      || !flag(it.spot) || !flag(it.guessed) || !oneOf(SENS, it.sens) || (it.lux !== undefined && !num(it.lux, 0, 5000))) return bad;
+      || !flag(it.spot) || !flag(it.guessed) || !oneOf(SENS, it.sens) || (it.lux !== undefined && !num(it.lux, 0, 5000))
+      || !oneOf(WHO, it.who)) return bad;   // who: a visitor's kind (adult when absent)
     if (['work', 'text', 'label'].includes(it.kind)) {
       if (!wallIds.has(it.wall) || ![1, -1].includes(it.side) || !num(it.at, -1000, 2000) || !num(it.y, -5, 30) || !num(it.w, 0.02, 50) || !num(it.h, 0.02, 30) || !frameOk(it.frame)) return bad;
     } else {

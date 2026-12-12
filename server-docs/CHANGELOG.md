@@ -4,6 +4,21 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Exhibition planner: children and wheelchair users, walking as one, visitors who stroll; spotlights end at the wall (frontend + backend)
+- **What:** a visitor's `who` (adult / child / wheelchair user — `WHO` in `plan.ts`: height range, footprint, eye height;
+  wheelchair 0.7 × 1.2 m after SIA 500), chosen in its panel; "Add visitors…" mixes in children and wheelchair users;
+  figures of their own in 3D, the chair's footprint in the plan. With such visitors in the plan the checks look at
+  heights (after the Smithsonian Guidelines for Accessible Exhibition Design): a vitrine's top above about 90 cm, texts
+  and labels outside 1.0–1.7 m for wheelchair users. 3D "Walk as" adult / child / wheelchair user (eye height; in a
+  wheelchair no jumping, windows or benches). Placed visitors stroll in 3D from work to work they can reach
+  (`strollSpots()`, `walkable()`), look at each a while; "visitors move" switches it off — the plan keeps where they
+  stand. Spotlights end just past their work (a cut-off distance, the light made up for at the work), so their beams
+  no longer light the floor beyond the wall. Backend `readPlan()` checks `who`.
+- **Why:** owner: "children visitors and visitors in wheelchairs … the height of objects need to be considered",
+  "walk around … as a child or a wheelchair user", "visitors should move around a bit and look at placed entries",
+  "spotlights are shining through walls" (screenshot).
+- **Revert:** `git revert` the commit, `backend/deploy.sh`.
+
 ### Exhibition planner: out of a window with a jump (frontend)
 - **What:** in 3D "Walk", a window lets one through while in a jump (`walkTo()` in `scene.ts`) — one that can be climbed:
   sill at most 1.2 m, at least 60 cm high and wide; walking into it without jumping stops at the wall as before.

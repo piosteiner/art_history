@@ -41,6 +41,8 @@ export interface FloorItem {
   id: string; kind: 'plinth' | 'vitrine' | 'bench' | 'barrier' | 'skylight' | 'visitor'; x: number; y: number; rot?: number; w: number; d: number; h: number;
   entry?: PlanEntry | null; work?: { w: number; h: number; d: number; guessed?: boolean } | null; entries?: PlanEntry[];
   title?: string; text?: string; spot?: boolean; color?: string; sens?: Sensitivity; lux?: number;
+  /** a visitor: an adult (the default), a child or someone in a wheelchair */
+  who?: Who;
 }
 export type Item = WallItem | FloorItem;
 /** The light: overall brightness 0–3, warmth in kelvin, daylight through the windows 0–3 at an hour, spotlights 0–3. */
@@ -786,6 +788,19 @@ export function checks(p: Plan): Issue[] {
     }
     if (a.kind === 'plinth' && a.work && (a.work.w > a.w + 0.001 || a.work.d > a.d + 0.001)) say(a, 'the work is larger than its plinth');
   }
+  // heights for children and wheelchair users — checked once such visitors are in the plan
+  const low = new Set(p.items.filter((x) => x.kind === 'visitor').map((x) => whoOf(x as FloorItem)).filter((w) => w !== 'adult'));
+  if (low.size) {
+    const whom = low.has('wheelchair') && low.has('child') ? 'a wheelchair user or a child' : low.has('wheelchair') ? 'a wheelchair user' : 'a child';
+    for (const it of p.items) {
+      if (it.kind === 'vitrine' && it.h > CASE_TOP + 0.005) say(it, `its top is ${cm(it.h)} high — ${whom} sees into a case only up to about ${cm(CASE_TOP)}`);
+      if (low.has('wheelchair') && isWallItem(it) && (it.kind === 'text' || it.kind === 'label')) {
+        const top = it.y + it.h / 2; const bottom = it.y - it.h / 2;
+        if (top > TEXT_HIGH + 0.005) say(it, `reaches up to ${cm(top)} — read from a wheelchair, a text should stay between ${cm(TEXT_LOW)} and ${cm(TEXT_HIGH)}`);
+        else if (bottom < TEXT_LOW - 0.005) say(it, `starts ${cm(bottom)} above the floor — read from a wheelchair, a text should stay between ${cm(TEXT_LOW)} and ${cm(TEXT_HIGH)}`);
+      }
+    }
+  }
   // light: what the works get, and direct sun
   for (const it of p.items) {
     const isWork = (it.kind === 'work' && !!it.entry) || (it.kind === 'plinth' && !!it.entry) || (it.kind === 'vitrine' && !!it.entries?.length);
@@ -862,13 +877,60 @@ export function routePath(p: Plan): Pt[] {
 }
 
 // ---- visitors ----------------------------------------------------------------------------------------------------
+/** Who a visitor is (owner 2026-12-12: children and wheelchair users, the heights of things checked for them): the
+ *  figure's height range, footprint and eye height. A wheelchair takes about 0.7 × 1.2 m (SIA 500); seated eyes are at
+ *  about 1.1–1.3 m, a child's of 7–8 years at about 1.1 m. */
+export type Who = 'adult' | 'child' | 'wheelchair';
+export const WHO: Record<Who, { name: string; h: [number, number]; w: number; d: number; eye: number }> = {
+  adult: { name: 'Adult', h: [1.55, 1.88], w: 0.48, d: 0.3, eye: 1.6 },
+  child: { name: 'Child', h: [1.05, 1.35], w: 0.36, d: 0.24, eye: 1.1 },
+  wheelchair: { name: 'Wheelchair user', h: [1.25, 1.4], w: 0.7, d: 1.2, eye: 1.2 },
+};
+export const whoOf = (it: { who?: Who }): Who => it.who ?? 'adult';
+/** heights for visitors who look from lower down (after the Smithsonian Guidelines for Accessible Exhibition Design):
+ *  a case's top at most about 0.9 m to see into it seated or as a child; texts and labels between 1.0 and 1.7 m */
+export const CASE_TOP = 0.9;  export const TEXT_LOW = 1.0; export const TEXT_HIGH = 1.7;
+
 /** a visitor standing `dist` metres in front of a work, looking at it */
-export function visitorAt(p: Plan, it: WallItem, dist: number, shift: number, h: number, color: string): FloorItem | null {
+export function visitorAt(p: Plan, it: WallItem, dist: number, shift: number, h: number, color: string, who: Who = 'adult'): FloorItem | null {
   const w = p.walls.find((x) => x.id === it.wall); if (!w) return null;
   const f = frame(w); const nx = f.nx * it.side; const ny = f.ny * it.side;
   const q = along(w, it.at + shift, it.side, w.t / 2 + dist);
   const rot = (Math.atan2(nx, -ny) * 180) / Math.PI;
-  return { id: uid(), kind: 'visitor', x: snap(q.x, 0.01), y: snap(q.y, 0.01), rot: turnOf(rot), w: 0.48, d: 0.3, h, color };
+  return { id: uid(), kind: 'visitor', x: snap(q.x, 0.01), y: snap(q.y, 0.01), rot: turnOf(rot), w: WHO[who].w, d: WHO[who].d, h, color, ...(who !== 'adult' ? { who } : {}) };
+}
+/** where a visitor may stand to look at a placed entry (owner 2026-12-12: visitors move about and look at the works):
+ *  in front of a work on a wall, around a plinth or a vitrine — with the point they look at */
+export interface Spot { x: number; y: number; at: Pt; id: string }
+export function strollSpots(p: Plan): Spot[] {
+  const out: Spot[] = [];
+  for (const it of p.items) {
+    if (isWallItem(it)) {
+      if (it.kind !== 'work' || !it.entry) continue;
+      const w = p.walls.find((x) => x.id === it.wall); if (!w) continue;
+      const face = along(w, it.at, it.side, w.t / 2);
+      for (const shift of [-0.4, 0, 0.4]) {
+        const q = along(w, it.at + shift * Math.min(1, outerOf(it).w), it.side, w.t / 2 + Math.max(1.2, outerOf(it).w * 0.9));
+        out.push({ x: q.x, y: q.y, at: face, id: it.id });
+      }
+    } else if ((it.kind === 'plinth' && it.entry) || (it.kind === 'vitrine' && it.entries?.length)) {
+      const r = Math.max(it.w, it.d) / 2 + 0.7;
+      for (let k = 0; k < 4; k++) {
+        const a = ((it.rot ?? 0) * Math.PI) / 180 + (k * Math.PI) / 2;
+        out.push({ x: it.x + Math.cos(a) * r, y: it.y + Math.sin(a) * r, at: { x: it.x, y: it.y }, id: it.id });
+      }
+    }
+  }
+  // not inside a wall or an object
+  return out.filter((q) => !p.walls.some((w) => overlaps(corners({ ...q, w: 0.5, d: 0.5 }), wallOutline(w)))
+    && !p.items.some((x) => !isWallItem(x) && x.kind !== 'skylight' && x.kind !== 'visitor' && overlaps(corners({ ...q, w: 0.4, d: 0.4 }), corners(x as FloorItem))));
+}
+/** can one walk straight from a to b: through doors and openings, not through walls or objects on the floor */
+export function walkable(p: Plan, a: Pt, b: Pt): boolean {
+  if (!clear(p, a, b, true)) return false;
+  const l = Math.hypot(b.x - a.x, b.y - a.y); if (l < 0.01) return true;
+  const path = corners({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, w: l, d: 0.45, rot: (Math.atan2(b.y - a.y, b.x - a.x) * 180) / Math.PI });
+  return !p.items.some((x) => !isWallItem(x) && x.kind !== 'skylight' && x.kind !== 'visitor' && overlaps(path, corners(x as FloorItem)));
 }
 /** n visitors in front of the plan's works (or in the rooms when there are none), never in each other */
 export function scatterVisitors(p: Plan, n: number): FloorItem[] {
@@ -876,17 +938,19 @@ export function scatterVisitors(p: Plan, n: number): FloorItem[] {
   const out: FloorItem[] = []; let tries = 0;
   while (out.length < n && tries < n * 30) {
     tries++;
-    const h = 1.55 + Math.random() * 0.33; const color = VISITOR_COLORS[Math.floor(Math.random() * VISITOR_COLORS.length)];
+    // mostly adults, some children, now and then a wheelchair user
+    const r0 = Math.random(); const who: Who = r0 < 0.15 ? 'child' : r0 < 0.23 ? 'wheelchair' : 'adult';
+    const h = WHO[who].h[0] + Math.random() * (WHO[who].h[1] - WHO[who].h[0]); const color = VISITOR_COLORS[Math.floor(Math.random() * VISITOR_COLORS.length)];
     let v: FloorItem | null = null;
     if (works.length) {
       const it = works[Math.floor(Math.random() * works.length)];
-      v = visitorAt(p, it, Math.max(1.2, outerOf(it).w * 0.9) + Math.random() * 1.2, (Math.random() - 0.5) * Math.min(1.6, outerOf(it).w + 0.6), snap(h, 0.01), color);
+      v = visitorAt(p, it, Math.max(1.2, outerOf(it).w * 0.9) + Math.random() * 1.2, (Math.random() - 0.5) * Math.min(1.6, outerOf(it).w + 0.6), snap(h, 0.01), color, who);
     } else if (p.rooms.length) {
       const r = p.rooms[Math.floor(Math.random() * p.rooms.length)];
-      v = { id: uid(), kind: 'visitor', x: snap(r.x + (Math.random() - 0.5) * 4, 0.01), y: snap(r.y + (Math.random() - 0.5) * 3, 0.01), rot: turnOf(Math.random() * 360), w: 0.48, d: 0.3, h: snap(h, 0.01), color };
+      v = { id: uid(), kind: 'visitor', x: snap(r.x + (Math.random() - 0.5) * 4, 0.01), y: snap(r.y + (Math.random() - 0.5) * 3, 0.01), rot: turnOf(Math.random() * 360), w: WHO[who].w, d: WHO[who].d, h: snap(h, 0.01), color, ...(who !== 'adult' ? { who } : {}) };
     }
     if (!v) break;
-    const blocked = [...p.items, ...out].some((x) => !isWallItem(x) && x.kind !== 'skylight' && overlaps(corners({ ...v!, w: 0.6, d: 0.6 }), corners(x as FloorItem)))
+    const blocked = [...p.items, ...out].some((x) => !isWallItem(x) && x.kind !== 'skylight' && overlaps(corners({ ...v!, w: Math.max(0.6, v!.w + 0.12), d: Math.max(0.6, v!.d + 0.1) }), corners(x as FloorItem)))
       || p.walls.some((w) => overlaps(corners({ ...v!, w: 0.5, d: 0.5 }), wallOutline(w)));
     if (!blocked) out.push(v);
   }

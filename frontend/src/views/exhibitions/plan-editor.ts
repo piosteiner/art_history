@@ -2,7 +2,7 @@
 // doors / windows / openings clicked onto a wall, free-standing walls, plinths and vitrines, room names. A wall's ends
 // move by dragging (every wall ending there moves along); objects drag; the wheel zooms, dragging the empty floor pans.
 import {
-  turnOf, along, besides, corners, frame, isWallItem, len, OPENING_SIZE, outerOf, project, roomWalls, routePath, routeRooms, snap, uid, VISITOR_COLORS, wallPolygon, addWalls, connect, eraseWall, lyingOn,
+  turnOf, whoOf, along, besides, corners, frame, isWallItem, len, OPENING_SIZE, outerOf, project, roomWalls, routePath, routeRooms, snap, uid, VISITOR_COLORS, wallPolygon, addWalls, connect, eraseWall, lyingOn,
   type FloorItem, type Item, type Opening, type Plan, type Pt, type Wall,
 } from './plan';
 
@@ -219,8 +219,10 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
     const tip = `<title>${esc(it.entry?.title ?? it.title ?? it.kind)}</title>`;
     if (it.kind === 'visitor') {
       // a circle with a line where they look
-      const a = (rot * Math.PI) / 180; const r = 0.24;
-      return `<g class="xp-floor xp-floor-visitor${s}" data-item="${it.id}"><circle cx="${X(it.x)}" cy="${Y(it.y)}" r="${r * scale}" style="fill:${esc(it.color ?? '#3c4a63')}"/>
+      // a wheelchair user: the chair's footprint under the circle; a child smaller
+      const a = (rot * Math.PI) / 180; const who = whoOf(it); const r = who === 'child' ? 0.17 : 0.24;
+      const chair = who === 'wheelchair' ? `<rect class="xp-chair" x="${X(it.x - it.w / 2)}" y="${Y(it.y - it.d / 2)}" width="${it.w * scale}" height="${it.d * scale}" rx="3" transform="rotate(${rot} ${X(it.x)} ${Y(it.y)})"/>` : '';
+      return `<g class="xp-floor xp-floor-visitor xp-who-${who}${s}" data-item="${it.id}">${chair}<circle cx="${X(it.x)}" cy="${Y(it.y)}" r="${r * scale}" style="fill:${esc(it.color ?? '#3c4a63')}"/>
         <line x1="${X(it.x)}" y1="${Y(it.y)}" x2="${X(it.x - Math.sin(a) * r * 1.6)}" y2="${Y(it.y + Math.cos(a) * r * 1.6)}"/>${tip}</g>`;
     }
     if (it.kind === 'barrier') {

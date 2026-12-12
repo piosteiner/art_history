@@ -10,7 +10,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import {
-  along, bounce, bounds, wallColour, ceilings, CEILING_COLOR, corners, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
+  along, bounce, bounds, wallColour, whoOf, WHO, strollSpots, walkable, project, type Who, ceilings, CEILING_COLOR, corners, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
   LIGHT, LUX_K, outerOf, roomAt, roomHeight, routePath, snap, spotLux, sunDir, wallEnds, wallHeight,
   type FloorItem, type Item, type Plan, type Pt, type Wall, type WallItem,
 } from './plan';
@@ -35,6 +35,10 @@ export interface Scene3D {
   warn(ids: Set<string>): void;
   /** walk the route (points of the plan; `stops` = indexes where it pauses and looks around), or stop */
   tour(pts: Pt[] | null, stops?: number[], onEnd?: () => void): void;
+  /** walk as an adult, a child or a wheelchair user: their eye height */
+  walkAs(who: Who): void;
+  /** visitors stroll from work to work (true), or stand where they were placed */
+  stroll(on: boolean): void;
 }
 
 const EYE = 1.6;
@@ -268,6 +272,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       objects.set(it.id, obj); world.add(obj);
       if (it.spot && L.spots > 0 && spots < 24) { world.add(...spotOn(p, it, warm)); spots++; }
     }
+    strollInit(p);
     // the visitors' route on the floor
     routeLine = p.showRoute ? routePath(p) : null;
     if (routeLine && routeLine.length > 1) {
@@ -488,12 +493,41 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       const part = (geo: THREE.BufferGeometry, m: THREE.Material, x: number, y: number, z = 0, sx = 1, sz = 1) => {
         const o2 = new THREE.Mesh(geo, m); o2.position.set(x, y, z); o2.scale.set(sx, 1, sz); o2.castShadow = true; g.add(o2);
       };
-      const leg = H * 0.47; const body = H * 0.32; const head = H * 0.065;
-      for (const s of [-1, 1]) part(new THREE.CylinderGeometry(H * 0.042, H * 0.036, leg, 10), dark, s * H * 0.055, leg / 2);
-      part(new THREE.CylinderGeometry(H * 0.12, H * 0.1, body, 14), cloth, 0, leg + body / 2, 0, 1.15, 0.62);
-      for (const s of [-1, 1]) part(new THREE.CylinderGeometry(H * 0.032, H * 0.028, body * 1.05, 8), cloth, s * H * 0.155, leg + body * 0.48, 0);
-      part(new THREE.CylinderGeometry(H * 0.03, H * 0.03, H * 0.05, 8), skin, 0, leg + body + H * 0.02);
-      const hd = new THREE.Mesh(new THREE.SphereGeometry(head, 16, 12), skin); hd.position.set(0, leg + body + H * 0.045 + head, 0); hd.scale.set(0.9, 1.08, 0.95); hd.castShadow = true; g.add(hd);
+      const who = whoOf(it);
+      if (who === 'wheelchair') {
+        // a wheelchair (seat 0.5 m, big wheels at the sides, casters in front, a back) and someone sitting in it,
+        // facing +z like the standing figures (local front = +z)
+        const metal = new THREE.MeshStandardMaterial({ color: '#8d9096', roughness: 0.35, metalness: 0.7 });
+        const tyre = mat('#1f1f22', 0.8);
+        const seatY = 0.5; const sw = 0.46;
+        part(new THREE.BoxGeometry(sw, 0.05, 0.44), dark, 0, seatY, 0.02);
+        part(new THREE.BoxGeometry(sw, 0.42, 0.04), dark, 0, seatY + 0.24, -0.2);
+        for (const sx of [-1, 1]) {
+          const wheel = new THREE.Mesh(new THREE.TorusGeometry(0.29, 0.025, 8, 28), tyre); wheel.rotation.y = Math.PI / 2; wheel.position.set(sx * (sw / 2 + 0.05), 0.31, -0.08); wheel.castShadow = true; g.add(wheel);
+          const rim = new THREE.Mesh(new THREE.TorusGeometry(0.25, 0.008, 6, 24), metal); rim.rotation.y = Math.PI / 2; rim.position.set(sx * (sw / 2 + 0.08), 0.31, -0.08); g.add(rim);
+          const caster = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.03, 12), tyre); caster.rotation.z = Math.PI / 2; caster.position.set(sx * (sw / 2 - 0.03), 0.06, 0.3); g.add(caster);
+          part(new THREE.CylinderGeometry(0.012, 0.012, 0.45, 6), metal, sx * (sw / 2 - 0.03), 0.3, 0.3);
+          part(new THREE.BoxGeometry(0.03, 0.03, 0.18), dark, sx * (sw / 2 - 0.04), 0.1, 0.42);   // footrests
+        }
+        // the person: thighs forward on the seat, shins down, a body and head above the seat (it.h = to the top of the head)
+        const top = Math.max(1.0, H); const body = (top - seatY) * 0.55; const head = (top - seatY) * 0.12;
+        for (const sx of [-1, 1]) {
+          part(new THREE.BoxGeometry(0.13, 0.13, 0.42), dark, sx * 0.09, seatY + 0.09, 0.14);
+          part(new THREE.BoxGeometry(0.11, 0.42, 0.11), dark, sx * 0.09, seatY - 0.17, 0.36);
+          part(new THREE.CylinderGeometry(0.035, 0.03, body * 0.85, 8), cloth, sx * 0.2, seatY + 0.05 + body * 0.5, 0.02);
+        }
+        part(new THREE.CylinderGeometry(0.16, 0.14, body, 14), cloth, 0, seatY + 0.05 + body / 2, -0.08, 1.1, 0.7);
+        const hd = new THREE.Mesh(new THREE.SphereGeometry(head, 16, 12), skin); hd.position.set(0, top - head, -0.06); hd.scale.set(0.9, 1.08, 0.95); hd.castShadow = true; g.add(hd);
+      } else {
+        // a child: shorter legs and a larger head for its height
+        const kid = who === 'child';
+        const leg = H * (kid ? 0.42 : 0.47); const body = H * (kid ? 0.33 : 0.32); const head = H * (kid ? 0.09 : 0.065);
+        for (const s of [-1, 1]) part(new THREE.CylinderGeometry(H * 0.042, H * 0.036, leg, 10), dark, s * H * 0.055, leg / 2);
+        part(new THREE.CylinderGeometry(H * 0.12, H * 0.1, body, 14), cloth, 0, leg + body / 2, 0, 1.15, 0.62);
+        for (const s of [-1, 1]) part(new THREE.CylinderGeometry(H * 0.032, H * 0.028, body * 1.05, 8), cloth, s * H * 0.155, leg + body * 0.48, 0);
+        part(new THREE.CylinderGeometry(H * 0.03, H * 0.03, H * 0.05, 8), skin, 0, leg + body + H * 0.02);
+        const hd = new THREE.Mesh(new THREE.SphereGeometry(head, 16, 12), skin); hd.position.set(0, leg + body + H * 0.045 + head, 0); hd.scale.set(0.9, 1.08, 0.95); hd.castShadow = true; g.add(hd);
+      }
     }
     if (it.id === selected || warned.has(it.id)) {
       const ol = outline(it.w + 0.1, it.d + 0.1, it.id === selected ? '#3b6fe0' : '#d0342c'); ol.rotation.x = -Math.PI / 2; ol.position.y = it.kind === 'skylight' ? -0.02 : 0.01; g.add(ol);
@@ -510,7 +544,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   }
   /** a spotlight giving the item its lux: I = E · d² / cos θ (decay 2), the beam as wide as the work */
   function spotOn(p: Plan, it: Item, color: THREE.Color): THREE.Object3D[] {
-    let target: THREE.Vector3; let from: THREE.Vector3; let normal: THREE.Vector3; let reach: number;
+    let target: THREE.Vector3; let from: THREE.Vector3; let normal: THREE.Vector3; let reach: number; let behind = Infinity;
     if (isWallItem(it)) {
       const w = p.walls.find((x) => x.id === it.wall); if (!w) return [];
       const f = frame(w);
@@ -519,6 +553,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       target = new THREE.Vector3(face.x, it.y, face.y); from = new THREE.Vector3(out.x, wallHeight(p, w) - 0.15, out.y);
       normal = new THREE.Vector3(f.nx * it.side, 0, f.ny * it.side);
       const o = outerOf(it); reach = Math.max(o.w, o.h) / 2 + 0.25;
+      behind = Math.hypot(1.8 + w.t, from.y);   // the nearest the beam gets to the floor beyond the wall
     } else {
       const h = roomHeight(p, roomAt(p, it));
       target = new THREE.Vector3(it.x, it.h + (it.work?.h ?? 0.3) / 2, it.y); from = new THREE.Vector3(it.x + 1.2, h - 0.15, it.y + 1.2);
@@ -526,9 +561,13 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     }
     const ray = from.clone().sub(target); const d = ray.length();
     const cos = Math.max(0.2, ray.normalize().dot(normal));
-    const I = (spotLux(p, it) * LUX_K * d * d) / cos;
+    // the beam ends just past the work (owner 2026-12-12: spotlights shone through walls — they cast no shadows):
+    // a cut-off distance short of the floor beyond the wall, the light made up for at the work so it keeps its lux
+    const cut = Math.max(d + 0.3, Math.min(d + reach + 0.4, behind - 0.05));
+    const fall = (1 - (d / cut) ** 4) ** 2;           // three.js's falloff towards the cut-off, at the work
+    const I = (spotLux(p, it) * LUX_K * d * d) / cos / Math.max(0.05, fall);
     const angle = Math.min(Math.PI / 4, Math.max(Math.PI / 16, Math.atan(reach / d)));
-    const s = new THREE.SpotLight(color, I, 0, angle, 0.4, 2);
+    const s = new THREE.SpotLight(color, I, cut, angle, 0.4, 2);
     s.position.copy(from); s.target.position.copy(target);
     return [s, s.target];
   }
@@ -541,18 +580,21 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       camera.position.set(cx + size * 0.35, size * 0.9, cz + size * 0.95); controls.target.set(cx, 0.8, cz); controls.update();
     } else {
       const r = p.rooms[0] ?? { x: cx, y: cz };
-      camera.position.set(r.x, EYE, r.y); yaw = 0; pitch = 0; look();
+      camera.position.set(r.x, eye, r.y); yaw = 0; pitch = 0; look();
     }
   }
   let yaw = 0; let pitch = 0;
   const look = () => { camera.rotation.set(0, 0, 0); camera.rotation.order = 'YXZ'; camera.rotation.y = yaw; camera.rotation.x = pitch; };
   const keys = new Set<string>();
   let rise = 0;          // vertical speed while in a jump
+  // who walks (owner 2026-12-12: "walk around the exhibition as a child or a wheelchair user"): their eye height;
+  // in a wheelchair no jumps, no windows, no benches
+  let walker: Who = 'adult'; let eye = EYE;
   let seat: { id: string; stand: Pt } | null = null;   // the bench sat on, and where one stands up again
   /** sit on a bench: on its middle line where one is nearest, facing the side one looks towards */
   function sit(id: string) {
     const it = P().items.find((x) => x.id === id);
-    if (!it || isWallItem(it) || it.kind !== 'bench') return;
+    if (!it || isWallItem(it) || it.kind !== 'bench' || walker === 'wheelchair') return;
     const a = ((it.rot ?? 0) * Math.PI) / 180; const ux = Math.cos(a); const uy = Math.sin(a);
     const nx = -uy; const ny = ux;
     const along = Math.max(-(it.w / 2 - 0.3), Math.min(it.w / 2 - 0.3, (camera.position.x - it.x) * ux + (camera.position.z - it.y) * uy));
@@ -566,7 +608,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   }
   function standUp() {
     if (!seat) return;
-    camera.position.set(seat.stand.x, EYE, seat.stand.y); look(); dirty = true;
+    camera.position.set(seat.stand.x, eye, seat.stand.y); look(); dirty = true;
     seat = null; o.onSeat?.(null);
   }
   /** a step that would pass through a wall stops at it — except through a door or an opening */
@@ -581,7 +623,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       if (at < -0.2 || at > f.l + 0.2) continue;
       // doors and openings let one through; a window too while in a jump (owner 2026-12-12: "jump out of windows") —
       // one that one can climb, its sill at most 1.2 m up and the opening at least 60 cm high and wide
-      const inAir = rise !== 0 || camera.position.y > EYE + 0.02;
+      const inAir = walker !== 'wheelchair' && (rise !== 0 || camera.position.y > eye + 0.02);
       const through = p.openings.some((op) => op.wall === w.id && Math.abs(at - op.at) < op.w / 2 - 0.2
         && (op.kind !== 'window' ? op.h > 1.8 : inAir && (op.sill ?? 0.9) <= 1.2 && op.h >= 0.6 && op.w >= 0.6));
       // closer to the wall (or across it) than allowed: stay; stepping away from it is always fine
@@ -609,10 +651,83 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     else { camera.position.x += (dx / d) * step; camera.position.z += (dz / d) * step; }
     look(); dirty = true;
   }
+  // ---- visitors strolling (owner 2026-12-12: "placed visitors should move around a bit and look at placed entries") --
+  // only in the 3D view, the plan keeps where they were placed: from there each walks to a spot in front of a work, a
+  // plinth or a vitrine it can reach (through doors, round objects), looks at it a while, and goes on
+  interface Stroller { x: number; y: number; a: number; px: number; py: number; look: number; to: { x: number; y: number; face: Pt; key: string } | null; key: string }
+  const strollers = new Map<string, Stroller>();
+  let strolling = true;
+  const SPEED: Record<Who, number> = { adult: 0.75, child: 0.95, wheelchair: 0.65 };
+  const faceAngle = (from: Pt, to: Pt) => Math.atan2(-(to.x - from.x), to.y - from.y);
+  function strollInit(p: Plan) {
+    const keep = new Map(strollers); strollers.clear();
+    for (const it of p.items) {
+      if (it.kind !== 'visitor' || isWallItem(it)) continue;
+      const was = keep.get(it.id);
+      // kept where it had got to unless it was moved in the plan meanwhile
+      if (was && was.px === it.x && was.py === it.y) strollers.set(it.id, was);
+      else strollers.set(it.id, { x: it.x, y: it.y, a: ((it.rot ?? 0) * Math.PI) / 180, px: it.x, py: it.y, look: 2 + Math.random() * 6, to: null, key: '' });
+    }
+    for (const [id, st] of strollers) placeStroller(id, st);
+  }
+  function placeStroller(id: string, st: Stroller) {
+    const g = objects.get(id); if (!g) return;
+    g.position.x = st.x; g.position.z = st.y; g.rotation.y = -st.a;
+  }
+  function nextSpot(id: string, st: Stroller) {
+    const p = P(); const taken = new Set([...strollers.values()].map((x) => x.key));
+    const here = { x: st.x, y: st.y };
+    const options = strollSpots(p).map((q) => ({ q, key: `${q.id}:${q.x.toFixed(1)},${q.y.toFixed(1)}`, d: Math.hypot(q.x - st.x, q.y - st.y) }))
+      .filter((o) => !taken.has(o.key) && o.key.split(':')[0] !== st.key.split(':')[0] && o.d > 0.3 && o.d < 25 && walkable(p, here, o.q));
+    if (options.length) {
+      // nearer works more likely
+      const wts = options.map((o) => 1 / (1 + o.d)); let r = Math.random() * wts.reduce((a, b) => a + b, 0);
+      const o = options[wts.findIndex((wt) => (r -= wt) <= 0)] ?? options[0];
+      st.to = { x: o.q.x, y: o.q.y, face: o.q.at, key: o.key };
+      return;
+    }
+    // nothing to look at within reach: a few steps somewhere free
+    for (let k = 0; k < 8; k++) {
+      const a = Math.random() * Math.PI * 2; const r = 0.8 + Math.random() * 1.5;
+      const q = { x: st.x + Math.cos(a) * r, y: st.y + Math.sin(a) * r };
+      if (walkable(p, here, q) && !p.walls.some((w) => Math.abs((q.x - w.a.x) * frame(w).nx + (q.y - w.a.y) * frame(w).ny) < w.t / 2 + 0.4 && project(w, q).at > -0.3 && project(w, q).at < len(w) + 0.3)) {
+        st.to = { x: q.x, y: q.y, face: { x: q.x + Math.cos(a), y: q.y + Math.sin(a) }, key: '' }; return;
+      }
+    }
+    st.look = 3 + Math.random() * 4;
+    void id;
+  }
+  function strollStep(dt: number) {
+    const p = P();
+    for (const [id, st] of strollers) {
+      if (id === selected) continue;   // a chosen visitor waits to be moved or changed
+      const it = p.items.find((x) => x.id === id); if (!it || isWallItem(it)) continue;
+      const who = whoOf(it);
+      if (!st.to) {
+        st.look -= dt;
+        if (st.look <= 0) nextSpot(id, st);
+        continue;
+      }
+      const dx = st.to.x - st.x; const dy = st.to.y - st.y; const d = Math.hypot(dx, dy);
+      const want = d > 0.05 ? faceAngle(st, st.to) : faceAngle(st, st.to.face);
+      let turn = Math.atan2(Math.sin(want - st.a), Math.cos(want - st.a));
+      turn = Math.max(-3 * dt, Math.min(3 * dt, turn)); st.a += turn;
+      if (d > 0.05) {
+        const step = Math.min(d, SPEED[who] * dt * (Math.abs(turn) > 2.5 * dt ? 0.4 : 1));
+        st.x += (dx / d) * step; st.y += (dy / d) * step;
+      } else {
+        // arrived: turn to the work and look at it a while (children for a shorter time)
+        const off = Math.atan2(Math.sin(faceAngle(st, st.to.face) - st.a), Math.cos(faceAngle(st, st.to.face) - st.a));
+        if (Math.abs(off) < 0.05) { st.key = st.to.key; st.to = null; st.look = who === 'child' ? 2 + Math.random() * 4 : 4 + Math.random() * 8; }
+      }
+      placeStroller(id, st); dirty = true;
+    }
+  }
   function tick() {
     raf = requestAnimationFrame(tick);
     const now = performance.now(); const dt = Math.min(0.05, (now - last) / 1000); last = now;
     if (touring) tourStep(dt);
+    if (strolling && strollers.size) strollStep(dt);
     if (mode === 'walk' && keys.size && !seat) {
       const v = 2.2 * dt * (keys.has('shift') ? 2 : 1);
       let fx = 0; let fz = 0;
@@ -628,9 +743,9 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       camera.position.x = to.x; camera.position.z = to.y; look(); dirty = true;
       host.dataset.at = `${to.x.toFixed(2)},${to.y.toFixed(2)}`;   // where one stands (for the tests)
     }
-    if (mode === 'walk' && !seat && (rise !== 0 || camera.position.y > EYE)) {
+    if (mode === 'walk' && !seat && (rise !== 0 || camera.position.y > eye)) {
       camera.position.y += rise * dt; rise -= GRAVITY * dt;
-      if (camera.position.y <= EYE) { camera.position.y = EYE; rise = 0; }
+      if (camera.position.y <= eye) { camera.position.y = eye; rise = 0; }
       dirty = true;
     }
     if (mode === 'orbit' && controls.update()) dirty = true;
@@ -735,7 +850,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     const k = e.key.toLowerCase();
     if (WALK_KEYS.has(k)) { keys.add(k); e.preventDefault(); e.stopPropagation(); }
     if (seat && WALK_KEYS.has(k) && k !== 'shift') { standUp(); if (k === ' ') keys.delete(' '); return; }   // a step or Space: up again
-    if (k === ' ' && !e.repeat && !seat && camera.position.y <= EYE + 1e-3) rise = JUMP;   // only from the floor (seated: Space stands up)
+    if (k === ' ' && !e.repeat && !seat && walker !== 'wheelchair' && camera.position.y <= eye + 1e-3) rise = JUMP;   // only from the floor (seated: Space stands up)
   };
   const onKeyUp = (e: KeyboardEvent) => { const k = e.key.toLowerCase(); keys.delete(k); if (k === 'shift') keys.delete('shift'); if (WALK_KEYS.has(k)) e.preventDefault(); };
   // a double click on a bench while walking: sit down on it
@@ -762,11 +877,17 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     setMode(m) { mode = m; rise = 0; if (seat) { seat = null; o.onSeat?.(null); } controls.enabled = m === 'orbit'; host.dataset.mode = m; keys.clear(); home(); dirty = true; if (m === 'walk') renderer.domElement.focus(); },
     select(id) { selected = id; rebuild(); },
     warn(ids) { const same = ids.size === warned.size && [...ids].every((x) => warned.has(x)); warned = ids; if (!same) rebuild(); },
+    stroll(on) { strolling = on; if (!on) { strollers.clear(); rebuild(); } },
+    walkAs(w) {
+      walker = w; eye = w === 'adult' ? EYE : WHO[w].eye;
+      if (seat && w === 'wheelchair') standUp();
+      if (!seat) { camera.position.y = eye; rise = 0; look(); dirty = true; }
+    },
     tour(pts, stops = [], onEnd) {
       if (!pts || pts.length < 1) { stopTour(); return; }
       mode = 'walk'; controls.enabled = false; host.dataset.mode = 'walk';
       if (seat) { seat = null; o.onSeat?.(null); }
-      camera.position.set(pts[0].x, EYE, pts[0].y); yaw = 0; pitch = 0; look();
+      camera.position.set(pts[0].x, eye, pts[0].y); yaw = 0; pitch = 0; look();
       touring = { pts, stops: new Set(stops), i: 1, look: stops.includes(0) ? Math.PI * 2 : 0, onEnd }; dirty = true;
     },
     arm(what) { armed = what; host.dataset.armed = what ?? ''; },
