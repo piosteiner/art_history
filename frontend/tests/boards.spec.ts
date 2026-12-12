@@ -294,3 +294,39 @@ test('editing together: an invitation link made, accepted by another account, th
   await page.locator('dialog.site-dialog[open] .site-dialog-ok').click();
   await expect(page.locator('.boards-editing')).toHaveCount(0);
 });
+
+test('pictures: the search\'s load (Wikimedia\'s own widths), a card shows the whole picture and keeps its proportions when resized', async ({ page }) => {
+  await account(page);
+  await page.goto('/boards');
+  await page.getByLabel('Name of a new board').fill('Hodler');
+  await page.getByRole('button', { name: 'Create' }).click();
+  await page.locator('.pb-add-db').click();
+  await page.locator('.pb-search input').fill('Ferdinand Hodler');
+  const hit = page.locator('.pb-hits li', { hasText: 'Ferdinand Hodler' }).first();
+  const loaded = (img: ReturnType<typeof page.locator>) => img.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth > 0);
+  await expect.poll(() => loaded(hit.locator('img')), { timeout: 15000 }).toBe(true);
+  await hit.click();
+  await page.keyboard.press('Escape');
+  const card = page.locator('.pb-entry').first();
+  const pic = card.locator('.pb-entry-pic img');
+  await expect.poll(() => loaded(pic), { timeout: 15000 }).toBe(true);
+  expect(await pic.getAttribute('src')).toMatch(/\/500px-/);
+  expect(await pic.evaluate((i) => getComputedStyle(i).objectFit)).toBe('contain');
+  const ratio = await pic.evaluate((i: HTMLImageElement) => i.naturalHeight / i.naturalWidth);
+  const shape = async () => { const b = (await pic.boundingBox())!; return b.height / b.width; };
+  expect(Math.abs(await shape() - ratio)).toBeLessThan(0.05);   // uncropped: as tall as its proportions need
+  // resized from its corner: bigger, the picture still whole
+  const before = (await card.boundingBox())!;
+  await card.click({ position: { x: 20, y: 20 } });
+  const handle = page.locator('.react-flow__resize-control.bottom.right.handle');
+  const h = (await handle.boundingBox())!;
+  await page.mouse.move(h.x + h.width / 2, h.y + h.height / 2);
+  await page.mouse.down();
+  await page.mouse.move(h.x + 60, h.y + 80, { steps: 4 });
+  await page.mouse.move(h.x + 160, h.y + 200, { steps: 8 });
+  await page.mouse.up();
+  const after = (await card.boundingBox())!;
+  expect(after.width).toBeGreaterThan(before.width + 60);
+  await expect.poll(async () => Math.abs(await shape() - ratio)).toBeLessThan(0.05);   // the height follows the picture
+  if (process.env.BOARD_SHOTS) await page.screenshot({ path: `${process.env.BOARD_SHOTS}/card.png` });
+});

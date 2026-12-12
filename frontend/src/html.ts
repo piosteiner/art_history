@@ -72,7 +72,10 @@ const THUMB_WIDTHS = [120, 250, 330, 500, 800];
  * thumbnail — lists loaded the full file), any other image (a museum's own server) through the API's thumbnail service:
  * a small WebP, and the visitor's browser never contacts that server — some refuse anonymous (CORS) loading anyway.
  */
+// Wikimedia serves thumbnails only at its standard widths (others answer 400 since 2026): the next one up
+const WIKIMEDIA_WIDTHS = [120, 250, 330, 500, 960, 1280, 1920];
 export const thumb = (url: string, width = 500) => {
+  if (/^https:\/\/[^/]*wikimedia\.org\//.test(url)) width = WIKIMEDIA_WIDTHS.find((x) => x >= width) ?? 1920;
   if (url.includes('/thumb/')) return url.replace(/\/\d+px-/, `/${width}px-`);
   const commons = /^(https:\/\/upload\.wikimedia\.org\/wikipedia\/[a-z]+)\/([0-9a-f]\/[0-9a-f]{2})\/([^/?#]+\.(?:jpe?g|png|gif|webp))$/i.exec(url);
   if (commons) return `${commons[1]}/thumb/${commons[2]}/${commons[3]}/${width}px-${commons[3]}`;

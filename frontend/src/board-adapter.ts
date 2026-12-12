@@ -22,7 +22,7 @@ const MAX_WORKS = 300;
 
 const ref = (type: EntityType, slug: string) => `${type}/${slug}`;
 const url = (type: EntityType, slug: string) => `/${PLURAL[type]}/${encodeURIComponent(slug)}`;
-const picture = (u: string | null | undefined) => (u ? thumb(u, 400) : null);
+const picture = (u: string | null | undefined) => (u ? thumb(u, 500) : null);
 
 const fromHit = (h: TextHit): BoardEntry => ({
   ref: ref(h.type, h.slug), type: h.type, title: h.name, subtitle: h.subtitle ?? h.kind ?? null, image: picture(h.image_url), url: h.path,
