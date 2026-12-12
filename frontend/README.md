@@ -360,6 +360,11 @@ the list keeps the slugs `/v1/relations/<plural>` lets through, the text search 
   (`scatterVisitors()`); `scene.outside()` = sky by the hour + park/city/courtyard. Editing together: `live.ts`
   (snapshot diff → `{c, id, v}` changes, `openLive()` with reconnect), `/exhibitions/join/<code>`; tests 3 and 4 in
   `tests/exhibitions.spec.ts` (checks and print-out; the live link through `page.routeWebSocket`).
+- Walls join (`addWalls()`, `connect()`: the stretch on an existing wall left out, crossings and T joints split, a
+  door or window under a new wall closed), corners mitred (`wallEnds()` — each face meets the next wall turning its
+  way); the eraser = tool `erase` in `plan-editor.ts` (`eraseAt()` by `elementFromPoint`, one undo step per drag) and
+  `arm('erase')` in `scene.ts`. Works from a study set: panel section `setSection()`, `hangAll()` in `plan.ts`; a set's
+  page links `/exhibitions/<id>?set=` (taken off the address once read).
 - Walls too close: `narrows()` samples each wall every 5 cm along its normal to the walls within 30° of it; clear width
   between the faces under `passage` (1.8 m) for longer than `narrow` (2 m) = a finding with its floor `area` (shaded `.xp-narrow`).
 

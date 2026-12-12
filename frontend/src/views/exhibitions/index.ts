@@ -10,6 +10,7 @@ import {
   ApiError, copyExhibition, copySharedExhibition, createExhibition, deleteExhibition, exhibitionLiveUrl, getAccount, getEntity, getExhibition,
   getExhibitionEditors, getExhibitionInvite, getExhibitionLists, getPublicExhibitions, getSharedExhibition, inviteExhibition, joinExhibition,
   leaveExhibition, loginUrl, removeExhibitionEditor, saveExhibition, saveExhibitionBeacon, searchText, shareExhibition, type ExhibitionMeta,
+  getSet, getSets, type SetRef, type StudyItem,
 } from '../../api';
 import { ask, askText } from '../../dialog';
 import { day, plural } from '../../format';
@@ -18,7 +19,7 @@ import type { Artwork, EntityType, TextHit } from '../../types';
 import { loggedOutPage } from '../account';
 import { FLOOR_TOOLS, mountPlanEditor, newFloorItem, type PlanEditor, type Selection, type Tool } from './plan-editor';
 import {
-  besides, CENTRE_HEIGHT, CEILING_COLOR, checks, defaultFrame, EMPTY, NARROW, PASSAGE, FLOOR_COLOR, FRAME_NAME, frameOf, GAP, isWallItem, labelText, layoutVitrine, len,
+  besides, CENTRE_HEIGHT, CEILING_COLOR, checks, defaultFrame, EMPTY, eraseWall, hangAll, type ToHang, NARROW, PASSAGE, FLOOR_COLOR, FRAME_NAME, frameOf, GAP, isWallItem, labelText, layoutVitrine, len,
   LIGHT, LUX, luxOf, metaOf, outerOf, preset, routePath, routeRooms, scatterVisitors, SENS_NAME, sensOf, sensOfItem, sizeOf, snap, standsFree,
   sunHours, uid, VISITOR_COLORS, WALL_COLOR, wallHeight, worksOf,
   type EntryMeta, type FrameStyle, type Issue, type Item, type Outside, type Plan, type PlanEntry, type Sensitivity, type WallItem,
@@ -120,6 +121,7 @@ const fullIcon = html`<svg viewBox="0 0 24 24" width="16" height="16" fill="none
 
 const TOOLS: { t: Tool; label: string; key: string; hint: string }[] = [
   { t: 'select', label: 'Select', key: 'v', hint: 'Select and move: walls (drag their ends), doors, windows, objects, room names. Drag the floor to pan, wheel to zoom.' },
+  { t: 'erase', label: 'Erase', key: 'e', hint: 'Click or drag over anything to erase it: walls (with their doors, windows and what hangs on them), doors, windows, works, texts, labels, objects, visitors, room names. Ctrl+Z brings it back.' },
   { t: 'room', label: 'Room', key: 'r', hint: 'Drag a rectangle: four walls and a room name.' },
   { t: 'wall', label: 'Wall', key: 'w', hint: 'Click corner after corner (10 cm grid; Shift keeps to 45°); a corner that already has a wall ends it, Esc too.' },
   { t: 'free', label: 'Free wall', key: 'f', hint: 'A free-standing wall: click its two ends.' },
@@ -137,6 +139,8 @@ const TOOLS: { t: Tool; label: string; key: string; hint: string }[] = [
 
 interface PlannerOptions {
   plan: Plan; readOnly: boolean; onChange?(): void; status?: HTMLElement; title?(): string;
+  /** a study set whose works wait to be hung (opened from the set's page) */
+  fromSet?: SetRef | null;
 }
 function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)[]): Planner {
   const plan = opts.plan;
@@ -165,6 +169,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
           <button type="button" class="xp-add" data-add="skylight">+ Skylight</button>
           <button type="button" class="xp-add" data-add="visitor">+ Visitor</button>
           <button type="button" class="xp-add" data-add="crowd">Add visitors…</button>
+          <button type="button" class="xp-erase3d" aria-pressed="false">Erase</button>
         </nav>`}
       <div class="xp-view"><div class="xp-plan-host"></div><div class="xp-3d-host" hidden></div>
         <div class="xp-hint" role="status"></div>
@@ -218,7 +223,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   const redo = () => { patchHistory(); const s = future.pop(); if (s !== undefined) { past.push(committed); restore(s); } };
 
   const ed: PlanEditor = mountPlanEditor(planHost, {
-    plan: () => plan, readOnly: ro, onChange: changed, warned, areas: () => issues.flatMap((x) => (x.area ? [x.area] : [])),
+    plan: () => plan, readOnly: ro, onChange: changed, warned, notice: (t) => { hint.textContent = t; }, areas: () => issues.flatMap((x) => (x.area ? [x.area] : [])),
     onSelect: (s) => { sel = s; drawPanel(); },
     askName: (cur) => askText('Name of the room', { placeholder: cur, ok: 'Add' }).then((v) => (v === null ? null : v.trim() || cur)),
   });
@@ -246,7 +251,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
 
   // ---- views --------------------------------------------------------------------------------------------------
   async function show(v: 'plan' | '3d') {
-    view = v;
+    view = v; if (erasing3d) setErasing3d(false);
     stage.querySelectorAll<HTMLButtonElement>('.xp-tab').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.view === v)));
     planHost.hidden = v !== 'plan'; host3d.hidden = v !== '3d';
     stage.querySelectorAll<HTMLElement>('.xp-plan-only').forEach((x) => { x.hidden = v !== 'plan'; });
@@ -260,6 +265,12 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         scene = mountScene(host3d, {
           plan: () => plan, readOnly: ro, onChange: changed,
           onSelect: (id) => { sel = id ? { kind: 'item', id } : null; scene!.select(id); drawPanel(); },
+          onErase: (what) => {
+            if (what.kind === 'wall') eraseWall(plan, what.id);
+            else if (what.kind === 'opening') plan.openings = plan.openings.filter((x) => x.id !== what.id);
+            else plan.items = plan.items.filter((x) => x.id !== what.id);
+            sel = null; scene!.select(null); changed(true); scene!.rebuild(); drawPanel();
+          },
           onPlace: (hit) => {
             if (!pending) return;
             const it = pending.make(hit);
@@ -306,6 +317,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     if (mod && e.key.toLowerCase() === 'y') { e.preventDefault(); redo(); return; }
     if ((e.key === 'Delete' || e.key === 'Backspace') && sel) { e.preventDefault(); remove(); return; }
     if (e.key === 'Escape' && pending) { pending = null; scene?.arm(null); hint.textContent = ''; return; }
+    if (e.key === 'Escape' && erasing3d) { setErasing3d(false); return; }
     if (view === 'plan' && !mod && !e.altKey && !(scene && scene.mode() === 'walk')) {
       const tool = TOOLS.find((x) => x.key === e.key.toLowerCase());
       if (tool && stage.contains(t)) ed.setTool(tool.t);
@@ -316,6 +328,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
 
   // ---- adding in 3D ------------------------------------------------------------------------------------------
   const arm = (what: 'wall' | 'floor', say: string, make: (hit: Hit) => Item | null) => {
+    if (erasing3d) setErasing3d(false);
     pending = { what, say, make }; scene?.arm(what); hint.textContent = `${say} — Esc cancels.`;
   };
   const wallSpot = (hit: Hit, w: number, h: number) => {
@@ -323,6 +336,15 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     const wall = plan.walls.find((x) => x.id === hit.wall)!;
     return { wall: hit.wall, side: hit.side, at: Math.min(Math.max(hit.at, w / 2), len(wall) - w / 2), y: Math.max(h / 2 + 0.05, hit.y) };
   };
+  // the eraser in 3D: click what should go (a wall, a window, a work, an object); Esc or the button again ends it
+  let erasing3d = false;
+  const eraseBtn = stage.querySelector<HTMLButtonElement>('.xp-erase3d');
+  function setErasing3d(on: boolean) {
+    erasing3d = on; eraseBtn?.setAttribute('aria-pressed', String(on));
+    if (on) { pending = null; scene?.arm('erase'); hint.textContent = 'Erase: click a wall, a window, a work or an object — Esc ends. Ctrl+Z brings it back.'; }
+    else { scene?.arm(null); hint.textContent = ''; }
+  }
+  eraseBtn?.addEventListener('click', () => setErasing3d(!erasing3d));
   stage.querySelectorAll<HTMLButtonElement>('.xp-add').forEach((b) => b.addEventListener('click', () => {
     const k = b.dataset.add!;
     if (!plan.walls.length) { hint.textContent = 'Draw the walls in the floor plan first.'; return; }
@@ -435,6 +457,73 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   const select = <T extends string>(label: string, key: string, v: T, opts: Record<T, string>) =>
     html`<label class="xp-field xp-block"><span>${label}</span><select data-sel="${key}"${ro ? ' disabled' : ''}>${(Object.keys(opts) as T[]).map((k) => html`<option value="${k}"${k === v ? ' selected' : ''}>${opts[k]}</option>`)}</select></label>`;
   const hour = (h: number) => `${String(Math.floor(h)).padStart(2, '0')}:${String(Math.round((h % 1) * 60)).padStart(2, '0')}`;
+  // ---- works from a study set ------------------------------------------------------------------------------------
+  let setList: { id: string; name: string; count: number }[] | null = null;
+  let fromSet: { ref: SetRef; name: string; items: StudyItem[] } | null = null;
+  let setMsg = '';
+  const hungRefs = () => new Set(plan.items.flatMap((x) => [x.entry?.ref, ...('entries' in x && x.entries ? x.entries.map((e) => e.ref) : [])]).filter(Boolean));
+  async function loadSet(ref: SetRef) {
+    setMsg = 'Loading the set…'; drawPanel();
+    try {
+      const r = await getSet(ref);
+      if (!r) { setMsg = 'Log in to use your sets.'; drawPanel(); return; }
+      fromSet = { ref, name: r.set.name, items: r.items };
+      setMsg = '';
+    } catch { setMsg = 'The set could not be opened.'; }
+    drawPanel();
+  }
+  const asHit = (i: StudyItem) => ({ type: i.type, slug: i.slug, name: i.name, subtitle: i.subtitle, image_url: i.image, path: '' }) as unknown as TextHit;
+  function setSection(): Html {
+    if (!fromSet) {
+      if (setList === null) { setList = []; void getSets().then((r) => { setList = (r?.sets ?? []).filter((x) => x.id).map((x) => ({ id: x.id!, name: x.name, count: x.count })); drawPanel(); }).catch(() => undefined); }
+      return html`<h3>Works from a set</h3>
+        ${setList.length ? html`<label class="xp-field"><span>Study set</span><select data-fromset><option value="">Choose one of your sets…</option>${setList.map((x) => html`<option value="${x.id}">${x.name} (${String(x.count)})</option>`)}</select></label>` : html`<p class="muted small">Your study sets' works can be hung from here — make a set of artworks first (“+ Set” on an artwork's page).</p>`}
+        ${setMsg ? html`<p class="muted small">${setMsg}</p>` : ''}`;
+    }
+    const works = fromSet.items.filter((i) => i.type === 'artwork');
+    const others = fromSet.items.length - works.length;
+    const hung = hungRefs();
+    const waiting = works.filter((i) => !hung.has(`artwork/${i.slug}`)).length;
+    return html`<h3>Works from “${fromSet.name}”</h3>
+      <p class="muted small">${plural(works.length, 'work')}${works.length ? `, ${waiting} still to hang` : ''}${others ? ` · ${plural(others, 'other entry', 'other entries')} (artists, places …) can't be hung` : ''}. Click a work to hang it in 3D, or hang them all at once.</p>
+      ${works.length ? html`<ul class="xp-set-works">${works.map((i, n) => html`<li><button type="button" class="xp-set-work${hung.has(`artwork/${i.slug}`) ? ' xp-hung' : ''}" data-setwork="${String(n)}">
+        ${i.image ? html`<img src="${thumb(i.image, 120)}" alt="" loading="lazy" crossorigin="anonymous">` : html`<span class="xp-noimg"></span>`}
+        <span><b>${i.name}</b>${i.subtitle ? html`<span class="muted small">${i.subtitle}</span>` : ''}</span>${hung.has(`artwork/${i.slug}`) ? html`<span class="muted small">hung</span>` : ''}</button></li>`)}</ul>
+        <p>${waiting ? html`<button type="button" class="secondary xp-hang-all">Hang the ${plural(waiting, 'work')} along the walls</button>` : ''}
+        <button type="button" class="link-button xp-other-set">Another set</button></p>` : html`<p><button type="button" class="link-button xp-other-set">Another set</button></p>`}
+      ${setMsg ? html`<p class="small xp-set-msg" role="status">${setMsg}</p>` : ''}`;
+  }
+  async function hangSet() {
+    if (!fromSet) return;
+    if (!plan.walls.length) { setMsg = 'Draw the walls first — or start from one of the shapes.'; drawPanel(); return; }
+    const hung = hungRefs();
+    const todo = fromSet.items.filter((i) => i.type === 'artwork' && !hung.has(`artwork/${i.slug}`));
+    setMsg = `Looking up ${plural(todo.length, 'work')} — their sizes…`; drawPanel();
+    const got: ToHang[] = [];
+    for (let k = 0; k < todo.length; k += 6) {
+      const part = await Promise.all(todo.slice(k, k + 6).map(async (i) => {
+        const { entry, artwork } = await entryOf(asHit(i));
+        return { entry, size: artwork ? sizeOf(artwork) : { w: 0.6, h: 0.75, d: 0.04, guessed: true }, standing: artwork ? standsFree(artwork) : false };
+      }));
+      got.push(...part);
+    }
+    const r = hangAll(plan, got);
+    plan.items.push(...r.items);
+    setMsg = `Hung ${plural(r.items.length, 'work')}.${r.left.length ? ` Not hung: ${r.left.map((x) => `“${x.entry.title}” (${x.why})`).join('; ')}.` : ''}`;
+    changed(true); ed.redraw(); if (scene && view === '3d') scene.rebuild(); drawPanel();
+  }
+  if (opts.fromSet) { const ref = opts.fromSet; queueMicrotask(() => { void loadSet(ref); }); }   // once the planner is set up
+
+  const PASSAGE_CHOICES = [
+    { key: 'sia', label: '1.8 m — SIA 500, wheelchairs pass each other', v: 1.8 },
+    { key: 'busy', label: '3 m — busy, with groups', v: 3 },
+    { key: 'own', label: 'Own width…', v: null },
+  ] as const;
+  let ownPassage = false;
+  const passageChoice = () => {
+    const v = plan.passage ?? PASSAGE;
+    return ownPassage ? 'own' : PASSAGE_CHOICES.find((c) => c.v === v)?.key ?? 'own';
+  };
   const issueList = (list: Issue[]) => (list.length ? html`<ul class="xp-issues">${list.map((x) => html`<li><button type="button" class="link-button" data-goto="${x.id}">${x.text}</button></li>`)}</ul>` : '');
   const MAT_SWATCHES = ['#ffffff', '#f7f4ec', '#efe8d8', '#d9d4ca', '#8c8a86', '#1f1d1b'];
   const OUTSIDE: Record<Outside, string> = { park: 'A park with trees', city: 'A city', court: 'A courtyard', sky: 'Only the sky' };
@@ -483,9 +572,10 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       body = html`<h3>Rooms</h3>
         ${num('Room height', 'wallHeight', plan.wallHeight, 0.1)}
         ${num('Space between works', 'gap', plan.gap ?? GAP, 0.05)}
-        ${num('Space between walls', 'passage', plan.passage ?? PASSAGE, 0.1)}
+        <label class="xp-field"><span>Space for visitors</span><select data-passage${ro ? ' disabled' : ''}>${PASSAGE_CHOICES.map((c) => html`<option value="${c.key}"${c.key === passageChoice() ? ' selected' : ''}>${c.label}</option>`)}</select></label>
+        ${passageChoice() === 'own' ? num('Own width', 'passage', plan.passage ?? PASSAGE, 0.1) : ''}
         ${num('Narrower only for', 'narrow', plan.narrow ?? NARROW, 0.1)}
-        <p class="muted small">Where two walls run along each other closer than the space between walls for longer than that — a corridor, a free wall too near another —, the checks warn. 1.8 m lets a wheelchair and a group pass; a passage or doorway may be narrower.</p>
+        <p class="muted small">Where walls, plinths, vitrines, benches or barriers leave less space than that for longer than a passage — a corridor, a free wall too near another, a vitrine too near a wall —, the checks warn. SIA 500: 1.8 m lets wheelchairs pass each other; a busy exhibition with groups needs about 3 m.</p>
         ${colour('Floor', 'floorColor', plan.floorColor ?? FLOOR_COLOR)}${colour('Ceiling', 'ceilingColor', plan.ceilingColor ?? CEILING_COLOR)}
         ${select('Outside the windows', 'outside', plan.outside ?? 'park', OUTSIDE)}
         <h3>Light</h3>
@@ -495,6 +585,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         ${slider('Time of day', 'hour', L.hour, 5, 21, 0.25, hour(L.hour))}
         ${slider('Spotlights', 'spots', L.spots, 0, 2.5, 0.05, L.spots ? `${Math.round(L.spots * 100)} %` : 'off')}
         <p class="muted small">Spotlights give each work as much light as it may have (50 lux for works on paper, 200 for paintings, 300 for stone and metal) beside the room's light; 100 % = exactly that. Daylight comes in through the windows and skylights only; the sun rises on the plan's right (east) and stands below it (south) at noon.</p>
+        ${ro ? '' : setSection()}
         <h3>Checks <span class="muted">(${issues.length})</span></h3>
         ${issues.length ? issueList(issues) : html`<p class="muted small">Nothing to point out: spacing, walls, doors, light and sun are fine.</p>`}
         ${plan.rooms.length ? html`<h3>Route</h3>
@@ -575,6 +666,14 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       sel = { kind: 'item', id: it.id }; ed.select(sel); scene?.select(it.id); drawPanel();
     }));
     panel.querySelector('.xp-tour-start')?.addEventListener('click', () => { void tour(); });
+    panel.querySelector<HTMLSelectElement>('[data-fromset]')?.addEventListener('change', (e) => { const v = (e.target as HTMLSelectElement).value; if (v) void loadSet({ own: v }); });
+    panel.querySelector('.xp-other-set')?.addEventListener('click', () => { fromSet = null; setMsg = ''; drawPanel(); });
+    panel.querySelector('.xp-hang-all')?.addEventListener('click', () => { void hangSet(); });
+    panel.querySelectorAll<HTMLButtonElement>('[data-setwork]').forEach((b) => b.addEventListener('click', () => {
+      const i = fromSet?.items.filter((x) => x.type === 'artwork')[Number(b.dataset.setwork)]; if (!i) return;
+      if (!plan.walls.length) { hint.textContent = 'Draw the walls in the floor plan first.'; return; }
+      void entryOf(asHit(i)).then(async ({ entry, artwork }) => { if (view !== '3d') await show('3d'); placeWork(entry, artwork); });
+    }));
     panel.querySelector('.xp-print')?.addEventListener('click', (e) => {
       const b = e.target as HTMLButtonElement; b.disabled = true; b.textContent = 'Preparing…';
       void import('./print').then(({ printPlan }) => printPlan(plan, opts.title?.() ?? 'Exhibition', metaFor))
@@ -597,6 +696,12 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       if (key.startsWith('work.') && item && item.kind === 'plinth' && item.work) { item.work[key.slice(5) as 'w' | 'h' | 'd'] = Math.max(0.02, Number(v)); return; }
       target[key] = v;
     };
+    panel.querySelector<HTMLSelectElement>('[data-passage]')?.addEventListener('change', (e) => {
+      const c = PASSAGE_CHOICES.find((x) => x.key === (e.target as HTMLSelectElement).value)!;
+      ownPassage = c.key === 'own';
+      if (c.v !== null) plan.passage = c.v;
+      changed(true); ed.redraw(); drawPanel();
+    });
     panel.querySelectorAll<HTMLInputElement>('[data-num]').forEach((inp) => inp.addEventListener('change', () => {
       const key = inp.dataset.num!;
       // an emptied optional field (a wall's or room's own height, a spotlight's lux) goes back to the default
@@ -727,11 +832,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   function remove() {
     if (!sel || ro) return;
     const s = sel;
-    if (s.kind === 'wall') {
-      plan.walls = plan.walls.filter((x) => x.id !== s.id);
-      plan.openings = plan.openings.filter((x) => x.wall !== s.id);
-      plan.items = plan.items.filter((x) => !isWallItem(x) || x.wall !== s.id);
-    }
+    if (s.kind === 'wall') eraseWall(plan, s.id);
     if (s.kind === 'opening') plan.openings = plan.openings.filter((x) => x.id !== s.id);
     if (s.kind === 'room') plan.rooms = plan.rooms.filter((x) => x.id !== s.id);
     if (s.kind === 'item') plan.items = plan.items.filter((x) => x.id !== s.id);
@@ -880,8 +981,12 @@ function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
         <span class="muted small">${ps.length === 1 ? `${ps[0].name} is here` : `${ps.length} others here`}</span>` : html``);
     };
 
+    // opened from a study set's page: its works wait in the panel (?set=<id> own, ?setcode=<code> shared)
+    const q = new URLSearchParams(location.search);
+    const fromSet: SetRef | null = q.get('set') ? { own: q.get('set')! } : q.get('setcode') ? { code: q.get('setcode')! } : null;
+    if (fromSet) history.replaceState(history.state, '', location.pathname);
     pl = planner(main, {
-      plan, readOnly: false, title: () => x.title,
+      plan, readOnly: false, title: () => x.title, fromSet,
       onChange: () => {
         if (wasLive) { clearTimeout(sendTimer); sendTimer = setTimeout(sendNow, 60); return; }
         pending = JSON.stringify(plan); status.textContent = 'Unsaved changes'; schedule(1200);

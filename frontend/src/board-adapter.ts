@@ -157,10 +157,10 @@ export const artHistoryAdapter: BoardAdapter = {
   async related(entry) {
     const { type, slug } = split(entry.ref);
     const d = await detail(entry.ref);
-    const items: { group: string; label: string; direction: RelatedEntry['direction']; type: EntityType; slug: string; name: string }[] = [];
+    const items: { group: string; label: string; direction: RelatedEntry['direction']; type: EntityType; slug: string; name: string; made?: boolean }[] = [];
     // an artwork's makers and where it is now: on its page, not among the relationships
     const makers = d.creators?.length ? d.creators : d.creator ? [{ ...d.creator, main: true, role: null, certainty: null }] : [];
-    for (const c of makers) items.push({ group: 'Made by', label: c.role ?? 'made by', direction: 'out', type: 'artist', slug: c.slug, name: c.name });
+    for (const c of makers) items.push({ group: 'Made by', label: c.role ?? 'made by', direction: 'out', type: 'artist', slug: c.slug, name: c.name, made: true });
     if (d.institution) items.push({ group: 'Made by', label: 'held by', direction: 'out', type: 'institution', slug: d.institution.slug, name: d.institution.name });
     const family = await familyGroup(type, slug);
     for (const r of d.relationships ?? []) {
@@ -168,13 +168,17 @@ export const artHistoryAdapter: BoardAdapter = {
       items.push({
         group: r.category === 'provenance' ? 'Owners and holders' : GROUP[r.category] ?? 'Other', label: r.label,
         direction: r.direction === 'incoming' ? 'in' : r.direction === 'mutual' ? 'both' : 'out',
-        type: r.entity.type, slug: r.entity.slug, name: r.entity.name,
+        type: r.entity.type, slug: r.entity.slug, name: r.entity.name, made: r.type === 'creator' || r.type === 'co_creator',
       });
     }
-    const seen = new Set<string>();
-    const unique = items.filter((i) => { const k = `${i.label}|${i.type}/${i.slug}`; return !seen.has(k) && (seen.add(k), true); });
-    const chain = type === 'artwork' ? provenanceGroup(entry.ref, d) : null;
+    // an entry made by this artist (or the artist of this work) isn't offered again as owned: a provenance beginning with
+    // the artist goes unsaid
     const works = worksGroup(type, d);
+    const madeRefs = new Set([...items.filter((i) => i.made).map((i) => ref(i.type, i.slug)), ...(type === 'artist' ? works?.items ?? [] : []).map((i) => i.entry.ref)]);
+    const seen = new Set<string>();
+    const unique = items.filter((i) => !(i.group === 'Owners and holders' && madeRefs.has(ref(i.type, i.slug))))
+      .filter((i) => { const k = `${i.label}|${i.type}/${i.slug}`; return !seen.has(k) && (seen.add(k), true); });
+    const chain = type === 'artwork' ? provenanceGroup(entry.ref, d) : null;
     // pictures and short descriptions for every card offered (the works of an artist bring their own)
     const pics = await hints([...unique.map((i) => ref(i.type, i.slug)), ...(chain?.items ?? []).map((i) => i.entry.ref),
       ...(family?.items ?? []).map((i) => i.entry.ref), ...(works?.items ?? []).filter((i) => !i.entry.image).map((i) => i.entry.ref)]);
@@ -195,21 +199,34 @@ export const artHistoryAdapter: BoardAdapter = {
     const on = new Set(refs);
     const got = await details(refs);
     // one line per relationship: keyed by its type and its ends in their own direction, worded from the outgoing side
-    const lines = new Map<string, RelatedLink & { out: boolean }>();
-    const put = (key: string, l: RelatedLink, out: boolean) => { const had = lines.get(key); if (!had || (out && !had.out)) lines.set(key, { ...l, out }); };
+    type Line = RelatedLink & { out: boolean; kind: 'made' | 'own' | 'other' };
+    const lines = new Map<string, Line>();
+    const put = (key: string, l: RelatedLink, out: boolean, kind: Line['kind'] = 'other') => { const had = lines.get(key); if (!had || (out && !had.out)) lines.set(key, { ...l, out, kind }); };
     for (const [r, d] of got) {
       const makers = d.creators?.length ? d.creators : d.creator ? [d.creator as CreatorRef] : [];
-      for (const c of makers) { const o = ref('artist', c.slug); if (on.has(o)) put(`made|${r}|${o}`, { from: r, to: o, label: c.role ?? 'made by' }, true); }
-      if (d.institution) { const o = ref('institution', d.institution.slug); if (on.has(o)) put(`held|${r}|${o}`, { from: r, to: o, label: 'held by' }, true); }
+      for (const c of makers) { const o = ref('artist', c.slug); if (on.has(o)) put(`made|${r}|${o}`, { from: r, to: o, label: c.role ?? 'made by' }, true, 'made'); }
+      if (d.institution) { const o = ref('institution', d.institution.slug); if (on.has(o)) put(`held|${r}|${o}`, { from: r, to: o, label: 'held by' }, true, 'own'); }
       for (const rel of d.relationships ?? []) {
         const o = ref(rel.entity.type, rel.entity.slug);
         if (!on.has(o) || o === r) continue;
-        if (rel.direction === 'mutual') { const [a, b] = r < o ? [r, o] : [o, r]; put(`${rel.type}|${a}|${b}`, { from: r, to: o, label: rel.label, arrow: false }, true); continue; }
+        const kind: Line['kind'] = rel.type === 'creator' || rel.type === 'co_creator' ? 'made' : rel.category === 'provenance' ? 'own' : 'other';
+        if (rel.direction === 'mutual') { const [a, b] = r < o ? [r, o] : [o, r]; put(`${rel.type}|${a}|${b}`, { from: r, to: o, label: rel.label, arrow: false }, true, kind); continue; }
         const [from, to] = rel.direction === 'incoming' ? [o, r] : [r, o];
-        put(`${rel.type}|${from}|${to}`, { from, to, label: rel.label }, rel.direction !== 'incoming');
+        put(`${rel.type}|${from}|${to}`, { from, to, label: rel.label }, rel.direction !== 'incoming', kind);
       }
     }
-    return [...lines.values()].map(({ out: _o, ...l }) => l);
+    // one line between two cards (lines on top of each other show one label only): its makers' line first, the rest
+    // of its words after it; an artist owning their own work (a provenance beginning with them) goes unsaid
+    const pairs = new Map<string, Line[]>();
+    for (const l of lines.values()) { const k = [l.from, l.to].sort().join('|'); if (!pairs.has(k)) pairs.set(k, []); pairs.get(k)!.push(l); }
+    return [...pairs.values()].map((list) => {
+      const made = list.filter((l) => l.kind === 'made');
+      const keep = made.length ? [made.find((l) => l.out) ?? made[0], ...list.filter((l) => l.kind === 'other')] : list;
+      const first = keep[0];
+      const words = [...new Set(keep.map((l) => l.label).filter(Boolean))];
+      const { out: _o, kind: _k, ...line } = first;
+      return { ...line, label: words.join(' · ') };
+    });
   },
   async dates(entries) {
     const refs = entries.map((e) => e.ref).filter((r) => /^[a-z]+\/[^/]+$/.test(r));

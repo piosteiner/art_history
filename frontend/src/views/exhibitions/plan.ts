@@ -71,6 +71,8 @@ export const GAP = 0.6;
  *  1.2 m for a corridor, 1.8 m where wheelchairs pass); narrower is fine for up to 2 m — a passage, a doorway */
 export const PASSAGE = 1.8;
 export const NARROW = 2;
+/** a gap narrower than this between two objects is no way through */
+const GAP_PASS = 0.6;
 /** museum practice: a picture's centre at about 1.55 m */
 export const CENTRE_HEIGHT = 1.55;
 export const OPENING_SIZE: Record<Opening['kind'], { w: number; h: number; sill?: number }> = {
@@ -189,6 +191,54 @@ function overlaps(A: Pt[], B: Pt[]): boolean {
   }
   return true;
 }
+/** How far each face of a wall reaches past its ends so that walls meeting at an end close like a mitred frame:
+ *  `a[side]`, `b[side]` in metres along the wall (positive = longer, negative = shorter). For each face the neighbour is
+ *  the next wall ending there turning towards that face; the face stops where it meets that wall's facing face. Walls in
+ *  one line, or at less than 20°, keep a square end. */
+export function wallEnds(p: Plan, w: Wall): { a: Record<1 | -1, number>; b: Record<1 | -1, number> } {
+  const out = { a: { 1: 0, [-1]: 0 } as Record<1 | -1, number>, b: { 1: 0, [-1]: 0 } as Record<1 | -1, number> };
+  const fw = frame(w); if (fw.l < 0.01) return out;
+  const cross = (a: Pt, b: Pt) => a.x * b.y - a.y * b.x;
+  for (const end of ['a', 'b'] as const) {
+    const P = w[end];
+    const dA = end === 'a' ? { x: fw.ux, y: fw.uy } : { x: -fw.ux, y: -fw.uy };
+    const others = p.walls.filter((o) => o !== w && len(o) > 0.01).flatMap((o) => {
+      const ends: { o: Wall; d: Pt }[] = [];
+      const fo = frame(o);
+      if (Math.hypot(o.a.x - P.x, o.a.y - P.y) < 0.01) ends.push({ o, d: { x: fo.ux, y: fo.uy } });
+      if (Math.hypot(o.b.x - P.x, o.b.y - P.y) < 0.01) ends.push({ o, d: { x: -fo.ux, y: -fo.uy } });
+      return ends;
+    });
+    if (!others.length) continue;
+    for (const side of [1, -1] as const) {
+      const nA = { x: fw.nx * side, y: fw.ny * side };
+      const rot = Math.sign(cross(dA, nA));   // turning from the wall towards this face
+      let best: { o: Wall; d: Pt; ang: number } | null = null;
+      for (const x of others) {
+        let ang = Math.atan2(rot * cross(dA, x.d), dA.x * x.d.x + dA.y * x.d.y);
+        if (ang <= 1e-6) ang += 2 * Math.PI;
+        if (!best || ang < best.ang) best = { ...x, ang };
+      }
+      if (!best) continue;
+      const deg = (best.ang * 180) / Math.PI;
+      if (Math.abs(deg - 180) < 2 || deg < 20 || deg > 340) continue;
+      // the neighbour's face towards this wall
+      const fo = frame(best.o);
+      const sB = Math.sign(cross(best.d, { x: fo.nx, y: fo.ny })) === -rot ? 1 : -1;
+      const oA = { x: nA.x * w.t / 2, y: nA.y * w.t / 2 };
+      const oB = { x: fo.nx * sB * best.o.t / 2, y: fo.ny * sB * best.o.t / 2 };
+      const den = cross(dA, best.d); if (Math.abs(den) < 1e-9) continue;
+      const k = cross({ x: oB.x - oA.x, y: oB.y - oA.y }, best.d) / den;
+      out[end][side] = Math.max(-3 * Math.max(w.t, best.o.t), Math.min(3 * Math.max(w.t, best.o.t), -k));
+    }
+  }
+  return out;
+}
+/** a wall's outline on the plan with its mitred ends: a's side 1, b's side 1, b's side −1, a's side −1 */
+export function wallPolygon(p: Plan, w: Wall): Pt[] {
+  const e = wallEnds(p, w); const l = len(w);
+  return [along(w, -e.a[1], 1, w.t / 2), along(w, l + e.b[1], 1, w.t / 2), along(w, l + e.b[-1], -1, w.t / 2), along(w, -e.a[-1], -1, w.t / 2)];
+}
 const wallOutline = (w: Wall): Pt[] => [along(w, 0, 1, w.t / 2), along(w, len(w), 1, w.t / 2), along(w, len(w), -1, w.t / 2), along(w, 0, -1, w.t / 2)];
 
 /** a rectangular room as four walls (clockwise as drawn, so side 1 faces inwards) */
@@ -196,6 +246,183 @@ export function roomWalls(x0: number, y0: number, x1: number, y1: number, t = 0.
   const [l, r] = [Math.min(x0, x1), Math.max(x0, x1)]; const [tp, bt] = [Math.min(y0, y1), Math.max(y0, y1)];
   const c = [{ x: l, y: tp }, { x: r, y: tp }, { x: r, y: bt }, { x: l, y: bt }];
   return c.map((a, i) => ({ id: uid(), a, b: c[(i + 1) % 4], t }));
+}
+
+// ---- walls joined, never on top of each other ----------------------------------------------------------------------
+/** the stretch of `n` (from, to in metres along it) that lies on wall `e`: near-parallel (< 10°) and their bodies
+ *  overlapping across — else null */
+function coveredBy(n: Wall, e: Wall): [number, number] | null {
+  const fn = frame(n); const fe = frame(e);
+  if (fn.l < 0.01 || fe.l < 0.01 || Math.abs(fn.ux * fe.ux + fn.uy * fe.uy) < Math.cos(Math.PI / 18)) return null;
+  const off = (q: Pt) => (q.x - n.a.x) * fn.nx + (q.y - n.a.y) * fn.ny;
+  const at = (q: Pt) => (q.x - n.a.x) * fn.ux + (q.y - n.a.y) * fn.uy;
+  if (Math.max(Math.abs(off(e.a)), Math.abs(off(e.b))) >= (n.t + e.t) / 2 - 0.005) return null;
+  const u0 = Math.max(0, Math.min(at(e.a), at(e.b))); const u1 = Math.min(fn.l, Math.max(at(e.a), at(e.b)));
+  return u1 - u0 > 0.02 ? [u0, u1] : null;
+}
+/** the first wall that `n` lies on (any of `p`'s walls but those in `skip`) */
+export function lyingOn(p: Plan, n: Wall, skip: Wall[] = []): Wall | null {
+  return p.walls.find((e) => e !== n && !skip.includes(e) && coveredBy(n, e)) ?? null;
+}
+/** split a wall at `u` metres: it keeps a → cut, a new wall takes cut → b with what hangs and opens there */
+export function splitWall(p: Plan, w: Wall, u: number): Wall | null {
+  const l = len(w); if (u < 0.02 || u > l - 0.02) return null;
+  const cut = along(w, u);
+  const nw: Wall = { ...structuredClone(w), id: uid(), a: { ...cut }, b: { ...w.b } };
+  w.b = { ...cut };
+  p.walls.splice(p.walls.indexOf(w) + 1, 0, nw);
+  for (const it of p.items) if (isWallItem(it) && it.wall === w.id && it.at > u) { it.wall = nw.id; it.at -= u; }
+  for (const o of p.openings) if (o.wall === w.id && o.at > u) { o.wall = nw.id; o.at -= u; }
+  return nw;
+}
+/** walls that cross, or where one ends on the other's length, split there so that they meet at a joint (and their
+ *  corners close: `wallEnds`) */
+export function connect(p: Plan, w: Wall): void {
+  const tol = 0.02;
+  // a wall meeting another in a door or window closes it: the opening goes
+  const shut = (x: Wall, u: number, half: number) => { p.openings = p.openings.filter((o) => o.wall !== x.id || Math.abs(o.at - u) >= o.w / 2 + half); };
+  for (let guard = 0; guard < 200; guard++) {
+    let done = true;
+    for (const e of p.walls) {
+      if (e === w) continue;
+      const r = { x: w.b.x - w.a.x, y: w.b.y - w.a.y }; const q = { x: e.b.x - e.a.x, y: e.b.y - e.a.y };
+      const den = r.x * q.y - r.y * q.x; if (Math.abs(den) < 1e-9) continue;
+      const d = { x: e.a.x - w.a.x, y: e.a.y - w.a.y };
+      const t = (d.x * q.y - d.y * q.x) / den; const v = (d.x * r.y - d.y * r.x) / den;
+      const lw = len(w); const le = len(e);
+      const tw = t * lw; const ve = v * le;
+      if (tw < -tol || tw > lw + tol || ve < -tol || ve > le + tol) continue;
+      const wInside = tw > tol && tw < lw - tol; const eInside = ve > tol && ve < le - tol;
+      if (eInside) {
+        // w ends on e's length: the end put exactly on it
+        if (!wInside) { const end = tw <= tol ? 'a' : 'b'; w[end] = along(e, ve); }
+        shut(e, ve, w.t / 2);
+        splitWall(p, e, ve); done = false;
+      }
+      if (wInside) {
+        if (!eInside) { const end = ve <= tol ? 'a' : 'b'; e[end] = along(w, tw); }
+        shut(w, tw, e.t / 2);
+        const nw = splitWall(p, w, tw); if (nw) connect(p, nw);
+        done = false;
+      }
+      if (!done) break;
+    }
+    if (done) return;
+  }
+}
+/** add walls: the stretches lying on existing walls left out (two rooms share their wall), then joined. Returns the
+ *  walls added (none when all of it lay on walls already). */
+export function addWalls(p: Plan, ws: Wall[]): Wall[] {
+  const added: Wall[] = [];
+  for (const n of ws) {
+    const l = len(n); if (l < 0.05) continue;
+    let pieces: [number, number][] = [[0, l]];
+    for (const e of p.walls) {
+      const c = coveredBy(n, e); if (!c) continue;
+      // drawn along a doorway or a window: closed
+      const fe = frame(e); const on = (u: number) => { const q = along(n, u); return (q.x - e.a.x) * fe.ux + (q.y - e.a.y) * fe.uy; };
+      const [e0, e1] = [Math.min(on(c[0]), on(c[1])), Math.max(on(c[0]), on(c[1]))];
+      p.openings = p.openings.filter((o) => o.wall !== e.id || o.at + o.w / 2 <= e0 + 0.01 || o.at - o.w / 2 >= e1 - 0.01);
+      pieces = pieces.flatMap(([s0, s1]) => [[s0, Math.min(s1, c[0])], [Math.max(s0, c[1]), s1]] as [number, number][]).filter(([s0, s1]) => s1 - s0 > 0.05);
+    }
+    for (const [s0, s1] of pieces) {
+      const w: Wall = { ...n, id: pieces.length === 1 && s0 === 0 && s1 === l ? n.id : uid(), a: along(n, s0), b: along(n, s1) };
+      p.walls.push(w); added.push(w);
+    }
+  }
+  for (const w of added) if (p.walls.includes(w)) connect(p, w);
+  return added;
+}
+const same = (a: Pt, b: Pt) => Math.hypot(a.x - b.x, a.y - b.y) < 0.005;
+/** two walls meeting in a straight line with nothing else at the joint and alike (thickness, colours, height,
+ *  rail, free): one wall again — after erasing what split them */
+export function mergeStraight(p: Plan, at: Pt[]): void {
+  for (let guard = 0; guard < 500; guard++) {
+    let merged = false;
+    outer: for (const w of p.walls) {
+      for (const e of p.walls) {
+        if (e === w || !same(w.b, e.a) || !at.some((q) => same(q, w.b))) continue;
+        if (p.walls.filter((x) => same(x.a, w.b) || same(x.b, w.b)).length !== 2) continue;
+        const fw = frame(w); const fe = frame(e);
+        if (fw.ux * fe.ux + fw.uy * fe.uy < 0.9999) continue;
+        if (w.t !== e.t || w.color !== e.color || w.color2 !== e.color2 || w.h !== e.h || !!w.rail !== !!e.rail || !!w.free !== !!e.free) continue;
+        const l = len(w);
+        for (const it of p.items) if (isWallItem(it) && it.wall === e.id) { it.wall = w.id; it.at += l; }
+        for (const o of p.openings) if (o.wall === e.id) { o.wall = w.id; o.at += l; }
+        w.b = { ...e.b };
+        p.walls.splice(p.walls.indexOf(e), 1);
+        merged = true; break outer;
+      }
+    }
+    if (!merged) return;
+  }
+}
+/** a wall erased with its doors, windows and what hangs on it */
+export function eraseWall(p: Plan, id: string): void {
+  const w = p.walls.find((x) => x.id === id); if (!w) return;
+  p.walls = p.walls.filter((x) => x.id !== id);
+  p.openings = p.openings.filter((x) => x.wall !== id);
+  p.items = p.items.filter((x) => !isWallItem(x) || x.wall !== id);
+  mergeStraight(p, [w.a, w.b]);
+}
+
+// ---- hanging a whole list of works -----------------------------------------------------------------------------------
+export interface ToHang { entry: PlanEntry; size: { w: number; h: number; d: number; guessed?: boolean }; standing: boolean }
+/** Works hung along the walls in the route's order of rooms, room by room and wall by wall, each at its real size with
+ *  its default frame, centred at 1.55 m; around doors, windows and what hangs already, the plan's space between works
+ *  at least, spread evenly over each free stretch. Sculptures and works too large for any wall come back in `left`. */
+export function hangAll(p: Plan, works: ToHang[]): { items: WallItem[]; left: { entry: PlanEntry; why: string }[] } {
+  const gap = p.gap ?? GAP; const END = 0.3;
+  const left: { entry: PlanEntry; why: string }[] = [];
+  const queue = works.filter((x) => (x.standing ? (left.push({ entry: x.entry, why: 'stands on the floor — put it on a plinth' }), false) : true))
+    .map((x) => {
+      const sens = x.entry.sens ?? 'medium'; const frame = defaultFrame(sens);
+      const add = 2 * (frame.w + (frame.mat ?? 0));
+      return { ...x, sens, frame, ow: x.size.w + add, oh: x.size.h + add };
+    });
+  // the faces to hang on, in the visitors' order: each room's walls, then the rest (free walls on both sides)
+  const faces: { w: Wall; side: 1 | -1 }[] = [];
+  const add = (w: Wall, side: 1 | -1) => { if (!faces.some((f) => f.w === w && f.side === side)) faces.push({ w, side }); };
+  for (const r of routeRooms(p)) for (const w of p.walls) for (const side of [1, -1] as const) if (sideRoom(p, w, side)?.id === r.id) add(w, side);
+  if (!p.rooms.length) for (const w of p.walls) add(w, 1);
+  for (const w of p.walls.filter((x) => x.free)) { add(w, 1); add(w, -1); }
+  const items: WallItem[] = [];
+  for (const { w, side } of faces) {
+    if (!queue.length) break;
+    const l = len(w); const H = wallHeight(p, w);
+    // what is taken on this face: doors and windows (both faces), what hangs already
+    const taken: [number, number][] = [
+      ...p.openings.filter((o) => o.wall === w.id).map((o) => [o.at - o.w / 2 - 0.3, o.at + o.w / 2 + 0.3] as [number, number]),
+      ...p.items.filter((x): x is WallItem => isWallItem(x) && x.wall === w.id && x.side === side).map((x) => { const o = outerOf(x); return [x.at - o.w / 2 - gap, x.at + o.w / 2 + gap] as [number, number]; }),
+    ].sort((a, b) => a[0] - b[0]);
+    const free: [number, number][] = []; let cur = END;
+    for (const [a, b] of taken) { if (a > cur) free.push([cur, a]); cur = Math.max(cur, b); }
+    if (l - END > cur) free.push([cur, l - END]);
+    for (const [a, b] of free) {
+      // as many as fit, in order, then spread evenly
+      const here: typeof queue = []; let used = 0;
+      while (queue.length) {
+        const x = queue[0];
+        if (x.oh + 0.3 > H) { left.push({ entry: x.entry, why: `too tall for the walls (${Math.round(x.oh * 100)} cm with its frame)` }); queue.shift(); continue; }
+        const need = used + (here.length ? gap : 0) + x.ow;
+        if (need > b - a) break;
+        here.push(queue.shift()!); used = need;
+      }
+      if (!here.length) continue;
+      const spare = (b - a) - here.reduce((s2, x) => s2 + x.ow, 0);
+      // evenly — unless that leaves less than the plan's space between works: then that space, the rest at the ends
+      const even = spare / (here.length + 1);
+      const space = even >= gap ? even : gap;
+      let u = a + (even >= gap ? even : (spare - (here.length - 1) * gap) / 2);
+      for (const x of here) {
+        items.push({ id: uid(), kind: 'work', wall: w.id, side, at: u + x.ow / 2, y: Math.max(CENTRE_HEIGHT, x.oh / 2 + 0.3), w: x.size.w, h: x.size.h,
+          entry: x.entry, spot: true, frame: x.frame, sens: x.sens, ...(x.size.guessed ? { guessed: true } : {}) });
+        u += x.ow + space;
+      }
+    }
+  }
+  for (const x of queue) left.push({ entry: x.entry, why: 'no wall space left — add walls or a room' });
+  return { items, left };
 }
 
 /** Plan shapes to start from: one room, an L, two rooms with a passage. */
@@ -406,45 +633,81 @@ export interface Issue { id: string; text: string; area?: Pt[]; also?: string }
 export const KIND_NAME: Record<Item['kind'], string> = { work: 'Work', text: 'Room text', label: 'Label', plinth: 'Plinth', vitrine: 'Vitrine', bench: 'Bench', barrier: 'Barrier', skylight: 'Skylight', visitor: 'Visitor' };
 const nameOf = (it: Item) => it.entry?.title ?? (it.kind === 'text' || it.kind === 'label' ? it.title : undefined) ?? KIND_NAME[it.kind];
 const cm = (m: number) => (m >= 1 ? `${(Math.round(m * 100) / 100).toFixed(2)} m` : `${Math.round(m * 100)} cm`);
-export interface Narrow { a: Wall; b: Wall; width: number; length: number; area: Pt[] }
-/** Where two walls run along each other with less clear space between them than the plan's passage width, for longer
- *  than its allowed narrow stretch (a passage, a doorway). Clear = between the walls' faces; walls at more than 30° to
- *  each other don't count (a corner, a free wall's end pointing at a wall), nor stretches with another wall between. */
+/** something visitors can't walk through, as a line: a wall (its centre line, `t` thick, both faces) or a side of a
+ *  plinth, vitrine, bench or barrier (`t` 0, facing out on `out` only) */
+interface Obstacle { a: Pt; b: Pt; t: number; wall?: Wall; item?: FloorItem; out?: 1 | -1 }
+const OBSTACLE_KINDS = new Set(['plinth', 'vitrine', 'bench', 'barrier']);
+function obstacles(p: Plan): Obstacle[] {
+  const out: Obstacle[] = p.walls.filter((w) => len(w) > 0.05).map((w) => ({ a: w.a, b: w.b, t: w.t, wall: w }));
+  for (const it of p.items) {
+    if (isWallItem(it) || !OBSTACLE_KINDS.has(it.kind)) continue;
+    const q = corners(it.kind === 'barrier' ? { ...it, d: 0.05 } : it);
+    // corners go round: each side faces out to the right or the left of its direction, the same for all four
+    const area = q.reduce((sum, c, i) => sum + c.x * q[(i + 1) % 4].y - q[(i + 1) % 4].x * c.y, 0);
+    for (let i = 0; i < 4; i++) out.push({ a: q[i], b: q[(i + 1) % 4], t: 0, item: it, out: area > 0 ? -1 : 1 });
+  }
+  return out;
+}
+export interface Narrow { from: Obstacle; to: Obstacle; width: number; length: number; area: Pt[] }
+/** Where visitors have less clear space than the plan's passage width for longer than its allowed narrow stretch (a
+ *  passage, a doorway): from each face of every wall and object straight out to the nearest wall or object across;
+ *  the stretches where that is narrower, joined along the face whatever stands across (a row of vitrines counts as
+ *  one). Clear = between the faces. */
 export function narrows(p: Plan): Narrow[] {
-  const min = p.passage ?? PASSAGE; const allowed = p.narrow ?? NARROW; const step = 0.05;
-  const out: Narrow[] = [];
-  for (let i = 0; i < p.walls.length; i++) {
-    const A = p.walls[i]; const fa = frame(A); if (fa.l < 0.05) continue;
-    for (let j = i + 1; j < p.walls.length; j++) {
-      const B = p.walls[j]; const fb = frame(B); if (fb.l < 0.05) continue;
-      if (Math.abs(fa.ux * fb.ux + fa.uy * fb.uy) < Math.cos(Math.PI / 6)) continue;
-      const den = fa.nx * fb.nx + fa.ny * fb.ny; if (Math.abs(den) < 1e-6) continue;
-      const others = p.walls.filter((w) => w !== A && w !== B);
-      let run: { q: Pt; h: Pt; c: number }[] = [];
+  const min = p.passage ?? PASSAGE; const allowed = p.narrow ?? NARROW; const step = 0.1;
+  const obs = obstacles(p);
+  const found: Narrow[] = [];
+  const cross = (u: Pt, v: Pt) => u.x * v.y - u.y * v.x;
+  for (const A of obs) {
+    const l = Math.hypot(A.b.x - A.a.x, A.b.y - A.a.y); if (l < 0.05) continue;
+    const d = { x: (A.b.x - A.a.x) / l, y: (A.b.y - A.a.y) / l };
+    for (const side of A.item ? [A.out!] : ([1, -1] as const)) {
+      const n = { x: -d.y * side, y: d.x * side };
+      let run: { q: Pt; h: Pt; c: number; to: Obstacle; u: number }[] = []; let miss = 0;
       const close = () => {
         if (run.length) {
-          const length = (run.length - 1) * step + step;
+          const length = run[run.length - 1].u - run[0].u + step;
           if (length > allowed + 1e-6) {
-            const f = run[0]; const l = run[run.length - 1];
-            out.push({ a: A, b: B, width: Math.min(...run.map((r) => r.c)), length, area: [f.q, l.q, l.h, f.h] });
+            const count = new Map<Obstacle, number>(); for (const r of run) count.set(r.to, (count.get(r.to) ?? 0) + 1);
+            const to = [...count].sort((x, y) => y[1] - x[1])[0][0];
+            const f = run[0]; const e = run[run.length - 1];
+            found.push({ from: A, to, width: Math.min(...run.map((r) => r.c)), length, area: [f.q, e.q, e.h, f.h] });
           }
         }
         run = [];
       };
-      for (let u = step / 2; u < fa.l; u += step) {
-        const q = along(A, u);
-        // along A's normal to B's line: where it meets B, and the clear width between the faces there
-        const s = ((B.a.x - q.x) * fb.nx + (B.a.y - q.y) * fb.ny) / den;
-        const h = { x: q.x + fa.nx * s, y: q.y + fa.ny * s };
-        const v = (h.x - B.a.x) * fb.ux + (h.y - B.a.y) * fb.uy;
-        const c = Math.abs((q.x - B.a.x) * fb.nx + (q.y - B.a.y) * fb.ny) - (A.t + B.t) / 2;
-        const inside = v >= 0 && v <= fb.l && c > 0.01 && c < min - 1e-6 && !others.some((w) => crosses(q, h, w.a, w.b));
-        if (inside) run.push({ q, h, c }); else close();
+      for (let u = step / 2; u < l; u += step) {
+        const q = { x: A.a.x + d.x * u + n.x * A.t / 2, y: A.a.y + d.y * u + n.y * A.t / 2 };
+        // the nearest obstacle straight out from this face
+        let best: { s: number; B: Obstacle; h: Pt } | null = null;
+        for (const B of obs) {
+          if (B === A || (A.item && B.item === A.item)) continue;
+          const r = { x: B.b.x - B.a.x, y: B.b.y - B.a.y };
+          const den = cross(n, r); if (Math.abs(den) < 1e-9) continue;
+          const w = { x: B.a.x - q.x, y: B.a.y - q.y };
+          const s = cross(w, r) / den; const v = cross(w, n) / den;
+          if (v < 0 || v > 1 || s <= 0.005) continue;
+          // to B's face: its half thickness along the ray
+          const lb = Math.hypot(r.x, r.y); const cos = Math.abs(n.x * (-r.y / lb) + n.y * (r.x / lb));
+          const sf = s - (B.t / 2) / Math.max(cos, 0.2);
+          if (!best || sf < best.s) best = { s: sf, B, h: { x: q.x + n.x * sf, y: q.y + n.y * sf } };
+        }
+        // a gap nobody fits through (between two vitrines in a row) doesn't end the stretch
+        if (best && best.s > 0.01 && best.s < min - 1e-6) { run.push({ q, h: best.h, c: best.s, to: best.B, u }); miss = 0; }
+        else if ((miss += step) > GAP_PASS) close();
       }
       close();
     }
   }
-  return out;
+  // each place found from both sides: the longer reading of a pair kept
+  const key = (o: Obstacle) => o.wall?.id ?? o.item!.id;
+  const keep = new Map<string, Narrow>();
+  for (const f of found) {
+    const k = [key(f.from), key(f.to)].sort().join('|');
+    const had = keep.get(k);
+    if (!had || f.length > had.length) keep.set(k, f);
+  }
+  return [...keep.values()];
 }
 
 /** What a curator would check: works too close together or overlapping, past a wall's end, over a door or a window,
@@ -510,9 +773,16 @@ export function checks(p: Plan): Issue[] {
     }
   }
   const wn = (w: Wall) => p.walls.indexOf(w) + 1;
+  for (let i = 0; i < p.walls.length; i++) for (let j = i + 1; j < p.walls.length; j++) {
+    const c = coveredBy(p.walls[i], p.walls[j]);
+    if (c) out.push({ id: p.walls[i].id, also: p.walls[j].id, text: `Walls ${i + 1} and ${j + 1} lie on each other over ${cm(c[1] - c[0])} — erase one of them or shorten it` });
+  }
+  const obName = (o: Obstacle) => (o.wall ? `wall ${wn(o.wall)}` : `“${nameOf(o.item!)}”`);
   for (const n of narrows(p)) {
-    out.push({ id: n.a.id, also: n.b.id, area: n.area,
-      text: `Walls ${wn(n.a)} and ${wn(n.b)}: only ${cm(n.width)} apart over ${cm(n.length)} — the plan asks for ${cm(p.passage ?? PASSAGE)} between walls (narrower only for up to ${cm(p.narrow ?? NARROW)}, a passage)` });
+    const [x, y] = [obName(n.from), obName(n.to)];
+    const both = n.from.wall && n.to.wall ? `Walls ${Math.min(wn(n.from.wall), wn(n.to.wall))} and ${Math.max(wn(n.from.wall), wn(n.to.wall))}` : `${x[0].toUpperCase()}${x.slice(1)} and ${y}`;
+    out.push({ id: (n.from.item ?? n.from.wall)!.id, also: (n.to.item ?? n.to.wall)!.id, area: n.area,
+      text: `${both}: only ${cm(n.width)} apart over ${cm(n.length)} — the plan asks for ${cm(p.passage ?? PASSAGE)} for visitors (narrower only for up to ${cm(p.narrow ?? NARROW)}, a passage)` });
   }
   return out;
 }

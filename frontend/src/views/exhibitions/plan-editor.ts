@@ -2,11 +2,11 @@
 // doors / windows / openings clicked onto a wall, free-standing walls, plinths and vitrines, room names. A wall's ends
 // move by dragging (every wall ending there moves along); objects drag; the wheel zooms, dragging the empty floor pans.
 import {
-  along, besides, corners, frame, isWallItem, len, OPENING_SIZE, outerOf, project, roomWalls, routePath, routeRooms, snap, uid, VISITOR_COLORS,
+  along, besides, corners, frame, isWallItem, len, OPENING_SIZE, outerOf, project, roomWalls, routePath, routeRooms, snap, uid, VISITOR_COLORS, wallPolygon, addWalls, connect, eraseWall, lyingOn,
   type FloorItem, type Item, type Opening, type Plan, type Pt, type Wall,
 } from './plan';
 
-export type Tool = 'select' | 'wall' | 'room' | 'free' | 'door' | 'window' | 'opening' | 'name' | 'plinth' | 'vitrine' | 'bench' | 'barrier' | 'skylight' | 'visitor';
+export type Tool = 'select' | 'erase' | 'wall' | 'room' | 'free' | 'door' | 'window' | 'opening' | 'name' | 'plinth' | 'vitrine' | 'bench' | 'barrier' | 'skylight' | 'visitor';
 /** what the floor tools put down */
 export const FLOOR_TOOLS = ['plinth', 'vitrine', 'bench', 'barrier', 'skylight', 'visitor'] as const;
 export function newFloorItem(kind: typeof FLOOR_TOOLS[number], x: number, y: number): FloorItem {
@@ -33,6 +33,8 @@ export interface PlanEditorOptions {
   warned?(): Set<string>;
   /** stretches of floor with a finding (walls too close together), shaded */
   areas?(): Pt[][];
+  /** a word to the user (a wall that can't go there) */
+  notice?(text: string): void;
 }
 export interface PlanEditor { setTool(t: Tool): void; select(sel: Selection): void; redraw(): void; fit(): void; destroy(): void; tool(): Tool }
 
@@ -50,7 +52,7 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
   let chain: Pt | null = null;                   // the wall tool's start
   let hover: Pt | null = null;                   // the pointer on the plan (metres)
   let rect: { a: Pt; b: Pt } | null = null;      // the room tool's rectangle
-  let drag: null | { kind: 'pan' | 'vertex' | 'item' | 'room' | 'opening'; from: Pt; px: number; py: number; ref?: string; pts?: { w: Wall; end: 'a' | 'b' }[]; moved: boolean; start?: Pt } = null;
+  let drag: null | { kind: 'pan' | 'vertex' | 'item' | 'room' | 'opening' | 'erase'; from: Pt; px: number; py: number; ref?: string; pts?: { w: Wall; end: 'a' | 'b'; was: Pt }[]; moved: boolean; start?: Pt; erased?: number } = null;
 
   const P = () => o.plan();
   const toPlan = (e: { clientX: number; clientY: number }): Pt => {
@@ -59,8 +61,14 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
   };
   const X = (v: number) => ox + v * scale; const Y = (v: number) => oy + v * scale;
   /** a wall end near the point (px), else the point on the 10 cm grid; Shift: the wall keeps to 45° steps */
-  const snapPt = (p: Pt, from: Pt | null, shift: boolean): Pt => {
-    for (const w of P().walls) for (const q of [w.a, w.b]) if (Math.hypot(q.x - p.x, q.y - p.y) * scale < SNAP_PX) return { ...q };
+  const snapPt = (p: Pt, from: Pt | null, shift: boolean, skip: Wall[] = []): Pt => {
+    for (const w of P().walls) if (!skip.includes(w)) for (const q of [w.a, w.b]) if (Math.hypot(q.x - p.x, q.y - p.y) * scale < SNAP_PX) return { ...q };
+    // onto a wall's length (a T joint), 5 cm steps along it
+    for (const w of P().walls) {
+      if (skip.includes(w)) continue;
+      const pr = project(w, p); const l = len(w);
+      if (pr.at > 0.05 && pr.at < l - 0.05 && pr.dist < w.t / 2 + SNAP_PX / scale) return along(w, Math.min(l - 0.05, Math.max(0.05, snap(pr.at, 0.05))));
+    }
     if (from && shift) {
       const a = Math.round(Math.atan2(p.y - from.y, p.x - from.x) / (Math.PI / 4)) * (Math.PI / 4);
       const l = snap(Math.hypot(p.x - from.x, p.y - from.y));
@@ -92,7 +100,10 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
     // walls, with their openings cut out and drawn
     for (const w of p.walls) {
       const s = sel?.kind === 'wall' && sel.id === w.id;
-      out.push(`<line class="xp-wall${w.free ? ' xp-free' : ''}${s ? ' xp-sel' : ''}${o.warned?.().has(w.id) ? ' xp-warn' : ''}" data-wall="${w.id}" x1="${X(w.a.x)}" y1="${Y(w.a.y)}" x2="${X(w.b.x)}" y2="${Y(w.b.y)}" stroke-width="${Math.max(2, w.t * scale)}"/>`);
+      // its outline with mitred corners; thinner than 2 px drawn as a line
+      const cls = `xp-wall${w.free ? ' xp-free' : ''}${s ? ' xp-sel' : ''}${o.warned?.().has(w.id) ? ' xp-warn' : ''}`;
+      if (w.t * scale >= 2) out.push(`<polygon class="${cls}" data-wall="${w.id}" points="${wallPolygon(p, w).map((q) => `${X(q.x)},${Y(q.y)}`).join(' ')}"/>`);
+      else out.push(`<line class="${cls}" data-wall="${w.id}" x1="${X(w.a.x)}" y1="${Y(w.a.y)}" x2="${X(w.b.x)}" y2="${Y(w.b.y)}" stroke-width="2"/>`);
       const f = frame(w);
       // its length, outside (side −1)
       const mid = along(w, f.l / 2, -1, w.t / 2 + 14 / scale);
@@ -215,13 +226,15 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
     if (tool === 'wall' || tool === 'free') {
       const pt = snapPt(at, chain, e.shiftKey);
       if (chain && (Math.abs(pt.x - chain.x) > 1e-6 || Math.abs(pt.y - chain.y) > 1e-6)) {
-        P().walls.push({ id: uid(), a: chain, b: pt, t: tool === 'free' ? 0.1 : 0.2, ...(tool === 'free' ? { free: true } : {}) });
-        o.onChange(true);
+        // the stretch on an existing wall left out; crossings and T joints split so that the corners close
+        const added = addWalls(P(), [{ id: uid(), a: chain, b: pt, t: tool === 'free' ? 0.1 : 0.2, ...(tool === 'free' ? { free: true } : {}) }]);
+        if (added.length) o.onChange(true); else o.notice?.('There is a wall there already.');
         // reaching a corner that already has a wall (closing the room) ends the chain
         chain = isClosed(pt) ? null : pt;
       } else chain = pt;
       draw(); return;
     }
+    if (tool === 'erase') { drag = { kind: 'erase', from: at, px: e.clientX, py: e.clientY, moved: false, erased: 0 }; eraseAt(e.clientX, e.clientY); svg.setPointerCapture(e.pointerId); return; }
     if (tool === 'room') { rect = { a: snapPt(at, null, false), b: snapPt(at, null, false) }; svg.setPointerCapture(e.pointerId); draw(); return; }
     if (tool === 'door' || tool === 'window' || tool === 'opening') {
       const nw = nearestWall(at);
@@ -254,7 +267,7 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
     if (el instanceof SVGElement && el.dataset.end) {
       const w = P().walls.find((x) => x.id === el.dataset.wall)!;
       const q = w[el.dataset.end as 'a' | 'b'];
-      const pts = P().walls.flatMap((x) => (['a', 'b'] as const).filter((k) => Math.abs(x[k].x - q.x) < 1e-6 && Math.abs(x[k].y - q.y) < 1e-6).map((k) => ({ w: x, end: k })));
+      const pts = P().walls.flatMap((x) => (['a', 'b'] as const).filter((k) => Math.abs(x[k].x - q.x) < 1e-6 && Math.abs(x[k].y - q.y) < 1e-6).map((k) => ({ w: x, end: k, was: { ...x[k] } })));
       drag = { kind: 'vertex', from: at, px: e.clientX, py: e.clientY, pts, moved: false };
     } else if (el instanceof SVGElement && el.dataset.item) {
       setSel({ kind: 'item', id: el.dataset.item });
@@ -288,8 +301,10 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
     if (!drag.moved && Math.hypot(dx, dy) < 3) return;
     drag.moved = true;
     if (drag.kind === 'pan') { ox += e.movementX; oy += e.movementY; draw(); return; }
+    if (drag.kind === 'erase') { eraseAt(e.clientX, e.clientY); return; }
     if (drag.kind === 'vertex') {
-      const pt = snapPt(at, null, false);
+      const moving = drag.pts!.map((x) => x.w);
+      const pt = snapPt(at, null, false, moving);
       for (const { w, end } of drag.pts!) w[end] = { ...pt };
       clampOpenings(); o.onChange(false); draw(); return;
     }
@@ -321,16 +336,42 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
     if (rect) {
       const { a, b } = rect; rect = null;
       if (Math.abs(a.x - b.x) >= 0.5 && Math.abs(a.y - b.y) >= 0.5) {
-        P().walls.push(...roomWalls(a.x, a.y, b.x, b.y));
+        addWalls(P(), roomWalls(a.x, a.y, b.x, b.y));   // a wall shared with a room beside it only once
         P().rooms.push({ id: uid(), name: `Room ${P().rooms.length + 1}`, x: snap((a.x + b.x) / 2), y: snap((a.y + b.y) / 2) });
         o.onChange(true); setTool('select');
       }
       draw(); return;
     }
+    if (drag?.kind === 'erase') { if (drag.erased) o.onChange(true); drag = null; return; }
+    if (drag?.moved && drag.kind === 'vertex') {
+      // a wall's end dragged so that it lies on another wall: back where it was; else joined where it ends
+      const moved = [...new Set(drag.pts!.map((x) => x.w))];
+      if (moved.some((w) => len(w) < 0.05 || lyingOn(P(), w, moved))) {
+        for (const x of drag.pts!) x.w[x.end] = { ...x.was };
+        o.notice?.('A wall can\'t lie on another wall — moved back.');
+        clampOpenings(); o.onChange(false); draw(); drag = null; return;
+      }
+      for (const w of moved) if (P().walls.includes(w)) connect(P(), w);
+    }
     if (drag?.moved && drag.kind !== 'pan') o.onChange(true);
     drag = null;
   };
   /** openings stay within their (shortened) walls */
+  // the eraser: whatever is under the pointer — a wall (with its doors, windows and what hangs on it), an object, a
+  // door or window, a room name
+  function eraseAt(cx: number, cy: number) {
+    const el = document.elementFromPoint(cx, cy)?.closest('[data-item],[data-opening],[data-room],[data-wall]');
+    if (!(el instanceof SVGElement) || !drag) return;
+    const p = P();
+    if (el.dataset.item) p.items = p.items.filter((x) => x.id !== el.dataset.item);
+    else if (el.dataset.opening) p.openings = p.openings.filter((x) => x.id !== el.dataset.opening);
+    else if (el.dataset.room) { p.rooms = p.rooms.filter((x) => x.id !== el.dataset.room); if (p.route) p.route = p.route.filter((x) => x !== el.dataset.room); }
+    else if (el.dataset.wall) eraseWall(p, el.dataset.wall);
+    else return;
+    drag.erased = (drag.erased ?? 0) + 1;
+    if (sel) setSel(null);
+    o.onChange(false); draw();
+  }
   function clampOpenings() {
     for (const op of P().openings) {
       const w = P().walls.find((x) => x.id === op.wall); if (!w) continue;

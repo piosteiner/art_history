@@ -25,6 +25,13 @@ async function account(page: Page, seed?: Record<string, unknown>) {
       if (!x) return json(route, { error: 'not_found' }, 404);
       return json(route, { exhibition: { title: x.title, owner: 'Hanna', plan: x.plan, work_count: 1, updated_at: '2026-12-12T10:00:00Z', mine: false } });
     }
+    // one study set of two artworks and an artist (works from a set)
+    if (path === '/sets') return json(route, { sets: [{ id: '7', name: 'Hodler and friends', count: 3, visibility: 'private', code: null, topic: null, description: null, created_at: '2026-12-12T10:00:00Z', updated_at: '2026-12-12T10:00:00Z' }], public_name: 'Tester', topics: [], invitations: [] });
+    if (path === '/sets/7') return json(route, { set: { id: '7', name: 'Hodler and friends', count: 3, visibility: 'private', code: null }, items: [
+      { type: 'artwork', slug: 'bildnis-augustine-dupin', name: 'Bildnis Augustine Dupin', subtitle: 'Ferdinand Hodler, c. 1888', image: null, own: false, added_at: '2026-12-12T10:00:00Z' },
+      { type: 'artwork', slug: 'the-starry-night', name: 'The Starry Night', subtitle: 'Vincent van Gogh, 1889', image: null, own: false, added_at: '2026-12-12T10:00:00Z' },
+      { type: 'artist', slug: 'ferdinand-hodler', name: 'Ferdinand Hodler', subtitle: null, image: null, own: false, added_at: '2026-12-12T10:00:00Z' },
+    ] });
     if (path === '/me') return json(route, { username: 'tester', role: 'member', cms: false, public_name: 'Tester' });
     if (path === '/exhibitions' && req.method() === 'GET') return json(route, { exhibitions: xs.map(meta), editing: [] });
     if (/^\/exhibitions\/\d+\/editors$/.test(path)) return json(route, { owner: 'Tester', editors: [] });
@@ -237,31 +244,119 @@ test('editing together: the live link brings others\' changes in and sends one\'
   expect(sent.flatMap((m) => m.ops ?? []).every((o) => o.c === 'set')).toBe(true);
 });
 
-test('walls too close together for visitors: a corridor warned and shaded on the plan, a short passage not; the width set per plan', async ({ page }) => {
+test('too little space for visitors: a corridor and a row of vitrines warned and shaded, a short passage not; the width chosen per plan', async ({ page }) => {
   const W = (id: string, ax: number, ay: number, bx: number, by: number, free = false) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2, ...(free ? { free } : {}) });
+  const V = (id: string, x: number) => ({ id, kind: 'vitrine', x, y: 6.8, w: 1.2, d: 0.6, h: 0.9, entries: [] });
   const seed = {
-    v: 1, wallHeight: 5, openings: [], rooms: [], items: [],
+    v: 1, wallHeight: 5, openings: [], rooms: [],
     walls: [W('n', 0, 0, 12, 0), W('e', 12, 0, 12, 8), W('s', 12, 8, 0, 8), W('w', 0, 8, 0, 0),
       W('f', 3, 1.4, 9, 1.4, true),      // 1.20 m from the north wall over 6 m: a corridor
       W('g', 3, 6.8, 4.5, 6.8, true)],   // 1.00 m from the south wall, but only 1.5 m long: a passage
+    items: [V('v1', 8), V('v2', 9.3), V('v3', 10.6)],   // a row 80 cm from the south wall, 10 cm apart: one stretch
   };
   const { saves } = await account(page, seed);
   await page.goto('/exhibitions/1');
   const checks = page.locator('.xp-panel .xp-issues');
-  await expect(checks.locator('li')).toHaveCount(1);
-  await expect(checks).toContainText('Walls 1 and 5: only 1.20 m apart over 6.00 m — the plan asks for 1.80 m between walls');
-  await expect(page.locator('.xp-plan-svg .xp-narrow')).toHaveCount(1);
-  await expect(page.locator('.xp-plan-svg .xp-wall.xp-warn')).toHaveCount(2);
+  await expect(checks.locator('li')).toHaveCount(2);
+  await expect(checks).toContainText('Walls 1 and 5: only 1.20 m apart over 6.00 m — the plan asks for 1.80 m for visitors');
+  await expect(checks).toContainText(/(Wall 3 and “Vitrine”|“Vitrine” and wall 3): only 80 cm apart over 3\.\d0 m/);
+  await expect(page.locator('.xp-plan-svg .xp-narrow')).toHaveCount(2);
+  await expect(page.locator('.xp-plan-svg .xp-wall.xp-warn')).toHaveCount(3);
   // the finding opens the wall, which lists it too
   await checks.getByRole('button', { name: /Walls 1 and 5/ }).click();
-  await expect(page.locator('.xp-panel h3').first()).toHaveText('Wall 1');
+  await expect(page.locator('.xp-panel h3').first()).toHaveText(/^(Wall 1|Free-standing wall 5)$/);
   await expect(page.locator('.xp-panel .xp-issues')).toContainText('only 1.20 m apart');
-  // a plan for small groups: 1.2 m is enough
+  // a busy exhibition: 3 m — then a width of one's own, 70 cm: nothing left to point out
   await page.keyboard.press('Escape');
   await page.locator('.xp-plan-svg').click({ position: { x: 5, y: 5 } });
-  const passage = page.locator('.xp-panel input[data-num="passage"]');
-  await passage.fill('1.2'); await passage.press('Enter');
+  await page.locator('.xp-panel select[data-passage]').selectOption('busy');
+  await expect(checks).toContainText('the plan asks for 3.00 m for visitors');
+  await page.locator('.xp-panel select[data-passage]').selectOption('own');
+  const own = page.locator('.xp-panel input[data-num="passage"]');
+  await own.fill('0.7'); await own.press('Enter');
   await expect(page.locator('.xp-plan-svg .xp-narrow')).toHaveCount(0);
   await expect(page.locator('.xp-panel')).toContainText('Nothing to point out');
-  await expect.poll(() => (saves.at(-1) as { passage?: number } | undefined)?.passage).toBe(1.2);
+  await expect.poll(() => (saves.at(-1) as { passage?: number } | undefined)?.passage).toBe(0.7);
 });
+
+test('walls join, never lie on each other; a wall into a door closes it; the eraser; walking keys stay in the 3D view', async ({ page }) => {
+  test.setTimeout(90000);
+  const W = (id: string, ax: number, ay: number, bx: number, by: number) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2 });
+  const seed = {
+    v: 1, wallHeight: 5, rooms: [], items: [],
+    walls: [W('n', 0, 0, 12, 0), W('e', 12, 0, 12, 8), W('s', 12, 8, 0, 8), W('w', 0, 8, 0, 0)],
+    openings: [{ id: 'd', wall: 'n', kind: 'door', at: 4, w: 1.2, h: 2.4 }],
+  };
+  const { saves } = await account(page, seed);
+  await page.goto('/exhibitions/1');
+  const walls = page.locator('.xp-plan-svg .xp-wall');
+  await expect(walls).toHaveCount(4);
+  // plan metres → screen, from the north and west walls (mitred: 10 cm past each corner)
+  const nb = (await walls.nth(0).boundingBox())!; const wb = (await walls.nth(3).boundingBox())!;
+  const X = (x: number) => nb.x + ((x + 0.1) / 12.2) * nb.width; const Y = (y: number) => wb.y + ((y + 0.1) / 8.2) * wb.height;
+  const saved = () => saves.at(-1) as unknown as { walls: { a: { x: number; y: number }; b: { x: number; y: number } }[]; openings: unknown[]; rooms: unknown[] } | undefined;
+  // a wall from the door into the room: the door goes, the north wall is split where they meet
+  await page.getByRole('button', { name: 'Wall', exact: true }).click();
+  await page.mouse.click(X(4), Y(0)); await page.mouse.click(X(4), Y(3)); await page.keyboard.press('Escape');
+  await expect.poll(() => saved()?.walls.length).toBe(6);
+  expect(saved()!.openings).toHaveLength(0);
+  // a wall drawn on top of the north wall: not added
+  await page.getByRole('button', { name: 'Wall', exact: true }).click();
+  await page.mouse.click(X(6), Y(0)); await page.mouse.click(X(9), Y(0));
+  await expect(page.locator('.xp-hint')).toHaveText('There is a wall there already.');
+  await page.keyboard.press('Escape');
+  await expect(walls).toHaveCount(6);
+  // a room drawn inside against the east wall: the shared stretch once, the east wall split at the new corners
+  await page.getByRole('button', { name: 'Room', exact: true }).click();
+  await page.mouse.move(X(12), Y(2)); await page.mouse.down(); await page.mouse.move(X(10), Y(4), { steps: 4 }); await page.mouse.move(X(8), Y(6), { steps: 4 }); await page.mouse.up();
+  await expect.poll(() => saved()?.walls.length).toBe(11);
+  expect(saved()!.rooms).toHaveLength(1);
+  // the eraser: the wall into the room goes and the north wall is one again; then the room's name; Ctrl+Z brings it back
+  await page.getByRole('button', { name: 'Erase', exact: true }).click();
+  await page.mouse.click(X(4), Y(1.5));
+  await expect.poll(() => saved()?.walls.length).toBe(9);
+  expect(saved()!.walls.some((w) => w.a.x === 0 && w.a.y === 0 && w.b.x === 12 && w.b.y === 0)).toBe(true);
+  const name = (await page.locator('.xp-plan-svg .xp-room').first().boundingBox())!;
+  await page.mouse.click(name.x + name.width / 2, name.y + name.height / 2);
+  await expect.poll(() => saved()?.rooms.length).toBe(0);
+  await page.locator('.xp-plan-svg').focus();
+  await page.keyboard.press('Control+z');
+  await expect.poll(() => saved()?.rooms.length).toBe(1);
+  // 3D, walking: W A S D and the right button are the view's, not the browser's
+  await page.getByRole('tab', { name: '3D' }).click();
+  await expect(page.locator('.xp-3d-host canvas')).toBeVisible({ timeout: 20000 });
+  await page.getByRole('button', { name: 'Walk', exact: true }).click();
+  const prevented = await page.locator('.xp-3d-host canvas').evaluate((c) => {
+    const k = new KeyboardEvent('keydown', { key: 'w', bubbles: true, cancelable: true }); c.dispatchEvent(k);
+    c.dispatchEvent(new KeyboardEvent('keyup', { key: 'w', bubbles: true, cancelable: true }));
+    const m = new MouseEvent('contextmenu', { bubbles: true, cancelable: true }); c.dispatchEvent(m);
+    return [k.defaultPrevented, m.defaultPrevented, document.activeElement === c];
+  });
+  expect(prevented).toEqual([true, true, true]);
+});
+
+test('works from a study set: opened from the set, hung along the walls at their real size in one go', async ({ page }) => {
+  test.setTimeout(90000);
+  const W = (id: string, ax: number, ay: number, bx: number, by: number) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2 });
+  const seed = { v: 1, wallHeight: 5, openings: [], items: [], rooms: [{ id: 'r', name: 'Hodler', x: 4, y: 3 }],
+    walls: [W('n', 0, 0, 8, 0), W('e', 8, 0, 8, 6), W('s', 8, 6, 0, 6), W('w', 0, 6, 0, 0)] };
+  const { saves } = await account(page, seed);
+  await page.goto('/exhibitions/1?set=7');
+  await expect(page).toHaveURL(/\/exhibitions\/1$/);   // the set's address taken off again
+  const panel = page.locator('.xp-panel');
+  await expect(panel.locator('h3', { hasText: 'Works from “Hodler and friends”' })).toBeVisible();
+  await expect(panel).toContainText('2 works, 2 still to hang · 1 other entry (artists, places …) can\'t be hung');
+  await panel.getByRole('button', { name: 'Hang the 2 works along the walls' }).click();
+  await expect(panel.locator('.xp-set-msg')).toHaveText('Hung 2 works.', { timeout: 20000 });
+  await expect(panel.locator('.xp-set-work.xp-hung')).toHaveCount(2);
+  const items = await expect.poll(() => ((saves.at(-1) as { items?: { kind: string; entry?: { ref: string }; w: number; y: number; frame?: unknown }[] } | undefined)?.items ?? []).length).toBe(2).then(() =>
+    (saves.at(-1) as unknown as { items: { kind: string; entry: { ref: string }; w: number; y: number; frame?: unknown; wall: string }[] }).items);
+  expect(items.map((i) => i.entry.ref).sort()).toEqual(['artwork/bildnis-augustine-dupin', 'artwork/the-starry-night']);
+  const dupin = items.find((i) => i.entry.ref === 'artwork/bildnis-augustine-dupin')!;
+  expect(dupin.w).toBeCloseTo(0.315, 2);   // 40.5 × 31.5 cm
+  expect(dupin.y).toBe(1.55);
+  expect(dupin.frame).toBeTruthy();
+  // hung apart as the plan asks: no finding about spacing
+  await expect(panel).toContainText('Nothing to point out');
+});
+

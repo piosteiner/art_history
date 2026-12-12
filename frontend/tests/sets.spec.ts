@@ -952,3 +952,25 @@ test('a selection into a study set and onto the start map (265): a searched list
   await page.goto(`/sets/${sets[0].id}`);
   await expect(page.getByRole('link', { name: 'Show on the start map →' })).toHaveAttribute('href', `/?set=${sets[0].id}`);
 });
+
+test('a set\'s works into an exhibition plan: "Plan an exhibition with its works" (views/exhibitions/)', async ({ page }) => {
+  await loggedIn(page);
+  // the planner's side of the stand-in admin host (registered last: answered first)
+  const cors = () => ({ 'access-control-allow-origin': new URL(page.url() || 'http://localhost:5180').origin, 'access-control-allow-credentials': 'true' });
+  const plan = { v: 1, wallHeight: 5, walls: [], openings: [], rooms: [], items: [] };
+  const x = { id: '1', title: 'Hokusai for beginners', work_count: 0, visibility: 'private', share_code: null, created_at: '', updated_at: '', plan, version: 1, role: 'owner', edit_code: null, owner: 'Tester' };
+  let made = '';
+  await page.route(/^http:\/\/admin\.test\/site\/exhibitions/, (route) => {
+    const req = route.request(); const path = new URL(req.url()).pathname;
+    if (req.method() === 'OPTIONS') return route.fulfill({ status: 204, headers: cors() });
+    if (path === '/site/exhibitions' && req.method() === 'POST') made = new URLSearchParams(req.postData() ?? '').get('title') ?? '';
+    const body = path.endsWith('/editors') ? { owner: 'Tester', editors: [] } : { exhibition: x };
+    return route.fulfill({ status: path === '/site/exhibitions' && req.method() === 'POST' ? 201 : 200, contentType: 'application/json', body: JSON.stringify(body), headers: cors() });
+  });
+  await page.routeWebSocket(/^ws:\/\/admin\.test\/site\/exhibitions\/live/, () => undefined);
+  await page.goto(`/sets/s/${CODE}`);
+  await page.getByRole('button', { name: 'Plan an exhibition with its works →' }).click();
+  await expect(page).toHaveURL(/\/exhibitions\/1$/);
+  expect(made).toBe('Hokusai for beginners');
+  await expect(page.locator('.xp-panel h3', { hasText: 'Works from “Hokusai for beginners”' })).toBeVisible();
+});

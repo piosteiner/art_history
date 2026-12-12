@@ -3,7 +3,7 @@
 // of works with lenders, sizes and light limits. Printed from a hidden frame; "Save as PDF" in the print dialog makes the
 // PDF. Works placed before their details were kept get them from the API first.
 import {
-  along, frame, frameOf, FRAME_NAME, isWallItem, len, LUX, outerOf, routePath, routeRooms, sensOfItem, sideRoom, wallHeight, worksOf,
+  along, frame, frameOf, FRAME_NAME, isWallItem, len, LUX, outerOf, routePath, routeRooms, sensOfItem, sideRoom, wallHeight, wallPolygon, worksOf,
   CENTRE_HEIGHT, type EntryMeta, type FloorItem, type Plan, type PlanEntry, type WallItem,
 } from './plan';
 
@@ -51,7 +51,7 @@ function floorSvg(p: Plan, num: Map<string, number[]>): string {
   const xs = p.walls.flatMap((w) => [w.a.x, w.b.x]); const ys = p.walls.flatMap((w) => [w.a.y, w.b.y]);
   const x0 = Math.min(...xs) - 1.6; const y0 = Math.min(...ys) - 1.6; const W = Math.max(...xs) - x0 + 1.6; const H = Math.max(...ys) - y0 + 1.6;
   const out: string[] = [];
-  for (const w of p.walls) out.push(`<line class="wall" x1="${w.a.x}" y1="${w.a.y}" x2="${w.b.x}" y2="${w.b.y}" stroke-width="${w.t}"/>`);
+  for (const w of p.walls) out.push(`<polygon class="wall" points="${wallPolygon(p, w).map((q) => `${q.x},${q.y}`).join(' ')}"/>`);
   for (const o of p.openings) {
     const w = p.walls.find((x) => x.id === o.wall); if (!w) continue;
     const a = along(w, o.at - o.w / 2); const b = along(w, o.at + o.w / 2);
@@ -173,7 +173,7 @@ h2 { font-size: 13pt; margin: 0 0 2mm; }
 svg.plan { width: 100%; height: 150mm; }
 svg.elev { width: 100%; max-height: 110mm; }
 svg text { font-family: Georgia, serif; text-anchor: middle; dominant-baseline: middle; }
-.wall { stroke: #1d1d1f; stroke-linecap: square; } .gap { stroke: #fff; } .thin { stroke: #1d1d1f; stroke-width: 0.03; fill: none; }
+.wall { fill: #1d1d1f; stroke: none; } .gap { stroke: #fff; } .thin { stroke: #1d1d1f; stroke-width: 0.03; fill: none; }
 .len { font-size: 0.26px; fill: #555; } .room { font-size: 0.42px; font-weight: 600; }
 circle.wallno { fill: #fff; stroke: #1d1d1f; stroke-width: 0.03; } text.wallno { font-size: 0.28px; }
 .item-work { stroke: #a33b2b; stroke-width: 0.12; } .item-text, .item-label { stroke: #4f6d8f; stroke-width: 0.08; }

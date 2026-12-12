@@ -4,6 +4,35 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Exhibition planner: walls that join, an eraser, walking controls, space for visitors with objects, works from a study set; boards: one line per pair; Augustine Dupin (frontend, content)
+- **What:**
+  - Walls: corners mitred where walls meet (`wallEnds()`/`wallPolygon()` in `plan.ts`; floor plan, 3D and print-out); a
+    wall never on another — the stretch on an existing wall is left out (rooms side by side share one wall), a wall end
+    dragged onto another goes back; crossing walls and walls ending on another's length are split there
+    (`addWalls()`/`connect()`/`splitWall()`); a wall drawn into, across or along a door or window closes it; walls
+    lying on each other in older plans are a finding.
+  - An eraser (tool "Erase", E; and "Erase" in 3D): walls with their doors, windows and what hangs on them, doors and
+    windows, works, texts, labels, objects, visitors, room names; two pieces left in a line become one wall again
+    (`eraseWall()`/`mergeStraight()`).
+  - Walking in 3D: W A S D, arrows, Shift and Space no longer reach the browser (find-as-you-type, scrolling), no
+    context menu on the right button, no autoscroll on the middle one; the view takes the keyboard on "Walk".
+  - Space for visitors: a choice of 1.8 m (SIA 500), 3 m (busy, with groups) or one's own; plinths, vitrines, benches
+    and barriers count as well as walls, a row of objects with gaps under 60 cm as one stretch (`narrows()`).
+  - Labels and room texts drawn at up to 5,000 px per metre (a label 20 cm wide = 1,000 px), textures filtered at
+    the GPU's best.
+  - Works from a study set: the planner's panel lists a set's artworks — one by one into 3D, or all hung along the
+    walls in the route's order at their real sizes, spread evenly (`hangAll()`); a set's page "Plan an exhibition
+    with its works →" makes a new plan with them waiting (`/exhibitions/<id>?set=<id>` / `?setcode=`).
+  - Boards: one line between two cards — the maker's line first; an artist owning their own work (a provenance
+    beginning with them) left unsaid, also among "Add related…" offers (`board-adapter.ts`).
+  - Content: person Augustine Dupin (Q105613618, 1852–1909, cited Kunsthaus Zürich Inv. 1132 and Wikidata), partner of
+    Ferdinand Hodler from 1884, mother of Hector Hodler (born outside marriage — fr.wikipedia — also set on his link to
+    his father); the two Kunsthaus portraits (Inv. 953, 1132) depict her, Inv. 953 Hector too.
+- **Why:** owner 2026-12-12 (corners not closing, walls on walls, walls over doors, an eraser for every kind of thing,
+  browser interfering while walking, the passage presets and objects, pixelated labels, sets and exhibitions
+  connected; the Hodler board example).
+- **Revert:** previous frontend files; the content through the CMS history (audit source "script: Augustine Dupin").
+
 ### Exhibition planner: walls too close together for visitors (frontend, admin routes)
 - **What:** a check warns where two walls run along each other with less clear space than the plan's "Space between
   walls" (default 1.8 m) for longer than "Narrower only for" (default 2 m — passages and doorways stay fine); the stretch
