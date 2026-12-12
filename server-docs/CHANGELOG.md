@@ -4,6 +4,11 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Site test: the start map's events in a time window retried until the window is applied (frontend tests only)
+- **What:** `tests/site.spec.ts` "explore: an events layer…" types the window and submits it inside `expect().toPass()`.
+- **Why:** the Pages build of 7618c9b6 failed on it (the window not taken on the slower runner, twice); it passes locally — the page could still be filling in its own years.
+- **Revert:** `git revert` the commit.
+
 ### Exhibition planner round 3: touch, cutaway and roof, measuring, a floor plan image, drafted room texts, the light in a year, view links and videos; clipping and light fixes (frontend + backend, migration 272)
 - **What:** migration 272 `account_exhibition_underlays` (one image per plan, bytea, re-encoded by sharp to WebP ≤ 2400 px;
   private — REVOKE from the API role, truncated in the test copy by `scripts/test-env.sh`); routes

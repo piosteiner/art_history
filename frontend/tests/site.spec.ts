@@ -2471,10 +2471,13 @@ test('explore: an events layer that follows the time window, and events on the t
   const key = page.locator('#events-toggle');
   await expect(key).toContainText(/Events \(2\b/);
   await expect(page.locator('#timeline')).toContainText('Bührle trial');
-  await page.fill('input[name=from]', '1960');
-  await page.fill('input[name=to]', '1980');
-  await page.locator('.timeline-form button[type=submit]').click();
-  await expect(key).toContainText('Events (1 in 1960–1980)');
+  // the window typed in and applied — again if the page was still filling in its own years (a slow CI runner, 2026-12-12)
+  await expect(async () => {
+    await page.fill('input[name=from]', '1960');
+    await page.fill('input[name=to]', '1980');
+    await page.locator('.timeline-form button[type=submit]').click();
+    await expect(key).toContainText('Events (1 in 1960–1980)', { timeout: 5000 });
+  }).toPass({ timeout: 45000 });
   // the events picker: "auto" ticks what the window picked; None takes them off the map and the timeline
   const events = page.locator('details[data-group=event]');
   await events.locator('summary').click();
