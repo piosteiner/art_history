@@ -492,3 +492,30 @@ test('a bench turned at any angle by its handle; arrow keys nudge it; the tools\
   await page.keyboard.press('w');
   await expect(page.locator('.xp-hint')).not.toContainText('Sitting');
 });
+
+test('out of a window with a jump: walking into it stops at the wall, jumping goes through', async ({ page }) => {
+  const W = (id: string, ax: number, ay: number, bx: number, by: number) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2 });
+  const seed = {
+    v: 1, wallHeight: 5, rooms: [], items: [],
+    walls: [W('n', 0, 0, 12, 0), W('e', 12, 0, 12, 8), W('s', 12, 8, 0, 8), W('w', 0, 8, 0, 0)],
+    openings: [{ id: 'win', wall: 'n', kind: 'window', at: 6, w: 1.6, h: 1.5, sill: 0.9 }],
+  };
+  await account(page, seed);
+  await page.goto('/exhibitions/1');
+  await page.getByRole('tab', { name: '3D' }).click();
+  const host = page.locator('.xp-3d-host');
+  await expect(host.locator('canvas')).toBeVisible({ timeout: 20000 });
+  await page.waitForTimeout(500);
+  await page.getByRole('button', { name: 'Walk', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Walk', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  const y = async () => Number((await host.getAttribute('data-at'))?.split(',')[1] ?? 99);
+  // from the middle (6, 4) north into the window: the wall stops one
+  await page.keyboard.down('w');
+  await expect.poll(y, { timeout: 20000 }).toBeLessThan(0.5);
+  await page.waitForTimeout(1500);
+  expect(await y()).toBeGreaterThan(0.2);
+  // a jump while walking on: out through the window
+  await page.keyboard.press('Space');
+  await expect.poll(y, { timeout: 10000 }).toBeLessThan(-0.2);
+  await page.keyboard.up('w');
+});

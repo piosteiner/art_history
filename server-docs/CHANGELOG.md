@@ -4,6 +4,12 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Exhibition planner: out of a window with a jump (frontend)
+- **What:** in 3D "Walk", a window lets one through while in a jump (`walkTo()` in `scene.ts`) — one that can be climbed:
+  sill at most 1.2 m, at least 60 cm high and wide; walking into it without jumping stops at the wall as before.
+- **Why:** owner: "a user should be able to jump out of windows".
+- **Revert:** `git revert` the commit.
+
 ### Exhibition planner: turning handle, shortcuts, sitting on benches, angles 0–359° (frontend)
 - **What:** a selected floor object has a handle in the floor plan — drag it round to turn it (Shift: 15° steps; a
   visitor's handle in front of them). Angles always 0–359° (`turnOf()`: 360° = 0°, 400° = 40°). The tools' letters

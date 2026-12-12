@@ -579,7 +579,11 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       if (Math.abs(s1) >= pad) continue;
       const at = (to.x - w.a.x) * f.ux + (to.y - w.a.y) * f.uy;
       if (at < -0.2 || at > f.l + 0.2) continue;
-      const through = p.openings.some((op) => op.wall === w.id && op.kind !== 'window' && op.h > 1.8 && Math.abs(at - op.at) < op.w / 2 - 0.2);
+      // doors and openings let one through; a window too while in a jump (owner 2026-12-12: "jump out of windows") —
+      // one that one can climb, its sill at most 1.2 m up and the opening at least 60 cm high and wide
+      const inAir = rise !== 0 || camera.position.y > EYE + 0.02;
+      const through = p.openings.some((op) => op.wall === w.id && Math.abs(at - op.at) < op.w / 2 - 0.2
+        && (op.kind !== 'window' ? op.h > 1.8 : inAir && (op.sill ?? 0.9) <= 1.2 && op.h >= 0.6 && op.w >= 0.6));
       // closer to the wall (or across it) than allowed: stay; stepping away from it is always fine
       if (!through && (Math.abs(s1) <= Math.abs(s0) || Math.sign(s0) !== Math.sign(s1))) return from;
     }
@@ -622,6 +626,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       const dx = (fx * cos + fz * sin) * v; const dz = (-fx * sin + fz * cos) * v;
       const to = walkTo({ x: camera.position.x, y: camera.position.z }, { x: camera.position.x + dx, y: camera.position.z + dz });
       camera.position.x = to.x; camera.position.z = to.y; look(); dirty = true;
+      host.dataset.at = `${to.x.toFixed(2)},${to.y.toFixed(2)}`;   // where one stands (for the tests)
     }
     if (mode === 'walk' && !seat && (rise !== 0 || camera.position.y > EYE)) {
       camera.position.y += rise * dt; rise -= GRAVITY * dt;
