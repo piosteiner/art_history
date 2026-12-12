@@ -51,12 +51,20 @@ export function familyTree(el: HTMLElement, plural: 'people' | 'artists', slug: 
           // years in the box ("1549–1609"), the dates as written in the tooltip
           const full = p.born || p.died ? `${p.born ?? '?'} – ${p.died ?? ''}` : p.active ? `active ${p.active}` : '';
           const life = p.born || p.died ? `${yearOf(p.born) ?? '?'}–${yearOf(p.died) ?? ''}` : p.active ? `active ${p.active}` : '';
-          const tags = (lay.parentsOf.get(p.id) ?? []).filter((l) => l.kinship && l.kinship.code !== 'biological');
-          const doubt = (lay.parentsOf.get(p.id) ?? []).filter((l) => l.certainty !== 'attested');
+          // a tag per kind of tie to the parents: once when both parents' links say the same (born outside marriage),
+          // with the parent named when they differ (adopted by one of them)
+          const ups = lay.parentsOf.get(p.id) ?? [];
+          const nameOf = (id: string) => lay.placed.get(id)?.person.name ?? '';
+          const kinds = [...new Set(ups.filter((l) => l.kinship && l.kinship.code !== 'biological').map((l) => l.kinship!.code))];
+          const tags = kinds.map((code) => {
+            const of = ups.filter((l) => l.kinship?.code === code); const k = of[0].kinship!;
+            return { text: k.tag, title: of.length === ups.length ? k.description : `${k.label} ${of.map((l) => nameOf(l.to)).join(' and ')} — ${k.description}` };
+          });
+          const doubts = [...new Set(ups.filter((l) => l.certainty !== 'attested').map((l) => l.certainty))];
           return html`<div class="family-box${p.id === tree.root ? ' family-root' : ''}" style="left:${x}px;top:${y}px;width:${BOX_W}px;height:${BOX_H}px">
             ${p.id === tree.root ? html`<b>${p.name}</b>` : link(p.type, p.slug, p.name)}
             ${life ? html`<span class="family-life" title="${full}">${life}</span>` : ''}
-            ${tags.length || doubt.length ? html`<span class="family-tags">${tags.map((l) => html`<span class="tag" title="${l.kinship!.description}">${l.kinship!.tag}</span>`)}${doubt.map((l) => html`<span class="tag" title="This tie is ${l.certainty}">${l.certainty}</span>`)}</span>` : ''}
+            ${tags.length || doubts.length ? html`<span class="family-tags">${tags.map((t) => html`<span class="tag" title="${t.title}">${t.text}</span>`)}${doubts.map((c) => html`<span class="tag" title="This tie is ${c}">${c}</span>`)}</span>` : ''}
             ${p.more_up ? html`<button type="button" class="family-more up" data-up="${String(-p.generation + 1)}" title="Show ${p.name}'s parents">▲</button>` : ''}
             ${p.more_down ? html`<button type="button" class="family-more down" data-down="${String(p.generation + 1)}" title="Show ${p.name}'s children">▼</button>` : ''}
           </div>`;

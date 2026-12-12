@@ -4,6 +4,13 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Family tree: one tag for a tie both parents share, kept inside the box (frontend)
+- **What:** a child's box showed a tag per parent link ("born outside marriage" twice for Hector Hodler, wrapped and
+  cut off by the box); now a kind of tie once when all parent links share it, else named after the parent (tooltip),
+  tags on one line (ellipsis, full wording on hover). `frontend/src/views/family-tree.ts`; test in `site.spec.ts`.
+- **Why:** owner 2026-12-12 (screenshot of Hector Hodler's tree).
+- **Revert:** previous `family-tree.ts` and `style.css`.
+
 ### Exhibition planner: walls that join, an eraser, walking controls, space for visitors with objects, works from a study set; boards: one line per pair; Augustine Dupin (frontend, content)
 - **What:**
   - Walls: corners mitred where walls meet (`wallEnds()`/`wallPolygon()` in `plan.ts`; floor plan, 3D and print-out); a

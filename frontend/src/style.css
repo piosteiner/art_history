@@ -1946,7 +1946,7 @@ a.tag.friend-shared:hover { border-color: var(--accent); }
 .family-root { border: 2px solid var(--c-family); }
 .family-life { color: var(--muted); font-size: .75rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .family-tags { display: flex; gap: .2rem; flex-wrap: nowrap; overflow: hidden; }
-.family-tags .tag { font-size: .68rem; padding: 0 .3rem; }
+.family-tags .tag { font-size: .68rem; padding: 0 .3rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 0 1 auto; }
 .family-more { position: absolute; left: 50%; transform: translateX(-50%); font-size: .65rem; line-height: 1; padding: .1rem .35rem; border-radius: 4px; z-index: 1; }
 .family-more.up { top: -.75rem; } .family-more.down { bottom: -.75rem; }
 .family-gap { position: absolute; box-sizing: border-box; border: 1px dashed var(--muted); border-radius: 6px; color: var(--muted);

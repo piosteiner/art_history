@@ -4154,6 +4154,17 @@ test('network views (2026-11-23): rings, outline, timeline and matrix beside the
   await expect(page).toHaveURL(/view=timeline/);
 });
 
+test('family tree: a child born outside marriage — one tag for both parents, inside the box', async ({ page }) => {
+  await page.goto('/people/hector-hodler');
+  const box = page.locator('#family-tree .family-root');
+  await expect(box).toContainText('Hector Hodler');
+  await expect(box.locator('.tag')).toHaveCount(1);
+  await expect(box.locator('.tag')).toHaveText('born outside marriage');
+  const b = (await box.boundingBox())!; const t = (await box.locator('.tag').boundingBox())!;
+  expect(t.y + t.height).toBeLessThanOrEqual(b.y + b.height + 0.5);   // not cut off below the box
+  expect(t.x + t.width).toBeLessThanOrEqual(b.x + b.width + 0.5);
+});
+
 test('family tree: generations around Ferdinando II de\' Medici, opened further; a gap where no parents are recorded', async ({ page }) => {
   const errors = noErrors(page);
   await page.goto('/people/ferdinando-ii-de-medici');
