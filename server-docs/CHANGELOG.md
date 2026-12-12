@@ -4,6 +4,16 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Boards, study sets and exhibitions lead into each other (frontend)
+- **What:** `frontend/src/connect.ts`: a board's new "Use it…" menu plans an exhibition with its works (`/exhibitions/<id>?board=`,
+  the artwork cards waiting in the planner's panel — which now offers boards beside study sets) or makes a study set of
+  its cards; a set's page "Put it on a board →" (its entries as cards in a grid); an exhibition's "Use it…" puts its works
+  on a board (a frame per room, in the route's order) or makes a study set of them. Copies — the new one doesn't follow
+  the old. Private reference images are left out of boards and plans (also for works hung from a set). No backend change
+  (a board is created, then its first doc saved). E2E tests in `exhibitions.spec.ts` and `sets.spec.ts`.
+- **Why:** owner: "create exhibitions from boards … generally should the boards, study sets and exhibitions be connectable".
+- **Revert:** `git revert` the commit.
+
 ### Exhibition planner: opens even where the browser refuses the live socket (frontend)
 - **What:** `openLive()` (`views/exhibitions/live.ts`) catches a WebSocket constructor that throws (Firefox does,
   e.g. under privacy settings or an add-on), warns in the console and tries again later; the plan keeps saving over HTTP.

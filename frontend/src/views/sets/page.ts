@@ -1,6 +1,7 @@
 // Study sets — see index.ts for the whole picture. This file: page.
 import { account } from '../../account';
 import { ApiError, PLURAL, copyOwnSet, copySet, createExhibition, getMyViews, getSet, getSetStats, getSets, leaveSet, lockSet, previewDescription, removeFromSet, updateSet, type Proposed, type SetRef, type StudyItem, type StudyPlan, type StudySet } from '../../api';
+import { toBoard } from '../../connect';
 import { ask, askText } from '../../dialog';
 import { plural } from '../../format';
 import { PLURAL_LABEL, href, html, render, trusted } from '../../html';
@@ -85,6 +86,7 @@ export function one(main: HTMLElement, ref: SetRef, note = '') {
       ${me ? html`<section class="sets-stats sets-card" aria-label="Your results"></section>` : ''}
       ${own && (proposals.length || decided.length) ? html`<section class="sets-proposals" id="sets-proposals"></section>` : ''}
       ${me && items.some((i) => i.type === 'artwork') ? html`<p class="sets-map small"><button type="button" class="link-button sets-exhibit" title="A new exhibition plan with the set's ${plural(items.filter((i) => i.type === 'artwork').length, 'artwork')} ready to hang — at their real sizes">Plan an exhibition with its works →</button></p>` : ''}
+      ${me && items.length ? html`<p class="sets-map small"><button type="button" class="link-button sets-board" title="A new board with the set's ${plural(items.length, 'entry', 'entries')} as cards — to arrange, connect and add to">Put it on a board →</button></p>` : ''}
       ${items.some((i) => onMap(i.type)) ? html`<p class="sets-map small"><a href="/?set=${own ? set.id ?? '' : set.code ?? ''}" title="Its artists, works, movements, states, people, museums and events on the start map and timeline — as the set is now">Show on the start map →</a>
         <span class="sets-views muted"></span></p>` : ''}
       ${items.length ? html`<section class="sets-entries" aria-labelledby="sets-entries-title"><h2 id="sets-entries-title" class="sets-entries-title">Entries <span class="muted">${String(items.length)}</span></h2>
@@ -107,6 +109,15 @@ export function one(main: HTMLElement, ref: SetRef, note = '') {
       createExhibition(set.name).then((x) => {
         if (!x) { b.disabled = false; return; }
         location.assign(`/exhibitions/${x.id}?${own ? `set=${set.id}` : `setcode=${set.code}`}`);
+      }).catch((err: Error) => { b.disabled = false; msg.textContent = err.message; });
+    });
+    // a new board with the set's entries as cards (connect.ts)
+    main.querySelector<HTMLButtonElement>('.sets-board')?.addEventListener('click', (e) => {
+      const b = e.target as HTMLButtonElement; b.disabled = true;
+      // never a private reference image (184) on a board — boards can be shared
+      toBoard(set.name, [{ entries: items.map((i) => ({ ...i, image: i.own ? null : i.image })) }]).then((id) => {
+        if (!id) { b.disabled = false; return; }
+        location.assign(`/boards/${id}`);
       }).catch((err: Error) => { b.disabled = false; msg.textContent = err.message; });
     });
     // the account's saved start-map views of this set (265): they show its entries as they are now

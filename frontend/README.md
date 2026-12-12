@@ -365,6 +365,11 @@ the list keeps the slugs `/v1/relations/<plural>` lets through, the text search 
   way); the eraser = tool `erase` in `plan-editor.ts` (`eraseAt()` by `elementFromPoint`, one undo step per drag) and
   `arm('erase')` in `scene.ts`. Works from a study set: panel section `setSection()`, `hangAll()` in `plan.ts`; a set's
   page links `/exhibitions/<id>?set=` (taken off the address once read).
+- Boards, sets and exhibitions lead into each other (2026-12-12, `src/connect.ts` — copies, never linked): a board's
+  "Use it…" → an exhibition (`?board=<id>`, its artwork cards wait in the planner's panel, which offers sets and boards)
+  or a study set of its cards; a set's page "Put it on a board →" (cards in a grid); an exhibition's "Use it…" → a board
+  (a frame per room, in the route's order) or a study set of its works. A private reference image (184) never goes
+  into a board or a plan.
 - Walls too close: `narrows()` samples each wall every 5 cm along its normal to the walls within 30° of it; clear width
   between the faces under `passage` (1.8 m) for longer than `narrow` (2 m) = a finding with its floor `area` (shaded `.xp-narrow`).
 

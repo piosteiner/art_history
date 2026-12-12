@@ -15,6 +15,7 @@ import {
   getPublicBoards, getSharedBoard, inviteBoard, joinBoard, leaveBoard, loginUrl, removeBoardEditor, saveBoard, saveBoardBeacon, shareBoard, type BoardMeta,
 } from '../api';
 import { artHistoryAdapter } from '../board-adapter';
+import { boardEntries, toExhibition, toSet } from '../connect';
 import { ask } from '../dialog';
 import { day, plural } from '../format';
 import { html, render } from '../html';
@@ -157,6 +158,9 @@ function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
         <span class="board-peers small" hidden></span>
         <span class="board-bar-end">
           ${owner ? '' : html`<span class="muted small">${b.owner ? `${b.owner}'s board` : 'Shared with you'}</span>`}
+          <details class="board-use"><summary class="secondary">Use it…</summary><div class="board-use-menu">
+            <button type="button" class="link-button board-to-exhibition">Plan an exhibition with its works</button>
+            <button type="button" class="link-button board-to-set">Make a study set of its cards</button></div></details>
           <button type="button" class="secondary board-share-toggle" aria-expanded="false">${owner ? html`Share${b.visibility !== 'private' ? html` <span class="tag">${b.visibility === 'public' ? 'public' : 'link'}</span>` : ''}` : 'People'}</button>
           <button type="button" class="secondary board-full" title="Full screen" aria-label="Full screen"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
         </span>
@@ -243,6 +247,26 @@ function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
     window.addEventListener('pagehide', away);
     document.addEventListener('visibilitychange', hidden);
     cleanups.push(() => { away(); clearTimeout(timer); window.removeEventListener('pagehide', away); document.removeEventListener('visibilitychange', hidden); });
+
+    // its cards into an exhibition or a study set (connect.ts) — copies; the board stays as it is
+    const use = main.querySelector<HTMLDetailsElement>('.board-use')!;
+    const cards = () => boardEntries(board.getDoc());
+    main.querySelector('.board-to-exhibition')!.addEventListener('click', () => {
+      use.open = false;
+      const works = cards().filter((e) => e.type === 'artwork').length;
+      if (!works) { status.textContent = 'No artworks on this board to hang.'; return; }
+      status.textContent = 'Making the exhibition…';
+      toExhibition(b.title, { board: id }).then((to) => { if (to) location.assign(to); })
+        .catch((e: Error) => { status.textContent = e.message; });
+    });
+    main.querySelector('.board-to-set')!.addEventListener('click', () => {
+      use.open = false;
+      const es = cards();
+      if (!es.length) { status.textContent = 'No entry cards on this board yet.'; return; }
+      status.textContent = 'Making the set…';
+      toSet(b.title, es).then((sid) => { if (sid) location.assign(`/sets/${sid}`); })
+        .catch((e: Error) => { status.textContent = e.message; });
+    });
 
     // the name
     const titleInput = main.querySelector<HTMLInputElement>('.board-title')!;

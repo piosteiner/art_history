@@ -10,12 +10,13 @@ import {
   ApiError, copyExhibition, copySharedExhibition, createExhibition, deleteExhibition, exhibitionLiveUrl, getAccount, getEntity, getExhibition,
   getExhibitionEditors, getExhibitionInvite, getExhibitionLists, getPublicExhibitions, getSharedExhibition, inviteExhibition, joinExhibition,
   leaveExhibition, loginUrl, removeExhibitionEditor, saveExhibition, saveExhibitionBeacon, searchText, shareExhibition, type ExhibitionMeta,
-  getSet, getSets, type SetRef, type StudyItem,
+  getBoard, getBoards, getSet, getSets, type SetRef, type StudyItem,
 } from '../../api';
 import { ask, askText } from '../../dialog';
 import { day, plural } from '../../format';
 import { html, render, thumb, type Html } from '../../html';
 import type { Artwork, EntityType, TextHit } from '../../types';
+import { boardEntries, toBoard, toSet, type Held } from '../../connect';
 import { loggedOutPage } from '../account';
 import { FLOOR_TOOLS, mountPlanEditor, newFloorItem, type PlanEditor, type Selection, type Tool } from './plan-editor';
 import {
@@ -137,10 +138,14 @@ const TOOLS: { t: Tool; label: string; key: string; hint: string }[] = [
   { t: 'visitor', label: 'Visitor', key: 'u', hint: 'A scale figure: click on the floor (again for more; Esc ends).' },
 ];
 
+/** where works to hang come from: a study set or a board (connect.ts) */
+type WorkSource = { set: SetRef } | { board: string };
+type SrcItem = { type: StudyItem['type']; slug: string; name: string; subtitle?: string | null; image?: string | null };
 interface PlannerOptions {
   plan: Plan; readOnly: boolean; onChange?(): void; status?: HTMLElement; title?(): string;
   /** a study set whose works wait to be hung (opened from the set's page) */
-  fromSet?: SetRef | null;
+  /** opened from a study set's or a board's page: its works wait in the panel */
+  from?: WorkSource | null;
 }
 function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)[]): Planner {
   const plan = opts.plan;
@@ -458,26 +463,45 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     html`<label class="xp-field xp-block"><span>${label}</span><select data-sel="${key}"${ro ? ' disabled' : ''}>${(Object.keys(opts) as T[]).map((k) => html`<option value="${k}"${k === v ? ' selected' : ''}>${opts[k]}</option>`)}</select></label>`;
   const hour = (h: number) => `${String(Math.floor(h)).padStart(2, '0')}:${String(Math.round((h % 1) * 60)).padStart(2, '0')}`;
   // ---- works from a study set ------------------------------------------------------------------------------------
-  let setList: { id: string; name: string; count: number }[] | null = null;
-  let fromSet: { ref: SetRef; name: string; items: StudyItem[] } | null = null;
+  let setList: { id: string; name: string; count: number; kind: 'set' | 'board' }[] | null = null;
+  let fromSet: { kind: 'set' | 'board'; name: string; items: SrcItem[] } | null = null;
   let setMsg = '';
   const hungRefs = () => new Set(plan.items.flatMap((x) => [x.entry?.ref, ...('entries' in x && x.entries ? x.entries.map((e) => e.ref) : [])]).filter(Boolean));
-  async function loadSet(ref: SetRef) {
-    setMsg = 'Loading the set…'; drawPanel();
+  async function loadSet(src: WorkSource) {
+    const what = 'board' in src ? 'board' : 'set';
+    setMsg = `Loading the ${what}…`; drawPanel();
     try {
-      const r = await getSet(ref);
-      if (!r) { setMsg = 'Log in to use your sets.'; drawPanel(); return; }
-      fromSet = { ref, name: r.set.name, items: r.items };
+      if ('board' in src) {
+        const b = await getBoard(src.board);
+        if (!b) { setMsg = 'Log in to use your boards.'; drawPanel(); return; }
+        fromSet = { kind: 'board', name: b.title, items: boardEntries(b.doc) };
+      } else {
+        const r = await getSet(src.set);
+        if (!r) { setMsg = 'Log in to use your sets.'; drawPanel(); return; }
+        // a private reference image (184) never goes into a plan — plans can be shared
+        fromSet = { kind: 'set', name: r.set.name, items: r.items.map((i: StudyItem) => ({ ...i, image: i.own ? null : i.image })) };
+      }
       setMsg = '';
-    } catch { setMsg = 'The set could not be opened.'; }
+    } catch { setMsg = `The ${what} could not be opened.`; }
     drawPanel();
   }
-  const asHit = (i: StudyItem) => ({ type: i.type, slug: i.slug, name: i.name, subtitle: i.subtitle, image_url: i.image, path: '' }) as unknown as TextHit;
+  const asHit = (i: SrcItem) => ({ type: i.type, slug: i.slug, name: i.name, subtitle: i.subtitle, image_url: i.image, path: '' }) as unknown as TextHit;
   function setSection(): Html {
     if (!fromSet) {
-      if (setList === null) { setList = []; void getSets().then((r) => { setList = (r?.sets ?? []).filter((x) => x.id).map((x) => ({ id: x.id!, name: x.name, count: x.count })); drawPanel(); }).catch(() => undefined); }
-      return html`<h3>Works from a set</h3>
-        ${setList.length ? html`<label class="xp-field"><span>Study set</span><select data-fromset><option value="">Choose one of your sets…</option>${setList.map((x) => html`<option value="${x.id}">${x.name} (${String(x.count)})</option>`)}</select></label>` : html`<p class="muted small">Your study sets' works can be hung from here — make a set of artworks first (“+ Set” on an artwork's page).</p>`}
+      if (setList === null) {
+        setList = [];
+        void Promise.all([getSets().catch(() => null), getBoards().catch(() => null)]).then(([r, bs]) => {
+          setList = [...(r?.sets ?? []).filter((x) => x.id).map((x) => ({ id: x.id!, name: x.name, count: x.count, kind: 'set' as const })),
+            ...(bs ?? []).map((x) => ({ id: x.id, name: x.title, count: x.node_count, kind: 'board' as const }))];
+          drawPanel();
+        });
+      }
+      const sets = setList.filter((x) => x.kind === 'set'); const boards = setList.filter((x) => x.kind === 'board');
+      return html`<h3>Works from a set or board</h3>
+        ${setList.length ? html`<label class="xp-field"><span>From</span><select data-fromset><option value="">Choose one of your sets or boards…</option>
+          ${sets.length ? html`<optgroup label="Study sets">${sets.map((x) => html`<option value="set:${x.id}">${x.name} (${String(x.count)})</option>`)}</optgroup>` : ''}
+          ${boards.length ? html`<optgroup label="Boards">${boards.map((x) => html`<option value="board:${x.id}">${x.name}</option>`)}</optgroup>` : ''}</select></label>`
+          : html`<p class="muted small">The works of your study sets and boards can be hung from here — make a set of artworks first (“+ Set” on an artwork's page) or put them on a board.</p>`}
         ${setMsg ? html`<p class="muted small">${setMsg}</p>` : ''}`;
     }
     const works = fromSet.items.filter((i) => i.type === 'artwork');
@@ -490,7 +514,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         ${i.image ? html`<img src="${thumb(i.image, 120)}" alt="" loading="lazy" crossorigin="anonymous">` : html`<span class="xp-noimg"></span>`}
         <span><b>${i.name}</b>${i.subtitle ? html`<span class="muted small">${i.subtitle}</span>` : ''}</span>${hung.has(`artwork/${i.slug}`) ? html`<span class="muted small">hung</span>` : ''}</button></li>`)}</ul>
         <p>${waiting ? html`<button type="button" class="secondary xp-hang-all">Hang the ${plural(waiting, 'work')} along the walls</button>` : ''}
-        <button type="button" class="link-button xp-other-set">Another set</button></p>` : html`<p><button type="button" class="link-button xp-other-set">Another set</button></p>`}
+        <button type="button" class="link-button xp-other-set">Another set or board</button></p>` : html`<p><button type="button" class="link-button xp-other-set">Another set or board</button></p>`}
       ${setMsg ? html`<p class="small xp-set-msg" role="status">${setMsg}</p>` : ''}`;
   }
   async function hangSet() {
@@ -512,7 +536,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     setMsg = `Hung ${plural(r.items.length, 'work')}.${r.left.length ? ` Not hung: ${r.left.map((x) => `“${x.entry.title}” (${x.why})`).join('; ')}.` : ''}`;
     changed(true); ed.redraw(); if (scene && view === '3d') scene.rebuild(); drawPanel();
   }
-  if (opts.fromSet) { const ref = opts.fromSet; queueMicrotask(() => { void loadSet(ref); }); }   // once the planner is set up
+  if (opts.from) { const ref = opts.from; queueMicrotask(() => { void loadSet(ref); }); }   // once the planner is set up
 
   const PASSAGE_CHOICES = [
     { key: 'sia', label: '1.8 m — SIA 500, wheelchairs pass each other', v: 1.8 },
@@ -666,7 +690,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       sel = { kind: 'item', id: it.id }; ed.select(sel); scene?.select(it.id); drawPanel();
     }));
     panel.querySelector('.xp-tour-start')?.addEventListener('click', () => { void tour(); });
-    panel.querySelector<HTMLSelectElement>('[data-fromset]')?.addEventListener('change', (e) => { const v = (e.target as HTMLSelectElement).value; if (v) void loadSet({ own: v }); });
+    panel.querySelector<HTMLSelectElement>('[data-fromset]')?.addEventListener('change', (e) => { const v = (e.target as HTMLSelectElement).value; if (v) void loadSet(v.startsWith('board:') ? { board: v.slice(6) } : { set: { own: v.slice(4) } }); });
     panel.querySelector('.xp-other-set')?.addEventListener('click', () => { fromSet = null; setMsg = ''; drawPanel(); });
     panel.querySelector('.xp-hang-all')?.addEventListener('click', () => { void hangSet(); });
     panel.querySelectorAll<HTMLButtonElement>('[data-setwork]').forEach((b) => b.addEventListener('click', () => {
@@ -910,6 +934,9 @@ function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
         <span class="board-status muted small" role="status">Saved</span>
         <span class="xp-peers" aria-label="Who is here"></span>
         <span class="board-bar-end">
+          <details class="board-use"><summary class="secondary">Use it…</summary><div class="board-use-menu">
+            <button type="button" class="link-button xp-to-board">Put its works on a board</button>
+            <button type="button" class="link-button xp-to-set">Make a study set of its works</button></div></details>
           ${owner ? html`<button type="button" class="secondary board-share-toggle" aria-expanded="false">Share${x.visibility !== 'private' ? html` <span class="tag">${x.visibility === 'public' ? 'public' : 'link'}</span>` : ''}</button>`
             : html`<button type="button" class="secondary board-share-toggle" aria-expanded="false">People</button>`}
           <button type="button" class="secondary board-full" title="Full screen" aria-label="Full screen">${fullIcon}</button>
@@ -981,12 +1008,14 @@ function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
         <span class="muted small">${ps.length === 1 ? `${ps[0].name} is here` : `${ps.length} others here`}</span>` : html``);
     };
 
-    // opened from a study set's page: its works wait in the panel (?set=<id> own, ?setcode=<code> shared)
+    // opened from a study set's or a board's page: its works wait in the panel (?set=<id> own, ?setcode=<code> shared,
+    // ?board=<id>)
     const q = new URLSearchParams(location.search);
-    const fromSet: SetRef | null = q.get('set') ? { own: q.get('set')! } : q.get('setcode') ? { code: q.get('setcode')! } : null;
-    if (fromSet) history.replaceState(history.state, '', location.pathname);
+    const from: WorkSource | null = q.get('set') ? { set: { own: q.get('set')! } } : q.get('setcode') ? { set: { code: q.get('setcode')! } }
+      : q.get('board') ? { board: q.get('board')! } : null;
+    if (from) history.replaceState(history.state, '', location.pathname);
     pl = planner(main, {
-      plan, readOnly: false, title: () => x.title, fromSet,
+      plan, readOnly: false, title: () => x.title, from,
       onChange: () => {
         if (wasLive) { clearTimeout(sendTimer); sendTimer = setTimeout(sendNow, 60); return; }
         pending = JSON.stringify(plan); status.textContent = 'Unsaved changes'; schedule(1200);
@@ -996,6 +1025,31 @@ function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
     const hidden = () => { if (document.visibilityState === 'hidden') away(); };
     window.addEventListener('pagehide', away); document.addEventListener('visibilitychange', hidden);
     cleanups.push(() => { away(); clearTimeout(timer); window.removeEventListener('pagehide', away); document.removeEventListener('visibilitychange', hidden); });
+
+    // its works into a board (one frame per room, in the route's order) or a study set (connect.ts) — copies
+    const use = main.querySelector<HTMLDetailsElement>('.board-use')!;
+    const placed = () => {
+      const seen = new Set<string>();
+      return worksOf(plan).filter((w) => !seen.has(w.entry.ref) && !!seen.add(w.entry.ref) && w.entry.ref.startsWith('artwork/'))
+        .map((w) => ({ room: w.room?.name ?? 'Not in a room', e: { type: 'artwork', slug: w.entry.ref.slice(8), name: w.entry.title, subtitle: w.entry.subtitle ?? null, image: w.entry.image ?? null } as Held }));
+    };
+    main.querySelector('.xp-to-board')!.addEventListener('click', () => {
+      use.open = false;
+      const ws = placed();
+      if (!ws.length) { status.textContent = 'No works in this exhibition yet.'; return; }
+      const groups = new Map<string, Held[]>();
+      for (const w of ws) groups.set(w.room, [...(groups.get(w.room) ?? []), w.e]);
+      status.textContent = 'Making the board…';
+      toBoard(x.title, [...groups].map(([title, entries]) => ({ title: groups.size > 1 || title !== 'Not in a room' ? title : undefined, entries })))
+        .then((bid) => { if (bid) location.assign(`/boards/${bid}`); }).catch((e: Error) => { status.textContent = e.message; });
+    });
+    main.querySelector('.xp-to-set')!.addEventListener('click', () => {
+      use.open = false;
+      const ws = placed();
+      if (!ws.length) { status.textContent = 'No works in this exhibition yet.'; return; }
+      status.textContent = 'Making the set…';
+      toSet(x.title, ws.map((w) => w.e)).then((sid) => { if (sid) location.assign(`/sets/${sid}`); }).catch((e: Error) => { status.textContent = e.message; });
+    });
 
     const titleInput = main.querySelector<HTMLInputElement>('.board-title')!;
     titleInput.addEventListener('change', () => {

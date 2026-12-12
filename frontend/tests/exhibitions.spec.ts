@@ -11,6 +11,7 @@ const SHOTS = process.env.XP_SHOTS;
 async function account(page: Page, seed?: Record<string, unknown>) {
   const xs: Fake[] = seed ? [{ id: '1', title: 'Seeded', plan: seed, version: 1, visibility: 'private', share_code: null }] : [];
   const saves: Record<string, unknown>[] = [];
+  const made: { kind: 'board' | 'set'; title: string; doc?: unknown; entries?: string }[] = [];
   let next = xs.length + 1;
   const cors = () => ({ 'access-control-allow-origin': new URL(page.url() || 'http://localhost:5180').origin, 'access-control-allow-credentials': 'true' });
   const json = (route: Route, body: unknown, status = 200) => route.fulfill({ status, contentType: 'application/json', body: JSON.stringify(body), headers: cors() });
@@ -26,12 +27,23 @@ async function account(page: Page, seed?: Record<string, unknown>) {
       return json(route, { exhibition: { title: x.title, owner: 'Hanna', plan: x.plan, work_count: 1, updated_at: '2026-12-12T10:00:00Z', mine: false } });
     }
     // one study set of two artworks and an artist (works from a set)
-    if (path === '/sets') return json(route, { sets: [{ id: '7', name: 'Hodler and friends', count: 3, visibility: 'private', code: null, topic: null, description: null, created_at: '2026-12-12T10:00:00Z', updated_at: '2026-12-12T10:00:00Z' }], public_name: 'Tester', topics: [], invitations: [] });
+    if (path === '/sets' && req.method() === 'GET') return json(route, { sets: [{ id: '7', name: 'Hodler and friends', count: 3, visibility: 'private', code: null, topic: null, description: null, created_at: '2026-12-12T10:00:00Z', updated_at: '2026-12-12T10:00:00Z' }], public_name: 'Tester', topics: [], invitations: [] });
     if (path === '/sets/7') return json(route, { set: { id: '7', name: 'Hodler and friends', count: 3, visibility: 'private', code: null }, items: [
       { type: 'artwork', slug: 'bildnis-augustine-dupin', name: 'Bildnis Augustine Dupin', subtitle: 'Ferdinand Hodler, c. 1888', image: null, own: false, added_at: '2026-12-12T10:00:00Z' },
       { type: 'artwork', slug: 'the-starry-night', name: 'The Starry Night', subtitle: 'Vincent van Gogh, 1889', image: null, own: false, added_at: '2026-12-12T10:00:00Z' },
       { type: 'artist', slug: 'ferdinand-hodler', name: 'Ferdinand Hodler', subtitle: null, image: null, own: false, added_at: '2026-12-12T10:00:00Z' },
     ] });
+    // one board of two artworks and an artist (works from a board); boards and sets made from an exhibition are kept
+    if (path === '/boards' && req.method() === 'GET') return json(route, { boards: [{ id: '3', title: 'Hodler board', node_count: 3, visibility: 'private', share_code: null, created_at: '2026-12-12T10:00:00Z', updated_at: '2026-12-12T10:00:00Z' }], editing: [] });
+    if (path === '/boards/3' && req.method() === 'GET') return json(route, { board: { id: '3', title: 'Hodler board', node_count: 3, visibility: 'private', share_code: null, version: 4, role: 'owner', edit_code: null, owner: 'Tester', doc: { v: 1, edges: [], nodes: [
+      { id: 'a', type: 'entry', position: { x: 0, y: 0 }, width: 240, data: { entry: { ref: 'artist/ferdinand-hodler', type: 'artist', title: 'Ferdinand Hodler', url: '/artists/ferdinand-hodler' } } },
+      { id: 'b', type: 'entry', position: { x: 300, y: 0 }, width: 240, data: { entry: { ref: 'artwork/bildnis-augustine-dupin', type: 'artwork', title: 'Bildnis Augustine Dupin', url: '/artworks/bildnis-augustine-dupin' } } },
+      { id: 'c', type: 'entry', position: { x: 600, y: 0 }, width: 240, data: { entry: { ref: 'artwork/the-starry-night', type: 'artwork', title: 'The Starry Night', url: '/artworks/the-starry-night' } } },
+      { id: 'n', type: 'note', position: { x: 0, y: 400 }, width: 200, height: 200, data: { text: 'a note' } },
+    ] } } });
+    if (path === '/boards' && req.method() === 'POST') return json(route, { board: { id: '8', title: form.get('title'), doc: { v: 1, nodes: [], edges: [] }, version: 1, node_count: 0, visibility: 'private', share_code: null } }, 201);
+    if (path === '/boards/8' && req.method() === 'POST') { made.push({ kind: 'board', title: '', doc: JSON.parse(form.get('doc')!) as unknown }); return json(route, { board: { id: '8', title: 'x', version: 2, updated_at: '2026-12-12T10:00:00Z', node_count: 1 } }); }
+    if (path === '/sets' && req.method() === 'POST') { made.push({ kind: 'set', title: form.get('name')!, entries: form.get('entries')! }); return json(route, { set: { id: '9', name: form.get('name') }, added: { count: 2, added: 2, unknown: 0 } }, 201); }
     if (path === '/me') return json(route, { username: 'tester', role: 'member', cms: false, public_name: 'Tester' });
     if (path === '/exhibitions' && req.method() === 'GET') return json(route, { exhibitions: xs.map(meta), editing: [] });
     if (/^\/exhibitions\/\d+\/editors$/.test(path)) return json(route, { owner: 'Tester', editors: [] });
@@ -54,7 +66,8 @@ async function account(page: Page, seed?: Record<string, unknown>) {
   });
   // the live socket stays silent here (the page keeps saving over HTTP); the test of editing together plays it
   await page.routeWebSocket(/^ws:\/\/admin\.test\/site\/exhibitions\/live/, () => undefined);
-  return { xs, saves };
+  await page.routeWebSocket(/^ws:\/\/admin\.test\/site\/boards\/live/, () => undefined);
+  return { xs, saves, made };
 }
 type SavedPlan = {
   wallHeight: number; walls: { id: string; color?: string }[]; openings: { kind: string }[]; rooms: unknown[]; light?: { hour?: number };
@@ -375,4 +388,38 @@ test('a browser that refuses the live socket (Firefox throws in the constructor)
   await page.getByRole('button', { name: 'Two rooms with a passage' }).click();
   await expect.poll(() => last(saves)?.walls.length).toBe(7);
   expect(errors).toEqual([]);
+});
+
+test('boards, sets and exhibitions lead into each other: a board\'s works planned as an exhibition, hung, then put on a board room by room and made a study set', async ({ page }) => {
+  test.setTimeout(120000);
+  const { made, saves } = await account(page);
+  // a board → "Use it…" → an exhibition with the board's works waiting
+  await page.goto('/boards/3');
+  await page.locator('.board-use summary').click();
+  await page.getByRole('button', { name: 'Plan an exhibition with its works' }).click();
+  await expect(page).toHaveURL(/\/exhibitions\/1$/);
+  await expect(page.locator('.xp-panel')).toContainText('Works from “Hodler board”');
+  await expect(page.locator('.xp-panel')).toContainText('2 works, 2 still to hang · 1 other entry');
+  await page.getByRole('button', { name: 'Two rooms with a passage' }).click();
+  await page.getByRole('button', { name: 'Hang the 2 works along the walls' }).click();
+  await expect(page.locator('.xp-set-msg')).toContainText('Hung 2 works.', { timeout: 30000 });
+  await expect.poll(() => last(saves)?.items.filter((i) => i.kind === 'work').length).toBe(2);
+  // the exhibition → a board: a frame per room with its works
+  await page.locator('.board-use summary').click();
+  await page.getByRole('button', { name: 'Put its works on a board' }).click();
+  await expect(page).toHaveURL(/\/boards\/8$/);
+  const doc = made.find((m) => m.kind === 'board')!.doc as { nodes: { type: string; data: { title?: string; entry?: { ref: string } } }[] };
+  expect(doc.nodes.filter((n) => n.type === 'entry').map((n) => n.data.entry!.ref).sort()).toEqual(['artwork/bildnis-augustine-dupin', 'artwork/the-starry-night']);
+  expect(doc.nodes.filter((n) => n.type === 'frame').length).toBeGreaterThan(0);
+  expect(doc.nodes.filter((n) => n.type === 'frame').every((n) => /^Room \d$/.test(n.data.title ?? ''))).toBe(true);
+  // … and a study set of its works
+  await page.goto('/exhibitions/1');
+  await page.locator('.board-use summary').click();
+  await page.getByRole('button', { name: 'Make a study set of its works' }).click();
+  await expect(page).toHaveURL(/\/sets\/9$/);
+  const set = made.find((m) => m.kind === 'set')!;
+  expect(set.entries!.split(',').sort()).toEqual(['artwork:bildnis-augustine-dupin', 'artwork:the-starry-night']);
+  // the planner's own choice offers boards beside sets
+  await page.goto('/exhibitions/1');
+  await expect(page.locator('select[data-fromset] optgroup[label="Boards"] option')).toHaveText('Hodler board');
 });

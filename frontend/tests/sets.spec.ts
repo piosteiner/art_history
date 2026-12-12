@@ -974,3 +974,29 @@ test('a set\'s works into an exhibition plan: "Plan an exhibition with its works
   expect(made).toBe('Hokusai for beginners');
   await expect(page.locator('.xp-panel h3', { hasText: 'Works from “Hokusai for beginners”' })).toBeVisible();
 });
+
+test('a set onto a board: "Put it on a board" makes a board with its entries as cards (connect.ts)', async ({ page }) => {
+  await loggedIn(page);
+  const cors = () => ({ 'access-control-allow-origin': new URL(page.url() || 'http://localhost:5180').origin, 'access-control-allow-credentials': 'true' });
+  let title = ''; let doc: { nodes: { type: string; data: { entry?: { ref: string; image?: string | null } } }[] } | null = null;
+  await page.route(/^http:\/\/admin\.test\/site\/boards/, (route) => {
+    const req = route.request(); const path = new URL(req.url()).pathname;
+    if (req.method() === 'OPTIONS') return route.fulfill({ status: 204, headers: cors() });
+    const form = new URLSearchParams(req.postData() ?? '');
+    if (path === '/site/boards' && req.method() === 'POST') title = form.get('title') ?? '';
+    if (path === '/site/boards/5' && form.has('doc')) doc = JSON.parse(form.get('doc')!) as typeof doc;
+    const board = { id: '5', title, version: doc ? 2 : 1, node_count: 0, visibility: 'private', share_code: null, role: 'owner', edit_code: null, owner: 'Tester', doc: doc ?? { v: 1, nodes: [], edges: [] } };
+    const body = path.endsWith('/editors') ? { owner: 'Tester', editors: [] } : { board };
+    return route.fulfill({ status: path === '/site/boards' ? 201 : 200, contentType: 'application/json', body: JSON.stringify(body), headers: cors() });
+  });
+  await page.routeWebSocket(/^ws:\/\/admin\.test\/site\/boards\/live/, () => undefined);
+  await page.goto(`/sets/s/${CODE}`);
+  await expect(page.getByRole('button', { name: 'Put it on a board →' })).toBeVisible();
+  const count = await page.locator('.sets-entry').count();
+  expect(count).toBeGreaterThan(1);
+  await page.getByRole('button', { name: 'Put it on a board →' }).click();
+  await expect(page).toHaveURL(/\/boards\/5$/);
+  expect(title).toBe('Hokusai for beginners');
+  expect(doc!.nodes.filter((n) => n.type === 'entry')).toHaveLength(count);
+  await expect(page.locator('.pb-root .react-flow__node-entry')).toHaveCount(count);
+});
