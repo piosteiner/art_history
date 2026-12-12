@@ -925,6 +925,29 @@ export function strollSpots(p: Plan): Spot[] {
   return out.filter((q) => !p.walls.some((w) => overlaps(corners({ ...q, w: 0.5, d: 0.5 }), wallOutline(w)))
     && !p.items.some((x) => !isWallItem(x) && x.kind !== 'skylight' && x.kind !== 'visitor' && overlaps(corners({ ...q, w: 0.4, d: 0.4 }), corners(x as FloorItem))));
 }
+/** can the museum cat go straight from a to b: through doors, openings and windows it can leap into (sill up to 1.3 m),
+ *  under benches and barriers, round plinths and vitrines */
+export function catCanGo(p: Plan, a: Pt, b: Pt): boolean {
+  for (const w of p.walls) {
+    if (!crosses(a, b, w.a, w.b)) continue;
+    const f = frame(w); const den = (b.x - a.x) * f.nx + (b.y - a.y) * f.ny;
+    if (Math.abs(den) < 1e-9) return false;
+    const t = ((w.a.x - a.x) * f.nx + (w.a.y - a.y) * f.ny) / den;
+    const at = (a.x + (b.x - a.x) * t - w.a.x) * f.ux + (a.y + (b.y - a.y) * t - w.a.y) * f.uy;
+    if (!p.openings.some((o) => o.wall === w.id && Math.abs(at - o.at) < o.w / 2 - 0.1 && (o.kind !== 'window' || (o.sill ?? 0.9) <= 1.3))) return false;
+  }
+  const l = Math.hypot(b.x - a.x, b.y - a.y); if (l < 0.01) return true;
+  const path = corners({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, w: l, d: 0.2, rot: (Math.atan2(b.y - a.y, b.x - a.x) * 180) / Math.PI });
+  return !p.items.some((x) => (x.kind === 'plinth' || x.kind === 'vitrine') && overlaps(path, corners(x as FloorItem)));
+}
+/** the cat's way-points beside every door, opening and low window (so it finds its way out and in again) */
+export function catDoors(p: Plan): Pt[] {
+  return p.openings.flatMap((o) => {
+    const w = p.walls.find((x) => x.id === o.wall);
+    if (!w || (o.kind === 'window' && (o.sill ?? 0.9) > 1.3)) return [];
+    return [1, -1].map((s) => along(w, o.at, s as 1 | -1, w.t / 2 + 0.6));
+  });
+}
 /** can one walk straight from a to b: through doors and openings, not through walls or objects on the floor */
 export function walkable(p: Plan, a: Pt, b: Pt): boolean {
   if (!clear(p, a, b, true)) return false;

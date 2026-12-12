@@ -4,6 +4,15 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Exhibition planner: the museum cat (frontend, easter egg)
+- **What:** `views/exhibitions/cat.ts`: in the 3D view a cat (coat from the plan's name) goes its own ways — through
+  doors, openings and windows with a sill up to 1.3 m (`catCanGo()`, `catDoors()` in `plan.ts`), out on the grass, under
+  benches and onto them — and between walks sits, lies down, sleeps, grooms, stretches and looks around; sitting near
+  the viewer it watches them; a click makes it stop and look ("Mrrp."). Not mentioned in the interface; never in the plan.
+- **Why:** owner: "a museum cat as an easter egg … walk around the exhibition and outside … sit down, lay down and do
+  other actions periodically".
+- **Revert:** `git revert` the commit.
+
 ### Exhibition planner: children and wheelchair users, walking as one, visitors who stroll; spotlights end at the wall (frontend + backend)
 - **What:** a visitor's `who` (adult / child / wheelchair user — `WHO` in `plan.ts`: height range, footprint, eye height;
   wheelchair 0.7 × 1.2 m after SIA 500), chosen in its panel; "Add visitors…" mixes in children and wheelchair users;

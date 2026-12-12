@@ -8,6 +8,7 @@
 // walls, or follow the visitors' route. A click on a wall or the floor places what is waiting to be placed; works on
 // walls drag along their wall, objects across the floor.
 import * as THREE from 'three';
+import { museumCat, type MuseumCat } from './cat';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import {
   along, bounce, bounds, wallColour, whoOf, WHO, strollSpots, walkable, project, type Who, ceilings, CEILING_COLOR, corners, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
@@ -27,6 +28,10 @@ export interface SceneOptions {
   onPlace(hit: Hit): void;
   /** sat down on a bench (its id) or stood up (null) */
   onSeat?(bench: string | null): void;
+  /** the museum cat was clicked */
+  onCat?(): void;
+  /** the plan's id: the cat's coat */
+  seed?: string;
 }
 export interface Scene3D {
   rebuild(): void; setMode(m: 'orbit' | 'walk'): void; select(id: string | null): void; arm(what: 'wall' | 'floor' | 'erase' | null): void;
@@ -728,6 +733,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     const now = performance.now(); const dt = Math.min(0.05, (now - last) / 1000); last = now;
     if (touring) tourStep(dt);
     if (strolling && strollers.size) strollStep(dt);
+    if (cat && cat.step(dt, camera.position)) dirty = true;
     if (mode === 'walk' && keys.size && !seat) {
       const v = 2.2 * dt * (keys.has('shift') ? 2 : 1);
       let fx = 0; let fz = 0;
@@ -766,7 +772,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     // a rebuild (a click selecting something) may come before the next frame: positions as they are now
     scene.updateMatrixWorld();
     ray.setFromCamera(ndc, camera);
-    const hits = ray.intersectObjects(world.children, true).filter((h) => h.object.userData?.kind && h.object.visible);
+    const hits = ray.intersectObjects(cat ? [...world.children, cat.group] : world.children, true).filter((h) => h.object.userData?.kind && h.object.visible);
     return { obj: hits[0] ?? null };
   }
   function hitOf(h: THREE.Intersection): Hit | null {
@@ -839,6 +845,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       if (hit && (armed === 'wall' ? hit.kind === 'wall' : true)) { o.onPlace(hit); return; }
       return;
     }
+    if (obj?.object.userData.kind === 'cat') { cat?.poke(); o.onCat?.(); return; }
     const id = obj && obj.object.userData.kind === 'item' ? (obj.object.userData.id as string) : null;
     o.onSelect(id);
   };
@@ -871,7 +878,11 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   const onWinBlur = () => keys.clear();
   window.addEventListener('blur', onWinBlur);
 
-  rebuild(); resize(); home(); tick();
+  rebuild(); resize(); home();
+  // the museum cat (cat.ts) — an easter egg, in the scene itself so that rebuilding the rooms leaves it where it is
+  const cat: MuseumCat | null = museumCat(P, o.seed ?? 'cat');
+  scene.add(cat.group);
+  tick();
   return {
     rebuild, mode: () => mode,
     setMode(m) { mode = m; rise = 0; if (seat) { seat = null; o.onSeat?.(null); } controls.enabled = m === 'orbit'; host.dataset.mode = m; keys.clear(); home(); dirty = true; if (m === 'walk') renderer.domElement.focus(); },

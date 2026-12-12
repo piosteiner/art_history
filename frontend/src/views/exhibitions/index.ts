@@ -279,6 +279,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
             else plan.items = plan.items.filter((x) => x.id !== what.id);
             sel = null; scene!.select(null); changed(true); scene!.rebuild(); drawPanel();
           },
+          seed: opts.title?.() ?? 'cat', onCat: () => { hint.textContent = 'Mrrp. — the museum cat'; },
           onSeat: (bench) => { hint.textContent = bench ? 'Sitting on the bench — look around by dragging; W A S D or Space to stand up.' : ''; },
           onPlace: (hit) => {
             if (!pending) return;
