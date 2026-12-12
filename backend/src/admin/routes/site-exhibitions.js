@@ -94,7 +94,7 @@ function readPlan(raw) {
     || (L.daylight !== undefined && !num(L.daylight, 0, 3)) || (L.hour !== undefined && !num(L.hour, 0, 24)) || (L.spots !== undefined && !num(L.spots, 0, 3)))) return bad;
   if (!color(p.floorColor) || !color(p.ceilingColor)) return bad;
   // the least space between works, the visitors' route (room ids in order), what the windows look out on
-  if ((p.gap !== undefined && !num(p.gap, 0, 5)) || !flag(p.showRoute) || !oneOf(OUTSIDE, p.outside)
+  if ((p.gap !== undefined && !num(p.gap, 0, 5)) || (p.passage !== undefined && !num(p.passage, 0.5, 10)) || (p.narrow !== undefined && !num(p.narrow, 0, 50)) || !flag(p.showRoute) || !oneOf(OUTSIDE, p.outside)
     || (p.route !== undefined && (!Array.isArray(p.route) || p.route.length > 200 || !p.route.every(id)))) return bad;
   for (const r of rooms) if (!r || !id(r.id) || !text(r.name, 120) || !num(r.x, -1000, 1000) || !num(r.y, -1000, 1000) || (r.h !== undefined && !num(r.h, 1.5, 30))) return bad;
   let works = 0;

@@ -236,3 +236,32 @@ test('editing together: the live link brings others\' changes in and sends one\'
   // only what changed went out
   expect(sent.flatMap((m) => m.ops ?? []).every((o) => o.c === 'set')).toBe(true);
 });
+
+test('walls too close together for visitors: a corridor warned and shaded on the plan, a short passage not; the width set per plan', async ({ page }) => {
+  const W = (id: string, ax: number, ay: number, bx: number, by: number, free = false) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2, ...(free ? { free } : {}) });
+  const seed = {
+    v: 1, wallHeight: 5, openings: [], rooms: [], items: [],
+    walls: [W('n', 0, 0, 12, 0), W('e', 12, 0, 12, 8), W('s', 12, 8, 0, 8), W('w', 0, 8, 0, 0),
+      W('f', 3, 1.4, 9, 1.4, true),      // 1.20 m from the north wall over 6 m: a corridor
+      W('g', 3, 6.8, 4.5, 6.8, true)],   // 1.00 m from the south wall, but only 1.5 m long: a passage
+  };
+  const { saves } = await account(page, seed);
+  await page.goto('/exhibitions/1');
+  const checks = page.locator('.xp-panel .xp-issues');
+  await expect(checks.locator('li')).toHaveCount(1);
+  await expect(checks).toContainText('Walls 1 and 5: only 1.20 m apart over 6.00 m — the plan asks for 1.80 m between walls');
+  await expect(page.locator('.xp-plan-svg .xp-narrow')).toHaveCount(1);
+  await expect(page.locator('.xp-plan-svg .xp-wall.xp-warn')).toHaveCount(2);
+  // the finding opens the wall, which lists it too
+  await checks.getByRole('button', { name: /Walls 1 and 5/ }).click();
+  await expect(page.locator('.xp-panel h3').first()).toHaveText('Wall 1');
+  await expect(page.locator('.xp-panel .xp-issues')).toContainText('only 1.20 m apart');
+  // a plan for small groups: 1.2 m is enough
+  await page.keyboard.press('Escape');
+  await page.locator('.xp-plan-svg').click({ position: { x: 5, y: 5 } });
+  const passage = page.locator('.xp-panel input[data-num="passage"]');
+  await passage.fill('1.2'); await passage.press('Enter');
+  await expect(page.locator('.xp-plan-svg .xp-narrow')).toHaveCount(0);
+  await expect(page.locator('.xp-panel')).toContainText('Nothing to point out');
+  await expect.poll(() => (saves.at(-1) as { passage?: number } | undefined)?.passage).toBe(1.2);
+});

@@ -4,6 +4,14 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Exhibition planner: walls too close together for visitors (frontend, admin routes)
+- **What:** a check warns where two walls run along each other with less clear space than the plan's "Space between
+  walls" (default 1.8 m) for longer than "Narrower only for" (default 2 m — passages and doorways stay fine); the stretch
+  is shaded red on the floor plan, both walls outlined. `narrows()` in `frontend/src/views/exhibitions/plan.ts`; plan
+  fields `passage`/`narrow` accepted by `readPlan()` and the live socket.
+- **Why:** owner 2026-12-12 ("for a longer distance the space between walls should not go under a specified number").
+- **Revert:** previous files; the two fields are optional.
+
 ### Exhibition planner, round 2: real sizes, frames, light levels, checks, route, print-out, more objects, editing together (migration 271, nginx, frontend)
 - **What:** rooms start 5 m high, each room can have its own ceiling height. Works in vitrines are laid out at their real
   size (flat things lie, "Make it fit"); frames per work (none/black/gold/wood/white/silver, width, passe-partout —

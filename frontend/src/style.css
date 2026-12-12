@@ -2105,6 +2105,7 @@ g.xp-floor-visitor { cursor: grab; } g.xp-floor-visitor circle { stroke: var(--s
 g.xp-floor-visitor line { stroke: var(--text); stroke-width: 1.5; }
 g.xp-floor-visitor.xp-sel-item circle { stroke: var(--accent); stroke-width: 3; }
 .xp-warn { stroke: #d0342c !important; }
+.xp-narrow { fill: rgba(208, 52, 44, 0.18); stroke: #d0342c; stroke-width: 1; stroke-dasharray: 4 3; pointer-events: none; }
 rect.xp-floor.xp-warn, line.xp-floor-barrier.xp-warn { stroke-width: 3; }
 .xp-route { fill: none; stroke: #b0472b; stroke-width: 2; stroke-dasharray: 7 5; pointer-events: none; }
 .xp-arrow { fill: #b0472b; }

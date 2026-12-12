@@ -18,7 +18,7 @@ import type { Artwork, EntityType, TextHit } from '../../types';
 import { loggedOutPage } from '../account';
 import { FLOOR_TOOLS, mountPlanEditor, newFloorItem, type PlanEditor, type Selection, type Tool } from './plan-editor';
 import {
-  besides, CENTRE_HEIGHT, CEILING_COLOR, checks, defaultFrame, EMPTY, FLOOR_COLOR, FRAME_NAME, frameOf, GAP, isWallItem, labelText, layoutVitrine, len,
+  besides, CENTRE_HEIGHT, CEILING_COLOR, checks, defaultFrame, EMPTY, NARROW, PASSAGE, FLOOR_COLOR, FRAME_NAME, frameOf, GAP, isWallItem, labelText, layoutVitrine, len,
   LIGHT, LUX, luxOf, metaOf, outerOf, preset, routePath, routeRooms, scatterVisitors, SENS_NAME, sensOf, sensOfItem, sizeOf, snap, standsFree,
   sunHours, uid, VISITOR_COLORS, WALL_COLOR, wallHeight, worksOf,
   type EntryMeta, type FrameStyle, type Issue, type Item, type Outside, type Plan, type PlanEntry, type Sensitivity, type WallItem,
@@ -186,7 +186,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
 
   // the checks: worked out after every finished step; their items outlined red in both views
   let issues: Issue[] = checks(plan);
-  const warned = () => new Set(issues.map((x) => x.id));
+  const warned = () => new Set(issues.flatMap((x) => (x.also ? [x.id, x.also] : [x.id])));
   const recheck = () => { issues = checks(plan); scene?.warn(warned()); };
 
   // undo: snapshots of the plan at each finished step
@@ -218,7 +218,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   const redo = () => { patchHistory(); const s = future.pop(); if (s !== undefined) { past.push(committed); restore(s); } };
 
   const ed: PlanEditor = mountPlanEditor(planHost, {
-    plan: () => plan, readOnly: ro, onChange: changed, warned,
+    plan: () => plan, readOnly: ro, onChange: changed, warned, areas: () => issues.flatMap((x) => (x.area ? [x.area] : [])),
     onSelect: (s) => { sel = s; drawPanel(); },
     askName: (cur) => askText('Name of the room', { placeholder: cur, ok: 'Add' }).then((v) => (v === null ? null : v.trim() || cur)),
   });
@@ -457,7 +457,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     const room = sel?.kind === 'room' ? plan.rooms.find((x) => x.id === sel!.id) : undefined;
     const del = ro ? '' : html`<p><button type="button" class="link-button danger xp-del">Delete</button></p>`;
     if (wall) {
-      const mine = issues.filter((x) => plan.items.some((it) => it.id === x.id && isWallItem(it) && it.wall === wall.id));
+      const mine = issues.filter((x) => x.id === wall.id || x.also === wall.id || plan.items.some((it) => it.id === x.id && isWallItem(it) && it.wall === wall.id));
       body = html`<h3>${wall.free ? 'Free-standing wall' : 'Wall'} ${plan.walls.indexOf(wall) + 1}</h3>
         <p class="muted small">${(Math.round(len(wall) * 100) / 100).toFixed(2)} m long — drag its ends in the floor plan.</p>
         ${num('Thickness', 't', wall.t, 0.01)}${num('Height', 'h', wall.h, 0.1, 'm', 0, `${wallHeight(plan, { ...wall, h: undefined }).toFixed(2)} (rooms)`)}
@@ -483,6 +483,9 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       body = html`<h3>Rooms</h3>
         ${num('Room height', 'wallHeight', plan.wallHeight, 0.1)}
         ${num('Space between works', 'gap', plan.gap ?? GAP, 0.05)}
+        ${num('Space between walls', 'passage', plan.passage ?? PASSAGE, 0.1)}
+        ${num('Narrower only for', 'narrow', plan.narrow ?? NARROW, 0.1)}
+        <p class="muted small">Where two walls run along each other closer than the space between walls for longer than that — a corridor, a free wall too near another —, the checks warn. 1.8 m lets a wheelchair and a group pass; a passage or doorway may be narrower.</p>
         ${colour('Floor', 'floorColor', plan.floorColor ?? FLOOR_COLOR)}${colour('Ceiling', 'ceilingColor', plan.ceilingColor ?? CEILING_COLOR)}
         ${select('Outside the windows', 'outside', plan.outside ?? 'park', OUTSIDE)}
         <h3>Light</h3>
@@ -566,6 +569,8 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   }
   function wirePanel(item: Item | undefined, wall: Plan['walls'][number] | undefined, op: Plan['openings'][number] | undefined, room: Plan['rooms'][number] | undefined) {
     panel.querySelectorAll<HTMLButtonElement>('[data-goto]').forEach((b) => b.addEventListener('click', () => {
+      const w = plan.walls.find((x) => x.id === b.dataset.goto);
+      if (w) { sel = { kind: 'wall', id: w.id }; ed.select(sel); drawPanel(); return; }
       const it = plan.items.find((x) => x.id === b.dataset.goto); if (!it) return;
       sel = { kind: 'item', id: it.id }; ed.select(sel); scene?.select(it.id); drawPanel();
     }));

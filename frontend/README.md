@@ -360,6 +360,8 @@ the list keeps the slugs `/v1/relations/<plural>` lets through, the text search 
   (`scatterVisitors()`); `scene.outside()` = sky by the hour + park/city/courtyard. Editing together: `live.ts`
   (snapshot diff → `{c, id, v}` changes, `openLive()` with reconnect), `/exhibitions/join/<code>`; tests 3 and 4 in
   `tests/exhibitions.spec.ts` (checks and print-out; the live link through `page.routeWebSocket`).
+- Walls too close: `narrows()` samples each wall every 5 cm along its normal to the walls within 30° of it; clear width
+  between the faces under `passage` (1.8 m) for longer than `narrow` (2 m) = a finding with its floor `area` (shaded `.xp-narrow`).
 
 ## A selection into a study set or onto the start map (265, 2026-12-09)
 - A list narrowed by a search or a filter shows a bar above it: "These 41:" · **Show on the start map →** (the

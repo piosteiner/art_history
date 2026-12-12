@@ -50,6 +50,9 @@ export interface Plan {
   v: 1; wallHeight: number; light?: Light; floorColor?: string; ceilingColor?: string;
   /** the least space between two works on a wall (m) */
   gap?: number;
+  /** the least clear width between two walls for visitors (m), and how long a stretch may be narrower — a passage
+   *  between two rooms, the end of a free wall (m) */
+  passage?: number; narrow?: number;
   /** the rooms in the visitors' order (room ids; rooms not in it follow in the plan's order) */
   route?: string[]; showRoute?: boolean;
   /** what the windows look out on */
@@ -64,6 +67,10 @@ export const WALL_COLOR = '#f4f2ee';
 export const FLOOR_COLOR = '#9a8f80';
 export const CEILING_COLOR = '#fbfbfa';
 export const GAP = 0.6;
+/** the least clear width between walls: 1.8 m lets two wheelchairs or a wheelchair and a group pass (SIA 500 asks
+ *  1.2 m for a corridor, 1.8 m where wheelchairs pass); narrower is fine for up to 2 m — a passage, a doorway */
+export const PASSAGE = 1.8;
+export const NARROW = 2;
 /** museum practice: a picture's centre at about 1.55 m */
 export const CENTRE_HEIGHT = 1.55;
 export const OPENING_SIZE: Record<Opening['kind'], { w: number; h: number; sill?: number }> = {
@@ -394,10 +401,52 @@ export function sunHours(p: Plan, it: Item): string[] {
 }
 
 // ---- checks ---------------------------------------------------------------------------------------------------
-export interface Issue { id: string; text: string }
+/** a finding: about an item or a wall (`id`), and where on the plan when it is a stretch of floor (`area`) */
+export interface Issue { id: string; text: string; area?: Pt[]; also?: string }
 export const KIND_NAME: Record<Item['kind'], string> = { work: 'Work', text: 'Room text', label: 'Label', plinth: 'Plinth', vitrine: 'Vitrine', bench: 'Bench', barrier: 'Barrier', skylight: 'Skylight', visitor: 'Visitor' };
 const nameOf = (it: Item) => it.entry?.title ?? (it.kind === 'text' || it.kind === 'label' ? it.title : undefined) ?? KIND_NAME[it.kind];
 const cm = (m: number) => (m >= 1 ? `${(Math.round(m * 100) / 100).toFixed(2)} m` : `${Math.round(m * 100)} cm`);
+export interface Narrow { a: Wall; b: Wall; width: number; length: number; area: Pt[] }
+/** Where two walls run along each other with less clear space between them than the plan's passage width, for longer
+ *  than its allowed narrow stretch (a passage, a doorway). Clear = between the walls' faces; walls at more than 30° to
+ *  each other don't count (a corner, a free wall's end pointing at a wall), nor stretches with another wall between. */
+export function narrows(p: Plan): Narrow[] {
+  const min = p.passage ?? PASSAGE; const allowed = p.narrow ?? NARROW; const step = 0.05;
+  const out: Narrow[] = [];
+  for (let i = 0; i < p.walls.length; i++) {
+    const A = p.walls[i]; const fa = frame(A); if (fa.l < 0.05) continue;
+    for (let j = i + 1; j < p.walls.length; j++) {
+      const B = p.walls[j]; const fb = frame(B); if (fb.l < 0.05) continue;
+      if (Math.abs(fa.ux * fb.ux + fa.uy * fb.uy) < Math.cos(Math.PI / 6)) continue;
+      const den = fa.nx * fb.nx + fa.ny * fb.ny; if (Math.abs(den) < 1e-6) continue;
+      const others = p.walls.filter((w) => w !== A && w !== B);
+      let run: { q: Pt; h: Pt; c: number }[] = [];
+      const close = () => {
+        if (run.length) {
+          const length = (run.length - 1) * step + step;
+          if (length > allowed + 1e-6) {
+            const f = run[0]; const l = run[run.length - 1];
+            out.push({ a: A, b: B, width: Math.min(...run.map((r) => r.c)), length, area: [f.q, l.q, l.h, f.h] });
+          }
+        }
+        run = [];
+      };
+      for (let u = step / 2; u < fa.l; u += step) {
+        const q = along(A, u);
+        // along A's normal to B's line: where it meets B, and the clear width between the faces there
+        const s = ((B.a.x - q.x) * fb.nx + (B.a.y - q.y) * fb.ny) / den;
+        const h = { x: q.x + fa.nx * s, y: q.y + fa.ny * s };
+        const v = (h.x - B.a.x) * fb.ux + (h.y - B.a.y) * fb.uy;
+        const c = Math.abs((q.x - B.a.x) * fb.nx + (q.y - B.a.y) * fb.ny) - (A.t + B.t) / 2;
+        const inside = v >= 0 && v <= fb.l && c > 0.01 && c < min - 1e-6 && !others.some((w) => crosses(q, h, w.a, w.b));
+        if (inside) run.push({ q, h, c }); else close();
+      }
+      close();
+    }
+  }
+  return out;
+}
+
 /** What a curator would check: works too close together or overlapping, past a wall's end, over a door or a window,
  *  above the wall; more light than a work should get, direct sun; objects in each other or in a wall; a vitrine too
  *  small for its contents, a work wider than its plinth. */
@@ -459,6 +508,11 @@ export function checks(p: Plan): Issue[] {
       const hours = sunHours(p, it);
       if (hours.length) say(it, `direct sunlight ${hours.join(', ')} — far more than any work should get; move it or plan blinds`);
     }
+  }
+  const wn = (w: Wall) => p.walls.indexOf(w) + 1;
+  for (const n of narrows(p)) {
+    out.push({ id: n.a.id, also: n.b.id, area: n.area,
+      text: `Walls ${wn(n.a)} and ${wn(n.b)}: only ${cm(n.width)} apart over ${cm(n.length)} — the plan asks for ${cm(p.passage ?? PASSAGE)} between walls (narrower only for up to ${cm(p.narrow ?? NARROW)}, a passage)` });
   }
   return out;
 }

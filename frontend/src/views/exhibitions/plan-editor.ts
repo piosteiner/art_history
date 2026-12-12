@@ -31,6 +31,8 @@ export interface PlanEditorOptions {
   askName(current: string): Promise<string | null>;
   /** items with a finding (outlined red) */
   warned?(): Set<string>;
+  /** stretches of floor with a finding (walls too close together), shaded */
+  areas?(): Pt[][];
 }
 export interface PlanEditor { setTool(t: Tool): void; select(sel: Selection): void; redraw(): void; fit(): void; destroy(): void; tool(): Tool }
 
@@ -85,10 +87,12 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
       for (let x = x0; x <= x1; x++) out.push(`<line class="xp-grid${x % 5 === 0 ? ' xp-grid5' : ''}" x1="${X(x)}" y1="0" x2="${X(x)}" y2="${H}"/>`);
       for (let y = y0; y <= y1; y++) out.push(`<line class="xp-grid${y % 5 === 0 ? ' xp-grid5' : ''}" x1="0" y1="${Y(y)}" x2="${W}" y2="${Y(y)}"/>`);
     }
+    // where walls stand too close together: the floor between them shaded
+    for (const ar of o.areas?.() ?? []) out.push(`<polygon class="xp-narrow" points="${ar.map((q) => `${X(q.x)},${Y(q.y)}`).join(' ')}"/>`);
     // walls, with their openings cut out and drawn
     for (const w of p.walls) {
       const s = sel?.kind === 'wall' && sel.id === w.id;
-      out.push(`<line class="xp-wall${w.free ? ' xp-free' : ''}${s ? ' xp-sel' : ''}" data-wall="${w.id}" x1="${X(w.a.x)}" y1="${Y(w.a.y)}" x2="${X(w.b.x)}" y2="${Y(w.b.y)}" stroke-width="${Math.max(2, w.t * scale)}"/>`);
+      out.push(`<line class="xp-wall${w.free ? ' xp-free' : ''}${s ? ' xp-sel' : ''}${o.warned?.().has(w.id) ? ' xp-warn' : ''}" data-wall="${w.id}" x1="${X(w.a.x)}" y1="${Y(w.a.y)}" x2="${X(w.b.x)}" y2="${Y(w.b.y)}" stroke-width="${Math.max(2, w.t * scale)}"/>`);
       const f = frame(w);
       // its length, outside (side −1)
       const mid = along(w, f.l / 2, -1, w.t / 2 + 14 / scale);
