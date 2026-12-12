@@ -10,7 +10,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import {
-  along, bounds, ceilings, CEILING_COLOR, corners, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
+  along, bounce, bounds, ceilings, CEILING_COLOR, corners, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
   LIGHT, LUX_K, outerOf, roomAt, roomHeight, routePath, snap, spotLux, sunDir, WALL_COLOR, wallEnds, wallHeight,
   type FloorItem, type Item, type Plan, type Pt, type Wall, type WallItem,
 } from './plan';
@@ -221,7 +221,19 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     }
     // the light: soft overall light, a lamp per room, the sun
     const warm = kelvinColor(L.kelvin);
-    world.add(new THREE.HemisphereLight(warm, new THREE.Color(p.floorColor ?? FLOOR_COLOR), 0.55 * L.ambient));
+    // from below: the floor and the walls around (a ceiling sees mostly walls) — the floor's colour alone left ceilings dark
+    const below = new THREE.Color(p.floorColor ?? FLOOR_COLOR).multiplyScalar(0.35).add(new THREE.Color(WALL_COLOR).multiplyScalar(0.65));
+    world.add(new THREE.HemisphereLight(warm, below.multiply(warm), 0.55 * L.ambient));
+    // light bounced between the surfaces (plan.ts bounce()): a ceiling gets what floor and walls send up, a floor what
+    // ceiling and walls send down — in their colours, so no surface away from a lamp goes black
+    const bo = bounce(p);
+    if (bo.e > 0) {
+      // what a ceiling or a floor sees is mostly walls (two thirds in rooms as high as these)
+      const mean = (a: THREE.Color, b: THREE.Color, rho: number) => a.clone().multiplyScalar(0.35).add(b.clone().multiplyScalar(0.65)).multiplyScalar(1 / Math.max(0.05, rho)).multiply(warm);
+      const wallC = new THREE.Color(WALL_COLOR); const rho = (bo.floor + bo.wall + bo.ceiling) / 3;
+      world.add(new THREE.HemisphereLight(mean(new THREE.Color(p.ceilingColor ?? CEILING_COLOR), wallC, rho),
+        mean(new THREE.Color(p.floorColor ?? FLOOR_COLOR), wallC, rho), bo.e));
+    }
     for (const l of lamps(p)) {
       const lamp = new THREE.PointLight(warm, l.i, 0, LAMP_DECAY);
       lamp.position.set(l.x, l.z, l.y);

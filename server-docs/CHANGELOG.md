@@ -4,6 +4,16 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Exhibition planner: light bounces between the surfaces (frontend)
+- **What:** `bounce()` in `views/exhibitions/plan.ts` estimates the light reflected between floor, walls and ceiling
+  (split-flux: E = Φ·ρ̄ / (A·(1 − ρ̄)) from the lamps' flux, the surfaces' area and their colours' reflectance, scaled by
+  `BOUNCE`); `scene.ts` adds it as a soft light coloured by what each surface faces (ceilings and floors see mostly
+  walls), and the soft overall light's colour from below is floor and walls instead of the floor alone. The lux checks
+  count the bounced light; the lamps went from 5 to 2.8 so a room gives about the same light as before, more evenly.
+- **Why:** owner (screenshot): ceilings went dark away from the lamp — "surfaces should also be light sources from
+  bouncing light".
+- **Revert:** `git revert` the commit.
+
 ### Exhibition planner: Space jumps while walking (frontend)
 - **What:** in 3D "Walk", Space jumps about half a metre (`JUMP`/`GRAVITY` in `views/exhibitions/scene.ts`, only from
   the floor, no repeat while held); during "Walk the route" Space still just ends the tour. Hints name it.

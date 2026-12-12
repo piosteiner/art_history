@@ -90,7 +90,7 @@ export const SENS_NAME: Record<Sensitivity, string> = {
 /** the 3D view's light units per lux (spotlights in candela, decay 2: E = I·cos θ / d²) */
 export const LUX_K = 0.04;
 /** a room's ceiling lamp: intensity per metre of room height and per unit of Brightness; its decay */
-export const LAMP = 5; export const LAMP_DECAY = 1.6;
+export const LAMP = 2.8; export const LAMP_DECAY = 1.6;   // 5 until the bounced light came in (2026-12-12): the same room light in all, shared out more evenly
 export const VISITOR_COLORS = ['#3c4a63', '#7a2e2a', '#2f4a3a', '#8a7a62', '#1f1d1b', '#c9a96e', '#5d7a64', '#4f6d8f', '#b05a3c', '#6b5b7b'];
 
 export const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
@@ -559,6 +559,30 @@ export function lamps(p: Plan): { x: number; y: number; z: number; i: number }[]
   const at = p.rooms.length ? p.rooms.slice(0, 12) : p.walls.length ? [{ ...(() => { const b = bounds(p); return { x: (b.x0 + b.x1) / 2, y: (b.y0 + b.y1) / 2 }; })(), id: '', name: '' } as Room] : [];
   return at.map((r) => { const h = roomHeight(p, p.rooms.includes(r) ? r : null); return { x: r.x, y: r.y, z: h - 0.3, i: LAMP * L.ambient * h }; });
 }
+/** a colour's share of light it sends back (linear luminance of an sRGB hex) */
+export function reflectance(hex: string): number {
+  const m = /^#?([0-9a-f]{6})$/i.exec(hex); if (!m) return 0.7;
+  const lin = (i: number) => { const c = parseInt(m[1].slice(i, i + 2), 16) / 255; return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4; };
+  return 0.2126 * lin(0) + 0.7152 * lin(2) + 0.0722 * lin(4);
+}
+/** light bounced off floor, walls and ceiling (owner 2026-12-12: surfaces light each other — no black corners):
+ *  the split-flux estimate of the indirect light, E = Φ · ρ̄ / (A · (1 − ρ̄)) — the lamps' flux Φ, the surfaces' area A
+ *  and their mean reflectance ρ̄ — evenly over every surface; `BOUNCE` scales it to the lamps' decay of 1.6. */
+export const BOUNCE = 0.35;
+export function bounce(p: Plan): { e: number; floor: number; wall: number; ceiling: number } {
+  const floor = reflectance(p.floorColor ?? FLOOR_COLOR); const ceiling = reflectance(p.ceilingColor ?? CEILING_COLOR);
+  const wall = reflectance(WALL_COLOR);
+  const flux = lamps(p).reduce((s, l) => s + 4 * Math.PI * l.i, 0);
+  if (!flux || !p.walls.length) return { e: 0, floor, wall, ceiling };
+  const b = bounds(p); const area = Math.max(1, (b.x1 - b.x0) * (b.y1 - b.y0));
+  const walls = p.walls.reduce((s, w) => {
+    const sides = w.free ? 2 : [1, -1].filter((k) => sideRoom(p, w, k as 1 | -1)).length || 1;
+    return s + len(w) * wallHeight(p, w) * sides;
+  }, 0);
+  const total = 2 * area + walls;
+  const rho = Math.min(0.9, (area * (floor + ceiling) + walls * wall) / total);
+  return { e: BOUNCE * flux * rho / (total * (1 - rho)), floor, wall, ceiling };
+}
 /** where an item is lit: its centre, the direction its face looks (null = up) */
 function litPoint(p: Plan, it: Item): { q: Pt; z: number; n: Pt | null; wall?: Wall } | null {
   if (isWallItem(it)) {
@@ -572,7 +596,7 @@ function litPoint(p: Plan, it: Item): { q: Pt; z: number; n: Pt | null; wall?: W
 export function luxOf(p: Plan, it: Item): { total: number; room: number; spot: number; limit: number } {
   const L = { ...LIGHT, ...p.light }; const limit = LUX[sensOfItem(it)];
   const lp = litPoint(p, it); if (!lp) return { total: 0, room: 0, spot: 0, limit };
-  let room = (0.55 * L.ambient * 0.6) / LUX_K;   // the soft overall light (half sky, half floor on an upright face)
+  let room = (0.55 * L.ambient * 0.6 + bounce(p).e) / LUX_K;   // the soft overall light (half sky, half floor on an upright face) and the bounced light
   for (const l of lamps(p)) {
     if (!clear(p, l, lp.q)) continue;
     const dx = l.x - lp.q.x; const dy = l.y - lp.q.y; const dz = l.z - lp.z; const d = Math.hypot(dx, dy, dz) || 1;
