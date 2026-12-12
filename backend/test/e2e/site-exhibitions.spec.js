@@ -1,7 +1,9 @@
 // Exhibition plans (270): an account's own floor plans with walls, windows, light and the works placed — made, saved
 // with a version (another window's save is refused), unsafe addresses and broken plans refused, shared by link or
 // publicly (looked at without a login, copied by another account), private again.
+const WebSocket = require('ws');
 const { test, expect, sql } = require('./helpers');
+const { PORT } = require('./env');
 
 const H = { Origin: 'https://arthistory.piogino.ch' };
 const call = async (user, method, path, form, status) => {
@@ -12,7 +14,7 @@ const call = async (user, method, path, form, status) => {
 const entry = (url = '/artworks/100001/x') => ({ ref: 'artworks/x', type: 'artwork', title: 'X', url, image: 'https://upload.wikimedia.org/x.jpg' });
 const wall = (id, a, b, extra = {}) => ({ id, a, b, t: 0.2, ...extra });
 const plan = (items = [], extra = {}) => JSON.stringify({
-  v: 1, wallHeight: 4,
+  v: 1, wallHeight: 5,
   walls: [wall('w1', { x: 0, y: 0 }, { x: 8, y: 0 }, { color: '#9c2f2a' }), wall('w2', { x: 8, y: 0 }, { x: 8, y: 6 })],
   openings: [{ id: 'o1', wall: 'w1', kind: 'window', at: 2, w: 1.4, h: 1.6, sill: 0.9 }],
   rooms: [{ id: 'r1', name: 'Room 1', x: 4, y: 3 }],
@@ -83,5 +85,109 @@ test('shared plans: by link without a login, listed when public, copied by anoth
   await call(userA, 'post', `/${x.id}/share`, { visibility: 'private' }, 200);
   expect((await request.get(`/site/shared/exhibitions/${link.share_code}`, { headers: H })).status()).toBe(404);
   await call(userB, 'post', `/${theirs.id}/delete`, {}, 204);
+  await call(userA, 'post', `/${x.id}/delete`, {}, 204);
+});
+
+test('the planner\'s further fields (271): frames, light, visitors, benches, skylights, rails, room heights, the route — and what is refused', async ({ userA }) => {
+  const { exhibition: x } = await call(userA, 'post', '', { title: 'Test exhibition fields' }, 201);
+  expect(x.plan.wallHeight).toBe(5);   // rooms start 5 m high
+  const full = plan([
+    { ...work('a'), frame: { style: 'gold', w: 0.06, mat: 0.08, matColor: '#f7f4ec' }, sens: 'high', lux: 50, entry: { ...entry(), meta: { artist: 'Hodler', lender: 'Kunstmuseum Bern' }, size: { w: 0.9, h: 0.7, d: 0.03 }, sens: 'high' } },
+    { id: 'b1', kind: 'bench', x: 4, y: 4, rot: 90, w: 1.8, d: 0.5, h: 0.45 },
+    { id: 'k1', kind: 'skylight', x: 4, y: 3, w: 2, d: 2, h: 0.3 },
+    { id: 'p1', kind: 'visitor', x: 3, y: 2, rot: 180, w: 0.48, d: 0.3, h: 1.72, color: '#3c4a63' },
+    { id: 'r1', kind: 'barrier', x: 5, y: 1, w: 2, d: 0.3, h: 0.9 },
+  ], { walls: [wall('w1', { x: 0, y: 0 }, { x: 8, y: 0 }, { rail: true }), wall('w2', { x: 8, y: 0 }, { x: 8, y: 6 })],
+    rooms: [{ id: 'r1', name: 'Room 1', x: 4, y: 3, h: 7 }], route: ['r1'], showRoute: true, outside: 'city', gap: 0.8 });
+  const saved = (await call(userA, 'post', `/${x.id}`, { plan: full, version: '1' }, 200)).exhibition;
+  expect(saved.work_count).toBe(1);
+  const read = (await call(userA, 'get', `/${x.id}`, null, 200)).exhibition.plan;
+  expect(read.items[0].frame.style).toBe('gold');
+  expect(read.rooms[0].h).toBe(7);
+  expect(read.outside).toBe('city');
+  for (const bad of [
+    plan([{ ...work('a'), frame: { style: 'plastic', w: 0.05 } }]),
+    plan([{ ...work('a'), sens: 'extreme' }]),
+    plan([{ ...work('a'), entry: { ...entry(), meta: { artist: 1 } } }]),
+    plan([{ id: 'z', kind: 'dragon', x: 1, y: 1, w: 1, d: 1, h: 1 }]),
+    plan([], { outside: 'moon' }),
+    plan([], { route: 'r1' }),
+    plan([], { rooms: [{ id: 'r1', name: 'Room', x: 1, y: 1, h: 900 }] }),
+  ]) await call(userA, 'post', `/${x.id}`, { plan: bad, version: '2' }, 422);
+  await call(userA, 'post', `/${x.id}/delete`, {}, 204);
+});
+
+const socket = async (user, query, origin = H.Origin) => {
+  const cookie = user ? (await user.context().cookies()).map((c) => `${c.name}=${c.value}`).join('; ') : '';
+  const ws = new WebSocket(`ws://127.0.0.1:${PORT}/site/exhibitions/live?${query}`, { headers: { Host: `admin.localhost:${PORT}`, Origin: origin, ...(cookie ? { Cookie: cookie } : {}) } });
+  const got = [];
+  ws.on('message', (d) => got.push(JSON.parse(String(d))));
+  const status = await new Promise((resolve) => {
+    ws.once('open', () => resolve(101));
+    ws.once('unexpected-response', (_req, res) => resolve(res.statusCode));
+    ws.once('error', () => resolve(0));
+  });
+  const next = (t) => expect.poll(() => got.find((m) => m.t === t && !m.seen), { timeout: 5000 }).toBeTruthy()
+    .then(() => { const m = got.find((x) => x.t === t && !x.seen); m.seen = true; return m; });
+  return { ws, status, next, send: (m) => ws.send(JSON.stringify(m)) };
+};
+
+test('editing together (271): invitation, editors, live changes element by element, viewers and strangers', async ({ userA, userB, request }) => {
+  const { exhibition: x } = await call(userA, 'post', '', { title: 'Test exhibition together' }, 201);
+  await call(userA, 'post', `/${x.id}`, { plan: plan([work('a')]), version: '1' }, 200);
+  await call(userB, 'get', `/${x.id}`, null, 404);
+  const { edit_code: code } = await call(userA, 'post', `/${x.id}/invite`, { on: '1' }, 200);
+  expect(code).toMatch(/^[A-Za-z0-9_-]{16}$/);
+  expect((await request.get(`/site/shared/exhibitions/join/${code}`, { headers: H })).status()).toBe(401);
+  const invite = await (await userB.request.get(`/site/shared/exhibitions/join/${code}`, { headers: H })).json();
+  expect(invite).toEqual({ exhibition: expect.objectContaining({ title: 'Test exhibition together', work_count: 1 }), role: null });
+  expect((await userB.request.post(`/site/shared/exhibitions/join/${code}`, { headers: H })).status()).toBe(200);
+  // B edits: lists it, opens and saves it; can't share, invite or delete
+  expect((await call(userB, 'get', '', null, 200)).editing.map((e) => e.id)).toContain(x.id);
+  expect((await call(userB, 'get', `/${x.id}`, null, 200)).exhibition).toEqual(expect.objectContaining({ role: 'editor', version: 2, edit_code: null }));
+  await call(userB, 'post', `/${x.id}`, { plan: plan([work('a'), vitrine]), version: '2' }, 200);
+  await call(userB, 'post', `/${x.id}/share`, { visibility: 'public' }, 404);
+  await call(userB, 'post', `/${x.id}/invite`, { on: '1' }, 404);
+  await call(userB, 'post', `/${x.id}/delete`, {}, 204);
+  expect(sql(`SELECT count(*) FROM account_exhibitions WHERE id = ${x.id}`)).toBe('1');
+  const bId = (await call(userA, 'get', `/${x.id}/editors`, null, 200)).editors[0].id;
+
+  // live: a wall moved by A reaches B; a work on a wall that isn't there is refused (A gets it back as it is)
+  const a = await socket(userA, `plan=${x.id}`);
+  const b = await socket(userB, `plan=${x.id}`);
+  expect([a.status, b.status]).toEqual([101, 101]);
+  expect((await b.next('init')).plan.items).toHaveLength(2);
+  await a.next('init');
+  const moved = wall('w2', { x: 8, y: 0 }, { x: 8, y: 9 });
+  a.send({ t: 'ops', seq: 1, ops: [{ c: 'walls', id: 'w2', v: moved }, { c: 'set', id: 'outside', v: 'court' }, { c: 'items', id: 'q', v: { ...work('q'), wall: 'nowhere' } }] });
+  const got = await b.next('ops');
+  expect(got.ops.map((o) => o.id).sort()).toEqual(['outside', 'w2']);
+  expect((await a.next('done')).refused).toEqual([{ c: 'items', id: 'q', v: null }]);
+  // a viewer by the share link watches; changes refused
+  const link = await call(userA, 'post', `/${x.id}/share`, { visibility: 'link' }, 200);
+  const v = await socket(null, `code=${link.share_code}`);
+  expect(v.status).toBe(101);
+  expect(await v.next('init')).toEqual(expect.objectContaining({ canEdit: false }));
+  v.send({ t: 'ops', seq: 1, ops: [{ c: 'set', id: 'gap', v: 1 }] });
+  expect(await v.next('error')).toBeTruthy();
+  // strangers
+  expect((await socket(null, `plan=${x.id}`)).status).toBe(401);
+  expect((await socket(userB, `plan=${x.id}`, 'https://evil.example')).status).toBe(403);
+  expect((await socket(null, 'code=AAAAAAAAAAAA')).status).toBe(404);
+  // saved by the server once everyone has gone, with a new version
+  [a, b, v].forEach((c) => c.ws.close());
+  await expect.poll(() => sql(`SELECT plan->>'outside' || ' ' || (plan->'walls'->1->'b'->>'y') FROM account_exhibitions WHERE id = ${x.id}`), { timeout: 8000 }).toBe('court 9');
+  expect(Number(sql(`SELECT version FROM account_exhibitions WHERE id = ${x.id}`))).toBeGreaterThan(3);
+
+  // removed: gone for B, B's socket refused; ending the link stops joining; leaving
+  await call(userA, 'post', `/${x.id}/editors/${bId}/remove`, {}, 204);
+  await call(userB, 'get', `/${x.id}`, null, 404);
+  expect([401, 403, 404]).toContain((await socket(userB, `plan=${x.id}`)).status);
+  await call(userA, 'post', `/${x.id}/invite`, { on: '0' }, 200);
+  expect((await userB.request.post(`/site/shared/exhibitions/join/${code}`, { headers: H })).status()).toBe(404);
+  const again = (await call(userA, 'post', `/${x.id}/invite`, { on: '1' }, 200)).edit_code;
+  await userB.request.post(`/site/shared/exhibitions/join/${again}`, { headers: H });
+  await call(userB, 'post', `/${x.id}/leave`, {}, 204);
+  await call(userB, 'get', `/${x.id}`, null, 404);
   await call(userA, 'post', `/${x.id}/delete`, {}, 204);
 });

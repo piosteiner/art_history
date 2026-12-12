@@ -1,13 +1,17 @@
 // The exhibition in 3D (three.js): the plan's walls raised with their doors, openings and windows cut out, each side in
-// its colour; works hung at their real size in a thin frame, room texts and labels as panels, plinths with their work,
-// vitrines under glass. Light: an overall light in the chosen warmth, daylight at an hour that falls in only through the
-// windows (walls and ceiling cast shadows), spotlights on the works that ask for one. Orbit around the rooms, or walk
-// through them at eye height (WASD / arrows, drag to look) without passing through walls. A click on a wall or the floor
-// places what is waiting to be placed; works on walls drag along their wall, plinths and vitrines across the floor.
+// its colour; works hung at their real size in their frame and mount (on wires from a picture rail where the wall has
+// one), room texts and labels as panels, plinths with their work, vitrines with their contents at real size, benches,
+// barriers, skylights, visitors. Light: an overall light in the chosen warmth, ceiling lamps per room, daylight at an hour
+// that falls in only through the windows and skylights (walls and ceilings cast shadows), spotlights giving each work its
+// lux (plan.ts luxOf / spotLux: E = I·cos θ / d²). Outside: a sky for the hour and a park, a city, a courtyard or sky
+// only. Orbit around the rooms, or walk through them at eye height (WASD / arrows, drag to look) without passing through
+// walls, or follow the visitors' route. A click on a wall or the floor places what is waiting to be placed; works on
+// walls drag along their wall, objects across the floor.
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import {
-  along, bounds, CEILING_COLOR, FLOOR_COLOR, frame, isWallItem, len, LIGHT, snap, WALL_COLOR, wallHeight,
+  along, bounds, ceilings, CEILING_COLOR, corners, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
+  LIGHT, LUX_K, outerOf, roomAt, roomHeight, routePath, snap, spotLux, sunDir, WALL_COLOR, wallHeight,
   type FloorItem, type Item, type Plan, type Pt, type Wall, type WallItem,
 } from './plan';
 
@@ -23,6 +27,10 @@ export interface SceneOptions {
 export interface Scene3D {
   rebuild(): void; setMode(m: 'orbit' | 'walk'): void; select(id: string | null): void; arm(what: 'wall' | 'floor' | null): void;
   mode(): 'orbit' | 'walk'; destroy(): void;
+  /** items with a finding: outlined red */
+  warn(ids: Set<string>): void;
+  /** walk the route (points of the plan; `stops` = indexes where it pauses and looks around), or stop */
+  tour(pts: Pt[] | null, stops?: number[], onEnd?: () => void): void;
 }
 
 const EYE = 1.6;
@@ -110,8 +118,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   host.appendChild(renderer.domElement);
   renderer.domElement.tabIndex = 0;
   const scene = new THREE.Scene();
-  scene.background = new THREE.Color('#d9dde3');
-  const camera = new THREE.PerspectiveCamera(55, 1, 0.05, 500);
+  const camera = new THREE.PerspectiveCamera(55, 1, 0.05, 1000);
   const controls = new OrbitControls(camera, renderer.domElement);
   controls.enableDamping = true; controls.maxPolarAngle = Math.PI * 0.495;
   let mode: 'orbit' | 'walk' = 'orbit';
@@ -123,26 +130,44 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   const P = () => o.plan();
 
   // ---- building the world -----------------------------------------------------------------------------------
+  let warned = new Set<string>();
   function rebuild() {
     scene.remove(world);
-    world.traverse((x) => { if (x instanceof THREE.Mesh) { x.geometry.dispose(); const ms = Array.isArray(x.material) ? x.material : [x.material]; ms.forEach((m) => { if (m.map && !(m.map instanceof THREE.CanvasTexture)) m.map = null; m.map?.dispose(); m.dispose(); }); } });
+    world.traverse((x) => {
+      if (x instanceof THREE.Mesh || x instanceof THREE.Line) {
+        x.geometry.dispose();
+        const ms = Array.isArray(x.material) ? x.material : [x.material];
+        ms.forEach((m) => { if (m.map && !(m.map instanceof THREE.CanvasTexture) && !m.userData.keep) m.map = null; if (!m.userData.keep) { m.map?.dispose(); m.dispose(); } });
+      }
+    });
     world = new THREE.Group(); scene.add(world); objects.clear();
     const p = P(); const L = { ...LIGHT, ...p.light };
     const b = bounds(p); const cx = (b.x0 + b.x1) / 2; const cz = (b.y0 + b.y1) / 2;
     const size = Math.max(b.x1 - b.x0, b.y1 - b.y0, 4);
-    // floor and ceiling (the ceiling seen from below only, but it casts shadows: daylight comes in through the windows)
-    const floor = new THREE.Mesh(new THREE.PlaneGeometry(size + 40, size + 40), new THREE.MeshStandardMaterial({ color: p.floorColor ?? FLOOR_COLOR, roughness: 0.85 }));
-    floor.rotation.x = -Math.PI / 2; floor.position.set(cx, 0, cz); floor.receiveShadow = true; floor.userData = { kind: 'floor' };
+    const sun = sunDir(L.hour); const day = L.daylight > 0 && sun.up > 0.02;
+    outside(p, L, sun, b);
+    // the floor inside (the ground around is the outside's)
+    const floor = new THREE.Mesh(new THREE.PlaneGeometry(b.x1 - b.x0 + (p.walls.length ? 0.6 : 30), b.y1 - b.y0 + (p.walls.length ? 0.6 : 30)),
+      new THREE.MeshStandardMaterial({ color: p.floorColor ?? FLOOR_COLOR, roughness: 0.85 }));
+    floor.rotation.x = -Math.PI / 2; floor.position.set(cx, 0.002, cz); floor.receiveShadow = true; floor.userData = { kind: 'floor' };
     world.add(floor);
-    if (p.walls.length) {
-      const ceil = new THREE.Mesh(new THREE.PlaneGeometry(b.x1 - b.x0 + 0.6, b.y1 - b.y0 + 0.6),
-        new THREE.MeshStandardMaterial({ color: p.ceilingColor ?? CEILING_COLOR, roughness: 0.95, side: THREE.FrontSide, shadowSide: THREE.DoubleSide }));
-      ceil.rotation.x = Math.PI / 2; ceil.position.set(cx, p.wallHeight, cz); ceil.castShadow = true; ceil.receiveShadow = true;
+    // ceilings, seen from below only; they cast shadows (daylight comes in through windows and skylights only)
+    const skylights = p.items.filter((x): x is FloorItem => x.kind === 'skylight');
+    const ceilMat = new THREE.MeshStandardMaterial({ color: p.ceilingColor ?? CEILING_COLOR, roughness: 0.95, side: THREE.FrontSide, shadowSide: THREE.DoubleSide });
+    for (const c of ceilings(p)) {
+      const sh = new THREE.Shape(); sh.moveTo(c.x0, c.y0); sh.lineTo(c.x1, c.y0); sh.lineTo(c.x1, c.y1); sh.lineTo(c.x0, c.y1); sh.lineTo(c.x0, c.y0);
+      for (const sk of skylights.filter((x) => x.x > c.x0 && x.x < c.x1 && x.y > c.y0 && x.y < c.y1)) {
+        const q = corners(sk); const hole = new THREE.Path(); hole.moveTo(q[0].x, q[0].y); q.slice(1).forEach((v) => hole.lineTo(v.x, v.y)); hole.lineTo(q[0].x, q[0].y);
+        sh.holes.push(hole);
+      }
+      const ceil = new THREE.Mesh(new THREE.ShapeGeometry(sh), ceilMat);
+      ceil.rotation.x = Math.PI / 2; ceil.position.y = c.h; ceil.castShadow = true; ceil.receiveShadow = true;
       world.add(ceil);
     }
-    // walls: each side its own face (and colour), the edges and reveals between them
+    // walls: each side its own face (and colour), the edges and reveals between them; a picture rail where asked
     const edge = new THREE.MeshStandardMaterial({ color: '#e8e6e1', roughness: 0.9 });
     const hidden = new THREE.MeshBasicMaterial({ visible: false });
+    const railMat = new THREE.MeshStandardMaterial({ color: '#c8c6c2', roughness: 0.4, metalness: 0.5 });
     for (const w of p.walls) {
       if (len(w) < 0.01) continue;
       const shape = wallShape(p, w);
@@ -152,13 +177,18 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         face.applyMatrix4(wallMatrix(w, (side * w.t) / 2));
         face.castShadow = true; face.receiveShadow = true; face.userData = { kind: 'wall', wall: w.id, side };
         world.add(face);
+        if (w.rail) {
+          const rail = new THREE.Mesh(new THREE.BoxGeometry(len(w), 0.025, 0.012), railMat);
+          rail.applyMatrix4(wallMatrix(w, side * (w.t / 2 + 0.006)).multiply(new THREE.Matrix4().makeTranslation(len(w) / 2, wallHeight(p, w) - 0.12, 0)));
+          world.add(rail);
+        }
       }
       const band = new THREE.Mesh(new THREE.ExtrudeGeometry(shape, { depth: w.t, bevelEnabled: false }), [hidden, edge]);
       band.applyMatrix4(wallMatrix(w, -w.t / 2));
       band.castShadow = true; band.receiveShadow = true;
       world.add(band);
     }
-    // windows: a pane of glass and a slim frame
+    // windows: a pane of glass and a sill
     const glass = new THREE.MeshPhysicalMaterial({ color: '#cfe3f0', transparent: true, opacity: 0.18, roughness: 0.05, metalness: 0, depthWrite: false });
     for (const op of p.openings.filter((x) => x.kind === 'window')) {
       const w = p.walls.find((x) => x.id === op.wall); if (!w) continue;
@@ -171,61 +201,182 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       sillMesh.applyMatrix4(wallMatrix(w, 0).multiply(new THREE.Matrix4().makeTranslation(op.at, sill - 0.015, 0)));
       world.add(sillMesh);
     }
-    // the light
+    // the light: soft overall light, a lamp per room, the sun
     const warm = kelvinColor(L.kelvin);
     world.add(new THREE.HemisphereLight(warm, new THREE.Color(p.floorColor ?? FLOOR_COLOR), 0.55 * L.ambient));
-    for (const r of p.rooms.slice(0, 12)) {
-      const lamp = new THREE.PointLight(warm, 6 * L.ambient * p.wallHeight, 0, 1.6);
-      lamp.position.set(r.x, p.wallHeight - 0.3, r.y);
+    for (const l of lamps(p)) {
+      const lamp = new THREE.PointLight(warm, l.i, 0, LAMP_DECAY);
+      lamp.position.set(l.x, l.z, l.y);
       world.add(lamp);
     }
-    if (!p.rooms.length && p.walls.length) { const lamp = new THREE.PointLight(warm, 6 * L.ambient * p.wallHeight, 0, 1.6); lamp.position.set(cx, p.wallHeight - 0.3, cz); world.add(lamp); }
-    // daylight at the hour: the sun rises in the east (right of the plan), stands in the south (below) at noon
-    const el = Math.sin(((L.hour - 6) / 12) * Math.PI);
-    if (L.daylight > 0 && el > 0.02) {
-      const az = ((L.hour - 12) / 12) * Math.PI;
-      const elev = el * (Math.PI / 3);
-      const sun = new THREE.DirectionalLight(new THREE.Color('#fff4e0').lerp(new THREE.Color('#ffb070'), 1 - el), 3.2 * L.daylight * (0.4 + 0.6 * el));
+    if (day) {
+      const sunLight = new THREE.DirectionalLight(new THREE.Color('#fff4e0').lerp(new THREE.Color('#ffb070'), 1 - Math.min(1, sun.el * 1.6)), 3.2 * L.daylight * (0.4 + 0.6 * sun.el));
       const dist = size * 1.5 + 10;
-      sun.position.set(cx - Math.sin(az) * Math.cos(elev) * dist, Math.sin(elev) * dist, cz + Math.cos(az) * Math.cos(elev) * dist);
-      sun.target.position.set(cx, 0, cz);
-      sun.castShadow = true;
+      sunLight.position.set(cx + sun.x * dist, sun.up * dist, cz + sun.y * dist);
+      sunLight.target.position.set(cx, 0, cz);
+      sunLight.castShadow = true;
       const half = size / 2 + 4;
-      Object.assign(sun.shadow.camera, { left: -half, right: half, top: half, bottom: -half, near: 0.5, far: dist * 2 });
-      sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0005; sun.shadow.normalBias = 0.02;
-      world.add(sun, sun.target);
-      scene.background = new THREE.Color('#cfdcea');
-    } else scene.background = new THREE.Color(L.daylight > 0 ? '#1d2433' : '#d9dde3');
+      Object.assign(sunLight.shadow.camera, { left: -half, right: half, top: half, bottom: -half, near: 0.5, far: dist * 2 });
+      sunLight.shadow.mapSize.set(2048, 2048); sunLight.shadow.bias = -0.0005; sunLight.shadow.normalBias = 0.02;
+      world.add(sunLight, sunLight.target);
+      // the sky's own light down through each skylight
+      for (const sk of skylights.slice(0, 8)) {
+        const h = roomHeight(p, roomAt(p, sk));
+        const s = new THREE.SpotLight(new THREE.Color('#e8f0ff'), 70 * L.daylight * (0.3 + 0.7 * sun.el) * Math.min(3, sk.w * sk.d) / 2, 0, Math.PI / 3.2, 0.9, 2);
+        s.position.set(sk.x, h + 1, sk.y); s.target.position.set(sk.x, 0, sk.y);
+        world.add(s, s.target);
+      }
+    }
     // what is placed
     let spots = 0;
     for (const it of p.items) {
-      const obj = isWallItem(it) ? wallObject(p, it) : floorObject(it);
+      const obj = isWallItem(it) ? wallObject(p, it) : floorObject(p, it);
       if (!obj) continue;
       objects.set(it.id, obj); world.add(obj);
-      if (it.spot && L.spots > 0 && spots < 24) { world.add(...spotOn(p, it, warm, L.spots)); spots++; }
+      if (it.spot && L.spots > 0 && spots < 24) { world.add(...spotOn(p, it, warm)); spots++; }
+    }
+    // the visitors' route on the floor
+    routeLine = p.showRoute ? routePath(p) : null;
+    if (routeLine && routeLine.length > 1) {
+      const geo = new THREE.BufferGeometry().setFromPoints(routeLine.map((q) => new THREE.Vector3(q.x, 0.03, q.y)));
+      const line = new THREE.Line(geo, new THREE.LineDashedMaterial({ color: '#b0472b', dashSize: 0.35, gapSize: 0.2 }));
+      line.computeLineDistances(); world.add(line);
     }
     dirty = true;
   }
+  let routeLine: Pt[] | null = null;
 
-  const frameMat = new THREE.MeshStandardMaterial({ color: '#2b2622', roughness: 0.6 });
-  const greyMat = new THREE.MeshStandardMaterial({ color: '#b9b4ad', roughness: 0.9 });
+  // ---- outside: the sky at the hour, and what the windows look out on --------------------------------------------
+  const sky = new THREE.Mesh(new THREE.SphereGeometry(450, 32, 16), new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.BackSide, depthWrite: false, fog: false }));
+  sky.renderOrder = -1; scene.add(sky);
+  let outsideKey = '';
+  let outsideGroup = new THREE.Group(); scene.add(outsideGroup);
+  function outside(p: Plan, L: Required<NonNullable<Plan['light']>>, sun: ReturnType<typeof sunDir>, b: ReturnType<typeof bounds>) {
+    // sky colours: night, dusk, day — a neutral grey when daylight is off
+    const C = (h: string) => new THREE.Color(h);
+    let top: THREE.Color; let horizon: THREE.Color;
+    if (L.daylight <= 0) { top = C('#c9ced6'); horizon = C('#e3e6ea'); }
+    else if (sun.el <= 0) { const t = Math.min(1, -sun.el * 4); top = C('#2a3550').lerp(C('#0b1020'), t); horizon = C('#d98c5f').lerp(C('#26304a'), t); }
+    else if (sun.el < 0.3) { const t = sun.el / 0.3; top = C('#4a6fa5').lerp(C('#5b93d1'), t); horizon = C('#f4b183').lerp(C('#dfeaf2'), t); }
+    else { top = C('#5b93d1'); horizon = C('#dfeaf2'); }
+    const kind = p.outside ?? 'park';
+    const ground = kind === 'park' ? C('#6d8f4e') : kind === 'city' ? C('#77797c') : kind === 'court' ? C('#c2b59d') : horizon.clone();
+    const pos = sky.geometry.attributes.position; const cols = new Float32Array(pos.count * 3);
+    for (let i = 0; i < pos.count; i++) {
+      const y = pos.getY(i) / 450; const c = y >= 0 ? horizon.clone().lerp(top, Math.pow(y, 0.55)) : horizon.clone().lerp(ground.clone().multiplyScalar(0.8), Math.min(1, -y * 6));
+      cols.set([c.r, c.g, c.b], i * 3);
+    }
+    sky.geometry.setAttribute('color', new THREE.BufferAttribute(cols, 3));
+    scene.background = horizon;
+    // the ground and what stands on it: rebuilt only when the plan's outline or the kind changes
+    const key = `${kind}|${b.x0.toFixed(1)},${b.y0.toFixed(1)},${b.x1.toFixed(1)},${b.y1.toFixed(1)}|${p.walls.length ? 1 : 0}`;
+    const groundMat = outsideGroup.userData.ground as THREE.MeshStandardMaterial | undefined;
+    if (key === outsideKey) { groundMat?.color.copy(ground); return; }
+    outsideKey = key;
+    scene.remove(outsideGroup);
+    outsideGroup.traverse((x) => { if (x instanceof THREE.Mesh) { x.geometry.dispose(); (Array.isArray(x.material) ? x.material : [x.material]).forEach((m) => { m.map?.dispose(); m.dispose(); }); } });
+    outsideGroup = new THREE.Group(); scene.add(outsideGroup);
+    const cx = (b.x0 + b.x1) / 2; const cz = (b.y0 + b.y1) / 2; const R0 = Math.hypot(b.x1 - b.x0, b.y1 - b.y0) / 2 + 1;
+    const gm = new THREE.MeshStandardMaterial({ color: ground, roughness: 1 });
+    const g = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), gm);
+    g.rotation.x = -Math.PI / 2; g.position.set(cx, -0.01, cz); g.receiveShadow = true; g.userData = { kind: 'floor' };
+    outsideGroup.add(g); outsideGroup.userData.ground = gm;
+    if (kind === 'sky') { g.visible = false; return; }
+    let seed = Math.round(b.x0 * 13 + b.y1 * 7 + 101);
+    const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+    const ring = (r0: number, r1: number) => { const a = rnd() * Math.PI * 2; const r = r0 + rnd() * (r1 - r0); return { x: cx + Math.cos(a) * r, z: cz + Math.sin(a) * r }; };
+    if (kind === 'park') {
+      const trunk = new THREE.MeshStandardMaterial({ color: '#5a4030', roughness: 1 });
+      const greens = ['#4c6e36', '#5f8040', '#3f5e2e', '#6f8c47'].map((c) => new THREE.MeshStandardMaterial({ color: c, roughness: 1, flatShading: true }));
+      const tg = new THREE.CylinderGeometry(0.14, 0.22, 2.6, 7);
+      for (let i = 0; i < 60; i++) {
+        const q = ring(R0 + 4, R0 + 55); const s = 0.8 + rnd() * 0.9;
+        const t = new THREE.Mesh(tg, trunk); t.position.set(q.x, 1.3 * s, q.z); t.scale.setScalar(s);
+        const crown = new THREE.Mesh(new THREE.IcosahedronGeometry(1.6 + rnd() * 1.2, 1), greens[i % greens.length]);
+        crown.position.set(q.x, 2.6 * s + 1.4, q.z); crown.scale.set(s, s * (0.9 + rnd() * 0.5), s); crown.castShadow = true;
+        outsideGroup.add(t, crown);
+      }
+      // a path around the building
+      const path = new THREE.Mesh(new THREE.RingGeometry(R0 + 1.2, R0 + 3, 48), new THREE.MeshStandardMaterial({ color: '#b9ab95', roughness: 1 }));
+      path.rotation.x = -Math.PI / 2; path.position.set(cx, -0.005, cz); outsideGroup.add(path);
+    } else {
+      // façades with rows of windows (one picture, repeated)
+      const c = document.createElement('canvas'); c.width = 64; c.height = 64;
+      const x = c.getContext('2d')!; x.fillStyle = '#ffffff'; x.fillRect(0, 0, 64, 64); x.fillStyle = '#56606b'; x.fillRect(18, 14, 28, 34);
+      const facade = (w: number, h: number, color: string) => {
+        const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(Math.max(1, Math.round(w / 3.5)), Math.max(1, Math.round(h / 3.4))); t.colorSpace = THREE.SRGBColorSpace;
+        return new THREE.MeshStandardMaterial({ map: t, color, roughness: 0.9 });
+      };
+      const tones = ['#d8d1c4', '#c9c2b5', '#b7a48c', '#a9a39a', '#e0d6c2', '#9c968e'];
+      if (kind === 'city') {
+        for (let i = 0; i < 40; i++) {
+          const q = ring(R0 + 14, R0 + 90); const w = 8 + rnd() * 14; const d = 8 + rnd() * 14; const h = 9 + rnd() * 36;
+          const mat = facade(w, h, tones[i % tones.length]); const roof = new THREE.MeshStandardMaterial({ color: '#6c6a66', roughness: 1 });
+          const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), [mat, mat, roof, roof, mat, mat]);
+          m.position.set(q.x, h / 2, q.z); m.rotation.y = rnd() * 0.4 - 0.2; outsideGroup.add(m);
+        }
+      } else {
+        // a courtyard: four wings 9 m out, 14 m high
+        const pad = 9; const H = 14; const x0 = b.x0 - pad; const x1 = b.x1 + pad; const z0 = b.y0 - pad; const z1 = b.y1 + pad;
+        const wings: [number, number, number, number][] = [[(x0 + x1) / 2, z0 - 5, x1 - x0 + 20, 10], [(x0 + x1) / 2, z1 + 5, x1 - x0 + 20, 10], [x0 - 5, (z0 + z1) / 2, 10, z1 - z0], [x1 + 5, (z0 + z1) / 2, 10, z1 - z0]];
+        for (const [wx, wz, w, d] of wings) {
+          const mat = facade(Math.max(w, d), H, '#e0d4bb'); const roof = new THREE.MeshStandardMaterial({ color: '#8a5a44', roughness: 1 });
+          const m = new THREE.Mesh(new THREE.BoxGeometry(w, H, d), [mat, mat, roof, roof, mat, mat]); m.position.set(wx, H / 2, wz); outsideGroup.add(m);
+        }
+      }
+    }
+  }
+
+  const greyMat = new THREE.MeshStandardMaterial({ color: '#b9b4ad', roughness: 0.9 }); greyMat.userData.keep = true;
+  const frameMats = new Map<string, THREE.MeshStandardMaterial>();
+  const frameMat = (style: keyof typeof FRAME_COLOR) => {
+    let m = frameMats.get(style);
+    if (!m) {
+      const metal = style === 'gold' || style === 'silver';
+      m = new THREE.MeshStandardMaterial({ color: FRAME_COLOR[style], roughness: metal ? 0.35 : style === 'wood' ? 0.7 : 0.55, metalness: metal ? 0.7 : 0 });
+      m.userData.keep = true; frameMats.set(style, m);
+    }
+    return m;
+  };
   function wallObject(p: Plan, it: WallItem): THREE.Object3D | null {
     const w = p.walls.find((x) => x.id === it.wall); if (!w) return null;
-    const g = new THREE.Group(); g.userData = { kind: 'item', id: it.id };
-    const sel = it.id === selected;
+    const g = new THREE.Group();
+    const o = outerOf(it);
     if (it.kind === 'work') {
-      const fr = new THREE.Mesh(new THREE.BoxGeometry(it.w + 0.05, it.h + 0.05, 0.035), frameMat);
-      fr.position.z = 0.0175; fr.castShadow = true;
+      const f = frameOf(it); const fw = f.style === 'none' ? 0 : f.w; const mat = f.mat ?? 0;
+      let z = 0;
+      if (fw > 0) {
+        const fr = new THREE.Mesh(new THREE.BoxGeometry(o.w, o.h, 0.045), frameMat(f.style));
+        fr.position.z = 0.0225; fr.castShadow = true; g.add(fr); z = 0.046;
+      }
+      if (mat > 0) {
+        const m = new THREE.Mesh(new THREE.PlaneGeometry(it.w + 2 * mat, it.h + 2 * mat), new THREE.MeshStandardMaterial({ color: f.matColor ?? '#f7f4ec', roughness: 0.95 }));
+        m.position.z = z + 0.001; g.add(m); z += 0.002;
+      }
       const img = it.entry?.image ? picture(it.entry.image, () => { dirty = true; }) : null;
-      const pic = new THREE.Mesh(new THREE.PlaneGeometry(it.w, it.h), img ? new THREE.MeshStandardMaterial({ map: img, roughness: 0.7 }) : greyMat);
-      pic.position.z = 0.036;
-      g.add(fr, pic);
+      const face = img ? new THREE.MeshStandardMaterial({ map: img, roughness: 0.7 }) : greyMat;
+      if (!fw && !mat) {
+        // unframed: the canvas on its stretcher
+        const side = new THREE.MeshStandardMaterial({ color: '#e9e4da', roughness: 0.9 });
+        const cv = new THREE.Mesh(new THREE.BoxGeometry(it.w, it.h, 0.03), [side, side, side, side, face, side]);
+        cv.position.z = 0.015; cv.castShadow = true; g.add(cv);
+      } else {
+        const pic = new THREE.Mesh(new THREE.PlaneGeometry(it.w, it.h), face);
+        pic.position.z = z + 0.001; g.add(pic);
+      }
+      // on wires from the rail
+      if (w.rail) {
+        const top = wallHeight(p, w) - 0.12 - it.y;
+        const pts = [-1, 1].flatMap((s) => [new THREE.Vector3(s * o.w * 0.3, o.h / 2, 0.004), new THREE.Vector3(s * o.w * 0.18, top, 0.004)]);
+        g.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color: '#8d8d8d' })));
+      }
     } else {
       const panel = new THREE.Mesh(new THREE.BoxGeometry(it.w, it.h, 0.01), [greyMat, greyMat, greyMat, greyMat, new THREE.MeshStandardMaterial({ map: textTexture(it), roughness: 0.9 }), greyMat]);
       panel.position.z = 0.005;
       g.add(panel);
     }
-    if (sel) g.add(outline(it.w + 0.1, it.h + 0.1));
+    if (it.id === selected) g.add(outline(o.w + 0.1, o.h + 0.1, '#3b6fe0'));
+    else if (warned.has(it.id)) g.add(outline(o.w + 0.06, o.h + 0.06, '#d0342c'));
     g.traverse((x) => { x.userData = { kind: 'item', id: it.id }; });
     placeOnWall(g, w, it);
     return g;
@@ -238,59 +389,113 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     g.matrix.copy(m).multiply(new THREE.Matrix4().makeTranslation(local.x, local.y, local.z));
     g.matrixWorldNeedsUpdate = true;
   }
-  function floorObject(it: FloorItem): THREE.Object3D {
-    const g = new THREE.Group(); g.userData = { kind: 'item', id: it.id };
-    const white = new THREE.MeshStandardMaterial({ color: it.color ?? '#f6f5f2', roughness: 0.8 });
-    const base = new THREE.Mesh(new THREE.BoxGeometry(it.w, it.h, it.d), white);
-    base.position.y = it.h / 2; base.castShadow = true; base.receiveShadow = true;
-    g.add(base);
+  const floorY = (p: Plan, it: FloorItem) => (it.kind === 'skylight' ? roomHeight(p, roomAt(p, it)) : 0);
+  function floorObject(p: Plan, it: FloorItem): THREE.Object3D {
+    const g = new THREE.Group();
+    const mat = (c: string, r = 0.8) => new THREE.MeshStandardMaterial({ color: c, roughness: r });
+    const box = (w: number, h: number, d: number, m: THREE.Material | THREE.Material[], x = 0, y = 0, z = 0) => {
+      const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.castShadow = true; b.receiveShadow = true; g.add(b); return b;
+    };
+    if (it.kind === 'plinth' || it.kind === 'vitrine') box(it.w, it.h, it.d, mat(it.color ?? '#f6f5f2'), 0, it.h / 2, 0);
     if (it.kind === 'plinth' && it.entry) {
       const ww = it.work ?? { w: Math.min(it.w * 0.8, 0.5), h: 0.6, d: Math.min(it.d * 0.8, 0.4) };
       const img = it.entry.image ? picture(it.entry.image, () => { dirty = true; }) : null;
       const front = img ? new THREE.MeshStandardMaterial({ map: img, roughness: 0.6 }) : greyMat;
-      const stone = new THREE.MeshStandardMaterial({ color: '#8d877f', roughness: 0.7 });
-      const work = new THREE.Mesh(new THREE.BoxGeometry(ww.w, ww.h, Math.max(0.02, ww.d)), [stone, stone, stone, stone, front, stone]);
-      work.position.y = it.h + ww.h / 2; work.castShadow = true;
-      g.add(work);
+      const stone = mat('#8d877f', 0.7);
+      box(ww.w, ww.h, Math.max(0.02, ww.d), [stone, stone, stone, stone, front, stone], 0, it.h + ww.h / 2, 0);
     }
     if (it.kind === 'vitrine') {
-      const hood = 0.55;
+      const v = layoutVitrine(it);
+      const hood = Math.max(0.4, v.tallest + 0.12);
       const glassBox = new THREE.Mesh(new THREE.BoxGeometry(it.w, hood, it.d),
         new THREE.MeshPhysicalMaterial({ color: '#e6f0f5', transparent: true, opacity: 0.15, roughness: 0.05, depthWrite: false }));
       glassBox.position.y = it.h + hood / 2;
       g.add(glassBox);
-      const list = it.entries ?? [];
-      const each = Math.min(0.32, (it.w - 0.1) / Math.max(list.length, 1));
-      list.forEach((e, i) => {
-        const img = e.image ? picture(e.image, () => { dirty = true; }) : null;
-        const leaf = new THREE.Mesh(new THREE.PlaneGeometry(each * 0.9, each * 1.2), img ? new THREE.MeshStandardMaterial({ map: img, roughness: 0.8 }) : greyMat);
-        leaf.rotation.x = -Math.PI / 2 + 0.35;
-        leaf.position.set(-it.w / 2 + 0.05 + each * (i + 0.5), it.h + 0.04, 0);
-        g.add(leaf);
-      });
+      for (const q of v.placed) {
+        const img = q.e.image ? picture(q.e.image, () => { dirty = true; }) : null;
+        const face = img ? new THREE.MeshStandardMaterial({ map: img, roughness: 0.8 }) : greyMat;
+        const side = mat('#d8d2c6');
+        // flat things lie with the picture up; objects stand with it to the front
+        const m = q.flat ? [side, side, face, side, side, side] : [side, side, side, side, face, side];
+        box(q.w, q.h, q.d, m, q.x, it.h + q.h / 2 + 0.002, q.z);
+      }
     }
-    if (it.id === selected) { const ol = outline(it.w + 0.1, it.d + 0.1); ol.rotation.x = -Math.PI / 2; ol.position.y = 0.01; g.add(ol); }
+    if (it.kind === 'bench') {
+      const wood = mat(it.color ?? '#8a6a4a', 0.6);
+      box(it.w, 0.06, it.d, wood, 0, it.h - 0.03, 0);
+      for (const s of [-1, 1]) box(0.06, it.h - 0.06, it.d * 0.85, mat('#3a3a3a', 0.5), s * (it.w / 2 - 0.12), (it.h - 0.06) / 2, 0);
+    }
+    if (it.kind === 'barrier') {
+      const n = Math.max(1, Math.round(it.w / 2)); const metal = new THREE.MeshStandardMaterial({ color: '#b9a46a', roughness: 0.35, metalness: 0.7 });
+      const rope = mat(it.color ?? '#7a1f1f', 0.7);
+      for (let i = 0; i <= n; i++) {
+        const x = -it.w / 2 + (it.w * i) / n;
+        const post = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, it.h, 10), metal); post.position.set(x, it.h / 2, 0); post.castShadow = true; g.add(post);
+        const foot = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.16, 0.03, 18), metal); foot.position.set(x, 0.015, 0); g.add(foot);
+        if (i < n) {
+          const x2 = -it.w / 2 + (it.w * (i + 1)) / n; const top = it.h - 0.05;
+          const curve = new THREE.QuadraticBezierCurve3(new THREE.Vector3(x, top, 0), new THREE.Vector3((x + x2) / 2, top - 0.25, 0), new THREE.Vector3(x2, top, 0));
+          const r = new THREE.Mesh(new THREE.TubeGeometry(curve, 16, 0.014, 6), rope); r.castShadow = true; g.add(r);
+        }
+      }
+      // something to click on
+      const hit = new THREE.Mesh(new THREE.BoxGeometry(it.w, it.h, 0.2), new THREE.MeshBasicMaterial({ visible: false })); hit.position.y = it.h / 2; g.add(hit);
+    }
+    if (it.kind === 'skylight') {
+      const pane = new THREE.Mesh(new THREE.PlaneGeometry(it.w, it.d), new THREE.MeshPhysicalMaterial({ color: '#dfeaf5', transparent: true, opacity: 0.25, roughness: 0.05, side: THREE.DoubleSide, depthWrite: false }));
+      pane.rotation.x = -Math.PI / 2; pane.position.y = 0.25; g.add(pane);
+      const rim = mat('#e8e6e1', 0.9);
+      for (const [w, d, x, z] of [[it.w + 0.1, 0.05, 0, -it.d / 2], [it.w + 0.1, 0.05, 0, it.d / 2], [0.05, it.d, -it.w / 2, 0], [0.05, it.d, it.w / 2, 0]] as const) {
+        const r = new THREE.Mesh(new THREE.BoxGeometry(w, 0.3, d), rim); r.position.set(x, 0.12, z); r.castShadow = true; g.add(r);
+      }
+    }
+    if (it.kind === 'visitor') {
+      // a figure it.h tall: legs, body, arms, head (no faces — a scale figure as architects draw them)
+      const H = it.h; const cloth = mat(it.color ?? '#3c4a63', 0.9); const dark = mat('#2c2c30', 0.9); const skin = mat('#d6b596', 0.8);
+      const part = (geo: THREE.BufferGeometry, m: THREE.Material, x: number, y: number, z = 0, sx = 1, sz = 1) => {
+        const o2 = new THREE.Mesh(geo, m); o2.position.set(x, y, z); o2.scale.set(sx, 1, sz); o2.castShadow = true; g.add(o2);
+      };
+      const leg = H * 0.47; const body = H * 0.32; const head = H * 0.065;
+      for (const s of [-1, 1]) part(new THREE.CylinderGeometry(H * 0.042, H * 0.036, leg, 10), dark, s * H * 0.055, leg / 2);
+      part(new THREE.CylinderGeometry(H * 0.12, H * 0.1, body, 14), cloth, 0, leg + body / 2, 0, 1.15, 0.62);
+      for (const s of [-1, 1]) part(new THREE.CylinderGeometry(H * 0.032, H * 0.028, body * 1.05, 8), cloth, s * H * 0.155, leg + body * 0.48, 0);
+      part(new THREE.CylinderGeometry(H * 0.03, H * 0.03, H * 0.05, 8), skin, 0, leg + body + H * 0.02);
+      const hd = new THREE.Mesh(new THREE.SphereGeometry(head, 16, 12), skin); hd.position.set(0, leg + body + H * 0.045 + head, 0); hd.scale.set(0.9, 1.08, 0.95); hd.castShadow = true; g.add(hd);
+    }
+    if (it.id === selected || warned.has(it.id)) {
+      const ol = outline(it.w + 0.1, it.d + 0.1, it.id === selected ? '#3b6fe0' : '#d0342c'); ol.rotation.x = -Math.PI / 2; ol.position.y = it.kind === 'skylight' ? -0.02 : 0.01; g.add(ol);
+    }
     g.traverse((x) => { x.userData = { kind: 'item', id: it.id }; });
-    g.position.set(it.x, 0, it.y); g.rotation.y = (-(it.rot ?? 0) * Math.PI) / 180;
+    g.position.set(it.x, floorY(p, it), it.y); g.rotation.y = (-(it.rot ?? 0) * Math.PI) / 180;
     return g;
   }
-  function outline(w: number, h: number) {
+  function outline(w: number, h: number, color: string) {
     const geo = new THREE.EdgesGeometry(new THREE.PlaneGeometry(w, h));
-    const l = new THREE.LineSegments(geo, new THREE.LineBasicMaterial({ color: '#3b6fe0' }));
-    l.position.z = 0.04;
+    const l = new THREE.LineSegments(geo, new THREE.LineBasicMaterial({ color }));
+    l.position.z = 0.05;
     return l;
   }
-  function spotOn(p: Plan, it: Item, color: THREE.Color, k: number): THREE.Object3D[] {
-    let target: THREE.Vector3; let from: THREE.Vector3;
+  /** a spotlight giving the item its lux: I = E · d² / cos θ (decay 2), the beam as wide as the work */
+  function spotOn(p: Plan, it: Item, color: THREE.Color): THREE.Object3D[] {
+    let target: THREE.Vector3; let from: THREE.Vector3; let normal: THREE.Vector3; let reach: number;
     if (isWallItem(it)) {
       const w = p.walls.find((x) => x.id === it.wall); if (!w) return [];
+      const f = frame(w);
       const face = along(w, it.at, it.side, w.t / 2);
-      const out = along(w, it.at, it.side, w.t / 2 + 1.6);
+      const out = along(w, it.at, it.side, w.t / 2 + 1.8);
       target = new THREE.Vector3(face.x, it.y, face.y); from = new THREE.Vector3(out.x, wallHeight(p, w) - 0.15, out.y);
+      normal = new THREE.Vector3(f.nx * it.side, 0, f.ny * it.side);
+      const o = outerOf(it); reach = Math.max(o.w, o.h) / 2 + 0.25;
     } else {
-      target = new THREE.Vector3(it.x, it.h + 0.3, it.y); from = new THREE.Vector3(it.x + 1, p.wallHeight - 0.15, it.y + 1);
+      const h = roomHeight(p, roomAt(p, it));
+      target = new THREE.Vector3(it.x, it.h + (it.work?.h ?? 0.3) / 2, it.y); from = new THREE.Vector3(it.x + 1.2, h - 0.15, it.y + 1.2);
+      normal = new THREE.Vector3(0, 1, 0); reach = Math.max(it.w, it.d) / 2 + 0.3;
     }
-    const s = new THREE.SpotLight(color, 40 * k, 0, Math.PI / 9, 0.45, 1.5);
+    const ray = from.clone().sub(target); const d = ray.length();
+    const cos = Math.max(0.2, ray.normalize().dot(normal));
+    const I = (spotLux(p, it) * LUX_K * d * d) / cos;
+    const angle = Math.min(Math.PI / 4, Math.max(Math.PI / 16, Math.atan(reach / d)));
+    const s = new THREE.SpotLight(color, I, 0, angle, 0.4, 2);
     s.position.copy(from); s.target.position.copy(target);
     return [s, s.target];
   }
@@ -326,9 +531,29 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     return to;
   }
   let last = performance.now();
+  /** following the route: the points, where it is, a pause to look around at the rooms */
+  let touring: { pts: Pt[]; stops: Set<number>; i: number; look: number; onEnd?: () => void } | null = null;
+  function stopTour() { const t = touring; touring = null; t?.onEnd?.(); }
+  function tourStep(dt: number) {
+    const t = touring!;
+    if (t.look > 0) {
+      // looking around in a room: a slow full turn
+      const turn = Math.min(t.look, dt * (Math.PI / 4)); yaw += turn; t.look -= turn; look(); dirty = true; return;
+    }
+    const q = t.pts[t.i]; if (!q) { stopTour(); return; }
+    const dx = q.x - camera.position.x; const dz = q.y - camera.position.z; const d = Math.hypot(dx, dz);
+    // face the way: yaw 0 looks toward −z
+    const want = Math.atan2(-dx, -dz); let dy = want - yaw; while (dy > Math.PI) dy -= 2 * Math.PI; while (dy < -Math.PI) dy += 2 * Math.PI;
+    yaw += dy * Math.min(1, dt * 3); pitch += (0 - pitch) * Math.min(1, dt * 3);
+    const step = 1.1 * dt;
+    if (d <= step) { camera.position.x = q.x; camera.position.z = q.y; if (t.stops.has(t.i)) t.look = Math.PI * 2; t.i++; }
+    else { camera.position.x += (dx / d) * step; camera.position.z += (dz / d) * step; }
+    look(); dirty = true;
+  }
   function tick() {
     raf = requestAnimationFrame(tick);
     const now = performance.now(); const dt = Math.min(0.05, (now - last) / 1000); last = now;
+    if (touring) tourStep(dt);
     if (mode === 'walk' && keys.size) {
       const v = 2.2 * dt * (keys.has('shift') ? 2 : 1);
       let fx = 0; let fz = 0;
@@ -344,7 +569,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       camera.position.x = to.x; camera.position.z = to.y; look(); dirty = true;
     }
     if (mode === 'orbit' && controls.update()) dirty = true;
-    if (dirty) { renderer.render(scene, camera); dirty = false; }
+    if (dirty) { sky.position.copy(camera.position); renderer.render(scene, camera); dirty = false; }
   }
   const resize = () => {
     const w = host.clientWidth || 800; const h = host.clientHeight || 500;
@@ -376,6 +601,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   let down: { x: number; y: number; id: string | null; plane?: THREE.Plane; moved: boolean } | null = null;
   const onDown = (e: PointerEvent) => {
     renderer.domElement.focus();
+    if (touring) { stopTour(); return; }
     const { obj } = pick(e);
     const id = obj && obj.object.userData.kind === 'item' ? (obj.object.userData.id as string) : null;
     down = { x: e.clientX, y: e.clientY, id, moved: false };
@@ -407,14 +633,14 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         it.at = Math.min(Math.max(snap((pt.x - w.a.x) * f.ux + (pt.z - w.a.y) * f.uy, 0.01), it.w / 2), len(w) - it.w / 2);
         it.y = Math.min(Math.max(snap(pt.y, 0.01), it.h / 2), wallHeight(P(), w) - it.h / 2);
         placeOnWall(objects.get(it.id)!, w, it);
-      } else { it.x = snap(pt.x, 0.02); it.y = snap(pt.z, 0.02); objects.get(it.id)!.position.set(it.x, 0, it.y); }
+      } else { it.x = snap(pt.x, 0.02); it.y = snap(pt.z, 0.02); const o3 = objects.get(it.id)!; o3.position.x = it.x; o3.position.z = it.y; }
       o.onChange(false); dirty = true;
       return;
     }
     if (mode === 'walk' && e.buttons) { yaw -= e.movementX * 0.004; pitch = Math.max(-1.2, Math.min(1.2, pitch - e.movementY * 0.004)); look(); dirty = true; }
   };
   const onUp = (e: PointerEvent) => {
-    const d = down; down = null; controls.enabled = mode === 'orbit';
+    const d = down; down = null; controls.enabled = mode === 'orbit' && !touring;
     if (!d) return;
     if (d.moved) { if (d.plane) { o.onChange(true); rebuild(); } return; }
     const { obj } = pick(e);
@@ -426,7 +652,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     const id = obj && obj.object.userData.kind === 'item' ? (obj.object.userData.id as string) : null;
     o.onSelect(id);
   };
-  const onKeyDown = (e: KeyboardEvent) => { if (mode === 'walk') { keys.add(e.key.toLowerCase()); if (e.key.startsWith('Arrow')) e.preventDefault(); } };
+  const onKeyDown = (e: KeyboardEvent) => { if (touring) stopTour(); if (mode === 'walk') { keys.add(e.key.toLowerCase()); if (e.key.startsWith('Arrow')) e.preventDefault(); } };
   const onKeyUp = (e: KeyboardEvent) => { keys.delete(e.key.toLowerCase()); };
   const el = renderer.domElement;
   el.addEventListener('pointerdown', onDown); el.addEventListener('pointermove', onMove); el.addEventListener('pointerup', onUp);
@@ -437,6 +663,13 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     rebuild, mode: () => mode,
     setMode(m) { mode = m; controls.enabled = m === 'orbit'; host.dataset.mode = m; home(); dirty = true; },
     select(id) { selected = id; rebuild(); },
+    warn(ids) { const same = ids.size === warned.size && [...ids].every((x) => warned.has(x)); warned = ids; if (!same) rebuild(); },
+    tour(pts, stops = [], onEnd) {
+      if (!pts || pts.length < 1) { stopTour(); return; }
+      mode = 'walk'; controls.enabled = false; host.dataset.mode = 'walk';
+      camera.position.set(pts[0].x, EYE, pts[0].y); yaw = 0; pitch = 0; look();
+      touring = { pts, stops: new Set(stops), i: 1, look: stops.includes(0) ? Math.PI * 2 : 0, onEnd }; dirty = true;
+    },
     arm(what) { armed = what; host.dataset.armed = what ?? ''; },
     destroy() {
       cancelAnimationFrame(raf); ro.disconnect(); controls.dispose();

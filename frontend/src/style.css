@@ -2097,6 +2097,28 @@ rect.xp-floor { fill: #ece7df; stroke: #8d877f; stroke-width: 1.5; cursor: grab;
 rect.xp-floor-vitrine { fill: #dfeaf0; stroke: #4f86c6; }
 rect.xp-floor.xp-sel-item { stroke-width: 3; }
 .xp-room { font: 600 14px var(--serif, serif); fill: var(--text); cursor: move; paint-order: stroke; stroke: var(--bg); stroke-width: 4px; }
+.xp-plan[data-tool="bench"] svg, .xp-plan[data-tool="barrier"] svg, .xp-plan[data-tool="skylight"] svg, .xp-plan[data-tool="visitor"] svg { cursor: crosshair; }
+rect.xp-floor-bench { fill: #d9c6ae; stroke: #8a6a4a; }
+rect.xp-floor-skylight { fill: #4f86c6; fill-opacity: .08; stroke: #4f86c6; stroke-dasharray: 5 3; }
+line.xp-floor-barrier { stroke: #7a1f1f; stroke-linecap: round; cursor: grab; }
+g.xp-floor-visitor { cursor: grab; } g.xp-floor-visitor circle { stroke: var(--surface); stroke-width: 1.5; opacity: .85; }
+g.xp-floor-visitor line { stroke: var(--text); stroke-width: 1.5; }
+g.xp-floor-visitor.xp-sel-item circle { stroke: var(--accent); stroke-width: 3; }
+.xp-warn { stroke: #d0342c !important; }
+rect.xp-floor.xp-warn, line.xp-floor-barrier.xp-warn { stroke-width: 3; }
+.xp-route { fill: none; stroke: #b0472b; stroke-width: 2; stroke-dasharray: 7 5; pointer-events: none; }
+.xp-arrow { fill: #b0472b; }
+.xp-gap-len { font-size: 11px; font-weight: 600; fill: var(--accent); pointer-events: none; paint-order: stroke; stroke: var(--bg); stroke-width: 3px; }
+.xp-panel h4 { font-size: .9rem; margin: .8rem 0 .2rem; color: var(--muted); font-weight: 600; }
+.xp-issues { padding-left: 1.1rem; margin: .3rem 0; }
+.xp-issues li { margin: .25rem 0; color: #b4231b; }
+.xp-issues .link-button { text-align: left; color: inherit; }
+.xp-route-list { padding-left: 1.4rem; margin: .3rem 0; }
+.xp-route-list li span:first-child { display: inline-block; min-width: 9rem; }
+.xp-route-list .link-button { padding: 0 .35rem; }
+.xp-editors { padding-left: 1.2rem; }
+.xp-peers { display: inline-flex; align-items: center; gap: .25rem; }
+.xp-peer { display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; color: #fff; font-size: .8rem; font-weight: 600; }
 .xp-sel-room { fill: var(--accent); }
 .xp-scale line { stroke: var(--text); stroke-width: 2; }
 .xp-scale text { font-size: 11px; fill: var(--muted); }

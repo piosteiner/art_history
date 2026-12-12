@@ -352,6 +352,14 @@ the list keeps the slugs `/v1/relations/<plural>` lets through, the text search 
   beside it" writes the label from the record. Works list as CSV.
 - Tests: `tests/exhibitions.spec.ts` (two rooms, a window, a red wall, a work hung in Walk mode with its label, evening
   light, sharing). Screenshots with `XP_SHOTS=<dir>`.
+- Round 2 (271): rooms 5 m high, per room their own (`roomHeight`); a work's frame (`frameOf`, paper with a mount by
+  default) and light-sensitivity (`sensOf`); `luxOf()` = room light + spotlight in lux (`LUX_K`), `sunlit()`/`sunHours()`
+  through windows and skylights; `checks()` = the list in the panel and the red outlines (`xp-warn`); `layoutVitrine()`
+  at real size; route (`routePath()` through the doors, "Walk the route" = `scene.tour()`); `print.ts` = floor plan,
+  wall elevations and checklist printed from a hidden iframe; benches, barriers, skylights, rails, visitors
+  (`scatterVisitors()`); `scene.outside()` = sky by the hour + park/city/courtyard. Editing together: `live.ts`
+  (snapshot diff → `{c, id, v}` changes, `openLive()` with reconnect), `/exhibitions/join/<code>`; tests 3 and 4 in
+  `tests/exhibitions.spec.ts` (checks and print-out; the live link through `page.routeWebSocket`).
 
 ## A selection into a study set or onto the start map (265, 2026-12-09)
 - A list narrowed by a search or a filter shows a bar above it: "These 41:" · **Show on the start map →** (the

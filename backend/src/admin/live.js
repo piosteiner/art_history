@@ -30,6 +30,8 @@ function attach(server) {
       const url = new URL(req.url, 'http://x');
       // boards edited together (269): the site's own socket, with its own checks (src/admin/boards-live.js)
       if (url.pathname === '/site/boards/live' && host === config.adminHost) return await require('./boards-live').upgrade(req, socket, head, url);
+      // exhibition plans edited together (271): the same way (src/admin/exhibitions-live.js)
+      if (url.pathname === '/site/exhibitions/live' && host === config.adminHost) return await require('./exhibitions-live').upgrade(req, socket, head, url);
       if (url.pathname !== '/live' || host !== config.adminHost) return reject(socket, 404, 'Not Found');
       if (req.headers.origin !== adminOrigin(req)) return reject(socket, 403, 'Forbidden');
       const user = await userFromRequest(req);
@@ -56,6 +58,7 @@ function attach(server) {
 async function close() {
   await collab.flush().catch(() => {});  // working copies to Postgres first
   await require('./boards-live').live.flushAll().catch(() => {});   // boards being edited together (269)
+  await require('./exhibitions-live').live.flushAll().catch(() => {});   // exhibition plans being edited together (271)
   for (const c of clients) c.ws.close(1012, 'restart');
 }
 

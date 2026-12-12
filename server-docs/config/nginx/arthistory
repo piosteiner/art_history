@@ -61,8 +61,8 @@ server {
         proxy_read_timeout 1h;
     }
 
-    # Boards edited together on the site (269): the board's WebSocket, same Upgrade handling as /live.
-    location = /site/boards/live {
+    # Boards (269) and exhibition plans (271) edited together on the site: their WebSockets, same Upgrade handling as /live.
+    location ~ ^/site/(boards|exhibitions)/live$ {
         proxy_pass http://127.0.0.1:3004;
         proxy_http_version 1.1;
         proxy_set_header Upgrade $http_upgrade;

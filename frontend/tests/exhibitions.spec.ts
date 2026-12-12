@@ -8,10 +8,10 @@ interface Fake { id: string; title: string; plan: Record<string, unknown>; versi
 const CODE = 'ExHiB0123456';
 const SHOTS = process.env.XP_SHOTS;
 
-async function account(page: Page) {
-  const xs: Fake[] = [];
+async function account(page: Page, seed?: Record<string, unknown>) {
+  const xs: Fake[] = seed ? [{ id: '1', title: 'Seeded', plan: seed, version: 1, visibility: 'private', share_code: null }] : [];
   const saves: Record<string, unknown>[] = [];
-  let next = 1;
+  let next = xs.length + 1;
   const cors = () => ({ 'access-control-allow-origin': new URL(page.url() || 'http://localhost:5180').origin, 'access-control-allow-credentials': 'true' });
   const json = (route: Route, body: unknown, status = 200) => route.fulfill({ status, contentType: 'application/json', body: JSON.stringify(body), headers: cors() });
   const meta = (x: Fake) => ({ id: x.id, title: x.title, work_count: 0, visibility: x.visibility, share_code: x.share_code, created_at: '2026-12-12T10:00:00Z', updated_at: '2026-12-12T10:00:00Z' });
@@ -26,9 +26,10 @@ async function account(page: Page) {
       return json(route, { exhibition: { title: x.title, owner: 'Hanna', plan: x.plan, work_count: 1, updated_at: '2026-12-12T10:00:00Z', mine: false } });
     }
     if (path === '/me') return json(route, { username: 'tester', role: 'member', cms: false, public_name: 'Tester' });
-    if (path === '/exhibitions' && req.method() === 'GET') return json(route, { exhibitions: xs.map(meta) });
+    if (path === '/exhibitions' && req.method() === 'GET') return json(route, { exhibitions: xs.map(meta), editing: [] });
+    if (/^\/exhibitions\/\d+\/editors$/.test(path)) return json(route, { owner: 'Tester', editors: [] });
     if (path === '/exhibitions' && req.method() === 'POST') {
-      const x: Fake = { id: String(next++), title: form.get('title')!, plan: { v: 1, wallHeight: 4, walls: [], openings: [], rooms: [], items: [] }, version: 1, visibility: 'private', share_code: null };
+      const x: Fake = { id: String(next++), title: form.get('title')!, plan: { v: 1, wallHeight: 5, walls: [], openings: [], rooms: [], items: [] }, version: 1, visibility: 'private', share_code: null };
       xs.push(x);
       return json(route, { exhibition: { ...meta(x), plan: x.plan, version: 1 } }, 201);
     }
@@ -36,7 +37,7 @@ async function account(page: Page) {
     const x = m ? xs.find((y) => y.id === m[1]) : undefined;
     if (!m || !x) return json(route, { error: 'not_found' }, 404);
     if (m[2]) { x.visibility = form.get('visibility') as Fake['visibility']; x.share_code = x.visibility === 'private' ? null : CODE; return json(route, { visibility: x.visibility, share_code: x.share_code }); }
-    if (req.method() === 'GET') return json(route, { exhibition: { ...meta(x), plan: x.plan, version: x.version } });
+    if (req.method() === 'GET') return json(route, { exhibition: { ...meta(x), plan: x.plan, version: x.version, role: 'owner', edit_code: null, owner: 'Tester' } });
     if (form.has('plan')) {
       if (form.get('version') !== String(x.version)) return json(route, { error: 'changed_elsewhere', exhibition: { version: x.version } }, 409);
       x.plan = JSON.parse(form.get('plan')!) as Record<string, unknown>; x.version++; saves.push(x.plan);
@@ -44,9 +45,14 @@ async function account(page: Page) {
     if (form.has('title')) x.title = form.get('title')!;
     return json(route, { exhibition: { id: x.id, title: x.title, version: x.version, updated_at: '2026-12-12T11:00:00Z', work_count: 0 } });
   });
+  // the live socket stays silent here (the page keeps saving over HTTP); the test of editing together plays it
+  await page.routeWebSocket(/^ws:\/\/admin\.test\/site\/exhibitions\/live/, () => undefined);
   return { xs, saves };
 }
-type SavedPlan = { walls: { id: string; color?: string }[]; openings: { kind: string }[]; rooms: unknown[]; items: { kind: string; entry?: { ref: string }; w: number; h: number }[]; light?: { hour?: number } };
+type SavedPlan = {
+  wallHeight: number; walls: { id: string; color?: string }[]; openings: { kind: string }[]; rooms: unknown[]; light?: { hour?: number };
+  items: { id: string; kind: string; entry?: { ref: string; meta?: { lender?: string } }; w: number; h: number; frame?: { style: string; w: number; mat?: number }; sens?: string }[];
+};
 const last = (saves: Record<string, unknown>[]) => saves.at(-1) as unknown as SavedPlan | undefined;
 
 test('an exhibition: two rooms from a preset, a window, a wall painted; in 3D a work hung at its real size by walking up to a wall; the light changed', async ({ page }) => {
@@ -70,14 +76,14 @@ test('an exhibition: two rooms from a preset, a window, a wall painted; in 3D a 
   await expect.poll(() => last(saves)?.openings.some((o) => o.kind === 'window')).toBe(true);
   // the wall painted red (one of the museum colours)
   await page.mouse.click(b.x + b.width * 0.2, b.y + b.height / 2);
-  await expect(page.locator('.xp-panel h3')).toHaveText('Wall');
+  await expect(page.locator('.xp-panel h3')).toHaveText('Wall 1');
   await page.locator('.xp-panel button.xp-swatch[data-col="color"][data-val="#a33b2b"]').click();
   await expect.poll(() => last(saves)?.walls.some((w) => w.color === '#a33b2b')).toBe(true);
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/plan.png` });
   // 3D: walk in the first room, look at its top wall, hang The Starry Night there
   await page.getByRole('tab', { name: '3D' }).click();
   await expect(page.locator('.xp-3d-host canvas')).toBeVisible({ timeout: 20000 });
-  await page.getByRole('button', { name: 'Walk' }).click();
+  await page.getByRole('button', { name: 'Walk', exact: true }).click();
   await page.getByRole('button', { name: '+ Artwork' }).click();
   await page.locator('.xp-search input').fill('The Starry Night Gogh');
   await expect(page.locator('.xp-hit').first()).toContainText('Starry Night', { timeout: 15000 });
@@ -91,6 +97,11 @@ test('an exhibition: two rooms from a preset, a window, a wall painted; in 3D a 
   const work = last(saves)!.items.find((i) => i.kind === 'work')!;
   expect(work.w).toBeCloseTo(0.921, 2);   // 73.7 × 92.1 cm
   expect(work.h).toBeCloseTo(0.737, 2);
+  // a painting: a plain frame, its details kept for the label and the checklist; rooms are 5 m high
+  expect(work.frame).toEqual({ style: 'black', w: 0.05 });
+  expect(work.sens).toBe('medium');
+  expect(work.entry?.meta?.lender).toBe('Museum of Modern Art');
+  expect(last(saves)!.wallHeight).toBe(5);
   // its label beside it, filled in from the record
   await page.getByRole('button', { name: 'Add its label beside it' }).click();
   await expect(page.locator('.xp-panel h3')).toHaveText('Label');
@@ -123,4 +134,105 @@ test('shared by link: walked through without changing it', async ({ page }) => {
   await page.getByRole('tab', { name: '3D' }).click();
   await expect(page.locator('.xp-3d-host canvas')).toBeVisible({ timeout: 20000 });
   await expect(page.getByRole('button', { name: 'Save a copy' })).toBeVisible();
+});
+
+// one room 10 × 7 m drawn clockwise (side 1 inside): a window in the south wall, two works too close together on the
+// north wall (the second very sensitive and lit at 300 lux), a vitrine by the window with more than fits in it
+const ENTRY = (n: number) => ({ ref: `artwork/w${n}`, title: `Work ${n}`, url: `/artworks/10000${n}/w${n}`, image: null, meta: { artist: 'Ferdinand Hodler', date: '1910', medium: 'Oil on canvas', lender: 'Kunstmuseum Bern', inv: `G ${n}` } });
+const SEED = {
+  v: 1, wallHeight: 5,
+  walls: [
+    { id: 'n', a: { x: 0, y: 0 }, b: { x: 10, y: 0 }, t: 0.2 }, { id: 'e', a: { x: 10, y: 0 }, b: { x: 10, y: 7 }, t: 0.2 },
+    { id: 's', a: { x: 10, y: 7 }, b: { x: 0, y: 7 }, t: 0.2 }, { id: 'w', a: { x: 0, y: 7 }, b: { x: 0, y: 0 }, t: 0.2 },
+  ],
+  openings: [{ id: 'win', wall: 's', kind: 'window', at: 5, w: 1.6, h: 1.8, sill: 0.9 }],
+  rooms: [{ id: 'r1', name: 'Hodler', x: 5, y: 3.5 }],
+  items: [
+    { id: 'a', kind: 'work', wall: 'n', side: 1, at: 3, y: 1.55, w: 1, h: 0.8, entry: ENTRY(1), spot: true, frame: { style: 'black', w: 0.05 }, sens: 'medium' },
+    { id: 'b', kind: 'work', wall: 'n', side: 1, at: 4.3, y: 1.55, w: 1, h: 0.8, entry: ENTRY(2), spot: true, lux: 300, frame: { style: 'black', w: 0.05 }, sens: 'high' },
+    { id: 'v', kind: 'vitrine', x: 5, y: 6.3, w: 1.2, d: 0.6, h: 0.9, entries: [{ ...ENTRY(3), size: { w: 0.9, h: 0.6, d: 0.01 } }, { ...ENTRY(4), size: { w: 0.9, h: 0.6, d: 0.01 } }], sens: 'high' },
+  ],
+  light: { ambient: 1, kelvin: 3500, daylight: 1, hour: 12, spots: 1 },
+};
+
+test('the curator\'s checks: spacing, too much light, the sun through a window, a vitrine too small; frames, visitors, the route, the print-out', async ({ page }) => {
+  test.setTimeout(120000);
+  const { saves } = await account(page, structuredClone(SEED));
+  await page.goto('/exhibitions/1');
+  await expect(page.locator('.xp-plan-svg .xp-wall')).toHaveCount(4);
+  const checks = page.locator('.xp-panel .xp-issues');
+  await expect(checks).toContainText('“Work 2”: only 20 cm from “Work 1” (the plan asks for 60 cm)');
+  await expect(checks).toContainText(/“Work 2”: ≈ \d+ lux on it — it should get at most 50 lux/);
+  await expect(checks).toContainText('“Vitrine”: its contents don\'t fit');
+  await expect(checks).toContainText(/“Vitrine”: direct sunlight \d\d:\d\d–\d\d:\d\d/);
+  await expect(page.locator('.xp-plan-svg .xp-warn')).toHaveCount(2);   // the second work, the vitrine
+  // the vitrine made to fit: wider and deeper until both prints lie in it at their size
+  await checks.getByRole('button', { name: /its contents don't fit/ }).click();
+  await expect(page.locator('.xp-panel h3')).toHaveText('Vitrine');
+  await page.getByRole('button', { name: 'Make it fit' }).click();
+  await expect(page.locator('.xp-panel')).not.toContainText('they don\'t fit');
+  // a gold frame with a mount for the second work; its spotlight back to what it may have
+  await page.locator('.xp-plan-svg [data-item="b"]').click({ force: true, timeout: 10000 });
+  await expect(page.locator('.xp-panel h3').first()).toHaveText('Work');
+  await page.locator('.xp-panel select[data-sel="frame.style"]').selectOption('gold');
+  await page.locator('.xp-panel input[data-cm="frame.mat"]').fill('8');
+  await page.locator('.xp-panel input[data-cm="frame.mat"]').press('Enter');
+  await page.locator('.xp-panel input[data-num="lux"]').fill('');
+  await page.locator('.xp-panel input[data-num="lux"]').press('Enter');
+  await expect.poll(() => last(saves)?.items.find((i) => i.id === 'b')?.frame).toEqual({ style: 'gold', w: 0.05, mat: 0.08 });
+  await expect(page.locator('.xp-panel')).toContainText('at most 50 lux for it');
+  await expect(page.locator('.xp-panel')).not.toContainText('Too much');
+  // visitors in front of the works
+  await page.keyboard.press('Escape');
+  await page.locator('.xp-plan-svg').click({ position: { x: 5, y: 5 } });
+  await page.getByRole('button', { name: 'Add visitors…' }).first().click();
+  await page.locator('dialog.site-dialog[open] input').fill('4');
+  await page.locator('dialog.site-dialog[open] .site-dialog-ok').click();
+  await expect.poll(() => last(saves)?.items.filter((i) => i.kind === 'visitor').length).toBeGreaterThanOrEqual(3);
+  await expect(page.locator('.xp-plan-svg .xp-floor-visitor').first()).toBeVisible();
+  // the route shown, the rooms numbered
+  await page.getByLabel('Show the route').check();
+  await expect(page.locator('.xp-plan-svg .xp-room')).toHaveText('1 · Hodler');
+  // the print-out: floor plan, the north wall's elevation, the checklist with lenders
+  await page.getByRole('button', { name: 'Print or save as PDF' }).click();
+  const doc = page.locator('iframe[aria-hidden="true"]');
+  await expect(doc).toHaveCount(1);
+  const html = await doc.getAttribute('srcdoc');
+  expect(html).toContain('Floor plan');
+  expect(html).toContain('Wall 1 · Hodler');
+  expect(html).toContain('Kunstmuseum Bern');
+  expect(html).toContain('Gold 5 cm, mount 8 cm');
+  if (SHOTS) await page.screenshot({ path: `${SHOTS}/checks.png` });
+  // 3D: frames, the vitrine, visitors, the park outside; then the route walked
+  await page.getByRole('tab', { name: '3D' }).click();
+  await expect(page.locator('.xp-3d-host canvas')).toBeVisible({ timeout: 20000 });
+  await page.waitForTimeout(800);
+  if (SHOTS) await page.screenshot({ path: `${SHOTS}/3d-checks.png` });
+  await page.getByRole('button', { name: 'Walk the route' }).first().click();
+  await expect(page.locator('.xp-hint')).toContainText('Walking the route');
+  await page.waitForTimeout(1500);
+  if (SHOTS) await page.screenshot({ path: `${SHOTS}/3d-tour.png` });
+  await page.keyboard.press('Space');
+  await expect(page.locator('.xp-hint')).not.toContainText('Walking the route');
+});
+
+test('editing together: the live link brings others\' changes in and sends one\'s own as small steps', async ({ page }) => {
+  const sent: { t: string; ops?: { c: string; id: string; v: unknown }[] }[] = [];
+  await account(page, structuredClone(SEED));
+  await page.unrouteAll({ behavior: 'ignoreErrors' }).catch(() => undefined);
+  await account(page, structuredClone(SEED));
+  await page.routeWebSocket(/^ws:\/\/admin\.test\/site\/exhibitions\/live/, (ws) => {
+    const you = { id: 'u7', name: 'Tester', color: '#2a6' }; const hanna = { id: 'u3', name: 'Hanna', color: '#a26' };
+    ws.onMessage((m) => sent.push(JSON.parse(String(m))));
+    ws.send(JSON.stringify({ t: 'init', plan: SEED, canEdit: true, you, peers: [you, hanna] }));
+    setTimeout(() => ws.send(JSON.stringify({ t: 'ops', from: 'u3', seq: 1, ops: [{ c: 'walls', id: 'f1', v: { id: 'f1', a: { x: 3, y: 3 }, b: { x: 7, y: 3 }, t: 0.1, free: true } }] })), 400);
+  });
+  await page.goto('/exhibitions/1');
+  await expect(page.locator('.board-status')).toHaveText('Live · saved as you go');
+  await expect(page.locator('.xp-peers')).toContainText('Hanna is here');
+  await expect(page.locator('.xp-plan-svg .xp-wall')).toHaveCount(5);   // Hanna's free-standing wall
+  await page.locator('.xp-panel button.xp-swatch[data-col="floorColor"][data-val="#3d3d3f"]').click();
+  await expect.poll(() => sent.flatMap((m) => m.ops ?? []).find((o) => o.id === 'floorColor')).toEqual({ c: 'set', id: 'floorColor', v: '#3d3d3f' });
+  // only what changed went out
+  expect(sent.flatMap((m) => m.ops ?? []).every((o) => o.c === 'set')).toBe(true);
 });

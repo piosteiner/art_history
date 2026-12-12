@@ -12,12 +12,23 @@
 //   GET  /site/shared/exhibitions              {exhibitions: [public ones: {title, owner, work_count, updated_at, share_code}]}
 //   GET  /site/shared/exhibitions/:code        {exhibition: {title, owner, plan, updated_at, mine, id (owner only)}}
 //   POST /site/shared/exhibitions/:code/copy   (logged in) → 201 {exhibition}
+// Editing together (271, as boards 269): the owner opens an invitation (edit_code); whoever accepts it is an editor —
+// opens, saves and renames the plan (live through src/admin/exhibitions-live.js); sharing, the invitation, editors and
+// deleting stay the owner's.
+//   GET  /site/exhibitions                     + {editing: [plans others invited me to: …, owner]}
+//   GET  /site/exhibitions/:id                 {exhibition: {…, role: owner | editor, edit_code (owner), owner}}
+//   POST /site/exhibitions/:id/invite          on=1 → a new invitation {edit_code}; on=0 → none
+//   GET  /site/exhibitions/:id/editors         {owner, editors: [{id, name}]}  (owner and editors)
+//   POST /site/exhibitions/:id/editors/:uid/remove  (owner) → 204;  POST /site/exhibitions/:id/leave (editor) → 204
+//   GET  /site/shared/exhibitions/join/:code   (logged in) {exhibition: {title, owner, work_count, id (when already in)}, role}
+//   POST /site/shared/exhibitions/join/:code   (logged in) → {id}
 // What is checked in a plan is its shape (numbers in metres within sensible bounds, known kinds) and what could harm a
 // viewer of a shared plan: addresses only http(s) or the site's own paths, texts of a bounded length.
 const crypto = require('crypto');
 const express = require('express');
 const { adminPool } = require('../../db');
 const { fail, needLogin, ID } = require('../site-http');
+const live = () => require('../exhibitions-live').live;   // required late: exhibitions-live requires readPlan from here
 
 const router = express.Router();
 const shared = express.Router();
@@ -25,8 +36,11 @@ const MAX_PLANS = 100;
 const MAX_WALLS = 600;
 const MAX_ITEMS = 2000;
 const MAX_PLAN = 1500000;   // characters of JSON
-const ITEM_KINDS = new Set(['work', 'text', 'label', 'plinth', 'vitrine']);
-const EMPTY = { v: 1, wallHeight: 4, walls: [], openings: [], rooms: [], items: [] };
+const ITEM_KINDS = new Set(['work', 'text', 'label', 'plinth', 'vitrine', 'bench', 'barrier', 'skylight', 'visitor']);
+const FRAME_STYLES = new Set(['none', 'black', 'gold', 'wood', 'white', 'silver']);
+const SENS = new Set(['high', 'medium', 'low']);
+const OUTSIDE = new Set(['park', 'city', 'court', 'sky']);
+const EMPTY = { v: 1, wallHeight: 5, walls: [], openings: [], rooms: [], items: [] };
 const newCode = () => crypto.randomBytes(9).toString('base64url');
 const title = (v) => String(v ?? '').replace(/\s+/g, ' ').trim().slice(0, 120);
 const LIST = `id::text AS id, title, work_count, visibility, share_code, created_at, updated_at`;
@@ -38,8 +52,15 @@ const id = (s) => typeof s === 'string' && s.length > 0 && s.length <= 64;
 const text = (s, max) => s === undefined || s === null || (typeof s === 'string' && s.length <= max);
 const pt = (p) => p && num(p.x, -1000, 1000) && num(p.y, -1000, 1000);
 const color = (c) => c === undefined || c === null || (typeof c === 'string' && /^#[0-9a-f]{6}$/i.test(c));
+const flag = (b) => b === undefined || typeof b === 'boolean';
+const oneOf = (set, v) => v === undefined || set.has(v);
+/** what a placed entry keeps: label details (short texts), its size, how sensitive to light it is */
+const metaOk = (m) => m === undefined || (m && typeof m === 'object' && !Array.isArray(m) && Object.keys(m).length <= 8
+  && Object.entries(m).every(([k, v]) => ['artist', 'date', 'medium', 'dims', 'lender', 'inv'].includes(k) && text(v, 500)));
+const sizeOk = (z) => z === undefined || (z && num(z.w, 0, 50) && num(z.h, 0, 50) && num(z.d ?? 0, 0, 50) && flag(z.guessed));
 const entryOk = (e) => e === undefined || e === null || (typeof e === 'object' && text(e.ref, 200) && text(e.title, 500) && text(e.subtitle, 500)
-  && safeUrl(e.image) && safeUrl(e.url));
+  && safeUrl(e.image) && safeUrl(e.url) && metaOk(e.meta) && sizeOk(e.size) && oneOf(SENS, e.sens));
+const frameOk = (f) => f === undefined || (f && FRAME_STYLES.has(f.style) && num(f.w, 0, 0.5) && (f.mat === undefined || num(f.mat, 0, 0.5)) && color(f.matColor));
 const worksIn = (it) => (it.kind === 'work' ? 1 : it.kind === 'plinth' ? (it.entry ? 1 : 0) : it.kind === 'vitrine' ? (Array.isArray(it.entries) ? it.entries.length : 0) : 0);
 
 /** The plan as text → {plan, works}, or the reason it is refused. */
@@ -57,7 +78,8 @@ function readPlan(raw) {
   const wallIds = new Set();
   for (const w of walls) {
     // color = the wall's left side seen from a to b, color2 = its right side (each side painted on its own)
-    if (!w || !id(w.id) || !pt(w.a) || !pt(w.b) || !num(w.t, 0.02, 2) || (w.h !== undefined && !num(w.h, 0.3, 30)) || !color(w.color) || !color(w.color2)) return bad;
+    if (!w || !id(w.id) || !pt(w.a) || !pt(w.b) || !num(w.t, 0.02, 2) || (w.h !== undefined && !num(w.h, 0.3, 30)) || !color(w.color) || !color(w.color2)
+      || !flag(w.free) || !flag(w.rail)) return bad;
     wallIds.add(w.id);
   }
   for (const o of openings) {
@@ -71,13 +93,16 @@ function readPlan(raw) {
   if (L !== undefined && (typeof L !== 'object' || L === null || (L.ambient !== undefined && !num(L.ambient, 0, 3)) || (L.kelvin !== undefined && !num(L.kelvin, 1800, 9000))
     || (L.daylight !== undefined && !num(L.daylight, 0, 3)) || (L.hour !== undefined && !num(L.hour, 0, 24)) || (L.spots !== undefined && !num(L.spots, 0, 3)))) return bad;
   if (!color(p.floorColor) || !color(p.ceilingColor)) return bad;
-  for (const r of rooms) if (!r || !id(r.id) || !text(r.name, 120) || !num(r.x, -1000, 1000) || !num(r.y, -1000, 1000)) return bad;
+  // the least space between works, the visitors' route (room ids in order), what the windows look out on
+  if ((p.gap !== undefined && !num(p.gap, 0, 5)) || !flag(p.showRoute) || !oneOf(OUTSIDE, p.outside)
+    || (p.route !== undefined && (!Array.isArray(p.route) || p.route.length > 200 || !p.route.every(id)))) return bad;
+  for (const r of rooms) if (!r || !id(r.id) || !text(r.name, 120) || !num(r.x, -1000, 1000) || !num(r.y, -1000, 1000) || (r.h !== undefined && !num(r.h, 1.5, 30))) return bad;
   let works = 0;
   for (const it of items) {
     if (!it || !id(it.id) || !ITEM_KINDS.has(it.kind) || !entryOk(it.entry) || !text(it.title, 300) || !text(it.text, 8000) || !color(it.color)
-      || (it.spot !== undefined && typeof it.spot !== 'boolean')) return bad;
+      || !flag(it.spot) || !flag(it.guessed) || !oneOf(SENS, it.sens) || (it.lux !== undefined && !num(it.lux, 0, 5000))) return bad;
     if (['work', 'text', 'label'].includes(it.kind)) {
-      if (!wallIds.has(it.wall) || ![1, -1].includes(it.side) || !num(it.at, -1000, 2000) || !num(it.y, -5, 30) || !num(it.w, 0.02, 50) || !num(it.h, 0.02, 30)) return bad;
+      if (!wallIds.has(it.wall) || ![1, -1].includes(it.side) || !num(it.at, -1000, 2000) || !num(it.y, -5, 30) || !num(it.w, 0.02, 50) || !num(it.h, 0.02, 30) || !frameOk(it.frame)) return bad;
     } else {
       if (!num(it.x, -1000, 1000) || !num(it.y, -1000, 1000) || !num(it.rot ?? 0, -720, 720) || !num(it.w, 0.05, 30) || !num(it.d, 0.05, 30) || !num(it.h, 0.05, 10)) return bad;
       if (it.kind === 'vitrine' && it.entries !== undefined && (!Array.isArray(it.entries) || it.entries.length > 40 || !it.entries.every(entryOk))) return bad;
@@ -93,7 +118,12 @@ router.use((req, res, next) => (req.user ? (res.set('Cache-Control', 'no-store')
 
 router.get('/', async (req, res) => {
   const { rows } = await adminPool.query(`SELECT ${LIST} FROM account_exhibitions WHERE owner_id = $1 ORDER BY updated_at DESC, id DESC`, [req.user.id]);
-  res.json({ exhibitions: rows });
+  const { rows: editing } = await adminPool.query(`SELECT x.id::text AS id, x.title, x.work_count, x.updated_at,
+      (SELECT u.public_name FROM admin_users u WHERE u.id = x.owner_id) AS owner
+    FROM account_exhibitions x JOIN account_exhibition_editors e ON e.exhibition_id = x.id AND e.user_id = $1
+    WHERE EXISTS (SELECT 1 FROM admin_users u WHERE u.id = x.owner_id AND u.deleted_at IS NULL AND u.disabled_at IS NULL)
+    ORDER BY x.updated_at DESC, x.id DESC`, [req.user.id]);
+  res.json({ exhibitions: rows, editing });
 });
 
 async function create(req, res, name, plan = null, works = 0, from = null) {
@@ -111,19 +141,26 @@ router.post('/', async (req, res) => {
   return create(req, res, name);
 });
 
-const own = async (req, cols = `${LIST}, plan, version`) => {
+
+/** the owner's or an editor's (271): the plan with `role` */
+const mine = async (req, cols = `x.id::text AS id, x.title, x.work_count, x.visibility, x.share_code, x.created_at, x.updated_at, x.plan, x.version`) => {
   if (!ID.test(req.params.id)) return null;
-  const { rows: [x] } = await adminPool.query(`SELECT ${cols} FROM account_exhibitions WHERE id = $1 AND owner_id = $2`, [req.params.id, req.user.id]);
+  const { rows: [x] } = await adminPool.query(`SELECT ${cols}, CASE WHEN x.owner_id = $2 THEN 'owner' ELSE 'editor' END AS role,
+      CASE WHEN x.owner_id = $2 THEN x.edit_code END AS edit_code,
+      (SELECT u.public_name FROM admin_users u WHERE u.id = x.owner_id) AS owner
+    FROM account_exhibitions x WHERE x.id = $1
+      AND (x.owner_id = $2 OR EXISTS (SELECT 1 FROM account_exhibition_editors e WHERE e.exhibition_id = x.id AND e.user_id = $2))
+      AND EXISTS (SELECT 1 FROM admin_users u WHERE u.id = x.owner_id AND u.deleted_at IS NULL AND u.disabled_at IS NULL)`, [req.params.id, req.user.id]);
   return x ?? null;
 };
 
 router.get('/:id', async (req, res) => {
-  const x = await own(req);
+  const x = await mine(req);
   return x ? res.json({ exhibition: x }) : fail(res, 404, 'not_found');
 });
 
 router.post('/:id', async (req, res) => {
-  const x = await own(req, `${LIST}, version`);
+  const x = await mine(req, 'x.id::text AS id, x.title, x.version, x.updated_at');
   if (!x) return fail(res, 404, 'not_found');
   const name = req.body.title === undefined ? x.title : title(req.body.title);
   if (!name) return fail(res, 422, 'an exhibition needs a name');
@@ -136,11 +173,12 @@ router.post('/:id', async (req, res) => {
       return res.status(409).json({ error: 'changed_elsewhere', exhibition: { version: x.version, updated_at: x.updated_at } });
     }
   }
-  const { rows: [u] } = await adminPool.query(`UPDATE account_exhibitions SET title = $3,
-      plan = coalesce($4::jsonb, plan), work_count = coalesce($5, work_count),
-      version = version + CASE WHEN $4::jsonb IS NULL THEN 0 ELSE 1 END
-    WHERE id = $1 AND owner_id = $2 RETURNING id::text AS id, title, version, updated_at, work_count`,
-  [x.id, req.user.id, name, plan === null ? null : JSON.stringify(plan), works]);
+  const { rows: [u] } = await adminPool.query(`UPDATE account_exhibitions SET title = $2,
+      plan = coalesce($3::jsonb, plan), work_count = coalesce($4, work_count),
+      version = version + CASE WHEN $3::jsonb IS NULL THEN 0 ELSE 1 END
+    WHERE id = $1 RETURNING id::text AS id, title, version, updated_at, work_count`,
+  [x.id, name, plan === null ? null : JSON.stringify(plan), works]);
+  if (plan) live().replace(x.id, plan);   // others editing it live get this version
   res.json({ exhibition: u });
 });
 
@@ -155,13 +193,49 @@ router.post('/:id/share', async (req, res) => {
 });
 
 router.post('/:id/copy', async (req, res) => {
-  const x = await own(req);
+  const x = await mine(req);
   if (!x) return fail(res, 404, 'not_found');
   return create(req, res, title(`${x.title} (copy)`), JSON.stringify(x.plan), x.work_count, x.id);
 });
 
 router.post('/:id/delete', async (req, res) => {
-  if (ID.test(req.params.id)) await adminPool.query('DELETE FROM account_exhibitions WHERE id = $1 AND owner_id = $2', [req.params.id, req.user.id]);
+  if (ID.test(req.params.id)) {
+    const { rowCount } = await adminPool.query('DELETE FROM account_exhibitions WHERE id = $1 AND owner_id = $2', [req.params.id, req.user.id]);
+    if (rowCount) await live().close(req.params.id, { discard: true });
+  }
+  res.status(204).end();
+});
+
+// ---- editing together (271) -----------------------------------------------------------------------------------
+const newEditCode = () => crypto.randomBytes(12).toString('base64url');   // 16 characters, 96 bits
+
+router.post('/:id/invite', async (req, res) => {
+  if (!ID.test(req.params.id)) return fail(res, 404, 'not_found');
+  const on = String(req.body.on ?? '1') === '1';
+  const { rows: [x] } = await adminPool.query('UPDATE account_exhibitions SET edit_code = $3 WHERE id = $1 AND owner_id = $2 RETURNING edit_code',
+    [req.params.id, req.user.id, on ? newEditCode() : null]);
+  return x ? res.json(x) : fail(res, 404, 'not_found');
+});
+
+router.get('/:id/editors', async (req, res) => {
+  const x = await mine(req, 'x.id::text AS id');
+  if (!x) return fail(res, 404, 'not_found');
+  const { rows } = await adminPool.query(`SELECT u.id::text AS id, coalesce(u.public_name, 'Someone') AS name, e.added_at
+    FROM account_exhibition_editors e JOIN admin_users u ON u.id = e.user_id
+    WHERE e.exhibition_id = $1 AND u.deleted_at IS NULL AND u.disabled_at IS NULL ORDER BY e.added_at`, [x.id]);
+  res.json({ owner: x.owner, editors: rows });
+});
+
+router.post('/:id/editors/:uid/remove', async (req, res) => {
+  if (!ID.test(req.params.id) || !ID.test(req.params.uid)) return fail(res, 404, 'not_found');
+  const { rowCount } = await adminPool.query(`DELETE FROM account_exhibition_editors e USING account_exhibitions x
+    WHERE e.exhibition_id = x.id AND x.id = $1 AND x.owner_id = $2 AND e.user_id = $3`, [req.params.id, req.user.id, req.params.uid]);
+  if (rowCount) await live().close(req.params.id);   // everyone reconnects; the one removed can't any more
+  res.status(204).end();
+});
+
+router.post('/:id/leave', async (req, res) => {
+  if (ID.test(req.params.id)) await adminPool.query('DELETE FROM account_exhibition_editors WHERE exhibition_id = $1 AND user_id = $2', [req.params.id, req.user.id]);
   res.status(204).end();
 });
 
@@ -189,6 +263,27 @@ shared.get('/:code', async (req, res) => {
   if (!x) return fail(res, 404, 'not_found');
   const { id: own, ...rest } = x;
   res.json({ exhibition: { ...rest, id: x.mine ? own : undefined } });
+});
+
+// an invitation to edit: what it is, then joining (logged in)
+const EDIT_CODE = /^[A-Za-z0-9_-]{16}$/;
+const byEditCode = async (code, userId) => {
+  if (!EDIT_CODE.test(code)) return null;
+  const { rows: [x] } = await adminPool.query(`SELECT x.id::text AS id, x.title, ${OWNER} AS owner, x.work_count,
+      CASE WHEN x.owner_id = $2 THEN 'owner' WHEN EXISTS (SELECT 1 FROM account_exhibition_editors e WHERE e.exhibition_id = x.id AND e.user_id = $2) THEN 'editor' END AS role
+    FROM account_exhibitions x WHERE x.edit_code = $1 AND ${ALIVE}`, [code, userId]);
+  return x ?? null;
+};
+shared.get('/join/:code', needLogin, async (req, res) => {
+  const x = await byEditCode(req.params.code, req.user.id);
+  if (!x) return fail(res, 404, 'not_found');
+  res.json({ exhibition: { title: x.title, owner: x.owner, work_count: x.work_count, id: x.role ? x.id : undefined }, role: x.role });
+});
+shared.post('/join/:code', needLogin, async (req, res) => {
+  const x = await byEditCode(req.params.code, req.user.id);
+  if (!x) return fail(res, 404, 'not_found');
+  if (!x.role) await adminPool.query('INSERT INTO account_exhibition_editors (exhibition_id, user_id) VALUES ($1, $2) ON CONFLICT DO NOTHING', [x.id, req.user.id]);
+  res.json({ id: x.id });
 });
 
 shared.post('/:code/copy', needLogin, async (req, res) => {

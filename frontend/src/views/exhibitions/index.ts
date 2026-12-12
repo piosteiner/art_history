@@ -7,22 +7,26 @@
 //   /exhibitions/shared     public plans
 // A plan never changes the database's entries.
 import {
-  ApiError, copyExhibition, copySharedExhibition, createExhibition, deleteExhibition, getAccount, getEntity, getExhibition, getExhibitions,
-  getPublicExhibitions, getSharedExhibition, loginUrl, saveExhibition, saveExhibitionBeacon, searchText, shareExhibition, type ExhibitionMeta,
+  ApiError, copyExhibition, copySharedExhibition, createExhibition, deleteExhibition, exhibitionLiveUrl, getAccount, getEntity, getExhibition,
+  getExhibitionEditors, getExhibitionInvite, getExhibitionLists, getPublicExhibitions, getSharedExhibition, inviteExhibition, joinExhibition,
+  leaveExhibition, loginUrl, removeExhibitionEditor, saveExhibition, saveExhibitionBeacon, searchText, shareExhibition, type ExhibitionMeta,
 } from '../../api';
 import { ask, askText } from '../../dialog';
 import { day, plural } from '../../format';
 import { html, render, thumb, type Html } from '../../html';
 import type { Artwork, EntityType, TextHit } from '../../types';
 import { loggedOutPage } from '../account';
-import { mountPlanEditor, type PlanEditor, type Selection, type Tool } from './plan-editor';
+import { FLOOR_TOOLS, mountPlanEditor, newFloorItem, type PlanEditor, type Selection, type Tool } from './plan-editor';
 import {
-  CENTRE_HEIGHT, CEILING_COLOR, EMPTY, FLOOR_COLOR, isWallItem, labelText, len, LIGHT, preset, sizeOf, standsFree, uid, WALL_COLOR,
-  worksOf, type FloorItem, type Item, type Plan, type PlanEntry, type WallItem,
+  besides, CENTRE_HEIGHT, CEILING_COLOR, checks, defaultFrame, EMPTY, FLOOR_COLOR, FRAME_NAME, frameOf, GAP, isWallItem, labelText, layoutVitrine, len,
+  LIGHT, LUX, luxOf, metaOf, outerOf, preset, routePath, routeRooms, scatterVisitors, SENS_NAME, sensOf, sensOfItem, sizeOf, snap, standsFree,
+  sunHours, uid, VISITOR_COLORS, WALL_COLOR, wallHeight, worksOf,
+  type EntryMeta, type FrameStyle, type Issue, type Item, type Outside, type Plan, type PlanEntry, type Sensitivity, type WallItem,
 } from './plan';
 import type { Hit, Scene3D } from './scene';
+import { advance, applyOps, diff, openLive, snapOf, type LiveOp, type Peer, type Snap } from './live';
 
-export interface ExhibitionsRoute { id: string | null; code: string | null; browse: boolean }
+export interface ExhibitionsRoute { id: string | null; code: string | null; browse: boolean; join?: string }
 
 const VIS_LABEL: Record<ExhibitionMeta['visibility'], string> = { private: 'Private', link: 'Anyone with the link', public: 'Public' };
 const VIS_HELP: Record<ExhibitionMeta['visibility'], string> = {
@@ -37,7 +41,8 @@ const PLURAL: Partial<Record<EntityType, string>> = { artwork: 'artworks' };
 
 export function exhibitionsPage(main: HTMLElement, route: ExhibitionsRoute): () => void {
   const cleanups: (() => void)[] = [];
-  if (route.code) shared(main, route.code, cleanups);
+  if (route.join) joinPage(main, route.join);
+  else if (route.code) shared(main, route.code, cleanups);
   else if (route.id) editor(main, route.id, cleanups);
   else if (route.browse) browse(main);
   else list(main);
@@ -54,8 +59,9 @@ function loggedOut(main: HTMLElement) {
 // ---- the account's plans ----------------------------------------------------------------------------------------
 function list(main: HTMLElement, note = '') {
   document.title = 'Your exhibitions · Art History';
-  getExhibitions().then((xs) => {
-    if (!xs) return loggedOut(main);
+  getExhibitionLists().then((r) => {
+    if (!r) return loggedOut(main);
+    const xs = r.exhibitions; const editing = r.editing ?? [];
     render(main, html`<section class="page boards-page"><h1>Your exhibitions</h1>
       <p class="muted">Floor plans of your own: rooms drawn in metres, then the database's works hung at their real size
         in 3D, with room texts, labels, plinths and vitrines. Only you see a plan unless you share it.
@@ -69,6 +75,9 @@ function list(main: HTMLElement, note = '') {
         <span class="boards-actions"><button type="button" class="link-button" data-copy="${x.id}">Copy</button>
           <button type="button" class="link-button" data-delete="${x.id}" data-title="${x.title}">Delete</button></span></li>`)}</ul>`
         : html`<p class="muted">No exhibitions yet.</p>`}
+      ${editing.length ? html`<h2>Shared with you to edit</h2><ul class="boards-list">${editing.map((x) => html`<li class="boards-item">
+        <a class="boards-name" href="/exhibitions/${x.id}">${x.title}</a>
+        <span class="muted small">${x.owner ? `by ${x.owner} · ` : ''}${plural(x.work_count, 'work')} · changed ${day(x.updated_at)}</span></li>`)}</ul>` : ''}
     </section>`);
     const msg = main.querySelector<HTMLElement>('.boards-msg')!;
     main.querySelector<HTMLFormElement>('.boards-new')!.addEventListener('submit', (e) => {
@@ -100,7 +109,13 @@ function browse(main: HTMLElement) {
 }
 
 // ---- the planner: shared between the editor and a shared plan's viewer ------------------------------------------------
-interface Planner { plan: Plan; destroy(): void }
+interface Planner {
+  plan: Plan; destroy(): void;
+  /** someone else changed the plan (already applied to it): redraw, keep the undo steps in line */
+  remote(ops: LiveOp[]): void;
+  /** the whole plan was replaced (the server's, after connecting) */
+  replaced(): void;
+}
 const fullIcon = html`<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>`;
 
 const TOOLS: { t: Tool; label: string; key: string; hint: string }[] = [
@@ -114,9 +129,16 @@ const TOOLS: { t: Tool; label: string; key: string; hint: string }[] = [
   { t: 'name', label: 'Room name', key: 'n', hint: 'Click where the name goes.' },
   { t: 'plinth', label: 'Plinth', key: 'p', hint: 'Click on the floor; put a work on it from its panel.' },
   { t: 'vitrine', label: 'Vitrine', key: 'c', hint: 'A display case: click on the floor; add entries from its panel.' },
+  { t: 'bench', label: 'Bench', key: 'b', hint: 'Click on the floor.' },
+  { t: 'barrier', label: 'Barrier', key: 'x', hint: 'Posts with a rope: click on the floor, then set its length and turn it.' },
+  { t: 'skylight', label: 'Skylight', key: 'k', hint: 'An opening in the ceiling: click where it goes; daylight falls in through it.' },
+  { t: 'visitor', label: 'Visitor', key: 'u', hint: 'A scale figure: click on the floor (again for more; Esc ends).' },
 ];
 
-function planner(main: HTMLElement, opts: { plan: Plan; readOnly: boolean; onChange?(): void; status?: HTMLElement }, cleanups: (() => void)[]): Planner {
+interface PlannerOptions {
+  plan: Plan; readOnly: boolean; onChange?(): void; status?: HTMLElement; title?(): string;
+}
+function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)[]): Planner {
   const plan = opts.plan;
   const ro = opts.readOnly;
   const stage = main.querySelector<HTMLElement>('.xp-stage')!;
@@ -126,7 +148,8 @@ function planner(main: HTMLElement, opts: { plan: Plan; readOnly: boolean; onCha
       <button type="button" role="tab" class="xp-tab" data-view="3d" aria-selected="false">3D</button>
       <span class="xp-tab-gap"></span>
       <span class="xp-3d-only xp-modes" hidden><button type="button" class="xp-mode" data-mode="orbit" aria-pressed="true">Look around</button>
-        <button type="button" class="xp-mode" data-mode="walk" aria-pressed="false">Walk</button></span>
+        <button type="button" class="xp-mode" data-mode="walk" aria-pressed="false">Walk</button>
+        <button type="button" class="xp-mode xp-tour" aria-pressed="false" title="Walk from room to room in the route's order; any key or click stops">Walk the route</button></span>
       ${ro ? '' : html`<button type="button" class="xp-undo secondary" title="Undo (Ctrl+Z)" aria-label="Undo">↶</button><button type="button" class="xp-redo secondary" title="Redo (Ctrl+Shift+Z)" aria-label="Redo">↷</button>`}
     </div>
     <div class="xp-body">
@@ -137,6 +160,11 @@ function planner(main: HTMLElement, opts: { plan: Plan; readOnly: boolean; onCha
           <button type="button" class="xp-add" data-add="label">+ Label</button>
           <button type="button" class="xp-add" data-add="plinth">+ Plinth</button>
           <button type="button" class="xp-add" data-add="vitrine">+ Vitrine</button>
+          <button type="button" class="xp-add" data-add="bench">+ Bench</button>
+          <button type="button" class="xp-add" data-add="barrier">+ Barrier</button>
+          <button type="button" class="xp-add" data-add="skylight">+ Skylight</button>
+          <button type="button" class="xp-add" data-add="visitor">+ Visitor</button>
+          <button type="button" class="xp-add" data-add="crowd">Add visitors…</button>
         </nav>`}
       <div class="xp-view"><div class="xp-plan-host"></div><div class="xp-3d-host" hidden></div>
         <div class="xp-hint" role="status"></div>
@@ -156,6 +184,11 @@ function planner(main: HTMLElement, opts: { plan: Plan; readOnly: boolean; onCha
   /** what waits for a click on a wall or the floor in 3D */
   let pending: null | { what: 'wall' | 'floor'; make(hit: Hit): Item | null; say: string } = null;
 
+  // the checks: worked out after every finished step; their items outlined red in both views
+  let issues: Issue[] = checks(plan);
+  const warned = () => new Set(issues.map((x) => x.id));
+  const recheck = () => { issues = checks(plan); scene?.warn(warned()); };
+
   // undo: snapshots of the plan at each finished step
   const past: string[] = []; const future: string[] = [];
   let committed = JSON.stringify(plan);
@@ -163,23 +196,29 @@ function planner(main: HTMLElement, opts: { plan: Plan; readOnly: boolean; onCha
     if (done) {
       const now = JSON.stringify(plan);
       if (now !== committed) { past.push(committed); if (past.length > 100) past.shift(); future.length = 0; committed = now; }
+      issues = checks(plan);
       drawPanel();
     }
+    else if (sel?.kind === 'item') {
+      // while dragging a work: how far it is from what is beside it
+      const it = plan.items.find((x) => x.id === sel!.id);
+      if (it && isWallItem(it)) { const b = besides(plan, it); hint.textContent = `← ${b.left.toFixed(2)} m to ${b.leftOf}   ·   ${b.right.toFixed(2)} m to ${b.rightOf} →`; }
+    }
     opts.onChange?.();
-    if (done && scene && view === '3d') scene.rebuild();
+    if (done && scene && view === '3d') { scene.warn(warned()); scene.rebuild(); }
     showEmpty();
   };
   const restore = (s: string) => {
     const p = JSON.parse(s) as Plan;
     Object.keys(plan).forEach((k) => delete (plan as unknown as Record<string, unknown>)[k]);
     Object.assign(plan, p);
-    committed = s; sel = null; ed.select(null); ed.redraw(); scene?.select(null); drawPanel(); opts.onChange?.(); showEmpty();
+    committed = s; sel = null; recheck(); ed.select(null); ed.redraw(); scene?.select(null); drawPanel(); opts.onChange?.(); showEmpty();
   };
-  const undo = () => { const s = past.pop(); if (s !== undefined) { future.push(committed); restore(s); } };
-  const redo = () => { const s = future.pop(); if (s !== undefined) { past.push(committed); restore(s); } };
+  const undo = () => { patchHistory(); const s = past.pop(); if (s !== undefined) { future.push(committed); restore(s); } };
+  const redo = () => { patchHistory(); const s = future.pop(); if (s !== undefined) { past.push(committed); restore(s); } };
 
   const ed: PlanEditor = mountPlanEditor(planHost, {
-    plan: () => plan, readOnly: ro, onChange: changed,
+    plan: () => plan, readOnly: ro, onChange: changed, warned,
     onSelect: (s) => { sel = s; drawPanel(); },
     askName: (cur) => askText('Name of the room', { placeholder: cur, ok: 'Add' }).then((v) => (v === null ? null : v.trim() || cur)),
   });
@@ -229,12 +268,29 @@ function planner(main: HTMLElement, opts: { plan: Plan; readOnly: boolean; onCha
           },
         });
         cleanups.push(() => scene?.destroy());
+        scene.warn(warned());
         hint.textContent = '';
       } else scene.rebuild();
     } else { ed.redraw(); hint.textContent = ''; }
   }
   stage.querySelectorAll<HTMLButtonElement>('.xp-tab').forEach((b) => b.addEventListener('click', () => { void show(b.dataset.view as 'plan' | '3d'); }));
-  stage.querySelectorAll<HTMLButtonElement>('.xp-mode').forEach((b) => b.addEventListener('click', () => {
+  /** walk the route: from room to room through the doors, looking around in each */
+  async function tour() {
+    if (view !== '3d') await show('3d');
+    if (!scene || !plan.rooms.length) { hint.textContent = 'Name the rooms first (Room name in the floor plan): the route goes from room to room.'; return; }
+    const pts = routePath(plan); const rooms = routeRooms(plan);
+    const stops = pts.map((q, i) => (rooms.some((r) => r.x === q.x && r.y === q.y) ? i : -1)).filter((i) => i >= 0);
+    stage.querySelectorAll<HTMLButtonElement>('.xp-mode').forEach((x) => x.setAttribute('aria-pressed', String(x.classList.contains('xp-tour'))));
+    hint.textContent = 'Walking the route — any key or a click stops.';
+    scene.tour(pts, stops, () => {
+      hint.textContent = '';
+      stage.querySelectorAll<HTMLButtonElement>('.xp-mode').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.mode === 'walk')));
+    });
+    host3d.querySelector('canvas')?.focus();
+  }
+  stage.querySelector('.xp-tour')?.addEventListener('click', () => { void tour(); });
+  stage.querySelectorAll<HTMLButtonElement>('.xp-mode[data-mode]').forEach((b) => b.addEventListener('click', () => {
+    scene?.tour(null);
     scene?.setMode(b.dataset.mode as 'orbit' | 'walk');
     stage.querySelectorAll<HTMLButtonElement>('.xp-mode').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
     host3d.querySelector('canvas')?.focus();
@@ -283,12 +339,17 @@ function planner(main: HTMLElement, opts: { plan: Plan; readOnly: boolean; onCha
         return { id: uid(), kind: 'label', ...s, y: Math.min(s.y, 1.3), w: 0.2, h: 0.12, title: 'Title', text: 'Artist, date\nMaterial' } satisfies WallItem;
       });
     }
-    if (k === 'plinth' || k === 'vitrine') {
-      arm('floor', `Click the floor for the ${k}`, (hit) => {
-        if (hit.kind !== 'floor') return null;
-        return k === 'plinth' ? { id: uid(), kind: 'plinth', x: hit.x, y: hit.y, w: 0.6, d: 0.6, h: 0.9 } satisfies FloorItem
-          : { id: uid(), kind: 'vitrine', x: hit.x, y: hit.y, w: 1.6, d: 0.8, h: 0.9, entries: [] } satisfies FloorItem;
+    if (k === 'crowd') {
+      void askText('How many visitors? They stand in front of the works, looking at them.', { placeholder: '12', ok: 'Add' }).then((v) => {
+        if (v === null) return;
+        const n = Math.max(1, Math.min(200, Math.round(Number(v || 12)) || 12));
+        plan.items.push(...scatterVisitors(plan, n)); changed(true); ed.redraw();
       });
+      return;
+    }
+    if ((FLOOR_TOOLS as readonly string[]).includes(k)) {
+      const kind = k as typeof FLOOR_TOOLS[number];
+      arm('floor', kind === 'skylight' ? 'Click the floor under where the skylight goes' : `Click the floor for the ${kind}`, (hit) => (hit.kind === 'floor' ? newFloorItem(kind, hit.x, hit.y) : null));
     }
   }));
   /** a work from the database: on a wall at its real size — sculpture onto a new plinth */
@@ -298,13 +359,20 @@ function planner(main: HTMLElement, opts: { plan: Plan; readOnly: boolean; onCha
       arm('floor', `Click the floor where “${e.title}” stands`, (hit) => {
         const at = hit.kind === 'floor' ? hit : null; if (!at) return null;
         const w = Math.max(0.4, Math.min(2, size.w + 0.2)); const d = Math.max(0.4, Math.min(2, size.d + 0.2));
-        return { id: uid(), kind: 'plinth', x: at.x, y: at.y, w, d, h: size.h > 1.4 ? 0.3 : 0.9, entry: e, work: { w: size.w, h: size.h, d: size.d, guessed: size.guessed }, spot: true } satisfies FloorItem;
+        return { id: uid(), kind: 'plinth', x: at.x, y: at.y, w, d, h: size.h > 1.4 ? 0.3 : 0.9, entry: e, work: { w: size.w, h: size.h, d: size.d, guessed: size.guessed }, spot: true, sens: e.sens } as Item;
       });
       return;
     }
     arm('wall', `Click a wall to hang “${e.title}” (${Math.round(size.w * 100)} × ${Math.round(size.h * 100)} cm${size.guessed ? ', size not recorded' : ''})`, (hit) => {
       const s = wallSpot(hit, size.w, size.h); if (!s) return null;
-      return { id: uid(), kind: 'work', ...s, y: Math.max(CENTRE_HEIGHT, size.h / 2 + 0.3), w: size.w, h: size.h, entry: e, spot: true, ...(size.guessed ? { guessed: true } : {}) } satisfies WallItem;
+      const sens = e.sens ?? 'medium'; const fr = defaultFrame(sens);
+      const it: WallItem = { id: uid(), kind: 'work', ...s, y: 0, w: size.w, h: size.h, entry: e, spot: true, frame: fr, sens, ...(size.guessed ? { guessed: true } : {}) };
+      const o = outerOf(it);
+      // centred at 1.55 m, higher when it is so tall it would touch the floor; kept within the wall
+      it.y = Math.max(CENTRE_HEIGHT, o.h / 2 + 0.3);
+      const wall = plan.walls.find((x) => x.id === s.wall)!;
+      it.at = Math.min(Math.max(s.at, o.w / 2 + 0.1), len(wall) - o.w / 2 - 0.1);
+      return it;
     });
   }
 
@@ -340,21 +408,46 @@ function planner(main: HTMLElement, opts: { plan: Plan; readOnly: boolean; onCha
     let artwork: Artwork | null = null;
     if (h.type === 'artwork') artwork = await getEntity('artworks', h.slug).catch(() => null) as Artwork | null;
     const img = artwork?.images?.[0]?.url ?? artwork?.image_url ?? h.image_url ?? null;
-    return {
-      artwork,
-      entry: { ref: `${h.type}/${h.slug}`, title: h.name, subtitle: h.subtitle ?? null, image: img ? thumb(img, 960) : null, url: h.path || (PLURAL[h.type] ? `/${PLURAL[h.type]}/${h.slug}` : null) },
-    };
+    const entry: PlanEntry = { ref: `${h.type}/${h.slug}`, title: h.name, subtitle: h.subtitle ?? null, image: img ? thumb(img, 960) : null, url: h.path || (PLURAL[h.type] ? `/${PLURAL[h.type]}/${h.slug}` : null) };
+    // what the label, the vitrine, the light and the checklist need, kept with it
+    if (artwork) { entry.meta = metaOf(artwork); entry.size = sizeOf(artwork); entry.sens = sensOf(artwork); }
+    return { artwork, entry };
+  }
+  /** the checklist's details of a work placed before they were kept */
+  async function metaFor(e: PlanEntry): Promise<EntryMeta | null> {
+    if (!e.ref.startsWith('artwork/')) return null;
+    const a = await getEntity('artworks', e.ref.slice(8)).catch(() => null) as Artwork | null;
+    return a ? metaOf(a) : null;
   }
 
   // ---- the panel on the right: the selection, or the whole plan ---------------------------------------------------------
-  const num = (label: string, key: string, v: number | undefined, step = 0.05, unit = 'm', min = 0) =>
-    html`<label class="xp-field"><span>${label}</span><input type="number" step="${step}" min="${min}" data-num="${key}" value="${v === undefined ? '' : String(Math.round(v * 1000) / 1000)}"${ro ? ' disabled' : ''}><span class="muted">${unit}</span></label>`;
-  const colour = (label: string, key: string, v: string) => html`<div class="xp-field xp-colour"><span>${label}</span>
+  const num = (label: string, key: string, v: number | undefined, step = 0.05, unit = 'm', min = 0, placeholder = '') =>
+    html`<label class="xp-field"><span>${label}</span><input type="number" step="${step}" min="${min}" data-num="${key}" value="${v === undefined ? '' : String(Math.round(v * 1000) / 1000)}"${placeholder ? html` placeholder="${placeholder}"` : ''}${ro ? ' disabled' : ''}><span class="muted">${unit}</span></label>`;
+  /** a length shown and typed in centimetres, kept in metres */
+  const numCm = (label: string, key: string, v: number | undefined, placeholder = '') =>
+    html`<label class="xp-field"><span>${label}</span><input type="number" step="0.5" min="0" data-cm="${key}" value="${v === undefined ? '' : String(Math.round(v * 1000) / 10)}"${placeholder ? html` placeholder="${placeholder}"` : ''}${ro ? ' disabled' : ''}><span class="muted">cm</span></label>`;
+  const colour = (label: string, key: string, v: string, swatches = SWATCHES) => html`<div class="xp-field xp-colour"><span>${label}</span>
     <input type="color" data-col="${key}" value="${v}"${ro ? ' disabled' : ''}>
-    ${ro ? '' : html`<span class="xp-swatches">${SWATCHES.map((c) => html`<button type="button" class="xp-swatch" data-col="${key}" data-val="${c}" style="background:${c}" title="${c}" aria-label="${c}"></button>`)}</span>`}</div>`;
+    ${ro ? '' : html`<span class="xp-swatches">${swatches.map((c) => html`<button type="button" class="xp-swatch" data-col="${key}" data-val="${c}" style="background:${c}" title="${c}" aria-label="${c}"></button>`)}</span>`}</div>`;
   const slider = (label: string, key: string, v: number, min: number, max: number, step: number, shown: string) =>
     html`<label class="xp-field xp-slider"><span>${label}</span><input type="range" data-light="${key}" min="${min}" max="${max}" step="${step}" value="${v}"${ro ? ' disabled' : ''}><span class="xp-val">${shown}</span></label>`;
+  const check = (label: string, key: string, on: boolean | undefined) => html`<label class="xp-check"><input type="checkbox" data-flag="${key}"${on ? ' checked' : ''}${ro ? ' disabled' : ''}> ${label}</label>`;
+  const select = <T extends string>(label: string, key: string, v: T, opts: Record<T, string>) =>
+    html`<label class="xp-field xp-block"><span>${label}</span><select data-sel="${key}"${ro ? ' disabled' : ''}>${(Object.keys(opts) as T[]).map((k) => html`<option value="${k}"${k === v ? ' selected' : ''}>${opts[k]}</option>`)}</select></label>`;
   const hour = (h: number) => `${String(Math.floor(h)).padStart(2, '0')}:${String(Math.round((h % 1) * 60)).padStart(2, '0')}`;
+  const issueList = (list: Issue[]) => (list.length ? html`<ul class="xp-issues">${list.map((x) => html`<li><button type="button" class="link-button" data-goto="${x.id}">${x.text}</button></li>`)}</ul>` : '');
+  const MAT_SWATCHES = ['#ffffff', '#f7f4ec', '#efe8d8', '#d9d4ca', '#8c8a86', '#1f1d1b'];
+  const OUTSIDE: Record<Outside, string> = { park: 'A park with trees', city: 'A city', court: 'A courtyard', sky: 'Only the sky' };
+  const SENS: Record<Sensitivity, string> = SENS_NAME;
+  const FRAMES = FRAME_NAME as Record<FrameStyle, string>;
+
+  function lightLine(it: Item): Html {
+    const lx = luxOf(plan, it);
+    const over = lx.total > lx.limit * 1.15;
+    const sun = ({ ...LIGHT, ...plan.light }).daylight > 0 ? sunHours(plan, it) : [];
+    return html`<p class="small${over ? ' flash' : ''}">≈ <b>${Math.round(lx.total)} lux</b> on it (room ${Math.round(lx.room)}${lx.spot ? `, spotlight ${Math.round(lx.spot)}` : ''}) — at most ${lx.limit} lux for it.${over ? ' Too much.' : ''}</p>
+      ${sun.length ? html`<p class="small flash">Direct sunlight ${sun.join(', ')}.</p>` : ''}`;
+  }
 
   function drawPanel() {
     let body: Html;
@@ -364,74 +457,173 @@ function planner(main: HTMLElement, opts: { plan: Plan; readOnly: boolean; onCha
     const room = sel?.kind === 'room' ? plan.rooms.find((x) => x.id === sel!.id) : undefined;
     const del = ro ? '' : html`<p><button type="button" class="link-button danger xp-del">Delete</button></p>`;
     if (wall) {
-      body = html`<h3>${wall.free ? 'Free-standing wall' : 'Wall'}</h3>
+      const mine = issues.filter((x) => plan.items.some((it) => it.id === x.id && isWallItem(it) && it.wall === wall.id));
+      body = html`<h3>${wall.free ? 'Free-standing wall' : 'Wall'} ${plan.walls.indexOf(wall) + 1}</h3>
         <p class="muted small">${(Math.round(len(wall) * 100) / 100).toFixed(2)} m long — drag its ends in the floor plan.</p>
-        ${num('Thickness', 't', wall.t, 0.01)}${num('Height', 'h', wall.h ?? plan.wallHeight, 0.1)}
+        ${num('Thickness', 't', wall.t, 0.01)}${num('Height', 'h', wall.h, 0.1, 'm', 0, `${wallHeight(plan, { ...wall, h: undefined }).toFixed(2)} (rooms)`)}
         ${colour('Colour, one side', 'color', wall.color ?? WALL_COLOR)}${colour('Colour, other side', 'color2', wall.color2 ?? WALL_COLOR)}
-        ${ro ? '' : html`<p><button type="button" class="secondary xp-paint-room">Paint the whole room this colour</button></p>`}${del}`;
+        ${ro ? '' : html`<p><button type="button" class="secondary xp-paint-room">Paint the whole room this colour</button></p>`}
+        ${check('A picture rail (works hang on wires)', 'rail', wall.rail)}
+        ${issueList(mine)}${del}`;
     } else if (op) {
       body = html`<h3>${op.kind === 'window' ? 'Window' : op.kind === 'door' ? 'Door' : 'Opening'}</h3>
         <label class="xp-field"><span>Kind</span><select data-kind${ro ? ' disabled' : ''}>${(['door', 'opening', 'window'] as const).map((k) => html`<option value="${k}"${op.kind === k ? ' selected' : ''}>${k}</option>`)}</select></label>
         ${num('Width', 'w', op.w)}${num('Height', 'h', op.h)}${op.kind === 'window' ? num('Sill height', 'sill', op.sill ?? 0.9) : ''}${del}`;
     } else if (room) {
-      body = html`<h3>Room name</h3><label class="xp-field"><span>Name</span><input type="text" data-txt="name" value="${room.name}" maxlength="120"${ro ? ' disabled' : ''}></label>${del}`;
+      body = html`<h3>Room</h3><label class="xp-field xp-block"><span>Name</span><input type="text" data-txt="name" value="${room.name}" maxlength="120"${ro ? ' disabled' : ''}></label>
+        ${num('Ceiling height', 'h', room.h, 0.1, 'm', 0, `${plan.wallHeight} (all rooms)`)}
+        <p class="muted small">Leave it empty for the height of all rooms. Walls between rooms of different heights take the higher one.</p>${del}`;
     } else if (item) {
       body = itemPanel(item, del);
     } else {
       const L = { ...LIGHT, ...plan.light };
       const works = worksOf(plan);
+      const order = routeRooms(plan);
+      const visitors = plan.items.filter((x) => x.kind === 'visitor').length;
       body = html`<h3>Rooms</h3>
         ${num('Room height', 'wallHeight', plan.wallHeight, 0.1)}
+        ${num('Space between works', 'gap', plan.gap ?? GAP, 0.05)}
         ${colour('Floor', 'floorColor', plan.floorColor ?? FLOOR_COLOR)}${colour('Ceiling', 'ceilingColor', plan.ceilingColor ?? CEILING_COLOR)}
+        ${select('Outside the windows', 'outside', plan.outside ?? 'park', OUTSIDE)}
         <h3>Light</h3>
         ${slider('Brightness', 'ambient', L.ambient, 0, 2.5, 0.05, `${Math.round(L.ambient * 100)} %`)}
         ${slider('Warmth', 'kelvin', L.kelvin, 2200, 6500, 100, `${L.kelvin} K`)}
         ${slider('Daylight', 'daylight', L.daylight, 0, 2.5, 0.05, L.daylight ? `${Math.round(L.daylight * 100)} %` : 'off')}
         ${slider('Time of day', 'hour', L.hour, 5, 21, 0.25, hour(L.hour))}
         ${slider('Spotlights', 'spots', L.spots, 0, 2.5, 0.05, L.spots ? `${Math.round(L.spots * 100)} %` : 'off')}
-        <p class="muted small">Daylight comes in through the windows only; the sun rises on the plan's right (east) and stands below it (south) at noon.</p>
+        <p class="muted small">Spotlights give each work as much light as it may have (50 lux for works on paper, 200 for paintings, 300 for stone and metal) beside the room's light; 100 % = exactly that. Daylight comes in through the windows and skylights only; the sun rises on the plan's right (east) and stands below it (south) at noon.</p>
+        <h3>Checks <span class="muted">(${issues.length})</span></h3>
+        ${issues.length ? issueList(issues) : html`<p class="muted small">Nothing to point out: spacing, walls, doors, light and sun are fine.</p>`}
+        ${plan.rooms.length ? html`<h3>Route</h3>
+          <ol class="xp-route-list">${order.map((r, i) => html`<li><span>${r.name}</span>${ro ? '' : html`<span><button type="button" class="link-button" data-up="${r.id}"${i === 0 ? ' disabled' : ''} aria-label="Earlier">↑</button><button type="button" class="link-button" data-down="${r.id}"${i === order.length - 1 ? ' disabled' : ''} aria-label="Later">↓</button></span>`}</li>`)}</ol>
+          ${check('Show the route', 'showRoute', plan.showRoute)}
+          <p><button type="button" class="secondary xp-tour-start">Walk the route in 3D</button></p>` : ''}
+        <h3>Visitors <span class="muted">(${visitors})</span></h3>
+        ${ro ? '' : html`<p><button type="button" class="secondary xp-crowd">Add visitors…</button>${visitors ? html` <button type="button" class="link-button danger xp-crowd-off">Remove all</button>` : ''}</p>`}
         <h3>Works <span class="muted">(${works.length})</span></h3>
-        ${works.length ? html`<ol class="xp-works">${works.map((w) => html`<li><a href="${w.entry.url ?? '#'}" target="_blank" rel="noopener">${w.entry.title}</a><span class="muted small">${w.entry.subtitle ?? ''} · ${w.where}</span></li>`)}</ol>
-          <p><button type="button" class="secondary xp-csv">Download the list (CSV)</button></p>` : html`<p class="muted small">None yet — in 3D: “+ Artwork”.</p>`}`;
+        ${works.length ? html`<ol class="xp-works">${works.map((w) => html`<li><a href="${w.entry.url ?? '#'}" target="_blank" rel="noopener">${w.entry.title}</a><span class="muted small">${w.entry.meta?.artist ?? w.entry.subtitle ?? ''} · ${w.where}</span></li>`)}</ol>
+          <p><button type="button" class="secondary xp-csv">Download the checklist (CSV)</button></p>` : html`<p class="muted small">None yet — in 3D: “+ Artwork”.</p>`}
+        <p><button type="button" class="secondary xp-print">Print or save as PDF</button></p>
+        <p class="muted small">Floor plan, an elevation of every wall with measurements for hanging, and the checklist with lenders.</p>`;
     }
     render(panel, body);
     wirePanel(item, wall, op, room);
   }
   function itemPanel(it: Item, del: Html | string): Html {
-    const name = it.kind === 'work' ? 'Work' : it.kind === 'text' ? 'Room text' : it.kind === 'label' ? 'Label' : it.kind === 'plinth' ? 'Plinth' : 'Vitrine';
-    const entryLine = it.entry ? html`<p class="xp-entry">${it.entry.image ? html`<img src="${it.entry.image}" alt="" crossorigin="anonymous">` : ''}<a href="${it.entry.url ?? '#'}" target="_blank" rel="noopener">${it.entry.title}</a><span class="muted small">${it.entry.subtitle ?? ''}</span></p>` : '';
+    const NAME: Record<Item['kind'], string> = { work: 'Work', text: 'Room text', label: 'Label', plinth: 'Plinth', vitrine: 'Vitrine', bench: 'Bench', barrier: 'Barrier', skylight: 'Skylight', visitor: 'Visitor' };
+    const entryLine = it.entry ? html`<p class="xp-entry">${it.entry.image ? html`<img src="${it.entry.image}" alt="" crossorigin="anonymous">` : ''}<a href="${it.entry.url ?? '#'}" target="_blank" rel="noopener">${it.entry.title}</a><span class="muted small">${it.entry.meta?.artist ?? it.entry.subtitle ?? ''}</span></p>` : '';
+    const mine = issueList(issues.filter((x) => x.id === it.id));
+    const spot = check('A spotlight on it', 'spot', it.spot);
     if (isWallItem(it)) {
-      return html`<h3>${name}</h3>${entryLine}
-        ${it.kind === 'work' && it.guessed ? html`<p class="small flash">Its size isn't recorded: shown at a guess — set it here.</p>` : ''}
-        ${num('Width', 'w', it.w, 0.01)}${num('Height', 'h', it.h, 0.01)}${num('Centre above the floor', 'y', it.y, 0.01)}
-        ${it.kind !== 'work' ? html`<label class="xp-field xp-block"><span>Heading</span><input type="text" data-txt="title" value="${it.title ?? ''}" maxlength="300"${ro ? ' disabled' : ''}></label>
-          <label class="xp-field xp-block"><span>Text</span><textarea data-txt="text" rows="6" maxlength="8000"${ro ? ' disabled' : ''}>${it.text ?? ''}</textarea></label>
-          ${colour('Panel', 'color', it.color ?? '#ffffff')}` : ''}
-        <label class="xp-check"><input type="checkbox" data-spot${it.spot ? ' checked' : ''}${ro ? ' disabled' : ''}> A spotlight on it</label>
-        ${!ro && it.kind === 'work' ? html`<p><button type="button" class="secondary xp-label-for">Add its label beside it</button>
-          <button type="button" class="secondary xp-centre">Centre at ${CENTRE_HEIGHT.toFixed(2)} m</button></p>` : ''}${del}`;
+      if (it.kind === 'work') {
+        const f = frameOf(it);
+        return html`<h3>${NAME[it.kind]}</h3>${entryLine}${mine}
+          ${it.guessed ? html`<p class="small flash">Its size isn't recorded: shown at a guess — set it here.</p>` : ''}
+          ${numCm('Width', 'w', it.w)}${numCm('Height', 'h', it.h)}${num('Centre above the floor', 'y', it.y, 0.01)}
+          <h4>Frame</h4>
+          ${select('Frame', 'frame.style', f.style, FRAMES)}
+          ${f.style !== 'none' ? numCm('Frame width', 'frame.w', f.w) : ''}
+          ${numCm('Mount (passe-partout)', 'frame.mat', f.mat ?? 0)}
+          ${f.mat ? colour('Mount colour', 'frame.matColor', f.matColor ?? '#f7f4ec', MAT_SWATCHES) : ''}
+          <p class="muted small">Outside: ${Math.round(outerOf(it).w * 100)} × ${Math.round(outerOf(it).h * 100)} cm.</p>
+          <h4>Light</h4>
+          ${select('Sensitivity to light', 'sens', sensOfItem(it), SENS)}
+          ${spot}${it.spot ? num('Spotlight', 'lux', it.lux, 10, 'lux', 0, 'as allowed') : ''}
+          ${lightLine(it)}
+          ${!ro ? html`<p><button type="button" class="secondary xp-label-for">Add its label beside it</button>
+            <button type="button" class="secondary xp-centre">Centre at ${CENTRE_HEIGHT.toFixed(2)} m</button></p>` : ''}${del}`;
+      }
+      return html`<h3>${NAME[it.kind]}</h3>${mine}
+        ${numCm('Width', 'w', it.w)}${numCm('Height', 'h', it.h)}${num('Centre above the floor', 'y', it.y, 0.01)}
+        <label class="xp-field xp-block"><span>Heading</span><input type="text" data-txt="title" value="${it.title ?? ''}" maxlength="300"${ro ? ' disabled' : ''}></label>
+        <label class="xp-field xp-block"><span>Text</span><textarea data-txt="text" rows="6" maxlength="8000"${ro ? ' disabled' : ''}>${it.text ?? ''}</textarea></label>
+        ${colour('Panel', 'color', it.color ?? '#ffffff')}${spot}${del}`;
     }
-    return html`<h3>${name}</h3>${entryLine}
-      ${num('Width', 'w', it.w, 0.05)}${num('Depth', 'd', it.d, 0.05)}${num('Height', 'h', it.h, 0.05)}${num('Turned', 'rot', it.rot ?? 0, 15, '°', -360)}
-      ${it.kind === 'plinth' && it.work ? html`${num('Work: width', 'work.w', it.work.w, 0.01)}${num('Work: height', 'work.h', it.work.h, 0.01)}${num('Work: depth', 'work.d', it.work.d, 0.01)}` : ''}
+    const turned = num('Turned', 'rot', it.rot ?? 0, 15, '°', -360);
+    if (it.kind === 'visitor') {
+      return html`<h3>Visitor</h3>${num('Height', 'h', it.h, 0.01)}${turned}${colour('Clothes', 'color', it.color ?? VISITOR_COLORS[0], VISITOR_COLORS)}
+        <p class="muted small">A scale figure to judge the rooms by; drag it, or turn it to face a work.</p>${del}`;
+    }
+    if (it.kind === 'bench' || it.kind === 'barrier') {
+      return html`<h3>${NAME[it.kind]}</h3>${num(it.kind === 'barrier' ? 'Length' : 'Width', 'w', it.w)}${it.kind === 'bench' ? num('Depth', 'd', it.d) : ''}${num('Height', 'h', it.h)}${turned}
+        ${colour(it.kind === 'barrier' ? 'Rope' : 'Seat', 'color', it.color ?? (it.kind === 'barrier' ? '#7a1f1f' : '#8a6a4a'), it.kind === 'barrier' ? ['#7a1f1f', '#23395b', '#1f1d1b', '#2f4a3a', '#c9a96e'] : ['#8a6a4a', '#c9a96e', '#3d3d3f', '#f4f2ee', '#5d7a64'])}${del}`;
+    }
+    if (it.kind === 'skylight') {
+      return html`<h3>Skylight</h3>${num('Width', 'w', it.w)}${num('Depth', 'd', it.d)}${turned}
+        <p class="muted small">An opening in the ceiling above: daylight falls in through it (Daylight and Time of day in the overview).</p>${del}`;
+    }
+    const v = it.kind === 'vitrine' ? layoutVitrine(it) : null;
+    return html`<h3>${NAME[it.kind]}</h3>${entryLine}${mine}
+      ${num('Width', 'w', it.w, 0.05)}${num('Depth', 'd', it.d, 0.05)}${num('Height', 'h', it.h, 0.05)}${turned}
+      ${it.kind === 'plinth' && it.work ? html`${numCm('Work: width', 'work.w', it.work.w)}${numCm('Work: height', 'work.h', it.work.h)}${numCm('Work: depth', 'work.d', it.work.d)}` : ''}
       ${it.kind === 'plinth' && !ro ? html`<p><button type="button" class="secondary xp-put">${it.entry ? 'Put another work on it' : 'Put a work on it'}</button></p>` : ''}
-      ${it.kind === 'vitrine' ? html`<p class="small">In it:</p><ul class="xp-in">${(it.entries ?? []).map((e, i) => html`<li>${e.title}${ro ? '' : html` <button type="button" class="link-button" data-out="${i}">remove</button>`}</li>`)}</ul>
-        ${ro ? '' : html`<p><button type="button" class="secondary xp-put">+ Add an entry</button></p>`}` : ''}
-      <label class="xp-check"><input type="checkbox" data-spot${it.spot ? ' checked' : ''}${ro ? ' disabled' : ''}> A spotlight on it</label>${del}`;
+      ${it.kind === 'vitrine' ? html`<p class="small">In it, at their real size${v && !v.fits ? html` — <b class="flash">they don't fit</b>` : ''}:</p>
+        <ul class="xp-in">${(it.entries ?? []).map((e, i) => html`<li>${e.title} <span class="muted small">${e.size ? `${Math.round(e.size.w * 100)} × ${Math.round(e.size.h * 100)} cm${e.size.guessed ? ' (guessed)' : ''}` : 'size unknown'}</span>${ro ? '' : html` <button type="button" class="link-button" data-out="${i}">remove</button>`}</li>`)}</ul>
+        ${ro ? '' : html`<p><button type="button" class="secondary xp-put">+ Add an entry</button>${v && !v.fits ? html` <button type="button" class="secondary xp-fit">Make it fit</button>` : ''}</p>`}` : ''}
+      ${it.entry || it.entries?.length ? html`${select('Sensitivity to light', 'sens', sensOfItem(it), SENS)}` : ''}
+      ${spot}${it.spot ? num('Spotlight', 'lux', it.lux, 10, 'lux', 0, 'as allowed') : ''}
+      ${it.entry || it.entries?.length ? lightLine(it) : ''}${del}`;
   }
   function wirePanel(item: Item | undefined, wall: Plan['walls'][number] | undefined, op: Plan['openings'][number] | undefined, room: Plan['rooms'][number] | undefined) {
+    panel.querySelectorAll<HTMLButtonElement>('[data-goto]').forEach((b) => b.addEventListener('click', () => {
+      const it = plan.items.find((x) => x.id === b.dataset.goto); if (!it) return;
+      sel = { kind: 'item', id: it.id }; ed.select(sel); scene?.select(it.id); drawPanel();
+    }));
+    panel.querySelector('.xp-tour-start')?.addEventListener('click', () => { void tour(); });
+    panel.querySelector('.xp-print')?.addEventListener('click', (e) => {
+      const b = e.target as HTMLButtonElement; b.disabled = true; b.textContent = 'Preparing…';
+      void import('./print').then(({ printPlan }) => printPlan(plan, opts.title?.() ?? 'Exhibition', metaFor))
+        .finally(() => { b.disabled = false; b.textContent = 'Print or save as PDF'; });
+    });
+    panel.querySelector('.xp-csv')?.addEventListener('click', () => {
+      void Promise.all(worksOf(plan).map(async (w) => { if (!w.entry.meta) w.entry.meta = (await metaFor(w.entry)) ?? undefined; return w; })).then((ws) => {
+        const rows = [['No.', 'Artist', 'Title', 'Date', 'Medium', 'Size', 'Lender', 'Inv. no.', 'Where', 'Light (lux, at most)', 'Address'],
+          ...ws.map((w, i) => { const m = w.entry.meta ?? {}; return [String(i + 1), m.artist ?? '', w.entry.title, m.date ?? '', m.medium ?? '', m.dims ?? '', m.lender ?? '', m.inv ?? '', w.where, String(LUX[sensOfItem(w.item)]), w.entry.url ? location.origin + w.entry.url : '']; })];
+        const csv = rows.map((r) => r.map((c) => `"${c.replace(/"/g, '""')}"`).join(',')).join('\r\n');
+        const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([`﻿${csv}`], { type: 'text/csv' })); a.download = 'checklist.csv'; a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      });
+    });
     if (ro) return;
     const target = (item ?? wall ?? op ?? room ?? plan) as unknown as Record<string, unknown>;
+    /** frame.w → the work's frame (made from the default first) */
+    const setKey = (key: string, v: unknown) => {
+      if (key.startsWith('frame.') && item && item.kind === 'work') { item.frame = { ...frameOf(item), [key.slice(6)]: v }; return; }
+      if (key.startsWith('work.') && item && item.kind === 'plinth' && item.work) { item.work[key.slice(5) as 'w' | 'h' | 'd'] = Math.max(0.02, Number(v)); return; }
+      target[key] = v;
+    };
     panel.querySelectorAll<HTMLInputElement>('[data-num]').forEach((inp) => inp.addEventListener('change', () => {
-      const v = Number(inp.value); if (!Number.isFinite(v)) return;
       const key = inp.dataset.num!;
-      if (key.startsWith('work.') && item && item.kind === 'plinth' && item.work) { const k = key.slice(5) as 'w' | 'h' | 'd'; item.work[k] = Math.max(0.02, v); }
-      else if (key === 'rot') target.rot = v;
-      else target[key] = Math.max(key === 'y' ? 0 : 0.02, v);
+      // an emptied optional field (a wall's or room's own height, a spotlight's lux) goes back to the default
+      if (inp.value === '' && ['h', 'lux'].includes(key) && (wall || room || key === 'lux')) { delete target[key]; changed(true); ed.redraw(); return; }
+      const v = Number(inp.value); if (!Number.isFinite(v)) return;
+      if (key === 'rot') setKey(key, v);
+      else if (key === 'lux') setKey(key, Math.max(0, v));
+      else setKey(key, Math.max(key === 'y' ? 0 : 0.02, v));
+      changed(true); ed.redraw();
+    }));
+    panel.querySelectorAll<HTMLInputElement>('[data-cm]').forEach((inp) => inp.addEventListener('change', () => {
+      const v = Number(inp.value) / 100; if (!Number.isFinite(v)) return;
+      const key = inp.dataset.cm!;
+      setKey(key, key === 'frame.mat' ? Math.max(0, v) : Math.max(key === 'frame.w' ? 0.005 : 0.02, v));
+      if (item && item.kind === 'work' && (key === 'w' || key === 'h')) item.guessed = undefined;
       changed(true); ed.redraw();
     }));
     panel.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('[data-txt]').forEach((inp) => inp.addEventListener('change', () => { target[inp.dataset.txt!] = inp.value; changed(true); ed.redraw(); }));
-    const setCol = (key: string, val: string) => { target[key] = val; changed(true); drawPanel(); };
+    panel.querySelectorAll<HTMLSelectElement>('[data-sel]').forEach((s) => s.addEventListener('change', () => {
+      const key = s.dataset.sel!;
+      if (key === 'frame.style' && item && item.kind === 'work') {
+        const style = s.value as FrameStyle; const f = frameOf(item);
+        item.frame = { ...f, style, w: style !== 'none' && f.style === 'none' ? 0.05 : f.w };
+      } else setKey(key, s.value);
+      changed(true); drawPanel(); ed.redraw();
+    }));
+    panel.querySelectorAll<HTMLInputElement>('[data-flag]').forEach((c) => c.addEventListener('change', () => {
+      const key = c.dataset.flag!;
+      if (c.checked) setKey(key, true); else delete target[key];
+      changed(true); drawPanel(); ed.redraw();
+    }));
+    const setCol = (key: string, val: string) => { setKey(key, val); changed(true); drawPanel(); };
     panel.querySelectorAll<HTMLInputElement>('input[data-col]').forEach((inp) => inp.addEventListener('change', () => setCol(inp.dataset.col!, inp.value)));
     panel.querySelectorAll<HTMLButtonElement>('button[data-col]').forEach((b) => b.addEventListener('click', () => setCol(b.dataset.col!, b.dataset.val!)));
     panel.querySelectorAll<HTMLInputElement>('[data-light]').forEach((inp) => {
@@ -449,7 +641,6 @@ function planner(main: HTMLElement, opts: { plan: Plan; readOnly: boolean; onCha
       if (op.kind === 'window' && op.sill === undefined) op.sill = 0.9;
       changed(true); ed.redraw();
     });
-    panel.querySelector<HTMLInputElement>('[data-spot]')?.addEventListener('change', (e) => { if (item) { item.spot = (e.target as HTMLInputElement).checked; changed(true); } });
     panel.querySelector('.xp-del')?.addEventListener('click', remove);
     panel.querySelector('.xp-paint-room')?.addEventListener('click', () => {
       if (!wall) return;
@@ -458,11 +649,29 @@ function planner(main: HTMLElement, opts: { plan: Plan; readOnly: boolean; onCha
       for (const w of connected(wall)) w.color = c;
       changed(true);
     });
+    panel.querySelectorAll<HTMLButtonElement>('[data-up],[data-down]').forEach((b) => b.addEventListener('click', () => {
+      const ids = routeRooms(plan).map((r) => r.id); const id = b.dataset.up ?? b.dataset.down!;
+      const i = ids.indexOf(id); const j = b.dataset.up ? i - 1 : i + 1;
+      if (j < 0 || j >= ids.length) return;
+      [ids[i], ids[j]] = [ids[j], ids[i]]; plan.route = ids;
+      changed(true); ed.redraw();
+    }));
+    panel.querySelector('.xp-crowd')?.addEventListener('click', () => {
+      void askText('How many visitors? They stand in front of the works, looking at them.', { placeholder: '12', ok: 'Add' }).then((v) => {
+        if (v === null) return;
+        const n = Math.max(1, Math.min(200, Math.round(Number(v || 12)) || 12));
+        plan.items.push(...scatterVisitors(plan, n)); changed(true); ed.redraw();
+      });
+    });
+    panel.querySelector('.xp-crowd-off')?.addEventListener('click', () => { plan.items = plan.items.filter((x) => x.kind !== 'visitor'); changed(true); ed.redraw(); });
     panel.querySelector('.xp-label-for')?.addEventListener('click', () => {
       if (!item || item.kind !== 'work' || !item.entry) return;
       const add = (t: { title: string; text: string }) => {
         const w = plan.walls.find((x) => x.id === item.wall)!;
-        const at = Math.min(item.at + item.w / 2 + 0.25, len(w) - 0.11);
+        const o = outerOf(item);
+        // beside it on the right as one faces it, its lower edge level with the work's centre
+        const dir = item.side === 1 ? 1 : -1;
+        const at = Math.min(Math.max(item.at + dir * (o.w / 2 + 0.2), 0.11), len(w) - 0.11);
         const lab: WallItem = { id: uid(), kind: 'label', wall: item.wall, side: item.side, at, y: Math.min(1.3, item.y), w: 0.2, h: 0.12, ...t };
         plan.items.push(lab); sel = { kind: 'item', id: lab.id }; changed(true); scene?.select(lab.id); ed.select(sel);
       };
@@ -473,20 +682,29 @@ function planner(main: HTMLElement, opts: { plan: Plan; readOnly: boolean; onCha
     panel.querySelector('.xp-put')?.addEventListener('click', () => {
       if (!item || isWallItem(item)) return;
       openSearch(item.kind === 'plinth' ? 'artwork' : null, (e, a) => {
-        if (item.kind === 'plinth') { const s = a ? sizeOf(a) : null; item.entry = e; item.work = s ? { w: s.w, h: s.h, d: s.d, guessed: s.guessed } : { w: 0.4, h: 0.5, d: 0.3, guessed: true }; }
-        else item.entries = [...(item.entries ?? []), e].slice(0, 40);
+        if (item.kind === 'plinth') {
+          const s = a ? sizeOf(a) : null; item.entry = e;
+          item.work = s ? { w: s.w, h: s.h, d: s.d, guessed: s.guessed } : { w: 0.4, h: 0.5, d: 0.3, guessed: true };
+          if (item.work.w + 0.1 > item.w) item.w = snap(item.work.w + 0.2, 0.05);
+          if (item.work.d + 0.1 > item.d) item.d = snap(item.work.d + 0.2, 0.05);
+        } else item.entries = [...(item.entries ?? []), e].slice(0, 40);
         changed(true);
       });
+    });
+    panel.querySelector('.xp-fit')?.addEventListener('click', () => {
+      if (!item || item.kind !== 'vitrine') return;
+      // wider first (up to 3 m), then deeper, until the contents fit
+      for (let i = 0; i < 60 && !layoutVitrine(item).fits; i++) {
+        const v = layoutVitrine(item);
+        if (v.placed.some((q) => q.w > item.w - 0.1)) item.w = snap(item.w + 0.1, 0.05);
+        else if (item.w < 3) item.w = snap(item.w + 0.1, 0.05);
+        else item.d = snap(Math.max(item.d + 0.1, v.need), 0.05);
+      }
+      changed(true); ed.redraw();
     });
     panel.querySelectorAll<HTMLButtonElement>('[data-out]').forEach((b) => b.addEventListener('click', () => {
       if (item && item.kind === 'vitrine') { item.entries = (item.entries ?? []).filter((_, i) => i !== Number(b.dataset.out)); changed(true); }
     }));
-    panel.querySelector('.xp-csv')?.addEventListener('click', () => {
-      const rows = [['No.', 'Work', 'Artist, date', 'Where', 'Address'], ...worksOf(plan).map((w, i) => [String(i + 1), w.entry.title, w.entry.subtitle ?? '', w.where, w.entry.url ? location.origin + w.entry.url : ''])];
-      const csv = rows.map((r) => r.map((c) => `"${c.replace(/"/g, '""')}"`).join(',')).join('\r\n');
-      const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([`﻿${csv}`], { type: 'text/csv' })); a.download = 'works.csv'; a.click();
-      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-    });
   }
   /** the walls joined end to end with this one */
   function connected(w0: Plan['walls'][number]) {
@@ -515,8 +733,38 @@ function planner(main: HTMLElement, opts: { plan: Plan; readOnly: boolean; onCha
     sel = null; ed.select(null); scene?.select(null); changed(true); ed.redraw();
   }
 
+  // ---- changes from others (editing together) -------------------------------------------------------------------
+  let queued: LiveOp[] = []; let patchTimer: ReturnType<typeof setTimeout> | undefined; let redrawTimer: ReturnType<typeof setTimeout> | undefined;
+  /** the undo steps see others' changes too: undoing one's own step never takes back theirs */
+  const patchHistory = () => {
+    clearTimeout(patchTimer);
+    if (!queued.length) return;
+    const ops = queued; queued = [];
+    const patch = (x: string) => { const q = JSON.parse(x) as Plan; applyOps(q, ops); return JSON.stringify(q); };
+    if (past.length > 50) past.splice(0, past.length - 50);
+    for (let i = 0; i < past.length; i++) past[i] = patch(past[i]);
+    for (let i = 0; i < future.length; i++) future[i] = patch(future[i]);
+    committed = patch(committed);
+  };
+  const redrawAll = () => {
+    clearTimeout(redrawTimer);
+    redrawTimer = setTimeout(() => {
+      if (sel && !(sel.kind === 'item' ? plan.items : sel.kind === 'wall' ? plan.walls : sel.kind === 'opening' ? plan.openings : plan.rooms).some((x) => x.id === sel!.id)) { sel = null; ed.select(null); scene?.select(null); }
+      recheck(); ed.redraw();
+      if (scene && view === '3d') scene.rebuild();
+      // not while someone types in the panel
+      if (!panel.contains(document.activeElement) || document.activeElement === document.body) drawPanel();
+      showEmpty();
+    }, 50);
+  };
+  cleanups.push(() => { clearTimeout(patchTimer); clearTimeout(redrawTimer); });
+
   drawPanel(); showEmpty();
-  return { plan, destroy: () => undefined };
+  return {
+    plan, destroy: () => undefined,
+    remote(ops) { queued.push(...ops); clearTimeout(patchTimer); patchTimer = setTimeout(patchHistory, 400); redrawAll(); },
+    replaced() { queued = []; past.length = 0; future.length = 0; committed = JSON.stringify(plan); redrawAll(); },
+  };
 }
 
 // ---- the stage on the page ------------------------------------------------------------------------------------
@@ -540,21 +788,24 @@ const readPlan = (raw: unknown): Plan => {
   return { ...structuredClone(EMPTY), ...p, walls: p.walls ?? [], openings: p.openings ?? [], rooms: p.rooms ?? [], items: p.items ?? [] } as Plan;
 };
 
-// ---- one's own plan ---------------------------------------------------------------------------------------------------
+// ---- one's own plan, or one others invited one to edit ------------------------------------------------------------------
 function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
   Promise.all([getExhibition(id).catch((e: unknown) => (e instanceof ApiError && e.status === 404 ? null : Promise.reject(e))), getAccount().catch(() => null)]).then(([x, me]) => {
     if (!x) {
       if (!me) return loggedOut(main);
       return render(main, html`<section class="page"><h1>Not found</h1><p>No such exhibition among yours. <a href="/exhibitions">Your exhibitions</a></p></section>`);
     }
+    const owner = (x.role ?? 'owner') === 'owner';
     document.title = `${x.title} · Exhibitions · Art History`;
     render(main, html`<section class="board-page xp-page">
       <div class="board-bar">
         <a class="board-back" href="/exhibitions">← Exhibitions</a>
         <input class="board-title" value="${x.title}" aria-label="Name of the exhibition" maxlength="120">
         <span class="board-status muted small" role="status">Saved</span>
+        <span class="xp-peers" aria-label="Who is here"></span>
         <span class="board-bar-end">
-          <button type="button" class="secondary board-share-toggle" aria-expanded="false">Share${x.visibility !== 'private' ? html` <span class="tag">${x.visibility === 'public' ? 'public' : 'link'}</span>` : ''}</button>
+          ${owner ? html`<button type="button" class="secondary board-share-toggle" aria-expanded="false">Share${x.visibility !== 'private' ? html` <span class="tag">${x.visibility === 'public' ? 'public' : 'link'}</span>` : ''}</button>`
+            : html`<button type="button" class="secondary board-share-toggle" aria-expanded="false">People</button>`}
           <button type="button" class="secondary board-full" title="Full screen" aria-label="Full screen">${fullIcon}</button>
         </span>
       </div>
@@ -562,13 +813,15 @@ function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
       <div class="xp-stage board-stage"></div>
     </section>`);
     const status = main.querySelector<HTMLElement>('.board-status')!;
+    const peersEl = main.querySelector<HTMLElement>('.xp-peers')!;
     stageOn(main, cleanups);
     const plan = readPlan(x.plan);
-    // saving: a moment after each change, with the version it was based on
+    // saving over HTTP: a moment after each change, with the version it was based on — until the live link is up
     let version = x.version; let pending: string | null = null; let saving = false; let timer: ReturnType<typeof setTimeout> | undefined;
+    let wasLive = false;
     const schedule = (ms: number) => { clearTimeout(timer); timer = setTimeout(() => void flush(), ms); };
     const flush = async () => {
-      if (!pending || saving) return;
+      if (!pending || saving || wasLive) return;
       const body = pending; pending = null; saving = true; status.textContent = 'Saving…';
       try {
         const r = await saveExhibition(id, { plan: body, version });
@@ -586,8 +839,50 @@ function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
       } finally { saving = false; }
       if (pending) schedule(1200);
     };
-    planner(main, { plan, readOnly: false, onChange: () => { pending = JSON.stringify(plan); status.textContent = 'Unsaved changes'; schedule(1200); } }, cleanups);
-    const away = () => { if (pending) { saveExhibitionBeacon(id, pending, version); pending = null; } };
+
+    // editing together: every change goes out as small steps; others' come in
+    let synced: Snap = snapOf(plan);
+    let sendTimer: ReturnType<typeof setTimeout> | undefined;
+    const sendNow = () => {
+      if (!link?.live()) return;
+      const ops = diff(synced, plan);
+      if (ops.length) { link.send(ops); advance(synced, ops); }
+    };
+    const liveUrl = exhibitionLiveUrl(`plan=${id}`);
+    let pl: Planner | null = null;
+    const link = liveUrl ? openLive(liveUrl, {
+      init(server) {
+        // what was changed here and not yet sent goes on top of the server's plan
+        const mine = diff(synced, plan);
+        Object.keys(plan).forEach((k) => delete (plan as unknown as Record<string, unknown>)[k]);
+        Object.assign(plan, readPlan(server));
+        synced = snapOf(plan);
+        applyOps(plan, mine);
+        wasLive = true; pending = null; clearTimeout(timer);
+        pl?.replaced();
+        sendNow();
+      },
+      ops(ops) { applyOps(plan, ops); advance(synced, ops); pl?.remote(ops); },
+      peers(ps, you) { drawPeers(ps.filter((p) => p.id !== you?.id)); },
+      status(st) {
+        if (st === 'live') status.textContent = 'Live · saved as you go';
+        else if (st === 'offline' && wasLive) status.textContent = 'Offline — your changes go out when it is back';
+      },
+    }) : null;
+    cleanups.push(() => { clearTimeout(sendTimer); link?.close(); });
+    const drawPeers = (ps: Peer[]) => {
+      render(peersEl, ps.length ? html`${ps.slice(0, 6).map((p) => html`<span class="xp-peer" style="background:${p.color}" title="${p.name}">${p.name.slice(0, 1).toUpperCase()}</span>`)}
+        <span class="muted small">${ps.length === 1 ? `${ps[0].name} is here` : `${ps.length} others here`}</span>` : html``);
+    };
+
+    pl = planner(main, {
+      plan, readOnly: false, title: () => x.title,
+      onChange: () => {
+        if (wasLive) { clearTimeout(sendTimer); sendTimer = setTimeout(sendNow, 60); return; }
+        pending = JSON.stringify(plan); status.textContent = 'Unsaved changes'; schedule(1200);
+      },
+    }, cleanups);
+    const away = () => { if (pending && !wasLive) { saveExhibitionBeacon(id, pending, version); pending = null; } };
     const hidden = () => { if (document.visibilityState === 'hidden') away(); };
     window.addEventListener('pagehide', away); document.addEventListener('visibilitychange', hidden);
     cleanups.push(() => { away(); clearTimeout(timer); window.removeEventListener('pagehide', away); document.removeEventListener('visibilitychange', hidden); });
@@ -602,24 +897,53 @@ function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
 
     const toggle = main.querySelector<HTMLButtonElement>('.board-share-toggle')!;
     const panel = main.querySelector<HTMLElement>('.board-share')!;
-    let vis = x.visibility; let code = x.share_code;
+    let vis = x.visibility; let code = x.share_code; let editCode = x.edit_code ?? null;
+    const joinUrl = (c: string) => `${location.origin}/exhibitions/join/${c}`;
     const drawShare = () => {
-      render(panel, html`<fieldset><legend>Who may look at this exhibition</legend>
-        ${(['private', 'link', 'public'] as const).map((v) => html`<label class="board-vis"><input type="radio" name="xp-vis" value="${v}"${vis === v ? html` checked` : ''}>
-          <b>${VIS_LABEL[v]}</b> — <span class="muted">${VIS_HELP[v]}</span></label>`)}
-        ${vis !== 'private' && code ? html`<p class="board-link"><input readonly value="${shareUrl(code)}" aria-label="Link to the exhibition">
-          <button type="button" class="secondary board-copy-link">Copy link</button></p>` : ''}
-      </fieldset>`);
-      panel.querySelectorAll<HTMLInputElement>('input[name=xp-vis]').forEach((r) => r.addEventListener('change', () => {
-        shareExhibition(id, r.value as ExhibitionMeta['visibility']).then((s) => {
-          if (!s) return;
-          vis = s.visibility; code = s.share_code;
-          render(toggle, html`Share${vis !== 'private' ? html` <span class="tag">${vis === 'public' ? 'public' : 'link'}</span>` : ''}`);
-          drawShare();
-        }).catch((e: Error) => { status.textContent = e.message; });
-      }));
-      panel.querySelector<HTMLButtonElement>('.board-copy-link')?.addEventListener('click', (e) => {
-        void navigator.clipboard?.writeText(shareUrl(code!)).then(() => { (e.target as HTMLButtonElement).textContent = 'Copied'; });
+      void getExhibitionEditors(id).catch(() => null).then((eds) => {
+        if (!owner) {
+          render(panel, html`<fieldset><legend>People</legend>
+            <p>${x.owner ?? 'Its owner'} invited you to edit this exhibition with them${eds?.editors.length ? html` and ${eds.editors.map((e) => e.name).join(', ')}` : ''}. You change and rename it; sharing it stays theirs.</p>
+            <p><button type="button" class="link-button danger xp-leave">Leave this exhibition</button></p></fieldset>`);
+          panel.querySelector('.xp-leave')?.addEventListener('click', () => {
+            void ask('Leave this exhibition? You can come back only with a new invitation.', { ok: 'Leave', danger: true }).then((yes) => {
+              if (yes) void leaveExhibition(id).then(() => location.assign('/exhibitions'));
+            });
+          });
+          return;
+        }
+        render(panel, html`<fieldset><legend>Who may look at this exhibition</legend>
+          ${(['private', 'link', 'public'] as const).map((v) => html`<label class="board-vis"><input type="radio" name="xp-vis" value="${v}"${vis === v ? html` checked` : ''}>
+            <b>${VIS_LABEL[v]}</b> — <span class="muted">${VIS_HELP[v]}</span></label>`)}
+          ${vis !== 'private' && code ? html`<p class="board-link"><input readonly value="${shareUrl(code)}" aria-label="Link to the exhibition">
+            <button type="button" class="secondary board-copy-link" data-url="${shareUrl(code)}">Copy link</button></p>` : ''}
+        </fieldset>
+        <fieldset><legend>Edit it together</legend>
+          <p class="muted small">Whoever opens this link logged in and accepts can change the plan with you — live, you see each other's changes as they happen. Sharing, the link and deleting stay yours.</p>
+          ${editCode ? html`<p class="board-link"><input readonly value="${joinUrl(editCode)}" aria-label="Invitation to edit">
+            <button type="button" class="secondary board-copy-link" data-url="${joinUrl(editCode)}">Copy link</button></p>
+            <p><button type="button" class="link-button xp-invite-new">Make a new link</button> · <button type="button" class="link-button danger xp-invite-end">End the link</button> <span class="muted small">(those who joined stay)</span></p>`
+            : html`<p><button type="button" class="secondary xp-invite-new">Make an invitation link</button></p>`}
+          ${eds?.editors.length ? html`<ul class="xp-editors">${eds.editors.map((e) => html`<li>${e.name} <button type="button" class="link-button danger" data-remove="${e.id}" data-name="${e.name}">Remove</button></li>`)}</ul>` : html`<p class="muted small">Nobody else edits it yet.</p>`}
+        </fieldset>`);
+        panel.querySelectorAll<HTMLInputElement>('input[name=xp-vis]').forEach((r) => r.addEventListener('change', () => {
+          shareExhibition(id, r.value as ExhibitionMeta['visibility']).then((s) => {
+            if (!s) return;
+            vis = s.visibility; code = s.share_code;
+            render(toggle, html`Share${vis !== 'private' ? html` <span class="tag">${vis === 'public' ? 'public' : 'link'}</span>` : ''}`);
+            drawShare();
+          }).catch((e: Error) => { status.textContent = e.message; });
+        }));
+        panel.querySelectorAll<HTMLButtonElement>('.board-copy-link').forEach((b) => b.addEventListener('click', () => {
+          void navigator.clipboard?.writeText(b.dataset.url!).then(() => { b.textContent = 'Copied'; });
+        }));
+        panel.querySelector('.xp-invite-new')?.addEventListener('click', () => { void inviteExhibition(id, true).then((r) => { editCode = r?.edit_code ?? null; drawShare(); }); });
+        panel.querySelector('.xp-invite-end')?.addEventListener('click', () => { void inviteExhibition(id, false).then(() => { editCode = null; drawShare(); }); });
+        panel.querySelectorAll<HTMLButtonElement>('[data-remove]').forEach((b) => b.addEventListener('click', () => {
+          void ask(`Remove ${b.dataset.name!}? They can no longer open or change this exhibition.`, { ok: 'Remove', danger: true }).then((yes) => {
+            if (yes) void removeExhibitionEditor(id, b.dataset.remove!).then(drawShare);
+          });
+        }));
       });
     };
     toggle.addEventListener('click', () => {
@@ -628,6 +952,27 @@ function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
       window.dispatchEvent(new Event('resize'));
     });
   }).catch((err: Error) => render(main, html`<section class="page"><h1>Exhibitions</h1><p class="flash error">${err.message}</p></section>`));
+}
+
+// ---- an invitation to edit ---------------------------------------------------------------------------------------
+function joinPage(main: HTMLElement, code: string) {
+  document.title = 'Invitation · Exhibitions · Art History';
+  getAccount().catch(() => null).then((me) => {
+    if (!me) {
+      const login = loginUrl(location.href);
+      return render(main, html`<section class="page"><h1>An invitation to plan an exhibition together</h1>
+        <p>Log in (or make an account) to accept it.</p>${login ? html`<p><a class="button-link" href="${login}" rel="nofollow">Log in</a></p>` : ''}</section>`);
+    }
+    return getExhibitionInvite(code).then((r) => {
+      if (!r) return;
+      const { exhibition: x, role } = r;
+      if (role && x.id) { location.replace(`/exhibitions/${x.id}`); return; }
+      render(main, html`<section class="page"><h1>Plan “${x.title}” together</h1>
+        <p>${x.owner ?? 'Its owner'} invites you to edit this exhibition with them (${plural(x.work_count, 'work')} so far). You'll see each other's changes as they happen; sharing it stays theirs.</p>
+        <p><button type="button" class="xp-join">Accept and open it</button> <a href="/exhibitions">Not now</a></p></section>`);
+      main.querySelector('.xp-join')!.addEventListener('click', () => { void joinExhibition(code).then((j) => { if (j) location.assign(`/exhibitions/${j.id}`); }); });
+    });
+  }).catch((err: unknown) => render(main, html`<section class="page"><h1>Invitation</h1><p class="flash error">${err instanceof ApiError && err.status === 404 ? 'This invitation has ended — ask for a new link.' : (err as Error).message}</p></section>`));
 }
 
 // ---- a shared plan, to look at and walk through --------------------------------------------------------------------
@@ -652,7 +997,19 @@ function shared(main: HTMLElement, code: string, cleanups: (() => void)[]) {
       <div class="xp-stage board-stage"></div>
     </section>`);
     stageOn(main, cleanups);
-    planner(main, { plan: readPlan(x.plan), readOnly: true }, cleanups);
+    const plan = readPlan(x.plan);
+    const pl = planner(main, { plan, readOnly: true, title: () => x.title }, cleanups);
+    // changes made meanwhile arrive as they happen
+    const url = exhibitionLiveUrl(`code=${code}`);
+    if (url) {
+      const link = openLive(url, {
+        init(server) { Object.keys(plan).forEach((k) => delete (plan as unknown as Record<string, unknown>)[k]); Object.assign(plan, readPlan(server)); pl.replaced(); },
+        ops(ops) { applyOps(plan, ops); pl.remote(ops); },
+        peers() { /* viewers don't list who is here */ },
+        status() { /* nothing to say */ },
+      });
+      cleanups.push(() => link.close());
+    }
     main.querySelector<HTMLButtonElement>('.xp-copy')?.addEventListener('click', () => {
       copySharedExhibition(code).then((c) => { if (c) location.assign(`/exhibitions/${c.id}`); })
         .catch((e: Error) => { main.querySelector<HTMLElement>('.board-msg')!.textContent = e.message; });

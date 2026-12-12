@@ -427,7 +427,7 @@ export const getBoardInvite = (code: string) => account<{ board: { title: string
 export const joinBoard = (code: string) => account<{ id: string }>(`/shared/boards/join/${code}`, form({}));
 // exhibition plans (backend 270, routes/site-exhibitions.js): a floor plan with what is placed in it, saved whole with its version
 export interface ExhibitionMeta { id: string; title: string; work_count: number; visibility: 'private' | 'link' | 'public'; share_code: string | null; created_at: string; updated_at: string }
-export interface ExhibitionFull extends ExhibitionMeta { plan: unknown; version: number }
+export interface ExhibitionFull extends ExhibitionMeta { plan: unknown; version: number; role?: 'owner' | 'editor'; edit_code?: string | null; owner?: string | null }
 export interface SharedExhibition { id?: string; title: string; owner: string | null; plan: unknown; work_count: number; updated_at: string; mine: boolean }
 export interface PublicExhibition { title: string; owner: string | null; work_count: number; updated_at: string; share_code: string }
 export const getExhibitions = () => account<{ exhibitions: ExhibitionMeta[] }>('/exhibitions').then((r) => r?.exhibitions ?? null);
@@ -444,6 +444,17 @@ export const deleteExhibition = (id: string) => account<null>(`/exhibitions/${id
 export const getSharedExhibition = (code: string) => account<{ exhibition: SharedExhibition }>(`/shared/exhibitions/${code}`).then((r) => r?.exhibition ?? null);
 export const getPublicExhibitions = () => account<{ exhibitions: PublicExhibition[] }>('/shared/exhibitions').then((r) => r?.exhibitions ?? []);
 export const copySharedExhibition = (code: string) => account<{ exhibition: ExhibitionFull }>(`/shared/exhibitions/${code}/copy`, form({})).then((r) => r?.exhibition ?? null);
+// editing a plan together (backend 271): an invitation link, editors, the live socket
+export interface ExhibitionEditing { id: string; title: string; work_count: number; updated_at: string; owner: string | null }
+export const getExhibitionLists = () => account<{ exhibitions: ExhibitionMeta[]; editing: ExhibitionEditing[] }>('/exhibitions');
+export const inviteExhibition = (id: string, on: boolean) => account<{ edit_code: string | null }>(`/exhibitions/${id}/invite`, form({ on: on ? '1' : '0' }));
+export const getExhibitionEditors = (id: string) => account<BoardEditors>(`/exhibitions/${id}/editors`);
+export const removeExhibitionEditor = (id: string, uid: string) => account<null>(`/exhibitions/${id}/editors/${uid}/remove`, form({}));
+export const leaveExhibition = (id: string) => account<null>(`/exhibitions/${id}/leave`, form({}));
+export const getExhibitionInvite = (code: string) => account<{ exhibition: { title: string; owner: string | null; work_count: number; id?: string }; role: 'owner' | 'editor' | null }>(`/shared/exhibitions/join/${code}`);
+export const joinExhibition = (code: string) => account<{ id: string }>(`/shared/exhibitions/join/${code}`, form({}));
+/** the plan's live address: ?plan=<id> (owner, editors) or ?code=<share code> (anyone, to watch) */
+export const exhibitionLiveUrl = (q: string) => (ADMIN ? `${ADMIN.replace(/^http/, 'ws')}/site/exhibitions/live?${q}` : null);
 /** the board's live address: ?board=<id> (owner, editors) or ?code=<share code> (anyone, to watch) */
 export const boardLiveUrl = (q: string) => (ADMIN ? `${ADMIN.replace(/^http/, 'ws')}/site/boards/live?${q}` : null);
 /** Whether "Create an account" is offered (asked only where an account is the point: /sets, /account). */

@@ -2,10 +2,24 @@
 // doors / windows / openings clicked onto a wall, free-standing walls, plinths and vitrines, room names. A wall's ends
 // move by dragging (every wall ending there moves along); objects drag; the wheel zooms, dragging the empty floor pans.
 import {
-  along, frame, isWallItem, len, OPENING_SIZE, project, roomWalls, snap, uid, type Item, type Opening, type Plan, type Pt, type Wall,
+  along, besides, corners, frame, isWallItem, len, OPENING_SIZE, outerOf, project, roomWalls, routePath, routeRooms, snap, uid, VISITOR_COLORS,
+  type FloorItem, type Item, type Opening, type Plan, type Pt, type Wall,
 } from './plan';
 
-export type Tool = 'select' | 'wall' | 'room' | 'free' | 'door' | 'window' | 'opening' | 'name' | 'plinth' | 'vitrine';
+export type Tool = 'select' | 'wall' | 'room' | 'free' | 'door' | 'window' | 'opening' | 'name' | 'plinth' | 'vitrine' | 'bench' | 'barrier' | 'skylight' | 'visitor';
+/** what the floor tools put down */
+export const FLOOR_TOOLS = ['plinth', 'vitrine', 'bench', 'barrier', 'skylight', 'visitor'] as const;
+export function newFloorItem(kind: typeof FLOOR_TOOLS[number], x: number, y: number): FloorItem {
+  const base = { id: uid(), x, y };
+  switch (kind) {
+    case 'plinth': return { ...base, kind, w: 0.6, d: 0.6, h: 0.9 };
+    case 'vitrine': return { ...base, kind, w: 1.6, d: 0.8, h: 0.9, entries: [] };
+    case 'bench': return { ...base, kind, w: 1.8, d: 0.5, h: 0.45 };
+    case 'barrier': return { ...base, kind, w: 2, d: 0.3, h: 0.9 };
+    case 'skylight': return { ...base, kind, w: 2, d: 2, h: 0.3 };
+    default: return { ...base, kind: 'visitor', w: 0.48, d: 0.3, h: snap(1.6 + Math.random() * 0.25, 0.01), rot: 0, color: VISITOR_COLORS[Math.floor(Math.random() * VISITOR_COLORS.length)] };
+  }
+}
 export type Selection = { kind: 'wall' | 'opening' | 'room' | 'item'; id: string } | null;
 export interface PlanEditorOptions {
   plan: () => Plan;
@@ -15,6 +29,8 @@ export interface PlanEditorOptions {
   onSelect(sel: Selection): void;
   /** a room's name asked for (the site's own dialog) */
   askName(current: string): Promise<string | null>;
+  /** items with a finding (outlined red) */
+  warned?(): Set<string>;
 }
 export interface PlanEditor { setTool(t: Tool): void; select(sel: Selection): void; redraw(): void; fit(): void; destroy(): void; tool(): Tool }
 
@@ -108,9 +124,31 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
       const w = p.walls.find((x) => x.id === sel!.id);
       if (w) for (const end of ['a', 'b'] as const) out.push(`<circle class="xp-end" data-end="${end}" data-wall="${w.id}" cx="${X(w[end].x)}" cy="${Y(w[end].y)}" r="6"/>`);
     }
+    // the visitors' route: a dashed line with arrows, the rooms numbered
+    const order = p.showRoute ? routeRooms(p) : [];
+    if (p.showRoute) {
+      const pts = routePath(p);
+      if (pts.length > 1) out.push(`<polyline class="xp-route" points="${pts.map((q) => `${X(q.x)},${Y(q.y)}`).join(' ')}" marker-mid="url(#xp-arrow)" marker-end="url(#xp-arrow)"/>`);
+    }
     for (const r of p.rooms) {
       const s = sel?.kind === 'room' && sel.id === r.id;
-      out.push(`<text class="xp-room${s ? ' xp-sel-room' : ''}" data-room="${r.id}" x="${X(r.x)}" y="${Y(r.y)}" text-anchor="middle" dominant-baseline="middle">${esc(r.name)}</text>`);
+      const n = order.indexOf(r) + 1;
+      out.push(`<text class="xp-room${s ? ' xp-sel-room' : ''}" data-room="${r.id}" x="${X(r.x)}" y="${Y(r.y)}" text-anchor="middle" dominant-baseline="middle">${n ? `${n} · ` : ''}${esc(r.name)}${r.h ? ` (${m(r.h)})` : ''}</text>`);
+    }
+    // a selected work's distances to what is beside it
+    const si = sel?.kind === 'item' ? p.items.find((x) => x.id === sel!.id) : undefined;
+    if (si && isWallItem(si)) {
+      const w = p.walls.find((x) => x.id === si.wall);
+      if (w) {
+        const bs = besides(p, si); const o = outerOf(si);
+        // in wall terms: toward a is "left" seen from side 1
+        const [toA, toB] = si.side === 1 ? [bs.left, bs.right] : [bs.right, bs.left];
+        for (const [d, u] of [[toA, si.at - o.w / 2 - toA / 2], [toB, si.at + o.w / 2 + toB / 2]] as const) {
+          if (d <= 0.01) continue;
+          const q = along(w, u, si.side, w.t / 2 + 0.35);
+          out.push(`<text class="xp-gap-len" x="${X(q.x)}" y="${Y(q.y)}" text-anchor="middle" dominant-baseline="middle">${m(d)}</text>`);
+        }
+      }
     }
     // what a tool is about to make
     if (tool === 'wall' || tool === 'free') {
@@ -136,17 +174,29 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
     // a scale bar
     const barM = scale > 60 ? 1 : scale > 15 ? 5 : 10;
     out.push(`<g class="xp-scale"><line x1="16" y1="${H - 18}" x2="${16 + barM * scale}" y2="${H - 18}"/><text x="16" y="${H - 26}">${barM} m</text></g>`);
-    svg.innerHTML = out.join('');
+    svg.innerHTML = `<defs><marker id="xp-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" class="xp-arrow"/></marker></defs>${out.join('')}`;
   }
 
   function itemSvg(p: Plan, it: Item): string {
-    const s = sel?.kind === 'item' && sel.id === it.id ? ' xp-sel-item' : '';
+    const s = (sel?.kind === 'item' && sel.id === it.id ? ' xp-sel-item' : '') + (o.warned?.().has(it.id) ? ' xp-warn' : '');
     if (isWallItem(it)) {
       const w = p.walls.find((x) => x.id === it.wall); if (!w) return '';
-      const a = along(w, it.at - it.w / 2, it.side, w.t / 2 + 0.06); const b = along(w, it.at + it.w / 2, it.side, w.t / 2 + 0.06);
+      const ow = outerOf(it).w;
+      const a = along(w, it.at - ow / 2, it.side, w.t / 2 + 0.06); const b = along(w, it.at + ow / 2, it.side, w.t / 2 + 0.06);
       return `<line class="xp-item xp-item-${it.kind}${s}" data-item="${it.id}" x1="${X(a.x)}" y1="${Y(a.y)}" x2="${X(b.x)}" y2="${Y(b.y)}"><title>${esc(it.entry?.title ?? it.title ?? it.kind)}</title></line>`;
     }
     const rot = it.rot ?? 0;
+    const tip = `<title>${esc(it.entry?.title ?? it.title ?? it.kind)}</title>`;
+    if (it.kind === 'visitor') {
+      // a circle with a line where they look
+      const a = (rot * Math.PI) / 180; const r = 0.24;
+      return `<g class="xp-floor xp-floor-visitor${s}" data-item="${it.id}"><circle cx="${X(it.x)}" cy="${Y(it.y)}" r="${r * scale}" style="fill:${esc(it.color ?? '#3c4a63')}"/>
+        <line x1="${X(it.x)}" y1="${Y(it.y)}" x2="${X(it.x - Math.sin(a) * r * 1.6)}" y2="${Y(it.y + Math.cos(a) * r * 1.6)}"/>${tip}</g>`;
+    }
+    if (it.kind === 'barrier') {
+      const q = corners({ ...it, d: 0 });
+      return `<line class="xp-floor xp-floor-barrier${s}" data-item="${it.id}" x1="${X(q[0].x)}" y1="${Y(q[0].y)}" x2="${X(q[1].x)}" y2="${Y(q[1].y)}" stroke-width="${Math.max(4, 0.08 * scale)}">${tip}</line>`;
+    }
     return `<g transform="rotate(${rot} ${X(it.x)} ${Y(it.y)})"><rect class="xp-floor xp-floor-${it.kind}${s}" data-item="${it.id}" x="${X(it.x - it.w / 2)}" y="${Y(it.y - it.d / 2)}" width="${it.w * scale}" height="${it.d * scale}" rx="2"><title>${esc(it.entry?.title ?? it.title ?? it.kind)}</title></rect></g>`;
   }
 
@@ -180,10 +230,12 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
       }
       return;
     }
-    if (tool === 'plinth' || tool === 'vitrine') {
-      const it: Item = tool === 'plinth' ? { id: uid(), kind: 'plinth', x: snap(at.x), y: snap(at.y), w: 0.6, d: 0.6, h: 0.9 }
-        : { id: uid(), kind: 'vitrine', x: snap(at.x), y: snap(at.y), w: 1.6, d: 0.8, h: 0.9, entries: [] };
-      P().items.push(it); o.onChange(true); setSel({ kind: 'item', id: it.id }); setTool('select'); return;
+    if ((FLOOR_TOOLS as readonly string[]).includes(tool)) {
+      const it: Item = newFloorItem(tool as typeof FLOOR_TOOLS[number], snap(at.x), snap(at.y));
+      P().items.push(it); o.onChange(true); setSel({ kind: 'item', id: it.id });
+      // visitors one after another; the rest one at a time
+      if (tool !== 'visitor') setTool('select');
+      return;
     }
     if (tool === 'name') {
       void o.askName(`Room ${P().rooms.length + 1}`).then((name) => {

@@ -4,6 +4,26 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Exhibition planner, round 2: real sizes, frames, light levels, checks, route, print-out, more objects, editing together (migration 271, nginx, frontend)
+- **What:** rooms start 5 m high, each room can have its own ceiling height. Works in vitrines are laid out at their real
+  size (flat things lie, "Make it fit"); frames per work (none/black/gold/wood/white/silver, width, passe-partout —
+  paper gets a mount by default). Light-sensitivity per work (high 50 / medium 200 / low 300 lux, guessed from medium
+  and materials), the light worked out in lux (room light + spotlight, spots dim themselves to the limit), hours of
+  direct sun through windows and skylights. Checks list: spacing below the chosen gap, overlaps, works covering doors or
+  windows or past a wall's end, too much light (with its cause), sun, vitrines too small; distances shown while dragging.
+  A visitor route through the rooms (numbered, drawn on the plan, "Walk the route" in 3D). Print-out / PDF: floor plan,
+  an elevation per wall with measurements, checklist with lenders (+ CSV). Benches, barriers, skylights, picture rails,
+  visitors (one by one or scattered in front of the works). The view out of the windows: a sky following the hour and
+  a park, city or courtyard. Editing together like boards: `account_exhibitions.edit_code` invitation →
+  `account_exhibition_editors` (REVOKEd from the API role, emptied in the test copy), WebSocket
+  `/site/exhibitions/live` (`backend/src/admin/exhibitions-live.js`: changes element by element, each checked by
+  `readPlan()`; saved by the server while live). nginx: the boards' socket location became the regex
+  `location ~ ^/site/(boards|exhibitions)/live$` (copy in `server-docs/config/nginx/arthistory`).
+- **Why:** owner 2026-12-12 ("default to be maybe 5m and adjustable" + "do 1, 2, 3, 4, 5, 6, 7 and 8"; the view out of
+  windows; visitors in the exhibition).
+- **Revert:** previous frontend/backend files; `DROP TABLE account_exhibition_editors; ALTER TABLE account_exhibitions
+  DROP COLUMN edit_code`; nginx back to `location = /site/boards/live` and reload.
+
 ### Exhibition planner (migration 270, admin routes, frontend)
 - **What:** a logged-in account plans exhibitions: a floor plan of several rooms (walls, free-standing walls, doors,
   openings, windows; presets "one room", "L", "two rooms"), then a 3D view (look around or walk through) to hang works

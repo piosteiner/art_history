@@ -29,8 +29,8 @@ export type Route =
   | { name: 'sets'; id: string | null; code: string | null; study: boolean; browse: boolean; join: string | null; results?: boolean; params: URLSearchParams }
   /** Boards (268): /boards, /boards/<id>, /boards/s/<code> (shared, to look at), /boards/shared (public ones), /boards/join/<code> (invitation to edit, 269) */
   | { name: 'boards'; id: string | null; code: string | null; browse: boolean; join?: string }
-  /** Exhibition plans (270): /exhibitions, /exhibitions/<id>, /exhibitions/s/<code> (shared, to look at), /exhibitions/shared */
-  | { name: 'exhibitions'; id: string | null; code: string | null; browse: boolean }
+  /** Exhibition plans (270): /exhibitions, /exhibitions/<id>, /exhibitions/s/<code> (shared, to look at), /exhibitions/shared, /exhibitions/join/<code> (invitation to edit, 271) */
+  | { name: 'exhibitions'; id: string | null; code: string | null; browse: boolean; join?: string }
   /** The logged-in account's own settings (220): public name, password, sessions, deleting it */
   | { name: 'account'; params: URLSearchParams }
   /** Friends and chat (224): /friends, /friends/<id> (a chat), /friends/<id>/profile (public name, sets in common, public
@@ -67,6 +67,7 @@ export function parse(pathname: string, search: string): Route {
     if (parts.length === 2 && parts[1] === 'shared') return { ...ex, browse: true };
     if (parts.length === 2 && /^[1-9][0-9]{0,17}$/.test(parts[1])) return { ...ex, id: parts[1] };
     if (parts.length === 3 && parts[1] === 's' && /^[A-Za-z0-9_-]{12}$/.test(parts[2])) return { ...ex, code: parts[2] };
+    if (parts.length === 3 && parts[1] === 'join' && /^[A-Za-z0-9_-]{16}$/.test(parts[2])) return { ...ex, join: parts[2] };
     return { name: 'not-found' };
   }
   if (parts[0] === 'boards' && parts.length <= 3) {
