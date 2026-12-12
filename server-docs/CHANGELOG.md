@@ -4,6 +4,20 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Exhibition planner (migration 270, admin routes, frontend)
+- **What:** a logged-in account plans exhibitions: a floor plan of several rooms (walls, free-standing walls, doors,
+  openings, windows; presets "one room", "L", "two rooms"), then a 3D view (look around or walk through) to hang works
+  from the database, room texts and labels, put sculptures on plinths and objects in vitrines. Wall colours per side,
+  floor and ceiling colour, light (brightness, warmth in kelvin, daylight through the windows at a time of day,
+  spotlights). Table `account_exhibitions` (private like boards: no API grant, not audited, emptied in the test copy —
+  `scripts/test-env.sh`), routes `/site/exhibitions…` and `/site/shared/exhibitions…`
+  (`backend/src/admin/routes/site-exhibitions.js`, plan checked by `readPlan()`), site `/exhibitions`
+  (`frontend/src/views/exhibitions/`, three.js 0.187 as a new frontend dependency). E2E `site-exhibitions.spec.js`.
+- **Why:** owner 2026-12-12 ("an exhibition planner … blueprint … then the 3D view … place artworks and wall texts";
+  windows, light, wall colours).
+- **Revert:** `DROP TABLE account_exhibitions` (or leave it), remove the two mounts in `site-account.js`, the route in
+  `frontend/src/router.ts`/`main.ts` and the menu item in `account.ts`.
+
 ### Boards: pictures load, whole and resizable (frontend, piogino-shared/board)
 - **What:** the board asked Wikimedia for 400 px thumbnails, a width Wikimedia no longer serves — the search's and the
   cards' pictures stayed empty. `thumb()` (`frontend/src/html.ts`) now rounds every Wikimedia width up to one it serves

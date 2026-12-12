@@ -1,0 +1,328 @@
+// The floor plan, drawn in metres (SVG): walls on a 10 cm grid that join at their ends, rooms by dragging a rectangle,
+// doors / windows / openings clicked onto a wall, free-standing walls, plinths and vitrines, room names. A wall's ends
+// move by dragging (every wall ending there moves along); objects drag; the wheel zooms, dragging the empty floor pans.
+import {
+  along, frame, isWallItem, len, OPENING_SIZE, project, roomWalls, snap, uid, type Item, type Opening, type Plan, type Pt, type Wall,
+} from './plan';
+
+export type Tool = 'select' | 'wall' | 'room' | 'free' | 'door' | 'window' | 'opening' | 'name' | 'plinth' | 'vitrine';
+export type Selection = { kind: 'wall' | 'opening' | 'room' | 'item'; id: string } | null;
+export interface PlanEditorOptions {
+  plan: () => Plan;
+  readOnly?: boolean;
+  /** the plan changed: `done` = a step finished (undo keeps it), else still dragging */
+  onChange(done: boolean): void;
+  onSelect(sel: Selection): void;
+  /** a room's name asked for (the site's own dialog) */
+  askName(current: string): Promise<string | null>;
+}
+export interface PlanEditor { setTool(t: Tool): void; select(sel: Selection): void; redraw(): void; fit(): void; destroy(): void; tool(): Tool }
+
+const SNAP_PX = 12;
+const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+const m = (v: number) => `${(Math.round(v * 100) / 100).toLocaleString('en', { maximumFractionDigits: 2 })} m`;
+
+export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEditor {
+  host.classList.add('xp-plan');
+  host.innerHTML = '<svg class="xp-plan-svg" tabindex="0" role="application" aria-label="Floor plan"></svg>';
+  const svg = host.querySelector('svg')!;
+  let scale = 50; let ox = 40; let oy = 40;       // px per metre, where 0/0 lies
+  let tool: Tool = 'select';
+  let sel: Selection = null;
+  let chain: Pt | null = null;                   // the wall tool's start
+  let hover: Pt | null = null;                   // the pointer on the plan (metres)
+  let rect: { a: Pt; b: Pt } | null = null;      // the room tool's rectangle
+  let drag: null | { kind: 'pan' | 'vertex' | 'item' | 'room' | 'opening'; from: Pt; px: number; py: number; ref?: string; pts?: { w: Wall; end: 'a' | 'b' }[]; moved: boolean; start?: Pt } = null;
+
+  const P = () => o.plan();
+  const toPlan = (e: { clientX: number; clientY: number }): Pt => {
+    const r = svg.getBoundingClientRect();
+    return { x: (e.clientX - r.left - ox) / scale, y: (e.clientY - r.top - oy) / scale };
+  };
+  const X = (v: number) => ox + v * scale; const Y = (v: number) => oy + v * scale;
+  /** a wall end near the point (px), else the point on the 10 cm grid; Shift: the wall keeps to 45° steps */
+  const snapPt = (p: Pt, from: Pt | null, shift: boolean): Pt => {
+    for (const w of P().walls) for (const q of [w.a, w.b]) if (Math.hypot(q.x - p.x, q.y - p.y) * scale < SNAP_PX) return { ...q };
+    if (from && shift) {
+      const a = Math.round(Math.atan2(p.y - from.y, p.x - from.x) / (Math.PI / 4)) * (Math.PI / 4);
+      const l = snap(Math.hypot(p.x - from.x, p.y - from.y));
+      return { x: snap(from.x + Math.cos(a) * l, 0.01), y: snap(from.y + Math.sin(a) * l, 0.01) };
+    }
+    return { x: snap(p.x), y: snap(p.y) };
+  };
+  const nearestWall = (p: Pt, maxM = 0.6) => {
+    let best: { w: Wall; at: number; side: 1 | -1 } | null = null; let d = maxM;
+    for (const w of P().walls) { const pr = project(w, p); if (pr.dist < d && pr.at >= 0 && pr.at <= len(w)) { d = pr.dist; best = { w, at: pr.at, side: pr.side }; } }
+    return best;
+  };
+
+  // ---- drawing ----------------------------------------------------------------------------------------------
+  function draw() {
+    const p = P();
+    const W = host.clientWidth || 800; const H = host.clientHeight || 600;
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    const out: string[] = [];
+    // grid: 1 m lines, 5 m stronger; finer 10 cm dots when close
+    const x0 = Math.floor(-ox / scale); const x1 = Math.ceil((W - ox) / scale);
+    const y0 = Math.floor(-oy / scale); const y1 = Math.ceil((H - oy) / scale);
+    if (scale > 8) {
+      for (let x = x0; x <= x1; x++) out.push(`<line class="xp-grid${x % 5 === 0 ? ' xp-grid5' : ''}" x1="${X(x)}" y1="0" x2="${X(x)}" y2="${H}"/>`);
+      for (let y = y0; y <= y1; y++) out.push(`<line class="xp-grid${y % 5 === 0 ? ' xp-grid5' : ''}" x1="0" y1="${Y(y)}" x2="${W}" y2="${Y(y)}"/>`);
+    }
+    // walls, with their openings cut out and drawn
+    for (const w of p.walls) {
+      const s = sel?.kind === 'wall' && sel.id === w.id;
+      out.push(`<line class="xp-wall${w.free ? ' xp-free' : ''}${s ? ' xp-sel' : ''}" data-wall="${w.id}" x1="${X(w.a.x)}" y1="${Y(w.a.y)}" x2="${X(w.b.x)}" y2="${Y(w.b.y)}" stroke-width="${Math.max(2, w.t * scale)}"/>`);
+      const f = frame(w);
+      // its length, outside (side −1)
+      const mid = along(w, f.l / 2, -1, w.t / 2 + 14 / scale);
+      if (f.l * scale > 40) {
+        const ang = (Math.atan2(f.uy, f.ux) * 180) / Math.PI;
+        const up = ang > 90 || ang < -90 ? ang + 180 : ang;
+        out.push(`<text class="xp-len" x="${X(mid.x)}" y="${Y(mid.y)}" transform="rotate(${up} ${X(mid.x)} ${Y(mid.y)})" text-anchor="middle" dominant-baseline="middle">${m(f.l)}</text>`);
+      }
+    }
+    for (const op of p.openings) {
+      const w = p.walls.find((x) => x.id === op.wall); if (!w) continue;
+      const a = along(w, op.at - op.w / 2); const b = along(w, op.at + op.w / 2);
+      const s = sel?.kind === 'opening' && sel.id === op.id;
+      out.push(`<line class="xp-gap" x1="${X(a.x)}" y1="${Y(a.y)}" x2="${X(b.x)}" y2="${Y(b.y)}" stroke-width="${Math.max(2, w.t * scale) + 2}"/>`);
+      if (op.kind === 'window') {
+        for (const k of [-1, 1] as const) {
+          const a2 = along(w, op.at - op.w / 2, k, w.t / 4); const b2 = along(w, op.at + op.w / 2, k, w.t / 4);
+          out.push(`<line class="xp-window" x1="${X(a2.x)}" y1="${Y(a2.y)}" x2="${X(b2.x)}" y2="${Y(b2.y)}"/>`);
+        }
+      } else if (op.kind === 'door') {
+        // the leaf open on side 1, its swing as a quarter circle
+        const f = frame(w); const r = op.w * scale;
+        const tip = { x: a.x + f.nx * op.w, y: a.y + f.ny * op.w };
+        out.push(`<line class="xp-door" x1="${X(a.x)}" y1="${Y(a.y)}" x2="${X(tip.x)}" y2="${Y(tip.y)}"/>`,
+          `<path class="xp-swing" d="M ${X(tip.x)} ${Y(tip.y)} A ${r} ${r} 0 0 ${f.ux * f.ny - f.uy * f.nx > 0 ? 1 : 0} ${X(b.x)} ${Y(b.y)}"/>`);
+      }
+      out.push(`<line class="xp-op-hit${s ? ' xp-sel-op' : ''}" data-opening="${op.id}" x1="${X(a.x)}" y1="${Y(a.y)}" x2="${X(b.x)}" y2="${Y(b.y)}" stroke-width="${Math.max(10, w.t * scale + 6)}"/>`);
+    }
+    // what hangs on the walls: a bar on the wall's face; on the floor: plinths and vitrines
+    for (const it of p.items) out.push(itemSvg(p, it));
+    // the selected wall's ends
+    if (sel?.kind === 'wall' && !o.readOnly) {
+      const w = p.walls.find((x) => x.id === sel!.id);
+      if (w) for (const end of ['a', 'b'] as const) out.push(`<circle class="xp-end" data-end="${end}" data-wall="${w.id}" cx="${X(w[end].x)}" cy="${Y(w[end].y)}" r="6"/>`);
+    }
+    for (const r of p.rooms) {
+      const s = sel?.kind === 'room' && sel.id === r.id;
+      out.push(`<text class="xp-room${s ? ' xp-sel-room' : ''}" data-room="${r.id}" x="${X(r.x)}" y="${Y(r.y)}" text-anchor="middle" dominant-baseline="middle">${esc(r.name)}</text>`);
+    }
+    // what a tool is about to make
+    if (tool === 'wall' || tool === 'free') {
+      if (chain && hover) {
+        out.push(`<line class="xp-preview" x1="${X(chain.x)}" y1="${Y(chain.y)}" x2="${X(hover.x)}" y2="${Y(hover.y)}" stroke-width="${(tool === 'free' ? 0.1 : 0.2) * scale}"/>`,
+          `<text class="xp-len xp-len-live" x="${X(hover.x) + 12}" y="${Y(hover.y) - 12}">${m(Math.hypot(hover.x - chain.x, hover.y - chain.y))}</text>`);
+      }
+      if (hover) out.push(`<circle class="xp-cursor" cx="${X(hover.x)}" cy="${Y(hover.y)}" r="4"/>`);
+    }
+    if (rect) {
+      const [l, r2] = [Math.min(rect.a.x, rect.b.x), Math.max(rect.a.x, rect.b.x)]; const [t, b] = [Math.min(rect.a.y, rect.b.y), Math.max(rect.a.y, rect.b.y)];
+      out.push(`<rect class="xp-preview-rect" x="${X(l)}" y="${Y(t)}" width="${(r2 - l) * scale}" height="${(b - t) * scale}"/>`,
+        `<text class="xp-len xp-len-live" x="${X(r2) + 10}" y="${Y(b) + 16}">${m(r2 - l)} × ${m(b - t)}</text>`);
+    }
+    if ((tool === 'door' || tool === 'window' || tool === 'opening') && hover) {
+      const nw = nearestWall(hover);
+      if (nw) {
+        const size = OPENING_SIZE[tool];
+        const a = along(nw.w, nw.at - size.w / 2); const b = along(nw.w, nw.at + size.w / 2);
+        out.push(`<line class="xp-preview-op" x1="${X(a.x)}" y1="${Y(a.y)}" x2="${X(b.x)}" y2="${Y(b.y)}" stroke-width="${nw.w.t * scale + 4}"/>`);
+      }
+    }
+    // a scale bar
+    const barM = scale > 60 ? 1 : scale > 15 ? 5 : 10;
+    out.push(`<g class="xp-scale"><line x1="16" y1="${H - 18}" x2="${16 + barM * scale}" y2="${H - 18}"/><text x="16" y="${H - 26}">${barM} m</text></g>`);
+    svg.innerHTML = out.join('');
+  }
+
+  function itemSvg(p: Plan, it: Item): string {
+    const s = sel?.kind === 'item' && sel.id === it.id ? ' xp-sel-item' : '';
+    if (isWallItem(it)) {
+      const w = p.walls.find((x) => x.id === it.wall); if (!w) return '';
+      const a = along(w, it.at - it.w / 2, it.side, w.t / 2 + 0.06); const b = along(w, it.at + it.w / 2, it.side, w.t / 2 + 0.06);
+      return `<line class="xp-item xp-item-${it.kind}${s}" data-item="${it.id}" x1="${X(a.x)}" y1="${Y(a.y)}" x2="${X(b.x)}" y2="${Y(b.y)}"><title>${esc(it.entry?.title ?? it.title ?? it.kind)}</title></line>`;
+    }
+    const rot = it.rot ?? 0;
+    return `<g transform="rotate(${rot} ${X(it.x)} ${Y(it.y)})"><rect class="xp-floor xp-floor-${it.kind}${s}" data-item="${it.id}" x="${X(it.x - it.w / 2)}" y="${Y(it.y - it.d / 2)}" width="${it.w * scale}" height="${it.d * scale}" rx="2"><title>${esc(it.entry?.title ?? it.title ?? it.kind)}</title></rect></g>`;
+  }
+
+  // ---- pointer --------------------------------------------------------------------------------------------------
+  const onDown = (e: PointerEvent) => {
+    svg.focus();
+    const at = toPlan(e);
+    const t = e.target as Element;
+    if (e.button === 1 || (e.button === 0 && e.altKey)) { drag = { kind: 'pan', from: at, px: e.clientX, py: e.clientY, moved: false }; svg.setPointerCapture(e.pointerId); return; }
+    if (e.button === 2) { chain = null; rect = null; draw(); return; }
+    if (o.readOnly) { drag = { kind: 'pan', from: at, px: e.clientX, py: e.clientY, moved: false }; svg.setPointerCapture(e.pointerId); return; }
+    if (tool === 'wall' || tool === 'free') {
+      const pt = snapPt(at, chain, e.shiftKey);
+      if (chain && (Math.abs(pt.x - chain.x) > 1e-6 || Math.abs(pt.y - chain.y) > 1e-6)) {
+        P().walls.push({ id: uid(), a: chain, b: pt, t: tool === 'free' ? 0.1 : 0.2, ...(tool === 'free' ? { free: true } : {}) });
+        o.onChange(true);
+        // reaching a corner that already has a wall (closing the room) ends the chain
+        chain = isClosed(pt) ? null : pt;
+      } else chain = pt;
+      draw(); return;
+    }
+    if (tool === 'room') { rect = { a: snapPt(at, null, false), b: snapPt(at, null, false) }; svg.setPointerCapture(e.pointerId); draw(); return; }
+    if (tool === 'door' || tool === 'window' || tool === 'opening') {
+      const nw = nearestWall(at);
+      if (nw) {
+        const size = OPENING_SIZE[tool]; const l = len(nw.w);
+        const w = Math.min(size.w, l - 0.1);
+        const op: Opening = { id: uid(), wall: nw.w.id, at: Math.min(Math.max(snap(nw.at), w / 2), l - w / 2), w, h: Math.min(size.h, P().wallHeight - 0.1), kind: tool, ...(size.sill !== undefined ? { sill: size.sill } : {}) };
+        P().openings.push(op);
+        o.onChange(true); setSel({ kind: 'opening', id: op.id }); setTool('select');
+      }
+      return;
+    }
+    if (tool === 'plinth' || tool === 'vitrine') {
+      const it: Item = tool === 'plinth' ? { id: uid(), kind: 'plinth', x: snap(at.x), y: snap(at.y), w: 0.6, d: 0.6, h: 0.9 }
+        : { id: uid(), kind: 'vitrine', x: snap(at.x), y: snap(at.y), w: 1.6, d: 0.8, h: 0.9, entries: [] };
+      P().items.push(it); o.onChange(true); setSel({ kind: 'item', id: it.id }); setTool('select'); return;
+    }
+    if (tool === 'name') {
+      void o.askName(`Room ${P().rooms.length + 1}`).then((name) => {
+        if (!name) return;
+        const r = { id: uid(), name: name.slice(0, 120), x: snap(at.x), y: snap(at.y) };
+        P().rooms.push(r); o.onChange(true); setSel({ kind: 'room', id: r.id }); setTool('select');
+      });
+      return;
+    }
+    // select: a wall's end, an object, an opening, a room name, a wall — else pan
+    const el = t.closest('[data-end],[data-item],[data-opening],[data-room],[data-wall]');
+    if (el instanceof SVGElement && el.dataset.end) {
+      const w = P().walls.find((x) => x.id === el.dataset.wall)!;
+      const q = w[el.dataset.end as 'a' | 'b'];
+      const pts = P().walls.flatMap((x) => (['a', 'b'] as const).filter((k) => Math.abs(x[k].x - q.x) < 1e-6 && Math.abs(x[k].y - q.y) < 1e-6).map((k) => ({ w: x, end: k })));
+      drag = { kind: 'vertex', from: at, px: e.clientX, py: e.clientY, pts, moved: false };
+    } else if (el instanceof SVGElement && el.dataset.item) {
+      setSel({ kind: 'item', id: el.dataset.item });
+      const it = P().items.find((x) => x.id === el.dataset.item)!;
+      drag = { kind: 'item', from: at, px: e.clientX, py: e.clientY, ref: it.id, moved: false, start: isWallItem(it) ? { x: it.at, y: 0 } : { x: it.x, y: it.y } };
+    } else if (el instanceof SVGElement && el.dataset.opening) {
+      setSel({ kind: 'opening', id: el.dataset.opening });
+      const op = P().openings.find((x) => x.id === el.dataset.opening)!;
+      drag = { kind: 'opening', from: at, px: e.clientX, py: e.clientY, ref: op.id, moved: false, start: { x: op.at, y: 0 } };
+    } else if (el instanceof SVGElement && el.dataset.room) {
+      setSel({ kind: 'room', id: el.dataset.room });
+      const r = P().rooms.find((x) => x.id === el.dataset.room)!;
+      drag = { kind: 'room', from: at, px: e.clientX, py: e.clientY, ref: r.id, moved: false, start: { x: r.x, y: r.y } };
+    } else if (el instanceof SVGElement && el.dataset.wall) {
+      setSel({ kind: 'wall', id: el.dataset.wall });
+    } else {
+      setSel(null);
+      drag = { kind: 'pan', from: at, px: e.clientX, py: e.clientY, moved: false };
+    }
+    svg.setPointerCapture(e.pointerId);
+  };
+  const isClosed = (pt: Pt) => P().walls.filter((w) => (w.a.x === pt.x && w.a.y === pt.y) || (w.b.x === pt.x && w.b.y === pt.y)).length >= 2;
+
+  const onMove = (e: PointerEvent) => {
+    const at = toPlan(e);
+    if (tool === 'wall' || tool === 'free') { hover = snapPt(at, chain, e.shiftKey); draw(); return; }
+    if (tool === 'door' || tool === 'window' || tool === 'opening') { hover = at; draw(); return; }
+    if (rect) { rect.b = snapPt(at, null, false); draw(); return; }
+    if (!drag) return;
+    const dx = e.clientX - drag.px; const dy = e.clientY - drag.py;
+    if (!drag.moved && Math.hypot(dx, dy) < 3) return;
+    drag.moved = true;
+    if (drag.kind === 'pan') { ox += e.movementX; oy += e.movementY; draw(); return; }
+    if (drag.kind === 'vertex') {
+      const pt = snapPt(at, null, false);
+      for (const { w, end } of drag.pts!) w[end] = { ...pt };
+      clampOpenings(); o.onChange(false); draw(); return;
+    }
+    if (drag.kind === 'item') {
+      const it = P().items.find((x) => x.id === drag!.ref); if (!it) return;
+      if (isWallItem(it)) {
+        // along its wall; onto another wall when the pointer comes close to it
+        const nw = nearestWall(at, 0.8);
+        if (nw && nw.w.id !== it.wall) { it.wall = nw.w.id; it.side = nw.side; }
+        const w = P().walls.find((x) => x.id === it.wall)!;
+        const pr = project(w, at);
+        it.at = Math.min(Math.max(snap(pr.at, 0.05), it.w / 2), len(w) - it.w / 2);
+      } else { it.x = snap(drag.start!.x + (at.x - drag.from.x), 0.05); it.y = snap(drag.start!.y + (at.y - drag.from.y), 0.05); }
+      o.onChange(false); draw(); return;
+    }
+    if (drag.kind === 'opening') {
+      const op = P().openings.find((x) => x.id === drag!.ref); const w = op && P().walls.find((x) => x.id === op.wall);
+      if (!op || !w) return;
+      op.at = Math.min(Math.max(snap(project(w, at).at, 0.05), op.w / 2), len(w) - op.w / 2);
+      o.onChange(false); draw(); return;
+    }
+    if (drag.kind === 'room') {
+      const r = P().rooms.find((x) => x.id === drag!.ref); if (!r) return;
+      r.x = snap(drag.start!.x + (at.x - drag.from.x)); r.y = snap(drag.start!.y + (at.y - drag.from.y));
+      o.onChange(false); draw();
+    }
+  };
+  const onUp = () => {
+    if (rect) {
+      const { a, b } = rect; rect = null;
+      if (Math.abs(a.x - b.x) >= 0.5 && Math.abs(a.y - b.y) >= 0.5) {
+        P().walls.push(...roomWalls(a.x, a.y, b.x, b.y));
+        P().rooms.push({ id: uid(), name: `Room ${P().rooms.length + 1}`, x: snap((a.x + b.x) / 2), y: snap((a.y + b.y) / 2) });
+        o.onChange(true); setTool('select');
+      }
+      draw(); return;
+    }
+    if (drag?.moved && drag.kind !== 'pan') o.onChange(true);
+    drag = null;
+  };
+  /** openings stay within their (shortened) walls */
+  function clampOpenings() {
+    for (const op of P().openings) {
+      const w = P().walls.find((x) => x.id === op.wall); if (!w) continue;
+      const l = len(w); op.w = Math.min(op.w, Math.max(0.2, l - 0.05)); op.at = Math.min(Math.max(op.at, op.w / 2), l - op.w / 2);
+    }
+  }
+  const onWheel = (e: WheelEvent) => {
+    e.preventDefault();
+    const r = svg.getBoundingClientRect();
+    const k = Math.exp(-e.deltaY * 0.0015);
+    const ns = Math.min(400, Math.max(4, scale * k));
+    const cx = e.clientX - r.left; const cy = e.clientY - r.top;
+    ox = cx - ((cx - ox) * ns) / scale; oy = cy - ((cy - oy) * ns) / scale; scale = ns;
+    draw();
+  };
+  const onKey = (e: KeyboardEvent) => {
+    if (e.key === 'Escape') { chain = null; rect = null; if (tool !== 'select') setTool('select'); else setSel(null); draw(); }
+  };
+  const onDbl = () => { if (tool === 'wall' || tool === 'free') { chain = null; draw(); } };
+
+  function setSel(s: Selection) { sel = s; o.onSelect(s); draw(); }
+  function setTool(t: Tool) { tool = t; chain = null; rect = null; hover = null; host.dataset.tool = t; draw(); host.dispatchEvent(new CustomEvent('xp-tool', { detail: t })); }
+  function fit() {
+    const p = P();
+    const xs = [...p.walls.flatMap((w) => [w.a.x, w.b.x]), ...p.items.filter((i) => !isWallItem(i)).map((i) => (i as { x: number }).x)];
+    const ys = [...p.walls.flatMap((w) => [w.a.y, w.b.y]), ...p.items.filter((i) => !isWallItem(i)).map((i) => (i as { y: number }).y)];
+    const W = host.clientWidth || 800; const H = host.clientHeight || 600;
+    if (!xs.length) { scale = 50; ox = 60; oy = 60; draw(); return; }
+    const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+    scale = Math.min(200, Math.max(6, Math.min((W - 120) / Math.max(x1 - x0, 1), (H - 120) / Math.max(y1 - y0, 1))));
+    ox = (W - (x1 - x0) * scale) / 2 - x0 * scale; oy = (H - (y1 - y0) * scale) / 2 - y0 * scale;
+    draw();
+  }
+
+  svg.addEventListener('pointerdown', onDown);
+  svg.addEventListener('pointermove', onMove);
+  svg.addEventListener('pointerup', onUp);
+  svg.addEventListener('pointercancel', onUp);
+  svg.addEventListener('wheel', onWheel, { passive: false });
+  svg.addEventListener('keydown', onKey);
+  svg.addEventListener('dblclick', onDbl);
+  svg.addEventListener('contextmenu', (e) => e.preventDefault());
+  const ro = new ResizeObserver(() => draw());
+  ro.observe(host);
+  requestAnimationFrame(fit);
+
+  return {
+    setTool, select: (s) => { sel = s; draw(); }, redraw: draw, fit, tool: () => tool,
+    destroy: () => { ro.disconnect(); host.innerHTML = ''; },
+  };
+}

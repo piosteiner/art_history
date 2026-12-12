@@ -880,7 +880,7 @@ test('the account menu in the header: logged out Log in and Sign up; logged in t
   await expect(page.locator('.account-items')).toBeHidden();
   await button.click();
   await expect(button).toHaveAttribute('aria-expanded', 'true');
-  await expect(page.locator('.account-items [role=menuitem]')).toHaveText(['Study sets', 'Your results', 'Boards', 'Your views', /^Friends/, 'Your account', 'Log out']);
+  await expect(page.locator('.account-items [role=menuitem]')).toHaveText(['Study sets', 'Your results', 'Boards', 'Exhibitions', 'Your views', /^Friends/, 'Your account', 'Log out']);
   await page.keyboard.press('Escape');                                                    // closed (focus in the menu first)
   await button.press('ArrowDown');
   await expect(page.locator('.account-items a').first()).toBeFocused();

@@ -338,6 +338,21 @@ the list keeps the slugs `/v1/relations/<plural>` lets through, the text search 
   y + (m − 1)/12 + (d − 1)/365.25 — `yearOf()` in the adapter follows that). The adapter's `addLabel` names the
   labelled search button.
 
+## Exhibition planner (270, 2026-12-12)
+- `/exhibitions` (logged in): the account's exhibition plans — new, copy, delete; `/exhibitions/shared` the public ones;
+  `/exhibitions/<id>` the planner; `/exhibitions/s/<code>` a plan shared by link or public, read only ("Save a copy").
+  Access like boards (owner only; private / link / public), saved 1.2 s after a change with a version (409 asks).
+- `src/views/exhibitions/`: `plan.ts` = the plan format and geometry (metres; side 1 of a wall = to the right of a→b,
+  the inside of a room drawn clockwise), `plan-editor.ts` = the floor plan (SVG: rooms, walls, free walls, doors,
+  openings, windows, room names, plinths, vitrines; 10 cm grid, snapping to wall ends, Shift = 45°), `scene.ts` = the
+  3D view (three.js, loaded only on this page: walls with their two colours, windows cut as holes with glass, daylight
+  from the hour through the windows only, the room lights' warmth in kelvin, a spotlight per item; orbit "Look around"
+  and "Walk" with WASD — walls stop you, doors let you through), `index.ts` = the page, side panel, undo/redo.
+- Works come from the site's search; their size from `dimensions` (cm), sculptures go onto a plinth; "Add its label
+  beside it" writes the label from the record. Works list as CSV.
+- Tests: `tests/exhibitions.spec.ts` (two rooms, a window, a red wall, a work hung in Walk mode with its label, evening
+  light, sharing). Screenshots with `XP_SHOTS=<dir>`.
+
 ## A selection into a study set or onto the start map (265, 2026-12-09)
 - A list narrowed by a search or a filter shows a bar above it: "These 41:" · **Show on the start map →** (the
   entries as the pickers' choices, `mapAddress()` — a short `/?v=` address above 300 characters) · **+ Add to a set**

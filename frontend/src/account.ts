@@ -57,6 +57,7 @@ export function mountAccount(slot: HTMLElement, setsLink: HTMLAnchorElement | nu
         <a role="menuitem" href="/sets">Study sets</a>
         <a role="menuitem" href="/sets/results">Your results</a>
         <a role="menuitem" href="/boards">Boards</a>
+        <a role="menuitem" href="/exhibitions">Exhibitions</a>
         <a role="menuitem" href="/" title="Your saved views of the start map: under the map">Your views</a>
         <a role="menuitem" href="/friends">Friends <span class="unread-badge" hidden></span></a>
         <hr>
