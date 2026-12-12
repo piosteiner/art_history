@@ -7,7 +7,7 @@ Format: date — what — why — how to revert.
 ### Boards: pictures load, whole and resizable (frontend, piogino-shared/board)
 - **What:** the board asked Wikimedia for 400 px thumbnails, a width Wikimedia no longer serves — the search's and the
   cards' pictures stayed empty. `thumb()` (`frontend/src/html.ts`) now rounds every Wikimedia width up to one it serves
-  (120, 250, 330, 500, 960, 1280, 1920), cards ask for 500 px, and pictures already saved at another width are asked
+  (120, 250, 330, 500, 960, 1280, 1920, 3840), cards ask for 500 px, and pictures already saved at another width are asked
   for again at the next one. Cards show the whole picture (no cropping), can be resized from their corners (the handles
   were hidden under the card), and their height follows the picture.
 - **Why:** owner 2026-12-12 (screenshot: empty previews; "the images should be shown in full … resizable").
