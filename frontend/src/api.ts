@@ -453,6 +453,15 @@ export const removeExhibitionEditor = (id: string, uid: string) => account<null>
 export const leaveExhibition = (id: string) => account<null>(`/exhibitions/${id}/leave`, form({}));
 export const getExhibitionInvite = (code: string) => account<{ exhibition: { title: string; owner: string | null; work_count: number; id?: string }; role: 'owner' | 'editor' | null }>(`/shared/exhibitions/join/${code}`);
 export const joinExhibition = (code: string) => account<{ id: string }>(`/shared/exhibitions/join/${code}`, form({}));
+// a floor plan image to trace over (backend 272): sent as a data: URL (the server re-encodes it), fetched as a blob
+export const uploadExhibitionUnderlay = (id: string, dataUrl: string) =>
+  account<{ underlay: { v: string; width: number; height: number } }>(`/exhibitions/${id}/underlay`, form({ image: dataUrl })).then((r) => r?.underlay ?? null);
+export const removeExhibitionUnderlay = (id: string) => account<null>(`/exhibitions/${id}/underlay`, form({ image: '' }));
+export async function exhibitionUnderlayUrl(id: string, v: string): Promise<string | null> {
+  if (!ADMIN) return null;
+  const res = await fetch(`${ADMIN}/site/exhibitions/${id}/underlay?v=${encodeURIComponent(v)}`, { credentials: 'include', signal: AbortSignal.timeout(TIMEOUT_MS) }).catch(() => null);
+  return res?.ok ? URL.createObjectURL(await res.blob()) : null;
+}
 /** the plan's live address: ?plan=<id> (owner, editors) or ?code=<share code> (anyone, to watch) */
 export const exhibitionLiveUrl = (q: string) => (ADMIN ? `${ADMIN.replace(/^http/, 'ws')}/site/exhibitions/live?${q}` : null);
 /** the board's live address: ?board=<id> (owner, editors) or ?code=<share code> (anyone, to watch) */

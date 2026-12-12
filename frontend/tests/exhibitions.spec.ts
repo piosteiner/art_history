@@ -13,6 +13,7 @@ async function account(page: Page, seed?: Record<string, unknown>) {
   const saves: Record<string, unknown>[] = [];
   const made: { kind: 'board' | 'set'; title: string; doc?: unknown; entries?: string }[] = [];
   let next = xs.length + 1;
+  const underlay: { data: Buffer | null; n: number } = { data: null, n: 0 };
   const cors = () => ({ 'access-control-allow-origin': new URL(page.url() || 'http://localhost:5180').origin, 'access-control-allow-credentials': 'true' });
   const json = (route: Route, body: unknown, status = 200) => route.fulfill({ status, contentType: 'application/json', body: JSON.stringify(body), headers: cors() });
   const meta = (x: Fake) => ({ id: x.id, title: x.title, work_count: 0, visibility: x.visibility, share_code: x.share_code, created_at: '2026-12-12T10:00:00Z', updated_at: '2026-12-12T10:00:00Z' });
@@ -52,6 +53,15 @@ async function account(page: Page, seed?: Record<string, unknown>) {
       xs.push(x);
       return json(route, { exhibition: { ...meta(x), plan: x.plan, version: 1 } }, 201);
     }
+    // the floor plan image (272): kept as sent, given back as it came
+    const um = /^\/exhibitions\/(\d+)\/underlay$/.exec(path);
+    if (um && req.method() === 'POST') {
+      const img = form.get('image') ?? '';
+      if (!img) { underlay.data = null; return route.fulfill({ status: 204, headers: cors() }); }
+      underlay.data = Buffer.from(img.split(',')[1], 'base64'); underlay.n++;
+      return json(route, { underlay: { v: `u${underlay.n}`, width: 800, height: 400 } });
+    }
+    if (um) return underlay.data ? route.fulfill({ status: 200, contentType: 'image/jpeg', body: underlay.data, headers: cors() }) : json(route, { error: 'not_found' }, 404);
     const m = /^\/exhibitions\/(\d+)(\/share)?$/.exec(path);
     const x = m ? xs.find((y) => y.id === m[1]) : undefined;
     if (!m || !x) return json(route, { error: 'not_found' }, 404);
@@ -581,4 +591,135 @@ test('the museum cat can be petted: it purrs; too much and it walks off', async 
   await expect(page.locator('[data-cat="pet"]')).toHaveText(/Prr|Purr/);
   for (let i = 0; i < 6; i++) { await pet(); await page.waitForTimeout(120); }
   await expect(page.locator('[data-cat="enough"]')).toHaveText(/That was enough/);
+});
+
+// ---- round 3 (2026-12-12): measuring, the floor plan image, pinching, draft texts, the light over a year, the cutaway,
+// touch, links to a view, a video of the route
+const W3 = (id: string, ax: number, ay: number, bx: number, by: number) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2 });
+const ROOM3 = {
+  v: 1, wallHeight: 3,
+  walls: [W3('n', 0, 0, 10, 0), W3('e', 10, 0, 10, 7), W3('s', 10, 7, 0, 7), W3('w', 0, 7, 0, 0)], openings: [],
+  rooms: [{ id: 'r1', name: 'Room 1', x: 5, y: 3.5 }],
+  items: [
+    { id: 'pr', kind: 'work', wall: 'n', side: 1, at: 3, y: 1.55, w: 0.5, h: 0.4, sens: 'high', spot: true,
+      entry: { ref: 'artwork/not-in-the-database-1', title: 'A print', sens: 'high', meta: { artist: 'Katsushika Hokusai', date: 'c. 1831', medium: 'woodblock print', lender: 'Rijksmuseum' } } },
+    { id: 'pa', kind: 'work', wall: 'n', side: 1, at: 6, y: 1.6, w: 0.8, h: 0.6, spot: true,
+      entry: { ref: 'artwork/not-in-the-database-2', title: 'A painting', meta: { artist: 'Katsushika Hokusai', date: '1840', medium: 'ink on silk', lender: 'Rijksmuseum' } } },
+    { id: 'tx', kind: 'text', wall: 'w', side: -1, at: 3.5, y: 1.6, w: 1.2, h: 0.9, title: 'Room text', text: 'Write the text here (in the panel on the right).' },
+  ],
+};
+const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoCAIAAADmAupWAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAe0lEQVRoge3XUQ3AUAhDUfx7fBZm4U7EsvDxToIAaKEtc56uqlnvwMBhOCudG45oRaXZ0tk2ScEjSSvRMlk6z0O+pWffMNhSf0Aw65BjuF8hmHXIMRyGs9K54YhWVJotnQtq1jswcBjOSueGI1pRabZ0tk1S8EjS6iMEL/jr3v/0FuqyAAAAAElFTkSuQmCC', 'base64');
+
+test('the floor plan: measuring, a floor plan image scaled by two points, two fingers zoom; a room text drafted from the records; the light in a year', async ({ page }) => {
+  const { saves } = await account(page, ROOM3);
+  await page.goto('/exhibitions/1');
+  const svg = page.locator('.xp-plan-svg');
+  await expect(svg.locator('[data-wall]').first()).toBeVisible({ timeout: 20000 });
+  const box = (await svg.boundingBox())!;
+  // measuring: M, then a drag — the length shown, kept until Esc
+  await svg.click({ position: { x: 5, y: 5 } });
+  await page.keyboard.press('m');
+  await expect(page.locator('.xp-tool[data-tool="measure"]')).toHaveAttribute('aria-pressed', 'true');
+  await page.mouse.move(box.x + 200, box.y + 200); await page.mouse.down(); await page.mouse.move(box.x + 400, box.y + 200, { steps: 6 }); await page.mouse.up();
+  await expect(svg.locator('.xp-ruler-len')).toHaveText(/^\d+(\.\d+)? m$/);
+  await page.keyboard.press('Escape');
+  await expect(svg.locator('.xp-ruler')).toHaveCount(0);
+  // two fingers apart: closer in
+  const before = Number(await page.locator('.xp-plan').getAttribute('data-scale') ?? 0);
+  await svg.evaluate((el, b) => {
+    const ev = (type: string, id: number, x: number) => el.dispatchEvent(new PointerEvent(type, { pointerId: id, pointerType: 'touch', clientX: b.x + x, clientY: b.y + 300, bubbles: true, isPrimary: id === 11 }));
+    ev('pointerdown', 11, 300); ev('pointerdown', 12, 400);
+    for (let i = 1; i <= 5; i++) { ev('pointermove', 11, 300 - i * 20); ev('pointermove', 12, 400 + i * 20); }
+    ev('pointerup', 11, 200); ev('pointerup', 12, 500);
+  }, box);
+  const after = Number(await page.locator('.xp-plan').getAttribute('data-scale'));
+  expect(after).toBeGreaterThan(before > 0 ? before * 1.5 : 60);
+  // a floor plan image: chosen, laid under the walls, then scaled by two points 10 m apart
+  const chooser = page.waitForEvent('filechooser');
+  await page.locator('.xp-panel .xp-upick').click();
+  await (await chooser).setFiles({ name: 'plan.png', mimeType: 'image/png', buffer: PNG });
+  await expect(svg.locator('image.xp-underlay')).toHaveCount(1, { timeout: 10000 });
+  await expect(page.locator('.xp-hint')).toContainText('Set the scale');
+  // two points on it, as far apart as half the image is wide (the plan is zoomed in: within the view)
+  const ib = (await svg.locator('image.xp-underlay').boundingBox())!;
+  const x0 = Math.max(ib.x, box.x) + 20; const y0 = Math.max(ib.y, box.y) + 20;
+  await page.mouse.click(x0, y0); await page.mouse.click(x0 + Math.min(300, ib.width / 2), y0);
+  await page.locator('.site-dialog input').fill('20');
+  await page.locator('.site-dialog').getByRole('button', { name: 'Set the scale' }).click();
+  await expect(page.locator('.xp-hint')).toContainText('Scale set');
+  // the distance clicked becomes 20 m: the image grows by 20 m over what was clicked
+  await expect.poll(async () => (last(saves) as unknown as { underlay?: { w: number } })?.underlay?.w ?? 0).toBeGreaterThan(20);
+  // the room text: drafted from what the works' records say, marked, then checked
+  await page.keyboard.press('v');
+  await svg.locator('[data-item="tx"]').click({ force: true });
+  await page.getByRole('button', { name: 'Draft it from the works in this room' }).click();
+  await expect(page.locator('.xp-panel textarea[data-txt="text"]')).toHaveValue(/two works by Katsushika Hokusai/, { timeout: 20000 });
+  await expect(page.locator('.xp-panel textarea[data-txt="text"]')).toHaveValue(/Rijksmuseum/);
+  await expect(page.locator('.xp-draft')).toBeVisible();
+  await expect(page.locator('.xp-panel')).toContainText('a draft written from the records');
+  await page.getByRole('button', { name: 'Checked — not a draft any more' }).click();
+  await expect(page.locator('.xp-draft')).toHaveCount(0);
+  // the light in a year: the print's lux hours; fewer days open, fewer lux hours
+  await svg.locator('[data-item="pr"]').click({ force: true });
+  const yearLine = page.locator('.xp-panel p', { hasText: 'In a year' });
+  await expect(yearLine).toContainText('at most 150,000 lx·h');
+  const lxOf = async () => Number((await yearLine.textContent())!.match(/≈ ([\d,]+) lx·h/)![1].replace(/,/g, ''));
+  const full = await lxOf();
+  await svg.click({ position: { x: 5, y: 5 } });
+  await page.locator('.xp-days').fill('100'); await page.locator('.xp-days').press('Enter');
+  await svg.locator('[data-item="pr"]').click({ force: true });
+  expect(await lxOf()).toBeLessThan(full / 2);
+});
+
+test('3D: walls in front lowered, measuring, a link to a view, walking on a touch screen, playing the day, a video of the route', async ({ page }) => {
+  await account(page, ROOM3);
+  await page.goto('/exhibitions/1');
+  await page.getByRole('tab', { name: '3D' }).click();
+  const host = page.locator('.xp-3d-host');
+  await expect(host.locator('canvas')).toBeVisible({ timeout: 20000 });
+  // the cutaway: from the orbit view some walls come down; walking, none
+  await expect.poll(async () => Number(await host.getAttribute('data-cut') ?? 0), { timeout: 10000 }).toBeGreaterThan(0);
+  await page.getByRole('button', { name: 'Walk', exact: true }).click();
+  await expect.poll(async () => Number(await host.getAttribute('data-cut') ?? 9)).toBe(0);
+  // measuring: two clicks on the wall ahead
+  await page.getByRole('button', { name: 'Measure' }).click();
+  const c = (await host.boundingBox())!;
+  await page.mouse.click(c.x + c.width * 0.4, c.y + c.height * 0.5);
+  await expect(page.locator('.xp-hint')).toContainText('second point');
+  await page.mouse.click(c.x + c.width * 0.6, c.y + c.height * 0.5);
+  await expect.poll(async () => Number(await page.locator('.xp-hint').getAttribute('data-measured') ?? 0)).toBeGreaterThan(0.2);
+  await page.getByRole('button', { name: 'Measure' }).click();
+  // a touch screen: the stick appears; pushing it up walks forward
+  await host.locator('canvas').dispatchEvent('pointerdown', { pointerId: 5, pointerType: 'touch', clientX: c.x + 20, clientY: c.y + 20, button: 0, buttons: 1 });
+  await host.locator('canvas').dispatchEvent('pointerup', { pointerId: 5, pointerType: 'touch', clientX: c.x + 20, clientY: c.y + 20, button: 0 });
+  const stick = host.locator('.xp-joy');
+  await expect(stick).toBeVisible();
+  const sb = (await stick.boundingBox())!;
+  const at = async () => Number((await host.getAttribute('data-at'))?.split(',')[1] ?? 99);
+  await stick.dispatchEvent('pointerdown', { pointerId: 6, pointerType: 'touch', clientX: sb.x + sb.width / 2, clientY: sb.y + sb.height / 2 });
+  await stick.dispatchEvent('pointermove', { pointerId: 6, pointerType: 'touch', clientX: sb.x + sb.width / 2, clientY: sb.y - 10 });
+  await expect.poll(at, { timeout: 10000 }).toBeLessThan(3.2);
+  await stick.dispatchEvent('pointerup', { pointerId: 6, pointerType: 'touch' });
+  // a link to this view: opened, one stands where it was taken
+  await page.locator('.xp-more summary').click();
+  await page.getByRole('button', { name: 'Copy a link to this view' }).click();
+  const link = await page.locator('.xp-hint').getAttribute('data-link');
+  expect(link).toMatch(/\/exhibitions\/1\?view=w,/);
+  const where = await host.getAttribute('data-at');
+  await page.goto(new URL(link!).pathname + new URL(link!).search);
+  await expect(page.locator('.xp-3d-host canvas')).toBeVisible({ timeout: 20000 });
+  await expect(page.locator('.xp-3d-host')).toHaveAttribute('data-at', where!);
+  await expect(page.getByRole('button', { name: 'Walk', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  // playing the day: the hour runs on, the works in the sun named
+  await page.getByRole('button', { name: '▶ Play the day' }).click();
+  await expect(page.locator('.xp-day-now')).toContainText(/1\d:\d\d — /);
+  await page.getByRole('button', { name: '■ Stop' }).click();
+  // a video of the route: recorded while walking it, saved when it ends (a key ends it early)
+  const download = page.waitForEvent('download', { timeout: 30000 });
+  await page.locator('.xp-more summary').click();
+  await page.getByRole('button', { name: 'Record a video of the route' }).click();
+  await expect(page.locator('.xp-hint')).toContainText('Recording the route');
+  await page.waitForTimeout(1500);
+  await page.locator('.xp-3d-host canvas').press('x');
+  expect((await download).suggestedFilename()).toMatch(/^Seeded-route\.(webm|mp4)$/);
 });

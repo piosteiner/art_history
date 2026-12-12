@@ -11,8 +11,8 @@ import * as THREE from 'three';
 import { museumCat, type MuseumCat, type PetResult } from './cat';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import {
-  along, bounce, bounds, wallColour, whoOf, WHO, strollSpots, walkable, project, type Who, ceilings, CEILING_COLOR, corners, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
-  LIGHT, LUX_K, outerOf, roomAt, roomHeight, routePath, snap, spotLux, sunDir, wallEnds, wallHeight,
+  along, bounce, bounds, wallColour, whoOf, WHO, strollSpots, walkable, project, type Who, CEILING_COLOR, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
+  LIGHT, LUX_K, outerOf, roofParts, ROOF, roomAt, roomHeight, routePath, snap, spotLux, sunDir, wallEnds, wallHeight,
   type FloorItem, type Item, type Plan, type Pt, type Wall, type WallItem,
 } from './plan';
 
@@ -32,6 +32,8 @@ export interface SceneOptions {
   onCat?(what: PetResult): void;
   /** the plan's id: the cat's coat */
   seed?: string;
+  /** a distance measured (metres), or the first point set (null) */
+  onMeasure?(d: number | null): void;
 }
 export interface Scene3D {
   rebuild(): void; setMode(m: 'orbit' | 'walk'): void; select(id: string | null): void; arm(what: 'wall' | 'floor' | 'erase' | null): void;
@@ -44,6 +46,14 @@ export interface Scene3D {
   walkAs(who: Who): void;
   /** visitors stroll from work to work (true), or stand where they were placed */
   stroll(on: boolean): void;
+  /** the walls between the camera and the rooms lowered in the orbit view (a dollhouse cutaway) — on by default */
+  cutaway(on: boolean): void;
+  /** measuring: two clicks on any surface, the distance between them (onMeasure) */
+  measure(on: boolean): void;
+  /** where one stands and looks, as text for a link (?view=), and going there */
+  view(): string; setView(v: string): boolean;
+  /** the picture as a video stream (recording the route), when the browser can */
+  stream(fps?: number): MediaStream | null;
 }
 
 const EYE = 1.6;
@@ -65,6 +75,8 @@ function picture(url: string, onLoad: () => void): THREE.Texture {
 }
 
 /** a colour temperature in kelvin as a light's colour (Tanner Helland's fit) */
+/** pointer capture, quietly skipped when the browser has no such pointer (an event made by a script) */
+function capture(el: Element, id: number) { try { el.setPointerCapture(id); } catch { /* not a live pointer */ } }
 export function kelvinColor(k: number): THREE.Color {
   const t = k / 100;
   const r = t <= 66 ? 255 : 329.7 * (t - 60) ** -0.1332;
@@ -122,20 +134,31 @@ function textTexture(it: WallItem): THREE.CanvasTexture {
   const base = c.width / (small ? 16 : 24);
   if (it.title) { lines(it.title, base * (small ? 1.1 : 1.7), '600'); y += base * 0.5; }
   if (it.text) lines(it.text, base, '400');
+  if (it.draft) {
+    // a text written from the records and not yet checked: marked as a draft in the corner
+    const px = base * 0.8; g.font = `700 ${px}px system-ui, sans-serif`; const label = 'DRAFT';
+    const tw = g.measureText(label).width + px; g.fillStyle = '#c0392b'; g.fillRect(c.width - tw - pad / 2, pad / 3, tw, px * 1.5);
+    g.fillStyle = '#ffffff'; g.textBaseline = 'middle'; g.fillText(label, c.width - tw - pad / 2 + px / 2, pad / 3 + px * 0.78);
+  }
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 16;   // three.js keeps to what the GPU allows
   return t;
 }
 
 export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   host.classList.add('xp-3d');
-  const renderer = new THREE.WebGLRenderer({ antialias: true });
-  renderer.setPixelRatio(Math.min(2, window.devicePixelRatio));
-  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: false });
+  // smoother edges (owner 2026-12-12: "antialiasing to smoothen stairs on lines"): besides the GPU's multisampling, the
+  // picture is drawn at 1.5× the screen's pixels and scaled down (supersampling) — up to 2.5×; when frames get slow it
+  // goes back to the screen's own resolution (tick())
+  const dpr = Math.max(1, window.devicePixelRatio || 1);
+  let ssaa = Math.min(2.5, dpr * 1.5) / dpr; let slow = 0;
+  renderer.setPixelRatio(dpr * ssaa);
+  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;   // PCFSoftShadowMap was removed from three.js (it fell back to this with a warning)
   renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1;
   host.appendChild(renderer.domElement);
   renderer.domElement.tabIndex = 0;
   const scene = new THREE.Scene();
-  const camera = new THREE.PerspectiveCamera(55, 1, 0.05, 1000);
+  const camera = new THREE.PerspectiveCamera(55, 1, 0.1, 1000);   // near 0.1 (was 0.05): four times the depth precision far off — no flicker between ground and floors
   const controls = new OrbitControls(camera, renderer.domElement);
   controls.enableDamping = true; controls.maxPolarAngle = Math.PI * 0.495;
   let mode: 'orbit' | 'walk' = 'orbit';
@@ -148,6 +171,11 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
 
   // ---- building the world -----------------------------------------------------------------------------------
   let warned = new Set<string>();
+  const wallGroups = new Map<string, { g: THREE.Group; w: Wall; h: number }>();
+  const cutScale = new Map<string, number>();   // how far each wall is lowered now (kept across rebuilds)
+  let cutOn = true;
+  let roofGroup = new THREE.Group();
+  const hiddenMat = new THREE.MeshBasicMaterial({ visible: false });
   function rebuild() {
     scene.remove(world);
     world.traverse((x) => {
@@ -157,37 +185,57 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         ms.forEach((m) => { if (m.map && !(m.map instanceof THREE.CanvasTexture) && !m.userData.keep) m.map = null; if (!m.userData.keep) { m.map?.dispose(); m.dispose(); } });
       }
     });
-    world = new THREE.Group(); scene.add(world); objects.clear();
+    world = new THREE.Group(); scene.add(world); objects.clear(); wallGroups.clear();
     const p = P(); const L = { ...LIGHT, ...p.light };
     const b = bounds(p); const cx = (b.x0 + b.x1) / 2; const cz = (b.y0 + b.y1) / 2;
     const size = Math.max(b.x1 - b.x0, b.y1 - b.y0, 4);
     const sun = sunDir(L.hour); const day = L.daylight > 0 && sun.up > 0.02;
     outside(p, L, sun, b);
     // the floor inside (the ground around is the outside's)
-    const floor = new THREE.Mesh(new THREE.PlaneGeometry(b.x1 - b.x0 + (p.walls.length ? 0.6 : 30), b.y1 - b.y0 + (p.walls.length ? 0.6 : 30)),
-      new THREE.MeshStandardMaterial({ color: p.floorColor ?? FLOOR_COLOR, roughness: 0.85 }));
-    floor.rotation.x = -Math.PI / 2; floor.position.set(cx, 0.002, cz); floor.receiveShadow = true; floor.userData = { kind: 'floor' };
-    world.add(floor);
+    // over the building's footprint (roofParts): no indoor floor on the grass in an L-shaped plan's empty corner — it
+    // lay 2 mm above the ground there and flickered against it from afar; pushed forward in depth so the ground never wins
+    const floorMat = new THREE.MeshStandardMaterial({ color: p.floorColor ?? FLOOR_COLOR, roughness: 0.85, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 });
+    const parts = p.walls.length ? roofParts(p, false) : [];
+    const floorRects = parts.length ? parts : [{ x0: cx - (b.x1 - b.x0 + 30) / 2, x1: cx + (b.x1 - b.x0 + 30) / 2, y0: cz - (b.y1 - b.y0 + 30) / 2, y1: cz + (b.y1 - b.y0 + 30) / 2 }];
+    for (const r of floorRects) {
+      const floor = new THREE.Mesh(new THREE.PlaneGeometry(r.x1 - r.x0, r.y1 - r.y0), floorMat);
+      floor.rotation.x = -Math.PI / 2; floor.position.set((r.x0 + r.x1) / 2, 0.002, (r.y0 + r.y1) / 2); floor.receiveShadow = true; floor.userData = { kind: 'floor' };
+      world.add(floor);
+    }
     // ceilings, seen from below only; they cast shadows (daylight comes in through windows and skylights only)
     const skylights = p.items.filter((x): x is FloorItem => x.kind === 'skylight');
     const ceilMat = new THREE.MeshStandardMaterial({ color: p.ceilingColor ?? CEILING_COLOR, roughness: 0.95, side: THREE.FrontSide, shadowSide: THREE.DoubleSide });
-    for (const c of ceilings(p)) {
-      const sh = new THREE.Shape(); sh.moveTo(c.x0, c.y0); sh.lineTo(c.x1, c.y0); sh.lineTo(c.x1, c.y1); sh.lineTo(c.x0, c.y1); sh.lineTo(c.x0, c.y0);
-      for (const sk of skylights.filter((x) => x.x > c.x0 && x.x < c.x1 && x.y > c.y0 && x.y < c.y1)) {
-        const q = corners(sk); const hole = new THREE.Path(); hole.moveTo(q[0].x, q[0].y); q.slice(1).forEach((v) => hole.lineTo(v.x, v.y)); hole.lineTo(q[0].x, q[0].y);
-        sh.holes.push(hole);
-      }
-      const ceil = new THREE.Mesh(new THREE.ShapeGeometry(sh), ceilMat);
-      ceil.rotation.x = Math.PI / 2; ceil.position.y = c.h; ceil.castShadow = true; ceil.receiveShadow = true;
+    // the ceilings and the roof over them (owner 2026-12-12: "give the roof a height"): over the building's footprint
+    // only (roofParts — no ceiling over an L-shaped plan's empty corner), skylights left open, a slab `roof` thick on
+    // top; the slab is lifted off in the orbit view while the walls in front are lowered (cutaway), to look in
+    const T = p.roof ?? ROOF;
+    const roofTop = new THREE.MeshStandardMaterial({ color: '#8f8b84', roughness: 0.95, shadowSide: THREE.DoubleSide });
+    const roofEdge = new THREE.MeshStandardMaterial({ color: '#e8e6e1', roughness: 0.9 });
+    roofGroup = new THREE.Group(); world.add(roofGroup);
+    for (const c of roofParts(p)) {
+      const w = c.x1 - c.x0; const d = c.y1 - c.y0;
+      const ceil = new THREE.Mesh(new THREE.PlaneGeometry(w, d), ceilMat);
+      ceil.rotation.x = Math.PI / 2; ceil.position.set((c.x0 + c.x1) / 2, c.h, (c.y0 + c.y1) / 2); ceil.castShadow = true; ceil.receiveShadow = true;
       world.add(ceil);
+      if (T > 0) {
+        // sides, top, (bottom hidden: the ceiling is the underside)
+        const slab = new THREE.Mesh(new THREE.BoxGeometry(w, T, d), [roofEdge, roofEdge, roofTop, hiddenMat, roofEdge, roofEdge]);
+        slab.position.set((c.x0 + c.x1) / 2, c.h + T / 2 + 0.002, (c.y0 + c.y1) / 2); slab.castShadow = true; slab.receiveShadow = true;
+        roofGroup.add(slab);
+      }
     }
+    roofGroup.visible = !(cutOn && mode === 'orbit' && !touring);
     // walls: each side its own face (and colour), the edges and reveals between them; a picture rail where asked
-    const edge = new THREE.MeshStandardMaterial({ color: '#e8e6e1', roughness: 0.9 });
+    const edge = new THREE.MeshStandardMaterial({ color: '#e8e6e1', roughness: 0.9, shadowSide: THREE.DoubleSide });
     const hidden = new THREE.MeshBasicMaterial({ visible: false });
     const railMat = new THREE.MeshStandardMaterial({ color: '#c8c6c2', roughness: 0.4, metalness: 0.5 });
     for (const w of p.walls) {
       if (len(w) < 0.01) continue;
       const shape = wallShape(p, w); const ends = wallEnds(p, w); const l = len(w);
+      // each wall in a group of its own: lowered as a whole when it stands between the camera and the rooms (cutaway)
+      const wg = new THREE.Group(); world.add(wg);
+      const was = cutScale.get(w.id) ?? 1; wg.scale.y = was;
+      wallGroups.set(w.id, { g: wg, w, h: wallHeight(p, w) });
       // the ends mitred where walls meet: vertices at u = 0 / u = l moved along the wall, per face
       const mitre = (g: THREE.BufferGeometry, at: (z: number) => [number, number]) => {
         const pos = g.getAttribute('position') as THREE.BufferAttribute;
@@ -199,15 +247,15 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       };
       for (const side of [1, -1] as const) {
         const face = new THREE.Mesh(mitre(new THREE.ShapeGeometry(shape), () => [ends.a[side], ends.b[side]]),
-          new THREE.MeshStandardMaterial({ color: wallColour(p, w, side as 1 | -1), roughness: 0.92, side: side === 1 ? THREE.FrontSide : THREE.BackSide }));
+          new THREE.MeshStandardMaterial({ color: wallColour(p, w, side as 1 | -1), roughness: 0.92, side: side === 1 ? THREE.FrontSide : THREE.BackSide, shadowSide: THREE.DoubleSide }));   // casting from both sides: a one-sided face let the sun leak through in dashes where walls meet
         face.applyMatrix4(wallMatrix(w, (side * w.t) / 2));
         face.castShadow = true; face.receiveShadow = true; face.userData = { kind: 'wall', wall: w.id, side };
-        world.add(face);
+        wg.add(face);
         if (w.rail) {
           const rl = l + ends.a[side] + ends.b[side];
           const rail = new THREE.Mesh(new THREE.BoxGeometry(Math.max(0.01, rl), 0.025, 0.012), railMat);
           rail.applyMatrix4(wallMatrix(w, side * (w.t / 2 + 0.006)).multiply(new THREE.Matrix4().makeTranslation(-ends.a[side] + rl / 2, wallHeight(p, w) - 0.12, 0)));
-          world.add(rail);
+          wg.add(rail);
         }
       }
       const band = new THREE.Mesh(mitre(new THREE.ExtrudeGeometry(shape, { depth: w.t, bevelEnabled: false }), (z) => {
@@ -216,7 +264,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       }), [hidden, edge]);
       band.applyMatrix4(wallMatrix(w, -w.t / 2));
       band.castShadow = true; band.receiveShadow = true;
-      world.add(band);
+      wg.add(band);
     }
     // windows: a pane of glass and a sill
     const glass = new THREE.MeshPhysicalMaterial({ color: '#cfe3f0', transparent: true, opacity: 0.18, roughness: 0.05, metalness: 0, depthWrite: false });
@@ -226,10 +274,10 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       const pane = new THREE.Mesh(new THREE.PlaneGeometry(op.w, h), glass);
       pane.applyMatrix4(wallMatrix(w, 0).multiply(new THREE.Matrix4().makeTranslation(op.at, sill + h / 2, 0)));
       pane.userData = { kind: 'wall', wall: w.id, opening: op.id }; // a click on the glass counts as the wall (side from the view); the eraser takes the window
-      world.add(pane);
+      (wallGroups.get(w.id)?.g ?? world).add(pane);
       const sillMesh = new THREE.Mesh(new THREE.BoxGeometry(op.w + 0.04, 0.03, w.t + 0.08), edge);
       sillMesh.applyMatrix4(wallMatrix(w, 0).multiply(new THREE.Matrix4().makeTranslation(op.at, sill - 0.015, 0)));
-      world.add(sillMesh);
+      (wallGroups.get(w.id)?.g ?? world).add(sillMesh);
     }
     // the light: soft overall light, a lamp per room, the sun
     const warm = kelvinColor(L.kelvin);
@@ -257,9 +305,11 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       sunLight.position.set(cx + sun.x * dist, sun.up * dist, cz + sun.y * dist);
       sunLight.target.position.set(cx, 0, cz);
       sunLight.castShadow = true;
-      const half = size / 2 + 4;
+      // wide enough for the longest shadow (the highest wall at this sun): a cut-off shadow ended in ragged patches
+      const tallest = Math.max(p.wallHeight, ...p.walls.map((w) => wallHeight(p, w))) + (p.roof ?? ROOF);
+      const half = size / 2 + Math.min(30, 4 + tallest / Math.max(0.15, Math.tan(Math.asin(Math.min(1, sun.up)))));
       Object.assign(sunLight.shadow.camera, { left: -half, right: half, top: half, bottom: -half, near: 0.5, far: dist * 2 });
-      sunLight.shadow.mapSize.set(2048, 2048); sunLight.shadow.bias = -0.0005; sunLight.shadow.normalBias = 0.02;
+      sunLight.shadow.mapSize.set(4096, 4096); sunLight.shadow.bias = -0.0004; sunLight.shadow.normalBias = 0.03;
       world.add(sunLight, sunLight.target);
       // the sky's own light down through each skylight
       for (const sk of skylights.slice(0, 8)) {
@@ -275,6 +325,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       const obj = isWallItem(it) ? wallObject(p, it) : floorObject(p, it);
       if (!obj) continue;
       objects.set(it.id, obj); world.add(obj);
+      if (isWallItem(it) && (cutScale.get(it.wall) ?? 1) <= 0.97) obj.visible = false;   // on a lowered wall (cutaway)
       if (it.spot && L.spots > 0 && spots < 24) { world.add(...spotOn(p, it, warm)); spots++; }
     }
     strollInit(p);
@@ -340,7 +391,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         outsideGroup.add(t, crown);
       }
       // a path around the building
-      const path = new THREE.Mesh(new THREE.RingGeometry(R0 + 1.2, R0 + 3, 48), new THREE.MeshStandardMaterial({ color: '#b9ab95', roughness: 1 }));
+      const path = new THREE.Mesh(new THREE.RingGeometry(R0 + 1.2, R0 + 3, 48), new THREE.MeshStandardMaterial({ color: '#b9ab95', roughness: 1, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1 }));
       path.rotation.x = -Math.PI / 2; path.position.set(cx, -0.005, cz); outsideGroup.add(path);
     } else {
       // façades with rows of windows (one picture, repeated)
@@ -728,12 +779,100 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       placeStroller(id, st); dirty = true;
     }
   }
+  /** the cutaway (owner 2026-12-12: the orbit view opened on a wall): in the orbit view, a wall whose line runs between
+   *  the camera and the point looked at comes down to 30 cm — what hangs on it hidden meanwhile; walking, all stand */
+  function cutStep(dt: number): boolean {
+    let moved = false; let cut = 0;
+    const cam = camera.position; const tg = controls.target;
+    for (const [id, x] of wallGroups) {
+      const w = x.w; const ux = w.b.x - w.a.x; const uy = w.b.y - w.a.y;
+      const s1 = ux * (cam.z - w.a.y) - uy * (cam.x - w.a.x); const s2 = ux * (tg.z - w.a.y) - uy * (tg.x - w.a.x);
+      const down = cutOn && mode === 'orbit' && !touring && s1 * s2 < 0;
+      const goal = down ? Math.min(1, 0.3 / x.h) : 1;
+      const now = cutScale.get(id) ?? 1;
+      const next = Math.abs(goal - now) < 0.004 ? goal : now + (goal - now) * Math.min(1, dt * 8);
+      if (next !== now) { cutScale.set(id, next); x.g.scale.y = next; moved = true; }
+      if (next < 0.98) cut++;
+    }
+    if (moved) {
+      for (const it of P().items) if (isWallItem(it)) { const ob = objects.get(it.id); if (ob) ob.visible = (cutScale.get(it.wall) ?? 1) > 0.97; }
+    }
+    host.dataset.cut = String(cut);
+    const roofShown = !(cutOn && mode === 'orbit' && !touring);
+    if (roofGroup.visible !== roofShown) { roofGroup.visible = roofShown; moved = true; }
+    return moved;
+  }
+  // ---- touch (owner 2026-12-12: phones and tablets): a stick to walk with, a jump button; a tap on the floor walks
+  // there (a double click with a mouse), dragging looks around
+  const touchy = typeof window !== 'undefined' && (navigator.maxTouchPoints > 0 || window.matchMedia?.('(pointer: coarse)').matches);
+  const joy = { on: false, x: 0, y: 0, id: -1 };
+  const pad = document.createElement('div'); pad.className = 'xp-touchpad'; pad.hidden = true;
+  pad.innerHTML = '<div class="xp-joy" aria-label="Walk: drag the stick" role="application"><div class="xp-joy-knob"></div></div><button type="button" class="xp-jump">Jump</button>';
+  host.appendChild(pad);
+  const stick = pad.querySelector<HTMLElement>('.xp-joy')!; const knob = pad.querySelector<HTMLElement>('.xp-joy-knob')!;
+  const showPad = () => { pad.hidden = !(touchy || host.dataset.touch === '1') || mode !== 'walk' || !!touring; };
+  const joyMove = (e: PointerEvent) => {
+    const r = stick.getBoundingClientRect(); const R = r.width / 2;
+    let dx = e.clientX - (r.left + R); let dy = e.clientY - (r.top + R); const d = Math.hypot(dx, dy);
+    if (d > R) { dx *= R / d; dy *= R / d; }
+    joy.x = dx / R; joy.y = dy / R; knob.style.transform = `translate(${dx}px, ${dy}px)`;
+  };
+  stick.addEventListener('pointerdown', (e) => { e.preventDefault(); e.stopPropagation(); capture(stick, e.pointerId); joy.on = true; joy.id = e.pointerId; autoWalk = null; if (seat) standUp(); joyMove(e); });
+  stick.addEventListener('pointermove', (e) => { if (joy.on && e.pointerId === joy.id) joyMove(e); });
+  const joyEnd = (e: PointerEvent) => { if (e.pointerId !== joy.id) return; joy.on = false; joy.x = 0; joy.y = 0; knob.style.transform = ''; };
+  stick.addEventListener('pointerup', joyEnd); stick.addEventListener('pointercancel', joyEnd);
+  pad.querySelector('.xp-jump')!.addEventListener('click', () => {
+    if (seat) { standUp(); return; }
+    if (walker !== 'wheelchair' && camera.position.y <= eye + 1e-3) rise = JUMP;
+  });
+  /** walking by itself to a point (a tap on the floor): turning toward it, round nothing — a wall stops it */
+  let autoWalk: Pt | null = null;
+  function autoStep(dt: number) {
+    const q = autoWalk!; const from = { x: camera.position.x, y: camera.position.z };
+    const dx = q.x - from.x; const dz = q.y - from.y; const d = Math.hypot(dx, dz);
+    if (d < 0.08) { autoWalk = null; return; }
+    const want = Math.atan2(-dx, -dz); let dy = want - yaw; while (dy > Math.PI) dy -= 2 * Math.PI; while (dy < -Math.PI) dy += 2 * Math.PI;
+    yaw += dy * Math.min(1, dt * 4);
+    const step = Math.min(d, 1.6 * dt);
+    const to = walkTo(from, { x: from.x + (dx / d) * step, y: from.y + (dz / d) * step });
+    if (to === from) { autoWalk = null; return; }
+    camera.position.x = to.x; camera.position.z = to.y; look(); dirty = true;
+    host.dataset.at = `${to.x.toFixed(2)},${to.y.toFixed(2)}`;
+  }
+  // ---- measuring (owner 2026-12-12): two clicks, a line and its length ----------------------------------------------
+  let measuring = false; let mFrom: THREE.Vector3 | null = null;
+  const mGroup = new THREE.Group(); scene.add(mGroup);
+  const mMat = new THREE.LineBasicMaterial({ color: '#d0402a', depthTest: false });
+  const dotMat = new THREE.MeshBasicMaterial({ color: '#d0402a', depthTest: false });
+  function clearMeasure() {
+    mGroup.traverse((x) => { if (x instanceof THREE.Mesh || x instanceof THREE.Line || x instanceof THREE.Sprite) { x.geometry.dispose(); if (x instanceof THREE.Sprite) { x.material.map?.dispose(); x.material.dispose(); } } });
+    mGroup.clear(); dirty = true;
+  }
+  const dot = (v: THREE.Vector3) => { const m = new THREE.Mesh(new THREE.SphereGeometry(0.035, 10, 8), dotMat); m.position.copy(v); m.renderOrder = 10; m.raycast = () => {}; mGroup.add(m); };
+  function measureAt(v: THREE.Vector3) {
+    if (!mFrom) { clearMeasure(); mFrom = v.clone(); dot(v); o.onMeasure?.(null); dirty = true; return; }
+    const a = mFrom; mFrom = null; dot(v);
+    const line = new THREE.Line(new THREE.BufferGeometry().setFromPoints([a, v]), mMat); line.renderOrder = 10; line.raycast = () => {}; mGroup.add(line);
+    const d = a.distanceTo(v);
+    const c = document.createElement('canvas'); c.width = 256; c.height = 64; const g = c.getContext('2d');
+    if (g) { g.fillStyle = 'rgba(255,255,255,.92)'; g.fillRect(0, 0, 256, 64); g.fillStyle = '#b0301e'; g.font = 'bold 34px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(`${d.toFixed(2)} m`, 128, 33); }
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(c), depthTest: false }));
+    sp.position.copy(a).lerp(v, 0.5).add(new THREE.Vector3(0, 0.12, 0)); sp.scale.set(0.5, 0.125, 1); sp.renderOrder = 11; sp.raycast = () => {}; mGroup.add(sp);
+    o.onMeasure?.(d); dirty = true;
+  }
   let catSeen = 0;
   function tick() {
     raf = requestAnimationFrame(tick);
-    const now = performance.now(); const dt = Math.min(0.05, (now - last) / 1000); last = now;
+    const now = performance.now(); const raw = (now - last) / 1000; const dt = Math.min(0.05, raw); last = now;
+    // a frame slower than 1/25 s while something moves, for a second or so: no more supersampling
+    if (ssaa > 1 && raw < 0.5) {
+      slow = raw > 0.04 && (keys.size || joy.on || touring || autoWalk || controls.enabled) ? slow + raw : Math.max(0, slow - raw * 0.25);
+      if (slow > 1.2) { ssaa = 1; renderer.setPixelRatio(dpr); resize(); host.dataset.ssaa = '1'; }
+    }
     if (touring) tourStep(dt);
     if (strolling && strollers.size) strollStep(dt);
+    if (cutStep(dt)) dirty = true;
+    if (autoWalk && mode === 'walk' && !touring && !seat) autoStep(dt);
     if (cat && cat.step(dt, camera.position)) {
       dirty = true;
       // where the cat is on the screen, now and then (for the tests: they click it to pet it)
@@ -742,9 +881,10 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         host.dataset.cat = `${Math.round((v.x + 1) / 2 * host.clientWidth)},${Math.round((1 - v.y) / 2 * host.clientHeight)},${v.z < 1 ? 1 : 0}`;
       }
     }
-    if (mode === 'walk' && keys.size && !seat) {
+    if (mode === 'walk' && (keys.size || joy.on) && !seat) {
+      if (keys.size) autoWalk = null;
       const v = 2.2 * dt * (keys.has('shift') ? 2 : 1);
-      let fx = 0; let fz = 0;
+      let fx = joy.on ? joy.x : 0; let fz = joy.on ? joy.y : 0;
       if (keys.has('w') || keys.has('arrowup')) fz -= 1;
       if (keys.has('s') || keys.has('arrowdown')) fz += 1;
       if (keys.has('a')) fx -= 1;
@@ -780,9 +920,11 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     // a rebuild (a click selecting something) may come before the next frame: positions as they are now
     scene.updateMatrixWorld();
     ray.setFromCamera(ndc, camera);
-    const hits = ray.intersectObjects(cat ? [...world.children, cat.group] : world.children, true).filter((h) => h.object.userData?.kind && h.object.visible);
+    const hits = ray.intersectObjects(cat ? [...world.children, cat.group] : world.children, true).filter((h) => h.object.userData?.kind && shown(h.object));
     return { obj: hits[0] ?? null };
   }
+  /** seen: itself and everything it hangs in visible (a lowered wall's works are hidden) */
+  function shown(x: THREE.Object3D | null): boolean { for (; x; x = x.parent) if (!x.visible) return false; return true; }
   function hitOf(h: THREE.Intersection): Hit | null {
     const d = h.object.userData as { kind: string; wall?: string; side?: 1 | -1 };
     if (d.kind === 'floor') return { kind: 'floor', x: snap(h.point.x, 0.05), y: snap(h.point.z, 0.05) };
@@ -794,15 +936,18 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     }
     return null;
   }
-  let down: { x: number; y: number; id: string | null; plane?: THREE.Plane; moved: boolean } | null = null;
+  let down: { x: number; y: number; id: string | null; plane?: THREE.Plane; moved: boolean; lx: number; ly: number; touch: boolean } | null = null;
   const onDown = (e: PointerEvent) => {
     renderer.domElement.focus();
+    if (e.pointerType === 'touch' && host.dataset.touch !== '1') { host.dataset.touch = '1'; showPad(); }
     if (touring) { stopTour(); return; }
-    if (e.button !== 0) { down = { x: e.clientX, y: e.clientY, id: null, moved: true }; renderer.domElement.setPointerCapture(e.pointerId); return; }   // other buttons only look
+    const touch = e.pointerType === 'touch';
+    if (e.button !== 0) { down = { x: e.clientX, y: e.clientY, id: null, moved: true, lx: e.clientX, ly: e.clientY, touch }; capture(renderer.domElement, e.pointerId); return; }   // other buttons only look
     const { obj } = pick(e);
     const id = obj && obj.object.userData.kind === 'item' ? (obj.object.userData.id as string) : null;
-    down = { x: e.clientX, y: e.clientY, id, moved: false };
-    if (id && id === selected && !o.readOnly && !armed) {
+    down = { x: e.clientX, y: e.clientY, id, moved: false, lx: e.clientX, ly: e.clientY, touch };
+    if (mode === 'walk') capture(renderer.domElement, e.pointerId);
+    if (id && id === selected && !o.readOnly && !armed && !measuring) {
       const it = P().items.find((x) => x.id === id)!;
       // drag on its wall's face, or across the floor
       if (isWallItem(it)) {
@@ -811,7 +956,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         down.plane = new THREE.Plane().setFromNormalAndCoplanarPoint(new THREE.Vector3(f.nx * it.side, 0, f.ny * it.side), new THREE.Vector3(face.x, 0, face.y));
       } else down.plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0);
       controls.enabled = false;
-      renderer.domElement.setPointerCapture(e.pointerId);
+      capture(renderer.domElement, e.pointerId);
     }
   };
   const onMove = (e: PointerEvent) => {
@@ -834,7 +979,9 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       o.onChange(false); dirty = true;
       return;
     }
-    if (mode === 'walk' && e.buttons) { yaw -= e.movementX * 0.004; pitch = Math.max(-1.2, Math.min(1.2, pitch - e.movementY * 0.004)); look(); dirty = true; }
+    // looking around: by how far the pointer went since the last move (touch pointers carry no movementX everywhere)
+    const mx = e.clientX - down.lx; const my = e.clientY - down.ly; down.lx = e.clientX; down.ly = e.clientY;
+    if (mode === 'walk' && e.buttons) { const k = down.touch ? 0.006 : 0.004; yaw -= mx * k; pitch = Math.max(-1.2, Math.min(1.2, pitch - my * k)); look(); dirty = true; }
   };
   const onUp = (e: PointerEvent) => {
     const d = down; down = null; controls.enabled = mode === 'orbit' && !touring;
@@ -853,7 +1000,10 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       if (hit && (armed === 'wall' ? hit.kind === 'wall' : true)) { o.onPlace(hit); return; }
       return;
     }
+    if (measuring) { if (obj) measureAt(obj.point); return; }
     if (obj?.object.userData.kind === 'cat' && cat) { o.onCat?.(cat.pet(mode !== 'walk')); return; }
+    // a tap on the floor while walking on a touch screen: walk there
+    if (d.touch && mode === 'walk' && obj?.object.userData.kind === 'floor') { autoWalk = { x: obj.point.x, y: obj.point.z }; if (seat) standUp(); return; }
     const id = obj && obj.object.userData.kind === 'item' ? (obj.object.userData.id as string) : null;
     o.onSelect(id);
   };
@@ -874,6 +1024,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     const { obj } = pick(e as PointerEvent);
     const id = obj && obj.object.userData.kind === 'item' ? (obj.object.userData.id as string) : null;
     if (id) sit(id);
+    else if (obj?.object.userData.kind === 'floor' && !seat && !measuring) autoWalk = { x: obj.point.x, y: obj.point.z };   // a double click on the floor: walk there
   };
   const el = renderer.domElement;
   el.addEventListener('dblclick', onDbl);
@@ -893,7 +1044,28 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   tick();
   return {
     rebuild, mode: () => mode,
-    setMode(m) { mode = m; rise = 0; if (seat) { seat = null; o.onSeat?.(null); } controls.enabled = m === 'orbit'; host.dataset.mode = m; keys.clear(); home(); dirty = true; if (m === 'walk') renderer.domElement.focus(); },
+    setMode(m) { mode = m; rise = 0; autoWalk = null; if (seat) { seat = null; o.onSeat?.(null); } controls.enabled = m === 'orbit'; host.dataset.mode = m; keys.clear(); home(); showPad(); dirty = true; if (m === 'walk') renderer.domElement.focus(); },
+    cutaway(on) { cutOn = on; dirty = true; },
+    measure(on) { measuring = on; mFrom = null; if (!on) clearMeasure(); host.dataset.measuring = on ? '1' : ''; },
+    view() {
+      const r = (n: number) => String(Math.round(n * 100) / 100);
+      return mode === 'walk' ? ['w', camera.position.x, camera.position.z, yaw, pitch].map((x) => (typeof x === 'number' ? r(x) : x)).join(',')
+        : ['o', camera.position.x, camera.position.y, camera.position.z, controls.target.x, controls.target.y, controls.target.z].map((x) => (typeof x === 'number' ? r(x) : x)).join(',');
+    },
+    setView(v) {
+      const [k, ...rest] = v.split(','); const n = rest.map(Number);
+      if (n.some((x) => !Number.isFinite(x))) return false;
+      if (k === 'w' && n.length === 4) {
+        touring = null; mode = 'walk'; controls.enabled = false; host.dataset.mode = 'walk';
+        camera.position.set(n[0], eye, n[1]); yaw = n[2]; pitch = Math.max(-1.2, Math.min(1.2, n[3])); look();
+        host.dataset.at = `${n[0].toFixed(2)},${n[1].toFixed(2)}`;
+      } else if (k === 'o' && n.length === 6) {
+        mode = 'orbit'; controls.enabled = true; host.dataset.mode = 'orbit';
+        camera.position.set(n[0], n[1], n[2]); controls.target.set(n[3], n[4], n[5]); controls.update();
+      } else return false;
+      showPad(); dirty = true; return true;
+    },
+    stream(fps = 30) { const c = renderer.domElement as HTMLCanvasElement & { captureStream?: (f?: number) => MediaStream }; return c.captureStream ? c.captureStream(fps) : null; },
     select(id) { selected = id; rebuild(); },
     warn(ids) { const same = ids.size === warned.size && [...ids].every((x) => warned.has(x)); warned = ids; if (!same) rebuild(); },
     stroll(on) { strolling = on; if (!on) { strollers.clear(); rebuild(); } },
@@ -908,7 +1080,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       mode = 'walk'; controls.enabled = false; host.dataset.mode = 'walk';
       if (seat) { seat = null; o.onSeat?.(null); }
       camera.position.set(pts[0].x, eye, pts[0].y); yaw = 0; pitch = 0; look();
-      touring = { pts, stops: new Set(stops), i: 1, look: stops.includes(0) ? Math.PI * 2 : 0, onEnd }; dirty = true;
+      touring = { pts, stops: new Set(stops), i: 1, look: stops.includes(0) ? Math.PI * 2 : 0, onEnd: () => { showPad(); onEnd?.(); } }; showPad(); dirty = true;
     },
     arm(what) { armed = what; host.dataset.armed = what ?? ''; },
     destroy() {

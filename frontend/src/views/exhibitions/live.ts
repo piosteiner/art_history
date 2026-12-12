@@ -19,7 +19,7 @@ export interface LiveLink { send(ops: LiveOp[]): void; close(): void; live(): bo
 
 const LISTS: LiveList[] = ['walls', 'openings', 'rooms', 'items'];
 /** the plan's settings that travel one by one (as the server's SETTINGS) */
-export const SETTINGS = ['wallHeight', 'light', 'floorColor', 'ceilingColor', 'wallColor', 'gap', 'passage', 'narrow', 'route', 'showRoute', 'outside'] as const;
+export const SETTINGS = ['wallHeight', 'light', 'floorColor', 'ceilingColor', 'wallColor', 'gap', 'passage', 'narrow', 'route', 'showRoute', 'outside', 'underlay', 'open', 'days', 'roof'] as const;
 
 /** what the server has, as last known: `c:id` → JSON */
 export type Snap = Map<string, string>;

@@ -198,3 +198,31 @@ test('editing together (271): invitation, editors, live changes element by eleme
   await call(userB, 'get', `/${x.id}`, null, 404);
   await call(userA, 'post', `/${x.id}/delete`, {}, 204);
 });
+
+test('round 3 (272): a floor plan image re-encoded and kept per plan (owner and editors only, copied with the plan); opening hours, roof, draft texts in the plan', async ({ userA, userB }) => {
+  const { exhibition: x } = await call(userA, 'post', '', { title: 'Test exhibition traced' }, 201);
+  const png = await require('sharp')({ create: { width: 300, height: 200, channels: 3, background: '#eeeeee' } }).png().toBuffer();
+  const up = await call(userA, 'post', `/${x.id}/underlay`, { image: `data:image/png;base64,${png.toString('base64')}` }, 200);
+  expect(up.underlay).toEqual(expect.objectContaining({ width: 300, height: 200, v: expect.stringMatching(/^[A-Za-z0-9_-]{8}$/) }));
+  const got = await userA.request.get(`/site/exhibitions/${x.id}/underlay`, { headers: H });
+  expect(got.status()).toBe(200);
+  expect(got.headers()['content-type']).toContain('image/webp');   // stored as the server made it, never as sent
+  // another account: neither sees nor replaces it; something that is no picture is refused
+  expect((await userB.request.get(`/site/exhibitions/${x.id}/underlay`, { headers: H })).status()).toBe(404);
+  await call(userB, 'post', `/${x.id}/underlay`, { image: `data:image/png;base64,${png.toString('base64')}` }, 404);
+  await call(userA, 'post', `/${x.id}/underlay`, { image: 'data:image/svg+xml;base64,PHN2Zz4=' }, 422);
+  await call(userA, 'post', `/${x.id}/underlay`, { image: `data:image/png;base64,${Buffer.from('not a png').toString('base64')}` }, 422);
+  // the plan says where it lies; opening hours, days, the roof, a draft text
+  const text = { id: 't', kind: 'text', wall: 'w1', side: 1, at: 2, y: 1.6, w: 1.2, h: 0.9, title: 'Room 1', text: 'Drafted.', draft: true };
+  await call(userA, 'post', `/${x.id}`, { plan: plan([text], { underlay: { x: -1, y: -1, w: 24, h: 16, opacity: 0.4, v: up.underlay.v }, open: [9, 17.5], days: 280, roof: 0.6 }), version: '1' }, 200);
+  const read = (await call(userA, 'get', `/${x.id}`, null, 200)).exhibition.plan;
+  expect([read.underlay.w, read.open, read.days, read.roof, read.items[0].draft]).toEqual([24, [9, 17.5], 280, 0.6, true]);
+  for (const bad of [{ underlay: { x: 0, y: 0, w: 0.1, h: 5, v: 'a' } }, { underlay: { x: 0, y: 0, w: 10, h: 5 } }, { open: [18, 9] }, { days: 400 }, { roof: 9 }]) {
+    await call(userA, 'post', `/${x.id}`, { plan: plan([], bad), version: '2' }, 422);
+  }
+  // a copy keeps its image; removing it removes it
+  const { exhibition: c } = await call(userA, 'post', `/${x.id}/copy`, {}, 201);
+  expect((await userA.request.get(`/site/exhibitions/${c.id}/underlay`, { headers: H })).status()).toBe(200);
+  await call(userA, 'post', `/${x.id}/underlay`, { image: '' }, 204);
+  expect((await userA.request.get(`/site/exhibitions/${x.id}/underlay`, { headers: H })).status()).toBe(404);
+});

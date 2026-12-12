@@ -22,12 +22,16 @@
 //   POST /site/exhibitions/:id/editors/:uid/remove  (owner) → 204;  POST /site/exhibitions/:id/leave (editor) → 204
 //   GET  /site/shared/exhibitions/join/:code   (logged in) {exhibition: {title, owner, work_count, id (when already in)}, role}
 //   POST /site/shared/exhibitions/join/:code   (logged in) → {id}
+// A floor plan image to trace over (272; owner and editors): the plan's `underlay` says where it lies, the bytes are here.
+//   POST /site/exhibitions/:id/underlay        image = a data: URL (PNG, JPEG, WebP) → {underlay: {v, width, height}}; image empty → removed (204)
+//   GET  /site/exhibitions/:id/underlay        the image (WebP)
 // What is checked in a plan is its shape (numbers in metres within sensible bounds, known kinds) and what could harm a
 // viewer of a shared plan: addresses only http(s) or the site's own paths, texts of a bounded length.
 const crypto = require('crypto');
 const express = require('express');
 const { adminPool } = require('../../db');
 const { fail, needLogin, ID } = require('../site-http');
+const sharp = require('sharp');
 const live = () => require('../exhibitions-live').live;   // required late: exhibitions-live requires readPlan from here
 
 const router = express.Router();
@@ -95,6 +99,14 @@ function readPlan(raw) {
     || (L.daylight !== undefined && !num(L.daylight, 0, 3)) || (L.hour !== undefined && !num(L.hour, 0, 24)) || (L.spots !== undefined && !num(L.spots, 0, 3)))) return bad;
   if (!color(p.floorColor) || !color(p.ceilingColor) || !color(p.wallColor)) return bad;   // wallColor: every wall side not painted on its own
   // the least space between works, the visitors' route (room ids in order), what the windows look out on
+  // the floor plan image under the drawing (272): its top left corner, size in metres, how faint, which upload
+  const U = p.underlay;
+  if (U !== undefined && U !== null && (typeof U !== 'object' || !num(U.x, -1000, 1000) || !num(U.y, -1000, 1000) || !num(U.w, 0.5, 2000) || !num(U.h, 0.5, 2000)
+    || (U.opacity !== undefined && !num(U.opacity, 0.05, 1)) || !id(U.v))) return bad;
+  // opening hours (from, to) and days open a year: for the light a work gets in a year (lux hours)
+  if ((p.open !== undefined && (!Array.isArray(p.open) || p.open.length !== 2 || !num(p.open[0], 0, 24) || !num(p.open[1], 0, 24) || p.open[0] >= p.open[1]))
+    || (p.days !== undefined && !(Number.isInteger(p.days) && p.days >= 1 && p.days <= 366))
+    || (p.roof !== undefined && !num(p.roof, 0, 3))) return bad;   // roof: its thickness above the ceilings
   if ((p.gap !== undefined && !num(p.gap, 0, 5)) || (p.passage !== undefined && !num(p.passage, 0.5, 10)) || (p.narrow !== undefined && !num(p.narrow, 0, 50)) || !flag(p.showRoute) || !oneOf(OUTSIDE, p.outside)
     || (p.route !== undefined && (!Array.isArray(p.route) || p.route.length > 200 || !p.route.every(id)))) return bad;
   for (const r of rooms) if (!r || !id(r.id) || !text(r.name, 120) || !num(r.x, -1000, 1000) || !num(r.y, -1000, 1000) || (r.h !== undefined && !num(r.h, 1.5, 30))) return bad;
@@ -102,7 +114,7 @@ function readPlan(raw) {
   for (const it of items) {
     if (!it || !id(it.id) || !ITEM_KINDS.has(it.kind) || !entryOk(it.entry) || !text(it.title, 300) || !text(it.text, 8000) || !color(it.color)
       || !flag(it.spot) || !flag(it.guessed) || !oneOf(SENS, it.sens) || (it.lux !== undefined && !num(it.lux, 0, 5000))
-      || !oneOf(WHO, it.who)) return bad;   // who: a visitor's kind (adult when absent)
+      || !oneOf(WHO, it.who) || !flag(it.draft)) return bad;   // who: a visitor's kind (adult when absent); draft: a room text written from the records, not yet checked
     if (['work', 'text', 'label'].includes(it.kind)) {
       if (!wallIds.has(it.wall) || ![1, -1].includes(it.side) || !num(it.at, -1000, 2000) || !num(it.y, -5, 30) || !num(it.w, 0.02, 50) || !num(it.h, 0.02, 30) || !frameOk(it.frame)) return bad;
     } else {
@@ -134,6 +146,9 @@ async function create(req, res, name, plan = null, works = 0, from = null) {
   const { rows: [x] } = await adminPool.query(`INSERT INTO account_exhibitions (owner_id, title, plan, work_count, copied_from)
     VALUES ($1, $2, coalesce($3::jsonb, $5::jsonb), $4, $6) RETURNING ${LIST}, plan, version`,
   [req.user.id, name, plan, works, JSON.stringify(EMPTY), from]);
+  // a copy keeps its floor plan image (272)
+  if (from) await adminPool.query(`INSERT INTO account_exhibition_underlays (exhibition_id, image, mime, width, height)
+    SELECT $1, image, mime, width, height FROM account_exhibition_underlays WHERE exhibition_id = $2`, [x.id, from]);
   return res.status(201).json({ exhibition: x });
 }
 
@@ -206,6 +221,39 @@ router.post('/:id/delete', async (req, res) => {
     if (rowCount) await live().close(req.params.id, { discard: true });
   }
   res.status(204).end();
+});
+
+// ---- the floor plan image to trace over (272) -------------------------------------------------------------------
+const UNDERLAY_PX = 2400;
+router.post('/:id/underlay', async (req, res) => {
+  const x = await mine(req, 'x.id::text AS id');
+  if (!x) return fail(res, 404, 'not_found');
+  const raw = String(req.body.image ?? '');
+  if (!raw) {
+    await adminPool.query('DELETE FROM account_exhibition_underlays WHERE exhibition_id = $1', [x.id]);
+    return res.status(204).end();
+  }
+  const m = /^data:image\/(png|jpeg|webp);base64,([A-Za-z0-9+/=]+)$/.exec(raw);
+  if (!m) return fail(res, 422, 'a floor plan image is a PNG, JPEG or WebP picture');
+  let out;
+  try {
+    // re-encoded, never kept as sent: at most 2400 px on its longer side, turned upright by its EXIF orientation
+    out = await sharp(Buffer.from(m[2], 'base64'), { limitInputPixels: 80e6 }).rotate()
+      .resize({ width: UNDERLAY_PX, height: UNDERLAY_PX, fit: 'inside', withoutEnlargement: true })
+      .webp({ quality: 80 }).toBuffer({ resolveWithObject: true });
+  } catch { return fail(res, 422, 'this picture could not be read'); }
+  if (out.data.length > 4 * 1024 * 1024) return fail(res, 422, 'this picture is too large');
+  await adminPool.query(`INSERT INTO account_exhibition_underlays (exhibition_id, image, mime, width, height) VALUES ($1, $2, 'image/webp', $3, $4)
+    ON CONFLICT (exhibition_id) DO UPDATE SET image = EXCLUDED.image, mime = EXCLUDED.mime, width = EXCLUDED.width, height = EXCLUDED.height, updated_at = now()`,
+  [x.id, out.data, out.info.width, out.info.height]);
+  res.json({ underlay: { v: crypto.randomBytes(6).toString('base64url'), width: out.info.width, height: out.info.height } });
+});
+router.get('/:id/underlay', async (req, res) => {
+  const x = await mine(req, 'x.id::text AS id');
+  if (!x) return fail(res, 404, 'not_found');
+  const { rows: [u] } = await adminPool.query('SELECT image, mime FROM account_exhibition_underlays WHERE exhibition_id = $1', [x.id]);
+  if (!u) return fail(res, 404, 'not_found');
+  res.set('Cache-Control', 'private, max-age=86400').type(u.mime).send(u.image);
 });
 
 // ---- editing together (271) -----------------------------------------------------------------------------------

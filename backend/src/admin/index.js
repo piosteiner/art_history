@@ -35,6 +35,8 @@ router.use('/static', express.static(path.join(__dirname, 'static'), { index: fa
 router.use((req, res, next) => { res.set('Cache-Control', 'no-store'); next(); });
 // a board's whole doc (268) is one field: up to 2 MB there (the parser marks the body read, the next one skips it)
 router.use('/site/boards', express.urlencoded({ extended: false, limit: '2mb' }));
+// an exhibition's floor plan image (272) comes as a data: URL — up to 8 MB there; the server shrinks it
+router.use('/site/exhibitions', express.urlencoded({ extended: false, limit: '8mb' }));
 router.use(express.urlencoded({ extended: false, limit: '1mb' }));
 const siteAccount = require('./routes/site-account');
 router.use('/site', siteAccount);   // the public site's login: its own origin check (routes/site-account.js)

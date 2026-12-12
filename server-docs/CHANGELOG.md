@@ -4,6 +4,26 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-12
 
+### Exhibition planner round 3: touch, cutaway and roof, measuring, a floor plan image, drafted room texts, the light in a year, view links and videos; clipping and light fixes (frontend + backend, migration 272)
+- **What:** migration 272 `account_exhibition_underlays` (one image per plan, bytea, re-encoded by sharp to WebP ≤ 2400 px;
+  private — REVOKE from the API role, truncated in the test copy by `scripts/test-env.sh`); routes
+  `POST/GET /site/exhibitions/:id/underlay` (owner and editors; a copy keeps it); `/site/exhibitions` takes bodies up to
+  8 MB (the image as a data: URL); `readPlan()` checks `underlay`, `open`, `days`, `roof` and a text's `draft`; the live
+  link carries them. Site: walking on touch screens (stick, Jump, tap the floor) and two-finger zoom/pan in the plan;
+  the orbit view lowers the walls in front and lifts the roof; a roof slab with a thickness over the building's
+  footprint (ceilings and floor follow the footprint too — no floor or ceiling over an L's empty corner); measuring in
+  the plan (M) and in 3D; a floor plan image to trace, scaled by two points; room texts drafted from the works' records,
+  marked DRAFT until checked; yearly light exposure per work (lux hours through the opening hours and days, limits after
+  CIE 157:2004) in the panel and the checks, "Play the day"; `?view=` links to a spot in 3D; a video of the route
+  (MediaRecorder). Fixes found on screenshots: the indoor floor over the L's empty corner flickered against the grass
+  (now the footprint, polygon offset, near plane 0.05 → 0.1); sunlight leaked in dashes through wall corners (faces cast
+  shadows from both sides); sun shadows cut off ragged (shadow area sized by the tallest wall and the sun's height,
+  4096 px map); the removed `PCFSoftShadowMap` replaced by `PCFShadowMap`; smoother edges by 1.5× supersampling (off
+  again when frames get slow); a `?view=` link crashed the planner on opening.
+- **Why:** owner: improvements 1–4, 8–11 from the review ("do 1-4, 8, 9, 10 and 11"), "give the roof a height as well",
+  "check if there are clipping or lighting issues", "antialiasing to smoothen stairs on lines".
+- **Revert:** `git revert` the commit, `backend/deploy.sh`; the table can stay (or `DROP TABLE account_exhibition_underlays`).
+
 ### Exhibition planner: petting the museum cat; the 3D view no longer opens at eye height (frontend)
 - **What:** `cat.ts` `pet()`: a click on the cat from close by (≤ 1.7 m while walking, anywhere in the orbit view)
   strokes it — it turns to you, sits up into the hand with its eyes shut, rubs its head, kneads with its front paws,

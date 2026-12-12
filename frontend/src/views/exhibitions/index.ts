@@ -10,7 +10,7 @@ import {
   ApiError, copyExhibition, copySharedExhibition, createExhibition, deleteExhibition, exhibitionLiveUrl, getAccount, getEntity, getExhibition,
   getExhibitionEditors, getExhibitionInvite, getExhibitionLists, getPublicExhibitions, getSharedExhibition, inviteExhibition, joinExhibition,
   leaveExhibition, loginUrl, removeExhibitionEditor, saveExhibition, saveExhibitionBeacon, searchText, shareExhibition, type ExhibitionMeta,
-  getBoard, getBoards, getSet, getSets, type SetRef, type StudyItem,
+  getBoard, getBoards, getSet, getSets, type SetRef, type StudyItem, uploadExhibitionUnderlay, removeExhibitionUnderlay, exhibitionUnderlayUrl,
 } from '../../api';
 import { ask, askText } from '../../dialog';
 import { day, plural } from '../../format';
@@ -22,7 +22,7 @@ import { FLOOR_TOOLS, mountPlanEditor, newFloorItem, type PlanEditor, type Selec
 import {
   besides, CENTRE_HEIGHT, CEILING_COLOR, checks, defaultFrame, EMPTY, eraseWall, hangAll, type ToHang, NARROW, PASSAGE, FLOOR_COLOR, FRAME_NAME, frameOf, GAP, isWallItem, labelText, layoutVitrine, len,
   LIGHT, LUX, luxOf, metaOf, outerOf, preset, routePath, routeRooms, scatterVisitors, SENS_NAME, sensOf, sensOfItem, sizeOf, snap, standsFree,
-  sunHours, turnOf, uid, WHO, whoOf, type Who, VISITOR_COLORS, WALL_COLOR, wallColour, wallHeight, worksOf,
+  sunHours, turnOf, uid, exposure, lxh, inSunAt, OPEN, DAYS, roomTextDraft, sideRoom, bounds, ROOF, type DraftWork, WHO, whoOf, type Who, VISITOR_COLORS, WALL_COLOR, wallColour, wallHeight, worksOf,
   type EntryMeta, type FrameStyle, type Issue, type Item, type Outside, type Plan, type PlanEntry, type Sensitivity, type WallItem,
 } from './plan';
 import type { Hit, Scene3D } from './scene';
@@ -38,8 +38,11 @@ const VIS_HELP: Record<ExhibitionMeta['visibility'], string> = {
 };
 /** wall colours museums use: whites, greys, the classic reds, greens and blues */
 const SWATCHES = ['#f4f2ee', '#ffffff', '#e4e0d8', '#c9c5bd', '#8c8a86', '#3d3d3f', '#7a2e2a', '#a33b2b', '#2f4a3a', '#5d7a64', '#23395b', '#4f6d8f', '#c9a96e', '#d8c3a5'];
+const KIND_LABEL: Record<Item['kind'], string> = { work: 'a work', text: 'a text', label: 'a label', plinth: 'a plinth', vitrine: 'a vitrine', bench: 'a bench', barrier: 'a barrier', skylight: 'a skylight', visitor: 'a visitor' };
 const shareUrl = (code: string) => `${location.origin}/exhibitions/s/${code}`;
 const PLURAL: Partial<Record<EntityType, string>> = { artwork: 'artworks' };
+/** a touch screen: the 3D view's hints speak of the stick and taps */
+const TOUCH = typeof navigator !== 'undefined' && navigator.maxTouchPoints > 0;
 
 export function exhibitionsPage(main: HTMLElement, route: ExhibitionsRoute): () => void {
   const cleanups: (() => void)[] = [];
@@ -122,6 +125,7 @@ const fullIcon = html`<svg viewBox="0 0 24 24" width="16" height="16" fill="none
 
 const TOOLS: { t: Tool; label: string; key: string; hint: string }[] = [
   { t: 'select', label: 'Select', key: 'v', hint: 'Select and move: walls (drag their ends), doors, windows, objects, room names. Drag the floor to pan, wheel to zoom.' },
+  { t: 'measure', label: 'Measure', key: 'm', hint: 'Drag from one point to another for the distance (Shift: in 45° steps). The line stays until the next one; Esc clears it.' },
   { t: 'erase', label: 'Erase', key: 'e', hint: 'Click or drag over anything to erase it: walls (with their doors, windows and what hangs on them), doors, windows, works, texts, labels, objects, visitors, room names. Ctrl+Z brings it back.' },
   { t: 'room', label: 'Room', key: 'r', hint: 'Drag a rectangle: four walls and a room name.' },
   { t: 'wall', label: 'Wall', key: 'w', hint: 'Click corner after corner (10 cm grid; Shift keeps to 45°); a corner that already has a wall ends it, Esc too.' },
@@ -146,6 +150,10 @@ interface PlannerOptions {
   /** a study set whose works wait to be hung (opened from the set's page) */
   /** opened from a study set's or a board's page: its works wait in the panel */
   from?: WorkSource | null;
+  /** the plan's id (its own, being edited): for its floor plan image */
+  id?: string;
+  /** the address of a view (?view=…) to send: the shared link when there is one, and what to say about it */
+  viewLink?(v: string): { url: string; note?: string };
 }
 function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)[]): Planner {
   const plan = opts.plan;
@@ -161,7 +169,12 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         <button type="button" class="xp-mode xp-tour" aria-pressed="false" title="Walk from room to room in the route's order; any key or click stops">Walk the route</button>
         <label class="xp-walker" title="Whose eyes: an adult's (1.6 m), a child's (about 1.1 m) or a wheelchair user's (about 1.2 m)"><span>as</span>
           <select class="xp-walk-as" aria-label="Walk as">${(Object.keys(WHO) as Who[]).map((k) => html`<option value="${k}">${WHO[k].name.toLowerCase()}</option>`)}</select></label>
-        <label class="xp-walker" title="Placed visitors walk from work to work and look at them (in 3D only — the plan keeps where they stand)"><input type="checkbox" class="xp-stroll" checked> visitors move</label></span>
+        <label class="xp-walker" title="Placed visitors walk from work to work and look at them (in 3D only — the plan keeps where they stand)"><input type="checkbox" class="xp-stroll" checked> visitors move</label>
+        <button type="button" class="xp-mode xp-measure3d" aria-pressed="false" title="Click two points — on walls, the floor, works — for the distance between them">Measure</button>
+        <details class="xp-more"><summary class="xp-mode">View…</summary><div class="xp-more-menu">
+          <label class="xp-check"><input type="checkbox" class="xp-cut" checked> Lower the walls in front (Look around)</label>
+          <button type="button" class="link-button xp-view-link">Copy a link to this view</button>
+          <button type="button" class="link-button xp-record">Record a video of the route</button></div></details></span>
       ${ro ? '' : html`<button type="button" class="xp-undo secondary" title="Undo (Ctrl+Z)" aria-label="Undo">↶</button><button type="button" class="xp-redo secondary" title="Redo (Ctrl+Shift+Z)" aria-label="Redo">↷</button>`}
     </div>
     <div class="xp-body">
@@ -225,7 +238,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     const p = JSON.parse(s) as Plan;
     Object.keys(plan).forEach((k) => delete (plan as unknown as Record<string, unknown>)[k]);
     Object.assign(plan, p);
-    committed = s; sel = null; recheck(); ed.select(null); ed.redraw(); scene?.select(null); drawPanel(); opts.onChange?.(); showEmpty();
+    committed = s; sel = null; recheck(); loadUnderlay(); ed.select(null); ed.redraw(); scene?.select(null); drawPanel(); opts.onChange?.(); showEmpty();
   };
   const undo = () => { patchHistory(); const s = past.pop(); if (s !== undefined) { future.push(committed); restore(s); } };
   const redo = () => { patchHistory(); const s = future.pop(); if (s !== undefined) { past.push(committed); restore(s); } };
@@ -234,22 +247,51 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     plan: () => plan, readOnly: ro, onChange: changed, warned, notice: (t) => { hint.textContent = t; }, areas: () => issues.flatMap((x) => (x.area ? [x.area] : [])),
     onSelect: (s) => { sel = s; drawPanel(); },
     askName: (cur) => askText('Name of the room', { placeholder: cur, ok: 'Add' }).then((v) => (v === null ? null : v.trim() || cur)),
+    underlay: () => (plan.underlay && underlayHref ? { href: underlayHref, x: plan.underlay.x, y: plan.underlay.y, w: plan.underlay.w, h: plan.underlay.h, opacity: plan.underlay.opacity ?? 0.5 } : null),
+    onCalibrate: (a, b) => {
+      const u = plan.underlay; if (!u) return;
+      const seen = Math.hypot(b.x - a.x, b.y - a.y);
+      void askText(`How far apart are these two points in reality? (now ${seen.toFixed(2)} m)`, { placeholder: 'in metres, e.g. 12.5', ok: 'Set the scale' }).then((v) => {
+        const real = Number(String(v ?? '').replace(',', '.').replace(/m$/i, '').trim());
+        if (!v || !Number.isFinite(real) || real <= 0) { ed.setTool('select'); return; }
+        // scaled round the first point: it stays where it is
+        const k = real / seen;
+        u.x = snap(a.x - (a.x - u.x) * k, 0.001); u.y = snap(a.y - (a.y - u.y) * k, 0.001); u.w = snap(u.w * k, 0.001); u.h = snap(u.h * k, 0.001);
+        changed(true); ed.setTool('select'); ed.fit();
+        hint.textContent = `Scale set: the image is ${u.w.toFixed(1)} × ${u.h.toFixed(1)} m. Now draw the walls over it (Wall, Room).`;
+      });
+    },
+    onUnderlayMove: (x, y, done) => { if (!plan.underlay) return; plan.underlay.x = x; plan.underlay.y = y; changed(done); },
   });
+  // the floor plan image (backend 272): fetched once per upload (its `v`)
+  let underlayHref: string | null = null; let underlayV = '';
+  const loadUnderlay = () => {
+    const u = plan.underlay;
+    if (!u || !opts.id) { if (underlayHref) URL.revokeObjectURL(underlayHref); underlayHref = null; underlayV = ''; return; }
+    if (u.v === underlayV) return;
+    underlayV = u.v;
+    void exhibitionUnderlayUrl(opts.id, u.v).then((url) => { if (underlayV !== u.v) return; if (underlayHref) URL.revokeObjectURL(underlayHref); underlayHref = url; ed.redraw(); if (!plan.walls.length) ed.fit(); });
+  };
+  loadUnderlay();
+  cleanups.push(() => { if (underlayHref) URL.revokeObjectURL(underlayHref); });
   cleanups.push(() => ed.destroy());
   planHost.addEventListener('xp-tool', (e) => {
     const t = (e as CustomEvent<Tool>).detail;
     stage.querySelectorAll<HTMLButtonElement>('.xp-tool').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tool === t)));
-    hint.textContent = t === 'select' ? '' : TOOLS.find((x) => x.t === t)?.hint ?? '';
+    hint.textContent = t === 'select' ? '' : t === 'calibrate' ? 'Set the scale: click two points on the image whose distance you know — a wall with its length written on it, a scale bar. Esc ends.'
+      : t === 'underlay' ? 'Drag the image to where it belongs under the walls. Esc ends.' : TOOLS.find((x) => x.t === t)?.hint ?? '';
   });
 
   // ---- an empty floor: where to start ---------------------------------------------------------------------------
   function showEmpty() {
-    const show = !ro && !plan.walls.length && view === 'plan';
+    const show = !ro && !plan.walls.length && !plan.underlay && view === 'plan';
     empty.hidden = !show;
     if (!show) return;
     render(empty, html`<b>An empty floor</b><p>Start from a shape, or draw your own with Room and Wall on the left.</p>
       <p class="xp-presets"><button type="button" data-preset="room">One room 10 × 7 m</button>
-        <button type="button" data-preset="l">L-shaped room</button><button type="button" data-preset="two">Two rooms with a passage</button></p>`);
+        <button type="button" data-preset="l">L-shaped room</button><button type="button" data-preset="two">Two rooms with a passage</button></p>
+      ${opts.id ? html`<p class="small">Or <button type="button" class="link-button xp-underlay-pick">trace over a floor plan image…</button> (a scan or a photo of the real building's plan)</p>` : ''}`);
+    empty.querySelector('.xp-underlay-pick')?.addEventListener('click', pickUnderlay);
     empty.querySelectorAll<HTMLButtonElement>('[data-preset]').forEach((b) => b.addEventListener('click', () => {
       const p = preset(b.dataset.preset as 'room' | 'l' | 'two');
       Object.assign(plan, { walls: p.walls, openings: p.openings, rooms: p.rooms });
@@ -266,7 +308,8 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     stage.querySelectorAll<HTMLElement>('.xp-3d-only').forEach((x) => { x.hidden = v !== '3d'; });
     showEmpty();
     if (v === '3d') {
-      hint.textContent = ro ? 'Drag to look around; Walk: W A S D or the arrow keys, Space to jump, drag to look, double-click a bench to sit.' : 'Click a work, text or object to change it; drag it to move it. Walk: W A S D, Space to jump, drag to look, double-click a bench to sit.';
+      hint.textContent = TOUCH ? 'Drag to look around, pinch to zoom; Walk: the stick bottom left, tap the floor to walk there, drag to look.'
+        : ro ? 'Drag to look around; Walk: W A S D or the arrow keys, Space to jump, drag to look, double-click the floor to walk there or a bench to sit.' : 'Click a work, text or object to change it; drag it to move it. Walk: W A S D, Space to jump, drag to look, double-click the floor to walk there or a bench to sit.';
       if (!scene) {
         hint.textContent = 'Loading 3D…';
         const { mountScene } = await import('./scene');
@@ -285,6 +328,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
               : what === 'come' ? 'Pspsps — the museum cat is coming over' : what === 'enough' ? 'That was enough — the museum cat walks off' : 'Mrrp. — the museum cat';
             hint.dataset.cat = what;
           },
+          onMeasure: (d) => { hint.textContent = d === null ? 'Measure: now click the second point.' : `Measure: ${d.toFixed(2)} m — click two more points for another; the button again ends.`; hint.dataset.measured = d === null ? '' : d.toFixed(2); },
           onSeat: (bench) => { hint.textContent = bench ? 'Sitting on the bench — look around by dragging; W A S D or Space to stand up.' : ''; },
           onPlace: (hit) => {
             if (!pending) return;
@@ -297,15 +341,17 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         scene.warn(warned());
         scene.walkAs(stage.querySelector<HTMLSelectElement>('.xp-walk-as')!.value as Who);
         if (!stage.querySelector<HTMLInputElement>('.xp-stroll')!.checked) scene.stroll(false);
+        if (!stage.querySelector<HTMLInputElement>('.xp-cut')!.checked) scene.cutaway(false);
         hint.textContent = '';
       } else scene.rebuild();
     } else { ed.redraw(); hint.textContent = ''; }
   }
   stage.querySelectorAll<HTMLButtonElement>('.xp-tab').forEach((b) => b.addEventListener('click', () => { void show(b.dataset.view as 'plan' | '3d'); }));
   /** walk the route: from room to room through the doors, looking around in each */
-  async function tour() {
+  async function tour(onEnd?: () => void): Promise<boolean> {
     if (view !== '3d') await show('3d');
-    if (!scene || !plan.rooms.length) { hint.textContent = 'Name the rooms first (Room name in the floor plan): the route goes from room to room.'; return; }
+    if (!scene || !plan.rooms.length) { hint.textContent = 'Name the rooms first (Room name in the floor plan): the route goes from room to room.'; return false; }
+    setMeasuring(false);
     const pts = routePath(plan); const rooms = routeRooms(plan);
     const stops = pts.map((q, i) => (rooms.some((r) => r.x === q.x && r.y === q.y) ? i : -1)).filter((i) => i >= 0);
     stage.querySelectorAll<HTMLButtonElement>('.xp-mode').forEach((x) => x.setAttribute('aria-pressed', String(x.classList.contains('xp-tour'))));
@@ -313,19 +359,63 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     scene.tour(pts, stops, () => {
       hint.textContent = '';
       stage.querySelectorAll<HTMLButtonElement>('.xp-mode').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.mode === 'walk')));
+      onEnd?.();
     });
     host3d.querySelector('canvas')?.focus();
+    return true;
   }
-  stage.querySelector('.xp-tour')?.addEventListener('click', () => { void tour(); });
-  stage.querySelector<HTMLInputElement>('.xp-stroll')?.addEventListener('change', (e) => { scene?.stroll((e.target as HTMLInputElement).checked); });
-  stage.querySelector<HTMLSelectElement>('.xp-walk-as')?.addEventListener('change', (e) => {
-    const w = (e.target as HTMLSelectElement).value as Who;
-    scene?.walkAs(w);
-    if (scene?.mode() === 'walk') hint.textContent = w === 'adult' ? '' : `Walking as ${w === 'child' ? 'a child — eyes at about 1.1 m' : 'a wheelchair user — eyes at about 1.2 m; no jumping, no benches'}.`;
-    host3d.querySelector('canvas')?.focus();
+  // ---- measuring in 3D, the cutaway, a link to a view, a video of the route ------------------------------------------
+  let measuring3d = false;
+  const measureBtn = stage.querySelector<HTMLButtonElement>('.xp-measure3d')!;
+  function setMeasuring(on: boolean) {
+    measuring3d = on; measureBtn.setAttribute('aria-pressed', String(on)); scene?.measure(on);
+    if (on) { if (erasing3d) setErasing3d(false); pending = null; scene?.arm(null); hint.textContent = 'Measure: click the first point — on a wall, the floor, a work.'; }
+    else if (hint.textContent?.startsWith('Measure')) hint.textContent = '';
+  }
+  measureBtn.addEventListener('click', () => setMeasuring(!measuring3d));
+  stage.querySelector<HTMLInputElement>('.xp-cut')!.addEventListener('change', (e) => { scene?.cutaway((e.target as HTMLInputElement).checked); });
+  const more = stage.querySelector<HTMLDetailsElement>('.xp-more')!;
+  stage.querySelector('.xp-view-link')!.addEventListener('click', () => {
+    more.open = false;
+    if (!scene) return;
+    const v = scene.view();
+    const { url, note } = opts.viewLink?.(v) ?? { url: `${location.origin}${location.pathname}?view=${v}` };
+    hint.dataset.link = url;
+    const say = (copied: boolean) => { hint.textContent = `${copied ? 'Link copied' : 'Link'}: ${url}${note ? ` — ${note}` : ''}`; };
+    void (navigator.clipboard?.writeText(url).then(() => say(true), () => say(false)) ?? Promise.resolve(say(false)));
   });
+  let recorder: MediaRecorder | null = null;
+  stage.querySelector('.xp-record')!.addEventListener('click', () => {
+    more.open = false;
+    if (recorder) { recorder.stop(); return; }
+    void (async () => {
+      if (view !== '3d') await show('3d');
+      const stream = scene?.stream(30);
+      if (!stream || typeof MediaRecorder === 'undefined') { hint.textContent = 'This browser can\'t record the 3D view.'; return; }
+      if (!plan.rooms.length) { hint.textContent = 'Name the rooms first (Room name in the floor plan): the route goes from room to room.'; return; }
+      const type = ['video/webm;codecs=vp9', 'video/webm', 'video/mp4'].find((t) => MediaRecorder.isTypeSupported(t));
+      const rec = new MediaRecorder(stream, { ...(type ? { mimeType: type } : {}), videoBitsPerSecond: 8_000_000 });
+      const chunks: Blob[] = [];
+      rec.ondataavailable = (e) => { if (e.data.size) chunks.push(e.data); };
+      rec.onstop = () => {
+        stream.getTracks().forEach((t) => t.stop()); recorder = null;
+        const mime = rec.mimeType || type || 'video/webm';
+        const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(chunks, { type: mime }));
+        a.download = `${(opts.title?.() ?? 'exhibition').replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'exhibition'}-route.${mime.includes('mp4') ? 'mp4' : 'webm'}`;
+        a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+        hint.textContent = 'The video of the route is saved (your browser\'s downloads).';
+        stage.querySelector('.xp-record')!.textContent = 'Record a video of the route';
+      };
+      recorder = rec; rec.start(1000);
+      stage.querySelector('.xp-record')!.textContent = 'Stop recording';
+      const ok = await tour(() => { if (rec.state !== 'inactive') rec.stop(); });
+      if (!ok) { rec.stop(); return; }
+      hint.textContent = 'Recording the route — any key or a click stops it early; the video is saved at the end.';
+    })();
+  });
+  stage.querySelector('.xp-tour')?.addEventListener('click', () => { void tour(); });
   stage.querySelectorAll<HTMLButtonElement>('.xp-mode[data-mode]').forEach((b) => b.addEventListener('click', () => {
-    scene?.tour(null);
+    scene?.tour(null); if (recorder) recorder.stop();
     scene?.setMode(b.dataset.mode as 'orbit' | 'walk');
     stage.querySelectorAll<HTMLButtonElement>('.xp-mode').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
     host3d.querySelector('canvas')?.focus();
@@ -342,6 +432,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     if ((e.key === 'Delete' || e.key === 'Backspace') && sel) { e.preventDefault(); remove(); return; }
     if (e.key === 'Escape' && pending) { pending = null; scene?.arm(null); hint.textContent = ''; return; }
     if (e.key === 'Escape' && erasing3d) { setErasing3d(false); return; }
+    if (e.key === 'Escape' && measuring3d) { setMeasuring(false); return; }
     // the tools' letters (V select, W wall, …): also when nothing has the focus — a click on the floor plan leaves it
     // on the page, and the keys used to go unheard then
     const here = stage.contains(t) || t === document.body || t === document.documentElement;
@@ -376,6 +467,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   const eraseBtn = stage.querySelector<HTMLButtonElement>('.xp-erase3d');
   function setErasing3d(on: boolean) {
     erasing3d = on; eraseBtn?.setAttribute('aria-pressed', String(on));
+    if (on && measuring3d) setMeasuring(false);
     if (on) { pending = null; scene?.arm('erase'); hint.textContent = 'Erase: click a wall, a window, a work or an object — Esc ends. Ctrl+Z brings it back.'; }
     else { scene?.arm(null); hint.textContent = ''; }
   }
@@ -588,7 +680,10 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     const lx = luxOf(plan, it);
     const over = lx.total > lx.limit * 1.15;
     const sun = ({ ...LIGHT, ...plan.light }).daylight > 0 ? sunHours(plan, it) : [];
+    const ex = exposure(plan, it); const [o0, o1] = plan.open ?? OPEN;
+    const exOver = ex.limit !== null && ex.luxHours > ex.limit * 1.05;
     return html`<p class="small${over ? ' flash' : ''}">≈ <b>${Math.round(lx.total)} lux</b> on it (room ${Math.round(lx.room)}${lx.spot ? `, spotlight ${Math.round(lx.spot)}` : ''}) — at most ${lx.limit} lux for it.${over ? ' Too much.' : ''}</p>
+      <p class="small${exOver ? ' flash' : ''}">In a year ≈ <b>${lxh(ex.luxHours)}</b> (${hour(o0)}–${hour(o1)}, ${plan.days ?? DAYS} days)${ex.limit !== null ? ` — at most ${lxh(ex.limit)} for it${exOver ? ': too much — less light, shorter hours, or show it for part of the year' : ''}` : ' — no yearly limit for it'}.${ex.sunHours ? html` <b>Plus ${ex.sunHours} h of direct sun a day while open.</b>` : ''}</p>
       ${sun.length ? html`<p class="small flash">Direct sunlight ${sun.join(', ')}.</p>` : ''}`;
   }
 
@@ -625,7 +720,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       const order = routeRooms(plan);
       const visitors = plan.items.filter((x) => x.kind === 'visitor').length;
       body = html`<h3>Rooms</h3>
-        ${num('Room height', 'wallHeight', plan.wallHeight, 0.1)}
+        ${num('Room height', 'wallHeight', plan.wallHeight, 0.1)}${num('Roof thickness', 'roof', plan.roof ?? ROOF, 0.05, 'm', 0)}
         ${num('Space between works', 'gap', plan.gap ?? GAP, 0.05)}
         <label class="xp-field"><span>Space for visitors</span><select data-passage${ro ? ' disabled' : ''}>${PASSAGE_CHOICES.map((c) => html`<option value="${c.key}"${c.key === passageChoice() ? ' selected' : ''}>${c.label}</option>`)}</select></label>
         ${passageChoice() === 'own' ? num('Own width', 'passage', plan.passage ?? PASSAGE, 0.1) : ''}
@@ -635,13 +730,25 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         ${!ro && plan.walls.some((w) => w.color || w.color2) ? html`<p class="small muted">Walls painted on their own keep their colour (a wall's panel: “Back to the walls' colour”). <button type="button" class="link-button xp-walls-all">Give every wall this colour</button></p>` : ''}
         ${colour('Floor', 'floorColor', plan.floorColor ?? FLOOR_COLOR)}${colour('Ceiling', 'ceilingColor', plan.ceilingColor ?? CEILING_COLOR)}
         ${select('Outside the windows', 'outside', plan.outside ?? 'park', OUTSIDE)}
+        ${!ro && opts.id ? html`<h3>Floor plan image</h3>
+          ${plan.underlay ? html`<label class="xp-field xp-slider"><span>Faintness</span><input type="range" class="xp-uop" min="0.05" max="1" step="0.05" value="${plan.underlay.opacity ?? 0.5}"><span class="xp-val">${Math.round((plan.underlay.opacity ?? 0.5) * 100)} %</span></label>
+            <p class="small muted">${plan.underlay.w.toFixed(1)} × ${plan.underlay.h.toFixed(1)} m as it lies now.</p>
+            <p class="xp-buttons"><button type="button" class="secondary xp-ucal">Set the scale…</button> <button type="button" class="secondary xp-umove">Move it</button>
+              <button type="button" class="link-button xp-upick">Another image…</button> <button type="button" class="link-button danger xp-uoff">Remove</button></p>`
+            : html`<p class="small muted">A scan or a photo of a real building's plan, faint under the drawing: set its scale with two points whose distance you know, then draw the walls over it.</p>
+              <p><button type="button" class="secondary xp-upick">Trace over a floor plan image…</button></p>`}` : ''}
         <h3>Light</h3>
         ${slider('Brightness', 'ambient', L.ambient, 0, 2.5, 0.05, `${Math.round(L.ambient * 100)} %`)}
         ${slider('Warmth', 'kelvin', L.kelvin, 2200, 6500, 100, `${L.kelvin} K`)}
         ${slider('Daylight', 'daylight', L.daylight, 0, 2.5, 0.05, L.daylight ? `${Math.round(L.daylight * 100)} %` : 'off')}
         ${slider('Time of day', 'hour', L.hour, 5, 21, 0.25, hour(L.hour))}
+        <p class="xp-buttons"><button type="button" class="secondary xp-day" aria-pressed="false">▶ Play the day</button> <span class="xp-day-now small"></span></p>
         ${slider('Spotlights', 'spots', L.spots, 0, 2.5, 0.05, L.spots ? `${Math.round(L.spots * 100)} %` : 'off')}
         <p class="muted small">Spotlights give each work as much light as it may have (50 lux for works on paper, 200 for paintings, 300 for stone and metal) beside the room's light; 100 % = exactly that. Daylight comes in through the windows and skylights only; the sun rises on the plan's right (east) and stands below it (south) at noon.</p>
+        <h4>Opening hours</h4>
+        <div class="xp-field"><span>Open</span><input type="number" class="xp-open" data-open="0" min="0" max="24" step="0.5" value="${(plan.open ?? OPEN)[0]}"${ro ? ' disabled' : ''} aria-label="Opens at (hour)">–<input type="number" class="xp-open" data-open="1" min="0" max="24" step="0.5" value="${(plan.open ?? OPEN)[1]}"${ro ? ' disabled' : ''} aria-label="Closes at (hour)"><span class="muted">h</span></div>
+        <label class="xp-field"><span>Days a year</span><input type="number" class="xp-days" min="1" max="366" step="1" value="${plan.days ?? DAYS}"${ro ? ' disabled' : ''}></label>
+        <p class="muted small">For the light each work gets in a year (lux hours, in its panel and the checks): works on paper, textiles and photographs at most 150,000 lx·h — the most fugitive only 15,000 —, paintings 600,000 (CIE 157:2004).</p>
         ${ro ? '' : setSection()}
         <h3>Checks <span class="muted">(${issues.length})</span></h3>
         ${issues.length ? issueList(issues) : html`<p class="muted small">Nothing to point out: spacing, walls, doors, light and sun are fine.</p>`}
@@ -684,7 +791,10 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
           ${!ro ? html`<p><button type="button" class="secondary xp-label-for">Add its label beside it</button>
             <button type="button" class="secondary xp-centre">Centre at ${CENTRE_HEIGHT.toFixed(2)} m</button></p>` : ''}${del}`;
       }
-      return html`<h3>${NAME[it.kind]}</h3>${mine}
+      const draftBox = it.kind !== 'text' ? '' : it.draft
+        ? html`<div class="xp-draft"><b>Draft</b> — written from the records of the works in this room. Read it, change what it needs, then: ${ro ? '' : html`<button type="button" class="secondary xp-draft-ok">Checked — not a draft any more</button>`}</div>`
+        : ro ? '' : html`<p><button type="button" class="secondary xp-draft-make">Draft it from the works in this room</button></p>`;
+      return html`<h3>${NAME[it.kind]}</h3>${mine}${draftBox}
         ${numCm('Width', 'w', it.w)}${numCm('Height', 'h', it.h)}${num('Centre above the floor', 'y', it.y, 0.01)}
         <label class="xp-field xp-block"><span>Heading</span><input type="text" data-txt="title" value="${it.title ?? ''}" maxlength="300"${ro ? ' disabled' : ''}></label>
         <label class="xp-field xp-block"><span>Text</span><textarea data-txt="text" rows="6" maxlength="8000"${ro ? ' disabled' : ''}>${it.text ?? ''}</textarea></label>
@@ -748,7 +858,47 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         setTimeout(() => URL.revokeObjectURL(a.href), 1000);
       });
     });
+    panel.querySelector('.xp-day')?.addEventListener('click', () => playDay());
     if (ro) return;
+    // the floor plan image
+    panel.querySelectorAll('.xp-upick').forEach((b) => b.addEventListener('click', pickUnderlay));
+    panel.querySelector('.xp-ucal')?.addEventListener('click', () => { if (view !== 'plan') void show('plan'); ed.setTool('calibrate'); });
+    panel.querySelector('.xp-umove')?.addEventListener('click', () => { if (view !== 'plan') void show('plan'); ed.setTool('underlay'); });
+    panel.querySelector('.xp-uoff')?.addEventListener('click', () => {
+      void ask('Remove the floor plan image? The walls drawn over it stay.', { ok: 'Remove', danger: true }).then((yes) => {
+        if (!yes || !opts.id) return;
+        void removeExhibitionUnderlay(opts.id).then(() => { delete plan.underlay; loadUnderlay(); changed(true); ed.redraw(); });
+      });
+    });
+    const uop = panel.querySelector<HTMLInputElement>('.xp-uop');
+    uop?.addEventListener('input', () => { if (!plan.underlay) return; plan.underlay.opacity = Number(uop.value); uop.nextElementSibling!.textContent = `${Math.round(Number(uop.value) * 100)} %`; ed.redraw(); });
+    uop?.addEventListener('change', () => changed(true));
+    // opening hours and days
+    panel.querySelectorAll<HTMLInputElement>('.xp-open').forEach((inp) => inp.addEventListener('change', () => {
+      const o = [...(plan.open ?? OPEN)] as [number, number]; const v = Math.max(0, Math.min(24, Number(inp.value)));
+      if (!Number.isFinite(v)) return;
+      o[Number(inp.dataset.open)] = v;
+      if (o[0] < o[1]) plan.open = o; else { inp.value = String((plan.open ?? OPEN)[Number(inp.dataset.open)]); return; }
+      changed(true);
+    }));
+    panel.querySelector<HTMLInputElement>('.xp-days')?.addEventListener('change', (e) => {
+      const v = Math.round(Number((e.target as HTMLInputElement).value));
+      if (v >= 1 && v <= 366) { plan.days = v; changed(true); }
+    });
+    // a room text from the records
+    panel.querySelector('.xp-draft-make')?.addEventListener('click', (e) => {
+      if (!item || item.kind !== 'text') return;
+      const b = e.target as HTMLButtonElement; b.disabled = true; b.textContent = 'Reading the records…';
+      void draftFor(item as WallItem).then((t) => {
+        const it = item as WallItem;
+        if (it.text && !it.text.startsWith('Write the text here')) {
+          return ask('Replace the heading and text with the draft?', { ok: 'Replace' }).then((yes) => { if (yes) { Object.assign(it, t, { draft: true }); changed(true); } else drawPanel(); });
+        }
+        Object.assign(it, t, { draft: true }); changed(true);
+        return undefined;
+      }).catch((err: Error) => { b.disabled = false; b.textContent = err.message; });
+    });
+    panel.querySelector('.xp-draft-ok')?.addEventListener('click', () => { if (item && isWallItem(item)) { delete item.draft; changed(true); } });
     const target = (item ?? wall ?? op ?? room ?? plan) as unknown as Record<string, unknown>;
     /** frame.w → the work's frame (made from the default first) */
     const setKey = (key: string, v: unknown) => {
@@ -769,7 +919,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       const v = Number(inp.value); if (!Number.isFinite(v)) return;
       if (key === 'rot') { setKey(key, turnOf(v)); inp.value = String(turnOf(v)); }
       else if (key === 'lux') setKey(key, Math.max(0, v));
-      else setKey(key, Math.max(key === 'y' ? 0 : 0.02, v));
+      else setKey(key, key === 'roof' ? Math.min(3, Math.max(0, v)) : Math.max(key === 'y' ? 0 : 0.02, v));
       changed(true); ed.redraw();
     }));
     panel.querySelectorAll<HTMLInputElement>('[data-cm]').forEach((inp) => inp.addEventListener('change', () => {
@@ -892,6 +1042,78 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       if (item && item.kind === 'vitrine') { item.entries = (item.entries ?? []).filter((_, i) => i !== Number(b.dataset.out)); changed(true); }
     }));
   }
+  /** a floor plan image chosen: made smaller here (at most 2400 px), sent, laid where the walls are (or 20 m wide) */
+  function pickUnderlay() {
+    if (!opts.id) return;
+    const inp = document.createElement('input'); inp.type = 'file'; inp.accept = 'image/png,image/jpeg,image/webp,image/gif'; inp.className = 'xp-underlay-file'; inp.hidden = true;
+    stage.appendChild(inp);
+    inp.addEventListener('change', () => {
+      const file = inp.files?.[0]; inp.remove(); if (!file) return;
+      hint.textContent = 'Loading the image…';
+      const url = URL.createObjectURL(file); const img = new Image();
+      img.onload = () => {
+        const k = Math.min(1, 2400 / Math.max(img.naturalWidth, img.naturalHeight));
+        const c = document.createElement('canvas'); c.width = Math.max(1, Math.round(img.naturalWidth * k)); c.height = Math.max(1, Math.round(img.naturalHeight * k));
+        const g = c.getContext('2d')!; g.fillStyle = '#ffffff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        void uploadExhibitionUnderlay(opts.id!, c.toDataURL('image/jpeg', 0.9)).then((r) => {
+          if (!r) return;
+          const b = bounds(plan); const has = plan.walls.length > 0;
+          const w = has ? Math.max(4, b.x1 - b.x0) : 20; const h = w * (r.height / r.width);
+          plan.underlay = { x: has ? b.x0 : 0, y: has ? b.y0 : 0, w, h, opacity: plan.underlay?.opacity ?? 0.5, v: r.v };
+          loadUnderlay(); changed(true); showEmpty(); if (view !== 'plan') void show('plan');
+          ed.setTool('calibrate');
+          hint.textContent = 'Set the scale: click two points on the image whose distance you know — a wall with its length written on it, a scale bar.';
+        }).catch((e: Error) => { hint.textContent = `The image could not be saved: ${e.message}`; });
+      };
+      img.onerror = () => { URL.revokeObjectURL(url); hint.textContent = 'This file is not an image the browser can read.'; };
+      img.src = url;
+    });
+    inp.click();
+  }
+  /** what the records say of the works in the text's room (the room on the text's side of its wall) */
+  async function draftFor(it: WallItem): Promise<{ title: string; text: string }> {
+    const w = plan.walls.find((x) => x.id === it.wall);
+    const room = w ? sideRoom(plan, w, it.side, it.at) : null;
+    const works = worksOf(plan).filter((x) => (room ? x.room?.id === room.id : true));
+    const seen = new Set<string>();
+    const rows: DraftWork[] = await Promise.all(works.filter((x) => !seen.has(x.entry.ref) && !!seen.add(x.entry.ref)).map(async (x): Promise<DraftWork> => {
+      const a = x.entry.ref.startsWith('artwork/') ? await getEntity('artworks', x.entry.ref.slice(8)).catch(() => null) as (Artwork & { relationships?: { entity: { type: string; name: string } }[] }) | null : null;
+      return {
+        title: x.entry.title, meta: a ? metaOf(a) : x.entry.meta,
+        kind: a?.kind_term?.name ?? a?.kind ?? null,
+        movements: (a?.relationships ?? []).filter((r) => r.entity.type === 'movement').map((r) => r.entity.name),
+      };
+    }));
+    return roomTextDraft(room?.name ?? null, rows);
+  }
+  /** the day played through the opening hours (a preview: the hour goes back after), the works in the sun named */
+  let dayTimer: ReturnType<typeof setInterval> | undefined; let dayWas = 14;
+  function stopDay() {
+    clearInterval(dayTimer); dayTimer = undefined;
+    plan.light = { ...LIGHT, ...plan.light, hour: dayWas }; scene?.rebuild();
+    const b = panel.querySelector<HTMLButtonElement>('.xp-day'); b?.setAttribute('aria-pressed', 'false'); if (b) b.textContent = '▶ Play the day';
+    const sl = panel.querySelector<HTMLInputElement>('[data-light="hour"]'); if (sl) { sl.value = String(dayWas); sl.nextElementSibling!.textContent = hour(dayWas); }
+  }
+  function playDay() {
+    const btn = panel.querySelector<HTMLButtonElement>('.xp-day');
+    if (dayTimer) { stopDay(); return; }
+    dayWas = { ...LIGHT, ...plan.light }.hour; const [from, to] = plan.open ?? OPEN; let h = from;
+    if (view !== '3d') void show('3d');
+    btn?.setAttribute('aria-pressed', 'true'); if (btn) btn.textContent = '■ Stop';
+    const step = () => {
+      plan.light = { ...LIGHT, ...plan.light, hour: h };
+      const sl = panel.querySelector<HTMLInputElement>('[data-light="hour"]'); if (sl) { sl.value = String(h); sl.nextElementSibling!.textContent = hour(h); }
+      const sun = inSunAt(plan, h);
+      const now = panel.querySelector<HTMLElement>('.xp-day-now');
+      if (now) { now.textContent = `${hour(h)} — ${sun.length ? `in the sun: ${sun.map((x) => x.entry?.title ?? KIND_LABEL[x.kind]).slice(0, 4).join(', ')}${sun.length > 4 ? ` and ${sun.length - 4} more` : ''}` : 'no work in direct sun'}`; now.classList.toggle('flash', sun.length > 0); }
+      scene?.rebuild();
+      h += 0.25;
+      if (h > to + 1e-6) stopDay();
+    };
+    step(); dayTimer = setInterval(step, 300);
+  }
+  cleanups.push(() => clearInterval(dayTimer));
   /** the walls joined end to end with this one */
   function connected(w0: Plan['walls'][number]) {
     const key = (p: { x: number; y: number }) => `${p.x.toFixed(3)},${p.y.toFixed(3)}`;
@@ -932,7 +1154,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     clearTimeout(redrawTimer);
     redrawTimer = setTimeout(() => {
       if (sel && !(sel.kind === 'item' ? plan.items : sel.kind === 'wall' ? plan.walls : sel.kind === 'opening' ? plan.openings : plan.rooms).some((x) => x.id === sel!.id)) { sel = null; ed.select(null); scene?.select(null); }
-      recheck(); ed.redraw();
+      recheck(); loadUnderlay(); ed.redraw();
       if (scene && view === '3d') scene.rebuild();
       // not while someone types in the panel
       if (!panel.contains(document.activeElement) || document.activeElement === document.body) drawPanel();
@@ -942,6 +1164,22 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   cleanups.push(() => { clearTimeout(patchTimer); clearTimeout(redrawTimer); });
 
   drawPanel(); showEmpty();
+  // opened with ?view=…: the 3D view from there (a link sent to someone, owner 2026-12-12)
+  const startView = new URLSearchParams(location.search).get('view');
+  if (startView) {
+    void show('3d').then(() => {
+      if (!scene?.setView(startView)) return;
+      const m = startView.startsWith('w') ? 'walk' : 'orbit';
+      stage.querySelectorAll<HTMLButtonElement>('.xp-mode[data-mode]').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.mode === m)));
+    });
+  }
+  stage.querySelector<HTMLInputElement>('.xp-stroll')?.addEventListener('change', (e) => { scene?.stroll((e.target as HTMLInputElement).checked); });
+  stage.querySelector<HTMLSelectElement>('.xp-walk-as')?.addEventListener('change', (e) => {
+    const w = (e.target as HTMLSelectElement).value as Who;
+    scene?.walkAs(w);
+    if (scene?.mode() === 'walk') hint.textContent = w === 'adult' ? '' : `Walking as ${w === 'child' ? 'a child — eyes at about 1.1 m' : 'a wheelchair user — eyes at about 1.2 m; no jumping, no benches'}.`;
+    host3d.querySelector('canvas')?.focus();
+  });
   return {
     plan, destroy: () => undefined,
     remote(ops) { queued.push(...ops); clearTimeout(patchTimer); patchTimer = setTimeout(patchHistory, 400); redrawAll(); },
@@ -1065,9 +1303,11 @@ function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
     const q = new URLSearchParams(location.search);
     const from: WorkSource | null = q.get('set') ? { set: { own: q.get('set')! } } : q.get('setcode') ? { set: { code: q.get('setcode')! } }
       : q.get('board') ? { board: q.get('board')! } : null;
-    if (from) history.replaceState(history.state, '', location.pathname);
+    if (from) { ['set', 'setcode', 'board'].forEach((k) => q.delete(k)); history.replaceState(history.state, '', `${location.pathname}${q.size ? `?${q}` : ''}`); }
     pl = planner(main, {
-      plan, readOnly: false, title: () => x.title, from,
+      plan, readOnly: false, title: () => x.title, from, id,
+      viewLink: (v) => (vis !== 'private' && code ? { url: `${shareUrl(code)}?view=${v}` }
+        : { url: `${location.origin}/exhibitions/${id}?view=${v}`, note: 'only you and those editing it can open it; share the exhibition (Share) for a link anyone can open' }),
       onChange: () => {
         if (wasLive) { clearTimeout(sendTimer); sendTimer = setTimeout(sendNow, 60); return; }
         pending = JSON.stringify(plan); status.textContent = 'Unsaved changes'; schedule(1200);
@@ -1214,7 +1454,7 @@ function shared(main: HTMLElement, code: string, cleanups: (() => void)[]) {
     </section>`);
     stageOn(main, cleanups);
     const plan = readPlan(x.plan);
-    const pl = planner(main, { plan, readOnly: true, title: () => x.title }, cleanups);
+    const pl = planner(main, { plan, readOnly: true, title: () => x.title, viewLink: (v) => ({ url: `${shareUrl(code)}?view=${v}` }) }, cleanups);
     // changes made meanwhile arrive as they happen
     const url = exhibitionLiveUrl(`code=${code}`);
     if (url) {

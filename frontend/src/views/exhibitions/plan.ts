@@ -34,6 +34,8 @@ export interface WallItem {
   frame?: Frame; sens?: Sensitivity;
   /** the spotlight's light on it in lux (else as much as its sensitivity allows) */
   lux?: number;
+  /** a room text written from the records (roomTextDraft), not yet read and checked by a person */
+  draft?: boolean;
 }
 /** On the floor: a plinth (with a work on it), a vitrine (with entries inside), a bench, a barrier (a rope between
  *  posts, `w` long), a skylight in the ceiling (w × d) or a visitor (h tall) — centred at x, y, turned `rot` degrees. */
@@ -59,9 +61,17 @@ export interface Plan {
   route?: string[]; showRoute?: boolean;
   /** what the windows look out on */
   outside?: Outside;
+  /** a floor plan image under the drawing, to trace over (backend 272): its top left corner and size in metres, how
+   *  faint, and which upload (`v`; the image itself from GET /site/exhibitions/:id/underlay) */
+  underlay?: Underlay | null;
+  /** opening hours (from, to) and days open a year — for the light a work gets in a year */
+  open?: [number, number]; days?: number;
+  /** the roof's thickness above the ceilings (m) */
+  roof?: number;
   walls: Wall[]; openings: Opening[]; rooms: Room[]; items: Item[];
 }
 
+export interface Underlay { x: number; y: number; w: number; h: number; opacity?: number; v: string }
 /** exhibition rooms are high: 5 m unless set otherwise (owner 2026-12-12) */
 export const EMPTY: Plan = { v: 1, wallHeight: 5, walls: [], openings: [], rooms: [], items: [] };
 export const LIGHT: Required<Light> = { ambient: 1, kelvin: 3500, daylight: 1, hour: 14, spots: 1 };
@@ -181,6 +191,93 @@ export function ceilings(p: Plan): { x0: number; y0: number; x1: number; y1: num
     const xs = ws.flatMap((w) => [w.a.x, w.b.x]); const ys = ws.flatMap((w) => [w.a.y, w.b.y]);
     return [{ x0: Math.min(...xs) - 0.1, y0: Math.min(...ys) - 0.1, x1: Math.max(...xs) + 0.1, y1: Math.max(...ys) + 0.1, h: roomHeight(p, r) }];
   });
+}
+/** the roof (owner 2026-12-12: "give the roof a height as well"): this thick above the ceilings unless the plan says */
+export const ROOF = 0.4;
+const ROOF_CELL = 0.25;
+const roofMemo = new Map<boolean, { key: string; parts: RoofPart[] }>();
+export interface RoofPart { x0: number; y0: number; x1: number; y1: number; h: number }
+/** the building's footprint as rectangles, each with its ceiling height — over the rooms only (an L-shaped plan has no
+ *  roof over its empty corner), with the skylights left open. A point is under the roof when walls (not free-standing
+ *  ones) lie on both sides of it across and along: rows of 25 cm give the width exactly (to the walls' outer faces),
+ *  columns of cells exclude a courtyard open on one side. Kept while walls, rooms and skylights stay the same. */
+export function roofParts(p: Plan, holes = true): RoofPart[] {   // holes: the skylights left open (not for the floor)
+  const outer = p.walls.filter((w) => !w.free && len(w) > 0.01);
+  if (!outer.length) return [];
+  const sky = holes ? p.items.filter((x): x is FloorItem => x.kind === 'skylight') : [];
+  const key = JSON.stringify([outer.map((w) => [w.a, w.b, w.t]), p.rooms.map((r) => [r.x, r.y, r.h]), p.wallHeight, sky.map((x) => [x.x, x.y, x.w, x.d, x.rot])]);
+  const was = roofMemo.get(holes); if (was?.key === key) return was.parts;
+  const b = bounds(p); const ceil = ceilings(p);
+  // where a horizontal (or vertical) line at v crosses the walls: the outermost crossings, widened to the walls' faces
+  const span = (v: number, horiz: boolean): [number, number] | null => {
+    let lo = Infinity; let hi = -Infinity;
+    for (const w of outer) {
+      const [a0, a1, b0, b1] = horiz ? [w.a.y, w.b.y, w.a.x, w.b.x] : [w.a.x, w.b.x, w.a.y, w.b.y];
+      if ((a0 - v) * (a1 - v) > 0 || a0 === a1) {
+        // along the line: its ends count when it lies on it
+        if (Math.abs(a0 - v) <= w.t / 2 && Math.abs(a1 - v) <= w.t / 2) { lo = Math.min(lo, b0, b1); hi = Math.max(hi, b0, b1); }
+        continue;
+      }
+      const u = b0 + ((v - a0) / (a1 - a0)) * (b1 - b0);
+      // half its thickness out, measured across the line (a slanted wall is wider along it)
+      const ang = Math.abs(a1 - a0) / Math.hypot(a1 - a0, b1 - b0); const half = w.t / 2 / Math.max(0.2, ang);
+      lo = Math.min(lo, u - half); hi = Math.max(hi, u + half);
+    }
+    return hi - lo > 0.05 ? [lo, hi] : null;
+  };
+  const nx = Math.ceil((b.x1 - b.x0 + 0.6) / ROOF_CELL); const ny = Math.ceil((b.y1 - b.y0 + 0.6) / ROOF_CELL);
+  const X0 = b.x0 - 0.3; const Y0 = b.y0 - 0.3;
+  const cols = Array.from({ length: nx }, (_, i) => span(X0 + (i + 0.5) * ROOF_CELL, false));
+  const height = (q: Pt) => (ceil.length === 1 ? ceil[0].h : Math.max(p.wallHeight * 0, ...ceil.filter((c) => q.x >= c.x0 && q.x <= c.x1 && q.y >= c.y0 && q.y <= c.y1).map((c) => c.h)) || p.wallHeight);
+  const underSky = (q: Pt) => sky.some((k) => pointInPoly(q, corners(k)));
+  // runs per row: [x0, x1, h]
+  const rows: { y0: number; y1: number; runs: { x0: number; x1: number; h: number }[] }[] = [];
+  for (let j = 0; j < ny; j++) {
+    const y = Y0 + (j + 0.5) * ROOF_CELL; const row = span(y, true);
+    const runs: { x0: number; x1: number; h: number }[] = [];
+    if (row) {
+      let cur: { x0: number; x1: number; h: number } | null = null;
+      for (let i = 0; i < nx; i++) {
+        const x = X0 + (i + 0.5) * ROOF_CELL; const c = cols[i];
+        const inside = x > row[0] && x < row[1] && !!c && y > c[0] && y < c[1] && !underSky({ x, y });
+        const h = inside ? height({ x, y }) : 0;
+        const cx0 = Math.max(row[0], X0 + i * ROOF_CELL); const cx1 = Math.min(row[1], X0 + (i + 1) * ROOF_CELL);
+        if (inside && cur && cur.h === h) cur.x1 = cx1;
+        else { if (cur) runs.push(cur); cur = inside ? { x0: cx0, x1: cx1, h } : null; }
+      }
+      if (cur) runs.push(cur);
+      // the row's first and last runs reach the walls' outer faces exactly
+      if (runs.length) { if (runs[0].x0 - row[0] < ROOF_CELL) runs[0].x0 = row[0]; const l = runs[runs.length - 1]; if (row[1] - l.x1 < ROOF_CELL) l.x1 = row[1]; }
+    }
+    rows.push({ y0: Y0 + j * ROOF_CELL, y1: Y0 + (j + 1) * ROOF_CELL, runs });
+  }
+  // rows of the same runs one under the other become one rectangle; the first and last rows reach the walls' faces
+  const parts: RoofPart[] = []; let open: RoofPart[] = [];
+  const same = (a: RoofPart, r: { x0: number; x1: number; h: number }) => Math.abs(a.x0 - r.x0) < 1e-6 && Math.abs(a.x1 - r.x1) < 1e-6 && a.h === r.h;
+  for (const row of rows) {
+    const next: RoofPart[] = [];
+    for (const r of row.runs) {
+      const o = open.find((x) => same(x, r) && Math.abs(x.y1 - row.y0) < 1e-6);
+      if (o) { o.y1 = row.y1; next.push(o); } else { const n = { x0: r.x0, x1: r.x1, y0: row.y0, y1: row.y1, h: r.h }; parts.push(n); next.push(n); }
+    }
+    open = next;
+  }
+  // top and bottom edges: to the walls' faces along each part's middle
+  for (const q of parts) {
+    const c = span((q.x0 + q.x1) / 2, false); if (!c) continue;
+    if (q.y0 - c[0] < ROOF_CELL && q.y0 > c[0] - ROOF_CELL) q.y0 = Math.min(q.y0, Math.max(c[0], q.y0 - ROOF_CELL));
+    if (c[1] - q.y1 < ROOF_CELL && q.y1 < c[1] + ROOF_CELL) q.y1 = Math.max(q.y1, Math.min(c[1], q.y1 + ROOF_CELL));
+  }
+  roofMemo.set(holes, { key, parts });
+  return parts;
+}
+function pointInPoly(q: Pt, poly: Pt[]): boolean {
+  let inside = false;
+  for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+    const a = poly[i]; const c = poly[j];
+    if ((a.y > q.y) !== (c.y > q.y) && q.x < ((c.x - a.x) * (q.y - a.y)) / (c.y - a.y) + a.x) inside = !inside;
+  }
+  return inside;
 }
 /** a floor item's corners (turned) */
 export function corners(it: { x: number; y: number; w: number; d: number; rot?: number }): Pt[] {
@@ -643,6 +740,79 @@ function sunlit(p: Plan, lp: { q: Pt; z: number; n: Pt | null; wall?: Wall }, ho
   const c = { x: lp.q.x + dx * ceilT, y: lp.q.y + dy * ceilT };
   return p.items.some((x) => x.kind === 'skylight' && overlaps(corners(x as FloorItem), [c, { x: c.x + 0.01, y: c.y }, { x: c.x + 0.01, y: c.y + 0.01 }, { x: c.x, y: c.y + 0.01 }]));
 }
+// ---- the light over a year (owner 2026-12-12: "the light over a day … total exposure for light-sensitive works") -----
+/** opening hours and days a year when the plan doesn't say: 10:00–18:00, six days a week */
+export const OPEN: [number, number] = [10, 18];
+export const DAYS = 310;
+/** the most light a work should get in a year (lux hours), after CIE 157:2004 (Control of damage to museum objects by
+ *  optical radiation): works on paper, textiles, photographs ("medium responsivity") 150,000 lx·h — the most fugitive
+ *  among them ("high responsivity": watercolours with fugitive colours, early colour photographs) only 15,000; paintings
+ *  ("low responsivity") 600,000; stone, metal, ceramics ("irresponsive") no limit. */
+export const LUX_HOURS: Record<Sensitivity, number | null> = { high: 150000, medium: 600000, low: null };
+/** the light on a work in a year: its lux through the opening hours, the days open; the hours of direct sun in them
+ *  (a work in the sun gets thousands of lux — counted apart, never as an ordinary hour) */
+export function exposure(p: Plan, it: Item): { luxHours: number; limit: number | null; hours: number; sunHours: number } {
+  const [from, to] = p.open ?? OPEN; const days = p.days ?? DAYS; const hours = Math.max(0, to - from);
+  const lx = luxOf(p, it).total; const lp = litPoint(p, it);
+  let sun = 0;
+  if (lp && ({ ...LIGHT, ...p.light }).daylight > 0) for (let h = from; h < to - 1e-6; h += 0.5) if (sunlit(p, lp, h + 0.25)) sun += 0.5;
+  return { luxHours: lx * hours * days, limit: LUX_HOURS[sensOfItem(it)], hours, sunHours: sun };
+}
+/** lux hours as people write them: 150,000 lx·h */
+export const lxh = (v: number) => `${(v >= 10000 ? Math.round(v / 1000) * 1000 : Math.round(v)).toLocaleString('en')} lx·h`;
+/** the works in the sun at an hour (for "Play the day") */
+export function inSunAt(p: Plan, hour: number): Item[] {
+  if (({ ...LIGHT, ...p.light }).daylight <= 0) return [];
+  return p.items.filter((it) => {
+    const isWork = (it.kind === 'work' && !!it.entry) || (it.kind === 'plinth' && !!it.entry) || (it.kind === 'vitrine' && !!it.entries?.length);
+    const lp = isWork ? litPoint(p, it) : null;
+    return !!lp && sunlit(p, lp, hour);
+  });
+}
+
+// ---- a room text written from the records (owner 2026-12-12) ------------------------------------------------------
+/** what the draft needs of each work in the room: from the plan (meta) and the record (movements, kind) */
+export interface DraftWork { title: string; meta?: EntryMeta; movements?: string[]; kind?: string | null }
+const listing = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
+const WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
+const count = (n: number) => WORDS[n] ?? String(n);
+/** an English plural, good enough for a draft a person reads: prints, sketches, glasses, tapestries */
+const plural = (k: string) => k.replace(/(\w+)(\W*)$/, (_, w: string, t: string) => `${/(s|x|z|ch|sh)$/.test(w) ? `${w}es` : /[^aeiou]y$/.test(w) ? `${w.slice(0, -1)}ies` : `${w}s`}${t}`);
+/** the most frequent values first, with their counts */
+function tally(xs: (string | undefined | null)[]): [string, number][] {
+  const m = new Map<string, number>();
+  for (const x of xs) { const k = x?.trim(); if (k) m.set(k, (m.get(k) ?? 0) + 1); }
+  return [...m].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+}
+/** a draft of a room text from what the records say of the works in the room — who made them, when, in what, which
+ *  movements, who lent them. Only facts from the records; a person reads, changes and checks it (WallItem.draft). */
+export function roomTextDraft(room: string | null, works: DraftWork[]): { title: string; text: string } {
+  if (!works.length) return { title: room ?? 'Room text', text: 'There are no works from the database in this room yet.' };
+  const artists = tally(works.flatMap((w) => (w.meta?.artist ? w.meta.artist.split(/,\s*/) : [])));
+  const years = works.flatMap((w) => (w.meta?.date?.match(/\b(1\d{3}|20\d{2}|[5-9]\d{2})\b/g) ?? []).map(Number));
+  const span = years.length ? (Math.min(...years) === Math.max(...years) ? `in ${Math.min(...years)}` : `between ${Math.min(...years)} and ${Math.max(...years)}`) : '';
+  const named = artists.slice(0, 3).map(([a, n]) => (artists.length > 1 && n > 1 ? `${a} (${n})` : a));
+  const others = artists.length - named.length;
+  const who = artists.length ? ` by ${listing([...named, ...(others ? [`${count(others)} other${others > 1 ? 's' : ''}`] : [])])}` : '';
+  const out: string[] = [];
+  out.push(`This room ${works.length > 1 ? 'brings together' : 'shows'} ${count(works.length)} work${works.length > 1 ? 's' : ''}${who}${span ? `, made ${span}` : ''}.`);
+  // the kinds of work (painting, woodblock print …), else the media (oil on canvas …)
+  const kinds = tally(works.map((w) => w.kind?.toLowerCase()));
+  if (kinds.length) {
+    const many = kinds.map(([k, n]) => (n === 1 ? `${/^[aeiou]/.test(k) ? 'an' : 'a'} ${k}` : `${count(n)} ${plural(k)}`));
+    out.push(kinds.length === 1 && kinds[0][1] === works.length ? (works.length > 1 ? `All are ${plural(kinds[0][0])}.` : `It is ${many[0]}.`) : `There ${kinds[0][1] > 1 ? 'are' : 'is'} ${listing(many.slice(0, 4))}${kinds.length > 4 ? ' and others' : ''}.`);
+  } else {
+    const media = tally(works.map((w) => w.meta?.medium?.toLowerCase()));
+    if (media.length) out.push(`${media.length > 1 ? 'Media' : 'Medium'}: ${listing(media.slice(0, 3).map(([k, n]) => (media.length > 1 ? `${k} (${n})` : k)))}${media.length > 3 ? ' and more' : ''}.`);
+  }
+  const moves = tally(works.flatMap((w) => w.movements ?? []));
+  if (moves.length) out.push(`${moves.length > 1 ? 'Movements' : 'Movement'}: ${listing(moves.slice(0, 3).map(([m]) => m))}${moves.length > 3 ? ' and others' : ''}.`);
+  const lenders = tally(works.map((w) => w.meta?.lender));
+  if (lenders.length) out.push(`${lenders.length === 1 && lenders[0][1] === works.length ? 'All are lent by' : 'With loans from'} ${listing(lenders.slice(0, 4).map(([l]) => l))}${lenders.length > 4 ? ` and ${count(lenders.length - 4)} more` : ''}.`);
+  const title = room && !/^room \d+$/i.test(room) ? room : artists.length === 1 ? artists[0][0] : span ? `Works made ${span}` : room ?? 'Room text';
+  return { title, text: out.join(' ') };
+}
+
 const hh = (h: number) => `${String(Math.floor(h)).padStart(2, '0')}:${String(Math.round((h % 1) * 60)).padStart(2, '0')}`;
 /** the hours direct sun falls on an item ("10:00–12:30"), checked every half hour */
 export function sunHours(p: Plan, it: Item): string[] {
@@ -810,11 +980,16 @@ export function checks(p: Plan): Issue[] {
       const why = [lx.room > lx.limit ? `the room light alone gives ≈ ${Math.round(lx.room)}: lower Brightness` : '', lx.spot > 0 ? `its spotlight adds ${Math.round(lx.spot)}: dim it` : ''].filter(Boolean).join('; ');
       say(it, `≈ ${Math.round(lx.total)} lux on it — ${it.kind === 'vitrine' ? 'what is in it' : 'it'} should get at most ${lx.limit} lux${why ? ` (${why})` : ''}`);
     }
+    // the light in a year (lux hours, CIE 157): through the opening hours, the days open
+    const ex = exposure(p, it);
+    if (ex.limit !== null && ex.luxHours > ex.limit * 1.05) say(it, `≈ ${lxh(ex.luxHours)} a year — ${it.kind === 'vitrine' ? 'what is in it' : 'it'} should get at most ${lxh(ex.limit)} (less light, shorter hours, or show it for part of the year)`);
     if (L.daylight > 0) {
       const hours = sunHours(p, it);
       if (hours.length) say(it, `direct sunlight ${hours.join(', ')} — far more than any work should get; move it or plan blinds`);
     }
   }
+  // room texts written from the records and not yet checked
+  for (const it of p.items) if (isWallItem(it) && it.kind === 'text' && it.draft) say(it, 'a draft written from the records — read and check it (its panel: “Checked”) before it is printed');
   const wn = (w: Wall) => p.walls.indexOf(w) + 1;
   for (let i = 0; i < p.walls.length; i++) for (let j = i + 1; j < p.walls.length; j++) {
     const c = coveredBy(p.walls[i], p.walls[j]);

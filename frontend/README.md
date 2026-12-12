@@ -372,6 +372,19 @@ the list keeps the slugs `/v1/relations/<plural>` lets through, the text search 
   into a board or a plan.
 - Walls too close: `narrows()` samples each wall every 5 cm along its normal to the walls within 30° of it; clear width
   between the faces under `passage` (1.8 m) for longer than `narrow` (2 m) = a finding with its floor `area` (shaded `.xp-narrow`).
+- Round 3 (272, 2026-12-12): touch — a stick and a Jump button in Walk (`.xp-touchpad` in `scene.ts`, shown on touch
+  screens), a tap on the floor walks there (a double click with a mouse), looking by pointer deltas; the floor plan
+  pinches and pans with two fingers. The orbit view lowers the walls between camera and target to 30 cm and lifts the
+  roof (`cutStep()`, View… → off). A roof slab (`roof`, 0.4 m) over the footprint `roofParts()` — rows of 25 cm between
+  the outermost walls, columns excluding open courtyards; ceilings and the floor follow it too. Measuring: tool M in the
+  plan (`ruler`), "Measure" in 3D (two clicks, `measureAt()`). A floor plan image to trace (`underlay`, image from
+  `GET /site/exhibitions/:id/underlay`; "Set the scale" = tool `calibrate`, two points + the real distance; "Move it" =
+  tool `underlay`). Room texts drafted from the records (`roomTextDraft()`, `draft` until "Checked", red DRAFT on the
+  panel, a finding). The light in a year (`exposure()`: lux × opening hours `open` × `days`, limits `LUX_HOURS` after
+  CIE 157:2004; "Play the day" = `inSunAt()` hour by hour). `?view=w,x,z,yaw,pitch` / `o,…` opens the 3D view there
+  ("Copy a link to this view" — the shared link when there is one); "Record a video of the route" = MediaRecorder on
+  `scene.stream()` during the tour. Supersampling at 1.5× (back to 1× when frames get slow); shadows cast from both
+  sides of walls (no light through corners); near plane 0.1.
 
 ## A selection into a study set or onto the start map (265, 2026-12-09)
 - A list narrowed by a search or a filter shows a bar above it: "These 41:" · **Show on the start map →** (the
