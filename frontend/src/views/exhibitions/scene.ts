@@ -12,7 +12,7 @@ import { museumCat, type MuseumCat, type PetResult } from './cat';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import {
   along, bounce, bounds, wallColour, whoOf, WHO, strollSpots, walkable, project, type Who, CEILING_COLOR, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
-  LIGHT, LUX_K, outerOf, textFont, textLayout, roofParts, ROOF, roomAt, roomHeight, routePath, snap, spotLux, wallSnap, sunDir, wallEnds, wallHeight,
+  LIGHT, LUX_K, onCeiling, outerOf, textFont, textLayout, roofParts, ROOF, roomAt, roomHeight, routePath, snap, spotLux, wallSnap, sunDir, wallEnds, wallHeight,
   type FloorItem, type Item, type Plan, type PlanEntry, type Pt, type Wall, type WallItem,
 } from './plan';
 
@@ -120,6 +120,9 @@ function wallMatrix(w: Wall, off: number): THREE.Matrix4 {
 
 /** a panel of text (a room text or a label) drawn onto a canvas; a panel about an entry (a person, an institution, an
  *  event …) shows its picture above the text once it has loaded (`onLoad`: draw again) */
+/** a figure's leg length, for sitting it down (userData is overwritten for picking) */
+const legOf = new WeakMap<THREE.Object3D, number>();
+
 function textTexture(it: WallItem, onLoad?: () => void): THREE.CanvasTexture {
   // pixels per metre: 5,000 (a label 20 cm wide = 1,000 px, sharp from a step away), the longer side at most 2,048
   const ppm = Math.min(5000, 2048 / Math.max(it.w, it.h));
@@ -210,7 +213,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   // light) — while it stays the same, a change rebuilds only the items that changed (itemKeys), not the whole scene
   let planVer = 0;   // counted up at every (partial) rebuild: the mini plan redraws
   let baseKey = ''; const itemKeys = new Map<string, string>(); let routeObj: THREE.Object3D | null = null;
-  const baseKeyOf = (p: Plan) => JSON.stringify({ ...p, items: p.items.filter((x) => x.kind === 'skylight'), underlay: null });
+  const baseKeyOf = (p: Plan) => JSON.stringify({ ...p, items: p.items.filter((x) => x.kind === 'skylight' || x.kind === 'light'), underlay: null });   // lights: the rooms' lamps
   const itemKeyOf = (it: Item) => JSON.stringify(it);
   function addItem(p: Plan, it: Item, warm: THREE.Color) {
     const obj = isWallItem(it) ? wallObject(p, it) : floorObject(p, it);
@@ -335,7 +338,8 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       pane.userData = { kind: 'wall', wall: w.id, opening: op.id }; // a click on the glass counts as the wall (side from the view); the eraser takes the window
       (wallGroups.get(w.id)?.g ?? world).add(pane);
       const sillMesh = new THREE.Mesh(new THREE.BoxGeometry(op.w + 0.04, 0.03, w.t + 0.08), edge);
-      sillMesh.applyMatrix4(wallMatrix(w, 0).multiply(new THREE.Matrix4().makeTranslation(op.at, sill - 0.015, 0)));
+      // its top 3 mm above the opening's foot: level with it, the two faces flickered against each other (owner 2026-12-13)
+      sillMesh.applyMatrix4(wallMatrix(w, 0).multiply(new THREE.Matrix4().makeTranslation(op.at, sill - 0.012, 0)));
       (wallGroups.get(w.id)?.g ?? world).add(sillMesh);
     }
     // the light: soft overall light, a lamp per room, the sun
@@ -536,7 +540,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     g.matrix.copy(m).multiply(new THREE.Matrix4().makeTranslation(local.x, local.y, local.z));
     g.matrixWorldNeedsUpdate = true;
   }
-  const floorY = (p: Plan, it: FloorItem) => (it.kind === 'skylight' ? roomHeight(p, roomAt(p, it)) : 0);
+  const floorY = (p: Plan, it: FloorItem) => (it.kind === 'skylight' || it.kind === 'light' ? roomHeight(p, roomAt(p, it)) : 0);
   function floorObject(p: Plan, it: FloorItem): THREE.Object3D {
     const g = new THREE.Group();
     const mat = (c: string, r = 0.8) => new THREE.MeshStandardMaterial({ color: c, roughness: r });
@@ -588,6 +592,24 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       // something to click on
       const hit = new THREE.Mesh(new THREE.BoxGeometry(it.w, it.h, 0.2), new THREE.MeshBasicMaterial({ visible: false })); hit.position.y = it.h / 2; g.add(hit);
     }
+    if (it.kind === 'light') {
+      // a ceiling light: a glowing disc in a rim flush with the ceiling, or a shade on a cable hanging lower (the light
+      // itself is the room's lamp, lamps() — this is what one sees of it)
+      const r = it.w / 2; const drop = Math.max(0.05, it.h);
+      const glow = new THREE.MeshBasicMaterial({ color: new THREE.Color('#fff6e4').multiplyScalar(Math.min(1.6, 0.8 + 0.4 * (it.power ?? 1))) });
+      const rim = mat('#e9e7e2', 0.6);
+      if (drop <= 0.15) {
+        const body = new THREE.Mesh(new THREE.CylinderGeometry(r + 0.03, r + 0.03, 0.05, 32), rim); body.position.y = -0.025; g.add(body);
+        const disc = new THREE.Mesh(new THREE.CircleGeometry(r, 32), glow); disc.rotation.x = Math.PI / 2; disc.position.y = -0.052; g.add(disc);
+      } else {
+        const cable = new THREE.Mesh(new THREE.CylinderGeometry(0.006, 0.006, drop - 0.12, 6), mat('#2a2a2a')); cable.position.y = -(drop - 0.12) / 2; g.add(cable);
+        const shade = new THREE.Mesh(new THREE.CylinderGeometry(0.04, r, 0.14, 32, 1, true), new THREE.MeshStandardMaterial({ color: '#2b2b2d', roughness: 0.5, side: THREE.DoubleSide }));
+        shade.position.y = -drop + 0.07; g.add(shade);
+        const disc = new THREE.Mesh(new THREE.CircleGeometry(r * 0.96, 32), glow); disc.rotation.x = Math.PI / 2; disc.position.y = -drop + 0.005; g.add(disc);
+      }
+      // something to click on
+      const hit = new THREE.Mesh(new THREE.CylinderGeometry(r + 0.05, r + 0.05, drop + 0.02, 12), new THREE.MeshBasicMaterial({ visible: false })); hit.position.y = -drop / 2; g.add(hit);
+    }
     if (it.kind === 'skylight') {
       const pane = new THREE.Mesh(new THREE.PlaneGeometry(it.w, it.d), new THREE.MeshPhysicalMaterial({ color: '#dfeaf5', transparent: true, opacity: 0.25, roughness: 0.05, side: THREE.DoubleSide, depthWrite: false }));
       pane.rotation.x = -Math.PI / 2; pane.position.y = 0.25; g.add(pane);
@@ -629,13 +651,29 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         const hd = new THREE.Mesh(new THREE.SphereGeometry(head, 16, 12), skin); hd.position.set(0, top - head, -0.06); hd.scale.set(0.9, 1.08, 0.95); hd.castShadow = true; g.add(hd);
       } else {
         // a child: shorter legs and a larger head for its height
+        // in three groups (2026-12-13: visitors sit down on benches — figurePose()): the legs standing, the legs seated
+        // (thighs forward, shins down; hidden while standing) and the rest, lowered onto the seat when sitting
         const kid = who === 'child';
         const leg = H * (kid ? 0.42 : 0.47); const body = H * (kid ? 0.33 : 0.32); const head = H * (kid ? 0.09 : 0.065);
-        for (const s of [-1, 1]) part(new THREE.CylinderGeometry(H * 0.042, H * 0.036, leg, 10), dark, s * H * 0.055, leg / 2);
-        part(new THREE.CylinderGeometry(H * 0.12, H * 0.1, body, 14), cloth, 0, leg + body / 2, 0, 1.15, 0.62);
-        for (const s of [-1, 1]) part(new THREE.CylinderGeometry(H * 0.032, H * 0.028, body * 1.05, 8), cloth, s * H * 0.155, leg + body * 0.48, 0);
-        part(new THREE.CylinderGeometry(H * 0.03, H * 0.03, H * 0.05, 8), skin, 0, leg + body + H * 0.02);
-        const hd = new THREE.Mesh(new THREE.SphereGeometry(head, 16, 12), skin); hd.position.set(0, leg + body + H * 0.045 + head, 0); hd.scale.set(0.9, 1.08, 0.95); hd.castShadow = true; g.add(hd);
+        const legs = new THREE.Group(); legs.name = 'legs'; const upper = new THREE.Group(); upper.name = 'upper'; legOf.set(upper, leg);
+        const sitLegs = new THREE.Group(); sitLegs.name = 'sitlegs'; sitLegs.visible = false;
+        const into = (grp: THREE.Group, fn: () => void) => { const before = g.children.length; fn(); for (const c of g.children.slice(before)) grp.add(c); };
+        into(legs, () => { for (const s of [-1, 1]) part(new THREE.CylinderGeometry(H * 0.042, H * 0.036, leg, 10), dark, s * H * 0.055, leg / 2); });
+        into(upper, () => {
+          part(new THREE.CylinderGeometry(H * 0.12, H * 0.1, body, 14), cloth, 0, leg + body / 2, 0, 1.15, 0.62);
+          for (const s of [-1, 1]) part(new THREE.CylinderGeometry(H * 0.032, H * 0.028, body * 1.05, 8), cloth, s * H * 0.155, leg + body * 0.48, 0);
+          part(new THREE.CylinderGeometry(H * 0.03, H * 0.03, H * 0.05, 8), skin, 0, leg + body + H * 0.02);
+          const hd = new THREE.Mesh(new THREE.SphereGeometry(head, 16, 12), skin); hd.position.set(0, leg + body + H * 0.045 + head, 0); hd.scale.set(0.9, 1.08, 0.95); hd.castShadow = true; g.add(hd);
+        });
+        // seated on a seat 1 m up (figurePose scales it to the bench): thighs forward from the hips, shins down to the floor
+        const thigh = leg * 0.5;
+        into(sitLegs, () => {
+          for (const s of [-1, 1]) {
+            part(new THREE.BoxGeometry(H * 0.075, H * 0.075, thigh), dark, s * H * 0.055, 0, thigh / 2);
+            const shin = new THREE.Mesh(new THREE.BoxGeometry(H * 0.065, 1, H * 0.065), dark); shin.name = 'shin'; shin.position.set(s * H * 0.055, -0.5, thigh); shin.castShadow = true; g.add(shin);
+          }
+        });
+        g.add(legs, upper, sitLegs);
       }
     }
     g.traverse((x) => { x.userData = { kind: 'item', id: it.id }; });
@@ -656,7 +694,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     if (!col) return;
     let ol: THREE.LineSegments;
     if (isWallItem(it)) { const pad = it.id === selected ? 0.1 : 0.06; const o2 = outerOf(it); ol = outline(o2.w + pad, o2.h + pad, col); }
-    else { ol = outline(it.w + 0.1, it.d + 0.1, col); ol.rotation.x = -Math.PI / 2; ol.position.y = it.kind === 'skylight' ? -0.02 : 0.01; }
+    else { ol = outline(it.w + 0.1, it.d + 0.1, col); ol.rotation.x = -Math.PI / 2; ol.position.y = it.kind === 'skylight' ? -0.02 : it.kind === 'light' ? -Math.max(0.05, it.h) - 0.01 : 0.01; }
     ol.userData = { kind: 'item', id: it.id, outline: true }; g.add(ol);
   }
   function reOutline(ids: Iterable<string | null>) {
@@ -716,13 +754,14 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     if (isWallItem(it)) {
       const w = p.walls.find((x) => x.id === it.wall); if (!w) return;
       const o2 = outerOf(it); const reach = Math.max(o2.w, o2.h) / 2 + 0.25;
-      // the beam comes down from the ceiling 1.8 m out: an oval reaching higher above the work than below it
-      pool = new THREE.Mesh(geo, poolMat(new THREE.Color(wallColour(p, w, it.side)).multiply(warm).multiplyScalar(k * 0.85)));
-      pool.scale.set(2 * reach + 0.3, 2 * reach + 1.2, 1);
-      pool.position.set(0, 0.35, 0.004);
+      // the beam aimed at the work: a pool centred on it, a little taller than wide (owner 2026-12-13: it sat too high
+      // and glared white) — what it adds kept below the wall's own colour, so the wall never burns out
+      pool = new THREE.Mesh(geo, poolMat(new THREE.Color(wallColour(p, w, it.side)).multiply(warm).multiplyScalar(Math.min(0.28, k * 0.14))));
+      pool.scale.set(2 * reach + 0.3, 2 * reach + 0.5, 1);
+      pool.position.set(0, 0.06, 0.004);
     } else {
       const reach = Math.max(it.w, it.d) / 2 + 0.9;
-      pool = new THREE.Mesh(geo, poolMat(new THREE.Color(p.floorColor ?? FLOOR_COLOR).multiply(warm).multiplyScalar(k * 0.2)));
+      pool = new THREE.Mesh(geo, poolMat(new THREE.Color(p.floorColor ?? FLOOR_COLOR).multiply(warm).multiplyScalar(Math.min(0.3, k * 0.12))));
       pool.scale.set(2 * reach, 2 * reach, 1); pool.rotation.x = -Math.PI / 2; pool.position.y = 0.02;
     }
     pool.raycast = () => {}; pool.userData = { kind: 'item', id: it.id, pool: true }; pool.renderOrder = 1;
@@ -768,25 +807,49 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     camera.position.set(seat.stand.x, eye, seat.stand.y); look(); dirty = true;
     seat = null; o.onSeat?.(null);
   }
-  /** a step that would pass through a wall stops at it — except through a door or an opening */
+  /** a step against a wall slides along it (owner 2026-12-13: "slide off walls"), round a door's jamb into the door
+   *  instead of sticking: one is a circle 25 cm across the middle, each wall the solid stretches between the openings
+   *  one may pass (doors and openings; a window too while in a jump — owner 2026-12-12: "jump out of windows" — one
+   *  that one can climb, its sill at most 1.2 m up and the opening at least 60 cm high and wide), and the point is
+   *  pushed out of every stretch it came too close to: the jambs' ends are round, so a step off the middle of a door
+   *  is led into it */
   function walkTo(from: Pt, to: Pt): Pt {
-    const p = P();
-    for (const w of p.walls) {
-      const f = frame(w);
-      const side = (q: Pt) => (q.x - w.a.x) * f.nx + (q.y - w.a.y) * f.ny;
-      const s0 = side(from); const s1 = side(to); const pad = w.t / 2 + 0.25;
-      if (Math.abs(s1) >= pad) continue;
-      const at = (to.x - w.a.x) * f.ux + (to.y - w.a.y) * f.uy;
-      if (at < -0.2 || at > f.l + 0.2) continue;
-      // doors and openings let one through; a window too while in a jump (owner 2026-12-12: "jump out of windows") —
-      // one that one can climb, its sill at most 1.2 m up and the opening at least 60 cm high and wide
-      const inAir = walker !== 'wheelchair' && (rise !== 0 || camera.position.y > eye + 0.02);
-      const through = p.openings.some((op) => op.wall === w.id && Math.abs(at - op.at) < op.w / 2 - 0.2
-        && (op.kind !== 'window' ? op.h > 1.8 : inAir && (op.sill ?? 0.9) <= 1.2 && op.h >= 0.6 && op.w >= 0.6));
-      // closer to the wall (or across it) than allowed: stay; stepping away from it is always fine
-      if (!through && (Math.abs(s1) <= Math.abs(s0) || Math.sign(s0) !== Math.sign(s1))) return from;
+    const p = P(); const R = 0.25;
+    const inAir = walker !== 'wheelchair' && (rise !== 0 || camera.position.y > eye + 0.02);
+    const q = { ...to };
+    for (let round = 0; round < 3; round++) {
+      let moved = false;
+      for (const w of p.walls) {
+        const f = frame(w); const half = w.t / 2 + R;
+        const off = (q.x - w.a.x) * f.nx + (q.y - w.a.y) * f.ny;
+        if (Math.abs(off) >= half) continue;
+        const at = (q.x - w.a.x) * f.ux + (q.y - w.a.y) * f.uy;
+        if (at < -half || at > f.l + half) continue;
+        const gaps = p.openings.filter((op) => op.wall === w.id && (op.kind !== 'window' ? op.h > 1.8 : inAir && (op.sill ?? 0.9) <= 1.2 && op.h >= 0.6 && op.w >= 0.6))
+          .map((op) => [op.at - op.w / 2, op.at + op.w / 2] as const).sort((a, b) => a[0] - b[0]);
+        // the solid stretches: the wall less its gaps
+        const solid: [number, number][] = []; let u = 0;
+        for (const [g0, g1] of gaps) { if (g0 > u) solid.push([u, g0]); u = Math.max(u, g1); }
+        if (u < f.l) solid.push([u, f.l]);
+        for (const [u0, u1] of solid) {
+          const c = Math.min(u1, Math.max(u0, at));
+          const cx = w.a.x + f.ux * c; const cy = w.a.y + f.uy * c;
+          let dx = q.x - cx; let dy = q.y - cy; let d = Math.hypot(dx, dy);
+          if (d >= half) continue;
+          if (d < 1e-6) {
+            // right on the wall's line: back out to the side one came from
+            const s0 = (from.x - w.a.x) * f.nx + (from.y - w.a.y) * f.ny || 1;
+            dx = f.nx * Math.sign(s0); dy = f.ny * Math.sign(s0); d = 1;
+          } else if (c > u0 && c < u1 && Math.sign((from.x - w.a.x) * f.nx + (from.y - w.a.y) * f.ny) !== Math.sign(off)) {
+            // the step crossed the wall's middle (a thin wall): back to the side one came from
+            dx = -dx; dy = -dy;
+          }
+          q.x = cx + (dx / d) * half; q.y = cy + (dy / d) * half; moved = true;
+        }
+      }
+      if (!moved) break;
     }
-    return to;
+    return q;
   }
   let last = performance.now();
   /** following the route: the points, where it is, a pause to look around at the rooms */
@@ -811,7 +874,14 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   // ---- visitors strolling (owner 2026-12-12: "placed visitors should move around a bit and look at placed entries") --
   // only in the 3D view, the plan keeps where they were placed: from there each walks to a spot in front of a work, a
   // plinth or a vitrine it can reach (through doors, round objects), looks at it a while, and goes on
-  interface Stroller { x: number; y: number; a: number; px: number; py: number; look: number; to: { x: number; y: number; face: Pt; key: string } | null; key: string }
+  interface Stroller {
+    x: number; y: number; a: number; px: number; py: number; look: number; key: string;
+    to: { x: number; y: number; face: Pt; key: string; seat?: { x: number; y: number; a: number; h: number } } | null;
+    /** sitting on a bench (owner 2026-12-13): how high, where to stand up to */
+    sit?: { h: number; stand: Pt } | null;
+    /** works looked at since the last rest */
+    seen?: number;
+  }
   const strollers = new Map<string, Stroller>();
   let strolling = true;
   const SPEED: Record<Who, number> = { adult: 0.75, child: 0.95, wheelchair: 0.65 };
@@ -830,10 +900,50 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   function placeStroller(id: string, st: Stroller) {
     const g = objects.get(id); if (!g) return;
     g.position.x = st.x; g.position.z = st.y; g.rotation.y = -st.a;
+    figurePose(g, st.sit ? st.sit.h : null);
+  }
+  /** a figure standing, or sitting on a seat `seat` m high: the upper body lowered onto it, the seated legs shown */
+  function figurePose(g: THREE.Object3D, seat: number | null) {
+    const upper = g.getObjectByName('upper'); const legs = g.getObjectByName('legs'); const sit = g.getObjectByName('sitlegs');
+    if (!upper || !legs || !sit) return;
+    const leg = legOf.get(upper); if (leg === undefined) return;
+    legs.visible = seat === null; sit.visible = seat !== null;
+    upper.position.y = seat === null ? 0 : seat + 0.04 - leg;
+    if (seat !== null) {
+      sit.position.y = seat + 0.04;
+      sit.traverse((x) => { if (x.name === 'shin') { x.scale.y = seat + 0.04; x.position.y = -(seat + 0.04) / 2; } });
+    }
+  }
+  /** the places on the benches (one every 60 cm, on both sides): where one sits, where one stands to sit down, facing out */
+  function benchSeats(p: Plan): { key: string; seat: Pt; stand: Pt; a: number; h: number }[] {
+    const out: { key: string; seat: Pt; stand: Pt; a: number; h: number }[] = [];
+    for (const b of p.items) {
+      if (b.kind !== 'bench' || isWallItem(b)) continue;
+      const r = ((b.rot ?? 0) * Math.PI) / 180; const ux = Math.cos(r); const uy = Math.sin(r); const nx = -uy; const ny = ux;
+      const n = Math.max(1, Math.floor(b.w / 0.6));
+      for (let k = 0; k < n; k++) for (const side of [1, -1]) {
+        const u = -b.w / 2 + ((k + 0.5) * b.w) / n;
+        const seat = { x: b.x + ux * u - nx * side * 0.05, y: b.y + uy * u - ny * side * 0.05 };
+        const stand = { x: b.x + ux * u + nx * side * (b.d / 2 + 0.35), y: b.y + uy * u + ny * side * (b.d / 2 + 0.35) };
+        out.push({ key: `bench:${b.id}:${String(k)}:${String(side)}`, seat, stand, a: faceAngle(seat, stand), h: b.h });
+      }
+    }
+    return out;
   }
   function nextSpot(id: string, st: Stroller) {
-    const p = P(); const taken = new Set([...strollers.values()].map((x) => x.key));
+    const p = P(); const taken = new Set([...strollers.values()].flatMap((x) => [x.key, x.to?.key ?? '']));
     const here = { x: st.x, y: st.y };
+    // now and then a rest on a bench (owner 2026-12-13) — more likely the more one has looked at; not in a wheelchair
+    const it = p.items.find((x) => x.id === id);
+    const rest = () => {
+      if (!it || isWallItem(it) || whoOf(it) === 'wheelchair') return false;
+      const seats = benchSeats(p).filter((b) => !taken.has(b.key) && walkable(p, here, b.stand) && Math.hypot(b.stand.x - st.x, b.stand.y - st.y) < 25);
+      if (!seats.length) return false;
+      const b = seats.sort((x, y) => Math.hypot(x.stand.x - st.x, x.stand.y - st.y) - Math.hypot(y.stand.x - st.x, y.stand.y - st.y))[Math.floor(Math.random() * Math.min(3, seats.length))];
+      st.to = { x: b.stand.x, y: b.stand.y, face: b.seat, key: b.key, seat: { x: b.seat.x, y: b.seat.y, a: b.a, h: b.h } };
+      return true;
+    };
+    if (Math.random() < Math.min(0.6, 0.08 * (st.seen ?? 0)) && rest()) return;
     const options = strollSpots(p).map((q) => ({ q, key: `${q.id}:${q.x.toFixed(1)},${q.y.toFixed(1)}`, d: Math.hypot(q.x - st.x, q.y - st.y) }))
       .filter((o) => !taken.has(o.key) && o.key.split(':')[0] !== st.key.split(':')[0] && o.d > 0.3 && o.d < 25 && walkable(p, here, o.q));
     if (options.length) {
@@ -851,8 +961,9 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         st.to = { x: q.x, y: q.y, face: { x: q.x + Math.cos(a), y: q.y + Math.sin(a) }, key: '' }; return;
       }
     }
+    // nothing to look at, nowhere to step: a seat if there is one, else a while longer here
+    if (rest()) return;
     st.look = 3 + Math.random() * 4;
-    void id;
   }
   function strollStep(dt: number) {
     const p = P();
@@ -862,7 +973,11 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       const who = whoOf(it);
       if (!st.to) {
         st.look -= dt;
-        if (st.look <= 0) nextSpot(id, st);
+        if (st.look <= 0) {
+          // rested enough: up from the bench first
+          if (st.sit) { st.x = st.sit.stand.x; st.y = st.sit.stand.y; st.sit = null; st.seen = 0; placeStroller(id, st); dirty = true; host.dataset.sitting = String([...strollers.values()].filter((x) => x.sit).length); }
+          nextSpot(id, st);
+        }
         continue;
       }
       const dx = st.to.x - st.x; const dy = st.to.y - st.y; const d = Math.hypot(dx, dy);
@@ -872,10 +987,16 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       if (d > 0.05) {
         const step = Math.min(d, SPEED[who] * dt * (Math.abs(turn) > 2.5 * dt ? 0.4 : 1));
         st.x += (dx / d) * step; st.y += (dy / d) * step;
+      } else if (st.to.seat) {
+        // at the bench: sit down and stay a good while longer than in front of a work
+        const sv = st.to.seat;
+        st.sit = { h: sv.h, stand: { x: st.x, y: st.y } }; st.x = sv.x; st.y = sv.y; st.a = sv.a;
+        st.key = st.to.key; st.to = null; st.look = 15 + Math.random() * 20;
+        host.dataset.sitting = String([...strollers.values()].filter((x) => x.sit).length);   // for the tests
       } else {
         // arrived: turn to the work and look at it a while (children for a shorter time)
         const off = Math.atan2(Math.sin(faceAngle(st, st.to.face) - st.a), Math.cos(faceAngle(st, st.to.face) - st.a));
-        if (Math.abs(off) < 0.05) { st.key = st.to.key; st.to = null; st.look = who === 'child' ? 2 + Math.random() * 4 : 4 + Math.random() * 8; }
+        if (Math.abs(off) < 0.05) { st.key = st.to.key; st.to = null; st.seen = (st.seen ?? 0) + 1; st.look = who === 'child' ? 2 + Math.random() * 4 : 4 + Math.random() * 8; }
       }
       placeStroller(id, st); dirty = true;
     }
@@ -942,7 +1063,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     yaw += dy * Math.min(1, dt * 4);
     const step = Math.min(d, 1.6 * dt);
     const to = walkTo(from, { x: from.x + (dx / d) * step, y: from.y + (dz / d) * step });
-    if (to === from) { autoWalk = null; return; }
+    if (Math.hypot(to.x - from.x, to.y - from.y) < step * 0.25) { autoWalk = null; return; }   // held up by a wall (sliding along it barely gets on): stop
     camera.position.x = to.x; camera.position.z = to.y; look(); dirty = true;
     host.dataset.at = `${to.x.toFixed(2)},${to.y.toFixed(2)}`;
   }
@@ -980,14 +1101,14 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     const W = 160; const H = 120; const pad = 8;
     // the walls and anything standing outside them (a statue in the garden)
     const b = { ...bounds(p) };
-    for (const it of p.items) if (!isWallItem(it) && it.kind !== 'visitor') { const r = Math.max(it.w, it.d) / 2; b.x0 = Math.min(b.x0, it.x - r); b.x1 = Math.max(b.x1, it.x + r); b.y0 = Math.min(b.y0, it.y - r); b.y1 = Math.max(b.y1, it.y + r); }
+    for (const it of p.items) if (!isWallItem(it) && it.kind !== 'visitor' && !onCeiling(it)) { const r = Math.max(it.w, it.d) / 2; b.x0 = Math.min(b.x0, it.x - r); b.x1 = Math.max(b.x1, it.x + r); b.y0 = Math.min(b.y0, it.y - r); b.y1 = Math.max(b.y1, it.y + r); }
     const s = Math.min((W - 2 * pad) / Math.max(1, b.x1 - b.x0), (H - 2 * pad) / Math.max(1, b.y1 - b.y0));
     const ox = (W - (b.x1 - b.x0) * s) / 2 - b.x0 * s; const oy = (H - (b.y1 - b.y0) * s) / 2 - b.y0 * s;
     const X = (x: number) => (ox + x * s).toFixed(1); const Y = (y: number) => (oy + y * s).toFixed(1);
     if (miniPlan !== planVer) {
       // the plan: what stands on the floor, the walls, the works on them
       miniPlan = planVer; const out: string[] = [];
-      for (const it of p.items) if (!isWallItem(it) && it.kind !== 'visitor' && it.kind !== 'skylight') out.push(`<rect class="mini-obj" x="${X(it.x - it.w / 2)}" y="${Y(it.y - it.d / 2)}" width="${(it.w * s).toFixed(1)}" height="${(it.d * s).toFixed(1)}"/>`);
+      for (const it of p.items) if (!isWallItem(it) && it.kind !== 'visitor' && !onCeiling(it)) out.push(`<rect class="mini-obj" x="${X(it.x - it.w / 2)}" y="${Y(it.y - it.d / 2)}" width="${(it.w * s).toFixed(1)}" height="${(it.d * s).toFixed(1)}"/>`);
       for (const w of p.walls) out.push(`<line class="mini-wall" x1="${X(w.a.x)}" y1="${Y(w.a.y)}" x2="${X(w.b.x)}" y2="${Y(w.b.y)}" stroke-width="${Math.max(1, w.t * s).toFixed(1)}"/>`);
       for (const it of p.items) if (it.kind === 'work') { const w = p.walls.find((x) => x.id === it.wall); if (w) { const q = along(w, it.at, it.side, w.t / 2 + 0.15); out.push(`<circle class="mini-work" cx="${X(q.x)}" cy="${Y(q.y)}" r="1.8"/>`); } }
       out.push('<g class="mini-me"><path/><circle r="3.5"/></g>');
@@ -1101,7 +1222,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         const w = P().walls.find((x) => x.id === it.wall)!; const f = frame(w);
         const face = along(w, 0, it.side, w.t / 2);
         down.plane = new THREE.Plane().setFromNormalAndCoplanarPoint(new THREE.Vector3(f.nx * it.side, 0, f.ny * it.side), new THREE.Vector3(face.x, 0, face.y));
-      } else down.plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0);
+      } else down.plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), onCeiling(it) ? -floorY(P(), it as FloorItem) : 0);   // lights and skylights: along the ceiling
       controls.enabled = false;
       capture(renderer.domElement, e.pointerId);
     }
@@ -1121,6 +1242,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     host.dataset.guides = `${at !== null ? 'at' : ''}${y !== null ? 'y' : ''}`;
     dirty = true;
   }
+  let moved = false;   // a dragged work went onto another wall: rebuilt once there
   const onMove = (e: PointerEvent) => {
     if (!down) return;
     if (!down.moved && Math.hypot(e.clientX - down.x, e.clientY - down.y) < 4) return;
@@ -1133,12 +1255,25 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       if (!ray.ray.intersectPlane(down.plane, pt)) return;
       const it = P().items.find((x) => x.id === down!.id)!;
       if (isWallItem(it)) {
+        // onto another wall (or the other side of this one) when the pointer is over it (owner 2026-12-13: "only on the
+        // same wall") — the first wall face under the pointer, the work itself and the others left out
+        const over = ray.intersectObjects(world.children, true).find((h) => h.object.userData?.kind === 'wall' && shown(h.object));
+        const to = over ? hitOf(over) : null;
+        if (to?.kind === 'wall' && (to.wall !== it.wall || to.side !== it.side)) {
+          const nw = P().walls.find((x) => x.id === to.wall)!;
+          if (len(nw) >= outerOf(it).w + 0.1) {
+            it.wall = nw.id; it.side = to.side; pt.copy(over!.point);
+            const f2 = frame(nw); const face = along(nw, 0, it.side, nw.t / 2);
+            down.plane = new THREE.Plane().setFromNormalAndCoplanarPoint(new THREE.Vector3(f2.nx * it.side, 0, f2.ny * it.side), new THREE.Vector3(face.x, 0, face.y));
+            moved = true;
+          }
+        }
         const w = P().walls.find((x) => x.id === it.wall)!; const f = frame(w);
         // snapped to the neighbours' height, 1.55 m, the wall's middle, equal gaps (plan.ts wallSnap) — with guides
         const sn = wallSnap(P(), it, (pt.x - w.a.x) * f.ux + (pt.z - w.a.y) * f.uy, pt.y);
         it.at = Math.min(Math.max(sn.guideAt ?? snap(sn.at, 0.01), it.w / 2), len(w) - it.w / 2);
         it.y = Math.min(Math.max(sn.guideY ?? snap(sn.y, 0.01), it.h / 2), wallHeight(P(), w) - it.h / 2);
-        placeOnWall(objects.get(it.id)!, w, it);
+        if (moved) { moved = false; rebuild(); } else placeOnWall(objects.get(it.id)!, w, it);
         showGuides(w, it.side, sn.guideAt !== null && it.at === sn.guideAt ? it.at : null, sn.guideY !== null && it.y === sn.guideY ? it.y : null);
       } else { it.x = snap(pt.x, 0.02); it.y = snap(pt.z, 0.02); const o3 = objects.get(it.id)!; o3.position.x = it.x; o3.position.z = it.y; }
       o.onChange(false); dirty = true;

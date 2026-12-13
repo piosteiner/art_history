@@ -966,3 +966,69 @@ test('the panel: Esc and "← Back" leave a selection, texts only taller, wider 
   const pl = last(saves)!.items.find((i) => i.kind === 'plinth') as unknown as { x: number; y: number };
   expect(pl.x < 0 || pl.x > 4 || pl.y < 0 || pl.y > 3).toBe(true);
 });
+
+test('ceiling lights; a work dragged onto another wall in 3D; walking slides along a wall and round a door\'s jamb; visitors rest on a bench', async ({ page }) => {
+  test.setTimeout(120000);
+  // the visitors' choices made certain: always the first option, a rest as soon as one work was seen
+  await page.addInitScript(() => { Math.random = () => 0.01; });
+  const W = (id: string, ax: number, ay: number, bx: number, by: number) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2 });
+  const seed = { v: 1, wallColor: '#b3a48c', wallHeight: 3.5, rooms: [{ id: 'r', name: 'Room', x: 2.5, y: 2 }],
+    openings: [{ id: 'door', wall: 'n', kind: 'door', at: 4.1, w: 1, h: 2.1 }],
+    walls: [W('n', 0, 0, 5, 0), W('e', 5, 0, 5, 4), W('s', 5, 4, 0, 4), W('w', 0, 4, 0, 0)],
+    items: [{ id: 'wk', kind: 'work', wall: 'n', side: 1, at: 2, y: 1.55, w: 0.6, h: 0.8, spot: true, frame: { style: 'black', w: 0.04 }, entry: { ref: 'artwork/x', title: 'X', image: null } },
+      { id: 'b1', kind: 'bench', x: 2.5, y: 2.8, w: 1.8, d: 0.5, h: 0.45 },
+      { id: 'v1', kind: 'visitor', x: 1, y: 1.3, w: 0.48, d: 0.3, h: 1.7 },
+      { id: 'L1', kind: 'light', x: 1.5, y: 1.5, w: 0.4, d: 0.4, h: 0.8, power: 0.5 }] };
+  const { saves } = await account(page, seed);
+  await page.goto('/exhibitions/1');
+  const panel = page.locator('.xp-panel');
+  // a ceiling light: its own panel under Rooms; the room's lamp of its own replaced by it
+  await page.locator('.xp-plan-svg [data-item="L1"]').click({ force: true });
+  await expect(panel.locator('h3').first()).toHaveText('Ceiling light');
+  await expect(page.locator('.xp-ptab[aria-selected="true"]')).toHaveText('Rooms');
+  await expect(panel).toContainText('lux straight below it');
+  await page.keyboard.press('Escape');
+  const lm = await page.evaluate(async (pl) => {
+    const path = '/src/views/exhibitions/plan.ts';
+    const m = await import(/* @vite-ignore */ path) as { lamps: (p: unknown) => { id?: string }[]; checks: (p: unknown) => { text: string }[] };
+    const many = { ...pl, items: Array.from({ length: 17 }, (_, k) => ({ id: `l${String(k)}`, kind: 'light', x: 0.5 + (k % 4), y: 0.5 + Math.floor(k / 4) * 0.7, w: 0.4, d: 0.4, h: 0.05 })) };
+    return { one: m.lamps(pl).map((l) => l.id ?? 'room'), many: m.lamps(many).length, dark: m.checks(many).filter((x) => x.text.includes('not lit')).length };
+  }, seed);
+  expect(lm).toEqual({ one: ['L1'], many: 16, dark: 1 });
+  // one more with the tool's key: L, a click on the plan
+  await page.locator('.xp-plan-svg').click({ position: { x: 5, y: 5 } });
+  await page.keyboard.press('l');
+  await page.locator('.xp-plan-svg [data-room]').first().click({ force: true });
+  await expect.poll(() => (last(saves)?.items ?? []).filter((i) => i.kind === 'light').length).toBe(2);
+  // 3D, looking around: the work dragged from its wall onto the right-hand one
+  await page.keyboard.press('Escape');
+  await page.getByRole('tab', { name: '3D' }).click();
+  const host = page.locator('.xp-3d-host'); const canvas = host.locator('canvas');
+  await expect(canvas).toBeVisible({ timeout: 20000 });
+  await page.waitForTimeout(1500);
+  const cb = (await canvas.boundingBox())!;
+  // the visitor: looks at the work, then sits down on the bench
+  await expect(host).toHaveAttribute('data-sitting', '1', { timeout: 60000 });   // slow in a headless browser
+  // (the default view of this room: the work on the back wall in the middle, the right-hand wall's face beside the door)
+  await page.mouse.click(cb.x + 402, cb.y + 185);
+  await expect(panel.locator('h3').first()).toHaveText('Work');
+  await page.mouse.move(cb.x + 402, cb.y + 185);
+  await page.mouse.down();
+  await page.mouse.move(cb.x + 520, cb.y + 195, { steps: 6 });
+  await page.mouse.move(cb.x + 627, cb.y + 202, { steps: 6 });
+  await page.mouse.up();
+  await expect.poll(() => (last(saves)!.items.find((i) => i.id === 'wk') as unknown as { wall: string }).wall).toBe('e');
+  // walking: into the back wall, then along it to the right — sliding, not stuck — and out through the door although
+  // one meets it off its middle (its jamb leads one in)
+  await page.getByRole('button', { name: 'Walk', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Walk', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  const at = async () => ((await host.getAttribute('data-at')) ?? '0,0').split(',').map(Number);
+  await page.keyboard.down('w');
+  await expect.poll(async () => (await at())[1], { timeout: 20000 }).toBeLessThan(0.5);
+  const x0 = (await at())[0];
+  expect(x0).toBeLessThan(3.4);
+  await page.keyboard.down('d');
+  await expect.poll(async () => (await at())[1], { timeout: 20000 }).toBeLessThan(-0.4);
+  await page.keyboard.up('d'); await page.keyboard.up('w');
+  expect((await at())[0]).toBeGreaterThan(3.5);
+});

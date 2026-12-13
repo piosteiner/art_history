@@ -100,6 +100,7 @@ test('the planner\'s further fields (271): frames, light, visitors, benches, sky
     { ...work('a'), frame: { style: 'gold', w: 0.06, mat: 0.08, matColor: '#f7f4ec' }, sens: 'high', lux: 50, entry: { ...entry(), meta: { artist: 'Hodler', lender: 'Kunstmuseum Bern' }, size: { w: 0.9, h: 0.7, d: 0.03 }, sens: 'high' } },
     { id: 'b1', kind: 'bench', x: 4, y: 4, rot: 90, w: 1.8, d: 0.5, h: 0.45 },
     { id: 'k1', kind: 'skylight', x: 4, y: 3, w: 2, d: 2, h: 0.3 },
+    { id: 'l1', kind: 'light', x: 2, y: 2, w: 0.4, d: 0.4, h: 0.8, power: 1.5 },   // a ceiling light (2026-12-13)
     { id: 'p1', kind: 'visitor', x: 3, y: 2, rot: 180, w: 0.48, d: 0.3, h: 1.72, color: '#3c4a63' },
     { id: 'p2', kind: 'visitor', x: 2, y: 4, w: 0.7, d: 1.2, h: 1.3, who: 'wheelchair' },
     { id: 'r1', kind: 'barrier', x: 5, y: 1, w: 2, d: 0.3, h: 0.9 },
@@ -113,6 +114,7 @@ test('the planner\'s further fields (271): frames, light, visitors, benches, sky
   expect(read.outside).toBe('city');
   expect([read.passage, read.narrow, read.wallColor]).toEqual([2.4, 3, '#d9cbb3']);
   expect(read.items.find((i) => i.id === 'p2').who).toBe('wheelchair');
+  expect(read.items.find((i) => i.id === 'l1').power).toBe(1.5);
   for (const bad of [
     plan([{ ...work('a'), frame: { style: 'plastic', w: 0.05 } }]),
     plan([{ ...work('a'), sens: 'extreme' }]),
@@ -124,6 +126,7 @@ test('the planner\'s further fields (271): frames, light, visitors, benches, sky
     plan([], { wallColor: 'red; x' }),
     plan([{ id: 'v1', kind: 'visitor', x: 1, y: 1, w: 0.7, d: 1.2, h: 1.3, who: 'robot' }]),
     plan([], { route: 'r1' }),
+    plan([{ id: 'l2', kind: 'light', x: 1, y: 1, w: 0.4, d: 0.4, h: 0.05, power: 50 }]),
     plan([], { rooms: [{ id: 'r1', name: 'Room', x: 1, y: 1, h: 900 }] }),
   ]) await call(userA, 'post', `/${x.id}`, { plan: bad, version: '2' }, 422);
   await call(userA, 'post', `/${x.id}/delete`, {}, 204);

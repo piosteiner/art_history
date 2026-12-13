@@ -4,6 +4,11 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-13
 
+### Exhibition planner: ceiling lights, works dragged to another wall, sliding along walls, visitors resting on benches
+- **What:** ceiling lights as items (kind `light`: size, how far it hangs, `power` = × a room's own lamp; flush disc or pendant in 3D, a lighting-plan symbol in the plan and the print-out) — `lamps()` lights a room with its own lights instead of its automatic lamp, so the lux figures, the bounce light and the checks follow; at most 16 lamps (a check names the dark ones). `readPlan()` accepts `light` and `power` 0.1–5. In 3D a work dragged over another wall (or the other side) moves onto it. Walking slides along walls and round a door's jamb into the door instead of stopping (`walkTo()`: one is a 25 cm circle pushed out of each wall's solid stretches). Visitors now and then sit on a free bench place for 15–35 s (a seated pose), more likely the more they have looked at. The spotlight's pool centred on the work and dimmed (it glared white above it). Window sills 3 mm above the opening's foot — they flickered.
+- **Why:** owner — six points from walking through a plan.
+- **Revert:** `git revert` the commit and `backend/deploy.sh` (plans with lights would then be refused on save).
+
 ### Exhibition planner: leaving a selection, a wider panel, cut texts warned, statues outside, a set's entries in a lightbox
 - **What:** Esc and a "← Back" link at the panel's top leave a selection and return to the tab open before; the text box of room texts and labels only grows taller (no longer wider than the panel); the panel's width dragged at its left edge (kept in the browser, double click resets); a finding when a text panel's or a label's text doesn't fit and is cut off (`textLayout()`/`textCut()` in `plan.ts`, shared with the 3D drawing); the ground outside the building is a floor to place plinths on in 3D (the small plan shows what stands outside); a set's or board's entries chosen from a lightbox with a filter instead of a list scrolling inside the panel (drag one straight onto a wall). Site only.
 - **Why:** owner — selecting was hard to leave, the text box could be dragged out of reach, cut texts went unnoticed, statues belong in gardens too, and the inner scrolling list was hard to use.

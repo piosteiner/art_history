@@ -6,9 +6,9 @@ import {
   type FloorItem, type Item, type Opening, type Plan, type Pt, type Wall,
 } from './plan';
 
-export type Tool = 'select' | 'measure' | 'calibrate' | 'underlay' | 'erase' | 'wall' | 'room' | 'free' | 'door' | 'window' | 'opening' | 'name' | 'plinth' | 'vitrine' | 'bench' | 'barrier' | 'skylight' | 'visitor';
+export type Tool = 'select' | 'measure' | 'calibrate' | 'underlay' | 'erase' | 'wall' | 'room' | 'free' | 'door' | 'window' | 'opening' | 'name' | 'plinth' | 'vitrine' | 'bench' | 'barrier' | 'skylight' | 'light' | 'visitor';
 /** what the floor tools put down */
-export const FLOOR_TOOLS = ['plinth', 'vitrine', 'bench', 'barrier', 'skylight', 'visitor'] as const;
+export const FLOOR_TOOLS = ['plinth', 'vitrine', 'bench', 'barrier', 'skylight', 'light', 'visitor'] as const;
 /** pointer capture, quietly skipped when the browser has no such pointer (an event made by a script) */
 function capture(el: Element, id: number) { try { el.setPointerCapture(id); } catch { /* not a live pointer */ } }
 export function newFloorItem(kind: typeof FLOOR_TOOLS[number], x: number, y: number): FloorItem {
@@ -19,6 +19,7 @@ export function newFloorItem(kind: typeof FLOOR_TOOLS[number], x: number, y: num
     case 'bench': return { ...base, kind, w: 1.8, d: 0.5, h: 0.45 };
     case 'barrier': return { ...base, kind, w: 2, d: 0.3, h: 0.9 };
     case 'skylight': return { ...base, kind, w: 2, d: 2, h: 0.3 };
+    case 'light': return { ...base, kind, w: 0.4, d: 0.4, h: 0.05, power: 0.5 };   // h: how far it hangs below the ceiling
     default: return { ...base, kind: 'visitor', w: 0.48, d: 0.3, h: snap(1.6 + Math.random() * 0.25, 0.01), rot: 0, color: VISITOR_COLORS[Math.floor(Math.random() * VISITOR_COLORS.length)] };
   }
 }
@@ -252,6 +253,11 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
     }
     const rot = it.rot ?? 0;
     const tip = `<title>${esc(it.entry?.title ?? it.title ?? it.kind)}</title>`;
+    if (it.kind === 'light') {
+      // a ceiling light: a circle with a cross, as on a lighting plan
+      const r = Math.max(5, (it.w / 2) * scale); const cx = X(it.x); const cy = Y(it.y); const k = r * 0.7071;
+      return `<g class="xp-floor xp-floor-light${s}" data-item="${it.id}"><circle cx="${cx}" cy="${cy}" r="${r}"/><line x1="${cx - k}" y1="${cy - k}" x2="${cx + k}" y2="${cy + k}"/><line x1="${cx - k}" y1="${cy + k}" x2="${cx + k}" y2="${cy - k}"/>${tip}</g>`;
+    }
     if (it.kind === 'visitor') {
       // a circle with a line where they look
       // a wheelchair user: the chair's footprint under the circle; a child smaller

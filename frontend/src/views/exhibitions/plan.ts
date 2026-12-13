@@ -38,14 +38,21 @@ export interface WallItem {
   draft?: boolean;
 }
 /** On the floor: a plinth (with a work on it), a vitrine (with entries inside), a bench, a barrier (a rope between
- *  posts, `w` long), a skylight in the ceiling (w × d) or a visitor (h tall) — centred at x, y, turned `rot` degrees. */
+ *  posts, `w` long), a skylight in the ceiling (w × d), a ceiling light (w across, hanging `h` below the ceiling, `power`
+ *  times a room's own lamp) or a visitor (h tall) — centred at x, y, turned `rot` degrees. */
 export interface FloorItem {
-  id: string; kind: 'plinth' | 'vitrine' | 'bench' | 'barrier' | 'skylight' | 'visitor'; x: number; y: number; rot?: number; w: number; d: number; h: number;
+  id: string; kind: 'plinth' | 'vitrine' | 'bench' | 'barrier' | 'skylight' | 'light' | 'visitor'; x: number; y: number; rot?: number; w: number; d: number; h: number;
   entry?: PlanEntry | null; work?: { w: number; h: number; d: number; guessed?: boolean } | null; entries?: PlanEntry[];
   title?: string; text?: string; spot?: boolean; color?: string; sens?: Sensitivity; lux?: number;
   /** a visitor: an adult (the default), a child or someone in a wheelchair */
   who?: Who;
+  /** a ceiling light: its brightness as a share of a room's own lamp (1 when absent) */
+  power?: number;
 }
+/** in the ceiling, not on the floor: skylights and lights — nothing to walk round or stand in */
+export const onCeiling = (it: Item) => it.kind === 'skylight' || it.kind === 'light';
+/** at most this many lamps light the rooms (each costs every surface in 3D): the rest are left dark and said so */
+export const MAX_LAMPS = 16;
 export type Item = WallItem | FloorItem;
 /** The light: overall brightness 0–3, warmth in kelvin, daylight through the windows 0–3 at an hour, spotlights 0–3. */
 export interface Light { ambient?: number; kelvin?: number; daylight?: number; hour?: number; spots?: number }
@@ -672,10 +679,15 @@ export function sunDir(hour: number): { x: number; y: number; up: number; el: nu
   return { x: -Math.sin(az) * Math.cos(elev), y: Math.cos(az) * Math.cos(elev), up: el > 0 ? Math.sin(elev) : -1, el };
 }
 /** the rooms' ceiling lamps (as the 3D view hangs them) */
-export function lamps(p: Plan): { x: number; y: number; z: number; i: number }[] {
+export function lamps(p: Plan): { x: number; y: number; z: number; i: number; id?: string }[] {
   const L = { ...LIGHT, ...p.light };
-  const at = p.rooms.length ? p.rooms.slice(0, 12) : p.walls.length ? [{ ...(() => { const b = bounds(p); return { x: (b.x0 + b.x1) / 2, y: (b.y0 + b.y1) / 2 }; })(), id: '', name: '' } as Room] : [];
-  return at.map((r) => { const h = roomHeight(p, p.rooms.includes(r) ? r : null); return { x: r.x, y: r.y, z: h - 0.3, i: LAMP * L.ambient * h }; });
+  // placed ceiling lights (owner 2026-12-13): a room with its own lights loses the lamp it would have had by itself
+  const placed = p.items.filter((x): x is FloorItem => x.kind === 'light');
+  const lit = new Set(placed.map((x) => roomAt(p, x)?.id ?? ''));
+  const at = p.rooms.length ? p.rooms.slice(0, 12) : p.walls.length && !placed.length ? [{ ...(() => { const b = bounds(p); return { x: (b.x0 + b.x1) / 2, y: (b.y0 + b.y1) / 2 }; })(), id: '', name: '' } as Room] : [];
+  const own = placed.map((x) => { const h = roomHeight(p, roomAt(p, x)); return { x: x.x, y: x.y, z: Math.max(0.5, h - x.h), i: LAMP * L.ambient * h * (x.power ?? 1), id: x.id }; });
+  const rooms = at.filter((r) => !lit.has(r.id)).map((r) => { const h = roomHeight(p, p.rooms.includes(r) ? r : null); return { x: r.x, y: r.y, z: h - 0.3, i: LAMP * L.ambient * h }; });
+  return [...own, ...rooms].slice(0, MAX_LAMPS);
 }
 /** a colour's share of light it sends back (linear luminance of an sRGB hex) */
 export function reflectance(hex: string): number {
@@ -845,7 +857,7 @@ export function sunHours(p: Plan, it: Item): string[] {
 // ---- checks ---------------------------------------------------------------------------------------------------
 /** a finding: about an item or a wall (`id`), and where on the plan when it is a stretch of floor (`area`) */
 export interface Issue { id: string; text: string; area?: Pt[]; also?: string }
-export const KIND_NAME: Record<Item['kind'], string> = { work: 'Work', text: 'Room text', label: 'Label', plinth: 'Plinth', vitrine: 'Vitrine', bench: 'Bench', barrier: 'Barrier', skylight: 'Skylight', visitor: 'Visitor' };
+export const KIND_NAME: Record<Item['kind'], string> = { work: 'Work', text: 'Room text', label: 'Label', plinth: 'Plinth', vitrine: 'Vitrine', bench: 'Bench', barrier: 'Barrier', skylight: 'Skylight', light: 'Ceiling light', visitor: 'Visitor' };
 const nameOf = (it: Item) => it.entry?.title ?? (it.kind === 'text' || it.kind === 'label' ? it.title : undefined) ?? KIND_NAME[it.kind];
 const cm = (m: number) => (m >= 1 ? `${(Math.round(m * 100) / 100).toFixed(2)} m` : `${Math.round(m * 100)} cm`);
 /** something visitors can't walk through, as a line: a wall (its centre line, `t` thick, both faces) or a side of a
@@ -1002,7 +1014,7 @@ export function checks(p: Plan): Issue[] {
       }
     }
   }
-  const floor = p.items.filter((x): x is FloorItem => !isWallItem(x) && x.kind !== 'skylight' && x.kind !== 'visitor');
+  const floor = p.items.filter((x): x is FloorItem => !isWallItem(x) && !onCeiling(x) && x.kind !== 'visitor');
   for (let i = 0; i < floor.length; i++) {
     const a = floor[i]; const A = corners(a);
     for (let j = i + 1; j < floor.length; j++) if (overlaps(A, corners(floor[j]))) say(floor[j], `stands in “${nameOf(a)}”`);
@@ -1043,6 +1055,9 @@ export function checks(p: Plan): Issue[] {
       if (hours.length) say(it, `direct sunlight ${hours.join(', ')} — far more than any work should get; move it or plan blinds`);
     }
   }
+  // ceiling lights past the most the 3D view lights: dark
+  const litLamps = new Set(lamps(p).map((l) => l.id));
+  for (const it of p.items) if (it.kind === 'light' && !litLamps.has(it.id)) say(it, `not lit — at most ${String(MAX_LAMPS)} lights light the rooms; take some out or make the others brighter`);
   // texts that don't fit their panel or label: the end is cut off
   for (const it of p.items) if (isWallItem(it) && textCut(it)) say(it, `its text doesn't fit — the end is cut off (make the ${it.kind === 'label' ? 'label' : 'panel'} larger or the text shorter)`);
   // room texts written from the records and not yet checked
@@ -1177,7 +1192,7 @@ export function strollSpots(p: Plan): Spot[] {
   }
   // not inside a wall or an object
   return out.filter((q) => !p.walls.some((w) => overlaps(corners({ ...q, w: 0.5, d: 0.5 }), wallOutline(w)))
-    && !p.items.some((x) => !isWallItem(x) && x.kind !== 'skylight' && x.kind !== 'visitor' && overlaps(corners({ ...q, w: 0.4, d: 0.4 }), corners(x as FloorItem))));
+    && !p.items.some((x) => !isWallItem(x) && !onCeiling(x) && x.kind !== 'visitor' && overlaps(corners({ ...q, w: 0.4, d: 0.4 }), corners(x as FloorItem))));
 }
 /** can the museum cat go straight from a to b: through doors, openings and windows it can leap into (sill up to 1.3 m),
  *  under benches and barriers, round plinths and vitrines */
@@ -1207,7 +1222,7 @@ export function walkable(p: Plan, a: Pt, b: Pt): boolean {
   if (!clear(p, a, b, true)) return false;
   const l = Math.hypot(b.x - a.x, b.y - a.y); if (l < 0.01) return true;
   const path = corners({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, w: l, d: 0.45, rot: (Math.atan2(b.y - a.y, b.x - a.x) * 180) / Math.PI });
-  return !p.items.some((x) => !isWallItem(x) && x.kind !== 'skylight' && x.kind !== 'visitor' && overlaps(path, corners(x as FloorItem)));
+  return !p.items.some((x) => !isWallItem(x) && !onCeiling(x) && x.kind !== 'visitor' && overlaps(path, corners(x as FloorItem)));
 }
 /** n visitors in front of the plan's works (or in the rooms when there are none), never in each other */
 export function scatterVisitors(p: Plan, n: number): FloorItem[] {
@@ -1227,7 +1242,7 @@ export function scatterVisitors(p: Plan, n: number): FloorItem[] {
       v = { id: uid(), kind: 'visitor', x: snap(r.x + (Math.random() - 0.5) * 4, 0.01), y: snap(r.y + (Math.random() - 0.5) * 3, 0.01), rot: turnOf(Math.random() * 360), w: WHO[who].w, d: WHO[who].d, h: snap(h, 0.01), color, ...(who !== 'adult' ? { who } : {}) };
     }
     if (!v) break;
-    const blocked = [...p.items, ...out].some((x) => !isWallItem(x) && x.kind !== 'skylight' && overlaps(corners({ ...v!, w: Math.max(0.6, v!.w + 0.12), d: Math.max(0.6, v!.d + 0.1) }), corners(x as FloorItem)))
+    const blocked = [...p.items, ...out].some((x) => !isWallItem(x) && !onCeiling(x) && overlaps(corners({ ...v!, w: Math.max(0.6, v!.w + 0.12), d: Math.max(0.6, v!.d + 0.1) }), corners(x as FloorItem)))
       || p.walls.some((w) => overlaps(corners({ ...v!, w: 0.5, d: 0.5 }), wallOutline(w)));
     if (!blocked) out.push(v);
   }

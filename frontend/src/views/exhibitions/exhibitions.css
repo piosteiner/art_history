@@ -154,6 +154,8 @@ rect.xp-floor.xp-sel-item { stroke-width: 3; }
 .xp-plan[data-tool="bench"] svg, .xp-plan[data-tool="barrier"] svg, .xp-plan[data-tool="skylight"] svg, .xp-plan[data-tool="visitor"] svg { cursor: crosshair; }
 rect.xp-floor-bench { fill: #d9c6ae; stroke: #8a6a4a; }
 rect.xp-floor-skylight { fill: #4f86c6; fill-opacity: .08; stroke: #4f86c6; stroke-dasharray: 5 3; }
+g.xp-floor-light { cursor: grab; } g.xp-floor-light circle { fill: #ffe9a8; fill-opacity: .55; stroke: #a07a1a; stroke-width: 1.5; } g.xp-floor-light line { stroke: #a07a1a; stroke-width: 1.2; }
+g.xp-floor-light.xp-sel-item circle { stroke: var(--accent); stroke-width: 3; }
 line.xp-floor-barrier { stroke: #7a1f1f; stroke-linecap: round; cursor: grab; }
 g.xp-floor-visitor { cursor: grab; } g.xp-floor-visitor circle { stroke: var(--surface); stroke-width: 1.5; opacity: .85; }
 g.xp-floor-visitor line { stroke: var(--text); stroke-width: 1.5; }

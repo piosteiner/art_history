@@ -42,7 +42,7 @@ const MAX_WALLS = 600;
 const MAX_ITEMS = 2000;
 const MAX_PLAN = 1500000;   // characters of JSON
 const WHO = new Set(['adult', 'child', 'wheelchair']);
-const ITEM_KINDS = new Set(['work', 'text', 'label', 'plinth', 'vitrine', 'bench', 'barrier', 'skylight', 'visitor']);
+const ITEM_KINDS = new Set(['work', 'text', 'label', 'plinth', 'vitrine', 'bench', 'barrier', 'skylight', 'light', 'visitor']);   // light: a ceiling light (2026-12-13)
 const FRAME_STYLES = new Set(['none', 'black', 'gold', 'wood', 'white', 'silver']);
 const SENS = new Set(['high', 'medium', 'low']);
 const OUTSIDE = new Set(['park', 'city', 'court', 'sky']);
@@ -120,7 +120,7 @@ function readPlan(raw) {
   for (const it of items) {
     if (!it || !id(it.id) || !ITEM_KINDS.has(it.kind) || !entryOk(it.entry) || !text(it.title, 300) || !text(it.text, 8000) || !color(it.color)
       || !flag(it.spot) || !flag(it.guessed) || !oneOf(SENS, it.sens) || (it.lux !== undefined && !num(it.lux, 0, 5000))
-      || !oneOf(WHO, it.who) || !flag(it.draft)) return bad;   // who: a visitor's kind (adult when absent); draft: a room text written from the records, not yet checked
+      || !oneOf(WHO, it.who) || !flag(it.draft) || (it.power !== undefined && !num(it.power, 0.1, 5))) return bad;   // power: a ceiling light's brightness (× a room's own lamp); who: a visitor's kind (adult when absent); draft: a room text written from the records, not yet checked
     if (['work', 'text', 'label'].includes(it.kind)) {
       if (!wallIds.has(it.wall) || ![1, -1].includes(it.side) || !num(it.at, -1000, 2000) || !num(it.y, -5, 30) || !num(it.w, 0.02, 50) || !num(it.h, 0.02, 30) || !frameOk(it.frame)) return bad;
     } else {

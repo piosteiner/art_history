@@ -84,6 +84,12 @@ function floorSvg(p: Plan, num: Map<string, number[]>): string {
     }
     const f = it as FloorItem;
     if (f.kind === 'visitor') continue;
+    if (f.kind === 'light') {
+      // a ceiling light as on a lighting plan: a circle with a cross
+      const r = f.w / 2; const k = r * 0.7071;
+      out.push(`<g class="light"><circle cx="${f.x}" cy="${f.y}" r="${r}"/><line x1="${f.x - k}" y1="${f.y - k}" x2="${f.x + k}" y2="${f.y + k}"/><line x1="${f.x - k}" y1="${f.y + k}" x2="${f.x + k}" y2="${f.y - k}"/></g>`);
+      continue;
+    }
     out.push(`<g transform="rotate(${f.rot ?? 0} ${f.x} ${f.y})"><rect class="floor-${f.kind}" x="${f.x - f.w / 2}" y="${f.y - f.d / 2}" width="${f.w}" height="${f.d}"/></g>`);
     const label = n || (f.kind === 'bench' ? 'bench' : f.kind === 'skylight' ? 'skylight' : f.kind === 'barrier' ? '' : '');
     if (label) out.push(`<text class="no" x="${f.x}" y="${f.y}">${label}</text>`);
@@ -178,7 +184,7 @@ svg text { font-family: Georgia, serif; text-anchor: middle; dominant-baseline: 
 circle.wallno { fill: #fff; stroke: #1d1d1f; stroke-width: 0.03; } text.wallno { font-size: 0.28px; }
 .item-work { stroke: #a33b2b; stroke-width: 0.12; } .item-text, .item-label { stroke: #4f6d8f; stroke-width: 0.08; }
 .no { font-size: 0.3px; fill: #a33b2b; font-weight: 600; }
-[class^=floor-] { fill: #f1eee8; stroke: #1d1d1f; stroke-width: 0.03; } .floor-skylight { fill: none; stroke-dasharray: 0.15 0.1; } .floor-barrier { fill: #7a1f1f; }
+[class^=floor-] { fill: #f1eee8; stroke: #1d1d1f; stroke-width: 0.03; } .floor-skylight { fill: none; stroke-dasharray: 0.15 0.1; } .light circle { fill: #fff6d8; stroke: #8a6d1f; stroke-width: 0.02; } .light line { stroke: #8a6d1f; stroke-width: 0.02; } .floor-barrier { fill: #7a1f1f; }
 .route { fill: none; stroke: #b0472b; stroke-width: 0.06; stroke-dasharray: 0.3 0.15; }
 .bar { stroke: #1d1d1f; stroke-width: 0.08; } .north { font-size: 0.45px; font-weight: 600; }
 .wallface { fill: #faf9f6; stroke: #1d1d1f; stroke-width: 0.02; } .floorline { stroke: #1d1d1f; stroke-width: 0.05; }

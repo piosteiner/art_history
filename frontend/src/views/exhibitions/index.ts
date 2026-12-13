@@ -26,7 +26,7 @@ import { FLOOR_TOOLS, mountPlanEditor, newFloorItem, type PlanEditor, type Selec
 import {
   besides, CENTRE_HEIGHT, CEILING_COLOR, checks, defaultFrame, EMPTY, eraseWall, hangAll, type ToHang, NARROW, PASSAGE, FLOOR_COLOR, FRAME_NAME, frameOf, GAP, isWallItem, labelText, layoutVitrine, len,
   LIGHT, LUX, luxOf, metaOf, outerOf, preset, routePath, routeRooms, scatterVisitors, SENS_NAME, sensOf, sensOfItem, sizeOf, snap, standsFree,
-  sunHours, turnOf, uid, exposure, lxh, inSunAt, OPEN, DAYS, roomTextDraft, sideRoom, bounds, ROOF, type DraftWork, PANEL_SIZE, panelText, panelsOf, WHO, whoOf, type Who, VISITOR_COLORS, WALL_COLOR, wallColour, wallHeight, worksOf,
+  sunHours, turnOf, uid, exposure, lxh, inSunAt, OPEN, DAYS, lamps, LAMP, LAMP_DECAY, LUX_K, MAX_LAMPS, roomAt, roomHeight, roomTextDraft, sideRoom, bounds, ROOF, type DraftWork, PANEL_SIZE, panelText, panelsOf, WHO, whoOf, type Who, VISITOR_COLORS, WALL_COLOR, wallColour, wallHeight, worksOf,
   type EntryMeta, type FrameStyle, type Issue, type Item, type Outside, type Plan, type PlanEntry, type Sensitivity, type WallItem,
 } from './plan';
 import type { Hit, Scene3D } from './scene';
@@ -42,7 +42,7 @@ const VIS_HELP: Record<ExhibitionMeta['visibility'], string> = {
 };
 /** wall colours museums use: whites, greys, the classic reds, greens and blues */
 const SWATCHES = ['#f4f2ee', '#ffffff', '#e4e0d8', '#c9c5bd', '#8c8a86', '#3d3d3f', '#7a2e2a', '#a33b2b', '#2f4a3a', '#5d7a64', '#23395b', '#4f6d8f', '#c9a96e', '#d8c3a5'];
-const KIND_LABEL: Record<Item['kind'], string> = { work: 'a work', text: 'a text', label: 'a label', plinth: 'a plinth', vitrine: 'a vitrine', bench: 'a bench', barrier: 'a barrier', skylight: 'a skylight', visitor: 'a visitor' };
+const KIND_LABEL: Record<Item['kind'], string> = { work: 'a work', text: 'a text', label: 'a label', plinth: 'a plinth', vitrine: 'a vitrine', bench: 'a bench', barrier: 'a barrier', skylight: 'a skylight', light: 'a ceiling light', visitor: 'a visitor' };
 const shareUrl = (code: string) => `${location.origin}/exhibitions/s/${code}`;
 /** a touch screen: the 3D view's hints speak of the stick and taps */
 const TOUCH = typeof window !== 'undefined' && !!window.matchMedia?.('(pointer: coarse)').matches;
@@ -154,6 +154,7 @@ const TOOLS: { t: Tool; label: string; key: string; hint: string }[] = [
   { t: 'bench', label: 'Bench', key: 'b', hint: 'Click on the floor.' },
   { t: 'barrier', label: 'Barrier', key: 'x', hint: 'Posts with a rope: click on the floor, then set its length and turn it.' },
   { t: 'skylight', label: 'Skylight', key: 'k', hint: 'An opening in the ceiling: click where it goes; daylight falls in through it.' },
+  { t: 'light', label: 'Ceiling light', key: 'l', hint: 'A light in the ceiling: click where it goes. A room with its own lights loses the lamp it had by itself.' },
   { t: 'visitor', label: 'Visitor', key: 'u', hint: 'A scale figure: click on the floor (again for more; Esc ends).' },
 ];
 
@@ -227,6 +228,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
           <button type="button" class="xp-add" data-add="bench">+ Bench</button>
           <button type="button" class="xp-add" data-add="barrier">+ Barrier</button>
           <button type="button" class="xp-add" data-add="skylight">+ Skylight</button>
+          <button type="button" class="xp-add" data-add="light">+ Ceiling light</button>
           <button type="button" class="xp-add" data-add="visitor">+ Visitor</button>
           <button type="button" class="xp-add" data-add="crowd">Add visitors…</button>
           <button type="button" class="xp-erase3d" aria-pressed="false">Erase</button>
@@ -590,7 +592,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     }
     if ((FLOOR_TOOLS as readonly string[]).includes(k)) {
       const kind = k as typeof FLOOR_TOOLS[number];
-      arm('floor', kind === 'skylight' ? 'Click the floor under where the skylight goes' : `Click the floor for the ${kind}`, (hit) => (hit.kind === 'floor' ? newFloorItem(kind, hit.x, hit.y) : null));
+      arm('floor', kind === 'skylight' || kind === 'light' ? `Click the floor under where the ${kind === 'light' ? 'ceiling light' : 'skylight'} goes` : `Click the floor for the ${kind}`, (hit) => (hit.kind === 'floor' ? newFloorItem(kind, hit.x, hit.y) : null));
     }
   }));
   /** a panel about an entry that is no artwork (a person, an institution, an event …): onto the wall clicked */
@@ -978,7 +980,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     }
     // the tabs: always there; with something selected the tab it belongs to is marked, and a click on a tab leaves it
     const tabs: [PanelTab, string][] = [['rooms', 'Rooms'], ...(!ro && opts.id ? [['image', 'Plan image'] as [PanelTab, string]] : []), ['works', 'Works'], ['visitors', 'Visitors & route'], ['checks', `Checks${issues.length ? ` (${issues.length})` : ''}`]];
-    const shownTab: PanelTab = item ? (item.kind === 'visitor' || item.kind === 'bench' || item.kind === 'barrier' ? 'visitors' : item.kind === 'skylight' ? 'rooms' : 'works') : sel ? 'rooms' : tab;
+    const shownTab: PanelTab = item ? (item.kind === 'visitor' || item.kind === 'bench' || item.kind === 'barrier' ? 'visitors' : item.kind === 'skylight' || item.kind === 'light' ? 'rooms' : 'works') : sel ? 'rooms' : tab;
     tab = shownTab;   // a click beside it then opens the tab the selection belonged to
     render(ptabs, html`${tabs.map(([k, l]) => html`<button type="button" role="tab" class="xp-ptab${k === 'checks' && issues.length ? ' xp-ptab-warn' : ''}" data-ptab="${k}" aria-selected="${k === shownTab ? 'true' : 'false'}"${sel ? ' data-left="1"' : ''}>${l}</button>`)}`);
     ptabs.querySelectorAll<HTMLButtonElement>('[data-ptab]').forEach((b) => b.addEventListener('click', () => {
@@ -1061,7 +1063,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       <p class="muted small">Floor plan, an elevation of every wall with measurements for hanging, and the checklist with lenders.</p>`;
   }
   function itemPanel(it: Item, del: Html | string): Html {
-    const NAME: Record<Item['kind'], string> = { work: 'Work', text: 'Room text', label: 'Label', plinth: 'Plinth', vitrine: 'Vitrine', bench: 'Bench', barrier: 'Barrier', skylight: 'Skylight', visitor: 'Visitor' };
+    const NAME: Record<Item['kind'], string> = { work: 'Work', text: 'Room text', label: 'Label', plinth: 'Plinth', vitrine: 'Vitrine', bench: 'Bench', barrier: 'Barrier', skylight: 'Skylight', light: 'Ceiling light', visitor: 'Visitor' };
     const own = it.entry && !it.entry.image && it.entry.ref.startsWith('artwork/') ? ownThumb(it.entry.ref.slice(8)) : null;
     const entryLine = it.entry ? html`<p class="xp-entry">${it.entry.image ? html`<img src="${it.entry.image}" alt="" crossorigin="anonymous">` : own ? html`<img class="own-image" src="${own}" alt="" title="your reference image (private)">` : ''}<a href="${it.entry.url ?? '#'}" target="_blank" rel="noopener">${it.entry.title}</a><span class="muted small">${it.entry.meta?.artist ?? it.entry.subtitle ?? ''}</span></p>` : '';
     const mine = issueList(issues.filter((x) => x.id === it.id));
@@ -1107,6 +1109,15 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     if (it.kind === 'bench' || it.kind === 'barrier') {
       return html`<h3>${NAME[it.kind]}</h3>${num(it.kind === 'barrier' ? 'Length' : 'Width', 'w', it.w)}${it.kind === 'bench' ? num('Depth', 'd', it.d) : ''}${num('Height', 'h', it.h)}${turned}
         ${colour(it.kind === 'barrier' ? 'Rope' : 'Seat', 'color', it.color ?? (it.kind === 'barrier' ? '#7a1f1f' : '#8a6a4a'), it.kind === 'barrier' ? ['#7a1f1f', '#23395b', '#1f1d1b', '#2f4a3a', '#c9a96e'] : ['#8a6a4a', '#c9a96e', '#3d3d3f', '#f4f2ee', '#5d7a64'])}${del}`;
+    }
+    if (it.kind === 'light') {
+      const H = roomHeight(plan, roomAt(plan, it)); const z = Math.max(0.5, H - it.h);
+      const below = (LAMP * ({ ...LIGHT, ...plan.light }).ambient * H * (it.power ?? 1)) / z ** LAMP_DECAY / LUX_K;
+      const rank = lamps(plan).findIndex((l) => l.id === it.id);
+      return html`<h3>Ceiling light</h3>
+        ${num('Brightness', 'power', it.power ?? 1, 0.1, '× a room lamp', 0.1)}${num('Hangs below the ceiling', 'h', it.h, 0.05)}${num('Size', 'w', it.w, 0.05)}
+        <p class="muted small">≈ ${Math.round(below)} lux straight below it on the floor, beside the room's soft light (Brightness under Rooms scales every light).${rank < 0 ? html` <b class="flash">Not lit: at most ${String(MAX_LAMPS)} lights in all light the rooms.</b>` : ''}</p>
+        <p class="muted small">A room with its own lights loses the lamp it had by itself; set as many as it needs. Hanging lower makes it a pendant.</p>${del}`;
     }
     if (it.kind === 'skylight') {
       return html`<h3>Skylight</h3>${num('Width', 'w', it.w)}${num('Depth', 'd', it.d)}${turned}
@@ -1211,6 +1222,9 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       const v = Number(inp.value); if (!Number.isFinite(v)) return;
       if (key === 'rot') { setKey(key, turnOf(v)); inp.value = String(turnOf(v)); }
       else if (key === 'lux') setKey(key, Math.max(0, v));
+      else if (item?.kind === 'light' && key === 'power') setKey(key, Math.min(5, Math.max(0.1, v)));
+      else if (item?.kind === 'light' && key === 'h') setKey(key, Math.min(4, Math.max(0.05, v)));
+      else if (item?.kind === 'light' && key === 'w') { setKey('w', Math.min(2, Math.max(0.1, v))); setKey('d', Math.min(2, Math.max(0.1, v))); }
       else setKey(key, key === 'roof' ? Math.min(3, Math.max(0, v)) : Math.max(key === 'y' ? 0 : 0.02, v));
       changed(true); ed.redraw();
     }));
