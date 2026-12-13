@@ -972,7 +972,7 @@ test('a set\'s works into an exhibition plan: "Plan an exhibition with its works
   await page.getByRole('button', { name: 'Plan an exhibition with its works →' }).click();
   await expect(page).toHaveURL(/\/exhibitions\/1$/);
   expect(made).toBe('Hokusai for beginners');
-  await expect(page.locator('.xp-panel h3', { hasText: 'Works from “Hokusai for beginners”' })).toBeVisible();
+  await expect(page.locator('.xp-panel h3', { hasText: 'From “Hokusai for beginners”' })).toBeVisible();
 });
 
 test('a set onto a board: "Put it on a board" makes a board with its entries as cards (connect.ts)', async ({ page }) => {
