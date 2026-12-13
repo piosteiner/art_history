@@ -4,6 +4,11 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-13
 
+### Documentation and site changelog for 2026-12-07 – 2026-12-13
+- **What:** CMS page `projekt-dokumentation` (source `sql`): new chapter "Boards und Ausstellungen" (Boards; Ausstellungsplaner with Licht, Besucher:innen und Platz, Gemeinsam bearbeiten; Boards, Sets und Ausstellungen verbinden) before "Provenienz"; added paragraphs — "Filter nach Beziehungen" (Website → Funktionen), lists into sets (Lernsets und Konten), words written together or apart (Ausschlüsse und Tippfehler), Swiss art and its provenance (Erfasste Sammlungen); no existing line changed. Site changelog: drafts (unpublished) for 2026-12-07 (1 item), 12-09 (6), 12-10 (3), 12-11 (4), 12-12 (11), 12-13 (8); two new topics "Boards" and "Exhibitions" (section special, pink). The museum cat is left out (easter egg).
+- **Why:** owner (2026-12-13): "update the site changelog and documentation" — both had stopped at 2026-12-02.
+- **Revert:** the page's History (version of 2026-12-02 19:31); delete the six unpublished changelog days, then the two topics.
+
 ### Exhibition planner: no steps in the roof over walls at an angle
 - **What:** `roofParts()` built the roof, the ceilings and the indoor floor from 25 cm strips with square ends — over a slanted wall they stepped like stairs. A strip's outer ends now follow the wall's line (a trapezoid: where the wall crosses its top and bottom edges, carried on to the edges exactly), strips along one straight wall join into one part (`partCorners()`), and the scene draws them as shapes (ceiling and floor `ShapeGeometry`, the slab an `ExtrudeGeometry`). A shallow wall's thickness along a strip is no longer capped at 5× (now 20×): its roof reaches the outer face. Site only.
 - **Why:** owner — screenshot of the stepped roof edge over an angled wall.
