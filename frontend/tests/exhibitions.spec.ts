@@ -116,8 +116,10 @@ test('an exhibition: two rooms from a preset, a window, a wall painted; in 3D a 
   await expect.poll(() => last(saves)?.walls.some((w) => w.color === '#a33b2b')).toBe(true);
   await expect(page.getByRole('button', { name: 'Back to the walls\' colour' })).toBeVisible();
   // a colour for all the walls (the whole plan's panel): the wall painted on its own keeps red
+  // Esc: back to the tab open before (Works), then Rooms
   await page.keyboard.press('Escape');
-  await page.locator('.xp-plan-svg').click({ position: { x: 5, y: 5 } });
+  await expect(page.locator('.xp-ptab[aria-selected="true"]')).toHaveText('Works');
+  await tabTo(page, 'Rooms');
   await page.locator('.xp-panel button.xp-swatch[data-col="wallColor"][data-val="#d8c3a5"]').click();
   await expect.poll(() => last(saves)?.wallColor).toBe('#d8c3a5');
   expect(last(saves)!.walls.filter((w) => w.color === '#a33b2b')).toHaveLength(1);
@@ -404,7 +406,15 @@ test('works from a study set: opened from the set, hung along the walls at their
   await expect(panel).toContainText('2 works, 1 other entry (as panels) — 3 still to hang');
   await panel.getByRole('button', { name: 'Hang the 3 entries along the walls' }).click();
   await expect(panel.locator('.xp-set-msg')).toHaveText('Hung 3 entries.', { timeout: 20000 });
-  await expect(panel.locator('.xp-set-work.xp-hung')).toHaveCount(3);
+  // the set's entries in a lightbox, not a list scrolling inside the panel: all three marked hung, filtered by typing
+  await panel.getByRole('button', { name: 'Choose from the set…' }).click();
+  const pick = page.locator('.xp-pick');
+  await expect(pick).toBeVisible();
+  await expect(pick.locator('.xp-set-work.xp-hung')).toHaveCount(3);
+  await pick.locator('.xp-pick-q').fill('starry');
+  await expect(pick.locator('.xp-set-work')).toHaveCount(1);
+  await page.keyboard.press('Escape');
+  await expect(pick).toBeHidden();
   const all = await expect.poll(() => ((saves.at(-1) as { items?: unknown[] } | undefined)?.items ?? []).length).toBe(3).then(() =>
     (saves.at(-1) as unknown as { items: { kind: string; entry: { ref: string }; w: number; y: number; frame?: unknown; wall: string; title?: string; text?: string }[] }).items);
   // the artist: a panel about them (owner 2026-12-12: people, institutions, events in an exhibition)
@@ -895,4 +905,64 @@ test('quicker: a search hit dragged onto a wall of the plan, snapped to the wall
   // the list of exhibitions: each with its walls drawn small
   await page.goto('/exhibitions');
   await expect(page.locator('.boards-item .xp-thumb path')).toHaveAttribute('d', /^M[\d.]+ [\d.]+L/);
+});
+
+test('the panel: Esc and "← Back" leave a selection, texts only taller, wider by its edge; a text too long for its label warned; a plinth on the ground outside', async ({ page }) => {
+  test.setTimeout(90000);
+  const W = (id: string, ax: number, ay: number, bx: number, by: number) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2 });
+  const long = 'A text far too long for a label of this size. '.repeat(6);
+  const seed = { v: 1, wallHeight: 4, openings: [], rooms: [{ id: 'r', name: 'Small', x: 2, y: 1.5 }],
+    walls: [W('n', 0, 0, 4, 0), W('e', 4, 0, 4, 3), W('s', 4, 3, 0, 3), W('w', 0, 3, 0, 0)],
+    items: [{ id: 'lab', kind: 'label', wall: 's', side: 1, at: 2, y: 1.4, w: 0.2, h: 0.12, title: 'Label', text: long },
+      { id: 'txt', kind: 'text', wall: 'n', side: -1, at: 2, y: 1.6, w: 0.8, h: 1, title: 'Room text', text: 'Short enough.' }] };
+  const { saves } = await account(page, seed);
+  await page.goto('/exhibitions/1');
+  const panel = page.locator('.xp-panel');
+  // the label's text is cut: a finding; the room text fits
+  await tabTo(page, 'Checks');
+  await expect(panel).toContainText('“Label”: its text doesn\'t fit — the end is cut off (make the label larger');
+  await expect(panel).not.toContainText('“Room text”: its text doesn\'t fit');
+  // selected from the checks: "← Back" leads back to the tabs; Esc too
+  await panel.locator('.xp-issues button', { hasText: 'Label' }).click();
+  await expect(panel.locator('h3').first()).toHaveText('Label');
+  await panel.getByRole('button', { name: '← Back' }).click();
+  await expect(panel.locator('h3').first()).toHaveText(/^Checks/);
+  await expect(panel.getByRole('button', { name: '← Back' })).toHaveCount(0);
+  await panel.locator('.xp-issues button', { hasText: 'Label' }).click();
+  await expect(panel.locator('h3').first()).toHaveText('Label');
+  // the text box: only taller, never wider than the panel; Esc in it leaves the selection too
+  const ta = panel.locator('textarea[data-txt="text"]');
+  expect(await ta.evaluate((el) => getComputedStyle(el).resize)).toBe('vertical');
+  await ta.focus();
+  await page.keyboard.press('Escape');
+  await expect(panel.locator('h3').first()).toHaveText(/^Checks/);
+  // made larger: no longer cut
+  await panel.locator('.xp-issues button', { hasText: 'Label' }).click();
+  await panel.locator('input[data-cm="h"]').fill('60');
+  await panel.locator('input[data-cm="h"]').press('Enter');
+  await panel.locator('input[data-cm="w"]').fill('40');
+  await panel.locator('input[data-cm="w"]').press('Enter');
+  await page.keyboard.press('Escape');
+  await expect(panel).not.toContainText('its text doesn\'t fit');
+  // the panel wider by dragging its left edge; kept for the next visit
+  const w0 = (await panel.boundingBox())!.width;
+  const g = (await page.locator('.xp-grip').boundingBox())!;
+  await page.mouse.move(g.x + g.width / 2, g.y + 200);
+  await page.mouse.down();
+  await page.mouse.move(g.x - 150, g.y + 200, { steps: 5 });
+  await page.mouse.up();
+  const w1 = (await panel.boundingBox())!.width;
+  expect(w1).toBeGreaterThan(w0 + 120);
+  await page.reload();
+  await expect.poll(async () => Math.round((await page.locator('.xp-panel').boundingBox())!.width)).toBe(Math.round(w1));
+  // in 3D a plinth set on the ground outside the building (a statue in the garden)
+  await page.getByRole('tab', { name: '3D' }).click();
+  const canvas = page.locator('.xp-3d-host canvas');
+  await expect(canvas).toBeVisible();
+  await page.locator('.xp-add[data-add="plinth"]').click();
+  const cb = (await canvas.boundingBox())!;
+  await page.mouse.click(cb.x + 40, cb.y + cb.height - 40);
+  await expect.poll(() => (last(saves)?.items ?? []).filter((i) => i.kind === 'plinth').length, { timeout: 15000 }).toBe(1);
+  const pl = last(saves)!.items.find((i) => i.kind === 'plinth') as unknown as { x: number; y: number };
+  expect(pl.x < 0 || pl.x > 4 || pl.y < 0 || pl.y > 3).toBe(true);
 });

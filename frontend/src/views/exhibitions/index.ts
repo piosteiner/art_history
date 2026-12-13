@@ -14,6 +14,7 @@ import {
 } from '../../api';
 import { ask, askText } from '../../dialog';
 import { day, plural } from '../../format';
+import { fold } from '../../fold';
 import { autoWidth, html, ownImageUrl, ownThumb, render, thumb, type Html } from '../../html';
 import type { Artwork, EntityType, TextHit } from '../../types';
 import { boardEntries, toBoard, toSet, type Held } from '../../connect';
@@ -234,8 +235,9 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         <div class="xp-hint" role="status"></div>
         <div class="xp-empty" hidden></div>
         <div class="xp-search" hidden></div>
-        <section class="xp-help" role="dialog" aria-label="Tools and keys" hidden>${helpBody(ro)}</section></div>
-      <aside class="xp-panel" aria-label="Details"><div class="xp-ptabs" role="tablist" aria-label="Parts of the plan"></div><div class="xp-find" hidden></div><div class="xp-pbody"></div></aside>
+        <section class="xp-help" role="dialog" aria-label="Tools and keys" hidden>${helpBody(ro)}</section>
+        <section class="xp-pick" role="dialog" aria-modal="true" aria-label="Entries of the set" hidden></section></div>
+      <div class="xp-grip" role="separator" aria-orientation="vertical" aria-label="Panel width — drag, or arrow keys" title="Drag to widen the panel (double click: as it was)" tabindex="0"></div><aside class="xp-panel" aria-label="Details"><div class="xp-ptabs" role="tablist" aria-label="Parts of the plan"></div><div class="xp-find" hidden></div><div class="xp-pbody"></div></aside>
     </div>`);
   const planHost = stage.querySelector<HTMLElement>('.xp-plan-host')!;
   const host3d = stage.querySelector<HTMLElement>('.xp-3d-host')!;
@@ -243,18 +245,48 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   const ptabs = panel.querySelector<HTMLElement>('.xp-ptabs')!;
   const pbody = panel.querySelector<HTMLElement>('.xp-pbody')!;
   const findBox = panel.querySelector<HTMLElement>('.xp-find')!;
+  // the panel's width: dragged at its left edge (owner 2026-12-13), kept for the next visit
+  const grip = stage.querySelector<HTMLElement>('.xp-grip')!;
+  const PANEL_KEY = 'xp-panel-width';
+  const setWidth = (px: number) => {
+    const max = Math.max(320, stage.getBoundingClientRect().width * 0.6);
+    const w = Math.round(Math.min(max, Math.max(260, px)));
+    panel.style.width = `${String(w)}px`; try { localStorage.setItem(PANEL_KEY, String(w)); } catch { /* private mode */ }
+  };
+  { const w = Number(localStorage.getItem(PANEL_KEY)); if (w) panel.style.width = `${String(w)}px`; }
+  grip.addEventListener('pointerdown', (e) => {
+    e.preventDefault(); grip.setPointerCapture(e.pointerId);
+    const x0 = e.clientX; const w0 = panel.getBoundingClientRect().width; stage.dataset.resizing = '1';
+    const move = (m: PointerEvent) => setWidth(w0 + x0 - m.clientX);
+    const up = () => { grip.removeEventListener('pointermove', move); grip.removeEventListener('pointerup', up); grip.removeEventListener('pointercancel', up); delete stage.dataset.resizing; };
+    grip.addEventListener('pointermove', move); grip.addEventListener('pointerup', up); grip.addEventListener('pointercancel', up);
+  });
+  grip.addEventListener('dblclick', () => { panel.style.width = ''; try { localStorage.removeItem(PANEL_KEY); } catch { /* */ } });
+  grip.addEventListener('keydown', (e) => {
+    const d = e.key === 'ArrowLeft' ? 24 : e.key === 'ArrowRight' ? -24 : 0;
+    if (d) { e.preventDefault(); setWidth(panel.getBoundingClientRect().width + (e.shiftKey ? d * 4 : d)); }
+  });
   const hint = stage.querySelector<HTMLElement>('.xp-hint')!;
   const helpEl = stage.querySelector<HTMLElement>('.xp-help')!; const helpBtn = stage.querySelector<HTMLButtonElement>('.xp-help-btn')!;
   const toggleHelp = (on = helpEl.hidden) => { helpEl.hidden = !on; helpBtn.setAttribute('aria-expanded', String(on)); if (on) helpEl.querySelector<HTMLButtonElement>('.xp-help-close')!.focus(); };
   helpBtn.addEventListener('click', () => toggleHelp());
   helpEl.querySelector('.xp-help-close')!.addEventListener('click', () => { toggleHelp(false); helpBtn.focus(); });
   const empty = stage.querySelector<HTMLElement>('.xp-empty')!;
+  // a set's or a board's entries to choose from: a lightbox over the view, not a list scrolling inside the panel (owner 2026-12-13)
+  const pickEl = stage.querySelector<HTMLElement>('.xp-pick')!;
+  let pickBack: HTMLElement | null = null;
+  const closePick = () => { pickEl.hidden = true; pickEl.innerHTML = ''; pickBack?.focus(); pickBack = null; };
+  pickEl.addEventListener('click', (e) => { if (e.target === pickEl) closePick(); });
   const searchBox = stage.querySelector<HTMLElement>('.xp-search')!;
   let view: 'plan' | '3d' = 'plan';
   let sel: Selection = null;
+  /** back to the panel's tabs: nothing selected (Esc, or "← Back" at the panel's top — owner 2026-12-13) */
+  const deselect = () => { sel = null; tab = homeTab; ed.select(null); scene?.select(null); drawPanel(); };
   /** the panel's tab while nothing is selected (owner 2026-12-12: rooms, the floor plan image, works, visitors and route) */
   type PanelTab = 'rooms' | 'image' | 'works' | 'visitors' | 'checks';
   let tab: PanelTab = 'works';
+  /** the tab open before something was selected: where "← Back" and Esc lead */
+  let homeTab: PanelTab = 'works';
   let scene: Scene3D | null = null;
   /** what waits for a click on a wall or the floor in 3D */
   let pending: null | { what: 'wall' | 'floor'; make(hit: Hit): Item | null; say: string } = null;
@@ -476,10 +508,15 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   stage.querySelector('.xp-redo')?.addEventListener('click', redo);
   const onKey = (e: KeyboardEvent) => {
     const t = e.target as HTMLElement;
-    if (t.closest('input, textarea, select, [contenteditable]')) return;
+    if (e.key === 'Escape' && !pickEl.hidden) { closePick(); return; }
+    if (t.closest('input, textarea, select, [contenteditable]')) {
+      // Esc in a field of the panel: leaves the field and the selection (the find box keeps its own Esc: empties it)
+      if (e.key === 'Escape' && sel && panel.contains(t) && !findBox.contains(t)) { t.blur(); deselect(); }
+      return;
+    }
     if (e.key === '?' && !e.ctrlKey && !e.metaKey) { e.preventDefault(); toggleHelp(); return; }
     if (e.key === 'Escape' && !helpEl.hidden) { toggleHelp(false); return; }
-    if (ro) return;
+    if (ro) { if (e.key === 'Escape' && sel) deselect(); return; }
     const mod = e.ctrlKey || e.metaKey;
     if (mod && e.key.toLowerCase() === 'z') { e.preventDefault(); if (e.shiftKey) redo(); else undo(); return; }
     if (mod && e.key.toLowerCase() === 'y') { e.preventDefault(); redo(); return; }
@@ -487,6 +524,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     if (e.key === 'Escape' && pending) { pending = null; scene?.arm(null); hint.textContent = ''; return; }
     if (e.key === 'Escape' && erasing3d) { setErasing3d(false); return; }
     if (e.key === 'Escape' && measuring3d) { setMeasuring(false); return; }
+    if (e.key === 'Escape' && sel && !(view === 'plan' && ed.tool() !== 'select')) { deselect(); return; }
     // the tools' letters (V select, W wall, …): also when nothing has the focus — a click on the floor plan leaves it
     // on the page, and the keys used to go unheard then
     const here = stage.contains(t) || t === document.body || t === document.documentElement;
@@ -710,6 +748,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     hint.textContent = `Placed “${h.name}” — drag it where it should go.`;
   }
   const DRAG_TYPE = 'application/x-xp-hit';
+  let dragged: TextHit | null = null; let dropped = false;
   for (const target of [host3d, planHost]) {
     target.addEventListener('dragover', (e) => { if (!e.dataTransfer?.types.includes(DRAG_TYPE)) return; e.preventDefault(); e.dataTransfer.dropEffect = 'copy'; target.dataset.drop = '1'; });
     target.addEventListener('dragleave', () => { delete target.dataset.drop; });
@@ -717,7 +756,8 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       delete target.dataset.drop;
       const i = e.dataTransfer?.getData(DRAG_TYPE); if (!i) return;
       e.preventDefault();
-      const h = findHits[Number(i)]; if (!h) return;
+      const h = i === 'set' ? dragged : findHits[Number(i)]; if (!h) return;
+      dropped = true;
       const hit = target === host3d ? scene?.hitAt(e.clientX, e.clientY) ?? null : ed.hitAt(e.clientX, e.clientY);
       void dropEntry(h, hit);
     });
@@ -817,12 +857,51 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     const waiting = items.filter((i) => !hung.has(`${i.type}/${i.slug}`)).length;
     return html`<h3>From “${fromSet.name}”</h3>
       <p class="muted small">${plural(works, 'work')}${items.length > works ? `, ${plural(items.length - works, 'other entry', 'other entries')} (as panels)` : ''}${items.length ? ` — ${waiting} still to hang` : ''}. Click one to place it in 3D, or hang them all at once.</p>
-      ${items.length ? html`<ul class="xp-set-works">${items.map((i, n) => { const isHung = hung.has(`${i.type}/${i.slug}`); return html`<li><button type="button" class="xp-set-work${isHung ? ' xp-hung' : ''}" data-setwork="${String(n)}">
-        ${rowImg(i.image, i.type, i.slug)}
-        <span><b>${i.name}</b><span class="muted small">${KIND[i.type] ?? i.type}${i.subtitle ? ` · ${i.subtitle}` : ''}</span></span>${isHung ? html`<span class="muted small">hung</span>` : ''}</button></li>`; })}</ul>
+      ${items.length ? html`<p class="xp-set-strip">${items.slice(0, 8).map((i) => rowImg(i.image, i.type, i.slug))}${items.length > 8 ? html`<span class="muted small">+${String(items.length - 8)}</span>` : ''}</p>
+        <p><button type="button" class="secondary xp-pick-open">Choose from the ${fromSet.kind}…</button></p>
         <p>${waiting ? html`<button type="button" class="secondary xp-hang-all">Hang the ${plural(waiting, 'entry', 'entries')} along the walls</button>` : ''}
         <button type="button" class="link-button xp-other-set">Another set or board</button></p>` : html`<p><button type="button" class="link-button xp-other-set">Another set or board</button></p>`}
       ${setMsg ? html`<p class="small xp-set-msg" role="status">${setMsg}</p>` : ''}`;
+  }
+  function openPick(back: HTMLElement | null) {
+    if (!fromSet) return;
+    pickBack = back; pickEl.hidden = false;
+    render(pickEl, html`<div class="xp-pick-box"><div class="xp-pick-head"><h3>${fromSet.name}</h3>
+        <input type="search" class="xp-pick-q" placeholder="Filter…" aria-label="Filter the entries">
+        <button type="button" class="link-button xp-pick-close">Close</button></div>
+      <p class="muted small xp-pick-note">Click one, then the wall (or the floor, for sculpture) where it goes — or drag it straight onto a wall.</p>
+      <ul class="xp-pick-grid"></ul>
+      <div class="xp-pick-foot"></div></div>`);
+    pickEl.querySelector('.xp-pick-close')!.addEventListener('click', closePick);
+    const q = pickEl.querySelector<HTMLInputElement>('.xp-pick-q')!;
+    q.addEventListener('input', drawPick);
+    drawPick();
+    q.focus();
+  }
+  function drawPick() {
+    if (!fromSet || pickEl.hidden) return;
+    const grid = pickEl.querySelector<HTMLElement>('.xp-pick-grid')!; const foot = pickEl.querySelector<HTMLElement>('.xp-pick-foot')!;
+    const words = fold(pickEl.querySelector<HTMLInputElement>('.xp-pick-q')!.value).split(/\s+/).filter(Boolean);
+    const hung = hungRefs();
+    const shownItems = fromSet.items.map((i, n) => ({ i, n })).filter(({ i }) => { const t = fold(`${i.name} ${i.subtitle ?? ''} ${KIND[i.type] ?? ''}`); return words.every((w) => t.includes(w)); });
+    render(grid, html`${shownItems.map(({ i, n }) => { const isHung = hung.has(`${i.type}/${i.slug}`); return html`<li><button type="button" class="xp-set-work${isHung ? ' xp-hung' : ''}" data-setwork="${String(n)}" draggable="${ro ? 'false' : 'true'}">
+        ${rowImg(i.image, i.type, i.slug)}
+        <span class="xp-set-text"><b>${i.name}</b><span class="muted small">${KIND[i.type] ?? i.type}${i.subtitle ? ` · ${i.subtitle}` : ''}</span></span>${isHung ? html`<span class="xp-hung-tag small">hung</span>` : ''}</button></li>`; })}
+      ${shownItems.length ? '' : html`<li class="muted small">Nothing matches.</li>`}`);
+    const waiting = fromSet.items.filter((i) => !hung.has(`${i.type}/${i.slug}`)).length;
+    render(foot, html`<span class="muted small">${plural(fromSet.items.length, 'entry', 'entries')}, ${String(waiting)} still to hang</span>
+      ${waiting ? html`<button type="button" class="secondary xp-pick-all">Hang the ${plural(waiting, 'entry', 'entries')} along the walls</button>` : ''}`);
+    foot.querySelector('.xp-pick-all')?.addEventListener('click', () => { closePick(); void hangSet(); });
+    grid.querySelectorAll<HTMLButtonElement>('[data-setwork]').forEach((b) => {
+      const i = fromSet!.items[Number(b.dataset.setwork)];
+      b.addEventListener('click', () => { closePick(); void placeEntry(asHit(i)); });
+      b.addEventListener('dragstart', (e) => {
+        dragged = asHit(i); e.dataTransfer?.setData(DRAG_TYPE, 'set'); if (e.dataTransfer) e.dataTransfer.effectAllowed = 'copy';
+        // out of the way once the drag has started, so the wall under it can be reached
+        requestAnimationFrame(() => { pickEl.dataset.dragging = '1'; });
+      });
+      b.addEventListener('dragend', () => { delete pickEl.dataset.dragging; if (!pickEl.hidden && dropped) closePick(); dropped = false; });
+    });
   }
   async function hangSet() {
     if (!fromSet) return;
@@ -907,8 +986,12 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       if (sel) { sel = null; ed.select(null); scene?.select(null); }
       drawPanel();
     }));
+    if (!sel) homeTab = tab;
     findBox.hidden = ro || !!sel || tab !== 'works';
+    if (sel) body = html`<p class="xp-back"><button type="button" class="link-button xp-back-btn" title="Esc">← Back</button></p>${body}`;
     render(pbody, body);
+    pbody.querySelector('.xp-back-btn')?.addEventListener('click', deselect);
+    drawPick();
     wirePanel(item, wall, op, room);
   }
   function tabBody(t: PanelTab): Html {
@@ -1052,9 +1135,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     panel.querySelector<HTMLSelectElement>('[data-fromset]')?.addEventListener('change', (e) => { const v = (e.target as HTMLSelectElement).value; if (v) void loadSet(v.startsWith('board:') ? { board: v.slice(6) } : { set: { own: v.slice(4) } }); });
     panel.querySelector('.xp-other-set')?.addEventListener('click', () => { fromSet = null; setMsg = ''; drawPanel(); });
     panel.querySelector('.xp-hang-all')?.addEventListener('click', () => { void hangSet(); });
-    panel.querySelectorAll<HTMLButtonElement>('[data-setwork]').forEach((b) => b.addEventListener('click', () => {
-      const i = fromSet?.items[Number(b.dataset.setwork)]; if (i) void placeEntry(asHit(i));
-    }));
+    panel.querySelector<HTMLButtonElement>('.xp-pick-open')?.addEventListener('click', (e) => openPick(e.currentTarget as HTMLElement));
     panel.querySelector('.xp-print')?.addEventListener('click', (e) => {
       const b = e.target as HTMLButtonElement; b.disabled = true; b.textContent = 'Preparing…';
       void import('./print').then(({ printPlan }) => printPlan(plan, opts.title?.() ?? 'Exhibition', metaFor))

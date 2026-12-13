@@ -928,6 +928,46 @@ export function narrows(p: Plan): Narrow[] {
 /** What a curator would check: works too close together or overlapping, past a wall's end, over a door or a window,
  *  above the wall; more light than a work should get, direct sun; objects in each other or in a wall; a vitrine too
  *  small for its contents, a work wider than its plinth. */
+/** a text panel's or a label's lines as drawn (scene.ts textTexture) on a canvas W × H px: the heading, then the text,
+ *  word-wrapped; `picture` = the height its picture takes above them (a panel about an entry). `cut`: what does not
+ *  fit — lines below the panel's foot, or a word wider than the panel (owner 2026-12-13: warn when a text is cut) */
+export type TextLine = { s: string; x: number; y: number; px: number; weight: string };
+export const textFont = (px: number, weight: string) => `${weight} ${px}px Georgia, 'Times New Roman', serif`;
+export function textLayout(it: WallItem, W: number, H: number, measure: (font: string, s: string) => number, picture = 0): { lines: TextLine[]; cut: boolean } {
+  const pad = W * 0.06; const small = it.kind === 'label'; const max = W - 2 * pad;
+  const lines: TextLine[] = []; let y = pad + picture; let cut = false;
+  const block = (s: string, px: number, weight: string) => {
+    const font = textFont(px, weight);
+    for (const para of s.split('\n')) {
+      let line = '';
+      const put = (t: string) => { lines.push({ s: t, x: pad, y, px, weight }); if (measure(font, t) > W - pad) cut = true; y += px * 1.3; };
+      for (const word of para.split(/\s+/)) {
+        const t = line ? `${line} ${word}` : word;
+        if (measure(font, t) > max && line) { put(line); line = word; } else line = t;
+      }
+      put(line);
+    }
+  };
+  const base = W / (small ? 16 : 24);
+  if (it.title) { block(it.title, base * (small ? 1.1 : 1.7), '600'); y += base * 0.5; }
+  if (it.text) block(it.text, base, '400');
+  // the last line's letters end about 1.1 px-heights below its top; past the canvas's foot they are cut
+  const last = lines.at(-1);
+  if (last && last.y + last.px * 1.1 > H) cut = true;
+  return { lines, cut };
+}
+/** does a text panel's or a label's text fit? Measured on a canvas at 1,000 px across (the layout scales with the width);
+ *  a panel about an entry keeps its picture's place (at most 45 % of the height — the most it can take) */
+let measurer: CanvasRenderingContext2D | null | undefined;
+export function textCut(it: WallItem): boolean {
+  if ((it.kind !== 'text' && it.kind !== 'label') || (!it.title && !it.text)) return false;
+  if (measurer === undefined) measurer = typeof document === 'undefined' ? null : document.createElement('canvas').getContext('2d');
+  const g = measurer; if (!g) return false;
+  const W = 1000; const H = W * it.h / it.w;
+  const picture = it.entry?.image ? H * 0.45 + W * 0.06 * 0.6 : 0;
+  return textLayout(it, W, H, (font, s) => { g.font = font; return g.measureText(s).width; }, picture).cut;
+}
+
 export function checks(p: Plan): Issue[] {
   const out: Issue[] = []; const gap = p.gap ?? GAP; const L = { ...LIGHT, ...p.light };
   const say = (it: Item, text: string) => out.push({ id: it.id, text: `“${nameOf(it)}”: ${text}` });
@@ -1003,6 +1043,8 @@ export function checks(p: Plan): Issue[] {
       if (hours.length) say(it, `direct sunlight ${hours.join(', ')} — far more than any work should get; move it or plan blinds`);
     }
   }
+  // texts that don't fit their panel or label: the end is cut off
+  for (const it of p.items) if (isWallItem(it) && textCut(it)) say(it, `its text doesn't fit — the end is cut off (make the ${it.kind === 'label' ? 'label' : 'panel'} larger or the text shorter)`);
   // room texts written from the records and not yet checked
   for (const it of p.items) if (isWallItem(it) && it.kind === 'text' && it.draft) say(it, 'a draft written from the records — read and check it (its panel: “Checked”) before it is printed');
   const wn = (w: Wall) => p.walls.indexOf(w) + 1;

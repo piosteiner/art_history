@@ -12,7 +12,7 @@ import { museumCat, type MuseumCat, type PetResult } from './cat';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import {
   along, bounce, bounds, wallColour, whoOf, WHO, strollSpots, walkable, project, type Who, CEILING_COLOR, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
-  LIGHT, LUX_K, outerOf, roofParts, ROOF, roomAt, roomHeight, routePath, snap, spotLux, wallSnap, sunDir, wallEnds, wallHeight,
+  LIGHT, LUX_K, outerOf, textFont, textLayout, roofParts, ROOF, roomAt, roomHeight, routePath, snap, spotLux, wallSnap, sunDir, wallEnds, wallHeight,
   type FloorItem, type Item, type Plan, type PlanEntry, type Pt, type Wall, type WallItem,
 } from './plan';
 
@@ -139,20 +139,11 @@ function textTexture(it: WallItem, onLoad?: () => void): THREE.CanvasTexture {
         g.drawImage(img, pad + (boxW - iw) / 2, y, iw, ih); y += ih + pad * 0.6;
       } else { g.fillStyle = '#ecebe8'; g.fillRect(pad, y, boxW, boxH); y += boxH + pad * 0.6; }
     }
-    const lines = (s: string, px: number, weight: string) => {
-      g.font = `${weight} ${px}px Georgia, 'Times New Roman', serif`; g.fillStyle = '#1d1d1f'; g.textBaseline = 'top';
-      for (const para of s.split('\n')) {
-        let line = '';
-        for (const word of para.split(/\s+/)) {
-          const t = line ? `${line} ${word}` : word;
-          if (g.measureText(t).width > c.width - 2 * pad && line) { g.fillText(line, pad, y); y += px * 1.3; line = word; } else line = t;
-        }
-        g.fillText(line, pad, y); y += px * 1.3;
-      }
-    };
     const base = c.width / (small ? 16 : 24);
-    if (it.title) { lines(it.title, base * (small ? 1.1 : 1.7), '600'); y += base * 0.5; }
-    if (it.text) lines(it.text, base, '400');
+    g.fillStyle = '#1d1d1f'; g.textBaseline = 'top';
+    for (const l of textLayout(it, c.width, c.height, (font, s) => { g.font = font; return g.measureText(s).width; }, y - pad).lines) {
+      g.font = textFont(l.px, l.weight); g.fillText(l.s, l.x, l.y);
+    }
     if (it.draft) {
       // a text written from the records and not yet checked: marked as a draft in the corner
       const px = base * 0.8; g.font = `700 ${px}px system-ui, sans-serif`; const label = 'DRAFT';
@@ -400,6 +391,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   sky.renderOrder = -1; scene.add(sky);
   let outsideKey = '';
   let outsideGroup = new THREE.Group(); scene.add(outsideGroup);
+  let groundMesh: THREE.Mesh | null = null;   // the ground outside: a floor to place on (pick)
   function outside(p: Plan, L: Required<NonNullable<Plan['light']>>, sun: ReturnType<typeof sunDir>, b: ReturnType<typeof bounds>) {
     // sky colours: night, dusk, day — a neutral grey when daylight is off
     const C = (h: string) => new THREE.Color(h);
@@ -429,7 +421,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     const gm = new THREE.MeshStandardMaterial({ color: ground, roughness: 1 });
     const g = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), gm);
     g.rotation.x = -Math.PI / 2; g.position.set(cx, -0.01, cz); g.receiveShadow = true; g.userData = { kind: 'floor' };
-    outsideGroup.add(g); outsideGroup.userData.ground = gm;
+    outsideGroup.add(g); outsideGroup.userData.ground = gm; groundMesh = g;
     if (kind === 'sky') { g.visible = false; return; }
     let seed = Math.round(b.x0 * 13 + b.y1 * 7 + 101);
     const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
@@ -986,7 +978,9 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     const key = `${camera.position.x.toFixed(2)},${camera.position.z.toFixed(2)}|${Math.atan2(dir.x, dir.z).toFixed(2)}`;
     if (key === miniKey && miniPlan === planVer) return;
     const W = 160; const H = 120; const pad = 8;
-    const b = bounds(p);
+    // the walls and anything standing outside them (a statue in the garden)
+    const b = { ...bounds(p) };
+    for (const it of p.items) if (!isWallItem(it) && it.kind !== 'visitor') { const r = Math.max(it.w, it.d) / 2; b.x0 = Math.min(b.x0, it.x - r); b.x1 = Math.max(b.x1, it.x + r); b.y0 = Math.min(b.y0, it.y - r); b.y1 = Math.max(b.y1, it.y + r); }
     const s = Math.min((W - 2 * pad) / Math.max(1, b.x1 - b.x0), (H - 2 * pad) / Math.max(1, b.y1 - b.y0));
     const ox = (W - (b.x1 - b.x0) * s) / 2 - b.x0 * s; const oy = (H - (b.y1 - b.y0) * s) / 2 - b.y0 * s;
     const X = (x: number) => (ox + x * s).toFixed(1); const Y = (y: number) => (oy + y * s).toFixed(1);
@@ -1072,7 +1066,9 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     // a rebuild (a click selecting something) may come before the next frame: positions as they are now
     scene.updateMatrixWorld();
     ray.setFromCamera(ndc, camera);
-    const hits = ray.intersectObjects(cat ? [...world.children, cat.group] : world.children, true).filter((h) => h.object.userData?.kind && shown(h.object));
+    // the ground outside counts as floor too (owner 2026-12-13: a statue in the garden) — also under "only the sky"
+    const hits = ray.intersectObjects([...world.children, ...(cat ? [cat.group] : []), ...(groundMesh ? [groundMesh] : [])], true)
+      .filter((h) => h.object.userData?.kind && (shown(h.object) || h.object === groundMesh));
     return { obj: hits[0] ?? null };
   }
   /** seen: itself and everything it hangs in visible (a lowered wall's works are hidden) */

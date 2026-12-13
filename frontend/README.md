@@ -417,6 +417,7 @@ the list keeps the slugs `/v1/relations/<plural>` lets through, the text search 
   dashed lines across/up the wall, the plan: `.xp-guide` across the wall). Search hits in the Works tab drag onto a wall
   (sculpture: the floor) in 3D or the plan (`scene.hitAt()` / `ed.hitAt()`, `dropEntry()`). The lists show each plan's
   walls small (`outlineSvg()`, the list API's `outline` = the walls alone as `[ax, ay, bx, by]`).
+- Panel handling (2026-12-13, owner): Esc or "← Back" at the panel's top leaves a selection and returns to the tab open before; text boxes grow only taller; the panel is widened by dragging its left edge (`localStorage` `xp-panel-width`, double click resets); a room text or label whose text does not fit is a finding (`textLayout()` in `plan.ts` lays the text out for both the check and the 3D canvas — a panel about an entry counts its picture at the most it can take); the ground outside is a floor to place plinths on in 3D; a set's or board's entries are chosen in a lightbox (`.xp-pick`, filter, drag onto a wall) instead of a list scrolling inside the panel.
 
 ## A selection into a study set or onto the start map (265, 2026-12-09)
 - A list narrowed by a search or a filter shows a bar above it: "These 41:" · **Show on the start map →** (the

@@ -30,6 +30,13 @@
 .xp-empty[hidden] { display: none; }
 .xp-presets { display: flex; gap: .4rem; flex-wrap: wrap; justify-content: center; }
 .xp-panel { width: 21rem; flex: none; border-left: 1px solid var(--line); overflow-y: auto; padding: 0 .9rem 1rem; font-size: .9rem; }
+/* its width: dragged at the left edge (2026-12-13) */
+.xp-grip { flex: none; width: 8px; margin: 0 -4px; position: relative; z-index: 4; cursor: col-resize; touch-action: none; }
+.xp-grip:hover, .xp-grip:focus-visible, .xp-stage[data-resizing] .xp-grip { background: linear-gradient(90deg, transparent 3px, var(--accent, #3b6fe0) 3px 5px, transparent 5px); outline: none; }
+.xp-stage[data-resizing] { cursor: col-resize; user-select: none; }
+.xp-stage[data-resizing] canvas, .xp-stage[data-resizing] svg { pointer-events: none; }
+.xp-back { margin: .6rem 0 -.3rem; }
+.xp-back-btn { font-size: .88rem; }
 /* the panel's tabs (owner 2026-12-12): rooms, the floor plan image, works, visitors and route, checks — kept in view */
 .xp-ptabs { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: .25rem; margin: 0 -.9rem; padding: .5rem .9rem .45rem; background: var(--bg); border-bottom: 1px solid var(--line); }
 .xp-ptab { font: inherit; font-size: .82rem; padding: .25rem .55rem; border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--text); cursor: pointer; }
@@ -59,7 +66,7 @@
 .xp-field input[type="number"] { width: 5.5rem; }
 .xp-field.xp-block { flex-direction: column; align-items: stretch; }
 .xp-field.xp-block > span:first-child { flex: none; }
-.xp-field textarea { width: 100%; font: inherit; }
+.xp-field textarea { width: 100%; font: inherit; resize: vertical; box-sizing: border-box; }
 .xp-slider input { flex: 1; min-width: 0; }
 .xp-val { width: 3.6rem; text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
 .xp-colour { flex-wrap: wrap; }
@@ -79,11 +86,26 @@
 .xp-search-head { display: flex; gap: .5rem; padding: .5rem; border-bottom: 1px solid var(--line); }
 .xp-search-head input { flex: 1; }
 .xp-hits { list-style: none; margin: 0; padding: .3rem; overflow-y: auto; }
-.xp-set-works { list-style: none; margin: .3rem 0; padding: 0; max-height: 18rem; overflow-y: auto; }
+.xp-set-strip { display: flex; gap: .25rem; align-items: center; flex-wrap: wrap; margin: .3rem 0; }
+.xp-set-strip img, .xp-set-strip .xp-noimg { width: 2rem; height: 2rem; object-fit: cover; border-radius: 4px; background: var(--line); }
+/* a set's entries in a lightbox over the view (2026-12-13): one scrolling list, not one inside the panel's */
+.xp-pick { position: absolute; inset: 0; z-index: 8; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.35); padding: 1rem; }
+.xp-pick[hidden] { display: none; }
+.xp-pick[data-dragging] { opacity: 0; pointer-events: none; transition: opacity .15s; }
+.xp-pick-box { display: flex; flex-direction: column; width: min(52rem, 100%); max-height: 100%; background: var(--surface); color: var(--text);
+  border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,.3); }
+.xp-pick-head { display: flex; gap: .6rem; align-items: center; padding: .6rem .9rem; border-bottom: 1px solid var(--line); }
+.xp-pick-head h3 { margin: 0; font-size: 1rem; flex: 1; min-width: 0; }
+.xp-pick-q { width: 12rem; }
+.xp-pick-note { margin: .5rem .9rem 0; }
+.xp-pick-grid { list-style: none; margin: 0; padding: .5rem .6rem; overflow-y: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .2rem .5rem; }
+.xp-pick-grid .xp-set-work img, .xp-pick-grid .xp-set-work .xp-noimg { width: 3rem; height: 3rem; }
+.xp-pick-foot { display: flex; gap: .8rem; align-items: center; justify-content: space-between; padding: .6rem .9rem; border-top: 1px solid var(--line); }
+.xp-hung-tag { color: var(--muted); flex: none; }
 .xp-set-work { display: flex; gap: .5rem; align-items: center; width: 100%; text-align: left; font: inherit; background: none; border: 0; padding: .25rem; border-radius: 6px; cursor: pointer; color: var(--text); }
 .xp-set-work:hover { background: var(--line); }
-.xp-set-work img, .xp-set-work .xp-noimg { width: 2.2rem; height: 2.2rem; object-fit: cover; border-radius: 4px; flex: none; background: var(--line); }
-.xp-set-work > span:nth-of-type(1) { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.xp-set-work img, .xp-set-work .xp-noimg { display: block; width: 2.2rem; height: 2.2rem; object-fit: cover; border-radius: 4px; flex: none; background: var(--line); }
+.xp-set-work .xp-set-text { display: flex; flex-direction: column; min-width: 0; flex: 1; }
 .xp-set-work.xp-hung { opacity: .6; }
 
 .xp-hit { display: flex; gap: .6rem; align-items: center; width: 100%; text-align: left; font: inherit; background: none; border: 0; padding: .35rem; border-radius: 6px; cursor: pointer; color: var(--text); }
@@ -160,7 +182,8 @@ rect.xp-floor.xp-warn, line.xp-floor-barrier.xp-warn { stroke-width: 3; }
   .xp-body { flex-direction: column; }
   .xp-tools { flex-direction: row; width: auto; border-right: 0; border-bottom: 1px solid var(--line); overflow-x: auto; }
   .xp-view { min-height: 55vh; }
-  .xp-panel { width: auto; border-left: 0; border-top: 1px solid var(--line); max-height: 40vh; }
+  .xp-panel { width: auto !important; border-left: 0; border-top: 1px solid var(--line); max-height: 40vh; }
+  .xp-grip { display: none; }
 }
 /* exhibition planner, round 3 (2026-12-12): touch controls, measuring, the floor plan image, drafts, the View… menu */
 .xp-touchpad { position: absolute; inset: auto 0 0 0; height: 0; pointer-events: none; }
