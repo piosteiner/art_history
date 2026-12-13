@@ -473,6 +473,36 @@ test('the panel\'s tabs; an artist from the search hung as a panel with picture 
   await expect(page.locator('.xp-3d-host canvas')).toBeVisible();
 });
 
+test('a work with only the viewer\'s reference image: drawn with it for them in 3D and the panel, never saved into the plan', async ({ page }) => {
+  const W = (id: string, ax: number, ay: number, bx: number, by: number) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2 });
+  const seed = { v: 1, wallHeight: 5, openings: [], rooms: [], walls: [W('n', 0, 0, 8, 0), W('e', 8, 0, 8, 6), W('s', 8, 6, 0, 6), W('w', 0, 6, 0, 0)],
+    items: [{ id: 'm', kind: 'work', wall: 'n', side: -1, at: 4, y: 1.55, w: 0.5, h: 0.4, entry: { ref: 'artwork/from-my-book', title: 'From my book' } }] };
+  const { saves } = await account(page, seed);
+  const cors = () => ({ 'access-control-allow-origin': new URL(page.url() || 'http://localhost:5180').origin, 'access-control-allow-credentials': 'true' });
+  const asked: string[] = [];
+  // the account's reference images (backend 184): this work has only one of them — served with the site's CORS
+  await page.route(/^http:\/\/admin\.test\/(site\/thumbs|site\/private-images\/5|private-images\/5)/, (route) => {
+    const url = route.request().url(); asked.push(url);
+    if (url.includes('/thumbs')) return route.fulfill({ status: 200, contentType: 'application/json', headers: cors(), body: JSON.stringify({ images: { 'from-my-book': 'http://admin.test/private-images/5' } }) });
+    return route.fulfill({ status: 200, contentType: 'image/png', headers: cors(), body: PNG });
+  });
+  await page.addInitScript(() => localStorage.setItem('arthistory.account', '1'));   // logged in: the site asks for the account's images
+  await page.goto('/exhibitions/1');
+  await page.locator('.xp-plan-svg [data-item="m"]').click({ force: true });
+  await expect(page.locator('.xp-panel .xp-entry img.own-image')).toBeVisible();
+  await expect(page.locator('.xp-own-note')).toContainText('only you see it');
+  await page.getByRole('tab', { name: '3D' }).click();
+  await expect(page.locator('.xp-3d-host canvas')).toBeVisible({ timeout: 20000 });
+  await expect.poll(() => asked.some((u) => u.startsWith('http://admin.test/site/private-images/5')), { timeout: 15000 }).toBe(true);
+  // a change saved: the plan keeps the work without any picture of the account's
+  await page.getByRole('tab', { name: 'Floor plan' }).click();
+  await tabTo(page, 'Rooms');
+  await page.locator('.xp-panel button.xp-swatch[data-col="floorColor"]').first().click();
+  await expect.poll(() => saves.length).toBeGreaterThan(0);
+  expect(JSON.stringify(saves.at(-1))).not.toContain('private-images');
+  expect((last(saves)!.items[0] as { entry: { image?: string } }).entry.image).toBeUndefined();
+});
+
 test('a browser that refuses the live socket (Firefox throws in the constructor): the planner still opens and saves over HTTP', async ({ page }) => {
   const { saves } = await account(page);
   await page.addInitScript(() => {

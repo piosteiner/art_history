@@ -114,8 +114,9 @@ router.post('/artworks/:slug/private-images', express.raw({ type: () => true, li
   res.status(201).json({ id: Number(img.id), url: `/private-images/${img.id}` });
 });
 
-router.get('/private-images/:id', async (req, res) => {
-  if (!/^\d+$/.test(req.params.id)) return res.status(404).end();
+/** One reference image to its owner (or an account it is lent to, 223) — the CMS's route and the site's (site-account.js) */
+async function sendImage(req, res) {
+  if (!req.user || !/^\d+$/.test(req.params.id)) return res.status(404).end();
   const { rows: [img] } = await adminPool.query('SELECT content_type, bytes FROM private_images WHERE id = $1 AND owner_id = image_owner($2)', [req.params.id, req.user.id]);
   if (!img) return res.status(404).end();
   // ?w=250 / 500: a smaller rendition for the site's previews (lists, an artist's works)
@@ -129,7 +130,8 @@ router.get('/private-images/:id', async (req, res) => {
     } catch { /* unreadable for sharp: the stored image as it is */ }
   }
   res.set({ 'Content-Type': type, 'X-Content-Type-Options': 'nosniff', 'Cache-Control': 'private, no-store' }).send(body);
-});
+}
+router.get('/private-images/:id', sendImage);
 
 // up | down | first: the account's images of that work renumbered 0, 1, 2 … in the new order
 router.post('/private-images/:id/move', express.urlencoded({ extended: false }), async (req, res) => {
@@ -163,3 +165,4 @@ router.post('/private-images/:id/delete', async (req, res) => {
 
 module.exports = router;
 module.exports.section = section;
+module.exports.sendImage = sendImage;

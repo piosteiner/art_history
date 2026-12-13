@@ -14,10 +14,11 @@ import {
 } from '../../api';
 import { ask, askText } from '../../dialog';
 import { day, plural } from '../../format';
-import { autoWidth, html, render, thumb, type Html } from '../../html';
+import { autoWidth, html, ownImageUrl, ownThumb, render, thumb, type Html } from '../../html';
 import type { Artwork, EntityType, TextHit } from '../../types';
 import { boardEntries, toBoard, toSet, type Held } from '../../connect';
 import { loggedOutPage } from '../account';
+import { ownThumbsReady } from '../../account';
 import { FLOOR_TOOLS, mountPlanEditor, newFloorItem, type PlanEditor, type Selection, type Tool } from './plan-editor';
 import {
   besides, CENTRE_HEIGHT, CEILING_COLOR, checks, defaultFrame, EMPTY, eraseWall, hangAll, type ToHang, NARROW, PASSAGE, FLOOR_COLOR, FRAME_NAME, frameOf, GAP, isWallItem, labelText, layoutVitrine, len,
@@ -320,6 +321,8 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         const { mountScene } = await import('./scene');
         scene = mountScene(host3d, {
           plan: () => plan, readOnly: ro, onChange: changed,
+          // the viewer's own reference image of a work without a public picture: drawn for them only, never saved
+          ownImage: (ref) => (ref.startsWith('artwork/') ? ownImageUrl(ref.slice(8)) : null),
           onSelect: (id) => { sel = id ? { kind: 'item', id } : null; scene!.select(id); drawPanel(); },
           onErase: (what) => {
             if (what.kind === 'wall') eraseWall(plan, what.id);
@@ -655,6 +658,14 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     say(`Hung “${h.name}” on wall ${w ? plan.walls.indexOf(w) + 1 : '?'}${w ? ` (${sideRoom(plan, w, it.side)?.name ?? 'outside'})` : ''} — drag it where it should go.`);
     drawFindHits();
   }
+  /** a row's small picture: the public one, else the viewer's own reference image (marked), else an empty square */
+  const rowImg = (url: string | null | undefined, type: EntityType, slug: string) => {
+    if (url) return html`<img src="${thumb(url, 120)}" alt="" loading="lazy" crossorigin="anonymous">`;
+    const own = type === 'artwork' ? ownThumb(slug) : null;
+    return own ? html`<img class="own-image" src="${own}" alt="" loading="lazy" title="your reference image (private)">` : html`<span class="xp-noimg"></span>`;
+  };
+  // the viewer's reference images arrive after the page: draw again with them
+  void ownThumbsReady.then(() => { if (scene && view === '3d') scene.rebuild(); drawPanel(); drawFindHits(); });
   /** the messages of the search and the sets, under the search box */
   function say(t: string) { const m = findBox.querySelector<HTMLElement>('.xp-find-msg'); if (m) m.textContent = t; }
 
@@ -687,7 +698,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     const ul = findBox.querySelector<HTMLUListElement>('.xp-find-hits'); if (!ul) return;
     const hung = hungRefs();
     render(ul, html`${findHits.length ? findHits.map((h, i) => html`<li class="xp-find-hit"><button type="button" class="xp-hit" data-i="${String(i)}" title="Place it: click a wall in 3D">
-        ${h.image_url ? html`<img src="${thumb(h.image_url, 120)}" alt="" loading="lazy" crossorigin="anonymous">` : html`<span class="xp-noimg"></span>`}
+        ${rowImg(h.image_url, h.type, h.slug)}
         <span><b>${h.name}</b><span class="muted small">${KIND[h.type] ?? h.type}${h.subtitle ? ` · ${h.subtitle}` : ''}${h.institution ? ` · ${h.institution}` : ''}${hung.has(`${h.type}/${h.slug}`) ? ' · in the exhibition' : ''}</span></span></button>
         <button type="button" class="secondary xp-hang1" data-i="${String(i)}" title="Hang it at the next free place on the walls">Hang</button></li>`)
       : searched ? html`<li class="muted small">Nothing found.</li>` : ''}`);
@@ -727,7 +738,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     return html`<h3>From “${fromSet.name}”</h3>
       <p class="muted small">${plural(works, 'work')}${items.length > works ? `, ${plural(items.length - works, 'other entry', 'other entries')} (as panels)` : ''}${items.length ? ` — ${waiting} still to hang` : ''}. Click one to place it in 3D, or hang them all at once.</p>
       ${items.length ? html`<ul class="xp-set-works">${items.map((i, n) => { const isHung = hung.has(`${i.type}/${i.slug}`); return html`<li><button type="button" class="xp-set-work${isHung ? ' xp-hung' : ''}" data-setwork="${String(n)}">
-        ${i.image ? html`<img src="${thumb(i.image, 120)}" alt="" loading="lazy" crossorigin="anonymous">` : html`<span class="xp-noimg"></span>`}
+        ${rowImg(i.image, i.type, i.slug)}
         <span><b>${i.name}</b><span class="muted small">${KIND[i.type] ?? i.type}${i.subtitle ? ` · ${i.subtitle}` : ''}</span></span>${isHung ? html`<span class="muted small">hung</span>` : ''}</button></li>`; })}</ul>
         <p>${waiting ? html`<button type="button" class="secondary xp-hang-all">Hang the ${plural(waiting, 'entry', 'entries')} along the walls</button>` : ''}
         <button type="button" class="link-button xp-other-set">Another set or board</button></p>` : html`<p><button type="button" class="link-button xp-other-set">Another set or board</button></p>`}
@@ -888,13 +899,15 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   }
   function itemPanel(it: Item, del: Html | string): Html {
     const NAME: Record<Item['kind'], string> = { work: 'Work', text: 'Room text', label: 'Label', plinth: 'Plinth', vitrine: 'Vitrine', bench: 'Bench', barrier: 'Barrier', skylight: 'Skylight', visitor: 'Visitor' };
-    const entryLine = it.entry ? html`<p class="xp-entry">${it.entry.image ? html`<img src="${it.entry.image}" alt="" crossorigin="anonymous">` : ''}<a href="${it.entry.url ?? '#'}" target="_blank" rel="noopener">${it.entry.title}</a><span class="muted small">${it.entry.meta?.artist ?? it.entry.subtitle ?? ''}</span></p>` : '';
+    const own = it.entry && !it.entry.image && it.entry.ref.startsWith('artwork/') ? ownThumb(it.entry.ref.slice(8)) : null;
+    const entryLine = it.entry ? html`<p class="xp-entry">${it.entry.image ? html`<img src="${it.entry.image}" alt="" crossorigin="anonymous">` : own ? html`<img class="own-image" src="${own}" alt="" title="your reference image (private)">` : ''}<a href="${it.entry.url ?? '#'}" target="_blank" rel="noopener">${it.entry.title}</a><span class="muted small">${it.entry.meta?.artist ?? it.entry.subtitle ?? ''}</span></p>` : '';
     const mine = issueList(issues.filter((x) => x.id === it.id));
+    const ownNote = own ? html`<p class="muted small xp-own-note">Shown with your reference image — only you see it; anyone else sees this work without a picture.</p>` : '';
     const spot = check('A spotlight on it', 'spot', it.spot);
     if (isWallItem(it)) {
       if (it.kind === 'work') {
         const f = frameOf(it);
-        return html`<h3>${NAME[it.kind]}</h3>${entryLine}${mine}
+        return html`<h3>${NAME[it.kind]}</h3>${entryLine}${ownNote}${mine}
           ${it.guessed ? html`<p class="small flash">Its size isn't recorded: shown at a guess — set it here.</p>` : ''}
           ${numCm('Width', 'w', it.w)}${numCm('Height', 'h', it.h)}${num('Centre above the floor', 'y', it.y, 0.01)}
           <h4>Frame</h4>
@@ -937,7 +950,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         <p class="muted small">An opening in the ceiling above: daylight falls in through it (Daylight and Time of day under Rooms).</p>${del}`;
     }
     const v = it.kind === 'vitrine' ? layoutVitrine(it) : null;
-    return html`<h3>${NAME[it.kind]}</h3>${entryLine}${mine}
+    return html`<h3>${NAME[it.kind]}</h3>${entryLine}${ownNote}${mine}
       ${num('Width', 'w', it.w, 0.05)}${num('Depth', 'd', it.d, 0.05)}${num('Height', 'h', it.h, 0.05)}${turned}
       ${it.kind === 'plinth' && it.work ? html`${numCm('Work: width', 'work.w', it.work.w)}${numCm('Work: height', 'work.h', it.work.h)}${numCm('Work: depth', 'work.d', it.work.d)}` : ''}
       ${it.kind === 'plinth' && !ro ? html`<p><button type="button" class="secondary xp-put">${it.entry ? 'Put another work on it' : 'Put a work on it'}</button></p>` : ''}

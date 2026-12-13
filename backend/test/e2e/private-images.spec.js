@@ -70,6 +70,16 @@ test('the site sees its own account’s reference images, nobody else’s', asyn
   expect(thumbs['test-private-images']).toBe(own.images[0].url);
   expect((await (await userB.request.get('/site/thumbs', asSite)).json()).images['test-private-images']).toBeUndefined();
   expect((await request.get('/site/thumbs', asSite)).status()).toBe(401);
+  // the image itself with the site's CORS (the 3D exhibition view draws it as a texture, owner 2026-12-12): its owner
+  // only — another account and a visitor get nothing
+  const imgPath = new URL(own.images[0].url).pathname.replace('/private-images/', '/site/private-images/');
+  const got = await userA.request.get(imgPath, asSite);
+  expect(got.status()).toBe(200);
+  expect(got.headers()['access-control-allow-origin']).toBe(SITE);
+  expect(got.headers()['access-control-allow-credentials']).toBe('true');
+  expect(got.headers()['cache-control']).toBe('private, no-store');
+  expect((await userB.request.get(imgPath, asSite)).status()).toBe(404);
+  expect((await request.get(imgPath, asSite)).status()).toBe(404);
   // the picture quiz of this account (src/routes/quiz.js): the work with its private image; not another account's
   const quiz = (await (await userA.request.get('/site/quiz/image?n=20&mine=only', asSite)).json()).data;
   expect(quiz.find((r) => r.slug === 'test-private-images')).toEqual(expect.objectContaining({ image_url: own.images[0].url, own: true }));

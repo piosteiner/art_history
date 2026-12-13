@@ -540,6 +540,9 @@ export function linksInNewTab(root: Element, within: string, keep: (href: string
 let ownThumbs: Record<string, string> = {};
 export const setOwnThumbs = (m: Record<string, string>) => { ownThumbs = m; };
 export const ownThumb = (slug: string, width: 250 | 500 = 250) => (ownThumbs[slug] ? ownAt(ownThumbs[slug], width) : null);
+/** The logged-in account's reference image of a work without a public one, full size, from the site's own route on the
+ *  admin host (with the site's CORS: a 3D view may draw it — exhibitions, owner 2026-12-12). Null for visitors. */
+export const ownImageUrl = (slug: string) => (ownThumbs[slug] ? ownThumbs[slug].replace('/private-images/', '/site/private-images/') : null);
 /** A preview <img>: a public picture through thumb(), else the owner's own (marked, without CORS mode). */
 export function previewImg(url: string | null | undefined, slug: string | null, width: number, cls = '') {
   if (url) {

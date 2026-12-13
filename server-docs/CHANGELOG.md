@@ -2,6 +2,13 @@
 
 Format: date — what — why — how to revert.
 
+## 2026-12-13
+
+### Exhibition planner: the viewer's own reference images on works without a public picture
+- **What:** in the 3D view (wall, plinth, vitrine) and the planner's panel and lists, a work that has only the logged-in account's private reference image (184) is drawn with it — for that account only, in their browser. The plan never holds it: the address is asked for while drawing (`ownImage` in `scene.ts` ← `ownImageUrl()` in `html.ts`), so a shared link, a public plan or a co-editor shows the work without a picture (or with their own). New route `GET /site/private-images/:id[?w=]` (`site-account.js`) — the same owner check as `GET /private-images/:id` (one handler, `sendImage()` in `routes/private-images.js`) but with the site's CORS, because WebGL may draw a cross-origin picture only with CORS (an `<img>` doesn't need it). Tests: `private-images.spec.js` (owner 200 with CORS, another account and a visitor 404), site `exhibitions.spec.ts`.
+- **Why:** owner — "if I use the entries with Referenzbild it would show it to me but not to others".
+- **Revert:** `git revert` the commit and `backend/deploy.sh`.
+
 ## 2026-12-12
 
 ### Exhibition planner: the panel in tabs; people, institutions and events as panels; whole names; Jump centred (frontend only)

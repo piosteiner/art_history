@@ -13,6 +13,7 @@
 //   POST /site/account/sessions                 → {ended} — log out everywhere else
 //   POST /site/account/delete                   password → 204: a site-only account deletes itself with everything
 //                                               it holds (CMS accounts are deleted by an admin)
+//   GET  /site/private-images/:id[?w=500]   one of the account's reference images, with the site's CORS (3D view)
 //   GET  /site/artworks/:slug/private-images    {images: [{url, source, locator, width, height}]} — this account's only
 //   GET  /site/quiz/<image|artist|movement|glossary>?…   the quiz (src/routes/quiz.js) with this account's private
 //                                               images counted as pictures too ({image_url, own: true}); ?mine=only
@@ -191,6 +192,11 @@ router.get('/thumbs', async (req, res) => {
      WHERE i.owner_id = image_owner($1) AND NOT EXISTS (SELECT 1 FROM images p WHERE p.artwork_id = a.id) ORDER BY a.id, i.position, i.id`, [req.user.id]);
   res.json({ images: Object.fromEntries(rows.map((r) => [r.slug, `${adminOrigin(req)}/private-images/${r.id}`])) });
 });
+
+// a reference image for the site's 3D exhibition view (owner 2026-12-12: "show it to me but not to others"): the same
+// image as GET /private-images/:id, answered here with the site's CORS so WebGL may draw it (a texture needs CORS; an
+// <img> doesn't). Only the account's own (image_owner) — never written into a plan; others see the work without it.
+router.get('/private-images/:id', require('./private-images').sendImage);
 
 router.post('/logout', async (req, res) => {
   await logout(req, res);

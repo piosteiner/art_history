@@ -13,7 +13,7 @@ import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import {
   along, bounce, bounds, wallColour, whoOf, WHO, strollSpots, walkable, project, type Who, CEILING_COLOR, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
   LIGHT, LUX_K, outerOf, roofParts, ROOF, roomAt, roomHeight, routePath, snap, spotLux, sunDir, wallEnds, wallHeight,
-  type FloorItem, type Item, type Plan, type Pt, type Wall, type WallItem,
+  type FloorItem, type Item, type Plan, type PlanEntry, type Pt, type Wall, type WallItem,
 } from './plan';
 
 export type Hit = { kind: 'wall'; wall: string; side: 1 | -1; at: number; y: number } | { kind: 'floor'; x: number; y: number };
@@ -34,6 +34,9 @@ export interface SceneOptions {
   seed?: string;
   /** a distance measured (metres), or the first point set (null) */
   onMeasure?(d: number | null): void;
+  /** the viewer's own reference image of a work without a public picture (owner 2026-12-12: "show it to me but not to
+   *  others") — asked while drawing, never written into the plan */
+  ownImage?(ref: string): string | null;
 }
 export interface Scene3D {
   rebuild(): void; setMode(m: 'orbit' | 'walk'): void; select(id: string | null): void; arm(what: 'wall' | 'floor' | 'erase' | null): void;
@@ -63,10 +66,13 @@ const SEATED_EYE = 0.75;   // eyes above the seat, sitting (owner 2026-12-12: "s
 const textures = new Map<string, THREE.Texture>();
 const loader = new THREE.TextureLoader();
 loader.setCrossOrigin('anonymous');
-function picture(url: string, onLoad: () => void): THREE.Texture {
+/** the viewer's own reference images come from the admin host with the login's cookie (a texture needs CORS) */
+const ownLoader = new THREE.TextureLoader();
+ownLoader.setCrossOrigin('use-credentials');
+function picture(url: string, onLoad: () => void, own = false): THREE.Texture {
   let t = textures.get(url);
   if (!t) {
-    t = loader.load(url, () => onLoad(), undefined, () => undefined);
+    t = (own ? ownLoader : loader).load(url, () => onLoad(), undefined, () => undefined);
     t.colorSpace = THREE.SRGBColorSpace;
     t.anisotropy = 16;
     textures.set(url, t);
@@ -440,6 +446,13 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   }
 
   const greyMat = new THREE.MeshStandardMaterial({ color: '#b9b4ad', roughness: 0.9 }); greyMat.userData.keep = true;
+  /** an entry's picture: its public one, else the viewer's own reference image (only in this browser), else none */
+  const pictureOf = (e: PlanEntry | null | undefined): THREE.Texture | null => {
+    if (!e) return null;
+    if (e.image) return picture(e.image, () => { dirty = true; });
+    const own = o.ownImage?.(e.ref);
+    return own ? picture(own, () => { dirty = true; }, true) : null;
+  };
   const frameMats = new Map<string, THREE.MeshStandardMaterial>();
   const frameMat = (style: keyof typeof FRAME_COLOR) => {
     let m = frameMats.get(style);
@@ -465,7 +478,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         const m = new THREE.Mesh(new THREE.PlaneGeometry(it.w + 2 * mat, it.h + 2 * mat), new THREE.MeshStandardMaterial({ color: f.matColor ?? '#f7f4ec', roughness: 0.95 }));
         m.position.z = z + 0.001; g.add(m); z += 0.002;
       }
-      const img = it.entry?.image ? picture(it.entry.image, () => { dirty = true; }) : null;
+      const img = pictureOf(it.entry);
       const face = img ? new THREE.MeshStandardMaterial({ map: img, roughness: 0.7 }) : greyMat;
       if (!fw && !mat) {
         // unframed: the canvas on its stretcher
@@ -511,7 +524,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     if (it.kind === 'plinth' || it.kind === 'vitrine') box(it.w, it.h, it.d, mat(it.color ?? '#f6f5f2'), 0, it.h / 2, 0);
     if (it.kind === 'plinth' && it.entry) {
       const ww = it.work ?? { w: Math.min(it.w * 0.8, 0.5), h: 0.6, d: Math.min(it.d * 0.8, 0.4) };
-      const img = it.entry.image ? picture(it.entry.image, () => { dirty = true; }) : null;
+      const img = pictureOf(it.entry);
       const front = img ? new THREE.MeshStandardMaterial({ map: img, roughness: 0.6 }) : greyMat;
       const stone = mat('#8d877f', 0.7);
       box(ww.w, ww.h, Math.max(0.02, ww.d), [stone, stone, stone, stone, front, stone], 0, it.h + ww.h / 2, 0);
@@ -524,7 +537,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       glassBox.position.y = it.h + hood / 2;
       g.add(glassBox);
       for (const q of v.placed) {
-        const img = q.e.image ? picture(q.e.image, () => { dirty = true; }) : null;
+        const img = pictureOf(q.e);
         const face = img ? new THREE.MeshStandardMaterial({ map: img, roughness: 0.8 }) : greyMat;
         const side = mat('#d8d2c6');
         // flat things lie with the picture up; objects stand with it to the front

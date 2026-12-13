@@ -394,6 +394,10 @@ the list keeps the slugs `/v1/relations/<plural>` lets through, the text search 
   `panelText()`, `PANEL_SIZE`; the 3D texture draws the picture once loaded); a set's or board's entries all hang, works
   first. "Use it…" passes the panels' entries on to boards and sets too. The stick and Jump only when the main pointer
   is a finger or after a touch (a mouse hides them).
+- Reference images (2026-12-13, owner): a work without a public picture is drawn with the logged-in account's own
+  reference image — 3D (`SceneOptions.ownImage`, loaded `use-credentials` from `GET /site/private-images/:id`, which
+  sends the site's CORS), the item's panel ("only you see it") and the search/set rows (`ownThumb()`). Never saved into
+  the plan: others see the work without a picture.
 
 ## A selection into a study set or onto the start map (265, 2026-12-09)
 - A list narrowed by a search or a filter shows a bar above it: "These 41:" · **Show on the start map →** (the
