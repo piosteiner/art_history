@@ -21,6 +21,7 @@ import { day, plural } from '../format';
 import { autoWidth, html, render } from '../html';
 import { isDark, THEME_EVENT } from '../theme';
 import { loggedOutPage } from './account';
+import { ownThumbsReady } from '../account';   // the viewer's reference images, known before the cards are drawn
 
 export interface BoardsRoute { id: string | null; code: string | null; browse: boolean; join?: string }
 
@@ -143,7 +144,7 @@ function mount(stage: HTMLElement, opts: Parameters<typeof mountBoard>[1], clean
 
 // ---- one's own board -------------------------------------------------------------------------------------------
 function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
-  Promise.all([getBoard(id).catch((e: unknown) => (e instanceof ApiError && e.status === 404 ? null : Promise.reject(e))), getAccount().catch(() => null)]).then(([b, me]) => {
+  Promise.all([getBoard(id).catch((e: unknown) => (e instanceof ApiError && e.status === 404 ? null : Promise.reject(e))), getAccount().catch(() => null), ownThumbsReady]).then(([b, me]) => {
     if (!b) {
       if (!me) return loggedOut(main);
       return render(main, html`<section class="page"><h1>Not found</h1><p>No such board among yours. <a href="/boards">Your boards</a></p></section>`);
@@ -359,7 +360,7 @@ function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
 
 // ---- a shared board, to look at -----------------------------------------------------------------------------------
 function shared(main: HTMLElement, code: string, cleanups: (() => void)[]) {
-  Promise.all([getSharedBoard(code).catch((e: unknown) => (e instanceof ApiError && e.status === 404 ? null : Promise.reject(e))), getAccount().catch(() => null)]).then(([b, me]) => {
+  Promise.all([getSharedBoard(code).catch((e: unknown) => (e instanceof ApiError && e.status === 404 ? null : Promise.reject(e))), getAccount().catch(() => null), ownThumbsReady]).then(([b, me]) => {
     if (!b) return render(main, html`<section class="page"><h1>Not found</h1><p>This board isn't shared (any more). <a href="/boards/shared">Shared boards</a></p></section>`);
     document.title = `${b.title} · Boards · Art History`;
     const login = loginUrl(location.href);

@@ -336,3 +336,42 @@ test('pictures: the search\'s load (Wikimedia\'s own widths), a card shows the w
   await expect.poll(async () => Math.abs(await shape() - ratio)).toBeLessThan(0.05);   // the height follows the picture
   if (process.env.BOARD_SHOTS) await page.screenshot({ path: `${process.env.BOARD_SHOTS}/card.png` });
 });
+
+test('a work with only the viewer\'s reference image: its card shows it to them, marked private — not saved, not exported', async ({ page }) => {
+  const { boards, saves } = await account(page);
+  const cors = () => ({ 'access-control-allow-origin': new URL(page.url() || 'http://localhost:5180').origin, 'access-control-allow-credentials': 'true' });
+  const asked: string[] = [];
+  // the account's reference images (backend 184): this work has only one of them — served with the site's CORS
+  await page.route(/^http:\/\/admin\.test\/(site\/thumbs|site\/private-images\/5|private-images\/5)/, (route) => {
+    const url = route.request().url(); asked.push(url);
+    if (url.includes('/thumbs')) return route.fulfill({ status: 200, contentType: 'application/json', headers: cors(), body: JSON.stringify({ images: { 'from-my-book': 'http://admin.test/private-images/5' } }) });
+    return route.fulfill({ status: 200, contentType: 'image/png', headers: cors(), body: PNG });
+  });
+  await page.addInitScript(() => localStorage.setItem('arthistory.account', '1'));   // logged in: the site asks for the account's images
+  await page.goto('/boards');
+  await page.getByLabel('Name of a new board').fill('From my books');
+  await page.getByRole('button', { name: 'Create' }).click();
+  await expect(page).toHaveURL(/\/boards\/\d+$/);
+  boards[0].doc = { v: 1, edges: [], nodes: [{ id: 'c', type: 'entry', position: { x: 0, y: 0 }, width: 240,
+    data: { entry: { ref: 'artwork/from-my-book', type: 'artwork', title: 'From my book', url: '/artworks/from-my-book' } } }] as never };
+  await page.reload();
+  const pic = page.locator('.pb-entry-pic.pb-own img');
+  await expect(pic).toBeVisible({ timeout: 15000 });
+  await expect(pic).toHaveAttribute('src', 'http://admin.test/site/private-images/5?w=500');
+  await expect.poll(() => pic.evaluate((i: HTMLImageElement) => i.naturalWidth)).toBeGreaterThan(0);
+  // moved: the board saved without the picture
+  const card = page.locator('.pb-entry').first(); const b = (await card.boundingBox())!;
+  await page.mouse.move(b.x + b.width / 2, b.y + b.height - 20); await page.mouse.down();
+  await page.mouse.move(b.x + b.width / 2 + 120, b.y + b.height + 40, { steps: 6 }); await page.mouse.up();
+  await expect.poll(() => saves.length, { timeout: 15000 }).toBeGreaterThan(0);
+  expect(JSON.stringify(saves.at(-1))).not.toContain('private-images');
+  // the PNG export leaves it out: no request for it while the picture is made
+  const before = asked.filter((u) => u.includes('private-images')).length;
+  await page.getByRole('button', { name: 'More' }).click();
+  const file = page.waitForEvent('download');
+  await page.getByRole('menuitem', { name: 'Download as picture (PNG)' }).click();
+  await file;
+  expect(asked.filter((u) => u.includes('private-images')).length).toBe(before);
+});
+
+const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoCAIAAADmAupWAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAe0lEQVRoge3XUQ3AUAhDUfx7fBZm4U7EsvDxToIAaKEtc56uqlnvwMBhOCudG45oRaXZ0tk2ScEjSSvRMlk6z0O+pWffMNhSf0Aw65BjuF8hmHXIMRyGs9K54YhWVJotnQtq1jswcBjOSueGI1pRabZ0tk1S8EjS6iMEL/jr3v/0FuqyAAAAAElFTkSuQmCC', 'base64');

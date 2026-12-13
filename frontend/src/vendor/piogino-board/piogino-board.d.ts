@@ -51,6 +51,9 @@ export interface BoardAdapter {
   dates?(entries: BoardEntry[]): Promise<Record<string, { start: number | null; end: number | null }>>;
   /** the links known between these entries ("Connect the cards") */
   links?(entries: BoardEntry[]): Promise<RelatedLink[]>;
+  /** a picture only the person looking may see, for a card that has none of its own (a private reference image): shown
+   *  on their screen, loaded with their login (CORS with credentials), never saved into the board, left out of exports */
+  ownImage?(entry: BoardEntry): string | null;
 }
 
 /** The saved board: plain JSON, the same on every site. */

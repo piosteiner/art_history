@@ -337,6 +337,10 @@ the list keeps the slugs `/v1/relations/<plural>` lets through, the text search 
 - Timelines show years, months or days (`data.scale`; moments are fractional years, day d of month m =
   y + (m − 1)/12 + (d − 1)/365.25 — `yearOf()` in the adapter follows that). The adapter's `addLabel` names the
   labelled search button.
+- Reference images (2026-12-13, owner): a card for a work without a public picture shows the logged-in account's own
+  reference image — the package's optional `adapter.ownImage(entry)` (`board-adapter.ts` → `ownImageUrl()` + `?w=500`,
+  `GET /site/private-images/:id` with the site's CORS), loaded with the login's cookie, marked "private", never saved into
+  the doc and left out of the PNG export (`filter` on `.pb-own`). `boards.ts` waits for `ownThumbsReady` before mounting.
 
 ## Exhibition planner (270, 2026-12-12)
 - `/exhibitions` (logged in): the account's exhibition plans — new, copy, delete; `/exhibitions/shared` the public ones;

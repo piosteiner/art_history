@@ -5,7 +5,7 @@
 // Lines a board draws never change the database (owner 2026-12-11): this only reads.
 import type { BoardAdapter, BoardEntry, RelatedEntry, RelatedGroup, RelatedLink } from './vendor/piogino-board/piogino-board';
 import { getEntity, getFamily, getPreviews, PLURAL, searchText } from './api';
-import { TYPE_LABEL, thumb } from './html';
+import { ownImageUrl, TYPE_LABEL, thumb } from './html';
 import type { Category, CreatorRef, DateRange, EntityType, EntryHint, FamilyLink, ProvenanceStep, Ref, Relationship, TextHit } from './types';
 
 const TYPE_COLOR: Record<EntityType, string> = {
@@ -164,6 +164,9 @@ function worksGroup(type: EntityType, d: Detail): RelatedGroup | null {
 }
 
 export const artHistoryAdapter: BoardAdapter = {
+  // the viewer's own reference image of a work without a public picture (owner 2026-12-13): shown on their screen only —
+  // the package never saves it into the board and leaves it out of the PNG export; others see the card without it
+  ownImage: (e) => { const { type, slug } = split(e.ref); if (type !== 'artwork') return null; const u = ownImageUrl(slug); return u ? `${u}?w=500` : null; },
   searchPlaceholder: 'Search artists, works, places, events…',
   addLabel: 'Add artworks, artists, places…',
   async search(q) {

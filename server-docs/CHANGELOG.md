@@ -4,6 +4,11 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-13
 
+### Boards: the viewer's own reference images on cards without a public picture
+- **What:** a board card for a work whose only picture is the logged-in account's private reference image shows it to that account — marked "private" — and to nobody else. The shared board package (`/var/www/piogino-shared/board`, commit 3c99b7e) has a new optional adapter hook `ownImage(entry)`: asked while drawing, loaded with the login's cookie, never written into the board, left out of the PNG export; sites without it (grimoire, Adenai) are unchanged until they copy the build. The site's adapter answers it from `ownImageUrl()` (`GET /site/private-images/:id?w=500`, deployed earlier today). Vendored build copied into `frontend/src/vendor/piogino-board/`. Test: site `boards.spec.ts`.
+- **Why:** owner — reference images should show for them on boards too, not for others.
+- **Revert:** `git revert` the commit (the site); in the package `git revert 3c99b7e`, `npm run build`, copy `dist/` into the site again.
+
 ### Exhibition planner: the viewer's own reference images on works without a public picture
 - **What:** in the 3D view (wall, plinth, vitrine) and the planner's panel and lists, a work that has only the logged-in account's private reference image (184) is drawn with it — for that account only, in their browser. The plan never holds it: the address is asked for while drawing (`ownImage` in `scene.ts` ← `ownImageUrl()` in `html.ts`), so a shared link, a public plan or a co-editor shows the work without a picture (or with their own). New route `GET /site/private-images/:id[?w=]` (`site-account.js`) — the same owner check as `GET /private-images/:id` (one handler, `sendImage()` in `routes/private-images.js`) but with the site's CORS, because WebGL may draw a cross-origin picture only with CORS (an `<img>` doesn't need it). Tests: `private-images.spec.js` (owner 200 with CORS, another account and a visitor 404), site `exhibitions.spec.ts`.
 - **Why:** owner — "if I use the entries with Referenzbild it would show it to me but not to others".
