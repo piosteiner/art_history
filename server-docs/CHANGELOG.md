@@ -4,6 +4,11 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-13
 
+### Exhibition planner: no steps in the roof over walls at an angle
+- **What:** `roofParts()` built the roof, the ceilings and the indoor floor from 25 cm strips with square ends — over a slanted wall they stepped like stairs. A strip's outer ends now follow the wall's line (a trapezoid: where the wall crosses its top and bottom edges, carried on to the edges exactly), strips along one straight wall join into one part (`partCorners()`), and the scene draws them as shapes (ceiling and floor `ShapeGeometry`, the slab an `ExtrudeGeometry`). A shallow wall's thickness along a strip is no longer capped at 5× (now 20×): its roof reaches the outer face. Site only.
+- **Why:** owner — screenshot of the stepped roof edge over an angled wall.
+- **Revert:** `git revert` the commit (Pages rebuilds the site).
+
 ### Exhibition planner: ceiling lights, works dragged to another wall, sliding along walls, visitors resting on benches
 - **What:** ceiling lights as items (kind `light`: size, how far it hangs, `power` = × a room's own lamp; flush disc or pendant in 3D, a lighting-plan symbol in the plan and the print-out) — `lamps()` lights a room with its own lights instead of its automatic lamp, so the lux figures, the bounce light and the checks follow; at most 16 lamps (a check names the dark ones). `readPlan()` accepts `light` and `power` 0.1–5. In 3D a work dragged over another wall (or the other side) moves onto it. Walking slides along walls and round a door's jamb into the door instead of stopping (`walkTo()`: one is a 25 cm circle pushed out of each wall's solid stretches). Visitors now and then sit on a free bench place for 15–35 s (a seated pose), more likely the more they have looked at. The spotlight's pool centred on the work and dimmed (it glared white above it). Window sills 3 mm above the opening's foot — they flickered.
 - **Why:** owner — six points from walking through a plan.

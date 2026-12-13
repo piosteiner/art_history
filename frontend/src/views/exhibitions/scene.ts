@@ -12,7 +12,7 @@ import { museumCat, type MuseumCat, type PetResult } from './cat';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import {
   along, bounce, bounds, wallColour, whoOf, WHO, strollSpots, walkable, project, type Who, CEILING_COLOR, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
-  LIGHT, LUX_K, onCeiling, outerOf, textFont, textLayout, roofParts, ROOF, roomAt, roomHeight, routePath, snap, spotLux, wallSnap, sunDir, wallEnds, wallHeight,
+  LIGHT, LUX_K, onCeiling, outerOf, partCorners, textFont, textLayout, roofParts, ROOF, roomAt, roomHeight, routePath, snap, spotLux, wallSnap, sunDir, wallEnds, wallHeight,
   type FloorItem, type Item, type Plan, type PlanEntry, type Pt, type Wall, type WallItem,
 } from './plan';
 
@@ -199,7 +199,6 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   const cutScale = new Map<string, number>();   // how far each wall is lowered now (kept across rebuilds)
   let cutOn = true;
   let roofGroup = new THREE.Group();
-  const hiddenMat = new THREE.MeshBasicMaterial({ visible: false });
   function disposeTree(root: THREE.Object3D) {
     root.traverse((x) => {
       if (x instanceof THREE.Mesh || x instanceof THREE.Line) {
@@ -260,8 +259,9 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     const parts = p.walls.length ? roofParts(p, false) : [];
     const floorRects = parts.length ? parts : [{ x0: cx - (b.x1 - b.x0 + 30) / 2, x1: cx + (b.x1 - b.x0 + 30) / 2, y0: cz - (b.y1 - b.y0 + 30) / 2, y1: cz + (b.y1 - b.y0 + 30) / 2 }];
     for (const r of floorRects) {
-      const floor = new THREE.Mesh(new THREE.PlaneGeometry(r.x1 - r.x0, r.y1 - r.y0), floorMat);
-      floor.rotation.x = -Math.PI / 2; floor.position.set((r.x0 + r.x1) / 2, 0.002, (r.y0 + r.y1) / 2); floor.receiveShadow = true; floor.userData = { kind: 'floor' };
+      // facing up: the outline with y turned (a shape lies in x/y; turned −90° about x its y becomes −z)
+      const floor = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(partCorners({ ...r, h: 0 }).map((q) => new THREE.Vector2(q.x, -q.y)))), floorMat);
+      floor.rotation.x = -Math.PI / 2; floor.position.y = 0.002; floor.receiveShadow = true; floor.userData = { kind: 'floor' };
       world.add(floor);
     }
     // ceilings, seen from below only; they cast shadows (daylight comes in through windows and skylights only)
@@ -275,14 +275,17 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     const roofEdge = new THREE.MeshStandardMaterial({ color: '#e8e6e1', roughness: 0.9 });
     roofGroup = new THREE.Group(); world.add(roofGroup);
     for (const c of roofParts(p)) {
-      const w = c.x1 - c.x0; const d = c.y1 - c.y0;
-      const ceil = new THREE.Mesh(new THREE.PlaneGeometry(w, d), ceilMat);
-      ceil.rotation.x = Math.PI / 2; ceil.position.set((c.x0 + c.x1) / 2, c.h, (c.y0 + c.y1) / 2); ceil.castShadow = true; ceil.receiveShadow = true;
+      // each part a four-cornered outline (its ends follow slanted walls — partCorners): the ceiling facing down (turned
+      // +90° about x a shape's y becomes z), the slab extruded upward from the same outline with y turned
+      const q = partCorners(c);
+      const ceil = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(q.map((v) => new THREE.Vector2(v.x, v.y)))), ceilMat);
+      ceil.rotation.x = Math.PI / 2; ceil.position.y = c.h; ceil.castShadow = true; ceil.receiveShadow = true;
       world.add(ceil);
       if (T > 0) {
-        // sides, top, (bottom hidden: the ceiling is the underside)
-        const slab = new THREE.Mesh(new THREE.BoxGeometry(w, T, d), [roofEdge, roofEdge, roofTop, hiddenMat, roofEdge, roofEdge]);
-        slab.position.set((c.x0 + c.x1) / 2, c.h + T / 2 + 0.002, (c.y0 + c.y1) / 2); slab.castShadow = true; slab.receiveShadow = true;
+        // top and bottom (the bottom sits on the ceiling, unseen), sides
+        const geo = new THREE.ExtrudeGeometry(new THREE.Shape(q.map((v) => new THREE.Vector2(v.x, -v.y))), { depth: T, bevelEnabled: false });
+        const slab = new THREE.Mesh(geo, [roofTop, roofEdge]);
+        slab.rotation.x = -Math.PI / 2; slab.position.y = c.h + 0.002; slab.castShadow = true; slab.receiveShadow = true;
         roofGroup.add(slab);
       }
     }

@@ -1032,3 +1032,21 @@ test('ceiling lights; a work dragged onto another wall in 3D; walking slides alo
   await page.keyboard.up('d'); await page.keyboard.up('w');
   expect((await at())[0]).toBeGreaterThan(3.5);
 });
+
+test('the roof over walls at an angle: one part along each slanted wall, its edge on the wall\'s outer face — no steps', async ({ page }) => {
+  await page.goto('/exhibitions');
+  const W = (id: string, ax: number, ay: number, bx: number, by: number) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2 });
+  const plan = { v: 1, wallHeight: 4, openings: [], items: [], rooms: [{ id: 'r', name: 'Room', x: 4, y: 3 }],
+    walls: [W('a', 0, 0, 6, 0), W('b', 6, 0, 9, 4), W('c', 9, 4, 9, 7), W('d', 9, 7, 0, 8), W('e', 0, 8, 0, 0)] };
+  const parts = await page.evaluate(async (pl) => {
+    const m = await import(/* @vite-ignore */ '/src/views/exhibitions/plan.ts') as { roofParts: (p: unknown) => { y0: number; y1: number; r?: [number, number] }[] };
+    return m.roofParts(pl);
+  }, plan);
+  expect(parts.length).toBeLessThan(10);   // 25 cm strips each, before
+  // the slanted wall from (6, 0) to (9, 4): its outer face is the centre line moved 10 cm outward
+  const slant = parts.find((c) => c.y1 - c.y0 > 2 && c.r && c.r[1] - c.r[0] > 2)!;
+  expect(slant).toBeTruthy();
+  const face = (y: number) => 6 + (y * 3) / 4 + 0.1 * (5 / 4);
+  expect(slant.r![0]).toBeCloseTo(face(slant.y0), 2);
+  expect(slant.r![1]).toBeCloseTo(face(slant.y1), 2);
+});

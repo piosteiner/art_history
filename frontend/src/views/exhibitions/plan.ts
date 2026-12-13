@@ -203,7 +203,17 @@ export function ceilings(p: Plan): { x0: number; y0: number; x1: number; y1: num
 export const ROOF = 0.4;
 const ROOF_CELL = 0.25;
 const roofMemo = new Map<boolean, { key: string; parts: RoofPart[] }>();
-export interface RoofPart { x0: number; y0: number; x1: number; y1: number; h: number }
+export interface RoofPart {
+  x0: number; y0: number; x1: number; y1: number; h: number;
+  /** where its left and right ends lie at y0 and at y1 when they follow a slanted wall (owner 2026-12-13: the roof over
+   *  walls at an angle stepped like stairs) — absent: x0 / x1 straight down */
+  l?: [number, number]; r?: [number, number];
+}
+/** a roof part's outline: at y0 from left to right, then back along y1 */
+export function partCorners(c: RoofPart): Pt[] {
+  const l = c.l ?? [c.x0, c.x0]; const r = c.r ?? [c.x1, c.x1];
+  return [{ x: l[0], y: c.y0 }, { x: r[0], y: c.y0 }, { x: r[1], y: c.y1 }, { x: l[1], y: c.y1 }];
+}
 /** the building's footprint as rectangles, each with its ceiling height — over the rooms only (an L-shaped plan has no
  *  roof over its empty corner), with the skylights left open. A point is under the roof when walls (not free-standing
  *  ones) lie on both sides of it across and along: rows of 25 cm give the width exactly (to the walls' outer faces),
@@ -227,7 +237,7 @@ export function roofParts(p: Plan, holes = true): RoofPart[] {   // holes: the s
       }
       const u = b0 + ((v - a0) / (a1 - a0)) * (b1 - b0);
       // half its thickness out, measured across the line (a slanted wall is wider along it)
-      const ang = Math.abs(a1 - a0) / Math.hypot(a1 - a0, b1 - b0); const half = w.t / 2 / Math.max(0.2, ang);
+      const ang = Math.abs(a1 - a0) / Math.hypot(a1 - a0, b1 - b0); const half = w.t / 2 / Math.max(0.05, ang);   // 0.2 until 2026-12-13: a shallow wall's roof stopped short of its outer face
       lo = Math.min(lo, u - half); hi = Math.max(hi, u + half);
     }
     return hi - lo > 0.05 ? [lo, hi] : null;
@@ -238,12 +248,13 @@ export function roofParts(p: Plan, holes = true): RoofPart[] {   // holes: the s
   const height = (q: Pt) => (ceil.length === 1 ? ceil[0].h : Math.max(p.wallHeight * 0, ...ceil.filter((c) => q.x >= c.x0 && q.x <= c.x1 && q.y >= c.y0 && q.y <= c.y1).map((c) => c.h)) || p.wallHeight);
   const underSky = (q: Pt) => sky.some((k) => pointInPoly(q, corners(k)));
   // runs per row: [x0, x1, h]
-  const rows: { y0: number; y1: number; runs: { x0: number; x1: number; h: number }[] }[] = [];
+  type Run = { x0: number; x1: number; h: number; l?: [number, number]; r?: [number, number] };
+  const rows: { y0: number; y1: number; runs: Run[] }[] = [];
   for (let j = 0; j < ny; j++) {
     const y = Y0 + (j + 0.5) * ROOF_CELL; const row = span(y, true);
-    const runs: { x0: number; x1: number; h: number }[] = [];
+    const runs: Run[] = [];
     if (row) {
-      let cur: { x0: number; x1: number; h: number } | null = null;
+      let cur: Run | null = null;
       for (let i = 0; i < nx; i++) {
         const x = X0 + (i + 0.5) * ROOF_CELL; const c = cols[i];
         const inside = x > row[0] && x < row[1] && !!c && y > c[0] && y < c[1] && !underSky({ x, y });
@@ -254,18 +265,42 @@ export function roofParts(p: Plan, holes = true): RoofPart[] {   // holes: the s
       }
       if (cur) runs.push(cur);
       // the row's first and last runs reach the walls' outer faces exactly
-      if (runs.length) { if (runs[0].x0 - row[0] < ROOF_CELL) runs[0].x0 = row[0]; const l = runs[runs.length - 1]; if (row[1] - l.x1 < ROOF_CELL) l.x1 = row[1]; }
+      if (runs.length) {
+        // … and follow them across the row: where the walls cross its top and bottom edges (a slanted wall: no steps)
+        // (sampled just inside the edges, then carried on along the line to the edges themselves — so the next row
+        // starts exactly where this one ends and the two join into one part)
+        const e = 1e-3; const sTop = span(Y0 + j * ROOF_CELL + e, true); const sBot = span(Y0 + (j + 1) * ROOF_CELL - e, true);
+        const out = (a: number, b: number) => [a - ((b - a) * e) / (ROOF_CELL - 2 * e), b + ((b - a) * e) / (ROOF_CELL - 2 * e)].map((v) => Math.round(v * 1e6) / 1e6);
+        const [tl, bl] = sTop && sBot ? out(sTop[0], sBot[0]) : [row[0], row[0]]; const [tr, br] = sTop && sBot ? out(sTop[1], sBot[1]) : [row[1], row[1]];
+        const top: [number, number] = [tl, tr]; const bot: [number, number] = [bl, br];
+        const f = runs[0]; const l = runs[runs.length - 1];
+        if (f.x0 - row[0] < ROOF_CELL) { f.x0 = row[0]; if (top[0] !== row[0] || bot[0] !== row[0]) f.l = [top[0], bot[0]]; }
+        if (row[1] - l.x1 < ROOF_CELL) { l.x1 = row[1]; if (top[1] !== row[1] || bot[1] !== row[1]) l.r = [top[1], bot[1]]; }
+        for (const r of runs) { const xs = [r.x0, r.x1, ...(r.l ?? []), ...(r.r ?? [])]; r.x0 = Math.min(...xs); r.x1 = Math.max(...xs); }
+      }
     }
     rows.push({ y0: Y0 + j * ROOF_CELL, y1: Y0 + (j + 1) * ROOF_CELL, runs });
   }
   // rows of the same runs one under the other become one rectangle; the first and last rows reach the walls' faces
   const parts: RoofPart[] = []; let open: RoofPart[] = [];
-  const same = (a: RoofPart, r: { x0: number; x1: number; h: number }) => Math.abs(a.x0 - r.x0) < 1e-6 && Math.abs(a.x1 - r.x1) < 1e-6 && a.h === r.h;
+  // a slanted end continues the one above when it starts where that one ended and runs at the same slope
+  const ends = (x: { x0: number; x1: number; l?: [number, number]; r?: [number, number] }) => ({ l: x.l ?? [x.x0, x.x0], r: x.r ?? [x.x1, x.x1] });
+  const near = (a: number, b: number) => Math.abs(a - b) < 1e-4;
+  const same = (a: RoofPart, r: Run) => {
+    if (a.h !== r.h) return false;
+    const A = ends(a); const R = ends(r); const ka = (a.y1 - a.y0) / ROOF_CELL;
+    return near(A.l[1], R.l[0]) && near(A.r[1], R.r[0]) && near((A.l[1] - A.l[0]) / ka, R.l[1] - R.l[0]) && near((A.r[1] - A.r[0]) / ka, R.r[1] - R.r[0]);
+  };
   for (const row of rows) {
     const next: RoofPart[] = [];
     for (const r of row.runs) {
-      const o = open.find((x) => same(x, r) && Math.abs(x.y1 - row.y0) < 1e-6);
-      if (o) { o.y1 = row.y1; next.push(o); } else { const n = { x0: r.x0, x1: r.x1, y0: row.y0, y1: row.y1, h: r.h }; parts.push(n); next.push(n); }
+      const o = open.find((x) => Math.abs(x.y1 - row.y0) < 1e-6 && same(x, r));
+      if (o) {
+        const R = ends(r);
+        if (o.l || r.l) o.l = [ends(o).l[0], R.l[1]];
+        if (o.r || r.r) o.r = [ends(o).r[0], R.r[1]];
+        o.y1 = row.y1; o.x0 = Math.min(o.x0, r.x0); o.x1 = Math.max(o.x1, r.x1); next.push(o);
+      } else { const n: RoofPart = { x0: r.x0, x1: r.x1, y0: row.y0, y1: row.y1, h: r.h, ...(r.l ? { l: r.l } : {}), ...(r.r ? { r: r.r } : {}) }; parts.push(n); next.push(n); }
     }
     open = next;
   }
