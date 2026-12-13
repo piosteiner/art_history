@@ -1019,6 +1019,28 @@ export function checks(p: Plan): Issue[] {
   }
   return out;
 }
+/**
+ * snapping a wall item while it is dragged (2026-12-13): along the wall to the wall's middle and to the middle between
+ * its neighbours (equal gaps on both sides); its centre to a neighbour's centre height and to 1.55 m — each within
+ * `near` metres. `guideAt` / `guideY`: where a guide is shown (null: nothing snapped that way).
+ */
+export function wallSnap(p: Plan, it: WallItem, at: number, y: number, near = 0.05): { at: number; y: number; guideAt: number | null; guideY: number | null } {
+  const w = p.walls.find((x) => x.id === it.wall);
+  if (!w) return { at, y, guideAt: null, guideY: null };
+  const others = p.items.filter((x): x is WallItem => isWallItem(x) && x.id !== it.id && x.wall === it.wall && x.side === it.side && x.kind !== 'label');
+  const ats = [len(w) / 2];
+  const left = others.filter((x) => x.at < at).sort((a, b) => b.at - a.at)[0];
+  const right = others.filter((x) => x.at > at).sort((a, b) => a.at - b.at)[0];
+  if (left && right) ats.push((left.at + outerOf(left).w / 2 + right.at - outerOf(right).w / 2) / 2);
+  const ys = [CENTRE_HEIGHT, ...others.map((x) => x.y)];
+  const best = (v: number, cands: number[]) => {
+    let b: number | null = null;
+    for (const c of cands) if (Math.abs(c - v) <= near && (b === null || Math.abs(c - v) < Math.abs(b - v))) b = c;
+    return b;
+  };
+  const ga = best(at, ats); const gy = best(y, ys);
+  return { at: ga ?? at, y: gy ?? y, guideAt: ga, guideY: gy };
+}
 /** a wall item's distances to what is beside it on its wall (for dragging): to the left and right, in metres */
 export function besides(p: Plan, it: WallItem): { left: number; right: number; leftOf: string; rightOf: string } {
   const w = p.walls.find((x) => x.id === it.wall)!; const o = outerOf(it);

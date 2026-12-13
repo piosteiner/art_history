@@ -1,7 +1,8 @@
 // An account's exhibition plans (migration 270, owner 2026-12-12). Mounted under /site/exhibitions by
 // routes/site-account.js — the site's origin only, form posts, the session's account in every query; `shared` under
 // /site/shared/exhibitions (no login). The same shape as boards (routes/site-boards.js, 268):
-//   GET  /site/exhibitions                     {exhibitions: [{id, title, work_count, visibility, share_code, created_at, updated_at}]}
+//   GET  /site/exhibitions                     {exhibitions: [{id, title, work_count, visibility, share_code, created_at, updated_at, outline}]}
+//                                              (outline = the walls as [ax, ay, bx, by] for a small floor plan; also in `editing` and shared)
 //   POST /site/exhibitions                     title → 201 {exhibition}  (an empty floor)
 //   GET  /site/exhibitions/:id                 {exhibition: {…, plan, version}}
 //   POST /site/exhibitions/:id                 title and/or plan (JSON) + version → {exhibition: {id, title, version, updated_at, work_count}};
@@ -49,6 +50,11 @@ const EMPTY = { v: 1, wallHeight: 5, walls: [], openings: [], rooms: [], items: 
 const newCode = () => crypto.randomBytes(9).toString('base64url');
 const title = (v) => String(v ?? '').replace(/\s+/g, ' ').trim().slice(0, 120);
 const LIST = `id::text AS id, title, work_count, visibility, share_code, created_at, updated_at`;
+// the walls alone, for the lists' small floor plans (2026-12-13): [[ax, ay, bx, by], …] in metres, to the centimetre —
+// a few hundred bytes where the whole plan (works, texts, the image) can be hundreds of kB
+const OUTLINE = `(SELECT coalesce(jsonb_agg(jsonb_build_array(round((w->'a'->>'x')::numeric, 2), round((w->'a'->>'y')::numeric, 2),
+    round((w->'b'->>'x')::numeric, 2), round((w->'b'->>'y')::numeric, 2))), '[]'::jsonb)
+  FROM jsonb_array_elements(CASE jsonb_typeof(x.plan->'walls') WHEN 'array' THEN x.plan->'walls' ELSE '[]'::jsonb END) w) AS outline`;
 
 const safeUrl = (u) => u === undefined || u === null || u === '' || (typeof u === 'string' && u.length <= 4000 && (/^https?:\/\/[^\s]+$/i.test(u) || /^\/(?!\/)[^\s]*$/.test(u)));
 /** a number within [lo, hi] (metres, unless said otherwise) */
@@ -131,8 +137,8 @@ function readPlan(raw) {
 router.use((req, res, next) => (req.user ? (res.set('Cache-Control', 'no-store'), next()) : fail(res, 401, 'not_logged_in')));
 
 router.get('/', async (req, res) => {
-  const { rows } = await adminPool.query(`SELECT ${LIST} FROM account_exhibitions WHERE owner_id = $1 ORDER BY updated_at DESC, id DESC`, [req.user.id]);
-  const { rows: editing } = await adminPool.query(`SELECT x.id::text AS id, x.title, x.work_count, x.updated_at,
+  const { rows } = await adminPool.query(`SELECT ${LIST}, ${OUTLINE} FROM account_exhibitions x WHERE owner_id = $1 ORDER BY updated_at DESC, id DESC`, [req.user.id]);
+  const { rows: editing } = await adminPool.query(`SELECT x.id::text AS id, x.title, x.work_count, x.updated_at, ${OUTLINE},
       (SELECT u.public_name FROM admin_users u WHERE u.id = x.owner_id) AS owner
     FROM account_exhibitions x JOIN account_exhibition_editors e ON e.exhibition_id = x.id AND e.user_id = $1
     WHERE EXISTS (SELECT 1 FROM admin_users u WHERE u.id = x.owner_id AND u.deleted_at IS NULL AND u.disabled_at IS NULL)
@@ -296,7 +302,7 @@ const ALIVE = `EXISTS (SELECT 1 FROM admin_users u WHERE u.id = x.owner_id AND u
 const OWNER = `(SELECT u.public_name FROM admin_users u WHERE u.id = x.owner_id)`;
 
 shared.get('/', async (req, res) => {
-  const { rows } = await adminPool.query(`SELECT x.title, ${OWNER} AS owner, x.work_count, x.updated_at, x.share_code
+  const { rows } = await adminPool.query(`SELECT x.title, ${OWNER} AS owner, x.work_count, x.updated_at, x.share_code, ${OUTLINE}
     FROM account_exhibitions x WHERE x.visibility = 'public' AND ${ALIVE} ORDER BY x.updated_at DESC LIMIT 200`);
   res.json({ exhibitions: rows });
 });

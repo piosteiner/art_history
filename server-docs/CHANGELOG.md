@@ -4,6 +4,11 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-13
 
+### Exhibition planner: faster 3D, a help overlay, a small plan, snap guides, drag and drop, list thumbnails
+- **What:** spotlit works no longer get a spotlight each (up to 24): the work glows with its lux and a soft pool of light lies on the wall around it — no light per work, so adding or moving one doesn't recompile the shaders. A change rebuilds only the items that changed (the walls, floor and lights only when they change); selecting swaps an outline instead of rebuilding the scene. The sun's shadow map is 2048² on touch screens and when frames get slow (4096² otherwise). The planner's and boards' styles load with those pages only (the site's main stylesheet 140 → 123 kB). New: "?" lists every tool and key; a small floor plan in the 3D view's corner shows where one stands and looks; works dragged on a wall snap to the wall's middle, equal gaps, a neighbour's height or 1.55 m with a guide line; search hits drag straight onto a wall (or the floor) in 3D or in the plan; the lists of exhibitions show each plan's walls small. Backend: the list (`GET /site/exhibitions`, `editing`, the public list) carries `outline` — the walls alone as `[ax, ay, bx, by]`, from `jsonb_array_elements` over `plan->'walls'`.
+- **Why:** owner — "any performance or UI improvements that we can do?" → "do them all".
+- **Revert:** `git revert` the commit and `backend/deploy.sh` (the site works without `outline`: empty thumbnails).
+
 ### Boards: the viewer's own reference images on cards without a public picture
 - **What:** a board card for a work whose only picture is the logged-in account's private reference image shows it to that account — marked "private" — and to nobody else. The shared board package (`/var/www/piogino-shared/board`, commit 3c99b7e) has a new optional adapter hook `ownImage(entry)`: asked while drawing, loaded with the login's cookie, never written into the board, left out of the PNG export; sites without it (grimoire, Adenai) are unchanged until they copy the build. The site's adapter answers it from `ownImageUrl()` (`GET /site/private-images/:id?w=500`, deployed earlier today). Vendored build copied into `frontend/src/vendor/piogino-board/`. Test: site `boards.spec.ts`.
 - **Why:** owner — reference images should show for them on boards too, not for others.

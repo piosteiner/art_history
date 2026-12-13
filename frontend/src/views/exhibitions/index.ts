@@ -19,6 +19,8 @@ import type { Artwork, EntityType, TextHit } from '../../types';
 import { boardEntries, toBoard, toSet, type Held } from '../../connect';
 import { loggedOutPage } from '../account';
 import { ownThumbsReady } from '../../account';
+import '../boards.css';
+import './exhibitions.css';
 import { FLOOR_TOOLS, mountPlanEditor, newFloorItem, type PlanEditor, type Selection, type Tool } from './plan-editor';
 import {
   besides, CENTRE_HEIGHT, CEILING_COLOR, checks, defaultFrame, EMPTY, eraseWall, hangAll, type ToHang, NARROW, PASSAGE, FLOOR_COLOR, FRAME_NAME, frameOf, GAP, isWallItem, labelText, layoutVitrine, len,
@@ -61,6 +63,18 @@ function loggedOut(main: HTMLElement) {
     an account (<a href="/exhibitions/shared">Shared exhibitions</a>).</p>`);
 }
 
+/** a list's small floor plan: the walls (from the list's `outline`), fitted into 96 × 64; empty plans get an empty frame */
+function outlineSvg(o: [number, number, number, number][] | undefined): Html {
+  const ws = (o ?? []).filter((w) => w.every((v) => Number.isFinite(v)));
+  if (!ws.length) return html`<span class="xp-thumb xp-thumb-empty" aria-hidden="true"></span>`;
+  const xs = ws.flatMap((w) => [w[0], w[2]]); const ys = ws.flatMap((w) => [w[1], w[3]]);
+  const x0 = Math.min(...xs); const y0 = Math.min(...ys); const bw = Math.max(1, Math.max(...xs) - x0); const bh = Math.max(1, Math.max(...ys) - y0);
+  const s = Math.min(84 / bw, 52 / bh); const ox = (96 - bw * s) / 2; const oy = (64 - bh * s) / 2;
+  const f = (v: number) => v.toFixed(1);
+  const d = ws.map((w) => `M${f(ox + (w[0] - x0) * s)} ${f(oy + (w[1] - y0) * s)}L${f(ox + (w[2] - x0) * s)} ${f(oy + (w[3] - y0) * s)}`).join('');
+  return html`<svg class="xp-thumb" viewBox="0 0 96 64" width="96" height="64" aria-hidden="true"><path d="${d}"/></svg>`;
+}
+
 // ---- the account's plans ----------------------------------------------------------------------------------------
 function list(main: HTMLElement, note = '') {
   document.title = 'Your exhibitions · Art History';
@@ -74,14 +88,14 @@ function list(main: HTMLElement, note = '') {
       <form class="boards-new"><input name="title" placeholder="Name of a new exhibition — e.g. Hodler and Geneva" aria-label="Name of a new exhibition" maxlength="120" required>
         <button type="submit">Create</button></form>
       <p class="boards-msg small" role="status">${note}</p>
-      ${xs.length ? html`<ul class="boards-list">${xs.map((x) => html`<li class="boards-item">
-        <a class="boards-name" href="/exhibitions/${x.id}">${x.title}</a>${x.visibility !== 'private' ? html` <span class="tag">${x.visibility === 'public' ? 'public' : 'link'}</span>` : ''}
+      ${xs.length ? html`<ul class="boards-list">${xs.map((x) => html`<li class="boards-item xp-listed">
+        <a class="xp-thumb-link" href="/exhibitions/${x.id}" tabindex="-1">${outlineSvg(x.outline)}</a><a class="boards-name" href="/exhibitions/${x.id}">${x.title}</a>${x.visibility !== 'private' ? html` <span class="tag">${x.visibility === 'public' ? 'public' : 'link'}</span>` : ''}
         <span class="muted small">${plural(x.work_count, 'work')} · changed ${day(x.updated_at)}</span>
         <span class="boards-actions"><button type="button" class="link-button" data-copy="${x.id}">Copy</button>
           <button type="button" class="link-button" data-delete="${x.id}" data-title="${x.title}">Delete</button></span></li>`)}</ul>`
         : html`<p class="muted">No exhibitions yet.</p>`}
-      ${editing.length ? html`<h2>Shared with you to edit</h2><ul class="boards-list">${editing.map((x) => html`<li class="boards-item">
-        <a class="boards-name" href="/exhibitions/${x.id}">${x.title}</a>
+      ${editing.length ? html`<h2>Shared with you to edit</h2><ul class="boards-list">${editing.map((x) => html`<li class="boards-item xp-listed">
+        <a class="xp-thumb-link" href="/exhibitions/${x.id}" tabindex="-1">${outlineSvg(x.outline)}</a><a class="boards-name" href="/exhibitions/${x.id}">${x.title}</a>
         <span class="muted small">${x.owner ? `by ${x.owner} · ` : ''}${plural(x.work_count, 'work')} · changed ${day(x.updated_at)}</span></li>`)}</ul>` : ''}
     </section>`);
     const msg = main.querySelector<HTMLElement>('.boards-msg')!;
@@ -106,8 +120,8 @@ function browse(main: HTMLElement) {
   getPublicExhibitions().then((xs) => {
     render(main, html`<section class="page boards-page"><h1>Shared exhibitions</h1>
       <p class="muted">Exhibition plans their makers made public. <a href="/exhibitions">Your exhibitions →</a></p>
-      ${xs.length ? html`<ul class="boards-list">${xs.map((x) => html`<li class="boards-item">
-        <a class="boards-name" href="/exhibitions/s/${x.share_code}">${x.title}</a>
+      ${xs.length ? html`<ul class="boards-list">${xs.map((x) => html`<li class="boards-item xp-listed">
+        <a class="xp-thumb-link" href="/exhibitions/s/${x.share_code}" tabindex="-1">${outlineSvg(x.outline)}</a><a class="boards-name" href="/exhibitions/s/${x.share_code}">${x.title}</a>
         <span class="muted small">${x.owner ? `by ${x.owner} · ` : ''}${plural(x.work_count, 'work')} · changed ${day(x.updated_at)}</span></li>`)}</ul>`
         : html`<p class="muted">None yet.</p>`}</section>`);
   }).catch((err: Error) => render(main, html`<section class="page"><h1>Shared exhibitions</h1><p class="flash error">${err.message}</p></section>`));
@@ -155,6 +169,29 @@ interface PlannerOptions {
   /** the address of a view (?view=…) to send: the shared link when there is one, and what to say about it */
   viewLink?(v: string): { url: string; note?: string };
 }
+/** the "?" overlay: every tool and key of the planner in one place (2026-12-13) */
+function helpBody(ro: boolean) {
+  const k = (...keys: string[]) => html`${keys.map((x, i) => html`${i ? ' ' : ''}<kbd>${x}</kbd>`)}`;
+  const row = (keys: ReturnType<typeof html>, what: string) => html`<tr><th scope="row">${keys}</th><td>${what}</td></tr>`;
+  return html`<div class="xp-help-head"><h2>Tools and keys</h2><button type="button" class="link-button xp-help-close">Close</button></div>
+    <div class="xp-help-cols">
+      ${ro ? '' : html`<div><h3>Floor plan</h3><table>${TOOLS.map((t) => row(k(t.key.toUpperCase()), `${t.label} — ${t.hint}`))}
+        ${row(k('←', '↑', '→', '↓'), 'Move the selected object or room name 5 cm (with Shift 50 cm)')}
+        ${row(k('Del'), 'Delete what is selected')}
+        ${row(k('Esc'), 'End a wall, stop placing, back to Select')}
+        ${row(k('Ctrl', 'Z'), 'Undo (with Shift: redo; also Ctrl+Y)')}
+        ${row(html`wheel · two fingers`, 'Zoom; drag the empty floor to pan')}</table></div>`}
+      <div><h3>3D</h3><table>
+        ${row(html`drag · wheel`, 'Look around: turn and zoom')}
+        ${row(k('W', 'A', 'S', 'D'), 'Walk (also the arrow keys); drag to look')}
+        ${row(k('Shift'), 'Walk faster')}
+        ${row(k('Space'), 'Jump; stand up from a bench')}
+        ${row(html`double click`, 'Walk to that spot; on a bench: sit down')}
+        ${ro ? '' : html`${row(html`drag a work`, 'Move it along its wall (it snaps to its neighbours\' height and the wall\'s middle) or across the floor')}
+        ${row(html`drag a search hit`, 'From the Works tab onto a wall or the floor: placed where you drop it')}`}
+        ${row(k('?'), 'Show or hide this')}</table></div>
+    </div>`;
+}
 function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)[]): Planner {
   const plan = opts.plan;
   const ro = opts.readOnly;
@@ -175,6 +212,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
           <label class="xp-check"><input type="checkbox" class="xp-cut" checked> Lower the walls in front (Look around)</label>
           <button type="button" class="link-button xp-view-link">Copy a link to this view</button>
           <button type="button" class="link-button xp-record">Record a video of the route</button></div></details></span>
+      <button type="button" class="xp-help-btn secondary" title="Tools and keys (?)" aria-label="Tools and keys" aria-keyshortcuts="?" aria-expanded="false">?</button>
       ${ro ? '' : html`<button type="button" class="xp-undo secondary" title="Undo (Ctrl+Z)" aria-label="Undo">↶</button><button type="button" class="xp-redo secondary" title="Redo (Ctrl+Shift+Z)" aria-label="Redo">↷</button>`}
     </div>
     <div class="xp-body">
@@ -195,7 +233,8 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       <div class="xp-view"><div class="xp-plan-host"></div><div class="xp-3d-host" hidden></div>
         <div class="xp-hint" role="status"></div>
         <div class="xp-empty" hidden></div>
-        <div class="xp-search" hidden></div></div>
+        <div class="xp-search" hidden></div>
+        <section class="xp-help" role="dialog" aria-label="Tools and keys" hidden>${helpBody(ro)}</section></div>
       <aside class="xp-panel" aria-label="Details"><div class="xp-ptabs" role="tablist" aria-label="Parts of the plan"></div><div class="xp-find" hidden></div><div class="xp-pbody"></div></aside>
     </div>`);
   const planHost = stage.querySelector<HTMLElement>('.xp-plan-host')!;
@@ -205,6 +244,10 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   const pbody = panel.querySelector<HTMLElement>('.xp-pbody')!;
   const findBox = panel.querySelector<HTMLElement>('.xp-find')!;
   const hint = stage.querySelector<HTMLElement>('.xp-hint')!;
+  const helpEl = stage.querySelector<HTMLElement>('.xp-help')!; const helpBtn = stage.querySelector<HTMLButtonElement>('.xp-help-btn')!;
+  const toggleHelp = (on = helpEl.hidden) => { helpEl.hidden = !on; helpBtn.setAttribute('aria-expanded', String(on)); if (on) helpEl.querySelector<HTMLButtonElement>('.xp-help-close')!.focus(); };
+  helpBtn.addEventListener('click', () => toggleHelp());
+  helpEl.querySelector('.xp-help-close')!.addEventListener('click', () => { toggleHelp(false); helpBtn.focus(); });
   const empty = stage.querySelector<HTMLElement>('.xp-empty')!;
   const searchBox = stage.querySelector<HTMLElement>('.xp-search')!;
   let view: 'plan' | '3d' = 'plan';
@@ -244,7 +287,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     const p = JSON.parse(s) as Plan;
     Object.keys(plan).forEach((k) => delete (plan as unknown as Record<string, unknown>)[k]);
     Object.assign(plan, p);
-    committed = s; sel = null; recheck(); loadUnderlay(); ed.select(null); ed.redraw(); scene?.select(null); drawPanel(); opts.onChange?.(); showEmpty();
+    committed = s; sel = null; recheck(); loadUnderlay(); ed.select(null); ed.redraw(); scene?.select(null); if (scene && view === '3d') scene.rebuild(); drawPanel(); opts.onChange?.(); showEmpty();
   };
   const undo = () => { patchHistory(); const s = past.pop(); if (s !== undefined) { future.push(committed); restore(s); } };
   const redo = () => { patchHistory(); const s = future.pop(); if (s !== undefined) { past.push(committed); restore(s); } };
@@ -433,7 +476,10 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   stage.querySelector('.xp-redo')?.addEventListener('click', redo);
   const onKey = (e: KeyboardEvent) => {
     const t = e.target as HTMLElement;
-    if (t.closest('input, textarea, select, [contenteditable]') || ro) return;
+    if (t.closest('input, textarea, select, [contenteditable]')) return;
+    if (e.key === '?' && !e.ctrlKey && !e.metaKey) { e.preventDefault(); toggleHelp(); return; }
+    if (e.key === 'Escape' && !helpEl.hidden) { toggleHelp(false); return; }
+    if (ro) return;
     const mod = e.ctrlKey || e.metaKey;
     if (mod && e.key.toLowerCase() === 'z') { e.preventDefault(); if (e.shiftKey) redo(); else undo(); return; }
     if (mod && e.key.toLowerCase() === 'y') { e.preventDefault(); redo(); return; }
@@ -510,23 +556,25 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     }
   }));
   /** a panel about an entry that is no artwork (a person, an institution, an event …): onto the wall clicked */
-  function placePanel(x: ToHang) {
-    arm('wall', `Click a wall for the panel about “${x.entry.title}”`, (hit) => {
+  type Maker = { what: 'wall' | 'floor'; say: string; make(hit: Hit): Item | null };
+  function panelMaker(x: ToHang): Maker {
+    return { what: 'wall', say: `Click a wall for the panel about “${x.entry.title}”`, make: (hit) => {
       const s = wallSpot(hit, x.size.w, x.size.h); if (!s) return null;
       return { id: uid(), kind: 'text', ...s, y: Math.max(CENTRE_HEIGHT, x.size.h / 2 + 0.3), w: x.size.w, h: x.size.h, entry: x.entry, title: x.panel!.title, text: x.panel!.text } satisfies WallItem;
-    });
+    } };
   }
+  function placePanel(x: ToHang) { const m = panelMaker(x); arm(m.what, m.say, m.make); }
   /** a work from the database: on a wall at its real size — sculpture onto a new plinth */
-  function placeSized(e: PlanEntry, size: ToHang['size'], standing: boolean) {
+  function placeSized(e: PlanEntry, size: ToHang['size'], standing: boolean) { const m = sizedMaker(e, size, standing); arm(m.what, m.say, m.make); }
+  function sizedMaker(e: PlanEntry, size: ToHang['size'], standing: boolean): Maker {
     if (standing) {
-      arm('floor', `Click the floor where “${e.title}” stands`, (hit) => {
+      return { what: 'floor', say: `Click the floor where “${e.title}” stands`, make: (hit) => {
         const at = hit.kind === 'floor' ? hit : null; if (!at) return null;
         const w = Math.max(0.4, Math.min(2, size.w + 0.2)); const d = Math.max(0.4, Math.min(2, size.d + 0.2));
         return { id: uid(), kind: 'plinth', x: at.x, y: at.y, w, d, h: size.h > 1.4 ? 0.3 : 0.9, entry: e, work: { w: size.w, h: size.h, d: size.d, guessed: size.guessed }, spot: true, sens: e.sens } as Item;
-      });
-      return;
+      } };
     }
-    arm('wall', `Click a wall to hang “${e.title}” (${Math.round(size.w * 100)} × ${Math.round(size.h * 100)} cm${size.guessed ? ', size not recorded' : ''})`, (hit) => {
+    return { what: 'wall', say: `Click a wall to hang “${e.title}” (${Math.round(size.w * 100)} × ${Math.round(size.h * 100)} cm${size.guessed ? ', size not recorded' : ''})`, make: (hit) => {
       const s = wallSpot(hit, size.w, size.h); if (!s) return null;
       const sens = e.sens ?? 'medium'; const fr = defaultFrame(sens);
       const it: WallItem = { id: uid(), kind: 'work', ...s, y: 0, w: size.w, h: size.h, entry: e, spot: true, frame: fr, sens, ...(size.guessed ? { guessed: true } : {}) };
@@ -536,7 +584,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       const wall = plan.walls.find((x) => x.id === s.wall)!;
       it.at = Math.min(Math.max(s.at, o.w / 2 + 0.1), len(wall) - o.w / 2 - 0.1);
       return it;
-    });
+    } };
   }
 
   // ---- the database's search ----------------------------------------------------------------------------------
@@ -646,6 +694,34 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     if (view !== '3d') await show('3d');
     if (x.panel) placePanel(x); else placeSized(x.entry, x.size, x.standing);
   }
+  /** a search hit dragged from the Works tab and dropped on a wall (or, sculpture, the floor) — in 3D or the floor plan */
+  async function dropEntry(h: TextHit, hit: Hit | null) {
+    if (!plan.walls.length) { say('Draw the walls in the floor plan first — or start from one of the shapes.'); return; }
+    if (!hit) { say(`Drop “${h.name}” on a wall.`); return; }
+    say(`Looking up “${h.name}”…`);
+    const x = await toHang(h);
+    const m = x.panel ? panelMaker(x) : sizedMaker(x.entry, x.size, x.standing);
+    if (m.what === 'wall' && hit.kind !== 'wall') { say(`“${h.name}” hangs on a wall — drop it on one.`); return; }
+    const it = m.make(hit);
+    if (!it) { say(`No room for “${h.name}” there.`); return; }
+    say('');
+    plan.items.push(it); sel = { kind: 'item', id: it.id };
+    changed(true); ed.select(sel); ed.redraw(); scene?.select(it.id); drawPanel(); drawFindHits();
+    hint.textContent = `Placed “${h.name}” — drag it where it should go.`;
+  }
+  const DRAG_TYPE = 'application/x-xp-hit';
+  for (const target of [host3d, planHost]) {
+    target.addEventListener('dragover', (e) => { if (!e.dataTransfer?.types.includes(DRAG_TYPE)) return; e.preventDefault(); e.dataTransfer.dropEffect = 'copy'; target.dataset.drop = '1'; });
+    target.addEventListener('dragleave', () => { delete target.dataset.drop; });
+    target.addEventListener('drop', (e) => {
+      delete target.dataset.drop;
+      const i = e.dataTransfer?.getData(DRAG_TYPE); if (!i) return;
+      e.preventDefault();
+      const h = findHits[Number(i)]; if (!h) return;
+      const hit = target === host3d ? scene?.hitAt(e.clientX, e.clientY) ?? null : ed.hitAt(e.clientX, e.clientY);
+      void dropEntry(h, hit);
+    });
+  }
   /** "Hang": at the next free place along the walls, in the route's order — in the floor plan as well as in 3D */
   async function hangEntry(h: TextHit) {
     if (!plan.walls.length) { say('Draw the walls in the floor plan first — or start from one of the shapes.'); return; }
@@ -665,7 +741,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     return own ? html`<img class="own-image" src="${own}" alt="" loading="lazy" title="your reference image (private)">` : html`<span class="xp-noimg"></span>`;
   };
   // the viewer's reference images arrive after the page: draw again with them
-  void ownThumbsReady.then(() => { if (scene && view === '3d') scene.rebuild(); drawPanel(); drawFindHits(); });
+  void ownThumbsReady.then(() => { if (scene && view === '3d') scene.rebuild(true); drawPanel(); drawFindHits(); });
   /** the messages of the search and the sets, under the search box */
   function say(t: string) { const m = findBox.querySelector<HTMLElement>('.xp-find-msg'); if (m) m.textContent = t; }
 
@@ -697,13 +773,17 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   function drawFindHits(searched = false) {
     const ul = findBox.querySelector<HTMLUListElement>('.xp-find-hits'); if (!ul) return;
     const hung = hungRefs();
-    render(ul, html`${findHits.length ? findHits.map((h, i) => html`<li class="xp-find-hit"><button type="button" class="xp-hit" data-i="${String(i)}" title="Place it: click a wall in 3D">
+    render(ul, html`${findHits.length ? findHits.map((h, i) => html`<li class="xp-find-hit" draggable="true" data-i="${String(i)}"><button type="button" class="xp-hit" data-i="${String(i)}" title="Place it: click a wall in 3D — or drag it onto a wall">
         ${rowImg(h.image_url, h.type, h.slug)}
         <span><b>${h.name}</b><span class="muted small">${KIND[h.type] ?? h.type}${h.subtitle ? ` · ${h.subtitle}` : ''}${h.institution ? ` · ${h.institution}` : ''}${hung.has(`${h.type}/${h.slug}`) ? ' · in the exhibition' : ''}</span></span></button>
         <button type="button" class="secondary xp-hang1" data-i="${String(i)}" title="Hang it at the next free place on the walls">Hang</button></li>`)
       : searched ? html`<li class="muted small">Nothing found.</li>` : ''}`);
     ul.querySelectorAll<HTMLButtonElement>('.xp-hit').forEach((b) => b.addEventListener('click', () => { const h = findHits[Number(b.dataset.i)]; if (h) void placeEntry(h); }));
     ul.querySelectorAll<HTMLButtonElement>('.xp-hang1').forEach((b) => b.addEventListener('click', () => { const h = findHits[Number(b.dataset.i)]; if (h) void hangEntry(h); }));
+    ul.querySelectorAll<HTMLElement>('.xp-find-hit[draggable]').forEach((li) => li.addEventListener('dragstart', (e) => {
+      e.dataTransfer?.setData(DRAG_TYPE, li.dataset.i!); e.dataTransfer?.setData('text/plain', findHits[Number(li.dataset.i)]?.name ?? '');
+      if (e.dataTransfer) e.dataTransfer.effectAllowed = 'copy';
+    }));
   }
   /** "+ From the database" (3D) and the empty plan's hint: the Works tab with the search focused */
   function openFind() {

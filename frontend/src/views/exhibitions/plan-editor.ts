@@ -2,7 +2,7 @@
 // doors / windows / openings clicked onto a wall, free-standing walls, plinths and vitrines, room names. A wall's ends
 // move by dragging (every wall ending there moves along); objects drag; the wheel zooms, dragging the empty floor pans.
 import {
-  turnOf, whoOf, along, besides, corners, frame, isWallItem, len, OPENING_SIZE, outerOf, project, roomWalls, routePath, routeRooms, snap, uid, VISITOR_COLORS, wallPolygon, addWalls, connect, eraseWall, lyingOn,
+  turnOf, whoOf, along, besides, corners, frame, isWallItem, len, OPENING_SIZE, outerOf, project, roomWalls, routePath, routeRooms, snap, uid, VISITOR_COLORS, wallPolygon, wallSnap, addWalls, connect, eraseWall, lyingOn,
   type FloorItem, type Item, type Opening, type Plan, type Pt, type Wall,
 } from './plan';
 
@@ -44,7 +44,9 @@ export interface PlanEditorOptions {
   /** the image moved by dragging (tool 'underlay'): where its top left corner goes; done = let go */
   onUnderlayMove?(x: number, y: number, done: boolean): void;
 }
-export interface PlanEditor { setTool(t: Tool): void; select(sel: Selection): void; redraw(): void; fit(): void; destroy(): void; tool(): Tool }
+export interface PlanEditor { setTool(t: Tool): void; select(sel: Selection): void;
+  /** what lies under a point of the screen (something dropped there): the wall within 60 cm, else the floor */
+  hitAt(x: number, y: number): { kind: 'wall'; wall: string; side: 1 | -1; at: number; y: number } | { kind: 'floor'; x: number; y: number } | null; redraw(): void; fit(): void; destroy(): void; tool(): Tool }
 
 const SNAP_PX = 12;
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
@@ -61,7 +63,8 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
   let hover: Pt | null = null;                   // the pointer on the plan (metres)
   let rect: { a: Pt; b: Pt } | null = null;      // the room tool's rectangle
   let drag: null | { kind: 'pan' | 'vertex' | 'item' | 'room' | 'opening' | 'erase' | 'turn' | 'measure' | 'underlay'; from: Pt; px: number; py: number; lx: number; ly: number; ref?: string; pts?: { w: Wall; end: 'a' | 'b'; was: Pt }[]; moved: boolean; start?: Pt; erased?: number } = null;
-  let ruler: { a: Pt; b: Pt } | null = null;     // the measuring tool's line (kept until the next one)
+  let ruler: { a: Pt; b: Pt } | null = null;
+  let guide: { w: Wall; at: number; side: 1 | -1 } | null = null;   // where a dragged work snapped along its wall     // the measuring tool's line (kept until the next one)
   let calib: Pt | null = null;                   // the scale's first point on the image
   // two fingers: pinch to zoom, move to pan (owner 2026-12-12: phones and tablets)
   const touches = new Map<number, { x: number; y: number }>();
@@ -211,6 +214,10 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
       }
     }
     // the measuring tool's line and its length
+    if (guide && drag?.kind === 'item') {
+      const ga = along(guide.w, guide.at, guide.side, -0.5); const gb = along(guide.w, guide.at, guide.side, 1.2);
+      out.push(`<line class="xp-guide" x1="${X(ga.x)}" y1="${Y(ga.y)}" x2="${X(gb.x)}" y2="${Y(gb.y)}"/>`);
+    }
     if (ruler) {
       const l = Math.hypot(ruler.b.x - ruler.a.x, ruler.b.y - ruler.a.y);
       out.push(`<g class="xp-ruler"><line x1="${X(ruler.a.x)}" y1="${Y(ruler.a.y)}" x2="${X(ruler.b.x)}" y2="${Y(ruler.b.y)}"/>`,
@@ -416,7 +423,9 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
         if (nw && nw.w.id !== it.wall) { it.wall = nw.w.id; it.side = nw.side; }
         const w = P().walls.find((x) => x.id === it.wall)!;
         const pr = project(w, at);
-        it.at = Math.min(Math.max(snap(pr.at, 0.05), it.w / 2), len(w) - it.w / 2);
+        const sn = wallSnap(P(), it, pr.at, it.y);   // to the wall's middle or equal gaps (plan.ts), else the 5 cm grid
+        it.at = Math.min(Math.max(sn.guideAt ?? snap(pr.at, 0.05), it.w / 2), len(w) - it.w / 2);
+        guide = sn.guideAt !== null && it.at === sn.guideAt ? { w, at: it.at, side: it.side } : null;
       } else { it.x = snap(drag.start!.x + (at.x - drag.from.x), 0.05); it.y = snap(drag.start!.y + (at.y - drag.from.y), 0.05); }
       o.onChange(false); draw(); return;
     }
@@ -433,6 +442,7 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
     }
   };
   const onUp = (e?: PointerEvent) => {
+    if (guide) { guide = null; draw(); }
     if (e?.pointerType === 'touch') {
       touches.delete(e.pointerId);
       if (pinch) { if (touches.size < 2) pinch = null; return; }
@@ -528,6 +538,10 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
 
   return {
     setTool, select: (s) => { sel = s; draw(); }, redraw: draw, fit, tool: () => tool,
+    hitAt: (cx, cy) => {
+      const at = toPlan({ clientX: cx, clientY: cy }); const nw = nearestWall(at);
+      return nw ? { kind: 'wall', wall: nw.w.id, side: nw.side, at: snap(nw.at, 0.05), y: 1.55 } : { kind: 'floor', x: snap(at.x, 0.05), y: snap(at.y, 0.05) };
+    },
     destroy: () => { ro.disconnect(); host.innerHTML = ''; },
   };
 }

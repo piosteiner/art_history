@@ -402,6 +402,21 @@ the list keeps the slugs `/v1/relations/<plural>` lets through, the text search 
   reference image — 3D (`SceneOptions.ownImage`, loaded `use-credentials` from `GET /site/private-images/:id`, which
   sends the site's CORS), the item's panel ("only you see it") and the search/set rows (`ownThumb()`). Never saved into
   the plan: others see the work without a picture.
+- Speed and handling (2026-12-13, owner: "any performance or UI improvements?"): spotlit items have no light of their
+  own — `lightUp()` gives the work its spot's lux as its own glow (emissive = colour and picture, a third of
+  `spotLux × LUX_K / π`) and a soft additive pool on the wall (on the floor around a plinth or vitrine): no light per
+  work, so no shader recompile when one is added. `rebuild()` builds the world again only when the plan without its items
+  changes (`baseKeyOf` — skylights count as the world); otherwise only the items whose JSON changed (`itemKeys`);
+  selecting or a check's red outline swaps the outline alone (`markOutline()`); `rebuild(true)` forces everything (own
+  images arrived, visitors stopped). The sun's shadow map is 2048² on touch screens and once frames got slow, else 4096².
+  The planner's and boards' CSS load with their pages (`views/exhibitions/exhibitions.css`, `views/boards.css` — the
+  planner uses the boards' bar and list classes), not in `style.css`. "?" (key or button) = every tool and key
+  (`helpBody()`). A small plan in the 3D view's corner (`.xp-mini` SVG — walls, objects, works, where one stands and
+  which way one looks; top right on touch screens). Snap guides: a work dragged on its wall snaps to the wall's middle,
+  equal gaps between its neighbours, a neighbour's centre height or 1.55 m within 5 cm (`wallSnap()` in `plan.ts`; 3D:
+  dashed lines across/up the wall, the plan: `.xp-guide` across the wall). Search hits in the Works tab drag onto a wall
+  (sculpture: the floor) in 3D or the plan (`scene.hitAt()` / `ed.hitAt()`, `dropEntry()`). The lists show each plan's
+  walls small (`outlineSvg()`, the list API's `outline` = the walls alone as `[ax, ay, bx, by]`).
 
 ## A selection into a study set or onto the start map (265, 2026-12-09)
 - A list narrowed by a search or a filter shows a bar above it: "These 41:" · **Show on the start map →** (the

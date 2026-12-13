@@ -16,7 +16,9 @@ async function account(page: Page, seed?: Record<string, unknown>) {
   const underlay: { data: Buffer | null; n: number } = { data: null, n: 0 };
   const cors = () => ({ 'access-control-allow-origin': new URL(page.url() || 'http://localhost:5180').origin, 'access-control-allow-credentials': 'true' });
   const json = (route: Route, body: unknown, status = 200) => route.fulfill({ status, contentType: 'application/json', body: JSON.stringify(body), headers: cors() });
-  const meta = (x: Fake) => ({ id: x.id, title: x.title, work_count: 0, visibility: x.visibility, share_code: x.share_code, created_at: '2026-12-12T10:00:00Z', updated_at: '2026-12-12T10:00:00Z' });
+  type W = { a: { x: number; y: number }; b: { x: number; y: number } };
+  const meta = (x: Fake) => ({ id: x.id, title: x.title, work_count: 0, visibility: x.visibility, share_code: x.share_code, created_at: '2026-12-12T10:00:00Z', updated_at: '2026-12-12T10:00:00Z',
+    outline: ((x.plan.walls ?? []) as W[]).map((w) => [w.a.x, w.a.y, w.b.x, w.b.y]) });
   await page.route(/^http:\/\/admin\.test\/site\//, async (route) => {
     const req = route.request();
     if (req.method() === 'OPTIONS') return route.fulfill({ status: 204, headers: cors() });
@@ -829,4 +831,68 @@ test('3D: walls in front lowered, measuring, a link to a view, walking on a touc
   await page.waitForTimeout(1500);
   await page.locator('.xp-3d-host canvas').press('x');
   expect((await download).suggestedFilename()).toMatch(/^Seeded-route\.(webm|mp4)$/);
+});
+
+test('quicker: a search hit dragged onto a wall of the plan, snapped to the wall\'s middle with a guide; the "?" overlay; a small plan in 3D; the list\'s floor plans', async ({ page }) => {
+  test.setTimeout(90000);
+  const W = (id: string, ax: number, ay: number, bx: number, by: number) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2 });
+  const seed = { v: 1, wallHeight: 5, openings: [], items: [], rooms: [{ id: 'r', name: 'Gogh', x: 4, y: 3 }],
+    walls: [W('n', 0, 0, 8, 0), W('e', 8, 0, 8, 6), W('s', 8, 6, 0, 6), W('w', 0, 6, 0, 0)] };
+  const { saves } = await account(page, seed);
+  await page.goto('/exhibitions/1');
+  // every tool and key in one place: "?" opens it, Esc closes it; the button too
+  await expect(page.locator('.xp-plan-svg')).toBeVisible();
+  await page.keyboard.press('?');
+  const help = page.locator('.xp-help');
+  await expect(help).toBeVisible();
+  await expect(help).toContainText('Tools and keys');
+  await expect(help.locator('tr', { hasText: 'Free wall' }).locator('kbd')).toHaveText('F');
+  await page.keyboard.press('Escape');
+  await expect(help).toBeHidden();
+  await page.locator('.xp-help-btn').click();
+  await expect(help).toBeVisible();
+  await help.locator('.xp-help-close').click();
+  await expect(help).toBeHidden();
+  // a work from the search dragged onto the bottom wall, a quarter of the way along
+  await page.locator('.xp-chip', { hasText: 'Artworks' }).click();
+  await page.locator('.xp-find-q').fill('The Starry Night Gogh');
+  const hit = page.locator('.xp-find-hit', { hasText: 'Starry Night' }).first();
+  await expect(hit).toBeVisible({ timeout: 15000 });
+  const host = (await page.locator('.xp-plan-host').boundingBox())!;
+  const wb = (await page.locator('.xp-plan-svg [data-wall="s"]').first().boundingBox())!;
+  await hit.dragTo(page.locator('.xp-plan-host'), { targetPosition: { x: wb.x - host.x + wb.width * 0.25, y: wb.y - host.y + wb.height / 2 } });
+  await expect.poll(() => (last(saves)?.items ?? []).find((i) => i.kind === 'work')?.wall, { timeout: 15000 }).toBe('s');
+  const work = last(saves)!.items.find((i) => i.kind === 'work')! as unknown as { id: string; at: number; entry: { ref: string } };
+  expect(work.entry.ref).toBe('artwork/the-starry-night');
+  expect(Math.abs(work.at - 4)).toBeGreaterThan(1);
+  // dragged along its wall close to the middle: it snaps there, a guide across the wall while dragging
+  const ib = (await page.locator(`.xp-plan-svg [data-item="${work.id}"]`).boundingBox())!;
+  await page.mouse.move(ib.x + ib.width / 2, ib.y + ib.height / 2);
+  await page.mouse.down();
+  await page.mouse.move(wb.x + wb.width / 2 + 10, ib.y + ib.height / 2, { steps: 4 });
+  await page.mouse.move(wb.x + wb.width / 2 + 1, ib.y + ib.height / 2, { steps: 2 });
+  await expect(page.locator('.xp-plan-svg .xp-guide')).toHaveCount(1);
+  await page.mouse.up();
+  await expect(page.locator('.xp-plan-svg .xp-guide')).toHaveCount(0);
+  await expect.poll(() => (last(saves)!.items.find((i) => i.id === work.id) as unknown as { at: number }).at).toBe(4);
+  // the same rule in 3D also lines a work up with its neighbour's height and 1.55 m (plan.ts wallSnap)
+  const sn = await page.evaluate(async () => {
+    const path = '/src/views/exhibitions/plan.ts';
+    const m = await import(/* @vite-ignore */ path) as { wallSnap: (p: unknown, it: unknown, at: number, y: number) => { at: number; y: number; guideAt: number | null; guideY: number | null } };
+    const wall = { id: 'n', a: { x: 0, y: 0 }, b: { x: 8, y: 0 }, t: 0.2 };
+    const it = (id: string, at: number, y: number) => ({ id, kind: 'work', wall: 'n', side: 1, at, y, w: 0.5, h: 0.4 });
+    const p = { walls: [wall], items: [it('a', 1, 1.8), it('b', 7, 1.5), it('c', 3, 1)] };
+    return [m.wallSnap(p, p.items[2], 3.98, 1.78), m.wallSnap(p, p.items[2], 3.2, 1.53), m.wallSnap(p, p.items[2], 3.2, 1.3)];
+  });
+  expect(sn[0]).toEqual({ at: 4, y: 1.8, guideAt: 4, guideY: 1.8 });
+  expect(sn[1]).toEqual({ at: 3.2, y: 1.55, guideAt: null, guideY: 1.55 });
+  expect(sn[2]).toEqual({ at: 3.2, y: 1.3, guideAt: null, guideY: null });
+  // in 3D a small plan in the corner: the four walls, the work, where one stands
+  await page.getByRole('tab', { name: '3D' }).click();
+  await expect(page.locator('.xp-mini .mini-wall')).toHaveCount(4, { timeout: 20000 });
+  await expect(page.locator('.xp-mini .mini-work')).toHaveCount(1);
+  await expect(page.locator('.xp-3d-host')).toHaveAttribute('data-mini', /^\d+,\d+$/);
+  // the list of exhibitions: each with its walls drawn small
+  await page.goto('/exhibitions');
+  await expect(page.locator('.boards-item .xp-thumb path')).toHaveAttribute('d', /^M[\d.]+ [\d.]+L/);
 });

@@ -2,8 +2,8 @@
 // its colour; works hung at their real size in their frame and mount (on wires from a picture rail where the wall has
 // one), room texts and labels as panels, plinths with their work, vitrines with their contents at real size, benches,
 // barriers, skylights, visitors. Light: an overall light in the chosen warmth, ceiling lamps per room, daylight at an hour
-// that falls in only through the windows and skylights (walls and ceilings cast shadows), spotlights giving each work its
-// lux (plan.ts luxOf / spotLux: E = I·cos θ / d²). Outside: a sky for the hour and a park, a city, a courtyard or sky
+// that falls in only through the windows and skylights (walls and ceilings cast shadows), each spotlit work given its lux
+// (plan.ts luxOf / spotLux) as light of its own plus a soft pool on the wall — no light per work, so no shader recompiles. Outside: a sky for the hour and a park, a city, a courtyard or sky
 // only. Orbit around the rooms, or walk through them at eye height (WASD / arrows, drag to look) without passing through
 // walls, or follow the visitors' route. A click on a wall or the floor places what is waiting to be placed; works on
 // walls drag along their wall, objects across the floor.
@@ -12,7 +12,7 @@ import { museumCat, type MuseumCat, type PetResult } from './cat';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import {
   along, bounce, bounds, wallColour, whoOf, WHO, strollSpots, walkable, project, type Who, CEILING_COLOR, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
-  LIGHT, LUX_K, outerOf, roofParts, ROOF, roomAt, roomHeight, routePath, snap, spotLux, sunDir, wallEnds, wallHeight,
+  LIGHT, LUX_K, outerOf, roofParts, ROOF, roomAt, roomHeight, routePath, snap, spotLux, wallSnap, sunDir, wallEnds, wallHeight,
   type FloorItem, type Item, type Plan, type PlanEntry, type Pt, type Wall, type WallItem,
 } from './plan';
 
@@ -39,10 +39,12 @@ export interface SceneOptions {
   ownImage?(ref: string): string | null;
 }
 export interface Scene3D {
-  rebuild(): void; setMode(m: 'orbit' | 'walk'): void; select(id: string | null): void; arm(what: 'wall' | 'floor' | 'erase' | null): void;
+  rebuild(full?: boolean): void; setMode(m: 'orbit' | 'walk'): void; select(id: string | null): void; arm(what: 'wall' | 'floor' | 'erase' | null): void;
   mode(): 'orbit' | 'walk'; destroy(): void;
   /** items with a finding: outlined red */
   warn(ids: Set<string>): void;
+  /** where a point of the screen falls (something dropped there): a wall or the floor, else null */
+  hitAt(x: number, y: number): Hit | null;
   /** walk the route (points of the plan; `stops` = indexes where it pauses and looks around), or stop */
   tour(pts: Pt[] | null, stops?: number[], onEnd?: () => void): void;
   /** walk as an adult, a child or a wheelchair user: their eye height */
@@ -176,6 +178,10 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   // goes back to the screen's own resolution (tick())
   const dpr = Math.max(1, window.devicePixelRatio || 1);
   let ssaa = Math.min(2.5, dpr * 1.5) / dpr; let slow = 0;
+  // the sun's shadow map: 4096² on a desk, 2048² on phones and tablets and once frames got slow (a quarter of the work)
+  const coarse = typeof window !== 'undefined' && !!window.matchMedia?.('(pointer: coarse)').matches;
+  const shadowPx = () => (coarse || ssaa <= 1 ? 2048 : 4096);
+  let sunRef: THREE.DirectionalLight | null = null;
   renderer.setPixelRatio(dpr * ssaa);
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;   // PCFSoftShadowMap was removed from three.js (it fell back to this with a warning)
   renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1;
@@ -200,17 +206,55 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   let cutOn = true;
   let roofGroup = new THREE.Group();
   const hiddenMat = new THREE.MeshBasicMaterial({ visible: false });
-  function rebuild() {
-    scene.remove(world);
-    world.traverse((x) => {
+  function disposeTree(root: THREE.Object3D) {
+    root.traverse((x) => {
       if (x instanceof THREE.Mesh || x instanceof THREE.Line) {
         x.geometry.dispose();
         const ms = Array.isArray(x.material) ? x.material : [x.material];
         ms.forEach((m) => { if (m.map && !(m.map instanceof THREE.CanvasTexture) && !m.userData.keep) m.map = null; if (!m.userData.keep) { m.map?.dispose(); m.dispose(); } });
       }
     });
-    world = new THREE.Group(); scene.add(world); objects.clear(); wallGroups.clear();
-    const p = P(); const L = { ...LIGHT, ...p.light };
+  }
+  // what the rest of the world is built from: the plan without its items (skylights belong to the ceilings and the
+  // light) — while it stays the same, a change rebuilds only the items that changed (itemKeys), not the whole scene
+  let planVer = 0;   // counted up at every (partial) rebuild: the mini plan redraws
+  let baseKey = ''; const itemKeys = new Map<string, string>(); let routeObj: THREE.Object3D | null = null;
+  const baseKeyOf = (p: Plan) => JSON.stringify({ ...p, items: p.items.filter((x) => x.kind === 'skylight'), underlay: null });
+  const itemKeyOf = (it: Item) => JSON.stringify(it);
+  function addItem(p: Plan, it: Item, warm: THREE.Color) {
+    const obj = isWallItem(it) ? wallObject(p, it) : floorObject(p, it);
+    if (!obj) return;
+    if (it.spot) lightUp(p, it, obj, warm);
+    objects.set(it.id, obj); world.add(obj); itemKeys.set(it.id, itemKeyOf(it));
+    if (isWallItem(it) && (cutScale.get(it.wall) ?? 1) <= 0.97) obj.visible = false;   // on a lowered wall (cutaway)
+  }
+  function dropItem(id: string) {
+    const obj = objects.get(id); if (obj) { world.remove(obj); disposeTree(obj); }
+    objects.delete(id); itemKeys.delete(id);
+  }
+  function drawRoute(p: Plan) {
+    if (routeObj) { world.remove(routeObj); disposeTree(routeObj); routeObj = null; }
+    routeLine = p.showRoute ? routePath(p) : null;
+    if (routeLine && routeLine.length > 1) {
+      const geo = new THREE.BufferGeometry().setFromPoints(routeLine.map((q) => new THREE.Vector3(q.x, 0.03, q.y)));
+      const line = new THREE.Line(geo, new THREE.LineDashedMaterial({ color: '#b0472b', dashSize: 0.35, gapSize: 0.2 }));
+      line.computeLineDistances(); world.add(line); routeObj = line;
+    }
+  }
+  function rebuild(full = false) {
+    const p = P(); const bk = baseKeyOf(p); planVer++;
+    if (!full && bk === baseKey) {
+      const warm = kelvinColor({ ...LIGHT, ...p.light }.kelvin);
+      const ids = new Set(p.items.map((x) => x.id));
+      for (const id of [...objects.keys()]) if (!ids.has(id)) dropItem(id);
+      for (const it of p.items) if (itemKeys.get(it.id) !== itemKeyOf(it) || !objects.has(it.id)) { dropItem(it.id); addItem(p, it, warm); }
+      strollInit(p); drawRoute(p); dirty = true;
+      return;
+    }
+    baseKey = bk;
+    scene.remove(world); disposeTree(world);
+    world = new THREE.Group(); scene.add(world); objects.clear(); itemKeys.clear(); wallGroups.clear(); routeObj = null; sunRef = null;
+    const L = { ...LIGHT, ...p.light };
     const b = bounds(p); const cx = (b.x0 + b.x1) / 2; const cz = (b.y0 + b.y1) / 2;
     const size = Math.max(b.x1 - b.x0, b.y1 - b.y0, 4);
     const sun = sunDir(L.hour); const day = L.daylight > 0 && sun.up > 0.02;
@@ -333,7 +377,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       const tallest = Math.max(p.wallHeight, ...p.walls.map((w) => wallHeight(p, w))) + (p.roof ?? ROOF);
       const half = size / 2 + Math.min(30, 4 + tallest / Math.max(0.15, Math.tan(Math.asin(Math.min(1, sun.up)))));
       Object.assign(sunLight.shadow.camera, { left: -half, right: half, top: half, bottom: -half, near: 0.5, far: dist * 2 });
-      sunLight.shadow.mapSize.set(4096, 4096); sunLight.shadow.bias = -0.0004; sunLight.shadow.normalBias = 0.03;
+      sunLight.shadow.mapSize.set(shadowPx(), shadowPx()); sunRef = sunLight; sunLight.shadow.bias = -0.0004; sunLight.shadow.normalBias = 0.03;
       world.add(sunLight, sunLight.target);
       // the sky's own light down through each skylight
       for (const sk of skylights.slice(0, 8)) {
@@ -344,22 +388,9 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       }
     }
     // what is placed
-    let spots = 0;
-    for (const it of p.items) {
-      const obj = isWallItem(it) ? wallObject(p, it) : floorObject(p, it);
-      if (!obj) continue;
-      objects.set(it.id, obj); world.add(obj);
-      if (isWallItem(it) && (cutScale.get(it.wall) ?? 1) <= 0.97) obj.visible = false;   // on a lowered wall (cutaway)
-      if (it.spot && L.spots > 0 && spots < 24) { world.add(...spotOn(p, it, warm)); spots++; }
-    }
+    for (const it of p.items) addItem(p, it, warm);
     strollInit(p);
-    // the visitors' route on the floor
-    routeLine = p.showRoute ? routePath(p) : null;
-    if (routeLine && routeLine.length > 1) {
-      const geo = new THREE.BufferGeometry().setFromPoints(routeLine.map((q) => new THREE.Vector3(q.x, 0.03, q.y)));
-      const line = new THREE.Line(geo, new THREE.LineDashedMaterial({ color: '#b0472b', dashSize: 0.35, gapSize: 0.2 }));
-      line.computeLineDistances(); world.add(line);
-    }
+    drawRoute(p);   // the visitors' route on the floor
     dirty = true;
   }
   let routeLine: Pt[] | null = null;
@@ -500,9 +531,8 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       panel.position.z = 0.005;
       g.add(panel);
     }
-    if (it.id === selected) g.add(outline(o.w + 0.1, o.h + 0.1, '#3b6fe0'));
-    else if (warned.has(it.id)) g.add(outline(o.w + 0.06, o.h + 0.06, '#d0342c'));
     g.traverse((x) => { x.userData = { kind: 'item', id: it.id }; });
+    markOutline(g, it);
     placeOnWall(g, w, it);
     return g;
   }
@@ -616,10 +646,8 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         const hd = new THREE.Mesh(new THREE.SphereGeometry(head, 16, 12), skin); hd.position.set(0, leg + body + H * 0.045 + head, 0); hd.scale.set(0.9, 1.08, 0.95); hd.castShadow = true; g.add(hd);
       }
     }
-    if (it.id === selected || warned.has(it.id)) {
-      const ol = outline(it.w + 0.1, it.d + 0.1, it.id === selected ? '#3b6fe0' : '#d0342c'); ol.rotation.x = -Math.PI / 2; ol.position.y = it.kind === 'skylight' ? -0.02 : 0.01; g.add(ol);
-    }
     g.traverse((x) => { x.userData = { kind: 'item', id: it.id }; });
+    markOutline(g, it);
     g.position.set(it.x, floorY(p, it), it.y); g.rotation.y = (-(it.rot ?? 0) * Math.PI) / 180;
     return g;
   }
@@ -629,34 +657,84 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     l.position.z = 0.05;
     return l;
   }
-  /** a spotlight giving the item its lux: I = E · d² / cos θ (decay 2), the beam as wide as the work */
-  function spotOn(p: Plan, it: Item, color: THREE.Color): THREE.Object3D[] {
-    let target: THREE.Vector3; let from: THREE.Vector3; let normal: THREE.Vector3; let reach: number; let behind = Infinity;
-    if (isWallItem(it)) {
-      const w = p.walls.find((x) => x.id === it.wall); if (!w) return [];
-      const f = frame(w);
-      const face = along(w, it.at, it.side, w.t / 2);
-      const out = along(w, it.at, it.side, w.t / 2 + 1.8);
-      target = new THREE.Vector3(face.x, it.y, face.y); from = new THREE.Vector3(out.x, wallHeight(p, w) - 0.15, out.y);
-      normal = new THREE.Vector3(f.nx * it.side, 0, f.ny * it.side);
-      const o = outerOf(it); reach = Math.max(o.w, o.h) / 2 + 0.25;
-      behind = Math.hypot(1.8 + w.t, from.y);   // the nearest the beam gets to the floor beyond the wall
-    } else {
-      const h = roomHeight(p, roomAt(p, it));
-      target = new THREE.Vector3(it.x, it.h + (it.work?.h ?? 0.3) / 2, it.y); from = new THREE.Vector3(it.x + 1.2, h - 0.15, it.y + 1.2);
-      normal = new THREE.Vector3(0, 1, 0); reach = Math.max(it.w, it.d) / 2 + 0.3;
+  /** the selection's blue outline or a check's red one — swapped on the item's object alone (no rebuild) */
+  function markOutline(g: THREE.Object3D, it: Item) {
+    for (const c of [...g.children]) if (c.userData.outline) { g.remove(c); disposeTree(c); }
+    const col = it.id === selected ? '#3b6fe0' : warned.has(it.id) ? '#d0342c' : null;
+    if (!col) return;
+    let ol: THREE.LineSegments;
+    if (isWallItem(it)) { const pad = it.id === selected ? 0.1 : 0.06; const o2 = outerOf(it); ol = outline(o2.w + pad, o2.h + pad, col); }
+    else { ol = outline(it.w + 0.1, it.d + 0.1, col); ol.rotation.x = -Math.PI / 2; ol.position.y = it.kind === 'skylight' ? -0.02 : 0.01; }
+    ol.userData = { kind: 'item', id: it.id, outline: true }; g.add(ol);
+  }
+  function reOutline(ids: Iterable<string | null>) {
+    for (const id of ids) {
+      if (!id) continue;
+      const g = objects.get(id); const it = P().items.find((x) => x.id === id);
+      if (g && it) markOutline(g, it);
     }
-    const ray = from.clone().sub(target); const d = ray.length();
-    const cos = Math.max(0.2, ray.normalize().dot(normal));
-    // the beam ends just past the work (owner 2026-12-12: spotlights shone through walls — they cast no shadows):
-    // a cut-off distance short of the floor beyond the wall, the light made up for at the work so it keeps its lux
-    const cut = Math.max(d + 0.3, Math.min(d + reach + 0.4, behind - 0.05));
-    const fall = (1 - (d / cut) ** 4) ** 2;           // three.js's falloff towards the cut-off, at the work
-    const I = (spotLux(p, it) * LUX_K * d * d) / cos / Math.max(0.05, fall);
-    const angle = Math.min(Math.PI / 4, Math.max(Math.PI / 16, Math.atan(reach / d)));
-    const s = new THREE.SpotLight(color, I, cut, angle, 0.4, 2);
-    s.position.copy(from); s.target.position.copy(target);
-    return [s, s.target];
+    dirty = true;
+  }
+  /** a soft round light, white in the middle (shared by every pool) */
+  let poolTex: THREE.Texture | null = null;
+  const poolMats = new Map<string, THREE.MeshBasicMaterial>();
+  function poolMat(c: THREE.Color) {
+    const key = c.getHexString() + c.r.toFixed(3);
+    let m = poolMats.get(key);
+    if (!m) {
+      if (!poolTex) {
+        const cv = document.createElement('canvas'); cv.width = cv.height = 128; const g = cv.getContext('2d');
+        if (g) { const gr = g.createRadialGradient(64, 64, 0, 64, 64, 64); gr.addColorStop(0, '#fff'); gr.addColorStop(0.45, '#d8d8d8'); gr.addColorStop(0.8, '#3a3a3a'); gr.addColorStop(1, '#000'); g.fillStyle = gr; g.fillRect(0, 0, 128, 128); }
+        poolTex = new THREE.CanvasTexture(cv); poolTex.colorSpace = THREE.SRGBColorSpace;
+      }
+      m = new THREE.MeshBasicMaterial({ map: poolTex, color: c, blending: THREE.AdditiveBlending, transparent: true, depthWrite: false });   // no polygon offset: on a wall seen at a slant it pushed the pool through the work in front
+      m.userData.keep = true; poolMats.set(key, m);
+    }
+    return m;
+  }
+  /**
+   * a spotlit item without a light of its own (owner 2026-12-13, speed: up to 24 spotlights meant a shader recompile at
+   * every change and a slow frame on phones). What the spot gave it — E = spotLux lux, seen as colour·E·LUX_K/π on a
+   * matt surface — becomes the item's own glow (emissive = its colour and picture), and the spill around it a soft pool
+   * of the same light on the wall (or the floor around a plinth or vitrine), added on top of what is there.
+   */
+  function lightUp(p: Plan, it: Item, g: THREE.Object3D, warm: THREE.Color) {
+    const lux = spotLux(p, it); if (lux <= 0) return;
+    // the beam meets a work steeply (from the ceiling 1.8 m out) and the room's light is in the picture already: the
+    // work's own glow a third of the lux's full value (tried on screenshots against the spotlights, 2026-12-13)
+    const k = (lux * LUX_K) / Math.PI; const kw = k * 0.3;
+    const done = new Map<THREE.Material, THREE.Material>();
+    g.traverse((x) => {
+      if (!(x instanceof THREE.Mesh) || x.userData.pool) return;
+      if (!isWallItem(it) && x.position.y < it.h) return;   // the plinth or the vitrine's base: only what stands on it is lit
+      const one = (m: THREE.Material) => {
+        if (!(m instanceof THREE.MeshStandardMaterial) || !m.visible || m.transparent) return m;
+        let c = done.get(m);
+        if (!c) {
+          const n = m.userData.keep ? m.clone() : m; n.userData = { ...n.userData, keep: false };
+          n.emissive.copy(n.color).multiply(warm); n.emissiveMap = n.map; n.emissiveIntensity = kw;
+          done.set(m, n); c = n;
+        }
+        return c;
+      };
+      x.material = Array.isArray(x.material) ? x.material.map(one) : one(x.material);
+    });
+    const geo = new THREE.PlaneGeometry(1, 1);
+    let pool: THREE.Mesh;
+    if (isWallItem(it)) {
+      const w = p.walls.find((x) => x.id === it.wall); if (!w) return;
+      const o2 = outerOf(it); const reach = Math.max(o2.w, o2.h) / 2 + 0.25;
+      // the beam comes down from the ceiling 1.8 m out: an oval reaching higher above the work than below it
+      pool = new THREE.Mesh(geo, poolMat(new THREE.Color(wallColour(p, w, it.side)).multiply(warm).multiplyScalar(k * 0.85)));
+      pool.scale.set(2 * reach + 0.3, 2 * reach + 1.2, 1);
+      pool.position.set(0, 0.35, 0.004);
+    } else {
+      const reach = Math.max(it.w, it.d) / 2 + 0.9;
+      pool = new THREE.Mesh(geo, poolMat(new THREE.Color(p.floorColor ?? FLOOR_COLOR).multiply(warm).multiplyScalar(k * 0.2)));
+      pool.scale.set(2 * reach, 2 * reach, 1); pool.rotation.x = -Math.PI / 2; pool.position.y = 0.02;
+    }
+    pool.raycast = () => {}; pool.userData = { kind: 'item', id: it.id, pool: true }; pool.renderOrder = 1;
+    g.add(pool);
   }
 
   // ---- looking around ---------------------------------------------------------------------------------------
@@ -897,6 +975,40 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     sp.position.copy(a).lerp(v, 0.5).add(new THREE.Vector3(0, 0.12, 0)); sp.scale.set(0.5, 0.125, 1); sp.renderOrder = 11; sp.raycast = () => {}; mGroup.add(sp);
     o.onMeasure?.(d); dirty = true;
   }
+  // ---- a small floor plan in a corner (2026-12-13): the walls, what stands on the floor, where one is and which way
+  // one looks — drawn only with a frame that was drawn anyway, and only when something on it changed
+  const mini = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); mini.classList.add('xp-mini');
+  mini.setAttribute('viewBox', '0 0 160 120'); mini.setAttribute('aria-hidden', 'true'); host.appendChild(mini);
+  let miniKey = ''; let miniPlan = -1;
+  function drawMini() {
+    if (!(mini as unknown as HTMLElement).getBoundingClientRect().width) return;
+    const p = P(); const dir = camera.getWorldDirection(new THREE.Vector3());
+    const key = `${camera.position.x.toFixed(2)},${camera.position.z.toFixed(2)}|${Math.atan2(dir.x, dir.z).toFixed(2)}`;
+    if (key === miniKey && miniPlan === planVer) return;
+    const W = 160; const H = 120; const pad = 8;
+    const b = bounds(p);
+    const s = Math.min((W - 2 * pad) / Math.max(1, b.x1 - b.x0), (H - 2 * pad) / Math.max(1, b.y1 - b.y0));
+    const ox = (W - (b.x1 - b.x0) * s) / 2 - b.x0 * s; const oy = (H - (b.y1 - b.y0) * s) / 2 - b.y0 * s;
+    const X = (x: number) => (ox + x * s).toFixed(1); const Y = (y: number) => (oy + y * s).toFixed(1);
+    if (miniPlan !== planVer) {
+      // the plan: what stands on the floor, the walls, the works on them
+      miniPlan = planVer; const out: string[] = [];
+      for (const it of p.items) if (!isWallItem(it) && it.kind !== 'visitor' && it.kind !== 'skylight') out.push(`<rect class="mini-obj" x="${X(it.x - it.w / 2)}" y="${Y(it.y - it.d / 2)}" width="${(it.w * s).toFixed(1)}" height="${(it.d * s).toFixed(1)}"/>`);
+      for (const w of p.walls) out.push(`<line class="mini-wall" x1="${X(w.a.x)}" y1="${Y(w.a.y)}" x2="${X(w.b.x)}" y2="${Y(w.b.y)}" stroke-width="${Math.max(1, w.t * s).toFixed(1)}"/>`);
+      for (const it of p.items) if (it.kind === 'work') { const w = p.walls.find((x) => x.id === it.wall); if (w) { const q = along(w, it.at, it.side, w.t / 2 + 0.15); out.push(`<circle class="mini-work" cx="${X(q.x)}" cy="${Y(q.y)}" r="1.8"/>`); } }
+      out.push('<g class="mini-me"><path/><circle r="3.5"/></g>');
+      mini.innerHTML = out.join('');
+    }
+    // where one is (kept on the edge when the camera is outside, looking in) and a wedge for the view
+    miniKey = key;
+    const cx = Math.min(W - 4, Math.max(4, ox + camera.position.x * s)); const cy = Math.min(H - 4, Math.max(4, oy + camera.position.z * s));
+    const a = Math.atan2(dir.z, dir.x); const r = 24;
+    const pt = (t: number) => `${(cx + r * Math.cos(t)).toFixed(1)} ${(cy + r * Math.sin(t)).toFixed(1)}`;
+    const me = mini.querySelector('.mini-me');
+    me?.querySelector('path')?.setAttribute('d', `M${cx.toFixed(1)} ${cy.toFixed(1)}L${pt(a - 0.5)}A${r} ${r} 0 0 1 ${pt(a + 0.5)}Z`);
+    const dot = me?.querySelector('circle'); dot?.setAttribute('cx', cx.toFixed(1)); dot?.setAttribute('cy', cy.toFixed(1));
+    host.dataset.mini = `${cx.toFixed(0)},${cy.toFixed(0)}`;
+  }
   let catSeen = 0;
   function tick() {
     raf = requestAnimationFrame(tick);
@@ -904,7 +1016,10 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     // a frame slower than 1/25 s while something moves, for a second or so: no more supersampling
     if (ssaa > 1 && raw < 0.5) {
       slow = raw > 0.04 && (keys.size || joy.on || touring || autoWalk || controls.enabled) ? slow + raw : Math.max(0, slow - raw * 0.25);
-      if (slow > 1.2) { ssaa = 1; renderer.setPixelRatio(dpr); resize(); host.dataset.ssaa = '1'; }
+      if (slow > 1.2) {
+        ssaa = 1; renderer.setPixelRatio(dpr); resize(); host.dataset.ssaa = '1';
+        if (sunRef && sunRef.shadow.mapSize.x > shadowPx()) { sunRef.shadow.mapSize.set(shadowPx(), shadowPx()); sunRef.shadow.map?.dispose(); sunRef.shadow.map = null; }
+      }
     }
     if (touring) tourStep(dt);
     if (strolling && strollers.size) strollStep(dt);
@@ -940,7 +1055,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       dirty = true;
     }
     if (mode === 'orbit' && controls.update()) dirty = true;
-    if (dirty) { sky.position.copy(camera.position); renderer.render(scene, camera); dirty = false; }
+    if (dirty) { sky.position.copy(camera.position); renderer.render(scene, camera); drawMini(); dirty = false; }
   }
   const resize = () => {
     const w = host.clientWidth || 800; const h = host.clientHeight || 500;
@@ -951,7 +1066,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
 
   // ---- picking, placing, dragging -----------------------------------------------------------------------------
   const ray = new THREE.Raycaster(); const ndc = new THREE.Vector2();
-  function pick(e: PointerEvent): { obj: THREE.Intersection | null } {
+  function pick(e: { clientX: number; clientY: number }): { obj: THREE.Intersection | null } {
     const r = renderer.domElement.getBoundingClientRect();
     ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
     // a rebuild (a click selecting something) may come before the next frame: positions as they are now
@@ -995,6 +1110,21 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       capture(renderer.domElement, e.pointerId);
     }
   };
+  // snap guides while a work is dragged on its wall: a line across the wall at the height it snapped to, one up the
+  // wall where it snapped along — in front of everything
+  const guides = new THREE.Group(); guides.renderOrder = 12; scene.add(guides);
+  const guideMat = new THREE.LineDashedMaterial({ color: '#e0457b', dashSize: 0.12, gapSize: 0.06, depthTest: false, transparent: true });
+  function showGuides(w: Wall | null, side: 1 | -1, at: number | null, y: number | null) {
+    for (const c of [...guides.children]) { guides.remove(c); (c as THREE.Line).geometry.dispose(); }
+    if (w) {
+      const off = w.t / 2 + 0.02; const H = wallHeight(P(), w);
+      const seg = (a: THREE.Vector3, b: THREE.Vector3) => { const l = new THREE.Line(new THREE.BufferGeometry().setFromPoints([a, b]), guideMat); l.computeLineDistances(); l.renderOrder = 12; l.raycast = () => {}; guides.add(l); };
+      if (y !== null) { const a = along(w, 0, side, off); const b = along(w, len(w), side, off); seg(new THREE.Vector3(a.x, y, a.y), new THREE.Vector3(b.x, y, b.y)); }
+      if (at !== null) { const a = along(w, at, side, off); seg(new THREE.Vector3(a.x, 0, a.y), new THREE.Vector3(a.x, H, a.y)); }
+    }
+    host.dataset.guides = `${at !== null ? 'at' : ''}${y !== null ? 'y' : ''}`;
+    dirty = true;
+  }
   const onMove = (e: PointerEvent) => {
     if (!down) return;
     if (!down.moved && Math.hypot(e.clientX - down.x, e.clientY - down.y) < 4) return;
@@ -1008,9 +1138,12 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       const it = P().items.find((x) => x.id === down!.id)!;
       if (isWallItem(it)) {
         const w = P().walls.find((x) => x.id === it.wall)!; const f = frame(w);
-        it.at = Math.min(Math.max(snap((pt.x - w.a.x) * f.ux + (pt.z - w.a.y) * f.uy, 0.01), it.w / 2), len(w) - it.w / 2);
-        it.y = Math.min(Math.max(snap(pt.y, 0.01), it.h / 2), wallHeight(P(), w) - it.h / 2);
+        // snapped to the neighbours' height, 1.55 m, the wall's middle, equal gaps (plan.ts wallSnap) — with guides
+        const sn = wallSnap(P(), it, (pt.x - w.a.x) * f.ux + (pt.z - w.a.y) * f.uy, pt.y);
+        it.at = Math.min(Math.max(sn.guideAt ?? snap(sn.at, 0.01), it.w / 2), len(w) - it.w / 2);
+        it.y = Math.min(Math.max(sn.guideY ?? snap(sn.y, 0.01), it.h / 2), wallHeight(P(), w) - it.h / 2);
         placeOnWall(objects.get(it.id)!, w, it);
+        showGuides(w, it.side, sn.guideAt !== null && it.at === sn.guideAt ? it.at : null, sn.guideY !== null && it.y === sn.guideY ? it.y : null);
       } else { it.x = snap(pt.x, 0.02); it.y = snap(pt.z, 0.02); const o3 = objects.get(it.id)!; o3.position.x = it.x; o3.position.z = it.y; }
       o.onChange(false); dirty = true;
       return;
@@ -1022,7 +1155,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   const onUp = (e: PointerEvent) => {
     const d = down; down = null; controls.enabled = mode === 'orbit' && !touring;
     if (!d) return;
-    if (d.moved) { if (d.plane) { o.onChange(true); rebuild(); } return; }
+    if (d.moved) { if (d.plane) { showGuides(null, 1, null, null); o.onChange(true); rebuild(); } return; }
     const { obj } = pick(e);
     if (armed === 'erase') {
       const d = obj?.object.userData as { kind?: string; id?: string; wall?: string; opening?: string } | undefined;
@@ -1102,9 +1235,10 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       showPad(); dirty = true; return true;
     },
     stream(fps = 30) { const c = renderer.domElement as HTMLCanvasElement & { captureStream?: (f?: number) => MediaStream }; return c.captureStream ? c.captureStream(fps) : null; },
-    select(id) { selected = id; rebuild(); },
-    warn(ids) { const same = ids.size === warned.size && [...ids].every((x) => warned.has(x)); warned = ids; if (!same) rebuild(); },
-    stroll(on) { strolling = on; if (!on) { strollers.clear(); rebuild(); } },
+    hitAt(x, y) { const { obj } = pick({ clientX: x, clientY: y }); return obj ? hitOf(obj) : null; },
+    select(id) { const was = selected; selected = id; if (was !== id) reOutline([was, id]); },
+    warn(ids) { const was = warned; warned = ids; reOutline([...was, ...ids].filter((x) => was.has(x) !== ids.has(x))); },
+    stroll(on) { strolling = on; if (!on) { strollers.clear(); rebuild(true); } },
     walkAs(w) {
       walker = w; eye = w === 'adult' ? EYE : WHO[w].eye;
       if (seat && w === 'wheelchair') standUp();

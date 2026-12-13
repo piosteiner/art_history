@@ -426,10 +426,12 @@ export const leaveBoard = (id: string) => account<null>(`/boards/${id}/leave`, f
 export const getBoardInvite = (code: string) => account<{ board: { title: string; owner: string | null; node_count: number; id?: string }; role: 'owner' | 'editor' | null }>(`/shared/boards/join/${code}`);
 export const joinBoard = (code: string) => account<{ id: string }>(`/shared/boards/join/${code}`, form({}));
 // exhibition plans (backend 270, routes/site-exhibitions.js): a floor plan with what is placed in it, saved whole with its version
-export interface ExhibitionMeta { id: string; title: string; work_count: number; visibility: 'private' | 'link' | 'public'; share_code: string | null; created_at: string; updated_at: string }
+/** `outline`: the plan's walls as [ax, ay, bx, by] in metres — the lists' small floor plans (2026-12-13) */
+export type WallOutline = [number, number, number, number][];
+export interface ExhibitionMeta { id: string; title: string; work_count: number; visibility: 'private' | 'link' | 'public'; share_code: string | null; created_at: string; updated_at: string; outline?: WallOutline }
 export interface ExhibitionFull extends ExhibitionMeta { plan: unknown; version: number; role?: 'owner' | 'editor'; edit_code?: string | null; owner?: string | null }
 export interface SharedExhibition { id?: string; title: string; owner: string | null; plan: unknown; work_count: number; updated_at: string; mine: boolean }
-export interface PublicExhibition { title: string; owner: string | null; work_count: number; updated_at: string; share_code: string }
+export interface PublicExhibition { title: string; owner: string | null; work_count: number; updated_at: string; share_code: string; outline?: WallOutline }
 export const getExhibitions = () => account<{ exhibitions: ExhibitionMeta[] }>('/exhibitions').then((r) => r?.exhibitions ?? null);
 export const createExhibition = (title: string) => account<{ exhibition: ExhibitionFull }>('/exhibitions', form({ title })).then((r) => r?.exhibition ?? null);
 export const getExhibition = (id: string) => account<{ exhibition: ExhibitionFull }>(`/exhibitions/${id}`).then((r) => r?.exhibition ?? null);
@@ -445,7 +447,7 @@ export const getSharedExhibition = (code: string) => account<{ exhibition: Share
 export const getPublicExhibitions = () => account<{ exhibitions: PublicExhibition[] }>('/shared/exhibitions').then((r) => r?.exhibitions ?? []);
 export const copySharedExhibition = (code: string) => account<{ exhibition: ExhibitionFull }>(`/shared/exhibitions/${code}/copy`, form({})).then((r) => r?.exhibition ?? null);
 // editing a plan together (backend 271): an invitation link, editors, the live socket
-export interface ExhibitionEditing { id: string; title: string; work_count: number; updated_at: string; owner: string | null }
+export interface ExhibitionEditing { id: string; title: string; work_count: number; updated_at: string; owner: string | null; outline?: WallOutline }
 export const getExhibitionLists = () => account<{ exhibitions: ExhibitionMeta[]; editing: ExhibitionEditing[] }>('/exhibitions');
 export const inviteExhibition = (id: string, on: boolean) => account<{ edit_code: string | null }>(`/exhibitions/${id}/invite`, form({ on: on ? '1' : '0' }));
 export const getExhibitionEditors = (id: string) => account<BoardEditors>(`/exhibitions/${id}/editors`);

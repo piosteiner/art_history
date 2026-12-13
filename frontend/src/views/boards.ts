@@ -9,6 +9,7 @@
 //                      other's pointers; a shared board's viewers watch the changes as they happen
 // Lines on a board never change the database (owner 2026-12-11).
 import '../vendor/piogino-board/piogino-board.css';
+import './boards.css';
 import { mountBoard, type BoardDoc, type BoardHandle, type LiveStatus, type Peer } from '../vendor/piogino-board/piogino-board';
 import {
   ApiError, boardLiveUrl, copyBoard, copySharedBoard, createBoard, deleteBoard, getAccount, getBoard, getBoardEditors, getBoardInvite, getBoardLists,

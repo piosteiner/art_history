@@ -35,6 +35,11 @@ test('own plans: made, saved with a version, conflicting save refused, broken pl
   expect(read.plan.walls[0].color).toBe('#9c2f2a');
   expect(read.plan.openings[0]).toEqual(expect.objectContaining({ kind: 'window', sill: 0.9 }));
   expect(read.plan.light.hour).toBe(14);
+  // the list carries the walls alone for its small floor plans
+  const own = (await call(userA, 'get', '', null, 200)).exhibitions.find((e) => e.id === x.id);
+  expect(own.outline.length).toBe(read.plan.walls.length);
+  expect(own.outline[0]).toEqual([read.plan.walls[0].a.x, read.plan.walls[0].a.y, read.plan.walls[0].b.x, read.plan.walls[0].b.y]);
+  expect(own.plan).toBeUndefined();
   // another window still at version 1: refused, told the version now
   const stale = await call(userA, 'post', `/${x.id}`, { plan: plan(), version: '1' }, 409);
   expect(stale).toEqual({ error: 'changed_elsewhere', exhibition: expect.objectContaining({ version: 2 }) });
