@@ -29,7 +29,18 @@ relationships:
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
   - type: child_of
+    to: person/augustine-dupin
+    kinship: outside_marriage
+    sources:
+      - "Wikipédia (fr), « Hector Hodler »: « Né hors mariage, il passe les deux premières années de sa vie avec sa mère »"
+      - url: https://collection.kunsthaus.ch/de/collection/item/1142/
+        note: “Hodlers Lebensgefährtin Augustine Dupin … mit ihrem Sohn Hector”
+        source: kunsthaus-zurich-sammlung-online
+        locator: Inv. 953, Bildnis Augustine Dupin mit Hector
+        accessed: 2026-12-12
+  - type: child_of
     to: artist/ferdinand-hodler
+    kinship: outside_marriage
     sources:
       - accessed: 2026-11-23
         property: P22
@@ -37,6 +48,7 @@ relationships:
       - accessed: 2026-11-23
         property: P40
         wikidata: Q214564
+      - "Wikipédia (fr), « Hector Hodler »: « Né hors mariage, il passe les deux premières années de sa vie avec sa mère »"
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/2/25/1917-Hodler.jpg
     source_url: https://commons.wikimedia.org/wiki/File:1917-Hodler.jpg

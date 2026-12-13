@@ -1,0 +1,45 @@
+public_id: 138526
+name: Augustine Dupin
+given_name: Augustine
+family_name: Dupin
+names:
+  - lang: ru
+    role: translation
+    text: Огюстин Дюпен
+    sources:
+      - accessed: 2026-12-12
+        wikidata: Q105613618
+kind: person
+occupations: [washerwoman, dressmaker, art model]
+birth: 1852
+death: 1909
+wikidata_id: Q105613618
+metadata:
+  sources: [Wikidata Q105613618 (retrieved 2026-12-12)]
+sources:
+  kind:
+    - accessed: 2026-12-12
+      property: P31
+      wikidata: Q105613618
+  birth:
+    - accessed: 2026-12-12
+      property: P569
+      wikidata: Q105613618
+    - url: https://collection.kunsthaus.ch/de/collection/item/1563/
+      note: “Augustine Dupin (1852-1909)”
+      source: kunsthaus-zurich-sammlung-online
+      locator: Inv. 1132
+      accessed: 2026-12-12
+  death:
+    - accessed: 2026-12-12
+      property: P570
+      wikidata: Q105613618
+    - url: https://collection.kunsthaus.ch/de/collection/item/1563/
+      note: “Augustine Dupin (1852-1909)”
+      source: kunsthaus-zurich-sammlung-online
+      locator: Inv. 1132
+      accessed: 2026-12-12
+  occupations:
+    - accessed: 2026-12-12
+      property: P106
+      wikidata: Q105613618
