@@ -19,13 +19,14 @@ Every change to this server is recorded in [CHANGELOG.md](CHANGELOG.md) (newest 
 | justone (static) | /var/www/justone/public | nginx only (no process) | — | justone.piogino.ch | localStorage in the browser only |
 | grimoire (pm2: grimoire) | /var/www/grimoire/server (+ site in web/dist) | Node/Express, pm2 | 3005 | grimoire.piogino.ch (dnd.piogino.ch redirects) | SQLite |
 | movies (pm2: movies) | /var/www/movies-piogino/server | Node/Express, pm2 | 3007 | movies.piogino.ch | files |
+| 3d (pm2: 3d) | /var/www/3d-piogino/server (+ site in web/dist) | Node/Express, pm2 | 3016 | 3d.piogino.ch | SQLite `server/data/3d.db` + files in `server/media` (local git only; nightly local backup `3d-backup.timer` 05:05 UTC → `~/backups/3d`, 30 nights hard-linked) |
 
 Shared: nginx (reverse proxy, certbot TLS; art history site config copied in `config/nginx/`), pm2 as user `ubuntu` (pm2-ubuntu.service). Both hostnames gzip JSON (`gzip_proxied any`).
 **Security headers, limits, compression (all sites, 2026-11-10):** `nginx.conf` compresses every site's text and JSON (also
 proxied answers; apps that compress themselves are left alone). `/etc/nginx/snippets/piogino-headers.conf` = the shared
 headers (HSTS, nosniff, Referrer-Policy, X-Frame-Options DENY, Permissions-Policy) — include it in the server block
 **and** in every location with its own `add_header` (nginx drops inherited ones there); per site with its CSP:
-`snippets/grimoire-headers.conf`, `snippets/justone-headers.conf` (copies in each repo's `deploy/`). Art history, the
+`snippets/grimoire-headers.conf`, `snippets/justone-headers.conf`, `snippets/3d-headers.conf` (copies in each repo's `deploy/`). Art history, the
 adenai CMS (`server.js`), the quiz (helmet), movies and the calorie tracker set their headers in the app. The file
 converter's new jobs are limited in `conf.d/converter-limits.conf` (POST only: 2 at a time, 30 a minute per address).
 Logins with an attempt limit: art history (fail2ban), adenai CMS and grimoire (8 wrong, then 15 minutes, in the app),
@@ -75,6 +76,7 @@ Check: `sudo fail2ban-client status arthistory-admin` · unban: `sudo fail2ban-c
 | admin.test.arthistory.piogino.ch | A | 83.228.207.199 (test environment, 2026-10-31) |
 | api.test.arthistory.piogino.ch | A | 83.228.207.199 (test environment, 2026-10-31) |
 | justone.piogino.ch | A | 83.228.207.199 (Just One card generator, 2026-11-09; certbot TLS) |
+| 3d.piogino.ch | A | 83.228.207.199 (3D projects gallery, 2026-12-14; certbot TLS) |
 
 ## Test environment (for visitors) — set up 2026-10-31, **closed since 2026-11-13**
 **Closed** (owner: not used at the moment; memory on the 4 GB VPS): pm2 `arthistory-test` removed (so `deploy.sh`
