@@ -1050,3 +1050,88 @@ test('the roof over walls at an angle: one part along each slanted wall, its edg
   expect(slant.r![0]).toBeCloseTo(face(slant.y0), 2);
   expect(slant.r![1]).toBeCloseTo(face(slant.y1), 2);
 });
+
+test('floors and stairs: a floor added above with the outer walls, a wide stair placed and its kind chosen; walked up onto the floor above and back down', async ({ page }) => {
+  test.setTimeout(240000);
+  const W = (id: string, ax: number, ay: number, bx: number, by: number) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2 });
+  const seed = { v: 1, wallHeight: 3.5, openings: [{ id: 'win', wall: 'e', kind: 'window', at: 7, w: 1.5, h: 1.5, sill: 0.9 }], items: [],
+    rooms: [{ id: 'r', name: 'Hall', x: 3, y: 6.5 }], walls: [W('n', 0, 0, 6, 0), W('e', 6, 0, 6, 14), W('s', 6, 14, 0, 14), W('w', 0, 14, 0, 0)] };
+  const { saves } = await account(page, seed);
+  type Lvl = { id: string; name: string };
+  type St = { id: string; kind: string; stair?: string; flight?: number; x: number; y: number; w: number; d: number; h: number; floor?: string };
+  const saved = () => last(saves) as unknown as { floors?: Lvl[]; walls: { id: string; floor?: string }[]; openings: { wall: string; kind: string }[]; items: St[] } | undefined;
+  await page.goto('/exhibitions/1');
+  const panel = page.locator('.xp-panel');
+  // one floor: no floor buttons yet, only "+ Floor"
+  await expect(page.locator('.xp-floor-btn')).toHaveCount(0);
+  await page.locator('.xp-floor-add summary').click();
+  await page.locator('[data-addfloor="walls"]').click();
+  await expect(page.locator('.xp-floor-btn')).toHaveText(['1st floor', 'Ground floor']);
+  await expect(page.locator('.xp-floor-btn[aria-pressed="true"]')).toHaveText('1st floor');
+  await expect.poll(() => saved()?.floors?.length).toBe(1);
+  const up = saved()!.floors![0].id;
+  // its walls: the four outer walls copied, with the window
+  expect(saved()!.walls.filter((w) => w.floor === up)).toHaveLength(4);
+  expect(saved()!.openings.filter((o) => o.kind === 'window')).toHaveLength(2);
+  // back to the ground floor: a stair with the tool's key (T), placed at the room's name
+  await page.locator('.xp-floor-btn', { hasText: 'Ground floor' }).click();
+  await page.locator('.xp-plan-svg').click({ position: { x: 5, y: 5 } });
+  await page.keyboard.press('t');
+  await page.locator('.xp-plan-svg [data-room]').first().click({ force: true });
+  await expect.poll(() => saved()?.items.filter((i) => i.kind === 'stair').length).toBe(1);
+  // (its middle lies under the room's name: clicked near its foot)
+  await page.keyboard.press('Escape');
+  const stairAt = page.locator('.xp-plan-svg .xp-floor-stair');
+  const pick = async () => { const b = (await stairAt.boundingBox())!; await page.mouse.click(b.x + b.width * 0.3, b.y + b.height * 0.8); };
+  await pick();
+  await expect(panel.locator('h3').first()).toHaveText('Stair');
+  // six kinds to choose from; wide (2.4 m) to begin with; up to the 1st floor: 3.5 m + the slab
+  await expect(panel.locator('.xp-stair-style')).toHaveCount(6);
+  await expect(panel).toContainText('Up to the 1st floor');
+  let st = saved()!.items.find((i) => i.kind === 'stair')!;
+  expect(st.flight).toBe(2.4);
+  expect(st.h).toBeCloseTo(3.9, 3);
+  // a half turn (U): shorter, wider
+  await panel.locator('[data-stair="half"]').click();
+  await expect.poll(() => saved()!.items.find((i) => i.kind === 'stair')!.stair).toBe('half');
+  st = saved()!.items.find((i) => i.kind === 'stair')!;
+  expect(st.d).toBeLessThan(7); expect(st.w).toBeGreaterThan(4.8);
+  await expect(page.locator('.xp-plan-svg .xp-floor-stair .xp-tread')).not.toHaveCount(0);
+  // on the floor above: its hole outlined
+  await page.locator('.xp-floor-btn', { hasText: '1st floor' }).click();
+  await expect(page.locator('.xp-plan-svg .xp-void')).not.toHaveCount(0);
+  // back to a straight one, for the walk
+  await page.locator('.xp-floor-btn', { hasText: 'Ground floor' }).click();
+  await pick();
+  await panel.locator('[data-stair="straight"]').click();
+  await expect.poll(() => saved()!.items.find((i) => i.kind === 'stair')!.stair).toBe('straight');
+  st = saved()!.items.find((i) => i.kind === 'stair')!;
+  // a stair without a floor above is a finding
+  const found = await page.evaluate(async (s) => {
+    const m = await import(/* @vite-ignore */ '/src/views/exhibitions/plan.ts') as { checksAll: (p: unknown) => { text: string }[] };
+    return m.checksAll({ v: 1, wallHeight: 3.5, walls: [], openings: [], rooms: [], items: [s] }).map((x) => x.text);
+  }, st);
+  expect(found.some((t) => t.includes('leads to no floor'))).toBe(true);
+  // walking: from in front of its foot straight up — the height climbs, at the top one is on the 1st floor; back down
+  const foot = st.y + st.d / 2;
+  await page.goto(`/exhibitions/1?view=w,${String(st.x)},${String(Math.min(13.5, foot + 0.4))},0,0`);
+  const host = page.locator('.xp-3d-host');
+  await expect(host.locator('canvas')).toBeVisible({ timeout: 20000 });
+  await expect(host).toHaveAttribute('data-mode', 'walk');
+  await page.waitForTimeout(800);
+  await host.locator('canvas').focus();
+  const z = async () => Number((await host.getAttribute('data-z')) ?? '0');
+  // (Shift: faster — a headless browser draws few frames a second)
+  await page.keyboard.down('Shift'); await page.keyboard.down('w');
+  await expect.poll(z, { timeout: 60000 }).toBeGreaterThan(1.5);
+  await expect(host).toHaveAttribute('data-level', up, { timeout: 60000 });
+  await expect.poll(z, { timeout: 5000 }).toBeCloseTo(3.9, 1);
+  await page.keyboard.up('w');
+  // the panel went along to the floor one walked onto
+  await expect(page.locator('.xp-floor-btn[aria-pressed="true"]')).toHaveText('1st floor');
+  await page.keyboard.down('s');
+  await expect(host).toHaveAttribute('data-level', '', { timeout: 30000 });
+  await expect.poll(z, { timeout: 60000 }).toBeLessThan(0.05);
+  await page.keyboard.up('s'); await page.keyboard.up('Shift');
+  await expect(page.locator('.xp-floor-btn[aria-pressed="true"]')).toHaveText('Ground floor');
+});

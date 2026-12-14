@@ -13,12 +13,19 @@ import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import {
   along, bounce, bounds, wallColour, whoOf, WHO, strollSpots, walkable, project, type Who, CEILING_COLOR, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
   LIGHT, LUX_K, onCeiling, outerOf, partCorners, textFont, textLayout, roofParts, ROOF, roomAt, roomHeight, routePath, snap, spotLux, wallSnap, sunDir, wallEnds, wallHeight,
+  arrivalsOf, floorOfWall, GROUND, levelAbove, levelPlan, levels, levelZ, MAX_LAMPS, minusHoles, stairOf, stairVoids,
   type FloorItem, type Item, type Plan, type PlanEntry, type Pt, type Wall, type WallItem,
 } from './plan';
+import { crossesEdge, inPoly, RAIL_H, railEdges, toLocal, toPlan, treadAt, voidEdges } from './stairs';
 
-export type Hit = { kind: 'wall'; wall: string; side: 1 | -1; at: number; y: number } | { kind: 'floor'; x: number; y: number };
+export type Hit = { kind: 'wall'; wall: string; side: 1 | -1; at: number; y: number; level?: string } | { kind: 'floor'; x: number; y: number; level?: string };
 export interface SceneOptions {
+  /** the whole plan, every floor */
   plan: () => Plan;
+  /** the floor being worked on (owner 2026-12-14: floors): the orbit view's cutaway opens it, the floors above hidden */
+  level?(): string;
+  /** walking took one up or down a stair onto another floor */
+  onLevel?(id: string): void;
   readOnly?: boolean;
   onChange(done: boolean): void;
   /** the eraser (armed 'erase'): what was clicked */
@@ -192,10 +199,21 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   const objects = new Map<string, THREE.Object3D>();   // item id → its object (to move it while dragging)
   let raf = 0; let dirty = true;
   const P = () => o.plan();
+  // floors (owner 2026-12-14): each a plan of its own (levelPlan) — made at every rebuild; the floor each item is on;
+  // each floor's group (raised to its height) and its ceiling's slab or roof (lifted off in the cutaway)
+  let views = new Map<string, Plan>();
+  const itemLevel = new Map<string, string>();
+  const levelGroups = new Map<string, THREE.Group>();
+  const slabGroups = new Map<string, THREE.Group>();
+  const lv = (id: string): Plan => views.get(id) ?? levelPlan(P(), id);
+  const activeLevel = () => { const a = o.level?.() ?? GROUND; return views.size && !views.has(a) ? GROUND : a; };
+  const zOf = (id: string) => levelZ(P(), id);
+  const railGlass = new THREE.MeshPhysicalMaterial({ color: '#d6e6ee', transparent: true, opacity: 0.22, roughness: 0.05, side: THREE.DoubleSide, depthWrite: false }); railGlass.userData.keep = true;
+  const railSteel = new THREE.MeshStandardMaterial({ color: '#b9bcbf', roughness: 0.35, metalness: 0.7 }); railSteel.userData.keep = true;
 
   // ---- building the world -----------------------------------------------------------------------------------
   let warned = new Set<string>();
-  const wallGroups = new Map<string, { g: THREE.Group; w: Wall; h: number }>();
+  const wallGroups = new Map<string, { g: THREE.Group; w: Wall; h: number; lv: string }>();
   const cutScale = new Map<string, number>();   // how far each wall is lowered now (kept across rebuilds)
   let cutOn = true;
   let roofGroup = new THREE.Group();
@@ -212,158 +230,208 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   // light) — while it stays the same, a change rebuilds only the items that changed (itemKeys), not the whole scene
   let planVer = 0;   // counted up at every (partial) rebuild: the mini plan redraws
   let baseKey = ''; const itemKeys = new Map<string, string>(); let routeObj: THREE.Object3D | null = null;
-  const baseKeyOf = (p: Plan) => JSON.stringify({ ...p, items: p.items.filter((x) => x.kind === 'skylight' || x.kind === 'light'), underlay: null });   // lights: the rooms' lamps
+  // lights: the rooms' lamps; stairs: their holes in floors and ceilings; the floor looked at: which lamps are lit first
+  const baseKeyOf = (p: Plan) => `${JSON.stringify({ ...p, items: p.items.filter((x) => x.kind === 'skylight' || x.kind === 'light' || x.kind === 'stair'), underlay: null })}|${p.floors?.length ? activeLevel() : ''}`;
   const itemKeyOf = (it: Item) => JSON.stringify(it);
-  function addItem(p: Plan, it: Item, warm: THREE.Color) {
+  function addItem(p: Plan, it: Item, warm: THREE.Color, level = itemLevel.get(it.id) ?? GROUND) {
     const obj = isWallItem(it) ? wallObject(p, it) : floorObject(p, it);
     if (!obj) return;
     if (it.spot) lightUp(p, it, obj, warm);
-    objects.set(it.id, obj); world.add(obj); itemKeys.set(it.id, itemKeyOf(it));
+    objects.set(it.id, obj); (levelGroups.get(level) ?? world).add(obj); itemKeys.set(it.id, itemKeyOf(it));
     if (isWallItem(it) && (cutScale.get(it.wall) ?? 1) <= 0.97) obj.visible = false;   // on a lowered wall (cutaway)
   }
   function dropItem(id: string) {
-    const obj = objects.get(id); if (obj) { world.remove(obj); disposeTree(obj); }
+    const obj = objects.get(id); if (obj) { obj.parent?.remove(obj); disposeTree(obj); }
     objects.delete(id); itemKeys.delete(id);
   }
-  function drawRoute(p: Plan) {
-    if (routeObj) { world.remove(routeObj); disposeTree(routeObj); routeObj = null; }
+  /** the visitors' route on the floor being worked on */
+  function drawRoute() {
+    if (routeObj) { routeObj.parent?.remove(routeObj); disposeTree(routeObj); routeObj = null; }
+    const p = lv(activeLevel());
     routeLine = p.showRoute ? routePath(p) : null;
     if (routeLine && routeLine.length > 1) {
       const geo = new THREE.BufferGeometry().setFromPoints(routeLine.map((q) => new THREE.Vector3(q.x, 0.03, q.y)));
       const line = new THREE.Line(geo, new THREE.LineDashedMaterial({ color: '#b0472b', dashSize: 0.35, gapSize: 0.2 }));
-      line.computeLineDistances(); world.add(line); routeObj = line;
+      line.computeLineDistances(); (levelGroups.get(activeLevel()) ?? world).add(line); routeObj = line;
     }
   }
+  /** which floors show: in the orbit view with the cutaway, the floor worked on is opened (its ceiling and the floors
+   *  above off); walking or without the cutaway, all */
+  function applyLevels(): boolean {
+    const cut = cutOn && mode === 'orbit' && !touring; const ls = levels(P()); const k = Math.max(0, ls.findIndex((l) => l.id === activeLevel()));
+    let changed = false;
+    ls.forEach((l, i) => {
+      const g = levelGroups.get(l.id); const sg = slabGroups.get(l.id);
+      const show = !cut || i <= k; const slab = !(cut && i === k);
+      if (g && g.visible !== show) { g.visible = show; changed = true; }
+      if (sg && sg.visible !== slab) { sg.visible = slab; changed = true; }
+    });
+    return changed;
+  }
   function rebuild(full = false) {
-    const p = P(); const bk = baseKeyOf(p); planVer++;
+    const p = P(); planVer++;
+    // each floor as a plan of its own (levelPlan): its walls, rooms and objects
+    views = new Map(levels(p).map((l) => [l.id, levelPlan(p, l.id)]));
+    itemLevel.clear(); for (const [id, v] of views) for (const it of v.items) itemLevel.set(it.id, id);
+    const bk = baseKeyOf(p);
     if (!full && bk === baseKey) {
       const warm = kelvinColor({ ...LIGHT, ...p.light }.kelvin);
       const ids = new Set(p.items.map((x) => x.id));
       for (const id of [...objects.keys()]) if (!ids.has(id)) dropItem(id);
-      for (const it of p.items) if (itemKeys.get(it.id) !== itemKeyOf(it) || !objects.has(it.id)) { dropItem(it.id); addItem(p, it, warm); }
-      strollInit(p); drawRoute(p); dirty = true;
+      for (const it of p.items) if (itemKeys.get(it.id) !== itemKeyOf(it) || !objects.has(it.id)) { dropItem(it.id); addItem(lv(itemLevel.get(it.id) ?? GROUND), it, warm); }
+      strollInit(); drawRoute(); dirty = true;
       return;
     }
     baseKey = bk;
     scene.remove(world); disposeTree(world);
-    world = new THREE.Group(); scene.add(world); objects.clear(); itemKeys.clear(); wallGroups.clear(); routeObj = null; sunRef = null;
+    world = new THREE.Group(); scene.add(world); objects.clear(); itemKeys.clear(); wallGroups.clear(); levelGroups.clear(); slabGroups.clear(); routeObj = null; sunRef = null;
     const L = { ...LIGHT, ...p.light };
     const b = bounds(p); const cx = (b.x0 + b.x1) / 2; const cz = (b.y0 + b.y1) / 2;
     const size = Math.max(b.x1 - b.x0, b.y1 - b.y0, 4);
     const sun = sunDir(L.hour); const day = L.daylight > 0 && sun.up > 0.02;
     outside(p, L, sun, b);
-    // the floor inside (the ground around is the outside's)
-    // over the building's footprint (roofParts): no indoor floor on the grass in an L-shaped plan's empty corner — it
-    // lay 2 mm above the ground there and flickered against it from afar; pushed forward in depth so the ground never wins
+    const warm = kelvinColor(L.kelvin);
     const floorMat = new THREE.MeshStandardMaterial({ color: p.floorColor ?? FLOOR_COLOR, roughness: 0.85, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 });
-    const parts = p.walls.length ? roofParts(p, false) : [];
-    const floorRects = parts.length ? parts : [{ x0: cx - (b.x1 - b.x0 + 30) / 2, x1: cx + (b.x1 - b.x0 + 30) / 2, y0: cz - (b.y1 - b.y0 + 30) / 2, y1: cz + (b.y1 - b.y0 + 30) / 2 }];
-    for (const r of floorRects) {
-      // facing up: the outline with y turned (a shape lies in x/y; turned −90° about x its y becomes −z)
-      const floor = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(partCorners({ ...r, h: 0 }).map((q) => new THREE.Vector2(q.x, -q.y)))), floorMat);
-      floor.rotation.x = -Math.PI / 2; floor.position.y = 0.002; floor.receiveShadow = true; floor.userData = { kind: 'floor' };
-      world.add(floor);
-    }
-    // ceilings, seen from below only; they cast shadows (daylight comes in through windows and skylights only)
-    const skylights = p.items.filter((x): x is FloorItem => x.kind === 'skylight');
     const ceilMat = new THREE.MeshStandardMaterial({ color: p.ceilingColor ?? CEILING_COLOR, roughness: 0.95, side: THREE.FrontSide, shadowSide: THREE.DoubleSide });
-    // the ceilings and the roof over them (owner 2026-12-12: "give the roof a height"): over the building's footprint
-    // only (roofParts — no ceiling over an L-shaped plan's empty corner), skylights left open, a slab `roof` thick on
-    // top; the slab is lifted off in the orbit view while the walls in front are lowered (cutaway), to look in
     const T = p.roof ?? ROOF;
     const roofTop = new THREE.MeshStandardMaterial({ color: '#8f8b84', roughness: 0.95, shadowSide: THREE.DoubleSide });
     const roofEdge = new THREE.MeshStandardMaterial({ color: '#e8e6e1', roughness: 0.9 });
-    roofGroup = new THREE.Group(); world.add(roofGroup);
-    for (const c of roofParts(p)) {
-      // each part a four-cornered outline (its ends follow slanted walls — partCorners): the ceiling facing down (turned
-      // +90° about x a shape's y becomes z), the slab extruded upward from the same outline with y turned
-      const q = partCorners(c);
-      const ceil = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(q.map((v) => new THREE.Vector2(v.x, v.y)))), ceilMat);
-      ceil.rotation.x = Math.PI / 2; ceil.position.y = c.h; ceil.castShadow = true; ceil.receiveShadow = true;
-      world.add(ceil);
-      if (T > 0) {
-        // top and bottom (the bottom sits on the ceiling, unseen), sides
-        const geo = new THREE.ExtrudeGeometry(new THREE.Shape(q.map((v) => new THREE.Vector2(v.x, -v.y))), { depth: T, bevelEnabled: false });
-        const slab = new THREE.Mesh(geo, [roofTop, roofEdge]);
-        slab.rotation.x = -Math.PI / 2; slab.position.y = c.h + 0.002; slab.castShadow = true; slab.receiveShadow = true;
-        roofGroup.add(slab);
-      }
-    }
-    roofGroup.visible = !(cutOn && mode === 'orbit' && !touring);
-    // walls: each side its own face (and colour), the edges and reveals between them; a picture rail where asked
     const edge = new THREE.MeshStandardMaterial({ color: '#e8e6e1', roughness: 0.9, shadowSide: THREE.DoubleSide });
     const hidden = new THREE.MeshBasicMaterial({ visible: false });
     const railMat = new THREE.MeshStandardMaterial({ color: '#c8c6c2', roughness: 0.4, metalness: 0.5 });
-    for (const w of p.walls) {
-      if (len(w) < 0.01) continue;
-      const shape = wallShape(p, w); const ends = wallEnds(p, w); const l = len(w);
-      // each wall in a group of its own: lowered as a whole when it stands between the camera and the rooms (cutaway)
-      const wg = new THREE.Group(); world.add(wg);
-      const was = cutScale.get(w.id) ?? 1; wg.scale.y = was;
-      wallGroups.set(w.id, { g: wg, w, h: wallHeight(p, w) });
-      // the ends mitred where walls meet: vertices at u = 0 / u = l moved along the wall, per face
-      const mitre = (g: THREE.BufferGeometry, at: (z: number) => [number, number]) => {
-        const pos = g.getAttribute('position') as THREE.BufferAttribute;
-        for (let i = 0; i < pos.count; i++) {
-          const x = pos.getX(i); const [ea, eb] = at(pos.getZ(i));
-          if (x < 1e-4) pos.setX(i, x - ea); else if (x > l - 1e-4) pos.setX(i, x + eb);
-        }
-        pos.needsUpdate = true; g.computeVertexNormals(); return g;
-      };
-      for (const side of [1, -1] as const) {
-        const face = new THREE.Mesh(mitre(new THREE.ShapeGeometry(shape), () => [ends.a[side], ends.b[side]]),
-          new THREE.MeshStandardMaterial({ color: wallColour(p, w, side as 1 | -1), roughness: 0.92, side: side === 1 ? THREE.FrontSide : THREE.BackSide, shadowSide: THREE.DoubleSide }));   // casting from both sides: a one-sided face let the sun leak through in dashes where walls meet
-        face.applyMatrix4(wallMatrix(w, (side * w.t) / 2));
-        face.castShadow = true; face.receiveShadow = true; face.userData = { kind: 'wall', wall: w.id, side };
-        wg.add(face);
-        if (w.rail) {
-          const rl = l + ends.a[side] + ends.b[side];
-          const rail = new THREE.Mesh(new THREE.BoxGeometry(Math.max(0.01, rl), 0.025, 0.012), railMat);
-          rail.applyMatrix4(wallMatrix(w, side * (w.t / 2 + 0.006)).multiply(new THREE.Matrix4().makeTranslation(-ends.a[side] + rl / 2, wallHeight(p, w) - 0.12, 0)));
-          wg.add(rail);
+    const glass = new THREE.MeshPhysicalMaterial({ color: '#cfe3f0', transparent: true, opacity: 0.18, roughness: 0.05, metalness: 0, depthWrite: false });
+    // a flat outline as a mesh facing up (y turned: a shape lies in x/y, turned −90° about x its y becomes −z) or down
+    const flat = (poly: Pt[], up: boolean, m: THREE.Material) => {
+      const mesh = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(poly.map((q) => new THREE.Vector2(q.x, up ? -q.y : q.y)))), m);
+      mesh.rotation.x = up ? -Math.PI / 2 : Math.PI / 2; return mesh;
+    };
+    const ls = levels(p); const act = activeLevel();
+    // the lamps: the floor looked at first — at most MAX_LAMPS in all (each costs every surface)
+    let lampsLeft = MAX_LAMPS;
+    const order = [...ls].sort((x, y) => (x.id === act ? -1 : y.id === act ? 1 : 0));
+    const lampsOf = new Map(order.map((l) => { const ls2 = lamps(views.get(l.id)!).slice(0, Math.max(0, lampsLeft)); lampsLeft -= ls2.length; return [l.id, ls2]; }));
+    ls.forEach((lvl, k) => {
+      const q = views.get(lvl.id)!; const z0 = levelZ(p, lvl.id); const top = k === ls.length - 1;
+      const lg = new THREE.Group(); lg.position.y = z0; lg.userData.level = lvl.id; world.add(lg); levelGroups.set(lvl.id, lg);
+      // the floor inside, over the building's footprint (roofParts) — less the holes of the stairs coming up from below;
+      // pushed forward in depth so the ground never wins. The ground floor with nothing drawn yet: a floor all round
+      const holesBelow = arrivalsOf(q).flatMap((st) => stairVoids(st));
+      const parts = q.walls.length ? roofParts(q, false) : [];
+      const floorPolys = parts.length ? minusHoles(parts.map((c) => ({ poly: partCorners({ ...c, h: 0 }) })), holesBelow).map((x) => x.poly)
+        : lvl.id === GROUND ? [partCorners({ x0: cx - (b.x1 - b.x0 + 30) / 2, x1: cx + (b.x1 - b.x0 + 30) / 2, y0: cz - (b.y1 - b.y0 + 30) / 2, y1: cz + (b.y1 - b.y0 + 30) / 2, h: 0 })] : [];
+      for (const poly of floorPolys) {
+        const floor = flat(poly, true, floorMat);
+        floor.position.y = 0.002; floor.receiveShadow = true; floor.userData = { kind: 'floor', level: lvl.id };
+        lg.add(floor);
+      }
+      // ceilings, seen from below only; they cast shadows (daylight comes in through windows and skylights only). Over
+      // them the roof (the top floor) or the floor between storeys up to the next floor — both less this floor's own
+      // stairwells, lifted off in the orbit view while one looks into this floor (cutaway)
+      const sg = new THREE.Group(); lg.add(sg); slabGroups.set(lvl.id, sg);
+      const holesHere = q.items.filter((x): x is FloorItem => x.kind === 'stair').flatMap((st) => stairVoids(st));
+      const nextZ = top ? 0 : levelZ(p, ls[k + 1].id) - z0;
+      const ceilParts = minusHoles(roofParts(q).map((c) => ({ poly: partCorners(c), h: c.h })), holesHere);
+      for (const c of ceilParts) {
+        const ceil = flat(c.poly, false, ceilMat);
+        ceil.position.y = c.h; ceil.castShadow = true; ceil.receiveShadow = true;
+        lg.add(ceil);
+        const depth = top ? T : Math.max(0.02, nextZ - c.h);
+        if (depth > 0) {
+          const geo = new THREE.ExtrudeGeometry(new THREE.Shape(c.poly.map((v) => new THREE.Vector2(v.x, -v.y))), { depth, bevelEnabled: false });
+          const slab = new THREE.Mesh(geo, [roofTop, roofEdge]);
+          slab.rotation.x = -Math.PI / 2; slab.position.y = c.h + 0.002; slab.castShadow = true; slab.receiveShadow = true;
+          sg.add(slab);
         }
       }
-      const band = new THREE.Mesh(mitre(new THREE.ExtrudeGeometry(shape, { depth: w.t, bevelEnabled: false }), (z) => {
-        const k = Math.min(1, Math.max(0, z / w.t));   // z = 0 is side −1, z = t side 1
-        return [ends.a[-1] + (ends.a[1] - ends.a[-1]) * k, ends.b[-1] + (ends.b[1] - ends.b[-1]) * k];
-      }), [hidden, edge]);
-      band.applyMatrix4(wallMatrix(w, -w.t / 2));
-      band.castShadow = true; band.receiveShadow = true;
-      wg.add(band);
-    }
-    // windows: a pane of glass and a sill
-    const glass = new THREE.MeshPhysicalMaterial({ color: '#cfe3f0', transparent: true, opacity: 0.18, roughness: 0.05, metalness: 0, depthWrite: false });
-    for (const op of p.openings.filter((x) => x.kind === 'window')) {
-      const w = p.walls.find((x) => x.id === op.wall); if (!w) continue;
-      const sill = op.sill ?? 0.9; const h = Math.min(op.h, wallHeight(p, w) - sill - 0.05);
-      const pane = new THREE.Mesh(new THREE.PlaneGeometry(op.w, h), glass);
-      pane.applyMatrix4(wallMatrix(w, 0).multiply(new THREE.Matrix4().makeTranslation(op.at, sill + h / 2, 0)));
-      pane.userData = { kind: 'wall', wall: w.id, opening: op.id }; // a click on the glass counts as the wall (side from the view); the eraser takes the window
-      (wallGroups.get(w.id)?.g ?? world).add(pane);
-      const sillMesh = new THREE.Mesh(new THREE.BoxGeometry(op.w + 0.04, 0.03, w.t + 0.08), edge);
-      // its top 3 mm above the opening's foot: level with it, the two faces flickered against each other (owner 2026-12-13)
-      sillMesh.applyMatrix4(wallMatrix(w, 0).multiply(new THREE.Matrix4().makeTranslation(op.at, sill - 0.012, 0)));
-      (wallGroups.get(w.id)?.g ?? world).add(sillMesh);
-    }
-    // the light: soft overall light, a lamp per room, the sun
-    const warm = kelvinColor(L.kelvin);
+      if (top) roofGroup = sg;
+      // walls: each side its own face (and colour), the edges and reveals between them; a picture rail where asked
+      for (const w of q.walls) {
+        if (len(w) < 0.01) continue;
+        const shape = wallShape(q, w); const ends = wallEnds(q, w); const l = len(w);
+        // each wall in a group of its own: lowered as a whole when it stands between the camera and the rooms (cutaway)
+        const wg = new THREE.Group(); lg.add(wg);
+        const was = cutScale.get(w.id) ?? 1; wg.scale.y = was;
+        wallGroups.set(w.id, { g: wg, w, h: wallHeight(q, w), lv: lvl.id });
+        // the ends mitred where walls meet: vertices at u = 0 / u = l moved along the wall, per face
+        const mitre = (g: THREE.BufferGeometry, at: (z: number) => [number, number]) => {
+          const pos = g.getAttribute('position') as THREE.BufferAttribute;
+          for (let i = 0; i < pos.count; i++) {
+            const x = pos.getX(i); const [ea, eb] = at(pos.getZ(i));
+            if (x < 1e-4) pos.setX(i, x - ea); else if (x > l - 1e-4) pos.setX(i, x + eb);
+          }
+          pos.needsUpdate = true; g.computeVertexNormals(); return g;
+        };
+        for (const side of [1, -1] as const) {
+          const face = new THREE.Mesh(mitre(new THREE.ShapeGeometry(shape), () => [ends.a[side], ends.b[side]]),
+            new THREE.MeshStandardMaterial({ color: wallColour(q, w, side as 1 | -1), roughness: 0.92, side: side === 1 ? THREE.FrontSide : THREE.BackSide, shadowSide: THREE.DoubleSide }));   // casting from both sides: a one-sided face let the sun leak through in dashes where walls meet
+          face.applyMatrix4(wallMatrix(w, (side * w.t) / 2));
+          face.castShadow = true; face.receiveShadow = true; face.userData = { kind: 'wall', wall: w.id, side, level: lvl.id };
+          wg.add(face);
+          if (w.rail) {
+            const rl = l + ends.a[side] + ends.b[side];
+            const rail = new THREE.Mesh(new THREE.BoxGeometry(Math.max(0.01, rl), 0.025, 0.012), railMat);
+            rail.applyMatrix4(wallMatrix(w, side * (w.t / 2 + 0.006)).multiply(new THREE.Matrix4().makeTranslation(-ends.a[side] + rl / 2, wallHeight(q, w) - 0.12, 0)));
+            wg.add(rail);
+          }
+        }
+        const band = new THREE.Mesh(mitre(new THREE.ExtrudeGeometry(shape, { depth: w.t, bevelEnabled: false }), (z) => {
+          const kk = Math.min(1, Math.max(0, z / w.t));   // z = 0 is side −1, z = t side 1
+          return [ends.a[-1] + (ends.a[1] - ends.a[-1]) * kk, ends.b[-1] + (ends.b[1] - ends.b[-1]) * kk];
+        }), [hidden, edge]);
+        band.applyMatrix4(wallMatrix(w, -w.t / 2));
+        band.castShadow = true; band.receiveShadow = true;
+        wg.add(band);
+      }
+      // windows: a pane of glass and a sill
+      for (const op of q.openings.filter((x) => x.kind === 'window')) {
+        const w = q.walls.find((x) => x.id === op.wall); if (!w) continue;
+        const sill = op.sill ?? 0.9; const h = Math.min(op.h, wallHeight(q, w) - sill - 0.05);
+        const pane = new THREE.Mesh(new THREE.PlaneGeometry(op.w, h), glass);
+        pane.applyMatrix4(wallMatrix(w, 0).multiply(new THREE.Matrix4().makeTranslation(op.at, sill + h / 2, 0)));
+        pane.userData = { kind: 'wall', wall: w.id, opening: op.id, level: lvl.id }; // a click on the glass counts as the wall (side from the view); the eraser takes the window
+        (wallGroups.get(w.id)?.g ?? lg).add(pane);
+        const sillMesh = new THREE.Mesh(new THREE.BoxGeometry(op.w + 0.04, 0.03, w.t + 0.08), edge);
+        // its top 3 mm above the opening's foot: level with it, the two faces flickered against each other (owner 2026-12-13)
+        sillMesh.applyMatrix4(wallMatrix(w, 0).multiply(new THREE.Matrix4().makeTranslation(op.at, sill - 0.012, 0)));
+        (wallGroups.get(w.id)?.g ?? lg).add(sillMesh);
+      }
+      // the balustrade round the holes of the stairs coming up from below: glass with a handrail, open where one steps off
+      for (const st of arrivalsOf(q)) {
+        const s3 = stairOf(st); const sgrp = new THREE.Group();
+        for (const e of voidEdges(s3)) balustrade(sgrp, e.a, e.b, 0, 0);
+        sgrp.position.set(st.x, 0, st.y); sgrp.rotation.y = (-(st.rot ?? 0) * Math.PI) / 180;
+        lg.add(sgrp);
+      }
+      for (const l of lampsOf.get(lvl.id) ?? []) {
+        const lamp = new THREE.PointLight(warm, l.i, 0, LAMP_DECAY);
+        lamp.position.set(l.x, l.z, l.y);
+        lg.add(lamp);
+      }
+      if (day) {
+        // the sky's own light down through each skylight
+        for (const sk of q.items.filter((x): x is FloorItem => x.kind === 'skylight').slice(0, 8)) {
+          const h = roomHeight(q, roomAt(q, sk));
+          const sp = new THREE.SpotLight(new THREE.Color('#e8f0ff'), 70 * L.daylight * (0.3 + 0.7 * sun.el) * Math.min(3, sk.w * sk.d) / 2, 0, Math.PI / 3.2, 0.9, 2);
+          sp.position.set(sk.x, h + 1, sk.y); sp.target.position.set(sk.x, 0, sk.y);
+          lg.add(sp, sp.target);
+        }
+      }
+    });
+    roofGroup.visible = !(cutOn && mode === 'orbit' && !touring);
+    // the light: soft overall light, the sun — what bounces measured on the ground floor
+    const g0 = views.get(GROUND)!;
     // from below: the floor and the walls around (a ceiling sees mostly walls) — the floor's colour alone left ceilings dark
     const below = new THREE.Color(p.floorColor ?? FLOOR_COLOR).multiplyScalar(0.35).add(new THREE.Color(wallColour(p)).multiplyScalar(0.65));
     world.add(new THREE.HemisphereLight(warm, below.multiply(warm), 0.55 * L.ambient));
     // light bounced between the surfaces (plan.ts bounce()): a ceiling gets what floor and walls send up, a floor what
     // ceiling and walls send down — in their colours, so no surface away from a lamp goes black
-    const bo = bounce(p);
+    const bo = bounce(g0.walls.length ? g0 : p);
     if (bo.e > 0) {
       // what a ceiling or a floor sees is mostly walls (two thirds in rooms as high as these)
-      const mean = (a: THREE.Color, b: THREE.Color, rho: number) => a.clone().multiplyScalar(0.35).add(b.clone().multiplyScalar(0.65)).multiplyScalar(1 / Math.max(0.05, rho)).multiply(warm);
+      const mean = (a: THREE.Color, b2: THREE.Color, rho: number) => a.clone().multiplyScalar(0.35).add(b2.clone().multiplyScalar(0.65)).multiplyScalar(1 / Math.max(0.05, rho)).multiply(warm);
       const wallC = new THREE.Color(wallColour(p)); const rho = (bo.floor + bo.wall + bo.ceiling) / 3;
       world.add(new THREE.HemisphereLight(mean(new THREE.Color(p.ceilingColor ?? CEILING_COLOR), wallC, rho),
         mean(new THREE.Color(p.floorColor ?? FLOOR_COLOR), wallC, rho), bo.e));
-    }
-    for (const l of lamps(p)) {
-      const lamp = new THREE.PointLight(warm, l.i, 0, LAMP_DECAY);
-      lamp.position.set(l.x, l.z, l.y);
-      world.add(lamp);
     }
     if (day) {
       const sunLight = new THREE.DirectionalLight(new THREE.Color('#fff4e0').lerp(new THREE.Color('#ffb070'), 1 - Math.min(1, sun.el * 1.6)), 3.2 * L.daylight * (0.4 + 0.6 * sun.el));
@@ -371,25 +439,32 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       sunLight.position.set(cx + sun.x * dist, sun.up * dist, cz + sun.y * dist);
       sunLight.target.position.set(cx, 0, cz);
       sunLight.castShadow = true;
-      // wide enough for the longest shadow (the highest wall at this sun): a cut-off shadow ended in ragged patches
-      const tallest = Math.max(p.wallHeight, ...p.walls.map((w) => wallHeight(p, w))) + (p.roof ?? ROOF);
+      // wide enough for the longest shadow (the top of the building at this sun): a cut-off shadow ended in ragged patches
+      const topL = ls[ls.length - 1]; const qt = views.get(topL.id)!;
+      const tallest = levelZ(p, topL.id) + Math.max(qt.wallHeight, ...qt.walls.map((w) => wallHeight(qt, w))) + (p.roof ?? ROOF);
       const half = size / 2 + Math.min(30, 4 + tallest / Math.max(0.15, Math.tan(Math.asin(Math.min(1, sun.up)))));
-      Object.assign(sunLight.shadow.camera, { left: -half, right: half, top: half, bottom: -half, near: 0.5, far: dist * 2 });
+      Object.assign(sunLight.shadow.camera, { left: -half, right: half, top: half, bottom: -half, near: 0.5, far: dist * 2 + tallest });
       sunLight.shadow.mapSize.set(shadowPx(), shadowPx()); sunRef = sunLight; sunLight.shadow.bias = -0.0004; sunLight.shadow.normalBias = 0.03;
       world.add(sunLight, sunLight.target);
-      // the sky's own light down through each skylight
-      for (const sk of skylights.slice(0, 8)) {
-        const h = roomHeight(p, roomAt(p, sk));
-        const s = new THREE.SpotLight(new THREE.Color('#e8f0ff'), 70 * L.daylight * (0.3 + 0.7 * sun.el) * Math.min(3, sk.w * sk.d) / 2, 0, Math.PI / 3.2, 0.9, 2);
-        s.position.set(sk.x, h + 1, sk.y); s.target.position.set(sk.x, 0, sk.y);
-        world.add(s, s.target);
-      }
     }
     // what is placed
-    for (const it of p.items) addItem(p, it, warm);
-    strollInit(p);
-    drawRoute(p);   // the visitors' route on the floor
+    for (const [id, q] of views) for (const it of q.items) addItem(q, it, warm, id);
+    strollInit();
+    drawRoute();   // the visitors' route on the floor
+    applyLevels();
     dirty = true;
+  }
+  /** a glass balustrade with a handrail from a to b (local to `g`), standing on heights za and zb */
+  function balustrade(g: THREE.Object3D, a: Pt, b: Pt, za: number, zb: number) {
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.Float32BufferAttribute([a.x, za, a.y, b.x, zb, b.y, b.x, zb + RAIL_H, b.y, a.x, za + RAIL_H, a.y], 3));
+    geo.setIndex([0, 1, 2, 0, 2, 3]); geo.computeVertexNormals();
+    const pane = new THREE.Mesh(geo, railGlass); pane.userData.rail = true; g.add(pane);
+    const A = new THREE.Vector3(a.x, za + RAIL_H, a.y); const B = new THREE.Vector3(b.x, zb + RAIL_H, b.y);
+    const l = A.distanceTo(B); if (l < 0.005) return;
+    const bar = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.022, l + 0.02, 8), railSteel);
+    bar.position.copy(A).add(B).multiplyScalar(0.5); bar.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), B.clone().sub(A).normalize());
+    bar.castShadow = true; g.add(bar);
   }
   let routeLine: Pt[] | null = null;
 
@@ -543,7 +618,9 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     g.matrix.copy(m).multiply(new THREE.Matrix4().makeTranslation(local.x, local.y, local.z));
     g.matrixWorldNeedsUpdate = true;
   }
+  /** where an object stands within its floor (lights and skylights: at the ceiling) — and above the ground */
   const floorY = (p: Plan, it: FloorItem) => (it.kind === 'skylight' || it.kind === 'light' ? roomHeight(p, roomAt(p, it)) : 0);
+  const worldY = (it: FloorItem) => { const id = itemLevel.get(it.id) ?? GROUND; return zOf(id) + floorY(lv(id), it); };
   function floorObject(p: Plan, it: FloorItem): THREE.Object3D {
     const g = new THREE.Group();
     const mat = (c: string, r = 0.8) => new THREE.MeshStandardMaterial({ color: c, roughness: r });
@@ -551,6 +628,24 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.castShadow = true; b.receiveShadow = true; g.add(b); return b;
     };
     if (it.kind === 'plinth' || it.kind === 'vitrine') box(it.w, it.h, it.d, mat(it.color ?? '#f6f5f2'), 0, it.h / 2, 0);
+    if (it.kind === 'stair') {
+      // the steps in stone, each a block under its tread — a thick stepped underside on straight, turning and imperial
+      // stairs, thin cantilevered treads on curved and spiral ones; glass balustrades with a handrail on every open edge
+      const s = stairOf(it); const thin = it.stair === 'spiral' || it.stair === 'curved';
+      const stone = mat(it.color ?? '#ddd6ca', 0.75); const nose = mat('#c9c1b3', 0.7);
+      for (const t of s.treads) {
+        const depth = thin ? 0.08 : Math.min(t.z, t.landing ? 0.35 : 0.42);
+        if (depth <= 0.005) continue;
+        const geo = new THREE.ExtrudeGeometry(new THREE.Shape(t.poly.map((v) => new THREE.Vector2(v.x, -v.y))), { depth, bevelEnabled: false });
+        const m = new THREE.Mesh(geo, [nose, stone]);
+        m.rotation.x = -Math.PI / 2; m.position.y = t.z - depth; m.castShadow = true; m.receiveShadow = true; g.add(m);
+      }
+      if (s.column && s.columnAt) {
+        const col = new THREE.Mesh(new THREE.CylinderGeometry(s.column, s.column, s.rise + RAIL_H, 20), mat('#b9b2a6', 0.6));
+        col.position.set(s.columnAt.x, (s.rise + RAIL_H) / 2, s.columnAt.y); col.castShadow = true; g.add(col);
+      }
+      for (const e of railEdges(s)) balustrade(g, e.a, e.b, e.za, e.zb);
+    }
     if (it.kind === 'plinth' && it.entry) {
       const ww = it.work ?? { w: Math.min(it.w * 0.8, 0.5), h: 0.6, d: Math.min(it.d * 0.8, 0.4) };
       const img = pictureOf(it.entry);
@@ -773,14 +868,63 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
 
   // ---- looking around ---------------------------------------------------------------------------------------
   function home() {
-    const p = P(); const b = bounds(p);
+    const act = activeLevel(); const p = lv(act); const b = bounds(p.walls.length ? p : P()); const z = zOf(act);
     const cx = (b.x0 + b.x1) / 2; const cz = (b.y0 + b.y1) / 2; const size = Math.max(b.x1 - b.x0, b.y1 - b.y0, 6);
     if (mode === 'orbit') {
-      camera.position.set(cx + size * 0.35, size * 0.9, cz + size * 0.95); controls.target.set(cx, 0.8, cz); controls.update();
+      camera.position.set(cx + size * 0.35, z + size * 0.9, cz + size * 0.95); controls.target.set(cx, z + 0.8, cz); controls.update();
     } else {
       const r = p.rooms[0] ?? { x: cx, y: cz };
-      camera.position.set(r.x, eye, r.y); yaw = 0; pitch = 0; look();
+      walkLevel = act; onStair = null;
+      camera.position.set(r.x, z + eye, r.y); yaw = 0; pitch = 0; look();
     }
+  }
+  // ---- walking between floors (owner 2026-12-14): the floor one is on, and the stair and step one stands on ------
+  let walkLevel = GROUND;
+  let onStair: { id: string; step: number; branch: number; z: number } | null = null;
+  /** the height one stands at: the floor's, plus the step's while on a stair */
+  const groundZ = () => zOf(walkLevel) + (onStair?.z ?? 0);
+  const stairItem = (id: string) => P().items.find((x): x is FloorItem => x.id === id && !isWallItem(x) && x.kind === 'stair') ?? null;
+  /** onto another floor (up or down a stair): the panel follows */
+  const toLevel = (id: string) => { if (id === walkLevel) return; walkLevel = id; o.onLevel?.(id); planVer++; };
+  /**
+   * A step on or near a stair: onto its first step across its foot (the way on), up and down its steps — each step one
+   * may reach from the last, a spiral's turns lying over each other —, off at the top onto the floor above (the way off)
+   * or at the foot back onto this floor; its sides and the balustrade round its hole in the floor above hold one back
+   * (sliding along them). Anywhere else the step is left as it was.
+   */
+  function stairStep(from: Pt, to: Pt): Pt {
+    const slide = (ok: (q: Pt) => boolean): Pt => { for (const c of [{ x: to.x, y: from.y }, { x: from.x, y: to.y }]) if (ok(c)) return c; return from; };
+    if (onStair) {
+      const st = stairItem(onStair.id); if (!st) { onStair = null; return to; }
+      const s = stairOf(st); const lf = toLocal(st, from); const lt = toLocal(st, to);
+      const t = treadAt(s, lt, onStair);
+      if (t) { onStair = { ...onStair, step: t.step, branch: t.branch || onStair.branch, z: t.z }; return to; }
+      if (onStair.step <= 2 && s.entries.some((e) => crossesEdge(lf, lt, e.a, e.b))) { onStair = null; return to; }
+      const off = s.exits.find((x) => (!x.branch || !onStair!.branch || x.branch === onStair!.branch) && crossesEdge(lf, lt, x.a, x.b));
+      if (off && onStair.step >= s.n - 3) { const up = levelAbove(P(), walkLevel); onStair = null; if (up) toLevel(up.id); return to; }
+      const near = onStair;
+      return slide((q) => { const tc = treadAt(s, toLocal(st, q), near); if (tc) onStair = { ...near, step: tc.step, z: tc.z }; return !!tc; });
+    }
+    const here = lv(walkLevel);
+    const inStair = (st: FloorItem, q: Pt) => { const s = stairOf(st); const l = toLocal(st, q); return s.voids.some((v) => inPoly(l, v)) || s.treads.some((t) => inPoly(l, t.poly)); };
+    for (const st of here.items) {
+      if (isWallItem(st) || st.kind !== 'stair' || !inStair(st, to)) continue;
+      const s = stairOf(st); const lf = toLocal(st, from); const lt = toLocal(st, to);
+      const e = s.entries.find((w) => crossesEdge(lf, lt, w.a, w.b));
+      const t = e ? treadAt(s, lt, { step: 1, branch: e.branch }) : null;
+      if (t) { onStair = { id: st.id, step: t.step, branch: t.branch, z: t.z }; return to; }
+      return slide((q) => !inStair(st, q));
+    }
+    for (const st of arrivalsOf(here)) {
+      const s = stairOf(st); const lt = toLocal(st, to);
+      if (!s.voids.some((v) => inPoly(lt, v))) continue;
+      const lf = toLocal(st, from);
+      const x = s.exits.find((w) => crossesEdge(lf, lt, w.a, w.b));
+      const t = x ? treadAt(s, lt, { step: s.n - 1, branch: x.branch }) : null;
+      if (t) { onStair = { id: st.id, step: t.step, branch: t.branch, z: t.z }; toLevel(st.floor ?? GROUND); return to; }
+      return slide((q) => !s.voids.some((v) => inPoly(toLocal(st, q), v)));
+    }
+    return to;
   }
   let yaw = 0; let pitch = 0;
   const look = () => { camera.rotation.set(0, 0, 0); camera.rotation.order = 'YXZ'; camera.rotation.y = yaw; camera.rotation.x = pitch; };
@@ -800,14 +944,15 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     const fx = -Math.sin(yaw); const fz = -Math.cos(yaw);
     const k = fx * nx + fz * ny >= 0 ? 1 : -1;     // facing the side one looks towards
     const px = it.x + ux * along; const pz = it.y + uy * along;
-    camera.position.set(px, floorY(P(), it) + it.h + SEATED_EYE, pz);
+    toLevel(itemLevel.get(it.id) ?? GROUND); onStair = null;
+    camera.position.set(px, worldY(it) + it.h + SEATED_EYE, pz);
     yaw = Math.atan2(-nx * k, -ny * k); pitch = 0; rise = 0; keys.clear(); look(); dirty = true;
     seat = { id, stand: { x: px + nx * k * (it.d / 2 + 0.35), y: pz + ny * k * (it.d / 2 + 0.35) } };
     o.onSeat?.(id);
   }
   function standUp() {
     if (!seat) return;
-    camera.position.set(seat.stand.x, eye, seat.stand.y); look(); dirty = true;
+    camera.position.set(seat.stand.x, groundZ() + eye, seat.stand.y); look(); dirty = true;
     seat = null; o.onSeat?.(null);
   }
   /** a step against a wall slides along it (owner 2026-12-13: "slide off walls"), round a door's jamb into the door
@@ -817,8 +962,8 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
    *  pushed out of every stretch it came too close to: the jambs' ends are round, so a step off the middle of a door
    *  is led into it */
   function walkTo(from: Pt, to: Pt): Pt {
-    const p = P(); const R = 0.25;
-    const inAir = walker !== 'wheelchair' && (rise !== 0 || camera.position.y > eye + 0.02);
+    const p = lv(walkLevel); const R = 0.25;
+    const inAir = walker !== 'wheelchair' && (rise !== 0 || camera.position.y > groundZ() + eye + 0.02);
     const q = { ...to };
     for (let round = 0; round < 3; round++) {
       let moved = false;
@@ -852,7 +997,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       }
       if (!moved) break;
     }
-    return q;
+    return stairStep(from, q);
   }
   let last = performance.now();
   /** following the route: the points, where it is, a pause to look around at the rooms */
@@ -889,9 +1034,9 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   let strolling = true;
   const SPEED: Record<Who, number> = { adult: 0.75, child: 0.95, wheelchair: 0.65 };
   const faceAngle = (from: Pt, to: Pt) => Math.atan2(-(to.x - from.x), to.y - from.y);
-  function strollInit(p: Plan) {
+  function strollInit() {
     const keep = new Map(strollers); strollers.clear();
-    for (const it of p.items) {
+    for (const it of P().items) {
       if (it.kind !== 'visitor' || isWallItem(it)) continue;
       const was = keep.get(it.id);
       // kept where it had got to unless it was moved in the plan meanwhile
@@ -934,7 +1079,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     return out;
   }
   function nextSpot(id: string, st: Stroller) {
-    const p = P(); const taken = new Set([...strollers.values()].flatMap((x) => [x.key, x.to?.key ?? '']));
+    const p = lv(itemLevel.get(id) ?? GROUND); const taken = new Set([...strollers.values()].flatMap((x) => [x.key, x.to?.key ?? '']));
     const here = { x: st.x, y: st.y };
     // now and then a rest on a bench (owner 2026-12-13) — more likely the more one has looked at; not in a wheelchair
     const it = p.items.find((x) => x.id === id);
@@ -1012,7 +1157,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     for (const [id, x] of wallGroups) {
       const w = x.w; const ux = w.b.x - w.a.x; const uy = w.b.y - w.a.y;
       const s1 = ux * (cam.z - w.a.y) - uy * (cam.x - w.a.x); const s2 = ux * (tg.z - w.a.y) - uy * (tg.x - w.a.x);
-      const down = cutOn && mode === 'orbit' && !touring && s1 * s2 < 0;
+      const down = cutOn && mode === 'orbit' && !touring && s1 * s2 < 0 && x.lv === activeLevel();   // only the floor looked at
       const goal = down ? Math.min(1, 0.3 / x.h) : 1;
       const now = cutScale.get(id) ?? 1;
       const next = Math.abs(goal - now) < 0.004 ? goal : now + (goal - now) * Math.min(1, dt * 8);
@@ -1023,8 +1168,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       for (const it of P().items) if (isWallItem(it)) { const ob = objects.get(it.id); if (ob) ob.visible = (cutScale.get(it.wall) ?? 1) > 0.97; }
     }
     host.dataset.cut = String(cut);
-    const roofShown = !(cutOn && mode === 'orbit' && !touring);
-    if (roofGroup.visible !== roofShown) { roofGroup.visible = roofShown; moved = true; }
+    if (applyLevels()) moved = true;
     return moved;
   }
   // ---- touch (owner 2026-12-12: phones and tablets): a stick to walk with, a jump button; a tap on the floor walks
@@ -1054,7 +1198,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   stick.addEventListener('pointerup', joyEnd); stick.addEventListener('pointercancel', joyEnd);
   pad.querySelector('.xp-jump')!.addEventListener('click', () => {
     if (seat) { standUp(); return; }
-    if (walker !== 'wheelchair' && camera.position.y <= eye + 1e-3) rise = JUMP;
+    if (walker !== 'wheelchair' && !onStair && camera.position.y <= groundZ() + eye + 1e-3) rise = JUMP;
   });
   /** walking by itself to a point (a tap on the floor): turning toward it, round nothing — a wall stops it */
   let autoWalk: Pt | null = null;
@@ -1098,9 +1242,9 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   let miniKey = ''; let miniPlan = -1;
   function drawMini() {
     if (!(mini as unknown as HTMLElement).getBoundingClientRect().width) return;
-    const p = P(); const dir = camera.getWorldDirection(new THREE.Vector3());
-    const key = `${camera.position.x.toFixed(2)},${camera.position.z.toFixed(2)}|${Math.atan2(dir.x, dir.z).toFixed(2)}`;
-    if (key === miniKey && miniPlan === planVer) return;
+    const p = lv(mode === 'walk' ? walkLevel : activeLevel()); const dir = camera.getWorldDirection(new THREE.Vector3());
+    const key = `${camera.position.x.toFixed(2)},${camera.position.z.toFixed(2)}|${Math.atan2(dir.x, dir.z).toFixed(2)}|${mode === 'walk' ? walkLevel : activeLevel()}`;
+    if (key === miniKey && miniPlan === planVer * 64 + levels(P()).findIndex((l) => l.id === (mode === 'walk' ? walkLevel : activeLevel()))) return;
     const W = 160; const H = 120; const pad = 8;
     // the walls and anything standing outside them (a statue in the garden)
     const b = { ...bounds(p) };
@@ -1108,9 +1252,11 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     const s = Math.min((W - 2 * pad) / Math.max(1, b.x1 - b.x0), (H - 2 * pad) / Math.max(1, b.y1 - b.y0));
     const ox = (W - (b.x1 - b.x0) * s) / 2 - b.x0 * s; const oy = (H - (b.y1 - b.y0) * s) / 2 - b.y0 * s;
     const X = (x: number) => (ox + x * s).toFixed(1); const Y = (y: number) => (oy + y * s).toFixed(1);
-    if (miniPlan !== planVer) {
+    const lk = planVer * 64 + levels(P()).findIndex((l) => l.id === (mode === 'walk' ? walkLevel : activeLevel()));
+    if (miniPlan !== lk) {
       // the plan: what stands on the floor, the walls, the works on them
-      miniPlan = planVer; const out: string[] = [];
+      miniPlan = lk; const out: string[] = [];
+      for (const st of arrivalsOf(p)) for (const v of stairOf(st).voids) out.push(`<path class="mini-obj" d="M${v.map((q) => { const w = toPlan(st, q); return `${X(w.x)} ${Y(w.y)}`; }).join('L')}Z"/>`);
       for (const it of p.items) if (!isWallItem(it) && it.kind !== 'visitor' && !onCeiling(it)) out.push(`<rect class="mini-obj" x="${X(it.x - it.w / 2)}" y="${Y(it.y - it.d / 2)}" width="${(it.w * s).toFixed(1)}" height="${(it.d * s).toFixed(1)}"/>`);
       for (const w of p.walls) out.push(`<line class="mini-wall" x1="${X(w.a.x)}" y1="${Y(w.a.y)}" x2="${X(w.b.x)}" y2="${Y(w.b.y)}" stroke-width="${Math.max(1, w.t * s).toFixed(1)}"/>`);
       for (const it of p.items) if (it.kind === 'work') { const w = p.walls.find((x) => x.id === it.wall); if (w) { const q = along(w, it.at, it.side, w.t / 2 + 0.15); out.push(`<circle class="mini-work" cx="${X(q.x)}" cy="${Y(q.y)}" r="1.8"/>`); } }
@@ -1167,10 +1313,15 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       camera.position.x = to.x; camera.position.z = to.y; look(); dirty = true;
       host.dataset.at = `${to.x.toFixed(2)},${to.y.toFixed(2)}`;   // where one stands (for the tests)
     }
-    if (mode === 'walk' && !seat && (rise !== 0 || camera.position.y > eye)) {
-      camera.position.y += rise * dt; rise -= GRAVITY * dt;
-      if (camera.position.y <= eye) { camera.position.y = eye; rise = 0; }
-      dirty = true;
+    if (mode === 'walk' && !seat) {
+      // the height one stands at: up and down the steps smoothly, falling when above it (a jump)
+      const g = groundZ() + eye; const y = camera.position.y;
+      if (rise !== 0 || y > g + 0.3) {
+        camera.position.y += rise * dt; rise -= GRAVITY * dt;
+        if (camera.position.y <= g) { camera.position.y = g; rise = 0; }
+        dirty = true;
+      } else if (Math.abs(y - g) > 1e-3) { camera.position.y = y + (g - y) * Math.min(1, dt * 12); dirty = true; }
+      host.dataset.level = walkLevel; host.dataset.z = (camera.position.y - eye).toFixed(2);
     }
     if (mode === 'orbit' && controls.update()) dirty = true;
     if (dirty) { sky.position.copy(camera.position); renderer.render(scene, camera); drawMini(); dirty = false; }
@@ -1198,17 +1349,17 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   /** seen: itself and everything it hangs in visible (a lowered wall's works are hidden) */
   function shown(x: THREE.Object3D | null): boolean { for (; x; x = x.parent) if (!x.visible) return false; return true; }
   function hitOf(h: THREE.Intersection): Hit | null {
-    const d = h.object.userData as { kind: string; wall?: string; side?: 1 | -1 };
-    if (d.kind === 'floor') return { kind: 'floor', x: snap(h.point.x, 0.05), y: snap(h.point.z, 0.05) };
+    const d = h.object.userData as { kind: string; wall?: string; side?: 1 | -1; level?: string };
+    if (d.kind === 'floor') return { kind: 'floor', x: snap(h.point.x, 0.05), y: snap(h.point.z, 0.05), level: d.level ?? GROUND };
     if (d.kind === 'wall') {
-      const w = P().walls.find((x) => x.id === d.wall)!; const f = frame(w);
+      const w = P().walls.find((x) => x.id === d.wall)!; const f = frame(w); const level = floorOfWall(w);
       const at = (h.point.x - w.a.x) * f.ux + (h.point.z - w.a.y) * f.uy;
       const side = d.side ?? ((h.point.x - camera.position.x) * f.nx + (h.point.z - camera.position.z) * f.ny > 0 ? -1 : 1);
-      return { kind: 'wall', wall: w.id, side, at: snap(at, 0.05), y: snap(h.point.y, 0.05) };
+      return { kind: 'wall', wall: w.id, side, at: snap(at, 0.05), y: snap(h.point.y - zOf(level), 0.05), level };
     }
     return null;
   }
-  let down: { x: number; y: number; id: string | null; plane?: THREE.Plane; moved: boolean; lx: number; ly: number; touch: boolean } | null = null;
+  let down: { x: number; y: number; id: string | null; plane?: THREE.Plane; moved: boolean; lx: number; ly: number; touch: boolean; z?: number } | null = null;
   const onDown = (e: PointerEvent) => {
     renderer.domElement.focus();
     if (touring) { stopTour(); return; }
@@ -1223,9 +1374,9 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       // drag on its wall's face, or across the floor
       if (isWallItem(it)) {
         const w = P().walls.find((x) => x.id === it.wall)!; const f = frame(w);
-        const face = along(w, 0, it.side, w.t / 2);
+        const face = along(w, 0, it.side, w.t / 2); down.z = zOf(floorOfWall(w));
         down.plane = new THREE.Plane().setFromNormalAndCoplanarPoint(new THREE.Vector3(f.nx * it.side, 0, f.ny * it.side), new THREE.Vector3(face.x, 0, face.y));
-      } else down.plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), onCeiling(it) ? -floorY(P(), it as FloorItem) : 0);   // lights and skylights: along the ceiling
+      } else down.plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -worldY(it as FloorItem));   // lights and skylights: along the ceiling
       controls.enabled = false;
       capture(renderer.domElement, e.pointerId);
     }
@@ -1234,13 +1385,13 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   // wall where it snapped along — in front of everything
   const guides = new THREE.Group(); guides.renderOrder = 12; scene.add(guides);
   const guideMat = new THREE.LineDashedMaterial({ color: '#e0457b', dashSize: 0.12, gapSize: 0.06, depthTest: false, transparent: true });
-  function showGuides(w: Wall | null, side: 1 | -1, at: number | null, y: number | null) {
+  function showGuides(w: Wall | null, side: 1 | -1, z0: number, at: number | null, y: number | null) {
     for (const c of [...guides.children]) { guides.remove(c); (c as THREE.Line).geometry.dispose(); }
     if (w) {
-      const off = w.t / 2 + 0.02; const H = wallHeight(P(), w);
+      const off = w.t / 2 + 0.02; const H = wallHeight(lv(floorOfWall(w)), w);
       const seg = (a: THREE.Vector3, b: THREE.Vector3) => { const l = new THREE.Line(new THREE.BufferGeometry().setFromPoints([a, b]), guideMat); l.computeLineDistances(); l.renderOrder = 12; l.raycast = () => {}; guides.add(l); };
-      if (y !== null) { const a = along(w, 0, side, off); const b = along(w, len(w), side, off); seg(new THREE.Vector3(a.x, y, a.y), new THREE.Vector3(b.x, y, b.y)); }
-      if (at !== null) { const a = along(w, at, side, off); seg(new THREE.Vector3(a.x, 0, a.y), new THREE.Vector3(a.x, H, a.y)); }
+      if (y !== null) { const a = along(w, 0, side, off); const b = along(w, len(w), side, off); seg(new THREE.Vector3(a.x, z0 + y, a.y), new THREE.Vector3(b.x, z0 + y, b.y)); }
+      if (at !== null) { const a = along(w, at, side, off); seg(new THREE.Vector3(a.x, z0, a.y), new THREE.Vector3(a.x, z0 + H, a.y)); }
     }
     host.dataset.guides = `${at !== null ? 'at' : ''}${y !== null ? 'y' : ''}`;
     dirty = true;
@@ -1262,7 +1413,8 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         // same wall") — the first wall face under the pointer, the work itself and the others left out
         const over = ray.intersectObjects(world.children, true).find((h) => h.object.userData?.kind === 'wall' && shown(h.object));
         const to = over ? hitOf(over) : null;
-        if (to?.kind === 'wall' && (to.wall !== it.wall || to.side !== it.side)) {
+        const was = P().walls.find((x) => x.id === it.wall);
+        if (to?.kind === 'wall' && (to.wall !== it.wall || to.side !== it.side) && was && to.level === floorOfWall(was)) {   // on the same floor
           const nw = P().walls.find((x) => x.id === to.wall)!;
           if (len(nw) >= outerOf(it).w + 0.1) {
             it.wall = nw.id; it.side = to.side; pt.copy(over!.point);
@@ -1273,11 +1425,12 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         }
         const w = P().walls.find((x) => x.id === it.wall)!; const f = frame(w);
         // snapped to the neighbours' height, 1.55 m, the wall's middle, equal gaps (plan.ts wallSnap) — with guides
-        const sn = wallSnap(P(), it, (pt.x - w.a.x) * f.ux + (pt.z - w.a.y) * f.uy, pt.y);
+        const z0 = zOf(floorOfWall(w));
+        const sn = wallSnap(lv(floorOfWall(w)), it, (pt.x - w.a.x) * f.ux + (pt.z - w.a.y) * f.uy, pt.y - z0);
         it.at = Math.min(Math.max(sn.guideAt ?? snap(sn.at, 0.01), it.w / 2), len(w) - it.w / 2);
-        it.y = Math.min(Math.max(sn.guideY ?? snap(sn.y, 0.01), it.h / 2), wallHeight(P(), w) - it.h / 2);
+        it.y = Math.min(Math.max(sn.guideY ?? snap(sn.y, 0.01), it.h / 2), wallHeight(lv(floorOfWall(w)), w) - it.h / 2);
         if (moved) { moved = false; rebuild(); } else placeOnWall(objects.get(it.id)!, w, it);
-        showGuides(w, it.side, sn.guideAt !== null && it.at === sn.guideAt ? it.at : null, sn.guideY !== null && it.y === sn.guideY ? it.y : null);
+        showGuides(w, it.side, z0, sn.guideAt !== null && it.at === sn.guideAt ? it.at : null, sn.guideY !== null && it.y === sn.guideY ? it.y : null);
       } else { it.x = snap(pt.x, 0.02); it.y = snap(pt.z, 0.02); const o3 = objects.get(it.id)!; o3.position.x = it.x; o3.position.z = it.y; }
       o.onChange(false); dirty = true;
       return;
@@ -1289,7 +1442,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   const onUp = (e: PointerEvent) => {
     const d = down; down = null; controls.enabled = mode === 'orbit' && !touring;
     if (!d) return;
-    if (d.moved) { if (d.plane) { showGuides(null, 1, null, null); o.onChange(true); rebuild(); } return; }
+    if (d.moved) { if (d.plane) { showGuides(null, 1, 0, null, null); o.onChange(true); rebuild(); } return; }
     const { obj } = pick(e);
     if (armed === 'erase') {
       const d = obj?.object.userData as { kind?: string; id?: string; wall?: string; opening?: string } | undefined;
@@ -1306,7 +1459,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     if (measuring) { if (obj) measureAt(obj.point); return; }
     if (obj?.object.userData.kind === 'cat' && cat) { o.onCat?.(cat.pet(mode !== 'walk')); return; }
     // a tap on the floor while walking on a touch screen: walk there
-    if (d.touch && mode === 'walk' && obj?.object.userData.kind === 'floor') { autoWalk = { x: obj.point.x, y: obj.point.z }; if (seat) standUp(); return; }
+    if (d.touch && mode === 'walk' && obj?.object.userData.kind === 'floor' && (obj.object.userData.level ?? GROUND) === walkLevel) { autoWalk = { x: obj.point.x, y: obj.point.z }; if (seat) standUp(); return; }
     const id = obj && obj.object.userData.kind === 'item' ? (obj.object.userData.id as string) : null;
     o.onSelect(id);
   };
@@ -1318,7 +1471,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     const k = e.key.toLowerCase();
     if (WALK_KEYS.has(k)) { keys.add(k); e.preventDefault(); e.stopPropagation(); }
     if (seat && WALK_KEYS.has(k) && k !== 'shift') { standUp(); if (k === ' ') keys.delete(' '); return; }   // a step or Space: up again
-    if (k === ' ' && !e.repeat && !seat && walker !== 'wheelchair' && camera.position.y <= eye + 1e-3) rise = JUMP;   // only from the floor (seated: Space stands up)
+    if (k === ' ' && !e.repeat && !seat && !onStair && walker !== 'wheelchair' && camera.position.y <= groundZ() + eye + 1e-3) rise = JUMP;   // only from the floor (seated: Space stands up)
   };
   const onKeyUp = (e: KeyboardEvent) => { const k = e.key.toLowerCase(); keys.delete(k); if (k === 'shift') keys.delete('shift'); if (WALK_KEYS.has(k)) e.preventDefault(); };
   // a double click on a bench while walking: sit down on it
@@ -1342,7 +1495,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
 
   rebuild(); resize(); home();
   // the museum cat (cat.ts) — an easter egg, in the scene itself so that rebuilding the rooms leaves it where it is
-  const cat: MuseumCat | null = museumCat(P, o.seed ?? 'cat');
+  const cat: MuseumCat | null = museumCat(() => lv(GROUND), o.seed ?? 'cat');
   scene.add(cat.group);
   tick();
   return {
@@ -1352,15 +1505,19 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     measure(on) { measuring = on; mFrom = null; if (!on) clearMeasure(); host.dataset.measuring = on ? '1' : ''; },
     view() {
       const r = (n: number) => String(Math.round(n * 100) / 100);
-      return mode === 'walk' ? ['w', camera.position.x, camera.position.z, yaw, pitch].map((x) => (typeof x === 'number' ? r(x) : x)).join(',')
+      // walking on an upper floor: its id last
+      return mode === 'walk' ? ['w', camera.position.x, camera.position.z, yaw, pitch, ...(walkLevel ? [walkLevel] : [])].map((x) => (typeof x === 'number' ? r(x) : x)).join(',')
         : ['o', camera.position.x, camera.position.y, camera.position.z, controls.target.x, controls.target.y, controls.target.z].map((x) => (typeof x === 'number' ? r(x) : x)).join(',');
     },
     setView(v) {
-      const [k, ...rest] = v.split(','); const n = rest.map(Number);
+      const [k, ...rest] = v.split(',');
+      const lvl = k === 'w' && rest.length === 5 ? rest.pop()! : GROUND;
+      const n = rest.map(Number);
       if (n.some((x) => !Number.isFinite(x))) return false;
       if (k === 'w' && n.length === 4) {
         touring = null; mode = 'walk'; controls.enabled = false; host.dataset.mode = 'walk';
-        camera.position.set(n[0], eye, n[1]); yaw = n[2]; pitch = Math.max(-1.2, Math.min(1.2, n[3])); look();
+        onStair = null; walkLevel = levels(P()).some((l) => l.id === lvl) ? lvl : GROUND; o.onLevel?.(walkLevel);
+        camera.position.set(n[0], groundZ() + eye, n[1]); yaw = n[2]; pitch = Math.max(-1.2, Math.min(1.2, n[3])); look();
         host.dataset.at = `${n[0].toFixed(2)},${n[1].toFixed(2)}`;
       } else if (k === 'o' && n.length === 6) {
         mode = 'orbit'; controls.enabled = true; host.dataset.mode = 'orbit';
@@ -1377,13 +1534,14 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       walker = w; eye = w === 'adult' ? EYE : WHO[w].eye;
       if (seat && w === 'wheelchair') standUp();
       if (!seat && mode === 'walk') {   // the orbit view stays where it is (it used to drop to eye height on opening)
-        camera.position.y = eye; rise = 0; look(); dirty = true; }
+        camera.position.y = groundZ() + eye; rise = 0; look(); dirty = true; }
     },
     tour(pts, stops = [], onEnd) {
       if (!pts || pts.length < 1) { stopTour(); return; }
       mode = 'walk'; controls.enabled = false; host.dataset.mode = 'walk';
       if (seat) { seat = null; o.onSeat?.(null); }
-      camera.position.set(pts[0].x, eye, pts[0].y); yaw = 0; pitch = 0; look();
+      onStair = null; walkLevel = activeLevel();   // the route of the floor looked at
+      camera.position.set(pts[0].x, groundZ() + eye, pts[0].y); yaw = 0; pitch = 0; look();
       touring = { pts, stops: new Set(stops), i: 1, look: stops.includes(0) ? Math.PI * 2 : 0, onEnd: () => { showPad(); onEnd?.(); } }; showPad(); dirty = true;
     },
     arm(what) { armed = what; host.dataset.armed = what ?? ''; },

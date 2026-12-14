@@ -420,6 +420,24 @@ the list keeps the slugs `/v1/relations/<plural>` lets through, the text search 
 - Panel handling (2026-12-13, owner): Esc or "← Back" at the panel's top leaves a selection and returns to the tab open before; text boxes grow only taller; the panel is widened by dragging its left edge (`localStorage` `xp-panel-width`, double click resets); a room text or label whose text does not fit is a finding (`textLayout()` in `plan.ts` lays the text out for both the check and the 3D canvas — a panel about an entry counts its picture at the most it can take); the ground outside is a floor to place plinths on in 3D; a set's or board's entries are chosen in a lightbox (`.xp-pick`, filter, drag onto a wall) instead of a list scrolling inside the panel.
 - Lights and walking (2026-12-13, owner): ceiling lights (Ceiling light tool, key L; `kind: 'light'`, `h` = how far it hangs, `power` × a room's own lamp) — `lamps()` in `plan.ts` gives a room with its own lights those instead of its automatic lamp, so 3D, lux, bounce and checks agree; at most `MAX_LAMPS` (16). A work dragged in 3D over another wall moves onto it. `walkTo()` slides along walls and round door jambs (a 25 cm circle pushed out of each wall's solid stretches between passable openings). Visitors rest on benches now and then (`benchSeats()`, seated pose by `figurePose()`, 15–35 s; `data-sitting` for the tests). Spot pools centred on the work and capped below the wall's colour; window sills raised 3 mm against flicker.
 - Roof over slanted walls (2026-12-13, owner): `roofParts()` strips end along the walls' lines (`l`/`r` = an end's x at the strip's top and bottom), strips along one straight wall merge, `partCorners()` gives the outline; the scene builds ceilings, slab (`ExtrudeGeometry`) and the indoor floor from it — no steps.
+- Floors and stairs (2026-12-14, owner: "add floors connected with stairs … the stairs should be wide and there should be
+  several options"): flat in the plan — walls, rooms and floor objects carry `floor` (a floor's id; none = the ground
+  floor), openings and wall items follow their wall; `floors: [{id, name, h?}]` lists the floors above, lowest first.
+  The planner works on one floor at a time: `levelPlan(full, id, into)` = that floor as a plan of its own (the same
+  element objects), `mergeLevel()` merges it back after every change (`syncView()` in `index.ts`; the floors' list is
+  only ever changed on the whole plan). Floor buttons and "+ Floor" (empty, or with the outer walls and windows of the
+  floor below — `addLevel()`) above the view; the Rooms tab names, sizes and deletes a floor. The 3D scene gets the
+  whole plan and stacks the floors (`levelZ()` = storeys + `roof` slabs); the orbit cutaway opens the floor worked on
+  (`applyLevels()`: the floors above and its own ceiling hidden). Checks, works, panels and the print-out cover every
+  floor (`checksAll()`, `worksAll()`, `panelsAll()`; one floor plan and elevations per floor).
+  Stairs: item kind `stair` with `stair` = straight · quarter (L) · half (U) · imperial · curved · spiral (pure geometry in
+  `stairs.ts`: treads, landings, the ways on and off, the hole in the floor above), `flight` = clear width (2.4 m by
+  default, 1.2–6), `flip`; `fitStairs()` keeps `h` (the rise to the floor above) and `w`/`d` (the footprint) in step.
+  Risers ≤ 17 cm, goings 31 cm, a landing after 16 steps. The floor above gets the hole cut exactly (`minusHoles()`) with
+  a glass balustrade round it, the stair its own balustrades. Walking: onto a stair across its foot, up its steps
+  (`treadAt()` — a spiral's turns overlap in plan, so only steps near the last count), off at the top onto the floor
+  above (`onLevel` → the planner follows), back down from the hole's open side; `?view=w,…,<floor id>` walks on an upper
+  floor. Findings: a stair with no floor above, its way on or off blocked, a wall in a stairwell.
 
 ## A selection into a study set or onto the start map (265, 2026-12-09)
 - A list narrowed by a search or a filter shows a bar above it: "These 41:" · **Show on the start map →** (the

@@ -2,6 +2,13 @@
 
 Format: date — what — why — how to revert.
 
+## 2026-12-14
+
+### Exhibition planner: floors connected by stairs
+- **What:** a plan can have floors above the ground floor (`floors: [{id, name, h?}]`; walls, rooms and floor objects carry `floor`). Floor buttons and "+ Floor" (empty or with the outer walls and windows of the floor below) over the planner; the panel and the floor plan work on one floor, the floor below shown faint. Stairs as a new item kind `stair` in six kinds — straight, quarter turn (L), half turn (U), imperial, curved, spiral — 2.4 m wide by default (1.2–6 m), mirrored, fitted to the height between the floors (risers ≤ 17 cm, landings after 16 steps); the hole is cut into the floor above with a glass balustrade. In 3D the floors stack, the cutaway opens the floor worked on, and one walks up a stair onto the floor above and back down. Checks (stair without a floor above, its way on/off blocked, a wall in the stairwell), works, the print-out (a floor plan and elevations per floor) cover every floor. Backend `readPlan()`: `floors` (≤ 12, name ≤ 60, height 1.5–30 m), `floor` ids, kind `stair` (`stair` kind, `flight` 0.8–8 m, `flip`, footprint up to 150 m, rise up to 40 m), at most 1,500 walls and 3,000 objects; live editing carries `floors` as a setting; the lists' small floor plans show the ground floor.
+- **Why:** owner (2026-12-14): "i want to be able to add floors connected with stairs to a museum. the stairs should be wide and there should be several options for stairs."
+- **Revert:** `git revert` the commit and `backend/deploy.sh` (plans with floors or stairs would then be refused on save).
+
 ## 2026-12-13
 
 ### Documentation and site changelog for 2026-12-07 – 2026-12-13

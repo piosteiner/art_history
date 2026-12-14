@@ -4,15 +4,16 @@
 // doors, light, sun), the light estimate in lux, the sun's direction, rooms on either side of a wall, the visitors' route
 // and how a vitrine's contents are laid out — the panel, the floor plan, the print-out and the 3D view share them.
 import type { Artwork } from '../../types';
+import { stairShape, STAIR_WIDTH, toPlan, type StairShape, type StairStyle } from './stairs';
 
 export interface Pt { x: number; y: number }
 /** A wall from a to b, t thick; `color` paints its side 1 — to the right of a → b as drawn (the inside of a room drawn
  *  clockwise) —, `color2` its side −1; `free` = a free-standing wall; `rail` = a picture rail (works hang on wires). */
-export interface Wall { id: string; a: Pt; b: Pt; t: number; h?: number; color?: string; color2?: string; free?: boolean; rail?: boolean }
+export interface Wall { id: string; a: Pt; b: Pt; t: number; h?: number; color?: string; color2?: string; free?: boolean; rail?: boolean; /** the floor it stands on (a Level's id; absent: the ground floor) */ floor?: string }
 /** A door, an opening or a window in a wall: centred `at` metres from the wall's start; a window starts at its sill. */
 export interface Opening { id: string; wall: string; at: number; w: number; h: number; kind: 'door' | 'opening' | 'window'; sill?: number }
 /** A room's name where it is written; `h` = its own ceiling height (else the plan's). */
-export interface Room { id: string; name: string; x: number; y: number; h?: number }
+export interface Room { id: string; name: string; x: number; y: number; h?: number; floor?: string }
 /** What the label and the checklist need of a work (kept from the database when it was placed). */
 export interface EntryMeta { artist?: string; date?: string; medium?: string; dims?: string; lender?: string; inv?: string }
 /** How sensitive to light: high = works on paper, textiles, photographs (50 lux); medium = paintings (200); low = stone, metal, ceramics (300). */
@@ -41,7 +42,12 @@ export interface WallItem {
  *  posts, `w` long), a skylight in the ceiling (w × d), a ceiling light (w across, hanging `h` below the ceiling, `power`
  *  times a room's own lamp) or a visitor (h tall) — centred at x, y, turned `rot` degrees. */
 export interface FloorItem {
-  id: string; kind: 'plinth' | 'vitrine' | 'bench' | 'barrier' | 'skylight' | 'light' | 'visitor'; x: number; y: number; rot?: number; w: number; d: number; h: number;
+  id: string; kind: 'plinth' | 'vitrine' | 'bench' | 'barrier' | 'skylight' | 'light' | 'visitor' | 'stair'; x: number; y: number; rot?: number; w: number; d: number; h: number;
+  /** the floor it stands on (a Level's id; absent: the ground floor) */
+  floor?: string;
+  /** a stair (owner 2026-12-14): its kind, its clear width, mirrored — its footprint (w × d) and the height it climbs
+   *  (h, to the floor above) follow from them and the floors (fitStairs) */
+  stair?: StairStyle; flight?: number; flip?: boolean;
   entry?: PlanEntry | null; work?: { w: number; h: number; d: number; guessed?: boolean } | null; entries?: PlanEntry[];
   title?: string; text?: string; spot?: boolean; color?: string; sens?: Sensitivity; lux?: number;
   /** a visitor: an adult (the default), a child or someone in a wheelchair */
@@ -73,12 +79,17 @@ export interface Plan {
   underlay?: Underlay | null;
   /** opening hours (from, to) and days open a year — for the light a work gets in a year */
   open?: [number, number]; days?: number;
-  /** the roof's thickness above the ceilings (m) */
+  /** the roof's thickness above the ceilings (m) — and of the floors between storeys */
   roof?: number;
+  /** the floors above the ground floor, from the lowest up */
+  floors?: Level[];
   walls: Wall[]; openings: Opening[]; rooms: Room[]; items: Item[];
 }
 
 export interface Underlay { x: number; y: number; w: number; h: number; opacity?: number; v: string }
+/** a floor above the ground floor (owner 2026-12-14: "add floors connected with stairs"): its name and its rooms'
+ *  height (else the plan's wallHeight); the ground floor is the plan itself, id '' */
+export interface Level { id: string; name: string; h?: number }
 /** exhibition rooms are high: 5 m unless set otherwise (owner 2026-12-12) */
 export const EMPTY: Plan = { v: 1, wallHeight: 5, walls: [], openings: [], rooms: [], items: [] };
 export const LIGHT: Required<Light> = { ambient: 1, kelvin: 3500, daylight: 1, hour: 14, spots: 1 };
@@ -202,7 +213,7 @@ export function ceilings(p: Plan): { x0: number; y0: number; x1: number; y1: num
 /** the roof (owner 2026-12-12: "give the roof a height as well"): this thick above the ceilings unless the plan says */
 export const ROOF = 0.4;
 const ROOF_CELL = 0.25;
-const roofMemo = new Map<boolean, { key: string; parts: RoofPart[] }>();
+const roofMemo = new Map<string, RoofPart[]>();   // by holes + walls, rooms, height, skylights: one per floor
 export interface RoofPart {
   x0: number; y0: number; x1: number; y1: number; h: number;
   /** where its left and right ends lie at y0 and at y1 when they follow a slanted wall (owner 2026-12-13: the roof over
@@ -223,7 +234,7 @@ export function roofParts(p: Plan, holes = true): RoofPart[] {   // holes: the s
   if (!outer.length) return [];
   const sky = holes ? p.items.filter((x): x is FloorItem => x.kind === 'skylight') : [];
   const key = JSON.stringify([outer.map((w) => [w.a, w.b, w.t]), p.rooms.map((r) => [r.x, r.y, r.h]), p.wallHeight, sky.map((x) => [x.x, x.y, x.w, x.d, x.rot])]);
-  const was = roofMemo.get(holes); if (was?.key === key) return was.parts;
+  const mk = `${holes ? 1 : 0}${key}`; const was = roofMemo.get(mk); if (was) return was;
   const b = bounds(p); const ceil = ceilings(p);
   // where a horizontal (or vertical) line at v crosses the walls: the outermost crossings, widened to the walls' faces
   const span = (v: number, horiz: boolean): [number, number] | null => {
@@ -310,7 +321,8 @@ export function roofParts(p: Plan, holes = true): RoofPart[] {   // holes: the s
     if (q.y0 - c[0] < ROOF_CELL && q.y0 > c[0] - ROOF_CELL) q.y0 = Math.min(q.y0, Math.max(c[0], q.y0 - ROOF_CELL));
     if (c[1] - q.y1 < ROOF_CELL && q.y1 < c[1] + ROOF_CELL) q.y1 = Math.max(q.y1, Math.min(c[1], q.y1 + ROOF_CELL));
   }
-  roofMemo.set(holes, { key, parts });
+  if (roofMemo.size > 24) roofMemo.clear();
+  roofMemo.set(mk, parts);
   return parts;
 }
 function pointInPoly(q: Pt, poly: Pt[]): boolean {
@@ -892,7 +904,7 @@ export function sunHours(p: Plan, it: Item): string[] {
 // ---- checks ---------------------------------------------------------------------------------------------------
 /** a finding: about an item or a wall (`id`), and where on the plan when it is a stretch of floor (`area`) */
 export interface Issue { id: string; text: string; area?: Pt[]; also?: string }
-export const KIND_NAME: Record<Item['kind'], string> = { work: 'Work', text: 'Room text', label: 'Label', plinth: 'Plinth', vitrine: 'Vitrine', bench: 'Bench', barrier: 'Barrier', skylight: 'Skylight', light: 'Ceiling light', visitor: 'Visitor' };
+export const KIND_NAME: Record<Item['kind'], string> = { work: 'Work', text: 'Room text', label: 'Label', plinth: 'Plinth', vitrine: 'Vitrine', bench: 'Bench', barrier: 'Barrier', skylight: 'Skylight', light: 'Ceiling light', visitor: 'Visitor', stair: 'Stair' };
 const nameOf = (it: Item) => it.entry?.title ?? (it.kind === 'text' || it.kind === 'label' ? it.title : undefined) ?? KIND_NAME[it.kind];
 const cm = (m: number) => (m >= 1 ? `${(Math.round(m * 100) / 100).toFixed(2)} m` : `${Math.round(m * 100)} cm`);
 /** something visitors can't walk through, as a line: a wall (its centre line, `t` thick, both faces) or a side of a
@@ -901,13 +913,17 @@ interface Obstacle { a: Pt; b: Pt; t: number; wall?: Wall; item?: FloorItem; out
 const OBSTACLE_KINDS = new Set(['plinth', 'vitrine', 'bench', 'barrier']);
 function obstacles(p: Plan): Obstacle[] {
   const out: Obstacle[] = p.walls.filter((w) => len(w) > 0.05).map((w) => ({ a: w.a, b: w.b, t: w.t, wall: w }));
+  const sides = (it: FloorItem, q: Pt[]) => {
+    // corners go round: each side faces out to the right or the left of its direction, the same for all
+    const area = q.reduce((sum, c, i) => sum + c.x * q[(i + 1) % q.length].y - q[(i + 1) % q.length].x * c.y, 0);
+    for (let i = 0; i < q.length; i++) out.push({ a: q[i], b: q[(i + 1) % q.length], t: 0, item: it, out: area > 0 ? -1 : 1 });
+  };
   for (const it of p.items) {
-    if (isWallItem(it) || !OBSTACLE_KINDS.has(it.kind)) continue;
-    const q = corners(it.kind === 'barrier' ? { ...it, d: 0.05 } : it);
-    // corners go round: each side faces out to the right or the left of its direction, the same for all four
-    const area = q.reduce((sum, c, i) => sum + c.x * q[(i + 1) % 4].y - q[(i + 1) % 4].x * c.y, 0);
-    for (let i = 0; i < 4; i++) out.push({ a: q[i], b: q[(i + 1) % 4], t: 0, item: it, out: area > 0 ? -1 : 1 });
+    if (isWallItem(it) || (!OBSTACLE_KINDS.has(it.kind) && it.kind !== 'stair')) continue;
+    for (const q of footprint(it)) sides(it, q);
   }
+  // a stair coming up from below: its hole and balustrade stand in this floor
+  for (const it of arrivalsOf(p)) for (const q of stairVoids(it)) sides(it, q);
   return out;
 }
 export interface Narrow { from: Obstacle; to: Obstacle; width: number; length: number; area: Pt[] }
@@ -1050,15 +1066,41 @@ export function checks(p: Plan): Issue[] {
     }
   }
   const floor = p.items.filter((x): x is FloorItem => !isWallItem(x) && !onCeiling(x) && x.kind !== 'visitor');
+  const any = (A: Pt[][], B: Pt[][]) => A.some((x) => B.some((y) => overlaps(x, y)));
   for (let i = 0; i < floor.length; i++) {
-    const a = floor[i]; const A = corners(a);
-    for (let j = i + 1; j < floor.length; j++) if (overlaps(A, corners(floor[j]))) say(floor[j], `stands in “${nameOf(a)}”`);
-    for (const w of p.walls) if (overlaps(A, wallOutline(w))) { say(a, `stands in wall ${p.walls.indexOf(w) + 1}`); break; }
+    const a = floor[i]; const A = footprint(a);
+    for (let j = i + 1; j < floor.length; j++) if (any(A, footprint(floor[j]))) say(floor[j], `stands in “${nameOf(a)}”`);
+    for (const w of p.walls) if (any(A, [wallOutline(w)])) { say(a, `stands in wall ${p.walls.indexOf(w) + 1}`); break; }
     if (a.kind === 'vitrine') {
       const v = layoutVitrine(a);
       if (!v.fits) say(a, `its contents don't fit (they need ${cm(v.need)} of depth and the full width — make it larger or take something out)`);
     }
     if (a.kind === 'plinth' && a.work && (a.work.w > a.w + 0.001 || a.work.d > a.d + 0.001)) say(a, 'the work is larger than its plinth');
+  }
+  // stairs: a floor above to lead to, room to step on at the foot
+  const here = viewLevel(p);
+  for (const st of p.items) {
+    if (isWallItem(st) || st.kind !== 'stair') continue;
+    if (!levelAbove(p, here)) say(st, 'leads to no floor — add a floor above (“+ Floor” over the plan) or take the stair out');
+    for (const e of stairOf(st).entries) {
+      const zone = wayZone(st, e.a, e.b, 1.2);
+      const w = p.walls.find((x) => overlaps(zone, wallOutline(x)));
+      const o = floor.find((x) => x !== st && !onCeiling(x) && footprint(x).some((q) => overlaps(zone, q)));
+      if (w) say(st, `wall ${p.walls.indexOf(w) + 1} stands in the way onto it — leave 1.2 m clear at its foot`);
+      else if (o) say(st, `“${nameOf(o)}” stands in the way onto it — leave 1.2 m clear at its foot`);
+    }
+  }
+  // stairs coming up from the floor below: their hole free of walls, room to step off at the top
+  for (const st of arrivalsOf(p)) {
+    const holes = stairVoids(st);
+    for (const w of p.walls) if (holes.some((h) => overlaps(h, wallOutline(w)))) out.push({ id: st.id, also: w.id, text: `Wall ${p.walls.indexOf(w) + 1} stands in the stairwell of the stair from ${levelName(p, levelBelow(p, here)?.id ?? GROUND)} — move the wall or the stair` });
+    for (const e of stairOf(st).exits) {
+      const zone = wayZone(st, e.a, e.b, 1.2);
+      const w = p.walls.find((x) => overlaps(zone, wallOutline(x)));
+      const o = floor.find((x) => !onCeiling(x) && footprint(x).some((q) => overlaps(zone, q)));
+      if (w) out.push({ id: st.id, also: w.id, text: `Wall ${p.walls.indexOf(w) + 1} blocks the way off the stair from ${levelName(p, levelBelow(p, here)?.id ?? GROUND)} — leave 1.2 m clear at its top` });
+      else if (o) out.push({ id: st.id, also: o.id, text: `“${nameOf(o)}” blocks the way off the stair from ${levelName(p, levelBelow(p, here)?.id ?? GROUND)} — leave 1.2 m clear at its top` });
+    }
   }
   // heights for children and wheelchair users — checked once such visitors are in the plan
   const low = new Set(p.items.filter((x) => x.kind === 'visitor').map((x) => whoOf(x as FloorItem)).filter((w) => w !== 'adult'));
@@ -1283,3 +1325,226 @@ export function scatterVisitors(p: Plan, n: number): FloorItem[] {
   }
   return out;
 }
+
+// ---- floors and stairs (owner 2026-12-14: "add floors connected with stairs to a museum") ---------------------------
+// One plan holds every floor: walls, rooms and floor objects carry their floor's id (`floor`, absent = the ground
+// floor); openings and what hangs on a wall follow their wall. The panel and the floor plan work on one floor at a time
+// — a plan of that floor alone (levelPlan), whose changes go back into the whole (mergeLevel); the 3D view stacks them.
+export const GROUND = '';
+export const GROUND_NAME = 'Ground floor';
+/** the floors from the ground up: the ground floor first (id '') */
+export function levels(p: Plan): Level[] { return [{ id: GROUND, name: GROUND_NAME }, ...(p.floors ?? [])]; }
+export const levelName = (p: Plan, id: string) => levels(p).find((l) => l.id === id)?.name ?? GROUND_NAME;
+/** an ordinal name for a new floor: 1st floor, 2nd floor … */
+export function floorName(k: number): string {
+  const suf = k % 100 >= 11 && k % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][k % 10] ?? 'th';
+  return `${String(k)}${suf} floor`;
+}
+const fl = (x: { floor?: string }) => x.floor ?? GROUND;
+/** the floor a wall, room, opening or object is on */
+export function floorOfItem(p: Plan, it: Item): string {
+  if (!isWallItem(it)) return fl(it);
+  const w = p.walls.find((x) => x.id === it.wall); return w ? fl(w) : GROUND;
+}
+export function floorOfOpening(p: Plan, o: Opening): string { const w = p.walls.find((x) => x.id === o.wall); return w ? fl(w) : GROUND; }
+export const floorOfWall = (w: Wall) => fl(w);
+export const floorOfRoom = (r: Room) => fl(r);
+/** the thickness of the floors between storeys (the plan's roof setting, as the roof) */
+export const slabOf = (p: Plan) => p.roof ?? ROOF;
+/** how high a floor's rooms are: its own height (else the plan's), or its highest room's */
+export function storeyHeight(p: Plan, id: string): number {
+  const own = id === GROUND ? p.wallHeight : (p.floors ?? []).find((f) => f.id === id)?.h ?? p.wallHeight;
+  return Math.max(own, ...p.rooms.filter((r) => fl(r) === id && r.h).map((r) => r.h!));
+}
+/** how far a floor lies above the ground: the storeys under it with their floors between */
+export function levelZ(p: Plan, id: string): number {
+  let z = 0;
+  for (const l of levels(p)) { if (l.id === id) return z; z += storeyHeight(p, l.id) + slabOf(p); }
+  return 0;
+}
+/** the floor above (null on the top floor) */
+export function levelAbove(p: Plan, id: string): Level | null { const ls = levels(p); const i = ls.findIndex((l) => l.id === id); return i >= 0 && i + 1 < ls.length ? ls[i + 1] : null; }
+export function levelBelow(p: Plan, id: string): Level | null { const ls = levels(p); const i = ls.findIndex((l) => l.id === id); return i > 0 ? ls[i - 1] : null; }
+
+const arrivalsMap = new WeakMap<Plan, FloorItem[]>();
+const levelOfView = new WeakMap<Plan, string>();
+const LISTS_ = ['walls', 'openings', 'rooms', 'items', 'route'] as const;
+/**
+ * One floor as a plan of its own (written into `into` when given — a plan object kept by the panel): that floor's walls
+ * with their openings and what hangs on them, its rooms and objects, the route through its rooms; its rooms' height as
+ * wallHeight. The elements are the whole plan's own (changing one changes it there); the lists are the floor's.
+ */
+export function levelPlan(p: Plan, id: string, into?: Plan): Plan {
+  const v = (into ?? {}) as Record<string, unknown>;
+  for (const k of Object.keys(v)) if (!(k in p) && !(LISTS_ as readonly string[]).includes(k)) delete v[k];
+  for (const [k, x] of Object.entries(p)) if (!(LISTS_ as readonly string[]).includes(k)) v[k] = x;
+  const walls = p.walls.filter((w) => fl(w) === id); const wid = new Set(walls.map((w) => w.id));
+  const rooms = p.rooms.filter((r) => fl(r) === id); const rid = new Set(rooms.map((r) => r.id));
+  v.walls = walls;
+  v.openings = p.openings.filter((o) => wid.has(o.wall));
+  v.rooms = rooms;
+  v.items = p.items.filter((it) => (isWallItem(it) ? wid.has(it.wall) : fl(it) === id));
+  if (p.route) v.route = p.route.filter((r) => rid.has(r)); else delete v.route;
+  if (id !== GROUND) v.wallHeight = (p.floors ?? []).find((f) => f.id === id)?.h ?? p.wallHeight;
+  const view = v as unknown as Plan;
+  const below = levelBelow(p, id);
+  arrivalsMap.set(view, below ? p.items.filter((x): x is FloorItem => !isWallItem(x) && x.kind === 'stair' && fl(x) === below.id) : []);
+  levelOfView.set(view, id);
+  return view;
+}
+/** the stairs coming up into a floor from the one below (their holes are in this floor) */
+export const arrivalsOf = (v: Plan): FloorItem[] => arrivalsMap.get(v) ?? [];
+/** the floor a plan made by levelPlan shows (the ground floor for a whole plan) */
+export const viewLevel = (v: Plan): string => levelOfView.get(v) ?? GROUND;
+/** a list's elements of one floor replaced by those of its plan — in their places, so nothing moves that didn't change */
+function mergeList<T>(old: T[], mine: (x: T) => boolean, now: T[]): T[] {
+  const out: T[] = []; let k = 0;
+  for (const x of old) { if (!mine(x)) out.push(x); else if (k < now.length) out.push(now[k++]); }
+  while (k < now.length) out.push(now[k++]);
+  return out;
+}
+/** a floor's plan (levelPlan) back into the whole plan: its lists, the settings, its height */
+export function mergeLevel(p: Plan, v: Plan, id: string): void {
+  const tag = (x: { floor?: string }) => { if (id) x.floor = id; else delete x.floor; };
+  v.walls.forEach(tag); v.rooms.forEach(tag); v.items.forEach((it) => { if (!isWallItem(it)) tag(it); });
+  const mineWalls = new Set([...p.walls.filter((w) => fl(w) === id).map((w) => w.id), ...v.walls.map((w) => w.id)]);
+  const roomsBefore = new Set(p.rooms.filter((r) => fl(r) === id).map((r) => r.id));
+  p.walls = mergeList(p.walls, (w) => fl(w) === id, v.walls);
+  p.openings = mergeList(p.openings, (o) => mineWalls.has(o.wall), v.openings);
+  p.rooms = mergeList(p.rooms, (r) => fl(r) === id, v.rooms);
+  p.items = mergeList(p.items, (it) => (isWallItem(it) ? mineWalls.has(it.wall) : fl(it) === id), v.items);
+  // the route: this floor's rooms in the floor's order, where they were among the others'
+  if (v.route || p.route) {
+    const mine = new Set([...roomsBefore, ...v.rooms.map((r) => r.id)]);
+    p.route = mergeList(p.route ?? [], (r) => mine.has(r), v.route ?? []);
+    if (!p.route.length && !v.route) delete p.route;
+  }
+  const pr = p as unknown as Record<string, unknown>; const vr = v as unknown as Record<string, unknown>;
+  // the floors' list belongs to the whole plan (changed there, never through a floor's plan)
+  for (const k of Object.keys(pr)) if (!(LISTS_ as readonly string[]).includes(k) && k !== 'wallHeight' && k !== 'floors' && !(k in vr)) delete pr[k];
+  for (const [k, x] of Object.entries(vr)) if (!(LISTS_ as readonly string[]).includes(k) && k !== 'wallHeight' && k !== 'floors') pr[k] = x;
+  if (id === GROUND) p.wallHeight = v.wallHeight;
+  else {
+    const f = (p.floors ?? []).find((x) => x.id === id);
+    if (f) { if (Math.abs(v.wallHeight - p.wallHeight) > 1e-6) f.h = v.wallHeight; else delete f.h; }
+  }
+}
+/** a new floor above the top one; `copyWalls`: with the outer walls (and windows) of the floor below — the building goes up */
+export function addLevel(p: Plan, copyWalls: boolean): Level {
+  const ls = levels(p); const below = ls[ls.length - 1];
+  const f: Level = { id: uid(), name: floorName(ls.length) };
+  p.floors = [...(p.floors ?? []), f];
+  if (copyWalls) {
+    const map = new Map<string, string>();
+    for (const w of p.walls.filter((x) => fl(x) === below.id && !x.free)) {
+      const nw: Wall = { id: uid(), a: { ...w.a }, b: { ...w.b }, t: w.t, floor: f.id, ...(w.color ? { color: w.color } : {}), ...(w.color2 ? { color2: w.color2 } : {}) };
+      map.set(w.id, nw.id); p.walls.push(nw);
+    }
+    for (const o of p.openings.filter((x) => x.kind === 'window' && map.has(x.wall))) p.openings.push({ ...o, id: uid(), wall: map.get(o.wall)! });
+  }
+  return f;
+}
+/** a floor taken out with everything on it (and the stairs up to it lose their way: they stay, warned) */
+export function removeLevel(p: Plan, id: string): void {
+  if (id === GROUND) return;
+  const walls = new Set(p.walls.filter((w) => fl(w) === id).map((w) => w.id));
+  const rooms = new Set(p.rooms.filter((r) => fl(r) === id).map((r) => r.id));
+  p.walls = p.walls.filter((w) => !walls.has(w.id));
+  p.openings = p.openings.filter((o) => !walls.has(o.wall));
+  p.rooms = p.rooms.filter((r) => !rooms.has(r.id));
+  p.items = p.items.filter((it) => (isWallItem(it) ? !walls.has(it.wall) : fl(it) !== id));
+  if (p.route) p.route = p.route.filter((r) => !rooms.has(r));
+  p.floors = (p.floors ?? []).filter((f) => f.id !== id);
+  if (!p.floors.length) delete p.floors;
+}
+
+/** how high a stair climbs: to the floor above, else (the top floor) as high as a storey would be */
+export function stairRise(p: Plan, it: FloorItem): number {
+  const id = fl(it); const up = levelAbove(p, id);
+  return Math.round((up ? levelZ(p, up.id) - levelZ(p, id) : storeyHeight(p, id) + slabOf(p)) * 1000) / 1000;
+}
+const shapeMemo = new Map<string, StairShape>();
+/** a stair's steps, landings and hole (local coordinates; stairs.ts) — from its kind, width, rise (h) and mirroring */
+export function stairOf(it: FloorItem): StairShape {
+  const key = `${it.stair ?? 'straight'}|${String(it.flight ?? STAIR_WIDTH)}|${String(it.h)}|${it.flip ? 1 : 0}`;
+  let s = shapeMemo.get(key);
+  if (!s) { s = stairShape(it.stair ?? 'straight', it.flight ?? STAIR_WIDTH, it.h, !!it.flip); if (shapeMemo.size > 200) shapeMemo.clear(); shapeMemo.set(key, s); }
+  return s;
+}
+/** every stair's rise and footprint brought in line with the floors (after floors, heights or a stair changed): true
+ *  when one changed */
+export function fitStairs(p: Plan): boolean {
+  let changed = false;
+  for (const it of p.items) {
+    if (isWallItem(it) || it.kind !== 'stair') continue;
+    const h = stairRise(p, it);
+    if (Math.abs(it.h - h) > 1e-4) { it.h = h; changed = true; }
+    const s = stairOf(it); const w = Math.round(s.w * 1000) / 1000; const d = Math.round(s.d * 1000) / 1000;
+    if (Math.abs(it.w - w) > 1e-4 || Math.abs(it.d - d) > 1e-4) { it.w = w; it.d = d; changed = true; }
+  }
+  return changed;
+}
+/** a stair's hole in the floor above, in plan coordinates (convex outlines) */
+export const stairVoids = (it: FloorItem): Pt[][] => stairOf(it).voids.map((v) => v.map((q) => toPlan(it, q)));
+/** what an object takes of the floor, as convex outlines: a stair its steps' and hole's outlines, others their box */
+export function footprint(it: FloorItem): Pt[][] {
+  return it.kind === 'stair' ? stairVoids(it) : [corners(it.kind === 'barrier' ? { ...it, d: 0.05 } : it)];
+}
+
+// ---- cutting holes: convex outline minus convex outline --------------------------------------------------------------
+/** the part of a convex polygon on the left of the line a → b (Sutherland–Hodgman against one edge) */
+function clipHalf(poly: Pt[], a: Pt, b: Pt, keepLeft: boolean): Pt[] {
+  const side = (q: Pt) => { const v = (b.x - a.x) * (q.y - a.y) - (b.y - a.y) * (q.x - a.x); return keepLeft ? v : -v; };
+  const out: Pt[] = [];
+  for (let i = 0; i < poly.length; i++) {
+    const p = poly[i]; const q = poly[(i + 1) % poly.length]; const sp = side(p); const sq = side(q);
+    if (sp >= 0) out.push(p);
+    if ((sp >= 0) !== (sq >= 0)) { const t = sp / (sp - sq); out.push({ x: p.x + (q.x - p.x) * t, y: p.y + (q.y - p.y) * t }); }
+  }
+  return out;
+}
+const areaOf = (poly: Pt[]) => poly.reduce((s, c, i) => s + c.x * poly[(i + 1) % poly.length].y - poly[(i + 1) % poly.length].x * c.y, 0) / 2;
+/** a convex polygon less a convex hole: convex pieces (the parts outside each of the hole's edges in turn) */
+export function minusConvex(poly: Pt[], hole: Pt[]): Pt[][] {
+  if (hole.length < 3 || Math.abs(areaOf(hole)) < 1e-6) return [poly];
+  const h = areaOf(hole) > 0 ? hole : [...hole].reverse();   // anticlockwise in maths terms: inside is on the left
+  const out: Pt[][] = []; let rest = poly;
+  for (let i = 0; i < h.length && rest.length >= 3; i++) {
+    const a = h[i]; const b = h[(i + 1) % h.length];
+    const outside = clipHalf(rest, a, b, false);
+    if (outside.length >= 3 && Math.abs(areaOf(outside)) > 1e-6) out.push(outside);
+    rest = clipHalf(rest, a, b, true);
+  }
+  // nothing of the hole inside: the polygon whole
+  if (rest.length < 3 || Math.abs(areaOf(rest)) < 1e-6) return out;
+  return out;
+}
+/** outlines (each with a height) less holes: what is left as convex pieces */
+export function minusHoles<T extends { poly: Pt[] }>(parts: T[], holes: Pt[][]): T[] {
+  let cur = parts;
+  for (const h of holes) cur = cur.flatMap((c) => minusConvex(c.poly, h).map((poly) => ({ ...c, poly })));
+  return cur;
+}
+
+/** the floor in front of a way on or off a stair: `deep` metres out from its edge (plan coordinates) */
+function wayZone(st: FloorItem, a: Pt, b: Pt, deep: number): Pt[] {
+  // outward: away from the stair's middle
+  const mx = (a.x + b.x) / 2; const my = (a.y + b.y) / 2; let nx = -(b.y - a.y); let ny = b.x - a.x;
+  const l = Math.hypot(nx, ny) || 1; nx /= l; ny /= l;
+  if (nx * -mx + ny * -my > 0) { nx = -nx; ny = -ny; }
+  const shrink = 0.05;
+  const ux = (b.x - a.x) / (Math.hypot(b.x - a.x, b.y - a.y) || 1); const uy = (b.y - a.y) / (Math.hypot(b.x - a.x, b.y - a.y) || 1);
+  const a2 = { x: a.x + ux * shrink + nx * 0.02, y: a.y + uy * shrink + ny * 0.02 }; const b2 = { x: b.x - ux * shrink + nx * 0.02, y: b.y - uy * shrink + ny * 0.02 };
+  return [a2, b2, { x: b2.x + nx * deep, y: b2.y + ny * deep }, { x: a2.x + nx * deep, y: a2.y + ny * deep }].map((q) => toPlan(st, q));
+}
+/** the checks of every floor: each floor's findings with its name in front (when there are floors), and the floor */
+export function checksAll(p: Plan): (Issue & { level: string })[] {
+  const ls = levels(p);
+  return ls.flatMap((l) => checks(levelPlan(p, l.id)).map((x) => ({ ...x, level: l.id, text: ls.length > 1 ? `${l.name}: ${x.text}` : x.text })));
+}
+/** the works of every floor, in the floors' order (each floor in its route's order) */
+export function worksAll(p: Plan): PlacedWork[] {
+  const ls = levels(p);
+  return ls.flatMap((l) => worksOf(levelPlan(p, l.id)).map((w) => (ls.length > 1 ? { ...w, where: `${l.name} · ${w.where}` } : w)));
+}
+export const panelsAll = (p: Plan) => levels(p).flatMap((l) => panelsOf(levelPlan(p, l.id)));

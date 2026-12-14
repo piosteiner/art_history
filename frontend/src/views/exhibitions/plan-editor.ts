@@ -3,12 +3,13 @@
 // move by dragging (every wall ending there moves along); objects drag; the wheel zooms, dragging the empty floor pans.
 import {
   turnOf, whoOf, along, besides, corners, frame, isWallItem, len, OPENING_SIZE, outerOf, project, roomWalls, routePath, routeRooms, snap, uid, VISITOR_COLORS, wallPolygon, wallSnap, addWalls, connect, eraseWall, lyingOn,
-  type FloorItem, type Item, type Opening, type Plan, type Pt, type Wall,
+  arrivalsOf, stairOf, stairVoids, type FloorItem, type Item, type Opening, type Plan, type Pt, type Wall,
 } from './plan';
+import { STAIR_WIDTH, toPlan as stairPt } from './stairs';
 
-export type Tool = 'select' | 'measure' | 'calibrate' | 'underlay' | 'erase' | 'wall' | 'room' | 'free' | 'door' | 'window' | 'opening' | 'name' | 'plinth' | 'vitrine' | 'bench' | 'barrier' | 'skylight' | 'light' | 'visitor';
+export type Tool = 'select' | 'measure' | 'calibrate' | 'underlay' | 'erase' | 'wall' | 'room' | 'free' | 'door' | 'window' | 'opening' | 'name' | 'plinth' | 'vitrine' | 'bench' | 'barrier' | 'skylight' | 'light' | 'visitor' | 'stair';
 /** what the floor tools put down */
-export const FLOOR_TOOLS = ['plinth', 'vitrine', 'bench', 'barrier', 'skylight', 'light', 'visitor'] as const;
+export const FLOOR_TOOLS = ['plinth', 'vitrine', 'bench', 'barrier', 'skylight', 'light', 'visitor', 'stair'] as const;
 /** pointer capture, quietly skipped when the browser has no such pointer (an event made by a script) */
 function capture(el: Element, id: number) { try { el.setPointerCapture(id); } catch { /* not a live pointer */ } }
 export function newFloorItem(kind: typeof FLOOR_TOOLS[number], x: number, y: number): FloorItem {
@@ -20,6 +21,8 @@ export function newFloorItem(kind: typeof FLOOR_TOOLS[number], x: number, y: num
     case 'barrier': return { ...base, kind, w: 2, d: 0.3, h: 0.9 };
     case 'skylight': return { ...base, kind, w: 2, d: 2, h: 0.3 };
     case 'light': return { ...base, kind, w: 0.4, d: 0.4, h: 0.05, power: 0.5 };   // h: how far it hangs below the ceiling
+    // a stair (owner 2026-12-14): straight and wide to begin with; its height and footprint follow the floors (fitStairs)
+    case 'stair': return { ...base, kind, stair: 'straight', flight: STAIR_WIDTH, w: STAIR_WIDTH, d: 10, h: 5.4, rot: 0 };
     default: return { ...base, kind: 'visitor', w: 0.48, d: 0.3, h: snap(1.6 + Math.random() * 0.25, 0.01), rot: 0, color: VISITOR_COLORS[Math.floor(Math.random() * VISITOR_COLORS.length)] };
   }
 }
@@ -38,6 +41,8 @@ export interface PlanEditorOptions {
   areas?(): Pt[][];
   /** a word to the user (a wall that can't go there) */
   notice?(text: string): void;
+  /** the floor below, drawn faint under this one (to draw the walls above its walls) */
+  below?(): Plan | null;
   /** the floor plan image under the drawing (to trace over): its address and where it lies */
   underlay?(): { href: string; x: number; y: number; w: number; h: number; opacity: number } | null;
   /** setting the image's scale: two points on it (metres, as it lies now) */
@@ -115,6 +120,10 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
     // the floor plan image to trace over, faint under the drawing
     const u = o.underlay?.();
     if (u) out.push(`<image class="xp-underlay" href="${esc(u.href)}" x="${X(u.x)}" y="${Y(u.y)}" width="${u.w * scale}" height="${u.h * scale}" opacity="${u.opacity}" preserveAspectRatio="none"/>`);
+    // the floor below, faint: its walls (to build up on) — and the stairs coming up from it, as their holes in this floor
+    const below = o.below?.();
+    if (below) for (const w of below.walls) out.push(`<polygon class="xp-below" points="${wallPolygon(below, w).map((q) => `${X(q.x)},${Y(q.y)}`).join(' ')}"/>`);
+    for (const st of arrivalsOf(p)) out.push(arrivalSvg(st));
     // where walls stand too close together: the floor between them shaded
     for (const ar of o.areas?.() ?? []) out.push(`<polygon class="xp-narrow" points="${ar.map((q) => `${X(q.x)},${Y(q.y)}`).join(' ')}"/>`);
     // walls, with their openings cut out and drawn
@@ -258,6 +267,7 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
       const r = Math.max(5, (it.w / 2) * scale); const cx = X(it.x); const cy = Y(it.y); const k = r * 0.7071;
       return `<g class="xp-floor xp-floor-light${s}" data-item="${it.id}"><circle cx="${cx}" cy="${cy}" r="${r}"/><line x1="${cx - k}" y1="${cy - k}" x2="${cx + k}" y2="${cy + k}"/><line x1="${cx - k}" y1="${cy + k}" x2="${cx + k}" y2="${cy - k}"/>${tip}</g>`;
     }
+    if (it.kind === 'stair') return stairSvg(it, s, tip);
     if (it.kind === 'visitor') {
       // a circle with a line where they look
       // a wheelchair user: the chair's footprint under the circle; a child smaller
@@ -271,6 +281,46 @@ export function mountPlanEditor(host: HTMLElement, o: PlanEditorOptions): PlanEd
       return `<line class="xp-floor xp-floor-barrier${s}" data-item="${it.id}" x1="${X(q[0].x)}" y1="${Y(q[0].y)}" x2="${X(q[1].x)}" y2="${Y(q[1].y)}" stroke-width="${Math.max(4, 0.08 * scale)}">${tip}</line>`;
     }
     return `<g transform="rotate(${rot} ${X(it.x)} ${Y(it.y)})"><rect class="xp-floor xp-floor-${it.kind}${s}" data-item="${it.id}" x="${X(it.x - it.w / 2)}" y="${Y(it.y - it.d / 2)}" width="${it.w * scale}" height="${it.d * scale}" rx="2"><title>${esc(it.entry?.title ?? it.title ?? it.kind)}</title></rect></g>`;
+  }
+
+  /** a stair as on a building plan: every step's outline, the walking line from the foot with an arrow at the top and
+   *  "UP"; a stair cut where it passes the height one looks from (1.2 m) — the steps above it dashed */
+  function stairSvg(it: FloorItem, cls: string, tip: string): string {
+    const s = stairOf(it); const pt = (q: Pt) => stairPt(it, q);
+    const poly = (q: Pt[]) => q.map((v) => { const w = pt(v); return `${X(w.x)},${Y(w.y)}`; }).join(' ');
+    const cut = 1.2;
+    const out: string[] = [];
+    for (const v of s.voids) out.push(`<polygon class="xp-stair-area" points="${poly(v)}"/>`);
+    for (const t of s.treads) out.push(`<polygon class="xp-tread${t.z > cut ? ' xp-tread-above' : ''}${t.landing ? ' xp-landing' : ''}" points="${poly(t.poly)}"/>`);
+    out.push(walkLine(it, 'UP'));
+    return `<g class="xp-floor xp-floor-stair${cls}" data-item="${it.id}">${out.join('')}${tip}</g>`;
+  }
+  /** the walking line: through the middle of each step in order (each branch of an imperial stair its own) */
+  function walkLine(it: FloorItem, word: string): string {
+    const s = stairOf(it); const pt = (q: Pt) => stairPt(it, q);
+    const mid = (poly: Pt[]) => ({ x: poly.reduce((a, q) => a + q.x, 0) / poly.length, y: poly.reduce((a, q) => a + q.y, 0) / poly.length });
+    const out: string[] = [];
+    const branches = [...new Set(s.treads.map((t) => t.branch))].filter((b) => b !== 0);
+    for (const b of branches.length ? branches : [0]) {
+      const ts = s.treads.filter((t) => t.branch === 0 || t.branch === b);
+      const e = s.entries[0]; const x = s.exits.find((w) => w.branch === b) ?? s.exits[0];
+      const pts = [{ x: (e.a.x + e.b.x) / 2, y: (e.a.y + e.b.y) / 2 }, ...ts.map((t) => mid(t.poly)), { x: (x.a.x + x.b.x) / 2, y: (x.a.y + x.b.y) / 2 }].map(pt);
+      out.push(`<polyline class="xp-walkline" points="${pts.map((q) => `${X(q.x)},${Y(q.y)}`).join(' ')}" marker-end="url(#xp-arrow)"/>`);
+    }
+    const e = s.entries[0]; const q = pt({ x: (e.a.x + e.b.x) / 2, y: (e.a.y + e.b.y) / 2 });
+    out.push(`<text class="xp-stair-word" x="${X(q.x)}" y="${Y(q.y) + 12}" text-anchor="middle">${word}</text>`);
+    return out.join('');
+  }
+  /** a stair from the floor below as seen from this floor: the hole with its balustrade, the steps faint, "DN" */
+  function arrivalSvg(st: FloorItem): string {
+    const s = stairOf(st); const pt = (q: Pt) => stairPt(st, q);
+    const poly = (q: Pt[]) => q.map((v) => { const w = pt(v); return `${X(w.x)},${Y(w.y)}`; }).join(' ');
+    const out: string[] = [];
+    for (const v of stairVoids(st)) out.push(`<polygon class="xp-void" points="${v.map((w) => `${X(w.x)},${Y(w.y)}`).join(' ')}"/>`);
+    for (const t of s.treads) out.push(`<polygon class="xp-tread xp-tread-below" points="${poly(t.poly)}"/>`);
+    const x = s.exits[0]; const q = pt({ x: (x.a.x + x.b.x) / 2, y: (x.a.y + x.b.y) / 2 });
+    out.push(`<text class="xp-stair-word" x="${X(q.x)}" y="${Y(q.y)}" text-anchor="middle" dominant-baseline="middle">DN</text>`);
+    return `<g class="xp-arrival"><title>Stairwell of the stair from the floor below</title>${out.join('')}</g>`;
   }
 
   // ---- pointer --------------------------------------------------------------------------------------------------

@@ -19,8 +19,8 @@ const { userFromRequest, adminOrigin } = require('./auth');
 const { readPlan } = require('./routes/site-exhibitions');
 
 const LISTS = ['walls', 'openings', 'rooms', 'items'];
-const SETTINGS = new Set(['wallHeight', 'light', 'floorColor', 'ceilingColor', 'wallColor', 'gap', 'passage', 'narrow', 'route', 'showRoute', 'outside', 'underlay', 'open', 'days', 'roof']);
-const MAX = { walls: 600, openings: 600, rooms: 200, items: 2000 };
+const SETTINGS = new Set(['wallHeight', 'light', 'floorColor', 'ceilingColor', 'wallColor', 'gap', 'passage', 'narrow', 'route', 'showRoute', 'outside', 'underlay', 'open', 'days', 'roof', 'floors']);
+const MAX = { walls: 1500, openings: 1500, rooms: 200, items: 3000 };
 const COLORS = ['#d9480f', '#1971c2', '#2f9e44', '#9c36b5', '#e8590c', '#0c8599', '#c2255c', '#5f3dc4', '#66a80f', '#1864ab'];
 const colorOf = (key) => COLORS[crypto.createHash('sha1').update(String(key)).digest()[0] % COLORS.length];
 const ALIVE = `EXISTS (SELECT 1 FROM admin_users u WHERE u.id = x.owner_id AND u.deleted_at IS NULL AND u.disabled_at IS NULL)`;

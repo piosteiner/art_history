@@ -24,12 +24,14 @@ import '../boards.css';
 import './exhibitions.css';
 import { FLOOR_TOOLS, mountPlanEditor, newFloorItem, type PlanEditor, type Selection, type Tool } from './plan-editor';
 import {
-  besides, CENTRE_HEIGHT, CEILING_COLOR, checks, defaultFrame, EMPTY, eraseWall, hangAll, type ToHang, NARROW, PASSAGE, FLOOR_COLOR, FRAME_NAME, frameOf, GAP, isWallItem, labelText, layoutVitrine, len,
+  besides, CENTRE_HEIGHT, CEILING_COLOR, defaultFrame, EMPTY, eraseWall, hangAll, type ToHang, NARROW, PASSAGE, FLOOR_COLOR, FRAME_NAME, frameOf, GAP, isWallItem, labelText, layoutVitrine, len,
   LIGHT, LUX, luxOf, metaOf, outerOf, preset, routePath, routeRooms, scatterVisitors, SENS_NAME, sensOf, sensOfItem, sizeOf, snap, standsFree,
-  sunHours, turnOf, uid, exposure, lxh, inSunAt, OPEN, DAYS, lamps, LAMP, LAMP_DECAY, LUX_K, MAX_LAMPS, roomAt, roomHeight, roomTextDraft, sideRoom, bounds, ROOF, type DraftWork, PANEL_SIZE, panelText, panelsOf, WHO, whoOf, type Who, VISITOR_COLORS, WALL_COLOR, wallColour, wallHeight, worksOf,
+  sunHours, turnOf, uid, exposure, lxh, inSunAt, OPEN, DAYS, lamps, LAMP, LAMP_DECAY, LUX_K, MAX_LAMPS, roomAt, roomHeight, roomTextDraft, sideRoom, bounds, ROOF, type DraftWork, PANEL_SIZE, panelText, WHO, whoOf, type Who, VISITOR_COLORS, WALL_COLOR, wallColour, wallHeight, worksOf,
+  addLevel, levelAbove, worksAll, panelsAll, stairOf, type FloorItem, checksAll, fitStairs, floorOfItem, GROUND, levelName, removeLevel, levelBelow, levelPlan, levels, mergeLevel,
   type EntryMeta, type FrameStyle, type Issue, type Item, type Outside, type Plan, type PlanEntry, type Sensitivity, type WallItem,
 } from './plan';
 import type { Hit, Scene3D } from './scene';
+import { STAIR_HINT, STAIR_NAME, STAIR_STYLES, STAIR_WIDTH, stairShape, type StairStyle } from './stairs';
 import { advance, applyOps, diff, openLive, snapOf, type LiveOp, type Peer, type Snap } from './live';
 
 export interface ExhibitionsRoute { id: string | null; code: string | null; browse: boolean; join?: string }
@@ -42,7 +44,7 @@ const VIS_HELP: Record<ExhibitionMeta['visibility'], string> = {
 };
 /** wall colours museums use: whites, greys, the classic reds, greens and blues */
 const SWATCHES = ['#f4f2ee', '#ffffff', '#e4e0d8', '#c9c5bd', '#8c8a86', '#3d3d3f', '#7a2e2a', '#a33b2b', '#2f4a3a', '#5d7a64', '#23395b', '#4f6d8f', '#c9a96e', '#d8c3a5'];
-const KIND_LABEL: Record<Item['kind'], string> = { work: 'a work', text: 'a text', label: 'a label', plinth: 'a plinth', vitrine: 'a vitrine', bench: 'a bench', barrier: 'a barrier', skylight: 'a skylight', light: 'a ceiling light', visitor: 'a visitor' };
+const KIND_LABEL: Record<Item['kind'], string> = { work: 'a work', text: 'a text', label: 'a label', plinth: 'a plinth', vitrine: 'a vitrine', bench: 'a bench', barrier: 'a barrier', skylight: 'a skylight', light: 'a ceiling light', visitor: 'a visitor', stair: 'a stair' };
 const shareUrl = (code: string) => `${location.origin}/exhibitions/s/${code}`;
 /** a touch screen: the 3D view's hints speak of the stick and taps */
 const TOUCH = typeof window !== 'undefined' && !!window.matchMedia?.('(pointer: coarse)').matches;
@@ -156,6 +158,7 @@ const TOOLS: { t: Tool; label: string; key: string; hint: string }[] = [
   { t: 'skylight', label: 'Skylight', key: 'k', hint: 'An opening in the ceiling: click where it goes; daylight falls in through it.' },
   { t: 'light', label: 'Ceiling light', key: 'l', hint: 'A light in the ceiling: click where it goes. A room with its own lights loses the lamp it had by itself.' },
   { t: 'visitor', label: 'Visitor', key: 'u', hint: 'A scale figure: click on the floor (again for more; Esc ends).' },
+  { t: 'stair', label: 'Stair', key: 't', hint: 'A stair up to the floor above: click where it goes, then choose its kind and width in the panel. Its foot is at the arrow\'s start.' },
 ];
 
 /** where works to hang come from: a study set or a board (connect.ts) */
@@ -189,19 +192,56 @@ function helpBody(ro: boolean) {
         ${row(k('Shift'), 'Walk faster')}
         ${row(k('Space'), 'Jump; stand up from a bench')}
         ${row(html`double click`, 'Walk to that spot; on a bench: sit down')}
+        ${row(html`a stair`, 'Walk onto its foot to go up; at the top you are on the floor above (and back down the same way)')}
         ${ro ? '' : html`${row(html`drag a work`, 'Move it along its wall (it snaps to its neighbours\' height and the wall\'s middle) or across the floor')}
         ${row(html`drag a search hit`, 'From the Works tab onto a wall or the floor: placed where you drop it')}`}
         ${row(k('?'), 'Show or hide this')}</table></div>
     </div>`;
 }
 function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)[]): Planner {
-  const plan = opts.plan;
+  // floors (owner 2026-12-14): the whole plan, and the floor being worked on as a plan of its own (levelPlan) — the
+  // panel and the floor plan change that one, merged back into the whole after every change (syncView)
+  const full = opts.plan;
+  fitStairs(full);   // stairs saved before a floor's height changed elsewhere: sized to the floors as they are
+  let active = GROUND;
+  const plan = levelPlan(full, active);
+  const syncView = () => { mergeLevel(full, plan, active); fitStairs(full); };
+  const refreshView = () => { if (!levels(full).some((l) => l.id === active)) active = GROUND; levelPlan(full, active, plan); };
+  /** the 3D view drawn again from the whole plan (the floor's changes merged first) */
+  const rebuild3d = () => { syncView(); scene?.rebuild(); };
+  /** to another floor: its plan in the panel and the floor plan; `rebuild`: the 3D view too (not when walking took one
+   *  there — it rebuilds after the step) */
+  const setFloor = (id: string, rebuild = true) => {
+    if (id === active || !levels(full).some((l) => l.id === id)) return;
+    syncView(); active = id; refreshView();
+    sel = null; ed.select(null); scene?.select(null); ed.redraw(); drawFloors(); drawPanel(); showEmpty();
+    if (scene && view === '3d') { if (rebuild) rebuild3d(); else setTimeout(rebuild3d, 0); }
+  };
+  /** the floors as buttons (more than one), "+ Floor": an empty one or with the outer walls of the one below */
+  function drawFloors() {
+    const ls = levels(full); const floorsEl = stage.querySelector<HTMLElement>('.xp-floors')!;
+    stage.dataset.level = active;
+    if (ls.length < 2 && ro) { floorsEl.hidden = true; return; }
+    floorsEl.hidden = false;
+    render(floorsEl, html`${ls.length > 1 ? [...ls].reverse().map((l) => html`<button type="button" class="xp-floor-btn" data-floor="${l.id}" aria-pressed="${l.id === active ? 'true' : 'false'}" title="Work on the ${l.name.toLowerCase()}">${l.name}</button>`) : ''}
+      ${ro ? '' : html`<details class="xp-floor-add"><summary class="xp-mode" title="A floor above the top one, reached by a stair">+ Floor</summary><div class="xp-more-menu">
+        <button type="button" class="link-button" data-addfloor="walls">With the outer walls and windows of the ${ls[ls.length - 1].name.toLowerCase()}</button>
+        <button type="button" class="link-button" data-addfloor="empty">An empty floor</button></div></details>`}`);
+    floorsEl.querySelectorAll<HTMLButtonElement>('[data-floor]').forEach((b) => b.addEventListener('click', () => setFloor(b.dataset.floor!)));
+    floorsEl.querySelectorAll<HTMLButtonElement>('[data-addfloor]').forEach((b) => b.addEventListener('click', () => {
+      syncView();
+      const f = addLevel(full, b.dataset.addfloor === 'walls');
+      refreshView(); changed(true); setFloor(f.id);
+      hint.textContent = `${f.name} added. Put a stair on the floor below (Stair) to reach it — its hole is cut into this floor.`;
+    }));
+  }
   const ro = opts.readOnly;
   const stage = main.querySelector<HTMLElement>('.xp-stage')!;
   render(stage, html`
     <div class="xp-tabs" role="tablist">
       <button type="button" role="tab" class="xp-tab" data-view="plan" aria-selected="true">Floor plan</button>
       <button type="button" role="tab" class="xp-tab" data-view="3d" aria-selected="false">3D</button>
+      <span class="xp-floors" role="group" aria-label="Floors"></span>
       <span class="xp-tab-gap"></span>
       <span class="xp-3d-only xp-modes" hidden><button type="button" class="xp-mode" data-mode="orbit" aria-pressed="true">Look around</button>
         <button type="button" class="xp-mode" data-mode="walk" aria-pressed="false">Walk</button>
@@ -230,6 +270,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
           <button type="button" class="xp-add" data-add="skylight">+ Skylight</button>
           <button type="button" class="xp-add" data-add="light">+ Ceiling light</button>
           <button type="button" class="xp-add" data-add="visitor">+ Visitor</button>
+          <button type="button" class="xp-add" data-add="stair" title="A stair up to the floor above (+ Floor at the top adds one)">+ Stair</button>
           <button type="button" class="xp-add" data-add="crowd">Add visitors…</button>
           <button type="button" class="xp-erase3d" aria-pressed="false">Erase</button>
         </nav>`}
@@ -294,18 +335,20 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   let pending: null | { what: 'wall' | 'floor'; make(hit: Hit): Item | null; say: string } = null;
 
   // the checks: worked out after every finished step; their items outlined red in both views
-  let issues: Issue[] = checks(plan);
+  // every floor's (checksAll), each with its floor; the floor plan marks the floor's own
+  let issues: (Issue & { level: string })[] = checksAll(full);
   const warned = () => new Set(issues.flatMap((x) => (x.also ? [x.id, x.also] : [x.id])));
-  const recheck = () => { issues = checks(plan); scene?.warn(warned()); };
+  const recheck = () => { issues = checksAll(full); scene?.warn(warned()); };
 
   // undo: snapshots of the plan at each finished step
   const past: string[] = []; const future: string[] = [];
-  let committed = JSON.stringify(plan);
+  let committed = JSON.stringify(full);
   const changed = (done: boolean) => {
+    syncView();
     if (done) {
-      const now = JSON.stringify(plan);
+      const now = JSON.stringify(full);
       if (now !== committed) { past.push(committed); if (past.length > 100) past.shift(); future.length = 0; committed = now; }
-      issues = checks(plan);
+      issues = checksAll(full);
       drawPanel();
     }
     else if (sel?.kind === 'item') {
@@ -314,20 +357,21 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       if (it && isWallItem(it)) { const b = besides(plan, it); hint.textContent = `← ${b.left.toFixed(2)} m to ${b.leftOf}   ·   ${b.right.toFixed(2)} m to ${b.rightOf} →`; }
     }
     opts.onChange?.();
-    if (done && scene && view === '3d') { scene.warn(warned()); scene.rebuild(); }
+    if (done && scene && view === '3d') { scene.warn(warned()); rebuild3d(); }
     showEmpty();
   };
   const restore = (s: string) => {
     const p = JSON.parse(s) as Plan;
-    Object.keys(plan).forEach((k) => delete (plan as unknown as Record<string, unknown>)[k]);
-    Object.assign(plan, p);
-    committed = s; sel = null; recheck(); loadUnderlay(); ed.select(null); ed.redraw(); scene?.select(null); if (scene && view === '3d') scene.rebuild(); drawPanel(); opts.onChange?.(); showEmpty();
+    Object.keys(full).forEach((k) => delete (full as unknown as Record<string, unknown>)[k]);
+    Object.assign(full, p); refreshView();
+    committed = s; sel = null; recheck(); loadUnderlay(); ed.select(null); ed.redraw(); scene?.select(null); if (scene && view === '3d') rebuild3d(); drawPanel(); opts.onChange?.(); showEmpty();
   };
   const undo = () => { patchHistory(); const s = past.pop(); if (s !== undefined) { future.push(committed); restore(s); } };
   const redo = () => { patchHistory(); const s = future.pop(); if (s !== undefined) { past.push(committed); restore(s); } };
 
   const ed: PlanEditor = mountPlanEditor(planHost, {
-    plan: () => plan, readOnly: ro, onChange: changed, warned, notice: (t) => { hint.textContent = t; }, areas: () => issues.flatMap((x) => (x.area ? [x.area] : [])),
+    plan: () => plan, readOnly: ro, onChange: changed, warned, notice: (t) => { hint.textContent = t; }, areas: () => issues.flatMap((x) => (x.area && x.level === active ? [x.area] : [])),
+    below: () => { const b = levelBelow(full, active); return b ? levelPlan(full, b.id) : null; },
     onSelect: (s) => { sel = s; drawPanel(); },
     askName: (cur) => askText('Name of the room', { placeholder: cur, ok: 'Add' }).then((v) => (v === null ? null : v.trim() || cur)),
     underlay: () => (plan.underlay && underlayHref ? { href: underlayHref, x: plan.underlay.x, y: plan.underlay.y, w: plan.underlay.w, h: plan.underlay.h, opacity: plan.underlay.opacity ?? 0.5 } : null),
@@ -397,15 +441,26 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         hint.textContent = 'Loading 3D…';
         const { mountScene } = await import('./scene');
         scene = mountScene(host3d, {
-          plan: () => plan, readOnly: ro, onChange: changed,
+          plan: () => full, readOnly: ro, onChange: changed,
+          level: () => active,
+          // walking up or down a stair: the panel and the floor plan go along
+          onLevel: (id) => { if (id !== active) setFloor(id, false); },
           // the viewer's own reference image of a work without a public picture: drawn for them only, never saved
           ownImage: (ref) => (ref.startsWith('artwork/') ? ownImageUrl(ref.slice(8)) : null),
-          onSelect: (id) => { sel = id ? { kind: 'item', id } : null; scene!.select(id); drawPanel(); },
+          onSelect: (id) => {
+            // something on another floor: that floor's panel
+            const it = id ? full.items.find((x) => x.id === id) : null;
+            if (it) { const f = floorOfItem(full, it); if (f !== active) setFloor(f, false); }
+            sel = id ? { kind: 'item', id } : null; scene!.select(id); drawPanel();
+          },
           onErase: (what) => {
-            if (what.kind === 'wall') eraseWall(plan, what.id);
-            else if (what.kind === 'opening') plan.openings = plan.openings.filter((x) => x.id !== what.id);
-            else plan.items = plan.items.filter((x) => x.id !== what.id);
-            sel = null; scene!.select(null); changed(true); scene!.rebuild(); drawPanel();
+            // anything on any floor (the 3D view shows them all)
+            syncView();
+            if (what.kind === 'wall') eraseWall(full, what.id);
+            else if (what.kind === 'opening') full.openings = full.openings.filter((x) => x.id !== what.id);
+            else full.items = full.items.filter((x) => x.id !== what.id);
+            refreshView();
+            sel = null; scene!.select(null); changed(true); rebuild3d(); drawPanel();
           },
           seed: opts.title?.() ?? 'cat', onCat: (what) => {
             const purr = ['Prrrr… — the museum cat likes that', 'Purr purr — it leans into your hand', 'Prrrrrr… — eyes shut, tail up'];
@@ -417,6 +472,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
           onSeat: (bench) => { hint.textContent = bench ? 'Sitting on the bench — look around by dragging; W A S D or Space to stand up.' : ''; },
           onPlace: (hit) => {
             if (!pending) return;
+            if (hit.level !== undefined && hit.level !== active) setFloor(hit.level, false);   // placed on another floor: that one's
             const it = pending.make(hit);
             pending = null; scene!.arm(null); hint.textContent = '';
             if (it) { plan.items.push(it); sel = { kind: 'item', id: it.id }; changed(true); scene!.select(it.id); drawPanel(); }
@@ -428,7 +484,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         if (!stage.querySelector<HTMLInputElement>('.xp-stroll')!.checked) scene.stroll(false);
         if (!stage.querySelector<HTMLInputElement>('.xp-cut')!.checked) scene.cutaway(false);
         hint.textContent = '';
-      } else scene.rebuild();
+      } else rebuild3d();
     } else { ed.redraw(); hint.textContent = ''; }
   }
   stage.querySelectorAll<HTMLButtonElement>('.xp-tab').forEach((b) => b.addEventListener('click', () => { void show(b.dataset.view as 'plan' | '3d'); }));
@@ -771,7 +827,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     const r = hangAll(plan, [await toHang(h)]);
     if (!r.items.length) { say(`Not hung: “${h.name}” — ${r.left[0]?.why ?? 'no place for it'}.`); return; }
     plan.items.push(...r.items);
-    changed(true); ed.redraw(); if (scene && view === '3d') scene.rebuild();
+    changed(true); ed.redraw(); if (scene && view === '3d') rebuild3d();
     const it = r.items[0]; const w = plan.walls.find((x) => x.id === it.wall);
     say(`Hung “${h.name}” on wall ${w ? plan.walls.indexOf(w) + 1 : '?'}${w ? ` (${sideRoom(plan, w, it.side)?.name ?? 'outside'})` : ''} — drag it where it should go.`);
     drawFindHits();
@@ -917,7 +973,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     const r = hangAll(plan, [...got.filter((x) => !x.panel), ...got.filter((x) => x.panel)]);
     plan.items.push(...r.items);
     setMsg = `Hung ${plural(r.items.length, 'entry', 'entries')}.${r.left.length ? ` Not hung: ${r.left.map((x) => `“${x.entry.title}” (${x.why})`).join('; ')}.` : ''}`;
-    changed(true); ed.redraw(); if (scene && view === '3d') scene.rebuild(); drawPanel();
+    changed(true); ed.redraw(); if (scene && view === '3d') rebuild3d(); drawPanel();
   }
   if (opts.from) { const ref = opts.from; queueMicrotask(() => { void loadSet(ref); }); }   // once the planner is set up
 
@@ -980,7 +1036,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     }
     // the tabs: always there; with something selected the tab it belongs to is marked, and a click on a tab leaves it
     const tabs: [PanelTab, string][] = [['rooms', 'Rooms'], ...(!ro && opts.id ? [['image', 'Plan image'] as [PanelTab, string]] : []), ['works', 'Works'], ['visitors', 'Visitors & route'], ['checks', `Checks${issues.length ? ` (${issues.length})` : ''}`]];
-    const shownTab: PanelTab = item ? (item.kind === 'visitor' || item.kind === 'bench' || item.kind === 'barrier' ? 'visitors' : item.kind === 'skylight' || item.kind === 'light' ? 'rooms' : 'works') : sel ? 'rooms' : tab;
+    const shownTab: PanelTab = item ? (item.kind === 'visitor' || item.kind === 'bench' || item.kind === 'barrier' ? 'visitors' : item.kind === 'skylight' || item.kind === 'light' || item.kind === 'stair' ? 'rooms' : 'works') : sel ? 'rooms' : tab;
     tab = shownTab;   // a click beside it then opens the tab the selection belonged to
     render(ptabs, html`${tabs.map(([k, l]) => html`<button type="button" role="tab" class="xp-ptab${k === 'checks' && issues.length ? ' xp-ptab-warn' : ''}" data-ptab="${k}" aria-selected="${k === shownTab ? 'true' : 'false'}"${sel ? ' data-left="1"' : ''}>${l}</button>`)}`);
     ptabs.querySelectorAll<HTMLButtonElement>('[data-ptab]').forEach((b) => b.addEventListener('click', () => {
@@ -993,14 +1049,31 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     if (sel) body = html`<p class="xp-back"><button type="button" class="link-button xp-back-btn" title="Esc">← Back</button></p>${body}`;
     render(pbody, body);
     pbody.querySelector('.xp-back-btn')?.addEventListener('click', deselect);
+    pbody.querySelector<HTMLInputElement>('.xp-floor-name')?.addEventListener('change', (e) => {
+      const f = full.floors?.find((x) => x.id === active); const v = (e.target as HTMLInputElement).value.trim().slice(0, 60);
+      if (f && v) { f.name = v; changed(true); drawFloors(); }
+    });
+    pbody.querySelector('.xp-floor-del')?.addEventListener('click', () => {
+      const name = levelName(full, active);
+      void ask(`Delete the ${name.toLowerCase()} with everything on it — its walls, rooms, works and objects? Ctrl+Z brings it back.`, { ok: 'Delete the floor', danger: true }).then((yes) => {
+        if (!yes) return;
+        syncView(); const gone = active; active = GROUND; removeLevel(full, gone); refreshView();
+        sel = null; ed.select(null); scene?.select(null); changed(true); ed.redraw(); drawFloors(); drawPanel(); if (scene && view === '3d') rebuild3d();
+      });
+    });
     drawPick();
     wirePanel(item, wall, op, room);
   }
   function tabBody(t: PanelTab): Html {
     const L = { ...LIGHT, ...plan.light };
     if (t === 'rooms') {
-      return html`<h3>Rooms</h3>
-        ${num('Room height', 'wallHeight', plan.wallHeight, 0.1)}${num('Roof thickness', 'roof', plan.roof ?? ROOF, 0.05, 'm', 0)}
+      const ls = levels(full);
+      return html`${ls.length > 1 ? html`<h3>${levelName(full, active)}</h3>
+        ${active === GROUND ? html`<p class="muted small">The ground floor. Floors above it are reached by stairs placed on the floor below them.</p>`
+          : html`<label class="xp-field xp-block"><span>Name</span><input type="text" class="xp-floor-name" value="${levelName(full, active)}" maxlength="60"${ro ? ' disabled' : ''}></label>
+            ${ro ? '' : html`<p><button type="button" class="link-button danger xp-floor-del">Delete this floor…</button></p>`}`}` : ''}
+        <h3>Rooms</h3>
+        ${num(ls.length > 1 ? 'Room height on this floor' : 'Room height', 'wallHeight', plan.wallHeight, 0.1)}${num('Roof thickness', 'roof', plan.roof ?? ROOF, 0.05, 'm', 0)}
         ${colour('Walls', 'wallColor', plan.wallColor ?? WALL_COLOR)}
         ${!ro && plan.walls.some((w) => w.color || w.color2) ? html`<p class="small muted">Walls painted on their own keep their colour (a wall's panel: “Back to the walls' colour”). <button type="button" class="link-button xp-walls-all">Give every wall this colour</button></p>` : ''}
         ${colour('Floor', 'floorColor', plan.floorColor ?? FLOOR_COLOR)}${colour('Ceiling', 'ceilingColor', plan.ceilingColor ?? CEILING_COLOR)}
@@ -1048,9 +1121,13 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       return html`<h3>Checks <span class="muted">(${issues.length})</span></h3>
         ${issues.length ? issueList(issues) : html`<p class="muted small">Nothing to point out: spacing, walls, doors, light and sun are fine.</p>`}`;
     }
-    const works = worksOf(plan);
-    const panels = panelsOf(plan);
-    const whereOf = (it: WallItem) => { const w = plan.walls.find((x) => x.id === it.wall); return w ? `${sideRoom(plan, w, it.side, it.at)?.name ?? 'Outside'} · wall ${plan.walls.indexOf(w) + 1}` : ''; };
+    const works = worksAll(full);
+    const panels = panelsAll(full);
+    const whereOf = (it: WallItem) => {
+      const w = full.walls.find((x) => x.id === it.wall); if (!w) return '';
+      const q = levelPlan(full, w.floor ?? GROUND); const fl = levels(full).length > 1 ? `${levelName(full, w.floor ?? GROUND)} · ` : '';
+      return `${fl}${sideRoom(q, w, it.side, it.at)?.name ?? 'Outside'} · wall ${q.walls.indexOf(w) + 1}`;
+    };
     return html`${ro ? '' : setSection()}
       <h3>Works <span class="muted">(${works.length})</span></h3>
       ${works.length ? html`<ol class="xp-works">${works.map((w) => html`<li><button type="button" class="link-button" data-goto="${w.item.id}">${w.entry.title}</button><span class="muted small">${w.entry.meta?.artist ?? w.entry.subtitle ?? ''} · ${w.where}</span></li>`)}</ol>`
@@ -1063,7 +1140,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       <p class="muted small">Floor plan, an elevation of every wall with measurements for hanging, and the checklist with lenders.</p>`;
   }
   function itemPanel(it: Item, del: Html | string): Html {
-    const NAME: Record<Item['kind'], string> = { work: 'Work', text: 'Room text', label: 'Label', plinth: 'Plinth', vitrine: 'Vitrine', bench: 'Bench', barrier: 'Barrier', skylight: 'Skylight', light: 'Ceiling light', visitor: 'Visitor' };
+    const NAME: Record<Item['kind'], string> = { work: 'Work', text: 'Room text', label: 'Label', plinth: 'Plinth', vitrine: 'Vitrine', bench: 'Bench', barrier: 'Barrier', skylight: 'Skylight', light: 'Ceiling light', visitor: 'Visitor', stair: 'Stair' };
     const own = it.entry && !it.entry.image && it.entry.ref.startsWith('artwork/') ? ownThumb(it.entry.ref.slice(8)) : null;
     const entryLine = it.entry ? html`<p class="xp-entry">${it.entry.image ? html`<img src="${it.entry.image}" alt="" crossorigin="anonymous">` : own ? html`<img class="own-image" src="${own}" alt="" title="your reference image (private)">` : ''}<a href="${it.entry.url ?? '#'}" target="_blank" rel="noopener">${it.entry.title}</a><span class="muted small">${it.entry.meta?.artist ?? it.entry.subtitle ?? ''}</span></p>` : '';
     const mine = issueList(issues.filter((x) => x.id === it.id));
@@ -1119,6 +1196,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         <p class="muted small">≈ ${Math.round(below)} lux straight below it on the floor, beside the room's soft light (Brightness under Rooms scales every light).${rank < 0 ? html` <b class="flash">Not lit: at most ${String(MAX_LAMPS)} lights in all light the rooms.</b>` : ''}</p>
         <p class="muted small">A room with its own lights loses the lamp it had by itself; set as many as it needs. Hanging lower makes it a pendant.</p>${del}`;
     }
+    if (it.kind === 'stair') return stairPanel(it, turned, mine, del);
     if (it.kind === 'skylight') {
       return html`<h3>Skylight</h3>${num('Width', 'w', it.w)}${num('Depth', 'd', it.d)}${turned}
         <p class="muted small">An opening in the ceiling above: daylight falls in through it (Daylight and Time of day under Rooms).</p>${del}`;
@@ -1135,8 +1213,32 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       ${spot}${it.spot ? num('Spotlight', 'lux', it.lux, 10, 'lux', 0, 'as allowed') : ''}
       ${it.entry || it.entries?.length ? lightLine(it) : ''}${del}`;
   }
+  /** a stair (owner 2026-12-14: "wide, several options"): its kind from six, drawn small; its width; how it climbs */
+  function stairPanel(it: FloorItem, turned: Html, mine: Html | string, del: Html | string): Html {
+    const style = it.stair ?? 'straight'; const s = stairOf(it);
+    const up = levelAbove(full, floorOfItem(full, it));
+    const icon = (k: StairStyle) => {
+      const sh = stairShape(k, 2.4, it.h, false); const sc = 40 / Math.max(sh.w, sh.d);
+      const pts = (poly: { x: number; y: number }[]) => poly.map((q) => `${(24 + q.x * sc).toFixed(1)},${(24 + q.y * sc).toFixed(1)}`).join(' ');
+      return html`<svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true">${sh.treads.map((t) => html`<polygon points="${pts(t.poly)}"${t.landing ? ' class="landing"' : ''}/>`)}</svg>`;
+    };
+    return html`<h3>Stair</h3>${mine}
+      <div class="xp-stair-styles" role="radiogroup" aria-label="Kind of stair">${STAIR_STYLES.map((k) => html`<button type="button" role="radio" class="xp-stair-style" data-stair="${k}" aria-checked="${k === style ? 'true' : 'false'}" title="${STAIR_HINT[k]}"${ro ? ' disabled' : ''}>${icon(k)}<span>${STAIR_NAME[k]}</span></button>`)}</div>
+      <p class="muted small">${STAIR_HINT[style]}</p>
+      ${num('Width of the flight', 'flight', it.flight ?? STAIR_WIDTH, 0.1)}${turned}
+      ${style === 'straight' ? '' : check('Mirrored (turns the other way)', 'flip', it.flip)}
+      <p class="small">${up ? html`Up to the <b>${up.name.toLowerCase()}</b>: ${String(s.n)} steps of ${(s.riser * 100).toFixed(1)} cm, ${it.h.toFixed(2)} m in all.`
+        : html`<b class="flash">No floor above yet</b> — it climbs ${it.h.toFixed(2)} m into nothing.`} Takes ${s.w.toFixed(2)} × ${s.d.toFixed(2)} m of floor; the hole it needs is cut into the floor above.</p>
+      ${!up && !ro ? html`<p><button type="button" class="secondary xp-floor-up">+ Add a floor above (with the outer walls)</button></p>` : ''}
+      <p class="muted small">At least 1.2 m wide for a museum's visitors; 2.4 m lets two groups pass. Steps at most 17 cm high, 31 cm deep.</p>${del}`;
+  }
   function wirePanel(item: Item | undefined, wall: Plan['walls'][number] | undefined, op: Plan['openings'][number] | undefined, room: Plan['rooms'][number] | undefined) {
     panel.querySelectorAll<HTMLButtonElement>('[data-goto]').forEach((b) => b.addEventListener('click', () => {
+      // on another floor (the works and the checks list every floor's): that floor first
+      const id = b.dataset.goto!;
+      const onFull = full.items.find((x) => x.id === id); const wallFull = full.walls.find((x) => x.id === id);
+      const f = onFull ? floorOfItem(full, onFull) : wallFull ? (wallFull.floor ?? GROUND) : active;
+      if (f !== active) setFloor(f);
       const w = plan.walls.find((x) => x.id === b.dataset.goto);
       if (w) { sel = { kind: 'wall', id: w.id }; ed.select(sel); drawPanel(); return; }
       const it = plan.items.find((x) => x.id === b.dataset.goto); if (!it) return;
@@ -1149,11 +1251,11 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     panel.querySelector<HTMLButtonElement>('.xp-pick-open')?.addEventListener('click', (e) => openPick(e.currentTarget as HTMLElement));
     panel.querySelector('.xp-print')?.addEventListener('click', (e) => {
       const b = e.target as HTMLButtonElement; b.disabled = true; b.textContent = 'Preparing…';
-      void import('./print').then(({ printPlan }) => printPlan(plan, opts.title?.() ?? 'Exhibition', metaFor))
+      void import('./print').then(({ printPlan }) => printPlan(full, opts.title?.() ?? 'Exhibition', metaFor))
         .finally(() => { b.disabled = false; b.textContent = 'Print or save as PDF'; });
     });
     panel.querySelector('.xp-csv')?.addEventListener('click', () => {
-      void Promise.all(worksOf(plan).map(async (w) => { if (!w.entry.meta) w.entry.meta = (await metaFor(w.entry)) ?? undefined; return w; })).then((ws) => {
+      void Promise.all(worksAll(full).map(async (w) => { if (!w.entry.meta) w.entry.meta = (await metaFor(w.entry)) ?? undefined; return w; })).then((ws) => {
         const rows = [['No.', 'Artist', 'Title', 'Date', 'Medium', 'Size', 'Lender', 'Inv. no.', 'Where', 'Light (lux, at most)', 'Address'],
           ...ws.map((w, i) => { const m = w.entry.meta ?? {}; return [String(i + 1), m.artist ?? '', w.entry.title, m.date ?? '', m.medium ?? '', m.dims ?? '', m.lender ?? '', m.inv ?? '', w.where, String(LUX[sensOfItem(w.item)]), w.entry.url ? location.origin + w.entry.url : '']; })];
         const csv = rows.map((r) => r.map((c) => `"${c.replace(/"/g, '""')}"`).join(',')).join('\r\n');
@@ -1222,6 +1324,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       const v = Number(inp.value); if (!Number.isFinite(v)) return;
       if (key === 'rot') { setKey(key, turnOf(v)); inp.value = String(turnOf(v)); }
       else if (key === 'lux') setKey(key, Math.max(0, v));
+      else if (item?.kind === 'stair' && key === 'flight') { setKey(key, Math.min(6, Math.max(1.2, v))); changed(true); ed.redraw(); drawPanel(); return; }
       else if (item?.kind === 'light' && key === 'power') setKey(key, Math.min(5, Math.max(0.1, v)));
       else if (item?.kind === 'light' && key === 'h') setKey(key, Math.min(4, Math.max(0.05, v)));
       else if (item?.kind === 'light' && key === 'w') { setKey('w', Math.min(2, Math.max(0.1, v))); setKey('d', Math.min(2, Math.max(0.1, v))); }
@@ -1257,7 +1360,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
         plan.light = { ...LIGHT, ...plan.light, [inp.dataset.light!]: Number(inp.value) };
         const v = Number(inp.value); const k = inp.dataset.light!;
         inp.nextElementSibling!.textContent = k === 'kelvin' ? `${v} K` : k === 'hour' ? hour(v) : v ? `${Math.round(v * 100)} %` : 'off';
-        scene?.rebuild();
+        rebuild3d();
       });
       inp.addEventListener('change', () => changed(true));
     });
@@ -1268,6 +1371,15 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       changed(true); ed.redraw();
     });
     panel.querySelector('.xp-del')?.addEventListener('click', remove);
+    panel.querySelectorAll<HTMLButtonElement>('[data-stair]').forEach((b) => b.addEventListener('click', () => {
+      if (!item || item.kind !== 'stair' || isWallItem(item)) return;
+      item.stair = b.dataset.stair as StairStyle; if (item.stair === 'straight') delete item.flip;
+      changed(true); ed.redraw(); drawPanel();
+    }));
+    panel.querySelector('.xp-floor-up')?.addEventListener('click', () => {
+      syncView(); const f = addLevel(full, true); refreshView(); changed(true); drawFloors(); drawPanel(); if (scene && view === '3d') rebuild3d();
+      hint.textContent = `${f.name} added above, with the outer walls and windows; the stair's hole is cut into it. Switch to it at the top.`;
+    });
     panel.querySelector<HTMLSelectElement>('[data-who]')?.addEventListener('change', (e) => {
       if (!item || item.kind !== 'visitor') return;
       const w = (e.target as HTMLSelectElement).value as Who; const d = WHO[w];
@@ -1397,7 +1509,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   let dayTimer: ReturnType<typeof setInterval> | undefined; let dayWas = 14;
   function stopDay() {
     clearInterval(dayTimer); dayTimer = undefined;
-    plan.light = { ...LIGHT, ...plan.light, hour: dayWas }; scene?.rebuild();
+    plan.light = { ...LIGHT, ...plan.light, hour: dayWas }; rebuild3d();
     const b = panel.querySelector<HTMLButtonElement>('.xp-day'); b?.setAttribute('aria-pressed', 'false'); if (b) b.textContent = '▶ Play the day';
     const sl = panel.querySelector<HTMLInputElement>('[data-light="hour"]'); if (sl) { sl.value = String(dayWas); sl.nextElementSibling!.textContent = hour(dayWas); }
   }
@@ -1413,7 +1525,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       const sun = inSunAt(plan, h);
       const now = panel.querySelector<HTMLElement>('.xp-day-now');
       if (now) { now.textContent = `${hour(h)} — ${sun.length ? `in the sun: ${sun.map((x) => x.entry?.title ?? KIND_LABEL[x.kind]).slice(0, 4).join(', ')}${sun.length > 4 ? ` and ${sun.length - 4} more` : ''}` : 'no work in direct sun'}`; now.classList.toggle('flash', sun.length > 0); }
-      scene?.rebuild();
+      rebuild3d();
       h += 0.25;
       if (h > to + 1e-6) stopDay();
     };
@@ -1461,7 +1573,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     redrawTimer = setTimeout(() => {
       if (sel && !(sel.kind === 'item' ? plan.items : sel.kind === 'wall' ? plan.walls : sel.kind === 'opening' ? plan.openings : plan.rooms).some((x) => x.id === sel!.id)) { sel = null; ed.select(null); scene?.select(null); }
       recheck(); loadUnderlay(); ed.redraw();
-      if (scene && view === '3d') scene.rebuild();
+      if (scene && view === '3d') rebuild3d();
       // not while someone types in the panel
       if (!panel.contains(document.activeElement) || document.activeElement === document.body) drawPanel();
       showEmpty();
@@ -1469,7 +1581,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   };
   cleanups.push(() => { clearTimeout(patchTimer); clearTimeout(redrawTimer); });
 
-  drawPanel(); showEmpty();
+  drawFloors(); drawPanel(); showEmpty();
   // opened with ?view=…: the 3D view from there (a link sent to someone, owner 2026-12-12)
   const startView = new URLSearchParams(location.search).get('view');
   if (startView) {
@@ -1487,9 +1599,9 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
     host3d.querySelector('canvas')?.focus();
   });
   return {
-    plan, destroy: () => undefined,
-    remote(ops) { queued.push(...ops); clearTimeout(patchTimer); patchTimer = setTimeout(patchHistory, 400); redrawAll(); },
-    replaced() { queued = []; past.length = 0; future.length = 0; committed = JSON.stringify(plan); redrawAll(); },
+    plan: full, destroy: () => undefined,
+    remote(ops) { refreshView(); queued.push(...ops); clearTimeout(patchTimer); patchTimer = setTimeout(patchHistory, 400); redrawAll(); },
+    replaced() { refreshView(); queued = []; past.length = 0; future.length = 0; committed = JSON.stringify(full); redrawAll(); },
   };
 }
 
@@ -1629,8 +1741,8 @@ function editor(main: HTMLElement, id: string, cleanups: (() => void)[]) {
     // the works, then the panels about people, institutions, events … (owner 2026-12-12: a set's entries go round in full)
     const placed = () => {
       const seen = new Set<string>();
-      const roomOf = (it: WallItem) => { const w = plan.walls.find((v) => v.id === it.wall); return (w && sideRoom(plan, w, it.side, it.at)?.name) || 'Not in a room'; };
-      const all = [...worksOf(plan).map((w) => ({ entry: w.entry, room: w.room?.name ?? 'Not in a room' })), ...panelsOf(plan).map((p) => ({ entry: p.entry!, room: roomOf(p) }))];
+      const roomOf = (it: WallItem) => { const w = plan.walls.find((v) => v.id === it.wall); return (w && sideRoom(levelPlan(plan, w.floor ?? GROUND), w, it.side, it.at)?.name) || 'Not in a room'; };
+      const all = [...worksAll(plan).map((w) => ({ entry: w.entry, room: w.room?.name ?? 'Not in a room' })), ...panelsAll(plan).map((p) => ({ entry: p.entry!, room: roomOf(p) }))];
       return all.flatMap(({ entry, room }) => {
         const [type, ...rest] = entry.ref.split('/'); const slug = rest.join('/');
         if (!(type in PLURAL) || !slug || seen.has(entry.ref)) return [];

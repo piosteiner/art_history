@@ -234,3 +234,33 @@ test('round 3 (272): a floor plan image re-encoded and kept per plan (owner and 
   await call(userA, 'post', `/${x.id}/underlay`, { image: '' }, 204);
   expect((await userA.request.get(`/site/exhibitions/${x.id}/underlay`, { headers: H })).status()).toBe(404);
 });
+
+test('floors and stairs (2026-12-14): floors kept with their walls, rooms and objects; a stair of a kind, wide; what is refused; the list\'s outline the ground floor\'s', async ({ userA }) => {
+  const { exhibition: x } = await call(userA, 'post', '', { title: 'Test exhibition floors' }, 201);
+  const stair = { id: 's1', kind: 'stair', stair: 'imperial', flight: 2.4, x: 4, y: 3, rot: 0, w: 5.6, d: 6.15, h: 5.4 };
+  const upper = { floors: [{ id: 'f1', name: '1st floor' }, { id: 'f2', name: 'Attic', h: 3 }],
+    walls: [wall('w1', { x: 0, y: 0 }, { x: 8, y: 0 }), wall('w2', { x: 8, y: 0 }, { x: 8, y: 6 }), wall('u1', { x: 0, y: 0 }, { x: 8, y: 0 }, { floor: 'f1' })],
+    rooms: [{ id: 'r1', name: 'Room 1', x: 4, y: 3 }, { id: 'r2', name: 'Upstairs', x: 4, y: 3, floor: 'f1' }] };
+  const full = plan([stair, { id: 'b1', kind: 'bench', x: 4, y: 4, w: 1.8, d: 0.5, h: 0.45, floor: 'f1' }, { ...work('a'), wall: 'u1' }], upper);
+  await call(userA, 'post', `/${x.id}`, { plan: full, version: '1' }, 200);
+  const read = (await call(userA, 'get', `/${x.id}`, null, 200)).exhibition.plan;
+  expect(read.floors.map((f) => f.name)).toEqual(['1st floor', 'Attic']);
+  expect(read.items.find((i) => i.id === 's1')).toMatchObject({ stair: 'imperial', flight: 2.4 });
+  expect(read.items.find((i) => i.id === 'b1').floor).toBe('f1');
+  expect(read.rooms.find((r) => r.id === 'r2').floor).toBe('f1');
+  // the list's small floor plan: the ground floor's walls only
+  const listed = (await call(userA, 'get', '', null, 200)).exhibitions.find((e) => e.id === x.id);
+  expect(listed.outline).toHaveLength(2);
+  for (const bad of [
+    plan([{ ...stair, stair: 'ladder' }], upper),
+    plan([{ ...stair, flight: 0.3 }], upper),
+    plan([{ ...stair, flip: 'yes' }], upper),
+    plan([{ id: 'b2', kind: 'bench', x: 1, y: 1, w: 1, d: 0.5, h: 0.45, stair: 'spiral' }], upper),
+    plan([], { ...upper, floors: [{ id: 'f1', name: '' }] }),
+    plan([], { ...upper, floors: [{ id: 'f1', name: 'A' }, { id: 'f1', name: 'B' }] }),
+    plan([], { ...upper, floors: [{ id: 'f1', name: 'A', h: 100 }] }),
+    plan([], { ...upper, floors: Array.from({ length: 13 }, (_, k) => ({ id: `f${k}`, name: `F${k}` })) }),
+    plan([], { ...upper, rooms: [{ id: 'r9', name: 'X', x: 1, y: 1, floor: 5 }] }),
+  ]) await call(userA, 'post', `/${x.id}`, { plan: bad, version: '2' }, 422);
+  await call(userA, 'post', `/${x.id}/delete`, {}, 204);
+});

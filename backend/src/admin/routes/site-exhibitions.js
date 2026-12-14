@@ -38,11 +38,13 @@ const live = () => require('../exhibitions-live').live;   // required late: exhi
 const router = express.Router();
 const shared = express.Router();
 const MAX_PLANS = 100;
-const MAX_WALLS = 600;
-const MAX_ITEMS = 2000;
+const MAX_WALLS = 1500;   // several floors (2026-12-14)
+const MAX_ITEMS = 3000;
+const MAX_FLOORS = 12;
 const MAX_PLAN = 1500000;   // characters of JSON
 const WHO = new Set(['adult', 'child', 'wheelchair']);
-const ITEM_KINDS = new Set(['work', 'text', 'label', 'plinth', 'vitrine', 'bench', 'barrier', 'skylight', 'light', 'visitor']);   // light: a ceiling light (2026-12-13)
+const ITEM_KINDS = new Set(['work', 'text', 'label', 'plinth', 'vitrine', 'bench', 'barrier', 'skylight', 'light', 'visitor', 'stair']);   // light: a ceiling light (2026-12-13); stair (2026-12-14)
+const STAIRS = new Set(['straight', 'quarter', 'half', 'imperial', 'curved', 'spiral']);
 const FRAME_STYLES = new Set(['none', 'black', 'gold', 'wood', 'white', 'silver']);
 const SENS = new Set(['high', 'medium', 'low']);
 const OUTSIDE = new Set(['park', 'city', 'court', 'sky']);
@@ -54,7 +56,8 @@ const LIST = `id::text AS id, title, work_count, visibility, share_code, created
 // a few hundred bytes where the whole plan (works, texts, the image) can be hundreds of kB
 const OUTLINE = `(SELECT coalesce(jsonb_agg(jsonb_build_array(round((w->'a'->>'x')::numeric, 2), round((w->'a'->>'y')::numeric, 2),
     round((w->'b'->>'x')::numeric, 2), round((w->'b'->>'y')::numeric, 2))), '[]'::jsonb)
-  FROM jsonb_array_elements(CASE jsonb_typeof(x.plan->'walls') WHEN 'array' THEN x.plan->'walls' ELSE '[]'::jsonb END) w) AS outline`;
+  FROM jsonb_array_elements(CASE jsonb_typeof(x.plan->'walls') WHEN 'array' THEN x.plan->'walls' ELSE '[]'::jsonb END) w
+  WHERE NOT w ? 'floor') AS outline`;   // the ground floor's walls (2026-12-14)
 
 const safeUrl = (u) => u === undefined || u === null || u === '' || (typeof u === 'string' && u.length <= 4000 && (/^https?:\/\/[^\s]+$/i.test(u) || /^\/(?!\/)[^\s]*$/.test(u)));
 /** a number within [lo, hi] (metres, unless said otherwise) */
@@ -65,6 +68,9 @@ const pt = (p) => p && num(p.x, -1000, 1000) && num(p.y, -1000, 1000);
 const color = (c) => c === undefined || c === null || (typeof c === 'string' && /^#[0-9a-f]{6}$/i.test(c));
 const flag = (b) => b === undefined || typeof b === 'boolean';
 const oneOf = (set, v) => v === undefined || set.has(v);
+/** the floor something is on (2026-12-14): a floor's id, none = the ground floor — not checked against `floors` here, as a
+ *  live change comes alone (a floor removed meanwhile leaves its elements out of every floor's plan, never in the way) */
+const floorOk = (f) => f === undefined || id(f);
 /** what a placed entry keeps: label details (short texts), its size, how sensitive to light it is */
 const metaOk = (m) => m === undefined || (m && typeof m === 'object' && !Array.isArray(m) && Object.keys(m).length <= 8
   && Object.entries(m).every(([k, v]) => ['artist', 'date', 'medium', 'dims', 'lender', 'inv'].includes(k) && text(v, 500)));
@@ -90,7 +96,7 @@ function readPlan(raw) {
   for (const w of walls) {
     // color = the wall's left side seen from a to b, color2 = its right side (each side painted on its own)
     if (!w || !id(w.id) || !pt(w.a) || !pt(w.b) || !num(w.t, 0.02, 2) || (w.h !== undefined && !num(w.h, 0.3, 30)) || !color(w.color) || !color(w.color2)
-      || !flag(w.free) || !flag(w.rail)) return bad;
+      || !flag(w.free) || !flag(w.rail) || !floorOk(w.floor)) return bad;
     wallIds.add(w.id);
   }
   for (const o of openings) {
@@ -115,7 +121,11 @@ function readPlan(raw) {
     || (p.roof !== undefined && !num(p.roof, 0, 3))) return bad;   // roof: its thickness above the ceilings
   if ((p.gap !== undefined && !num(p.gap, 0, 5)) || (p.passage !== undefined && !num(p.passage, 0.5, 10)) || (p.narrow !== undefined && !num(p.narrow, 0, 50)) || !flag(p.showRoute) || !oneOf(OUTSIDE, p.outside)
     || (p.route !== undefined && (!Array.isArray(p.route) || p.route.length > 200 || !p.route.every(id)))) return bad;
-  for (const r of rooms) if (!r || !id(r.id) || !text(r.name, 120) || !num(r.x, -1000, 1000) || !num(r.y, -1000, 1000) || (r.h !== undefined && !num(r.h, 1.5, 30))) return bad;
+  for (const r of rooms) if (!r || !id(r.id) || !text(r.name, 120) || !num(r.x, -1000, 1000) || !num(r.y, -1000, 1000) || (r.h !== undefined && !num(r.h, 1.5, 30)) || !floorOk(r.floor)) return bad;
+  // the floors above the ground floor, lowest first: a name, their rooms' height when not the plan's
+  if (p.floors !== undefined && (!Array.isArray(p.floors) || p.floors.length > MAX_FLOORS
+    || !p.floors.every((f) => f && id(f.id) && typeof f.name === 'string' && f.name.trim() && f.name.length <= 60 && (f.h === undefined || num(f.h, 1.5, 30)))
+    || new Set(p.floors.map((f) => f.id)).size !== p.floors.length)) return bad;
   let works = 0;
   for (const it of items) {
     if (!it || !id(it.id) || !ITEM_KINDS.has(it.kind) || !entryOk(it.entry) || !text(it.title, 300) || !text(it.text, 8000) || !color(it.color)
@@ -124,7 +134,11 @@ function readPlan(raw) {
     if (['work', 'text', 'label'].includes(it.kind)) {
       if (!wallIds.has(it.wall) || ![1, -1].includes(it.side) || !num(it.at, -1000, 2000) || !num(it.y, -5, 30) || !num(it.w, 0.02, 50) || !num(it.h, 0.02, 30) || !frameOk(it.frame)) return bad;
     } else {
-      if (!num(it.x, -1000, 1000) || !num(it.y, -1000, 1000) || !num(it.rot ?? 0, -720, 720) || !num(it.w, 0.05, 30) || !num(it.d, 0.05, 30) || !num(it.h, 0.05, 10)) return bad;
+      // a stair: its kind, the flight's clear width, mirrored; its footprint (w × d) and rise (h) follow from them and the floors
+      const stair = it.kind === 'stair';
+      if (!num(it.x, -1000, 1000) || !num(it.y, -1000, 1000) || !num(it.rot ?? 0, -720, 720) || !num(it.w, 0.05, stair ? 150 : 30) || !num(it.d, 0.05, stair ? 150 : 30)
+        || !num(it.h, 0.05, stair ? 40 : 10) || !floorOk(it.floor)) return bad;
+      if (stair ? !(oneOf(STAIRS, it.stair) && (it.flight === undefined || num(it.flight, 0.8, 8)) && flag(it.flip)) : (it.stair !== undefined || it.flight !== undefined || it.flip !== undefined)) return bad;
       if (it.kind === 'vitrine' && it.entries !== undefined && (!Array.isArray(it.entries) || it.entries.length > 40 || !it.entries.every(entryOk))) return bad;
       if (it.kind === 'plinth' && it.work && !(num(it.work.w, 0.02, 30) && num(it.work.h, 0.02, 30) && num(it.work.d ?? 0.1, 0, 30))) return bad;
     }

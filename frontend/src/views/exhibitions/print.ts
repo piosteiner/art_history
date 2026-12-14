@@ -4,8 +4,10 @@
 // PDF. Works placed before their details were kept get them from the API first.
 import {
   along, frame, frameOf, FRAME_NAME, isWallItem, len, LUX, outerOf, routePath, routeRooms, sensOfItem, sideRoom, wallHeight, wallPolygon, worksOf,
+  arrivalsOf, levelPlan, levels, stairOf, worksAll,
   CENTRE_HEIGHT, type EntryMeta, type FloorItem, type Plan, type PlanEntry, type WallItem,
 } from './plan';
+import { toPlan as stairPt } from './stairs';
 
 const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 const m2 = (v: number) => (Math.round(v * 100) / 100).toFixed(2);
@@ -15,15 +17,16 @@ const cmOf = (v: number) => `${Math.round(v * 1000) / 10}`;
 export type MetaOf = (e: PlanEntry) => Promise<EntryMeta | null>;
 
 export async function printPlan(p: Plan, title: string, metaOf: MetaOf): Promise<void> {
-  const works = worksOf(p);
+  // every floor's works, numbered through; a floor plan and the elevations per floor (2026-12-14)
+  const works = worksAll(p); const ls = levels(p); const many = ls.length > 1;
   await Promise.all(works.filter((w) => !w.entry.meta).map(async (w) => { const m = await metaOf(w.entry).catch(() => null); if (m) w.entry.meta = m; }));
   const num = new Map<string, number[]>();   // item id → its works' numbers
   works.forEach((w, i) => num.set(w.item.id, [...(num.get(w.item.id) ?? []), i + 1]));
   const doc = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${esc(title)}</title><style>${CSS}</style></head><body>
     <header><h1>${esc(title)}</h1><p>Exhibition plan · ${p.rooms.length} room${p.rooms.length === 1 ? '' : 's'} · ${works.length} work${works.length === 1 ? '' : 's'} · printed ${new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}</p></header>
-    <section class="page"><h2>Floor plan</h2>${floorSvg(p, num)}
-      <p class="small">Walls numbered in circles, works by their number in the checklist. Room height ${m2(p.wallHeight)} m${p.rooms.some((r) => r.h) ? ' (rooms of their own height noted)' : ''}. North is up; the sun stands in the south (below) at noon.</p></section>
-    ${elevations(p, num)}
+    ${ls.map((l) => { const q = levelPlan(p, l.id); return `<section class="page"><h2>${many ? `Floor plan · ${esc(l.name)}` : 'Floor plan'}</h2>${floorSvg(q, num)}
+      <p class="small">Walls numbered in circles${many ? ' (on each floor from 1)' : ''}, works by their number in the checklist${many ? '; stairs with their walking line up, the holes of stairs from below dashed' : ''}. Room height ${m2(q.wallHeight)} m${q.rooms.some((r) => r.h) ? ' (rooms of their own height noted)' : ''}. North is up; the sun stands in the south (below) at noon.</p></section>
+    ${elevations(q, num, many ? `${l.name} · ` : '')}`; }).join('')}
     <section class="page"><h2>Checklist</h2>${checklist(works)}</section>
   </body></html>`;
   const f = document.createElement('iframe');
@@ -84,6 +87,17 @@ function floorSvg(p: Plan, num: Map<string, number[]>): string {
     }
     const f = it as FloorItem;
     if (f.kind === 'visitor') continue;
+    if (f.kind === 'stair') {
+      // the steps, and the walking line from the foot with an arrow at the top
+      const s = stairOf(f); const pts = (poly: { x: number; y: number }[]) => poly.map((v) => { const w = stairPt(f, v); return `${w.x},${w.y}`; }).join(' ');
+      for (const t of s.treads) out.push(`<polygon class="tread" points="${pts(t.poly)}"/>`);
+      const mid = (poly: { x: number; y: number }[]) => ({ x: poly.reduce((a, v) => a + v.x, 0) / poly.length, y: poly.reduce((a, v) => a + v.y, 0) / poly.length });
+      const line = s.treads.filter((t) => t.branch <= 1).map((t) => mid(t.poly));
+      if (line.length > 1) out.push(`<polyline class="walk" points="${pts(line)}"/>`);
+      const e = s.entries[0]; const at = stairPt(f, { x: (e.a.x + e.b.x) / 2, y: (e.a.y + e.b.y) / 2 + 0.35 });
+      out.push(`<text class="no" x="${at.x}" y="${at.y}">UP</text>`);
+      continue;
+    }
     if (f.kind === 'light') {
       // a ceiling light as on a lighting plan: a circle with a cross
       const r = f.w / 2; const k = r * 0.7071;
@@ -94,6 +108,7 @@ function floorSvg(p: Plan, num: Map<string, number[]>): string {
     const label = n || (f.kind === 'bench' ? 'bench' : f.kind === 'skylight' ? 'skylight' : f.kind === 'barrier' ? '' : '');
     if (label) out.push(`<text class="no" x="${f.x}" y="${f.y}">${label}</text>`);
   }
+  for (const st of arrivalsOf(p)) for (const v of stairOf(st).voids) out.push(`<polygon class="void" points="${v.map((q) => { const w = stairPt(st, q); return `${w.x},${w.y}`; }).join(' ')}"/>`);
   const order = routeRooms(p);
   if (p.showRoute) { const pts = routePath(p); if (pts.length > 1) out.push(`<polyline class="route" points="${pts.map((q) => `${q.x},${q.y}`).join(' ')}"/>`); }
   for (const r of p.rooms) out.push(`<text class="room" x="${r.x}" y="${r.y}">${p.showRoute ? `${order.indexOf(r) + 1}. ` : ''}${esc(r.name)}${r.h ? ` · ${m2(r.h)} m high` : ''}</text>`);
@@ -105,7 +120,7 @@ function floorSvg(p: Plan, num: Map<string, number[]>): string {
 }
 
 // ---- elevations: each wall side with something on it, as seen standing in front of it ------------------------------
-function elevations(p: Plan, num: Map<string, number[]>): string {
+function elevations(p: Plan, num: Map<string, number[]>, floor = ''): string {
   const parts: string[] = [];
   p.walls.forEach((w, wi) => {
     for (const side of [1, -1] as const) {
@@ -146,7 +161,7 @@ function elevations(p: Plan, num: Map<string, number[]>): string {
         out.push(`<line class="dimline" x1="${x}" y1="${dy - 0.08}" x2="${x}" y2="${dy + 0.08}"/>`);
         if (i > 0 && x - xs[i - 1] > 0.05) out.push(`<text class="dim" x="${(x + xs[i - 1]) / 2}" y="${dy + 0.25}">${m2(x - xs[i - 1])}</text>`);
       });
-      parts.push(`<section class="page elevation"><h2>Wall ${wi + 1}${room ? ` · ${esc(room.name)}` : ' · outside'}</h2>
+      parts.push(`<section class="page elevation"><h2>${esc(floor)}Wall ${wi + 1}${room ? ` · ${esc(room.name)}` : ' · outside'}</h2>
         <p class="small">${m2(l)} m long, ${m2(H)} m high${w.rail ? ', picture rail' : ''}. Seen standing in front of it; distances in metres from its left end and from the floor.</p>
         <svg class="elev" viewBox="-0.5 -0.3 ${l + 1.2} ${H + 1}" preserveAspectRatio="xMidYMid meet">${out.join('')}</svg>
         <table><thead><tr><th>No.</th><th>What</th><th>Picture (cm)</th><th>Outer (cm)</th><th>Centre from left (m)</th><th>Centre height (m)</th><th>Top edge (m)</th><th>Frame</th></tr></thead><tbody>${rows.join('')}</tbody></table></section>`);
@@ -186,6 +201,7 @@ circle.wallno { fill: #fff; stroke: #1d1d1f; stroke-width: 0.03; } text.wallno {
 .no { font-size: 0.3px; fill: #a33b2b; font-weight: 600; }
 [class^=floor-] { fill: #f1eee8; stroke: #1d1d1f; stroke-width: 0.03; } .floor-skylight { fill: none; stroke-dasharray: 0.15 0.1; } .light circle { fill: #fff6d8; stroke: #8a6d1f; stroke-width: 0.02; } .light line { stroke: #8a6d1f; stroke-width: 0.02; } .floor-barrier { fill: #7a1f1f; }
 .route { fill: none; stroke: #b0472b; stroke-width: 0.06; stroke-dasharray: 0.3 0.15; }
+.tread { fill: #f2efe9; stroke: #555; stroke-width: 0.02; } .walk { fill: none; stroke: #222; stroke-width: 0.035; } .void { fill: none; stroke: #555; stroke-width: 0.03; stroke-dasharray: 0.15 0.1; }
 .bar { stroke: #1d1d1f; stroke-width: 0.08; } .north { font-size: 0.45px; font-weight: 600; }
 .wallface { fill: #faf9f6; stroke: #1d1d1f; stroke-width: 0.02; } .floorline { stroke: #1d1d1f; stroke-width: 0.05; }
 .centre { stroke: #999; stroke-width: 0.01; stroke-dasharray: 0.08 0.05; }
