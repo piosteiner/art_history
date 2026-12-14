@@ -48,6 +48,8 @@ export interface SceneOptions {
 export interface Scene3D {
   rebuild(full?: boolean): void; setMode(m: 'orbit' | 'walk'): void; select(id: string | null): void; arm(what: 'wall' | 'floor' | 'erase' | null): void;
   mode(): 'orbit' | 'walk'; destroy(): void;
+  /** the floor worked on changed (o.level()): the route, the cutaway and the lamps follow — nothing is built again */
+  levelChanged(): void;
   /** items with a finding: outlined red */
   warn(ids: Set<string>): void;
   /** where a point of the screen falls (something dropped there): a wall or the floor, else null */
@@ -231,7 +233,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   let planVer = 0;   // counted up at every (partial) rebuild: the mini plan redraws
   let baseKey = ''; const itemKeys = new Map<string, string>(); let routeObj: THREE.Object3D | null = null;
   // lights: the rooms' lamps; stairs: their holes in floors and ceilings; the floor looked at: which lamps are lit first
-  const baseKeyOf = (p: Plan) => `${JSON.stringify({ ...p, items: p.items.filter((x) => x.kind === 'skylight' || x.kind === 'light' || x.kind === 'stair'), underlay: null })}|${p.floors?.length ? activeLevel() : ''}`;
+  const baseKeyOf = (p: Plan) => `${JSON.stringify({ ...p, items: p.items.filter((x) => x.kind === 'skylight' || x.kind === 'light' || x.kind === 'stair'), underlay: null })}`;   // not the floor one is on: changing floors rebuilds nothing (levelChanged)
   const itemKeyOf = (it: Item) => JSON.stringify(it);
   function addItem(p: Plan, it: Item, warm: THREE.Color, level = itemLevel.get(it.id) ?? GROUND) {
     const obj = isWallItem(it) ? wallObject(p, it) : floorObject(p, it);
@@ -268,6 +270,29 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     });
     return changed;
   }
+  // ---- the lamp pool (2026-12-14) ------------------------------------------------------------------------------
+  let allLamps: { id: string; z: number; lamps: ReturnType<typeof lamps> }[] = [];
+  let lampPool: THREE.PointLight[] = [];
+  let lampFloor: string | null = null;
+  /** the floor one is on (walking) or looks at: its lamps lit first, then the floors next to it, then the others; the
+   *  lamps of a floor hidden by the cutaway dark */
+  const hereLevel = () => (mode === 'walk' ? walkLevel : activeLevel());
+  function assignLamps() {
+    const here = hereLevel(); const ls = levels(P()); const k = Math.max(0, ls.findIndex((l) => l.id === here));
+    const key = `${here}|${String(lampPool.length)}|${mode}|${cutOn ? 1 : 0}|${touring ? 1 : 0}`;
+    if (key === lampFloor) return;
+    lampFloor = key;
+    const shown = (id: string) => levelGroups.get(id)?.visible !== false;
+    const order = [...allLamps].sort((a, b) => Math.abs(ls.findIndex((l) => l.id === a.id) - k) - Math.abs(ls.findIndex((l) => l.id === b.id) - k));
+    const lit = order.flatMap((f) => (shown(f.id) ? f.lamps.map((l) => ({ ...l, z: f.z + l.z })) : []));
+    lampPool.forEach((lamp, i) => {
+      const l = lit[i];
+      if (l) { lamp.position.set(l.x, l.z, l.y); lamp.intensity = l.i; } else lamp.intensity = 0;
+    });
+    dirty = true;
+  }
+  /** another floor walked onto or chosen: the route, what shows, the lamps — nothing built again */
+  function levelChanged() { drawRoute(); applyLevels(); assignLamps(); planVer++; dirty = true; }
   function rebuild(full = false) {
     const p = P(); planVer++;
     // each floor as a plan of its own (levelPlan): its walls, rooms and objects
@@ -282,7 +307,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       strollInit(); drawRoute(); dirty = true;
       return;
     }
-    baseKey = bk;
+    baseKey = bk; host.dataset.builds = String(Number(host.dataset.builds ?? 0) + 1);   // whole builds (for the tests)
     scene.remove(world); disposeTree(world);
     world = new THREE.Group(); scene.add(world); objects.clear(); itemKeys.clear(); wallGroups.clear(); levelGroups.clear(); slabGroups.clear(); routeObj = null; sunRef = null;
     const L = { ...LIGHT, ...p.light };
@@ -305,11 +330,13 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       const mesh = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(poly.map((q) => new THREE.Vector2(q.x, up ? -q.y : q.y)))), m);
       mesh.rotation.x = up ? -Math.PI / 2 : Math.PI / 2; return mesh;
     };
-    const ls = levels(p); const act = activeLevel();
-    // the lamps: the floor looked at first — at most MAX_LAMPS in all (each costs every surface)
-    let lampsLeft = MAX_LAMPS;
-    const order = [...ls].sort((x, y) => (x.id === act ? -1 : y.id === act ? 1 : 0));
-    const lampsOf = new Map(order.map((l) => { const ls2 = lamps(views.get(l.id)!).slice(0, Math.max(0, lampsLeft)); lampsLeft -= ls2.length; return [l.id, ls2]; }));
+    const ls = levels(p);
+    // the lamps (2026-12-14): every floor's, as a pool of at most MAX_LAMPS lights in the world — a fixed number, so going
+    // to another floor only moves them (assignLamps) and no shader is compiled again
+    allLamps = ls.map((l) => ({ id: l.id, z: levelZ(p, l.id), lamps: lamps(views.get(l.id)!) }));
+    const n = Math.min(MAX_LAMPS, allLamps.reduce((a, f) => a + f.lamps.length, 0));
+    lampPool = Array.from({ length: n }, () => { const lamp = new THREE.PointLight(warm, 0, 0, LAMP_DECAY); world.add(lamp); return lamp; });
+    lampFloor = null;
     ls.forEach((lvl, k) => {
       const q = views.get(lvl.id)!; const z0 = levelZ(p, lvl.id); const top = k === ls.length - 1;
       const lg = new THREE.Group(); lg.position.y = z0; lg.userData.level = lvl.id; world.add(lg); levelGroups.set(lvl.id, lg);
@@ -402,18 +429,14 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         sgrp.position.set(st.x, 0, st.y); sgrp.rotation.y = (-(st.rot ?? 0) * Math.PI) / 180;
         lg.add(sgrp);
       }
-      for (const l of lampsOf.get(lvl.id) ?? []) {
-        const lamp = new THREE.PointLight(warm, l.i, 0, LAMP_DECAY);
-        lamp.position.set(l.x, l.z, l.y);
-        lg.add(lamp);
-      }
       if (day) {
-        // the sky's own light down through each skylight
+        // the sky's own light down through each skylight — in the world, not the floor's group: hiding a floor (the
+        // cutaway) never changes how many lights there are
         for (const sk of q.items.filter((x): x is FloorItem => x.kind === 'skylight').slice(0, 8)) {
           const h = roomHeight(q, roomAt(q, sk));
           const sp = new THREE.SpotLight(new THREE.Color('#e8f0ff'), 70 * L.daylight * (0.3 + 0.7 * sun.el) * Math.min(3, sk.w * sk.d) / 2, 0, Math.PI / 3.2, 0.9, 2);
-          sp.position.set(sk.x, h + 1, sk.y); sp.target.position.set(sk.x, 0, sk.y);
-          lg.add(sp, sp.target);
+          sp.position.set(sk.x, z0 + h + 1, sk.y); sp.target.position.set(sk.x, z0, sk.y);
+          world.add(sp, sp.target);
         }
       }
     });
@@ -451,7 +474,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     for (const [id, q] of views) for (const it of q.items) addItem(q, it, warm, id);
     strollInit();
     drawRoute();   // the visitors' route on the floor
-    applyLevels();
+    applyLevels(); assignLamps();
     dirty = true;
   }
   /** a glass balustrade with a handrail from a to b (local to `g`), standing on heights za and zb */
@@ -885,7 +908,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   const groundZ = () => zOf(walkLevel) + (onStair?.z ?? 0);
   const stairItem = (id: string) => P().items.find((x): x is FloorItem => x.id === id && !isWallItem(x) && x.kind === 'stair') ?? null;
   /** onto another floor (up or down a stair): the panel follows */
-  const toLevel = (id: string) => { if (id === walkLevel) return; walkLevel = id; o.onLevel?.(id); planVer++; };
+  const toLevel = (id: string) => { if (id === walkLevel) return; walkLevel = id; o.onLevel?.(id); levelChanged(); };
   /**
    * A step on or near a stair: onto its first step across its foot (the way on), up and down its steps — each step one
    * may reach from the last, a spiral's turns lying over each other —, off at the top onto the floor above (the way off)
@@ -958,7 +981,8 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   /** a step against a wall slides along it (owner 2026-12-13: "slide off walls"), round a door's jamb into the door
    *  instead of sticking: one is a circle 25 cm across the middle, each wall the solid stretches between the openings
    *  one may pass (doors and openings; a window too while in a jump — owner 2026-12-12: "jump out of windows" — one
-   *  that one can climb, its sill at most 1.2 m up and the opening at least 60 cm high and wide), and the point is
+   *  that one can climb, its sill at most 1.2 m up and the opening at least 60 cm high and wide — on the ground floor
+   *  only), and the point is
    *  pushed out of every stretch it came too close to: the jambs' ends are round, so a step off the middle of a door
    *  is led into it */
   function walkTo(from: Pt, to: Pt): Pt {
@@ -973,7 +997,8 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         if (Math.abs(off) >= half) continue;
         const at = (q.x - w.a.x) * f.ux + (q.y - w.a.y) * f.uy;
         if (at < -half || at > f.l + half) continue;
-        const gaps = p.openings.filter((op) => op.wall === w.id && (op.kind !== 'window' ? op.h > 1.8 : inAir && (op.sill ?? 0.9) <= 1.2 && op.h >= 0.6 && op.w >= 0.6))
+        // out of a window only on the ground floor (owner 2026-12-14: never from a floor above)
+        const gaps = p.openings.filter((op) => op.wall === w.id && (op.kind !== 'window' ? op.h > 1.8 : inAir && walkLevel === GROUND && (op.sill ?? 0.9) <= 1.2 && op.h >= 0.6 && op.w >= 0.6))
           .map((op) => [op.at - op.w / 2, op.at + op.w / 2] as const).sort((a, b) => a[0] - b[0]);
         // the solid stretches: the wall less its gaps
         const solid: [number, number][] = []; let u = 0;
@@ -1168,7 +1193,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       for (const it of P().items) if (isWallItem(it)) { const ob = objects.get(it.id); if (ob) ob.visible = (cutScale.get(it.wall) ?? 1) > 0.97; }
     }
     host.dataset.cut = String(cut);
-    if (applyLevels()) moved = true;
+    if (applyLevels()) { moved = true; assignLamps(); }
     return moved;
   }
   // ---- touch (owner 2026-12-12: phones and tablets): a stick to walk with, a jump button; a tap on the floor walks
@@ -1499,8 +1524,8 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
   scene.add(cat.group);
   tick();
   return {
-    rebuild, mode: () => mode,
-    setMode(m) { mode = m; rise = 0; autoWalk = null; if (seat) { seat = null; o.onSeat?.(null); } controls.enabled = m === 'orbit'; host.dataset.mode = m; keys.clear(); home(); showPad(); dirty = true; if (m === 'walk') renderer.domElement.focus(); },
+    rebuild, mode: () => mode, levelChanged,
+    setMode(m) { mode = m; rise = 0; autoWalk = null; if (seat) { seat = null; o.onSeat?.(null); } controls.enabled = m === 'orbit'; host.dataset.mode = m; keys.clear(); home(); levelChanged(); showPad(); dirty = true; if (m === 'walk') renderer.domElement.focus(); },
     cutaway(on) { cutOn = on; dirty = true; },
     measure(on) { measuring = on; mFrom = null; if (!on) clearMeasure(); host.dataset.measuring = on ? '1' : ''; },
     view() {
@@ -1523,7 +1548,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         mode = 'orbit'; controls.enabled = true; host.dataset.mode = 'orbit';
         camera.position.set(n[0], n[1], n[2]); controls.target.set(n[3], n[4], n[5]); controls.update();
       } else return false;
-      showPad(); dirty = true; return true;
+      levelChanged(); showPad(); dirty = true; return true;
     },
     stream(fps = 30) { const c = renderer.domElement as HTMLCanvasElement & { captureStream?: (f?: number) => MediaStream }; return c.captureStream ? c.captureStream(fps) : null; },
     hitAt(x, y) { const { obj } = pick({ clientX: x, clientY: y }); return obj ? hitOf(obj) : null; },
@@ -1540,7 +1565,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
       if (!pts || pts.length < 1) { stopTour(); return; }
       mode = 'walk'; controls.enabled = false; host.dataset.mode = 'walk';
       if (seat) { seat = null; o.onSeat?.(null); }
-      onStair = null; walkLevel = activeLevel();   // the route of the floor looked at
+      onStair = null; walkLevel = activeLevel(); levelChanged();   // the route of the floor looked at
       camera.position.set(pts[0].x, groundZ() + eye, pts[0].y); yaw = 0; pitch = 0; look();
       touring = { pts, stops: new Set(stops), i: 1, look: stops.includes(0) ? Math.PI * 2 : 0, onEnd: () => { showPad(); onEnd?.(); } }; showPad(); dirty = true;
     },

@@ -644,6 +644,30 @@ test('out of a window with a jump: walking into it stops at the wall, jumping go
   await page.keyboard.up('w');
 });
 
+test('no jumping out of a window above the ground floor: the wall holds one back', async ({ page }) => {
+  const W = (id: string, ax: number, ay: number, bx: number, by: number) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2, floor: 'f1' });
+  const seed = {
+    v: 1, wallHeight: 5, rooms: [], items: [], floors: [{ id: 'f1', name: '1st floor' }],
+    walls: [W('n', 0, 0, 12, 0), W('e', 12, 0, 12, 8), W('s', 12, 8, 0, 8), W('w', 0, 8, 0, 0)],
+    openings: [{ id: 'win', wall: 'n', kind: 'window', at: 6, w: 1.6, h: 1.5, sill: 0.9 }],
+  };
+  await account(page, seed);
+  // standing on the 1st floor, facing the window
+  await page.goto('/exhibitions/1?view=w,6,1.2,0,0,f1');
+  const host = page.locator('.xp-3d-host');
+  await expect(host.locator('canvas')).toBeVisible({ timeout: 20000 });
+  await expect(host).toHaveAttribute('data-level', 'f1', { timeout: 10000 });
+  await page.waitForTimeout(800);
+  await host.locator('canvas').focus();
+  const y = async () => Number((await host.getAttribute('data-at'))?.split(',')[1] ?? 99);
+  await page.keyboard.down('w');
+  await expect.poll(y, { timeout: 20000 }).toBeLessThan(0.5);
+  await page.keyboard.press('Space');
+  await page.waitForTimeout(3000);
+  expect(await y()).toBeGreaterThan(0.2);
+  await page.keyboard.up('w');
+});
+
 test('children and wheelchair users: their figures, the heights checked for them, walking as one; visitors stroll to the works', async ({ page }) => {
   test.setTimeout(90000);
   const errors: string[] = [];
@@ -1121,6 +1145,8 @@ test('floors and stairs: a floor added above with the outer walls, a wide stair 
   await page.waitForTimeout(800);
   await host.locator('canvas').focus();
   const z = async () => Number((await host.getAttribute('data-z')) ?? '0');
+  // every floor is built already: changing floors builds nothing again (it used to rebuild the scene — a felt pause)
+  const builds = await host.getAttribute('data-builds');
   // (Shift: faster — a headless browser draws few frames a second)
   await page.keyboard.down('Shift'); await page.keyboard.down('w');
   await expect.poll(z, { timeout: 60000 }).toBeGreaterThan(1.5);
@@ -1129,6 +1155,8 @@ test('floors and stairs: a floor added above with the outer walls, a wide stair 
   await page.keyboard.up('w');
   // the panel went along to the floor one walked onto
   await expect(page.locator('.xp-floor-btn[aria-pressed="true"]')).toHaveText('1st floor');
+  await page.waitForTimeout(500);
+  expect(await host.getAttribute('data-builds')).toBe(builds);
   await page.keyboard.down('s');
   await expect(host).toHaveAttribute('data-level', '', { timeout: 30000 });
   await expect.poll(z, { timeout: 60000 }).toBeLessThan(0.05);

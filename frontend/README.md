@@ -438,6 +438,10 @@ the list keeps the slugs `/v1/relations/<plural>` lets through, the text search 
   (`treadAt()` — a spiral's turns overlap in plan, so only steps near the last count), off at the top onto the floor
   above (`onLevel` → the planner follows), back down from the hole's open side; `?view=w,…,<floor id>` walks on an upper
   floor. Findings: a stair with no floor above, its way on or off blocked, a wall in a stairwell.
+  Changing floors builds nothing: the base key leaves the floor out; lamps are a fixed pool (`lampPool`, ≤ `MAX_LAMPS`)
+  moved by `assignLamps()` — the floor one is on first, then its neighbours; lamps of floors hidden by the cutaway dark —
+  and skylight lights live in the world, so the light count (and three.js's compiled shaders) never changes with the
+  floor. `data-builds` on the 3D host counts whole builds (tests). Windows let one jump out on the ground floor only.
 
 ## A selection into a study set or onto the start map (265, 2026-12-09)
 - A list narrowed by a search or a filter shows a bar above it: "These 41:" · **Show on the start map →** (the

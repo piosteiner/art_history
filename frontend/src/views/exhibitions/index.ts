@@ -209,13 +209,13 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   const refreshView = () => { if (!levels(full).some((l) => l.id === active)) active = GROUND; levelPlan(full, active, plan); };
   /** the 3D view drawn again from the whole plan (the floor's changes merged first) */
   const rebuild3d = () => { syncView(); scene?.rebuild(); };
-  /** to another floor: its plan in the panel and the floor plan; `rebuild`: the 3D view too (not when walking took one
-   *  there — it rebuilds after the step) */
-  const setFloor = (id: string, rebuild = true) => {
+  /** to another floor: its plan in the panel and the floor plan */
+  const setFloor = (id: string) => {
     if (id === active || !levels(full).some((l) => l.id === id)) return;
     syncView(); active = id; refreshView();
     sel = null; ed.select(null); scene?.select(null); ed.redraw(); drawFloors(); drawPanel(); showEmpty();
-    if (scene && view === '3d') { if (rebuild) rebuild3d(); else setTimeout(rebuild3d, 0); }
+    // every floor is built in 3D already: only the route, the cutaway and the lamps follow (no rebuild — no wait)
+    scene?.levelChanged();
   };
   /** the floors as buttons (more than one), "+ Floor": an empty one or with the outer walls of the one below */
   function drawFloors() {
@@ -444,13 +444,13 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
           plan: () => full, readOnly: ro, onChange: changed,
           level: () => active,
           // walking up or down a stair: the panel and the floor plan go along
-          onLevel: (id) => { if (id !== active) setFloor(id, false); },
+          onLevel: (id) => { if (id !== active) setFloor(id); },
           // the viewer's own reference image of a work without a public picture: drawn for them only, never saved
           ownImage: (ref) => (ref.startsWith('artwork/') ? ownImageUrl(ref.slice(8)) : null),
           onSelect: (id) => {
             // something on another floor: that floor's panel
             const it = id ? full.items.find((x) => x.id === id) : null;
-            if (it) { const f = floorOfItem(full, it); if (f !== active) setFloor(f, false); }
+            if (it) { const f = floorOfItem(full, it); if (f !== active) setFloor(f); }
             sel = id ? { kind: 'item', id } : null; scene!.select(id); drawPanel();
           },
           onErase: (what) => {
@@ -472,7 +472,7 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
           onSeat: (bench) => { hint.textContent = bench ? 'Sitting on the bench — look around by dragging; W A S D or Space to stand up.' : ''; },
           onPlace: (hit) => {
             if (!pending) return;
-            if (hit.level !== undefined && hit.level !== active) setFloor(hit.level, false);   // placed on another floor: that one's
+            if (hit.level !== undefined && hit.level !== active) setFloor(hit.level);   // placed on another floor: that one's
             const it = pending.make(hit);
             pending = null; scene!.arm(null); hint.textContent = '';
             if (it) { plan.items.push(it); sel = { kind: 'item', id: it.id }; changed(true); scene!.select(it.id); drawPanel(); }
