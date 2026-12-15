@@ -375,3 +375,46 @@ test('a work with only the viewer\'s reference image: its card shows it to them,
 });
 
 const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoCAIAAADmAupWAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAe0lEQVRoge3XUQ3AUAhDUfx7fBZm4U7EsvDxToIAaKEtc56uqlnvwMBhOCudG45oRaXZ0tk2ScEjSSvRMlk6z0O+pWffMNhSf0Aw65BjuF8hmHXIMRyGs9K54YhWVJotnQtq1jswcBjOSueGI1pRabZ0tk1S8EjS6iMEL/jr3v/0FuqyAAAAAElFTkSuQmCC', 'base64');
+
+test('find on the board (Ctrl+F): every element\'s words without case or accents, hits outlined in reading order, line labels, read only too', async ({ page }) => {
+  const { boards } = await account(page);
+  await page.goto('/boards');
+  await page.getByLabel('Name of a new board').fill('Arles');
+  await page.getByRole('button', { name: 'Create' }).click();
+  await expect(page).toHaveURL(/\/boards\/\d+$/);
+  boards[0].doc = { v: 1, nodes: [
+    { id: 'a', type: 'note', position: { x: 0, y: 0 }, width: 200, height: 200, data: { text: 'The Yellow House' } },
+    { id: 'b', type: 'entry', position: { x: 600, y: 0 }, width: 240, data: { entry: { ref: 'artwork/cafe', type: 'artwork', title: 'Café Terrace at Night' } } },
+    { id: 'c', type: 'text', position: { x: 0, y: 700 }, data: { text: 'a yellow chair' } },
+  ] as never, edges: [{ id: 'e', type: 'line', source: 'a', target: 'b', data: { label: 'painted nearby' } }] };
+  await page.reload();
+  await expect(page.locator('.pb-note')).toContainText('The Yellow House');
+  await page.locator('.react-flow__pane').click({ position: { x: 5, y: 5 } });
+  await page.keyboard.press('Control+f');
+  const find = page.getByRole('search', { name: /Find on the board/ });
+  await expect(find).toBeVisible();
+  await page.keyboard.type('yellow');
+  await expect(find.locator('.pb-find-count')).toHaveText('1 of 2');
+  await expect(page.locator('.pb-find-mark')).toHaveCount(2);
+  await expect(page.locator('.pb-find-current')).toHaveCount(1);
+  await page.keyboard.press('Enter');
+  await expect(find.locator('.pb-find-count')).toHaveText('2 of 2');
+  await page.keyboard.press('Shift+Enter');
+  await expect(find.locator('.pb-find-count')).toHaveText('1 of 2');
+  // accents and case don't matter; every word must be in it
+  await find.getByRole('searchbox').fill('CAFE night');
+  await expect(find.locator('.pb-find-count')).toHaveText('1 of 1');
+  await find.getByRole('searchbox').fill('painted');
+  await expect(find.locator('.pb-find-count')).toHaveText('1 of 1');
+  await find.getByRole('searchbox').fill('sunflowers');
+  await expect(find.locator('.pb-find-count')).toHaveText('Not on the board');
+  await expect(page.locator('.pb-find-mark')).toHaveCount(0);
+  await page.keyboard.press('Escape');
+  await expect(find).toHaveCount(0);
+  // a shared board, read only: the same search from the top bar
+  await page.goto(`/boards/s/${CODE}`);
+  await expect(page.locator('.pb-badge')).toHaveText('View only');
+  await page.getByRole('button', { name: /Find on the board/ }).click();
+  await page.keyboard.type('house');
+  await expect(page.getByRole('search', { name: /Find on the board/ }).locator('.pb-find-count')).toHaveText('1 of 1');
+});

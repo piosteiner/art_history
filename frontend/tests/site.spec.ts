@@ -830,7 +830,7 @@ test('"Show on the map and timeline" from an entry: the entry and what is linked
   expect(q.get('artworks')).toBe('winged-victory-of-samothrace');
   expect(q.get('people')).toContain('charles-champoiseau');                 // the excavator, linked through the provenance
   expect(q.get('artists')).toBe('none');                                     // nothing unlinked
-  expect(q.get('movements')).toBe('none');
+  expect(q.get('movements')).toBe('hellenistic-art');                       // its movement (Wikidata P135, since 2026-12-14)
   await expect(page.locator('#around-note')).toContainText('linked to it');
   await expect(page.locator('#around-note .more-works')).toHaveCount(0);
   // a collector with hundreds of works: they start off, one click adds them

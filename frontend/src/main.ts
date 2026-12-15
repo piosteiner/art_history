@@ -35,8 +35,9 @@ const nav = document.getElementById('nav')!;
   setHeight();
   new ResizeObserver(setHeight).observe(header);
 }
+// two groups (owner 2026-12-15): looking around (Explore, Network, Periods) · learning and making (Quiz, Sets, Boards, Exhibitions)
 // "Sets": the shared study sets for visitors, the account's own once it is known to be logged in (account.ts)
-render(nav, html`<span class="nav-group"><a href="/">Explore</a><a href="/graph">Network</a><a href="/periods">Periods</a><a href="/quiz">Quiz</a><a href="/sets/shared" data-section="sets" class="nav-sets">Sets</a><a href="/boards" data-section="boards">Boards</a><a href="/exhibitions" data-section="exhibitions">Exhibitions</a></span>
+render(nav, html`<span class="nav-group"><a href="/">Explore</a><a href="/graph">Network</a><a href="/periods">Periods</a></span><span class="nav-group"><a href="/quiz">Quiz</a><a href="/sets/shared" data-section="sets" class="nav-sets">Sets</a><a href="/boards" data-section="boards">Boards</a><a href="/exhibitions" data-section="exhibitions">Exhibitions</a></span>
   ${NAV.map((g) => html`<span class="nav-group" title="${g.title}">${g.plurals.map((p) => html`<a href="/${p}">${PLURAL_LABEL[p]}</a>`)}</span>`)}`);
 // phones: the menu folds behind a "Menu" button (style.css, ≤ 640 px) — opened and closed here, closed again after a link
 {
