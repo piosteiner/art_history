@@ -20,6 +20,24 @@ const md = new MarkdownIt({ html: true, linkify: true, typographer: false, break
 // ==highlight==, ||spoiler||, ++underline++, - [x] tasks, > [!note] callouts (src/md-extras.js, shared with the entries' texts)
 extras(md, { underline: true });
 
+// ![[erklärung:datenbank]] — an interactive explainer (2026-12-15): a marked placeholder here; the site loads the
+// explainer of that name into it (frontend src/explainers/). In the CMS and in Obsidian it stays a marked line.
+const EXPLAINER = /^erkl(?:ä|ae)rung:([a-z][a-z0-9-]{0,39})$/i;
+md.inline.ruler.before('image', 'embed_explainer', (state, silent) => {
+  if (!state.src.startsWith('![[', state.pos)) return false;
+  const end = state.src.indexOf(']]', state.pos + 3);
+  if (end < 0) return false;
+  const m = EXPLAINER.exec(state.src.slice(state.pos + 3, end).split('|')[0].trim());
+  if (!m) return false;
+  if (!silent) state.push('embed_explainer', 'span', 0).meta = { name: m[1].toLowerCase() };
+  state.pos = end + 2;
+  return true;
+});
+md.renderer.rules.embed_explainer = (tokens, i) => {
+  const name = md.utils.escapeHtml(tokens[i].meta.name);
+  return `<span class="explainer" data-explainer="${name}">Interaktive Erklärung „${name}“ — auf der Website</span>`;
+};
+
 // ![[name|width or caption]] — before the standard image rule, so it is read first
 md.inline.ruler.before('image', 'embed_image', (state, silent) => {
   if (!state.src.startsWith('![[', state.pos)) return false;
@@ -103,7 +121,7 @@ const SANITIZE = {
   allowedTags: ['h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'p', 'br', 'hr', 'em', 'strong', 'b', 'i', 'u', 's', 'del', 'mark', 'code', 'pre',
     'blockquote', 'ul', 'ol', 'li', 'a', 'img', 'table', 'thead', 'tbody', 'tr', 'th', 'td', 'sup', 'sub', 'span', 'ruby', 'rt', 'rp', 'kbd'],
   allowedAttributes: {
-    a: ['href', 'title'], img: ['src', 'alt', 'width', 'height', 'loading', 'title'], span: ['class', 'style', 'title', 'aria-label', 'tabindex'],
+    a: ['href', 'title'], img: ['src', 'alt', 'width', 'height', 'loading', 'title'], span: ['class', 'style', 'title', 'aria-label', 'tabindex', 'data-explainer'],
     li: ['class'], th: ['style'], td: ['style'], ol: ['start'], blockquote: ['class'], p: ['class'],
     h1: ['id'], h2: ['id'], h3: ['id'], h4: ['id'], h5: ['id'], h6: ['id'], code: ['class'],
   },

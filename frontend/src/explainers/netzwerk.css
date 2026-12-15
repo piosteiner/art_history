@@ -1,0 +1,21 @@
+/* Erklärung "netzwerk" (src/explainers/netzwerk.ts): examples, a stepper, each stage's text beside its drawing */
+.xnw-ex, .xnw-steps { display: flex; flex-wrap: wrap; gap: .4rem; margin: .5rem 0; }
+.xnw-steps button { min-width: 2.75rem; min-height: 2.75rem; }
+.xnw-steps button { position: relative; }
+.xnw-steps button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }  /* still read out */
+.xnw-steps button[aria-selected=true] { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+@container (min-width: 760px) { .xnw-steps button span { position: static; width: auto; height: auto; overflow: visible; clip: auto; } }
+.xnw-body { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); align-items: start; }
+@container (min-width: 640px) { .xnw-body { grid-template-columns: minmax(0, 1fr) minmax(0, 300px); } }
+.xnw-title, .doc-page .doc-body .xnw-title { margin: .2rem 0 .1rem; font: 600 1rem/1.3 var(--sans); }
+.xnw-fn { margin: 0 0 .4rem; color: var(--muted); }
+.xnw-counts { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-size: 1.05rem; }
+.xnw-counts b { color: var(--accent); }
+.xnw-list { margin: .3rem 0 .6rem; padding-left: 1.2rem; }
+.xnw-nav { display: flex; gap: .5rem; }
+.xnw-nav button { min-height: 2.75rem; }
+.xnw-nav button:disabled { opacity: .45; cursor: default; }
+.xnw-svg { width: 100%; max-width: 360px; height: auto; display: block; margin: 0 auto; }
+.xnw-lines { fill: none; stroke: var(--muted); stroke-width: .5; opacity: .45; }
+.xnw-svg circle { stroke: var(--surface); stroke-width: .6; }
+.xnw-svg circle.xnw-bundle { stroke: var(--text); stroke-width: 1.2; }

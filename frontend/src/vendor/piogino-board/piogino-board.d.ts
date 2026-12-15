@@ -49,6 +49,9 @@ export interface BoardAdapter {
   upload?(file: File): Promise<string>;
   /** years of entries without `start` (a timeline's "Arrange") */
   dates?(entries: BoardEntry[]): Promise<Record<string, { start: number | null; end: number | null }>>;
+  /** where a dated card sits on a timeline when "Arrange" places it: its left edge on its start (default), or its middle on
+   *  the middle of its span — a life from birth to death */
+  timeAnchor?(entry: BoardEntry): 'start' | 'middle';
   /** the links known between these entries ("Connect the cards") */
   links?(entries: BoardEntry[]): Promise<RelatedLink[]>;
   /** a picture only the person looking may see, for a card that has none of its own (a private reference image): shown

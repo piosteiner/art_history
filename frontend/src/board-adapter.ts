@@ -258,6 +258,8 @@ export const artHistoryAdapter: BoardAdapter = {
       return { ...line, label: words.join(' · ') };
     });
   },
+  // a life on a timeline: the card in the middle between birth and death (owner 2026-12-15) — only with both ends
+  timeAnchor: (e) => ((e.type === 'artist' || e.type === 'person') && typeof e.start === 'number' && typeof e.end === 'number' ? 'middle' : 'start'),
   async dates(entries) {
     const refs = entries.map((e) => e.ref).filter((r) => /^[a-z]+\/[^/]+$/.test(r));
     const got = await details(refs);

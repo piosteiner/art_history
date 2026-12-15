@@ -1,0 +1,23 @@
+/* Erklärung "anfrage" (src/explainers/anfrage.ts): the path of a request, and what happens after a save. */
+.xan-diagram { display: block; width: 100%; height: auto; margin: .4rem 0; }
+.xan-st { cursor: pointer; outline: none; }
+.xan-st rect { fill: var(--bg); stroke: var(--line); stroke-width: 1.5; }
+.xan-st text { fill: var(--text); font: 600 13px var(--sans); }
+.xan-st text.xan-sub { font-weight: 400; font-size: 11px; fill: var(--muted); }
+.xan-st:hover rect { stroke: var(--place); }
+.xan-st:focus-visible rect { stroke: var(--accent); stroke-width: 3; }
+.xan-st.xan-sel rect { stroke: var(--accent); stroke-width: 2.5; fill: var(--picked-bg); }
+.xan-st.xan-lit rect { fill: color-mix(in srgb, var(--place) 22%, var(--bg)); stroke: var(--place); }
+.xan-arrow { stroke: var(--muted); stroke-width: 1.5; fill: none; }
+.xan-arrow-head { fill: var(--muted); }
+.xan-live { display: flex; flex-wrap: wrap; gap: .5rem .8rem; align-items: center; margin: .6rem 0 0; }
+.xan-result { font-size: .9rem; }
+.xan-result b { color: var(--accent); }
+.xan-steps { list-style: none; margin: .6rem 0 .4rem; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem; }
+.xan-steps li button { font-size: .8rem; padding: .3rem .55rem; }
+.xan-steps li button[aria-current=step] { border-color: var(--accent); color: var(--accent); font-weight: 600; background: var(--picked-bg); }
+.xan-steps li button.xan-done { color: var(--muted); }
+.xan-step { min-height: 6.5rem; }
+.xan-nav { display: flex; gap: .5rem; align-items: center; }
+.xan-nav .xan-count { color: var(--muted); font-size: .85rem; }
+@container (max-width: 520px) { .xan-steps li button { font-size: .75rem; } }

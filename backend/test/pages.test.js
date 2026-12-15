@@ -44,3 +44,10 @@ test('the documentation searched: every word must begin a word of the paragraph,
   assert.strictEqual(searchPage(text, 'a').total, 0);                                              // too short: no search
   assert.strictEqual(searchPage(text, 'ichts').total, 0);                                          // inside a word: not a beginning
 });
+
+test('an explainer embed: a marked placeholder the site fills; any other name after "erklärung:" is refused', () => {
+  const html = renderPage('Text\n\n![[erklärung:datenbank]]\n\n![[Erklaerung:Suche]] · ![[erklärung:<b>x</b>]]', { imageBase: '/i/', known: new Set() }).html;
+  assert.match(html, /<p><span class="explainer" data-explainer="datenbank">Interaktive Erklärung „datenbank“ — auf der Website<\/span><\/p>/);
+  assert.match(html, /data-explainer="suche"/);
+  assert.strictEqual(html.match(/data-explainer=/g).length, 2);   // the third is no explainer name: left as text
+});

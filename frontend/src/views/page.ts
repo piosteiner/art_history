@@ -13,6 +13,7 @@ import { keepInView, markedWords, markWords, wordsToMark } from '../highlight';
 import { html, linksInNewTab, render, trusted } from '../html';
 import { navigate, replaceUrl } from '../router';
 import { guard, showError } from './common';
+import { mountExplainers } from '../explainers';
 
 const DATE = new Intl.DateTimeFormat('de-CH', { day: 'numeric', month: 'long', year: 'numeric' });
 const BASE = '/dokumentation';
@@ -101,6 +102,8 @@ function chapter(box: HTMLElement, p: Page, c: PageChapter) {
       <div class="doc-body">${trusted(c.html)}${nav}</div>
     </div>`);
   wireSearch(box, null);
+  // ![[erklärung:…]] in the text: the interactive explainers (src/explainers/)
+  mountExplainers(box);
   if (toc.length) followReading(box);
 }
 

@@ -476,10 +476,57 @@ test('undo: every change is a step of its own — each move, a line drawn, a col
   const from = (await note('First').locator('.react-flow__handle').first().boundingBox())!;
   const to = (await note('Second').boundingBox())!;
   await page.mouse.move(from.x + from.width / 2, from.y + from.height / 2); await page.mouse.down();
-  await page.mouse.move(to.x + to.width / 2, to.y + to.height / 2, { steps: 10 }); await page.mouse.up();
+  // onto its upper left: the minimap in the corner may cover its middle
+  await page.mouse.move(to.x + 40, to.y + 40, { steps: 10 }); await page.mouse.up();
   await expect(page.locator('.react-flow__edge')).toHaveCount(1);
   await page.locator('.react-flow__pane').click({ position: { x: 5, y: 5 } });
   await page.keyboard.press('Control+z');
   await expect(page.locator('.react-flow__edge')).toHaveCount(0);
   expect(await pos('First')).toEqual(p2);
+});
+
+test('"+ all dated" on a timeline: a life centred between birth and death, the years widened both ways, the frame taller, what was in the way moved below; the dates follow down', async ({ page }) => {
+  const { boards, saves } = await account(page);
+  const card = (id: string, x: number, entry: Record<string, unknown>) => ({ id, type: 'entry', position: { x, y: -400 }, width: 220, height: 90, data: { entry, compact: true } });
+  boards.push({ id: '5', title: 'Lives', version: 1, visibility: 'private', share_code: null, doc: { v: 1, edges: [], nodes: [
+    { id: 't', type: 'timeline', position: { x: 0, y: 0 }, width: 900, height: 260, data: { title: 'Paris', from: 1870, to: 1900 } },
+    card('manet', 0, { ref: 'artists/manet', type: 'artist', title: 'Édouard Manet', start: 1832.06, end: 1883.33 }),
+    card('olympia', 260, { ref: 'artworks/olympia', type: 'artwork', title: 'Olympia', start: 1863, end: 1863.99 }),
+    card('late', 520, { ref: 'artworks/late', type: 'artwork', title: 'A late work', start: 1920, end: 1920.99 }),
+    card('undated', 780, { ref: 'artworks/undated', type: 'artwork', title: 'Undated' }),
+    { id: 'note', type: 'note', position: { x: 300, y: 420 }, width: 200, height: 200, data: { text: 'in the way' } },
+  ] as never } });
+  await page.goto('/boards/5');
+  await expect(page.locator('.pb-timeline')).toBeVisible();
+  await page.locator('.pb-timeline').click({ position: { x: 300, y: 10 } });
+  await page.getByRole('button', { name: '+ all dated' }).click();
+  await expect.poll(() => saves.at(-1)?.nodes.find((n) => n.type === 'timeline')?.data.from as number | undefined).toBeLessThanOrEqual(1863);
+  const doc = saves.at(-1)! as unknown as { nodes: { id: string; type: string; position: { x: number; y: number }; width: number; height: number; data: Record<string, number> }[] };
+  const at = (id: string) => doc.nodes.find((n) => n.id === id)!;
+  const tl = at('t');
+  expect(tl.data.to).toBeGreaterThanOrEqual(1920);
+  expect(Number.isInteger(tl.data.from) && Number.isInteger(tl.data.to)).toBe(true);   // whole years, not "1929-03"
+  expect(tl.width).toBeGreaterThan(900);
+  // where a year sits on the frame (no lanes): the axis runs from TL.pad (24) to the width less TL.pad
+  const xOf = (v: number) => tl.position.x + 24 + (v - tl.data.from) / (tl.data.to - tl.data.from) * (tl.width - 48);
+  const m = at('manet');
+  expect(Math.abs(m.position.x + m.width / 2 - xOf((1832.06 + 1883.33) / 2))).toBeLessThan(4);   // a life: its middle
+  expect(Math.abs(at('olympia').position.x - xOf(1863))).toBeLessThan(4);                       // a work: its start
+  for (const id of ['manet', 'olympia', 'late']) {   // all inside the frame
+    const n = at(id);
+    expect(n.position.x).toBeGreaterThanOrEqual(tl.position.x);
+    expect(n.position.x + n.width).toBeLessThanOrEqual(tl.position.x + tl.width);
+    expect(n.position.y + n.height).toBeLessThanOrEqual(tl.position.y + tl.height);
+  }
+  expect(at('undated').position.y).toBe(-400);                                                  // undated: left where it was
+  expect(at('note').position.y).toBeGreaterThanOrEqual(tl.position.y + tl.height);              // in the way: moved below
+  // scrolled down until the axis is off the screen: its years float along the top of the frame
+  await expect(page.locator('.pb-tl-float')).toHaveCount(0);
+  await page.keyboard.press('Escape');   // the timeline's toolbar out of the way
+  const box = (await page.locator('.pb-timeline').boundingBox())!;
+  await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+  for (let i = 0; i < 20 && !(await page.locator('.pb-tl-float').count()); i++) await page.mouse.wheel(0, 60);
+  await expect(page.locator('.pb-tl-float')).toBeVisible();
+  await expect(page.locator('.pb-tl-float text').first()).toHaveText(/^1[89]\d0$/);
+  if (process.env.BOARD_SHOTS) await page.screenshot({ path: `${process.env.BOARD_SHOTS}/float.png` });
 });

@@ -1,0 +1,18 @@
+/* Erklärung "suche" (src/explainers/suche.ts): the search field, its examples, and the steps of a query */
+.xsu-form { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; margin: .6rem 0 .4rem; }
+.xsu-form input { flex: 1 1 14rem; }
+.xsu-label { font-weight: 600; }
+.xsu-presets { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .4rem; }
+.xsu-presets button { font-size: .85rem; padding: .35rem .65rem; min-height: 44px; }
+.xsu-pg { margin: .3rem 0 .4rem; padding-left: 1.1rem; }
+.xsu-pg li { margin: .25rem 0; }
+.xsu-dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .2rem .8rem; margin: .3rem 0; }
+.xsu-dl dt { color: var(--muted); }
+.xsu-dl dd { margin: 0; overflow-wrap: anywhere; }
+.xsu-list { margin: .3rem 0; padding-left: 1.2rem; }
+.xsu-list li { margin: .35rem 0; }
+.xsu-tag { font-size: .75rem; padding: .05rem .4rem; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
+.xsu-passage { margin: .15rem 0 0; color: var(--muted); font-size: .88rem; overflow-wrap: anywhere; }
+.xsu-passage mark, .xsu-found mark { background: var(--mark); color: inherit; padding: 0 .1em; border-radius: 2px; }
+.xpl .xsu-fix { margin-left: .3rem; }
+@container (max-width: 420px) { .xsu-dl { grid-template-columns: minmax(0, 1fr); } .xsu-dl dd { margin-bottom: .3rem; } }
