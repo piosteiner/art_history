@@ -4,6 +4,11 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-15
 
+### Content: Agyō and Ungyō of Kōfukuji as a pair
+- **What:** new artwork `kofuku-ji-kongo-rikishi` (139361, "Kongō Rikishi (Agyō and Ungyō), Kōfukuji", kind pair, Wikidata Q107046090 — the item that has both as parts) with `agyo` (124339) and `ungyo` (124344) as parts 1 and 2 (parent cited to Wikidata P361); texts on the pair and both parts: Niō after Mason pp. 63, 91, *a* / *un* = first and last letter of the Sanskrit alphabet, the beginning and end of all things, cited to the new source `jaanus-a-un`.
+- **Why:** owner (2026-12-15): the two statues "should link to each other"; asked to check the meaning of *a* and *un*.
+- **Revert:** `update artworks set parent_id = null, part_number = null, description_md = null where id in (10177,10178)`; delete artwork 14471, the citations on it and the parts' `parent` citations, and source `jaanus-a-un`.
+
 ### Boards: every change is a step of its own for undo
 - **What:** board package (local commit after 30ea3cb): `commit()` (records an undo step) now runs at the start of every gesture — a press on the board (`onPointerDownCapture` on the root) and a key outside a text field (not Ctrl+Z/Y). Before, steps were recorded only after the board had been still for 0.5 s, and every change to its state restarted that wait (also ones of its own: pictures, measured cards), so a series of moves became one step — Ctrl+Z took the owner's "Swiss Art History" board back to when its entries were added. Built files copied to the site; e2e test "undo: every change is a step of its own" (three moves undone one at a time, redo, a colour, a line).
 - **Why:** owner (2026-12-15): "can we have it that moving an object, making a relationship and everything else counts as one step that can be reverted".
