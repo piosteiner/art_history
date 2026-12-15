@@ -37,6 +37,9 @@ export interface WallItem {
   lux?: number;
   /** a room text written from the records (roomTextDraft), not yet read and checked by a person */
   draft?: boolean;
+  /** a text panel's or a label's lettering (owner 2026-12-15): its colour (else dark on a light panel, white on a dark
+   *  one — `inkOn`), its size (× the usual; else as large as fits, `FIT_STEPS`) and its alignment */
+  ink?: string; size?: number; align?: 'left' | 'center';
 }
 /** On the floor: a plinth (with a work on it), a vitrine (with entries inside), a bench, a barrier (a rope between
  *  posts, `w` long), a skylight in the ceiling (w × d), a ceiling light (w across, hanging `h` below the ceiling, `power`
@@ -996,14 +999,36 @@ export function narrows(p: Plan): Narrow[] {
  *  fit — lines below the panel's foot, or a word wider than the panel (owner 2026-12-13: warn when a text is cut) */
 export type TextLine = { s: string; x: number; y: number; px: number; weight: string };
 export const textFont = (px: number, weight: string) => `${weight} ${px}px Georgia, 'Times New Roman', serif`;
-export function textLayout(it: WallItem, W: number, H: number, measure: (font: string, s: string) => number, picture = 0): { lines: TextLine[]; cut: boolean } {
-  const pad = W * 0.06; const small = it.kind === 'label'; const max = W - 2 * pad;
+/** the lettering's sizes to choose from (× the usual), and the steps "as large as fits" tries, largest first */
+export const TEXT_SIZES = [{ k: 0.8, label: 'S' }, { k: 1, label: 'M' }, { k: 1.25, label: 'L' }] as const;
+export const FIT_STEPS = [1, 0.92, 0.85, 0.78, 0.72, 0.66, 0.6, 0.55];
+/** a lettering colour that reads on a panel: near-black on a light one, white on a dark one */
+export function inkOn(panel: string | undefined): string {
+  const m = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(panel ?? '#ffffff');
+  if (!m) return '#1d1d1f';
+  const lin = (h: string) => { const c = parseInt(h, 16) / 255; return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4; };
+  const L = 0.2126 * lin(m[1]) + 0.7152 * lin(m[2]) + 0.0722 * lin(m[3]);
+  return L > 0.22 ? '#1d1d1f' : '#ffffff';
+}
+/** the lines as drawn: at the chosen size, or else at the largest step that fits (cut only when even the smallest
+ *  doesn't) */
+export function textLayout(it: WallItem, W: number, H: number, measure: (font: string, s: string) => number, picture = 0): { lines: TextLine[]; cut: boolean; k: number } {
+  if (it.size) return { ...layoutAt(it, W, H, measure, picture, it.size), k: it.size };
+  let r = layoutAt(it, W, H, measure, picture, 1); let k = 1;
+  for (const step of FIT_STEPS.slice(1)) { if (!r.cut) break; k = step; r = layoutAt(it, W, H, measure, picture, step); }
+  return { ...r, k };
+}
+function layoutAt(it: WallItem, W: number, H: number, measure: (font: string, s: string) => number, picture: number, k: number): { lines: TextLine[]; cut: boolean } {
+  const pad = W * 0.06; const small = it.kind === 'label'; const max = W - 2 * pad; const centre = it.align === 'center';
   const lines: TextLine[] = []; let y = pad + picture; let cut = false;
   const block = (s: string, px: number, weight: string) => {
     const font = textFont(px, weight);
     for (const para of s.split('\n')) {
       let line = '';
-      const put = (t: string) => { lines.push({ s: t, x: pad, y, px, weight }); if (measure(font, t) > W - pad) cut = true; y += px * 1.3; };
+      const put = (t: string) => {
+        const tw = measure(font, t);
+        lines.push({ s: t, x: centre ? Math.max(pad, (W - tw) / 2) : pad, y, px, weight }); if (tw > W - pad) cut = true; y += px * 1.3;
+      };
       for (const word of para.split(/\s+/)) {
         const t = line ? `${line} ${word}` : word;
         if (measure(font, t) > max && line) { put(line); line = word; } else line = t;
@@ -1011,7 +1036,7 @@ export function textLayout(it: WallItem, W: number, H: number, measure: (font: s
       put(line);
     }
   };
-  const base = W / (small ? 16 : 24);
+  const base = (W / (small ? 16 : 24)) * k;
   if (it.title) { block(it.title, base * (small ? 1.1 : 1.7), '600'); y += base * 0.5; }
   if (it.text) block(it.text, base, '400');
   // the last line's letters end about 1.1 px-heights below its top; past the canvas's foot they are cut
@@ -1022,13 +1047,23 @@ export function textLayout(it: WallItem, W: number, H: number, measure: (font: s
 /** does a text panel's or a label's text fit? Measured on a canvas at 1,000 px across (the layout scales with the width);
  *  a panel about an entry keeps its picture's place (at most 45 % of the height — the most it can take) */
 let measurer: CanvasRenderingContext2D | null | undefined;
-export function textCut(it: WallItem): boolean {
-  if ((it.kind !== 'text' && it.kind !== 'label') || (!it.title && !it.text)) return false;
+/** the height (m) a text panel or label needs for its whole text at its chosen size (fitting: the usual size),
+ *  its width kept — "Make it fit"; null when no height up to 4× would do (a word wider than the panel) */
+export function heightToFit(it: WallItem): number | null {
+  const want = { ...it, size: it.size ?? 1 };
+  for (let h = it.h; h <= it.h * 4 + 1e-9; h += 0.01) if (!textCut({ ...want, h })) return Math.round(h * 100) / 100;
+  return null;
+}
+export function textCut(it: WallItem): boolean { return textFit(it).cut; }
+/** cut, and the size the lettering is drawn at (× the usual: below 1 when shrunk to fit) */
+export function textFit(it: WallItem): { cut: boolean; k: number } {
+  if ((it.kind !== 'text' && it.kind !== 'label') || (!it.title && !it.text)) return { cut: false, k: it.size ?? 1 };
   if (measurer === undefined) measurer = typeof document === 'undefined' ? null : document.createElement('canvas').getContext('2d');
-  const g = measurer; if (!g) return false;
+  const g = measurer; if (!g) return { cut: false, k: it.size ?? 1 };
   const W = 1000; const H = W * it.h / it.w;
   const picture = it.entry?.image ? H * 0.45 + W * 0.06 * 0.6 : 0;
-  return textLayout(it, W, H, (font, s) => { g.font = font; return g.measureText(s).width; }, picture).cut;
+  const r = textLayout(it, W, H, (font, s) => { g.font = font; return g.measureText(s).width; }, picture);
+  return { cut: r.cut, k: r.k };
 }
 
 export function checks(p: Plan): Issue[] {

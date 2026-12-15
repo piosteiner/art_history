@@ -12,7 +12,7 @@ import { museumCat, type MuseumCat, type PetResult } from './cat';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import {
   along, bounce, bounds, wallColour, whoOf, WHO, strollSpots, walkable, project, type Who, CEILING_COLOR, FLOOR_COLOR, frame, FRAME_COLOR, frameOf, isWallItem, lamps, LAMP_DECAY, layoutVitrine, len,
-  LIGHT, LUX_K, onCeiling, outerOf, partCorners, textFont, textLayout, roofParts, ROOF, roomAt, roomHeight, routePath, snap, spotLux, wallSnap, sunDir, wallEnds, wallHeight,
+  inkOn, LIGHT, LUX_K, onCeiling, outerOf, partCorners, textFont, textLayout, roofParts, ROOF, roomAt, roomHeight, routePath, snap, spotLux, wallSnap, sunDir, wallEnds, wallHeight,
   arrivalsOf, floorOfWall, GROUND, levelAbove, levelPlan, levels, levelZ, MAX_LAMPS, minusHoles, stairOf, stairVoids,
   type FloorItem, type Item, type Plan, type PlanEntry, type Pt, type Wall, type WallItem,
 } from './plan';
@@ -152,7 +152,7 @@ function textTexture(it: WallItem, onLoad?: () => void): THREE.CanvasTexture {
       } else { g.fillStyle = '#ecebe8'; g.fillRect(pad, y, boxW, boxH); y += boxH + pad * 0.6; }
     }
     const base = c.width / (small ? 16 : 24);
-    g.fillStyle = '#1d1d1f'; g.textBaseline = 'top';
+    g.fillStyle = it.ink ?? inkOn(it.color); g.textBaseline = 'top';
     for (const l of textLayout(it, c.width, c.height, (font, s) => { g.font = font; return g.measureText(s).width; }, y - pad).lines) {
       g.font = textFont(l.px, l.weight); g.fillText(l.s, l.x, l.y);
     }

@@ -68,6 +68,7 @@ const pt = (p) => p && num(p.x, -1000, 1000) && num(p.y, -1000, 1000);
 const color = (c) => c === undefined || c === null || (typeof c === 'string' && /^#[0-9a-f]{6}$/i.test(c));
 const flag = (b) => b === undefined || typeof b === 'boolean';
 const oneOf = (set, v) => v === undefined || set.has(v);
+const ALIGN = new Set(['left', 'center']);
 /** the floor something is on (2026-12-14): a floor's id, none = the ground floor — not checked against `floors` here, as a
  *  live change comes alone (a floor removed meanwhile leaves its elements out of every floor's plan, never in the way) */
 const floorOk = (f) => f === undefined || id(f);
@@ -130,7 +131,8 @@ function readPlan(raw) {
   for (const it of items) {
     if (!it || !id(it.id) || !ITEM_KINDS.has(it.kind) || !entryOk(it.entry) || !text(it.title, 300) || !text(it.text, 8000) || !color(it.color)
       || !flag(it.spot) || !flag(it.guessed) || !oneOf(SENS, it.sens) || (it.lux !== undefined && !num(it.lux, 0, 5000))
-      || !oneOf(WHO, it.who) || !flag(it.draft) || (it.power !== undefined && !num(it.power, 0.1, 5))) return bad;   // power: a ceiling light's brightness (× a room's own lamp); who: a visitor's kind (adult when absent); draft: a room text written from the records, not yet checked
+      || !oneOf(WHO, it.who) || !flag(it.draft) || (it.power !== undefined && !num(it.power, 0.1, 5))
+      || !color(it.ink) || (it.size !== undefined && !num(it.size, 0.4, 3)) || !oneOf(ALIGN, it.align)) return bad;   // a text's lettering: colour, size (× the usual), alignment   // power: a ceiling light's brightness (× a room's own lamp); who: a visitor's kind (adult when absent); draft: a room text written from the records, not yet checked
     if (['work', 'text', 'label'].includes(it.kind)) {
       if (!wallIds.has(it.wall) || ![1, -1].includes(it.side) || !num(it.at, -1000, 2000) || !num(it.y, -5, 30) || !num(it.w, 0.02, 50) || !num(it.h, 0.02, 30) || !frameOk(it.frame)) return bad;
     } else {

@@ -151,7 +151,7 @@ test('an exhibition: two rooms from a preset, a window, a wall painted; in 3D a 
   // its label beside it, filled in from the record
   await page.getByRole('button', { name: 'Add its label beside it' }).click();
   await expect(page.locator('.xp-panel h3')).toHaveText('Label');
-  await expect(page.locator('.xp-panel textarea')).toHaveValue(/Oil on canvas/);
+  await expect(page.locator('.xp-panel textarea[data-txt="text"]')).toHaveValue(/Oil on canvas/);
   // the light: evening
   await page.locator('.xp-3d-host canvas').click({ position: { x: 5, y: 5 } });
   await page.keyboard.press('Escape');
@@ -934,7 +934,7 @@ test('quicker: a search hit dragged onto a wall of the plan, snapped to the wall
 test('the panel: Esc and "← Back" leave a selection, texts only taller, wider by its edge; a text too long for its label warned; a plinth on the ground outside', async ({ page }) => {
   test.setTimeout(90000);
   const W = (id: string, ax: number, ay: number, bx: number, by: number) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2 });
-  const long = 'A text far too long for a label of this size. '.repeat(6);
+  const long = 'A text far too long for a label of this size. '.repeat(20);   // too long even shrunk to fit (2026-12-15)
   const seed = { v: 1, wallHeight: 4, openings: [], rooms: [{ id: 'r', name: 'Small', x: 2, y: 1.5 }],
     walls: [W('n', 0, 0, 4, 0), W('e', 4, 0, 4, 3), W('s', 4, 3, 0, 3), W('w', 0, 3, 0, 0)],
     items: [{ id: 'lab', kind: 'label', wall: 's', side: 1, at: 2, y: 1.4, w: 0.2, h: 0.12, title: 'Label', text: long },
@@ -1190,4 +1190,47 @@ test('a stair whose top meets a wall below the doorway it leads into: walked up 
   await page.keyboard.down('s');
   await expect(host).toHaveAttribute('data-level', '', { timeout: 60000 });
   await page.keyboard.up('s'); await page.keyboard.up('Shift');
+});
+
+test('a label\'s lettering (owner 2026-12-15): a two-line heading, shrunk to fit or made taller, size, alignment, text colour — automatic on a dark panel', async ({ page }) => {
+  test.setTimeout(90000);
+  const W = (id: string, ax: number, ay: number, bx: number, by: number) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2 });
+  const seed = { v: 1, wallHeight: 4, openings: [], rooms: [{ id: 'r', name: 'Small', x: 2, y: 1.5 }],
+    walls: [W('n', 0, 0, 4, 0), W('e', 4, 0, 4, 3), W('s', 4, 3, 0, 3), W('w', 0, 3, 0, 0)],
+    items: [{ id: 'lab', kind: 'label', wall: 's', side: 1, at: 2, y: 1.4, w: 0.2, h: 0.12, title: 'Caspar Wolf\nDer Untere Grindelwaldgletscher mit Lütschine und dem Mettenberg',
+      text: '1774\noil paint, canvas\n53.5 × 81 cm\nKunst Museum Winterthur | Reinhart am Stadtgarten, Inv. OR 478\n'.repeat(3) }] };
+  const { saves } = await account(page, seed);
+  type L = { h: number; size?: number; align?: string; ink?: string; color?: string };
+  const lab = () => (last(saves) as unknown as { items: (L & { id: string })[] } | undefined)?.items.find((i) => i.id === 'lab');
+  await page.goto('/exhibitions/1');
+  const panel = page.locator('.xp-panel');
+  await tabTo(page, 'Checks');
+  await panel.locator('.xp-issues button', { hasText: 'Caspar Wolf' }).click();
+  await expect(panel.locator('h3').first()).toHaveText('Label');
+  // the heading keeps its two lines
+  await expect(panel.locator('textarea[data-txt="title"]')).toHaveValue(/^Caspar Wolf\nDer Untere/);
+  // size, alignment, text colour; "Automatic" again: white on a dark panel
+  await panel.locator('.xp-seg [data-tsize="1.25"]').click();
+  await expect.poll(() => lab()?.size).toBe(1.25);
+  await expect(panel.locator('.xp-seg [data-tsize="1.25"]')).toHaveAttribute('aria-pressed', 'true');
+  await panel.locator('[data-align="center"]').click();
+  await expect.poll(() => lab()?.align).toBe('center');
+  await panel.locator('button[data-col="ink"][data-val="#7a2e2a"]').click();
+  await expect.poll(() => lab()?.ink).toBe('#7a2e2a');
+  await panel.locator('[data-ink-auto]').click();
+  await expect.poll(() => lab()?.ink).toBeUndefined();
+  await panel.locator('button[data-col="color"][data-val="#23395b"]').click();
+  await expect.poll(() => lab()?.color).toBe('#23395b');
+  await expect(panel.locator('input[data-col="ink"]')).toHaveValue('#ffffff');
+  // too long even at the smallest size: said, and a height that fits offered
+  await panel.locator('.xp-seg [data-tsize=""]').click();
+  await expect.poll(() => lab() && 'size' in lab()!).toBe(false);
+  const fit = panel.locator('.xp-fit');
+  await expect(fit).toContainText('even at the smallest size');
+  await fit.getByRole('button', { name: /Make it fit/ }).click();
+  await expect.poll(() => lab()?.h ?? 0).toBeGreaterThan(0.2);
+  await expect(fit).toBeHidden();
+  await page.keyboard.press('Escape');
+  await tabTo(page, 'Checks');
+  await expect(panel).not.toContainText('its text doesn\'t fit');
 });

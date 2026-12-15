@@ -104,6 +104,8 @@ test('the planner\'s further fields (271): frames, light, visitors, benches, sky
     { id: 'p1', kind: 'visitor', x: 3, y: 2, rot: 180, w: 0.48, d: 0.3, h: 1.72, color: '#3c4a63' },
     { id: 'p2', kind: 'visitor', x: 2, y: 4, w: 0.7, d: 1.2, h: 1.3, who: 'wheelchair' },
     { id: 'r1', kind: 'barrier', x: 5, y: 1, w: 2, d: 0.3, h: 0.9 },
+    // a label's lettering (2026-12-15): white, small, centred on a dark panel
+    { ...work('t'), kind: 'label', entry: null, at: 5, title: 'Caspar Wolf\nDer Untere Grindelwaldgletscher', text: '1774', color: '#23395b', ink: '#ffffff', size: 0.8, align: 'center' },
   ], { walls: [wall('w1', { x: 0, y: 0 }, { x: 8, y: 0 }, { rail: true }), wall('w2', { x: 8, y: 0 }, { x: 8, y: 6 })],
     rooms: [{ id: 'r1', name: 'Room 1', x: 4, y: 3, h: 7 }], route: ['r1'], showRoute: true, outside: 'city', gap: 0.8, passage: 2.4, narrow: 3, wallColor: '#d9cbb3' });
   const saved = (await call(userA, 'post', `/${x.id}`, { plan: full, version: '1' }, 200)).exhibition;
@@ -115,6 +117,8 @@ test('the planner\'s further fields (271): frames, light, visitors, benches, sky
   expect([read.passage, read.narrow, read.wallColor]).toEqual([2.4, 3, '#d9cbb3']);
   expect(read.items.find((i) => i.id === 'p2').who).toBe('wheelchair');
   expect(read.items.find((i) => i.id === 'l1').power).toBe(1.5);
+  const t = read.items.find((i) => i.id === 't');
+  expect([t.ink, t.size, t.align, t.title]).toEqual(['#ffffff', 0.8, 'center', 'Caspar Wolf\nDer Untere Grindelwaldgletscher']);
   for (const bad of [
     plan([{ ...work('a'), frame: { style: 'plastic', w: 0.05 } }]),
     plan([{ ...work('a'), sens: 'extreme' }]),
@@ -128,6 +132,9 @@ test('the planner\'s further fields (271): frames, light, visitors, benches, sky
     plan([], { route: 'r1' }),
     plan([{ id: 'l2', kind: 'light', x: 1, y: 1, w: 0.4, d: 0.4, h: 0.05, power: 50 }]),
     plan([], { rooms: [{ id: 'r1', name: 'Room', x: 1, y: 1, h: 900 }] }),
+    plan([{ ...work('t'), kind: 'label', entry: null, ink: 'white' }]),
+    plan([{ ...work('t'), kind: 'label', entry: null, size: 9 }]),
+    plan([{ ...work('t'), kind: 'label', entry: null, align: 'justify' }]),
   ]) await call(userA, 'post', `/${x.id}`, { plan: bad, version: '2' }, 422);
   await call(userA, 'post', `/${x.id}/delete`, {}, 204);
 });

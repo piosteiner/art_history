@@ -277,3 +277,8 @@ rect.xp-floor.xp-warn, line.xp-floor-barrier.xp-warn { stroke-width: 3; }
 .xp-stair-style[aria-checked="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
 .xp-stair-style svg polygon { fill: color-mix(in srgb, var(--text) 8%, var(--surface)); stroke: var(--text); stroke-width: .5; }
 .xp-stair-style svg polygon.landing { fill: color-mix(in srgb, var(--text) 20%, var(--surface)); }
+/* a label's or a text panel's lettering (2026-12-15): size and alignment as segmented buttons, the fit line */
+.xp-seg .seg button[aria-pressed="true"] { border-color: var(--accent); background: var(--picked-bg); font-weight: 600; }
+.xp-fit:empty { display: none; }
+.xp-fit .xp-warn { color: #b3261e; }
+.xp-field textarea[data-txt="title"] { font-weight: 600; resize: vertical; }

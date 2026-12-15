@@ -27,7 +27,7 @@ import {
   besides, CENTRE_HEIGHT, CEILING_COLOR, defaultFrame, EMPTY, eraseWall, hangAll, type ToHang, NARROW, PASSAGE, FLOOR_COLOR, FRAME_NAME, frameOf, GAP, isWallItem, labelText, layoutVitrine, len,
   LIGHT, LUX, luxOf, metaOf, outerOf, preset, routePath, routeRooms, scatterVisitors, SENS_NAME, sensOf, sensOfItem, sizeOf, snap, standsFree,
   sunHours, turnOf, uid, exposure, lxh, inSunAt, OPEN, DAYS, lamps, LAMP, LAMP_DECAY, LUX_K, MAX_LAMPS, roomAt, roomHeight, roomTextDraft, sideRoom, bounds, ROOF, type DraftWork, PANEL_SIZE, panelText, WHO, whoOf, type Who, VISITOR_COLORS, WALL_COLOR, wallColour, wallHeight, worksOf,
-  addLevel, levelAbove, worksAll, panelsAll, stairOf, type FloorItem, checksAll, fitStairs, floorOfItem, GROUND, levelName, removeLevel, levelBelow, levelPlan, levels, mergeLevel,
+  addLevel, levelAbove, worksAll, panelsAll, stairOf, heightToFit, inkOn, TEXT_SIZES, textFit, type FloorItem, checksAll, fitStairs, floorOfItem, GROUND, levelName, removeLevel, levelBelow, levelPlan, levels, mergeLevel,
   type EntryMeta, type FrameStyle, type Issue, type Item, type Outside, type Plan, type PlanEntry, type Sensitivity, type WallItem,
 } from './plan';
 import type { Hit, Scene3D } from './scene';
@@ -43,6 +43,8 @@ const VIS_HELP: Record<ExhibitionMeta['visibility'], string> = {
   public: 'anyone can look at it, and it is listed under Shared exhibitions. Only you change it.',
 };
 /** wall colours museums use: whites, greys, the classic reds, greens and blues */
+/** lettering colours to pick from (besides "Automatic") */
+const INKS = ['#1d1d1f', '#ffffff', '#3d3d3f', '#f4f2ee', '#7a2e2a', '#23395b', '#2f4a3a', '#c9a96e'];
 const SWATCHES = ['#f4f2ee', '#ffffff', '#e4e0d8', '#c9c5bd', '#8c8a86', '#3d3d3f', '#7a2e2a', '#a33b2b', '#2f4a3a', '#5d7a64', '#23395b', '#4f6d8f', '#c9a96e', '#d8c3a5'];
 const KIND_LABEL: Record<Item['kind'], string> = { work: 'a work', text: 'a text', label: 'a label', plinth: 'a plinth', vitrine: 'a vitrine', bench: 'a bench', barrier: 'a barrier', skylight: 'a skylight', light: 'a ceiling light', visitor: 'a visitor', stair: 'a stair' };
 const shareUrl = (code: string) => `${location.origin}/exhibitions/s/${code}`;
@@ -728,6 +730,18 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
   }
 
   // ---- the panel on the right: the selection, or the whole plan ---------------------------------------------------------
+  /** whether a label's or a text panel's text fits, and the way to make it fit (owner 2026-12-15: text cut off) */
+  const fitLine = (it: WallItem): Html | string => {
+    if (!it.title && !it.text) return '';
+    const f = textFit(it);
+    const grow = (why: string) => {
+      const h = heightToFit(it);
+      return h && !ro ? html` <button type="button" class="link-button" data-fit-h="${String(h)}">${why} (${Math.round(h * 100)} cm high)</button>` : '';
+    };
+    if (f.cut) return html`<span class="xp-warn">The text doesn't fit${it.size ? '' : ', even at the smallest size'} — the end is cut off.</span>${grow('Make it fit')}${it.size && !ro ? html` <button type="button" class="link-button" data-tsize="">Fit the text instead</button>` : ''}`;
+    if (!it.size && f.k < 1) return html`<span class="muted">Lettering at ${Math.round(f.k * 100)} % so that the whole text fits.</span>${grow('Taller for the usual size')}`;
+    return '';
+  };
   const num = (label: string, key: string, v: number | undefined, step = 0.05, unit = 'm', min = 0, placeholder = '') =>
     html`<label class="xp-field"><span>${label}</span><input type="number" step="${step}" min="${min}" data-num="${key}" value="${v === undefined ? '' : String(Math.round(v * 1000) / 1000)}"${placeholder ? html` placeholder="${placeholder}"` : ''}${ro ? ' disabled' : ''}><span class="muted">${unit}</span></label>`;
   /** a length shown and typed in centimetres, kept in metres */
@@ -1171,9 +1185,19 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       if (it.kind === 'text' && it.entry) draftBox = html`${entryLine}<p class="muted small">A panel about this entry: its picture, name and a few lines from its record — change the text as it should read.</p>`;
       return html`<h3>${it.kind === 'text' && it.entry ? 'Panel' : NAME[it.kind]}</h3>${mine}${draftBox}
         ${numCm('Width', 'w', it.w)}${numCm('Height', 'h', it.h)}${num('Centre above the floor', 'y', it.y, 0.01)}
-        <label class="xp-field xp-block"><span>Heading</span><input type="text" data-txt="title" value="${it.title ?? ''}" maxlength="300"${ro ? ' disabled' : ''}></label>
+        <label class="xp-field xp-block"><span>Heading</span><textarea data-txt="title" rows="2" maxlength="300"${ro ? ' disabled' : ''}>${it.title ?? ''}</textarea></label>
         <label class="xp-field xp-block"><span>Text</span><textarea data-txt="text" rows="6" maxlength="8000"${ro ? ' disabled' : ''}>${it.text ?? ''}</textarea></label>
-        ${colour('Panel', 'color', it.color ?? '#ffffff')}${spot}${del}`;
+        <p class="xp-fit small" aria-live="polite">${fitLine(it)}</p>
+        <div class="xp-field xp-seg"><span>Text size</span><span class="seg" role="group" aria-label="Text size">
+          <button type="button" data-tsize="" aria-pressed="${String(!it.size)}" title="As large as fits on the ${it.kind === 'label' ? 'label' : 'panel'}"${ro ? ' disabled' : ''}>Fit</button>
+          ${TEXT_SIZES.map((z) => html`<button type="button" data-tsize="${String(z.k)}" aria-pressed="${String(it.size === z.k)}"${ro ? ' disabled' : ''}>${z.label}</button>`)}</span></div>
+        <div class="xp-field xp-seg"><span>Align</span><span class="seg" role="group" aria-label="Align">
+          <button type="button" data-align="left" aria-pressed="${String(it.align !== 'center')}"${ro ? ' disabled' : ''}>Left</button>
+          <button type="button" data-align="center" aria-pressed="${String(it.align === 'center')}"${ro ? ' disabled' : ''}>Centred</button></span></div>
+        ${colour('Panel', 'color', it.color ?? '#ffffff')}
+        ${colour('Text colour', 'ink', it.ink ?? inkOn(it.color), INKS)}
+        ${ro ? '' : html`<p class="small muted xp-ink-auto">${it.ink ? html`<button type="button" class="link-button" data-ink-auto>Automatic</button> (dark on light panels, white on dark ones)` : 'Automatic: dark on light panels, white on dark ones — or pick a colour.'}</p>`}
+        ${spot}${del}`;
     }
     const turned = num('Turned', 'rot', turnOf(it.rot ?? 0), 15, '°', -360);
     if (it.kind === 'visitor') {
@@ -1338,7 +1362,11 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       if (item && item.kind === 'work' && (key === 'w' || key === 'h')) item.guessed = undefined;
       changed(true); ed.redraw();
     }));
-    panel.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('[data-txt]').forEach((inp) => inp.addEventListener('change', () => { target[inp.dataset.txt!] = inp.value; changed(true); ed.redraw(); }));
+    panel.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('[data-txt]').forEach((inp) => inp.addEventListener('change', () => {
+      target[inp.dataset.txt!] = inp.value; changed(true); ed.redraw();
+      const fit = panel.querySelector<HTMLElement>('.xp-fit');
+      if (fit && item && isWallItem(item)) render(fit, html`${fitLine(item)}`);
+    }));
     panel.querySelectorAll<HTMLSelectElement>('[data-sel]').forEach((s) => s.addEventListener('change', () => {
       const key = s.dataset.sel!;
       if (key === 'frame.style' && item && item.kind === 'work') {
@@ -1353,6 +1381,25 @@ function planner(main: HTMLElement, opts: PlannerOptions, cleanups: (() => void)
       changed(true); drawPanel(); ed.redraw();
     }));
     const setCol = (key: string, val: string) => { setKey(key, val); changed(true); drawPanel(); };
+    // a label's or a text panel's lettering: size, alignment, automatic colour, a height that fits the text
+    panel.querySelectorAll<HTMLButtonElement>('.xp-seg [data-tsize]').forEach((b) => b.addEventListener('click', () => {
+      if (!item || !isWallItem(item)) return;
+      if (b.dataset.tsize) item.size = Number(b.dataset.tsize); else delete item.size;
+      changed(true); drawPanel(); ed.redraw();
+    }));
+    panel.querySelectorAll<HTMLButtonElement>('[data-align]').forEach((b) => b.addEventListener('click', () => {
+      if (!item || !isWallItem(item)) return;
+      if (b.dataset.align === 'center') item.align = 'center'; else delete item.align;
+      changed(true); drawPanel();
+    }));
+    panel.querySelector('[data-ink-auto]')?.addEventListener('click', () => { if (item && isWallItem(item)) { delete item.ink; changed(true); drawPanel(); } });
+    // the fit line's buttons (it is drawn again as the text changes): a height that fits, or back to "Fit"
+    panel.querySelector('.xp-fit')?.addEventListener('click', (e) => {
+      const b = (e.target as Element).closest<HTMLButtonElement>('button');
+      if (!b || !item || !isWallItem(item)) return;
+      if (b.dataset.fitH) item.h = Number(b.dataset.fitH); else if (b.dataset.tsize !== undefined) delete item.size; else return;
+      changed(true); drawPanel(); ed.redraw();
+    });
     panel.querySelectorAll<HTMLInputElement>('input[data-col]').forEach((inp) => inp.addEventListener('change', () => setCol(inp.dataset.col!, inp.value)));
     panel.querySelectorAll<HTMLButtonElement>('button[data-col]').forEach((b) => b.addEventListener('click', () => setCol(b.dataset.col!, b.dataset.val!)));
     panel.querySelectorAll<HTMLInputElement>('[data-light]').forEach((inp) => {

@@ -4,6 +4,11 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-15
 
+### Exhibition planner: labels' lettering — fits, size, alignment, colour
+- **What:** labels and text panels (`frontend/src/views/exhibitions/plan.ts` `textLayout()`/`textFit()`/`heightToFit()`/`inkOn()`, `scene.ts`, `index.ts`): the lettering shrinks until the whole text fits (steps down to 55 %, `FIT_STEPS`) unless a size is chosen (Fit / S / M / L = `size` 0.8/1/1.25); the panel says when it was shrunk or is still cut, with "Make it fit" (the height at which it fits at the usual size); alignment left/centred (`align`); text colour (`ink`) — "Automatic" = near-black on a light panel, white on a dark one (relative luminance > 0.22); the heading is a two-line field (its line break was invisible in a one-line input). Server: `readPlan()` accepts `ink` (#rrggbb), `size` (0.4–3), `align` (left/center). Tests: `frontend/tests/exhibitions.spec.ts` ("a label's lettering …"; the cut-text test's text made longer — it now fits once shrunk), `backend/test/e2e/site-exhibitions.spec.js`.
+- **Why:** owner (2026-12-15): "the labels do not show all the text sometimes. also the formatting is hard to do. and also the text color should be able to be changed. maybe you want white text on dark background".
+- **Revert:** revert the commit; `backend/deploy.sh`.
+
 ### Network: step by step, and lines that say what they are
 - **What:** `frontend/src/views/graph.ts` — the network opens one step out (was two around everything but people and institutions); a click on an entry shows its details and adds its own links one step further (`getGraph(…, 1)` around it, merged in; the entries on screen keep their places, the new ones start beside it; ringed as opened; `&open=type/slug,…` in the address; "Close this step" in the panel). A click on a line lists its relationships in the panel (both ends, the relationship's label, dates, certainty, "derived", note); in the free view an invisible 14 px strip over each line takes the click (`.edge-hit`), the picked line drawn bold. CSS in `style.css`; tests in `frontend/tests/site.spec.ts` ("network step by step", the grouping test now asks for two steps itself).
 - **Why:** owner (2026-12-15): "start with 1 step and then expand following one branch, opening new steps with each click … clicking the lines should reveal the type of connection".
