@@ -4,6 +4,11 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-15
 
+### Content: Jakuchū's *Rooster, Hen and Hydrangeas* (LACMA) expanded
+- **What:** artwork 107952 — description expanded after Mason p. 323 (hyper-realism after the Song academy, space by superimposition, Rinpa pattern as in the *Colourful Realm of Living Beings*; real birds, not imaginary ones); title now LACMA's "Rooster, Hen and Hydrangeas" (Mason's singular kept as an alternative, 紫陽花双鶏図 as original); inventory number M.2024.42.122 (gift of the Price collection, new source `lacma-rooster-hen-and-hydrangeas`), the old L.83.50.1 kept as a further number cited to Mason; `web_url` to LACMA's new address.
+- **Why:** owner (2026-12-15) asked whether it shows a fantasy animal made of several animals and to expand the text — it shows a real rooster and hen; no source says otherwise.
+- **Revert:** history of artwork 5294 in the admin panel (restore the version before 2026-12-15); delete its `artwork_numbers` row L.83.50.1 with its citation, the `inventory_number` citation and the source.
+
 ### Content: Agyō and Ungyō of Kōfukuji as a pair
 - **What:** new artwork `kofuku-ji-kongo-rikishi` (139361, "Kongō Rikishi (Agyō and Ungyō), Kōfukuji", kind pair, Wikidata Q107046090 — the item that has both as parts) with `agyo` (124339) and `ungyo` (124344) as parts 1 and 2 (parent cited to Wikidata P361); texts on the pair and both parts: Niō after Mason pp. 63, 91, *a* / *un* = first and last letter of the Sanskrit alphabet, the beginning and end of all things, cited to the new source `jaanus-a-un`.
 - **Why:** owner (2026-12-15): the two statues "should link to each other"; asked to check the meaning of *a* and *un*.
