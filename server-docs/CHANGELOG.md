@@ -4,6 +4,11 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-15
 
+### Network: step by step, and lines that say what they are
+- **What:** `frontend/src/views/graph.ts` — the network opens one step out (was two around everything but people and institutions); a click on an entry shows its details and adds its own links one step further (`getGraph(…, 1)` around it, merged in; the entries on screen keep their places, the new ones start beside it; ringed as opened; `&open=type/slug,…` in the address; "Close this step" in the panel). A click on a line lists its relationships in the panel (both ends, the relationship's label, dates, certainty, "derived", note); in the free view an invisible 14 px strip over each line takes the click (`.edge-hit`), the picked line drawn bold. CSS in `style.css`; tests in `frontend/tests/site.spec.ts` ("network step by step", the grouping test now asks for two steps itself).
+- **Why:** owner (2026-12-15): "start with 1 step and then expand following one branch, opening new steps with each click … clicking the lines should reveal the type of connection".
+- **Revert:** revert the commit.
+
 ### Exhibition planner: up a stair whose top meets a wall below
 - **What:** `frontend/src/views/exhibitions/scene.ts` `walkTo()` — on a stair's last three steps the walls of the floor above count (with their doorways), not those of the floor below; no window jumps from there. Test "a stair whose top meets a wall below the doorway …" in `frontend/tests/exhibitions.spec.ts` (fails without the fix).
 - **Why:** owner (2026-12-15): in "Swiss Art History" (exhibition 5) one could walk down the stair but not up. Its top edge lies 25 cm from a ground-floor wall (x = 0) under the 1st floor's opening; while climbing one was still on the ground floor, whose wall kept the walker 35 cm away — short of the edge one has to cross to step off.

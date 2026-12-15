@@ -648,13 +648,50 @@ test('network graph: nodes, details on click, filters in the URL', async ({ page
   expect(errors).toEqual([]);
 });
 
+test('network step by step (2026-12-15): one step, a click on an entry opens its next step and keeps it in the address, "Close this step" folds it; a click on a line says what connects the two', async ({ page }) => {
+  const errors = noErrors(page);
+  await page.goto('/graph/artists/vincent-van-gogh');
+  await expect(page.locator('.node.root')).toHaveCount(1);
+  await expect(page.locator('.seg button.on[data-depth]')).toHaveText('1');
+  // every entry one step from the centre (no entry further out)
+  const before = await page.locator('g.nodes .node').count();
+  const movement = page.locator('g.nodes .node.node-movement:not(.bundle)').first();
+  const name = (await movement.locator('text.name').textContent())!;
+  await movement.dispatchEvent('click');
+  await expect(page.locator('.graph-info h2')).toHaveText(name);
+  // its own links join: more entries, it is marked as opened, the address remembers it, the panel offers to close it
+  await expect(page).toHaveURL(/[?&]open=movement\//);
+  await expect.poll(() => page.locator('g.nodes .node').count()).toBeGreaterThan(before);
+  await expect(page.locator('g.nodes .node.expanded')).toHaveCount(1);
+  await expect(page.locator('.graph-info h2')).toHaveText(name);
+  await page.locator('.graph-info [data-close-step]').click();
+  await expect.poll(() => page.locator('g.nodes .node').count()).toBe(before);
+  await expect(page).not.toHaveURL(/open=/);
+  // a reload with the step in the address opens it again
+  await movement.dispatchEvent('click');
+  await expect(page).toHaveURL(/[?&]open=movement\//);
+  const opened = await page.locator('g.nodes .node').count();
+  await page.reload();
+  await expect.poll(() => page.locator('g.nodes .node').count()).toBe(opened);
+  // a line: its two ends and the kind of connection
+  await page.locator('g.edge-hits .edge-hit').first().dispatchEvent('click');
+  await expect(page.locator('.graph-info h2.graph-edge-title')).toContainText(' — ');
+  await expect(page.locator('.graph-info .rel-label').first()).not.toBeEmpty();
+  await expect(page.locator('.edges .edge.picked')).toHaveCount(1);
+  if (process.env.GRAPH_SHOTS) await page.screenshot({ path: `${process.env.GRAPH_SHOTS}/edge.png` });
+  expect(errors).toEqual([]);
+});
+
 test('network grouping (2026-11-23): bundles that list and open, provenance and depth by kind of centre, a search to start', async ({ page }) => {
   const errors = noErrors(page);
-  // around an artist: provenance off, two steps; other artists' works reached through them are bundled
+  // around an artist: provenance off, one step to begin with (2026-12-15); at two steps other artists' works reached
+  // through them are bundled
   await page.goto('/graph/artists/vincent-van-gogh');
   await expect(page.locator('.node.root')).toHaveCount(1);
   await expect(page.locator('.graph-cats input[value=provenance]')).not.toBeChecked();
-  await expect(page.locator('.seg button.on[data-depth]')).toHaveText('2');
+  await expect(page.locator('.seg button.on[data-depth]')).toHaveText('1');
+  await page.goto('/graph/artists/vincent-van-gogh?depth=2');
+  await expect(page.locator('.node.root')).toHaveCount(1);
   const hokusai = page.locator('.node.bundle', { hasText: 'works by Katsushika Hokusai' });
   await expect(hokusai).toHaveCount(1);
   const before = await page.locator('.node').count();

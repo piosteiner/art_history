@@ -662,6 +662,14 @@ svg.graph:active { cursor: grabbing; }
 .node circle { fill: var(--n); stroke: var(--surface); stroke-width: 2; }
 .node.root circle { stroke: var(--text); stroke-width: 2.5; }
 .node.selected circle { stroke: var(--accent); stroke-width: 3; }
+/* an entry whose next step was opened by a click: a ring round it (owner 2026-12-15) */
+.node.expanded circle { stroke: var(--n); stroke-opacity: .5; stroke-width: 6; }
+.node.expanded.selected circle { stroke: var(--accent); stroke-opacity: 1; stroke-width: 3; }
+/* lines: a wide invisible strip to click (free view); the line picked drawn bolder */
+.edge-hit { stroke: transparent; stroke-width: 14; fill: none; pointer-events: stroke; cursor: pointer; }
+.edges .edge { cursor: pointer; }
+.edge.picked { stroke-width: 4 !important; stroke-opacity: 1 !important; }
+.graph-links .rel-label { font-weight: 600; }
 .node text { font-size: 12px; fill: var(--text); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
 .node.root text { font-weight: 700; font-size: 13px; }
 .node { cursor: pointer; }

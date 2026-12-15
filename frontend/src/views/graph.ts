@@ -1,7 +1,9 @@
 // The network around one entry (/v1/graph/<type>/<slug>): who influenced whom, studied where, belonged to which
 // movement, was supported by which patron, made which work, owned it after whom (provenance) … laid out with d3-force.
-// /graph/artists/vincent-van-gogh (?depth=1–4, ?categories=…, ?view=…, &arr=<code> a shared Arrange layout)
-//   click a node: details and its links in the side panel · double-click: center the network on it
+// /graph/artists/vincent-van-gogh (?depth=1–4, ?categories=…, ?view=…, &open=<type/slug,…> steps opened by clicks,
+// &arr=<code> a shared Arrange layout)
+//   click a node: details and its links in the side panel, and its own next step opened (owner 2026-12-15: "start with
+//   1 step and then expand following one branch") · click a line: what connects the two · double-click: center on it
 //   Ctrl/Cmd/middle click: open its page in a new tab · drag nodes · wheel/pinch zooms, drag the background pans
 import { drag } from 'd3-drag';
 import { forceCollide, forceLink, forceManyBody, forceSimulation, forceX, forceY } from 'd3-force';
@@ -80,9 +82,15 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
   }
   loading(main);
   const current = guard();
-  // a collector's or a museum's own works and owners are already hundreds: one step; everything else two
-  const holder = plural === 'people' || plural === 'institutions';
-  const depth = Math.min(Math.max(Number(params.get('depth')) || (holder ? 1 : 2), 1), 4);
+  // one step to begin with (owner 2026-12-15) — a click on an entry opens its next step, branch by branch; Steps 2–4 show
+  // everything that far at once
+  const depth = Math.min(Math.max(Number(params.get('depth')) || 1, 1), 4);
+  // the entries whose next step was opened by a click, in the order opened (kept in the address: shareable, reloadable)
+  const expanded: string[] = (params.get('open') ?? '').split(',').filter((x) => /^[a-z]+\/./.test(x));
+  const steps = new Map<string, { nodes: GraphNode[]; edges: GraphEdge[]; truncated: boolean }>();
+  const pending = new Set<string>();
+  let spawnFrom: string | null = null;   // the entry clicked last: what it brings in starts beside it
+  let lastPos = new Map<string, { x: number; y: number }>();   // where the entries stood: a step added moves nothing else
   // provenance is the story of a work, a collector or a museum; around an artist or a movement it drowns the rest
   // (van Gogh: 1,428 of 1,794 links), so there it is off until ticked
   // (van Gogh: 1,428 of 1,794 links), so there it is off until ticked; states (nationality) only around a state —
@@ -91,6 +99,7 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
   const chosenCats = params.get('categories')?.split(',').filter((c): c is Category => (GRAPH_CATEGORIES as string[]).includes(c)) ?? null;
   const view: View = (VIEWS as readonly string[]).includes(params.get('view') ?? '') ? params.get('view') as View : 'free';
   const open = new Set<string>();   // bundles opened by a click
+  let reselect: string | null = null;   // the entry selected again after a redraw (the one whose step was opened)
   // a shared arrangement (?arr=): used until the visitor changes it, then theirs is kept in the browser as usual
   const arrCode = view === 'arrange' ? params.get('arr') : null;
   let shared: ArrangementState | null = null;
@@ -109,7 +118,8 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
       const withFamily = cats.includes('family') && ['people', 'artists'].includes(plural) && familyTypes.length > 0;
       const [g, works, fam, arrangement] = await Promise.all([getGraph(plural, slug, depth, types), listAll('artworks').catch(() => null),
         withFamily ? getGraph(plural, slug, 4, familyTypes).catch(() => null) : null,
-        arrCode ? getArrangement(arrCode).catch(() => null) : null]);
+        arrCode ? getArrangement(arrCode).catch(() => null) : null,
+        ...expanded.map((id) => stepOf(id, types).catch(() => null))]);
       if (!current()) return;
       // a code for another centre (the entry renamed, a link edited by hand) or gone: the view as usual, with a note
       if (arrangement && arrangement.root === g.root) shared = arrangement.state;
@@ -118,27 +128,58 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
       for (const w of works?.data ?? []) if (w.creator) creators.set(`artwork/${w.slug}`, { id: `artist/${w.creator.slug}`, name: w.creator.name });
       const redraw = () => {
         stop?.();
-        stop = draw(g.root, g.nodes, g.edges, g.truncated, depth, cats, redraw, fam);
+        stop = draw(g.root, g.nodes, g.edges, g.truncated, depth, cats, redraw, fam, types);
       };
       redraw();
     })
     .catch((err) => current() && showError(main, err));
 
-  function setParams(next: { depth?: number; categories?: Category[]; view?: View }) {
+  /** one entry's own next step: its links one step out (as if it were the centre — a collector's works too) */
+  async function stepOf(id: string, types: string[] | undefined) {
+    const i = id.indexOf('/');
+    const type = id.slice(0, i) as keyof typeof PLURAL;
+    if (!PLURAL[type]) return;
+    const s = await getGraph(PLURAL[type], id.slice(i + 1), 1, types);
+    const w = pruneProvenance(s.root, s.nodes, s.edges.filter((e) => s.nodes.some((n) => n.id === e.source) && s.nodes.some((n) => n.id === e.target)), 1);
+    steps.set(id, { ...w, truncated: s.truncated });
+  }
+  const address = (next: { depth?: number; categories?: Category[]; view?: View; open?: string[] } = {}) => {
     const p = new URLSearchParams();
     p.set('depth', String(next.depth ?? depth));
     const v = next.view ?? view;
     if (v !== 'free') p.set('view', v);
     const c = next.categories ?? chosenCats;
     if (c && (c.length !== defaultCats.length || c.some((x) => !defaultCats.includes(x)))) p.set('categories', c.join(','));
-    navigate(`/graph/${plural}/${encodeURIComponent(slug!)}?${p.toString().replace(/%2C/g, ',')}`);
+    const o = next.open ?? expanded;
+    if (o.length) p.set('open', o.join(','));
+    if (arrCode && !next.view) p.set('arr', arrCode);
+    return `/graph/${plural}/${encodeURIComponent(slug!)}?${p.toString().replace(/%2C/g, ',').replace(/%2F/g, '/')}`;
+  };
+  function setParams(next: { depth?: number; categories?: Category[]; view?: View }) {
+    navigate(address(next));
   }
 
   function draw(rootId: string, nodesIn: GraphNode[], edgesIn: GraphEdge[], truncated: boolean, depthNow: number, cats: Category[], redraw: () => void,
-    family: { nodes: GraphNode[]; edges: GraphEdge[] } | null = null) {
+    family: { nodes: GraphNode[]; edges: GraphEdge[] } | null = null, types?: string[]) {
     const known = new Set(nodesIn.map((n) => n.id));
     const sent = edgesIn.filter((e) => known.has(e.source) && known.has(e.target));
     const walked = pruneProvenance(rootId, nodesIn, sent, depthNow);
+    // the steps opened by clicks, in order: each entry's own links one step further out from it — an opened entry no
+    // longer in the network (its step closed further in) brings nothing
+    {
+      const depthOf = new Map(walked.nodes.map((n) => [n.id, n.depth]));
+      const key = (e: GraphEdge) => `${e.source}\t${e.type}\t${e.target}`;
+      const seen = new Set(walked.edges.map(key));
+      for (const id of expanded) {
+        const st = steps.get(id); const d = depthOf.get(id);
+        if (!st || d === undefined) continue;
+        for (const n of st.nodes) if (!depthOf.has(n.id)) { depthOf.set(n.id, d + 1); walked.nodes.push({ ...n, depth: d + 1 }); }
+        for (const e of st.edges) if (!seen.has(key(e))) { seen.add(key(e)); walked.edges.push(e); }
+        if (st.truncated) truncated = true;
+        nodesIn = [...nodesIn, ...st.nodes.filter((n) => !known.has(n.id))];
+        st.nodes.forEach((n) => known.add(n.id));
+      }
+    }
     if (family) {   // relatives beyond the steps join with their family links
       const have = new Set(walked.nodes.map((n) => n.id));
       walked.nodes.push(...family.nodes.filter((n) => !have.has(n.id)));
@@ -193,7 +234,7 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
       </div>
       <p class="muted small">${walked.nodes.length} entries, ${raw.length} links${truncated ? ' (cut off at 500 entries: choose fewer steps or kinds of links)' : ''}${nodes.some((n) => n.bundle) ? '; entries of one kind with the same links are bundled — click a bundle to list or open it' : ''}.
         <strong>${VIEW_LABEL[view]}:</strong> ${VIEW_HELP[view]}.
-        Click an entry for details, double-click to center the network on it; dashed = not certain, faded and dashed = end of the period only implied; arrows show what passes on (teacher → student, Hokusai → Van Gogh for an influence, artist → work); a work's owners follow one another — work → first owner → the next …, a dotted line to whoever held it for them; families (teal) as a family tree: parents above their children, a double line between spouses, dash-dotted to other relatives.</p>
+        Click an entry for its details and to open its next step (“Close this step” in the panel folds it back), click a line for what connects the two, double-click an entry to center the network on it; dashed = not certain, faded and dashed = end of the period only implied; arrows show what passes on (teacher → student, Hokusai → Van Gogh for an influence, artist → work); a work's owners follow one another — work → first owner → the next …, a dotted line to whoever held it for them; families (teal) as a family tree: parents above their children, a double line between spouses, dash-dotted to other relatives.</p>
       <div class="graph-wrap">
         <svg class="graph view-${view}" role="img" aria-label="Network graph"></svg>
         <aside class="graph-info" aria-live="polite"></aside>
@@ -228,9 +269,11 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
         .attr('class', (e) => `edge cat-${e.category}${e.uncertain ? ' uncertain' : ''}${e.implied ? ' implied' : ''}${e.rels.every((r) => r.beside) ? ' beside' : ''}${kindOf.get(e) ? ` family-${kindOf.get(e)!.kind}` : ''}`)
         .attr('stroke-width', (e) => (kindOf.get(e)?.kind === 'spouse' ? 1.4 : Math.min(1.6 + Math.log2(e.rels.length), 5)))
         .attr('marker-end', (e) => (e.directed && !kindOf.get(e) ? `url(#arrow-${e.category})` : null));
+      // a wide, invisible line over each one: thin lines are easy to miss with a click
+      const freeHits = viewport.append('g').attr('class', 'edge-hits').selectAll('path').data(edges).join('path').attr('class', 'edge-hit');
       const freeNodes = viewport.append('g').attr('class', 'nodes').selectAll<SVGAElement, Node>('a').data(nodes).join((enter) => enter.append<SVGAElement>('a'))
         .attr('href', (n) => (n.bundle ? '#' : href(n.type, n.slug)))
-        .attr('class', (n) => `node node-${n.type}${n.depth === 0 ? ' root' : ''}${n.bundle ? ' bundle' : ''}${labelled(n) ? '' : ' quiet'}`);
+        .attr('class', (n) => `node node-${n.type}${n.depth === 0 ? ' root' : ''}${n.bundle ? ' bundle' : ''}${expanded.includes(n.id) ? ' expanded' : ''}${labelled(n) ? '' : ' quiet'}`);
       freeNodes.append('circle').attr('r', radius);
       freeNodes.filter((n) => !!n.bundle).append('text').attr('class', 'count').attr('text-anchor', 'middle').attr('dy', '0.35em').text((n) => String(n.bundle!.members.length));
       freeNodes.append('text').attr('class', 'name').attr('dx', (n) => radius(n) + 4).attr('dy', '0.35em')
@@ -244,6 +287,16 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
 
       root.fx = width / 2;
       root.fy = height / 2;
+      // a step opened: everything stays where it stood, what it brings starts round the entry clicked
+      const again = nodes.some((n) => lastPos.has(n.id) && n !== root);
+      const from = (spawnFrom && lastPos.get(spawnFrom)) || null;
+      for (const n of nodes) {
+        const at = lastPos.get(n.id);
+        if (at && n !== root) { n.x = at.x; n.y = at.y; } else if (from && n !== root) {
+          const a = Math.random() * Math.PI * 2; n.x = from.x + Math.cos(a) * 60; n.y = from.y + Math.sin(a) * 60;
+        }
+      }
+      lastPos = new Map();
       let ticks = 0;
       sim = forceSimulation(nodes)
         .force('link', forceLink<Node, Edge>(edges).id((n) => n.id).distance((e) => 110 + 30 * Math.min((e.target as Node).depth ?? 1, 3)).strength(0.5))
@@ -255,9 +308,10 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
         .force('family', familyForce)
         .on('tick', () => {
           drawFree();
-          if (++ticks === 60) fit();   // a first overview while the layout still settles
+          if (++ticks === 60 && !again) fit();   // a first overview while the layout still settles
         })
         .on('end', () => fit());
+      if (again) sim.alpha(0.5);
       const p0 = (s: Node, t: Node, parent: string): [Node, Node] => (t.id === parent ? [t, s] : [s, t]);
       function familyForce(alpha: number) {
         for (const [e, fam] of kindOf) {
@@ -308,7 +362,9 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
           }
           return `M${s.x},${s.y}L${endX(e)},${endY(e)}`;
         });
+        freeHits.attr('d', (e) => `M${(e.source as Node).x},${(e.source as Node).y}L${(e.target as Node).x},${(e.target as Node).y}`);
         freeNodes.attr('transform', (n) => `translate(${n.x},${n.y})`);
+        for (const n of nodes) lastPos.set(n.id, { x: n.x!, y: n.y! });
       }
 
       // lines stop at the target's edge so the arrowhead stays visible
@@ -322,6 +378,7 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
       const endY = (e: Edge) => (e.source as Node).y! + ((e.target as Node).y! - (e.source as Node).y!) * shorten(e);
       nodeSel = freeNodes;
       linkSel = freeLinks as unknown as Drawn['linkSel'];
+      freeHits.on('click', (ev: MouseEvent, e) => { ev.stopPropagation(); pickEdge(e); });
       // less motion: the layout is computed at once and shown finished (dragging still moves nodes)
       if (reducedMotion()) {
         sim.stop();
@@ -438,16 +495,66 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
       linkSel.classed('faded', (e) => !!n && (e.source as Node).id !== n.id && (e.target as Node).id !== n.id);
     };
     let selected: Node | null = null;
+    const choose = (n: Node) => {
+      selected = n;
+      linkSel.classed('picked', false);
+      nodeSel.classed('selected', (m) => m === n);
+      focus(n);
+      showInfo(n);
+    };
+    /** a click on an entry: its own links one step further out join the network, nothing else moves */
+    async function openStep(n: Node) {
+      if (pending.has(n.id)) return;
+      pending.add(n.id);
+      info.querySelector('.graph-step')?.replaceChildren(document.createTextNode('Opening its next step…'));
+      try {
+        if (!steps.has(n.id)) await stepOf(n.id, types);
+        if (!steps.has(n.id) || expanded.includes(n.id)) return;
+        expanded.push(n.id);
+        spawnFrom = n.id; reselect = n.id;
+        history.replaceState(history.state, '', address());
+        redraw();
+      } catch {
+        info.querySelector('.graph-step')?.replaceChildren(document.createTextNode("Its next step couldn't be loaded."));
+      } finally {
+        pending.delete(n.id);
+      }
+    }
+    /** close an opened step again: with it the steps opened from what it brought */
+    function closeStep(n: Node) {
+      const i = expanded.indexOf(n.id);
+      if (i < 0) return;
+      expanded.splice(i, 1);
+      spawnFrom = null; reselect = n.id;
+      history.replaceState(history.state, '', address());
+      redraw();
+    }
+    /** a click on a line: what connects the two, each relationship with its dates, certainty and note */
+    function pickEdge(e: Edge) {
+      selected = null;
+      const s = e.source as Node, t = e.target as Node;
+      nodeSel.classed('selected', false).classed('faded', (m) => m !== s && m !== t).classed('near', (m) => m === s || m === t);
+      linkSel.classed('faded', (x) => x !== e).classed('picked', (x) => x === e);
+      const ref = (id: string) => { const x = byId.get(id) ?? nodesIn.find((y) => y.id === id); return x ? link(x.type, x.slug, x.name) : id; };
+      const cats = [...new Set(e.rels.map((r) => CATEGORY_LABEL[r.category] ?? r.category))];
+      render(info, html`<h2 class="graph-edge-title">${s.name} — ${t.name}</h2>
+        <p class="muted">${e.rels.length === 1 ? 'Connection' : `${e.rels.length} connections`} · ${cats.join(', ')}</p>
+        <ul class="plain-list graph-links">${e.rels.map((r) => html`<li class="cat-${r.category}"><i class="line swatch"></i>
+          ${ref(r.source)} <strong class="rel-label">${r.label}</strong> ${ref(r.target)}
+          ${r.period ? html` <span class="muted">${r.period.label}</span>` : ''}${impliedEnd(r.end_basis)}${r.certainty && r.certainty !== 'attested' ? html` <span class="tag">${r.certainty}</span>` : ''}
+          ${r.derived ? html` <span class="tag" title="worked out from other records (a provenance step, a creator …)">derived</span>` : ''}
+          ${r.note ? html`<div class="rel-note">${r.note}</div>` : ''}</li>`)}</ul>`);
+      newTabs();
+    }
+    linkSel.on('click', (ev: MouseEvent, e) => { ev.stopPropagation(); pickEdge(e); });
     nodeSel
       .on('mouseenter', (_, n) => focus(n))
       .on('mouseleave', () => focus(selected))
       .on('click', (ev: MouseEvent, n) => {
         if (!n.bundle && (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.button !== 0)) return; // new tab/window
         ev.preventDefault();
-        selected = n;
-        nodeSel.classed('selected', (m) => m === n);
-        focus(n);
-        showInfo(n);
+        choose(n);
+        if (!n.bundle && n !== root && !expanded.includes(n.id)) void openStep(n);
       })
       .on('dblclick', (ev: MouseEvent, n) => {
         ev.preventDefault();
@@ -543,6 +650,9 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
         <p class="muted">${TYPE_LABEL[n.type]}${n.kind ? ` · ${n.kind}` : ''}${n.period ? ` · ${n.period.label}` : ''}</p>
         <p class="graph-actions"><a class="button-link" href="${href(n.type, n.slug)}">Open page ↗</a>
           ${n !== root ? html`<a class="button-link" data-here href="${recenter(n)}">Center the network here</a>` : ''}</p>
+        ${n !== root ? html`<p class="graph-step muted small">${expanded.includes(n.id)
+          ? html`Its next step is open. <button type="button" class="button-link" data-close-step>Close this step</button>`
+          : pending.has(n.id) ? 'Opening its next step…' : html`<button type="button" class="button-link" data-open-step>Open its next step</button>`}</p>` : ''}
         ${arr ? html`<p class="graph-actions arrange-actions">${n !== root ? html`<button type="button" class="button-link" data-arr="hide">Hide</button>` : ''}
           ${arr.branchSize(n) ? html`<button type="button" class="button-link" data-arr="fold">${arr.folded(n) ? `Show its branch (${arr.branchSize(n)})` : `Fold away its branch (${arr.branchSize(n)})`}</button>
           <button type="button" class="button-link" data-arr="spread">${n === root ? 'Lay out the whole tree again' : 'Spread its branch out'}</button>` : ''}</p>` : ''}
@@ -551,6 +661,8 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
           return other.bundle ? [html`<li class="cat-${e.category}"><i class="line swatch"></i>${other.name} <span class="muted">· ${CATEGORY_LABEL[e.category] ?? e.category}</span></li>`]
             : e.rels.map(relRow);
         })}</ul>`);
+      info.querySelector('[data-close-step]')?.addEventListener('click', () => closeStep(n!));
+      info.querySelector('[data-open-step]')?.addEventListener('click', () => void openStep(n!));
       if (arr) {
         const a = arr, m = n;
         info.querySelectorAll<HTMLButtonElement>('[data-arr]').forEach((b) => b.addEventListener('click', () => {
@@ -567,7 +679,9 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
       if (selected && !arr!.visible(selected)) { selected = null; nodeSel.classed('selected', false); focus(null); }
       showInfo(selected);
     });
-    showInfo(null);
+    const again = reselect ? byId.get(reselect) : null;
+    reselect = null;
+    if (again) choose(again); else showInfo(null);
     document.title = `Network around ${root.name} · Art History`;
     return () => {
       sim?.stop();
