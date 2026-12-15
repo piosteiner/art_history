@@ -528,7 +528,9 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
     g.rotation.x = -Math.PI / 2; g.position.set(cx, -0.01, cz); g.receiveShadow = true; g.userData = { kind: 'floor' };
     outsideGroup.add(g); outsideGroup.userData.ground = gm; groundMesh = g;
     if (kind === 'sky') { g.visible = false; return; }
-    let seed = Math.round(b.x0 * 13 + b.y1 * 7 + 101);
+    // a seed in 1 … 2³¹−2 whatever the plan's coordinates: a negative or zero one made negative "random" numbers, which put
+    // the trees inside the path, on the building (owner 2026-12-15)
+    let seed = ((Math.round(b.x0 * 13 + b.y1 * 7 + 101) % 2147483646) + 2147483646) % 2147483646 + 1;
     const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
     const ring = (r0: number, r1: number) => { const a = rnd() * Math.PI * 2; const r = r0 + rnd() * (r1 - r0); return { x: cx + Math.cos(a) * r, z: cz + Math.sin(a) * r }; };
     if (kind === 'park') {

@@ -4,6 +4,11 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-15
 
+### Exhibition planner: trees back outside the path
+- **What:** `frontend/src/views/exhibitions/scene.ts` `outside()` — the seed of the park's (and the city's) random numbers is kept in 1 … 2³¹−2.
+- **Why:** owner (2026-12-15, screenshot): trees stood inside the ring path, on the building. The seed came from the plan's coordinates; with a negative or zero seed the generator gave negative numbers, so trees landed closer than the path (meant: 4–55 m beyond it).
+- **Revert:** revert the commit.
+
 ### Boards: timelines arrange themselves
 - **What:** board package 4bec23d (vendored in `frontend/src/vendor/piogino-board/`): a timeline's "+ all dated" / Arrange places every dated card — a card whose site says `timeAnchor(entry) = 'middle'` with its middle on the middle of its span (site `board-adapter.ts`: artists and people with birth *and* death), else its left edge on its start; undated cards stay where they are. The frame grows to hold every card: its years widen left and right to whole units (no "1929-03"), the scale unchanged, rows as tall as their cards; anything the grown frame would newly cover (with a frame's or timeline's contents) moves 60 px below it. Once the axis has scrolled out above the screen, its years ride along the top of the screen inside the frame (`TimelineDates`, never saved). Test in `frontend/tests/boards.spec.ts`; the undo test now drops its line clear of the minimap (it covered the target note's middle in some runs).
 - **Why:** owner (2026-12-15): placing items on a timeline by hand took too long; lives in their middle; the timeline should resize itself "with a clever function"; dates should follow down.
