@@ -9,8 +9,13 @@ Format: date — what — why — how to revert.
 - **Why:** owner (2026-12-15): placing items on a timeline by hand took too long; lives in their middle; the timeline should resize itself "with a clever function"; dates should follow down.
 - **Revert:** `git revert 4bec23d` in `/var/www/piogino-shared/board`, `npm run build`, copy `dist/*` into the vendor folder; drop `timeAnchor` in `board-adapter.ts`.
 
-### Documentation: interactive explanations (code, not yet in the text)
-- **What:** `![[erklärung:<name>]]` in a CMS page renders a placeholder `span.explainer[data-explainer]` (`backend/src/pages.js`, test in `test/pages.test.js`); the site (`frontend/src/explainers/`, mounted by `views/page.ts`) replaces it with an interactive explanation, loaded only where used: `datenbank` (tables and their references, real rows around Vermeer's *Astronomer*, snapshot 15 December 2026), `suche` (a query through folding, parsing, synonyms and spellings to live hits), `provenienz-karte` (provenance steps → map stops and lines), `netzwerk` (the network page's pipeline on real entries), `anfrage` (the path of a request, measured live, and the derived data after a save). Playwright tests `frontend/tests/explainers*.spec.ts`. No placeholder is in the documentation yet — the places and wording wait for the owner's approval.
+### Documentation: the five interactive explanations in the text
+- **What:** CMS page `projekt-dokumentation` — one sentence + `![[erklärung:<name>]]` each: `datenbank` after the first paragraph of "Datenmodell", `suche` after the introduction of "Die Suche im Code", `provenienz-karte` at the end of "Provenienz auf der Karte", `netzwerk` at the end of "Vom JSON zur Zeichnung: die Pipeline im Frontend", `anfrage` at the end of "Der Weg einer Anfrage" (1,017 characters; headings unchanged, no drafts open; md5-guarded).
+- **Why:** owner (2026-12-15) approved the places and wording.
+- **Revert:** page history in the CMS, or delete the five sentence + placeholder pairs.
+
+### Documentation: interactive explanations (code)
+- **What:** `![[erklärung:<name>]]` in a CMS page renders a placeholder `span.explainer[data-explainer]` (`backend/src/pages.js`, test in `test/pages.test.js`); the site (`frontend/src/explainers/`, mounted by `views/page.ts`) replaces it with an interactive explanation, loaded only where used: `datenbank` (tables and their references, real rows around Vermeer's *Astronomer*, snapshot 15 December 2026), `suche` (a query through folding, parsing, synonyms and spellings to live hits), `provenienz-karte` (provenance steps → map stops and lines), `netzwerk` (the network page's pipeline on real entries), `anfrage` (the path of a request, measured live, and the derived data after a save). Playwright tests `frontend/tests/explainers*.spec.ts`. Placed in the text the same day (entry above).
 - **Why:** owner (2026-12-15): add the database visualisation to the documentation ("this database", not "your"), and similar explanations for the search and other parts whose code is interesting for third parties.
 - **Revert:** revert the commit; `backend/deploy.sh`.
 
