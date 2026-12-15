@@ -418,3 +418,68 @@ test('find on the board (Ctrl+F): every element\'s words without case or accents
   await page.keyboard.type('house');
   await expect(page.getByRole('search', { name: /Find on the board/ }).locator('.pb-find-count')).toHaveText('1 of 1');
 });
+
+test('undo: every change is a step of its own — each move, a line drawn, a colour; Ctrl+Z takes back only the last, Ctrl+Shift+Z redoes it', async ({ page }) => {
+  const { boards } = await account(page);
+  await page.goto('/boards');
+  await page.getByLabel('Name of a new board').fill('Steps');
+  await page.getByRole('button', { name: 'Create' }).click();
+  await expect(page).toHaveURL(/\/boards\/\d+$/);
+  boards[0].doc = { v: 1, edges: [], nodes: [
+    { id: 'a', type: 'note', position: { x: 0, y: 0 }, width: 160, height: 160, data: { text: 'First' } },
+    { id: 'b', type: 'note', position: { x: 400, y: 0 }, width: 160, height: 160, data: { text: 'Second' } },
+  ] as never };
+  await page.reload();
+  const note = (t: string) => page.locator('.react-flow__node', { hasText: t });
+  await expect(note('Second')).toBeVisible();
+  // the board's own coordinates (the node's transform): dragging near the edge scrolls the view, the screen position lies
+  const pos = (t: string) => note(t).evaluate((el) => { const m = /translate\(([-\d.]+)px,\s*([-\d.]+)px\)/.exec((el as HTMLElement).style.transform)!; return { x: Math.round(+m[1]), y: Math.round(+m[2]) }; });
+  const drag = async (t: string, dx: number, dy: number) => {
+    const b = (await note(t).boundingBox())!;
+    await page.mouse.move(b.x + 20, b.y + b.height - 15); await page.mouse.down();
+    await page.mouse.move(b.x + 20 + dx, b.y + b.height - 15 + dy, { steps: 8 }); await page.mouse.up();
+  };
+  const p0 = await pos('First');
+  await drag('First', 0, 120);
+  const p1 = await pos('First');
+  await drag('Second', 0, 200);
+  const q1 = await pos('Second');
+  await drag('First', 150, 0);      // right away: still a step of its own
+  const p2 = await pos('First');
+  expect(p2.x).toBeGreaterThan(p1.x + 40);   // the view is zoomed: fewer board units than screen pixels
+  await page.locator('.react-flow__pane').click({ position: { x: 5, y: 5 } });
+  await page.keyboard.press('Control+z');
+  await expect.poll(() => pos('First')).toEqual(p1);          // only the last move undone
+  expect(await pos('Second')).toEqual(q1);
+  await page.keyboard.press('Control+z');
+  await expect.poll(() => pos('Second')).not.toEqual(q1);     // then the one before
+  expect(await pos('First')).toEqual(p1);
+  await page.keyboard.press('Control+z');
+  await expect.poll(() => pos('First')).toEqual(p0);
+  await page.keyboard.press('Control+Shift+z');
+  await expect.poll(() => pos('First')).toEqual(p1);          // redone, one step
+  await page.keyboard.press('Control+Shift+z');
+  await page.keyboard.press('Control+Shift+z');
+  await expect.poll(() => pos('First')).toEqual(p2);
+  expect(await pos('Second')).toEqual(q1);
+  // a colour from the inspector, then undone alone
+  await note('Second').click({ position: { x: 12, y: 12 } });   // its corner: the minimap may cover the rest
+  const before = await note('Second').locator('.pb-note').getAttribute('class');
+  await page.locator('.pb-inspector [data-color="blue"], .pb-inspector button[title="blue" i], .pb-inspector button[aria-label*="blue" i]').first().click();
+  await expect.poll(() => note('Second').locator('.pb-note').getAttribute('class')).not.toBe(before);
+  await page.locator('.react-flow__pane').click({ position: { x: 5, y: 5 } });
+  await page.keyboard.press('Control+z');
+  await expect.poll(() => note('Second').locator('.pb-note').getAttribute('class')).toBe(before);
+  expect(await pos('First')).toEqual(p2);                     // the moves stay
+  // a line drawn from one note to the other: a step of its own too
+  await note('First').hover();
+  const from = (await note('First').locator('.react-flow__handle').first().boundingBox())!;
+  const to = (await note('Second').boundingBox())!;
+  await page.mouse.move(from.x + from.width / 2, from.y + from.height / 2); await page.mouse.down();
+  await page.mouse.move(to.x + to.width / 2, to.y + to.height / 2, { steps: 10 }); await page.mouse.up();
+  await expect(page.locator('.react-flow__edge')).toHaveCount(1);
+  await page.locator('.react-flow__pane').click({ position: { x: 5, y: 5 } });
+  await page.keyboard.press('Control+z');
+  await expect(page.locator('.react-flow__edge')).toHaveCount(0);
+  expect(await pos('First')).toEqual(p2);
+});

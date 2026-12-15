@@ -4,6 +4,12 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-15
 
+### Boards: every change is a step of its own for undo
+- **What:** board package (local commit after 30ea3cb): `commit()` (records an undo step) now runs at the start of every gesture — a press on the board (`onPointerDownCapture` on the root) and a key outside a text field (not Ctrl+Z/Y). Before, steps were recorded only after the board had been still for 0.5 s, and every change to its state restarted that wait (also ones of its own: pictures, measured cards), so a series of moves became one step — Ctrl+Z took the owner's "Swiss Art History" board back to when its entries were added. Built files copied to the site; e2e test "undo: every change is a step of its own" (three moves undone one at a time, redo, a colour, a line).
+- **Why:** owner (2026-12-15): "can we have it that moving an object, making a relationship and everything else counts as one step that can be reverted".
+- **Revert:** revert the package commit, `npm run build`, copy `dist/` into the site; revert this commit.
+
+
 ### Boards: find on the board (Ctrl+F)
 - **What:** board package `/var/www/piogino-shared/board` (local commit 30ea3cb): `src/find.tsx` — the words of every element (cards: title, subtitle, kind; texts, notes, shapes, captions, frames, timelines with their rows, line labels), case and accents folded, every word of the query; hits outlined in the ViewportPortal (never in the doc, nothing sent live), the current one stronger, "2 of 5", Enter / Shift+Enter in reading order with the view gliding to each; top-bar button, also read only. Built files copied to `frontend/src/vendor/piogino-board/`; e2e test in `tests/boards.spec.ts`; documentation (Boards) and site changelog. Also: `tests/site.spec.ts` "Show on the map and timeline" expects the Winged Victory's movement (hellenistic-art, Wikidata P135 since 2026-12-14) — it had failed the nightly Pages build of 2026-12-15.
 - **Why:** owner (2026-12-15): "can we add a search function to the boards. so a user can search the board?"
