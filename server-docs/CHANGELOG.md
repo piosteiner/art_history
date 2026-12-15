@@ -2,6 +2,23 @@
 
 Format: date — what — why — how to revert.
 
+## 2026-12-15
+
+### Fix: the "made elsewhere" check failed on one-year stays (migration 273)
+- **What:** `created_where_artist_was_not` (213) drops a presence's boundary years; for a stay of one calendar year ("1986") that made `daterange(1987, 1986)` and Postgres refused it — the whole entry's findings were set aside in `derived_failures` (Tinguely's *Le Cyclop*, still showing "created 2022"). New `soft_year_core(datemultirange)` returns an empty range when nothing is left; the view patched in place (as 252/258). Also: *Le Cyclop*'s `created_in` Milly-la-Forêt had Wikidata's period 2022 — removed.
+- **Why:** found while correcting *Le Cyclop*'s date (owner's Tinguely request, below).
+- **Revert:** restore the view from 272's state (`pg_get_viewdef` before 273, i.e. the 213 expression) and `DROP FUNCTION soft_year_core(datemultirange)`.
+
+### Content: measurements for the works of the Swiss art set
+- **What:** (audit source `sql`) sizes from the holders' or most reliable pages, each cited (7 new web sources, accessed 15 December 2026): *Stravinsky Fountain* basin 33 × 17 m (Ville de Paris); Basel *Fasnachtsbrunnen* basin 16 × 19 m, "Stein, Metall, Gussasphalt" (all around Basel); Manuel's *Der heilige Lukas malt die Madonna* 121.2 × 84.5 cm, "Mischtechnik auf Fichtenholz" (Kunstmuseum Bern work list 2026 — other publications give 117.6 × 82.2 cm, perhaps the bare panel); Rist's *Ever Is Over All* "Two-channel video (color, sound), 4:07 min.", dimensions variable (MoMA); Max Bill's *Endlose Treppe* 935 cm high, diameter 150 cm, granite (welt-der-form.net, reliability other); Urs Fischer's *Big Clay #4* 1300 × 840 × 520 cm with the gallery's material line (Vito Schnabel Gallery, other); Liotard's *Maria Theresa* sheet 89 × 72.5 cm, frame 111 × 93 × 11.5 cm, "Pastel sur parchemin" (MAH Genève record). Not found: Varini's *Suite de triangles* (only "over 2 km"), *Homage to New York* (only The Art Story's 27 × 23 ft; MoMA holds a fragment 203.7 × 75.1 × 223.2 cm).
+- **Why:** owner (2026-12-15): "can you research these and add the measurements to them".
+- **Revert:** History of each work (the fields were empty); sources with the slugs `paris-fr-fontaine-stravinsky`, `all-around-basel-fasnachtsbrunnen`, `kunstmuseum-bern-werkliste-das-volle-leben-2026`, `moma-ever-is-over-all`, `welt-der-form-bill-endlose-treppe`, `vito-schnabel-urs-fischer`, `mah-geneve-liotard-marie-therese-1839-0010` (delete — their citations go with them).
+
+### Content: Heureka, Tinguely, Niki de Saint Phalle, Eva Aeppli, Expo 64
+- **What:** (audit sources `sql`, `wikidata`) *Heureka* (Zürichhorn): created 1963–1964 in Lausanne for Expo 64, 780 × 660 × 410 cm, medium and materials, description, provenance (Tinguely → Stadt Zürich after the exhibition, via Walter Bechtler; records Expo 64, 1967, ARTZUID Amsterdam 2011). Event *Expo 64* (Lausanne, 30 April – 25 October 1964) with Tinguely, Niki de Saint Phalle and the chief architect Alberto Camenzind; a wrongly imported event "Expo 64 site with Théâtre de Vidy" deleted. Marriages Tinguely–Eva Aeppli (from 1951) and Tinguely–Niki (1971–1991, ended by his death); Niki's place of birth Neuilly-sur-Seine (Wikidata's Paris removed); biographies of the three from the HLS. *Le Cyclop* 1971–1994 (was 2022), *Homage to New York* (1960, destroyed), *Carnival Fountain* 1977. New: artist Eva Aeppli, works *Le Cyclop* and *Homage to New York*, person Alberto Camenzind, place Milly-la-Forêt. Sources: HLS articles (Tinguely, Saint Phalle, Aeppli), de.wikipedia *Heureka (Plastik)* and *Expo 64* (revisions cited), Zürich Tourismus. All added to the owner's set "Swiss Art History".
+- **Why:** owner (2026-12-15): "yes add it. also use the wikipedia article for the size of heureka".
+- **Revert:** History of each entry (15 December 2026); delete the new entries and the sources `hls-tinguely-jean`, `hls-saint-phalle-niki-de`, `hls-aeppli-eva`, `wikipedia-de-heureka-plastik`, `wikipedia-de-expo-64`, `zuerich-tourismus-heureka`.
+
 ## 2026-12-14
 
 ### Content: movements for artworks derived as the owner's assumptions (686)
