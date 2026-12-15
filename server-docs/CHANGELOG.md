@@ -4,6 +4,11 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-15
 
+### Documentation: "Vergleich mit MuseumPlus"
+- **What:** CMS page `projekt-dokumentation` — new section "## Vergleich mit MuseumPlus" with "### Datenstruktur" at the end of the chapter "Gedanken zum Projekt" (≈ 4,000 characters appended; headings before/after differ only by these two; no drafts open).
+- **Why:** owner (2026-12-15): add the comparison with MuseumPlus to the documentation (text approved before writing).
+- **Revert:** page history in the CMS, or cut the text from "## Vergleich mit MuseumPlus" to the end.
+
 ### Content: Pissarro, *Place du Carrousel, Paris* — "View at" the NGA
 - **What:** artwork 122812 — `web_url` was the ERR Project's Jeu de Paume inventory page (Wikidata P973), shown as "View at National Gallery of Art"; now the NGA's record (object 52199), the ERR page kept as `other_web_url` ("ERR Project — Jeu de Paume database").
 - **Why:** owner (2026-12-15): the link to the National Gallery of Art did not work correctly.
