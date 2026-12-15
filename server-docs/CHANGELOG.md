@@ -4,6 +4,11 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-15
 
+### Exhibition planner: up a stair whose top meets a wall below
+- **What:** `frontend/src/views/exhibitions/scene.ts` `walkTo()` — on a stair's last three steps the walls of the floor above count (with their doorways), not those of the floor below; no window jumps from there. Test "a stair whose top meets a wall below the doorway …" in `frontend/tests/exhibitions.spec.ts` (fails without the fix).
+- **Why:** owner (2026-12-15): in "Swiss Art History" (exhibition 5) one could walk down the stair but not up. Its top edge lies 25 cm from a ground-floor wall (x = 0) under the 1st floor's opening; while climbing one was still on the ground floor, whose wall kept the walker 35 cm away — short of the edge one has to cross to step off.
+- **Revert:** revert the commit.
+
 ### Exhibition planner: trees back outside the path
 - **What:** `frontend/src/views/exhibitions/scene.ts` `outside()` — the seed of the park's (and the city's) random numbers is kept in 1 … 2³¹−2.
 - **Why:** owner (2026-12-15, screenshot): trees stood inside the ring path, on the building. The seed came from the plan's coordinates; with a negative or zero seed the generator gave negative numbers, so trees landed closer than the path (meant: 4–55 m beyond it).

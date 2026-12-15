@@ -1163,3 +1163,31 @@ test('floors and stairs: a floor added above with the outer walls, a wide stair 
   await page.keyboard.up('s'); await page.keyboard.up('Shift');
   await expect(page.locator('.xp-floor-btn[aria-pressed="true"]')).toHaveText('Ground floor');
 });
+
+test('a stair whose top meets a wall below the doorway it leads into: walked up all the same (owner 2026-12-15 — down worked, up did not)', async ({ page }) => {
+  test.setTimeout(180000);
+  const W = (id: string, ax: number, ay: number, bx: number, by: number, floor?: string) => ({ id, a: { x: ax, y: ay }, b: { x: bx, y: by }, t: 0.2, ...(floor ? { floor } : {}) });
+  const box = (f?: string) => [W(`n${f ?? ''}`, 0, 0, 6, 0, f), W(`e${f ?? ''}`, 6, 0, 6, 14, f), W(`s${f ?? ''}`, 6, 14, 0, 14, f), W(`w${f ?? ''}`, 0, 14, 0, 0, f)];
+  // the stair climbs north (−y) from y 12 to y 4; just beyond its top a wall across — solid on the ground floor, with
+  // a doorway on the 1st floor
+  const seed = { v: 1, wallHeight: 3.5, floors: [{ id: 'f1', name: '1st floor' }], rooms: [{ id: 'r', name: 'Hall', x: 3, y: 9 }],
+    walls: [...box(), W('x', 0, 3.75, 6, 3.75), ...box('f1'), W('xf1', 0, 3.75, 6, 3.75, 'f1')],
+    openings: [{ id: 'o', wall: 'xf1', kind: 'opening', at: 3, w: 2.4, h: 3.2 }],
+    items: [{ id: 'st', kind: 'stair', stair: 'straight', flight: 2.4, x: 3, y: 8, w: 2.4, d: 8.01, h: 3.9 }] };
+  await account(page, seed);
+  await page.goto('/exhibitions/1?view=w,3,12.4,0,0');
+  const host = page.locator('.xp-3d-host');
+  await expect(host.locator('canvas')).toBeVisible({ timeout: 20000 });
+  await expect(host).toHaveAttribute('data-mode', 'walk');
+  await page.waitForTimeout(800);
+  await host.locator('canvas').focus();
+  const z = async () => Number((await host.getAttribute('data-z')) ?? '0');
+  await page.keyboard.down('Shift'); await page.keyboard.down('w');
+  await expect(host).toHaveAttribute('data-level', 'f1', { timeout: 90000 });
+  await expect.poll(z, { timeout: 5000 }).toBeCloseTo(3.9, 1);
+  await page.keyboard.up('w');
+  // and back down
+  await page.keyboard.down('s');
+  await expect(host).toHaveAttribute('data-level', '', { timeout: 60000 });
+  await page.keyboard.up('s'); await page.keyboard.up('Shift');
+});

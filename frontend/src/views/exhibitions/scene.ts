@@ -988,7 +988,11 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
    *  pushed out of every stretch it came too close to: the jambs' ends are round, so a step off the middle of a door
    *  is led into it */
   function walkTo(from: Pt, to: Pt): Pt {
-    const p = lv(walkLevel); const R = 0.25;
+    // near the top of a stair one is up among the walls of the floor above, not those below: a wall below the doorway
+    // the stair leads into held one back short of its last step (owner 2026-12-15: up impossible, down possible)
+    const climbing = onStair ? stairItem(onStair.id) : null;
+    const above = climbing && onStair && onStair.step >= stairOf(climbing).n - 3 ? levelAbove(P(), walkLevel) : null;
+    const p = lv(above ? above.id : walkLevel); const R = 0.25;
     const inAir = walker !== 'wheelchair' && (rise !== 0 || camera.position.y > groundZ() + eye + 0.02);
     const q = { ...to };
     for (let round = 0; round < 3; round++) {
@@ -1000,7 +1004,7 @@ export function mountScene(host: HTMLElement, o: SceneOptions): Scene3D {
         const at = (q.x - w.a.x) * f.ux + (q.y - w.a.y) * f.uy;
         if (at < -half || at > f.l + half) continue;
         // out of a window only on the ground floor (owner 2026-12-14: never from a floor above)
-        const gaps = p.openings.filter((op) => op.wall === w.id && (op.kind !== 'window' ? op.h > 1.8 : inAir && walkLevel === GROUND && (op.sill ?? 0.9) <= 1.2 && op.h >= 0.6 && op.w >= 0.6))
+        const gaps = p.openings.filter((op) => op.wall === w.id && (op.kind !== 'window' ? op.h > 1.8 : inAir && walkLevel === GROUND && !above && (op.sill ?? 0.9) <= 1.2 && op.h >= 0.6 && op.w >= 0.6))
           .map((op) => [op.at - op.w / 2, op.at + op.w / 2] as const).sort((a, b) => a[0] - b[0]);
         // the solid stretches: the wall less its gaps
         const solid: [number, number][] = []; let u = 0;
