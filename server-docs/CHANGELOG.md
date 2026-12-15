@@ -4,6 +4,11 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-15
 
+### Content: Pissarro, *Place du Carrousel, Paris* — "View at" the NGA
+- **What:** artwork 122812 — `web_url` was the ERR Project's Jeu de Paume inventory page (Wikidata P973), shown as "View at National Gallery of Art"; now the NGA's record (object 52199), the ERR page kept as `other_web_url` ("ERR Project — Jeu de Paume database").
+- **Why:** owner (2026-12-15): the link to the National Gallery of Art did not work correctly.
+- **Revert:** history of artwork 9770 in the admin panel.
+
 ### Content: Jakuchū's *Rooster, Hen and Hydrangeas* (LACMA) expanded
 - **What:** artwork 107952 — description expanded after Mason p. 323 (hyper-realism after the Song academy, space by superimposition, Rinpa pattern as in the *Colourful Realm of Living Beings*; real birds, not imaginary ones); title now LACMA's "Rooster, Hen and Hydrangeas" (Mason's singular kept as an alternative, 紫陽花双鶏図 as original); inventory number M.2024.42.122 (gift of the Price collection, new source `lacma-rooster-hen-and-hydrangeas`), the old L.83.50.1 kept as a further number cited to Mason; `web_url` to LACMA's new address.
 - **Why:** owner (2026-12-15) asked whether it shows a fantasy animal made of several animals and to expand the text — it shows a real rooster and hen; no source says otherwise.
