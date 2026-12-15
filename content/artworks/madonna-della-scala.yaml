@@ -1,0 +1,88 @@
+public_id: 138717
+title_lang: it
+title: Madonna della scala
+names:
+  - text: Madonna of the Steps
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2078173
+  - lang: en
+    role: translation
+    text: Madonna of the Stairs
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2078173
+  - lang: fr
+    role: translation
+    text: Vierge à l'escalier
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2078173
+  - lang: de
+    role: translation
+    text: Madonna an der Treppe
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2078173
+  - lang: es
+    role: translation
+    text: mandona de la escalera
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2078173
+  - lang: ja
+    role: translation
+    text: 階段の聖母
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2078173
+  - lang: zh
+    role: translation
+    text: 樓梯上的聖母
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2078173
+  - lang: ru
+    role: translation
+    text: Мадонна у лестницы
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2078173
+creator: michelangelo
+created: c. 1490
+created_span: uncertain
+materials: [marble]
+institution: casa-buonarroti
+web_url: https://www.friendsofflorence.org/projects/the-madonna-of-the-stairs-and-the-battle-of-the-centaurs-and-the-refurbishment-of-the-room-of-marbles/
+wikidata_id: Q2078173
+metadata:
+  sources: [Wikidata Q2078173 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/italian-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2078173
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Michelangelo%2C_madonna_della_scala%2C_1491_ca%2C_01.JPG/1280px-Michelangelo%2C_madonna_della_scala%2C_1491_ca%2C_01.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Michelangelo,_madonna_della_scala,_1491_ca,_01.JPG
+    license: CC BY 3.0
+    credit: Sailko
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2078173
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2078173
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2078173
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2078173

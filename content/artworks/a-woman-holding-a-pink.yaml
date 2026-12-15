@@ -20,6 +20,13 @@ provenance_status_note: Owned by Andrew W. Mellon from 1931 and by The A.W. Mell
 wikidata_id: Q20177434
 metadata:
   sources: [Wikidata Q20177434 (retrieved 2026-11-23)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Rembrandt is linked to Dutch Golden Age painting on this site (associated with), and the work's date (1656) lies within Dutch Golden Age painting's period (1600–1699); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/A_Woman_Holding_a_Pink.jpg/1280px-A_Woman_Holding_a_Pink.jpg
     source_url: https://commons.wikimedia.org/wiki/File:A_Woman_Holding_a_Pink.jpg

@@ -1,0 +1,40 @@
+public_id: 139196
+title_lang: en
+title: Ariadne
+names:
+  - lang: fr
+    role: translation
+    text: Ariane
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q19918956
+  - lang: it
+    role: translation
+    text: Piazza con Arianna
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q19918956
+creator: giorgio-de-chirico
+created: 1913
+institution: metropolitan-museum-of-art
+inventory_number: 1996.403.10
+wikidata_id: Q19918956
+metadata:
+  sources: [Wikidata Q19918956 (retrieved 2026-12-14)]
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q19918956
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q19918956
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q19918956
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q19918956

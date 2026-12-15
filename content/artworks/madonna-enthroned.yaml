@@ -66,6 +66,19 @@ web_url: https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-surrounded
 wikidata_id: Q2016193
 metadata:
   sources: [Wikidata Q2016193 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/gothic-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2016193
+  - type: associated_with
+    to: movement/proto-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2016193
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Madonna_di_Ognissanti_by_Giotto.jpg/1280px-Madonna_di_Ognissanti_by_Giotto.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Madonna_di_Ognissanti_by_Giotto.jpg

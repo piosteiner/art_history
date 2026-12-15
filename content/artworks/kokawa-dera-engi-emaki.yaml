@@ -37,6 +37,13 @@ relationships:
       - accessed: 2026-11-24
         property: P180
         wikidata: Q595722
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Kamakura period (Q236205)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q595722
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/c5/The_Legendary_Origins_of_Kokawadera_2.jpg
     source_url: https://commons.wikimedia.org/wiki/File:The_Legendary_Origins_of_Kokawadera_2.jpg

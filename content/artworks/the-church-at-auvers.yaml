@@ -83,6 +83,13 @@ other_web_name: The Vincent van Gogh Gallery
 wikidata_id: Q1213917
 metadata:
   sources: [Wikidata Q1213917 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1213917
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise,_View_from_the_Chevet_-_Google_Art_Project.jpg

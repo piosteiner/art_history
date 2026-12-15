@@ -25,6 +25,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/tokyo
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Kamakura period (Q236205)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107045184
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Tachi%2C_Fukuoka_Ichimonji_%22Okadagiri%22_Yoshifusa.jpg/1280px-Tachi%2C_Fukuoka_Ichimonji_%22Okadagiri%22_Yoshifusa.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Tachi,_Fukuoka_Ichimonji_%22Okadagiri%22_Yoshifusa.jpg

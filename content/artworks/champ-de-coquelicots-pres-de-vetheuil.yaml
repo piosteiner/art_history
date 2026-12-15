@@ -32,6 +32,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/586961/
 on_loan: true
 on_loan_since: 2021
 wikidata_id: Q1114220
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1114220
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/f9/Claude_Monet_-_Champ_de_coquelicots_pr%C3%A8s_de_V%C3%A9theuil_-_71_-_Foundation_E.G._B%C3%BChrle_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Champ_de_coquelicots_pr%C3%A8s_de_V%C3%A9theuil_-_71_-_Foundation_E.G._B%C3%BChrle_Collection.jpg

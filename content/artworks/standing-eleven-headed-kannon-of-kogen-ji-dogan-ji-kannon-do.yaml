@@ -14,6 +14,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/227
 wikidata_id: Q107045574
 metadata:
   sources: [Wikidata Q107045574 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107045574
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Kwannondo_Temple_Eleven-Head_Kwannon_%28278%29.jpg/1280px-Kwannondo_Temple_Eleven-Head_Kwannon_%28278%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Kwannondo_Temple_Eleven-Head_Kwannon_(278).jpg

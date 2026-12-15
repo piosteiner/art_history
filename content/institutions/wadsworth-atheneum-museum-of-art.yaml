@@ -1,0 +1,16 @@
+public_id: 138653
+name: Wadsworth Atheneum Museum of Art
+kind: museum
+founded: 1844
+wikidata_id: Q403080
+metadata:
+  sources: [Wikidata Q403080 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q403080
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q403080

@@ -30,6 +30,13 @@ relationships:
     sources:
       - source: history-of-japanese-art
         locator: pp. 144–145, fig. 174
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107046710
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Byodoin_Monastery_Amida_of_Howodo_%28313%29.jpg/1280px-Byodoin_Monastery_Amida_of_Howodo_%28313%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Byodoin_Monastery_Amida_of_Howodo_(313).jpg

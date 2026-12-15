@@ -11,6 +11,13 @@ web_url: https://www.mcba.ch/collection/madame-vuillard-cousant-rue-truffaut/
 wikidata_id: Q67896188
 metadata:
   sources: [Wikidata Q67896188 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Édouard Vuillard is linked to Post-Impressionism on this site (associated with), and the work's date (c. 1900) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Vuillard_-_Madame_Vuillard_cousant%2C_rue_Truffaut%2C_vers_1900.jpg/1280px-Vuillard_-_Madame_Vuillard_cousant%2C_rue_Truffaut%2C_vers_1900.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Vuillard_-_Madame_Vuillard_cousant,_rue_Truffaut,_vers_1900.jpg

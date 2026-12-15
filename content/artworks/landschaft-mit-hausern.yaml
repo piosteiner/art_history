@@ -10,6 +10,13 @@ web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?wer
 wikidata_id: Q135646519
 metadata:
   sources: [Wikidata Q135646519 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Chaïm Soutine is linked to Expressionism on this site (associated with), and the work's date (1918) lies within Expressionism's period (1905–1920); it is the only movement of the artist that fits the date."
 provenance:
   - owner: institution/kunstmuseum-luzern
     acquired: 1936

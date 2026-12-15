@@ -1,0 +1,122 @@
+public_id: 138754
+title_lang: en
+title: A Sunday on La Grande Jatte – 1884
+names:
+  - lang: en
+    role: original
+    text: A Sunday Afternoon on the Island of La Grande Jatte
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1044742
+  - lang: nl
+    role: translation
+    text: Dimanche d'été à la Grande Jatte
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1044742
+  - lang: de
+    role: translation
+    text: Ein Sonntagnachmittag auf der Insel La Grande Jatte
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1044742
+  - lang: it
+    role: translation
+    text: Una domenica pomeriggio sull'isola della Grande-Jatte
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1044742
+  - lang: es
+    role: translation
+    text: Tarde de domingo en la isla de la Grande Jatte
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1044742
+  - lang: ja
+    role: translation
+    text: グランド・ジャット島の日曜日の午後
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1044742
+  - lang: zh
+    role: translation
+    text: 大碗岛的星期天下午
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1044742
+  - lang: ko
+    role: translation
+    text: 그랑드자트섬의 일요일 오후
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1044742
+  - lang: ru
+    role: translation
+    text: Воскресный день на острове Гранд-Жатт
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1044742
+  - lang: fr
+    role: translation
+    text: Un dimanche après-midi à l'île de la Grande Jatte
+creator: georges-seurat
+created: 1884
+materials: [oil paint, canvas]
+dimensions: [207.5, 308.1]
+institution: art-institute-of-chicago
+inventory_number: "1926.224"
+web_url: https://www.npr.org/2006/07/11/5550190/a-pointillist-masterpiece-comes-alive
+wikidata_id: Q1044742
+metadata:
+  sources: [Wikidata Q1044742 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/divisionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1044742
+  - type: associated_with
+    to: movement/pointillism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1044742
+  - type: associated_with
+    to: movement/post-impressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1044742
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg/1280px-A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg
+    license: Public domain
+    credit: Georges Seurat
+identifiers:
+  viaf: "199739479"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1044742
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1044742
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1044742
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1044742
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1044742
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q1044742

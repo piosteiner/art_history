@@ -72,6 +72,13 @@ web_url: https://www.musee-orsay.fr/fr/oeuvres/des-glaneuses-342
 wikidata_id: Q1368055
 metadata:
   sources: [Wikidata Q1368055 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/barbizon-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1368055
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Jean-Fran%C3%A7ois_Millet_-_Des_glaneuses.jpg/1280px-Jean-Fran%C3%A7ois_Millet_-_Des_glaneuses.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Des_glaneuses.jpg

@@ -18,6 +18,13 @@ web_url: https://www.fondationbeyeler.ch/en/beyeler-collection/work?tx_wmdbbasef
 wikidata_id: Q133262844
 metadata:
   sources: [Wikidata Q133262844 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/cubism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Fernand Léger is linked to cubism on this site (associated with), and the work's date (1921) lies within cubism's period (c. 1908–early 1920s); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/b4/Les_trois_femmes_et_la_nature_morte%2C_1921_-_Fernand_L%C3%A9ger.png
     source_url: https://commons.wikimedia.org/wiki/File:Les_trois_femmes_et_la_nature_morte,_1921_-_Fernand_L%C3%A9ger.png

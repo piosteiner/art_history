@@ -1,0 +1,45 @@
+public_id: 139189
+title: Minotauromachy
+names:
+  - lang: nl
+    role: translation
+    text: Minotauromachia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3858606
+  - lang: fr
+    role: translation
+    text: La Minotauromachie
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3858606
+  - lang: es
+    role: translation
+    text: La Minotauromaquia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3858606
+creator: pablo-picasso
+created: 1935
+dimensions: [49.8, 69.3]
+institution: museum-of-modern-art
+wikidata_id: Q3858606
+metadata:
+  sources: [Wikidata Q3858606 (retrieved 2026-12-14)]
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3858606
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3858606
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3858606
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3858606

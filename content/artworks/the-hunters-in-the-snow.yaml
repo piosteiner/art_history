@@ -82,6 +82,13 @@ web_url: https://www.khm.at/de/object/b83aac23b9/
 wikidata_id: Q500985
 metadata:
   sources: [Wikidata Q500985 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/northern-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q500985
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg

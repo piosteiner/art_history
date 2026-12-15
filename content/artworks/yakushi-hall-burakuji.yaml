@@ -19,6 +19,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/otoyo
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Later Heian Period (Q40101351)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020659
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Burakuji_03.JPG/1280px-Burakuji_03.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Burakuji_03.JPG

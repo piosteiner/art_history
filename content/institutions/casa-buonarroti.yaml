@@ -1,0 +1,16 @@
+public_id: 138716
+name: Casa Buonarroti
+kind: museum
+founded: 1859
+wikidata_id: Q2418618
+metadata:
+  sources: [Wikidata Q2418618 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q2418618
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2418618

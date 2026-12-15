@@ -40,6 +40,12 @@ relationships:
   - type: created_in
     to: place/rome
     period: 1624
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q766487
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Bernini%27s_David_02.jpg/1280px-Bernini%27s_David_02.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Bernini%27s_David_02.jpg

@@ -1,0 +1,87 @@
+public_id: 138641
+title_lang: en
+title: A Rake’s Progress (series of eight)
+names:
+  - text: Rakes progress
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q300536
+  - text: Rake's Progress
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q300536
+  - text: A Rake’s Progress
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q300536
+  - text: The Rake's Progress
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q300536
+  - lang: en
+    role: original
+    text: A Rake's Progress
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q300536
+  - lang: fr
+    role: translation
+    text: La Carrière d'un libertin
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q300536
+  - lang: it
+    role: translation
+    text: La carriera di un libertino
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q300536
+  - lang: es
+    role: translation
+    text: El progreso del libertino (William Hogarth)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q300536
+  - lang: ja
+    role: translation
+    text: 放蕩一代記
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q300536
+  - lang: zh
+    role: translation
+    text: 浪子生涯
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q300536
+creator: william-hogarth
+created: 1732/1733
+created_label: c. 1732
+created_span: uncertain
+institution: sir-john-soane-s-museum
+wikidata_id: Q300536
+metadata:
+  sources: [Wikidata Q300536 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/rococo
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q300536
+identifiers:
+  gnd: "1279343281"
+  viaf: "177217816"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q300536
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q300536
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q300536

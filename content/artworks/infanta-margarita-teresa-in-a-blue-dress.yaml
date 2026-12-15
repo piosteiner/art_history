@@ -48,6 +48,13 @@ web_url: https://www.khm.at/de/object/9f62b8625f/
 wikidata_id: Q2264914
 metadata:
   sources: [Wikidata Q2264914 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2264914
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Diego_Rodriguez_de_Silva_y_Vel%C3%A1zquez_-_Infanta_Margarita_Teresa_in_a_Blue_Dress_-_Google_Art_Project.jpg/1280px-Diego_Rodriguez_de_Silva_y_Vel%C3%A1zquez_-_Infanta_Margarita_Teresa_in_a_Blue_Dress_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Diego_Rodriguez_de_Silva_y_Vel%C3%A1zquez_-_Infanta_Margarita_Teresa_in_a_Blue_Dress_-_Google_Art_Project.jpg

@@ -15,6 +15,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/290
 wikidata_id: Q107044842
 metadata:
   sources: [Wikidata Q107044842 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Kamakura period (Q236205)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107044842
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Tachi_Sword_-_Sukezane%28Nikko%29_01.jpg/1280px-Tachi_Sword_-_Sukezane%28Nikko%29_01.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Tachi_Sword_-_Sukezane(Nikko)_01.jpg

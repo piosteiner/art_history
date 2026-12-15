@@ -1,0 +1,116 @@
+public_id: 138632
+title_lang: nl
+title: De vier ruiters
+names:
+  - lang: en
+    role: original
+    text: The Four Horsemen, from The Apocalypse
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5980742
+  - text: The Four Horsemen
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5980742
+  - lang: fr
+    role: translation
+    text: Les Quatre Cavaliers de l'Apocalypse
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5980742
+  - lang: de
+    role: original
+    text: Die vier Reiter der Apokalypse
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5980742
+  - lang: it
+    role: translation
+    text: I quattro cavalieri dell'Apocalisse
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5980742
+  - lang: es
+    role: translation
+    text: Los cuatro jinetes del Apocalipsis
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5980742
+  - lang: zh
+    role: translation
+    text: 启示录的四骑士
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5980742
+  - lang: ko
+    role: translation
+    text: 묵시록의 4기사
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5980742
+  - lang: ru
+    role: translation
+    text: Четыре всадника Апокалипсиса
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5980742
+  - lang: de
+    role: translation
+    text: Die vier apokalyptischen Reiter
+parent: apocalypse
+part_number: "4"
+creator: albrecht-durer
+created: 1496/1498
+created_label: c. 1490s
+created_span: uncertain
+materials: [laid paper]
+dimensions: [39.8, 28.6]
+institution: museum-boijmans-van-beuningen
+inventory_number: DN 1233/184 (PK)
+web_url: https://iiif.lib.harvard.edu/manifests/view/drs:41261389$23i
+wikidata_id: Q5980742
+metadata:
+  sources: [Wikidata Q5980742 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q5980742
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Albrecht_D%C3%BCrer%2C_The_Four_Horsemen%2C_1498%2C_NGA_142352.jpg/1280px-Albrecht_D%C3%BCrer%2C_The_Four_Horsemen%2C_1498%2C_NGA_142352.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Four_Horsemen,_1498,_NGA_142352.jpg
+    license: CC0
+    credit: Albrecht Dürer
+identifiers:
+  gnd: "1069791962"
+sources:
+  parent:
+    - accessed: 2026-12-14
+      property: P179
+      wikidata: Q5980742
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q5980742
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q5980742
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q5980742
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q5980742
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q5980742
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q5980742

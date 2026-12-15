@@ -1,0 +1,66 @@
+public_id: 138690
+title_lang: fr
+title: La Belle Strasbourgeoise
+names:
+  - text: The Beautiful Strasbourg Woman
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q38519585
+  - lang: en
+    role: translation
+    text: The beautiful Strasbourgian
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q38519585
+  - lang: de
+    role: translation
+    text: Die schöne Straßburgerin
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q38519585
+  - lang: ru
+    role: translation
+    text: Красавица из Страсбурга
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q38519585
+creator: nicolas-de-largilliere
+created: 1703
+materials: [canvas, oil paint]
+dimensions: [138, 106]
+institution: musee-des-beaux-arts-de-strasbourg
+inventory_number: MBA 2146
+web_url: https://musees-strasbourg.skin-web.org/document/la-belle-strasbourgeoise/5ee338d7461cda28a3ab1f98
+wikidata_id: Q38519585
+metadata:
+  sources: [Wikidata Q38519585 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Nicolas_de_Largilli%C3%A8re%2C_La_belle_Strasbourgeoise%2C_Strasbourg%2C_mus%C3%A9e_des_Beaux-Arts.jpg/1280px-Nicolas_de_Largilli%C3%A8re%2C_La_belle_Strasbourgeoise%2C_Strasbourg%2C_mus%C3%A9e_des_Beaux-Arts.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nicolas_de_Largilli%C3%A8re,_La_belle_Strasbourgeoise,_Strasbourg,_mus%C3%A9e_des_Beaux-Arts.jpg
+    license: CC BY 4.0
+    credit: Matthieu.lett.ube
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q38519585
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q38519585
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q38519585
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q38519585
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q38519585
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q38519585

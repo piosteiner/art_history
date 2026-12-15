@@ -66,6 +66,13 @@ web_url: https://www.khm.at/de/object/49182f81e6/
 wikidata_id: Q2567058
 metadata:
   sources: [Wikidata Q2567058 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2567058
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Hieronymus_Bosch_054.jpg/1280px-Hieronymus_Bosch_054.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch_054.jpg

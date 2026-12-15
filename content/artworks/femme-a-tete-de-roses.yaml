@@ -47,6 +47,13 @@ provenance_status_note: no indications of a cultural property confiscated as a r
 wikidata_id: Q102187650
 metadata:
   sources: [Wikidata Q102187650 (retrieved 2026-10-09)]
+relationships:
+  - type: associated_with
+    to: movement/surrealism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Salvador Dalí is linked to surrealism on this site (associated with), and the work's date (1935) lies within surrealism's period (1920s–late 1940s); it is the only movement of the artist that fits the date."
 provenance:
   - owner: person/etienne-grandjean
     acquired: 1949-07-23 or earlier

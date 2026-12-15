@@ -29,6 +29,12 @@ metadata:
 relationships:
   - type: depicts_person
     to: person/augustine-roulin
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Vincent van Gogh is linked to Post-Impressionism on this site (associated with), and the work's date (1889) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Vincent_van_Gogh_-_Madame_Roulin_Rocking_the_Cradle_%28La_berceuse%29_-_1926.200_-_Art_Institute_of_Chicago.jpg/1280px-Vincent_van_Gogh_-_Madame_Roulin_Rocking_the_Cradle_%28La_berceuse%29_-_1926.200_-_Art_Institute_of_Chicago.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Madame_Roulin_Rocking_the_Cradle_(La_berceuse)_-_1926.200_-_Art_Institute_of_Chicago.jpg

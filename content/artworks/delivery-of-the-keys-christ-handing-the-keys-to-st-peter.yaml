@@ -1,0 +1,99 @@
+public_id: 139186
+title_lang: en
+title: Delivery of the Keys (Christ Handing the Keys to St. Peter)
+names:
+  - text: Christ Handing the Keys to St. Peter
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2620028
+  - lang: en
+    role: original
+    text: Delivery of the Keys
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2620028
+  - lang: fr
+    role: translation
+    text: La Remise des clefs à saint Pierre
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2620028
+  - lang: de
+    role: translation
+    text: Schlüsselübergabe
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2620028
+  - lang: it
+    role: translation
+    text: Consegna delle chiavi
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2620028
+  - lang: es
+    role: translation
+    text: Entrega de las llaves a San Pedro
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2620028
+  - lang: ja
+    role: translation
+    text: 聖ペテロへの天国の鍵の授与
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2620028
+  - lang: zh
+    role: translation
+    text: 交鑰匙 (佩魯吉諾)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2620028
+  - lang: ru
+    role: translation
+    text: Вручение ключей апостолу Петру
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2620028
+creator: pietro-perugino
+created: 1481/1482
+created_label: c. 1480s
+created_span: uncertain
+materials: [fresco]
+dimensions: [335, 550]
+institution: sistine-chapel
+wikidata_id: Q2620028
+metadata:
+  sources: [Wikidata Q2620028 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/early-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2620028
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Entrega_de_las_llaves_a_San_Pedro_%28Perugino%29.jpg/1280px-Entrega_de_las_llaves_a_San_Pedro_%28Perugino%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Entrega_de_las_llaves_a_San_Pedro_(Perugino).jpg
+    license: Public domain
+    credit: Pietro Perugino
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2620028
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2620028
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2620028
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2620028
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2620028

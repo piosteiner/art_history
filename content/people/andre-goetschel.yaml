@@ -4,7 +4,7 @@ given_name: André
 family_name: Goetschel
 birth: 1913
 death: 1994
-description_md: Collector in Lausanne, who sold [[artist/gustave-courbet]]'s [[artwork/la-source-de-la-loue]] to the Kunsthaus Zürich in 1946 for CHF 5,000, acting for a friend.[[source/kunsthaus-zurich-sammlung-online]]
+description_md: Collector in Lausanne, who sold [[artist/gustave-courbet]]'s [[artwork/la-source-de-la-loue]] to the [[institution/kunsthaus-zurich|Kunsthaus Zürich]] in 1946 for CHF 5,000, acting for a friend.[[source/kunsthaus-zurich-sammlung-online]]
 relationships:
   - type: born_in
     to: place/fribourg

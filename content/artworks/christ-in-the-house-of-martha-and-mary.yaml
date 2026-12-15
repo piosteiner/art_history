@@ -1,0 +1,104 @@
+public_id: 139220
+title_lang: en
+title: Christ in the House of Martha and Mary
+names:
+  - lang: nl
+    role: translation
+    text: Christus in het huis van Martha en Maria
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q927449
+  - lang: fr
+    role: translation
+    text: Le Christ dans la maison de Marthe et Marie
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q927449
+  - lang: de
+    role: translation
+    text: Christus bei Maria und Martha
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q927449
+  - lang: it
+    role: translation
+    text: Cristo in casa di Marta e Maria
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q927449
+  - lang: es
+    role: translation
+    text: Cristo en casa de Marta y María
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q927449
+  - lang: ja
+    role: translation
+    text: マリアとマルタの家のキリスト
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q927449
+  - lang: ko
+    role: translation
+    text: 마르다와 마리아의 집에 있는 그리스도
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q927449
+  - lang: ru
+    role: translation
+    text: Христос в доме Марфы и Марии
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q927449
+creator: johannes-vermeer
+created: 1654/1655
+created_label: c. 17th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [158.5, 141.5]
+institution: scottish-national-gallery
+inventory_number: NG 1670
+web_url: https://web.archive.org/web/20151226152922/http://www.nationalgalleries.org/whatson/exhibitions/the-young-vermeer/christ-in-the-house-of-martha-and-mary
+wikidata_id: Q927449
+metadata:
+  sources: [Wikidata Q927449 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q927449
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Johannes_%28Jan%29_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project.jpg/1280px-Johannes_%28Jan%29_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johannes_(Jan)_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Johannes Vermeer
+identifiers:
+  gnd: 4347801-3
+  viaf: "201878444"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q927449
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q927449
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q927449
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q927449
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q927449
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q927449

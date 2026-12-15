@@ -1,0 +1,103 @@
+public_id: 138746
+title_lang: it
+title: Punizione di Marsia
+names:
+  - text: Apollo and Marsyas
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3925598
+  - text: The punishment of Marsyas he is flayed by Apollo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3925598
+  - lang: en
+    role: translation
+    text: The Flaying of Marsyas
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3925598
+  - lang: nl
+    role: translation
+    text: Punishment of Marsyas
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3925598
+  - lang: fr
+    role: translation
+    text: Le Supplice de Marsyas
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3925598
+  - lang: de
+    role: translation
+    text: Die Häutung des Marsyas
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3925598
+  - lang: es
+    role: translation
+    text: Desollamiento de Marsias
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3925598
+  - lang: ja
+    role: translation
+    text: マルシュアスの皮剥ぎ (ティツィアーノ)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3925598
+  - lang: ru
+    role: translation
+    text: Наказание Марсия (картина Тициана)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3925598
+creator: titian
+created: 1570/1576
+created_label: c. 1570s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [220, 204]
+institution: kromeriz-archdiocesan-museum
+inventory_number: KE 2370, O 107
+web_url: https://www.muo.cz/en/collections/paintings--44/tizian-vecellio-detto-tizian--236/
+wikidata_id: Q3925598
+metadata:
+  sources: [Wikidata Q3925598 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3925598
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Tizian_-_Apoll%C3%B3n_a_Marsyas%2C_z%C3%A1mek_Krom%C4%9B%C5%99%C3%AD%C5%BE_1.jpg/1280px-Tizian_-_Apoll%C3%B3n_a_Marsyas%2C_z%C3%A1mek_Krom%C4%9B%C5%99%C3%AD%C5%BE_1.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Tizian_-_Apoll%C3%B3n_a_Marsyas,_z%C3%A1mek_Krom%C4%9B%C5%99%C3%AD%C5%BE_1.jpg
+    license: Public domain
+    credit: Titian
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3925598
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3925598
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3925598
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3925598
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3925598
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3925598

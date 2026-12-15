@@ -25,6 +25,13 @@ web_url: https://collection.kunstsammlungenakademie.at/de/collection/item/994
 wikidata_id: Q117228779
 metadata:
   sources: [Wikidata Q117228779 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q117228779
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/57/Dieric_Bouts_015.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Dieric_Bouts_015.jpg

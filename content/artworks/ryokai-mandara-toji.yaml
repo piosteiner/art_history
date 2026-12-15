@@ -43,6 +43,13 @@ relationships:
     sources:
       - source: history-of-japanese-art
         locator: pp. 126–128, figs. 152–153
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107046388
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Kongokai.jpg/1280px-Kongokai.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Kongokai.jpg

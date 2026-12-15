@@ -1,0 +1,64 @@
+public_id: 139143
+title_lang: it
+title: Storie di sant'Orsola
+names:
+  - lang: nl
+    role: translation
+    text: Legende van de heilige Ursula
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q605725
+  - lang: fr
+    role: translation
+    text: La Légende de sainte Ursule
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q605725
+  - lang: de
+    role: translation
+    text: Ursula-Zyklus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q605725
+  - lang: ja
+    role: translation
+    text: 聖ウルスラ伝
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q605725
+  - lang: ru
+    role: translation
+    text: История святой Урсулы (цикл картин Карпаччо)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q605725
+  - lang: null
+    role: translation
+    text: Legend of Saint Ursula
+creator: vittore-carpaccio
+created: 1490s
+created_span: uncertain
+institution: gallerie-dell-accademia-venice
+wikidata_id: Q605725
+metadata:
+  sources: [Wikidata Q605725 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Carpaccio%2C_storie_di_s.orsola_00.JPG/1280px-Carpaccio%2C_storie_di_s.orsola_00.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Carpaccio,_storie_di_s.orsola_00.JPG
+    license: CC BY-SA 3.0
+    credit: Sailko
+identifiers:
+  gnd: "1207336254"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q605725
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q605725
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q605725

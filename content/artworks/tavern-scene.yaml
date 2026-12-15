@@ -24,6 +24,13 @@ web_url: https://www.nga.gov/collection/art-object-page.55505.html
 wikidata_id: Q20177486
 metadata:
   sources: [Wikidata Q20177486 (retrieved 2026-11-23)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: David Teniers the Younger is linked to Baroque on this site (associated with), and the work's date (1658) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Tavern_Scene-1658-David_Teniers_II.jpg/1280px-Tavern_Scene-1658-David_Teniers_II.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Tavern_Scene-1658-David_Teniers_II.jpg

@@ -64,6 +64,14 @@ web_url: http://dipinti.galleriapinacotecabrera.it/
 wikidata_id: Q2097931
 metadata:
   sources: [Wikidata Q2097931 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/baroque-painting
+    sources:
+      - note: "Wikidata: Italian Baroque painting (Q6076361)"
+        accessed: 2026-12-14
+        property: P135
+        wikidata: Q2097931
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Caravaggio_%E2%80%94_Supper_at_Emmaus.jpg/1280px-Caravaggio_%E2%80%94_Supper_at_Emmaus.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_Supper_at_Emmaus.jpg

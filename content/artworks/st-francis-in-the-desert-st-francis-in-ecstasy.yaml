@@ -1,0 +1,112 @@
+public_id: 139140
+title_lang: en
+title: St. Francis in the Desert (St. Francis in Ecstasy)
+names:
+  - lang: pl
+    role: original
+    text: Ekstaza Świętego Franciszka
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3947115
+  - text: St. Francis in Ecstasy
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3947115
+  - text: Saint Francis in Ecstasy
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3947115
+  - text: St. Francis in the Desert
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3947115
+  - lang: en
+    role: original
+    text: Saint Francis in the Desert
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3947115
+  - lang: fr
+    role: translation
+    text: L'Extase de saint François
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3947115
+  - lang: de
+    role: translation
+    text: Der Heilige Franziskus in der Wüste
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3947115
+  - lang: it
+    role: translation
+    text: San Francesco nel deserto
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3947115
+  - lang: es
+    role: translation
+    text: San Francisco en éxtasis
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3947115
+  - lang: ja
+    role: translation
+    text: 荒野の聖フランチェスコ
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3947115
+  - lang: ru
+    role: translation
+    text: Святой Франциск в пустыне
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3947115
+creator: giovanni-bellini
+created: 1480s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [124.4, 141.9]
+institution: the-frick-collection
+inventory_number: 1915.1.03
+web_url: http://collections.frick.org/view/objects/asitem/items$0040:39
+wikidata_id: Q3947115
+metadata:
+  sources: [Wikidata Q3947115 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/early-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q3947115
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Giovanni_Bellini_-_Saint_Francis_in_the_Desert_-_Google_Art_Project.jpg/1280px-Giovanni_Bellini_-_Saint_Francis_in_the_Desert_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Giovanni_Bellini_-_Saint_Francis_in_the_Desert_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Giovanni Bellini
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3947115
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3947115
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3947115
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3947115
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3947115
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3947115

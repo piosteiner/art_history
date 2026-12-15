@@ -1,0 +1,54 @@
+public_id: 138610
+title_lang: en-GB
+title: Nebuchadnezzar
+names:
+  - lang: de
+    role: translation
+    text: Nebukadnezar
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16998596
+  - lang: it
+    role: translation
+    text: Nabucodonosor
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16998596
+  - lang: zh
+    role: translation
+    text: 尼布甲尼撒
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16998596
+  - lang: ru
+    role: translation
+    text: Навуходоносор
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16998596
+creator: william-blake
+created: 1795
+wikidata_id: Q16998596
+metadata:
+  sources: [Wikidata Q16998596 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: William Blake is linked to Romanticism on this site (associated with), and the work's date (1795) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/William_Blake_-_Nebuchadnezzar_%28Tate_Britain%29.jpg/1280px-William_Blake_-_Nebuchadnezzar_%28Tate_Britain%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:William_Blake_-_Nebuchadnezzar_(Tate_Britain).jpg
+    license: Public domain
+    credit: William Blake
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q16998596
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q16998596

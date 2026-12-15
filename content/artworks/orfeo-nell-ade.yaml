@@ -35,6 +35,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/2094/
 provenance_status: a_clear
 provenance_status_note: not a cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q131586614
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Mattia Preti is linked to Baroque on this site (associated with), and the work's date (c. 1635/1640) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/58/Mattia_Preti_-_Orfeo_nell%E2%80%99ade_-_642_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Mattia_Preti_-_Orfeo_nell%E2%80%99ade_-_642_-_Kunsthaus_Z%C3%BCrich.jpg

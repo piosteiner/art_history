@@ -27,6 +27,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/575/
 on_loan: true
 on_loan_since: 1981
 wikidata_id: Q131586878
+relationships:
+  - type: associated_with
+    to: movement/flemish-baroque-painting
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Jan Brueghel the Elder is linked to Flemish Baroque painting on this site (associated with), and the work's date (c. 1605) lies within Flemish Baroque painting's period (1585–1700); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/1/13/Jan_Brueghel_%28I%29_-_Waldinneres_-_KS_5_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Jan_Brueghel_(I)_-_Waldinneres_-_KS_5_-_Kunsthaus_Z%C3%BCrich.jpg

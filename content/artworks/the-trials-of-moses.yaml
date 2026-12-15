@@ -1,0 +1,84 @@
+public_id: 139115
+title_lang: it
+title: Prove di Mosè
+names:
+  - lang: fr
+    role: translation
+    text: Les Épreuves de Moïse
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2268725
+  - lang: de
+    role: translation
+    text: Prüfungen des Mose
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2268725
+  - lang: es
+    role: translation
+    text: Pruebas de Moisés
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2268725
+  - lang: ja
+    role: translation
+    text: モーセの試練
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2268725
+  - lang: zh
+    role: translation
+    text: 梅瑟的生平 (波提切利)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2268725
+  - lang: ru
+    role: translation
+    text: Призвание Моисея
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2268725
+  - lang: null
+    role: translation
+    text: The Trials of Moses
+creator: sandro-botticelli
+created: 1481
+materials: [fresco]
+dimensions: [348.5, 558]
+institution: sistine-chapel
+wikidata_id: Q2268725
+metadata:
+  sources: [Wikidata Q2268725 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/early-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2268725
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Eventos_de_la_vida_de_Mois%C3%A9s_%28Sandro_Botticelli%29.jpg/1280px-Eventos_de_la_vida_de_Mois%C3%A9s_%28Sandro_Botticelli%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Eventos_de_la_vida_de_Mois%C3%A9s_(Sandro_Botticelli).jpg
+    license: Public domain
+    credit: Sandro Botticelli
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2268725
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2268725
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2268725
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2268725
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2268725

@@ -1,0 +1,93 @@
+public_id: 138693
+title_lang: de
+title: Die Blendung Simsons
+names:
+  - lang: en
+    role: original
+    text: The Blinding of Samson
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1211651
+  - lang: nl
+    role: translation
+    text: De blindmaking van Simson
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1211651
+  - lang: fr
+    role: translation
+    text: L'Aveuglement de Samson
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1211651
+  - lang: it
+    role: translation
+    text: L'accecamento di Sansone
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1211651
+  - lang: es
+    role: translation
+    text: El cegamiento de Sansón
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1211651
+  - lang: ja
+    role: translation
+    text: ペリシテ人に目を潰されるサムソン
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1211651
+  - lang: ru
+    role: translation
+    text: Ослепление Самсона
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1211651
+creator: rembrandt
+created: 1636
+materials: [oil paint, canvas]
+dimensions: [219.3, 305]
+institution: stadelsches-kunstinstitut
+inventory_number: "1383"
+web_url: https://www.staedelmuseum.de/go/ds/1383
+wikidata_id: Q1211651
+metadata:
+  sources: [Wikidata Q1211651 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1211651
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/The_Blinding_of_Samson_%28SM_1383%29.png/1280px-The_Blinding_of_Samson_%28SM_1383%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:The_Blinding_of_Samson_(SM_1383).png
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1211651
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1211651
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1211651
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1211651
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1211651
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q1211651

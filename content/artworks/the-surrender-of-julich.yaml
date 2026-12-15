@@ -27,6 +27,13 @@ web_url: https://www.museodelprado.es/en/the-collection/art-work/the-surrender-o
 wikidata_id: Q27700875
 metadata:
   sources: [Wikidata Q27700875 (retrieved 2026-11-03)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q27700875
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/La_rendici%C3%B3n_de_Juliers.jpg/1280px-La_rendici%C3%B3n_de_Juliers.jpg
     source_url: https://commons.wikimedia.org/wiki/File:La_rendici%C3%B3n_de_Juliers.jpg

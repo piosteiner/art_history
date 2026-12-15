@@ -58,6 +58,12 @@ relationships:
   - type: created_in
     to: place/matsue
     period: 1607
+  - type: associated_with
+    to: movement/edo-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (place of creation), dated 1607, which lies wholly within the Edo period (1603–1868) — the shortest of this site's Japanese periods that holds the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Matsue_castle01bs4592.jpg/1280px-Matsue_castle01bs4592.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Matsue_castle01bs4592.jpg

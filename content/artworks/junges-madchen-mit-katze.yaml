@@ -19,6 +19,13 @@ web_url: https://www.langmatt.ch/en/collection/jean-honore-fragonard-young-girl-
 wikidata_id: Q124419541
 metadata:
   sources: [Wikidata Q124419541 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/rococo
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Jean-Honoré Fragonard is linked to Rococo on this site (associated with), and the work's date (c. 1770) lies within Rococo's period (c. 1730–c. 1780); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Fragonard_194_ohne_Farbstreifen_bb5c1380c2.jpg/1280px-Fragonard_194_ohne_Farbstreifen_bb5c1380c2.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Fragonard_194_ohne_Farbstreifen_bb5c1380c2.jpg

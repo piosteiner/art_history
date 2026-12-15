@@ -24,6 +24,14 @@ web_url: https://colbase.nich.go.jp/collection_items/tnm/A-9976?locale=en
 wikidata_id: Q28803791
 metadata:
   sources: [Wikidata Q28803791 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Kamakura period (Q236205)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q28803791
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Illustrated_Tale_of_the_Heiji_Civil_War_%EF%BC%9A_Scroll_of_the_Imperial_Visit_to_Rokuhara_-_Google_Art_Project.jpg/1280px-Illustrated_Tale_of_the_Heiji_Civil_War_%EF%BC%9A_Scroll_of_the_Imperial_Visit_to_Rokuhara_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Illustrated_Tale_of_the_Heiji_Civil_War_%EF%BC%9A_Scroll_of_the_Imperial_Visit_to_Rokuhara_-_Google_Art_Project.jpg

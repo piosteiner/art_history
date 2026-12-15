@@ -1,0 +1,45 @@
+public_id: 138647
+title_lang: en
+title: The Old Actress
+names:
+  - lang: de
+    role: translation
+    text: Bildnis einer alten Schauspielerin
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q126120695
+creator: max-beckmann
+created: 1926
+materials: [oil paint, canvas]
+institution: metropolitan-museum-of-art
+inventory_number: "2017.370"
+web_url: https://beckmann-gemaelde.org/255-bildnis-einer-alten-schauspielerin
+wikidata_id: Q126120695
+metadata:
+  sources: [Wikidata Q126120695 (retrieved 2026-12-14)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d8/Beckmann_-_Tiedemann%2C_0255.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Beckmann_-_Tiedemann,_0255.jpg
+    license: Public domain
+    credit: Max Beckmann
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q126120695
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q126120695
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q126120695
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q126120695
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q126120695

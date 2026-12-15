@@ -18,6 +18,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/nara
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Early Kamakura Period (Q107015308)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020493
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Toudai-ji_kaizandou.jpg/1280px-Toudai-ji_kaizandou.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Toudai-ji_kaizandou.jpg

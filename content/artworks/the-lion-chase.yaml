@@ -14,6 +14,13 @@ institution: kunstmuseum-st-gallen
 wikidata_id: Q94663000
 metadata:
   sources: [Wikidata Q94663000 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Eugène Delacroix is linked to Romanticism on this site (associated with), and the work's date (1860) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Delacroix_-_Studie_zur_L%C3%B6wenjagd_-_St-Gallen.jpg/1280px-Delacroix_-_Studie_zur_L%C3%B6wenjagd_-_St-Gallen.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Delacroix_-_Studie_zur_L%C3%B6wenjagd_-_St-Gallen.jpg

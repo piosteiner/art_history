@@ -35,6 +35,20 @@ metadata:
 relationships:
   - type: created_in
     to: place/usuki
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q2921458
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Kamakura period (Q236205)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q2921458
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Usuki_Stone_Buddas55.jpg/1280px-Usuki_Stone_Buddas55.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Usuki_Stone_Buddas55.jpg

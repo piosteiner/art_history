@@ -1,0 +1,94 @@
+public_id: 138718
+title_lang: it
+title: Battaglia dei centauri
+names:
+  - lang: en
+    role: translation
+    text: Battle of the Centaurs
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2313006
+  - lang: nl
+    role: translation
+    text: Strijd van de centauren
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2313006
+  - lang: fr
+    role: translation
+    text: Bataille des Centaures
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2313006
+  - lang: de
+    role: translation
+    text: Kentaurenschlacht
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2313006
+  - lang: es
+    role: translation
+    text: La batalla de los centauros
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2313006
+  - lang: ja
+    role: translation
+    text: ケンタウロスの戦い
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2313006
+  - lang: zh
+    role: translation
+    text: 半人馬之戰
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2313006
+  - lang: ru
+    role: translation
+    text: Битва кентавров
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2313006
+creator: michelangelo
+created: 1492
+materials: [marble]
+dimensions: [84.5, 90.5]
+institution: casa-buonarroti
+web_url: https://www.friendsofflorence.org/projects/the-madonna-of-the-stairs-and-the-battle-of-the-centaurs-and-the-refurbishment-of-the-room-of-marbles/
+wikidata_id: Q2313006
+metadata:
+  sources: [Wikidata Q2313006 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/italian-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2313006
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Michelangelo%2C_centauromachia%2C_1492_ca.%2C_01.JPG/1280px-Michelangelo%2C_centauromachia%2C_1492_ca.%2C_01.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Michelangelo,_centauromachia,_1492_ca.,_01.JPG
+    license: CC BY 3.0
+    credit: sailko
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2313006
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2313006
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2313006
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2313006
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2313006

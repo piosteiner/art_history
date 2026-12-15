@@ -10,6 +10,13 @@ web_url: https://www.mcba.ch/collection/la-vigneronne-de-montreux/
 wikidata_id: Q124734236
 metadata:
   sources: [Wikidata Q124734236 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/french-realism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Gustave Courbet is linked to French Realism on this site (associated with), and the work's date (1874) lies within French Realism's period (1848–late 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/ff/Courbet_vigneronnemontreux-lausanne.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Courbet_vigneronnemontreux-lausanne.jpg

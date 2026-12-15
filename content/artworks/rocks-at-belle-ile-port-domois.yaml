@@ -11,6 +11,13 @@ web_url: https://www.cincinnatiartmuseum.org/art/explore-the-collection?id=11298
 wikidata_id: Q46935529
 metadata:
   sources: [Wikidata Q46935529 (retrieved 2026-10-06)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Claude Monet is linked to Impressionism on this site (associated with), and the work's date (1886) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rocks_at_Belle-ile%2C_Port-domois_by_Monet%2C_1886.jpg/1280px-Rocks_at_Belle-ile%2C_Port-domois_by_Monet%2C_1886.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Rocks_at_Belle-ile,_Port-domois_by_Monet,_1886.jpg

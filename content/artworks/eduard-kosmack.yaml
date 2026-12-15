@@ -20,6 +20,13 @@ other_web_name: "Egon Schiele: The Complete Works"
 wikidata_id: Q28003303
 metadata:
   sources: [Wikidata Q28003303 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Egon Schiele is linked to Expressionism on this site (associated with), and the work's date (1910) lies within Expressionism's period (1905–1920); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Egon_Schiele_-_Eduard_Kosmack_-_4702_-_%C3%96sterreichische_Galerie_Belvedere.jpg/1280px-Egon_Schiele_-_Eduard_Kosmack_-_4702_-_%C3%96sterreichische_Galerie_Belvedere.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Eduard_Kosmack_-_4702_-_%C3%96sterreichische_Galerie_Belvedere.jpg

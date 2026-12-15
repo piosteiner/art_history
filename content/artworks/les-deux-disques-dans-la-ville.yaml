@@ -25,6 +25,13 @@ institution: kunsthaus-zurich
 inventory_number: MB 0117
 web_url: https://collection.kunsthaus.ch/de/collection/item/763961/
 wikidata_id: Q124282659
+relationships:
+  - type: associated_with
+    to: movement/cubism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Fernand Léger is linked to cubism on this site (associated with), and the work's date (1919) lies within cubism's period (c. 1908–early 1920s); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Les_Deux_Disques_dans_la_ville_-_Fernand_L%C3%A9ger.jpg/1280px-Les_Deux_Disques_dans_la_ville_-_Fernand_L%C3%A9ger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     source_url: https://commons.wikimedia.org/wiki/File:Les_Deux_Disques_dans_la_ville_-_Fernand_L%C3%A9ger.jpg

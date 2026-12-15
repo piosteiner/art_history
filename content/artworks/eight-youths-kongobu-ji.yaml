@@ -13,6 +13,14 @@ description_md: "The eight youths attending Fudō Myōō, made for Kongōbu-ji o
 wikidata_id: Q107046225
 metadata:
   sources: [Wikidata Q107046225 (retrieved 2026-10-28)]
+relationships:
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Kamakura period (Q236205)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107046225
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Eight_Attendants_I_Kongobuji.jpg/1280px-Eight_Attendants_I_Kongobuji.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Eight_Attendants_I_Kongobuji.jpg

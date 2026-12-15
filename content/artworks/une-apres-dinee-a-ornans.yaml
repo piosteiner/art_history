@@ -1,0 +1,93 @@
+public_id: 138684
+title_lang: fr
+title: Une après-dinée à Ornans
+names:
+  - lang: nl
+    role: original
+    text: Un après-dîner à Ornans
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q12901580
+  - lang: en
+    role: translation
+    text: After Dinner at Ornans
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q12901580
+  - lang: nl
+    role: original
+    text: Namiddag in Ornans
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q12901580
+  - lang: de
+    role: translation
+    text: Nachmittag in Ornans
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q12901580
+  - lang: es
+    role: translation
+    text: Después de la comida en Ornans
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q12901580
+  - lang: ko
+    role: translation
+    text: 오르낭의 만찬 후
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q12901580
+  - lang: ru
+    role: translation
+    text: Послеобеденный отдых в Орнане
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q12901580
+creator: gustave-courbet
+created: 1848
+materials: [oil paint, canvas]
+dimensions: [195, 257]
+institution: palais-des-beaux-arts-de-lille
+inventory_number: P 522
+web_url: http://www.pba-lille.fr/Collections/Chefs-d-OEuvre/Peintures-XVI-sup-e-sup-XXI-sup-e-sup-siecles/L-Apres-dinee-a-Ornans
+wikidata_id: Q12901580
+metadata:
+  sources: [Wikidata Q12901580 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/realism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q12901580
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Gustave_Courbet_031.jpg/1280px-Gustave_Courbet_031.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gustave_Courbet_031.jpg
+    license: Public domain
+    credit: Gustave Courbet
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q12901580
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q12901580
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q12901580
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q12901580
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q12901580
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q12901580

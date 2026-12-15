@@ -22,6 +22,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/tokyo
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q11595807
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/3/30/Akihagi-j%C5%8D_2.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Akihagi-j%C5%8D_2.jpg

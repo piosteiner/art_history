@@ -31,6 +31,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/48907/
 on_loan: true
 on_loan_since: 2021
 wikidata_id: Q64223650
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Eugène Delacroix is linked to Romanticism on this site (associated with), and the work's date (1853) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/3/3e/Eug%C3%A8ne_Delacroix%2C_u.a._-_Daniel_dans_la_fosse_aux_lions_-_126_-_Foundation_E.G._B%C3%BChrle_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix,_u.a._-_Daniel_dans_la_fosse_aux_lions_-_126_-_Foundation_E.G._B%C3%BChrle_Collection.jpg

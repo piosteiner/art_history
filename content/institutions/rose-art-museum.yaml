@@ -1,0 +1,16 @@
+public_id: 138645
+name: Rose Art Museum
+kind: museum
+founded: 1961
+wikidata_id: Q7367636
+metadata:
+  sources: [Wikidata Q7367636 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q7367636
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q7367636

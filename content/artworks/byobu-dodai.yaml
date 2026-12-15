@@ -18,6 +18,14 @@ web_url: https://colbase.nich.go.jp/collection_items/shozokan/SZK003024
 wikidata_id: Q65264165
 metadata:
   sources: [Wikidata Q65264165 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q65264165
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Ono_no_Michikaze_-_By%C5%8Dbu_dodai.jpg/1280px-Ono_no_Michikaze_-_By%C5%8Dbu_dodai.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Ono_no_Michikaze_-_By%C5%8Dbu_dodai.jpg

@@ -11,6 +11,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/149/
 provenance_status: a_clear
 provenance_status_note: not a cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q131587188
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Oscar Lüthy is linked to Expressionism on this site (associated with), and the work's date (1911) lies within Expressionism's period (1905–1920); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/1/18/Oscar_L%C3%BCthy_-_Kerzenstock_-_2142_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Oscar_L%C3%BCthy_-_Kerzenstock_-_2142_-_Kunsthaus_Z%C3%BCrich.jpg

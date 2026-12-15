@@ -28,6 +28,13 @@ relationships:
       - source: history-of-japanese-art
         locator: p. 64, fig. 72
   - type: associated_with
+    to: movement/asuka-period
+    sources:
+      - note: "Wikidata: Asuka period (Q210688)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020505
+  - type: associated_with
     to: movement/hakuho-period
     sources:
       - source: history-of-japanese-art

@@ -30,6 +30,13 @@ relationships:
       - accessed: 2026-11-24
         property: P180
         wikidata: Q107046079
+  - type: associated_with
+    to: movement/nara-period
+    sources:
+      - note: "Wikidata: Nara period (Q189178)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107046079
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Seated_Priest_Gien_%28Oka-dera_Temple%29.jpg/1280px-Seated_Priest_Gien_%28Oka-dera_Temple%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Seated_Priest_Gien_(Oka-dera_Temple).jpg

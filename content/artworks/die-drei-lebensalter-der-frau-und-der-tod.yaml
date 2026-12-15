@@ -1,0 +1,97 @@
+public_id: 138782
+title_lang: es
+title: Las Edades y la Muerte
+names:
+  - lang: en
+    role: original
+    text: The Three Ages of Woman and Death
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4462828
+  - lang: pl
+    role: original
+    text: Trzy etapy życia ludzkiego i śmierć
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4462828
+  - lang: en
+    role: original
+    text: The Ages and Death
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4462828
+  - lang: nl
+    role: translation
+    text: The Three Ages of Man and Death
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4462828
+  - lang: fr
+    role: translation
+    text: Les Trois Âges de la Femme et la Mort
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4462828
+  - lang: ja
+    role: translation
+    text: 人生の三段階と死
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4462828
+  - lang: ru
+    role: translation
+    text: Три возраста женщины и Смерть
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4462828
+  - lang: de
+    role: translation
+    text: Die drei Lebensalter der Frau und der Tod
+creator: hans-baldung-grien
+created: 1541/1544
+created_label: c. 1540s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [151, 61]
+institution: museo-del-prado
+inventory_number: P002220
+wikidata_id: Q4462828
+metadata:
+  sources: [Wikidata Q4462828 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/northern-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q4462828
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Hans_Baldung_009.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hans_Baldung_009.jpg
+    license: Public domain
+    credit: Hans Baldung Grien
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q4462828
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q4462828
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q4462828
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q4462828
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q4462828
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q4462828

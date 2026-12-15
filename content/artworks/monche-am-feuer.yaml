@@ -35,6 +35,13 @@ provenance_status_note: not a cultural property confiscated as a result of Nazi 
 wikidata_id: Q131586536
 metadata:
   sources: [Wikidata Q131586536 (retrieved 2026-10-08)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Alessandro Magnasco is linked to Baroque on this site (associated with), and the work's date (c. 1725) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/6/68/Alessandro_Magnasco_-_M%C3%B6nche_am_Feuer_-_2601_-_Kunsthaus_Z%C3%BCrich.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Alessandro_Magnasco_-_M%C3%B6nche_am_Feuer_-_2601_-_Kunsthaus_Z%C3%BCrich.jpg

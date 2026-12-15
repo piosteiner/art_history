@@ -54,6 +54,13 @@ web_url: https://www.khm.at/de/object/25b2822c2f/
 wikidata_id: Q698228
 metadata:
   sources: [Wikidata Q698228 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q698228
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Michelangelo_Merisi%2C_called_Caravaggio_-_Madonna_of_the_Rosary_-_Google_Art_Project.jpg/1280px-Michelangelo_Merisi%2C_called_Caravaggio_-_Madonna_of_the_Rosary_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Michelangelo_Merisi,_called_Caravaggio_-_Madonna_of_the_Rosary_-_Google_Art_Project.jpg

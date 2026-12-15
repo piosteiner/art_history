@@ -44,6 +44,13 @@ provenance_status_note: no indications of a cultural property confiscated as a r
 wikidata_id: Q131585386
 metadata:
   sources: [Wikidata Q131585386 (retrieved 2026-11-08)]
+relationships:
+  - type: associated_with
+    to: movement/surrealism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Joan Miró is linked to surrealism on this site (associated with), and the work's date (1925) lies within surrealism's period (1920s–late 1940s); it is the only movement of the artist that fits the date."
 provenance:
   - owner: person/martha-widmer
     acquired: 1954-03-24 or earlier

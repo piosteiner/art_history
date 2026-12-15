@@ -1,0 +1,98 @@
+public_id: 139126
+title_lang: en
+title: Allegory of the Planets and Continents
+names:
+  - lang: fr
+    role: translation
+    text: Allégorie des planètes et des continents
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q19911765
+  - lang: de
+    role: translation
+    text: Apollo und die vier Kontinente
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q19911765
+  - lang: it
+    role: translation
+    text: Allegoria dei pianeti e dei continenti
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q19911765
+  - lang: es
+    role: translation
+    text: Alegoría de los planetas y los continentes
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q19911765
+  - lang: ja
+    role: translation
+    text: 天体と大陸の寓話
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q19911765
+  - lang: zh
+    role: translation
+    text: 行星與大陸的寓言
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q19911765
+  - lang: ko
+    role: translation
+    text: 행성과 대륙의 알레고리
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q19911765
+  - lang: ru
+    role: translation
+    text: Аллегория планет и континентов
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q19911765
+creator: giovanni-battista-tiepolo
+created: 1752
+materials: [oil paint, canvas]
+dimensions: [185.4, 139.4]
+institution: metropolitan-museum-of-art
+inventory_number: 1977.1.3
+wikidata_id: Q19911765
+metadata:
+  sources: [Wikidata Q19911765 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/rococo
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q19911765
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Giovanni_Battista_Tiepolo_-_Allegory_of_the_Planets_and_Continents.jpg/1280px-Giovanni_Battista_Tiepolo_-_Allegory_of_the_Planets_and_Continents.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Tiepolo_-_Allegory_of_the_Planets_and_Continents.jpg
+    license: Public domain
+    credit: Giovanni Battista Tiepolo
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q19911765
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q19911765
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q19911765
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q19911765
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q19911765
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q19911765

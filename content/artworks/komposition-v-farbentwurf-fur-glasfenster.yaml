@@ -34,6 +34,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/379/
 on_loan: true
 on_loan_since: 1984
 wikidata_id: Q131585023
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Theo van Doesburg is linked to Expressionism on this site (associated with), and the work's date (1917–1918) lies within Expressionism's period (1905–1920); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/7/7f/Theo_van_Doesburg_-_Komposition_V.._Farbentwurf_f%C3%BCr_Glasfenster_-_1984-0037_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Theo_van_Doesburg_-_Komposition_V.._Farbentwurf_f%C3%BCr_Glasfenster_-_1984-0037_-_Kunsthaus_Z%C3%BCrich.jpg

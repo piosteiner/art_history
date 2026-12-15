@@ -1,0 +1,104 @@
+public_id: 138692
+title_lang: de
+title: Moses mit den Gesetzestafeln
+names:
+  - lang: en
+    role: original
+    text: Moses Smashing the Tablets of the Law
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q325267
+  - lang: en
+    role: original
+    text: Moses Breaking the Tablets of the Law
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q325267
+  - lang: nl
+    role: translation
+    text: Mozes en de tafelen der wet
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q325267
+  - lang: fr
+    role: translation
+    text: Moïse brisant les Tables de la Loi
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q325267
+  - lang: de
+    role: original
+    text: Moses zerschmettert die Gesetzestafeln
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q325267
+  - lang: it
+    role: translation
+    text: Mosè con le tavole della legge
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q325267
+  - lang: es
+    role: translation
+    text: Moisés rompiendo las Tablas de la Ley
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q325267
+  - lang: ja
+    role: translation
+    text: 十戒の石板を破壊するモーセ
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q325267
+  - lang: ru
+    role: translation
+    text: Моисей, разбивающий скрижали Завета
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q325267
+creator: rembrandt
+created: 1659
+materials: [oil paint, canvas]
+dimensions: [168.5, 136.5]
+institution: gemaldegalerie-berlin
+inventory_number: "811"
+wikidata_id: Q325267
+metadata:
+  sources: [Wikidata Q325267 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q325267
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg/1280px-Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q325267
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q325267
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q325267
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q325267
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q325267
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q325267

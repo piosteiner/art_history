@@ -1,0 +1,75 @@
+public_id: 138700
+title_lang: nl
+title: Suzanna
+names:
+  - lang: en
+    role: original
+    text: Susanna
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q9392174
+  - lang: fr
+    role: translation
+    text: Suzanne
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q9392174
+  - lang: ja
+    role: translation
+    text: スザンナ (レンブラント)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q9392174
+  - lang: ru
+    role: translation
+    text: Сусанна (Рембрандт)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q9392174
+creator: rembrandt
+created: 1636
+materials: [oil paint, panel]
+dimensions: [47.4, 38.6]
+institution: mauritshuis
+inventory_number: "147"
+web_url: http://www.rembrandtdatabase.org/Rembrandt/painting/2926/susanna
+wikidata_id: Q9392174
+metadata:
+  sources: [Wikidata Q9392174 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q9392174
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Suzanna%2C_Rembrandt_van_Rijn%2C_1636%2C_Mauritshuis%2C_The_Hague.jpg/1280px-Suzanna%2C_Rembrandt_van_Rijn%2C_1636%2C_Mauritshuis%2C_The_Hague.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Suzanna,_Rembrandt_van_Rijn,_1636,_Mauritshuis,_The_Hague.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q9392174
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q9392174
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q9392174
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q9392174
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q9392174
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q9392174

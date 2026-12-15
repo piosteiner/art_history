@@ -16,6 +16,13 @@ inventory_number: Im 1083
 wikidata_id: Q94637010
 metadata:
   sources: [Wikidata Q94637010 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Marc Chagall is linked to Expressionism on this site (associated with), and the work's date (1914) lies within Expressionism's period (1905–1920); it is the only movement of the artist that fits the date."
 provenance:
   - owner: artist/marc-chagall
     ended: 1936

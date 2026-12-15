@@ -16,6 +16,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/omachi
+  - type: associated_with
+    to: movement/edo-period
+    sources:
+      - note: "Wikidata: Middle Edo Period (Q107015194)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020343
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/1/13/%E4%BB%81%E7%A7%91%E7%A5%9E%E6%98%8E%E5%AE%AE-24.jpg
     source_url: https://commons.wikimedia.org/wiki/File:%E4%BB%81%E7%A7%91%E7%A5%9E%E6%98%8E%E5%AE%AE-24.jpg

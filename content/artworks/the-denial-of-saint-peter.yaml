@@ -1,0 +1,100 @@
+public_id: 138664
+title_lang: en
+title: The Denial of Saint Peter
+names:
+  - lang: fr
+    role: translation
+    text: Le Reniement de saint Pierre
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2270778
+  - lang: de
+    role: translation
+    text: Verleugnung des Petrus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2270778
+  - lang: it
+    role: translation
+    text: Negazione di san Pietro
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2270778
+  - lang: es
+    role: translation
+    text: La negación de San Pedro
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2270778
+  - lang: ja
+    role: translation
+    text: 聖ペテロの否認
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2270778
+  - lang: zh
+    role: translation
+    text: 圣彼得的否认
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2270778
+  - lang: ko
+    role: translation
+    text: 성 베드로의 부인
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2270778
+  - lang: ru
+    role: translation
+    text: Отречение святого Петра
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2270778
+creator: caravaggio
+created: 1610
+materials: [oil paint, canvas]
+dimensions: [94, 125.4]
+institution: metropolitan-museum-of-art
+inventory_number: "1997.167"
+wikidata_id: Q2270778
+metadata:
+  sources: [Wikidata Q2270778 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2270778
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/The_Denial_of_Saint_Peter-Caravaggio_%281610%29.jpg/1280px-The_Denial_of_Saint_Peter-Caravaggio_%281610%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:The_Denial_of_Saint_Peter-Caravaggio_(1610).jpg
+    license: Public domain
+    credit: Caravaggio
+identifiers:
+  gnd: "1206897554"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2270778
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2270778
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2270778
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2270778
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2270778
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q2270778

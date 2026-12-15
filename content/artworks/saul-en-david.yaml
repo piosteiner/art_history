@@ -1,0 +1,83 @@
+public_id: 138701
+title_lang: nl
+title: Saul en David
+names:
+  - lang: en
+    role: translation
+    text: Saul and David
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q9074913
+  - lang: fr
+    role: translation
+    text: Saül et David
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q9074913
+  - lang: de
+    role: translation
+    text: Saul und David
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q9074913
+  - lang: it
+    role: translation
+    text: Saul e Davide
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q9074913
+  - lang: es
+    role: translation
+    text: Saúl y David
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q9074913
+creator: rembrandt
+created: 1651/1658
+created_label: c. 1650s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [130, 164.5]
+institution: mauritshuis
+inventory_number: "621"
+web_url: https://www.mauritshuis.nl/en/discover/exhibitions/rembrandt-the-case-of-saul-and-david/
+wikidata_id: Q9074913
+metadata:
+  sources: [Wikidata Q9074913 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q9074913
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Rembrandt_Saul_and_David.jpg/1280px-Rembrandt_Saul_and_David.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_Saul_and_David.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q9074913
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q9074913
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q9074913
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q9074913
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q9074913
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q9074913

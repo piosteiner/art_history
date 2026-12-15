@@ -16,6 +16,13 @@ web_url: https://www.bundessammlungen.ch/de/collection/item/11261/
 wikidata_id: Q26221314
 metadata:
   sources: [Wikidata Q26221314 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Vincent van Gogh is linked to Post-Impressionism on this site (associated with), and the work's date (1888) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/f4/Gogh_-_Garten_in_der_Provence%2C_1888.png
     source_url: https://commons.wikimedia.org/wiki/File:Gogh_-_Garten_in_der_Provence,_1888.png

@@ -1,0 +1,34 @@
+public_id: 139176
+title: The Dream of Venus
+creator: salvador-dali
+created: c. 1939
+created_span: uncertain
+dimensions: [240, 480]
+institution: hiroshima-prefectural-art-museum
+wikidata_id: Q102188583
+metadata:
+  sources: [Wikidata Q102188583 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/surrealism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Salvador Dalí is linked to surrealism on this site (associated with), and the work's date (c. 1939) lies within surrealism's period (1920s–late 1940s); it is the only movement of the artist that fits the date."
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q102188583
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q102188583
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q102188583
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q102188583

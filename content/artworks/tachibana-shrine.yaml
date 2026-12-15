@@ -21,6 +21,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/ikaruga
+  - type: associated_with
+    to: movement/asuka-period
+    sources:
+      - note: "Wikidata: Asuka period (Q210688)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q66769241
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/59/Tachibana_Shrine_%28Asahi_Shimbunsha_1942%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Tachibana_Shrine_(Asahi_Shimbunsha_1942).jpg

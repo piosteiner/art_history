@@ -24,6 +24,13 @@ web_url: https://kmw.zetcom.net/de/collection/item/3701/
 wikidata_id: Q116025722
 metadata:
   sources: [Wikidata Q116025722 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/cubism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Fernand Léger is linked to cubism on this site (associated with), and the work's date (1927) lies within cubism's period (c. 1908–early 1920s); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/50/Nature_morte%2C_1927_-_Fernand_L%C3%A9ger.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Nature_morte,_1927_-_Fernand_L%C3%A9ger.jpg

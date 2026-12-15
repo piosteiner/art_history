@@ -86,6 +86,19 @@ web_url: https://sammlung.belvedere.at/objects/6678
 wikidata_id: Q698487
 metadata:
   sources: [Wikidata Q698487 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/art-nouveau
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q698487
+  - type: associated_with
+    to: movement/symbolism
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q698487
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg/1280px-The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg
     source_url: https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg

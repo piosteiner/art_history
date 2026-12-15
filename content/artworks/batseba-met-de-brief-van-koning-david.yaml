@@ -1,0 +1,108 @@
+public_id: 138694
+title_lang: fr
+title: Bethsabée au bain tenant la lettre de David
+names:
+  - lang: en
+    role: original
+    text: Bathsheba with letter of King David
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q32496
+  - lang: en
+    role: original
+    text: Bathsheba at Her Bath
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q32496
+  - lang: nl
+    role: original
+    text: Bathseba met de brief van koning David
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q32496
+  - lang: de
+    role: translation
+    text: Bathseba mit Davids Brief
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q32496
+  - lang: it
+    role: translation
+    text: Betsabea con la lettera di David
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q32496
+  - lang: es
+    role: translation
+    text: Betsabé con la carta de David
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q32496
+  - lang: ja
+    role: translation
+    text: ダビデ王の手紙を手にしたバテシバの水浴
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q32496
+  - lang: zh
+    role: translation
+    text: 沐浴的拔示巴 (林布蘭)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q32496
+  - lang: ru
+    role: translation
+    text: Купание Вирсавии
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q32496
+  - lang: nl
+    role: translation
+    text: Batseba met de brief van Koning David
+creator: rembrandt
+created: 1654
+materials: [oil paint, canvas]
+dimensions: [142, 142, 11]
+institution: department-of-paintings-of-the-louvre
+inventory_number: MI 957
+web_url: http://www.rembrandtdatabase.org/Rembrandt/painting/50801/bathsheba-with-letter-of-king-david
+wikidata_id: Q32496
+metadata:
+  sources: [Wikidata Q32496 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q32496
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Bethsab%C3%A9e_au_bain_tenant_la_lettre_du_roi_David_-_Rembrandt_-_Mus%C3%A9e_du_Louvre_Peintures_MI_957.jpg/1280px-Bethsab%C3%A9e_au_bain_tenant_la_lettre_du_roi_David_-_Rembrandt_-_Mus%C3%A9e_du_Louvre_Peintures_MI_957.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bethsab%C3%A9e_au_bain_tenant_la_lettre_du_roi_David_-_Rembrandt_-_Mus%C3%A9e_du_Louvre_Peintures_MI_957.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q32496
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q32496
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q32496
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q32496
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q32496
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q32496

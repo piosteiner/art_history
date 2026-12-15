@@ -20,6 +20,13 @@ web_url: https://www.artic.edu/artworks/119264
 wikidata_id: Q20275900
 metadata:
   sources: [Wikidata Q20275900 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Théodore Géricault is linked to Romanticism on this site (associated with), and the work's date (c. 1810s) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Jean_Louis_Andr%C3%A9_Th%C3%A9odore_G%C3%A9ricault_-_Head_of_a_Guillotined_Man_-_1992.628_-_Art_Institute_of_Chicago.jpg/1280px-Jean_Louis_Andr%C3%A9_Th%C3%A9odore_G%C3%A9ricault_-_Head_of_a_Guillotined_Man_-_1992.628_-_Art_Institute_of_Chicago.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jean_Louis_Andr%C3%A9_Th%C3%A9odore_G%C3%A9ricault_-_Head_of_a_Guillotined_Man_-_1992.628_-_Art_Institute_of_Chicago.jpg

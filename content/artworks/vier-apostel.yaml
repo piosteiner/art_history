@@ -1,0 +1,100 @@
+public_id: 138633
+title_lang: de
+title: Vier Apostel
+names:
+  - lang: en
+    role: original
+    text: The Four Apostles
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q829270
+  - lang: fr
+    role: translation
+    text: Les Quatre Apôtres
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q829270
+  - lang: de
+    role: original
+    text: Die vier Apostel
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q829270
+  - lang: it
+    role: translation
+    text: Quattro Apostoli
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q829270
+  - lang: es
+    role: translation
+    text: Cuatro apóstoles
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q829270
+  - lang: ja
+    role: translation
+    text: 四人の使徒
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q829270
+  - lang: zh
+    role: translation
+    text: 四使徒
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q829270
+  - lang: ru
+    role: translation
+    text: Четыре апостола
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q829270
+creator: albrecht-durer
+created: 1526
+materials: [oil paint, panel]
+dimensions: [212.8, 76.2]
+institution: bavarian-state-painting-collections
+inventory_number: "540"
+wikidata_id: Q829270
+metadata:
+  sources: [Wikidata Q829270 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q829270
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Albrecht_D%C3%BCrer_-_The_Four_Apostles%2C_Saints_John%2C_Peter%2C_Mark_and_Paul.jpg/1280px-Albrecht_D%C3%BCrer_-_The_Four_Apostles%2C_Saints_John%2C_Peter%2C_Mark_and_Paul.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_The_Four_Apostles,_Saints_John,_Peter,_Mark_and_Paul.jpg
+    license: Public domain
+    credit: Albrecht Dürer
+identifiers:
+  gnd: 4219130-0
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q829270
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q829270
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q829270
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q829270
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q829270
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q829270

@@ -1,0 +1,16 @@
+public_id: 139223
+name: Hospices de Beaune
+kind: hospital
+founded: 1443
+wikidata_id: Q1284848
+metadata:
+  sources: [Wikidata Q1284848 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q1284848
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1284848

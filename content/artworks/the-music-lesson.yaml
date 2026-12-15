@@ -12,6 +12,13 @@ web_url: https://www.artic.edu/artworks/512
 wikidata_id: Q20267677
 metadata:
   sources: [Wikidata Q20267677 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Gerard ter Borch is linked to Baroque on this site (associated with), and the work's date (c. 1670) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/G%C3%A9raerd_Ter_Borch_-_The_Music_Lesson_-_1891.1_-_Art_Institute_of_Chicago.jpg/1280px-G%C3%A9raerd_Ter_Borch_-_The_Music_Lesson_-_1891.1_-_Art_Institute_of_Chicago.jpg
     source_url: https://commons.wikimedia.org/wiki/File:G%C3%A9raerd_Ter_Borch_-_The_Music_Lesson_-_1891.1_-_Art_Institute_of_Chicago.jpg

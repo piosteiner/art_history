@@ -25,6 +25,13 @@ web_url: https://www.langmatt.ch/en/collection/pierre-auguste-renoir-the-small-t
 wikidata_id: Q67609597
 metadata:
   sources: [Wikidata Q67609597 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Pierre-Auguste Renoir is linked to Impressionism on this site (associated with), and the work's date (c. 1873) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/f9/Renoir_-_Die_kleine_Loge%2C_Um_1873-74.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Renoir_-_Die_kleine_Loge,_Um_1873-74.jpg

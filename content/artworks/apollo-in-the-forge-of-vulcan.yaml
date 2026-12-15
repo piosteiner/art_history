@@ -79,6 +79,13 @@ description_md: "Painted in Rome in 1630[[source/wikipedia-en-apollo-in-the-forg
 wikidata_id: Q247282
 metadata:
   sources: [Wikidata Q247282 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Diego Velázquez is linked to Baroque on this site (associated with), and the work's date (1630) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Vel%C3%A1zquez_-_La_Fragua_de_Vulcano_%28Museo_del_Prado%2C_1630%29.jpg/1280px-Vel%C3%A1zquez_-_La_Fragua_de_Vulcano_%28Museo_del_Prado%2C_1630%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Vel%C3%A1zquez_-_La_Fragua_de_Vulcano_(Museo_del_Prado,_1630).jpg

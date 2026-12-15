@@ -23,6 +23,13 @@ web_url: https://www.bundessammlungen.ch/de/collection/item/11329/
 wikidata_id: Q18177863
 metadata:
   sources: [Wikidata Q18177863 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/french-realism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Jean-Baptiste-Camille Corot is linked to French Realism on this site (associated with), and the work's date (1873) lies within French Realism's period (1848–late 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/7/79/Corot_-_D%C3%BCnkirchen%2C_Blick_von_einem_Fischereibecken_aus%2C_1873.png
     source_url: https://commons.wikimedia.org/wiki/File:Corot_-_D%C3%BCnkirchen,_Blick_von_einem_Fischereibecken_aus,_1873.png

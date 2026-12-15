@@ -20,6 +20,12 @@ metadata:
 relationships:
   - type: created_in
     to: place/dessau-ro-lau
+  - type: associated_with
+    to: movement/bauhaus
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Walter Gropius is linked to Bauhaus on this site (founded), and the work's date (1925–1926) lies within Bauhaus's period (1919–1933); it is the only movement of the artist that fits the date."
   - type: houses
     to: institution/bauhaus
     period: 4 December 1926 – 30 September 1932

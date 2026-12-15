@@ -21,6 +21,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/6230/
 on_loan: true
 on_loan_since: 2016
 wikidata_id: Q131586762
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: David Teniers the Younger is linked to Baroque on this site (associated with), and the work's date (c. 1645–1650) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/5b/David_Teniers_%28II%29_-_Interieurszene_mit_drei_rauchenden_Bauern_vor_einem_Kaminfeuer_-_D.2016-0049_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:David_Teniers_(II)_-_Interieurszene_mit_drei_rauchenden_Bauern_vor_einem_Kaminfeuer_-_D.2016-0049_-_Kunsthaus_Z%C3%BCrich.jpg

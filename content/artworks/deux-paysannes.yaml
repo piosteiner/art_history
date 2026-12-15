@@ -31,6 +31,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/604963/
 on_loan: true
 on_loan_since: 2021
 wikidata_id: Q26221197
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Vincent van Gogh is linked to Post-Impressionism on this site (associated with), and the work's date (1890) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Vincent_van_Gogh_-_Deux_Paysannes_%281889%29.jpg/1280px-Vincent_van_Gogh_-_Deux_Paysannes_%281889%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Deux_Paysannes_(1889).jpg

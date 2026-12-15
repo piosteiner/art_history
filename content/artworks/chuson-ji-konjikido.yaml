@@ -54,6 +54,13 @@ relationships:
     to: place/hiraizumi
     period: 1124
   - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Later Heian Period (Q40101351)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q11363889
+  - type: associated_with
     to: movement/insei-period
     sources:
       - source: history-of-japanese-art

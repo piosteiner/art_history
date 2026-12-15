@@ -29,6 +29,13 @@ web_url: https://www.akg-images.de/archive/Brigand-de-la-campagne-Romaine-2UMDHU
 wikidata_id: Q109996646
 metadata:
   sources: [Wikidata Q109996646 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Léopold Robert is linked to Romanticism on this site (associated with), and the work's date (1821) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/c0/Louis-Leopold_Robert_Brigand_de_la_campagne_Romaine.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Louis-Leopold_Robert_Brigand_de_la_campagne_Romaine.jpg

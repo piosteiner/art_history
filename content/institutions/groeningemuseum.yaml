@@ -1,0 +1,16 @@
+public_id: 139173
+name: Groeningemuseum
+kind: museum
+founded: 1929
+wikidata_id: Q1948674
+metadata:
+  sources: [Wikidata Q1948674 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q1948674
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1948674

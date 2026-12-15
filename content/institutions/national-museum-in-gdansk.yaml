@@ -1,0 +1,16 @@
+public_id: 139144
+name: National Museum in Gdańsk
+kind: museum
+founded: 1972
+wikidata_id: Q1968661
+metadata:
+  sources: [Wikidata Q1968661 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q1968661
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1968661

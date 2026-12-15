@@ -29,6 +29,13 @@ on_loan_since: 1951
 provenance_status: a_clear
 provenance_status_note: not a cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q131584735
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Caspar Wolf is linked to Romanticism on this site (associated with), and the work's date (1776) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Caspar_Wolf_-_Felsh%C3%B6hle_mit_Wasserfall_-_1951-0007_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Caspar_Wolf_-_Felsh%C3%B6hle_mit_Wasserfall_-_1951-0007_-_Kunsthaus_Z%C3%BCrich.jpg

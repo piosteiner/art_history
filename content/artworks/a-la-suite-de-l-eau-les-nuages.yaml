@@ -33,6 +33,13 @@ on_loan_since: 1980
 provenance_status: b_no_indications
 provenance_status_note: no indications of a cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q131585604
+relationships:
+  - type: associated_with
+    to: movement/belgian-surrealism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: René Magritte is linked to Belgian surrealism on this site (associated with), and the work's date (1926) lies within Belgian surrealism's period (November 1924 – 1950); it is the only movement of the artist that fits the date."
 provenance:
   - owner: artist/rene-magritte
     direct: true

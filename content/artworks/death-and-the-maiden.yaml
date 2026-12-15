@@ -48,6 +48,13 @@ web_url: https://sammlung.belvedere.at/objects/1968
 wikidata_id: Q2438357
 metadata:
   sources: [Wikidata Q2438357 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2438357
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Egon_Schiele_-_Tod_und_M%C3%A4dchen_-_3171_-_%C3%96sterreichische_Galerie_Belvedere.jpg/1280px-Egon_Schiele_-_Tod_und_M%C3%A4dchen_-_3171_-_%C3%96sterreichische_Galerie_Belvedere.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Tod_und_M%C3%A4dchen_-_3171_-_%C3%96sterreichische_Galerie_Belvedere.jpg

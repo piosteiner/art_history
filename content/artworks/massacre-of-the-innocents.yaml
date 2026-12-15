@@ -1,0 +1,98 @@
+public_id: 138783
+title: Massacre of the Innocents
+names:
+  - lang: nl
+    role: translation
+    text: De Kindermoord van Bethlehem
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2448678
+  - lang: fr
+    role: translation
+    text: Le Massacre des Innocents
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2448678
+  - lang: de
+    role: translation
+    text: Der bethlehemitische Kindermord
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2448678
+  - lang: it
+    role: translation
+    text: Strage degli innocenti
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2448678
+  - lang: es
+    role: translation
+    text: Matanza de los inocentes
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2448678
+  - lang: ja
+    role: translation
+    text: 嬰児虐殺
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2448678
+  - lang: zh
+    role: translation
+    text: 屠殺無辜
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2448678
+  - lang: ru
+    role: translation
+    text: Избиение младенцев
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2448678
+creator: guido-reni
+created: 1611
+materials: [oil paint, canvas]
+dimensions: [268, 170]
+institution: pinacoteca-nazionale-di-bologna
+inventory_number: "439"
+web_url: https://pinacotecabologna.cultura.gov.it/opere-darte/strage-degli-innocenti-847
+wikidata_id: Q2448678
+metadata:
+  sources: [Wikidata Q2448678 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Guido Reni is linked to Baroque on this site (associated with), and the work's date (1611) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/fd/Guido_Reni_-_Massacre_of_the_Innocents_-_Pinacoteca_Nazionale_Bologna.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Guido_Reni_-_Massacre_of_the_Innocents_-_Pinacoteca_Nazionale_Bologna.jpg
+    license: Public domain
+    credit: Guido Reni
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2448678
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2448678
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2448678
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2448678
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2448678
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q2448678

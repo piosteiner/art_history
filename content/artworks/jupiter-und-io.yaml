@@ -67,6 +67,13 @@ web_url: https://www.khm.at/kunstwerke/jupiter-und-io-40
 wikidata_id: Q700834
 metadata:
   sources: [Wikidata Q700834 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/mannerism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q700834
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Antonio_Allegri%2C_called_Correggio_-_Jupiter_and_Io_-_Google_Art_Project.jpg/1280px-Antonio_Allegri%2C_called_Correggio_-_Jupiter_and_Io_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Antonio_Allegri,_called_Correggio_-_Jupiter_and_Io_-_Google_Art_Project.jpg

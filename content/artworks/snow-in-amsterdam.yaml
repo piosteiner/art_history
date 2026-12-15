@@ -15,6 +15,13 @@ institution: sammlung-rosengart
 wikidata_id: Q67959125
 metadata:
   sources: [Wikidata Q67959125 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Claude Monet is linked to Impressionism on this site (associated with), and the work's date (1874) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/59/Claude_Monet_-_Snow_in_Amsterdam_-_Rosengart_collection.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Snow_in_Amsterdam_-_Rosengart_collection.jpg

@@ -1,0 +1,81 @@
+public_id: 138644
+title_lang: en
+title: Self-Portrait in Tuxedo
+names:
+  - lang: de
+    role: original
+    text: Selbstbildnis im Smoking
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2267583
+  - lang: pl
+    role: original
+    text: Autoportret w smokingu
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2267583
+  - lang: fr
+    role: translation
+    text: Autoportrait en smoking
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2267583
+  - lang: es
+    role: translation
+    text: Autorretrato con esmoquin
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2267583
+creator: max-beckmann
+created: 1927
+materials: [oil paint, canvas]
+dimensions: [139.5, 95.5]
+institution: busch-reisinger-museum
+inventory_number: BR41.37
+web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=110845&viewType=detailView
+wikidata_id: Q2267583
+metadata:
+  sources: [Wikidata Q2267583 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2267583
+  - type: associated_with
+    to: movement/new-objectivity
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2267583
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/88/Self-Portrait_in_Tuxedo.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Self-Portrait_in_Tuxedo.jpg
+    license: Public domain
+    credit: Max Beckmann
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2267583
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2267583
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2267583
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2267583
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2267583
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q2267583

@@ -12,6 +12,12 @@ description_md: Signed “Sisley.” and dated “73” lower right [[source/sot
 relationships:
   - type: depicts
     to: place/le-port-marly
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Alfred Sisley is linked to Impressionism on this site (associated with), and the work's date (1873) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 provenance:
   - owner: institution/durand-ruel
     role: dealer

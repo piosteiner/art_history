@@ -24,6 +24,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/nara
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Early Kamakura Period (Q107015308)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020494
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Bell_Tower_of_Todaiji.jpg/1280px-Bell_Tower_of_Todaiji.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Bell_Tower_of_Todaiji.jpg

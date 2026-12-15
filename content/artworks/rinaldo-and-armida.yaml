@@ -1,0 +1,74 @@
+public_id: 138805
+title_lang: en
+title: Rinaldo and Armida
+names:
+  - lang: nl
+    role: translation
+    text: Rinaldo en Armida
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q23929182
+  - lang: fr
+    role: translation
+    text: Renaud et Armide
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q23929182
+  - lang: de
+    role: translation
+    text: Rinaldo und Armida
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q23929182
+  - lang: ja
+    role: translation
+    text: リナルドとアルミーダ
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q23929182
+  - lang: ru
+    role: translation
+    text: Ринальдо и Армида
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q23929182
+creator: nicolas-poussin
+created: 1629
+materials: [oil paint, canvas]
+dimensions: [82.2, 109.2]
+institution: dulwich-picture-gallery
+inventory_number: DPG238
+web_url: http://www.dulwichpicturegallery.org.uk/explore-the-collection/201-250/rinaldo-and-armida/
+wikidata_id: Q23929182
+metadata:
+  sources: [Wikidata Q23929182 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Poussin%2C_Nicolas_-_Rinaldo_and_Armida_-_Google_Art_Project.jpg/1280px-Poussin%2C_Nicolas_-_Rinaldo_and_Armida_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Poussin,_Nicolas_-_Rinaldo_and_Armida_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Nicolas Poussin
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q23929182
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q23929182
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q23929182
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q23929182
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q23929182
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q23929182

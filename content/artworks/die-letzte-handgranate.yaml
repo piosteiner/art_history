@@ -1,0 +1,59 @@
+public_id: 138639
+title_lang: de
+title: Die letzte Handgranate
+names:
+  - lang: pl
+    role: original
+    text: Ostatni granat ręczny
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q43822194
+  - lang: en
+    role: original
+    text: The last hand granade
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q43822194
+  - text: '"Die letzte Handgranate"'
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q43822194
+creator: elk-eber
+created: 1936
+materials: [oil paint, canvas]
+dimensions: [104.5, 81.3]
+institution: deutsches-historisches-museum
+inventory_number: Gm 97/30
+wikidata_id: Q43822194
+metadata:
+  sources: [Wikidata Q43822194 (retrieved 2026-12-14)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/95/Elk_Eber_Die_letzte_Handgranate_1936.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Elk_Eber_Die_letzte_Handgranate_1936.jpg
+    license: Public domain
+    credit: Elk Eber
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q43822194
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q43822194
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q43822194
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q43822194
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q43822194
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q43822194

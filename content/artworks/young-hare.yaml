@@ -54,6 +54,13 @@ web_url: https://sammlungenonline.albertina.at/?query=search%3D/record/objectnum
 wikidata_id: Q699388
 metadata:
   sources: [Wikidata Q699388 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q699388
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg/1280px-Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare,_1502_-_Google_Art_Project.jpg

@@ -27,6 +27,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/chino
+  - type: associated_with
+    to: movement/jomon-period
+    sources:
+      - note: "Wikidata: Jōmon period (Q52824)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107045454
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/%E4%BB%AE%E9%9D%A2%E3%81%AE%E5%A5%B3%E7%A5%9E.jpg/1280px-%E4%BB%AE%E9%9D%A2%E3%81%AE%E5%A5%B3%E7%A5%9E.jpg
     source_url: https://commons.wikimedia.org/wiki/File:%E4%BB%AE%E9%9D%A2%E3%81%AE%E5%A5%B3%E7%A5%9E.jpg

@@ -1,0 +1,51 @@
+public_id: 138613
+title_lang: de
+title: Amazone
+names:
+  - lang: en
+    role: translation
+    text: Amazon
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q123011940
+creator: franz-von-stuck
+created: 1897
+materials: [bronze]
+dimensions: [64.5, 47.5, 20.5]
+institution: staatliche-kunstsammlungen-dresden
+inventory_number: ZV 1753
+wikidata_id: Q123011940
+metadata:
+  sources: [Wikidata Q123011940 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/symbolism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Franz von Stuck is linked to Symbolism on this site (associated with), and the work's date (1897) lies within Symbolism's period (late 19th century); it is the only movement of the artist that fits the date."
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q123011940
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q123011940
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q123011940
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q123011940
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q123011940
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q123011940

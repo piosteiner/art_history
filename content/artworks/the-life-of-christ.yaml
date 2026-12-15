@@ -1,0 +1,68 @@
+public_id: 138648
+title: The life of Christ
+names:
+  - text: Crucifixion - Polyptych The life of Christ
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28669170
+  - lang: fr
+    role: translation
+    text: La Vie du Christ
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28669170
+  - lang: de
+    role: translation
+    text: Das Leben Christi
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28669170
+  - lang: it
+    role: translation
+    text: La vita di Cristo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28669170
+  - lang: es
+    role: translation
+    text: La vida de Cristo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28669170
+  - lang: ru
+    role: translation
+    text: Житие Христа
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28669170
+creator: emil-nolde
+created: 1912
+materials: [oil paint, canvas]
+dimensions: [220.5, 193.5]
+wikidata_id: Q28669170
+metadata:
+  sources: [Wikidata Q28669170 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q28669170
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q28669170
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q28669170
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q28669170
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q28669170

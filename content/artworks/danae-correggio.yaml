@@ -45,6 +45,13 @@ web_url: https://www.collezionegalleriaborghese.it/opere/danae
 wikidata_id: Q1408753
 metadata:
   sources: [Wikidata Q1408753 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/renaissance
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Antonio da Correggio is linked to Renaissance on this site (associated with), and the work's date (c. 1530s) lies within Renaissance's period (late 14th century–16th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/bd/Correggio_008.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Correggio_008.jpg

@@ -10,6 +10,19 @@ created: 1817
 kind: handbill
 institution: nagoya-city-museum
 description_md: A printed handbill announcing that on the 5th day of the tenth month of 1817 Hokusai would paint, as *[[term/sekiga|sekiga]]*, an image of Daruma on 120 mats in the open ground of Monzenchō in Nagoya, with brushes made from five rice bales [[source/kato-hokusai-kyokuhitsu-daruma|§ 1817]]. Katō Yoshio records it in the [[institution/nagoya-city-museum|Nagoya City Museum]] [[source/kato-hokusai-kyokuhitsu-daruma|§ 1817]].
+relationships:
+  - type: associated_with
+    to: movement/edo-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated 1817, which lies wholly within the Edo period (1603–1868) — the shortest of this site's Japanese periods that holds the date."
+  - type: associated_with
+    to: movement/ukiyo-e
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Katsushika Hokusai is linked to Ukiyo-e on this site (associated with), and the work's date (1817) lies within Ukiyo-e's period (17th–19th century); it is the only movement of the artist that fits the date."
 sources:
   kind:
     - source: kato-hokusai-kyokuhitsu-daruma

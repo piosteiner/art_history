@@ -23,6 +23,14 @@ web_url: https://www.city.ohtawara.tochigi.jp/docs/2013082778383/
 wikidata_id: Q11642908
 metadata:
   sources: [Wikidata Q11642908 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/asuka-period
+    sources:
+      - note: "Wikidata: Asuka period (Q210688)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q11642908
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/3/34/Nasunokuninomiyatsukonohi-2.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Nasunokuninomiyatsukonohi-2.jpg

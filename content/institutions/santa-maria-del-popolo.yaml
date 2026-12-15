@@ -1,0 +1,16 @@
+public_id: 138657
+name: Santa Maria del Popolo
+kind: basilica
+founded: 1099
+wikidata_id: Q869513
+metadata:
+  sources: [Wikidata Q869513 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q869513
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q869513

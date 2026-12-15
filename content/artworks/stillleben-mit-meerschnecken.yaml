@@ -43,6 +43,13 @@ on_loan_since: 1951
 provenance_status: b_no_indications
 provenance_status_note: no indications of a cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q131585725
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Willem Kalf is linked to Dutch Golden Age painting on this site (associated with), and the work's date (c. 1650/1655) lies within Dutch Golden Age painting's period (1600–1699); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/ce/Willem_Kalf_-_Stillleben_mit_Meerschnecken_-_R_52_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Willem_Kalf_-_Stillleben_mit_Meerschnecken_-_R_52_-_Kunsthaus_Z%C3%BCrich.jpg

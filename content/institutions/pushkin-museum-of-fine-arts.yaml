@@ -1,0 +1,16 @@
+public_id: 138697
+name: Pushkin Museum of Fine Arts
+kind: museum
+founded: 1912-05-31
+wikidata_id: Q4872
+metadata:
+  sources: [Wikidata Q4872 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q4872
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q4872

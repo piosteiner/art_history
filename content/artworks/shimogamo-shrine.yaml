@@ -63,6 +63,12 @@ metadata:
 relationships:
   - type: created_in
     to: place/kyoto
+  - type: associated_with
+    to: movement/hakuho-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (place of creation), dated 678, which lies wholly within the Hakuhō period (645–710) — the shortest of this site's Japanese periods that holds the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/6/64/Shimogamo_01.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Shimogamo_01.jpg

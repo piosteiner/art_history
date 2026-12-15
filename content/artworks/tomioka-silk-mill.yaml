@@ -70,6 +70,12 @@ relationships:
   - type: created_in
     to: place/tomioka
     period: 1872
+  - type: associated_with
+    to: movement/meiji-era
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (place of creation), dated 1872, which lies wholly within the Meiji era (23 October 1868 – 30 July 1912) — the shortest of this site's Japanese periods that holds the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/2/2a/Tomioka_Silk_Mill_East_Cocoon_Warehouse05.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Tomioka_Silk_Mill_East_Cocoon_Warehouse05.jpg

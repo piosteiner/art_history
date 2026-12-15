@@ -1,0 +1,97 @@
+public_id: 138710
+title_lang: en
+title: Swimming
+names:
+  - text: The Swimming Hole
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q766212
+  - lang: nl
+    role: translation
+    text: Zwemmen
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q766212
+  - lang: fr
+    role: translation
+    text: Natation
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q766212
+  - lang: de
+    role: translation
+    text: Schwimmen
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q766212
+  - lang: es
+    role: translation
+    text: Swimming Hole
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q766212
+  - lang: ja
+    role: translation
+    text: 深みの水泳
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q766212
+  - lang: zh
+    role: translation
+    text: 天然泳池
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q766212
+  - lang: ru
+    role: translation
+    text: Место для купанья
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q766212
+creator: thomas-eakins
+created: 1885
+materials: [oil paint, canvas]
+dimensions: [69.5, 92.4]
+institution: amon-carter-museum-of-american-art
+inventory_number: 1990.19.1
+web_url: https://www.cartermuseum.org/collection/swimming-1990191
+wikidata_id: Q766212
+metadata:
+  sources: [Wikidata Q766212 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/french-realism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q766212
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Thomas_Eakins_-_Swimming_%281895%29.jpg/1280px-Thomas_Eakins_-_Swimming_%281895%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Thomas_Eakins_-_Swimming_(1895).jpg
+    license: Public domain
+    credit: Thomas Eakins
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q766212
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q766212
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q766212
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q766212
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q766212
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q766212

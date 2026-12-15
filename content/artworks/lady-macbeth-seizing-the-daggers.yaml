@@ -1,0 +1,56 @@
+public_id: 139199
+title_lang: en
+title: Lady Macbeth Seizing the Daggers
+names:
+  - lang: fr
+    role: translation
+    text: Lady Macbeth saisissant les poignards
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28555034
+  - lang: es
+    role: translation
+    text: Lady Macbeth agarrando las dagas
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28555034
+creator: henry-fuseli
+created: 1812
+materials: [oil paint, canvas]
+dimensions: [127, 101.6]
+institution: tate-gallery
+inventory_number: T00733
+web_url: https://www.tate.org.uk/art/artworks/fuseli-lady-macbeth-seizing-the-daggers-t00733
+wikidata_id: Q28555034
+metadata:
+  sources: [Wikidata Q28555034 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/F%C3%BCssli_-_Lady_Macbeth_con_los_pu%C3%B1ales_%281812%29_Tate.jpg/1280px-F%C3%BCssli_-_Lady_Macbeth_con_los_pu%C3%B1ales_%281812%29_Tate.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:F%C3%BCssli_-_Lady_Macbeth_con_los_pu%C3%B1ales_(1812)_Tate.jpg
+    license: Public domain
+    credit: Henry Fuseli
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q28555034
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q28555034
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q28555034
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q28555034
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q28555034
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q28555034

@@ -72,6 +72,19 @@ on_loan: true
 wikidata_id: Q684689
 metadata:
   sources: [Wikidata Q684689 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/art-nouveau
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q684689
+  - type: associated_with
+    to: movement/symbolism
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q684689
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Gustav_Klimt_-_Beethovenfries%2C_%22Die_Sehnsucht_nach_dem_Gl%C3%BCck%22_%28nach_Richard_Wagners_Interpretation_der_IX._Sinfonie_von_Ludwig_van_Beethoven%29_-_5987_-_%C3%96sterreichische_Galerie_Belvedere.jpg/1280px-thumbnail.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Beethovenfries,_%22Die_Sehnsucht_nach_dem_Gl%C3%BCck%22_(nach_Richard_Wagners_Interpretation_der_IX._Sinfonie_von_Ludwig_van_Beethoven)_-_5987_-_%C3%96sterreichische_Galerie_Belvedere.jpg

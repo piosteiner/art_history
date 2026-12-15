@@ -10,6 +10,13 @@ web_url: https://www.kunstmuseumluzern.ch/mediathek/sammlungskatalog-online/?wer
 wikidata_id: Q135641937
 metadata:
   sources: [Wikidata Q135641937 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Johannes Itten is linked to Expressionism on this site (associated with), and the work's date (1915) lies within Expressionism's period (1905–1920); it is the only movement of the artist that fits the date."
 provenance:
   - owner: institution/gottfried-keller-stiftung
     acquired: 1983

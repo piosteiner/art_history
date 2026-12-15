@@ -72,6 +72,13 @@ web_url: https://www.uffizi.it/en/artworks/leonardo-adoration-of-the-magi
 wikidata_id: Q1638622
 metadata:
   sources: [Wikidata Q1638622 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/early-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q1638622
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Leonardo_da_Vinci%2C_Adoration%2C_c1481%2C_Uffizi.jpg/1280px-Leonardo_da_Vinci%2C_Adoration%2C_c1481%2C_Uffizi.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci,_Adoration,_c1481,_Uffizi.jpg

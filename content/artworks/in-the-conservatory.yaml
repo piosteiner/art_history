@@ -49,6 +49,12 @@ relationships:
         note: "Objektbeschreibung: “Dargestellt sind Freunde Manets, das Ehepaar Guillemet, sie betrieben ein Modegeschäft in der Rue Saint-Honoré. Manet malte sie in dem als Treibhaus ausgestatteten Atelier des Malers Georg von Rosen, welches er zu jener Zeit benutzte.”"
         source: search-smb-museum
         accessed: 2026-10-27
+  - type: associated_with
+    to: movement/french-realism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q481454
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/In_the_Conservatory.jpg/1280px-In_the_Conservatory.jpg
     source_url: https://commons.wikimedia.org/wiki/File:In_the_Conservatory.jpg

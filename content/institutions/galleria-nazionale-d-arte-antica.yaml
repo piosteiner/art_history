@@ -1,0 +1,16 @@
+public_id: 138662
+name: Galleria Nazionale d'Arte Antica
+kind: museum
+founded: 1893
+wikidata_id: Q2266081
+metadata:
+  sources: [Wikidata Q2266081 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q2266081
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2266081

@@ -20,6 +20,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/10640
 wikidata_id: Q107044816
 metadata:
   sources: [Wikidata Q107044816 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107044816
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Interior_of_Konjikido%2C_Chusonji_%2862%29.jpg/1280px-Interior_of_Konjikido%2C_Chusonji_%2862%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Interior_of_Konjikido,_Chusonji_(62).jpg

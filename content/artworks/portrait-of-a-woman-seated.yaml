@@ -36,6 +36,13 @@ web_url: https://collection.kunstsammlungenakademie.at/en/collection/item/1047/
 wikidata_id: Q21406458
 metadata:
   sources: [Wikidata Q21406458 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Rembrandt is linked to Dutch Golden Age painting on this site (associated with), and the work's date (1632) lies within Dutch Golden Age painting's period (1600–1699); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/7/75/Rembrandt_Portrait_of_a_Woman_Seated_Vienna.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_Portrait_of_a_Woman_Seated_Vienna.jpg

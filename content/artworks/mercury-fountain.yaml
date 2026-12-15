@@ -1,0 +1,39 @@
+public_id: 139192
+title: Mercury Fountain
+names:
+  - lang: de
+    role: translation
+    text: Quecksilberspringbrunnen
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1586452
+  - lang: es
+    role: translation
+    text: Fuente de Mercurio
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1586452
+creator: alexander-calder
+created: 1937
+institution: fundacio-joan-miro
+wikidata_id: Q1586452
+metadata:
+  sources: [Wikidata Q1586452 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Font_de_Mercuri_d%27Alexander_Calder.jpg/1280px-Font_de_Mercuri_d%27Alexander_Calder.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Font_de_Mercuri_d%27Alexander_Calder.jpg
+    license: CC BY-SA 4.0
+    credit: Kippelboy
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1586452
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1586452
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1586452

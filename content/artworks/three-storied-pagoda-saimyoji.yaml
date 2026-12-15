@@ -18,6 +18,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/kora
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Later Kamakura Period (Q107015315)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020395
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Saimyoji_Kora_Shiga_pref16bs3900.jpg/1280px-Saimyoji_Kora_Shiga_pref16bs3900.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Saimyoji_Kora_Shiga_pref16bs3900.jpg

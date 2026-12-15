@@ -27,6 +27,13 @@ web_url: https://sammlungenonline.albertina.at/objects/32307/ein-elefant?ctx=9a1
 wikidata_id: Q18688687
 metadata:
   sources: [Wikidata Q18688687 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Rembrandt is linked to Dutch Golden Age painting on this site (associated with), and the work's date (1637) lies within Dutch Golden Age painting's period (1600–1699); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Rembrandt_Harmenszoon_van_Rijn_-_An_Elephant%2C_1637_-_Google_Art_Project.jpg/1280px-Rembrandt_Harmenszoon_van_Rijn_-_An_Elephant%2C_1637_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmenszoon_van_Rijn_-_An_Elephant,_1637_-_Google_Art_Project.jpg

@@ -1,0 +1,47 @@
+public_id: 138677
+title_lang: fr
+title: Heures de Louis de Laval
+names:
+  - lang: null
+    role: translation
+    text: Heures de Louis de Laval - BNF Lat920
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q19945087
+creator: jean-colombe
+materials: [parchment]
+dimensions: [24.5, 17.5]
+institution: bibliotheque-nationale-de-france
+inventory_number: Latin 920
+wikidata_id: Q19945087
+metadata:
+  sources: [Wikidata Q19945087 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Heures_de_Louis_de_Laval_-_BNF_Lat920_f2r_%28Dieu_cr%C3%A9ateur_de_la_terre%29.jpg/1280px-Heures_de_Louis_de_Laval_-_BNF_Lat920_f2r_%28Dieu_cr%C3%A9ateur_de_la_terre%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Heures_de_Louis_de_Laval_-_BNF_Lat920_f2r_(Dieu_cr%C3%A9ateur_de_la_terre).jpg
+    license: Public domain
+    credit: Jean Colombe
+identifiers:
+  gnd: "1050323157"
+  viaf: "308198470"
+sources:
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q19945087
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q19945087
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q19945087
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q19945087
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q19945087

@@ -68,6 +68,13 @@ web_url: https://www.musee-orsay.fr/fr/oeuvres/un-enterrement-ornans-924
 wikidata_id: Q540488
 metadata:
   sources: [Wikidata Q540488 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/realism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q540488
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project.jpg/1280px-Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project.jpg

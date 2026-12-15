@@ -33,6 +33,13 @@ relationships:
   - type: created_in
     to: place/misasa
     period: 12th century
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Later Heian Period (Q40101351)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q19826408
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Japan_Tottori_MitokuSan_Nageiredo_DSC01248.jpg/1280px-Japan_Tottori_MitokuSan_Nageiredo_DSC01248.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Japan_Tottori_MitokuSan_Nageiredo_DSC01248.jpg

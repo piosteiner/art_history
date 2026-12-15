@@ -1,0 +1,101 @@
+public_id: 138739
+title_lang: en
+title: The Rape of Europa
+names:
+  - lang: nl
+    role: translation
+    text: De ontvoering van Europa
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q18002417
+  - lang: fr
+    role: translation
+    text: Le Rapt d'Europe
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q18002417
+  - lang: de
+    role: translation
+    text: Raub der Europa
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q18002417
+  - lang: it
+    role: translation
+    text: Ratto di Europa
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q18002417
+  - lang: es
+    role: translation
+    text: El rapto de Europa
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q18002417
+  - lang: ja
+    role: translation
+    text: エウロペの略奪
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q18002417
+  - lang: zh
+    role: translation
+    text: 被劫持的歐羅巴 (提香)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q18002417
+  - lang: ru
+    role: translation
+    text: Похищение Европы
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q18002417
+creator: titian
+created: 1559/1562
+created_label: c. 16th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [185, 205]
+institution: isabella-stewart-gardner-museum
+inventory_number: P26e1
+web_url: https://www.gardnermuseum.org/experience/collection/10978
+wikidata_id: Q18002417
+metadata:
+  sources: [Wikidata Q18002417 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q18002417
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Tizian_085.jpg/1280px-Tizian_085.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Tizian_085.jpg
+    license: Public domain
+    credit: Titian
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q18002417
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q18002417
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q18002417
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q18002417
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q18002417
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q18002417

@@ -33,6 +33,13 @@ on_loan_since: 1987
 provenance_status: b_no_indications
 provenance_status_note: no indications of a cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q131585421
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Oskar Kokoschka is linked to Expressionism on this site (associated with), and the work's date (1911) lies within Expressionism's period (1905–1920); it is the only movement of the artist that fits the date."
 provenance:
   - owner: person/stephan-kriser
     place: vienna

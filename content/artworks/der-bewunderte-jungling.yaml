@@ -30,6 +30,13 @@ on_loan_since: 1930
 provenance_status: a_clear
 provenance_status_note: not a cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q131585650
+relationships:
+  - type: associated_with
+    to: movement/symbolism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q131585650
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ferdinand_Hodler_-_Der_bewunderte_J%C3%BCngling_-_2163_-_Kunsthaus_Z%C3%BCrich.jpg/1280px-Ferdinand_Hodler_-_Der_bewunderte_J%C3%BCngling_-_2163_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     source_url: https://commons.wikimedia.org/wiki/File:Ferdinand_Hodler_-_Der_bewunderte_J%C3%BCngling_-_2163_-_Kunsthaus_Z%C3%BCrich.jpg

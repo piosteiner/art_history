@@ -25,6 +25,13 @@ web_url: https://www.sothebys.com/en/buy/auction/2024/modern-evening-auction/cla
 wikidata_id: Q131534975
 metadata:
   sources: [Wikidata Q131534975 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Claude Monet is linked to Impressionism on this site (associated with), and the work's date (1874) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/9/95/Vue_de_la_tour_Montalban%2C_Amsterdam_%281874%29_Claude_Monet_%28W_307%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Vue_de_la_tour_Montalban,_Amsterdam_(1874)_Claude_Monet_(W_307).jpg

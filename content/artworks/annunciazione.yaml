@@ -1,0 +1,76 @@
+public_id: 139152
+title_lang: it
+title: Annunciazione
+names:
+  - lang: en
+    role: original
+    text: Perugia Altarpiece
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q934458
+  - lang: fr
+    role: translation
+    text: Polittico Guidalotti
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q934458
+  - lang: de
+    role: translation
+    text: Perugia Altarbild
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q934458
+  - lang: it
+    role: original
+    text: Pala di Perugia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q934458
+  - lang: ja
+    role: translation
+    text: ペルージャ祭壇画
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q934458
+creator: fra-angelico
+created: 1438
+materials: [tempera, panel]
+dimensions: [128, 88]
+institution: national-gallery-of-umbria
+web_url: https://www.youtube.com/watch?v=3nSn95VFVQA&t=492
+wikidata_id: Q934458
+metadata:
+  sources: [Wikidata Q934458 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/italian-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q934458
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Angelico_-_Perugia_Altarpiece%2C_National_Gallery_of_Umbria.jpg/1280px-Angelico_-_Perugia_Altarpiece%2C_National_Gallery_of_Umbria.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Angelico_-_Perugia_Altarpiece,_National_Gallery_of_Umbria.jpg
+    license: Public domain
+    credit: Fra Angelico
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q934458
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q934458
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q934458
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q934458
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q934458

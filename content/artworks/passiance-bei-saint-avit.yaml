@@ -18,6 +18,13 @@ web_url: https://kmw.zetcom.net/de/collection/item/9162/
 wikidata_id: Q116025727
 metadata:
   sources: [Wikidata Q116025727 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/french-realism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Jean-Baptiste-Camille Corot is linked to French Realism on this site (associated with), and the work's date (1872) lies within French Realism's period (1848–late 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Jean-Baptiste_Camille_Corot_-_Passiance%2C_bei_Saint-Avit.jpeg/1280px-Jean-Baptiste_Camille_Corot_-_Passiance%2C_bei_Saint-Avit.jpeg
     source_url: https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Camille_Corot_-_Passiance,_bei_Saint-Avit.jpeg

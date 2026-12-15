@@ -11,6 +11,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/2175/
 provenance_status: a_clear
 provenance_status_note: not a cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q131584750
+relationships:
+  - type: associated_with
+    to: movement/fauvism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q131584750
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/cb/Margot%2C_par_Henri_Matisse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Margot,_par_Henri_Matisse.jpg

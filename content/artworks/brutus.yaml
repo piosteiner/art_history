@@ -1,0 +1,76 @@
+public_id: 138721
+title: Brutus
+names:
+  - lang: it
+    role: translation
+    text: Bruto
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2627551
+  - lang: ja
+    role: translation
+    text: ブルータス
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2627551
+  - lang: zh
+    role: translation
+    text: 布鲁图斯胸像
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2627551
+  - lang: ru
+    role: translation
+    text: Брут
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2627551
+creator: michelangelo
+created: 1538
+materials: [marble]
+dimensions: [74]
+institution: bargello-national-museum
+location: [11.25835, 43.77037]
+wikidata_id: Q2627551
+metadata:
+  sources: [Wikidata Q2627551 (retrieved 2026-12-14)]
+relationships:
+  - type: created_in
+    to: place/florence
+    period: 1538
+  - type: associated_with
+    to: movement/italian-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2627551
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Bruto_Miguel_%C3%81ngel_02_%28cropped%29.JPG/1280px-Bruto_Miguel_%C3%81ngel_02_%28cropped%29.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Bruto_Miguel_%C3%81ngel_02_(cropped).JPG
+    license: CC BY-SA 4.0
+    credit: Miguel Hermoso Cuesta
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2627551
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2627551
+  location:
+    - accessed: 2026-12-14
+      property: P625
+      wikidata: Q2627551
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2627551
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2627551
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2627551

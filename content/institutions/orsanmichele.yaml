@@ -1,0 +1,16 @@
+public_id: 139121
+name: Orsanmichele
+kind: church
+founded: 1337
+wikidata_id: Q860816
+metadata:
+  sources: [Wikidata Q860816 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q860816
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q860816

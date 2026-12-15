@@ -13,6 +13,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/264
 wikidata_id: Q107046080
 metadata:
   sources: [Wikidata Q107046080 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107046080
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Kofukuji_Monastery_Shitenno_of_Hokuendo_%28Jikokuten%29_%28244%29.jpg/1280px-Kofukuji_Monastery_Shitenno_of_Hokuendo_%28Jikokuten%29_%28244%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Kofukuji_Monastery_Shitenno_of_Hokuendo_(Jikokuten)_(244).jpg

@@ -1,0 +1,87 @@
+public_id: 139227
+title_lang: en
+title: Ophelia
+names:
+  - lang: fr
+    role: translation
+    text: Ophélie
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1065493
+  - lang: es
+    role: translation
+    text: Ofelia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1065493
+  - lang: ja
+    role: translation
+    text: オフィーリア
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1065493
+  - lang: zh
+    role: translation
+    text: 歐菲莉亞
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1065493
+  - lang: ko
+    role: translation
+    text: 오필리아
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1065493
+  - lang: ru
+    role: translation
+    text: Офелия
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1065493
+creator: john-everett-millais
+created: 1851
+materials: [oil paint, canvas]
+dimensions: [111.8, 76.2]
+institution: national-gallery-london
+inventory_number: NG1506
+web_url: https://www.tate.org.uk/art/artworks/millais-ophelia-n01506/story-ophelia
+wikidata_id: Q1065493
+metadata:
+  sources: [Wikidata Q1065493 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/pre-raphaelite-brotherhood
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1065493
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg/1280px-John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: John Everett Millais
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1065493
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1065493
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1065493
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1065493
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1065493
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q1065493

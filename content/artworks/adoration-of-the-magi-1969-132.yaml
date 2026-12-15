@@ -9,6 +9,13 @@ dimensions: [367.3, 268.6]
 institution: cleveland-museum-of-art
 inventory_number: "1969.132"
 web_url: https://clevelandart.org/art/1969.132
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Guido Reni is linked to Baroque on this site (associated with), and the work's date (1642) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
 images:
   - url: https://openaccess-cdn.clevelandart.org/1969.132/1969.132_web.jpg
     source_url: https://clevelandart.org/art/1969.132

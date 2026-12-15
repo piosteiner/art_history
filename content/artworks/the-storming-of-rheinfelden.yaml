@@ -29,6 +29,13 @@ web_url: https://museodelprado.es/coleccion/obra-de-arte/expugnacion-de-rheinfel
 wikidata_id: Q59684565
 metadata:
   sources: [Wikidata Q59684565 (retrieved 2026-11-03)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q59684565
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/La_expugnaci%C3%B3n_de_Rheinfelden_por_Vicente_Carducho.jpg/1280px-La_expugnaci%C3%B3n_de_Rheinfelden_por_Vicente_Carducho.jpg
     source_url: https://commons.wikimedia.org/wiki/File:La_expugnaci%C3%B3n_de_Rheinfelden_por_Vicente_Carducho.jpg

@@ -18,6 +18,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/hatsukaichi
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Early Kamakura Period (Q107015308)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020644
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Honden_of_Marodo_Shrine_in_Itsukushima_Shrine_and_Gojunoto_Tower.jpg/1280px-Honden_of_Marodo_Shrine_in_Itsukushima_Shrine_and_Gojunoto_Tower.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Honden_of_Marodo_Shrine_in_Itsukushima_Shrine_and_Gojunoto_Tower.jpg

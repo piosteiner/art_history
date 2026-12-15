@@ -1,0 +1,62 @@
+public_id: 139098
+title_lang: en
+title: The continence of Scipio
+names:
+  - lang: fr
+    role: translation
+    text: La Continence de Scipion
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3207778
+  - lang: de
+    role: translation
+    text: Mäßigung Scipios
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3207778
+  - lang: ru
+    role: translation
+    text: Великодушие Сципиона
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3207778
+creator: nicolas-poussin
+created: 1640
+materials: [oil paint, canvas]
+dimensions: [114.5, 163.5]
+institution: pushkin-museum-of-fine-arts
+inventory_number: Ж-1048
+web_url: https://pushkinmuseum.art/data/fonds/europe_and_america/j/2001_3000/zh_1048/
+wikidata_id: Q3207778
+metadata:
+  sources: [Wikidata Q3207778 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Nicolas_Poussin_-_The_continence_of_Scipio_-_Google_Art_Project.jpg/1280px-Nicolas_Poussin_-_The_continence_of_Scipio_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_The_continence_of_Scipio_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Nicolas Poussin
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3207778
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3207778
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3207778
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3207778
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3207778
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3207778

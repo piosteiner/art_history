@@ -20,6 +20,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/tokyo
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Kamakura period (Q236205)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107045364
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Gaki_zoshi_-_Tokyo.jpeg/1280px-Gaki_zoshi_-_Tokyo.jpeg
     source_url: https://commons.wikimedia.org/wiki/File:Gaki_zoshi_-_Tokyo.jpeg

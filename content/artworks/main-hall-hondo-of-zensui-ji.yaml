@@ -17,6 +17,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/konan
+  - type: associated_with
+    to: movement/muromachi-period
+    sources:
+      - note: "Wikidata: Early Muromachi Period (Q107015667)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020399
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/8/81/Shiga_Zensuiji.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Shiga_Zensuiji.jpg

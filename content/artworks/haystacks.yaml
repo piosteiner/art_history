@@ -4,10 +4,17 @@ parts_count: 25
 creator: claude-monet
 created: 1890/1891
 kind: series
-description_md: Twenty-five canvases (Wildenstein numbers 1266–1290) of the grain stacks that the farmer Quéruel set up next to Monet's house at Giverny, begun near the end of the summer of 1890 and continued through the following spring. Monet repeated the motif to show the light at different times of day, in different seasons and weather; fifteen of the paintings were shown at Durand-Ruel's gallery in Paris in May 1891.[[source/wikipedia-en-haystacks-monet-series]]
+description_md: Twenty-five canvases (Wildenstein numbers 1266–1290) of the grain stacks that the farmer Quéruel set up next to Monet's house at Giverny, begun near the end of the summer of 1890 and continued through the following spring. Monet repeated the motif to show the light at different times of day, in different seasons and weather; fifteen of the paintings were shown at [[institution/durand-ruel|Durand-Ruel]]'s gallery in Paris in May 1891.[[source/wikipedia-en-haystacks-monet-series]]
 wikidata_id: Q557000
 metadata:
   sources: [Wikidata Q557000 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q557000
 sources:
   created:
     - note: '"a twenty-five canvas series (Wildenstein Index Numbers 1266–1290) which Monet began near the end of the summer of 1890 and continued through the following spring"'

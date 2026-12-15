@@ -1,0 +1,76 @@
+public_id: 139142
+title_lang: fr
+title: Sainte Apolline
+names:
+  - text: St. Apollonia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q6034540
+  - lang: en
+    role: translation
+    text: Saint Apollonia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q6034540
+  - lang: nl
+    role: translation
+    text: De heilige Apollonia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q6034540
+  - lang: de
+    role: translation
+    text: Hl. Appolonia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q6034540
+  - lang: ja
+    role: translation
+    text: 聖アポロニア (スルバラン)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q6034540
+  - lang: es
+    role: translation
+    text: Santa Apolonia
+creator: francisco-de-zurbaran
+created: 1635/1640
+created_label: c. 1630s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [116, 67, 8]
+institution: department-of-paintings-of-the-louvre
+inventory_number: MI 724
+wikidata_id: Q6034540
+metadata:
+  sources: [Wikidata Q6034540 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sainte_Apolline_-_Francisco_de_Zurbar%C3%A1n_-_Mus%C3%A9e_du_Louvre_Peintures_MI_724.jpg/1280px-Sainte_Apolline_-_Francisco_de_Zurbar%C3%A1n_-_Mus%C3%A9e_du_Louvre_Peintures_MI_724.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Sainte_Apolline_-_Francisco_de_Zurbar%C3%A1n_-_Mus%C3%A9e_du_Louvre_Peintures_MI_724.jpg
+    license: Public domain
+    credit: Francisco de Zurbarán
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q6034540
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q6034540
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q6034540
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q6034540
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q6034540
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q6034540

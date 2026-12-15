@@ -1,0 +1,130 @@
+public_id: 139137
+title_lang: nl
+title: Lam Gods
+names:
+  - lang: en
+    role: original
+    text: Ghent Altarpiece
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q734834
+  - text: Adoration of the Mystic Lamb
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q734834
+  - text: Lamb of God
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q734834
+  - text: The Ghent Altarpiece
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q734834
+  - text: Mystic Lamb
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q734834
+  - lang: nl
+    role: original
+    text: Het Lam Gods
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q734834
+  - lang: fr
+    role: translation
+    text: L'Agneau mystique
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q734834
+  - lang: de
+    role: translation
+    text: Genter Altar
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q734834
+  - lang: it
+    role: translation
+    text: Polittico dell'Agnello Mistico
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q734834
+  - lang: es
+    role: translation
+    text: Políptico de Gante
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q734834
+  - lang: ja
+    role: translation
+    text: ヘントの祭壇画
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q734834
+  - lang: zh
+    role: translation
+    text: 根特祭坛画
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q734834
+  - lang: ko
+    role: translation
+    text: 헨트 제단화
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q734834
+  - lang: ru
+    role: translation
+    text: Гентский алтарь
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q734834
+creator: jan-van-eyck
+created: 1432
+materials: [oil paint, oak panel, panel, oak]
+dimensions: [375, 520]
+institution: st-bavo-s-cathedral
+inventory_number: "10000092"
+web_url: http://vlaamseprimitieven.vlaamsekunstcollectie.be/nl/collectie/de-aanbidding-van-het-lam-gods-open
+wikidata_id: Q734834
+metadata:
+  sources: [Wikidata Q734834 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q734834
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Ghent_Altarpiece_Google_Art_Project.jpg/1280px-Ghent_Altarpiece_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ghent_Altarpiece_Google_Art_Project.jpg
+    license: Public domain
+    credit: Jan van Eyck / Presumably Hubert van Eyck
+identifiers:
+  gnd: 4065420-5
+  viaf: "121038913"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q734834
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q734834
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q734834
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q734834
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q734834
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q734834

@@ -17,10 +17,17 @@ web_url: https://www.museodelprado.es/en/the-collection/art-work/saturn/18110a75
 description_md: |-
   One of the Black Paintings Goya painted on the walls of his house outside Madrid, the Quinta del Sordo, in 1820–23, on the ground floor[[source/prado-saturn|“It occupied the wall across from Leocadia Zorrilla on the ground floor of “la Quinta del Sordo.”” · dated 1820–1823]]: the Titan Saturn, who devoured his children for fear that one of them would overthrow him[[source/prado-saturn|“This mythological god could be the personification of such a human feeling as the fear of losing one´s power”]].
 
-  [Francisco Goya: Was steckt hinter seiner düsteren Kunst? | Die Geheimnisse der Meisterwerke | ARTE](https://www.youtube.com/watch?v=ZyEJL9Xx28M)
+  [[[artist/francisco-goya|Francisco Goya]]: Was steckt hinter seiner düsteren Kunst? | Die Geheimnisse der Meisterwerke | ARTE](https://www.youtube.com/watch?v=ZyEJL9Xx28M)
 wikidata_id: Q1150997
 metadata:
   sources: [Wikidata Q1150997 (retrieved 2026-10-09)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q1150997
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg/1280px-Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Francisco_de_Goya,_Saturno_devorando_a_su_hijo_(1819-1823).jpg

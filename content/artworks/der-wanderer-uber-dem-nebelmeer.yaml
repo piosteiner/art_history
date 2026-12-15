@@ -37,10 +37,17 @@ provenance_status_note: 'Hamburger Kunsthalle: "ungeklärt, bedenklich" (unresol
 description_md: |-
   Neither signed nor dated, the painting is known only from 1938, when the Berlin dealer Wilhelm August Luz had it judged by art historians: Karl Wilhelm Jähnig and Ludwig Grote took it for a work by Friedrich, Eberhard Hanfstaengl for one by Carl Gustav Carus; Robert Oertel took the landscape for Friedrich and the figure for Carus[[source/bauer-haug-2024|S. 20–21, 24–27]]. The evidence for Friedrich was his drawing *Felsige Kuppe* of 3 June 1813 in Dresden, used for the rocks in the foreground[[source/bauer-haug-2024|S. 26–27]]. Ludwig Grote gave the painting its title[[source/bauer-haug-2024|S. 27: „Ich taufte es Wanderer über dem Nebelmeer und diesen Titel hat es behalten.“]].
 
-  Bauer and Haug (Hamburger Kunsthalle, 2024) hold the attribution on style alone to be problematic: Carus, Georg Friedrich Kersting or a work of two hands (Friedrich the landscape, Kersting the figure) cannot be ruled out, and a technical examination is still to be made[[source/bauer-haug-2024|S. 20–21, 28–29, 35]]. Proposed dates range from 1813 to around 1820; the museum dates it about 1817[[source/bauer-haug-2024|S. 19, note 1]]. Luz said the man shown was a Saxon forestry official named von Brinken; that is unproven and may have been told to make the work more attractive[[source/bauer-haug-2024|S. 21–23]].
+  Bauer and Haug ([[institution/hamburger-kunsthalle|Hamburger Kunsthalle]], 2024) hold the attribution on style alone to be problematic: Carus, [[artist/georg-friedrich-kersting|Georg Friedrich Kersting]] or a work of two hands (Friedrich the landscape, Kersting the figure) cannot be ruled out, and a technical examination is still to be made[[source/bauer-haug-2024|S. 20–21, 28–29, 35]]. Proposed dates range from 1813 to around 1820; the museum dates it about 1817[[source/bauer-haug-2024|S. 19, note 1]]. Luz said the man shown was a Saxon forestry official named von Brinken; that is unproven and may have been told to make the work more attractive[[source/bauer-haug-2024|S. 21–23]].
 wikidata_id: Q311243
 metadata:
   sources: [Wikidata Q311243 (retrieved 2026-10-16)]
+relationships:
+  - type: associated_with
+    to: movement/german-romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Caspar David Friedrich is linked to German Romanticism on this site (associated with), and the work's date (c. 1817) lies within German Romanticism's period (late 18th century–early 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Friedrich%2C_Caspar_David_-_Wanderer_%C3%BCber_dem_Nebelmeer.jpg/1280px-Friedrich%2C_Caspar_David_-_Wanderer_%C3%BCber_dem_Nebelmeer.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Friedrich,_Caspar_David_-_Wanderer_%C3%BCber_dem_Nebelmeer.jpg

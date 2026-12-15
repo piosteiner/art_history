@@ -25,6 +25,12 @@ relationships:
       - accessed: 2026-11-24
         property: P1071
         wikidata: Q28925660
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: David Teniers the Younger is linked to Baroque on this site (associated with), and the work's date (1645) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/David_Teniers_-_Game_of_Backgammon_-_1943.377_-_Cleveland_Museum_of_Art.tiff/lossy-page1-1280px-David_Teniers_-_Game_of_Backgammon_-_1943.377_-_Cleveland_Museum_of_Art.tiff.jpg
     source_url: https://commons.wikimedia.org/wiki/File:David_Teniers_-_Game_of_Backgammon_-_1943.377_-_Cleveland_Museum_of_Art.tiff

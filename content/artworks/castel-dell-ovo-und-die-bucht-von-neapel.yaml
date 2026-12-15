@@ -17,6 +17,13 @@ inventory_number: "135"
 wikidata_id: Q133454704
 metadata:
   sources: [Wikidata Q133454704 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Edgar Degas is linked to Impressionism on this site (associated with), and the work's date (1860) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Castello_del_l%27Ovo_et_la_baie_de_Naples_-_Edgar_Degas_-_Museum_Langmatt-8573_%28without_frame%29.jpg/1280px-Castello_del_l%27Ovo_et_la_baie_de_Naples_-_Edgar_Degas_-_Museum_Langmatt-8573_%28without_frame%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Castello_del_l%27Ovo_et_la_baie_de_Naples_-_Edgar_Degas_-_Museum_Langmatt-8573_(without_frame).jpg

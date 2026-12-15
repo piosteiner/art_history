@@ -77,6 +77,13 @@ relationships:
   - type: created_in
     to: place/paris
     period: -150/-125
+  - type: associated_with
+    to: movement/hellenistic-art
+    sources:
+      - note: "Wikidata: Hellenistic sculpture (Q1580145)"
+        accessed: 2026-12-14
+        property: P135
+        wikidata: Q151952
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/V%C3%A9nus_de_Milo_-_Mus%C3%A9e_du_Louvre_AGER_LL_299_%3B_N_527_%3B_Ma_399.jpg/1280px-V%C3%A9nus_de_Milo_-_Mus%C3%A9e_du_Louvre_AGER_LL_299_%3B_N_527_%3B_Ma_399.jpg
     source_url: https://commons.wikimedia.org/wiki/File:V%C3%A9nus_de_Milo_-_Mus%C3%A9e_du_Louvre_AGER_LL_299_;_N_527_;_Ma_399.jpg

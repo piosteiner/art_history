@@ -1,0 +1,87 @@
+public_id: 139226
+title_lang: de
+title: "Kirchenväteraltar, rechter Flügel innen, Szene: Hl. Ambrosius"
+names:
+  - lang: de
+    role: original
+    text: "Szene innen: Hl. Hieronymus"
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4062968
+  - lang: en
+    role: original
+    text: Altarpiece of the Church Fathers
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4062968
+  - lang: fr
+    role: translation
+    text: Vue générale de l'autel des Pères de l'Église
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4062968
+  - lang: de
+    role: original
+    text: Kirchenväteraltar
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4062968
+  - lang: it
+    role: translation
+    text: Polittico dei dottori della chiesa
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4062968
+  - lang: ru
+    role: translation
+    text: Алтарь отцов церкви
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4062968
+creator: michael-pacher
+created: c. 1483
+created_span: uncertain
+materials: [color, wood]
+dimensions: [212, 200]
+institution: alte-pinakothek
+inventory_number: "2598"
+wikidata_id: Q4062968
+metadata:
+  sources: [Wikidata Q4062968 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/early-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q4062968
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Michael_Pacher_001.jpg/1280px-Michael_Pacher_001.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Michael_Pacher_001.jpg
+    license: Public domain
+    credit: Michael Pacher
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q4062968
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q4062968
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q4062968
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q4062968
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q4062968
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q4062968

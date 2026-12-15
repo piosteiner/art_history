@@ -44,6 +44,26 @@ web_url: https://www.uffizi.it/en/artworks/caravaggio-bacchus
 wikidata_id: Q2011510
 metadata:
   sources: [Wikidata Q2011510 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q2011510
+  - type: associated_with
+    to: movement/baroque-painting
+    sources:
+      - note: "Wikidata: Italian Baroque painting (Q6076361)"
+        accessed: 2026-12-14
+        property: P135
+        wikidata: Q2011510
+  - type: associated_with
+    to: movement/mannerism
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q2011510
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Baco%2C_por_CaravaggioFXD.jpg/1280px-Baco%2C_por_CaravaggioFXD.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Baco,_por_CaravaggioFXD.jpg

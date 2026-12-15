@@ -25,6 +25,13 @@ inventory_number: "105"
 wikidata_id: Q133454706
 metadata:
   sources: [Wikidata Q133454706 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Eugène Boudin is linked to Impressionism on this site (associated with), and the work's date (c. 1870s) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Femmes_de_p%C3%AAcheurs_au_repos_-_Eug%C3%A8ne_Boudin_-_Museum_Langmatt-8541_%28without_frame%29.jpg/1280px-Femmes_de_p%C3%AAcheurs_au_repos_-_Eug%C3%A8ne_Boudin_-_Museum_Langmatt-8541_%28without_frame%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Femmes_de_p%C3%AAcheurs_au_repos_-_Eug%C3%A8ne_Boudin_-_Museum_Langmatt-8541_(without_frame).jpg

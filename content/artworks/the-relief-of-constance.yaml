@@ -23,6 +23,13 @@ web_url: https://www.museodelprado.es/en/the-collection/art-work/the-relief-of-c
 wikidata_id: Q59684560
 metadata:
   sources: [Wikidata Q59684560 (retrieved 2026-11-03)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q59684560
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Vicente_Carducho%2C_Socorro_de_la_plaza_de_Constanza..jpg/1280px-Vicente_Carducho%2C_Socorro_de_la_plaza_de_Constanza..jpg
     source_url: https://commons.wikimedia.org/wiki/File:Vicente_Carducho,_Socorro_de_la_plaza_de_Constanza..jpg

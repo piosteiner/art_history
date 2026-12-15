@@ -53,6 +53,13 @@ web_url: http://sammlungenonline.albertina.at/?query=Inventarnummer=(4839)&showt
 wikidata_id: Q1272037
 metadata:
   sources: [Wikidata Q1272037 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/german-renaissance
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Albrecht Dürer is linked to German Renaissance on this site (associated with), and the work's date (1484) lies within German Renaissance's period (1401–1500); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/0/0a/Duerer%2C_Albrecht_-_Self-Portrait_at_Thirteen.jpeg
     source_url: https://commons.wikimedia.org/wiki/File:Duerer,_Albrecht_-_Self-Portrait_at_Thirteen.jpeg

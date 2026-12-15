@@ -1,0 +1,92 @@
+public_id: 138698
+title_lang: nl
+title: De tweede maaltijd van Ahasverus en Haman bij Ester (Ester 7:1-7)
+names:
+  - lang: en
+    role: original
+    text: The second meal of Ahasuerus and Haman with Esther  (Esther 7:1-7)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2589202
+  - lang: en
+    role: original
+    text: Ahasuerus and Haman at the Feast of Esther
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2589202
+  - lang: nl
+    role: original
+    text: Ahasveros en Haman aan het feestmaal van Esther
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2589202
+  - lang: fr
+    role: translation
+    text: Assuérus et Haman au festin d'Esther
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2589202
+  - lang: es
+    role: translation
+    text: Asuero y Hamán en la fiesta de Ester
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2589202
+  - lang: ja
+    role: translation
+    text: エステルの饗宴におけるアハシェロス王とハマン
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2589202
+  - lang: ru
+    role: translation
+    text: Артаксеркс, Аман и Эсфирь
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2589202
+creator: rembrandt
+created: 1660
+materials: [oil paint, canvas]
+dimensions: [73, 94]
+institution: pushkin-museum-of-fine-arts
+inventory_number: "297"
+wikidata_id: Q2589202
+metadata:
+  sources: [Wikidata Q2589202 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2589202
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Rembrandt_Harmensz_van_Rijn_-_Ahasuerus%2C_Haman_and_Esther_-_Google_Art_Project.jpg/1280px-Rembrandt_Harmensz_van_Rijn_-_Ahasuerus%2C_Haman_and_Esther_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Ahasuerus,_Haman_and_Esther_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2589202
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2589202
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2589202
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2589202
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2589202
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q2589202

@@ -1,0 +1,65 @@
+public_id: 139131
+title_lang: en
+title: Horatius Cocles defending the Bridge
+names:
+  - lang: fr
+    role: translation
+    text: Horatius Coclès défendant le Pont
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q23929080
+  - lang: de
+    role: translation
+    text: Horatius Cocles verteidigt die Brücke
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q23929080
+creator: charles-le-brun
+created: 1642/1643
+created_label: c. 1642
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [121.9, 171.8]
+institution: dulwich-picture-gallery
+inventory_number: DPG244
+web_url: http://www.dulwichpicturegallery.org.uk/explore-the-collection/201-250/horatius-cocles-defending-the-bridge/
+wikidata_id: Q23929080
+metadata:
+  sources: [Wikidata Q23929080 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Charles Le Brun is linked to Baroque on this site (associated with), and the work's date (c. 1642) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Le_Brun%2C_Charles_-_Horatius_Cocles_defending_the_Bridge_-_Google_Art_Project.jpg/1280px-Le_Brun%2C_Charles_-_Horatius_Cocles_defending_the_Bridge_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Le_Brun,_Charles_-_Horatius_Cocles_defending_the_Bridge_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Le Brun, Charles (1619 - 1690) – Artist Details on Google Art Project
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q23929080
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q23929080
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q23929080
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q23929080
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q23929080
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q23929080

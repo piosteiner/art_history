@@ -1,0 +1,93 @@
+public_id: 138760
+title_lang: it
+title: Parnaso
+names:
+  - lang: nl
+    role: translation
+    text: De Parnassus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2715152
+  - lang: fr
+    role: translation
+    text: Le Parnasse
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2715152
+  - lang: de
+    role: translation
+    text: Der Parnaß
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2715152
+  - lang: es
+    role: translation
+    text: El Parnaso
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2715152
+  - lang: ja
+    role: translation
+    text: パルナッソス (ラファエロ)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2715152
+  - lang: zh
+    role: translation
+    text: 帕那苏斯山
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2715152
+  - lang: ko
+    role: translation
+    text: 파르나소스
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2715152
+  - lang: ru
+    role: translation
+    text: Парнас
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2715152
+  - lang: null
+    role: translation
+    text: The Parnassus
+creator: raphael
+created: 1509/1511
+created_label: c. 16th century
+created_span: uncertain
+materials: [oil paint, fresco]
+institution: vatican-museums
+wikidata_id: Q2715152
+metadata:
+  sources: [Wikidata Q2715152 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2715152
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Rafael_-_El_Parnaso_%28Estancia_del_Sello%2C_Roma%2C_1511%29.jpg/1280px-Rafael_-_El_Parnaso_%28Estancia_del_Sello%2C_Roma%2C_1511%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rafael_-_El_Parnaso_(Estancia_del_Sello,_Roma,_1511).jpg
+    license: Public domain
+    credit: Raphael
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2715152
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2715152
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2715152
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2715152

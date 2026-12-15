@@ -39,6 +39,12 @@ relationships:
     sources:
       - source: thomsen-2019-war-and-peace
         locator: lecture of 5 April 2019, class notes
+  - type: associated_with
+    to: movement/momoyama-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (place of creation), dated 1597, which lies wholly within the Azuchi-Momoyama period (1573–1603) — the shortest of this site's Japanese periods that holds the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Mimizuka2.jpg/1280px-Mimizuka2.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Mimizuka2.jpg

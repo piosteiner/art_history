@@ -23,6 +23,13 @@ web_url: https://www.langmatt.ch/en/collection/eugene-boudin-washerwomen-on-the-
 wikidata_id: Q123786590
 metadata:
   sources: [Wikidata Q123786590 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Eugène Boudin is linked to Impressionism on this site (associated with), and the work's date (1884) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/c3/Wascherinnen_am_Ufer_der_Touques_Kopie_9e16c88768.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Wascherinnen_am_Ufer_der_Touques_Kopie_9e16c88768.jpg

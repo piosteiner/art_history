@@ -32,6 +32,13 @@ institution: kunsthaus-zurich
 inventory_number: 1984/0014
 web_url: https://collection.kunsthaus.ch/de/collection/item/2449/
 wikidata_id: Q124252687
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Claude Monet is linked to Impressionism on this site (associated with), and the work's date (1885) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/1/17/Chaumi%C3%A8re_normande_%281885%29_de_Claude_Monet_%28W_1023%29_-_Kunsthaus_Zurich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Chaumi%C3%A8re_normande_(1885)_de_Claude_Monet_(W_1023)_-_Kunsthaus_Zurich.jpg

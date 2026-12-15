@@ -66,6 +66,13 @@ web_url: https://pinacotecabrera.org/en/collezione-online/opere/portrait-of-laur
 wikidata_id: Q3937591
 metadata:
   sources: [Wikidata Q3937591 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3937591
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Lorenzo_Lotto_040.jpg/1280px-Lorenzo_Lotto_040.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Lorenzo_Lotto_040.jpg

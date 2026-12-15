@@ -1,0 +1,71 @@
+public_id: 138734
+title: Beat the Whites with the Red Wedge
+names:
+  - lang: nl
+    role: translation
+    text: Versla de Witten met de Rode Wig
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4279895
+  - lang: fr
+    role: translation
+    text: Battre les Blancs avec le coin rouge
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4279895
+  - lang: de
+    role: translation
+    text: Schlag die Weißen mit dem Roten Keil
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4279895
+  - lang: es
+    role: translation
+    text: Vence a los Blancos con la Cuña Roja!
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4279895
+  - lang: zh
+    role: translation
+    text: 用红楔子打败白人
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4279895
+  - lang: ru
+    role: translation
+    text: Клином красным бей белых
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4279895
+creator: el-lissitzky
+created: c. 1919
+created_span: uncertain
+materials: [lithography]
+wikidata_id: Q4279895
+metadata:
+  sources: [Wikidata Q4279895 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/suprematism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q4279895
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Klinom_Krasnym_Bej_Belych.JPG/1280px-Klinom_Krasnym_Bej_Belych.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Klinom_Krasnym_Bej_Belych.JPG
+    license: Public domain
+    credit: El Lissitzky
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q4279895
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q4279895
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q4279895

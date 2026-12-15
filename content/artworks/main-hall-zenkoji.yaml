@@ -25,6 +25,13 @@ relationships:
       - note: 設計は幕府の棟梁甲良宗賀であり、棟梁は弟子木村万兵衛であった
         source: kunishitei-102-907
         accessed: 2026-11-29
+  - type: associated_with
+    to: movement/edo-period
+    sources:
+      - note: "Wikidata: Middle Edo Period (Q107015194)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020341
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Main_Hall_of_Zenk%C5%8D-ji_1.jpg/1280px-Main_Hall_of_Zenk%C5%8D-ji_1.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Main_Hall_of_Zenk%C5%8D-ji_1.jpg

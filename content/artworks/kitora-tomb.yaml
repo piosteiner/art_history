@@ -45,6 +45,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/asuka
+  - type: associated_with
+    to: movement/asuka-period
+    sources:
+      - note: "Wikidata: Asuka period (Q210688)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q846393
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Kitora_201611a.jpg/1280px-Kitora_201611a.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Kitora_201611a.jpg

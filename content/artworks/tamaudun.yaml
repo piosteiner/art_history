@@ -34,6 +34,12 @@ relationships:
   - type: created_in
     to: place/naha
     period: 1501
+  - type: associated_with
+    to: movement/muromachi-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (place of creation), dated 1501, which lies wholly within the Muromachi period (1392–1573) — the shortest of this site's Japanese periods that holds the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Tamaudun01s3s4592.jpg/1280px-Tamaudun01s3s4592.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Tamaudun01s3s4592.jpg

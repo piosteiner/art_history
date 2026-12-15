@@ -1,0 +1,90 @@
+public_id: 139213
+title_lang: en
+title: The Choice of Hercules
+names:
+  - text: Hercules at the Crossroads
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q283665
+  - lang: fr
+    role: translation
+    text: Le Choix d'Hercule
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q283665
+  - lang: de
+    role: translation
+    text: Herkules am Scheideweg
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q283665
+  - lang: it
+    role: translation
+    text: Scelta di Ercole
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q283665
+  - lang: es
+    role: translation
+    text: Hércules en la encrucijada
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q283665
+  - lang: ja
+    role: translation
+    text: 分かれ道のヘラクレス (カラッチ)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q283665
+  - lang: zh
+    role: translation
+    text: 海克利斯的選擇
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q283665
+creator: annibale-carracci
+created: 1596
+materials: [oil paint, canvas]
+dimensions: [166, 239]
+institution: museo-di-capodimonte
+inventory_number: Q 365
+wikidata_id: Q283665
+metadata:
+  sources: [Wikidata Q283665 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Annibale Carracci is linked to Baroque on this site (associated with), and the work's date (1596) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/ad/CarracciHercules.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:CarracciHercules.jpg
+    license: Public domain
+    credit: Annibale Carracci
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q283665
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q283665
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q283665
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q283665
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q283665
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q283665

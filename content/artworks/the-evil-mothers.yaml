@@ -47,6 +47,13 @@ web_url: https://sammlung.belvedere.at/objects/6224/die-bosen-mutter
 wikidata_id: Q749201
 metadata:
   sources: [Wikidata Q749201 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/symbolism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q749201
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Giovanni_Segantini_-_Die_b%C3%B6sen_M%C3%BCtter_-_485_-_%C3%96sterreichische_Galerie_Belvedere.jpg/1280px-Giovanni_Segantini_-_Die_b%C3%B6sen_M%C3%BCtter_-_485_-_%C3%96sterreichische_Galerie_Belvedere.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Giovanni_Segantini_-_Die_b%C3%B6sen_M%C3%BCtter_-_485_-_%C3%96sterreichische_Galerie_Belvedere.jpg

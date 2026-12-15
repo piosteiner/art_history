@@ -1,0 +1,74 @@
+public_id: 139147
+title_lang: de
+title: "Perle von Brabant: Anbetung der Könige"
+names:
+  - text: Triptych Saint John the Baptist (recto left), The adoration of the Magi (middle), Saint Christopher (recto right); Saint Catherine (verso left), Saint Barbara (verso right)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q27518363
+  - lang: en
+    role: translation
+    text: The Pearl of Brabant
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q27518363
+  - lang: nl
+    role: translation
+    text: De parel van Brabant
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q27518363
+  - lang: de
+    role: original
+    text: Perle von Brabant
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q27518363
+creator: dieric-bouts
+created: c. 1465
+created_span: uncertain
+materials: [oil paint, oak]
+dimensions: [62.7, 62.6]
+institution: alte-pinakothek
+inventory_number: WAF 76
+web_url: https://archive.org/stream/thirybouts00goffuoft#page/n104/mode/1up
+wikidata_id: Q27518363
+metadata:
+  sources: [Wikidata Q27518363 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Dieric Bouts is linked to Early Netherlandish painting on this site (associated with), and the work's date (c. 1465) lies within Early Netherlandish painting's period (15th century–early 16th century); it is the only movement of the artist that fits the date."
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Dieric_Bouts_003.jpg/1280px-Dieric_Bouts_003.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Dieric_Bouts_003.jpg
+    license: Public domain
+    credit: Dieric Bouts
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q27518363
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q27518363
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q27518363
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q27518363
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q27518363
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q27518363

@@ -12,6 +12,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/585962/
 on_loan: true
 on_loan_since: 2021
 wikidata_id: Q131585977
+relationships:
+  - type: associated_with
+    to: movement/rococo
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Canaletto is linked to Rococo on this site (associated with), and the work's date (1738–1742) lies within Rococo's period (c. 1730–c. 1780); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/6/63/Giovanni_Antonio_Canaletto_-_Santa_Maria_della_Salute_-_139_-_Foundation_E.G._B%C3%BChrle_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Giovanni_Antonio_Canaletto_-_Santa_Maria_della_Salute_-_139_-_Foundation_E.G._B%C3%BChrle_Collection.jpg

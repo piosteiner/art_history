@@ -52,6 +52,13 @@ web_url: https://www.mahmah.ch/collection/oeuvres/portrait-des-amies/1883-0002
 wikidata_id: Q24089333
 metadata:
   sources: [Wikidata Q24089333 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Louise Catherine Breslau is linked to Impressionism on this site (associated with), and the work's date (1881) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Louise_Breslau_-_Conversation_at_the_Table.jpg/1280px-Louise_Breslau_-_Conversation_at_the_Table.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Louise_Breslau_-_Conversation_at_the_Table.jpg

@@ -1,0 +1,16 @@
+public_id: 138638
+name: Deutsches Historisches Museum
+kind: museum
+founded: 1987
+wikidata_id: Q688335
+metadata:
+  sources: [Wikidata Q688335 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q688335
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q688335

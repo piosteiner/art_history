@@ -10,6 +10,13 @@ dimensions_note: each leaf
 institution: tokyo-fuji-art-museum
 web_url: https://www.fujibi.or.jp/en/collection/artwork/06520/
 description_md: An album of landscapes through the four seasons in ink and light colour, painted between 1897 and 1906[[source/fujibi-06520|“1897-1906／Ink and light color on paper, folding book”]].
+relationships:
+  - type: associated_with
+    to: movement/meiji-era
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated 1897–1906, which lies wholly within the Meiji era (23 October 1868 – 30 July 1912) — the shortest of this site's Japanese periods that holds the date."
 sources:
   kind:
     - note: “1897-1906／Ink and light color on paper, folding book” · “28.5 x 28.5 cm (each)”

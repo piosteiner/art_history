@@ -1,0 +1,37 @@
+public_id: 139128
+title: King René's Honeymoon Cabinet
+names:
+  - text: King René's Honeymoon
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q55221782
+  - text: King René's Cabinet
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q55221782
+  - lang: ru
+    role: translation
+    text: Ларец короля Рене
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q55221782
+creator: william-morris
+created: 1861
+institution: victoria-and-albert-museum
+web_url: http://collections.vam.ac.uk/item/O78937/king-renes-honeymoon-cabinet-cabinet-seddon-john-pollard/
+wikidata_id: Q55221782
+metadata:
+  sources: [Wikidata Q55221782 (retrieved 2026-12-14)]
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q55221782
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q55221782
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q55221782

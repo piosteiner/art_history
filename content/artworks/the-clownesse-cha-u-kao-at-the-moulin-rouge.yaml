@@ -36,6 +36,12 @@ relationships:
       - accessed: 2026-12-09
         property: P180
         wikidata: Q91932382
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Henri de Toulouse-Lautrec is linked to Post-Impressionism on this site (associated with), and the work's date (1895) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Henri_de_Toulouse-Lautrec_036.jpg/1280px-Henri_de_Toulouse-Lautrec_036.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_036.jpg

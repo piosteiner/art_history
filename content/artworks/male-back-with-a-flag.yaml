@@ -47,6 +47,12 @@ relationships:
   - type: created_in
     to: place/vienna
     period: c. 1504
+  - type: associated_with
+    to: movement/high-renaissance
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Michelangelo is linked to High Renaissance on this site (associated with), and the work's date (c. 1504) lies within High Renaissance's period (1494–1527); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Male_Back_With_a_Flag_-_Michelangelo.jpg/1280px-Male_Back_With_a_Flag_-_Michelangelo.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Male_Back_With_a_Flag_-_Michelangelo.jpg

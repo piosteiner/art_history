@@ -1,0 +1,63 @@
+public_id: 138763
+title: Sibyls
+names:
+  - lang: fr
+    role: translation
+    text: Les Sibylles et les Prophètes
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1639900
+  - lang: de
+    role: translation
+    text: Sibyllen
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1639900
+  - lang: it
+    role: translation
+    text: Sibille e angeli
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1639900
+  - lang: ko
+    role: translation
+    text: 시빌
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1639900
+creator: raphael
+created: 1514
+materials: [fresco]
+institution: santa-maria-della-pace
+wikidata_id: Q1639900
+metadata:
+  sources: [Wikidata Q1639900 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1639900
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Raphael_Sibyls_and_Prophets_frescos_s_Maria_della_Pace_03.jpg/1280px-Raphael_Sibyls_and_Prophets_frescos_s_Maria_della_Pace_03.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Raphael_Sibyls_and_Prophets_frescos_s_Maria_della_Pace_03.jpg
+    license: Public domain
+    credit: Raphael
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1639900
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1639900
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1639900
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1639900

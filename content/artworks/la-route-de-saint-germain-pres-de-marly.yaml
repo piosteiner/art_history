@@ -36,6 +36,13 @@ provenance_status_note: cultural property confiscated as a result of Nazi persec
 wikidata_id: Q64223633
 metadata:
   sources: [Wikidata Q64223633 (retrieved 2026-10-07)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Alfred Sisley is linked to Impressionism on this site (associated with), and the work's date (1875) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/0/0f/Alfred_Sisley_-_La_Route_de_Saint-Germain_pr%C3%A8s_de_Marly_-_BU_0099_-_Kunsthaus_Z%C3%BCrich.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Alfred_Sisley_-_La_Route_de_Saint-Germain_pr%C3%A8s_de_Marly_-_BU_0099_-_Kunsthaus_Z%C3%BCrich.jpg

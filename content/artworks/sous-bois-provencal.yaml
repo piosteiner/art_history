@@ -20,6 +20,13 @@ web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=858
 wikidata_id: Q64350172
 metadata:
   sources: [Wikidata Q64350172 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Paul Cézanne is linked to Post-Impressionism on this site (associated with), and the work's date (c. 1900s) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Paul_C%C3%A9zanne_-_Forest_Scene_%28Path_from_Mas_Jolie_to_Ch%C3%A2teau_noir%29_-_Google_Art_Project.jpg/1280px-Paul_C%C3%A9zanne_-_Forest_Scene_%28Path_from_Mas_Jolie_to_Ch%C3%A2teau_noir%29_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Forest_Scene_(Path_from_Mas_Jolie_to_Ch%C3%A2teau_noir)_-_Google_Art_Project.jpg

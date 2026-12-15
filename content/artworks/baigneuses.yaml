@@ -26,6 +26,13 @@ web_url: https://www.cezannecatalogue.com/catalogue/entry.php?id=649
 wikidata_id: Q64485127
 metadata:
   sources: [Wikidata Q64485127 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Paul Cézanne is linked to Post-Impressionism on this site (associated with), and the work's date (c. 1890s) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Baigneuses%2C_Paul_C%C3%A9zanne_%28FWN_959%29_-_3199_%28cropped%29.jpg/1280px-Baigneuses%2C_Paul_C%C3%A9zanne_%28FWN_959%29_-_3199_%28cropped%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Baigneuses,_Paul_C%C3%A9zanne_(FWN_959)_-_3199_(cropped).jpg

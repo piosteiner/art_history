@@ -1,0 +1,99 @@
+public_id: 139108
+title_lang: fr
+title: Les Sabines
+names:
+  - lang: en
+    role: translation
+    text: The Intervention of the Sabine Women
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1314013
+  - lang: nl
+    role: translation
+    text: De Sabijnse vrouwen
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1314013
+  - lang: it
+    role: translation
+    text: Le Sabine
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1314013
+  - lang: es
+    role: translation
+    text: La intervención de las sabinas
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1314013
+  - lang: ja
+    role: translation
+    text: サビニの女たち
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1314013
+  - lang: zh
+    role: translation
+    text: 萨宾妇女
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1314013
+  - lang: ko
+    role: translation
+    text: 사비니 여인들의 개입
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1314013
+  - lang: ru
+    role: translation
+    text: Сабинянки, останавливающие сражение между римлянами и сабинянами
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1314013
+creator: jacques-louis-david
+created: 1799
+materials: [oil paint, canvas]
+dimensions: [385, 522]
+institution: department-of-paintings-of-the-louvre
+inventory_number: INV 3691
+web_url: http://www.louvre.fr/oeuvre-notices/les-sabines
+wikidata_id: Q1314013
+metadata:
+  sources: [Wikidata Q1314013 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/neoclassicism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1314013
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/The_Intervention_of_the_Sabine_Women_-_David_%28Louvre_INV_3691%29.jpg/1280px-The_Intervention_of_the_Sabine_Women_-_David_%28Louvre_INV_3691%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:The_Intervention_of_the_Sabine_Women_-_David_(Louvre_INV_3691).jpg
+    license: Public domain
+    credit: Jacques-Louis David
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1314013
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1314013
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1314013
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1314013
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1314013
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q1314013

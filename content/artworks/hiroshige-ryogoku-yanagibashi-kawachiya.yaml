@@ -14,6 +14,19 @@ institution: metropolitan-museum-of-art
 inventory_number: JP1164
 web_url: https://www.metmuseum.org/art/collection/search/45312
 description_md: "[[artist/utagawa-hiroshige|Utagawa Hiroshige]]'s print of the Kawachiya at Yanagibashi belongs to his series of famous Edo restaurants, *Edo kōmei kaitei zukushi*, of about 1838–1840 [[source/met-jp1164|JP1164]]. It shows a *[[term/shogakai|shogakai]]* in the restaurant's rooms [[source/koyama-2026-ryogoku-yanagibashi-shogakai|p. 34, fig. 4]]. The Kawachiya was the most used *shogakai* venue in Edo, with 50 of 266 gatherings known from flyers of about 1835–1860 [[source/campbell-1987-tenpoki-zengo-shogakai|p. 59]]."
+relationships:
+  - type: associated_with
+    to: movement/edo-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated c. 1838–1840, which lies wholly within the Edo period (1603–1868) — the shortest of this site's Japanese periods that holds the date."
+  - type: associated_with
+    to: movement/ukiyo-e
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Utagawa Hiroshige is linked to Ukiyo-e on this site (associated with), and the work's date (c. 1838–1840) lies within Ukiyo-e's period (17th–19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://images.metmuseum.org/CRDImages/as/web-large/DP123292.jpg
     source_url: https://www.metmuseum.org/art/collection/search/45312

@@ -21,6 +21,13 @@ web_url: https://id.smb.museum/object/958605
 wikidata_id: Q18683026
 metadata:
   sources: [Wikidata Q18683026 (retrieved 2026-10-27)]
+relationships:
+  - type: associated_with
+    to: movement/realism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Adolph von Menzel is linked to realism on this site (associated with), and the work's date (1872–1875) lies within realism's period (from 1848); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Menzel%2C_Adolf_von_-_Eisenwalzwerk_%28Moderne_Cyklopen%29.jpg/1280px-Menzel%2C_Adolf_von_-_Eisenwalzwerk_%28Moderne_Cyklopen%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Menzel,_Adolf_von_-_Eisenwalzwerk_(Moderne_Cyklopen).jpg

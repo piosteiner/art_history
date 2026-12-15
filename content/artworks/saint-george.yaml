@@ -1,0 +1,73 @@
+public_id: 138772
+title: Saint George
+names:
+  - lang: fr
+    role: translation
+    text: saint Georges
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3947208
+  - lang: de
+    role: translation
+    text: Heiliger Georg
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3947208
+  - lang: it
+    role: translation
+    text: San Giorgio
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3947208
+  - lang: es
+    role: translation
+    text: Sant jorge
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3947208
+creator: donatello
+created: 1410s
+created_span: uncertain
+materials: [marble]
+dimensions: [209]
+web_url: https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900287010
+location: [11.2549, 43.7708]
+wikidata_id: Q3947208
+metadata:
+  sources: [Wikidata Q3947208 (retrieved 2026-12-14)]
+relationships:
+  - type: created_in
+    to: place/florence
+    period: 1410s
+  - type: associated_with
+    to: movement/early-renaissance
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Donatello is linked to Early Renaissance on this site (associated with), and the work's date (1410s) lies within Early Renaissance's period (mid 14th century–1490s); it is the only movement of the artist that fits the date."
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/St._Georg%2C_Donatello%2C_1416-17%2C_Bargello_Florenz-01.jpg/1280px-St._Georg%2C_Donatello%2C_1416-17%2C_Bargello_Florenz-01.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:St._Georg,_Donatello,_1416-17,_Bargello_Florenz-01.jpg
+    license: CC BY-SA 3.0
+    credit: Rufus46
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3947208
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3947208
+  location:
+    - accessed: 2026-12-14
+      property: P625
+      wikidata: Q3947208
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3947208
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3947208

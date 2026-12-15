@@ -1,0 +1,51 @@
+public_id: 139125
+title_lang: en
+title: The Continence of Scipio
+names:
+  - lang: sv
+    role: original
+    text: Scipios ädelmod
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q18574648
+creator: giovanni-battista-tiepolo
+materials: [oil paint, canvas]
+dimensions: [60, 44]
+institution: nationalmuseum
+inventory_number: NM 191
+wikidata_id: Q18574648
+metadata:
+  sources: [Wikidata Q18574648 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/rococo
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q18574648
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/The_Continence_of_Scipio_%28Giambattista_Tiepolo%29_-_Nationalmuseum_-_17141.tif/lossy-page1-1280px-The_Continence_of_Scipio_%28Giambattista_Tiepolo%29_-_Nationalmuseum_-_17141.tif.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:The_Continence_of_Scipio_(Giambattista_Tiepolo)_-_Nationalmuseum_-_17141.tif
+    license: Public domain
+    credit: Giovanni Battista Tiepolo
+sources:
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q18574648
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q18574648
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q18574648
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q18574648
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q18574648

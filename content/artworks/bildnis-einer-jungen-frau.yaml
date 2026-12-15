@@ -24,6 +24,13 @@ on_loan_since: 1949
 provenance_status: d_seized
 provenance_status_note: cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q131585170
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Johannes Cornelisz. Verspronck is linked to Baroque on this site (associated with), and the work's date (1647) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
 provenance:
   - owner: person/adolphe-schloss
     ended: 1910

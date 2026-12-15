@@ -23,6 +23,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/221
 wikidata_id: Q107045991
 metadata:
   sources: [Wikidata Q107045991 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/asuka-period
+    sources:
+      - note: "Wikidata: Asuka period (Q210688)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107045991
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/52/Yumetagae_Kannon.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Yumetagae_Kannon.JPG

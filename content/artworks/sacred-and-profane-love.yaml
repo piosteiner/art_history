@@ -62,6 +62,19 @@ web_url: https://www.collezionegalleriaborghese.it/opere/amor-sacro-e-amor-profa
 wikidata_id: Q794077
 metadata:
   sources: [Wikidata Q794077 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q794077
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q794077
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Tiziano_-_Amor_Sacro_y_Amor_Profano_%28Galer%C3%ADa_Borghese%2C_Roma%2C_1514%29FXD.jpg/1280px-Tiziano_-_Amor_Sacro_y_Amor_Profano_%28Galer%C3%ADa_Borghese%2C_Roma%2C_1514%29FXD.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Tiziano_-_Amor_Sacro_y_Amor_Profano_(Galer%C3%ADa_Borghese,_Roma,_1514)FXD.jpg

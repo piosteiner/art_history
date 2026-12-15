@@ -18,6 +18,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/aisho
+  - type: associated_with
+    to: movement/muromachi-period
+    sources:
+      - note: "Wikidata: Early Muromachi Period (Q107015667)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020394
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/f1/Kongourinji_hondou_01.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Kongourinji_hondou_01.jpg

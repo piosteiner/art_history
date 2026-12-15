@@ -1,0 +1,16 @@
+public_id: 138762
+name: Santa Maria della Pace
+kind: church
+founded: 1401/1500
+wikidata_id: Q1514683
+metadata:
+  sources: [Wikidata Q1514683 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q1514683
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1514683

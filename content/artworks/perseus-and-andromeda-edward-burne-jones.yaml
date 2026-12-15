@@ -1,0 +1,49 @@
+public_id: 139204
+title_lang: en
+title: Perseus and Andromeda
+names:
+  - lang: fr
+    role: translation
+    text: Persée et Andromède
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q20198407
+creator: edward-burne-jones
+created: 1876
+materials: [oil paint, canvas]
+dimensions: [15.22, 22.9]
+institution: art-gallery-of-south-australia
+inventory_number: "0.329"
+wikidata_id: Q20198407
+metadata:
+  sources: [Wikidata Q20198407 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Edward_BURNE-Jones_-_Perseus_and_Andromeda_-_Google_Art_Project.jpg/1280px-Edward_BURNE-Jones_-_Perseus_and_Andromeda_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Edward_BURNE-Jones_-_Perseus_and_Andromeda_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Edward BURNE-JONES (1833 - 1898) (Britain) Born in Birmingham, England. Died in London. Details on Google Art Project
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q20198407
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q20198407
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q20198407
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q20198407
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q20198407
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q20198407

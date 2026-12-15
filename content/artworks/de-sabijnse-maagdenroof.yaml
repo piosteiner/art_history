@@ -1,0 +1,89 @@
+public_id: 139097
+title_lang: fr
+title: L'Enlèvement des Sabines
+names:
+  - lang: en
+    role: original
+    text: The abduction of the Sabines
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3110586
+  - text: The Abduction of the Sabine Women
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3110586
+  - lang: en
+    role: original
+    text: The Rape of the Sabine Women
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3110586
+  - lang: nl
+    role: original
+    text: Sabijnse maagdenroof
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3110586
+  - lang: de
+    role: translation
+    text: Der Raub der Sabinerinnen
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3110586
+  - lang: es
+    role: translation
+    text: El rapto de las sabinas
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3110586
+  - lang: ru
+    role: translation
+    text: Сабинская война
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3110586
+  - lang: nl
+    role: translation
+    text: De Sabijnse maagdenroof
+creator: nicolas-poussin
+created: 1637
+materials: [oil paint, canvas]
+dimensions: [159, 206, 10]
+institution: department-of-paintings-of-the-louvre
+inventory_number: INV 7290
+web_url: https://collections.louvre.fr/ark:/53355/cl010062438
+wikidata_id: Q3110586
+metadata:
+  sources: [Wikidata Q3110586 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/L%27Enl%C3%A8vement_des_Sabines_-_Nicolas_Poussin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_7290_%3B_MR_2335.jpg/1280px-L%27Enl%C3%A8vement_des_Sabines_-_Nicolas_Poussin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_7290_%3B_MR_2335.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:L%27Enl%C3%A8vement_des_Sabines_-_Nicolas_Poussin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_7290_;_MR_2335.jpg
+    license: Public domain
+    credit: Nicolas Poussin
+identifiers:
+  viaf: "175511067"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3110586
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3110586
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3110586
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3110586
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3110586
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3110586

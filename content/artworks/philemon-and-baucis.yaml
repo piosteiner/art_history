@@ -1,0 +1,98 @@
+public_id: 138702
+title_lang: en
+title: Philemon and Baucis
+names:
+  - lang: nl
+    role: translation
+    text: Philemon en Baucis
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q20177472
+  - lang: fr
+    role: translation
+    text: Philémon et Baucis
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q20177472
+  - lang: de
+    role: translation
+    text: Philemon und Baucis
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q20177472
+  - lang: it
+    role: translation
+    text: Filemone e Bauci visitati da Giove e Mercurio
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q20177472
+  - lang: es
+    role: translation
+    text: Filemón y Baucis
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q20177472
+  - lang: ja
+    role: translation
+    text: バウキスとピレーモーン
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q20177472
+  - lang: zh
+    role: translation
+    text: 鲍西丝和费莱蒙
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q20177472
+  - lang: ru
+    role: translation
+    text: Филемон и Бавкида
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q20177472
+creator: rembrandt
+created: 1658
+materials: [oil paint, panel]
+dimensions: [54.5, 68.5]
+institution: national-gallery-of-art
+inventory_number: 1942.9.65
+wikidata_id: Q20177472
+metadata:
+  sources: [Wikidata Q20177472 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Rembrandt is linked to Dutch Golden Age painting on this site (associated with), and the work's date (1658) lies within Dutch Golden Age painting's period (1600–1699); it is the only movement of the artist that fits the date."
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Rembrandt_van_Rijn_-_Philemon_and_Baucis_%28National_Gallery_of_Art%29.jpg/1280px-Rembrandt_van_Rijn_-_Philemon_and_Baucis_%28National_Gallery_of_Art%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Philemon_and_Baucis_(National_Gallery_of_Art).jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q20177472
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q20177472
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q20177472
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q20177472
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q20177472
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q20177472

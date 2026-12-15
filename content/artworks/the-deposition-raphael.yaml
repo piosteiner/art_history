@@ -66,6 +66,13 @@ web_url: https://galleriaborghese.beniculturali.it/en/opere/deposition/
 wikidata_id: Q2500226
 metadata:
   sources: [Wikidata Q2500226 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2500226
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Raffaello%2C_pala_baglioni%2C_deposizione.jpg/1280px-Raffaello%2C_pala_baglioni%2C_deposizione.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Raffaello,_pala_baglioni,_deposizione.jpg

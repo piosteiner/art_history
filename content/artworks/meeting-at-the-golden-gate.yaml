@@ -1,0 +1,80 @@
+public_id: 139134
+title_lang: it
+title: Incontro alla Porta d'Oro
+names:
+  - lang: nl
+    role: translation
+    text: Ontmoeting aan het Gouden Poort
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3797739
+  - lang: fr
+    role: translation
+    text: La Rencontre d'Anne et Joachim à la Porte Dorée
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3797739
+  - lang: de
+    role: translation
+    text: Begegnung an der Goldenen Pforte
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3797739
+  - lang: ja
+    role: translation
+    text: 金門での出会い (ジョット)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3797739
+  - lang: null
+    role: translation
+    text: Meeting at the Golden Gate
+parent: cycle-of-the-life-of-joachim
+part_number: "6"
+creator: giotto
+created: 1303/1305
+created_label: c. 1300s
+created_span: uncertain
+materials: [tempera, plaster]
+dimensions: [200, 185]
+institution: scrovegni-chapel
+wikidata_id: Q3797739
+metadata:
+  sources: [Wikidata Q3797739 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/proto-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3797739
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Capella_degli_Scrovegni_%28Padova%29_jm56730.jpg/1280px-Capella_degli_Scrovegni_%28Padova%29_jm56730.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Capella_degli_Scrovegni_(Padova)_jm56730.jpg
+    license: CC BY-SA 3.0
+    credit: joergens.mi
+sources:
+  parent:
+    - accessed: 2026-12-14
+      property: P179
+      wikidata: Q3797739
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3797739
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3797739
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3797739
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3797739
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3797739

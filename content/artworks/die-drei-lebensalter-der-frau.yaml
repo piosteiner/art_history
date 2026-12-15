@@ -1,0 +1,79 @@
+public_id: 138776
+title_lang: de
+title: Die drei Lebensalter der Frau
+names:
+  - text: The Three Ages of Woman
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3829156
+  - lang: nl
+    role: translation
+    text: De drie levensfasen van de vrouw
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3829156
+  - lang: fr
+    role: translation
+    text: Les Trois Âges de la femme
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3829156
+  - lang: de
+    role: original
+    text: Die drei Lebensalter einer Frau
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3829156
+  - lang: it
+    role: translation
+    text: Le tre età della donna
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3829156
+  - lang: es
+    role: translation
+    text: Las tres edades de la mujer
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3829156
+  - lang: ru
+    role: translation
+    text: Три возраста женщины
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3829156
+creator: gustav-klimt
+created: 1905
+materials: [oil paint, canvas]
+dimensions: [180, 180]
+institution: galleria-nazionale-d-arte-moderna-e-contemporanea-di-roma
+web_url: https://opac.lagallerianazionale.com/gnam-web/fotografico/detail/IT-GNAM-ST0005-001729/klimt-gustav-tre-eta.html?currentNumber=20&startPage=0
+wikidata_id: Q3829156
+metadata:
+  sources: [Wikidata Q3829156 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Klimt_-_The_Three_Ages_of_Woman_%281905%29_Google_Art_Project.jpg/1280px-Klimt_-_The_Three_Ages_of_Woman_%281905%29_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Klimt_-_The_Three_Ages_of_Woman_(1905)_Google_Art_Project.jpg
+    license: Public domain
+    credit: Gustav Klimt
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3829156
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3829156
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3829156
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3829156
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3829156

@@ -1,0 +1,11 @@
+public_id: 138606
+name: New York Public Library
+founded: 1895-05-23
+wikidata_id: Q219555
+metadata:
+  sources: [Wikidata Q219555 (retrieved 2026-12-14)]
+sources:
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q219555

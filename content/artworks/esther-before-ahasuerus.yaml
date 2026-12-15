@@ -1,0 +1,58 @@
+public_id: 138696
+title_lang: en
+title: Esther before Ahasuerus
+names:
+  - lang: de
+    role: translation
+    text: Esther vor Ahasuerus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q64620318
+creator: rembrandt
+created: 1655/1660
+created_label: c. 1655
+created_span: uncertain
+materials: [pen, brown ink]
+dimensions: [17.3, 17.2]
+institution: national-gallery-of-art
+inventory_number: 1991.217.8
+wikidata_id: Q64620318
+metadata:
+  sources: [Wikidata Q64620318 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Rembrandt is linked to Dutch Golden Age painting on this site (associated with), and the work's date (c. 1655) lies within Dutch Golden Age painting's period (1600–1699); it is the only movement of the artist that fits the date."
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Rembrandt_van_Rijn%2C_Esther_before_Ahasuerus%2C_1655-1660%2C_NGA_74172.jpg/1280px-Rembrandt_van_Rijn%2C_Esther_before_Ahasuerus%2C_1655-1660%2C_NGA_74172.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn,_Esther_before_Ahasuerus,_1655-1660,_NGA_74172.jpg
+    license: CC0
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q64620318
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q64620318
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q64620318
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q64620318
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q64620318
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q64620318

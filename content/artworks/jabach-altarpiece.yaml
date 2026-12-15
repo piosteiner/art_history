@@ -1,0 +1,75 @@
+public_id: 138627
+title_lang: de
+title: Jabach-Altar
+names:
+  - text: Jabach Reredos
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3428032
+  - lang: fr
+    role: translation
+    text: retable Jabach
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3428032
+  - lang: it
+    role: translation
+    text: Altare Jabach
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3428032
+  - lang: ja
+    role: translation
+    text: ヤーバッハ祭壇画
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3428032
+  - lang: null
+    role: translation
+    text: Jabach Altarpiece
+creator: albrecht-durer
+created: 1504
+materials: [oil paint, panel]
+dimensions: [94, 51]
+institution: wallraf-richartz-museum
+inventory_number: WRM 0369
+wikidata_id: Q3428032
+metadata:
+  sources: [Wikidata Q3428032 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3428032
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/dc/Jarbach_Altarpiece_01.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jarbach_Altarpiece_01.jpg
+    license: Public domain
+    credit: Albrecht Dürer
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3428032
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3428032
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3428032
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3428032
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3428032
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3428032

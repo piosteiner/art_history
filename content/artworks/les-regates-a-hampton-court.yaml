@@ -31,6 +31,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/604988/
 on_loan: true
 on_loan_since: 2021
 wikidata_id: Q64223632
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Alfred Sisley is linked to Impressionism on this site (associated with), and the work's date (1874) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/d/d6/Alfred_Sisley_-_Les_R%C3%A9gates_%C3%A0_Hampton_Court_-_183_-_Foundation_E.G._B%C3%BChrle_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Alfred_Sisley_-_Les_R%C3%A9gates_%C3%A0_Hampton_Court_-_183_-_Foundation_E.G._B%C3%BChrle_Collection.jpg

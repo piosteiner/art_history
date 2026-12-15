@@ -1,0 +1,108 @@
+public_id: 138668
+title_lang: de
+title: Der ungläubige Thomas
+names:
+  - lang: pl
+    role: original
+    text: Niewierny Tomasz
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2419166
+  - lang: en
+    role: translation
+    text: The Incredulity of Saint Thomas
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2419166
+  - lang: nl
+    role: translation
+    text: De ongelovige Thomas
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2419166
+  - lang: fr
+    role: translation
+    text: L'Incrédulité de saint Thomas
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2419166
+  - lang: it
+    role: translation
+    text: Incredulità di san Tommaso
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2419166
+  - lang: es
+    role: translation
+    text: La incredulidad de santo Tomás
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2419166
+  - lang: ja
+    role: translation
+    text: 聖トマスの不信
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2419166
+  - lang: zh
+    role: translation
+    text: 多默的怀疑 (卡拉瓦乔)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2419166
+  - lang: ru
+    role: translation
+    text: Уверение Фомы
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2419166
+creator: caravaggio
+created: 1601/1602
+created_label: c. 1600s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [107, 146]
+institution: sanssouci-picture-gallery
+inventory_number: GK I 5438
+web_url: https://brandenburg.museum-digital.de/object/11898
+wikidata_id: Q2419166
+metadata:
+  sources: [Wikidata Q2419166 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/baroque-painting
+    sources:
+      - note: "Wikidata: Italian Baroque painting (Q6076361)"
+        accessed: 2026-12-14
+        property: P135
+        wikidata: Q2419166
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Caravaggio_incredulity.jpg/1280px-Caravaggio_incredulity.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Caravaggio_incredulity.jpg
+    license: Public domain
+    credit: Caravaggio
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2419166
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2419166
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2419166
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2419166
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2419166
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q2419166

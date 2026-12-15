@@ -36,6 +36,13 @@ web_url: http://www.museoreinasofia.es/en/collection/artwork/guernica
 wikidata_id: Q175036
 metadata:
   sources: [Wikidata Q175036 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/cubism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q175036
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Mural_del_%22Guernica%22_de_Picasso.jpg/1280px-Mural_del_%22Guernica%22_de_Picasso.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Mural_del_%22Guernica%22_de_Picasso.jpg

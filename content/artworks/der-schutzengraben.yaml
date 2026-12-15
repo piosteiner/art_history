@@ -1,0 +1,55 @@
+public_id: 138682
+title_lang: de
+title: Der Schützengraben
+names:
+  - lang: en
+    role: translation
+    text: The Trench
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q50181554
+  - lang: de
+    role: original
+    text: Schützengraben
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q50181554
+creator: otto-dix
+created: 1920/1923
+created_label: c. 1920s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [227, 250]
+institution: dresden-city-museum
+inventory_number: 1928/60
+web_url: http://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=112431&viewType=detailView
+wikidata_id: Q50181554
+metadata:
+  sources: [Wikidata Q50181554 (retrieved 2026-12-14)]
+identifiers:
+  gnd: 7678338-8
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q50181554
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q50181554
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q50181554
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q50181554
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q50181554
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q50181554

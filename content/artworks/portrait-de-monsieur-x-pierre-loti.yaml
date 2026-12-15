@@ -24,6 +24,13 @@ institution: kunsthaus-zurich
 inventory_number: "2508"
 web_url: https://collection.kunsthaus.ch/de/collection/item/2194/
 wikidata_id: Q3399446
+relationships:
+  - type: associated_with
+    to: movement/naive-art
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3399446
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/4/49/Henri_Rousseau_-_Portrait_de_Monsieur_X_%28Pierre_Loti%29_-_2508_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Portrait_de_Monsieur_X_(Pierre_Loti)_-_2508_-_Kunsthaus_Z%C3%BCrich.jpg

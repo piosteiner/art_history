@@ -22,6 +22,13 @@ inventory_number: 181/GZ
 wikidata_id: Q124419737
 metadata:
   sources: [Wikidata Q124419737 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Pierre-Auguste Renoir is linked to Impressionism on this site (associated with), and the work's date (1877) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Portrait_de_Paul_Meunier%2C_Murer_fils%2C_Pierre-Auguste_Renoir_-_3215_%28cropped%29.jpg/1280px-Portrait_de_Paul_Meunier%2C_Murer_fils%2C_Pierre-Auguste_Renoir_-_3215_%28cropped%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_de_Paul_Meunier,_Murer_fils,_Pierre-Auguste_Renoir_-_3215_(cropped).jpg

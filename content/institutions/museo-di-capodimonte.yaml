@@ -1,0 +1,11 @@
+public_id: 139212
+name: Museo di Capodimonte
+kind: museum
+wikidata_id: Q290549
+metadata:
+  sources: [Wikidata Q290549 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q290549

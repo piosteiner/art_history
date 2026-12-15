@@ -1,0 +1,93 @@
+public_id: 138703
+title_lang: nl
+title: Jeremia treurend over de verwoesting van Jeruzalem
+names:
+  - lang: en
+    role: original
+    text: Jeremiah Lamenting the Destruction of Jerusalem
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q740212
+  - lang: fr
+    role: original
+    text: Jérémie pleurant la destruction de Jérusalem
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q740212
+  - lang: de
+    role: translation
+    text: Jeremias beklagt die Zerstörung Jerusalems
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q740212
+  - lang: it
+    role: translation
+    text: Geremia lamenta la distruzione di Gerusalemme
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q740212
+  - lang: es
+    role: translation
+    text: Jeremías prevé la destrucción de Jerusalén
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q740212
+  - lang: ja
+    role: translation
+    text: エルサレムの滅亡を嘆くエレミヤ
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q740212
+  - lang: ru
+    role: translation
+    text: Иеремия, скорбящий о гибели Иерусалима
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q740212
+creator: rembrandt
+created: 1630
+materials: [oil paint, panel]
+dimensions: [58, 46]
+institution: rijksmuseum
+inventory_number: SK-A-3276
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3276
+wikidata_id: Q740212
+metadata:
+  sources: [Wikidata Q740212 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q740212
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_Rijksmuseum_SK-A-3276.jpeg/1280px-Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_Rijksmuseum_SK-A-3276.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_Rijksmuseum_SK-A-3276.jpeg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q740212
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q740212
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q740212
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q740212
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q740212
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q740212

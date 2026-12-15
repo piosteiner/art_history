@@ -1,0 +1,79 @@
+public_id: 138708
+title_lang: de
+title: Neptun und Amphitrite
+names:
+  - lang: en
+    role: translation
+    text: Neptune and Amphitrite
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q12133475
+  - lang: nl
+    role: translation
+    text: Neptunus en Amphitrite
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q12133475
+  - lang: fr
+    role: translation
+    text: Neptune et Amphitrite
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q12133475
+  - lang: it
+    role: translation
+    text: Nettuno e Anfitrite
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q12133475
+  - lang: es
+    role: translation
+    text: Neptuno y Anfitrite
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q12133475
+  - lang: ru
+    role: translation
+    text: Нептун и Амфитрита
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q12133475
+creator: jan-gossaert
+created: 1516
+materials: [oil paint, oak panel]
+dimensions: [188, 124]
+institution: gemaldegalerie-berlin
+inventory_number: "648"
+wikidata_id: Q12133475
+metadata:
+  sources: [Wikidata Q12133475 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Jan_Gossaert_-_Neptune_and_Amphitrite_-_Google_Art_Project.jpg/1280px-Jan_Gossaert_-_Neptune_and_Amphitrite_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Gossaert_-_Neptune_and_Amphitrite_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Jan Gossaert
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q12133475
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q12133475
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q12133475
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q12133475
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q12133475
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q12133475

@@ -1,0 +1,16 @@
+public_id: 139187
+name: Musée Marmottan Monet
+kind: museum
+founded: 1934
+wikidata_id: Q1327886
+metadata:
+  sources: [Wikidata Q1327886 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q1327886
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1327886

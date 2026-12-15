@@ -18,6 +18,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/konan
+  - type: associated_with
+    to: movement/muromachi-period
+    sources:
+      - note: "Wikidata: Early Muromachi Period (Q107015667)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020398
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/061220_Joraku-ji_Konan_Shiga_pref_Japan04s5.jpg/1280px-061220_Joraku-ji_Konan_Shiga_pref_Japan04s5.jpg
     source_url: https://commons.wikimedia.org/wiki/File:061220_Joraku-ji_Konan_Shiga_pref_Japan04s5.jpg

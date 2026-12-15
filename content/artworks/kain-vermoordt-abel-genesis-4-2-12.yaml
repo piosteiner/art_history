@@ -1,0 +1,58 @@
+public_id: 138732
+title_lang: nl
+title: Kaïn vermoordt Abel (Genesis 4:2-12)
+names:
+  - lang: en
+    role: original
+    text: Cain slaying his brother Abel (Genesis 4:2-12)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q42310216
+  - lang: en
+    role: original
+    text: Cain Slaying Abel
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q42310216
+creator: peter-paul-rubens
+created: 1608/1609
+created_label: c. 1600s
+created_span: uncertain
+materials: [oil paint, oak panel, panel]
+dimensions: [131.2, 94.2]
+institution: courtauld-gallery
+inventory_number: P.1978.PG.353
+web_url: http://courtauld.ac.uk/event/ma-curating-exhibition-talk-peter-paul-rubens-cain-slaying-abel
+wikidata_id: Q42310216
+metadata:
+  sources: [Wikidata Q42310216 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Peter_Paul_Rubens_-_Cain_slaying_Abel_%28Courtauld_Institute%29.jpg/1280px-Peter_Paul_Rubens_-_Cain_slaying_Abel_%28Courtauld_Institute%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Cain_slaying_Abel_(Courtauld_Institute).jpg
+    license: Public domain
+    credit: Peter Paul Rubens
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q42310216
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q42310216
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q42310216
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q42310216
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q42310216
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q42310216

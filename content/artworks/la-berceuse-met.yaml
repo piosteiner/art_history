@@ -29,13 +29,19 @@ dimensions: [92.7, 73.7]
 institution: metropolitan-museum-of-art
 inventory_number: "1996.435"
 web_url: https://www.metmuseum.org/art/collection/search/437984
-description_md: Of the five versions, this is the one Augustine Roulin chose for herself; Van Gogh remarked that she “had a good eye and took the best”[[source/metmuseum-la-berceuse-1996-435|“Of the five versions of Van Gogh’s portrait of Augustine Roulin, wife of his friend the postmaster of Arles, the present canvas is the one the sitter chose for herself. Van Gogh remarked that ‘she had a good eye and took the best.’”]]. He began the portraits just before his breakdown in Arles in December 1888 and completed them in early 1889[[source/metmuseum-la-berceuse-1996-435|“He began the portraits just before his breakdown in Arles, in December 1888, and completed them in early 1889”]].
+description_md: Of the five versions, this is the one [[person/augustine-roulin|Augustine Roulin]] chose for herself; Van Gogh remarked that she “had a good eye and took the best”[[source/metmuseum-la-berceuse-1996-435|“Of the five versions of Van Gogh’s portrait of Augustine Roulin, wife of his friend the postmaster of Arles, the present canvas is the one the sitter chose for herself. Van Gogh remarked that ‘she had a good eye and took the best.’”]]. He began the portraits just before his breakdown in Arles in December 1888 and completed them in early 1889[[source/metmuseum-la-berceuse-1996-435|“He began the portraits just before his breakdown in Arles, in December 1888, and completed them in early 1889”]].
 wikidata_id: Q19911437
 metadata:
   sources: [Wikidata Q19911437 (retrieved 2026-10-30)]
 relationships:
   - type: depicts_person
     to: person/augustine-roulin
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Vincent van Gogh is linked to Post-Impressionism on this site (associated with), and the work's date (January – March 1889) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Vincent_van_Gogh_-_La_Berceuse_%28Woman_Rocking_a_Cradle%3B_Augustine-Alix_Pellicot_Roulin%2C_1851%E2%80%931930%29.jpg/1280px-Vincent_van_Gogh_-_La_Berceuse_%28Woman_Rocking_a_Cradle%3B_Augustine-Alix_Pellicot_Roulin%2C_1851%E2%80%931930%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_La_Berceuse_(Woman_Rocking_a_Cradle;_Augustine-Alix_Pellicot_Roulin,_1851%E2%80%931930).jpg

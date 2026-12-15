@@ -58,6 +58,13 @@ web_url: https://www.khm.at/de/object/a666587afd/
 wikidata_id: Q698254
 metadata:
   sources: [Wikidata Q698254 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/northern-renaissance
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Pieter Brueghel the Elder is linked to Northern Renaissance on this site (associated with), and the work's date (1565) lies within Northern Renaissance's period (late 15th century–16th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Pieter_Bruegel_d._%C3%84.%2C_%2C_Kunsthistorisches_Museum_Wien%2C_Gem%C3%A4ldegalerie_-_Heimkehr_der_Herde_%28Herbst%29_-_GG_1018_-_Kunsthistorisches_Museum.jpg/1280px-Pieter_Bruegel_d._%C3%84.%2C_%2C_Kunsthistorisches_Museum_Wien%2C_Gem%C3%A4ldegalerie_-_Heimkehr_der_Herde_%28Herbst%29_-_GG_1018_-_Kunsthistorisches_Museum.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_d._%C3%84.,_,_Kunsthistorisches_Museum_Wien,_Gem%C3%A4ldegalerie_-_Heimkehr_der_Herde_(Herbst)_-_GG_1018_-_Kunsthistorisches_Museum.jpg

@@ -48,6 +48,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/1316/
 provenance_status: a_clear
 provenance_status_note: not a cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q26221227
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Vincent van Gogh is linked to Post-Impressionism on this site (associated with), and the work's date (1890) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/8/85/Vincent_van_Gogh_-_Chaumi%C3%A8res_%C3%A0_Chaponval_-_1398_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Chaumi%C3%A8res_%C3%A0_Chaponval_-_1398_-_Kunsthaus_Z%C3%BCrich.jpg

@@ -22,6 +22,13 @@ relationships:
   - type: created_in
     to: place/nara
     period: 8th century
+  - type: associated_with
+    to: movement/nara-period
+    sources:
+      - note: "Wikidata: Nara period (Q189178)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q105296161
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%E5%B0%8F%E5%B7%9D%E6%99%B4%E6%9A%98%E6%92%AE%E5%BD%B1%E3%80%8A%E4%B8%8D%E7%A9%BA%E7%BE%82%E7%B4%A2%E8%A6%B3%E9%9F%B3%E7%AB%8B%E5%83%8F%E3%80%8B8%E4%B8%96%E7%B4%80%E3%80%81%E5%A5%88%E8%89%AF%E6%99%82%E4%BB%A3%E3%80%81%E6%9D%B1%E5%A4%A7%E5%AF%BA%E3%80%81%E5%A5%88%E8%89%AF.jpg/1280px-%E5%B0%8F%E5%B7%9D%E6%99%B4%E6%9A%98%E6%92%AE%E5%BD%B1%E3%80%8A%E4%B8%8D%E7%A9%BA%E7%BE%82%E7%B4%A2%E8%A6%B3%E9%9F%B3%E7%AB%8B%E5%83%8F%E3%80%8B8%E4%B8%96%E7%B4%80%E3%80%81%E5%A5%88%E8%89%AF%E6%99%82%E4%BB%A3%E3%80%81%E6%9D%B1%E5%A4%A7%E5%AF%BA%E3%80%81%E5%A5%88%E8%89%AF.jpg
     source_url: https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E5%B7%9D%E6%99%B4%E6%9A%98%E6%92%AE%E5%BD%B1%E3%80%8A%E4%B8%8D%E7%A9%BA%E7%BE%82%E7%B4%A2%E8%A6%B3%E9%9F%B3%E7%AB%8B%E5%83%8F%E3%80%8B8%E4%B8%96%E7%B4%80%E3%80%81%E5%A5%88%E8%89%AF%E6%99%82%E4%BB%A3%E3%80%81%E6%9D%B1%E5%A4%A7%E5%AF%BA%E3%80%81%E5%A5%88%E8%89%AF.jpg

@@ -49,6 +49,13 @@ web_url: https://collection.kunstsammlungenakademie.at/de/collection/item/1122/
 wikidata_id: Q3630734
 metadata:
   sources: [Wikidata Q3630734 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/flemish-baroque-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3630734
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/ff/Anthony_van_Dyck_-_Self-Portrait_%28Academy_of_Fine_Arts_Vienna%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Anthony_van_Dyck_-_Self-Portrait_(Academy_of_Fine_Arts_Vienna).jpg

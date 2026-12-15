@@ -15,6 +15,12 @@ relationships:
   - type: created_in
     to: place/arles
     period: 1888-08
+  - type: associated_with
+    to: movement/post-impressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q21948567
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Vincent_van_Gogh_-_Sunflowers_%281888%2C_National_Gallery_London%29.jpg/1280px-Vincent_van_Gogh_-_Sunflowers_%281888%2C_National_Gallery_London%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Sunflowers_(1888,_National_Gallery_London).jpg

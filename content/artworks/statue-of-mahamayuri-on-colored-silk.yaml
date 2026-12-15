@@ -28,6 +28,14 @@ web_url: https://colbase.nich.go.jp/collection_items/tnm/A-11529?locale=en
 wikidata_id: Q28808914
 metadata:
   sources: [Wikidata Q28808914 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q28808914
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Kujaku_Myoo.jpg/1280px-Kujaku_Myoo.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Kujaku_Myoo.jpg

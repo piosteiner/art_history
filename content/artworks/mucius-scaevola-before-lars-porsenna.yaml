@@ -1,0 +1,49 @@
+public_id: 138730
+title: Mucius Scaevola before Lars Porsenna
+names:
+  - lang: de
+    role: translation
+    text: Mucius Scävola vor Porsenna
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q111343101
+creator: peter-paul-rubens
+created: c. 1617
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [44.7, 35.5]
+institution: pushkin-museum-of-fine-arts
+inventory_number: Ж-334
+wikidata_id: Q111343101
+metadata:
+  sources: [Wikidata Q111343101 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Peter_Paul_Rubens_081.jpg/1280px-Peter_Paul_Rubens_081.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_081.jpg
+    license: Public domain
+    credit: Peter Paul Rubens
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q111343101
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q111343101
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q111343101
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q111343101
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q111343101
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q111343101

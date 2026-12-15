@@ -63,6 +63,18 @@ relationships:
       - note: 現在地の目安：山梨県南巨摩郡身延町、富士川・身延山周辺
         source: ukiyoe-yawa-fugaku36
         accessed: 2026-11-04
+  - type: associated_with
+    to: movement/edo-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated c. 1830–1833, which lies wholly within the Edo period (1603–1868) — the shortest of this site's Japanese periods that holds the date."
+  - type: associated_with
+    to: movement/ukiyo-e
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Katsushika Hokusai is linked to Ukiyo-e on this site (associated with), and the work's date (c. 1830–1833) lies within Ukiyo-e's period (17th–19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://www.artic.edu/iiif/2/af1b286d-565e-aaaa-1cc7-d117a217a91d/full/843,/0/default.jpg
     source_url: https://www.artic.edu/artworks/86735

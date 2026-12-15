@@ -16,6 +16,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/omachi
+  - type: associated_with
+    to: movement/edo-period
+    sources:
+      - note: "Wikidata: Middle Edo Period (Q107015194)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020344
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/3/33/Nishina_Shinmei_Shrine-Honden.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Nishina_Shinmei_Shrine-Honden.jpg

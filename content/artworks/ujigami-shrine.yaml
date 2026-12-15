@@ -58,6 +58,12 @@ metadata:
 relationships:
   - type: created_in
     to: place/uji
+  - type: associated_with
+    to: movement/heian-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (place of creation), dated late 11th century, which lies wholly within the Heian period (794–1185) — the shortest of this site's Japanese periods that holds the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ujigami-jinja%2C_honden.jpg/1280px-Ujigami-jinja%2C_honden.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Ujigami-jinja,_honden.jpg

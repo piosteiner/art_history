@@ -1,0 +1,127 @@
+public_id: 139207
+title_lang: en
+title: An Allegory with Venus and Cupid
+names:
+  - lang: en
+    role: original
+    text: Venus, Cupid, Folly and Time
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1430990
+  - lang: pl
+    role: original
+    text: Alegoria Czasu i Miłości
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1430990
+  - text: Venus,Cupid,Folly And Time
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1430990
+  - text: An Allegory of Venus and Cupid and A Triumph of Venus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1430990
+  - lang: nl
+    role: translation
+    text: Een allegorie met Venus en Cupido
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1430990
+  - lang: fr
+    role: translation
+    text: Allégorie du triomphe de Vénus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1430990
+  - lang: de
+    role: translation
+    text: Allegorie der Liebe
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1430990
+  - lang: it
+    role: translation
+    text: Allegoria del trionfo di Venere
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1430990
+  - lang: es
+    role: translation
+    text: Alegoría del triunfo de Venus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1430990
+  - lang: ja
+    role: translation
+    text: 愛の寓意
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1430990
+  - lang: zh
+    role: translation
+    text: 维纳斯，丘比特，放荡与时间
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1430990
+  - lang: ko
+    role: translation
+    text: 베누스와 쿠피도, 우둔함과 시간
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1430990
+  - lang: ru
+    role: translation
+    text: Аллегория с Венерой и Амуром
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1430990
+creator: bronzino
+created: c. 1545
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [147, 117]
+institution: national-gallery-london
+inventory_number: NG651
+wikidata_id: Q1430990
+metadata:
+  sources: [Wikidata Q1430990 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/mannerism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1430990
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Angelo_Bronzino_-_Venus%2C_Cupid%2C_Folly_and_Time_-_National_Gallery%2C_London.jpg/1280px-Angelo_Bronzino_-_Venus%2C_Cupid%2C_Folly_and_Time_-_National_Gallery%2C_London.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Angelo_Bronzino_-_Venus,_Cupid,_Folly_and_Time_-_National_Gallery,_London.jpg
+    license: Public domain
+    credit: Bronzino
+identifiers:
+  gnd: "1028512627"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1430990
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1430990
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1430990
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1430990
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1430990
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q1430990

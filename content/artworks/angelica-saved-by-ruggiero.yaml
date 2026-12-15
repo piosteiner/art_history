@@ -1,0 +1,55 @@
+public_id: 139160
+title_lang: en
+title: Angelica saved by Ruggiero
+names:
+  - text: Roger Freeing Angelica
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q26493286
+  - lang: fr
+    role: translation
+    text: Roger délivrant Angélique
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q26493286
+creator: jean-auguste-dominique-ingres
+created: 1819/1839
+created_label: c. 19th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [47.6, 39.4]
+institution: national-gallery-london
+inventory_number: NG3292
+wikidata_id: Q26493286
+metadata:
+  sources: [Wikidata Q26493286 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Angelica_saved_by_Ruggiero_by_Ingres_NG3292.jpg/1280px-Angelica_saved_by_Ruggiero_by_Ingres_NG3292.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Angelica_saved_by_Ruggiero_by_Ingres_NG3292.jpg
+    license: Public domain
+    credit: Jean-Auguste-Dominique Ingres
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q26493286
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q26493286
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q26493286
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q26493286
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q26493286
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q26493286

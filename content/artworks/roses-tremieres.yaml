@@ -33,6 +33,13 @@ on_loan_since: 1933
 provenance_status: c_indications
 provenance_status_note: indications of a cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q4008948
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Vincent van Gogh is linked to Post-Impressionism on this site (associated with), and the work's date (1886) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/ca/Vincent_van_Gogh_-_Roses_tr%C3%A9mi%C3%A8res_-_2414_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Roses_tr%C3%A9mi%C3%A8res_-_2414_-_Kunsthaus_Z%C3%BCrich.jpg

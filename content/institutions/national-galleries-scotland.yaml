@@ -1,0 +1,16 @@
+public_id: 138750
+name: National Galleries Scotland
+kind: museum network
+founded: 1906
+wikidata_id: Q2051997
+metadata:
+  sources: [Wikidata Q2051997 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q2051997
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2051997

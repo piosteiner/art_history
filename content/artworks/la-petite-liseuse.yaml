@@ -10,6 +10,13 @@ web_url: https://www.bundessammlungen.ch/de/collection/item/11326/
 wikidata_id: Q91932186
 metadata:
   sources: [Wikidata Q91932186 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/french-realism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Jean-Baptiste-Camille Corot is linked to French Realism on this site (associated with), and the work's date (1855) lies within French Realism's period (1848–late 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Camille_Corot%2C_Lesendes_M%C3%A4dchen%2C_um_1850.jpg/1280px-Camille_Corot%2C_Lesendes_M%C3%A4dchen%2C_um_1850.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Camille_Corot,_Lesendes_M%C3%A4dchen,_um_1850.jpg

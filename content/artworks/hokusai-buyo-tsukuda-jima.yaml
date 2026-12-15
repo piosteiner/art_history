@@ -62,6 +62,18 @@ relationships:
       - note: "grade C, placed at 35.60126, 139.8417 — “The small island in the painting does not appear in modern aerial imagery in the only major water area for Musashi Province - ie: Tokyo Bay. A position where mo”"
         source: arcgis-hokusai-views-of-mt-fuji
         accessed: 2026-11-04
+  - type: associated_with
+    to: movement/edo-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated c. 1830–1832, which lies wholly within the Edo period (1603–1868) — the shortest of this site's Japanese periods that holds the date."
+  - type: associated_with
+    to: movement/ukiyo-e
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Katsushika Hokusai is linked to Ukiyo-e on this site (associated with), and the work's date (c. 1830–1832) lies within Ukiyo-e's period (17th–19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://images.metmuseum.org/CRDImages/as/original/DP141089.jpg
     source_url: https://www.metmuseum.org/art/collection/search/55741

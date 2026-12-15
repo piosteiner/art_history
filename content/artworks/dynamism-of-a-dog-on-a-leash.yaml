@@ -1,0 +1,69 @@
+public_id: 138670
+title: Dynamism of a Dog on a Leash
+names:
+  - text: Dinamismo di un cane al guinzaglio
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2902629
+  - text: Dog on a Leash
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2902629
+  - text: Leash in Motion
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2902629
+  - lang: nl
+    role: translation
+    text: Dynamisme d'un chien en laisse
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2902629
+  - lang: ja
+    role: translation
+    text: 鎖に繋がれた犬のダイナミズム
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2902629
+creator: giacomo-balla
+created: 1915
+materials: [oil paint, canvas]
+dimensions: [89.9, 109.9]
+institution: buffalo-akg-art-museum
+inventory_number: "1964.16"
+web_url: https://www.albrightknox.org/collection/search/piece:505/
+wikidata_id: Q2902629
+metadata:
+  sources: [Wikidata Q2902629 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/futurism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2902629
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2902629
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2902629
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2902629
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2902629
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2902629
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q2902629

@@ -1,0 +1,91 @@
+public_id: 138767
+title_lang: en
+title: Esther before Ahasuerus
+names:
+  - lang: nl
+    role: translation
+    text: Esther voor Ahasuerus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3733425
+  - lang: fr
+    role: translation
+    text: Esther et Assuérus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3733425
+  - lang: de
+    role: translation
+    text: Esther vor Ashaver
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3733425
+  - lang: es
+    role: translation
+    text: Ester y Asuero
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3733425
+  - lang: ja
+    role: translation
+    text: アハシュエロス王の前のエステル (アルテミジア・ジェンティレスキ)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3733425
+  - lang: ru
+    role: translation
+    text: Эсфирь перед Артаксерксом
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3733425
+  - lang: it
+    role: translation
+    text: Ester e Assuero
+creator: artemisia-gentileschi
+created: 1620s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [208.3, 273.7]
+institution: metropolitan-museum-of-art
+inventory_number: "69.281"
+web_url: https://books.google.com.br/books?id=K-nALLkKkw0C&printsec=frontcover&redir_esc=y#v=onepage&q&f=false
+wikidata_id: Q3733425
+metadata:
+  sources: [Wikidata Q3733425 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/caravaggisti
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Artemisia Gentileschi is linked to Caravaggisti on this site (associated with), and the work's date (1620s) lies within Caravaggisti's period (late 1590s–1656); it is the only movement of the artist that fits the date."
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Gentileschi%2C_Artemisia_-_Esther_before_Ahasuerus_-_c._1628%E2%80%931635.jpg/1280px-Gentileschi%2C_Artemisia_-_Esther_before_Ahasuerus_-_c._1628%E2%80%931635.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gentileschi,_Artemisia_-_Esther_before_Ahasuerus_-_c._1628%E2%80%931635.jpg
+    license: Public domain
+    credit: Artemisia Gentileschi
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3733425
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3733425
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3733425
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3733425
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3733425
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3733425

@@ -28,6 +28,13 @@ medium: Hanging scroll, colour on silk
 materials: [silk]
 institution: museum-of-the-imperial-collections
 web_url: https://shozokan.nich.go.jp/en/collection/object/SZK000142
+relationships:
+  - type: associated_with
+    to: movement/edo-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated 1823, which lies wholly within the Edo period (1603–1868) — the shortest of this site's Japanese periods that holds the date."
 sources:
   kind:
     - source: shozokan-szk000142-twelve-months

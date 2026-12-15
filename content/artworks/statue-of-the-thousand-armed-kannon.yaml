@@ -13,6 +13,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/201
 wikidata_id: Q107046082
 metadata:
   sources: [Wikidata Q107046082 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/nara-period
+    sources:
+      - note: "Wikidata: Nara period (Q189178)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107046082
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/2/23/Thousand_armed_Kannon_Tosyodaiji.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Thousand_armed_Kannon_Tosyodaiji.JPG

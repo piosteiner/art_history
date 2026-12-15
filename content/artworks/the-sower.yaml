@@ -38,6 +38,13 @@ institution: van-gogh-museum
 wikidata_id: Q3955068
 metadata:
   sources: [Wikidata Q3955068 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Vincent van Gogh is linked to Post-Impressionism on this site (associated with), and the work's date (1888) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Sower_at_Sunset_-_Vincent_Van_Gogh.jpg/1280px-Sower_at_Sunset_-_Vincent_Van_Gogh.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Sower_at_Sunset_-_Vincent_Van_Gogh.jpg

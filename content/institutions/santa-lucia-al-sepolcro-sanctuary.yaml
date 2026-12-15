@@ -1,0 +1,16 @@
+public_id: 138655
+name: Santa Lucia al Sepolcro sanctuary
+kind: church
+founded: 1100
+wikidata_id: Q667321
+metadata:
+  sources: [Wikidata Q667321 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q667321
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q667321

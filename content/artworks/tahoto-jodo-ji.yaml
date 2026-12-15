@@ -18,6 +18,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/onomichi
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Later Kamakura Period (Q107015315)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020646
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/%E6%B5%84%E5%9C%9F%E5%AF%BA%28%E5%B0%BE%E9%81%93%E5%B8%82%29%E5%A4%A7%E5%AE%9D%E5%A1%94.jpg/1280px-%E6%B5%84%E5%9C%9F%E5%AF%BA%28%E5%B0%BE%E9%81%93%E5%B8%82%29%E5%A4%A7%E5%AE%9D%E5%A1%94.jpg
     source_url: https://commons.wikimedia.org/wiki/File:%E6%B5%84%E5%9C%9F%E5%AF%BA(%E5%B0%BE%E9%81%93%E5%B8%82)%E5%A4%A7%E5%AE%9D%E5%A1%94.jpg

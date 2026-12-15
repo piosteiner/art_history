@@ -31,6 +31,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/707963/
 on_loan: true
 on_loan_since: 2021
 wikidata_id: Q131586167
+relationships:
+  - type: associated_with
+    to: movement/cubism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Juan Gris is linked to cubism on this site (associated with), and the work's date (1919) lies within cubism's period (c. 1908–early 1920s); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/6/68/Juan_Gris_-_Carafe%2C_Bol_et_Verre_-_57_-_Foundation_E.G._B%C3%BChrle_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Carafe,_Bol_et_Verre_-_57_-_Foundation_E.G._B%C3%BChrle_Collection.jpg

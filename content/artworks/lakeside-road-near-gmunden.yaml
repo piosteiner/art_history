@@ -17,6 +17,13 @@ inventory_number: LM 643
 wikidata_id: Q28798149
 metadata:
   sources: [Wikidata Q28798149 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Richard Gerstl is linked to Expressionism on this site (associated with), and the work's date (1907) lies within Expressionism's period (1905–1920); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Richard_Gerstl_-_Lakeside_Road_near_Gmunden_-_Google_Art_Project.jpg/1280px-Richard_Gerstl_-_Lakeside_Road_near_Gmunden_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Richard_Gerstl_-_Lakeside_Road_near_Gmunden_-_Google_Art_Project.jpg

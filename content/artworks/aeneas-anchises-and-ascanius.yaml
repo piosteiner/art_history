@@ -56,6 +56,12 @@ relationships:
   - type: created_in
     to: place/rome
     period: 1619
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3725175
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Aeneas%2C_Anchises%2C_and_Ascanius_by_Bernini.jpg/1280px-Aeneas%2C_Anchises%2C_and_Ascanius_by_Bernini.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Aeneas,_Anchises,_and_Ascanius_by_Bernini.jpg

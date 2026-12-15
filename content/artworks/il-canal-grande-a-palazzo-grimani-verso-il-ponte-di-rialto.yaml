@@ -29,6 +29,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/1866/
 on_loan: true
 on_loan_since: 1976
 wikidata_id: Q131587100
+relationships:
+  - type: associated_with
+    to: movement/rococo
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Francesco Guardi is linked to Rococo on this site (associated with), and the work's date (c. 1755/1760) lies within Rococo's period (c. 1730–c. 1780); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/b3/Francesco_Guardi_-_Il_Canal_Grande_a_palazzo_Grimani%2C_verso_il_ponte_di_Rialto_-_KS_65_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Francesco_Guardi_-_Il_Canal_Grande_a_palazzo_Grimani,_verso_il_ponte_di_Rialto_-_KS_65_-_Kunsthaus_Z%C3%BCrich.jpg

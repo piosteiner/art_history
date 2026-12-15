@@ -38,6 +38,13 @@ inventory_number: Z.1940/0001
 web_url: https://collection.kunsthaus.ch/de/collection/item/8539/
 provenance_status: c_indications
 provenance_status_note: indications of a cultural property confiscated as a result of Nazi persecution
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Vincent van Gogh is linked to Post-Impressionism on this site (associated with), and the work's date (April 1888) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 provenance:
   - owner: artist/vincent-van-gogh
     acquired: 1888-07

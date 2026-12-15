@@ -1,0 +1,16 @@
+public_id: 139170
+name: Louvre Abu Dhabi
+kind: museum
+founded: 2007-03-07
+wikidata_id: Q3176133
+metadata:
+  sources: [Wikidata Q3176133 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q3176133
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3176133

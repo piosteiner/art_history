@@ -1,0 +1,68 @@
+public_id: 139107
+title_lang: en
+title: Apollo and Diana Attacking the Children of Niobe
+names:
+  - lang: fr
+    role: translation
+    text: Diane et Apollon perçant de leurs flèches les enfants de Niobé
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3026259
+  - lang: ja
+    role: translation
+    text: ニオベの子供たちを襲うディアナとアポロン
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3026259
+  - lang: zh
+    role: translation
+    text: 狄阿娜和阿波罗杀死尼俄伯的子女
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3026259
+creator: jacques-louis-david
+created: 1772
+materials: [oil paint, canvas]
+dimensions: [120.65, 153.67]
+institution: dallas-museum-of-art
+inventory_number: 2008.6.FA
+wikidata_id: Q3026259
+metadata:
+  sources: [Wikidata Q3026259 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/neoclassicism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3026259
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Apollo_and_Diana_Attacking_the_Children_of_Niobe_by_Jacques-Louis_David.jpg/1280px-Apollo_and_Diana_Attacking_the_Children_of_Niobe_by_Jacques-Louis_David.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Apollo_and_Diana_Attacking_the_Children_of_Niobe_by_Jacques-Louis_David.jpg
+    license: Public domain
+    credit: Jacques-Louis David
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3026259
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3026259
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3026259
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3026259
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3026259
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3026259

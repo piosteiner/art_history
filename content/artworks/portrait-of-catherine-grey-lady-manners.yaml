@@ -31,6 +31,12 @@ relationships:
       - accessed: 2026-11-24
         property: P180
         wikidata: Q60465933
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Thomas Lawrence is linked to Romanticism on this site (associated with), and the work's date (1794) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Clevelandart_1961.220.jpg/1280px-Clevelandart_1961.220.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Clevelandart_1961.220.jpg

@@ -45,6 +45,13 @@ relationships:
   - type: created_in
     to: place/nara
     period: 12th century
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Kamakura period (Q236205)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q3007715
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Extermination_of_Evil_Tenkeisei.jpg/1280px-Extermination_of_Evil_Tenkeisei.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Extermination_of_Evil_Tenkeisei.jpg

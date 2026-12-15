@@ -21,6 +21,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/7687/
 on_loan: true
 on_loan_since: 2016
 wikidata_id: Q131586209
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Thomas Wijck is linked to Dutch Golden Age painting on this site (associated with), and the work's date (mid 17th century) lies within Dutch Golden Age painting's period (1600–1699); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/a/a4/Thomas_Wijck_-_Eisvergn%C3%BCgen_%28Winter%29_-_D.2016-0062_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Thomas_Wijck_-_Eisvergn%C3%BCgen_(Winter)_-_D.2016-0062_-_Kunsthaus_Z%C3%BCrich.jpg

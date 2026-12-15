@@ -18,6 +18,13 @@ relationships:
   - type: created_in
     to: place/shimonoseki
     period: 1370
+  - type: associated_with
+    to: movement/muromachi-period
+    sources:
+      - note: "Wikidata: Early Muromachi Period (Q107015667)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020652
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sumiyoshi-jinja_%28Shimonoseki%29_Honden.JPG/1280px-Sumiyoshi-jinja_%28Shimonoseki%29_Honden.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Sumiyoshi-jinja_(Shimonoseki)_Honden.JPG

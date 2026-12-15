@@ -1,0 +1,68 @@
+public_id: 138637
+title_lang: en
+title: The Talisman
+names:
+  - lang: en
+    role: original
+    text: Le Talisman, l'Aven au Bois d'Amour
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3227509
+  - lang: fr
+    role: translation
+    text: Le Talisman
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3227509
+  - lang: ko
+    role: translation
+    text: 부적
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3227509
+creator: paul-serusier
+created: 1888
+materials: [oil paint, panel]
+dimensions: [27, 21.5]
+institution: musee-d-orsay
+inventory_number: RF 1985 13
+wikidata_id: Q3227509
+metadata:
+  sources: [Wikidata Q3227509 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/les-nabis
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3227509
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Serusier_-_the_talisman.JPG/1280px-Serusier_-_the_talisman.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Serusier_-_the_talisman.JPG
+    license: Public domain
+    credit: Paul Sérusier
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3227509
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3227509
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3227509
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3227509
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3227509
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3227509

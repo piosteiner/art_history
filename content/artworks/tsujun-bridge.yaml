@@ -47,6 +47,12 @@ relationships:
       - note: 惣庄屋であった布田保之助が中心となって計画を立案 … 石工頭は種山石工の宇一
         source: wikipedia-ja-tsujunkyo
         accessed: 2026-11-29
+  - type: associated_with
+    to: movement/edo-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (place of creation), dated 1854, which lies wholly within the Edo period (1603–1868) — the shortest of this site's Japanese periods that holds the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Tsujyunkyo.jpg/1280px-Tsujyunkyo.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Tsujyunkyo.jpg

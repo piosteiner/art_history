@@ -1,0 +1,57 @@
+public_id: 139210
+title: Et in Arcadia ego
+names:
+  - lang: ja
+    role: translation
+    text: われアルカディアにもありき
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q259012
+creator: guercino
+created: c. 1618
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [78, 89]
+institution: galleria-nazionale-d-arte-antica
+inventory_number: "1440"
+web_url: https://gallerie-estensi.beniculturali.it/blog/et-in-arcadia-ego-del-guercino-liconografia/
+wikidata_id: Q259012
+metadata:
+  sources: [Wikidata Q259012 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Guercino is linked to Baroque on this site (associated with), and the work's date (c. 1618) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/b9/Et-in-Arcadia-ego.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Et-in-Arcadia-ego.jpg
+    license: Public domain
+    credit: Guercino
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q259012
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q259012
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q259012
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q259012
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q259012
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q259012

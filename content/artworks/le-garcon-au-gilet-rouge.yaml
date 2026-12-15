@@ -38,6 +38,13 @@ on_loan_since: 2021
 wikidata_id: Q2270805
 metadata:
   sources: [Wikidata Q2270805 (retrieved 2026-10-07)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2270805
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Paul_C%C3%A9zanne_-_Le_Gar%C3%A7on_au_gilet_rouge_-_B%C3%BChrle.jpg/1280px-Paul_C%C3%A9zanne_-_Le_Gar%C3%A7on_au_gilet_rouge_-_B%C3%BChrle.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Le_Gar%C3%A7on_au_gilet_rouge_-_B%C3%BChrle.jpg

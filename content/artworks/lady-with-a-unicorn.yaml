@@ -86,6 +86,13 @@ web_url: https://www.collezionegalleriaborghese.it/opere/dama-con-liocorno
 wikidata_id: Q2344396
 metadata:
   sources: [Wikidata Q2344396 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2344396
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Raffaello_Sanzio_-_Lady_with_unicorn.jpg/1280px-Raffaello_Sanzio_-_Lady_with_unicorn.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio_-_Lady_with_unicorn.jpg

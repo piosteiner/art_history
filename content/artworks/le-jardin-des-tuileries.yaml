@@ -8,7 +8,14 @@ medium: Oil on canvas
 materials: [oil paint, canvas]
 dimensions: [59.5, 81.8]
 web_url: https://www.sothebys.com/en/buy/auction/2026/legendary-the-blaquier-arrieta-collection-evening-auction/claude-monet-le-jardin-des-tuileries?locale=en
-description_md: Signed “Claude Monet” and dated “76” lower left. The garden seen from above, from an apartment at 198 rue de Rivoli; shown at the third Impressionist exhibition in 1877 [[source/sothebys-n12368-lot-4]].
+description_md: Signed “[[artist/claude-monet|Claude Monet]]” and dated “76” lower left. The garden seen from above, from an apartment at 198 rue de Rivoli; shown at the third Impressionist exhibition in 1877 [[source/sothebys-n12368-lot-4]].
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Claude Monet is linked to Impressionism on this site (associated with), and the work's date (1876) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Claude_Monet_-_Le_Jardin_des_Tuileries_%28W_402%29.jpg/1280px-Claude_Monet_-_Le_Jardin_des_Tuileries_%28W_402%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_Jardin_des_Tuileries_(W_402).jpg

@@ -18,6 +18,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/onomichi
+  - type: associated_with
+    to: movement/muromachi-period
+    sources:
+      - note: "Wikidata: Middle Muromachi Period (Q107015670)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020645
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/K%C5%8Dj%C5%8D-ji_Pagoda.jpg/1280px-K%C5%8Dj%C5%8D-ji_Pagoda.jpg
     source_url: https://commons.wikimedia.org/wiki/File:K%C5%8Dj%C5%8D-ji_Pagoda.jpg

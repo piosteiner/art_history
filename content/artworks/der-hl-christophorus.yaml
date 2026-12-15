@@ -61,6 +61,13 @@ inventory_number: "646"
 wikidata_id: Q126717878
 metadata:
   sources: [Wikidata Q126717878 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/renaissance
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Konrad Witz is linked to Renaissance on this site (associated with), and the work's date (c. 15th century) lies within Renaissance's period (late 14th century–16th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Konrad_Witz_-_Der_hl._Christophorus_%28Kunstmuseum_Basel%29.jpg/1280px-Konrad_Witz_-_Der_hl._Christophorus_%28Kunstmuseum_Basel%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Konrad_Witz_-_Der_hl._Christophorus_(Kunstmuseum_Basel).jpg

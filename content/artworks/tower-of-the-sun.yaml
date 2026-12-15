@@ -49,6 +49,12 @@ relationships:
   - type: created_in
     to: place/suita
     period: 1970-02
+  - type: associated_with
+    to: movement/showa-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (place of creation), dated February 1970, which lies wholly within the Shōwa period (25 December 1926 – 7 January 1989) — the shortest of this site's Japanese periods that holds the date."
 identifiers:
   viaf: "258294233"
 sources:

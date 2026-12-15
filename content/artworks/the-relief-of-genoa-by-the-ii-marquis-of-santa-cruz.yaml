@@ -36,6 +36,13 @@ web_url: https://www.museodelprado.es/en/the-collection/art-work/the-relief-of-g
 wikidata_id: Q27700857
 metadata:
   sources: [Wikidata Q27700857 (retrieved 2026-11-03)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q27700857
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/El_socorro_de_G%C3%A9nova_por_el_II_marqu%C3%A9s_de_Santa_Cruz_%28Antonio_de_Pereda%29.jpg/1280px-El_socorro_de_G%C3%A9nova_por_el_II_marqu%C3%A9s_de_Santa_Cruz_%28Antonio_de_Pereda%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:El_socorro_de_G%C3%A9nova_por_el_II_marqu%C3%A9s_de_Santa_Cruz_(Antonio_de_Pereda).jpg

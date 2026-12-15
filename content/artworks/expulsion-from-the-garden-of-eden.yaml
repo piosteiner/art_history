@@ -1,0 +1,95 @@
+public_id: 139185
+title: Expulsion from the Garden of Eden
+names:
+  - lang: fr
+    role: translation
+    text: L'Expulsion du jardin d'Eden
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2736379
+  - lang: de
+    role: translation
+    text: Vertreibung aus dem Paradies
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2736379
+  - lang: it
+    role: translation
+    text: Cacciata dei progenitori dall'Eden
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2736379
+  - lang: es
+    role: translation
+    text: Expulsión de Adán y Eva del Paraíso terrenal
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2736379
+  - lang: ja
+    role: translation
+    text: 楽園追放
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2736379
+  - lang: zh
+    role: translation
+    text: 逐出伊甸园
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2736379
+  - lang: ru
+    role: translation
+    text: Изгнание из рая
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2736379
+creator: masaccio
+created: 1424
+materials: [fresco]
+dimensions: [208, 88]
+institution: santa-maria-del-carmine
+web_url: http://smarthistory.khanacademy.org/masaccios-expulsion.html
+location: [11.24361, 43.76778]
+wikidata_id: Q2736379
+metadata:
+  sources: [Wikidata Q2736379 (retrieved 2026-12-14)]
+relationships:
+  - type: created_in
+    to: place/florence
+    period: 1424
+  - type: associated_with
+    to: movement/early-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2736379
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/03_2015_Basilica_di_Santa_Maria_del_Carmine_%28Firenze%29-Cappella_Brancacci-Adamo_Eva_Cacciata_Paradiso_terrestre-Masaccio-_Photo_Paolo_Villa_FOTO9202bis.JPG/1280px-03_2015_Basilica_di_Santa_Maria_del_Carmine_%28Firenze%29-Cappella_Brancacci-Adamo_Eva_Cacciata_Paradiso_terrestre-Masaccio-_Photo_Paolo_Villa_FOTO9202bis.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:03_2015_Basilica_di_Santa_Maria_del_Carmine_(Firenze)-Cappella_Brancacci-Adamo_Eva_Cacciata_Paradiso_terrestre-Masaccio-_Photo_Paolo_Villa_FOTO9202bis.JPG
+    license: CC BY-SA 4.0
+    credit: Paolo Villa (photo and corrections)
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2736379
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2736379
+  location:
+    - accessed: 2026-12-14
+      property: P625
+      wikidata: Q2736379
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2736379
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2736379
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2736379

@@ -1,0 +1,106 @@
+public_id: 138623
+title_lang: la
+title: Melencolia I
+names:
+  - text: Melencolia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1362177
+  - text: La Melencolia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1362177
+  - text: Melancholia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1362177
+  - text: Melancholy
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1362177
+  - lang: es
+    role: translation
+    text: Melancolía I
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1362177
+  - lang: ja
+    role: translation
+    text: メランコリア I
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1362177
+  - lang: zh
+    role: translation
+    text: 忧郁 I
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1362177
+  - lang: ko
+    role: translation
+    text: 멜랑콜리아 I
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1362177
+  - lang: ru
+    role: translation
+    text: Меланхолия
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1362177
+creator: albrecht-durer
+created: 1514
+materials: [engraving, laid paper, stone burin]
+dimensions: [24.2, 18.8]
+institution: musee-conde
+inventory_number: 43.106.1
+web_url: https://www.nga.gov/collection/highlights/durer-melencolia.html
+wikidata_id: Q1362177
+metadata:
+  sources: [Wikidata Q1362177 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1362177
+  - type: associated_with
+    to: movement/northern-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1362177
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Albrecht_D%C3%BCrer_-_Melencolia_I_-_Google_Art_Project_%28427760%29.jpg/1280px-Albrecht_D%C3%BCrer_-_Melencolia_I_-_Google_Art_Project_%28427760%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Melencolia_I_-_Google_Art_Project_(427760).jpg
+    license: Public domain
+    credit: Albrecht Dürer
+identifiers:
+  gnd: 4252343-6
+  viaf: "185212146"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1362177
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1362177
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1362177
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1362177
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1362177
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q1362177

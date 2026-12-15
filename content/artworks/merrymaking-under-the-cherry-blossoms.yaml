@@ -25,6 +25,14 @@ web_url: https://colbase.nich.go.jp/collection_items/tnm/A-11530?locale=en
 wikidata_id: Q15892590
 metadata:
   sources: [Wikidata Q15892590 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/momoyama-period
+    sources:
+      - note: "Wikidata: Azuchi-Momoyama period (Q319531)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q15892590
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Aronia_Blossoms_Screen_2.jpg/1280px-Aronia_Blossoms_Screen_2.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Aronia_Blossoms_Screen_2.jpg

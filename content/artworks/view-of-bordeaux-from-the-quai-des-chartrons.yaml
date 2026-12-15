@@ -24,6 +24,13 @@ web_url: https://clevelandart.org/art/1986.73
 wikidata_id: Q60475908
 metadata:
   sources: [Wikidata Q60475908 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Eugène Boudin is linked to Impressionism on this site (associated with), and the work's date (1874) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Clevelandart_1986.73.jpg/1280px-Clevelandart_1986.73.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Clevelandart_1986.73.jpg

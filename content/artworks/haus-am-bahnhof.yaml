@@ -8,6 +8,13 @@ dimensions: [70, 92]
 institution: mumok
 inventory_number: B 41/0
 web_url: https://www.mumok.at/onlinesammlung/detail/haus-am-bahnhof-787
+relationships:
+  - type: associated_with
+    to: movement/die-brucke
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Karl Schmidt-Rottluff is linked to Die Brücke on this site (member of, [1905-06-07,1905-06-08)), and the work's date (1908) lies within Die Brücke's period (1905–1913); it is the only movement of the artist that fits the date."
 provenance:
   - owner: institution/mumok
     acquired: 1961

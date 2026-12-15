@@ -21,6 +21,13 @@ relationships:
     sources:
       - source: history-of-japanese-art
         locator: pp. 130–132, figs. 156, 158
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107046729
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gozanze_Myoo_Toji_Kodo.jpg/1280px-Gozanze_Myoo_Toji_Kodo.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Gozanze_Myoo_Toji_Kodo.jpg

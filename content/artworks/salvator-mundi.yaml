@@ -1,0 +1,87 @@
+public_id: 139172
+title_lang: la
+title: Salvator Mundi
+names:
+  - lang: pl
+    role: original
+    text: Zbawiciel świata
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1892745
+  - text: Salvator Mundi (Leonardo)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1892745
+  - text: Salvator Mundi Leonardo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1892745
+  - lang: ja
+    role: translation
+    text: サルバトール・ムンディ
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1892745
+  - lang: zh
+    role: translation
+    text: 救世主
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1892745
+  - lang: ko
+    role: translation
+    text: 살바토르 문디
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1892745
+  - lang: ru
+    role: translation
+    text: Спаситель мира
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1892745
+creator: leonardo-da-vinci
+created: c. 1500
+created_span: uncertain
+materials: [oil paint, walnut panel]
+dimensions: [65.7, 45.4]
+institution: louvre-abu-dhabi
+wikidata_id: Q1892745
+metadata:
+  sources: [Wikidata Q1892745 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/italian-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1892745
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Leonardo_da_Vinci%2C_Salvator_Mundi%2C_c.1500%2C_oil_on_walnut%2C_45.4_%C3%97_65.6_cm.jpg/1280px-Leonardo_da_Vinci%2C_Salvator_Mundi%2C_c.1500%2C_oil_on_walnut%2C_45.4_%C3%97_65.6_cm.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci,_Salvator_Mundi,_c.1500,_oil_on_walnut,_45.4_%C3%97_65.6_cm.jpg
+    license: Public domain
+    credit: Leonardo da Vinci
+identifiers:
+  gnd: 7796412-3
+  viaf: "173902245"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1892745
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1892745
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1892745
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1892745
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1892745

@@ -1,0 +1,16 @@
+public_id: 139175
+name: Hiroshima Prefectural Art Museum
+kind: museum
+founded: 1968
+wikidata_id: Q3330773
+metadata:
+  sources: [Wikidata Q3330773 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q3330773
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3330773

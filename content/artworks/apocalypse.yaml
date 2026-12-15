@@ -1,0 +1,22 @@
+public_id: 138631
+title: Apocalypse
+wikidata_id: Q618854
+metadata:
+  sources: [Wikidata Q618854 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q618854
+  - type: associated_with
+    to: movement/northern-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q618854
+sources:
+  title_status:
+    - accessed: 2026-12-14
+      wikidata: Q618854

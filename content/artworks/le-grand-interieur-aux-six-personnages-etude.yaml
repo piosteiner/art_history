@@ -25,6 +25,13 @@ institution: kunsthaus-zurich
 inventory_number: ZKG.2018/0019
 web_url: https://collection.kunsthaus.ch/de/collection/item/181943/
 wikidata_id: Q124288371
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Édouard Vuillard is linked to Post-Impressionism on this site (associated with), and the work's date (1897) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/7/72/%C3%89douard_Vuillard_-_Le_Grand_Int%C3%A9rieur_aux_six_personnages_%28%C3%A9tude%29_-_ZKG.2018-0019_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:%C3%89douard_Vuillard_-_Le_Grand_Int%C3%A9rieur_aux_six_personnages_(%C3%A9tude)_-_ZKG.2018-0019_-_Kunsthaus_Z%C3%BCrich.jpg

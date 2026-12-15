@@ -30,6 +30,12 @@ metadata:
 relationships:
   - type: depicts_person
     to: person/augustine-roulin
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Vincent van Gogh is linked to Post-Impressionism on this site (associated with), and the work's date (December 1888 – January 1889) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/La_Berceuse_Augustine_Roulin_Otterlo.jpg/1280px-La_Berceuse_Augustine_Roulin_Otterlo.jpg
     source_url: https://commons.wikimedia.org/wiki/File:La_Berceuse_Augustine_Roulin_Otterlo.jpg

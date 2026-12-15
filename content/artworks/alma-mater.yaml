@@ -1,0 +1,43 @@
+public_id: 138715
+title: Alma Mater
+names:
+  - lang: es
+    role: translation
+    text: Alma Mater (escultura en Nueva York)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4733573
+  - lang: zh
+    role: translation
+    text: 智慧女神 (紐約雕塑)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4733573
+creator: daniel-chester-french
+created: 1904
+location: [-73.9621, 40.8078]
+wikidata_id: Q4733573
+metadata:
+  sources: [Wikidata Q4733573 (retrieved 2026-12-14)]
+relationships:
+  - type: created_in
+    to: place/new-york-city
+    period: 1904
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/ac/2014_Columbia_University_Alma_Mater_closeup.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:2014_Columbia_University_Alma_Mater_closeup.jpg
+    license: Public domain
+    credit: Beyond My Ken
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q4733573
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q4733573
+  location:
+    - accessed: 2026-12-14
+      property: P625
+      wikidata: Q4733573

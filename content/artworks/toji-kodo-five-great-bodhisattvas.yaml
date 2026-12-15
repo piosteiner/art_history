@@ -21,6 +21,13 @@ relationships:
     sources:
       - source: history-of-japanese-art
         locator: pp. 131–132, fig. 159
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107046728
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kyoto_To-ji_Kodo_Innen_2.jpg/1280px-Kyoto_To-ji_Kodo_Innen_2.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Kyoto_To-ji_Kodo_Innen_2.jpg

@@ -44,6 +44,13 @@ relationships:
     sources:
       - source: history-of-japanese-art
         locator: pp. 128–129, figs. 154–155
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107046373
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/8/88/Amoghavajra.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Amoghavajra.jpg

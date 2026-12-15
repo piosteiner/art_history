@@ -2,7 +2,7 @@ public_id: 123807
 name: Georges de Broissia
 given_name: Georges
 family_name: de Broissia
-description_md: Son of the Vicomte [[person/edouard-de-broissia]] of Dijon (died 1875), with whom from 1825 he owned mourners from the tombs of the dukes of Burgundy — of Philip the Bold by Claux de Werve and of John the Fearless and Margaret of Bavaria by Jean de la Huerta — now in the Cleveland Museum of Art.[[source/cma-1958-21]]
+description_md: Son of the Vicomte [[person/edouard-de-broissia]] of Dijon (died 1875), with whom from 1825 he owned mourners from the tombs of the dukes of Burgundy — of [[person/philip-the-bold|Philip the Bold]] by [[artist/claux-de-werve|Claux de Werve]] and of John the Fearless and Margaret of Bavaria by [[artist/jean-de-la-huerta|Jean de la Huerta]] — now in the [[institution/cleveland-museum-of-art|Cleveland Museum of Art]].[[source/cma-1958-21]]
 relationships:
   - type: child_of
     to: person/edouard-de-broissia

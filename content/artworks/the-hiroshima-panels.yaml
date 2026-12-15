@@ -39,6 +39,12 @@ relationships:
         wikidata: Q108327966
   - type: co_creator
     to: artist/toshi-maruki
+  - type: associated_with
+    to: movement/showa-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (place of creation), dated 1950–1982, which lies wholly within the Shōwa period (25 December 1926 – 7 January 1989) — the shortest of this site's Japanese periods that holds the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Japanse_tekeningen_atoomaanslag_Hirosjima_Stedelijk_Museum%2C_Bestanddeelnr_908-3575.jpg/1280px-Japanse_tekeningen_atoomaanslag_Hirosjima_Stedelijk_Museum%2C_Bestanddeelnr_908-3575.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Japanse_tekeningen_atoomaanslag_Hirosjima_Stedelijk_Museum,_Bestanddeelnr_908-3575.jpg

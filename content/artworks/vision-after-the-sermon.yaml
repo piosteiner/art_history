@@ -1,0 +1,120 @@
+public_id: 139112
+title_lang: en
+title: Vision after the Sermon
+names:
+  - lang: pl
+    role: original
+    text: Wizja po kazaniu
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1764395
+  - lang: fr
+    role: original
+    text: La Vision après le Sermon (La Lutte de Jacob avec l’Ange)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1764395
+  - text: Vision of the Sermon (Jacob Wrestling with the Angel)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1764395
+  - lang: nl
+    role: translation
+    text: Het visioen na de preek
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1764395
+  - lang: fr
+    role: original
+    text: Vision après le sermon
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1764395
+  - lang: de
+    role: translation
+    text: Vision nach der Predigt (Jakobs Kampf mit dem Engel)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1764395
+  - lang: it
+    role: translation
+    text: La visione dopo il sermone
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1764395
+  - lang: es
+    role: translation
+    text: La visión tras el sermón
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1764395
+  - lang: ja
+    role: translation
+    text: 説教の後の幻影
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1764395
+  - lang: zh
+    role: translation
+    text: 佈道後的視覺
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1764395
+  - lang: ko
+    role: translation
+    text: 설교 후의 환상
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1764395
+  - lang: ru
+    role: translation
+    text: Видение после проповеди
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1764395
+creator: paul-gauguin
+created: 1888
+materials: [oil paint, canvas]
+dimensions: [72.2, 91]
+institution: national-galleries-scotland
+inventory_number: NG 1643
+wikidata_id: Q1764395
+metadata:
+  sources: [Wikidata Q1764395 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/pont-aven-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1764395
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/La_vision_apr%C3%A8s_le_sermon_%28Paul_Gauguin%29.jpg/1280px-La_vision_apr%C3%A8s_le_sermon_%28Paul_Gauguin%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:La_vision_apr%C3%A8s_le_sermon_(Paul_Gauguin).jpg
+    license: Public domain
+    credit: Paul Gauguin
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1764395
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1764395
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1764395
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1764395
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1764395
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q1764395

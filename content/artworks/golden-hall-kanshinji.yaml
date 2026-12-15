@@ -18,6 +18,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/kawachinagano
+  - type: associated_with
+    to: movement/muromachi-period
+    sources:
+      - note: "Wikidata: Early Muromachi Period (Q107015667)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020410
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kanshinji_Kondou.jpg/1280px-Kanshinji_Kondou.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Kanshinji_Kondou.jpg

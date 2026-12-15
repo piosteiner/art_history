@@ -23,6 +23,13 @@ web_url: https://kmw.zetcom.net/de/collection/item/7516/
 wikidata_id: Q116025716
 metadata:
   sources: [Wikidata Q116025716 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Eugène Boudin is linked to Impressionism on this site (associated with), and the work's date (1871) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Eug%C3%A8ne_Boudin_-_Kanal_an_der_All%C3%A8e_Verte_in_Br%C3%BCssel.jpg/1280px-Eug%C3%A8ne_Boudin_-_Kanal_an_der_All%C3%A8e_Verte_in_Br%C3%BCssel.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Boudin_-_Kanal_an_der_All%C3%A8e_Verte_in_Br%C3%BCssel.jpg

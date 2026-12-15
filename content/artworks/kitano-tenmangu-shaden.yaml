@@ -41,6 +41,13 @@ relationships:
     sources:
       - source: history-of-japanese-art
         locator: p. 164, fig. 199
+  - type: associated_with
+    to: movement/momoyama-period
+    sources:
+      - note: "Wikidata: Azuchi-Momoyama period (Q319531)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020571
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Kitano-tenmangu_Kyoto_Japan41s3s4592.jpg/1280px-Kitano-tenmangu_Kyoto_Japan41s3s4592.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Kitano-tenmangu_Kyoto_Japan41s3s4592.jpg

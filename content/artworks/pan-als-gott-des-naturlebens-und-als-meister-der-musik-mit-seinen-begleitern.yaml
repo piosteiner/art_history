@@ -1,0 +1,68 @@
+public_id: 139156
+title_lang: de
+title: Pan als Gott des Naturlebens und als Meister der Musik mit seinen Begleitern
+names:
+  - lang: en
+    role: translation
+    text: Education of Pan
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3719887
+  - lang: nl
+    role: translation
+    text: L'Éducation de Pan
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3719887
+  - lang: de
+    role: original
+    text: Erziehung des Pan
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3719887
+  - lang: it
+    role: translation
+    text: Educazione di Pan
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3719887
+creator: luca-signorelli
+created: 1490
+materials: [oil paint, canvas]
+dimensions: [194, 257]
+institution: gemaldegalerie-berlin
+inventory_number: 79A
+web_url: http://www.bpk-images.de/?18671877727020631900&MEDIANUMBER=10007471
+wikidata_id: Q3719887
+metadata:
+  sources: [Wikidata Q3719887 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Signorelli%2CLuca_-_Pan_%281%29.jpg/1280px-Signorelli%2CLuca_-_Pan_%281%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Signorelli,Luca_-_Pan_(1).jpg
+    license: Public domain
+    credit: Luca Signorelli
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3719887
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3719887
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3719887
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3719887
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3719887
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3719887

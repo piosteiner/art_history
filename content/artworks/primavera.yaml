@@ -58,6 +58,13 @@ web_url: https://catalogo.uffizi.it/it/29/ricerca/detailiccd/1185170/
 wikidata_id: Q549847
 metadata:
   sources: [Wikidata Q549847 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/early-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q549847
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Sandro_Botticelli_-_La_Primavera_-_Google_Art_Project.jpg/1280px-Sandro_Botticelli_-_La_Primavera_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_Primavera_-_Google_Art_Project.jpg

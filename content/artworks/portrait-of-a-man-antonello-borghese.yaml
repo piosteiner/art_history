@@ -55,6 +55,13 @@ web_url: https://galleriaborghese.beniculturali.it/opere/ritratto-duomo/
 wikidata_id: Q98852368
 metadata:
   sources: [Wikidata Q98852368 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/early-renaissance
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Antonello da Messina is linked to Early Renaissance on this site (associated with), and the work's date (c. 1476) lies within Early Renaissance's period (mid 14th century–1490s); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Antonello_da_messina%2C_ritratto_d%27uomo%2C_1474-75%2C_02.jpg/1280px-Antonello_da_messina%2C_ritratto_d%27uomo%2C_1474-75%2C_02.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Antonello_da_messina,_ritratto_d%27uomo,_1474-75,_02.jpg

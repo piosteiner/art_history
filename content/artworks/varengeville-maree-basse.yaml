@@ -24,6 +24,13 @@ web_url: https://kmw.zetcom.net/de/collection/item/6043/
 wikidata_id: Q50818932
 metadata:
   sources: [Wikidata Q50818932 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Claude Monet is linked to Impressionism on this site (associated with), and the work's date (1882) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Monet_-_Varengeville%2C_Ebbe.jpeg/1280px-Monet_-_Varengeville%2C_Ebbe.jpeg
     source_url: https://commons.wikimedia.org/wiki/File:Monet_-_Varengeville,_Ebbe.jpeg

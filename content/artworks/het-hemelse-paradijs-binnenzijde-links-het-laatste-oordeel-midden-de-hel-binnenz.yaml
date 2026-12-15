@@ -1,0 +1,100 @@
+public_id: 139174
+title_lang: nl
+title: Het hemelse paradijs (binnenzijde links), Het laatste oordeel (midden), De hel (binnenzijde rechts); De doornenkroning (buitenzijden, in grisaille)
+names:
+  - lang: en
+    role: original
+    text: Celestial paradise (recto left), The last judgement (middle), Hell (recto right); The crowning with thorns (verso, in grisaille)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2844476
+  - lang: en
+    role: original
+    text: Last Judgement
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2844476
+  - lang: nl
+    role: original
+    text: Laatste Oordeel-drieluik
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2844476
+  - lang: fr
+    role: translation
+    text: Le Jugement dernier
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2844476
+  - lang: de
+    role: translation
+    text: Das Jüngste Gericht
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2844476
+  - lang: it
+    role: translation
+    text: Trittico del Giudizio di Bruges
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2844476
+  - lang: ja
+    role: translation
+    text: 最後の審判の三連祭壇画
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2844476
+creator: hieronymus-bosch
+created: c. 1500
+created_span: uncertain
+materials: [oil paint, oak panel, panel]
+dimensions: [99, 117.5]
+institution: groeningemuseum
+inventory_number: 0000.GRO0208.I
+web_url: https://issuu.com/museabrugge/docs/mbm_2018_nr_3/s/10346149
+wikidata_id: Q2844476
+metadata:
+  sources: [Wikidata Q2844476 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2844476
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2844476
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Bosch_laatste_oordeel_drieluik.jpg/1280px-Bosch_laatste_oordeel_drieluik.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bosch_laatste_oordeel_drieluik.jpg
+    license: Public domain
+    credit: Hieronymus Bosch and workshop
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2844476
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2844476
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2844476
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2844476
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2844476
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q2844476

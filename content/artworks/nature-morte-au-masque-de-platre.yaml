@@ -18,6 +18,13 @@ web_url: https://www.fondationbeyeler.ch/en/beyeler-collection/work?tx_wmdbbasef
 wikidata_id: Q133254041
 metadata:
   sources: [Wikidata Q133254041 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/cubism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Fernand Léger is linked to cubism on this site (associated with), and the work's date (1927) lies within cubism's period (c. 1908–early 1920s); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/2/2e/Nature_morte_au_masque_de_pl%C3%A2tre%2C_1927_-_Fernand_L%C3%A9ger.png
     source_url: https://commons.wikimedia.org/wiki/File:Nature_morte_au_masque_de_pl%C3%A2tre,_1927_-_Fernand_L%C3%A9ger.png

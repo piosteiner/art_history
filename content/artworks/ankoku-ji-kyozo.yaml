@@ -19,6 +19,13 @@ relationships:
   - type: created_in
     to: place/takayama
     period: 1408
+  - type: associated_with
+    to: movement/muromachi-period
+    sources:
+      - note: "Wikidata: Middle Muromachi Period (Q107015670)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020350
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/59/%E5%9B%BD%E5%AE%9D_%E5%AE%89%E5%9B%BD%E5%AF%BA%E7%B5%8C%E8%94%B5.jpg
     source_url: https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E5%AE%9D_%E5%AE%89%E5%9B%BD%E5%AF%BA%E7%B5%8C%E8%94%B5.jpg

@@ -37,6 +37,13 @@ web_url: https://sammlungenonline.albertina.at/?query=search%3D/record/objectnum
 wikidata_id: Q699552
 metadata:
   sources: [Wikidata Q699552 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q699552
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg/1280px-Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Praying_Hands,_1508_-_Google_Art_Project.jpg

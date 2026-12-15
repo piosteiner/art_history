@@ -1,0 +1,16 @@
+public_id: 138669
+name: Buffalo AKG Art Museum
+kind: museum
+founded: 1890
+wikidata_id: Q1970945
+metadata:
+  sources: [Wikidata Q1970945 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q1970945
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1970945

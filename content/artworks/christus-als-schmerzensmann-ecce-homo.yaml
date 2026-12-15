@@ -1,0 +1,82 @@
+public_id: 138634
+title_lang: de
+title: Christus als Schmerzensmann - Ecce Homo
+names:
+  - lang: en
+    role: translation
+    text: Christ as the Man of Sorrows
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q48447927
+  - lang: fr
+    role: translation
+    text: L'Homme de douleurs
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q48447927
+  - lang: de
+    role: original
+    text: Christus als Schmerzensmann
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q48447927
+  - lang: it
+    role: translation
+    text: Uomo dei dolori
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q48447927
+  - lang: es
+    role: translation
+    text: Varón de dolores
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q48447927
+creator: albrecht-durer
+created: c. 1493
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [30, 19]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2183"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Albrecht-Dürer/Christus-als-Schmerzensmann/4CF6CD9D45DD6B1AC91CECAE9EC57F44/
+wikidata_id: Q48447927
+metadata:
+  sources: [Wikidata Q48447927 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/german-renaissance
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Albrecht Dürer is linked to German Renaissance on this site (associated with), and the work's date (c. 1493) lies within German Renaissance's period (1401–1500); it is the only movement of the artist that fits the date."
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/21/Albrecht_D%C3%BCrer_-_Christ_as_the_Man_of_Sorrows_-_WGA06911.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Christ_as_the_Man_of_Sorrows_-_WGA06911.jpg
+    license: Public domain
+    credit: Albrecht Dürer
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q48447927
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q48447927
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q48447927
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q48447927
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q48447927
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q48447927

@@ -38,6 +38,13 @@ provenance_status_note: Bought by Chester and Maud Dale, New York, from Étienne
 wikidata_id: Q20188694
 metadata:
   sources: [Wikidata Q20188694 (retrieved 2026-11-23)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Pierre-Auguste Renoir is linked to Impressionism on this site (associated with), and the work's date (1867) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Pierre-Auguste_Renoir_-_Diana_%281867%29.jpg/1280px-Pierre-Auguste_Renoir_-_Diana_%281867%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Diana_(1867).jpg

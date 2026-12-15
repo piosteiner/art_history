@@ -54,6 +54,13 @@ web_url: https://pinacotecabrera.org/en/collezione-online/opere/supper-in-the-ho
 wikidata_id: Q15074981
 metadata:
   sources: [Wikidata Q15074981 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/mannerism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q15074981
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Veronese%2C_Paolo_-_Feast_at_the_House_of_Simon_-_1567-1570.jpg/1280px-Veronese%2C_Paolo_-_Feast_at_the_House_of_Simon_-_1567-1570.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Veronese,_Paolo_-_Feast_at_the_House_of_Simon_-_1567-1570.jpg

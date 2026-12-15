@@ -67,16 +67,30 @@ materials: [ink, paper]
 dimensions: [31.8]
 institution: kozan-ji
 web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/51
-description_md: "Four scrolls in ink alone, without text: the first two show animals behaving like people — a rabbit doing a back flip into a lake, frogs dancing to split-bamboo clappers, frogs and rabbits at an archery contest, a monkey in monk’s robes chanting before a frog enshrined as a Buddha — satirical, at times bitingly so. The third and fourth scrolls are later and by a less competent hand. Who made them and why is unknown: they have been seen as a satirical counterpart to the Nenjū gyōji emaki of Tokiwa Mitsunaga and Go Shirakawa, or, after Mimi Yiengpruksawan, as the work of the city’s non-aristocratic merchants. The first two probably date from before 1150. [[source/history-of-japanese-art|pp. 118–119, figs. 142–144]]"
+description_md: "Four scrolls in ink alone, without text: the first two show animals behaving like people — a rabbit doing a back flip into a lake, frogs dancing to split-bamboo clappers, frogs and rabbits at an archery contest, a monkey in monk’s robes chanting before a frog enshrined as a Buddha — satirical, at times bitingly so. The third and fourth scrolls are later and by a less competent hand. Who made them and why is unknown: they have been seen as a satirical counterpart to the Nenjū gyōji emaki of [[artist/tokiwa-mitsunaga|Tokiwa Mitsunaga]] and Go Shirakawa, or, after Mimi Yiengpruksawan, as the work of the city’s non-aristocratic merchants. The first two probably date from before 1150. [[source/history-of-japanese-art|pp. 118–119, figs. 142–144]]"
 wikidata_id: Q736832
 metadata:
   sources: [Wikidata Q736832 (retrieved 2026-11-01)]
 relationships:
   - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q736832
+  - type: associated_with
     to: movement/insei-period
     sources:
       - source: history-of-japanese-art
         locator: pp. 118–119, figs. 142–144
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Kamakura period (Q236205)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q736832
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Chouju_1st_scroll-01.jpg/1280px-Chouju_1st_scroll-01.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Chouju_1st_scroll-01.jpg

@@ -1,0 +1,86 @@
+public_id: 138618
+title_lang: en
+title: The Life of the Virgin
+names:
+  - lang: fr
+    role: translation
+    text: Vie de la Vierge
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4014884
+  - lang: de
+    role: translation
+    text: Marienleben
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4014884
+  - lang: it
+    role: translation
+    text: Vita della Vergine
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4014884
+  - lang: ja
+    role: translation
+    text: 聖母伝
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4014884
+  - lang: ru
+    role: translation
+    text: Жизнь Марии
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4014884
+creator: albrecht-durer
+created: 1502/1511
+created_label: c. 16th century
+created_span: uncertain
+materials: [paper]
+dimensions: [21, 22]
+institution: cleveland-museum-of-art
+inventory_number: "1959.99"
+web_url: https://clevelandart.org/art/1959.99
+wikidata_id: Q4014884
+metadata:
+  sources: [Wikidata Q4014884 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q4014884
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Albrecht_D%C3%BCrer%2C_The_Madonna_on_the_Crescent%2C_1510-1511%2C_NGA_605.jpg/1280px-Albrecht_D%C3%BCrer%2C_The_Madonna_on_the_Crescent%2C_1510-1511%2C_NGA_605.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Madonna_on_the_Crescent,_1510-1511,_NGA_605.jpg
+    license: CC0
+    credit: Albrecht Dürer
+identifiers:
+  gnd: 4399210-9
+  viaf: "212030024"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q4014884
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q4014884
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q4014884
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q4014884
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q4014884
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q4014884

@@ -31,6 +31,12 @@ relationships:
   - type: created_in
     to: place/hofu
     period: 1486
+  - type: associated_with
+    to: movement/muromachi-period
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q42192051
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Landscapes_of_the_Four_Seasons_by_Sesshu_%28Mori_Museum%29.jpg/1280px-Landscapes_of_the_Four_Seasons_by_Sesshu_%28Mori_Museum%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Landscapes_of_the_Four_Seasons_by_Sesshu_(Mori_Museum).jpg

@@ -18,6 +18,13 @@ institution: kunsthaus-zurich
 inventory_number: KS 22
 web_url: https://collection.kunsthaus.ch/de/collection/item/1381/
 wikidata_id: Q131587094
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Jan van Goyen is linked to Dutch Golden Age painting on this site (associated with), and the work's date (1649) lies within Dutch Golden Age painting's period (1600–1699); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/7/72/Jan_van_Goyen_-_Blick_%C3%BCber_den_Fluss_auf_Goes_-_KS_22_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Jan_van_Goyen_-_Blick_%C3%BCber_den_Fluss_auf_Goes_-_KS_22_-_Kunsthaus_Z%C3%BCrich.jpg

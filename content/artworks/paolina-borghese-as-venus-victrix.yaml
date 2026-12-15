@@ -44,6 +44,13 @@ web_url: https://www.khanacademy.org/humanities/monarchy-enlightenment/neo-class
 wikidata_id: Q1093113
 metadata:
   sources: [Wikidata Q1093113 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/neoclassicism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1093113
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Paolina_Borghese_%28Canova%29.jpg/1280px-Paolina_Borghese_%28Canova%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Paolina_Borghese_(Canova).jpg

@@ -40,6 +40,12 @@ relationships:
   - type: created_in
     to: place/bizen
     period: 1673
+  - type: associated_with
+    to: movement/edo-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (place of creation), dated 1673, which lies wholly within the Edo period (1603–1868) — the shortest of this site's Japanese periods that holds the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Shizutani_school_the_hall_and_shosai.JPG/1280px-Shizutani_school_the_hall_and_shosai.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Shizutani_school_the_hall_and_shosai.JPG

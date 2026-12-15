@@ -61,6 +61,12 @@ relationships:
     sources:
       - source: history-of-japanese-art
         locator: pp. 247–249, fig. 283
+  - type: associated_with
+    to: movement/kano-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q17224235
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Hikone_Screen.jpg/1280px-Hikone_Screen.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Hikone_Screen.jpg

@@ -31,6 +31,13 @@ relationships:
       - note: 造営は大工中井大和守正純、小工今奥和泉守、今村河内守があたった
         source: kunishitei-102-2644
         accessed: 2026-11-29
+  - type: associated_with
+    to: movement/edo-period
+    sources:
+      - note: "Wikidata: Early Edo Period (Q107015186)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020498
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Hasedera_Sakurai_Nara_pref57s5s3200.jpg/1280px-Hasedera_Sakurai_Nara_pref57s5s3200.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Hasedera_Sakurai_Nara_pref57s5s3200.jpg

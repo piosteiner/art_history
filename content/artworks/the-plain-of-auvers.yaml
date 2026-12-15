@@ -30,6 +30,13 @@ other_web_name: The Vincent van Gogh Gallery
 wikidata_id: Q26221225
 metadata:
   sources: [Wikidata Q26221225 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Vincent van Gogh is linked to Post-Impressionism on this site (associated with), and the work's date (1890) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/The_Plain_of_Auvers_-_Vincent_van_Gogh_-_Google_Cultural_Institute.jpg/1280px-The_Plain_of_Auvers_-_Vincent_van_Gogh_-_Google_Cultural_Institute.jpg
     source_url: https://commons.wikimedia.org/wiki/File:The_Plain_of_Auvers_-_Vincent_van_Gogh_-_Google_Cultural_Institute.jpg

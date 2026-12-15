@@ -1,0 +1,49 @@
+public_id: 138609
+title_lang: en
+title: Illustrations of the Book of Job
+creator: william-blake
+created: 1825
+materials: [line engraving, wove paper]
+dimensions: [41.9]
+institution: yale-center-for-british-art
+inventory_number: B1978.43.1502V
+wikidata_id: Q110112972
+metadata:
+  sources: [Wikidata Q110112972 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: William Blake is linked to Romanticism on this site (associated with), and the work's date (1825) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/William_Blake_-_Illustrations_of_the_Book_of_Job_-_B1978.43.1502V_-_Yale_Center_for_British_Art.jpg/1280px-William_Blake_-_Illustrations_of_the_Book_of_Job_-_B1978.43.1502V_-_Yale_Center_for_British_Art.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:William_Blake_-_Illustrations_of_the_Book_of_Job_-_B1978.43.1502V_-_Yale_Center_for_British_Art.jpg
+    license: CC0
+    credit: William Blake
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q110112972
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q110112972
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q110112972
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q110112972
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q110112972
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q110112972

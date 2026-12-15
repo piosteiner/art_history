@@ -64,6 +64,13 @@ other_web_note: A book about it
 wikidata_id: Q3769169
 metadata:
   sources: [Wikidata Q3769169 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/caravaggisti
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Artemisia Gentileschi is linked to Caravaggisti on this site (associated with), and the work's date (c. 1620) lies within Caravaggisti's period (late 1590s–1656); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Judith_Beheading_Holofernes.jpg/1280px-Judith_Beheading_Holofernes.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Judith_Beheading_Holofernes.jpg

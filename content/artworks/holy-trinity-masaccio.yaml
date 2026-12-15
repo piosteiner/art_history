@@ -73,6 +73,12 @@ relationships:
     to: place/florence
     period: 1425/1426
     period_label: c. 1420s
+  - type: associated_with
+    to: movement/early-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q977200
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/8/88/Masaccio_-_Trinity_-_Santa_Maria_Novella.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Masaccio_-_Trinity_-_Santa_Maria_Novella.jpg

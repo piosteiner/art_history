@@ -54,6 +54,13 @@ web_url: https://www.musee-orsay.fr/fr/oeuvres/le-cirque-542
 wikidata_id: Q2275610
 metadata:
   sources: [Wikidata Q2275610 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/neo-impressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2275610
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Georges_Seurat_-_The_Circus_-_Google_Art_Project.jpg/1280px-Georges_Seurat_-_The_Circus_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_The_Circus_-_Google_Art_Project.jpg

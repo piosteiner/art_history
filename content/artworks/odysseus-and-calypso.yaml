@@ -50,6 +50,13 @@ inventory_number: "108"
 wikidata_id: Q64506467
 metadata:
   sources: [Wikidata Q64506467 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/symbolism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Arnold Böcklin is linked to Symbolism on this site (associated with), and the work's date (1882) lies within Symbolism's period (late 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Arnold_B%C3%B6cklin_008.jpg/1280px-Arnold_B%C3%B6cklin_008.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_008.jpg

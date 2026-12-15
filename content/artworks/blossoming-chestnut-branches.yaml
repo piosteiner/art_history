@@ -31,6 +31,13 @@ on_loan: true
 wikidata_id: Q4928450
 metadata:
   sources: [Wikidata Q4928450 (retrieved 2026-10-18)]
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Vincent van Gogh is linked to Post-Impressionism on this site (associated with), and the work's date (May 1890) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/7/7a/Vincent_van_Gogh_-_Branches_de_marronnier_en_fleur_-_53_-_Foundation_E.G._B%C3%BChrle_Collection.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Branches_de_marronnier_en_fleur_-_53_-_Foundation_E.G._B%C3%BChrle_Collection.jpg

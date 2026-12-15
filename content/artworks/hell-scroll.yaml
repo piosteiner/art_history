@@ -20,6 +20,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/tokyo
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Kamakura period (Q236205)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q16939154
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/1/10/Jigoku-Zoushi.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jigoku-Zoushi.jpg

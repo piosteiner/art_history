@@ -22,6 +22,13 @@ relationships:
       - accessed: 2026-11-24
         property: P180
         wikidata: Q107045577
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107045577
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/bb/Sculpture_of_Chisho_Daishi_%28O-kotsu_Daishi%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Sculpture_of_Chisho_Daishi_(O-kotsu_Daishi).jpg

@@ -39,6 +39,12 @@ metadata:
 relationships:
   - type: depicts_person
     to: person/augustine-roulin
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Vincent van Gogh is linked to Post-Impressionism on this site (associated with), and the work's date (1889) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Vincent_van_Gogh_-_La_berceuse_%28Portret_van_Madame_Roulin%29_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_La_berceuse_%28Portret_van_Madame_Roulin%29_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_La_berceuse_(Portret_van_Madame_Roulin)_-_Google_Art_Project.jpg

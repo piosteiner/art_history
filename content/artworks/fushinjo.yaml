@@ -22,6 +22,13 @@ relationships:
       - accessed: 2026-11-24
         property: P1071
         wikidata: Q5295451
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q5295451
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Huushincho_1.jpg/1280px-Huushincho_1.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Huushincho_1.jpg

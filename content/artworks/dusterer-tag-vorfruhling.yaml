@@ -63,6 +63,13 @@ web_url: https://www.khm.at/kunstwerke/duesterer-tag-vorfruehling-325
 wikidata_id: Q698219
 metadata:
   sources: [Wikidata Q698219 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/northern-renaissance
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Pieter Brueghel the Elder is linked to Northern Renaissance on this site (associated with), and the work's date (datiert) lies within Northern Renaissance's period (late 15th century–16th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/The_Gloomy_Day_%28Bruegel%29.jpg/1280px-The_Gloomy_Day_%28Bruegel%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:The_Gloomy_Day_(Bruegel).jpg

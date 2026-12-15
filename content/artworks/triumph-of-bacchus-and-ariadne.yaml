@@ -1,0 +1,64 @@
+public_id: 139215
+title: Triumph of Bacchus and Ariadne
+names:
+  - lang: fr
+    role: translation
+    text: Le Triomphe de Bacchus et Ariane
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3998957
+  - lang: de
+    role: translation
+    text: Triumph von Bacchus und Ariadne
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3998957
+  - lang: it
+    role: translation
+    text: Trionfo di Bacco e Arianna
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3998957
+  - lang: es
+    role: translation
+    text: Triunfo de Baco y Ariadna
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3998957
+creator: annibale-carracci
+created: 1597/1608
+materials: [fresco]
+institution: palazzo-farnese
+web_url: https://it.ambafrance.org/IMG/jpg/17.jpg?12080/606701f15c60e764e032a6dc954b094e9a18f655
+wikidata_id: Q3998957
+metadata:
+  sources: [Wikidata Q3998957 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Annibale Carracci is linked to Baroque on this site (associated with), and the work's date (1597–1608) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Rome_Palazzo_Farnese_ceiling_Carracci_frescos_04.jpg/1280px-Rome_Palazzo_Farnese_ceiling_Carracci_frescos_04.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rome_Palazzo_Farnese_ceiling_Carracci_frescos_04.jpg
+    license: Public domain
+    credit: Annibale Carracci
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3998957
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3998957
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3998957
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3998957

@@ -26,6 +26,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/355/
 on_loan: true
 on_loan_since: 1981
 wikidata_id: Q56677558
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Nicolaes Berchem is linked to Baroque on this site (associated with), and the work's date (1652) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/e/e8/Nicolaes_Berchem_-_Winterlandschaft_-_KS_30_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Nicolaes_Berchem_-_Winterlandschaft_-_KS_30_-_Kunsthaus_Z%C3%BCrich.jpg

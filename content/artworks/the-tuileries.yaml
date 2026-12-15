@@ -7,6 +7,13 @@ web_url: http://www.rosengart.ch/en/artists#V
 wikidata_id: Q67959140
 metadata:
   sources: [Wikidata Q67959140 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Édouard Vuillard is linked to Post-Impressionism on this site (associated with), and the work's date (1894) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/a/a7/Edouard_Vuillard_-_The_Tuileries_-_Rosengart_collection.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Edouard_Vuillard_-_The_Tuileries_-_Rosengart_collection.jpg

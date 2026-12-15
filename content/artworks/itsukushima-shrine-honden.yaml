@@ -31,6 +31,13 @@ relationships:
     sources:
       - source: history-of-japanese-art
         locator: p. 165, fig. 200
+  - type: associated_with
+    to: movement/muromachi-period
+    sources:
+      - note: "Wikidata: Later Muromachi Period (Q107015673)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020640
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/b0/Itsukushima_Honden_Haiden.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Itsukushima_Honden_Haiden.jpg

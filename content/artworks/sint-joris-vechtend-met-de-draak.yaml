@@ -1,0 +1,119 @@
+public_id: 138759
+title_lang: fr
+title: Saint Georges et le Dragon
+names:
+  - lang: en
+    role: original
+    text: Saint George fighting the dragon
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2529918
+  - text: Saint George
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2529918
+  - text: St. George
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2529918
+  - text: Saint George and the dragon
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2529918
+  - text: St. George and the dragon
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2529918
+  - lang: de
+    role: translation
+    text: Hl. Georg im Kampf mit dem Drachen
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2529918
+  - lang: it
+    role: translation
+    text: San Giorgio e il drago
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2529918
+  - lang: es
+    role: translation
+    text: San Jorge
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2529918
+  - lang: ja
+    role: translation
+    text: 聖ゲオルギウスと竜 (ラファエロ)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2529918
+  - lang: zh
+    role: translation
+    text: 聖喬治
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2529918
+  - lang: ko
+    role: translation
+    text: 성 게오르기우스와 용 (라파엘, 루브르)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2529918
+  - lang: ru
+    role: translation
+    text: Святой Георгий, поражающий дракона
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2529918
+  - lang: nl
+    role: translation
+    text: Sint Joris vechtend met de draak
+creator: raphael
+created: 1503/1505
+created_label: c. 1500s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [29.4, 25.5]
+institution: department-of-paintings-of-the-louvre
+inventory_number: INV 609
+wikidata_id: Q2529918
+metadata:
+  sources: [Wikidata Q2529918 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2529918
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Saint_Georges_luttant_avec_le_dragon_-_Rapha%C3%ABl_-_Mus%C3%A9e_du_Louvre_Peintures_INV_609_%3B_MR_440.jpg/1280px-Saint_Georges_luttant_avec_le_dragon_-_Rapha%C3%ABl_-_Mus%C3%A9e_du_Louvre_Peintures_INV_609_%3B_MR_440.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Saint_Georges_luttant_avec_le_dragon_-_Rapha%C3%ABl_-_Mus%C3%A9e_du_Louvre_Peintures_INV_609_;_MR_440.jpg
+    license: Public domain
+    credit: Raphael
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2529918
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2529918
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2529918
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2529918
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2529918
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q2529918

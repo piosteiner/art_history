@@ -1,0 +1,74 @@
+public_id: 139110
+title_lang: fr
+title: Médée furieuse
+names:
+  - lang: en
+    role: translation
+    text: Medea about to Kill her Children
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5573243
+  - lang: de
+    role: translation
+    text: Medea tötet ihre Kinder
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5573243
+  - lang: es
+    role: translation
+    text: Medea furiosa
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5573243
+  - lang: ru
+    role: translation
+    text: Медея
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5573243
+creator: eugene-delacroix
+created: 1862
+materials: [oil paint, canvas]
+dimensions: [122.5, 84.5]
+institution: department-of-paintings-of-the-louvre
+inventory_number: RF 1402
+wikidata_id: Q5573243
+metadata:
+  sources: [Wikidata Q5573243 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Eugène Delacroix is linked to Romanticism on this site (associated with), and the work's date (1862) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/94/Eug%C3%A8ne_Delacroix_-_Medea_about_to_Kill_her_Children_-_Mus%C3%A9e_du_Louvre.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Medea_about_to_Kill_her_Children_-_Mus%C3%A9e_du_Louvre.jpg
+    license: Public domain
+    credit: Eugène Delacroix
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q5573243
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q5573243
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q5573243
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q5573243
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q5573243
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q5573243

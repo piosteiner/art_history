@@ -18,6 +18,13 @@ relationships:
   - type: created_in
     to: place/hitoyoshi
     period: 1610
+  - type: associated_with
+    to: movement/momoyama-period
+    sources:
+      - note: "Wikidata: Azuchi-Momoyama period (Q319531)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020663
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Aoi_Aso_Shrine.jpg/1280px-Aoi_Aso_Shrine.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Aoi_Aso_Shrine.jpg

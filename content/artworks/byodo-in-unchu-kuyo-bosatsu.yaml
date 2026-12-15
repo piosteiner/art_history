@@ -30,6 +30,13 @@ relationships:
     sources:
       - source: history-of-japanese-art
         locator: p. 145, fig. 175
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107046719
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/5b/BYODOIN_ONJYO_BOSATSU_N1.JPG
     source_url: https://commons.wikimedia.org/wiki/File:BYODOIN_ONJYO_BOSATSU_N1.JPG

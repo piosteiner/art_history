@@ -6,6 +6,7 @@ names:
     text: "{片仮名|かたかな}"
 category: language
 definition: '"Fragmentary kana": the Japanese syllabary whose characters derive from parts of more complex [[kanji-characters|kanji]] — with [[hiragana]] one of the two [[kana]].'
+description_md: 'Katakana (片仮名, "fragmentary kana") is a Japanese moraic syllabary, one component of the Japanese writing system with hiragana and kanji; its characters derive from components or fragments of more complex kanji. Each syllable (strictly mora) is represented by one character, a vowel, a consonant with a vowel, or the nasal *n*. Its use is compared with italics in English: it serves to transcribe foreign words and loan words (*gairaigo*), for emphasis, onomatopoeia, technical and scientific terms, and the names of plants, animals and minerals. Katakana evolved from Japanese Buddhist monks transliterating Chinese texts into Japanese.[[source/wikipedia-en-katakana|introduction]]'
 wikidata_id: Q82946
 sources:
   definition:

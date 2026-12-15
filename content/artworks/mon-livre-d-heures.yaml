@@ -1,0 +1,51 @@
+public_id: 138680
+title_lang: fr
+title: Mon livre d'heures
+names:
+  - lang: de
+    role: original
+    text: "Mein Stundenbuch: 165 Holzschnitte"
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16067378
+  - text: My Book of Hours
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16067378
+  - lang: en
+    role: translation
+    text: Passionate Journey
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16067378
+  - lang: zh
+    role: translation
+    text: 激情之旅
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16067378
+  - lang: ru
+    role: translation
+    text: Мой часослов
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16067378
+creator: frans-masereel
+created: 1919
+wikidata_id: Q16067378
+metadata:
+  sources: [Wikidata Q16067378 (retrieved 2026-12-14)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/7b/Title_page_of_My_Book_of_Hours_by_Frans_Masereel_1922.png
+    source_url: https://commons.wikimedia.org/wiki/File:Title_page_of_My_Book_of_Hours_by_Frans_Masereel_1922.png
+    license: Public domain
+    credit: Romain Rolland (Publisher) - Typography uncopyrighted
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q16067378
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q16067378

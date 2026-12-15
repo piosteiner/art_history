@@ -14,8 +14,14 @@ dimensions: [38, 50.1]
 institution: albertina
 inventory_number: DG1955/154
 web_url: https://sammlungenonline.albertina.at/de/objects/122471/die-groen-fische-fressen-die-kleinen
-description_md: A pasticcio — a larger print in a single state that recombines Bruegel's composition — published by Jan Tiel ("Ian Tiel excudit .")[[source/albertina-sammlungen-online|DG1955/154]].
+description_md: A pasticcio — a larger print in a single state that recombines Bruegel's composition — published by [[person/jan-tiel|Jan Tiel]] ("Ian Tiel excudit .")[[source/albertina-sammlungen-online|DG1955/154]].
 relationships:
+  - type: associated_with
+    to: movement/northern-renaissance
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Pieter Brueghel the Elder is linked to Northern Renaissance on this site (associated with), and the work's date (1560–1600) lies within Northern Renaissance's period (late 15th century–16th century); it is the only movement of the artist that fits the date."
   - type: copy_after
     to: artwork/die-grossen-fische-fressen-die-kleinen
 provenance:

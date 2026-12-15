@@ -1,0 +1,114 @@
+public_id: 138737
+title_lang: es
+title: La bacanal de los andrios
+names:
+  - text: The Andrians
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3632485
+  - text: Bacchanal of the Andrians
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3632485
+  - lang: en
+    role: translation
+    text: The Bacchanal of the Andrians
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3632485
+  - lang: nl
+    role: translation
+    text: Bacchanaal van de Andrianen
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3632485
+  - lang: fr
+    role: translation
+    text: La Bacchanale des Andriens
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3632485
+  - lang: de
+    role: translation
+    text: Bachanalien der Andriner
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3632485
+  - lang: it
+    role: translation
+    text: Baccanale degli Andrii
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3632485
+  - lang: ja
+    role: translation
+    text: アンドロス島のバッカス祭
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3632485
+  - lang: zh
+    role: translation
+    text: 酒神的狂歡
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3632485
+  - lang: ru
+    role: translation
+    text: Вакханалия
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3632485
+creator: titian
+created: 1523/1526
+created_label: c. 1520s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [175, 193]
+institution: museo-del-prado
+inventory_number: P000418
+wikidata_id: Q3632485
+metadata:
+  sources: [Wikidata Q3632485 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3632485
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3632485
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bacanal_de_los_andrios.jpg/1280px-Bacanal_de_los_andrios.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bacanal_de_los_andrios.jpg
+    license: Public domain
+    credit: Titian
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3632485
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3632485
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3632485
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3632485
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3632485
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3632485

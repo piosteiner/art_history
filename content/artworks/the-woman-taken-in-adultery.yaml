@@ -1,0 +1,92 @@
+public_id: 138705
+title_lang: en
+title: The Woman taken in Adultery
+names:
+  - lang: nl
+    role: translation
+    text: Christus en de overspelige vrouw
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q570163
+  - lang: fr
+    role: translation
+    text: La Femme adultère
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q570163
+  - lang: de
+    role: translation
+    text: Die Ehebrecherin
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q570163
+  - lang: it
+    role: translation
+    text: Cristo e l'adultera
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q570163
+  - lang: es
+    role: translation
+    text: Cristo y la adúltera
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q570163
+  - lang: ja
+    role: translation
+    text: 姦淫の女
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q570163
+  - lang: ru
+    role: translation
+    text: Христос и грешница
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q570163
+creator: rembrandt
+created: 1644
+materials: [oil paint, oak panel]
+dimensions: [83.8, 65.4]
+institution: national-gallery-london
+inventory_number: NG45
+wikidata_id: Q570163
+metadata:
+  sources: [Wikidata Q570163 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q570163
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Rembrandt_-_The_Woman_taken_in_Adultery_%281644%29.jpg/1280px-Rembrandt_-_The_Woman_taken_in_Adultery_%281644%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Woman_taken_in_Adultery_(1644).jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q570163
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q570163
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q570163
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q570163
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q570163
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q570163

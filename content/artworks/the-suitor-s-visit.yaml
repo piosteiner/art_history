@@ -39,6 +39,13 @@ provenance_status_note: Bought by Andrew W. Mellon in July 1922; deeded 28 Decem
 wikidata_id: Q20177479
 metadata:
   sources: [Wikidata Q20177479 (retrieved 2026-11-23)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Gerard ter Borch is linked to Baroque on this site (associated with), and the work's date (c. 1658) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Gerard_ter_Borch_the_Younger_-_The_Suitor%27s_Visit_-_Google_Art_Project.jpg/1280px-Gerard_ter_Borch_the_Younger_-_The_Suitor%27s_Visit_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch_the_Younger_-_The_Suitor%27s_Visit_-_Google_Art_Project.jpg

@@ -13,6 +13,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/277
 wikidata_id: Q107045995
 metadata:
   sources: [Wikidata Q107045995 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/asuka-period
+    sources:
+      - note: "Wikidata: Asuka period (Q210688)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107045995
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/0/08/Buddha_Head_Yamadadera.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Buddha_Head_Yamadadera.JPG

@@ -62,7 +62,7 @@ institution: palazzo-pubblico
 web_url: https://museocivico.comune.siena.it/opere/allegoria-del-buon-governo
 location: [11.33194, 43.31801]
 description_md: |-
-  Ambrogio Lorenzetti malte die Fresken für die Sala dei Nove, auch Sala della Pace, im [[institution/palazzo-pubblico|Palazzo Pubblico]] von Siena, den Saal des Governo dei Nove, der die Stadt regierte; Dokumente belegen seine Arbeit vom Februar 1338 bis zum Mai 1339.[[source/wikipedia-it-buon-governo]] Die Neun, eine der wichtigsten Magistraturen der Republik, waren von 1287 bis 1355 im Amt.[[source/finestre-sull-arte-2022-buongoverno]]
+  [[artist/ambrogio-lorenzetti|Ambrogio Lorenzetti]] malte die Fresken für die Sala dei Nove, auch Sala della Pace, im [[institution/palazzo-pubblico|Palazzo Pubblico]] von Siena, den Saal des Governo dei Nove, der die Stadt regierte; Dokumente belegen seine Arbeit vom Februar 1338 bis zum Mai 1339.[[source/wikipedia-it-buon-governo]] Die Neun, eine der wichtigsten Magistraturen der Republik, waren von 1287 bis 1355 im Amt.[[source/finestre-sull-arte-2022-buongoverno]]
 
   ## Ein Werk auf drei Wänden
 
@@ -90,6 +90,19 @@ description_md: |-
 wikidata_id: Q2401235
 metadata:
   sources: [Wikidata Q2401235 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/international-gothic
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2401235
+  - type: associated_with
+    to: movement/proto-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q2401235
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sala_amb_frescos_d%27Ambrogio_Lorenzetti%2C_Palazzo_Pubblico_de_Siena.JPG/1280px-Sala_amb_frescos_d%27Ambrogio_Lorenzetti%2C_Palazzo_Pubblico_de_Siena.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Sala_amb_frescos_d%27Ambrogio_Lorenzetti,_Palazzo_Pubblico_de_Siena.JPG

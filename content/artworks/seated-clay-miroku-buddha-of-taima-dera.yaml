@@ -14,6 +14,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/205
 wikidata_id: Q107045979
 metadata:
   sources: [Wikidata Q107045979 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/asuka-period
+    sources:
+      - note: "Wikidata: Asuka period (Q210688)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107045979
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/2/26/Maitreya_Buddha_Taimadera.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Maitreya_Buddha_Taimadera.JPG

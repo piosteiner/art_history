@@ -10,6 +10,13 @@ web_url: https://collection.mcnayart.org/objects/1030
 wikidata_id: Q67089951
 metadata:
   sources: [Wikidata Q67089951 (retrieved 2026-10-08)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Alfred Sisley is linked to Impressionism on this site (associated with), and the work's date (1872) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/1/1e/The_Route_from_Saint-Germain_to_Marly_by_Alfred_Sisley.jpg
     source_url: https://commons.wikimedia.org/wiki/File:The_Route_from_Saint-Germain_to_Marly_by_Alfred_Sisley.jpg

@@ -27,6 +27,13 @@ institution: kofuku-ji
 wikidata_id: Q123197829
 metadata:
   sources: [Wikidata Q123197829 (retrieved 2026-10-28)]
+relationships:
+  - type: associated_with
+    to: movement/kamakura-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated 1212, which lies wholly within the Kamakura period (1185–1333) — the shortest of this site's Japanese periods that holds the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Muchaku_Hokuendo_Kofukuji_2.jpg/1280px-Muchaku_Hokuendo_Kofukuji_2.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Muchaku_Hokuendo_Kofukuji_2.jpg

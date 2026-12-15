@@ -1,0 +1,82 @@
+public_id: 139211
+title_lang: es
+title: El paso de la laguna Estigia
+names:
+  - lang: en
+    role: original
+    text: Landscape with the crossing of the Styx
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3897210
+  - lang: en
+    role: original
+    text: Landscape with Charon Crossing the Styx
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3897210
+  - lang: fr
+    role: translation
+    text: Traversée du monde souterrain
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3897210
+  - lang: it
+    role: translation
+    text: Passaggio agli Inferi
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3897210
+  - lang: ja
+    role: translation
+    text: ステュクス川を渡るカロンのいる風景
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3897210
+  - lang: ru
+    role: translation
+    text: Переправа через Стикс
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3897210
+  - lang: nl
+    role: translation
+    text: Landschap met het oversteken van de Styx
+creator: joachim-patinir
+created: 1515
+materials: [oil paint, panel]
+dimensions: [64, 103]
+institution: museo-del-prado
+inventory_number: P001616
+wikidata_id: Q3897210
+metadata:
+  sources: [Wikidata Q3897210 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Crossing_the_River_Styx.jpg/1280px-Crossing_the_River_Styx.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Crossing_the_River_Styx.jpg
+    license: Public domain
+    credit: Joachim Patinir
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3897210
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3897210
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3897210
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3897210
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3897210
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3897210

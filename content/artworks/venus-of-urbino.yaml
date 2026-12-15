@@ -66,6 +66,13 @@ web_url: https://www.uffizi.it/en/artworks/venus-urbino-titian
 wikidata_id: Q727875
 metadata:
   sources: [Wikidata Q727875 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q727875
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Tiziano%27s_Venere_di_Urbino_%28from_The_History_BLog%29.jpg/1280px-Tiziano%27s_Venere_di_Urbino_%28from_The_History_BLog%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Tiziano%27s_Venere_di_Urbino_(from_The_History_BLog).jpg

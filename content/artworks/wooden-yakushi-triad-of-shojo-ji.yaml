@@ -14,6 +14,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/286
 wikidata_id: Q107044827
 metadata:
   sources: [Wikidata Q107044827 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107044827
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Statue_of_yakushi_nyorai_of_Shojo-ji%2C_Fukushima.jpg/1280px-Statue_of_yakushi_nyorai_of_Shojo-ji%2C_Fukushima.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Statue_of_yakushi_nyorai_of_Shojo-ji,_Fukushima.jpg

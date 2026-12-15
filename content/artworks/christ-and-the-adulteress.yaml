@@ -1,0 +1,48 @@
+public_id: 139217
+title_lang: en
+title: Christ and the Adulteress
+names:
+  - lang: en
+    role: original
+    text: Woman Taken in Adultery
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q50939581
+  - lang: de
+    role: translation
+    text: Christus und die Ehebrecherin
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q50939581
+creator: lucas-cranach-the-elder
+created: 1525/1550
+created_label: c. 16th century
+created_span: uncertain
+dimensions: [68.7, 46.3]
+institution: museum-of-fine-arts-budapest
+inventory_number: "816"
+web_url: https://www.mfab.hu/artworks/christ-and-the-adulteress-2/
+wikidata_id: Q50939581
+metadata:
+  sources: [Wikidata Q50939581 (retrieved 2026-12-14)]
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q50939581
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q50939581
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q50939581
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q50939581
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q50939581

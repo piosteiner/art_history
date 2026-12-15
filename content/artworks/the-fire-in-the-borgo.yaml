@@ -1,0 +1,90 @@
+public_id: 138761
+title_lang: it
+title: Incendio di Borgo
+names:
+  - lang: fr
+    role: translation
+    text: L'Incendie du Bourg
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2531790
+  - lang: de
+    role: translation
+    text: Das Feuer im Borgo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2531790
+  - lang: es
+    role: translation
+    text: El incendio del Borgo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2531790
+  - lang: ja
+    role: translation
+    text: ボルゴの火災
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2531790
+  - lang: zh
+    role: translation
+    text: 梵蒂冈城门外的火灾
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2531790
+  - lang: ko
+    role: translation
+    text: 보르고의 화재
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2531790
+  - lang: ru
+    role: translation
+    text: Пожар в Борго
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2531790
+  - lang: null
+    role: translation
+    text: The Fire in the Borgo
+creator: raphael
+created: 1514
+materials: [fresco]
+dimensions: [500, 670]
+institution: vatican-museums
+wikidata_id: Q2531790
+metadata:
+  sources: [Wikidata Q2531790 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2531790
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Raphael_-_Fire_in_the_Borgo.jpg/1280px-Raphael_-_Fire_in_the_Borgo.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Raphael_-_Fire_in_the_Borgo.jpg
+    license: Public domain
+    credit: Raphael
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2531790
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2531790
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2531790
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2531790
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2531790

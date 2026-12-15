@@ -52,6 +52,12 @@ relationships:
       - accessed: 2026-12-09
         property: P180
         wikidata: Q23037312
+  - type: associated_with
+    to: movement/neoclassicism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Angelika Kauffmann is linked to Neoclassicism on this site (associated with), and the work's date (1780) lies within Neoclassicism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Angelika_Kauffmann_Selbstbildnis_mit_B%C3%BCste_der_Minerva_1780.jpg/1280px-Angelika_Kauffmann_Selbstbildnis_mit_B%C3%BCste_der_Minerva_1780.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Angelika_Kauffmann_Selbstbildnis_mit_B%C3%BCste_der_Minerva_1780.jpg

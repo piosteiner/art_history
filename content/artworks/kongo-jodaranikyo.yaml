@@ -26,6 +26,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/582
 wikidata_id: Q3198667
 metadata:
   sources: [Wikidata Q3198667 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/asuka-period
+    sources:
+      - note: "Wikidata: Asuka period (Q210688)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q3198667
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/5c/Kongo-badarani_2.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Kongo-badarani_2.jpg

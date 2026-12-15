@@ -20,6 +20,13 @@ other_web_name: "Egon Schiele: The Complete Works"
 wikidata_id: Q28797681
 metadata:
   sources: [Wikidata Q28797681 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Egon Schiele is linked to Expressionism on this site (associated with), and the work's date (1912) lies within Expressionism's period (1905–1920); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Egon_Schiele_-_Autumn_Tree_in_Stirred_Air_%28Winter_Tree%29_-_Google_Art_Project.jpg/1280px-Egon_Schiele_-_Autumn_Tree_in_Stirred_Air_%28Winter_Tree%29_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Autumn_Tree_in_Stirred_Air_(Winter_Tree)_-_Google_Art_Project.jpg

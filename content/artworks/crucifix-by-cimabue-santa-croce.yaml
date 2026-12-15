@@ -1,0 +1,79 @@
+public_id: 139222
+title: Crucifix by Cimabue, Santa Croce
+names:
+  - text: Crucifixion
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3698260
+  - lang: nl
+    role: translation
+    text: Crucifix
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3698260
+  - lang: fr
+    role: translation
+    text: Crucifix de Santa Croce
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3698260
+  - lang: de
+    role: translation
+    text: Kruzifix von Cimabue, Santa Croce
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3698260
+  - lang: it
+    role: translation
+    text: Crocifisso di Santa Croce
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3698260
+  - lang: es
+    role: translation
+    text: Crucifijo de Cimabue en Santa Cruz
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3698260
+  - lang: ko
+    role: translation
+    text: 산타 크로체 성당의 십자고상
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3698260
+creator: cimabue
+created: 13th century
+created_span: uncertain
+materials: [tempera, wood]
+dimensions: [433, 390]
+institution: museo-dell-opera-di-santa-croce
+web_url: https://www.santacroceopera.it/opere/cimabue-crocifisso/
+wikidata_id: Q3698260
+metadata:
+  sources: [Wikidata Q3698260 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Cimabue_025.jpg/1280px-Cimabue_025.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Cimabue_025.jpg
+    license: Public domain
+    credit: Cimabue
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3698260
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3698260
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3698260
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3698260
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3698260

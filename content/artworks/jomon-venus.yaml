@@ -48,6 +48,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/chino
+  - type: associated_with
+    to: movement/jomon-period
+    sources:
+      - note: "Wikidata: Jōmon period (Q52824)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q11608105
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Dog%C5%AB_of_J%C5%8Dmon_Venus.JPG/1280px-Dog%C5%AB_of_J%C5%8Dmon_Venus.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Dog%C5%AB_of_J%C5%8Dmon_Venus.JPG

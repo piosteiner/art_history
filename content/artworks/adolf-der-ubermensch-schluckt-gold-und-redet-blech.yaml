@@ -1,0 +1,40 @@
+public_id: 138636
+title_lang: de
+title: Adolf, der Übermensch. Schluckt Gold und redet Blech
+names:
+  - lang: es
+    role: translation
+    text: Adolf the Superman
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q106642088
+  - lang: ru
+    role: translation
+    text: Адольф — сверхчеловек
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q106642088
+creator: john-heartfield
+created: 1932
+dimensions: [38, 28]
+institution: institut-valencia-d-art-modern
+wikidata_id: Q106642088
+metadata:
+  sources: [Wikidata Q106642088 (retrieved 2026-12-14)]
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q106642088
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q106642088
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q106642088
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q106642088

@@ -1,0 +1,22 @@
+public_id: 138713
+name: Concord
+kind: settlement
+parent: massachusetts
+country_code: US
+location: [-71.34944, 42.46028]
+wikidata_id: Q523240
+metadata:
+  sources: [Wikidata Q523240 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q523240
+  parent:
+    - accessed: 2026-12-14
+      property: P131
+      wikidata: Q523240
+  location:
+    - accessed: 2026-12-14
+      property: P625
+      wikidata: Q523240

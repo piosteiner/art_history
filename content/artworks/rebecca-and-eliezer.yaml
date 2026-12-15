@@ -1,0 +1,71 @@
+public_id: 139127
+title_lang: es
+title: Rebeca y Eliezer
+names:
+  - lang: fr
+    role: translation
+    text: Rébecca et Éliézer
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q6102310
+  - lang: de
+    role: translation
+    text: Rebecca und Eliezer
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q6102310
+  - lang: ja
+    role: translation
+    text: リベカとエリエゼル (ムリーリョ)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q6102310
+  - lang: ru
+    role: translation
+    text: Ревекка и Элиезер (картина Мурильо)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q6102310
+  - lang: null
+    role: translation
+    text: Rebecca and Eliezer
+creator: bartolome-esteban-murillo
+created: c. 1660
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [108, 151.5]
+institution: museo-del-prado
+inventory_number: P000996
+wikidata_id: Q6102310
+metadata:
+  sources: [Wikidata Q6102310 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Rebeca_y_Eliezer.jpg/1280px-Rebeca_y_Eliezer.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rebeca_y_Eliezer.jpg
+    license: Public domain
+    credit: Bartolomé Esteban Murillo
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q6102310
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q6102310
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q6102310
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q6102310
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q6102310
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q6102310

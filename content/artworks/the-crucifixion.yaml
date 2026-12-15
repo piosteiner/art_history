@@ -31,6 +31,12 @@ relationships:
       - accessed: 2026-11-24
         property: P180
         wikidata: Q20268400
+  - type: associated_with
+    to: movement/gothic
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Carlo Crivelli is linked to Gothic on this site (associated with), and the work's date (c. 1487) lies within Gothic's period (c. 1140–c. 1530); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Carlo_Crivelli_-_The_Crucifixion_-_1929.862_-_Art_Institute_of_Chicago.jpg/1280px-Carlo_Crivelli_-_The_Crucifixion_-_1929.862_-_Art_Institute_of_Chicago.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Carlo_Crivelli_-_The_Crucifixion_-_1929.862_-_Art_Institute_of_Chicago.jpg

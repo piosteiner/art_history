@@ -48,6 +48,12 @@ relationships:
   - type: depicts
     to: place/arles
     label: his bedroom in the Yellow House
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Vincent van Gogh is linked to Post-Impressionism on this site (associated with), and the work's date (September 1889) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
   - type: copy_after
     to: artwork/bedroom-in-arles-van-gogh-museum
     label: third version, painted by Van Gogh himself (a repetition), smaller — for his mother and sister

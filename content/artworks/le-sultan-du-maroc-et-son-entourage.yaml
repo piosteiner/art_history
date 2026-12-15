@@ -40,6 +40,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/48906/
 on_loan: true
 on_loan_since: 2021
 wikidata_id: Q19923959
+relationships:
+  - type: associated_with
+    to: movement/orientalism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q19923959
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/2/22/Eug%C3%A8ne_Delacroix_-_Le_Sultan_du_Maroc_et_son_Entourage_-_124_-_Foundation_E.G._B%C3%BChrle_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Le_Sultan_du_Maroc_et_son_Entourage_-_124_-_Foundation_E.G._B%C3%BChrle_Collection.jpg

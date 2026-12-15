@@ -20,6 +20,13 @@ web_url: https://www.nga.gov/collection/art-object-page.53161.html
 wikidata_id: Q20183414
 metadata:
   sources: [Wikidata Q20183414 (retrieved 2026-11-23)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Théodore Géricault is linked to Romanticism on this site (associated with), and the work's date (c. 1810s) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Mounted_Trumpeters_of_Napoleon%27s_Imperial_Guard_A23506.jpg/1280px-Mounted_Trumpeters_of_Napoleon%27s_Imperial_Guard_A23506.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Mounted_Trumpeters_of_Napoleon%27s_Imperial_Guard_A23506.jpg

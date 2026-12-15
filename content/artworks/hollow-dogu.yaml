@@ -23,6 +23,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/hakodate
+  - type: associated_with
+    to: movement/jomon-period
+    sources:
+      - note: "Wikidata: Jōmon period (Q52824)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q11366844
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/%E4%B8%AD%E7%A9%BA%E5%9C%9F%E5%81%B6.jpg/1280px-%E4%B8%AD%E7%A9%BA%E5%9C%9F%E5%81%B6.jpg
     source_url: https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E7%A9%BA%E5%9C%9F%E5%81%B6.jpg

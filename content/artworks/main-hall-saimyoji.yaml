@@ -18,6 +18,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/kora
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Early Kamakura Period (Q107015308)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020396
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Saimyoji_Kora_Shiga_pref11bs4592.jpg/1280px-Saimyoji_Kora_Shiga_pref11bs4592.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Saimyoji_Kora_Shiga_pref11bs4592.jpg

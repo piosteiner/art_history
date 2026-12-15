@@ -22,6 +22,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/6133/
 on_loan: true
 on_loan_since: 2016
 wikidata_id: Q131586781
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Hendrick Andriessen is linked to Baroque on this site (associated with), and the work's date (1st half 17th century) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/4/4a/Hendrick_Andriessen_-_Stillleben_mit_Silber-Kerzenst%C3%A4nder_und_Raucherutensilien_-_D.2016-0018_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Hendrick_Andriessen_-_Stillleben_mit_Silber-Kerzenst%C3%A4nder_und_Raucherutensilien_-_D.2016-0018_-_Kunsthaus_Z%C3%BCrich.jpg

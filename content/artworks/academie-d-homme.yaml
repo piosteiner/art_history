@@ -1,0 +1,70 @@
+public_id: 139103
+title_lang: fr
+title: Académie d'homme
+names:
+  - lang: en
+    role: translation
+    text: Patroclus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q83385172
+  - lang: de
+    role: translation
+    text: Patroklos
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q83385172
+  - lang: it
+    role: translation
+    text: Patroclo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q83385172
+creator: jacques-louis-david
+created: c. 1780
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [122, 170]
+institution: musee-thomas-henry
+inventory_number: "835.102"
+web_url: https://collections.musees-normandie.fr/ark:/16418/mth1159910
+wikidata_id: Q83385172
+metadata:
+  sources: [Wikidata Q83385172 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/neoclassicism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Jacques-Louis David is linked to Neoclassicism on this site (associated with), and the work's date (c. 1780) lies within Neoclassicism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/27/Jacques-Louis_David_-_Patroclus_-_WGA06044.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_Patroclus_-_WGA06044.jpg
+    license: Public domain
+    credit: Jacques-Louis David
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q83385172
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q83385172
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q83385172
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q83385172
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q83385172
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q83385172

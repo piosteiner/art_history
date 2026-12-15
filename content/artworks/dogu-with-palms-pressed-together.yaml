@@ -21,6 +21,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/hachinohe
+  - type: associated_with
+    to: movement/jomon-period
+    sources:
+      - note: "Wikidata: Jōmon period (Q52824)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q85757303
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Late_Jomon_clay_statue_Kazahari_I_Aomoriken_1500BCE_-_1000BCE.jpg/1280px-Late_Jomon_clay_statue_Kazahari_I_Aomoriken_1500BCE_-_1000BCE.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Late_Jomon_clay_statue_Kazahari_I_Aomoriken_1500BCE_-_1000BCE.jpg

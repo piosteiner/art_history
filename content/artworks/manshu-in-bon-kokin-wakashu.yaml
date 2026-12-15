@@ -15,6 +15,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/629
 wikidata_id: Q11515236
 metadata:
   sources: [Wikidata Q11515236 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q11515236
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Manshuin_Kokinshu.jpg/1280px-Manshuin_Kokinshu.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Manshuin_Kokinshu.jpg

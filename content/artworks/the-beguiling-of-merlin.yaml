@@ -1,0 +1,79 @@
+public_id: 139201
+title: The Beguiling of Merlin
+names:
+  - lang: fr
+    role: translation
+    text: L'Enchantement de Merlin
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4188993
+  - lang: it
+    role: translation
+    text: La seduzione di Merlino
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4188993
+  - lang: es
+    role: translation
+    text: El encantamiento de Merlín
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4188993
+  - lang: ko
+    role: translation
+    text: 멀린의 유혹
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4188993
+  - lang: ru
+    role: translation
+    text: Зачарованный Мерлин
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4188993
+creator: edward-burne-jones
+created: 1872
+materials: [oil paint, canvas]
+dimensions: [186, 111]
+institution: lady-lever-art-gallery
+inventory_number: LL 3121
+wikidata_id: Q4188993
+metadata:
+  sources: [Wikidata Q4188993 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/pre-raphaelite-brotherhood
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q4188993
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Beguiling_of_Merlin.jpg/1280px-Beguiling_of_Merlin.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Beguiling_of_Merlin.jpg
+    license: Public domain
+    credit: Edward Burne-Jones
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q4188993
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q4188993
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q4188993
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q4188993
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q4188993
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q4188993

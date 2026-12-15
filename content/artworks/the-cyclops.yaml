@@ -1,0 +1,94 @@
+public_id: 139195
+title_lang: en
+title: The Cyclops
+names:
+  - lang: en
+    role: original
+    text: The Cyclops
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3793426
+  - lang: nl
+    role: translation
+    text: De cycloop
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3793426
+  - lang: fr
+    role: translation
+    text: Le Cyclope
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3793426
+  - lang: it
+    role: translation
+    text: Il ciclope
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3793426
+  - lang: ja
+    role: translation
+    text: The Cyclops (Redon)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3793426
+  - lang: ko
+    role: translation
+    text: 키클롭스
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3793426
+creator: odilon-redon
+created: c. 1914
+created_span: uncertain
+materials: [oil paint, cardboard]
+dimensions: [65.8, 52.7]
+institution: kroller-muller-museum
+inventory_number: KM 103.98
+web_url: http://www.kmm.nl/object/KM%20103.098
+wikidata_id: Q3793426
+metadata:
+  sources: [Wikidata Q3793426 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3793426
+  - type: associated_with
+    to: movement/symbolism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3793426
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Odilon_Redon_-_The_Cyclops%2C_c._1914.jpg/1280px-Odilon_Redon_-_The_Cyclops%2C_c._1914.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_The_Cyclops,_c._1914.jpg
+    license: Public domain
+    credit: Odilon Redon
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3793426
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3793426
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3793426
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3793426
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3793426
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3793426

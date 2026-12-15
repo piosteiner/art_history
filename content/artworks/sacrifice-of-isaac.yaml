@@ -60,6 +60,14 @@ web_url: https://www.uffizi.it/en/artworks/sacrifice-of-isaac
 wikidata_id: Q2284829
 metadata:
   sources: [Wikidata Q2284829 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/baroque-painting
+    sources:
+      - note: "Wikidata: Italian Baroque painting (Q6076361)"
+        accessed: 2026-12-14
+        property: P135
+        wikidata: Q2284829
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sacrifice_of_Isaac-Caravaggio_%28Uffizi%29.jpg/1280px-Sacrifice_of_Isaac-Caravaggio_%28Uffizi%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Sacrifice_of_Isaac-Caravaggio_(Uffizi).jpg

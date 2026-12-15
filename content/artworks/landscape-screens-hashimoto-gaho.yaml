@@ -11,6 +11,13 @@ dimensions_note: each screen
 institution: tokyo-fuji-art-museum
 web_url: https://www.fujibi.or.jp/en/collection/artwork/06576/
 description_md: A pair of six-fold screens with a landscape in ink, painted around 1898[[source/fujibi-06576|“c. 1898／Ink on paper, pair of six-fold screens”]] — the year Gahō left the Tokyo School of Fine Arts with Okakura Tenshin[[source/fujibi-06576|“In 1898, he stepped down from this post together with Tenshin as a result of tensions in the school, and became an executive member of the Japan Art Academy”]].
+relationships:
+  - type: associated_with
+    to: movement/meiji-era
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated c. 1898, which lies wholly within the Meiji era (23 October 1868 – 30 July 1912) — the shortest of this site's Japanese periods that holds the date."
 sources:
   kind:
     - note: “c. 1898／Ink on paper, pair of six-fold screens” · “153.5 x 348.6 cm (each)”

@@ -29,6 +29,13 @@ on_loan_since: 1930
 provenance_status: a_clear
 provenance_status_note: not a cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q131586218
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Max Beckmann is linked to Expressionism on this site (associated with), and the work's date (1917) lies within Expressionism's period (1905–1920); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/7/7b/Max_Beckmann_-_Bildnis_Max_Reger_-_1946-0010_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Max_Beckmann_-_Bildnis_Max_Reger_-_1946-0010_-_Kunsthaus_Z%C3%BCrich.jpg

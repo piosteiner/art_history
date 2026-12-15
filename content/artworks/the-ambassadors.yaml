@@ -1,0 +1,111 @@
+public_id: 138635
+title_lang: en
+title: The Ambassadors
+names:
+  - lang: de
+    role: original
+    text: Die Gesandten
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1212937
+  - lang: fr
+    role: original
+    text: Les Ambassadeurs
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1212937
+  - lang: es
+    role: original
+    text: Los Embajadores
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1212937
+  - text: Jean de Dinteville and Georges de Selve ('The Ambassadors')
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1212937
+  - lang: nl
+    role: translation
+    text: De ambassadeurs
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1212937
+  - lang: it
+    role: translation
+    text: Ambasciatori
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1212937
+  - lang: ja
+    role: translation
+    text: 大使たち
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1212937
+  - lang: zh
+    role: translation
+    text: 出訪英國宮廷的法國大使
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1212937
+  - lang: ko
+    role: translation
+    text: 대사들
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1212937
+  - lang: ru
+    role: translation
+    text: Послы
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1212937
+creator: hans-holbein-the-younger
+created: 1533
+materials: [oil paint, oak panel]
+dimensions: [207, 209]
+institution: national-gallery-london
+inventory_number: NG1314
+web_url: http://www.musgym.salzburg.at/BE/Thiel/MM_6ai_0809/thiel/holbein-die_gesandten.pdf
+wikidata_id: Q1212937
+metadata:
+  sources: [Wikidata Q1212937 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/mannerism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1212937
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg/1280px-Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Hans Holbein the Younger
+identifiers:
+  viaf: "184003340"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1212937
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1212937
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1212937
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1212937
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1212937
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q1212937

@@ -1,0 +1,16 @@
+public_id: 138706
+name: Isabella Stewart Gardner Museum
+kind: museum
+founded: 1903
+wikidata_id: Q49135
+metadata:
+  sources: [Wikidata Q49135 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q49135
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q49135

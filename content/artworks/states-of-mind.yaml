@@ -1,0 +1,45 @@
+public_id: 138672
+title: States of Mind
+names:
+  - lang: fr
+    role: translation
+    text: États d'âme I, II et III
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q30005148
+  - lang: de
+    role: translation
+    text: Geisteszustand I, II, III
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q30005148
+  - lang: it
+    role: translation
+    text: Stati d'animo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q30005148
+creator: umberto-boccioni
+created: 1911
+materials: [oil paint, canvas]
+wikidata_id: Q30005148
+metadata:
+  sources: [Wikidata Q30005148 (retrieved 2026-12-14)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/0f/Stati_d%27animo.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Stati_d%27animo.jpg
+    license: CC BY-SA 4.0
+    credit: Facquis
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q30005148
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q30005148
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q30005148

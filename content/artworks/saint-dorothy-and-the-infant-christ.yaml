@@ -1,0 +1,39 @@
+public_id: 138780
+title_lang: en
+title: Saint Dorothy and the Infant Christ
+creator: francesco-di-giorgio
+created: 1460/1469
+created_label: c. 1460s
+created_span: uncertain
+dimensions: [33.3, 20.6]
+institution: national-gallery-london
+inventory_number: NG1682
+wikidata_id: Q26707830
+metadata:
+  sources: [Wikidata Q26707830 (retrieved 2026-12-14)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/eb/Francesco_di_Giorgio_Martini_%281439-1501%29_-_Saint_Dorothy_and_the_Infant_Christ_-_NG1682_-_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Francesco_di_Giorgio_Martini_(1439-1501)_-_Saint_Dorothy_and_the_Infant_Christ_-_NG1682_-_National_Gallery.jpg
+    license: Public domain
+    credit: Francesco di Giorgio
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q26707830
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q26707830
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q26707830
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q26707830
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q26707830

@@ -32,6 +32,13 @@ institution: kunsthaus-zurich
 inventory_number: 2003/0032
 web_url: https://collection.kunsthaus.ch/de/collection/item/5694/
 wikidata_id: Q124288351
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Edgar Degas is linked to Impressionism on this site (associated with), and the work's date (1865–1868) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/a/a6/Edgar_Degas%2C_Copy_after_Giovanni_Francesco_Caroto_-_Portrait_de_femme._Kopie_nach_Giovanni_Francesco_Caroto_-_2003-0032_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Edgar_Degas,_Copy_after_Giovanni_Francesco_Caroto_-_Portrait_de_femme._Kopie_nach_Giovanni_Francesco_Caroto_-_2003-0032_-_Kunsthaus_Z%C3%BCrich.jpg

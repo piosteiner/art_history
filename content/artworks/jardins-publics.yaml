@@ -8,6 +8,13 @@ description_md: A decorative series of nine panels showing children playing in t
 wikidata_id: Q136092132
 metadata:
   sources: [Wikidata Q136092132 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Édouard Vuillard is linked to Post-Impressionism on this site (associated with), and the work's date (1894) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 sources:
   created:
     - note: '"This painting is from a nine-panel decorative series" — dated 1894'

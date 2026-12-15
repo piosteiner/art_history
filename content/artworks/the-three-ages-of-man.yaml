@@ -1,0 +1,112 @@
+public_id: 138751
+title_lang: en
+title: The Three Ages of Man
+names:
+  - lang: it
+    role: original
+    text: Le tre età dell'uomo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3998115
+  - lang: nl
+    role: translation
+    text: De drie leeftijden van de mens
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3998115
+  - lang: fr
+    role: translation
+    text: Les Trois Âges de l'Homme
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3998115
+  - lang: de
+    role: translation
+    text: Allegorie der drei Lebensalter des Menschen
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3998115
+  - lang: it
+    role: original
+    text: Tre età dell'uomo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3998115
+  - lang: es
+    role: translation
+    text: Alegoría de las tres edades de la vida
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3998115
+  - lang: ja
+    role: translation
+    text: 人生の三世代 (ティツィアーノ)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3998115
+  - lang: zh
+    role: translation
+    text: 人生三阶段 (提香)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3998115
+  - lang: ru
+    role: translation
+    text: Три возраста человека (картина Тициана)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3998115
+creator: titian
+created: 1512/1515
+created_label: c. 1510s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [90, 150.7]
+institution: national-galleries-scotland
+inventory_number: NGL 068.46
+wikidata_id: Q3998115
+metadata:
+  sources: [Wikidata Q3998115 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3998115
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3998115
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Tiziano%2C_tre_et%C3%A0_dell%27uomo_01.jpg/1280px-Tiziano%2C_tre_et%C3%A0_dell%27uomo_01.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Tiziano,_tre_et%C3%A0_dell%27uomo_01.jpg
+    license: Public domain
+    credit: Titian
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3998115
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3998115
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3998115
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3998115
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3998115
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3998115

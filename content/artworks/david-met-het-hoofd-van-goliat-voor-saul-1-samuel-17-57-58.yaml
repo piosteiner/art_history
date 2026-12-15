@@ -66,6 +66,12 @@ relationships:
       - accessed: 2026-12-09
         property: P180
         wikidata: Q21406179
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Rembrandt is linked to Dutch Golden Age painting on this site (associated with), and the work's date (1627) lies within Dutch Golden Age painting's period (1600–1699); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/David_con_la_cabeza_de_Goliat_delante_de_Sa%C3%BAl%2C_por_Rembrandt.jpg/1280px-David_con_la_cabeza_de_Goliat_delante_de_Sa%C3%BAl%2C_por_Rembrandt.jpg
     source_url: https://commons.wikimedia.org/wiki/File:David_con_la_cabeza_de_Goliat_delante_de_Sa%C3%BAl,_por_Rembrandt.jpg

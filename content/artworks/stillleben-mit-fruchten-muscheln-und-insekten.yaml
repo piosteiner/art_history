@@ -28,6 +28,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/681/
 on_loan: true
 on_loan_since: 1984
 wikidata_id: Q131587098
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Balthasar van der Ast is linked to Baroque on this site (associated with), and the work's date (c. 1625) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/b3/Balthasar_van_der_Ast_-_Stillleben_mit_Fr%C3%BCchten%2C_Muscheln_und_Insekten_-_KS_9_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Balthasar_van_der_Ast_-_Stillleben_mit_Fr%C3%BCchten,_Muscheln_und_Insekten_-_KS_9_-_Kunsthaus_Z%C3%BCrich.jpg

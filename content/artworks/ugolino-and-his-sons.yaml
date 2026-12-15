@@ -1,0 +1,82 @@
+public_id: 139190
+title: Ugolino and His Sons
+names:
+  - lang: fr
+    role: translation
+    text: Ugolino et ses fils
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28810842
+  - lang: de
+    role: translation
+    text: Ugolino und seine Söhne
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28810842
+  - lang: it
+    role: translation
+    text: Ugolino e i suoi figli
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28810842
+  - lang: es
+    role: translation
+    text: Ugolino y sus hijos
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28810842
+  - lang: ja
+    role: translation
+    text: ウゴリーノと息子たち
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28810842
+  - lang: zh
+    role: translation
+    text: 乌戈利诺和他的儿子们
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28810842
+  - lang: ko
+    role: translation
+    text: 우골리노와 그의 아들들
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28810842
+  - lang: ru
+    role: translation
+    text: Уголино и его сыновья
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28810842
+creator: jean-baptiste-carpeaux
+created: 1865/1867
+created_label: c. 1860s
+created_span: uncertain
+institution: metropolitan-museum-of-art
+inventory_number: "67.250"
+wikidata_id: Q28810842
+metadata:
+  sources: [Wikidata Q28810842 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ugolino_and_His_Sons_MET_DP247545.jpg/1280px-Ugolino_and_His_Sons_MET_DP247545.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ugolino_and_His_Sons_MET_DP247545.jpg
+    license: CC0
+    credit: Jean-Baptiste Carpeaux
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q28810842
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q28810842
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q28810842
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q28810842

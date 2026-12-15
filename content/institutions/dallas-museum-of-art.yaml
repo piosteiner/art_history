@@ -1,0 +1,16 @@
+public_id: 139106
+name: Dallas Museum of Art
+kind: museum
+founded: 1903
+wikidata_id: Q745866
+metadata:
+  sources: [Wikidata Q745866 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q745866
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q745866

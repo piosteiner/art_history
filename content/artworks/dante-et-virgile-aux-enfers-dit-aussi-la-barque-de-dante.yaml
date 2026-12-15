@@ -1,0 +1,123 @@
+public_id: 139109
+title_lang: fr
+title: Dante et Virgile aux enfers, dit aussi La Barque de Dante
+names:
+  - lang: de
+    role: original
+    text: Dante und Vergil in der Hölle
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2354251
+  - lang: pl
+    role: original
+    text: Łódź Dantego
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2354251
+  - text: Dante and Virgil in Hell
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2354251
+  - lang: en
+    role: translation
+    text: The Barque of Dante
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2354251
+  - lang: nl
+    role: translation
+    text: Dantes boot
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2354251
+  - lang: fr
+    role: original
+    text: La Barque de Dante
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2354251
+  - lang: de
+    role: original
+    text: Die Dantebarke
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2354251
+  - lang: it
+    role: translation
+    text: La barca di Dante
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2354251
+  - lang: es
+    role: translation
+    text: La barca de Dante
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2354251
+  - lang: ja
+    role: translation
+    text: ダンテの小舟
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2354251
+  - lang: ko
+    role: translation
+    text: 단테의 배
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2354251
+  - lang: ru
+    role: translation
+    text: Ладья Данте
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2354251
+creator: eugene-delacroix
+created: 1822
+materials: [oil paint, canvas]
+dimensions: [189, 241.5]
+institution: department-of-paintings-of-the-louvre
+inventory_number: INV 3820
+wikidata_id: Q2354251
+metadata:
+  sources: [Wikidata Q2354251 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2354251
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Eug%C3%A8ne_Delacroix_-_The_Barque_of_Dante.jpg/1280px-Eug%C3%A8ne_Delacroix_-_The_Barque_of_Dante.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_The_Barque_of_Dante.jpg
+    license: Public domain
+    credit: Eugène Delacroix
+identifiers:
+  gnd: 4193582-2
+  viaf: "181207538"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2354251
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2354251
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2354251
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2354251
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2354251
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q2354251

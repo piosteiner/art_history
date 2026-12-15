@@ -16,7 +16,14 @@ description_md: |-
 
   ## In the lecture
 
-  The fan was shown in the session "World War II, Prior and During" on 17 May 2019, after [[artist/tsuguharu-foujita|Tsuguharu Foujita]]'s *Suicide Attack on Attu Island* (1943) and before [[artist/tsuji-kako|Tsuji Kakō]]'s [[artwork/tsuji-kako-the-rising-sun|The Rising Sun]] of about 1930. [[source/thomsen-2019-war-and-peace|image list, 17 May 2019]] [[source/thomsen-2019-war-and-peace|syllabus, p. 3]] The day's vocabulary names Yokoyama Taikan beside Foujita, Tsuji Kakō, Eduard von der Heydt, Monte Verità, Ars Una, Weltkunst, Karl With and Johannes Itten. [[source/thomsen-2019-war-and-peace|vocabulary list, 17 May 2019]] Fuji and the rising sun together were images of Japan in wartime propaganda too: a kimono in Kushner's catalogue shows "the looming figure of Mount Fuji, the symbol of Japan" beside a fighter plane and the flags of the Axis powers. [[source/kushner-2011-drive-to-mobilize|p. 18]]
+  The fan was shown in the session "[[event/world-war-ii|World War II]], Prior and During" on 17 May 2019, after [[artist/tsuguharu-foujita|Tsuguharu Foujita]]'s *[[artwork/foujita-attu|Suicide Attack on Attu Island]]* (1943) and before [[artist/tsuji-kako|Tsuji Kakō]]'s [[artwork/tsuji-kako-the-rising-sun|The Rising Sun]] of about 1930. [[source/thomsen-2019-war-and-peace|image list, 17 May 2019]] [[source/thomsen-2019-war-and-peace|syllabus, p. 3]] The day's vocabulary names Yokoyama Taikan beside Foujita, Tsuji Kakō, [[person/eduard-von-der-heydt|Eduard von der Heydt]], Monte Verità, Ars Una, Weltkunst, [[person/karl-with|Karl With]] and [[artist/johannes-itten|Johannes Itten]]. [[source/thomsen-2019-war-and-peace|vocabulary list, 17 May 2019]] Fuji and the rising sun together were images of Japan in wartime propaganda too: a kimono in Kushner's catalogue shows "the looming figure of Mount Fuji, the symbol of Japan" beside a fighter plane and the flags of the Axis powers. [[source/kushner-2011-drive-to-mobilize|p. 18]]
+relationships:
+  - type: associated_with
+    to: movement/showa-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated early 1940s, which lies wholly within the Shōwa period (25 December 1926 – 7 January 1989) — the shortest of this site's Japanese periods that holds the date."
 sources:
   kind:
     - source: thomsen-2019-war-and-peace

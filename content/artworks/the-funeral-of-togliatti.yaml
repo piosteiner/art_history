@@ -1,0 +1,38 @@
+public_id: 138675
+title: The Funeral of Togliatti
+names:
+  - lang: it
+    role: translation
+    text: I funerali di Togliatti
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q102223221
+creator: renato-guttuso
+created: 1972
+materials: [acrylic paint, panel]
+dimensions: [340, 440]
+institution: bologna-museum-of-modern-art
+wikidata_id: Q102223221
+metadata:
+  sources: [Wikidata Q102223221 (retrieved 2026-12-14)]
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q102223221
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q102223221
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q102223221
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q102223221
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q102223221

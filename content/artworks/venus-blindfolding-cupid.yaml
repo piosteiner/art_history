@@ -56,6 +56,13 @@ web_url: https://www.collezionegalleriaborghese.it/opere/venere-che-benda-amore
 wikidata_id: Q7920573
 metadata:
   sources: [Wikidata Q7920573 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q7920573
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Titian_-_Venus_Blindfolding_Cupid.jpg/1280px-Titian_-_Venus_Blindfolding_Cupid.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Titian_-_Venus_Blindfolding_Cupid.jpg

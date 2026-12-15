@@ -1,0 +1,84 @@
+public_id: 138741
+title_lang: it
+title: Flora
+names:
+  - lang: fr
+    role: translation
+    text: Flore
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2046100
+  - lang: ja
+    role: translation
+    text: フローラ (ティツィアーノ)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2046100
+  - lang: zh
+    role: translation
+    text: 花神芙蘿拉 (提齊安諾)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2046100
+  - lang: ru
+    role: translation
+    text: Флора
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2046100
+creator: titian
+created: c. 1517
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [79, 63]
+institution: uffizi-gallery
+inventory_number: "1462"
+wikidata_id: Q2046100
+metadata:
+  sources: [Wikidata Q2046100 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2046100
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2046100
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Tiziano_-_Flora_-_Google_Art_Project.jpg/1280px-Tiziano_-_Flora_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Tiziano_-_Flora_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Titian
+identifiers:
+  gnd: 4791401-4
+  viaf: "219972726"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2046100
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2046100
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2046100
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2046100
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2046100
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q2046100

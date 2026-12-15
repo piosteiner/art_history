@@ -50,6 +50,13 @@ on_loan_since: 1953
 provenance_status: a_clear
 provenance_status_note: not a cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q131584734
+relationships:
+  - type: associated_with
+    to: movement/cubism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Juan Gris is linked to cubism on this site (associated with), and the work's date (1919) lies within cubism's period (c. 1908–early 1920s); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/c4/Juan_Gris_-_Compotier_et_Pipe_-_1953-0016_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Compotier_et_Pipe_-_1953-0016_-_Kunsthaus_Z%C3%BCrich.jpg

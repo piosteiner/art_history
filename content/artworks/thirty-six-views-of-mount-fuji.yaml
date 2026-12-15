@@ -99,10 +99,10 @@ created: c. 1830–1832
 created_span: uncertain
 kind: series
 description_md: |-
-  Hokusai’s series of landscape prints with Mount Fuji, seen from near and far, in all seasons and weathers — published by Nishimuraya Yohachi (Eijudō) in Edo around 1830–1832[[source/wikipedia-en-thirty-six-views-of-mount-fuji|“a series of landscape prints by the Japanese ukiyo-e artist Hokusai” · “1830 to 1832, when Hokusai was in his seventies …, and published by Nishimura Yohachi”]]. Its success led to ten more prints beyond the thirty-six of the title: forty-six in all[[source/wikipedia-en-thirty-six-views-of-mount-fuji|“The immediate success of the publication led to another ten prints being added to the series.” · “publication stopped at forty-six”]]. The prints, among them [[artwork/the-great-wave-off-kanagawa|The Great Wave off Kanagawa]], made the landscape a subject of its own in ukiyo-e[[source/wikipedia-en-hokusai|“Hokusai was instrumental in developing ukiyo-e from a style of portraiture largely focused on courtesans and actors into a much broader style of art that focused on landscapes, plants, and animals”]], and the Prussian blue newly imported to Japan gave many of them their colour[[source/wikipedia-en-thirty-six-views-of-mount-fuji|“Prussian blue pigment had not long before been introduced to Japan from Europe and Hokusai used it extensively”]][[source/met-under-the-wave-off-kanagawa-jp1847|“The artist became famous for his landscapes created using a palette of indigo and imported Prussian blue”]].
+  Hokusai’s series of landscape prints with Mount Fuji, seen from near and far, in all seasons and weathers — published by [[person/nishimuraya-yohachi|Nishimuraya Yohachi]] (Eijudō) in Edo around 1830–1832[[source/wikipedia-en-thirty-six-views-of-mount-fuji|“a series of landscape prints by the Japanese ukiyo-e artist Hokusai” · “1830 to 1832, when Hokusai was in his seventies …, and published by Nishimura Yohachi”]]. Its success led to ten more prints beyond the thirty-six of the title: forty-six in all[[source/wikipedia-en-thirty-six-views-of-mount-fuji|“The immediate success of the publication led to another ten prints being added to the series.” · “publication stopped at forty-six”]]. The prints, among them [[artwork/the-great-wave-off-kanagawa|The Great Wave off Kanagawa]], made the landscape a subject of its own in ukiyo-e[[source/wikipedia-en-hokusai|“Hokusai was instrumental in developing ukiyo-e from a style of portraiture largely focused on courtesans and actors into a much broader style of art that focused on landscapes, plants, and animals”]], and the Prussian blue newly imported to Japan gave many of them their colour[[source/wikipedia-en-thirty-six-views-of-mount-fuji|“Prussian blue pigment had not long before been introduced to Japan from Europe and Hokusai used it extensively”]][[source/met-under-the-wave-off-kanagawa-jp1847|“The artist became famous for his landscapes created using a palette of indigo and imported Prussian blue”]].
 
   # Exhibitions
-  Die [Dulwich Picture Gallery](https://www.dulwichpicturegallery.org.uk/whats-on/hokusai-thirty-six-views-of-mt-fuji-from-the-iuchi-collection/) zeigte bis Januar 2027 die [[artwork/thirty-six-views-of-mount-fuji]]. ([the Guardian Artikel zur Ausstellung](https://www.theguardian.com/artanddesign/2026/oct/19/hokusai-thirty-six-views-of-mount-fuji-review-dulwich-picture-gallery?shem=dsdf,sharefoc,agadiscoversdl,,sh/x/discover/m1/4)) Die 46 ausgestellten Holzschnittdrucke an der Ausstellung sind jedoch nicht online zugänglich.
+  Die [[[institution/dulwich-picture-gallery|Dulwich Picture Gallery]]](https://www.dulwichpicturegallery.org.uk/whats-on/hokusai-thirty-six-views-of-mt-fuji-from-the-iuchi-collection/) zeigte bis Januar 2027 die [[artwork/thirty-six-views-of-mount-fuji]]. ([the Guardian Artikel zur Ausstellung](https://www.theguardian.com/artanddesign/2026/oct/19/hokusai-thirty-six-views-of-mount-fuji-review-dulwich-picture-gallery?shem=dsdf,sharefoc,agadiscoversdl,,sh/x/discover/m1/4)) Die 46 ausgestellten Holzschnittdrucke an der Ausstellung sind jedoch nicht online zugänglich.
 
   ## Where the views are
   Each print is linked to the place it shows, as far as it can be told — the viewpoint, how sure it is and the reasoning are on each print’s page, and the series page maps all 46. Hokusai did not travel a route for them: the views reach from Fujimigahara in Owari, where Fuji cannot be seen, to Ushibori 174 km east of the summit, and many are composed from famous-place conventions rather than drawn on the spot. The prints appeared in five groups, told apart by the signatures: ten with “Hokusai aratame Iitsu hitsu” (the Great Wave, Red Fuji, the Storm, Fukagawa, Fujimigahara, Inume, Senju, Aoyama, Surugadai, the Tama River) first, then ten, five and eleven more signed “zen Hokusai Iitsu hitsu”, and last the ten with black key blocks, the “Fuji from behind” (ura Fuji)[[source/wikipedia-ja-fugaku-sanjurokkei|“個々の作品は、落款の違いによって … 5グループに分けられる … 主版が墨摺の「前北斎為一筆」10図（裏富士）が一番新しい” (after Hinohara 2019)]].
@@ -131,6 +131,18 @@ relationships:
         note: the titles 東海道程ヶ谷, 東海道吉田, 東海道金谷ノ不二, 東海道江尻田子の浦略図, 東海道品川御殿山ノ不二
         source: wikipedia-ja-fugaku-sanjurokkei
         accessed: 2026-11-04
+  - type: associated_with
+    to: movement/edo-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated c. 1830–1832, which lies wholly within the Edo period (1603–1868) — the shortest of this site's Japanese periods that holds the date."
+  - type: associated_with
+    to: movement/ukiyo-e
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Katsushika Hokusai is linked to Ukiyo-e on this site (associated with), and the work's date (c. 1830–1832) lies within Ukiyo-e's period (17th–19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Red_Fuji_southern_wind_clear_morning.jpg/1280px-Red_Fuji_southern_wind_clear_morning.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Red_Fuji_southern_wind_clear_morning.jpg

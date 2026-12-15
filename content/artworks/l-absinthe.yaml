@@ -80,6 +80,13 @@ web_url: https://www.musee-orsay.fr/fr/oeuvres/dans-un-cafe-1147
 wikidata_id: Q1239950
 metadata:
   sources: [Wikidata Q1239950 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1239950
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg/1280px-Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg

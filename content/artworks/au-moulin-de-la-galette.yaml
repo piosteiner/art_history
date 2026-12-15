@@ -8,6 +8,13 @@ on_loan: true
 wikidata_id: Q92640526
 metadata:
   sources: [Wikidata Q92640526 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Henri de Toulouse-Lautrec is linked to Post-Impressionism on this site (associated with), and the work's date (1887) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 provenance:
   - owner: institution/hahnloser-jaeggli-stiftung
     sources:

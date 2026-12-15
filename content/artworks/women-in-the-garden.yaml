@@ -67,6 +67,13 @@ web_url: https://www.musee-orsay.fr/fr/oeuvres/femmes-au-jardin-807
 wikidata_id: Q2734892
 metadata:
   sources: [Wikidata Q2734892 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2734892
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Claude_Monet_024.jpg/1280px-Claude_Monet_024.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_024.jpg

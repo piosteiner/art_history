@@ -1,0 +1,91 @@
+public_id: 138630
+title_lang: de
+title: Nemesis
+names:
+  - text: The Great Fortune
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3874565
+  - text: Nemesis (The Great Fortune)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3874565
+  - lang: fr
+    role: translation
+    text: Némésis
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3874565
+  - lang: it
+    role: translation
+    text: Nemesi
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3874565
+  - lang: es
+    role: translation
+    text: Némesis (Durero)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3874565
+  - lang: ja
+    role: translation
+    text: ネメシス
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3874565
+  - lang: ru
+    role: translation
+    text: Немезида
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3874565
+creator: albrecht-durer
+created: 1501/1502
+created_label: c. 1501
+created_span: uncertain
+materials: [laid paper, engraving]
+dimensions: [33.2, 23.2]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: I 850-2
+web_url: http://www.wga.hu/frames-e.html?/html/d/durer/2/13/2/037.html
+wikidata_id: Q3874565
+metadata:
+  sources: [Wikidata Q3874565 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3874565
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/ADurerFortunaengraving.jpg/1280px-ADurerFortunaengraving.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:ADurerFortunaengraving.jpg
+    license: Public domain
+    credit: Albrecht Dürer
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3874565
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3874565
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3874565
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3874565
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3874565
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3874565

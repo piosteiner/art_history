@@ -19,6 +19,13 @@ relationships:
   - type: created_in
     to: place/fukuyama
     period: 1321
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Later Kamakura Period (Q107015315)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020650
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/My%C5%8D-%C5%8D-in_%28Fukuyama%29%2C_Main_Hall_001.jpg/1280px-My%C5%8D-%C5%8D-in_%28Fukuyama%29%2C_Main_Hall_001.jpg
     source_url: https://commons.wikimedia.org/wiki/File:My%C5%8D-%C5%8D-in_(Fukuyama),_Main_Hall_001.jpg

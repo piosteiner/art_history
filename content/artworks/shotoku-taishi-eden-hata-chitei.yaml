@@ -36,6 +36,13 @@ relationships:
     sources:
       - source: history-of-japanese-art
         locator: p. 113, fig. 138
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q28803778
   - type: designated_as
     to: term/national-treasure-japan
     notes_md: Tokyo National Museum

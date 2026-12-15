@@ -10,6 +10,13 @@ web_url: https://www.bundessammlungen.ch/de/collection/item/11262/
 wikidata_id: Q91932651
 metadata:
   sources: [Wikidata Q91932651 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Théodore Chassériau is linked to Romanticism on this site (associated with), and the work's date (1855) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/2/22/Chass%C3%A9riau_-_Arabe_et_chaval_blanc%2C_AKG894076.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Chass%C3%A9riau_-_Arabe_et_chaval_blanc,_AKG894076.jpg

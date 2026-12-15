@@ -1,0 +1,98 @@
+public_id: 138704
+title_lang: nl
+title: De verloochening van Petrus
+names:
+  - lang: en
+    role: original
+    text: The Denial of St Peter
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3874247
+  - lang: en
+    role: original
+    text: The Denial of Saint Peter
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3874247
+  - lang: fr
+    role: translation
+    text: Le Reniement de saint Pierre
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3874247
+  - lang: de
+    role: translation
+    text: Verleugnung Petri
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3874247
+  - lang: it
+    role: translation
+    text: Negazione di Pietro
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3874247
+  - lang: ja
+    role: translation
+    text: 聖ペテロの否認
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3874247
+  - lang: ru
+    role: translation
+    text: Отречение Петра
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3874247
+creator: rembrandt
+created: 1660
+materials: [canvas, oil paint]
+dimensions: [154, 169]
+institution: rijksmuseum
+inventory_number: SK-A-3137
+wikidata_id: Q3874247
+metadata:
+  sources: [Wikidata Q3874247 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q3874247
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3874247
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Rembrandt_Harmensz._van_Rijn_012.jpg/1280px-Rembrandt_Harmensz._van_Rijn_012.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_012.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3874247
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3874247
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3874247
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3874247
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3874247
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3874247

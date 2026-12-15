@@ -10,6 +10,13 @@ inventory_number: OR 397
 wikidata_id: Q111821646
 metadata:
   sources: [Wikidata Q111821646 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/symbolism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Hans Thoma is linked to Symbolism on this site (associated with), and the work's date (1870) lies within Symbolism's period (late 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/3/3c/Hans_Thoma_-_Portr%C3%A4t_der_Mutter_des_K%C3%BCnstlers.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Hans_Thoma_-_Portr%C3%A4t_der_Mutter_des_K%C3%BCnstlers.jpg

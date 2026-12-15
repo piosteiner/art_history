@@ -35,6 +35,13 @@ web_url: https://www.albertina.at/ausstellungen/bruegel/#
 wikidata_id: Q18686388
 metadata:
   sources: [Wikidata Q18686388 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/northern-renaissance
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Pieter Brueghel the Elder is linked to Northern Renaissance on this site (associated with), and the work's date (1565) lies within Northern Renaissance's period (late 15th century–16th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Pieter_Bruegel_the_Elder_-_Spring%2C_1565_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Spring%2C_1565_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Spring,_1565_-_Google_Art_Project.jpg

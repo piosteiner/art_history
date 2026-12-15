@@ -32,6 +32,13 @@ web_url: https://onlinecollection.leopoldmuseum.org/objekt/529-liebkosung-kardin
 wikidata_id: Q28797682
 metadata:
   sources: [Wikidata Q28797682 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q28797682
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Egon_Schiele_-_Cardinal_and_Nun_%28Caress%29_-_Google_Art_Project.jpg/1280px-Egon_Schiele_-_Cardinal_and_Nun_%28Caress%29_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Cardinal_and_Nun_(Caress)_-_Google_Art_Project.jpg

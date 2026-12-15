@@ -16,6 +16,13 @@ materials: [oil paint, cardboard]
 dimensions: [73.4, 40.7]
 web_url: https://www.sothebys.com/en/buy/auction/2026/legendary-the-blaquier-arrieta-collection-evening-auction/femme-assise-de-profil-vers-la-gauche?locale=en
 description_md: Signed “HT Lautrec” and dated “90” upper left [[source/sothebys-n12368-lot-11]].
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Henri de Toulouse-Lautrec is linked to Post-Impressionism on this site (associated with), and the work's date (1890) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 provenance:
   - owner: person/maurice-guibert
     place: paris

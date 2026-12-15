@@ -15,6 +15,12 @@ relationships:
   - type: created_in
     to: place/geneva
     period: 1807
+  - type: associated_with
+    to: movement/neoclassicism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Antonio Canova is linked to Neoclassicism on this site (associated with), and the work's date (1807) lies within Neoclassicism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Venus_Italica-Antonio_Canova-MAHG_1846-0003-IMG_8876.JPG/1280px-Venus_Italica-Antonio_Canova-MAHG_1846-0003-IMG_8876.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Venus_Italica-Antonio_Canova-MAHG_1846-0003-IMG_8876.JPG

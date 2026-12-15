@@ -27,6 +27,13 @@ relationships:
     sources:
       - source: history-of-japanese-art
         locator: p. 215, fig. 249
+  - type: associated_with
+    to: movement/muromachi-period
+    sources:
+      - note: "Wikidata: Middle Muromachi Period (Q107015670)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020330
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Engakuji%2C_shariden.jpg/1280px-Engakuji%2C_shariden.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Engakuji,_shariden.jpg

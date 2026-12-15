@@ -75,6 +75,13 @@ web_url: https://www.uffizi.it/en/artworks/annunciation
 wikidata_id: Q1217213
 metadata:
   sources: [Wikidata Q1217213 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/italian-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1217213
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Annunciation_%28Leonardo%29_%28cropped%29.jpg/1280px-Annunciation_%28Leonardo%29_%28cropped%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Annunciation_(Leonardo)_(cropped).jpg

@@ -40,6 +40,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/604999/
 on_loan: true
 on_loan_since: 2021
 wikidata_id: Q122841384
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Édouard Vuillard is linked to Post-Impressionism on this site (associated with), and the work's date (1900) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/7/7a/%C3%89douard_Vuillard_-_La_Visiteuse_-_117_-_Foundation_E.G._B%C3%BChrle_Collection.jpg
     source_url: https://commons.wikimedia.org/wiki/File:%C3%89douard_Vuillard_-_La_Visiteuse_-_117_-_Foundation_E.G._B%C3%BChrle_Collection.jpg

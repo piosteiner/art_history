@@ -14,6 +14,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/194
 wikidata_id: Q107045978
 metadata:
   sources: [Wikidata Q107045978 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/nara-period
+    sources:
+      - note: "Wikidata: Nara period (Q189178)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107045978
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/fa/Gakko_Bosatsu_Hokkedo.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Gakko_Bosatsu_Hokkedo.JPG

@@ -18,6 +18,18 @@ relationships:
       - accessed: 2026-11-24
         property: P180
         wikidata: Q60475611
+  - type: associated_with
+    to: movement/edo-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated c. 19th century, which lies wholly within the Edo period (1603–1868) — the shortest of this site's Japanese periods that holds the date."
+  - type: associated_with
+    to: movement/utagawa-school
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Utagawa Toyokuni I is linked to Utagawa school on this site (associated with), and the work's date (c. 19th century) lies within Utagawa school's period (late 18th century–19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Utagawa_Toyokuni_-_Portrait_of_Kinokuniya_Bunzaemon_-_1985.276_-_Cleveland_Museum_of_Art.tif/lossy-page1-1280px-Utagawa_Toyokuni_-_Portrait_of_Kinokuniya_Bunzaemon_-_1985.276_-_Cleveland_Museum_of_Art.tif.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Utagawa_Toyokuni_-_Portrait_of_Kinokuniya_Bunzaemon_-_1985.276_-_Cleveland_Museum_of_Art.tif

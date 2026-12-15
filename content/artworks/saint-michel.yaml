@@ -1,0 +1,105 @@
+public_id: 138755
+title_lang: fr
+title: Saint Michel
+names:
+  - text: Little Saint Michael
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2415259
+  - lang: en
+    role: translation
+    text: Saint Michael
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2415259
+  - lang: nl
+    role: translation
+    text: Saint Michael Vanquishing Satan
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2415259
+  - lang: fr
+    role: original
+    text: Saint Michel et le Dragon
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2415259
+  - lang: de
+    role: translation
+    text: Erzengel Michael vertreibt Satan
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2415259
+  - lang: it
+    role: translation
+    text: San Michele e il drago
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2415259
+  - lang: es
+    role: translation
+    text: San Miguel
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2415259
+  - lang: ja
+    role: translation
+    text: 聖ミカエルと竜
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2415259
+  - lang: ru
+    role: translation
+    text: Святой Михаил
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2415259
+creator: raphael
+created: 1503/1505
+created_label: c. 1500s
+created_span: uncertain
+materials: [oil paint, poplar panel]
+dimensions: [30.9, 26.5]
+institution: department-of-paintings-of-the-louvre
+inventory_number: INV 608
+web_url: http://www.louvre.fr/oeuvre-notices/saint-michel-terrassant-le-demon
+wikidata_id: Q2415259
+metadata:
+  sources: [Wikidata Q2415259 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2415259
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Saint_Michel_et_le_Dragon_-_Rapha%C3%ABl_-_Mus%C3%A9e_du_Louvre_Peintures_INV_608_%3B_MR_439.jpg/1280px-Saint_Michel_et_le_Dragon_-_Rapha%C3%ABl_-_Mus%C3%A9e_du_Louvre_Peintures_INV_608_%3B_MR_439.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Saint_Michel_et_le_Dragon_-_Rapha%C3%ABl_-_Mus%C3%A9e_du_Louvre_Peintures_INV_608_;_MR_439.jpg
+    license: Public domain
+    credit: Raphael
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2415259
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2415259
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2415259
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2415259
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2415259
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q2415259

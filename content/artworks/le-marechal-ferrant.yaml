@@ -25,6 +25,13 @@ institution: kunsthaus-zurich
 inventory_number: 1965/0040
 web_url: https://collection.kunsthaus.ch/de/collection/item/1826/
 wikidata_id: Q106730032
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Théodore Géricault is linked to Romanticism on this site (associated with), and the work's date (1813–1814) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/8/8d/G%C3%A9ricault_-_The_Blacksmith%2C_1813-1814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:G%C3%A9ricault_-_The_Blacksmith,_1813-1814.jpg

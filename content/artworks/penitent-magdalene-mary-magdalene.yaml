@@ -1,0 +1,88 @@
+public_id: 138771
+title_lang: en
+title: Penitent Magdalene (Mary Magdalene)
+names:
+  - text: Mary Magdalene
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3275776
+  - lang: en
+    role: original
+    text: Penitent Magdalene
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3275776
+  - lang: nl
+    role: translation
+    text: Maria Magdalena
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3275776
+  - lang: fr
+    role: translation
+    text: Madeleine
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3275776
+  - lang: de
+    role: translation
+    text: Büßende Maria Magdalena
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3275776
+  - lang: it
+    role: translation
+    text: Maddalena penitente
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3275776
+  - lang: zh
+    role: translation
+    text: 瑪格達琳像
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3275776
+creator: donatello
+created: 1453
+materials: [wood]
+dimensions: [188]
+institution: museo-dell-opera-del-duomo
+web_url: https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-della-maddalena/8620/donatello-santa-maria-maddalena-penitente-1453-1455-ca_
+wikidata_id: Q3275776
+metadata:
+  sources: [Wikidata Q3275776 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/early-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q3275776
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/3a/Donatello%2C_santa_maria_maddalena_penitente%2C_1450_ca._01.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Donatello,_santa_maria_maddalena_penitente,_1450_ca._01.JPG
+    license: CC BY 3.0
+    credit: sailko
+identifiers:
+  gnd: 4774027-9
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3275776
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3275776
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3275776
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3275776
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3275776

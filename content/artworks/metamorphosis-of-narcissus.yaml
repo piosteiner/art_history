@@ -1,0 +1,82 @@
+public_id: 139179
+title_lang: en
+title: Metamorphosis of Narcissus
+names:
+  - lang: hy
+    role: original
+    text: Նարցիսի մետամորֆոզներ
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2464824
+  - lang: fr
+    role: translation
+    text: Métamorphose de Narcisse
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2464824
+  - lang: it
+    role: translation
+    text: Metamorfosi di Narciso
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2464824
+  - lang: es
+    role: translation
+    text: La metamorfosis de Narciso
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2464824
+  - lang: zh
+    role: translation
+    text: 变形的水仙花
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2464824
+  - lang: ru
+    role: translation
+    text: Метаморфозы Нарцисса
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2464824
+creator: salvador-dali
+created: 1938
+materials: [oil paint, canvas]
+dimensions: [78.1, 51.1]
+institution: tate-gallery
+inventory_number: T02343
+web_url: http://www.tate.org.uk/art/artworks/dali-metamorphosis-of-narcissus-t02343
+wikidata_id: Q2464824
+metadata:
+  sources: [Wikidata Q2464824 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/surrealism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Salvador Dalí is linked to surrealism on this site (associated with), and the work's date (1938) lies within surrealism's period (1920s–late 1940s); it is the only movement of the artist that fits the date."
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2464824
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2464824
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2464824
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2464824
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2464824
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q2464824

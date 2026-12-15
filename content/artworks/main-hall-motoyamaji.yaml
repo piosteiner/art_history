@@ -18,6 +18,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/mitoyo
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Later Kamakura Period (Q107015315)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020655
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/MotoyamaJi%2CKagawa-Hondou.jpg/1280px-MotoyamaJi%2CKagawa-Hondou.jpg
     source_url: https://commons.wikimedia.org/wiki/File:MotoyamaJi,Kagawa-Hondou.jpg

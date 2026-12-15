@@ -72,6 +72,13 @@ other_web_note: Its entry in the catalogue of the John W. Wilson collection (Bru
 wikidata_id: Q2571560
 metadata:
   sources: [Wikidata Q2571560 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/french-realism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Jean-François Millet is linked to French Realism on this site (associated with), and the work's date (1857–1859) lies within French Realism's period (1848–late 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Jean-Francois-Millet-the-angelus.jpg/1280px-Jean-Francois-Millet-the-angelus.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jean-Francois-Millet-the-angelus.jpg

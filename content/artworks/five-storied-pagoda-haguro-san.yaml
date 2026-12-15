@@ -31,6 +31,13 @@ relationships:
   - type: created_in
     to: place/tsuruoka
     period: 10th century
+  - type: associated_with
+    to: movement/muromachi-period
+    sources:
+      - note: "Wikidata: Early Muromachi Period (Q107015667)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q11610424
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Haguro_pagoda.jpg/1280px-Haguro_pagoda.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Haguro_pagoda.jpg

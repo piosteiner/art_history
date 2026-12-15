@@ -1,0 +1,115 @@
+public_id: 138620
+title_lang: en
+title: Knight, Death, and the Devil
+names:
+  - lang: de
+    role: original
+    text: Der Reiter (Ritter, Tod und Teufel)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1755464
+  - text: Reiter
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1755464
+  - text: Knight, Death and Devil
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1755464
+  - lang: nl
+    role: translation
+    text: Ridder, Dood en Duivel
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1755464
+  - lang: fr
+    role: translation
+    text: Le Chevalier, la Mort et le Diable
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1755464
+  - lang: de
+    role: original
+    text: Ritter, Tod und Teufel
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1755464
+  - lang: it
+    role: translation
+    text: Il cavaliere, la morte e il diavolo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1755464
+  - lang: es
+    role: translation
+    text: El caballero, la muerte y el diablo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1755464
+  - lang: ja
+    role: translation
+    text: 騎士と死と悪魔
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1755464
+  - lang: zh
+    role: translation
+    text: 騎士、死亡和魔鬼
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1755464
+  - lang: ru
+    role: translation
+    text: Рыцарь, смерть и дьявол
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1755464
+creator: albrecht-durer
+created: 1513
+materials: [laid paper, copper engraving print]
+dimensions: [24.8, 19]
+institution: national-gallery-of-art
+inventory_number: 1943.3.3519
+web_url: https://sempub.ub.uni-heidelberg.de/duerer.online/de/wisski/navigate/36787/view
+wikidata_id: Q1755464
+metadata:
+  sources: [Wikidata Q1755464 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1755464
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Albrecht_D%C3%BCrer%2C_Knight%2C_Death_and_Devil%2C_1513%2C_NGA_6637.jpg/1280px-Albrecht_D%C3%BCrer%2C_Knight%2C_Death_and_Devil%2C_1513%2C_NGA_6637.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Knight,_Death_and_Devil,_1513,_NGA_6637.jpg
+    license: CC0
+    credit: Albrecht Dürer
+identifiers:
+  gnd: 4455254-3
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1755464
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1755464
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1755464
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1755464
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1755464
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q1755464

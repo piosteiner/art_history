@@ -66,6 +66,13 @@ on_loan_since: 1934
 provenance_status: d_seized
 provenance_status_note: cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q50807967
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Claude Monet is linked to Impressionism on this site (associated with), and the work's date (1865–1867) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/c5/Claude_Monet_-_L%E2%80%99Homme_%C3%A0_l%E2%80%99ombrelle_-_2334_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_L%E2%80%99Homme_%C3%A0_l%E2%80%99ombrelle_-_2334_-_Kunsthaus_Z%C3%BCrich.jpg

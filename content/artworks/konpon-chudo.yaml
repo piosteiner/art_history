@@ -35,6 +35,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/otsu
+  - type: associated_with
+    to: movement/edo-period
+    sources:
+      - note: "Wikidata: Early Edo Period (Q107015186)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q15717263
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Enryakuji_Konponchudo04n4272.jpg/1280px-Enryakuji_Konponchudo04n4272.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Enryakuji_Konponchudo04n4272.jpg

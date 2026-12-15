@@ -18,6 +18,13 @@ web_url: https://clevelandart.org/art/1963.262
 wikidata_id: Q60469051
 metadata:
   sources: [Wikidata Q60469051 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/muromachi-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated c. 16th century, which lies wholly within the Muromachi period (1392–1573) — the shortest of this site's Japanese periods that holds the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Soami_-_Landscape_-_1963.262_-_Cleveland_Museum_of_Art.tif/lossy-page1-1280px-Soami_-_Landscape_-_1963.262_-_Cleveland_Museum_of_Art.tif.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Soami_-_Landscape_-_1963.262_-_Cleveland_Museum_of_Art.tif

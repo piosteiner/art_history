@@ -15,6 +15,13 @@ dimensions: [181, 301]
 institution: akademie-der-bildenden-kunste-wien
 inventory_number: GG-449
 web_url: https://collection.kunstsammlungenakademie.at/de/collection/item/885
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Mattia Preti is linked to Baroque on this site (associated with), and the work's date (c. 1665–1670) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
 images:
   - url: https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/9/multimedia-1759.large.jpg
     source_url: https://collection.kunstsammlungenakademie.at/de/collection/item/885

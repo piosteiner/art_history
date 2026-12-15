@@ -28,6 +28,13 @@ relationships:
       - accessed: 2026-11-24
         property: P180
         wikidata: Q47604352
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q47604352
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Syaka-Kinkan.jpg/1280px-Syaka-Kinkan.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Syaka-Kinkan.jpg

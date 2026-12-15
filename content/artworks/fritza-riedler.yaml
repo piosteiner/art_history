@@ -42,6 +42,19 @@ web_url: https://sammlung.belvedere.at/objects/2177
 wikidata_id: Q28001663
 metadata:
   sources: [Wikidata Q28001663 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/art-nouveau
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q28001663
+  - type: associated_with
+    to: movement/symbolism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q28001663
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Gustav_Klimt_-_Fritza_Riedler_-_3379_-_%C3%96sterreichische_Galerie_Belvedere.jpg/1280px-Gustav_Klimt_-_Fritza_Riedler_-_3379_-_%C3%96sterreichische_Galerie_Belvedere.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Fritza_Riedler_-_3379_-_%C3%96sterreichische_Galerie_Belvedere.jpg

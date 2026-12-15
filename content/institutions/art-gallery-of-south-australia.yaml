@@ -1,0 +1,16 @@
+public_id: 139202
+name: Art Gallery of South Australia
+kind: museum
+founded: 1881
+wikidata_id: Q705557
+metadata:
+  sources: [Wikidata Q705557 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q705557
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q705557

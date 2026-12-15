@@ -11,7 +11,7 @@ kind: Japanese woodblock print
 medium: Colour woodblock print, vertical ōban
 institution: keio-university-library
 web_url: https://objecthub.keio.ac.jp/ja/object/9732
-description_md: "From the series *Nihon banzai hyakusen hyakushō* (Japan Banzai: 100 Selections 100 Smiles) on the [[event/russo-japanese-war]], with texts by Honekawa Dōjin; the title puns on 歯科術, dentistry. Keio University Library keeps it in an album of 85 prints of the series. [[source/keio-objecthub-9732]]"
+description_md: "From the series *Nihon banzai hyakusen hyakushō* (Japan Banzai: 100 Selections 100 Smiles) on the [[event/russo-japanese-war]], with texts by Honekawa Dōjin; the title puns on 歯科術, dentistry. [[institution/keio-university-library|Keio University Library]] keeps it in an album of 85 prints of the series. [[source/keio-objecthub-9732]]"
 relationships:
   - type: depicts
     to: event/russo-japanese-war
@@ -19,6 +19,12 @@ relationships:
       - source: keio-objecthub-9732
         locator: title (日露戦争)
         accessed: 2026-11-06
+  - type: associated_with
+    to: movement/meiji-era
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated 1904–1905, which lies wholly within the Meiji era (23 October 1868 – 30 July 1912) — the shortest of this site's Japanese periods that holds the date."
 sources:
   kind:
     - source: keio-objecthub-9732

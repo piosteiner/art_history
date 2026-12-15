@@ -1,0 +1,49 @@
+public_id: 139095
+title: Achilles on Skyros
+names:
+  - lang: fr
+    role: translation
+    text: Achille à Skyros
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q30227280
+creator: nicolas-poussin
+created: 1656
+materials: [oil paint, canvas]
+dimensions: [100.33, 133.35]
+institution: virginia-museum-of-fine-arts
+inventory_number: "57.2"
+web_url: https://www.vmfa.museum/piction/6027262-49161966/
+wikidata_id: Q30227280
+metadata:
+  sources: [Wikidata Q30227280 (retrieved 2026-12-14)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/75/Poussin_-_1656_-_Achilles_on_Skyros.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Poussin_-_1656_-_Achilles_on_Skyros.jpg
+    license: Public domain
+    credit: Nicolas Poussin
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q30227280
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q30227280
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q30227280
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q30227280
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q30227280
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q30227280

@@ -20,6 +20,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/tokyo
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Later Heian Period (Q40101351)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q11598454
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Tachi_Sword_-_Dojikiri_Yasutsuna.jpg/1280px-Tachi_Sword_-_Dojikiri_Yasutsuna.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Tachi_Sword_-_Dojikiri_Yasutsuna.jpg

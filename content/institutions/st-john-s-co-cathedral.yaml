@@ -1,0 +1,16 @@
+public_id: 138659
+name: St. John's Co-Cathedral
+kind: cathedral
+founded: 1577
+wikidata_id: Q613619
+metadata:
+  sources: [Wikidata Q613619 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q613619
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q613619

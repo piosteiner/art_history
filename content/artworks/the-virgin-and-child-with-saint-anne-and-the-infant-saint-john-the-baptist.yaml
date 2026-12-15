@@ -1,0 +1,126 @@
+public_id: 139166
+title_lang: en
+title: The Virgin and Child with Saint Anne and the Infant Saint John the Baptist
+names:
+  - lang: nl
+    role: original
+    text: Maagd met het kind en Sint anne
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2471531
+  - text: Burlington House Cartoon
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2471531
+  - text: The Virgin and Child with St. Anne and St. John the Baptist
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2471531
+  - text: The Virgin and Child with St Anne and St John the Baptist
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2471531
+  - text: The Burlington House Cartoon
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2471531
+  - text: The Virgin and Child with Saint Anne and the Infant Saint John the Baptist ('The Burlington House Cartoon')
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2471531
+  - lang: en
+    role: original
+    text: The Virgin and Child with Saint Anne and Saint John the Baptist
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2471531
+  - lang: nl
+    role: original
+    text: Karton van Burlington House
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2471531
+  - lang: fr
+    role: translation
+    text: La Vierge, l'Enfant Jésus avec sainte Anne et saint Jean-Baptiste
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2471531
+  - lang: it
+    role: translation
+    text: Cartone di sant'Anna
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2471531
+  - lang: es
+    role: translation
+    text: Cartón de Burlington House
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2471531
+  - lang: ja
+    role: translation
+    text: 聖アンナと聖母子と幼児聖ヨハネ
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2471531
+  - lang: zh
+    role: translation
+    text: 聖母子與聖安妮、施洗者聖約翰
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2471531
+  - lang: ru
+    role: translation
+    text: Богоматерь с Младенцем, святой Анной и Иоанном Крестителем
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2471531
+creator: leonardo-da-vinci
+created: 1506/1508
+created_label: c. 1500s
+created_span: uncertain
+materials: [charcoal, chalk, paper, canvas]
+dimensions: [141.5, 104.6]
+institution: national-gallery-london
+inventory_number: NG6337
+wikidata_id: Q2471531
+metadata:
+  sources: [Wikidata Q2471531 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/italian-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2471531
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leonardo_da_Vinci_-_Virgin_and_Child_with_Ss_Anne_and_John_the_Baptist.jpg/1280px-Leonardo_da_Vinci_-_Virgin_and_Child_with_Ss_Anne_and_John_the_Baptist.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Virgin_and_Child_with_Ss_Anne_and_John_the_Baptist.jpg
+    license: Public domain
+    credit: Leonardo da Vinci
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2471531
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2471531
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2471531
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2471531
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2471531
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q2471531

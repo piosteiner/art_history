@@ -24,6 +24,13 @@ web_url: https://www.bundessammlungen.ch/de/collection/item/11374/
 wikidata_id: Q47538327
 metadata:
   sources: [Wikidata Q47538327 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/realism
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q47538327
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Jean_Louis_Th%C3%A9odore_G%C3%A9ricault_-_Man_with_Delusions_of_Military_Command.jpg/1280px-Jean_Louis_Th%C3%A9odore_G%C3%A9ricault_-_Man_with_Delusions_of_Military_Command.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jean_Louis_Th%C3%A9odore_G%C3%A9ricault_-_Man_with_Delusions_of_Military_Command.jpg

@@ -7,6 +7,13 @@ web_url: https://kunstmuseum.gr.ch/de/Seiten/start.aspx
 wikidata_id: Q140667732
 metadata:
   sources: [Wikidata Q140667732 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/neoclassicism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Angelika Kauffmann is linked to Neoclassicism on this site (associated with), and the work's date (1781) lies within Neoclassicism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Cleone_mourns_her_son_%281781%29_by_Angelica_Kauffmann.jpg/1280px-Cleone_mourns_her_son_%281781%29_by_Angelica_Kauffmann.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Cleone_mourns_her_son_(1781)_by_Angelica_Kauffmann.jpg

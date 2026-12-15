@@ -62,6 +62,13 @@ web_url: https://www.uffizi.it/en/artworks/mary-christ-and-the-young-john-the-ba
 wikidata_id: Q2344505
 metadata:
   sources: [Wikidata Q2344505 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2344505
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Madonna_of_the_Goldfinch_%28by_Raffaello_Sanzio%29_%E2%80%93_Galleria_degli_Uffizi%2C_Florence.jpg/1280px-Madonna_of_the_Goldfinch_%28by_Raffaello_Sanzio%29_%E2%80%93_Galleria_degli_Uffizi%2C_Florence.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Madonna_of_the_Goldfinch_(by_Raffaello_Sanzio)_%E2%80%93_Galleria_degli_Uffizi,_Florence.jpg

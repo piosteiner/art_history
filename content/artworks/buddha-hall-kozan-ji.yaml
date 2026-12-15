@@ -19,6 +19,13 @@ relationships:
   - type: created_in
     to: place/shimonoseki
     period: 1320
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Later Kamakura Period (Q107015315)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020651
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/0/04/Kozanji_Temple_%28Shimonoseki%29.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Kozanji_Temple_(Shimonoseki).JPG

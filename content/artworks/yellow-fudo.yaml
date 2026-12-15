@@ -27,6 +27,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/103
 wikidata_id: Q11677716
 metadata:
   sources: [Wikidata Q11677716 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q11677716
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/51/Miidera_Yellow_Fudo2.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Miidera_Yellow_Fudo2.jpg

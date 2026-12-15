@@ -52,6 +52,13 @@ web_url: https://www.khm.at/objektdb/detail/1502/
 wikidata_id: Q2452858
 metadata:
   sources: [Wikidata Q2452858 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2452858
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Raphael_-_Madonna_in_the_Meadow_-_Google_Art_Project.jpg/1280px-Raphael_-_Madonna_in_the_Meadow_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Raphael_-_Madonna_in_the_Meadow_-_Google_Art_Project.jpg

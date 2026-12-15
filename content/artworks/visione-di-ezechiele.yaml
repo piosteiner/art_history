@@ -1,0 +1,90 @@
+public_id: 138764
+title_lang: it
+title: Visione di Ezechiele
+names:
+  - lang: en
+    role: original
+    text: Ezekiel's Vision
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1134281
+  - text: Vision of Ezekiel
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1134281
+  - lang: fr
+    role: translation
+    text: La Vision d'Ézéchiel
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1134281
+  - lang: de
+    role: translation
+    text: Vision des Hesekiel, Prophet
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1134281
+  - lang: es
+    role: translation
+    text: La visión de Ezequiel
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1134281
+  - lang: ja
+    role: translation
+    text: エゼキエルの幻視
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1134281
+  - lang: zh
+    role: translation
+    text: 以西結的幻象
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1134281
+creator: raphael
+created: 1518
+materials: [oil paint, panel]
+dimensions: [41, 30]
+institution: galleria-palatina
+inventory_number: "174"
+wikidata_id: Q1134281
+metadata:
+  sources: [Wikidata Q1134281 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1134281
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Raffaello_-_Visione_di_Ezechiele.jpg/1280px-Raffaello_-_Visione_di_Ezechiele.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Raffaello_-_Visione_di_Ezechiele.jpg
+    license: Public domain
+    credit: Raphael
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1134281
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1134281
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1134281
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1134281
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1134281
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q1134281

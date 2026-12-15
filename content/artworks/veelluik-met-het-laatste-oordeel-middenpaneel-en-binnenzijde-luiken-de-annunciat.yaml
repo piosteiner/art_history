@@ -1,0 +1,118 @@
+public_id: 139224
+title_lang: nl
+title: Veelluik met het Laatste Oordeel (middenpaneel en binnenzijde luiken); de annunciatie (buitenzijde bovenluiken); Nicolas Rolin en de H. Sebastiaan (buitenzijde linkerluik); Guigonne de Salins en de H. Antonius Abt (buitenzijde rechterluik)
+names:
+  - text: Beaune Altarpiece
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1169199
+  - text: Last Judgment Altarpiece
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1169199
+  - text: The Last Judgment
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1169199
+  - lang: en
+    role: translation
+    text: The Last Judgment (Beaune Altarpiece)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1169199
+  - lang: nl
+    role: original
+    text: Dag des oordeels
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1169199
+  - lang: fr
+    role: translation
+    text: Le Jugement dernier
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1169199
+  - lang: de
+    role: translation
+    text: Das Jüngste Gericht
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1169199
+  - lang: it
+    role: translation
+    text: Polittico del Giudizio universale
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1169199
+  - lang: es
+    role: translation
+    text: Políptico del juicio final
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1169199
+  - lang: ja
+    role: translation
+    text: 最後の審判 (ファン・デル・ウェイデンの絵画)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1169199
+  - lang: zh
+    role: translation
+    text: 最后的审判
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1169199
+  - lang: ko
+    role: translation
+    text: 최후의 심판
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1169199
+  - lang: ru
+    role: translation
+    text: Страшный суд
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1169199
+creator: rogier-van-der-weyden
+created: 1443
+materials: [oil paint, panel]
+dimensions: [220, 546]
+institution: hospices-de-beaune
+web_url: http://hospices-de-beaune.com/jugement-dernier/
+wikidata_id: Q1169199
+metadata:
+  sources: [Wikidata Q1169199 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1169199
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Rogier_van_der_Weyden_-_Beaune_Altarpiece_%281443%29.jpg/1280px-Rogier_van_der_Weyden_-_Beaune_Altarpiece_%281443%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rogier_van_der_Weyden_-_Beaune_Altarpiece_(1443).jpg
+    license: Public domain
+    credit: Rogier van der Weyden
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1169199
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1169199
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1169199
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1169199
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1169199

@@ -72,6 +72,13 @@ web_url: https://www.musee-orsay.fr/fr/oeuvres/le-dejeuner-sur-lherbe-904
 wikidata_id: Q152509
 metadata:
   sources: [Wikidata Q152509 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/french-realism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q152509
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg/1280px-Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg

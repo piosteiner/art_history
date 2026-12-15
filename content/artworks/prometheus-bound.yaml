@@ -1,0 +1,100 @@
+public_id: 139206
+title_lang: en
+title: Prometheus Bound
+names:
+  - text: Prometheus in Chains
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16944352
+  - lang: nl
+    role: translation
+    text: De bestraffing van Prometheus door de adelaar van Zeus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16944352
+  - lang: fr
+    role: translation
+    text: Prométhée supplicié
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16944352
+  - lang: de
+    role: translation
+    text: Gefesselter Prometheus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16944352
+  - lang: it
+    role: translation
+    text: Prometeo incatenato
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16944352
+  - lang: es
+    role: translation
+    text: Prometeo encadenado
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16944352
+  - lang: ja
+    role: translation
+    text: 繋がれたプロメテウス
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16944352
+  - lang: ru
+    role: translation
+    text: Прометей прикованный (Рубенс)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16944352
+creator: peter-paul-rubens
+created: 1611/1612
+created_label: c. 1610s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [242.6, 209.6]
+institution: philadelphia-museum-of-art
+inventory_number: W1950-3-1
+wikidata_id: Q16944352
+metadata:
+  sources: [Wikidata Q16944352 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/flemish-baroque-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q16944352
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Peter_Paul_Rubens%2C_Flemish_%28active_Italy%2C_Antwerp%2C_and_England%29_-_Prometheus_Bound_-_Google_Art_Project.jpg/1280px-Peter_Paul_Rubens%2C_Flemish_%28active_Italy%2C_Antwerp%2C_and_England%29_-_Prometheus_Bound_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens,_Flemish_(active_Italy,_Antwerp,_and_England)_-_Prometheus_Bound_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Frans Snyders / Peter Paul Rubens
+identifiers:
+  viaf: "35145003620461340870"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q16944352
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q16944352
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q16944352
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q16944352
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q16944352
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q16944352

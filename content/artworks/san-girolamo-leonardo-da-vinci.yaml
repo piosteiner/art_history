@@ -1,0 +1,123 @@
+public_id: 139165
+title_lang: it
+title: San Girolamo
+names:
+  - text: St. Jerome in the Wilderness
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q972196
+  - text: St Jerome in the Wilderness
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q972196
+  - text: Saint Jerome in the Wilderness (Leonardo)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q972196
+  - text: Saint Jerome in the Wilderness Leonardo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q972196
+  - lang: en
+    role: translation
+    text: Saint Jerome in the Wilderness
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q972196
+  - lang: nl
+    role: translation
+    text: St. Jerome in de wildernis
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q972196
+  - lang: fr
+    role: translation
+    text: Saint Jérôme
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q972196
+  - lang: de
+    role: translation
+    text: Der heilige Hieronymus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q972196
+  - lang: es
+    role: translation
+    text: San Jerónimo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q972196
+  - lang: ja
+    role: translation
+    text: 荒野の聖ヒエロニムス
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q972196
+  - lang: zh
+    role: translation
+    text: 聖葉理諾在野外
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q972196
+  - lang: ko
+    role: translation
+    text: 광야의 성 히에로니무스
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q972196
+  - lang: ru
+    role: translation
+    text: Святой Иероним
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q972196
+creator: leonardo-da-vinci
+created: 1480/1482
+created_label: c. 1480s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [103, 75]
+institution: pinacoteca-vaticana
+inventory_number: MV.40337
+web_url: https://catalogo.museivaticani.va/index.php/Detail/objects/MV.40337.0.0
+wikidata_id: Q972196
+metadata:
+  sources: [Wikidata Q972196 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/early-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q972196
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Leonardo_da_Vinci_%E2%80%94_Jerome.jpg/1280px-Leonardo_da_Vinci_%E2%80%94_Jerome.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_%E2%80%94_Jerome.jpg
+    license: CC0
+    credit: Gleb Simonov
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q972196
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q972196
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q972196
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q972196
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q972196
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q972196

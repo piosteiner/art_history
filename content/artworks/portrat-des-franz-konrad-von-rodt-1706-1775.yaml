@@ -7,6 +7,13 @@ institution: swiss-national-museum
 wikidata_id: Q135102772
 metadata:
   sources: [Wikidata Q135102772 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/neoclassicism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Angelika Kauffmann is linked to Neoclassicism on this site (associated with), and the work's date (1757) lies within Neoclassicism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Franz_Konrad_von_Rodt_by_Angelica_Kauffmann.jpg/1280px-Franz_Konrad_von_Rodt_by_Angelica_Kauffmann.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Franz_Konrad_von_Rodt_by_Angelica_Kauffmann.jpg

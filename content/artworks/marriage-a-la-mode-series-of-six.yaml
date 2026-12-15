@@ -1,0 +1,78 @@
+public_id: 138642
+title_lang: en
+title: Marriage à-la-mode (series of six)
+names:
+  - text: Marriage a-la-mode
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5220868
+  - lang: en
+    role: original
+    text: Marriage à-la-mode
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5220868
+  - lang: it
+    role: translation
+    text: Marriage A-la-Mode (Hogarth)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5220868
+  - lang: es
+    role: translation
+    text: Casamiento a la moda
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5220868
+  - lang: ja
+    role: translation
+    text: 当世風結婚
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5220868
+  - lang: ru
+    role: translation
+    text: Модный брак
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5220868
+creator: william-hogarth
+created: 1743/1745
+created_label: c. 1743
+created_span: uncertain
+materials: [oil paint, canvas]
+institution: national-gallery-london
+wikidata_id: Q5220868
+metadata:
+  sources: [Wikidata Q5220868 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/rococo
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q5220868
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/William_Hogarth_038.jpg/1280px-William_Hogarth_038.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:William_Hogarth_038.jpg
+    license: Public domain
+    credit: William Hogarth
+identifiers:
+  gnd: "1214756220"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q5220868
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q5220868
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q5220868
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q5220868

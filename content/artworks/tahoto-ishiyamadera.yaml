@@ -25,6 +25,13 @@ relationships:
   - type: created_in
     to: place/otsu
     period: 1194
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Early Kamakura Period (Q107015308)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020361
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Ishiyama-dera_Temple_-_Tah%C3%B4t%C3%B4.jpg/1280px-Ishiyama-dera_Temple_-_Tah%C3%B4t%C3%B4.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Ishiyama-dera_Temple_-_Tah%C3%B4t%C3%B4.jpg

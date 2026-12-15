@@ -33,6 +33,14 @@ web_url: https://colbase.nich.go.jp/collection_items/tnm/A-1
 wikidata_id: Q28803631
 metadata:
   sources: [Wikidata Q28803631 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q28803631
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Fugen_Bosatsu%28Samantabhadra%29_-_Google_Art_Project.jpg/1280px-Fugen_Bosatsu%28Samantabhadra%29_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Fugen_Bosatsu(Samantabhadra)_-_Google_Art_Project.jpg

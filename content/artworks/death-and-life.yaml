@@ -60,6 +60,13 @@ web_url: https://www.leopoldmuseum.org/en/collection/gustav-klimt
 wikidata_id: Q17001535
 metadata:
   sources: [Wikidata Q17001535 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/art-nouveau
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q17001535
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Gustav_Klimt_-_Death_and_Life_-_Google_Art_Project.jpg/1280px-Gustav_Klimt_-_Death_and_Life_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Death_and_Life_-_Google_Art_Project.jpg

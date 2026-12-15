@@ -19,6 +19,13 @@ on_loan: true
 wikidata_id: Q64409342
 metadata:
   sources: [Wikidata Q64409342 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Paul Cézanne is linked to Post-Impressionism on this site (associated with), and the work's date (1904) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Trois_cr%C3%A2nes_sur_un_tapis_d%27Orient%2C_par_Paul_C%C3%A9zanne%2C_1904.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Trois_cr%C3%A2nes_sur_un_tapis_d%27Orient,_par_Paul_C%C3%A9zanne,_1904.jpg

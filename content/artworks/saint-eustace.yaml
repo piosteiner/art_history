@@ -1,0 +1,90 @@
+public_id: 138628
+title_lang: en
+title: Saint Eustace
+names:
+  - text: Saint Eustachius
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3948861
+  - text: Saint Hubert
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3948861
+  - lang: fr
+    role: translation
+    text: Saint Eustache
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3948861
+  - lang: de
+    role: translation
+    text: Der heilige Eustachius
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3948861
+  - lang: it
+    role: translation
+    text: Sant'Eustachio
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3948861
+  - lang: es
+    role: translation
+    text: San Eustaquio (Durero)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3948861
+  - lang: ru
+    role: translation
+    text: Святой Евстафий
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3948861
+creator: albrecht-durer
+created: c. 1501
+created_span: uncertain
+materials: [laid paper]
+dimensions: [36.4, 26.1]
+institution: museum-boijmans-van-beuningen
+inventory_number: DN 1311/262 (PK)
+web_url: http://hdl.handle.net/10934/RM0001.COLLECT.33161
+wikidata_id: Q3948861
+metadata:
+  sources: [Wikidata Q3948861 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3948861
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Albrecht_D%C3%BCrer_-_St_Eustace_-_Google_Art_Project.jpg/1280px-Albrecht_D%C3%BCrer_-_St_Eustace_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_St_Eustace_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Albrecht Dürer
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3948861
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3948861
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3948861
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3948861
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3948861
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3948861

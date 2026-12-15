@@ -8,6 +8,13 @@ description_md: Forty-one paintings of Waterloo Bridge in London, part of Monet'
 wikidata_id: Q3795196
 metadata:
   sources: [Wikidata Q3795196 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3795196
 sources:
   created:
     - note: '"produced between 1900 and 1904"'

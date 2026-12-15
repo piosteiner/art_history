@@ -10,6 +10,14 @@ institution: national-archaeological-museum-of-athens
 inventory_number: X 15161
 web_url: http://odysseus.culture.gr/h/4/eh430.jsp?obj_id=4507
 wikidata_id: Q1573003
+relationships:
+  - type: associated_with
+    to: movement/severe-style
+    sources:
+      - note: "Wikidata: Greek early classical period (Q57449747)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q1573003
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/God_of_Cape_Artemision_01.JPG/1280px-God_of_Cape_Artemision_01.JPG
     source_url: https://commons.wikimedia.org/wiki/File:God_of_Cape_Artemision_01.JPG

@@ -1,0 +1,41 @@
+public_id: 139230
+title: Tōkaidō gojūsan tsugi
+title_status: common
+names:
+  - lang: ja
+    role: original
+    text: 春興五十三駄之内
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q61412931
+  - text: The Fifty-three Stations of the Tōkaidō
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q61412931
+  - text: Shunkyō gojūsan da no uchi
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q61412931
+  - lang: ja
+    role: original
+    text: 東海道五十三次
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q61412931
+creator: katsushika-hokusai
+wikidata_id: Q61412931
+metadata:
+  sources: [Wikidata Q61412931 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/MET_JIB13_001.jpg/1280px-MET_JIB13_001.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:MET_JIB13_001.jpg
+    license: CC0
+    credit: Katsushika Hokusai
+sources:
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q61412931
+  title_status:
+    - accessed: 2026-12-14
+      wikidata: Q61412931

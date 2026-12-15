@@ -1,0 +1,89 @@
+public_id: 139218
+title_lang: de
+title: Der Jungbrunnen
+names:
+  - lang: en
+    role: translation
+    text: The Fountain of Youth
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q20828882
+  - lang: nl
+    role: translation
+    text: De Fontein der Jeugd
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q20828882
+  - lang: fr
+    role: translation
+    text: Fontaine de jouvence
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q20828882
+  - lang: it
+    role: translation
+    text: La fontana della giovinezza
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q20828882
+  - lang: es
+    role: translation
+    text: La fuente de eterna juventud
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q20828882
+  - lang: ja
+    role: translation
+    text: 若返りの泉
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q20828882
+  - lang: ru
+    role: translation
+    text: Источник молодости
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q20828882
+creator: lucas-cranach-the-elder
+created: 1546
+materials: [paint, lime panel]
+dimensions: [122.5, 186.1]
+institution: gemaldegalerie-berlin
+inventory_number: "593"
+web_url: http://www.smb-digital.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=1750773&viewType=detailView
+wikidata_id: Q20828882
+metadata:
+  sources: [Wikidata Q20828882 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Lucas_Cranach_%28der_%C3%84ltere%29_%281472-1553%29_-_The_Fountain_of_Youth_-_593_-_Gem%C3%A4ldegalerie.jpg/1280px-Lucas_Cranach_%28der_%C3%84ltere%29_%281472-1553%29_-_The_Fountain_of_Youth_-_593_-_Gem%C3%A4ldegalerie.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lucas_Cranach_(der_%C3%84ltere)_(1472-1553)_-_The_Fountain_of_Youth_-_593_-_Gem%C3%A4ldegalerie.jpg
+    license: Public domain
+    credit: Lucas Cranach the Elder
+identifiers:
+  gnd: 4567782-7
+  viaf: "207945460"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q20828882
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q20828882
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q20828882
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q20828882
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q20828882
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q20828882

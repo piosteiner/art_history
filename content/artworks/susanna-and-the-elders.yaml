@@ -62,6 +62,19 @@ web_url: https://www.khm.at/de/object/facf9f743b/
 wikidata_id: Q3978277
 metadata:
   sources: [Wikidata Q3978277 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/mannerism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3978277
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3978277
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Jacopo_Robusti%2C_called_Tintoretto_-_Susanna_and_the_Elders_-_Google_Art_Project.jpg/1280px-Jacopo_Robusti%2C_called_Tintoretto_-_Susanna_and_the_Elders_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jacopo_Robusti,_called_Tintoretto_-_Susanna_and_the_Elders_-_Google_Art_Project.jpg

@@ -85,6 +85,13 @@ relationships:
       - note: master carpenter (大工棟梁)
         source: wikipedia-ja-oura-tenshudo
         accessed: 2026-11-29
+  - type: associated_with
+    to: movement/bakumatsu
+    sources:
+      - note: "Wikidata: Bakumatsu (Q804558)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q430626
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Oura_Cathedral_20180623.jpg/1280px-Oura_Cathedral_20180623.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Oura_Cathedral_20180623.jpg

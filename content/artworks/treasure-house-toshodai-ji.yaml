@@ -20,6 +20,13 @@ relationships:
   - type: created_in
     to: place/nara
     period: 8th century
+  - type: associated_with
+    to: movement/nara-period
+    sources:
+      - note: "Wikidata: Nara period (Q189178)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020492
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Toshodai-ji_National_Treasure_World_heritage_%E5%9B%BD%E5%AE%9D%E3%83%BB%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A3%E5%94%90%E6%8B%9B%E6%8F%90%E5%AF%BA49.JPG/1280px-Toshodai-ji_National_Treasure_World_heritage_%E5%9B%BD%E5%AE%9D%E3%83%BB%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A3%E5%94%90%E6%8B%9B%E6%8F%90%E5%AF%BA49.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Toshodai-ji_National_Treasure_World_heritage_%E5%9B%BD%E5%AE%9D%E3%83%BB%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A3%E5%94%90%E6%8B%9B%E6%8F%90%E5%AF%BA49.JPG

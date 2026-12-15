@@ -1,0 +1,43 @@
+public_id: 139229
+title: One Hundred Ghost Stories
+names:
+  - text: Hyaku Monogatari
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q60520610
+  - text: Hyakumonogatari
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q60520610
+  - lang: fr
+    role: translation
+    text: Cent histoires de fantômes
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q60520610
+  - lang: ja
+    role: translation
+    text: 百物語
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q60520610
+  - lang: ko
+    role: translation
+    text: 햐쿠모노가타리
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q60520610
+creator: katsushika-hokusai
+wikidata_id: Q60520610
+metadata:
+  sources: [Wikidata Q60520610 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Katsushika_Hokusai_-_The_Lantern_Ghost%2C_Iwa_-_Google_Art_Project.jpg/1280px-Katsushika_Hokusai_-_The_Lantern_Ghost%2C_Iwa_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_The_Lantern_Ghost,_Iwa_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Katsushika Hokusai
+sources:
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q60520610

@@ -34,6 +34,13 @@ web_url: https://sammlungenonline.albertina.at/?query=search=/record/objectnumbe
 wikidata_id: Q1887184
 metadata:
   sources: [Wikidata Q1887184 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/northern-renaissance
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Pieter Brueghel the Elder is linked to Northern Renaissance on this site (associated with), and the work's date (c. 1566) lies within Northern Renaissance's period (late 15th century–16th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Pieter_Bruegel_the_Elder_-_The_Painter_and_the_Buyer%2C_ca._1566_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_The_Painter_and_the_Buyer%2C_ca._1566_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Painter_and_the_Buyer,_ca._1566_-_Google_Art_Project.jpg

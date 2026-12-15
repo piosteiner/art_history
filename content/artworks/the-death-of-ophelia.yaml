@@ -29,6 +29,13 @@ web_url: https://www.bundessammlungen.ch/de/collection/item/11364/
 wikidata_id: Q91932260
 metadata:
   sources: [Wikidata Q91932260 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Eugène Delacroix is linked to Romanticism on this site (associated with), and the work's date (1853) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/f9/Delacroix_-_Ophelias_Tod%2C_1844.png
     source_url: https://commons.wikimedia.org/wiki/File:Delacroix_-_Ophelias_Tod,_1844.png

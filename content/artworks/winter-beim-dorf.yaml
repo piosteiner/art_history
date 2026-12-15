@@ -19,6 +19,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/7944/
 on_loan: true
 on_loan_since: 2016
 wikidata_id: Q131586778
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Jan van Goyen is linked to Dutch Golden Age painting on this site (associated with), and the work's date (1624) lies within Dutch Golden Age painting's period (1600–1699); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/4/49/Jan_van_Goyen_-_Winter_beim_Dorf_-_D.2016-0032_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Jan_van_Goyen_-_Winter_beim_Dorf_-_D.2016-0032_-_Kunsthaus_Z%C3%BCrich.jpg

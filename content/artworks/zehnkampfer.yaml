@@ -1,0 +1,48 @@
+public_id: 138679
+title_lang: de
+title: Zehnkämpfer
+names:
+  - lang: en
+    role: translation
+    text: Decathlete
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q109907305
+creator: arno-breker
+created: 1936
+materials: [bronze, shelly limestone]
+dimensions: [345]
+location: [13.2415, 52.52076]
+wikidata_id: Q109907305
+metadata:
+  sources: [Wikidata Q109907305 (retrieved 2026-12-14)]
+relationships:
+  - type: created_in
+    to: place/berlin
+    period: 1936
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Skulptur_Jahnplatz_%28Westend%29_Der_Zehnk%C3%A4mpfer%26Arno_Breker%261936.jpg/1280px-Skulptur_Jahnplatz_%28Westend%29_Der_Zehnk%C3%A4mpfer%26Arno_Breker%261936.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Skulptur_Jahnplatz_(Westend)_Der_Zehnk%C3%A4mpfer%26Arno_Breker%261936.jpg
+    license: CC BY-SA 3.0
+    credit: OTFW, Berlin
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q109907305
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q109907305
+  location:
+    - accessed: 2026-12-14
+      property: P625
+      wikidata: Q109907305
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q109907305
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q109907305

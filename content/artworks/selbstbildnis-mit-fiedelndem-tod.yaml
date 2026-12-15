@@ -1,0 +1,108 @@
+public_id: 139197
+title_lang: de
+title: Selbstbildnis mit fiedelndem Tod
+names:
+  - lang: pl
+    role: original
+    text: Autoportret ze Śmiercią grającą na skrzypcach
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1523789
+  - text: Self-portrait with fiddling Death
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1523789
+  - lang: en
+    role: translation
+    text: Self-Portrait with Death Playing the Fiddle
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1523789
+  - lang: nl
+    role: translation
+    text: Zelfportret met vioolspelende dood
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1523789
+  - lang: fr
+    role: translation
+    text: Autoportrait avec la Mort jouant du violon
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1523789
+  - lang: it
+    role: translation
+    text: Autoritratto con la Morte che suona il violino
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1523789
+  - lang: es
+    role: translation
+    text: Autorretrato con la Muerte tocando el violín
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1523789
+  - lang: ja
+    role: translation
+    text: 自画像
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1523789
+  - lang: ko
+    role: translation
+    text: 바이올린을 켜는 죽음이 있는 자화상
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1523789
+  - lang: ru
+    role: translation
+    text: Автопортрет со смертью, играющей на скрипке
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1523789
+creator: arnold-bocklin
+created: 1872
+materials: [oil paint, canvas]
+dimensions: [75, 61]
+institution: alte-nationalgalerie
+inventory_number: A I 633
+wikidata_id: Q1523789
+metadata:
+  sources: [Wikidata Q1523789 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/symbolism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1523789
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Arnold_Boecklin-fiedelnder_Tod.jpg/1280px-Arnold_Boecklin-fiedelnder_Tod.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Arnold_Boecklin-fiedelnder_Tod.jpg
+    license: Public domain
+    credit: Arnold Böcklin
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1523789
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1523789
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1523789
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1523789
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1523789
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q1523789

@@ -19,6 +19,12 @@ description_md: The flash, the blast and the firestorm; people pinned under fall
 relationships:
   - type: co_creator
     to: artist/toshi-maruki
+  - type: associated_with
+    to: movement/showa-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated 1950, which lies wholly within the Shōwa period (25 December 1926 – 7 January 1989) — the shortest of this site's Japanese periods that holds the date."
 sources:
   kind:
     - source: maruki-gallery-hiroshima-panels

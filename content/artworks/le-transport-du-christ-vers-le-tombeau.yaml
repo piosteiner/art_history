@@ -1,0 +1,88 @@
+public_id: 138749
+title_lang: fr
+title: Le Transport du Christ vers le tombeau
+names:
+  - lang: en
+    role: translation
+    text: The Entombment of Christ
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3705716
+  - lang: fr
+    role: original
+    text: Le Transport du Christ au tombeau
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3705716
+  - lang: de
+    role: translation
+    text: Grablegung Christi
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3705716
+  - lang: it
+    role: translation
+    text: Deposizione di Cristo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3705716
+  - lang: ja
+    role: translation
+    text: キリストの埋葬 (ティツィアーノ)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3705716
+creator: titian
+created: 1523/1525
+created_label: c. 1520s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [148, 212]
+institution: department-of-paintings-of-the-louvre
+inventory_number: INV 749
+wikidata_id: Q3705716
+metadata:
+  sources: [Wikidata Q3705716 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3705716
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3705716
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Le_Transport_du_Christ_vers_le_tombeau_-_Titien_-_Mus%C3%A9e_du_Louvre_Peintures_INV_749_%3B_MR_516.jpg/1280px-Le_Transport_du_Christ_vers_le_tombeau_-_Titien_-_Mus%C3%A9e_du_Louvre_Peintures_INV_749_%3B_MR_516.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Le_Transport_du_Christ_vers_le_tombeau_-_Titien_-_Mus%C3%A9e_du_Louvre_Peintures_INV_749_;_MR_516.jpg
+    license: Public domain
+    credit: Titian
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3705716
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3705716
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3705716
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3705716
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3705716
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3705716

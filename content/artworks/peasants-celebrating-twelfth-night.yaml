@@ -20,6 +20,13 @@ provenance_status_note: Consigned c. 1939 for Baron Robert Gendebien to D. Katz,
 wikidata_id: Q20177143
 metadata:
   sources: [Wikidata Q20177143 (retrieved 2026-11-23)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: David Teniers the Younger is linked to Baroque on this site (associated with), and the work's date (1635) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Peasants_Celebrating_Twelfth_Night_G-001795-20120626.jpg/1280px-Peasants_Celebrating_Twelfth_Night_G-001795-20120626.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Peasants_Celebrating_Twelfth_Night_G-001795-20120626.jpg

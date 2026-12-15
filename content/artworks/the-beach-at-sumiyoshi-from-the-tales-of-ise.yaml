@@ -10,6 +10,13 @@ web_url: https://clevelandart.org/art/1951.398
 wikidata_id: Q60515882
 metadata:
   sources: [Wikidata Q60515882 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/edo-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated c. 1634, which lies wholly within the Edo period (1603–1868) — the shortest of this site's Japanese periods that holds the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tawaraya_S%C5%8Dtatsu_-_The_Beach_at_Sumiyoshi_from_the_%22Tales_of_Ise%22_%28%22Ise_Monogatari%22%29_-_1951.398_-_Cleveland_Museum_of_Art.tif/lossy-page1-1280px-Tawaraya_S%C5%8Dtatsu_-_The_Beach_at_Sumiyoshi_from_the_%22Tales_of_Ise%22_%28%22Ise_Monogatari%22%29_-_1951.398_-_Cleveland_Museum_of_Art.tif.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Tawaraya_S%C5%8Dtatsu_-_The_Beach_at_Sumiyoshi_from_the_%22Tales_of_Ise%22_(%22Ise_Monogatari%22)_-_1951.398_-_Cleveland_Museum_of_Art.tif

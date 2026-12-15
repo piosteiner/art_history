@@ -21,6 +21,13 @@ relationships:
       - accessed: 2026-11-24
         property: P135
         wikidata: Q107045304
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107045304
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Samantabhadra_Fugen_Bosatsu_Okura.JPG/1280px-Samantabhadra_Fugen_Bosatsu_Okura.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Samantabhadra_Fugen_Bosatsu_Okura.JPG

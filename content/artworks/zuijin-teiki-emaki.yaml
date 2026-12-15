@@ -31,6 +31,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/74
 wikidata_id: Q50439427
 metadata:
   sources: [Wikidata Q50439427 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Kamakura period (Q236205)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q50439427
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/ba/Zuishin_Teiki_handscroll.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Zuishin_Teiki_handscroll.jpg

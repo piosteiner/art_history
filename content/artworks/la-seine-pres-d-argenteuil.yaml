@@ -23,6 +23,13 @@ inventory_number: G 96.014
 wikidata_id: Q92787520
 metadata:
   sources: [Wikidata Q92787520 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Claude Monet is linked to Impressionism on this site (associated with), and the work's date (1874) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/0/0f/Claude_Monet_-_La_Seine_pr%C3%A8s_d%E2%80%99Argenteuil.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_La_Seine_pr%C3%A8s_d%E2%80%99Argenteuil.jpg

@@ -1,0 +1,16 @@
+public_id: 138683
+name: Palais des Beaux-Arts de Lille
+kind: museum
+founded: 1809
+wikidata_id: Q2628596
+metadata:
+  sources: [Wikidata Q2628596 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q2628596
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2628596

@@ -42,6 +42,12 @@ relationships:
   - type: created_in
     to: place/kyoto
     period: 1599
+  - type: associated_with
+    to: movement/momoyama-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (place of creation), dated 1599, which lies wholly within the Azuchi-Momoyama period (1573–1603) — the shortest of this site's Japanese periods that holds the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Toyokuni_jinja01s1024.jpg/1280px-Toyokuni_jinja01s1024.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Toyokuni_jinja01s1024.jpg

@@ -1,0 +1,88 @@
+public_id: 138743
+title_lang: en
+title: Perseus and Andromeda
+names:
+  - lang: nl
+    role: translation
+    text: Perseus en Andromeda
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q34191856
+  - lang: fr
+    role: translation
+    text: Persée et Andromède
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q34191856
+  - lang: de
+    role: translation
+    text: Perseus und Andromeda
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q34191856
+  - lang: it
+    role: translation
+    text: Perseo e Andromeda
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q34191856
+  - lang: es
+    role: translation
+    text: Perseo y Andrómeda
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q34191856
+  - lang: ja
+    role: translation
+    text: ペルセウスとアンドロメダ
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q34191856
+  - lang: ru
+    role: translation
+    text: Персей и Андромеда
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q34191856
+creator: titian
+created: 1554/1556
+created_label: c. 1550s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [183.3, 199.3]
+institution: wallace-collection
+inventory_number: P11
+web_url: https://wallacelive.wallacecollection.org:443/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=64901
+wikidata_id: Q34191856
+metadata:
+  sources: [Wikidata Q34191856 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Perseo_y_Andr%C3%B3meda%2C_por_Tiziano.jpg/1280px-Perseo_y_Andr%C3%B3meda%2C_por_Tiziano.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Perseo_y_Andr%C3%B3meda,_por_Tiziano.jpg
+    license: Public domain
+    credit: Titian
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q34191856
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q34191856
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q34191856
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q34191856
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q34191856
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q34191856

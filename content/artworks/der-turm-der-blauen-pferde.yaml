@@ -1,0 +1,83 @@
+public_id: 138616
+title_lang: de
+title: Der Turm der blauen Pferde
+names:
+  - lang: en
+    role: translation
+    text: The Tower of Blue Horses
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1197647
+  - lang: fr
+    role: translation
+    text: La Tour des chevaux bleus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1197647
+  - lang: es
+    role: translation
+    text: La torre de los caballos azules
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1197647
+  - lang: ja
+    role: translation
+    text: 青い馬の塔
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1197647
+  - lang: zh
+    role: translation
+    text: 藍馬之塔
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1197647
+creator: franz-marc
+created: 1914
+materials: [oil paint, canvas]
+dimensions: [200, 130]
+institution: degenerate-art-collection
+inventory_number: "14126"
+web_url: http://www.franzmarc.org/The-Tower-of-Blue-Horses.jsp
+wikidata_id: Q1197647
+metadata:
+  sources: [Wikidata Q1197647 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1197647
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/7f/Franz_Marc_029a.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Franz_Marc_029a.jpg
+    license: Public domain
+    credit: Franz Marc
+identifiers:
+  gnd: 4670068-7
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1197647
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1197647
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1197647
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1197647
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1197647
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q1197647

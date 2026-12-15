@@ -1,0 +1,105 @@
+public_id: 139188
+title_lang: fr
+title: Impression, soleil levant
+names:
+  - lang: en
+    role: original
+    text: Impression, Sunrise
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q328523
+  - text: Impression soleil levant
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q328523
+  - lang: de
+    role: translation
+    text: Impression, Sonnenaufgang
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q328523
+  - lang: it
+    role: translation
+    text: Impressione. Levar del sole
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q328523
+  - lang: es
+    role: translation
+    text: Impresión, sol naciente
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q328523
+  - lang: ja
+    role: translation
+    text: 印象・日の出
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q328523
+  - lang: zh
+    role: translation
+    text: 印象·日出
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q328523
+  - lang: ko
+    role: translation
+    text: 인상, 해돋이
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q328523
+  - lang: ru
+    role: translation
+    text: Впечатление. Восходящее солнце
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q328523
+creator: claude-monet
+created: 1872
+materials: [oil paint, canvas]
+dimensions: [48, 63]
+institution: musee-marmottan-monet
+inventory_number: "4014"
+web_url: https://www.marmottan.fr/notice/4014/
+wikidata_id: Q328523
+metadata:
+  sources: [Wikidata Q328523 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q328523
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/1280px-Monet_-_Impression%2C_Sunrise.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg
+    license: Public domain
+    credit: Claude Monet
+identifiers:
+  gnd: "1061010945"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q328523
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q328523
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q328523
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q328523
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q328523
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q328523

@@ -72,6 +72,13 @@ web_url: https://collection.kunstsammlungenakademie.at/de/collection/item/149508
 wikidata_id: Q1387483
 metadata:
   sources: [Wikidata Q1387483 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/northern-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1387483
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Last_judgement_Bosch.jpg/1280px-Last_judgement_Bosch.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Last_judgement_Bosch.jpg

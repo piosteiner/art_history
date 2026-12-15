@@ -18,6 +18,13 @@ relationships:
   - type: created_in
     to: place/hiroshima
     period: 1540
+  - type: associated_with
+    to: movement/muromachi-period
+    sources:
+      - note: "Wikidata: Later Muromachi Period (Q107015673)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020648
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Fudoin_Kondo.jpg/1280px-Fudoin_Kondo.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Fudoin_Kondo.jpg

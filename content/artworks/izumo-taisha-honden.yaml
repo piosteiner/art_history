@@ -24,6 +24,13 @@ relationships:
     sources:
       - source: history-of-japanese-art
         locator: p. 56, fig. 61
+  - type: associated_with
+    to: movement/edo-period
+    sources:
+      - note: "Wikidata: Middle Edo Period (Q107015194)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020632
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Izumo-taisha_121538651_f69f257ed0_o.jpg/1280px-Izumo-taisha_121538651_f69f257ed0_o.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Izumo-taisha_121538651_f69f257ed0_o.jpg

@@ -1,0 +1,50 @@
+public_id: 138711
+title_lang: en
+title: La Belle Iseult
+creator: william-morris
+created: 1858
+materials: [oil paint, canvas]
+dimensions: [71.8, 50.2]
+institution: tate-gallery
+inventory_number: N04999
+web_url: https://www.tate.org.uk/art/artworks/morris-la-belle-iseult-n04999
+wikidata_id: Q18920644
+metadata:
+  sources: [Wikidata Q18920644 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/pre-raphaelite-brotherhood
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q18920644
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/44/La_Belle_Iseult_-_Willam_Morris_%281858%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:La_Belle_Iseult_-_Willam_Morris_(1858).jpg
+    license: Public domain
+    credit: William Morris
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q18920644
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q18920644
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q18920644
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q18920644
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q18920644
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q18920644

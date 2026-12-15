@@ -1,0 +1,88 @@
+public_id: 139158
+title: The Vision of Saint Bernard
+names:
+  - text: Pala della Badia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2735676
+  - text: Apparition of the Virgin to St Bernard
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2735676
+  - lang: nl
+    role: translation
+    text: verschijning van Maria aan de heilige Bernard
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2735676
+  - lang: fr
+    role: translation
+    text: L'Apparition de la Vierge à saint Bernard
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2735676
+  - lang: de
+    role: translation
+    text: Die Jungfrau Maria erscheint dem heiligen Bernhard
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2735676
+  - lang: it
+    role: translation
+    text: Apparizione della Vergine a san Bernardo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2735676
+  - lang: es
+    role: translation
+    text: La visión de san Bernardo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2735676
+  - lang: ja
+    role: translation
+    text: 聖母の聖ベルナルドゥスへの顕現 (フィリッピーノ・リッピ)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2735676
+  - lang: zh
+    role: translation
+    text: 圣母向圣伯纳德的显现
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2735676
+creator: filippino-lippi
+created: 1486
+materials: [panel, oil paint]
+dimensions: [210, 195]
+institution: badia-fiorentina
+web_url: http://www.wga.hu/frames-e.html?/html/l/lippi/flippino/2/2appari.html
+wikidata_id: Q2735676
+metadata:
+  sources: [Wikidata Q2735676 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Bernardo_claraval_filippino_lippi.jpg/1280px-Bernardo_claraval_filippino_lippi.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bernardo_claraval_filippino_lippi.jpg
+    license: Public domain
+    credit: Filippino Lippi
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2735676
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2735676
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2735676
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2735676
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2735676

@@ -1,0 +1,16 @@
+public_id: 139153
+name: Museum of San Marco
+kind: monastery
+founded: 1869
+wikidata_id: Q13453137
+metadata:
+  sources: [Wikidata Q13453137 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q13453137
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q13453137

@@ -26,6 +26,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/300
 wikidata_id: Q107045219
 metadata:
   sources: [Wikidata Q107045219 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107045219
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Cast_bronze_plaque_with_line-engraved_Za%C5%8D_Gongen%28Central_part%29_%28Nishiarai_Daishi%29.jpg/1280px-Cast_bronze_plaque_with_line-engraved_Za%C5%8D_Gongen%28Central_part%29_%28Nishiarai_Daishi%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Cast_bronze_plaque_with_line-engraved_Za%C5%8D_Gongen(Central_part)_(Nishiarai_Daishi).jpg

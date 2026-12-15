@@ -37,10 +37,24 @@ relationships:
   - type: created_in
     to: place/tokyo
   - type: associated_with
+    to: movement/edo-period
+    sources:
+      - note: "Wikidata: Edo period (Q184963)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q31892412
+  - type: associated_with
     to: movement/genroku-era
     sources:
       - source: history-of-japanese-art
         locator: pp. 314–315, fig. 365
+  - type: associated_with
+    to: movement/rinpa
+    sources:
+      - note: "Wikidata: Rimpa school (Q3179819)"
+        accessed: 2026-12-14
+        property: P135
+        wikidata: Q31892412
   - type: illustrates
     to: literature/the-tales-of-ise
     label: the irises at Yatsuhashi

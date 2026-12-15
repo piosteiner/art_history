@@ -13,6 +13,13 @@ dimensions: [124.7, 50]
 institution: tokyo-fuji-art-museum
 web_url: https://www.fujibi.or.jp/en/collection/artwork/06530/
 description_md: Mount Fuji in ink and light colour on a hanging scroll, painted in 1903, five years before Gahō's death[[source/fujibi-06530|“1903／Ink and light color on paper, hanging scroll” · “Hashimoto Gaho | 1835-1908”]].
+relationships:
+  - type: associated_with
+    to: movement/meiji-era
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated 1903, which lies wholly within the Meiji era (23 October 1868 – 30 July 1912) — the shortest of this site's Japanese periods that holds the date."
 sources:
   kind:
     - note: “1903／Ink and light color on paper, hanging scroll” · “124.7 x 50.0 cm”

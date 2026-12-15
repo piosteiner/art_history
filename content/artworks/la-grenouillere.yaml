@@ -10,6 +10,13 @@ web_url: https://www.bundessammlungen.ch/de/collection/item/11214/
 wikidata_id: Q91932601
 metadata:
   sources: [Wikidata Q91932601 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Pierre-Auguste Renoir is linked to Impressionism on this site (associated with), and the work's date (1869) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Renoir_-_La_Grenouill%C3%A8re_-_Am_R%C3%B6merholz.jpg/1280px-Renoir_-_La_Grenouill%C3%A8re_-_Am_R%C3%B6merholz.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Renoir_-_La_Grenouill%C3%A8re_-_Am_R%C3%B6merholz.jpg

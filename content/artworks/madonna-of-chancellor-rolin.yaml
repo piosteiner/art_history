@@ -48,6 +48,13 @@ web_url: https://collections.louvre.fr/ark:/53355/cl010061856
 wikidata_id: Q1516449
 metadata:
   sources: [Wikidata Q1516449 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1516449
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/The_Virgin_with_Chancellor_Rolin_by_Jan_van_Eyck_%28Louvre%29.webp/1280px-The_Virgin_with_Chancellor_Rolin_by_Jan_van_Eyck_%28Louvre%29.webp
     source_url: https://commons.wikimedia.org/wiki/File:The_Virgin_with_Chancellor_Rolin_by_Jan_van_Eyck_(Louvre).webp

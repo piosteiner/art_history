@@ -27,6 +27,19 @@ institution: kunsthaus-zurich
 inventory_number: ZKG.2019/0003
 web_url: https://collection.kunsthaus.ch/de/collection/item/413958/
 wikidata_id: Q131584743
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q131584743
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q131584743
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/fe/Tiziano_Vecellio%2C_known_as_Titian%2C_attributed_to%2C_Giorgione_da_Castelfranco_historical_attribution_-_Paesaggio_serale_con_coppia_%28Paesaggio_Rogers%29_-_ZKG.2019-0003_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Tiziano_Vecellio,_known_as_Titian,_attributed_to,_Giorgione_da_Castelfranco_historical_attribution_-_Paesaggio_serale_con_coppia_(Paesaggio_Rogers)_-_ZKG.2019-0003_-_Kunsthaus_Z%C3%BCrich.jpg

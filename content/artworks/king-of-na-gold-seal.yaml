@@ -48,6 +48,13 @@ relationships:
   - type: created_in
     to: place/fukuoka
     period: 57
+  - type: associated_with
+    to: movement/yayoi-period
+    sources:
+      - note: "Wikidata: Yayoi period (Q207858)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q2975212
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/a/af/King_of_Na_gold_seal.jpg
     source_url: https://commons.wikimedia.org/wiki/File:King_of_Na_gold_seal.jpg

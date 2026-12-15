@@ -1,0 +1,94 @@
+public_id: 139184
+title: The Tribute Money
+names:
+  - lang: nl
+    role: translation
+    text: De Cijnspenning
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1759631
+  - lang: fr
+    role: translation
+    text: Le Paiement du tribut
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1759631
+  - lang: de
+    role: translation
+    text: Der Zinsgroschen
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1759631
+  - lang: it
+    role: translation
+    text: Pagamento del tributo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1759631
+  - lang: es
+    role: translation
+    text: El pago del tributo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1759631
+  - lang: ja
+    role: translation
+    text: 貢の銭 (マサッチオ)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1759631
+  - lang: zh
+    role: translation
+    text: 献金
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1759631
+  - lang: ru
+    role: translation
+    text: Чудо со статиром
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1759631
+creator: masaccio
+created: c. 1425
+created_span: uncertain
+materials: [fresco]
+dimensions: [255, 598]
+institution: santa-maria-del-carmine
+web_url: https://www.khanacademy.org/humanities/renaissance-reformation/early-renaissance1/painting-in-florence/v/masaccio-the-tribute-money-1427
+wikidata_id: Q1759631
+metadata:
+  sources: [Wikidata Q1759631 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/italian-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1759631
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/The_Tribute_Money_by_Masaccio.jpg/1280px-The_Tribute_Money_by_Masaccio.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:The_Tribute_Money_by_Masaccio.jpg
+    license: Public domain
+    credit: Masaccio
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1759631
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1759631
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1759631
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1759631
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1759631

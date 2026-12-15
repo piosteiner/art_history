@@ -32,6 +32,13 @@ relationships:
       - accessed: 2026-11-24
         property: P180
         wikidata: Q53752209
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Kamakura period (Q236205)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q53752209
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/a/a0/Genj%C5%8D_Sanz%C5%8D-e_4-1.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Genj%C5%8D_Sanz%C5%8D-e_4-1.jpg

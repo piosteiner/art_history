@@ -29,6 +29,13 @@ relationships:
     sources:
       - source: history-of-japanese-art
         locator: pp. 145–146, figs. 176–177
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107046815
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/3/3b/Byodoin_Wall_Painting_CHUHIN-JYOSEI_East.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Byodoin_Wall_Painting_CHUHIN-JYOSEI_East.JPG

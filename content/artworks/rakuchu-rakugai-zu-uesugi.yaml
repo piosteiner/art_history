@@ -26,6 +26,13 @@ relationships:
   - type: created_in
     to: place/yonezawa
     period: 16th century
+  - type: associated_with
+    to: movement/momoyama-period
+    sources:
+      - note: "Wikidata: Azuchi-Momoyama period (Q319531)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107044831
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Kan%C5%8D_Eitoku_-_Rakuch%C5%AB_rakugai_zu_%28Uesugi%29_-_right_screen.jpg/1280px-Kan%C5%8D_Eitoku_-_Rakuch%C5%AB_rakugai_zu_%28Uesugi%29_-_right_screen.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Kan%C5%8D_Eitoku_-_Rakuch%C5%AB_rakugai_zu_(Uesugi)_-_right_screen.jpg

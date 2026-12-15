@@ -14,6 +14,13 @@ inventory_number: 184/GZ
 wikidata_id: Q133415176
 metadata:
   sources: [Wikidata Q133415176 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Pierre-Auguste Renoir is linked to Impressionism on this site (associated with), and the work's date (1885) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/T%C3%AAte_de_jeune_fille_sur_fond_bleu-clair_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8657_%28without_frame%29.jpg/1280px-T%C3%AAte_de_jeune_fille_sur_fond_bleu-clair_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8657_%28without_frame%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:T%C3%AAte_de_jeune_fille_sur_fond_bleu-clair_-_Pierre-Auguste_Renoir_-_Museum_Langmatt-8657_(without_frame).jpg

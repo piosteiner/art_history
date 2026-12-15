@@ -1,0 +1,16 @@
+public_id: 139191
+name: Fundació Joan Miró
+kind: museum
+founded: 1975-06-10
+wikidata_id: Q867072
+metadata:
+  sources: [Wikidata Q867072 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q867072
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q867072

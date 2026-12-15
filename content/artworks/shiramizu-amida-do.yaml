@@ -31,6 +31,13 @@ relationships:
   - type: created_in
     to: place/iwaki
     period: 1160
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Later Heian Period (Q40101351)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q3095180
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/c1/Shiramizu_amidadou.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Shiramizu_amidadou.jpg

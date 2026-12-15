@@ -21,6 +21,19 @@ metadata:
 relationships:
   - type: created_in
     to: place/tokyo
+  - type: associated_with
+    to: movement/muromachi-period
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q11630153
+  - type: associated_with
+    to: movement/nara-period
+    sources:
+      - note: "Wikidata: Nara period (Q189178)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q11630153
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/%E8%A6%8B%E5%8A%AA%E4%B8%96%E5%8F%8B.jpg/1280px-%E8%A6%8B%E5%8A%AA%E4%B8%96%E5%8F%8B.jpg
     source_url: https://commons.wikimedia.org/wiki/File:%E8%A6%8B%E5%8A%AA%E4%B8%96%E5%8F%8B.jpg

@@ -32,6 +32,13 @@ fate_note: presumably burnt in the Friedrichshain flak tower, Berlin, May 1945
 wikidata_id: Q577248
 metadata:
   sources: [Wikidata Q577248 (retrieved 2026-10-27)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q577248
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Caravaggio_%28Michelangelo_Merisi%29_%281571_-_1610%29_-_The_Evangelist_Matthew_-_365_-_Gem%C3%A4ldegalerie.jpg/1280px-Caravaggio_%28Michelangelo_Merisi%29_%281571_-_1610%29_-_The_Evangelist_Matthew_-_365_-_Gem%C3%A4ldegalerie.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Caravaggio_(Michelangelo_Merisi)_(1571_-_1610)_-_The_Evangelist_Matthew_-_365_-_Gem%C3%A4ldegalerie.jpg

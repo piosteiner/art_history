@@ -88,6 +88,20 @@ relationships:
     to: place/rome
     period: 1645/1652
     period_label: c. 1647
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - note: "Wikidata: Baroque sculpture (Q2763408)"
+        accessed: 2026-12-14
+        property: P135
+        wikidata: Q1333433
+  - type: associated_with
+    to: movement/high-baroque
+    sources:
+      - note: "Wikidata: High Baroque (Q63442026)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q1333433
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Ecstasy_of_Saint_Teresa_September_2015-2a.jpg/1280px-Ecstasy_of_Saint_Teresa_September_2015-2a.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Ecstasy_of_Saint_Teresa_September_2015-2a.jpg

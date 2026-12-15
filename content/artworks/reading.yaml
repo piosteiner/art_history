@@ -10,6 +10,19 @@ institution: tokyo-national-museum
 inventory_number: A-10937
 web_url: https://colbase.nich.go.jp/collection_items/tnm/A-10937?locale=en
 wikidata_id: Q115236835
+relationships:
+  - type: associated_with
+    to: movement/meiji-era
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated 1891, which lies wholly within the Meiji era (23 October 1868 – 30 July 1912) — the shortest of this site's Japanese periods that holds the date."
+  - type: associated_with
+    to: movement/pleinairisme
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Kuroda Seiki is linked to Pleinairisme on this site (associated with), and the work's date (1891) lies within Pleinairisme's period (1850s–1920s); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/8/80/Woman_Reading_%28Kuroda_Seiki%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Woman_Reading_(Kuroda_Seiki).jpg

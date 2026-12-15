@@ -43,6 +43,12 @@ relationships:
       - accessed: 2026-12-09
         property: P1071
         wikidata: Q9385636
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Vincent van Gogh is linked to Post-Impressionism on this site (associated with), and the work's date (June 1888) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Van_Gogh_-_Weizenfeld_bei_Sonnenuntergang.jpeg/1280px-Van_Gogh_-_Weizenfeld_bei_Sonnenuntergang.jpeg
     source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Weizenfeld_bei_Sonnenuntergang.jpeg

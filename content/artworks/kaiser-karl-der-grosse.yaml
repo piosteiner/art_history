@@ -1,0 +1,70 @@
+public_id: 138629
+title_lang: de
+title: Kaiser Karl der Große
+names:
+  - lang: de
+    role: original
+    text: Bildnis Kaiser Karls des Großen im Krönungsornat
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q69667374
+  - text: Emperor Charlemagne in the Coronation Ornament
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q69667374
+  - text: Portrait of Emperor Charlemagne
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q69667374
+  - text: Carolus Magnus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q69667374
+  - lang: en
+    role: translation
+    text: Emperor Charlemagne
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q69667374
+creator: albrecht-durer
+created: 1510/1519
+created_label: c. 1510s
+created_span: uncertain
+materials: [wood]
+dimensions: [215, 115]
+institution: germanisches-nationalmuseum
+inventory_number: Gm167
+web_url: https://www.wga.hu/frames-e.html?/html/d/durer/1/08/2empero1.html
+wikidata_id: Q69667374
+metadata:
+  sources: [Wikidata Q69667374 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Duerer_Karl_der_Grosse.jpg/1280px-Duerer_Karl_der_Grosse.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Duerer_Karl_der_Grosse.jpg
+    license: CC BY-SA 3.0
+    credit: Albrecht Dürer
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q69667374
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q69667374
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q69667374
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q69667374
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q69667374
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q69667374

@@ -26,6 +26,13 @@ relationships:
   - type: created_in
     to: place/ikaruga
     period: 7th century
+  - type: associated_with
+    to: movement/asuka-period
+    sources:
+      - note: "Wikidata: Asuka period (Q210688)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q48962419
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Yakushi_Nyorai_Kondo_Horyuji.jpg/1280px-Yakushi_Nyorai_Kondo_Horyuji.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Yakushi_Nyorai_Kondo_Horyuji.jpg

@@ -1,0 +1,62 @@
+public_id: 139101
+title: Occasio and Poenitentia
+names:
+  - lang: nl
+    role: translation
+    text: Occasio e Poenitentia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3880642
+  - lang: fr
+    role: translation
+    text: Occasio et Poenitentia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3880642
+  - lang: es
+    role: translation
+    text: Ocasión y Penitencia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3880642
+creator: andrea-mantegna
+created: 1500
+materials: [fresco]
+dimensions: [168, 146]
+institution: maca-mantova-collezioni-antiche
+wikidata_id: Q3880642
+metadata:
+  sources: [Wikidata Q3880642 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/italian-renaissance
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Andrea Mantegna is linked to Italian Renaissance on this site (associated with), and the work's date (1500) lies within Italian Renaissance's period (late 14th century–16th century); it is the only movement of the artist that fits the date."
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f1/Scuola_di_mantegna%2C_Occasio_e_Poenitentia.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Scuola_di_mantegna,_Occasio_e_Poenitentia.jpg
+    license: Public domain
+    credit: Andrea Mantegna / School of Andrea Mantegna
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3880642
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3880642
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3880642
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3880642
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3880642

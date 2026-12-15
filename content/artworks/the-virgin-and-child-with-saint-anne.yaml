@@ -76,6 +76,13 @@ web_url: https://collections.louvre.fr/ark:/53355/cl010066107
 wikidata_id: Q563727
 metadata:
   sources: [Wikidata Q563727 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q563727
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sainte_Anne_Leonard.jpg/1280px-Sainte_Anne_Leonard.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Sainte_Anne_Leonard.jpg

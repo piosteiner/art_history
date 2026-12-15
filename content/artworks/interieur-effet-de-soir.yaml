@@ -10,6 +10,13 @@ web_url: https://kmw.zetcom.net/de/collection/item/4555/
 wikidata_id: Q116025710
 metadata:
   sources: [Wikidata Q116025710 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Édouard Vuillard is linked to Post-Impressionism on this site (associated with), and the work's date (1893) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/b6/Vuillard_-_Salomon_and_Cogeval%2C_IV-090.png
     source_url: https://commons.wikimedia.org/wiki/File:Vuillard_-_Salomon_and_Cogeval,_IV-090.png

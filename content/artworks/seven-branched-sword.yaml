@@ -54,6 +54,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/847
 wikidata_id: Q912125
 metadata:
   sources: [Wikidata Q912125 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/kofun-period
+    sources:
+      - note: "Wikidata: Kofun period (Q459939)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q912125
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/a/ae/Seven-Branched_Sword.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Seven-Branched_Sword.jpg

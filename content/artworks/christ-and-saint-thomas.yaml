@@ -1,0 +1,85 @@
+public_id: 139122
+title: Christ and Saint Thomas
+names:
+  - text: Christ and St. Thomas
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2902596
+  - text: Christ and St Thomas
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2902596
+  - lang: fr
+    role: translation
+    text: Christ et Saint Thomas
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2902596
+  - lang: de
+    role: translation
+    text: Ungläubiger Thomas
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2902596
+  - lang: it
+    role: translation
+    text: Incredulità di san Tommaso
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2902596
+  - lang: es
+    role: translation
+    text: Cristo y Santo Tomás
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2902596
+  - lang: ja
+    role: translation
+    text: キリストと聖トマス
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2902596
+  - lang: ru
+    role: translation
+    text: Христос и святой Фома
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2902596
+creator: andrea-del-verrocchio
+created: 1467
+materials: [bronze]
+institution: orsanmichele
+location: [11.25526, 43.77073]
+wikidata_id: Q2902596
+metadata:
+  sources: [Wikidata Q2902596 (retrieved 2026-12-14)]
+relationships:
+  - type: created_in
+    to: place/florence
+    period: 1467
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Incredulit%C3%A0_di_san_Tommaso_di_Andrea_di_Cione_detto_il_Verrocchio%2C1.JPG/1280px-Incredulit%C3%A0_di_san_Tommaso_di_Andrea_di_Cione_detto_il_Verrocchio%2C1.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Incredulit%C3%A0_di_san_Tommaso_di_Andrea_di_Cione_detto_il_Verrocchio,1.JPG
+    license: CC BY-SA 3.0
+    credit: Mongolo1984
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2902596
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2902596
+  location:
+    - accessed: 2026-12-14
+      property: P625
+      wikidata: Q2902596
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2902596
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2902596

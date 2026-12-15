@@ -1,0 +1,16 @@
+public_id: 138731
+name: Courtauld Gallery
+kind: museum
+founded: 1932
+wikidata_id: Q12110695
+metadata:
+  sources: [Wikidata Q12110695 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q12110695
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q12110695

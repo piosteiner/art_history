@@ -21,6 +21,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/yamagata
+  - type: associated_with
+    to: movement/middle-jomon
+    sources:
+      - note: "Wikidata: Middle Jōmon (Q99299840)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q28693146
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Nishi-no-mae_Iseki_dogu-2.JPG/1280px-Nishi-no-mae_Iseki_dogu-2.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Nishi-no-mae_Iseki_dogu-2.JPG

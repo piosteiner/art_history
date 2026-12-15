@@ -60,6 +60,14 @@ web_url: https://pinacotecabrera.org/collezioni/collezione-on-line/il-bacio/
 wikidata_id: Q1195035
 metadata:
   sources: [Wikidata Q1195035 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/troubadour-style
+    sources:
+      - note: "Wikidata: Troubadour style painting (Q3374359)"
+        accessed: 2026-12-14
+        property: P135
+        wikidata: Q1195035
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/El_Beso_%28Pinacoteca_de_Brera%2C_Mil%C3%A1n%2C_1859%29.jpg/1280px-El_Beso_%28Pinacoteca_de_Brera%2C_Mil%C3%A1n%2C_1859%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:El_Beso_(Pinacoteca_de_Brera,_Mil%C3%A1n,_1859).jpg

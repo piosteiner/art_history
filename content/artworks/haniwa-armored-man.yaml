@@ -37,6 +37,13 @@ relationships:
   - type: created_in
     to: place/tokyo
     period: 6th century
+  - type: associated_with
+    to: movement/kofun-period
+    sources:
+      - note: "Wikidata: Kofun period (Q459939)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q91239334
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Haniwa_-_Warrior_in_Keiko_Armor.jpg/1280px-Haniwa_-_Warrior_in_Keiko_Armor.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Haniwa_-_Warrior_in_Keiko_Armor.jpg

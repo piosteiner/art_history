@@ -1,0 +1,101 @@
+public_id: 138661
+title_lang: de
+title: Amor als Sieger
+names:
+  - text: Victorious Cupid
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q474024
+  - text: Cupid as Victor
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q474024
+  - lang: en
+    role: translation
+    text: Amor Vincit Omnia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q474024
+  - lang: fr
+    role: translation
+    text: L'Amour victorieux
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q474024
+  - lang: es
+    role: translation
+    text: El amor victorioso
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q474024
+  - lang: ja
+    role: translation
+    text: 愛の勝利
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q474024
+  - lang: ko
+    role: translation
+    text: 승리자 아모르
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q474024
+  - lang: ru
+    role: translation
+    text: Любовь побеждает всё
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q474024
+creator: caravaggio
+created: 1601/1602
+created_label: c. 1600s
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [156.5, 113.3]
+institution: gemaldegalerie-berlin
+inventory_number: "369"
+web_url: http://www.visual-arts-cork.com/famous-paintings/amor-vincit-omnia.htm
+wikidata_id: Q474024
+metadata:
+  sources: [Wikidata Q474024 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/baroque-painting
+    sources:
+      - note: "Wikidata: Italian Baroque painting (Q6076361)"
+        accessed: 2026-12-14
+        property: P135
+        wikidata: Q474024
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Caravaggio_-_Cupid_as_Victor_-_Google_Art_Project.jpg/1280px-Caravaggio_-_Cupid_as_Victor_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Caravaggio_-_Cupid_as_Victor_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Caravaggio
+identifiers:
+  gnd: 4212239-9
+  viaf: "1272159474071627660859"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q474024
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q474024
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q474024
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q474024
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q474024
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q474024

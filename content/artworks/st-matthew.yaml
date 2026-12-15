@@ -9,6 +9,13 @@ dimensions: [38.5, 26.5]
 institution: cleveland-museum-of-art
 inventory_number: "2017.4"
 web_url: https://clevelandart.org/art/2017.4
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: William Blake is linked to Romanticism on this site (associated with), and the work's date (1799) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://openaccess-cdn.clevelandart.org/2017.4/2017.4_web.jpg
     source_url: https://clevelandart.org/art/2017.4

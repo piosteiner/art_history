@@ -1,0 +1,70 @@
+public_id: 139155
+title: Saint Dominic adoring the Crucifixion
+names:
+  - lang: de
+    role: translation
+    text: Anbetung des hl. Dominikus von Christus am Kreuz
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3698216
+  - lang: it
+    role: translation
+    text: San Domenico in Adorazione del crocifisso
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3698216
+  - lang: es
+    role: translation
+    text: Santo Domingo adorando a Cristo crucificado
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3698216
+parent: frescos-by-fra-angelico-in-san-marco-florence
+creator: fra-angelico
+created: 1442/1445
+created_label: c. 1440s
+created_span: uncertain
+materials: [fresco]
+dimensions: [340, 155]
+institution: museum-of-san-marco
+web_url: https://catalogo.uffizi.it/it/29/ricerca/detailiccd/1175649/
+wikidata_id: Q3698216
+metadata:
+  sources: [Wikidata Q3698216 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/italian-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3698216
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Fra_Angelico_072.jpg/1280px-Fra_Angelico_072.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Fra_Angelico_072.jpg
+    license: Public domain
+    credit: Fra Angelico
+sources:
+  parent:
+    - accessed: 2026-12-14
+      property: P179
+      wikidata: Q3698216
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3698216
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3698216
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3698216
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3698216
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3698216

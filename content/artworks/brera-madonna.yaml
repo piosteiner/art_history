@@ -19,6 +19,13 @@ institution: pinacoteca-di-brera
 inventory_number: "180"
 web_url: https://pinacotecabrera.org/collezioni/collezione-on-line/madonna-col-bambino-e-santi-angeli-e-federico-da-montefeltro-pala-di-san-bernardino/
 wikidata_id: Q1796098
+relationships:
+  - type: associated_with
+    to: movement/early-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q1796098
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/9/9e/Piero_della_Francesca_046.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_046.jpg

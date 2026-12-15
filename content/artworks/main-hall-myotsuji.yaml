@@ -18,6 +18,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/obama
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Early Kamakura Period (Q107015308)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020336
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Myotuji_Hondo_1.jpg/1280px-Myotuji_Hondo_1.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Myotuji_Hondo_1.jpg

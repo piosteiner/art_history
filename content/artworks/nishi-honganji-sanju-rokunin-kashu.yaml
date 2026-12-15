@@ -21,6 +21,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/580
 wikidata_id: Q11628488
 metadata:
   sources: [Wikidata Q11628488 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q11628488
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/36poets_collection_SHIGEYUKI.JPG/1280px-36poets_collection_SHIGEYUKI.JPG
     source_url: https://commons.wikimedia.org/wiki/File:36poets_collection_SHIGEYUKI.JPG

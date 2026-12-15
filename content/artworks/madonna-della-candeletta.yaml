@@ -36,6 +36,13 @@ web_url: https://pinacotecabrera.org/collezioni/collezione-on-line/madonna-col-b
 wikidata_id: Q3842658
 metadata:
   sources: [Wikidata Q3842658 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/gothic
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Carlo Crivelli is linked to Gothic on this site (associated with), and the work's date (1488–1490) lies within Gothic's period (c. 1140–c. 1530); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/cd/Carlo_Crivelli_-_Madonna_della_Candeletta_-_WGA5785.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Carlo_Crivelli_-_Madonna_della_Candeletta_-_WGA5785.jpg

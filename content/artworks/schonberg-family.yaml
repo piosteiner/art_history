@@ -45,6 +45,13 @@ web_url: https://www.mumok.at/de/familie-schoenberg
 wikidata_id: Q20980856
 metadata:
   sources: [Wikidata Q20980856 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q20980856
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/b4/Gerstl_-_Die_Familie_Sch%C3%B6nberg.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Gerstl_-_Die_Familie_Sch%C3%B6nberg.jpg

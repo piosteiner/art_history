@@ -40,6 +40,19 @@ web_url: https://www.khm.at/de/object/afda332245/
 wikidata_id: Q595707
 metadata:
   sources: [Wikidata Q595707 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q595707
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q595707
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Giorgio_da_Castelfranco%2C_gen._Giorgione%2C_%2C_Kunsthistorisches_Museum_Wien%2C_Gem%C3%A4ldegalerie_-_Bildnis_einer_jungen_Frau_%28%22Laura%22%29_-_GG_31_-_Kunsthistorisches_Museum.jpg/1280px-thumbnail.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Giorgio_da_Castelfranco,_gen._Giorgione,_,_Kunsthistorisches_Museum_Wien,_Gem%C3%A4ldegalerie_-_Bildnis_einer_jungen_Frau_(%22Laura%22)_-_GG_31_-_Kunsthistorisches_Museum.jpg

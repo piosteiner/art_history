@@ -18,6 +18,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/onomichi
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Later Kamakura Period (Q107015315)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020647
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Onomichi_Jodoji_06.JPG/1280px-Onomichi_Jodoji_06.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Onomichi_Jodoji_06.JPG

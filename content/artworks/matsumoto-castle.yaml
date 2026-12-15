@@ -58,6 +58,12 @@ relationships:
   - type: created_in
     to: place/matsumoto
     period: 1504
+  - type: associated_with
+    to: movement/muromachi-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (place of creation), dated 1504, which lies wholly within the Muromachi period (1392–1573) — the shortest of this site's Japanese periods that holds the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Matsumoto_Castle05s5s4592.jpg/1280px-Matsumoto_Castle05s5s4592.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Matsumoto_Castle05s5s4592.jpg

@@ -31,6 +31,13 @@ inventory_number: "989"
 web_url: https://collection.kunsthaus.ch/de/collection/item/3175/
 on_loan: true
 wikidata_id: Q131586960
+relationships:
+  - type: associated_with
+    to: movement/symbolism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Albert Welti is linked to Symbolism on this site (associated with), and the work's date (1896–1897) lies within Symbolism's period (late 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/9/91/Albert_Welti_-_Walpurgisnacht_-_989_-_Kunsthaus_Z%C3%BCrich.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Albert_Welti_-_Walpurgisnacht_-_989_-_Kunsthaus_Z%C3%BCrich.jpg

@@ -1,0 +1,115 @@
+public_id: 139146
+title_lang: en
+title: The Last Judgment
+names:
+  - lang: nl
+    role: original
+    text: Drieluik met het laatste oordeel (middenpaneel); De H. Petrus leidt de goede zielen (binnenzijde linkerluik); De hel (binnenzijde rechterluik)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q701035
+  - lang: en
+    role: original
+    text: Last Judgement
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q701035
+  - lang: nl
+    role: original
+    text: Het laatste oordeel
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q701035
+  - lang: fr
+    role: translation
+    text: Le Jugement dernier
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q701035
+  - lang: de
+    role: translation
+    text: Das Jüngste Gericht
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q701035
+  - lang: it
+    role: translation
+    text: Trittico di Danzica
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q701035
+  - lang: es
+    role: translation
+    text: El Juicio Final
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q701035
+  - lang: ja
+    role: translation
+    text: 最後の審判
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q701035
+  - lang: zh
+    role: translation
+    text: 最后的审判 (梅姆林)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q701035
+  - lang: ko
+    role: translation
+    text: 최후의 심판
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q701035
+  - lang: ru
+    role: translation
+    text: Страшный суд
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q701035
+creator: hans-memling
+created: 1467
+materials: [oil paint, panel]
+dimensions: [223.5, 306]
+institution: national-museum-in-gdansk
+web_url: http://www.wga.hu/frames-e.html?/html/m/memling/1early3/02last00.html
+wikidata_id: Q701035
+metadata:
+  sources: [Wikidata Q701035 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q701035
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Das_J%C3%BCngste_Gericht_%28Memling%29.jpg/1280px-Das_J%C3%BCngste_Gericht_%28Memling%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Das_J%C3%BCngste_Gericht_(Memling).jpg
+    license: Public domain
+    credit: Hans Memling
+identifiers:
+  gnd: 4283802-2
+  viaf: "216152138558510980056"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q701035
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q701035
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q701035
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q701035
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q701035

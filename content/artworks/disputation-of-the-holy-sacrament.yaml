@@ -1,0 +1,93 @@
+public_id: 138766
+title_lang: it
+title: Disputa del Sacramento
+names:
+  - lang: nl
+    role: translation
+    text: Dispuut over het Heilige Sacrament
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q549953
+  - lang: fr
+    role: translation
+    text: La Dispute du Saint-Sacrement
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q549953
+  - lang: de
+    role: translation
+    text: Disput über das Sakrament
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q549953
+  - lang: es
+    role: translation
+    text: La disputa del Sacramento
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q549953
+  - lang: ja
+    role: translation
+    text: 聖体の論議
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q549953
+  - lang: zh
+    role: translation
+    text: 圣礼的争辩
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q549953
+  - lang: ru
+    role: translation
+    text: Диспута
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q549953
+  - lang: null
+    role: translation
+    text: Disputation of the Holy Sacrament
+creator: raphael
+created: 1509
+materials: [fresco]
+dimensions: [500, 770]
+institution: vatican-museums
+wikidata_id: Q549953
+metadata:
+  sources: [Wikidata Q549953 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q549953
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Disputa_del_Sacramento_%28Rafael%29.jpg/1280px-Disputa_del_Sacramento_%28Rafael%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Disputa_del_Sacramento_(Rafael).jpg
+    license: Public domain
+    credit: Raphael
+identifiers:
+  gnd: 4503741-3
+  viaf: "184809985"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q549953
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q549953
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q549953
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q549953
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q549953

@@ -26,7 +26,7 @@ medium: Stones
 materials: [stone]
 web_url: https://kunishitei.bunka.go.jp/heritage/detail/401/268
 location: [140.80389, 40.27167]
-description_md: Two large rings of stones of the Late Jōmon at Ōyu — one about 46 m, the other about 42 m across, 90 m apart — each with an upright stone at the centre and long stones radiating around it; a place of ceremonies and burials beside the village. [[source/history-of-japanese-art|p. 21, fig. 14]]
+description_md: Two large rings of stones of the [[movement/late-jomon|Late Jōmon]] at Ōyu — one about 46 m, the other about 42 m across, 90 m apart — each with an upright stone at the centre and long stones radiating around it; a place of ceremonies and burials beside the village. [[source/history-of-japanese-art|p. 21, fig. 14]]
 wikidata_id: Q11437550
 metadata:
   sources: [Wikidata Q11437550 (retrieved 2026-11-01)]
@@ -34,6 +34,13 @@ relationships:
   - type: created_in
     to: place/kazuno
     period: c. 1500 BCE–c. 1000 BCE
+  - type: associated_with
+    to: movement/jomon-period
+    sources:
+      - note: "Wikidata: Jōmon period (Q52824)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q11437550
   - type: associated_with
     to: movement/late-jomon
     sources:

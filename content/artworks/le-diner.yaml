@@ -58,6 +58,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/604965/
 on_loan: true
 on_loan_since: 2021
 wikidata_id: Q64174101
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Claude Monet is linked to Impressionism on this site (associated with), and the work's date (1868–1869) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/e/e6/Claude_Monet_-_Le_D%C3%AEner_-_75_-_Foundation_E.G._B%C3%BChrle_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_D%C3%AEner_-_75_-_Foundation_E.G._B%C3%BChrle_Collection.jpg

@@ -31,6 +31,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/604985/
 on_loan: true
 on_loan_since: 2021
 wikidata_id: Q64223640
+relationships:
+  - type: associated_with
+    to: movement/pointillism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Paul Signac is linked to pointillism on this site (associated with), and the work's date (1905) lies within pointillism's period (from 1886); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/9/9d/Paul_Signac_-_Canal_de_la_Giudecca%2C_Matin_%28Santa_Maria_della_Salute%29_-_97_-_Foundation_E.G._B%C3%BChrle_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Signac_-_Canal_de_la_Giudecca,_Matin_(Santa_Maria_della_Salute)_-_97_-_Foundation_E.G._B%C3%BChrle_Collection.jpg

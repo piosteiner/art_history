@@ -31,6 +31,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/586967/
 on_loan: true
 on_loan_since: 2021
 wikidata_id: Q26220279
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Vincent van Gogh is linked to Post-Impressionism on this site (associated with), and the work's date (1888) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Vincent_van_Gogh_-_Le_Semeur_au_soleil_couchant_-_49_-_Foundation_E.G._B%C3%BChrle_Collection.jpg/1280px-Vincent_van_Gogh_-_Le_Semeur_au_soleil_couchant_-_49_-_Foundation_E.G._B%C3%BChrle_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Le_Semeur_au_soleil_couchant_-_49_-_Foundation_E.G._B%C3%BChrle_Collection.jpg

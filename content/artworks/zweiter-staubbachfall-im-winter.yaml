@@ -24,6 +24,12 @@ relationships:
       - accessed: 2026-12-09
         property: P180
         wikidata: Q106810827
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Caspar Wolf is linked to Romanticism on this site (associated with), and the work's date (c. 1775) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Horror_und_Delight-Wolf-Second_Staubbach_Falls_during_the_Winter_DSC2119.jpg/1280px-Horror_und_Delight-Wolf-Second_Staubbach_Falls_during_the_Winter_DSC2119.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Horror_und_Delight-Wolf-Second_Staubbach_Falls_during_the_Winter_DSC2119.jpg

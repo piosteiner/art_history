@@ -66,6 +66,13 @@ web_url: https://www.hermitagemuseum.org/digital-collection/48125
 wikidata_id: Q21716121
 metadata:
   sources: [Wikidata Q21716121 (retrieved 2026-10-09)]
+relationships:
+  - type: associated_with
+    to: movement/flemish-baroque-painting
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Jan Brueghel the Elder is linked to Flemish Baroque painting on this site (associated with), and the work's date (1610) lies within Flemish Baroque painting's period (1585–1700); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Jan_Brueghel_%28I%29_-_The_Flight_into_Egypt_%28Hermitage%29.jpg/1280px-Jan_Brueghel_%28I%29_-_The_Flight_into_Egypt_%28Hermitage%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jan_Brueghel_(I)_-_The_Flight_into_Egypt_(Hermitage).jpg

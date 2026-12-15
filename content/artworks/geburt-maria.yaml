@@ -22,6 +22,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/752019/
 on_loan: true
 on_loan_since: 2021
 wikidata_id: Q16581524
+relationships:
+  - type: associated_with
+    to: movement/mannerism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q16581524
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/8/86/Jorge_Manuel_Theotoc%C3%B3puli_-_Geburt_Mari%C3%A4_-_BU_0141_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Jorge_Manuel_Theotoc%C3%B3puli_-_Geburt_Mari%C3%A4_-_BU_0141_-_Kunsthaus_Z%C3%BCrich.jpg

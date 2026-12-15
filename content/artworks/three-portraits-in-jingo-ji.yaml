@@ -53,6 +53,12 @@ relationships:
       - accessed: 2026-11-24
         property: P180
         wikidata: Q96097091
+  - type: associated_with
+    to: movement/kamakura-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated early 13th century, which lies wholly within the Kamakura period (1185–1333) — the shortest of this site's Japanese periods that holds the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Minamoto_no_Yoritomo.jpg/1280px-Minamoto_no_Yoritomo.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Minamoto_no_Yoritomo.jpg

@@ -25,6 +25,13 @@ institution: kunsthaus-zurich
 inventory_number: MB 0004
 web_url: https://collection.kunsthaus.ch/de/collection/item/759966/
 wikidata_id: Q124282667
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Henri de Toulouse-Lautrec is linked to Post-Impressionism on this site (associated with), and the work's date (1890–1891) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/ba/Toulouse-Lautrec_-_Sous_la_verdure_%28Femme_assise_dans_un_jardin%29%2C_MB_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Toulouse-Lautrec_-_Sous_la_verdure_(Femme_assise_dans_un_jardin),_MB_0004.jpg

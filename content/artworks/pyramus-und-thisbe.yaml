@@ -1,0 +1,68 @@
+public_id: 138781
+title_lang: de
+title: Pyramus und Thisbe
+names:
+  - lang: pl
+    role: original
+    text: Pyram i Tysbe
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q21594703
+  - lang: en
+    role: translation
+    text: Pyramus and Thisbe
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q21594703
+  - lang: es
+    role: translation
+    text: Píramo y Tisbe
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q21594703
+  - lang: ru
+    role: translation
+    text: Пирам и Тисб
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q21594703
+creator: hans-baldung-grien
+created: c. 1530
+created_span: uncertain
+materials: [oil paint, lime panel]
+dimensions: [92.6, 69.5]
+institution: gemaldegalerie-berlin
+inventory_number: "1875"
+wikidata_id: Q21594703
+metadata:
+  sources: [Wikidata Q21594703 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/1530_Baldung_Pyramus_und_Thisbe_Gem%C3%A4ldegalerie_Kat.Nr._1875.jpg/1280px-1530_Baldung_Pyramus_und_Thisbe_Gem%C3%A4ldegalerie_Kat.Nr._1875.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:1530_Baldung_Pyramus_und_Thisbe_Gem%C3%A4ldegalerie_Kat.Nr._1875.jpg
+    license: Public domain
+    credit: Hans Baldung Grien
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q21594703
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q21594703
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q21594703
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q21594703
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q21594703
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q21594703

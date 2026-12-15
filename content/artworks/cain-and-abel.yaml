@@ -1,0 +1,57 @@
+public_id: 138748
+title: Cain and Abel
+names:
+  - lang: fr
+    role: translation
+    text: Caïn et Abel
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q85860175
+  - lang: de
+    role: translation
+    text: Kain und Abel
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q85860175
+  - lang: it
+    role: translation
+    text: Caino uccide Abele
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q85860175
+creator: titian
+created: 1542/1544
+created_label: c. 1540s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [292, 282]
+institution: santa-maria-della-salute
+wikidata_id: Q85860175
+metadata:
+  sources: [Wikidata Q85860175 (retrieved 2026-12-14)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/46/Titian_-_Cain_and_Abel_-_WGA22778.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Titian_-_Cain_and_Abel_-_WGA22778.jpg
+    license: Public domain
+    credit: Titian
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q85860175
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q85860175
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q85860175
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q85860175
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q85860175

@@ -1,0 +1,91 @@
+public_id: 138777
+title_lang: en
+title: Hope I
+names:
+  - text: Hope 1
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4311873
+  - text: Hope
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4311873
+  - lang: nl
+    role: translation
+    text: Hoop I
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4311873
+  - lang: fr
+    role: translation
+    text: L'Espoir
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4311873
+  - lang: de
+    role: original
+    text: Die Hoffnung I
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4311873
+  - lang: it
+    role: translation
+    text: La Speranza I
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4311873
+  - lang: es
+    role: translation
+    text: Esperanza I
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4311873
+  - lang: ru
+    role: translation
+    text: Надежда I
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q4311873
+  - lang: de
+    role: translation
+    text: Die Hoffnung
+creator: gustav-klimt
+created: 1903
+materials: [oil paint, canvas]
+dimensions: [189, 67]
+institution: national-gallery-of-canada
+inventory_number: "16579"
+web_url: https://www.gallery.ca/collection/artwork/hope-i
+wikidata_id: Q4311873
+metadata:
+  sources: [Wikidata Q4311873 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Klimt_-_Hoffnung_I_-_1903.jpeg/1280px-Klimt_-_Hoffnung_I_-_1903.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Klimt_-_Hoffnung_I_-_1903.jpeg
+    license: Public domain
+    credit: Gustav Klimt
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q4311873
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q4311873
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q4311873
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q4311873
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q4311873
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q4311873

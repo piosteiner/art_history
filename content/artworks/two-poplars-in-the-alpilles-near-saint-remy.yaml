@@ -49,6 +49,12 @@ relationships:
       - accessed: 2026-11-24
         property: P1071
         wikidata: Q26221176
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Vincent van Gogh is linked to Post-Impressionism on this site (associated with), and the work's date (October 1889) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Two_Poplars_in_the_Alpilles_near_Saint-R%C3%A9my%2C_by_Vincent_Van_Gogh%2C_Cleveland_Museum_of_Art%2C_1958.32.tiff/lossy-page1-1280px-Two_Poplars_in_the_Alpilles_near_Saint-R%C3%A9my%2C_by_Vincent_Van_Gogh%2C_Cleveland_Museum_of_Art%2C_1958.32.tiff.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Two_Poplars_in_the_Alpilles_near_Saint-R%C3%A9my,_by_Vincent_Van_Gogh,_Cleveland_Museum_of_Art,_1958.32.tiff

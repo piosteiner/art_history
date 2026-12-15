@@ -1,0 +1,85 @@
+public_id: 139096
+title_lang: fr
+title: Narcisse
+names:
+  - lang: en
+    role: translation
+    text: Echo and Narcissus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5817081
+  - lang: fr
+    role: original
+    text: Écho et Narcisse
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5817081
+  - lang: de
+    role: translation
+    text: Echo und Narziß
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5817081
+  - lang: it
+    role: translation
+    text: Eco e Narciso
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5817081
+  - lang: es
+    role: translation
+    text: Eco y Narciso
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5817081
+  - lang: ja
+    role: translation
+    text: エコーとナルキッソス (プッサン)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5817081
+  - lang: ru
+    role: translation
+    text: Нарцисс и Эхо (картина Пуссена)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q5817081
+creator: nicolas-poussin
+created: 1629
+materials: [oil paint, canvas]
+dimensions: [74, 100]
+institution: department-of-paintings-of-the-louvre
+inventory_number: INV 7297
+wikidata_id: Q5817081
+metadata:
+  sources: [Wikidata Q5817081 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Echo_et_Narcisse_-_Nicolas_Poussin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_7297_%3B_MR_2344.jpg/1280px-Echo_et_Narcisse_-_Nicolas_Poussin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_7297_%3B_MR_2344.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Echo_et_Narcisse_-_Nicolas_Poussin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_7297_;_MR_2344.jpg
+    license: Public domain
+    credit: Nicolas Poussin
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q5817081
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q5817081
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q5817081
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q5817081
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q5817081
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q5817081

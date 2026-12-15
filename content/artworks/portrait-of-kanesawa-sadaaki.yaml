@@ -20,6 +20,13 @@ relationships:
       - accessed: 2026-11-24
         property: P180
         wikidata: Q107045377
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Kamakura period (Q236205)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107045377
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Houjou_Sadaaki.JPG/1280px-Houjou_Sadaaki.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Houjou_Sadaaki.JPG

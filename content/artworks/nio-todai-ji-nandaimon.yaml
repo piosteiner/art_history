@@ -35,6 +35,12 @@ relationships:
     sources:
       - source: history-of-japanese-art
         locator: pp. 187–188, fig. 216
+  - type: associated_with
+    to: movement/kei-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q17635755
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Todaiji09.JPG/1280px-Todaiji09.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Todaiji09.JPG

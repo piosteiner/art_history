@@ -72,6 +72,13 @@ web_url: https://www.uffizi.it/en/artworks/parmigianino-madonna-long-neck
 wikidata_id: Q867403
 metadata:
   sources: [Wikidata Q867403 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/mannerism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q867403
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Parmigianino_-_Madonna_and_Child_with_Angels%2C_known_as_the_Madonna_with_the_Long_Neck.jpg/1280px-Parmigianino_-_Madonna_and_Child_with_Angels%2C_known_as_the_Madonna_with_the_Long_Neck.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Parmigianino_-_Madonna_and_Child_with_Angels,_known_as_the_Madonna_with_the_Long_Neck.jpg

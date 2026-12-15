@@ -1,0 +1,116 @@
+public_id: 138726
+title_lang: it
+title: Creazione di Adamo
+names:
+  - text: Sistine Chapel ceiling - Creation of Adam
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q500242
+  - text: Creation of Adam
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q500242
+  - text: The Creation of Man
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q500242
+  - lang: nl
+    role: translation
+    text: De schepping van Adam
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q500242
+  - lang: fr
+    role: translation
+    text: La Création d'Adam
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q500242
+  - lang: de
+    role: translation
+    text: Die Erschaffung Adams
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q500242
+  - lang: es
+    role: translation
+    text: La creación de Adán
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q500242
+  - lang: ja
+    role: translation
+    text: アダムの創造
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q500242
+  - lang: zh
+    role: translation
+    text: 創造亞當
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q500242
+  - lang: ko
+    role: translation
+    text: 아담의 창조
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q500242
+  - lang: ru
+    role: translation
+    text: Сотворение Адама
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q500242
+  - lang: null
+    role: translation
+    text: The Creation of Adam
+creator: michelangelo
+created: 1511
+materials: [fresco]
+dimensions: [280, 570]
+institution: vatican-museums
+location: [12.45417, 41.90278]
+wikidata_id: Q500242
+metadata:
+  sources: [Wikidata Q500242 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q500242
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/The_Creation_of_Adam_perspective_fix.jpg/1280px-The_Creation_of_Adam_perspective_fix.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:The_Creation_of_Adam_perspective_fix.jpg
+    license: Public domain
+    credit: Michelangelo
+identifiers:
+  gnd: "1190045974"
+  viaf: "212275708"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q500242
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q500242
+  location:
+    - accessed: 2026-12-14
+      property: P625
+      wikidata: Q500242
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q500242
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q500242
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q500242

@@ -21,6 +21,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/2663/
 on_loan: true
 on_loan_since: 1976
 wikidata_id: Q43829438
+relationships:
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q43829438
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/4/46/Hans_Memling_-_Bildnis_eines_jungen_Mannes_-_KS_1_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Hans_Memling_-_Bildnis_eines_jungen_Mannes_-_KS_1_-_Kunsthaus_Z%C3%BCrich.jpg

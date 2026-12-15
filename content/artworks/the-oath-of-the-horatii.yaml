@@ -74,6 +74,13 @@ web_url: https://collections.louvre.fr/ark:/53355/cl010062239
 wikidata_id: Q476458
 metadata:
   sources: [Wikidata Q476458 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/neoclassical-painting
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q476458
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3692_%3B_MR_1432.jpg/1280px-Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3692_%3B_MR_1432.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3692_;_MR_1432.jpg

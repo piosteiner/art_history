@@ -1,0 +1,87 @@
+public_id: 138784
+title_lang: en
+title: A Bacchanalian Revel before a Term
+names:
+  - text: Bacchanal before a Statue of Pan, A Bacchanalian Revel before a Term
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q9163852
+  - text: Bacchanal for a Herm
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q9163852
+  - text: A Bacchanalian Revel Before a Term of Pan
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q9163852
+  - lang: nl
+    role: translation
+    text: Bacchanaal voor een herne
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q9163852
+  - lang: fr
+    role: translation
+    text: Bacchanale devant un terme
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q9163852
+  - lang: de
+    role: translation
+    text: Bacchanal vor einer Pan-Büste
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q9163852
+  - lang: ja
+    role: translation
+    text: 境界標の前のバッカナーレ
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q9163852
+  - lang: ru
+    role: translation
+    text: Вакханалия возле статуи Пана
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q9163852
+creator: nicolas-poussin
+created: 1632/1633
+created_label: c. 1630s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [98, 142.8]
+institution: national-gallery-london
+inventory_number: NG62
+wikidata_id: Q9163852
+metadata:
+  sources: [Wikidata Q9163852 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Nicolas_Poussin_-_Bacchanal_before_a_Statue_of_Pan_-_WGA18284.jpg/1280px-Nicolas_Poussin_-_Bacchanal_before_a_Statue_of_Pan_-_WGA18284.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_Bacchanal_before_a_Statue_of_Pan_-_WGA18284.jpg
+    license: Public domain
+    credit: Nicolas Poussin
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q9163852
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q9163852
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q9163852
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q9163852
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q9163852
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q9163852

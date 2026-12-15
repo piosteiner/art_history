@@ -40,6 +40,13 @@ relationships:
   - type: created_in
     to: place/kamakura
     period: 13th century
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Kamakura period (Q236205)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q12366269
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kamakura_Budda_Daibutsu_front_1885.jpg/1280px-Kamakura_Budda_Daibutsu_front_1885.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Kamakura_Budda_Daibutsu_front_1885.jpg

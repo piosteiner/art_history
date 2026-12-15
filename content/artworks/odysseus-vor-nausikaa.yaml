@@ -1,0 +1,68 @@
+public_id: 139120
+title_lang: de
+title: Odysseus vor Nausikaa
+names:
+  - lang: en
+    role: translation
+    text: Odysseus and Nausicaa
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2785430
+  - lang: nl
+    role: translation
+    text: Odysseus en Nausicaa
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2785430
+  - lang: fr
+    role: translation
+    text: Ulysse et Nausicaa
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2785430
+  - lang: de
+    role: original
+    text: Odysseus und Nausikaa
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2785430
+creator: pieter-lastman
+created: 1619
+materials: [oil paint, panel]
+dimensions: [91.5, 117.2]
+institution: bavarian-state-painting-collections
+inventory_number: "4947"
+web_url: http://www.pinakothek.de/en/pieter-lastman/ulysses-nausicaa
+wikidata_id: Q2785430
+metadata:
+  sources: [Wikidata Q2785430 (retrieved 2026-12-14)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/51/Odysseus_and_Nausicaa.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Odysseus_and_Nausicaa.jpg
+    license: Public domain
+    credit: Pieter Lastman
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2785430
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2785430
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2785430
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2785430
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2785430
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q2785430

@@ -1,0 +1,41 @@
+public_id: 139161
+title: One Hundred Aspects of the Moon
+names:
+  - lang: fr
+    role: translation
+    text: Tsuki Hyakushi
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3541645
+  - lang: it
+    role: translation
+    text: Cento aspetti della Luna
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3541645
+  - lang: ja
+    role: translation
+    text: 月百姿
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3541645
+  - lang: ko
+    role: translation
+    text: 츠키햐쿠시
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3541645
+creator: tsukioka-yoshitoshi
+wikidata_id: Q3541645
+metadata:
+  sources: [Wikidata Q3541645 (retrieved 2026-12-14)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/10/Yoshitoshi_-_100_Aspects_of_the_Moon_-_Title_page.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Yoshitoshi_-_100_Aspects_of_the_Moon_-_Title_page.jpg
+    license: Public domain
+    credit: Yoshitoshi
+sources:
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3541645

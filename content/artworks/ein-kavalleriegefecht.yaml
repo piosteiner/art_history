@@ -21,6 +21,13 @@ inventory_number: ZKG.2021/0049
 web_url: https://collection.kunsthaus.ch/de/collection/item/986959/
 provenance_status: b_no_indications
 provenance_status_note: no indications of a cultural property confiscated as a result of Nazi persecution
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Stefano della Bella is linked to Baroque on this site (associated with), and the work's date (1638–1643) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
 provenance:
   - owner_label: private collection
     ended: 1972-07-04

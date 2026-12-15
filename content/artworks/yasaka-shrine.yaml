@@ -64,6 +64,12 @@ relationships:
   - type: created_in
     to: place/kyoto
     period: 656
+  - type: associated_with
+    to: movement/hakuho-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (place of creation), dated 656, which lies wholly within the Hakuhō period (645–710) — the shortest of this site's Japanese periods that holds the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Kyoto_Yasaka-jinja_B%C3%BChne_%26_Nebentor_2.jpg/1280px-Kyoto_Yasaka-jinja_B%C3%BChne_%26_Nebentor_2.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Kyoto_Yasaka-jinja_B%C3%BChne_%26_Nebentor_2.jpg

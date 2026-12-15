@@ -32,6 +32,13 @@ on_loan_since: 1950
 provenance_status: b_no_indications
 provenance_status_note: no indications of a cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q131586288
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Gerard ter Borch is linked to Baroque on this site (associated with), and the work's date (1668) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/b8/Gerard_ter_Borch_-_Bildnis_eines_jungen_Herrn_im_Interieur_-_R_48_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch_-_Bildnis_eines_jungen_Herrn_im_Interieur_-_R_48_-_Kunsthaus_Z%C3%BCrich.jpg

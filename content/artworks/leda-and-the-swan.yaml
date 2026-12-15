@@ -1,0 +1,79 @@
+public_id: 138725
+title: Leda and the Swan
+names:
+  - lang: nl
+    role: translation
+    text: Leda
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3829347
+  - lang: fr
+    role: translation
+    text: Léda
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3829347
+  - lang: it
+    role: translation
+    text: Leda e il cigno
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3829347
+  - lang: es
+    role: translation
+    text: Leda y el cisne
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3829347
+  - lang: ja
+    role: translation
+    text: レダと白鳥
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3829347
+  - lang: zh
+    role: translation
+    text: 勒达和天鹅
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3829347
+creator: michelangelo
+created: 1530
+materials: [distemper, panel]
+dimensions: [105.4, 141]
+wikidata_id: Q3829347
+metadata:
+  sources: [Wikidata Q3829347 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/italian-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3829347
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/7a/Michelangelo%2C_studio_per_la_leda%2C_casa_buonarroti.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Michelangelo,_studio_per_la_leda,_casa_buonarroti.jpg
+    license: Public domain
+    credit: Michelangelo
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3829347
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3829347
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3829347
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3829347
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3829347

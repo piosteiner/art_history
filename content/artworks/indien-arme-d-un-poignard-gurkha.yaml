@@ -42,6 +42,13 @@ on_loan_since: 1939
 provenance_status: c_indications
 provenance_status_note: indications of a cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q120872072
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Eugène Delacroix is linked to Romanticism on this site (associated with), and the work's date (c. 1830) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/1/1c/Eug%C3%A8ne_Delacroix_-_Indien_arm%C3%A9_d%E2%80%99un_poignard_Gurkha_-_2476_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Indien_arm%C3%A9_d%E2%80%99un_poignard_Gurkha_-_2476_-_Kunsthaus_Z%C3%BCrich.jpg

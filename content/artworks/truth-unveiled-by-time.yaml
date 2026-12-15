@@ -49,6 +49,12 @@ relationships:
     to: place/rome
     period: 1645/1652
     period_label: c. 17th century
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q7848306
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/9/9c/Bernini_Truth_unveiled_by_Time_Gal_Borghese.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Bernini_Truth_unveiled_by_Time_Gal_Borghese.jpg

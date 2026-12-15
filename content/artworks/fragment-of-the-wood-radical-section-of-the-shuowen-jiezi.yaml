@@ -25,6 +25,12 @@ relationships:
   - type: created_in
     to: place/osaka
     period: c. 820
+  - type: associated_with
+    to: movement/heian-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (place of creation), dated c. 820, which lies wholly within the Heian period (794–1185) — the shortest of this site's Japanese periods that holds the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/9/9e/Shuowen_Jiezi_Takeda.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Shuowen_Jiezi_Takeda.jpg

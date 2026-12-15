@@ -1,0 +1,87 @@
+public_id: 138769
+title_lang: it
+title: Giaele e Sisara
+names:
+  - lang: en
+    role: translation
+    text: Jael and Sisera
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3762348
+  - lang: nl
+    role: translation
+    text: Jaël en Sisera
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3762348
+  - lang: fr
+    role: translation
+    text: Yaël et Siséra
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3762348
+  - lang: de
+    role: translation
+    text: Jaël und Sisera
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3762348
+  - lang: es
+    role: translation
+    text: Jael y Sísara
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3762348
+  - lang: ru
+    role: translation
+    text: Иаиль и Сисара
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3762348
+creator: artemisia-gentileschi
+created: 1620
+materials: [oil paint, canvas]
+dimensions: [93, 128]
+institution: museum-of-fine-arts-budapest
+inventory_number: "75.11"
+web_url: https://books.google.com.br/books?id=K-nALLkKkw0C&printsec=frontcover&redir_esc=y#v=onepage&q&f=false
+wikidata_id: Q3762348
+metadata:
+  sources: [Wikidata Q3762348 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/caravaggisti
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Artemisia Gentileschi is linked to Caravaggisti on this site (associated with), and the work's date (1620) lies within Caravaggisti's period (late 1590s–1656); it is the only movement of the artist that fits the date."
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Giaele_e_Sisara_%28ca.1620%29_-_Artemisia_Gentileschi_%28Museum_of_Fine_Arts%2C_Budapest%29.jpg/1280px-Giaele_e_Sisara_%28ca.1620%29_-_Artemisia_Gentileschi_%28Museum_of_Fine_Arts%2C_Budapest%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Giaele_e_Sisara_(ca.1620)_-_Artemisia_Gentileschi_(Museum_of_Fine_Arts,_Budapest).jpg
+    license: Public domain
+    credit: Artemisia Gentileschi
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3762348
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3762348
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3762348
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3762348
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3762348
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q3762348

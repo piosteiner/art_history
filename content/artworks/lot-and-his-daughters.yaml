@@ -1,0 +1,39 @@
+public_id: 138626
+title: Lot and his daughters
+names:
+  - lang: de
+    role: translation
+    text: Lot und seine Töchter
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q84574488
+  - lang: it
+    role: translation
+    text: Loth e le figlie in fuga da Sodoma
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q84574488
+creator: albrecht-durer
+dimensions: [50]
+institution: national-gallery-of-art
+wikidata_id: Q84574488
+metadata:
+  sources: [Wikidata Q84574488 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Albrecht_D%C3%BCrer_-_Lot_und_seine_T%C3%B6chter_%28NGA%29.jpg/1280px-Albrecht_D%C3%BCrer_-_Lot_und_seine_T%C3%B6chter_%28NGA%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Lot_und_seine_T%C3%B6chter_(NGA).jpg
+    license: Public domain
+    credit: Albrecht Dürer
+sources:
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q84574488
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q84574488
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q84574488

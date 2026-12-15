@@ -1,0 +1,115 @@
+public_id: 138740
+title_lang: en
+title: Bacchus and Ariadne
+names:
+  - lang: nl
+    role: translation
+    text: Bacchus en Ariadne
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1206860
+  - lang: fr
+    role: translation
+    text: Bacchus et Ariane
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1206860
+  - lang: de
+    role: translation
+    text: Bacchus und Ariadne
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1206860
+  - lang: it
+    role: translation
+    text: Bacco e Arianna
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1206860
+  - lang: es
+    role: translation
+    text: Baco y Ariadna
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1206860
+  - lang: ja
+    role: translation
+    text: バッカスとアリアドネ
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1206860
+  - lang: zh
+    role: translation
+    text: 酒神与阿丽亚德尼公主
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1206860
+  - lang: ko
+    role: translation
+    text: 바쿠스와 아리아드네
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1206860
+  - lang: ru
+    role: translation
+    text: Вакх и Ариадна
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1206860
+creator: titian
+created: 1520/1523
+created_label: c. 1520s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [176.5, 191]
+institution: national-gallery-london
+inventory_number: NG35
+wikidata_id: Q1206860
+metadata:
+  sources: [Wikidata Q1206860 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1206860
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1206860
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Titian_Bacchus_and_Ariadne.jpg/1280px-Titian_Bacchus_and_Ariadne.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Titian_Bacchus_and_Ariadne.jpg
+    license: Public domain
+    credit: Titian
+identifiers:
+  gnd: 4757385-5
+  viaf: "205796565"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1206860
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1206860
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1206860
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1206860
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1206860
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q1206860

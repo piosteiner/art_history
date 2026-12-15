@@ -80,6 +80,19 @@ location: [12.32649, 45.43693]
 wikidata_id: Q1899740
 metadata:
   sources: [Wikidata Q1899740 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1899740
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1899740
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/9/9e/Tizian_041.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Tizian_041.jpg

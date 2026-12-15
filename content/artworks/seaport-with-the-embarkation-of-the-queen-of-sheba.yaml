@@ -1,0 +1,73 @@
+public_id: 139118
+title_lang: en
+title: Seaport with the Embarkation of the Queen of Sheba
+names:
+  - lang: en
+    role: original
+    text: The Embarkation of the Queen of Sheba
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q7731855
+  - lang: fr
+    role: translation
+    text: L'Embarquement de la reine de Saba
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q7731855
+  - lang: es
+    role: translation
+    text: Puerto con el embarque de la Reina de Saba
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q7731855
+  - lang: ja
+    role: translation
+    text: シバの女王の乗船
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q7731855
+  - lang: ko
+    role: translation
+    text: 시바 여왕의 승선
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q7731855
+creator: claude-lorrain
+created: 1648
+materials: [oil paint, canvas]
+dimensions: [149.1, 193.7]
+institution: national-gallery-london
+inventory_number: NG14
+wikidata_id: Q7731855
+metadata:
+  sources: [Wikidata Q7731855 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Claude_Lorrain_008.jpg/1280px-Claude_Lorrain_008.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Claude_Lorrain_008.jpg
+    license: Public domain
+    credit: Claude Lorrain
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q7731855
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q7731855
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q7731855
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q7731855
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q7731855
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q7731855

@@ -45,6 +45,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/asuka
+  - type: associated_with
+    to: movement/asuka-period
+    sources:
+      - note: "Wikidata: Asuka period (Q210688)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q1039675
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Takamatsuzuka_2014.JPG/1280px-Takamatsuzuka_2014.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Takamatsuzuka_2014.JPG

@@ -17,6 +17,12 @@ relationships:
       - accessed: 2026-12-09
         property: P180
         wikidata: Q91932660
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Théodore Géricault is linked to Romanticism on this site (associated with), and the work's date (1818) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/f1/Gericault_159.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Gericault_159.jpg

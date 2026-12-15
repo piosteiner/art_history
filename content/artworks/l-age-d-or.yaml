@@ -1,0 +1,32 @@
+public_id: 139163
+title: L'Âge d'or
+creator: maurice-denis
+created: 1912
+materials: [oil paint, canvas]
+institution: musee-departemental-de-l-oise
+inventory_number: Inv. 79.95
+web_url: https://mudo.oise.fr/collections/details/maurice-denis-lage-dor/
+wikidata_id: Q120164719
+metadata:
+  sources: [Wikidata Q120164719 (retrieved 2026-12-14)]
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q120164719
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q120164719
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q120164719
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q120164719
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q120164719

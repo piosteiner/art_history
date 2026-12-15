@@ -77,6 +77,13 @@ web_url: http://pinacotecabrera.org/en/collezione-online/opere/the-dead-christ-a
 wikidata_id: Q546297
 metadata:
   sources: [Wikidata Q546297 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/early-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q546297
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lamentaci%C3%B3n_sobre_Cristo_muerto%2C_por_Andrea_Mantegna.jpg/1280px-Lamentaci%C3%B3n_sobre_Cristo_muerto%2C_por_Andrea_Mantegna.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Lamentaci%C3%B3n_sobre_Cristo_muerto,_por_Andrea_Mantegna.jpg

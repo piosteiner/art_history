@@ -41,6 +41,13 @@ web_url: https://www.khm.at/kunstwerke/allerheiligenbild-landauer-altar-615
 wikidata_id: Q688870
 metadata:
   sources: [Wikidata Q688870 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q688870
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Albrecht_D%C3%BCrer%2C_Kunsthistorisches_Museum_Wien%2C_Gem%C3%A4ldegalerie_-_Allerheiligenbild_%28%22Landauer_Altar%22%29_-_GG_838_-_Kunsthistorisches_Museum.jpg/1280px-Albrecht_D%C3%BCrer%2C_Kunsthistorisches_Museum_Wien%2C_Gem%C3%A4ldegalerie_-_Allerheiligenbild_%28%22Landauer_Altar%22%29_-_GG_838_-_Kunsthistorisches_Museum.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Kunsthistorisches_Museum_Wien,_Gem%C3%A4ldegalerie_-_Allerheiligenbild_(%22Landauer_Altar%22)_-_GG_838_-_Kunsthistorisches_Museum.jpg

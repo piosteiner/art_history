@@ -11,6 +11,13 @@ institution: takahashi-collection
 other_web_url: https://www.mori.art.museum/english/contents/aidamakoto_main/artist/02.html
 other_web_name: Mori Art Museum
 description_md: The computer graphics of the Zero fighters by Matsuhashi Mutsuo. Shown in Aida Makoto's exhibition at the Mori Art Museum, 2012–2013. [[source/mori-art-museum-aida-2012]]
+relationships:
+  - type: associated_with
+    to: movement/heisei-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated 1996, which lies wholly within the Heisei period (8 January 1989 – 30 April 2019) — the shortest of this site's Japanese periods that holds the date."
 sources:
   kind:
     - source: mori-art-museum-aida-2012

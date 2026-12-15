@@ -1,0 +1,61 @@
+public_id: 139205
+title_lang: es
+title: Ceres y dos ninfas
+names:
+  - lang: en
+    role: original
+    text: Ceres and Two Nymphs
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q27699447
+  - lang: nl
+    role: translation
+    text: Abundantia (Drie nimfen met de hoorn des overvloeds)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q27699447
+  - lang: de
+    role: translation
+    text: Ceres mit zwei Nymphen
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q27699447
+creator: peter-paul-rubens
+created: 1624
+materials: [oil paint, canvas]
+dimensions: [224.5, 166]
+institution: museo-del-prado
+inventory_number: P001664
+wikidata_id: Q27699447
+metadata:
+  sources: [Wikidata Q27699447 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Peter_Paul_Rubens%2C_Frans_Snyders_-_Ceres_with_two_Nymphs_%281624%29.jpg/1280px-Peter_Paul_Rubens%2C_Frans_Snyders_-_Ceres_with_two_Nymphs_%281624%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens,_Frans_Snyders_-_Ceres_with_two_Nymphs_(1624).jpg
+    license: Public domain
+    credit: Peter Paul Rubens / Frans Snyders
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q27699447
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q27699447
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q27699447
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q27699447
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q27699447
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q27699447

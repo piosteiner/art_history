@@ -25,6 +25,14 @@ web_url: https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2261?local
 wikidata_id: Q107046877
 metadata:
   sources: [Wikidata Q107046877 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/edo-period
+    sources:
+      - note: "Wikidata: Edo period (Q184963)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107046877
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Water_fowl_in_the_lotus_pond.jpg/1280px-Water_fowl_in_the_lotus_pond.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Water_fowl_in_the_lotus_pond.jpg

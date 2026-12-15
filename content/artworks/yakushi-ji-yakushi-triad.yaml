@@ -30,6 +30,13 @@ relationships:
     sources:
       - source: history-of-japanese-art
         locator: p. 83, fig. 102–103
+  - type: associated_with
+    to: movement/nara-period
+    sources:
+      - note: "Wikidata: Nara period (Q189178)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107045996
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/3/3b/Triad_of_Yakushi_Nyorai.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Triad_of_Yakushi_Nyorai.JPG

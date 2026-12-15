@@ -25,6 +25,13 @@ institution: kunsthaus-zurich
 inventory_number: MB 0116
 web_url: https://collection.kunsthaus.ch/de/collection/item/763962/
 wikidata_id: Q124282661
+relationships:
+  - type: associated_with
+    to: movement/cubism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Fernand Léger is linked to cubism on this site (associated with), and the work's date (1920) lies within cubism's period (c. 1908–early 1920s); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/La_M%C3%A8re_et_l%27Enfant_%28Chien_sous_la_table%29_-_Fernand_L%C3%A9ger.jpg/1280px-La_M%C3%A8re_et_l%27Enfant_%28Chien_sous_la_table%29_-_Fernand_L%C3%A9ger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     source_url: https://commons.wikimedia.org/wiki/File:La_M%C3%A8re_et_l%27Enfant_(Chien_sous_la_table)_-_Fernand_L%C3%A9ger.jpg

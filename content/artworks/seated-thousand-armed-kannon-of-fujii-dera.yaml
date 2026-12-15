@@ -13,6 +13,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/214
 wikidata_id: Q107045588
 metadata:
   sources: [Wikidata Q107045588 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/nara-period
+    sources:
+      - note: "Wikidata: Nara period (Q189178)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107045588
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Thousand_armed_Kannon_Fujii_dera.jpg/1280px-Thousand_armed_Kannon_Fujii_dera.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Thousand_armed_Kannon_Fujii_dera.jpg

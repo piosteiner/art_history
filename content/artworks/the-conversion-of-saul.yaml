@@ -1,0 +1,88 @@
+public_id: 138723
+title: The Conversion of Saul
+names:
+  - lang: nl
+    role: translation
+    text: De bekering van Paulus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2432043
+  - lang: fr
+    role: translation
+    text: Conversion de saint Paul
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2432043
+  - lang: de
+    role: translation
+    text: Bekehrung des heiligen Paulus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2432043
+  - lang: it
+    role: translation
+    text: Conversione di Saulo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2432043
+  - lang: es
+    role: translation
+    text: La conversión de San Pablo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2432043
+  - lang: zh
+    role: translation
+    text: 保禄的皈依 (米开朗基罗)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2432043
+  - lang: ru
+    role: translation
+    text: Обращение Савла
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2432043
+creator: michelangelo
+created: 1542/1545
+created_label: c. 1540s
+created_span: uncertain
+materials: [fresco]
+dimensions: [625, 661]
+institution: cappella-paolina
+wikidata_id: Q2432043
+metadata:
+  sources: [Wikidata Q2432043 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/italian-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2432043
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Michelangelo%2C_conversione_di_saulo%2C_1542-45%2C_02.jpg/1280px-Michelangelo%2C_conversione_di_saulo%2C_1542-45%2C_02.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Michelangelo,_conversione_di_saulo,_1542-45,_02.jpg
+    license: CC BY 3.0
+    credit: Sailko
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2432043
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2432043
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2432043
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2432043
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2432043

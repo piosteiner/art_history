@@ -12,6 +12,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/707969/
 on_loan: true
 on_loan_since: 2021
 wikidata_id: Q64223643
+relationships:
+  - type: associated_with
+    to: movement/fauvism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Albert Marquet is linked to Fauvism on this site (associated with), and the work's date (1906) lies within Fauvism's period (c. 1898–1906); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/5a/Albert_Marquet_-_Le_Havre_-_171_-_Foundation_E.G._B%C3%BChrle_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Albert_Marquet_-_Le_Havre_-_171_-_Foundation_E.G._B%C3%BChrle_Collection.jpg

@@ -1,0 +1,56 @@
+public_id: 139119
+title_lang: en
+title: Landscape with Hagar and the Angel
+names:
+  - lang: pl
+    role: original
+    text: Pejzaż z Hagar i aniołem
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q26707774
+  - lang: ja
+    role: translation
+    text: ハガルと天使のいる風景
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q26707774
+  - lang: ru
+    role: translation
+    text: Пейзаж с Агарью и ангелом
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q26707774
+creator: claude-lorrain
+created: 1646
+dimensions: [52.2, 42.3]
+institution: national-gallery-london
+inventory_number: NG61
+wikidata_id: Q26707774
+metadata:
+  sources: [Wikidata Q26707774 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Claude_-_Landscape_with_Hagar_and_the_Angel_-_NG61.png/1280px-Claude_-_Landscape_with_Hagar_and_the_Angel_-_NG61.png
+    source_url: https://commons.wikimedia.org/wiki/File:Claude_-_Landscape_with_Hagar_and_the_Angel_-_NG61.png
+    license: Public domain
+    credit: Claude Lorrain
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q26707774
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q26707774
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q26707774
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q26707774
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q26707774

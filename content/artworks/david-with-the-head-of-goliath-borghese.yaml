@@ -66,6 +66,14 @@ web_url: https://www.collezionegalleriaborghese.it/opere/david-con-la-testa-di-g
 wikidata_id: Q2627056
 metadata:
   sources: [Wikidata Q2627056 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/baroque-painting
+    sources:
+      - note: "Wikidata: Italian Baroque painting (Q6076361)"
+        accessed: 2026-12-14
+        property: P135
+        wikidata: Q2627056
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_with_the_Head_of_Goliath-Caravaggio_%281610%29.jpg/1280px-David_with_the_Head_of_Goliath-Caravaggio_%281610%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:David_with_the_Head_of_Goliath-Caravaggio_(1610).jpg

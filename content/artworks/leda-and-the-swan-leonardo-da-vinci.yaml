@@ -1,0 +1,90 @@
+public_id: 139169
+title: Leda and the Swan
+names:
+  - text: Leda and the Swan (Leonardo)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2308934
+  - text: Leda and the Swan Leonardo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2308934
+  - lang: nl
+    role: translation
+    text: Leda en de zwaan
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2308934
+  - lang: fr
+    role: translation
+    text: Léda et le Cygne
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2308934
+  - lang: de
+    role: translation
+    text: Leda mit dem Schwan
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2308934
+  - lang: it
+    role: translation
+    text: Leda col cigno
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2308934
+  - lang: es
+    role: translation
+    text: Leda y el cisne
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2308934
+  - lang: ja
+    role: translation
+    text: レダと白鳥
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2308934
+  - lang: zh
+    role: translation
+    text: 麗達與天鵝
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2308934
+  - lang: ru
+    role: translation
+    text: Леда и лебедь
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2308934
+creator: leonardo-da-vinci
+created: 1510
+materials: [oil paint, wood]
+institution: palace-of-fontainebleau
+wikidata_id: Q2308934
+metadata:
+  sources: [Wikidata Q2308934 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2308934
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2308934
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2308934
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2308934
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2308934

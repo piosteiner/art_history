@@ -68,6 +68,14 @@ web_url: https://www.collezionegalleriaborghese.it/opere/giovane-con-canestra-di
 wikidata_id: Q2610936
 metadata:
   sources: [Wikidata Q2610936 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/baroque-painting
+    sources:
+      - note: "Wikidata: Italian Baroque painting (Q6076361)"
+        accessed: 2026-12-14
+        property: P135
+        wikidata: Q2610936
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Boy_with_a_Basket_of_Fruit-Caravaggio_%281593%29.jpg/1280px-Boy_with_a_Basket_of_Fruit-Caravaggio_%281593%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Boy_with_a_Basket_of_Fruit-Caravaggio_(1593).jpg

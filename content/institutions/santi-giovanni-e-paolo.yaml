@@ -1,0 +1,16 @@
+public_id: 138735
+name: Santi Giovanni e Paolo
+kind: basilica
+founded: 1401/1500
+wikidata_id: Q155225
+metadata:
+  sources: [Wikidata Q155225 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q155225
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q155225

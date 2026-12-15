@@ -1,0 +1,16 @@
+public_id: 138640
+name: Sir John Soane's Museum
+kind: museum
+founded: 1837
+wikidata_id: Q2060860
+metadata:
+  sources: [Wikidata Q2060860 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q2060860
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2060860

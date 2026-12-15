@@ -1,0 +1,16 @@
+public_id: 139162
+name: Musée départemental de l'Oise
+kind: museum
+founded: 1981
+wikidata_id: Q3330521
+metadata:
+  sources: [Wikidata Q3330521 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q3330521
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3330521

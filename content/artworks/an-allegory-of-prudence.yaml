@@ -1,0 +1,100 @@
+public_id: 138752
+title_lang: en
+title: An Allegory of Prudence
+names:
+  - lang: en
+    role: original
+    text: Allegory of Prudence
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2528145
+  - lang: fr
+    role: translation
+    text: Allégorie du Temps gouverné par la Prudence
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2528145
+  - lang: de
+    role: translation
+    text: Allegorie der von der Klugheit beherrschten Zeit
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2528145
+  - lang: it
+    role: translation
+    text: Allegoria della Prudenza
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2528145
+  - lang: es
+    role: translation
+    text: Alegoría de la Prudencia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2528145
+  - lang: ja
+    role: translation
+    text: 賢明の寓意
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2528145
+  - lang: ko
+    role: translation
+    text: 신중의 우의
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2528145
+  - lang: ru
+    role: translation
+    text: Аллегория благоразумия
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2528145
+creator: titian
+created: c. 1550
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [75.5, 68.4]
+institution: national-gallery-london
+inventory_number: NG6376
+web_url: https://digi.ub.uni-heidelberg.de/diglit/panofsky1930/0027/scroll
+wikidata_id: Q2528145
+metadata:
+  sources: [Wikidata Q2528145 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2528145
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Titian_-_Allegorie_der_Zeit.jpg/1280px-Titian_-_Allegorie_der_Zeit.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Titian_-_Allegorie_der_Zeit.jpg
+    license: Public domain
+    credit: Titian
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2528145
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2528145
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2528145
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2528145
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2528145
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q2528145

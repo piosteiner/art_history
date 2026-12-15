@@ -1,0 +1,57 @@
+public_id: 138714
+title_lang: en
+title: The Minute Man
+names:
+  - text: Minuteman Statue
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16509688
+  - text: Concord Minuteman
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16509688
+  - lang: en
+    role: original
+    text: Minuteman
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16509688
+  - lang: zh
+    role: translation
+    text: “一分钟人”雕塑
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q16509688
+creator: daniel-chester-french
+created: 1874
+institution: minute-man-national-historical-park
+location: [-71.3513, 42.4689]
+wikidata_id: Q16509688
+metadata:
+  sources: [Wikidata Q16509688 (retrieved 2026-12-14)]
+relationships:
+  - type: created_in
+    to: place/concord
+    period: 1874
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f4/French%27s_Concord_Minuteman_statue_%28cropped%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:French%27s_Concord_Minuteman_statue_(cropped).jpg
+    license: Public domain
+    credit: Detroit Publishing Company
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q16509688
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q16509688
+  location:
+    - accessed: 2026-12-14
+      property: P625
+      wikidata: Q16509688
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q16509688

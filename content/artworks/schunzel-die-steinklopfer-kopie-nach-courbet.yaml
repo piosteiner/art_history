@@ -12,9 +12,9 @@ institution: albertinum
 inventory_number: Inv.-Nr. 89/30
 web_url: https://skd-online-collection.skd.museum/Details/Index/189729
 description_md: |-
-  A copy after [[artist/gustave-courbet|Gustave Courbet]]'s [[artwork/the-stone-breakers|*Stone Breakers*]], painted in 1926/27 by [[artist/l-schunzel|L. Schünzel]] in oil on canvas, 85 × 121 cm, and inscribed lower left "nach G. Courbet. von L. Schünzel."; it is in the [[institution/albertinum|Albertinum]] of the Staatliche Kunstsammlungen Dresden (Inv.-Nr. 89/30).[[source/skd-online-collection-189729|record]]
+  A copy after [[artist/gustave-courbet|Gustave Courbet]]'s [[artwork/the-stone-breakers|*Stone Breakers*]], painted in 1926/27 by [[artist/l-schunzel|L. Schünzel]] in oil on canvas, 85 × 121 cm, and inscribed lower left "nach G. Courbet. von L. Schünzel."; it is in the [[institution/albertinum|Albertinum]] of the [[institution/staatliche-kunstsammlungen-dresden|Staatliche Kunstsammlungen Dresden]] (Inv.-Nr. 89/30).[[source/skd-online-collection-189729|record]]
 
-  Courbet's original, bought for the Dresden gallery around 1882, was lost in 1944/45.[[source/wikipedia-en-the-stone-breakers|§ History]] A smaller version by Courbet himself is in the Oskar Reinhart Collection in Winterthur: [[artwork/courbet-die-steinklopfer-winterthur|*Die Steinklopfer*]].[[source/bundessammlungen-sor1923-15|description]]
+  Courbet's original, bought for the Dresden gallery around 1882, was lost in 1944/45.[[source/wikipedia-en-the-stone-breakers|§ History]] A smaller version by Courbet himself is in the [[person/oskar-reinhart|Oskar Reinhart]] Collection in Winterthur: [[artwork/courbet-die-steinklopfer-winterthur|*Die Steinklopfer*]].[[source/bundessammlungen-sor1923-15|description]]
 relationships:
   - type: copy_after
     to: artwork/the-stone-breakers

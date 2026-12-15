@@ -1,0 +1,72 @@
+public_id: 138778
+title_lang: en
+title: Hope, II
+names:
+  - text: Die Hoffnung II
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q19883512
+  - lang: en
+    role: original
+    text: Hope II
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q19883512
+  - lang: fr
+    role: translation
+    text: L'Espoir
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q19883512
+  - lang: de
+    role: translation
+    text: Die Hoffnung
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q19883512
+  - lang: es
+    role: translation
+    text: Esperanza II
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q19883512
+  - lang: ru
+    role: translation
+    text: Надежда II
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q19883512
+creator: gustav-klimt
+created: 1907
+dimensions: [110.5, 110.5]
+institution: museum-of-modern-art
+inventory_number: "468.1978"
+wikidata_id: Q19883512
+metadata:
+  sources: [Wikidata Q19883512 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gustav_Klimt_-_Hope%2C_II_-_Google_Art_Project.jpg/1280px-Gustav_Klimt_-_Hope%2C_II_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Hope,_II_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Gustav Klimt
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q19883512
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q19883512
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q19883512
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q19883512
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q19883512

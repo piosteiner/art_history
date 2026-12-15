@@ -14,6 +14,18 @@ metadata:
   series: Kabuki jūhachiban (The Eighteen Great Kabuki Plays)
   sources: ["Wikimedia Commons: File:Ebizō Ichikawa V as Benkei and Danjūrō Ichikawa VIII as Tokashi.jpg (NDL Digital Collections), retrieved 2026-11-02"]
 relationships:
+  - type: associated_with
+    to: movement/edo-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated January 1852, which lies wholly within the Edo period (1603–1868) — the shortest of this site's Japanese periods that holds the date."
+  - type: associated_with
+    to: movement/utagawa-school
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Utagawa Kunisada is linked to Utagawa school on this site (associated with), and the work's date (January 1852) lies within Utagawa school's period (late 18th century–19th century); it is the only movement of the artist that fits the date."
   - type: illustrates
     to: literature/kanjincho
     label: a scene of the 1852 production

@@ -1,0 +1,97 @@
+public_id: 138625
+title_lang: de
+title: Ehrenpforte Kaiser Maximilians I.
+names:
+  - lang: en
+    role: original
+    text: Triumphal Arch
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1300406
+  - lang: nl
+    role: translation
+    text: Triomfboog van keizer Maximiliaan I
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1300406
+  - lang: fr
+    role: translation
+    text: L'Arc de triomphe de l'empereur Maximilien Ier
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1300406
+  - lang: de
+    role: original
+    text: Ehrenpforte Maximilians I.
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1300406
+  - lang: it
+    role: translation
+    text: Arco trionfale
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1300406
+  - lang: ru
+    role: translation
+    text: Триумфальная арка императора Максимилиана I
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1300406
+  - lang: en
+    role: translation
+    text: The Triumphal Arch of Maximilian
+parent: triumphal-procession
+creator: albrecht-durer
+created: 1512/1515
+created_label: c. 1510s
+created_span: uncertain
+materials: [laid paper]
+dimensions: [354, 298.5]
+institution: germanisches-nationalmuseum
+inventory_number: H7432
+web_url: https://digi.ub.uni-heidelberg.de/diglit/schauerte2001
+wikidata_id: Q1300406
+metadata:
+  sources: [Wikidata Q1300406 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1300406
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Albrecht_D%C3%BCrer%2C_The_Triumphal_Arch_of_Maximilian%2C_1515_%281799_edition%29%2C_NGA_76935.jpg/1280px-Albrecht_D%C3%BCrer%2C_The_Triumphal_Arch_of_Maximilian%2C_1515_%281799_edition%29%2C_NGA_76935.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Triumphal_Arch_of_Maximilian,_1515_(1799_edition),_NGA_76935.jpg
+    license: CC0
+    credit: Albrecht Dürer
+sources:
+  parent:
+    - accessed: 2026-12-14
+      property: P179
+      wikidata: Q1300406
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1300406
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1300406
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1300406
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1300406
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1300406
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q1300406

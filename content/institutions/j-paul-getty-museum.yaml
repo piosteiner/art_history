@@ -1,0 +1,16 @@
+public_id: 139104
+name: J. Paul Getty Museum
+kind: museum
+founded: 1974
+wikidata_id: Q731126
+metadata:
+  sources: [Wikidata Q731126 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q731126
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q731126

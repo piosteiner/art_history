@@ -1,0 +1,45 @@
+public_id: 138646
+title_lang: de
+title: Landschaft bei Frankfurt (mit Fabrik)
+names:
+  - lang: en
+    role: translation
+    text: Landscape near Frankfurt (with Factory)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q131913269
+creator: max-beckmann
+created: 1922
+materials: [oil paint, canvas]
+institution: rose-art-museum
+inventory_number: "1960.227"
+web_url: https://beckmann-gemaelde.org/214-landschaft-bei-frankfurt-mit-fabrik
+wikidata_id: Q131913269
+metadata:
+  sources: [Wikidata Q131913269 (retrieved 2026-12-14)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/ad/Beckmann_-_Tiedemann%2C_0214.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Beckmann_-_Tiedemann,_0214.jpg
+    license: Public domain
+    credit: Max Beckmann
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q131913269
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q131913269
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q131913269
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q131913269
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q131913269

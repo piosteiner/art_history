@@ -29,6 +29,13 @@ web_url: https://www.museodelprado.es/coleccion/obra-de-arte/recuperacion-de-la-
 wikidata_id: Q31187682
 metadata:
   sources: [Wikidata Q31187682 (retrieved 2026-11-03)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q31187682
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Recuperaci%C3%B3n_de_la_Isla_de_San_Crist%C3%B3bal_Lienzo._297_x_311_cm._Museo_del_Prado.jpg/1280px-Recuperaci%C3%B3n_de_la_Isla_de_San_Crist%C3%B3bal_Lienzo._297_x_311_cm._Museo_del_Prado.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Recuperaci%C3%B3n_de_la_Isla_de_San_Crist%C3%B3bal_Lienzo._297_x_311_cm._Museo_del_Prado.jpg

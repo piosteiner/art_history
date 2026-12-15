@@ -19,6 +19,13 @@ web_url: https://www.nga.gov/collection/art-object-page.1143.html
 wikidata_id: Q20176299
 metadata:
   sources: [Wikidata Q20176299 (retrieved 2026-11-23)]
+relationships:
+  - type: associated_with
+    to: movement/mannerism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Bronzino is linked to Mannerism on this site (associated with), and the work's date (c. 1540) lies within Mannerism's period (1520s–1590); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Agnolo_Bronzino_-_A_Young_Woman_and_Her_Little_Boy_-_Google_Art_Project.jpg/1280px-Agnolo_Bronzino_-_A_Young_Woman_and_Her_Little_Boy_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Agnolo_Bronzino_-_A_Young_Woman_and_Her_Little_Boy_-_Google_Art_Project.jpg

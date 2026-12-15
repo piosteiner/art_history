@@ -24,6 +24,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/otsu
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Later Heian Period (Q40101351)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020362
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Main_Hall_-_Ishiyamadera_-_Otsu%2C_Shiga_-_DSC07505.JPG/1280px-Main_Hall_-_Ishiyamadera_-_Otsu%2C_Shiga_-_DSC07505.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Main_Hall_-_Ishiyamadera_-_Otsu,_Shiga_-_DSC07505.JPG

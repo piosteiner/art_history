@@ -20,7 +20,7 @@ description_md: |-
 
   ## Description
 
-  [[artist/otto-dix|Otto Dix]] painted *Die Skatspieler* in oil and collage on canvas in 1920; it was later titled *Kartenspielende Kriegskrüppel* (War cripples playing cards) and is one of his first works in the style of the [[movement/new-objectivity|New Objectivity]] [[source/wikipedia-en-the-skat-players|introduction]]. It shows three mutilated veterans of the First World War playing skat: one holds his cards in his mouth, one with his toes, one with a mechanical hand; part of the head of the man on the left is burnt and his leg replaced by a stick, the man on the right has lost both legs [[source/wikipedia-en-the-skat-players|§ History and description]]. His lower jaw is a prosthesis made from a fragment of a cigarette packet, on which Dix wrote "Unterkiefer: Prothese Mark: Dix", with a photograph of the artist and the words "Nur echt mit dem Bild des Erfinders" (only genuine with the inventor's portrait); behind the players hang three newspapers, the *Dresdner Anzeiger*, the *Dresdner Neueste Nachrichten* and the *Berliner Tageblatt*, and in the lamp there is a skull [[source/wikipedia-en-the-skat-players|§ History and description]].
+  [[artist/otto-dix|Otto Dix]] painted *Die Skatspieler* in oil and collage on canvas in 1920; it was later titled *Kartenspielende Kriegskrüppel* (War cripples playing cards) and is one of his first works in the style of the [[movement/new-objectivity|New Objectivity]] [[source/wikipedia-en-the-skat-players|introduction]]. It shows three mutilated veterans of the [[event/world-war-i|First World War]] playing skat: one holds his cards in his mouth, one with his toes, one with a mechanical hand; part of the head of the man on the left is burnt and his leg replaced by a stick, the man on the right has lost both legs [[source/wikipedia-en-the-skat-players|§ History and description]]. His lower jaw is a prosthesis made from a fragment of a cigarette packet, on which Dix wrote "Unterkiefer: Prothese Mark: Dix", with a photograph of the artist and the words "Nur echt mit dem Bild des Erfinders" (only genuine with the inventor's portrait); behind the players hang three newspapers, the *Dresdner Anzeiger*, the *Dresdner Neueste Nachrichten* and the *Berliner Tageblatt*, and in the lamp there is a skull [[source/wikipedia-en-the-skat-players|§ History and description]].
 
   ## Context
 
@@ -33,5 +33,11 @@ description_md: |-
   Considered "degenerate" under National Socialism, the painting was hidden by a friend and survived the bombing of Dresden in February 1945 [[source/wikipedia-en-the-skat-players|§ Provenance]]. A collector bought it in 1959 and lent it to the Galerie der Stadt Stuttgart; his heirs sold it in 1995 to the Nationalgalerie in Berlin, which raised donations to acquire it [[source/wikipedia-en-the-skat-players|§ Provenance]].
 wikidata_id: Q3233437
 relationships:
+  - type: associated_with
+    to: movement/expressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3233437
   - type: associated_with
     to: movement/new-objectivity

@@ -33,6 +33,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/4673
 wikidata_id: Q107045230
 metadata:
   sources: [Wikidata Q107045230 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/hakuho-period
+    sources:
+      - note: "Wikidata: Hakuhō period (Q373860)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107045230
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/f0/Statue_of_sitting_Gautama_Buddha%2C_Jindai-ji.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Statue_of_sitting_Gautama_Buddha,_Jindai-ji.jpg

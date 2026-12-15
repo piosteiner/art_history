@@ -18,6 +18,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/yamanashi
+  - type: associated_with
+    to: movement/muromachi-period
+    sources:
+      - note: "Wikidata: Middle Muromachi Period (Q107015670)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020337
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%E6%B8%85%E7%99%BD%E5%AF%BA%E4%BB%8F%E6%AE%BF.JPG/1280px-%E6%B8%85%E7%99%BD%E5%AF%BA%E4%BB%8F%E6%AE%BF.JPG
     source_url: https://commons.wikimedia.org/wiki/File:%E6%B8%85%E7%99%BD%E5%AF%BA%E4%BB%8F%E6%AE%BF.JPG

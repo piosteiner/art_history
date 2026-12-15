@@ -20,6 +20,13 @@ relationships:
     sources:
       - source: history-of-japanese-art
         locator: pp. 138–140, fig. 169
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107046466
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/e/ea/Daigoji_Wall_Painting_Dainichi_Nyorai.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Daigoji_Wall_Painting_Dainichi_Nyorai.JPG

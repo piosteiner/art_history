@@ -20,6 +20,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/matsuyama
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Early Kamakura Period (Q107015308)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020658
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Koshozan_Taihoji_04.JPG/1280px-Koshozan_Taihoji_04.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Koshozan_Taihoji_04.JPG

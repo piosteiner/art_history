@@ -1,0 +1,76 @@
+public_id: 138744
+title_lang: es
+title: Sísifo
+names:
+  - lang: en
+    role: translation
+    text: Sisyphus
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q6137282
+  - lang: fr
+    role: translation
+    text: Sisyphe
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q6137282
+  - lang: de
+    role: translation
+    text: Sisyphos
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q6137282
+  - lang: ja
+    role: translation
+    text: シシュポス (ティツィアーノ)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q6137282
+creator: titian
+created: 1548/1549
+created_label: c. 1540s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [237, 216]
+institution: museo-del-prado
+inventory_number: P000426
+wikidata_id: Q6137282
+metadata:
+  sources: [Wikidata Q6137282 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q6137282
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Punishment_sisyph.jpg/1280px-Punishment_sisyph.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Punishment_sisyph.jpg
+    license: Public domain
+    credit: Titian
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q6137282
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q6137282
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q6137282
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q6137282
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q6137282
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q6137282

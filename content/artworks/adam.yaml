@@ -1,0 +1,52 @@
+public_id: 138603
+title: Adam
+names:
+  - lang: it
+    role: translation
+    text: Adamo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q18471918
+creator: tullio-lombardo
+created: 1490/1495
+created_label: c. 1490s
+created_span: uncertain
+materials: [marble]
+institution: metropolitan-museum-of-art
+inventory_number: "36.163"
+wikidata_id: Q18471918
+metadata:
+  sources: [Wikidata Q18471918 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/italian-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q18471918
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Adam_MET_DP335144.jpg/1280px-Adam_MET_DP335144.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Adam_MET_DP335144.jpg
+    license: CC0
+    credit: Tullio Lombardo
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q18471918
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q18471918
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q18471918
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q18471918
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q18471918

@@ -1,0 +1,42 @@
+public_id: 138650
+title: The Inspiration of Saint Jerome
+creator: johann-liss
+created: 1630s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [196.5, 53.5]
+institution: kromeriz-archdiocesan-museum
+inventory_number: KE3246
+wikidata_id: Q30150908
+metadata:
+  sources: [Wikidata Q30150908 (retrieved 2026-12-14)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Visione_di_san_Girolamo_-_Liss.png
+    source_url: https://commons.wikimedia.org/wiki/File:Visione_di_san_Girolamo_-_Liss.png
+    license: Public domain
+    credit: Johann Liss
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q30150908
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q30150908
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q30150908
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q30150908
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q30150908
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q30150908

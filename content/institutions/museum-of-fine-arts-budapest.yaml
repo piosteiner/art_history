@@ -1,0 +1,16 @@
+public_id: 138768
+name: Museum of Fine Arts, Budapest
+kind: museum
+founded: 1906
+wikidata_id: Q840886
+metadata:
+  sources: [Wikidata Q840886 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q840886
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q840886

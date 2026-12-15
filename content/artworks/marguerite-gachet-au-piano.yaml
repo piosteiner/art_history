@@ -55,6 +55,12 @@ relationships:
       - accessed: 2026-12-09
         property: P180
         wikidata: Q11768670
+  - type: associated_with
+    to: movement/post-impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Vincent van Gogh is linked to Post-Impressionism on this site (associated with), and the work's date (June 1890) lies within Post-Impressionism's period (1886–1905); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Vincent_van_Gogh_-_Mademoiselle_Gachet_au_piano.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Mademoiselle_Gachet_au_piano.jpg

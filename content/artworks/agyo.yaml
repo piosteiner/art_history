@@ -21,6 +21,14 @@ institution: kofuku-ji
 wikidata_id: Q61726930
 metadata:
   sources: [Wikidata Q61726930 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Kamakura period (Q236205)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q61726930
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Kongorikishi_Kofukuji_1.jpg/1280px-Kongorikishi_Kofukuji_1.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Kongorikishi_Kofukuji_1.jpg

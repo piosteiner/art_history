@@ -1,0 +1,72 @@
+public_id: 138727
+title_lang: it
+title: Diluvio Universale
+names:
+  - text: The Flood
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3707697
+  - lang: fr
+    role: translation
+    text: Le Déluge
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3707697
+  - lang: de
+    role: translation
+    text: Die Sintflut
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3707697
+  - lang: ja
+    role: translation
+    text: 大洪水
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3707697
+  - lang: zh
+    role: translation
+    text: 洪水灭世
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3707697
+  - lang: null
+    role: translation
+    text: The Deluge
+creator: michelangelo
+created: 1508
+materials: [fresco, oil paint]
+institution: sistine-chapel
+web_url: https://www.wga.hu/html_m/m/michelan/3sistina/1genesis/2flood/02_3ce2.html
+wikidata_id: Q3707697
+metadata:
+  sources: [Wikidata Q3707697 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3707697
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/El_Diluvio.jpg/1280px-El_Diluvio.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:El_Diluvio.jpg
+    license: Public domain
+    credit: Michelangelo
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3707697
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3707697
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3707697
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3707697

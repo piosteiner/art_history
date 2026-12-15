@@ -28,6 +28,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/451/
 provenance_status: a_clear
 provenance_status_note: not a cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q131585498
+relationships:
+  - type: associated_with
+    to: movement/neoclassicism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Anton Graff is linked to Neoclassicism on this site (associated with), and the work's date (c. 1773) lies within Neoclassicism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/6/6d/Anton_Graff_-_Bildnis_der_Schauspielerin_Christiane_Henriette_Koch_-_76_-_Kunsthaus_Z%C3%BCrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     source_url: https://commons.wikimedia.org/wiki/File:Anton_Graff_-_Bildnis_der_Schauspielerin_Christiane_Henriette_Koch_-_76_-_Kunsthaus_Z%C3%BCrich.jpg

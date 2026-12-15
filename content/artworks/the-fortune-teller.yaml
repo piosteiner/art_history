@@ -62,6 +62,14 @@ web_url: https://collections.louvre.fr/ark:/53355/cl010062329
 wikidata_id: Q2610675
 metadata:
   sources: [Wikidata Q2610675 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/baroque-painting
+    sources:
+      - note: "Wikidata: Italian Baroque painting (Q6076361)"
+        accessed: 2026-12-14
+        property: P135
+        wikidata: Q2610675
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/The_Fortune_Teller-Caravaggio_%28Louvre%29.jpg/1280px-The_Fortune_Teller-Caravaggio_%28Louvre%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:The_Fortune_Teller-Caravaggio_(Louvre).jpg

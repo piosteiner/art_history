@@ -26,6 +26,13 @@ web_url: https://collection.kunsthaus.ch/de/collection/item/540/
 provenance_status: a_clear
 provenance_status_note: not a cultural property confiscated as a result of Nazi persecution
 wikidata_id: Q109752548
+relationships:
+  - type: associated_with
+    to: movement/french-realism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Gustave Courbet is linked to French Realism on this site (associated with), and the work's date (1872) lies within French Realism's period (1848–late 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Gustave_Courbet_-_The_Trout_-_WGA05474.jpg/1280px-Gustave_Courbet_-_The_Trout_-_WGA05474.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     source_url: https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_The_Trout_-_WGA05474.jpg

@@ -25,6 +25,13 @@ relationships:
   - type: created_in
     to: place/aoki
     period: 1333
+  - type: associated_with
+    to: movement/muromachi-period
+    sources:
+      - note: "Wikidata: Early Muromachi Period (Q107015667)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020342
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/1/18/Daihouji-aoki.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Daihouji-aoki.JPG

@@ -1,0 +1,102 @@
+public_id: 138719
+title_lang: en
+title: Moses
+names:
+  - lang: it
+    role: original
+    text: Mosè
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1989744
+  - lang: nl
+    role: translation
+    text: Mozes
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1989744
+  - lang: fr
+    role: translation
+    text: Moïse
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1989744
+  - lang: es
+    role: translation
+    text: Moisés de Miguel Ángel
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1989744
+  - lang: ja
+    role: translation
+    text: モーゼ像 (ミケランジェロ)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1989744
+  - lang: zh
+    role: translation
+    text: 梅瑟 (米开朗基罗)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1989744
+  - lang: ko
+    role: translation
+    text: 모세
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1989744
+  - lang: ru
+    role: translation
+    text: Моисей
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1989744
+creator: michelangelo
+created: 1513/1515
+created_label: c. 1510s
+created_span: uncertain
+materials: [marble]
+dimensions: [235]
+location: [12.49331, 41.89377]
+wikidata_id: Q1989744
+metadata:
+  sources: [Wikidata Q1989744 (retrieved 2026-12-14)]
+relationships:
+  - type: created_in
+    to: place/rome
+    period: 1513/1515
+    period_label: c. 1510s
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q1989744
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Michelangelo%27s_Moses_%28Rome%29.jpg/1280px-Michelangelo%27s_Moses_%28Rome%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Michelangelo%27s_Moses_(Rome).jpg
+    license: CC BY-SA 4.0
+    credit: Livioandronico2013
+identifiers:
+  gnd: 4313721-0
+  viaf: "184806542"
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1989744
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1989744
+  location:
+    - accessed: 2026-12-14
+      property: P625
+      wikidata: Q1989744
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1989744
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1989744

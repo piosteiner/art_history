@@ -33,6 +33,13 @@ relationships:
   - type: created_in
     to: place/kanazawa
     period: 17th century
+  - type: associated_with
+    to: movement/edo-period
+    sources:
+      - note: "Wikidata: Edo period (Q184963)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q11614521
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Incense_burners_in_the_shape_of_pheasant_decorated_with_overglaze_enamels%28male_and_female%29.jpg/1280px-Incense_burners_in_the_shape_of_pheasant_decorated_with_overglaze_enamels%28male_and_female%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Incense_burners_in_the_shape_of_pheasant_decorated_with_overglaze_enamels(male_and_female).jpg

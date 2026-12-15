@@ -1,0 +1,71 @@
+public_id: 139216
+title_lang: en
+title: Christ and the Samaritan Woman
+names:
+  - lang: en
+    role: original
+    text: Jesus and the Samaritan woman
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28776020
+  - lang: nl
+    role: translation
+    text: Christus en de Samaritaanse vrouw bij de Bron van Jacob
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28776020
+  - lang: de
+    role: translation
+    text: Christus und die Samariterin
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q28776020
+creator: annibale-carracci
+created: 1595/1597
+created_label: c. 1590s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [76.5, 63.5]
+institution: museum-of-fine-arts-budapest
+inventory_number: "3823"
+web_url: https://www.mfab.hu/artworks/9563/
+wikidata_id: Q28776020
+metadata:
+  sources: [Wikidata Q28776020 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Annibale Carracci is linked to Baroque on this site (associated with), and the work's date (c. 1590s) lies within Baroque's period (c. 1590–c. 1750); it is the only movement of the artist that fits the date."
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Annibale_Carracci_-_Christ_and_the_Samaritan_Woman_-_Google_Art_Project.jpg/1280px-Annibale_Carracci_-_Christ_and_the_Samaritan_Woman_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Annibale_Carracci_-_Christ_and_the_Samaritan_Woman_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Annibale Carracci (1560 - 1609) – Artist Born in Bologna. Died in Rome. Details on Google Art Project
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q28776020
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q28776020
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q28776020
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q28776020
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q28776020
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q28776020

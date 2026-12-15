@@ -29,6 +29,13 @@ inventory_number: OR 164
 wikidata_id: Q18603114
 metadata:
   sources: [Wikidata Q18603114 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/german-romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Caspar David Friedrich is linked to German Romanticism on this site (associated with), and the work's date (1810s) lies within German Romanticism's period (late 18th century–early 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/e/e8/Caspar_David_Friedrich_-_Stadt_bei_Mondaufgang_%28ca.1817%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Stadt_bei_Mondaufgang_(ca.1817).jpg

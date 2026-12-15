@@ -19,6 +19,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/235
 wikidata_id: Q107045989
 metadata:
   sources: [Wikidata Q107045989 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/asuka-period
+    sources:
+      - note: "Wikidata: Asuka period (Q210688)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107045989
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/e/ef/Amida_Triad_LadyTatibana_Horyuji.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Amida_Triad_LadyTatibana_Horyuji.JPG

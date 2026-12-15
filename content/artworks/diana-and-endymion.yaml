@@ -31,6 +31,13 @@ web_url: https://www.nga.gov/collection/art-object-page.46026.html
 wikidata_id: Q20178055
 metadata:
   sources: [Wikidata Q20178055 (retrieved 2026-11-23)]
+relationships:
+  - type: associated_with
+    to: movement/rococo
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Jean-Honoré Fragonard is linked to Rococo on this site (associated with), and the work's date (c. 1753) lies within Rococo's period (c. 1730–c. 1780); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Diana_and_Endymion_A31382.jpg/1280px-Diana_and_Endymion_A31382.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Diana_and_Endymion_A31382.jpg

@@ -29,6 +29,13 @@ relationships:
   - type: created_in
     to: place/inuyama
     period: 1618
+  - type: associated_with
+    to: movement/edo-period
+    sources:
+      - note: "Wikidata: Early Edo Period (Q107015186)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q4924573
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Joan_in_Urakuen%2C_Gomonsaki_Inuyama_Inuyama_City_2023.jpg/1280px-Joan_in_Urakuen%2C_Gomonsaki_Inuyama_Inuyama_City_2023.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Joan_in_Urakuen,_Gomonsaki_Inuyama_Inuyama_City_2023.jpg

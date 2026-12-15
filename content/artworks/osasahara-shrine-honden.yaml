@@ -18,6 +18,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/yasu
+  - type: associated_with
+    to: movement/muromachi-period
+    sources:
+      - note: "Wikidata: Middle Muromachi Period (Q107015670)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020364
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Shiga_Oosasahara.jpg/1280px-Shiga_Oosasahara.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Shiga_Oosasahara.jpg

@@ -22,6 +22,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/ryuo
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Later Kamakura Period (Q107015315)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020402
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/5c/Shiga_Namura1.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Shiga_Namura1.jpg

@@ -1,0 +1,96 @@
+public_id: 138757
+title_lang: it
+title: Estasi di santa Cecilia
+names:
+  - lang: en
+    role: original
+    text: The Ecstasy of Saint Cecilia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1103801
+  - text: The Ecstasy of St. Cecilia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1103801
+  - text: Saint Cecilia Altarpiece
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1103801
+  - lang: fr
+    role: translation
+    text: L'Extase de sainte Cécile
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1103801
+  - lang: de
+    role: translation
+    text: Die Verzückung der Heiligen Cäcilia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1103801
+  - lang: es
+    role: translation
+    text: El éxtasis de Santa Cecilia
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1103801
+  - lang: ja
+    role: translation
+    text: 聖チェチリアの法悦 (ラファエロ)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1103801
+  - lang: zh
+    role: translation
+    text: 聖則濟利亞的狂喜
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1103801
+creator: raphael
+created: c. 1514
+created_span: uncertain
+materials: [oil paint, panel, transferred on canvas]
+dimensions: [220, 136]
+institution: pinacoteca-nazionale-di-bologna
+inventory_number: "577"
+web_url: https://archive.is/20130413005238/http://www.pinacotecabologna.beniculturali.it/collezione/ricerca/collRicerca3.php?IDOpera=259
+wikidata_id: Q1103801
+metadata:
+  sources: [Wikidata Q1103801 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1103801
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Bologna_Pinacoteca_Nazionale_-_Rafa%C3%ABl_Santi_%281483-1520%29_-_Heilige_Cecilia_in_extase_met_Paulus%2C_Johannes_%28evangelist%29%2C_Augustinus_en_Maria_Magdalena_-_26-04-2012_9-13-18.jpg/1280px-thumbnail.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bologna_Pinacoteca_Nazionale_-_Rafa%C3%ABl_Santi_(1483-1520)_-_Heilige_Cecilia_in_extase_met_Paulus,_Johannes_(evangelist),_Augustinus_en_Maria_Magdalena_-_26-04-2012_9-13-18.jpg
+    license: Public domain
+    credit: Raphael
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1103801
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1103801
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1103801
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1103801
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1103801
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q1103801

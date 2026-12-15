@@ -1,0 +1,108 @@
+public_id: 138602
+title_lang: de
+title: Die Lebensstufen
+names:
+  - text: Beach scene in Wiek
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1214313
+  - text: Life stages
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1214313
+  - lang: en
+    role: translation
+    text: The Stages of Life
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1214313
+  - lang: nl
+    role: translation
+    text: Levensfasen
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1214313
+  - lang: fr
+    role: translation
+    text: Les Âges de la vie
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1214313
+  - lang: de
+    role: original
+    text: Lebensstufen
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1214313
+  - lang: it
+    role: translation
+    text: Tre età dell'uomo
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1214313
+  - lang: es
+    role: translation
+    text: Las etapas de la vida
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1214313
+  - lang: zh
+    role: translation
+    text: 人生諸階
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1214313
+  - lang: ru
+    role: translation
+    text: Этапы жизни
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q1214313
+creator: caspar-david-friedrich
+created: c. 1834
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [72.5, 94]
+institution: museum-der-bildenden-kunste
+inventory_number: "1217"
+web_url: https://mdbk.de/sammlungen/#online-collection
+wikidata_id: Q1214313
+metadata:
+  sources: [Wikidata Q1214313 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1214313
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Caspar_David_Friedrich_-_The_Stages_of_Life_%28Die_Lebensstufen%2C_c._1834%29_-_Museum_der_bildenden_K%C3%BCnste_Leipzig_-_AI-enlarged.jpg/1280px-Caspar_David_Friedrich_-_The_Stages_of_Life_%28Die_Lebensstufen%2C_c._1834%29_-_Museum_der_bildenden_K%C3%BCnste_Leipzig_-_AI-enlarged.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_The_Stages_of_Life_(Die_Lebensstufen,_c._1834)_-_Museum_der_bildenden_K%C3%BCnste_Leipzig_-_AI-enlarged.jpg
+    license: Public domain
+    credit: Caspar David Friedrich
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1214313
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q1214313
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q1214313
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q1214313
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q1214313
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q1214313

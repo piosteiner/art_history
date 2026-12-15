@@ -37,6 +37,12 @@ relationships:
       - accessed: 2026-12-09
         property: P180
         wikidata: Q1197436
+  - type: associated_with
+    to: movement/neoclassicism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Anselm Feuerbach is linked to Neoclassicism on this site (associated with), and the work's date (1854) lies within Neoclassicism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/La_muerte_de_Pietro_Aretino%2C_por_Anselm_Feuerbach.jpg/1280px-La_muerte_de_Pietro_Aretino%2C_por_Anselm_Feuerbach.jpg
     source_url: https://commons.wikimedia.org/wiki/File:La_muerte_de_Pietro_Aretino,_por_Anselm_Feuerbach.jpg

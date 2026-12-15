@@ -42,6 +42,13 @@ relationships:
       - accessed: 2026-11-24
         property: P180
         wikidata: Q107045367
+  - type: associated_with
+    to: movement/edo-period
+    sources:
+      - note: "Wikidata: Edo period (Q184963)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107045367
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Chinese_landscape_screen.jpg/1280px-Chinese_landscape_screen.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Chinese_landscape_screen.jpg

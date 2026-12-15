@@ -48,6 +48,13 @@ other_web_name: The Vincent van Gogh Gallery
 wikidata_id: Q1464531
 metadata:
   sources: [Wikidata Q1464531 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q1464531
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg

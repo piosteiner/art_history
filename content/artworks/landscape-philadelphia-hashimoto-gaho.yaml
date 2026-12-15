@@ -12,6 +12,13 @@ institution: philadelphia-museum-of-art
 inventory_number: 2016-194-12a
 web_url: https://www.philamuseum.org/objects/338956
 description_md: "Late in life Gahō returned to the classic ink painting of his Japanese forebears: light and dark ink, precise brushstrokes and wet washes, each scene anchored by a robust outcropping of rocks[[source/philamuseum-338956|“Late in life Hashimoto Gahō returned to the classic ink painting techniques of his Japanese forebears, as in this lyrical landscape. The artist skillfully balances light and dark ink, precise brushstrokes, and wet washes, anchoring each scene with a robust outcropping of rocks”]]. Bought by the museum in 2016[[source/philamuseum-338956|“Purchased with the Hollis Fund for East Asian Art Acquisitions, 2016”]]."
+relationships:
+  - type: associated_with
+    to: movement/meiji-era
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated c. 1903, which lies wholly within the Meiji era (23 October 1868 – 30 July 1912) — the shortest of this site's Japanese periods that holds the date."
 sources:
   kind:
     - note: "“Dated: c. 1903” · “Medium: Ink and gold on paper” · “Dimensions: 67 11/16 inches × 6 feet 1 1/4 inches (172 × 186 cm) Wooden case: 71 1/4 x 38 3/4 x 7 3/16 inches (181 x 98.4 x 18.3 cm)” · “Accession Number: 2016-194-12a”"

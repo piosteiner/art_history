@@ -10,6 +10,13 @@ web_url: https://www.bundessammlungen.ch/de/collection/item/11230/
 wikidata_id: Q136666320
 metadata:
   sources: [Wikidata Q136666320 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Alfred Sisley is linked to Impressionism on this site (associated with), and the work's date (1876) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/7/77/Le_Chemin_des_aqueducs.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Le_Chemin_des_aqueducs.jpg

@@ -20,6 +20,13 @@ relationships:
   - type: created_in
     to: place/matsumoto
     period: 1594
+  - type: associated_with
+    to: movement/momoyama-period
+    sources:
+      - note: "Wikidata: Azuchi-Momoyama period (Q319531)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020349
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Matsumoto_Castle_04-focused-left.jpg/1280px-Matsumoto_Castle_04-focused-left.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Matsumoto_Castle_04-focused-left.jpg

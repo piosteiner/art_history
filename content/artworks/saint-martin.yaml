@@ -1,0 +1,37 @@
+public_id: 139149
+title_lang: en
+title: Saint Martin
+creator: el-greco
+materials: [oil paint, panel]
+dimensions: [27.8, 14]
+institution: campion-hall
+inventory_number: PCF40
+wikidata_id: Q120057370
+metadata:
+  sources: [Wikidata Q120057370 (retrieved 2026-12-14)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/4a/El_Greco_%281541-1614%29_%28copy_after%29_-_Saint_Martin_-_PCF40_-_Campion_Hall.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:El_Greco_(1541-1614)_(copy_after)_-_Saint_Martin_-_PCF40_-_Campion_Hall.jpg
+    license: Public domain
+    credit: El Greco
+sources:
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q120057370
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q120057370
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q120057370
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q120057370
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q120057370

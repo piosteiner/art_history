@@ -1,0 +1,72 @@
+public_id: 138779
+title_lang: de
+title: "Entwurf für den Wandfries im Palais Stoclet in Brüssel, Detail: Lebensbaum"
+names:
+  - lang: nl
+    role: translation
+    text: Levensboom
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q17029800
+  - lang: fr
+    role: translation
+    text: L'Arbre de Vie, Frise Stoclet
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q17029800
+  - lang: es
+    role: translation
+    text: El árbol de la vida, Friso Stoclet
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q17029800
+  - lang: zh
+    role: translation
+    text: 生命之樹
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q17029800
+  - lang: ru
+    role: translation
+    text: Древо жизни (картина Климта)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q17029800
+  - lang: null
+    role: translation
+    text: The Tree of Life
+creator: gustav-klimt
+created: 1909
+materials: [cardboard]
+dimensions: [200, 102]
+institution: mak-wien
+web_url: https://sammlung.mak.at/sammlung_online?id=collect-158521
+wikidata_id: Q17029800
+metadata:
+  sources: [Wikidata Q17029800 (retrieved 2026-12-14)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Klimt_-_Nine_Cartoons_for_the_Stoclet_Frieze-_Part_4%2C_Part_of_the_tree_of_life_%281910-11%29.jpg/1280px-Klimt_-_Nine_Cartoons_for_the_Stoclet_Frieze-_Part_4%2C_Part_of_the_tree_of_life_%281910-11%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Klimt_-_Nine_Cartoons_for_the_Stoclet_Frieze-_Part_4,_Part_of_the_tree_of_life_(1910-11).jpg
+    license: Public domain
+    credit: Gustav Klimt
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q17029800
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q17029800
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q17029800
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q17029800
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q17029800

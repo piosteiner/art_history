@@ -32,6 +32,13 @@ web_url: https://colbase.nich.go.jp/collection_items/shozokan/SZK002944
 wikidata_id: Q81818937
 metadata:
   sources: [Wikidata Q81818937 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/kano-school
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Kanō Eitoku is linked to Kanō school on this site (associated with), and the work's date (16th century) lies within Kanō school's period (15th century–1868); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Kano_Eitoku_002.jpg/1280px-Kano_Eitoku_002.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Kano_Eitoku_002.jpg

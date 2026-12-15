@@ -54,6 +54,13 @@ web_url: https://www.khm.at/kunstwerke/david-mit-dem-haupt-des-goliath-426
 wikidata_id: Q2721037
 metadata:
   sources: [Wikidata Q2721037 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2721037
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/David_with_the_Head_of_Goliath-Caravaggio_%28c.1606-7%29.jpg/1280px-David_with_the_Head_of_Goliath-Caravaggio_%28c.1606-7%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:David_with_the_Head_of_Goliath-Caravaggio_(c.1606-7).jpg

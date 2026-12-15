@@ -1,0 +1,47 @@
+public_id: 138611
+title: The Night of Enitharmon's Joy
+names:
+  - lang: nl
+    role: translation
+    text: De nacht van Enitharmons vreugde
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q7754133
+  - lang: it
+    role: translation
+    text: La notte della gioia di Enitharmon
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q7754133
+  - lang: ru
+    role: translation
+    text: Ночь радости Энитармоны
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q7754133
+creator: william-blake
+created: 1795
+wikidata_id: Q7754133
+metadata:
+  sources: [Wikidata Q7754133 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: William Blake is linked to Romanticism on this site (associated with), and the work's date (1795) lies within Romanticism's period (mid 18th century–mid 19th century); it is the only movement of the artist that fits the date."
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/William_Blake_006.jpg/1280px-William_Blake_006.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:William_Blake_006.jpg
+    license: Public domain
+    credit: William Blake
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q7754133
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q7754133

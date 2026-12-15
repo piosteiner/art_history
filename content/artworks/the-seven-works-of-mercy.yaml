@@ -60,6 +60,13 @@ location: [14.26043, 40.85187]
 wikidata_id: Q2626595
 metadata:
   sources: [Wikidata Q2626595 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2626595
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/The_Seven_Works_of_Mercy-Caravaggio_%281607%29.jpg/1280px-The_Seven_Works_of_Mercy-Caravaggio_%281607%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:The_Seven_Works_of_Mercy-Caravaggio_(1607).jpg

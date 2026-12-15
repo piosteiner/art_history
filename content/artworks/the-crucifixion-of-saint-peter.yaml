@@ -1,0 +1,58 @@
+public_id: 139182
+title_lang: de
+title: Kreuzigung des heiligen Petrus
+names:
+  - text: Crucifixion of Saint Peter
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3698230
+  - lang: it
+    role: translation
+    text: Crocifissione di san Pietro
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3698230
+  - lang: null
+    role: translation
+    text: The Crucifixion of Saint Peter
+creator: masaccio
+created: 1426
+materials: [tempera, panel]
+dimensions: [22, 31]
+institution: gemaldegalerie-berlin
+wikidata_id: Q3698230
+metadata:
+  sources: [Wikidata Q3698230 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/italian-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3698230
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Masaccio%2C_Crucifixion_of_St_Peter%2C_predella_of_the_altar_for_St_Maria_del_Carmine%2C_Pisa%2C_c1426%2C_tempera%2C_Berlin%2C_Gem%C3%A4ldegalerie.jpg/1280px-Masaccio%2C_Crucifixion_of_St_Peter%2C_predella_of_the_altar_for_St_Maria_del_Carmine%2C_Pisa%2C_c1426%2C_tempera%2C_Berlin%2C_Gem%C3%A4ldegalerie.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Masaccio,_Crucifixion_of_St_Peter,_predella_of_the_altar_for_St_Maria_del_Carmine,_Pisa,_c1426,_tempera,_Berlin,_Gem%C3%A4ldegalerie.jpg
+    license: CC BY-SA 4.0
+    credit: Masaccio
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3698230
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3698230
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3698230
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3698230
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3698230

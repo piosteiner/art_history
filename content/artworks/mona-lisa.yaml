@@ -36,6 +36,13 @@ web_url: https://www.louvre.fr/decouvrir/le-palais/de-la-joconde-aux-noces-de-ca
 wikidata_id: Q12418
 metadata:
   sources: [Wikidata Q12418 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/italian-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q12418
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1280px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg

@@ -32,6 +32,13 @@ provenance_status_note: Held by the German Reich for the Linz collection 1939–
 wikidata_id: Q20266911
 metadata:
   sources: [Wikidata Q20266911 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/symbolism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Hans Thoma is linked to Symbolism on this site (associated with), and the work's date (1888) lies within Symbolism's period (late 19th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Hans_Thoma_-_Apollo_und_Marsyas.jpg/1280px-Hans_Thoma_-_Apollo_und_Marsyas.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Hans_Thoma_-_Apollo_und_Marsyas.jpg

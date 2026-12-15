@@ -1,0 +1,55 @@
+public_id: 139209
+title_lang: it
+title: Carro dell'Aurora
+names:
+  - lang: en
+    role: translation
+    text: Aurora
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q97378807
+  - lang: ja
+    role: translation
+    text: アウローラ (グエルチーノ)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q97378807
+creator: guercino
+created: 1621/1623
+created_label: c. 1620s
+created_span: uncertain
+materials: [fresco, tempera]
+institution: casino-di-villa-boncompagni-ludovisi
+wikidata_id: Q97378807
+metadata:
+  sources: [Wikidata Q97378807 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/baroque-painting
+    sources:
+      - note: "Wikidata: Italian Baroque painting (Q6076361)"
+        accessed: 2026-12-14
+        property: P135
+        wikidata: Q97378807
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/62/Guercino_-_Ceiling_painting%2C_Casino_dell%27Aurora%2C_02aurora.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Guercino_-_Ceiling_painting,_Casino_dell%27Aurora,_02aurora.jpg
+    license: Public domain
+    credit: Guercino
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q97378807
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q97378807
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q97378807
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q97378807

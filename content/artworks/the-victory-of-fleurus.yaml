@@ -37,6 +37,13 @@ web_url: https://www.museodelprado.es/en/the-collection/art-work/the-victory-at-
 wikidata_id: Q18719664
 metadata:
   sources: [Wikidata Q18719664 (retrieved 2026-11-03)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q18719664
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Batalla_Fleurus_%281622%29.jpg/1280px-Batalla_Fleurus_%281622%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Batalla_Fleurus_(1622).jpg

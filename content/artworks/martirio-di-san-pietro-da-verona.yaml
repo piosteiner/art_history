@@ -1,0 +1,73 @@
+public_id: 138736
+title_lang: it
+title: Martirio di san Pietro da Verona
+names:
+  - text: The Death of Saint Peter Martyr
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3850314
+  - text: Martyrdom of St. Peter the Dominican
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3850314
+  - lang: en
+    role: translation
+    text: The Assassination of Saint Peter Martyr
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3850314
+  - lang: de
+    role: translation
+    text: Der Tod des hl. Petrus Martyr
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3850314
+  - lang: ru
+    role: translation
+    text: Убиение святого Петра Мученика
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3850314
+creator: titian
+created: 1528/1529
+created_label: c. 1520s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [515, 308]
+institution: santi-giovanni-e-paolo
+wikidata_id: Q3850314
+metadata:
+  sources: [Wikidata Q3850314 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3850314
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Dood_van_Petrus_de_Martelaar%2C_RP-P-H-D-57.jpg/1280px-Dood_van_Petrus_de_Martelaar%2C_RP-P-H-D-57.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Dood_van_Petrus_de_Martelaar,_RP-P-H-D-57.jpg
+    license: CC0
+    credit: Martino Rota / After Titian
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3850314
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3850314
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3850314
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3850314
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3850314

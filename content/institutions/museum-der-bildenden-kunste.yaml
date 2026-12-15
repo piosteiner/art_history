@@ -1,0 +1,16 @@
+public_id: 138601
+name: Museum der bildenden Künste
+kind: museum
+founded: 1848
+wikidata_id: Q566661
+metadata:
+  sources: [Wikidata Q566661 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q566661
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q566661

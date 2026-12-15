@@ -19,13 +19,19 @@ materials: [paper]
 institution: british-museum
 inventory_number: 1992,1217,0.9
 web_url: https://www.britishmuseum.org/collection/object/A_1992-1217-0-9
-description_md: "The kabuki actor [[person/ichimura-uzaemon-xvii]] as Fujioka Tōjūrō in the play *Shisenryo koban no umenoha*: design 15 of [[artist/tsuruya-kokei]]'s third series of bust portraits. A seal reads \"Out of 27 impressions\" (\"Nijunana hin no uchi\"), another \"Seal of Kokei\" (\"Kokei no in\"). Given by the artist to the British Museum in 1988. [[source/british-museum-1992-1217-0-9]]"
+description_md: "The kabuki actor [[person/ichimura-uzaemon-xvii]] as Fujioka Tōjūrō in the play *Shisenryo koban no umenoha*: design 15 of [[artist/tsuruya-kokei]]'s third series of bust portraits. A seal reads \"Out of 27 impressions\" (\"Nijunana hin no uchi\"), another \"Seal of Kokei\" (\"Kokei no in\"). Given by the artist to the [[institution/british-museum|British Museum]] in 1988. [[source/british-museum-1992-1217-0-9]]"
 relationships:
   - type: depicts_person
     to: person/ichimura-uzaemon-xvii
     sources:
       - source: british-museum-1992-1217-0-9
         accessed: 2026-11-06
+  - type: associated_with
+    to: movement/showa-period
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: a work of Japan (its artist), dated February 1983, which lies wholly within the Shōwa period (25 December 1926 – 7 January 1989) — the shortest of this site's Japanese periods that holds the date."
 provenance:
   - owner: institution/british-museum
     acquired: 1988

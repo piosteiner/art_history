@@ -36,6 +36,13 @@ web_url: https://www.musee-orsay.fr/fr/oeuvres/olympia-712
 wikidata_id: Q737062
 metadata:
   sources: [Wikidata Q737062 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/french-realism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q737062
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Edouard_Manet_-_Olympia_-_Google_Art_Project_3.jpg/1280px-Edouard_Manet_-_Olympia_-_Google_Art_Project_3.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_Project_3.jpg

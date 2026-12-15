@@ -1,0 +1,16 @@
+public_id: 139183
+name: Santa Maria del Carmine
+kind: basilica
+founded: 1268
+wikidata_id: Q1042634
+metadata:
+  sources: [Wikidata Q1042634 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q1042634
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q1042634

@@ -1,0 +1,16 @@
+public_id: 138773
+name: University of Vienna
+kind: university
+founded: 1365-03-20
+wikidata_id: Q165980
+metadata:
+  sources: [Wikidata Q165980 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q165980
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q165980

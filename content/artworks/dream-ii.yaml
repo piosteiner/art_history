@@ -16,6 +16,13 @@ web_url: https://www.kunstmuseumbern.ch/app/kmb/action/counterproxy/200204_werkl
 wikidata_id: Q52086836
 metadata:
   sources: [Wikidata Q52086836 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Franz Marc is linked to Expressionism on this site (associated with), and the work's date (1913) lies within Expressionism's period (1905–1920); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Marc_-_Traum.jpg/1280px-Marc_-_Traum.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Marc_-_Traum.jpg

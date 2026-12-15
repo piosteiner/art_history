@@ -46,6 +46,13 @@ relationships:
     sources:
       - source: history-of-japanese-art
         locator: p. 114, fig. 139
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q65159094
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Landscape_Screens_Toji.jpg/1280px-Landscape_Screens_Toji.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Landscape_Screens_Toji.jpg

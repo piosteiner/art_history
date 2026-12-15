@@ -62,6 +62,13 @@ web_url: https://pinacotecabrera.org/collezioni/collezione-on-line/ritratto-di-a
 wikidata_id: Q493792
 metadata:
   sources: [Wikidata Q493792 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/mannerism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q493792
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Andrea_Doria_as_Neptune._Bronzino_%28Agnolo_di_Cosimo%29_c._1545-6._Paolo_Giovo_collection._Pinacoteca_di_Brera.jpg/1280px-Andrea_Doria_as_Neptune._Bronzino_%28Agnolo_di_Cosimo%29_c._1545-6._Paolo_Giovo_collection._Pinacoteca_di_Brera.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Andrea_Doria_as_Neptune._Bronzino_(Agnolo_di_Cosimo)_c._1545-6._Paolo_Giovo_collection._Pinacoteca_di_Brera.jpg

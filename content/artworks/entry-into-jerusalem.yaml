@@ -1,0 +1,74 @@
+public_id: 139135
+title: Entry into Jerusalem
+names:
+  - lang: nl
+    role: translation
+    text: Ingresso a Gerusalemme
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3798718
+  - lang: fr
+    role: translation
+    text: L'Entrée du Christ dans Jérusalem
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3798718
+  - lang: de
+    role: translation
+    text: Einzug in Jerusalem
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3798718
+  - lang: es
+    role: translation
+    text: Entrada de Jesús en Jerusalén
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3798718
+  - lang: ja
+    role: translation
+    text: キリストのエルサレム入城 (ジョット)
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q3798718
+creator: giotto
+created: 1305
+materials: [fresco]
+dimensions: [200, 185]
+institution: scrovegni-chapel
+wikidata_id: Q3798718
+metadata:
+  sources: [Wikidata Q3798718 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/proto-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q3798718
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/12/Giotto_di_Bondone_-_No._26_Scenes_from_the_Life_of_Christ_-_10._Entry_into_Jerusalem_-_WGA09206.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_No._26_Scenes_from_the_Life_of_Christ_-_10._Entry_into_Jerusalem_-_WGA09206.jpg
+    license: Public domain
+    credit: Giotto
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q3798718
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q3798718
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q3798718
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q3798718
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q3798718

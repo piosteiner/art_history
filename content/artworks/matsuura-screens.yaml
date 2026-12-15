@@ -29,6 +29,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/nara
+  - type: associated_with
+    to: movement/edo-period
+    sources:
+      - note: "Wikidata: Edo period (Q184963)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107046198
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Iwasa_Matabei_002.jpg/1280px-Iwasa_Matabei_002.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Iwasa_Matabei_002.jpg

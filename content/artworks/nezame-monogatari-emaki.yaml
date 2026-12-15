@@ -37,6 +37,14 @@ web_url: https://kunishitei.bunka.go.jp/heritage/detail/201/63
 wikidata_id: Q51685293
 metadata:
   sources: [Wikidata Q51685293 (retrieved 2026-11-24)]
+relationships:
+  - type: associated_with
+    to: movement/heian-period
+    sources:
+      - note: "Wikidata: Heian period (Q193292)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q51685293
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/NEZAME_MONOGATARI1_handscroll.jpg/1280px-NEZAME_MONOGATARI1_handscroll.jpg
     source_url: https://commons.wikimedia.org/wiki/File:NEZAME_MONOGATARI1_handscroll.jpg

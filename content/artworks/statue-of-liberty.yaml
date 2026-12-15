@@ -87,6 +87,12 @@ relationships:
   - type: created_in
     to: place/new-york-city
     period: 1886
+  - type: associated_with
+    to: movement/neoclassicism
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q9202
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Statue_of_Liberty_and_a_sightseeing_boat%2C_Liberty_Island%2C_New_York.jpg/1280px-Statue_of_Liberty_and_a_sightseeing_boat%2C_Liberty_Island%2C_New_York.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_and_a_sightseeing_boat,_Liberty_Island,_New_York.jpg

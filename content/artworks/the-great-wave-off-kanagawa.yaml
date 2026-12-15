@@ -43,6 +43,13 @@ relationships:
         source: arcgis-hokusai-views-of-mt-fuji
         accessed: 2026-11-04
   - type: associated_with
+    to: movement/edo-period
+    sources:
+      - note: "Wikidata: Edo period (Q184963)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q252485
+  - type: associated_with
     to: movement/ukiyo-e
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Katsushika_Hokusai_-_The_Great_Wave_off_the_Coast_of_Kanagawa_LCCN2008660568.jpg/1280px-Katsushika_Hokusai_-_The_Great_Wave_off_the_Coast_of_Kanagawa_LCCN2008660568.jpg

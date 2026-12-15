@@ -62,6 +62,13 @@ web_url: https://www.khm.at/de/object/46771d1f43/
 wikidata_id: Q699319
 metadata:
   sources: [Wikidata Q699319 (retrieved 2026-10-19)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q699319
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Parmigianino_Selfportrait.jpg/1280px-Parmigianino_Selfportrait.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Parmigianino_Selfportrait.jpg

@@ -1,0 +1,68 @@
+public_id: 138758
+title_lang: fr
+title: Sainte Marguerite
+names:
+  - lang: en
+    role: translation
+    text: Saint Margaret
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2310025
+  - lang: de
+    role: translation
+    text: Hl. Margarete
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2310025
+  - lang: it
+    role: translation
+    text: Santa Margherita
+    sources:
+      - accessed: 2026-12-14
+        wikidata: Q2310025
+creator: raphael
+created: 1518
+materials: [oil paint, transferred on canvas, panel]
+dimensions: [178, 122]
+institution: department-of-paintings-of-the-louvre
+inventory_number: INV 607
+wikidata_id: Q2310025
+metadata:
+  sources: [Wikidata Q2310025 (retrieved 2026-12-14)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-14
+        property: P135
+        wikidata: Q2310025
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Sainte_Marguerite%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg/1280px-Sainte_Marguerite%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Sainte_Marguerite,_by_Raffaello_Sanzio,_from_C2RMF_retouched.jpg
+    license: Public domain
+    credit: Giulio Romano / Raphael
+sources:
+  created:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q2310025
+  creator:
+    - accessed: 2026-12-14
+      property: P170
+      wikidata: Q2310025
+  materials:
+    - accessed: 2026-12-14
+      property: P186
+      wikidata: Q2310025
+  dimensions:
+    - accessed: 2026-12-14
+      property: P2048
+      wikidata: Q2310025
+  institution:
+    - accessed: 2026-12-14
+      property: P195
+      wikidata: Q2310025
+  inventory_number:
+    - accessed: 2026-12-14
+      property: P217
+      wikidata: Q2310025

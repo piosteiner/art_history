@@ -34,6 +34,13 @@ web_url: https://archive.kunstmuseumbern.ch/admin/data/hosts/kmb/files/page_edit
 wikidata_id: Q43325394
 metadata:
   sources: [Wikidata Q43325394 (retrieved 2026-12-09)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Édouard Manet is linked to Impressionism on this site (associated with), and the work's date (1882) lies within Impressionism's period (1860s–1886 (the last Impressionist exhibition)); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/%C3%89douard_Manet_-_Une_all%C3%A9e_de_jardin_de_Rueil_%28RW_402%29.jpg/1280px-%C3%89douard_Manet_-_Une_all%C3%A9e_de_jardin_de_Rueil_%28RW_402%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Une_all%C3%A9e_de_jardin_de_Rueil_(RW_402).jpg

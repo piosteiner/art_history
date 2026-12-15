@@ -60,6 +60,13 @@ web_url: https://collections.louvre.fr/ark:/53355/cl010065566
 wikidata_id: Q1978815
 metadata:
   sources: [Wikidata Q1978815 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    sources:
+      - accessed: 2026-12-14
+        property: P2348
+        wikidata: Q1978815
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg/1280px-La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg
     source_url: https://commons.wikimedia.org/wiki/File:La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg

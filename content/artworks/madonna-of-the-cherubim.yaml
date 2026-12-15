@@ -59,6 +59,13 @@ web_url: https://pinacotecabrera.org/en/collezione-online/opere/madonna-and-chil
 wikidata_id: Q1150402
 metadata:
   sources: [Wikidata Q1150402 (retrieved 2026-10-20)]
+relationships:
+  - type: associated_with
+    to: movement/italian-renaissance
+    certainty: probable
+    sources:
+      - by: 1
+        assumption: "Derived, not stated by a source: Andrea Mantegna is linked to Italian Renaissance on this site (associated with), and the work's date (c. 1485) lies within Italian Renaissance's period (late 14th century–16th century); it is the only movement of the artist that fits the date."
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Andrea_Mantegna_109.jpg/1280px-Andrea_Mantegna_109.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_109.jpg

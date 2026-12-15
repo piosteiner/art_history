@@ -18,6 +18,13 @@ metadata:
 relationships:
   - type: created_in
     to: place/yasu
+  - type: associated_with
+    to: movement/kamakura-period
+    sources:
+      - note: "Wikidata: Later Kamakura Period (Q107015315)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020409
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Mikami-jinja_honden-1.JPG/1280px-Mikami-jinja_honden-1.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Mikami-jinja_honden-1.JPG

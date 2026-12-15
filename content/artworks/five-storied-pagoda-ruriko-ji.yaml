@@ -19,6 +19,13 @@ relationships:
   - type: created_in
     to: place/yamaguchi-2
     period: 1442
+  - type: associated_with
+    to: movement/muromachi-period
+    sources:
+      - note: "Wikidata: Middle Muromachi Period (Q107015670)"
+        accessed: 2026-12-14
+        property: P2348
+        wikidata: Q107020653
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/e/e2/%E7%91%A0%E7%92%83%E5%85%89%E5%AF%BA%E4%BA%94%E9%87%8D%E5%A1%94_-_panoramio_%281%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:%E7%91%A0%E7%92%83%E5%85%89%E5%AF%BA%E4%BA%94%E9%87%8D%E5%A1%94_-_panoramio_(1).jpg

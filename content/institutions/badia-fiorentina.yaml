@@ -1,0 +1,16 @@
+public_id: 139157
+name: Badia Fiorentina
+kind: abbey
+founded: 978
+wikidata_id: Q799026
+metadata:
+  sources: [Wikidata Q799026 (retrieved 2026-12-14)]
+sources:
+  kind:
+    - accessed: 2026-12-14
+      property: P31
+      wikidata: Q799026
+  founded:
+    - accessed: 2026-12-14
+      property: P571
+      wikidata: Q799026
