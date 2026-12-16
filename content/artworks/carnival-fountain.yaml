@@ -20,6 +20,11 @@ names:
       - accessed: 2026-12-09
         wikidata: Q683514
 creator: jean-tinguely
+created: 1977
+medium: Stein, Metall, Gussasphalt
+other_dimensions:
+  - cm: [1600, 1900]
+    part: basin
 location: [7.5906, 47.5537]
 wikidata_id: Q683514
 metadata:
@@ -33,6 +38,11 @@ images:
     license: CC BY-SA 3.0
     credit: Gürkan Sengün
 sources:
+  medium:
+    - note: "“Technik / Material: Stein, Metall, Gussasphalt”"
+      source: all-around-basel-fasnachtsbrunnen
+  created:
+    - source: hls-tinguely-jean
   creator:
     - accessed: 2026-12-09
       property: P170
@@ -41,3 +51,6 @@ sources:
     - accessed: 2026-12-09
       property: P625
       wikidata: Q683514
+  other_dimensions:
+    - note: "“Masse: 1600 × 1900 cm”"
+      source: all-around-basel-fasnachtsbrunnen

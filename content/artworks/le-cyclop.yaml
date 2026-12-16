@@ -1,0 +1,51 @@
+public_id: 139285
+title: Le Cyclop
+names:
+  - lang: nl
+    role: translation
+    text: Le Cyclop de Jean Tinguely
+    sources:
+      - accessed: 2026-12-15
+        wikidata: Q2349676
+  - lang: fr
+    role: translation
+    text: Le Cyclope
+    sources:
+      - accessed: 2026-12-15
+        wikidata: Q2349676
+creator: jean-tinguely
+created: 1971/1994
+materials: [steel, concrete]
+dimensions: [2250]
+location: [2.4569, 48.41497]
+description_md: A sculpture more than 20 m high at Milly-la-Forêt near Paris, built from 1971 to 1994 by [[artist/jean-tinguely|Jean Tinguely]] as one of his joint works with artist friends.[[source/hls-tinguely-jean]]
+wikidata_id: Q2349676
+metadata:
+  sources: [Wikidata Q2349676 (retrieved 2026-12-15)]
+relationships:
+  - type: created_in
+    to: place/milly-la-foret
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Le_Cyclop_de_Jean_Tinguely_creditsCNAP_PhotoMarcDomage.jpg/1280px-Le_Cyclop_de_Jean_Tinguely_creditsCNAP_PhotoMarcDomage.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Le_Cyclop_de_Jean_Tinguely_creditsCNAP_PhotoMarcDomage.jpg
+    license: CC BY-SA 4.0
+    credit: Lecyclop
+sources:
+  created:
+    - source: hls-tinguely-jean
+  creator:
+    - accessed: 2026-12-15
+      property: P170
+      wikidata: Q2349676
+  location:
+    - accessed: 2026-12-15
+      property: P625
+      wikidata: Q2349676
+  materials:
+    - accessed: 2026-12-15
+      property: P186
+      wikidata: Q2349676
+  dimensions:
+    - accessed: 2026-12-15
+      property: P2048
+      wikidata: Q2349676

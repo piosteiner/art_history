@@ -1,7 +1,7 @@
 public_id: 102915
 name: Florentine School
 kind: movement
-period: 1201/1300
+period: 14th–15th century
 description_md: Florentine painting, or the Florentine school, refers to artists in, from or influenced by the naturalistic style developed in Florence in the 14th century, largely through the efforts of [[artist/giotto|Giotto di Bondone]]; in the 15th century it was the leading school of Western painting. Among the best-known painters of the earlier Florentine school are [[artist/fra-angelico|Fra Angelico]], Botticelli, [[artist/filippo-lippi|Filippo Lippi]], the Ghirlandaio family, Masolino and Masaccio. Florence was the birthplace of the [[movement/high-renaissance|High Renaissance]], but in the early 16th century the most important artists, including [[artist/michelangelo|Michelangelo]] and [[artist/raphael|Raphael]], were drawn to Rome, where the largest commissions then were, and by the [[movement/baroque|Baroque]] period the many painters working in Florence were rarely major figures. [[source/wikipedia-en-florentine-painting]]
 wikidata_id: Q3357314
 metadata:
@@ -12,6 +12,4 @@ sources:
       property: P31
       wikidata: Q3357314
   period:
-    - accessed: 2026-10-28
-      property: P580
-      wikidata: Q3357314
+    - source: wikipedia-en-florentine-painting

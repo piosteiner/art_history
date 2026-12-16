@@ -41,6 +41,8 @@ creator: michelangelo
 created: 1530
 materials: [distemper, panel]
 dimensions: [105.4, 141]
+fate: lost
+fate_note: Known only from copies and variants; reportedly destroyed in the 17th century on the order of Anne of Austria.
 wikidata_id: Q3829347
 metadata:
   sources: [Wikidata Q3829347 (retrieved 2026-12-14)]
@@ -57,6 +59,9 @@ images:
     license: Public domain
     credit: Michelangelo
 sources:
+  fate:
+    - source: wikipedia-en-leda-and-the-swan-michelangelo
+      locator: History
   created:
     - accessed: 2026-12-14
       property: P571

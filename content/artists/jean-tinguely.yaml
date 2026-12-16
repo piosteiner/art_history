@@ -33,6 +33,12 @@ names:
         wikidata: Q163938
 birth: 1925-05-22
 death: 1991-08-30
+biography_md: |-
+  Swiss sculptor of kinetic art, born on 22 May 1925 in Fribourg and died on 30 August 1991 in Bern. He grew up in Basel, trained as a decorator in 1941–1944, took courses at the Kunstgewerbeschule Basel in 1943–1945 and worked as a window dresser in Basel. In 1945 he joined the Partei der Arbeit, from 1949 he moved in the anarchist circle around Heiner Koechlin, and in 1949 he met [[artist/daniel-spoerri|Daniel Spoerri]]. He married the artist [[artist/eva-aeppli|Eva Aeppli]] in 1951 and [[artist/niki-de-saint-phalle|Niki de Saint Phalle]] in 1971.[[source/hls-tinguely-jean]]
+
+  In 1952 he moved to Paris, where some of his most important groups of works soon followed: the first kinetic objects, wire sculptures and reliefs in 1954, the first drawing machines, sound reliefs and rotating sculptures in 1955. He met Niki de Saint Phalle in 1956, became a friend of the painter Yves Klein in 1958, lived with Niki de Saint Phalle from 1960 and joined the [[movement/nouveau-realisme|Nouveaux Réalistes]]. In 1960 he built his first self-destroying machine sculpture, *[[artwork/homage-to-new-york|Homage to New York]]*, in the courtyard of the [[institution/museum-of-modern-art|Museum of Modern Art]] in New York, and his first fountain sculptures. His great destruction actions — *Étude pour une fin du monde No. 1* (1961) at Humlebæk in Denmark and *Study for the End of the World No. 2* (1962) in the desert near Las Vegas — staged the landscape long before Land Art.[[source/hls-tinguely-jean]]
+
+  At the Swiss National Exhibition of 1964, the [[event/expo-64|Expo 64]] in Lausanne, he showed the large, black-painted sculpture *[[artwork/heureka|Heureka]]*, today at the Zürichhorn in Zürich; the black reliefs and sculptures such as *Requiem pour une feuille morte* (1967) belong to the same line of elaborate nonsense and perpetual-motion machines. Again and again he made large sculptures and joint works with artist friends, among them *[[artwork/le-cyclop|Le Cyclop]]* (1971–1994), a sculpture more than 20 m high at Milly-la-Forêt near Paris. With Niki de Saint Phalle he built the *[[artwork/stravinsky-fountain|Fontaine Igor Stravinsky]]* (1983) beside the Centre Pompidou in Paris; in Basel he staged water in the *[[artwork/carnival-fountain|Fasnachtsbrunnen]]* (1977) on the Theaterplatz. A characteristic late work is the *Mengele-Totentanz* (1986), an installation of burnt remains and bent iron from a farmhouse that had burnt down. His works reflect on the relation between man and machine with irony, parody, humour and inventiveness. In 1996 the [[institution/museum-tinguely|Museum Tinguely]] in Basel, built by Mario Botta and financed by Roche, opened; his widow gave it more than 50 machine sculptures and many drawings and archival documents.[[source/hls-tinguely-jean]]
 wikidata_id: Q163938
 metadata:
   sources: [Wikidata Q163938 (retrieved 2026-12-09)]
@@ -116,6 +122,26 @@ relationships:
       - accessed: 2026-12-09
         property: P135
         wikidata: Q163938
+  - type: married_to
+    to: artist/eva-aeppli
+    period: 1951/
+    period_label: from 1951
+    sources:
+      - source: hls-tinguely-jean
+      - source: hls-aeppli-eva
+  - type: married_to
+    to: artist/niki-de-saint-phalle
+    period: 1971-01/1991-08-30
+    period_label: 1971–1991
+    ended_by: death
+    sources:
+      - source: hls-tinguely-jean
+      - source: hls-saint-phalle-niki-de
+  - type: participated_in
+    to: event/expo-64
+    label: artist (Heureka)
+    sources:
+      - source: hls-tinguely-jean
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/8/8a/Portrait_of_Jean_Tinguely%2C_1961.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_Jean_Tinguely,_1961.jpg

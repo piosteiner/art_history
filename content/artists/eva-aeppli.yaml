@@ -1,0 +1,52 @@
+public_id: 139282
+name: Eva Aeppli
+given_name: Eva
+family_name: Aeppli
+names:
+  - kind: birth
+    lang: de
+    role: alternative
+    text: Eva Maria Aeppli
+    sources:
+      - accessed: 2026-12-15
+        wikidata: Q458494
+  - lang: ja
+    role: translation
+    text: エヴァ・エプリ
+    sources:
+      - accessed: 2026-12-15
+        wikidata: Q458494
+  - lang: zh
+    role: translation
+    text: 埃娃·埃普利
+    sources:
+      - accessed: 2026-12-15
+        wikidata: Q458494
+birth: 1925-05-02
+death: 2015-05-04
+biography_md: |-
+  Swiss artist, born on 2 May 1925 in Zofingen and died on 4 May 2015 in Honfleur. She came from an anthroposophical milieu, attended the Kunstgewerbeschule Basel in 1943–1945 and moved to Paris. She was married to the architect Hans Leu (1946), to [[artist/jean-tinguely|Jean Tinguely]] (1951) and to Samuel Mercer (1960).[[source/hls-aeppli-eva]]
+
+  After painting at first, from about 1967 she made life-size figures sewn from pieces of silk and stuffed with kapok, often in groups and with everyday props; their heads, later cast in bronze, return in her series of the planets, the signs of the zodiac and the Erinyes. In 1991 she made demonic air and earth witches, set in motion by Jean Tinguely's mechanics. Her subjects — people in concentration camps, skulls, dancing and singing skeletons — often circle around the abysses of human existence.[[source/hls-aeppli-eva]]
+wikidata_id: Q458494
+metadata:
+  sources: [Wikidata Q458494 (retrieved 2026-12-15)]
+identifiers:
+  bnf: "122081062"
+  gnd: "119173670"
+  hls: "022128"
+  idref: "034776478"
+  lc: no93028201
+  rkd: "128055"
+  sikart: "4000188"
+  ulan: "500192004"
+  viaf: "22190154"
+sources:
+  birth:
+    - accessed: 2026-12-15
+      property: P569
+      wikidata: Q458494
+  death:
+    - accessed: 2026-12-15
+      property: P570
+      wikidata: Q458494

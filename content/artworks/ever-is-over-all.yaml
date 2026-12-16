@@ -2,6 +2,8 @@ public_id: 135343
 title: Ever Is Over All
 creator: pipilotti-rist
 created: 1997
+medium: Two-channel video (color, sound), 4:07 min.
+dimensions_note: dimensions variable
 institution: museum-of-modern-art
 inventory_number: 241.2000.a-c
 wikidata_id: Q20741464
@@ -20,6 +22,9 @@ images:
     license: CC BY-SA 4.0
     credit: Pipilotti Rist
 sources:
+  medium:
+    - note: accession number 241.2000.a-c
+      source: moma-ever-is-over-all
   created:
     - accessed: 2026-12-09
       property: P571

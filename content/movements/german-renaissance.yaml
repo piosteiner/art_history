@@ -1,7 +1,7 @@
 public_id: 101282
 name: German Renaissance
 kind: movement
-period: 1401/1500
+period: 15th–16th century
 description_md: "The German Renaissance, part of the [[movement/northern-renaissance|Northern Renaissance]], was a cultural and artistic movement that spread among German thinkers in the 15th and 16th centuries and developed from the [[movement/italian-renaissance|Italian Renaissance]]. Many areas of the arts and sciences were influenced, notably by the spread of [[movement/renaissance|Renaissance]] humanism to the various German states and principalities, and Germany produced two developments that were to dominate the 16th century all over Europe: printing and the Protestant Reformation. The most significant German Renaissance artist is [[artist/albrecht-durer|Albrecht Dürer]], known especially for his woodcuts and engravings, which spread all over Europe, his drawings and his painted portraits. Important buildings of the period include the Landshut Residence, Heidelberg Castle, the Augsburg Town Hall and the Antiquarium of the Munich Residenz, the largest Renaissance hall north of the Alps. [[source/wikipedia-en-german-renaissance]]"
 wikidata_id: Q2455000
 metadata:
@@ -12,6 +12,4 @@ sources:
       property: P31
       wikidata: Q2455000
   period:
-    - accessed: 2026-10-19
-      property: P580
-      wikidata: Q2455000
+    - source: wikipedia-en-german-renaissance

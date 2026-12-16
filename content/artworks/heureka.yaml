@@ -9,25 +9,76 @@ names:
       - accessed: 2026-12-09
         wikidata: Q1378316
 creator: jean-tinguely
-created: 1963
+created: 1963/1964
+medium: Iron bars, steel wheels, metal pipes, scrap iron, parts of agricultural machines, electric motors (220 V); painted matt black
+materials: [iron, steel, electric motor]
+dimensions: [780, 660, 410]
+institution: stadt-zurich
 location: [8.55232, 47.353]
+description_md: |-
+  *Heureka* is a kinetic sculpture by [[artist/jean-tinguely|Jean Tinguely]] that moves without any recognisable purpose. It was his first public work, made in 1963 and 1964 for the Swiss National Exhibition of 1964, the [[event/expo-64|Expo 64]] in Lausanne, and has stood at the Zürichhorn in Zürich since 1967.[[source/wikipedia-de-heureka-plastik|introduction]] The commission, for a "signal tower", came from the Expo's chief architect [[person/alberto-camenzind|Alberto Camenzind]]. Tinguely, who had moved with [[artist/niki-de-saint-phalle|Niki de Saint Phalle]] from Paris to Lutry near Lausanne and later to Soisy-sur-École, worked on it for six months: first in many sketches, then on its site beside the exhibition's "Weg der Schweiz", surrounded by tons of scrap he had searched out for days in old factories — among it an old hay tedder.[[source/wikipedia-de-heureka-plastik|§ Geschichte]] Niki de Saint Phalle worked with him on the installation.[[source/hls-saint-phalle-niki-de]]
+
+  The machine measures 780 × 660 × 410 cm and is made of iron bars, steel wheels, metal pipes, scrap iron, parts of agricultural machines and several electric motors. Five units, each with its own motor, lift and lower, swing and push their parts to and fro; the whole is painted matt black. Tinguely designed it in the spirit of [[movement/nouveau-realisme|Nouveau Réalisme]].[[source/wikipedia-de-heureka-plastik|§ Konzept]] The title, Archimedes' "I have found it", is ironic for a useless machine; Tinguely himself called it a joke.[[source/wikipedia-de-heureka-plastik|§ Titel]] His "idling machines" (*Leerlaufmaschinen*) are understood as allegories of the consumer and industrial society.[[source/zuerich-tourismus-heureka]]
+
+  After the exhibition the industrialist and patron [[person/walter-a-bechtler|Walter Bechtler]] bought the sculpture for the city of Zürich. It was taken apart and stored on his factory site while the search for a place caused controversy: some citizens feared the noise and disliked its look, and sites near the Kunsthaus, on the SAFFA island in Wollishofen and beside the Hallenstadion were considered. The filmmaker Ernst A. Heiniger, who wanted to show it running in his film *Switzerland* for Expo 67, pressed for it to be set up; it was put up "provisionally" at the Zürichhorn, because ETH Zürich wished to place it later on its new Hönggerberg campus — which never happened. In summer 2011 the city lent it to the art exhibition ARTZUID in Amsterdam.[[source/wikipedia-de-heureka-plastik|§ Geschichte]] From April to mid-October it runs daily at 11:00, 15:00 and 19:00, for eight minutes each time.[[source/zuerich-tourismus-heureka]]
 wikidata_id: Q1378316
 metadata:
   sources: [Wikidata Q1378316 (retrieved 2026-12-09)]
 relationships:
   - type: created_in
-    to: place/zurich
+    to: place/lausanne
     period: 1963
+    sources:
+      - source: wikipedia-de-heureka-plastik
+        locator: § Geschichte
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Z%C3%BCrichhorn_-_Blatterwiese_2013-06-13_15-07-26.JPG/1280px-Z%C3%BCrichhorn_-_Blatterwiese_2013-06-13_15-07-26.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Z%C3%BCrichhorn_-_Blatterwiese_2013-06-13_15-07-26.JPG
     license: CC BY-SA 3.0
     credit: Roland zh
+provenance:
+  - owner: artist/jean-tinguely
+    acquired: 1963/1964
+    method: creation
+    notes_md: Made for the Expo 64 in Lausanne on a commission from its chief architect [[person/alberto-camenzind|Alberto Camenzind]].
+    sources:
+      - source: wikipedia-de-heureka-plastik
+        locator: § Geschichte
+    records:
+      - kind: exhibition
+        date: 1964-04-30/1964-10-25
+        note: Expo 64, the Swiss National Exhibition, beside the "Weg der Schweiz".
+        place: lausanne
+        document: Wikipedia (de), Heureka (Plastik), § Geschichte
+  - owner: institution/stadt-zurich
+    acquired: 1964-10-25/
+    acquired_label: after the exhibition (closed 25 October 1964)
+    method: purchase
+    place: zurich
+    notes_md: Bought for the city by the industrialist and patron [[person/walter-a-bechtler|Walter Bechtler]]; taken apart and stored on his factory site until it was set up "provisionally" at the Zürichhorn in 1967.
+    sources:
+      - source: wikipedia-de-heureka-plastik
+        locator: § Geschichte
+    records:
+      - kind: sighting
+        date: "1967"
+        note: Set up at the Zürichhorn.
+        place: zurich
+        document: Wikipedia (de), Heureka (Plastik), introduction
+      - kind: exhibition
+        date: "2011"
+        date_label: summer 2011
+        note: Lent by the city of Zürich to the art exhibition ARTZUID.
+        place: amsterdam
+        document: Wikipedia (de), Heureka (Plastik), § Geschichte
 sources:
+  medium:
+    - source: wikipedia-de-heureka-plastik
+      locator: § Konzept
   created:
-    - accessed: 2026-12-09
-      property: P571
-      wikidata: Q1378316
+    - source: wikipedia-de-heureka-plastik
+      locator: introduction
+    - source: hls-tinguely-jean
   creator:
     - accessed: 2026-12-09
       property: P170
@@ -36,3 +87,12 @@ sources:
     - accessed: 2026-12-09
       property: P625
       wikidata: Q1378316
+  materials:
+    - source: wikipedia-de-heureka-plastik
+      locator: § Konzept
+  dimensions:
+    - source: wikipedia-de-heureka-plastik
+      locator: § Konzept
+  institution:
+    - source: wikipedia-de-heureka-plastik
+      locator: § Geschichte

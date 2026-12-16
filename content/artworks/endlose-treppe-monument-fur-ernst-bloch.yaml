@@ -8,7 +8,12 @@ names:
         wikidata: Q1340600
 creator: max-bill
 created: 1991
+medium: Granit
 materials: [granite]
+dimensions: [935]
+other_dimensions:
+  - cm: [150]
+    part: diameter
 location: [8.4438, 49.4803]
 wikidata_id: Q1340600
 metadata:
@@ -29,6 +34,8 @@ images:
     license: Public domain
     credit: Immanuel Giel
 sources:
+  medium:
+    - source: welt-der-form-bill-endlose-treppe
   created:
     - accessed: 2026-12-09
       property: P571
@@ -45,3 +52,9 @@ sources:
     - accessed: 2026-12-09
       property: P186
       wikidata: Q1340600
+  dimensions:
+    - note: “granit, 9.35 m hoch, 1.5 m durchmesser, 20 t schwer”
+      source: welt-der-form-bill-endlose-treppe
+  other_dimensions:
+    - note: “1.5 m durchmesser”
+      source: welt-der-form-bill-endlose-treppe

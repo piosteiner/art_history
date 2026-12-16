@@ -10,7 +10,13 @@ names:
         wikidata: Q106765943
 creator: jean-etienne-liotard
 created: 1762
+medium: Pastel sur parchemin
 materials: [pastel crayon]
+dimensions: [89, 72.5]
+dimensions_note: sheet
+other_dimensions:
+  - cm: [111, 93, 11.5]
+    part: frame
 institution: musee-d-art-et-d-histoire-de-geneve
 inventory_number: 1839-0010
 web_url: https://collections.geneve.ch/mah/oeuvre/portrait-de-limperatrice-marie-therese-dautriche-1717-1780/1839-0010
@@ -52,6 +58,9 @@ provenance:
         source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
         accessed: 2026-12-10
 sources:
+  medium:
+    - note: inv. 1839-0010
+      source: mah-geneve-liotard-marie-therese-1839-0010
   created:
     - accessed: 2026-12-09
       property: P571
@@ -64,6 +73,9 @@ sources:
     - accessed: 2026-12-09
       property: P186
       wikidata: Q106765943
+  dimensions:
+    - note: "“feuille: 890 x 725 mm”"
+      source: mah-geneve-liotard-marie-therese-1839-0010
   institution:
     - accessed: 2026-12-09
       property: P195
@@ -72,3 +84,6 @@ sources:
     - accessed: 2026-12-09
       property: P217
       wikidata: Q106765943
+  other_dimensions:
+    - note: "“dimensions: 111.0 x 93.0 x 11.5 cm (cadre)”"
+      source: mah-geneve-liotard-marie-therese-1839-0010

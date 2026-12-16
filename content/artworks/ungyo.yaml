@@ -13,11 +13,14 @@ names:
     sources:
       - accessed: 2026-11-24
         wikidata: Q61726970
+parent: kofuku-ji-kongo-rikishi
+part_number: "2"
 attribution_label: Kei school (possibly Jōkei)
 created: 13th century
 created_span: uncertain
 materials: [wood, paint, rock crystal]
 institution: kofuku-ji
+description_md: "The closed-mouthed guardian of the pair [[artwork/kofuku-ji-kongo-rikishi|Kongō Rikishi, Kōfukuji]]: his mouth forms *un*, the last letter of the Sanskrit alphabet — the end of all things[[source/jaanus-a-un|„'Un' is the sound of the last letter of the Sanskrit alphabet and is pronounced with the mouth closed.\"]]."
 wikidata_id: Q61726970
 metadata:
   sources: [Wikidata Q61726970 (retrieved 2026-11-24)]
@@ -60,6 +63,9 @@ provenance:
         source: wikipedia-ja-kofuku-ji
         accessed: 2026-11-24
 sources:
+  parent:
+    - property: P361
+      wikidata: Q61726970
   created:
     - accessed: 2026-11-24
       property: P571

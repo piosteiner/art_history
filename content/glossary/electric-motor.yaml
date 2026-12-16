@@ -3,3 +3,6 @@ name: electric motor
 category: material
 definition: A machine that converts electrical into mechanical energy, usually rotary motion; as a material of kinetic and contemporary art, the motor built into a work.
 description_md: An electric motor is a machine that converts electrical energy into mechanical energy, most often through the interaction of a magnetic field with an electric current in a wire winding, which produces torque on the motor's shaft; it may run on direct current from batteries or on alternating current from the grid[[source/wikipedia-en-electric-motor|introduction]]. Motors produce linear or rotary force to drive an external mechanism and so are a kind of actuator; they range from machines of more than 100 megawatts to the small motors of electric watches[[source/wikipedia-en-electric-motor|introduction]]. Mechanically a motor has a moving rotor and a fixed stator[[source/wikipedia-en-electric-motor|§ Components]].
+sources:
+  definition:
+    - source: wikipedia-en-electric-motor

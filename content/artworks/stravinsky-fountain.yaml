@@ -51,6 +51,9 @@ names:
         wikidata: Q281309
 creator: jean-tinguely
 created: 1983
+other_dimensions:
+  - cm: [3300, 1700]
+    part: basin
 web_url: https://h2o.do/Q281309
 location: [2.35139, 48.85944]
 wikidata_id: Q281309
@@ -93,3 +96,6 @@ sources:
     - accessed: 2026-12-09
       property: P625
       wikidata: Q281309
+  other_dimensions:
+    - note: “un vaste bassin de 580 m², mesurant 33 mètres de long sur 17 mètres de large”
+      source: paris-fr-fontaine-stravinsky

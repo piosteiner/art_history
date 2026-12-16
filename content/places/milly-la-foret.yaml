@@ -1,0 +1,41 @@
+public_id: 139284
+name: Milly-la-Forêt
+names:
+  - lang: ja
+    role: translation
+    text: ミリ＝ラ＝フォレ
+    sources:
+      - accessed: 2026-12-15
+        wikidata: Q549750
+  - lang: zh
+    role: translation
+    text: 米伊拉福雷
+    sources:
+      - accessed: 2026-12-15
+        wikidata: Q549750
+  - lang: ru
+    role: translation
+    text: Мий-ла-Форе
+    sources:
+      - accessed: 2026-12-15
+        wikidata: Q549750
+kind: settlement
+parent: france
+country_code: FR
+location: [2.46694, 48.40417]
+wikidata_id: Q549750
+metadata:
+  sources: [Wikidata Q549750 (retrieved 2026-12-15)]
+sources:
+  kind:
+    - accessed: 2026-12-15
+      property: P31
+      wikidata: Q549750
+  parent:
+    - accessed: 2026-12-15
+      property: P131
+      wikidata: Q549750
+  location:
+    - accessed: 2026-12-15
+      property: P625
+      wikidata: Q549750

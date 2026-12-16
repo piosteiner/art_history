@@ -10,6 +10,8 @@ names:
         wikidata: Q123686536
 creator: niklaus-manuel
 created: 1515
+medium: Mischtechnik auf Fichtenholz
+dimensions: [121.2, 84.5]
 institution: kunstmuseum-bern
 on_loan: true
 wikidata_id: Q123686536
@@ -37,6 +39,9 @@ provenance:
         source: kunstmuseum-bern-sammlung-online-zetcom-emuseumplus-provenan
         accessed: 2026-12-10
 sources:
+  medium:
+    - note: Inv.Nr. G 0324
+      source: kunstmuseum-bern-werkliste-das-volle-leben-2026
   created:
     - accessed: 2026-12-09
       property: P571
@@ -45,6 +50,9 @@ sources:
     - accessed: 2026-12-09
       property: P170
       wikidata: Q123686536
+  dimensions:
+    - note: Inv.Nr. G 0324
+      source: kunstmuseum-bern-werkliste-das-volle-leben-2026
   institution:
     - accessed: 2026-12-09
       property: P195

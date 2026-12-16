@@ -1,0 +1,22 @@
+public_id: 139286
+title: Homage to New York
+creator: jean-tinguely
+created: 1960
+fate: destroyed
+fate_note: A self-destroying machine sculpture.
+description_md: "[[artist/jean-tinguely|Jean Tinguely]]'s first self-destroying machine sculpture, built in 1960 in the courtyard of the [[institution/museum-of-modern-art|Museum of Modern Art]] in New York.[[source/hls-tinguely-jean]]"
+wikidata_id: Q116142795
+metadata:
+  sources: [Wikidata Q116142795 (retrieved 2026-12-15)]
+relationships:
+  - type: created_in
+    to: place/new-york-city
+    sources:
+      - source: hls-tinguely-jean
+sources:
+  fate:
+    - source: hls-tinguely-jean
+  created:
+    - source: hls-tinguely-jean
+  creator:
+    - source: hls-tinguely-jean

@@ -1,0 +1,55 @@
+public_id: 139288
+name: Expo 64
+names:
+  - text: Expo 1964
+    sources:
+      - accessed: 2026-12-15
+        wikidata: Q1384641
+  - lang: fr
+    role: translation
+    text: Expo64
+    sources:
+      - accessed: 2026-12-15
+        wikidata: Q1384641
+  - lang: de
+    role: translation
+    text: Expo 64
+    sources:
+      - accessed: 2026-12-15
+        wikidata: Q1384641
+  - lang: zh
+    role: translation
+    text: 瑞士国家展览会
+    sources:
+      - accessed: 2026-12-15
+        wikidata: Q1384641
+kind: exhibition
+period: 1964-04-30/1964-10-25
+place: lausanne
+description_md: The Swiss National Exhibition of 1964 (*exposition nationale suisse*), held in Lausanne from 30 April to 25 October 1964. A "national" exhibition under the rules of the Bureau International des Expositions, it offered a forum for modern architecture, art and technology and tried to present Switzerland and its particularities in a global context.[[source/wikipedia-de-expo-64|introduction]] Its chief architect was [[person/alberto-camenzind|Alberto Camenzind]]; for it [[artist/jean-tinguely|Jean Tinguely]] made the kinetic sculpture *[[artwork/heureka|Heureka]]*.[[source/wikipedia-de-heureka-plastik|§ Geschichte]]
+wikidata_id: Q1384641
+metadata:
+  sources: [Wikidata Q1384641 (retrieved 2026-12-15)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Expo_64_Gel%C3%A4nde_Ouchy.jpg/1280px-Expo_64_Gel%C3%A4nde_Ouchy.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Expo_64_Gel%C3%A4nde_Ouchy.jpg
+    license: CC BY-SA 4.0
+    credit: Paebi
+identifiers:
+  gnd: 5081654-8
+sources:
+  kind:
+    - source: wikipedia-de-expo-64
+      locator: introduction
+  place:
+    - accessed: 2026-12-15
+      property: P276
+      wikidata: Q1384641
+    - source: wikipedia-de-expo-64
+      locator: introduction
+  parent:
+    - source: wikipedia-de-expo-64
+      locator: introduction
+  period:
+    - source: wikipedia-de-expo-64
+      locator: introduction

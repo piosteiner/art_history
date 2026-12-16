@@ -88,6 +88,10 @@ names:
         wikidata: Q168704
 birth: 1930-10-29
 death: 2002-05-21
+biography_md: |-
+  French artist, born Catherine Marie-Agnès Fal de Saint Phalle on 29 October 1930 in Neuilly-sur-Seine and died on 21 May 2002 in San Diego; from 1971 also a citizen of Basel, La Roche and Pont-la-Ville. The daughter of a banker, she went to a convent school in New York and worked as a fashion model. She married the writer Harry Mathews in 1950 (they later divorced) and [[artist/jean-tinguely|Jean Tinguely]] in 1971.[[source/hls-saint-phalle-niki-de]]
+
+  She painted her first oil paintings from 1950, lived in France from 1952 and had her first solo exhibition in St. Gallen in 1956. From 1960 she lived and worked with Tinguely. In 1961 her "shooting pictures" of plaster and paint caused a stir in France and the United States, and she became a member of the [[movement/nouveau-realisme|Nouveaux Réalistes]]. From 1962 she made figures of women, from 1965 the colourful *[[artwork/nanas|Nanas]]*. In 1964 she stayed in Switzerland for the first time and worked with Tinguely on his installation at the [[event/expo-64|Expo 64]], *[[artwork/heureka|Heureka]]*. From 1978 she worked on the *[[artwork/tarot-garden|Tarot Garden]]* at Capalbio in Tuscany; in 1983 the *[[artwork/stravinsky-fountain|Fontaine Stravinsky]]*, made with Tinguely, was inaugurated beside the Centre Pompidou. After Tinguely's death she gave more than 50 machine sculptures, drawings and archival documents from his estate to the [[institution/museum-tinguely|Museum Tinguely]] in Basel, opened in 1996; thanks to her gifts the Espace Jean Tinguely – Niki de Saint Phalle in Fribourg was built in 1998.[[source/hls-saint-phalle-niki-de]]
 wikidata_id: Q168704
 metadata:
   sources: [Wikidata Q168704 (retrieved 2026-12-09)]
@@ -121,12 +125,7 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4021948/in/sikart
         source: sikart
         accessed: 2026-12-09
-  - type: born_in
-    to: place/paris
-    sources:
-      - accessed: 2026-12-09
-        property: P19
-        wikidata: Q168704
+      - source: hls-saint-phalle-niki-de
   - type: died_in
     to: place/la-jolla
     sources:
@@ -189,6 +188,11 @@ relationships:
       - accessed: 2026-12-09
         property: P135
         wikidata: Q168704
+  - type: participated_in
+    to: event/expo-64
+    label: worked with Tinguely on his installation
+    sources:
+      - source: hls-saint-phalle-niki-de
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/2/2a/Niki_de_Saint_Phalle_%281964%29_by_Erling_Mandelmann.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Niki_de_Saint_Phalle_(1964)_by_Erling_Mandelmann.jpg

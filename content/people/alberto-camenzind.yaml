@@ -1,0 +1,47 @@
+public_id: 139287
+name: Alberto Camenzind
+given_name: Alberto
+family_name: Camenzind
+kind: person
+occupations: [architect, university teacher]
+birth: 1914-06-07
+death: 2004-09-29
+wikidata_id: Q125473
+metadata:
+  sources: [Wikidata Q125473 (retrieved 2026-12-15)]
+relationships:
+  - type: participated_in
+    to: event/expo-64
+    label: chief architect
+    sources:
+      - source: wikipedia-de-heureka-plastik
+        locator: § Geschichte
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/ETH-BIB-Camenzind%2C_Alberto_%281914-2004%29-Portr_07082.tif/lossy-page1-1280px-ETH-BIB-Camenzind%2C_Alberto_%281914-2004%29-Portr_07082.tif.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:ETH-BIB-Camenzind,_Alberto_(1914-2004)-Portr_07082.tif
+    license: CC BY-SA 4.0
+    credit: Unbekannt
+identifiers:
+  gnd: "120611937"
+  hls: "027323"
+  idref: "243681453"
+  lc: n99039552
+  ulan: "500233671"
+  viaf: "54983126"
+sources:
+  kind:
+    - accessed: 2026-12-15
+      property: P31
+      wikidata: Q125473
+  birth:
+    - accessed: 2026-12-15
+      property: P569
+      wikidata: Q125473
+  death:
+    - accessed: 2026-12-15
+      property: P570
+      wikidata: Q125473
+  occupations:
+    - accessed: 2026-12-15
+      property: P106
+      wikidata: Q125473

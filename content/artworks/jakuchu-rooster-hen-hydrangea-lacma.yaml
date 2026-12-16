@@ -1,6 +1,11 @@
 public_id: 107952
-title: Rooster, Hen and Hydrangea
-names: ["Rooster, Hen with Hydrangeas", "Rooster, Hen and Hydrangeas"]
+title: Rooster, Hen and Hydrangeas
+names:
+  - Rooster, Hen and Hydrangea
+  - Rooster, Hen with Hydrangeas
+  - lang: ja
+    role: original
+    text: 紫陽花双鶏図
 creator: ito-jakuchu
 created: c. 1757
 created_span: uncertain
@@ -9,9 +14,16 @@ medium: Hanging scroll, colour and ink on silk
 materials: [ink, silk]
 dimensions: [139.4, 85.1]
 institution: lacma
-inventory_number: L.83.50.1
-web_url: https://collections.lacma.org/node/189991
-description_md: "[[artist/ito-jakuchu]] (1716–1800), the eldest son of a Kyoto greengrocer, gave the shop to his brother at thirty-nine and devoted his life to painting; after copying Chinese works he kept hens and cocks and drew them from life ([[shaseiga]]). Cock, hen and hydrangea are painted with hyper-realism; space is suggested only by superimposing one shape on another. [[source/history-of-japanese-art|pp. 323–324, fig. 375]]"
+inventory_number: M.2024.42.122
+web_url: https://collections.lacma.org/object/87214
+description_md: |-
+  [[artist/ito-jakuchu]] (1716–1800), the eldest son of a Kyoto greengrocer, gave the shop to his brother at thirty-nine and devoted his life to painting; after copying Chinese works he kept hens and cocks and drew them from life ([[shaseiga]]). [[source/history-of-japanese-art|pp. 322–323]]
+
+  The birds are a real rooster and hen, not imaginary creatures: the cock stoops in the foreground, the hen turns away behind him at the foot of a rock, blue hydrangeas spread above them and pink flowers bloom by the hen. Feathers, combs and leaves are painted so meticulously that Mason speaks of hyper-realism — a quality Jakuchū admired in Chinese paintings of the Song imperial academy. Yet there is little depth: how cock and hen relate is easy to read, but space is suggested only by superimposition, one shape laid over another. [[source/history-of-japanese-art|p. 323, fig. 375]]
+
+  That flattening Mason traces to [[movement/rinpa|Rinpa]]: the motifs are blended into a brilliantly complex decorative pattern, the same joining of hyper-realism and Rinpa-inspired ornament as in the thirty scrolls of Jakuchū's *Colourful Realm of Living Beings*. [[source/history-of-japanese-art|p. 323, fig. 376]]
+
+  Mason lists the scroll in the Etsuko and Joe Price Collection at LACMA under the number L.83.50.1 [[source/history-of-japanese-art|p. 323, fig. 375]]; LACMA now owns it as a gift of the Price collection (M.2024.42.122) and dates it to about 1755. [[source/lacma-rooster-hen-and-hydrangeas]]
 wikidata_id: Q20879784
 relationships:
   - type: associated_with
@@ -24,6 +36,13 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Ito_Jakuchu_AjisaiSoukei-zu.jpg
     license: Public domain
     credit: 伊藤若冲 (Ito Jakuchu, 1716-1800)
+numbers:
+  - number: L.83.50.1
+    institution: lacma
+    label: earlier number (Etsuko and Joe Price Collection)
+    sources:
+      - source: history-of-japanese-art
+        locator: p. 323, fig. 375
 sources:
   kind:
     - source: history-of-japanese-art
@@ -46,3 +65,5 @@ sources:
   institution:
     - source: history-of-japanese-art
       locator: pp. 323–324, fig. 375
+  inventory_number:
+    - source: lacma-rooster-hen-and-hydrangeas

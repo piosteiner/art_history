@@ -3,3 +3,6 @@ name: sheet metal
 category: material
 definition: Metal formed into thin, flat pieces; thinner sheets count as foil or leaf, thicker ones as plate.
 description_md: Sheet metal is metal formed into thin, flat pieces, usually by an industrial process; extremely thin sheets are considered foil or leaf, and pieces thicker than 6 mm are plate. It comes in flat pieces or coiled strips, and its thickness is given in millimetres or, in the United States, by gauge. Many metals are made into sheets — aluminium, brass, copper, steel, tin, nickel, titanium — and for decorative uses silver, gold and platinum are important. Sheets are cold- or hot-rolled, may be galvanised against rust or colour-coated; sheet metal is used for vehicle bodies, appliances, aircraft, tin cans and roofing.[[source/wikipedia-en-sheet-metal|introduction]]
+sources:
+  definition:
+    - source: wikipedia-en-sheet-metal

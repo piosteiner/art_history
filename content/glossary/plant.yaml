@@ -3,3 +3,6 @@ name: plant
 category: material
 definition: Plants or parts of plants used as the material of a work.
 description_md: "Plants are the organisms of the kingdom Plantae, which mostly obtain their energy from sunlight by photosynthesis with the green pigment chlorophyll; they include green algae, mosses, ferns, conifers and flowering plants, about 380,000 known species ranging from single cells to the tallest trees. People use plants for many purposes besides food: as building materials such as wood, as ornaments, as writing materials and, in great variety, as medicines.[[source/wikipedia-en-plant|introduction]]"
+sources:
+  definition:
+    - source: wikipedia-en-plant

@@ -3,3 +3,6 @@ name: sand
 category: material
 definition: A loose granular material of fine mineral particles, coarser than silt and finer than gravel; mostly quartz.
 description_md: "Sand is a granular material of finely divided mineral particles, usually defined by its grain size: coarser than silt and finer than gravel. Its composition varies with the local rocks, but its most common constituent inland and on non-tropical coasts is silica, usually as quartz; the second most common is calcium carbonate, such as the aragonite formed by corals and shellfish, and more rarely it consists of gypsum. Sand is a non-renewable resource on human timescales, and sand suitable for concrete is in high demand; desert sand is not suitable.[[source/wikipedia-en-sand|introduction]]"
+sources:
+  definition:
+    - source: wikipedia-en-sand

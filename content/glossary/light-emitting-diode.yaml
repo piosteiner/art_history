@@ -3,3 +3,6 @@ name: light-emitting diode
 category: material
 definition: An electronic component that emits light when current flows through a semiconductor; practical since 1962, used for lighting and displays.
 description_md: A light-emitting diode (LED) is an electronic component in which a semiconductor emits light when current flows through it, electrons recombining with electron holes and releasing photons; the colour depends on the band gap of the semiconductor, and white light is obtained by combining LEDs or with a phosphor layer[[source/wikipedia-en-light-emitting-diode|introduction]]. The first practical LEDs of 1962 emitted infrared light; visible LEDs, at first only red and weak, served as indicator lamps and displays in the 1970s, and from the 1980s they became bright enough for room, street and stage lighting, billboards and displays[[source/wikipedia-en-light-emitting-diode|introduction]]. Electroluminescence from a solid-state diode was observed by Henry Joseph Round in 1906–7; bright blue LEDs, developed in the early 1990s by Shuji Nakamura, Hiroshi Amano and Isamu Akasaki, made white lighting practical and earned the Nobel Prize in Physics in 2014[[source/wikipedia-en-light-emitting-diode|§ History]].
+sources:
+  definition:
+    - source: wikipedia-en-light-emitting-diode
