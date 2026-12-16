@@ -26,6 +26,8 @@ const LABELS: Record<string, string> = {
   'project.migrations': 'Migrationen der Datenbank', 'project.relationship_types': 'Arten von Beziehungen',
   'tests.backend_e2e': 'Tests von Backend und CMS (End-to-End)', 'tests.backend_unit': 'Tests des Backends (Unit)',
   'tests.site': 'Tests der Website', 'documentation.words': 'Wörter',
+  'sources.cited_facts': 'Belegte Angaben', 'sources.wiki_only': 'davon nur mit Wikidata oder Wikipedia belegt',
+  'sources.wiki_share': 'Anteil nur mit Wikidata oder Wikipedia belegt (%)',
 };
 const GROUPS: { title: string; tiles: string[]; charts: string[]; note?: string }[] = [
   { title: 'Einträge', tiles: ['entries.artworks', 'entries.artists', 'entries.people', 'entries.institutions', 'entries.places',
@@ -35,6 +37,8 @@ const GROUPS: { title: string; tiles: string[]; charts: string[]; note?: string 
   { title: 'Entwicklung', tiles: ['project.migrations', 'tests.backend_e2e', 'tests.backend_unit', 'tests.site', 'project.relationship_types'],
     charts: ['project.migrations', 'tests.backend_e2e', 'tests.site'],
     note: 'Tests werden als ihre Definitionen im Code gezählt, frühere Tage aus der Versionsgeschichte auf GitHub.' },
+  { title: 'Quellen', tiles: ['sources.cited_facts', 'sources.wiki_only', 'sources.wiki_share'], charts: ['sources.wiki_share'],
+    note: 'Eine Angabe ist ein Feld eines Eintrags, eine Beziehung, ein Provenienzschritt, eine weitere Nummer oder ein Name mit mindestens einer Quellenangabe. Wikidata und Wikipedia sind gute Wegweiser, aber keine verlässlichen Belege: Das Ziel ist, diesen Anteil nach und nach durch Angaben der Museen, Normdaten und Fachliteratur zu senken. Gezählt seit dem 16. Dezember 2026.' },
   { title: 'Projektdokumentation', tiles: ['documentation.words'], charts: ['documentation.words'] },
 ];
 
@@ -180,7 +184,17 @@ function vocabularyView(box: HTMLElement, v: ModelVocabulary) {
     </section>`);
 }
 
+/** The share resting only on Wikidata or Wikipedia, day by day (275) — worked out from its two counts. */
+function withWikiShare(s: Stats) {
+  const facts = new Map(s.metrics['sources.cited_facts']?.series ?? []);
+  const series = (s.metrics['sources.wiki_only']?.series ?? [])
+    .filter(([d]) => facts.get(d))
+    .map(([d, v]): [string, number] => [d, Math.round((v / facts.get(d)!) * 1000) / 10]);
+  if (series.length) s.metrics['sources.wiki_share'] = { value: series[series.length - 1][1], series };
+}
+
 function view(box: HTMLElement, s: Stats) {
+  withWikiShare(s);
   const value = (m: string) => s.metrics[m]?.value;
   const total = value('entries.total');
   render(box, html`<h1>Statistik</h1>

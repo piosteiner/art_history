@@ -8,7 +8,9 @@ import type { DateRange } from './types';
 
 export interface WholeRef { slug: string; title: string; kind: string | null; parts_count: number | null; is_group?: boolean }
 export interface SiblingRef { slug: string; title: string; part_number: string | null }
-export interface PartRef { slug: string; title: string; part_number: string | null; kind: string | null; created: DateRange | null; image_url: string | null; parts: number | null }
+export interface PartRef { slug: string; title: string; part_number: string | null; kind: string | null; created: DateRange | null; image_url: string | null; parts: number | null;
+  /** what became of it (103): "destroyed 1945" on its card */
+  fate?: { status: string; label: string; date: DateRange | null } | null }
 
 /** What a whole's parts are called, by its kind (API 132, 247): versions, impressions of an edition, else parts. */
 export type PartWord = 'Version' | 'Impression' | 'No.';
@@ -66,6 +68,7 @@ export function partsGrid(e: { slug: string; kind?: string | null; parts?: PartR
         <span class="part-number">${partLabel(p.part_number, word)}</span>
         <span class="part-title">${p.title}</span>
         <span class="muted small">${[p.created?.label, p.parts ? `${p.parts} parts` : ''].filter(Boolean).join(' · ')}</span>
+        ${p.fate ? html`<span class="tag tag-fate part-fate">${[p.fate.label, p.fate.date?.label].filter(Boolean).join(' ')}</span>` : ''}
       </a></li>`)}</ul></section>`;
 }
 

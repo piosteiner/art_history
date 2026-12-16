@@ -513,7 +513,11 @@ const EXTRAS = {
     parts: (await apiPool.query(`
       SELECT a.slug, a.title, a.part_number, a.kind, range_json(a.created, a.created_label) AS created,
              (SELECT i.url FROM images i WHERE i.artwork_id = a.id ORDER BY i.position, i.id LIMIT 1) AS image_url,
-             (SELECT count(*)::int FROM artworks c WHERE c.parent_id = a.id) AS parts
+             (SELECT count(*)::int FROM artworks c WHERE c.parent_id = a.id) AS parts,
+             -- what became of it (103), as on its own page: "destroyed 1945" on the card (owner 2026-12-16 — San Matteo)
+             CASE WHEN a.fate IS NOT NULL THEN jsonb_build_object('status', a.fate, 'label', CASE a.fate WHEN 'destroyed' THEN 'destroyed'
+               WHEN 'partly_destroyed' THEN CASE WHEN a.fate_date IS NULL THEN 'fragmentary' ELSE 'partly destroyed' END ELSE 'lost' END,
+               'date', range_json(a.fate_date, a.fate_date_label)) END AS fate
       FROM artworks a WHERE a.parent_id = $1 ORDER BY a.part_sort NULLS LAST, a.part_number, ${sortKey('artwork', 'a', 'title')}`, [id])).rows,
     // how far it travelled along its provenance stops (091): null without two places
     travel: await (async () => {

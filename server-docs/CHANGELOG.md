@@ -4,6 +4,30 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-16
 
+### Better sources for the Wikidata/Wikipedia-only facts; their share on /statistik (migration 275); fates on part cards
+- **What:**
+  - `backend/scripts/cite-from-museums.js` — the holder's own record for flagged artworks of the Art Institute of Chicago
+    (API), the Cleveland Museum of Art (Open Access API), the Met (Collection API) and the National Gallery of Art
+    (GitHub open data `objects.csv`, `--nga=`): inventory number, holder, date (same years and the same qualifiers —
+    c./probably/after, months), size (unframed, within 1 mm), materials (each one named; panel = wood), creator (by name,
+    never "workshop/follower/attributed/and …", the record's dates of life within a year of ours, "the Younger"/"II" in
+    our name too) — each cited with the museum's collection (new rows `cleveland-museum-of-art-collection`,
+    `national-gallery-of-art-collection`), the work's page as the address. Run 2026-12-16: 1,362 values on 306 works
+    (AIC 372, CMA 298, Met 114, NGA 578); differing values listed, nothing changed.
+  - `backend/scripts/cite-from-authorities.js` — like `cite-from-sikart.js` for every comparing source of Enrich (GND,
+    SIKART, RKD, LC, BnF, KulturNav, NLK): agreeing values and the relationships the record names too cited, nothing
+    added; run over every flagged artist/person/institution with a number (four runs side by side, one per host group).
+  - Migration 275: `site_stats_counts()` adds `sources.cited_facts` and `sources.wiki_only` (fields, relationships,
+    provenance steps, numbers, names with a valid citation / those resting only on wiki sources) — hourly, no past;
+    site /statistik section "Quellen" with the share as a tile and a chart (worked out in `withWikiShare()`).
+  - API artwork detail `parts[].fate` (status, label, date); site part cards show "destroyed May 1945" as a `tag-fate`
+    (San Matteo's first version).
+  - Documentation (CMS page `projekt-dokumentation`, "Die Regeln im Überblick" → Quellen): one item on the new check.
+- **Why:** owner (2026-12-16): "can you try and find for all wiki" and "do them all" (the three follow-ups offered).
+- **Revert:** citations by source/date (`created_at` 2026-12-16, `created_by` pio, the sources named above) can be
+  deleted; a migration restoring the old `site_stats_counts()` + `DELETE FROM site_stats WHERE metric LIKE 'sources.%'`;
+  `git revert` the commit; the documentation from the page's history.
+
 ### Quality: facts resting only on Wikidata or Wikipedia (migration 274)
 - **What:** a check of its own, `wiki_sourced` (info, "Resting only on Wikidata or Wikipedia"), per entry: fields, relationships (at their subject), provenance steps, further numbers and names whose every source is Wikidata or a Wikipedia article, and Wikipedia/Wikidata footnotes in its texts (`content_links_stored`). Known by the address (`wiki_site()`, `citation_wiki()`): a Wikidata citation, a source on wikidata.org/wikipedia.org, a free-text citation with such a link. `weakly_sourced` no longer lists those fields (`wiki_only_field()`; its wording "only databases / other sources"). `source_reliability()`: a Wikipedia/Wikidata source never above "database" (8 Japanese Wikipedia revisions were "institution"). Citations of names queue their entry (`derived_touch` kind `name`). CMS: title, fix, sorts (most connected first), batch "Cite where the GND or SIKART agrees…" reads both checks (`routes/queue.js`), Enrich link. Tests: `test/e2e/citations.spec.js`.
 - **Tests and budgets:** e2e citations/authorities/quality/queue/translations pass (a new test for 274); `npm run perf` on

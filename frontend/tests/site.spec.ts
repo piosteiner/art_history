@@ -2327,7 +2327,8 @@ async function sampleSeries(page: Page) {
       creator: { slug: 'katsushika-hokusai', name: 'Katsushika Hokusai' }, institution: null, wikidata_id: null, metadata: {}, updated_at: '',
       relationships: [], country: null, polities: [], names: [], part_of: [], part_number: null, previous_part: null, next_part: null, parts_count: 36,
       parts: [
-        { slug: 'south-wind-clear-sky', title: 'South Wind, Clear Sky', part_number: '20', kind: 'woodblock print', created: null, image_url: null, parts: 0 },
+        { slug: 'south-wind-clear-sky', title: 'South Wind, Clear Sky', part_number: '20', kind: 'woodblock print', created: null, image_url: null, parts: 0,
+          fate: { status: 'destroyed', label: 'destroyed', date: { label: '1945' } } },   // (a made-up fate: the card says it)
         { slug: 'the-great-wave-off-kanagawa', title: 'The Great Wave off Kanagawa', part_number: '21', kind: 'woodblock print', created: { label: 'c. 1831' }, image_url: null, parts: 0 },
       ] };
     await route.fulfill({ json: base });
@@ -2359,6 +2360,9 @@ test('series: "No. 21 of 36 in …" with previous/next; the series page shows it
   await expect(page.locator('.parts h2')).toContainText('2 of 36');
   await expect(page.locator('.parts-grid .part-card')).toHaveCount(2);
   await expect(page.locator('.parts-grid .part-card').nth(1)).toContainText('No. 21');
+  // what became of a part, on its card (owner 2026-12-16 — the San Matteo burnt in 1945)
+  await expect(page.locator('.parts-grid .part-card').nth(0).locator('.tag-fate')).toHaveText('destroyed 1945');
+  await expect(page.locator('.parts-grid .part-card').nth(1).locator('.tag-fate')).toHaveCount(0);
   // a part opens in a new tab (owner 2026-11-04): the series stays where it was
   const [tab] = await Promise.all([page.context().waitForEvent('page'), page.locator('.parts-grid .part-card').nth(1).click()]);
   await tab.waitForLoadState();
@@ -3159,7 +3163,8 @@ test('statistics (API /v1/stats): from the footer, tiles with today\'s numbers, 
   await page.route(/\/v1\/stats$/, (r) => r.fulfill({ json: { updated: '2026-10-27', metrics: {
     'entries.total': m(400, 1754), 'entries.artworks': m(40, 362), 'entries.artists': m(30, 186),
     'content.provenance': m(0, 1710), 'content.citations': m(0, 7704), 'project.migrations': m(60, 138),
-    'tests.backend_e2e': m(120, 233), 'tests.site': m(80, 121), 'documentation.words': m(10000, 24969) } } }));
+    'tests.backend_e2e': m(120, 233), 'tests.site': m(80, 121), 'documentation.words': m(10000, 24969),
+    'sources.cited_facts': m(1000, 2000), 'sources.wiki_only': m(900, 1000) } } }));
   const opt = (code: string, label: string, n: number) => ({ code, label, description: `Bedeutung von ${label}`, n });
   await page.route(/\/v1\/stats\/vocabulary$/, (r) => r.fulfill({ json: {
     relationships: [
@@ -3177,6 +3182,10 @@ test('statistics (API /v1/stats): from the footer, tiles with today\'s numbers, 
   await expect(page.locator('.stats-hero')).toContainText(/1['’]754 Einträge/);
   await expect(page.locator('.stats-tiles li', { hasText: 'Kunstwerke' })).toContainText('362');
   await expect(page.locator('.stats-chart figcaption')).toContainText(['Einträge insgesamt', 'Kunstwerke', 'Provenienzschritte']);
+  // sources (275): the share resting only on Wikidata or Wikipedia worked out per day — 900 of 1000, then 1000 of 2000
+  await expect(page.locator('.stats-tiles li', { hasText: 'Anteil nur mit Wikidata' })).toContainText('50');
+  await expect(page.locator('.stats-tiles li', { hasText: 'davon nur mit Wikidata' })).toContainText("1'000");
+  await expect(page.locator('.stats-chart figcaption', { hasText: 'Anteil nur mit Wikidata' })).toHaveCount(1);
   // the pointer over a chart: the day and its value
   const plot = page.locator('.stats-chart', { hasText: 'Einträge insgesamt' }).locator('.stats-plot');
   const box = (await plot.boundingBox())!;
