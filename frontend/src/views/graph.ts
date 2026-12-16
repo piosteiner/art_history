@@ -170,14 +170,22 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
       const depthOf = new Map(walked.nodes.map((n) => [n.id, n.depth]));
       const key = (e: GraphEdge) => `${e.source}\t${e.type}\t${e.target}`;
       const seen = new Set(walked.edges.map(key));
+      // the family tree's relatives are in the network too: their steps open from them
+      const famDepth = new Map((family?.nodes ?? []).map((n) => [n.id, n.depth]));
+      const gone: string[] = [];
       for (const id of expanded) {
-        const st = steps.get(id); const d = depthOf.get(id);
+        const st = steps.get(id); const d = depthOf.get(id) ?? famDepth.get(id);
+        if (d === undefined && st) gone.push(id);   // its step was closed further in: it closes with it
         if (!st || d === undefined) continue;
         for (const n of st.nodes) if (!depthOf.has(n.id)) { depthOf.set(n.id, d + 1); walked.nodes.push({ ...n, depth: d + 1 }); }
         for (const e of st.edges) if (!seen.has(key(e))) { seen.add(key(e)); walked.edges.push(e); }
         if (st.truncated) truncated = true;
         nodesIn = [...nodesIn, ...st.nodes.filter((n) => !known.has(n.id))];
         st.nodes.forEach((n) => known.add(n.id));
+      }
+      if (gone.length) {
+        for (const id of gone) expanded.splice(expanded.indexOf(id), 1);
+        history.replaceState(history.state, '', address());
       }
     }
     if (family) {   // relatives beyond the steps join with their family links
@@ -234,7 +242,7 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
       </div>
       <p class="muted small">${walked.nodes.length} entries, ${raw.length} links${truncated ? ' (cut off at 500 entries: choose fewer steps or kinds of links)' : ''}${nodes.some((n) => n.bundle) ? '; entries of one kind with the same links are bundled — click a bundle to list or open it' : ''}.
         <strong>${VIEW_LABEL[view]}:</strong> ${VIEW_HELP[view]}.
-        Click an entry for its details and to open its next step (“Close this step” in the panel folds it back), click a line for what connects the two, double-click an entry to center the network on it; dashed = not certain, faded and dashed = end of the period only implied; arrows show what passes on (teacher → student, Hokusai → Van Gogh for an influence, artist → work); a work's owners follow one another — work → first owner → the next …, a dotted line to whoever held it for them; families (teal) as a family tree: parents above their children, a double line between spouses, dash-dotted to other relatives.</p>
+        Click an entry for its details and to open its next step, click it again to fold that step back, click a line for what connects the two, double-click an entry to center the network on it; dashed = not certain, faded and dashed = end of the period only implied; arrows show what passes on (teacher → student, Hokusai → Van Gogh for an influence, artist → work); a work's owners follow one another — work → first owner → the next …, a dotted line to whoever held it for them; families (teal) as a family tree: parents above their children, a double line between spouses, dash-dotted to other relatives.</p>
       <div class="graph-wrap">
         <svg class="graph view-${view}" role="img" aria-label="Network graph"></svg>
         <aside class="graph-info" aria-live="polite"></aside>
@@ -554,7 +562,8 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
         if (!n.bundle && (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.button !== 0)) return; // new tab/window
         ev.preventDefault();
         choose(n);
-        if (!n.bundle && n !== root && !expanded.includes(n.id)) void openStep(n);
+        // a click opens an entry's next step, a click on an opened entry folds it back (owner 2026-12-16)
+        if (!n.bundle && n !== root) { if (expanded.includes(n.id)) closeStep(n); else void openStep(n); }
       })
       .on('dblclick', (ev: MouseEvent, n) => {
         ev.preventDefault();
@@ -651,7 +660,7 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
         <p class="graph-actions"><a class="button-link" href="${href(n.type, n.slug)}">Open page ↗</a>
           ${n !== root ? html`<a class="button-link" data-here href="${recenter(n)}">Center the network here</a>` : ''}</p>
         ${n !== root ? html`<p class="graph-step muted small">${expanded.includes(n.id)
-          ? html`Its next step is open. <button type="button" class="button-link" data-close-step>Close this step</button>`
+          ? html`Its next step is open — click the entry again or <button type="button" class="button-link" data-close-step>close this step</button>.`
           : pending.has(n.id) ? 'Opening its next step…' : html`<button type="button" class="button-link" data-open-step>Open its next step</button>`}</p>` : ''}
         ${arr ? html`<p class="graph-actions arrange-actions">${n !== root ? html`<button type="button" class="button-link" data-arr="hide">Hide</button>` : ''}
           ${arr.branchSize(n) ? html`<button type="button" class="button-link" data-arr="fold">${arr.folded(n) ? `Show its branch (${arr.branchSize(n)})` : `Fold away its branch (${arr.branchSize(n)})`}</button>

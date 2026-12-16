@@ -679,6 +679,17 @@ test('network step by step (2026-12-15): one step, a click on an entry opens its
   await expect(page.locator('.graph-info .rel-label').first()).not.toBeEmpty();
   await expect(page.locator('.edges .edge.picked')).toHaveCount(1);
   if (process.env.GRAPH_SHOTS) await page.screenshot({ path: `${process.env.GRAPH_SHOTS}/edge.png` });
+  // a second click on an opened entry folds its step back (2026-12-16) — also a relative's from the family tree
+  const opened2 = await page.locator('g.nodes .node').count();
+  const other = page.locator('g.nodes .node:not(.root):not(.expanded):not(.bundle)').last();
+  await other.dispatchEvent('click');
+  await expect(page.locator('g.nodes .node.expanded')).toHaveCount(2, { timeout: 20000 });
+  await page.locator('g.nodes .node.expanded').last().dispatchEvent('click');
+  await expect(page.locator('g.nodes .node.expanded')).toHaveCount(1);
+  await expect.poll(() => page.locator('g.nodes .node').count()).toBe(opened2);
+  await page.locator('g.nodes .node.expanded').first().dispatchEvent('click');
+  await expect.poll(() => page.locator('g.nodes .node').count()).toBe(before);
+  await expect(page).not.toHaveURL(/open=/);
   expect(errors).toEqual([]);
 });
 

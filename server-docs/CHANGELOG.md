@@ -2,6 +2,13 @@
 
 Format: date — what — why — how to revert.
 
+## 2026-12-16
+
+### Network: a second click folds an opened step back
+- **What:** `frontend/src/views/graph.ts`: a click on an entry whose next step is open closes that step again (the panel says so; "close this step" stays); the steps opened from entries that step brought close with it and leave the address (`?open=`); relatives from the family tree (around a person or an artist) can open their own step — before, a click on one stayed at "Opening its next step…" because the family is merged after the opened steps. Test: `frontend/tests/site.spec.ts` "network step by step".
+- **Why:** owner (2026-12-16): "clicking expands the network but it should also be able to retractable again so navigating through the network is easier".
+- **Revert:** revert the commit (frontend only, GitHub Pages).
+
 ## 2026-12-15
 
 ### Exhibition planner: labels' lettering — fits, size, alignment, colour
