@@ -121,8 +121,8 @@ INSERT INTO provenance_co_owners (provenance_id, position, owner_artist_id, owne
   FROM provenance_co_owners x JOIN prov_twins t ON t.old_id = x.provenance_id;
 
 -- citations of fields (for the quality checks that weigh sources) and images (lists show the first)
-INSERT INTO citations (entity_type, entity_id, field, source_id, wikidata_item, wikidata_property, locator, note, accessed, cited_value, text, url)
-  SELECT c.entity_type, x.new_id, c.field, c.source_id, c.wikidata_item, c.wikidata_property, c.locator, c.note, c.accessed, c.cited_value, c.text, c.url
+INSERT INTO citations (entity_type, entity_id, field, name_text, assumed_by, source_id, wikidata_item, wikidata_property, locator, note, accessed, cited_value, text, url)
+  SELECT c.entity_type, x.new_id, c.field, c.name_text, c.assumed_by, c.source_id, c.wikidata_item, c.wikidata_property, c.locator, c.note, c.accessed, c.cited_value, c.text, c.url
   FROM citations c JOIN twins x ON x.t = pg_temp.tbl(c.entity_type) AND x.old_id = c.entity_id WHERE c.entity_id IS NOT NULL;
 INSERT INTO citations (provenance_id, source_id, wikidata_item, locator, note, accessed, text, url)
   SELECT t.new_id, c.source_id, c.wikidata_item, c.locator, c.note, c.accessed, c.text, c.url FROM citations c JOIN prov_twins t ON t.old_id = c.provenance_id;

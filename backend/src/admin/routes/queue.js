@@ -169,7 +169,10 @@ router.post('/quality/batch/wikidata', async (req, res) => {
 // Weakly sourced entries with a GND or SIKART number: the values the record agrees with, cited in one go.
 // ---------------------------------------------------------------------------------------------------------------
 async function weakWithNumbers(type) {
-  const rows = await quality.issues(adminPool, { check: 'weakly_sourced', type: BY_TYPE[type] ? type : undefined });
+  // fields without a good source (weakly_sourced) and those only on Wikidata/Wikipedia (wiki_sourced, 274) — an entry once
+  const both = await Promise.all(['weakly_sourced', 'wiki_sourced'].map((check) => quality.issues(adminPool, { check, type: BY_TYPE[type] ? type : undefined })));
+  const seen = new Set();
+  const rows = both.flat().filter((r) => !seen.has(keyOf(r)) && seen.add(keyOf(r)));
   if (!rows.length) return [];
   const { rows: ids } = await adminPool.query(`SELECT e.type::text AS type, e.slug, array_agg(i.authority ORDER BY i.authority) AS codes
     FROM entry_identifiers i JOIN entity_index e ON (e.type, e.id) = (i.entity_type, i.entity_id)

@@ -1,6 +1,6 @@
 // Sources for facts (migration 049, src/admin/citations.js): Wikidata cites itself, sources are added at the value,
 // a changed value shows its citations as outdated, the quality page lists what has no good source.
-const { test, expect, sql, submitForm, API } = require('./helpers');
+const { test, expect, sql, settled, submitForm, API } = require('./helpers');
 
 const apply = (page) => Promise.all([page.waitForNavigation(), page.click('.wd-form .sticky-actions button:not([name=create])')]);
 const row = (page, text) => page.locator('.wd-table tbody tr', { hasText: text }).first();
@@ -27,7 +27,9 @@ test('a new entry from Wikidata: its values are cited (W); a museum source added
   await expect(birth.locator('summary .cite-badge.cite-database')).toHaveText('W');
   await expect(userA.locator('dt:has-text("Death") + dd summary .cite-badge.cite-none')).toHaveText('+');
   expect(sql(`SELECT detail FROM quality_issues_live WHERE check_id = 'weakly_sourced' AND entity_type = 'artist' AND entity_id = entity_id('artist', 'claude-monet')`))
-    .toBe('no source: death · only Wikidata / databases / other sources: birth');
+    .toBe('no source: death');
+  // a fact only on Wikidata is listed once, as resting on Wikidata alone (274)
+  expect(sql(`SELECT detail FROM quality_issues_live WHERE check_id = 'wiki_sourced' AND entity_type = 'artist' AND entity_id = entity_id('artist', 'claude-monet')`)).toBe('only Wikidata: birth');
 
   // the museum's website as a source for the death date: an institution (M); the field is then well sourced
   sql(`INSERT INTO bibliography (slug, kind, name, url) VALUES ('van-gogh-museum-website-test', 'web', 'Van Gogh Museum: Collection', 'https://www.vangoghmuseum.nl/')`);
@@ -39,8 +41,8 @@ test('a new entry from Wikidata: its values are cited (W); a museum source added
   await form.locator('.cite-submit').click();
   await expect(userA.locator('details.cite[open] .cite-status')).toHaveText(/Source added/);   // in place, no reload
   await expect(userA.locator('dt:has-text("Death") + dd summary .cite-badge.cite-institution')).toHaveText('M');
-  expect(sql(`SELECT detail FROM quality_issues_live WHERE check_id = 'weakly_sourced' AND entity_type = 'artist' AND entity_id = entity_id('artist', 'claude-monet')`))
-    .toBe('only Wikidata / databases / other sources: birth');
+  expect(sql(`SELECT detail FROM quality_issues_live WHERE check_id = 'weakly_sourced' AND entity_type = 'artist' AND entity_id = entity_id('artist', 'claude-monet')`)).toBe('');
+  expect(sql(`SELECT detail FROM quality_issues_live WHERE check_id = 'wiki_sourced' AND entity_type = 'artist' AND entity_id = entity_id('artist', 'claude-monet')`)).toBe('only Wikidata: birth');
 
   // the birth date changes: Wikidata's citation no longer matches it
   sql("UPDATE artists SET birth = '[1840-01-01,1841-01-01)', birth_label = '1840' WHERE slug = 'claude-monet'");
@@ -283,7 +285,7 @@ test('a source moved to "other": an O marker, the fact counts as weakly sourced,
   await userA.goto('/artists/other-source-test');
   await expect(userA.locator('dt:has-text("Death") + dd summary .cite-badge.cite-other')).toHaveText('O');
   expect(sql(`SELECT detail FROM quality_issues_live WHERE check_id = 'weakly_sourced' AND entity_type = 'artist' AND entity_id = entity_id('artist', 'other-source-test')`))
-    .toBe('only Wikidata / databases / other sources: death');
+    .toBe('only databases / other sources: death');
   const res = await request.get(`${API}/artists/other-source-test`, { headers: { Host: 'api.localhost' } });
   expect((await res.json()).sources.death).toEqual([expect.objectContaining({ kind: 'source', reliability: 'other' })]);
   sql("DELETE FROM artists WHERE slug = 'other-source-test'; DELETE FROM bibliography WHERE slug = 'family-tree-test'; DELETE FROM live_docs WHERE entity_type = 'source'");
@@ -379,4 +381,33 @@ test('an own assumption (255): added in the sources dialog, shown as "Assumption
   expect(sql(`SELECT string_agg(note, ' | ') FROM citations WHERE assumed_by IS NOT NULL AND entity_type = 'artist' AND entity_id = entity_id('artist', 'vincent-van-gogh')`))
     .toBe('Auvers: his grave is there');
   sql("DELETE FROM citations WHERE assumed_by IS NOT NULL AND entity_type = 'artist' AND entity_id = entity_id('artist', 'vincent-van-gogh')");
+});
+
+test('resting only on Wikidata or Wikipedia (274): fields, relationships, names and footnotes per entry; a Wikipedia article never counts as more than a database', async () => {
+  sql(`INSERT INTO artists (slug, name, birth, birth_label, biography_md) VALUES ('wiki-only-test', 'Wiki Only Test', '[1850-01-01,1851-01-01)', '1850',
+         'Born in a village.[[source/wikipedia-en-wiki-only-test|the article]]');
+       INSERT INTO bibliography (slug, kind, name, url, reliability) VALUES
+         ('wikipedia-en-wiki-only-test', 'web', 'Wiki Only Test – Wikipedia', 'https://en.wikipedia.org/wiki/Wiki_Only_Test', 'institution'),
+         ('museum-wiki-only-test', 'web', 'A museum', 'https://museum.example/', NULL);
+       INSERT INTO citations (entity_type, entity_id, field, source_id, cited_value)
+         SELECT 'artist', entity_id('artist', 'wiki-only-test'), 'birth', entity_id('source', 'wikipedia-en-wiki-only-test'), field_value(er.r, f.cols)
+         FROM entity_rows er JOIN citable_fields f ON f.entity_type = er.type AND f.field = 'birth'
+         WHERE er.type = 'artist' AND er.id = entity_id('artist', 'wiki-only-test');
+       INSERT INTO relationships (subject_type, subject_id, relationship_type, object_type, object_id)
+         VALUES ('artist', entity_id('artist', 'wiki-only-test'), 'influenced_by', 'artist', entity_id('artist', 'vincent-van-gogh'));
+       INSERT INTO citations (relationship_id, wikidata_item, wikidata_property)
+         SELECT id, 'Q1', 'P737' FROM relationships WHERE subject_id = entity_id('artist', 'wiki-only-test') AND subject_type = 'artist'`);
+  const detail = () => sql(`SELECT coalesce(detail, '') FROM quality_issues_live WHERE check_id = 'wiki_sourced' AND entity_type = 'artist'
+                            AND entity_id = entity_id('artist', 'wiki-only-test')`);
+  // the Wikipedia article was entered as "institution": still a database (W), so the field is not well sourced
+  expect(sql(`SELECT source_reliability(b) FROM bibliography b WHERE slug = 'wikipedia-en-wiki-only-test'`)).toBe('database');
+  await settled();   // the text's footnotes are stored by the worker (content_links_stored)
+  expect(detail()).toBe('only Wikidata: 1 relationship · only Wikipedia: birth · Wikipedia cited in the text (1 source)');
+  // a museum's page beside Wikipedia: the birth date no longer rests on Wikipedia alone
+  sql(`INSERT INTO citations (entity_type, entity_id, field, source_id, cited_value)
+         SELECT 'artist', entity_id('artist', 'wiki-only-test'), 'birth', entity_id('source', 'museum-wiki-only-test'), cited_value
+         FROM citations WHERE entity_id = entity_id('artist', 'wiki-only-test') AND entity_type = 'artist' AND field = 'birth'`);
+  expect(detail()).toBe('only Wikidata: 1 relationship · Wikipedia cited in the text (1 source)');
+  sql(`DELETE FROM artists WHERE slug = 'wiki-only-test';
+       DELETE FROM bibliography WHERE slug IN ('wikipedia-en-wiki-only-test', 'museum-wiki-only-test')`);
 });

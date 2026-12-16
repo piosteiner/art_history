@@ -4,6 +4,17 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-16
 
+### Quality: facts resting only on Wikidata or Wikipedia (migration 274)
+- **What:** a check of its own, `wiki_sourced` (info, "Resting only on Wikidata or Wikipedia"), per entry: fields, relationships (at their subject), provenance steps, further numbers and names whose every source is Wikidata or a Wikipedia article, and Wikipedia/Wikidata footnotes in its texts (`content_links_stored`). Known by the address (`wiki_site()`, `citation_wiki()`): a Wikidata citation, a source on wikidata.org/wikipedia.org, a free-text citation with such a link. `weakly_sourced` no longer lists those fields (`wiki_only_field()`; its wording "only databases / other sources"). `source_reliability()`: a Wikipedia/Wikidata source never above "database" (8 Japanese Wikipedia revisions were "institution"). Citations of names queue their entry (`derived_touch` kind `name`). CMS: title, fix, sorts (most connected first), batch "Cite where the GND or SIKART agrees…" reads both checks (`routes/queue.js`), Enrich link. Tests: `test/e2e/citations.spec.js`.
+- **Tests and budgets:** e2e citations/authorities/quality/queue/translations pass (a new test for 274); `npm run perf` on
+  10× data rebuilt today: 14 of 41 over (23 Nov: 7) — measured on the same copy, the new check adds ≈ 0.4 s to the Quality
+  page's 7.5 s and 0.35 s of 12.9 s to the checks of 50 artworks, so the rest is the data grown since (Swiss art, provenance);
+  📌 budgets to look at. `perf/scale.sql` now clones a field citation's `name_text`/`assumed_by` (name citations still
+  waiting for their name broke `citations_entity_field`); `perf/run.js` starts its server on :3023 (`PERF_PORT`) —
+  :3015 is pris-k's since 2026-12-14.
+- **Why:** owner (2026-12-16): "could we do a quality check for wikidata and wikipedia specifically. goal is to move away from these unreliable sources over the long run".
+- **Revert:** a migration restoring `quality_issues_live` without the branch and the old `weakly_sourced` condition/label, the old `source_reliability()`, the citations trigger without `name.name_id`; revert the commit; `backend/deploy.sh`.
+
 ### Network: a second click folds an opened step back
 - **What:** `frontend/src/views/graph.ts`: a click on an entry whose next step is open closes that step again (the panel says so; "close this step" stays); the steps opened from entries that step brought close with it and leave the address (`?open=`); relatives from the family tree (around a person or an artist) can open their own step — before, a click on one stayed at "Opening its next step…" because the family is merged after the opened steps. Test: `frontend/tests/site.spec.ts` "network step by step".
 - **Why:** owner (2026-12-16): "clicking expands the network but it should also be able to retractable again so navigating through the network is easier".

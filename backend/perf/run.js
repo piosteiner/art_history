@@ -1,5 +1,5 @@
 // npm run perf — the time budgets (perf/budgets.json) checked on scale_test, ten times today's data
-// (perf/make-scale-db.sh). Migrates scale_test to this checkout, starts a server of it on scale_test (port 3015, never the live process), waits
+// (perf/make-scale-db.sh). Migrates scale_test to this checkout, starts a server of it on scale_test (port 3023 — PERF_PORT to change it —, never the live process), waits
 // until its worker has every derived row current, then times the API's heavy requests (a first request, then the
 // median of three), whole lists, one change through the worker and the global part. Exit code 1 if a budget is
 // exceeded or a request fails. Takes a few minutes; run it before deploying changes to queries, views or the worker.
@@ -13,7 +13,7 @@ const config = require('../src/config');
 const { Client } = require('pg');
 const budgets = require('./budgets.json');
 
-const PORT = 3015;
+const PORT = Number(process.env.PERF_PORT) || 3023; // 3015 is pris-k's since 2026-12-14
 const sleep = (ms) => new Promise((resolve) => { setTimeout(resolve, ms); });
 
 // a request to the API (/v1…) or, with a session cookie, to the admin panel

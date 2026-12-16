@@ -55,6 +55,7 @@ const CHECKS = {
   provenance_date_narrowable: { title: 'A provenance date can be narrowed', fix: 'Derived from a death: the acquisition from that holder must lie within their lifetime. If the source agrees, enter the narrower date (and cite it).' },
   flagged_holder: { title: 'Flagged holders in the provenance', fix: 'A holder on your list (“Provenance flag” on the person / institution): check this step in the provenance research databases (links under the provenance) — and record what you find, or Mark as OK.' },
   weakly_sourced: { title: 'Facts without a good source', fix: 'Cite the museum, a catalogue raisonné or the literature for these fields (the W / ? markers on the entry’s page). Wikidata is a start, not a source.' },
+  wiki_sourced: { title: 'Resting only on Wikidata or Wikipedia', fix: 'Find these facts in the museum’s record, an authority file (GND, SIKART, RKD …), a catalogue raisonné or the literature and cite that — keep Wikidata as a pointer, not as the source. Footnotes to Wikipedia in the text: cite what the article cites, after checking it.' },
   no_wikidata_id: { title: 'No Wikidata id', fix: 'Use "Wikidata…" on the entry to find and link it.' },
 };
 const SEVERITIES = ['error', 'warning', 'info'];
@@ -350,7 +351,7 @@ const CHECK_SORTS = {
   group_parts_missing: ARTWORK_SORTS, part_missing_data: ARTWORK_SORTS, image_without_license: ['type', 'holder'],
   possible_duplicate: ['score', 'type'], missing_romanization: ['language', 'type'],
   auto_created: ['created_from', 'connections', 'type'], missing_description: ['connections', 'type'],
-  no_wikidata_id: ['connections', 'type'], weakly_sourced: ['connections', 'type', 'detail'], no_relationships: ['type'],
+  no_wikidata_id: ['connections', 'type'], weakly_sourced: ['connections', 'type', 'detail'], wiki_sourced: ['connections', 'type', 'detail'], no_relationships: ['type'],
   type_doubtful: ['type'], citation_outdated: ['detail', 'type'], presence_without_period: ['detail'], unlinked_term: ['detail'],
   place_without_parent: ['country'], boundary_available: ['country'], parent_suggestion: ['country'], place_outside_country: ['country'],
   outside_parent_area: ['country'], institution_without_place: ['name', 'country'], artist_missing_dates: ['name', 'country'],
@@ -484,10 +485,11 @@ function queueBar(t, e, queueParam, rows) {
 const BATCH = {
   no_wikidata_id: { href: '/quality/batch/wikidata', label: 'Find Wikidata items for these…' },
   weakly_sourced: { href: '/quality/batch/cite', label: 'Cite where the GND or SIKART agrees…' },
+  wiki_sourced: { href: '/quality/batch/cite', label: 'Cite where the GND or SIKART agrees…' },
   auto_created: { href: '/quality/batch/wikidata?only=auto', label: 'Find Wikidata items for these…' },
 };
 // checks the Enrich page helps with
-const ENRICH = ['artwork_without_web_page', 'weakly_sourced', 'no_wikidata_id', 'artist_missing_dates', 'missing_romanization', 'institution_without_place', 'auto_created'];
+const ENRICH = ['artwork_without_web_page', 'weakly_sourced', 'wiki_sourced', 'no_wikidata_id', 'artist_missing_dates', 'missing_romanization', 'institution_without_place', 'auto_created'];
 
 function ackForm(r, back, acked) {
   return acked
