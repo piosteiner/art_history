@@ -17,6 +17,10 @@ Format: date — what — why — how to revert.
   - `backend/scripts/cite-from-authorities.js` — like `cite-from-sikart.js` for every comparing source of Enrich (GND,
     SIKART, RKD, LC, BnF, KulturNav, NLK): agreeing values and the relationships the record names too cited, nothing
     added; run over every flagged artist/person/institution with a number (four runs side by side, one per host group).
+    Result 2026-12-16: 8,913 new citations in all (GND 2,980, RKD 2,128, LC 1,090, BnF 1,001, NGA 578, KulturNav 355,
+    AIC 325, CMA 298, SIKART 93, Met 39, NLK 26); facts resting only on wiki sources 44,682 → 41,747 of 82,486.
+    594 BnF numbers (from Wikidata) have no record on data.bnf.fr. Lists of what differs (for Enrich):
+    `/home/ubuntu/arthistory-reports/2026-12-16-sources/` (outside the repo).
   - Migration 275: `site_stats_counts()` adds `sources.cited_facts` and `sources.wiki_only` (fields, relationships,
     provenance steps, numbers, names with a valid citation / those resting only on wiki sources) — hourly, no past;
     site /statistik section "Quellen" with the share as a tile and a chart (worked out in `withWikiShare()`).
