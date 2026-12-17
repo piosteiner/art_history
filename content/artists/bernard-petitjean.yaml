@@ -49,7 +49,19 @@ sources:
     - accessed: 2026-11-29
       property: P569
       wikidata: Q3435636
+    - url: https://id.loc.gov/authorities/names/no2012156741.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb10662570g
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-29
       property: P570
       wikidata: Q3435636
+    - url: https://id.loc.gov/authorities/names/no2012156741.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb10662570g
+      source: bnf
+      accessed: 2026-12-16

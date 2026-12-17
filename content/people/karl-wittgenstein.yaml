@@ -42,10 +42,25 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q563305
+    - url: https://id.loc.gov/authorities/names/n85101712.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb131738484
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/130249912
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q563305
+    - url: https://data.bnf.fr/ark:/12148/cb131738484
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/130249912
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-20
       property: P106

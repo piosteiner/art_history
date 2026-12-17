@@ -20,6 +20,15 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q350590
+      - url: https://rkd.nl/en/explore/artists/38711
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/138850089
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/no2015127034.html
+        source: lc
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Gonzales_Coques_-_Sight_%28Portrait_of_Robert_van_den_Hoecke%29.tiff/lossy-page1-500px-Gonzales_Coques_-_Sight_%28Portrait_of_Robert_van_den_Hoecke%29.tiff.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Gonzales_Coques_-_Sight_(Portrait_of_Robert_van_den_Hoecke).tiff
@@ -38,7 +47,22 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q350590
+    - url: https://kulturnav.org/70e782a1-9f6a-44f7-9bdf-89d0809c771e
+      source: kulturnav
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q350590
+    - url: https://kulturnav.org/70e782a1-9f6a-44f7-9bdf-89d0809c771e
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/38711
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/138850089
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/no2015127034.html
+      source: lc
+      accessed: 2026-12-16

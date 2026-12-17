@@ -35,12 +35,24 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4001595/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/221880
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118838725
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n80063732.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/st-gallen
     sources:
       - accessed: 2026-12-09
         property: P937
         wikidata: Q463844
+      - url: https://d-nb.info/gnd/118838725
+        source: gnd
+        accessed: 2026-12-16
   - type: associated_with
     to: movement/abstract-art
     sources:

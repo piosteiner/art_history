@@ -47,6 +47,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-9794539/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/239892
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/122387821
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/amsterdam
     sources:
@@ -59,6 +65,9 @@ relationships:
       - accessed: 2026-12-09
         property: P937
         wikidata: Q503641
+      - url: https://d-nb.info/gnd/122387821
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/zurich
     sources:

@@ -29,12 +29,30 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q216873
+      - url: https://rkd.nl/en/explore/artists/65142
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118846027
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50049345.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q216873
+      - url: https://rkd.nl/en/explore/artists/65142
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118846027
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50049345.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/london
     sources:
@@ -87,7 +105,22 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q216873
+    - url: https://rkd.nl/en/explore/artists/65142
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118846027
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q216873
+    - url: https://rkd.nl/en/explore/artists/65142
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118846027
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50049345.html
+      source: lc
+      accessed: 2026-12-16

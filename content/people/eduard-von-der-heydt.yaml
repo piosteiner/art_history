@@ -27,6 +27,15 @@ relationships:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q1290744
+      - url: https://rkd.nl/en/explore/artists/475546
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb150378680
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118704486
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Eduard_von_der_Heydt_im_Tresor_der_Von_der_Heydt%E2%80%98s_Bank_AG%2C_Berlin.jpg/1280px-Eduard_von_der_Heydt_im_Tresor_der_Von_der_Heydt%E2%80%98s_Bank_AG%2C_Berlin.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Eduard_von_der_Heydt_im_Tresor_der_Von_der_Heydt%E2%80%98s_Bank_AG,_Berlin.jpg
@@ -52,7 +61,34 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q1290744
+    - url: https://kulturnav.org/58fb0a95-ae2f-4376-bf9f-4869d0b9e670
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/475546
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb150378680
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118704486
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q1290744
+    - url: https://kulturnav.org/58fb0a95-ae2f-4376-bf9f-4869d0b9e670
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/475546
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr89012420.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb150378680
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118704486
+      source: gnd
+      accessed: 2026-12-16

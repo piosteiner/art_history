@@ -35,10 +35,19 @@ sources:
     - accessed: 2026-10-19
       property: P569
       wikidata: Q4111408
+    - url: https://id.loc.gov/authorities/names/n85049209.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/11880457X
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q4111408
+    - url: https://id.loc.gov/authorities/names/n85049209.html
+      source: lc
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-19
       property: P106

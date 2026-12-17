@@ -42,6 +42,9 @@ sources:
       note: „an art museum on the campus of Stanford University in Stanford, California“ (Wikidata gives only the state)
       source: en-wikipedia-org
       accessed: 2026-10-28
+    - url: https://d-nb.info/gnd/10000124-5
+      source: gnd
+      accessed: 2026-12-16
   founded:
     - accessed: 2026-10-28
       property: P571

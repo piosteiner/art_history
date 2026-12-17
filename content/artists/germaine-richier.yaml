@@ -26,6 +26,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4000073/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118744941
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/66661
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119574131
+        source: bnf
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Buste_de_Germaine_Richier%2C_par_D%C3%A9lie_Duparc.jpg/1280px-Buste_de_Germaine_Richier%2C_par_D%C3%A9lie_Duparc.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Buste_de_Germaine_Richier,_par_D%C3%A9lie_Duparc.jpg
@@ -50,6 +59,18 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000073/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://kulturnav.org/b49a2542-91d9-4871-87b0-962360623c02
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118744941
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n88645250.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119574131
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
@@ -57,3 +78,15 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000073/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://kulturnav.org/b49a2542-91d9-4871-87b0-962360623c02
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118744941
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/66661
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119574131
+      source: bnf
+      accessed: 2026-12-16

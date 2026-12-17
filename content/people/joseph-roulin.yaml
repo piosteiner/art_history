@@ -29,10 +29,16 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q22338187
+    - url: https://id.loc.gov/authorities/names/n91111056.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q22338187
+    - url: https://d-nb.info/gnd/118867008
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-30
       property: P106

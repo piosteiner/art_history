@@ -40,12 +40,18 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q2645040
+      - url: https://d-nb.info/gnd/116746777
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/new-york-city
     sources:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q2645040
+      - url: https://d-nb.info/gnd/116746777
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/1/1b/Alfred_Gold%2C_Zeichnung_von_Moritz_Coschell_%281%29.png
     source_url: https://commons.wikimedia.org/wiki/File:Alfred_Gold,_Zeichnung_von_Moritz_Coschell_(1).png
@@ -66,7 +72,13 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q2645040
+    - url: https://d-nb.info/gnd/116746777
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q2645040
+    - url: https://d-nb.info/gnd/116746777
+      source: gnd
+      accessed: 2026-12-16

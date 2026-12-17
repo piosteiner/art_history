@@ -27,12 +27,18 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q113947703
+      - url: https://rkd.nl/en/explore/artists/489199
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/london
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q113947703
+      - url: https://rkd.nl/en/explore/artists/489199
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/bologna
     sources:

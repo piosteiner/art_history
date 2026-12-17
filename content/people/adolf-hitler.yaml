@@ -71,10 +71,40 @@ sources:
     - accessed: 2026-10-19
       property: P569
       wikidata: Q352
+    - url: https://kulturnav.org/d5a45844-1ba9-4167-a3cc-9b6529798612
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/38605
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79046200.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11907574g
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118551655
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q352
+    - url: https://kulturnav.org/d5a45844-1ba9-4167-a3cc-9b6529798612
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/38605
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79046200.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11907574g
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118551655
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-19
       property: P106

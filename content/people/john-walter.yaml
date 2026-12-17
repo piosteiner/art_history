@@ -21,6 +21,9 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q1702099
+      - url: https://d-nb.info/gnd/138061092
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/4/42/John_Walter_1818%E2%80%931894.jpg
     source_url: https://commons.wikimedia.org/wiki/File:John_Walter_1818%E2%80%931894.jpg

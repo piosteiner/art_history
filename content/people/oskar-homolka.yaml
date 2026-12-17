@@ -27,6 +27,9 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q79044
+      - url: https://d-nb.info/gnd/116976586
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/4/4f/WP_Oskar_Homolka.jpg
     source_url: https://commons.wikimedia.org/wiki/File:WP_Oskar_Homolka.jpg
@@ -47,6 +50,12 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q79044
+    - url: https://id.loc.gov/authorities/names/no91001440.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/116976586
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570

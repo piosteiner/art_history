@@ -35,12 +35,18 @@ relationships:
       - accessed: 2026-11-04
         property: P19
         wikidata: Q487488
+      - url: https://d-nb.info/gnd/116069236
+        source: gnd
+        accessed: 2026-12-16
   - type: born_in
     to: place/saint-petersburg
     sources:
       - accessed: 2026-11-04
         property: P19
         wikidata: Q487488
+      - url: https://rkd.nl/en/explore/artists/434139
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/7th-arrondissement-of-paris
     sources:
@@ -53,6 +59,18 @@ relationships:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q487488
+      - url: https://rkd.nl/en/explore/artists/434139
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/no89014224.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb124722985
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/116069236
+        source: gnd
+        accessed: 2026-12-16
   - type: child_of
     to: person/nikolai-demidov
     kinship: biological
@@ -96,7 +114,16 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q487488
+    - url: https://data.bnf.fr/ark:/12148/cb124722985
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q487488
+    - url: https://rkd.nl/en/explore/artists/434139
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb124722985
+      source: bnf
+      accessed: 2026-12-16

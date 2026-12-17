@@ -20,12 +20,24 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q624802
+      - url: https://rkd.nl/en/explore/artists/29840
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118694383
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/antwerp
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q624802
+      - url: https://rkd.nl/en/explore/artists/29840
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118694383
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/florence
     sources:
@@ -86,3 +98,6 @@ sources:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q624802
+    - url: https://rkd.nl/en/explore/artists/29840
+      source: rkd
+      accessed: 2026-12-16

@@ -20,12 +20,24 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q863953
+      - url: https://rkd.nl/en/explore/artists/51430
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/137731000
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/amsterdam
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q863953
+      - url: https://rkd.nl/en/explore/artists/51430
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/137731000
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/great-britain
     period: 1637/1638

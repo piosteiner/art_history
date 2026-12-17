@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q1293858
+      - url: https://rkd.nl/en/explore/artists/17904
+        source: rkd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Portrait_of_Edward_Theodore_Compton.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_Edward_Theodore_Compton.jpg
@@ -39,7 +42,19 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q1293858
+    - url: https://kulturnav.org/0d375692-1919-454d-ae54-a4144a98d8f4
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/17904
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q1293858
+    - url: https://kulturnav.org/0d375692-1919-454d-ae54-a4144a98d8f4
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/11852173X
+      source: gnd
+      accessed: 2026-12-16

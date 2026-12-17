@@ -21,12 +21,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q14623858
+      - url: https://d-nb.info/gnd/133284387
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/hamburg
     sources:
       - url: https://collection.kunsthaus.ch/de/collection/item/10289/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://d-nb.info/gnd/133284387
+        source: gnd
+        accessed: 2026-12-16
   - type: child_of
     to: person/arnold-otto-meyer
     sources:
@@ -54,6 +60,9 @@ sources:
     - url: https://collection.kunsthaus.ch/de/collection/item/10289/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://id.loc.gov/authorities/names/n2001021356.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/10289/
       source: kunsthaus-zurich-sammlung-online

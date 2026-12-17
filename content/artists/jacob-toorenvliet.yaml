@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q663613
+      - url: https://rkd.nl/en/explore/artists/77865
+        source: rkd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/9/9e/Jean_Baptiste_Descamps-Jacques_Torenvliet_p121.gif
     source_url: https://commons.wikimedia.org/wiki/File:Jean_Baptiste_Descamps-Jacques_Torenvliet_p121.gif
@@ -39,6 +42,12 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q663613
+    - url: https://kulturnav.org/f6b96405-4e34-4229-a155-e43ea1ad5118
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/77865
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570

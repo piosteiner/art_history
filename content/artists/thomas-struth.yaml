@@ -38,12 +38,21 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q522783
+      - url: https://rkd.nl/en/explore/artists/97816
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118840592
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/dusseldorf
     sources:
       - accessed: 2026-11-10
         property: P937
         wikidata: Q522783
+      - url: https://d-nb.info/gnd/118840592
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/kyoto
     sources:
@@ -76,3 +85,6 @@ sources:
     - accessed: 2026-11-09
       property: P569
       wikidata: Q522783
+    - url: https://kulturnav.org/104b649b-be44-45b5-8cea-ca2df02172a1
+      source: kulturnav
+      accessed: 2026-12-16

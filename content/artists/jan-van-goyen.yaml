@@ -29,12 +29,18 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q315996
+      - url: https://rkd.nl/en/explore/artists/33103
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/the-hague
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q315996
+      - url: https://rkd.nl/en/explore/artists/33103
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/haarlem
     sources:
@@ -86,7 +92,25 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q315996
+    - url: https://kulturnav.org/5cd6b533-a776-44bf-beb8-dd303781a5d9
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/33103
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118541072
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q315996
+    - url: https://kulturnav.org/5cd6b533-a776-44bf-beb8-dd303781a5d9
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/33103
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118541072
+      source: gnd
+      accessed: 2026-12-16

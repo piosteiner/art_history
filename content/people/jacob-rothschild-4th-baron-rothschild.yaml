@@ -56,10 +56,22 @@ sources:
     - accessed: 2026-10-31
       property: P569
       wikidata: Q2026032
+    - url: https://id.loc.gov/authorities/names/nb2013024699.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/113858486X
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-31
       property: P570
       wikidata: Q2026032
+    - url: https://id.loc.gov/authorities/names/nb2013024699.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/113858486X
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-31
       property: P106

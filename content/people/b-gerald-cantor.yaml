@@ -24,6 +24,9 @@ relationships:
       - accessed: 2026-10-31
         property: P20
         wikidata: Q2897633
+      - url: https://data.bnf.fr/ark:/12148/cb12002916s
+        source: bnf
+        accessed: 2026-12-16
 identifiers:
   bnf: 12002916s
   gnd: 11921539X
@@ -39,10 +42,19 @@ sources:
     - accessed: 2026-10-28
       property: P569
       wikidata: Q2897633
+    - url: https://rkd.nl/en/explore/artists/440450
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12002916s
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-28
       property: P570
       wikidata: Q2897633
+    - url: https://rkd.nl/en/explore/artists/440450
+      source: rkd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-28
       property: P106

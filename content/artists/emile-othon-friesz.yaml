@@ -28,12 +28,30 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q708482
+      - url: https://d-nb.info/gnd/118703285
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/29525
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb129479767
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q708482
+      - url: https://d-nb.info/gnd/118703285
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/29525
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb129479767
+        source: bnf
+        accessed: 2026-12-16
   - type: influenced_by
     to: artist/georges-braque
     sources:
@@ -102,7 +120,34 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q708482
+    - url: https://kulturnav.org/df2655db-64ff-406a-968a-d48541481554
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118703285
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/29525
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr96003823.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb129479767
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q708482
+    - url: https://kulturnav.org/df2655db-64ff-406a-968a-d48541481554
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118703285
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/29525
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb129479767
+      source: bnf
+      accessed: 2026-12-16

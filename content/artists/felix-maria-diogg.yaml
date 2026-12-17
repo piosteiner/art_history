@@ -35,6 +35,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022830/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/103142479
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/no2021037324.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
@@ -42,3 +48,9 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022830/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/103142479
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/no2021037324.html
+      source: lc
+      accessed: 2026-12-16

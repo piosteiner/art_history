@@ -21,6 +21,9 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/3344/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://d-nb.info/gnd/116782544
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/%28UAZ%29_AB.1.0277_Frey.tif/lossless-page1-1280px-%28UAZ%29_AB.1.0277_Frey.tif.png
     source_url: https://commons.wikimedia.org/wiki/File:(UAZ)_AB.1.0277_Frey.tif

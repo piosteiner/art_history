@@ -28,10 +28,16 @@ sources:
     - accessed: 2026-10-31
       property: P569
       wikidata: Q1114988
+    - url: https://id.loc.gov/authorities/names/no2019075660.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-31
       property: P570
       wikidata: Q1114988
+    - url: https://id.loc.gov/authorities/names/no2019075660.html
+      source: lc
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-31
       property: P106

@@ -29,12 +29,30 @@ relationships:
       - accessed: 2026-11-25
         property: P19
         wikidata: Q315819
+      - url: https://d-nb.info/gnd/118966928
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/80560
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50070309.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-11-25
         property: P20
         wikidata: Q315819
+      - url: https://d-nb.info/gnd/118966928
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/80560
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50070309.html
+        source: lc
+        accessed: 2026-12-16
   - type: member_of
     to: institution/academie-royale-de-peinture-et-de-sculpture
     sources:
@@ -61,7 +79,28 @@ sources:
     - accessed: 2026-11-25
       property: P569
       wikidata: Q315819
+    - url: https://kulturnav.org/a8e7ef54-80ff-4d17-a663-b9deb3780cf3
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118966928
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/80560
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50070309.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-25
       property: P570
       wikidata: Q315819
+    - url: https://d-nb.info/gnd/118966928
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/80560
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50070309.html
+      source: lc
+      accessed: 2026-12-16

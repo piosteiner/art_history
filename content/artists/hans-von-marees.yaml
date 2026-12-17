@@ -20,12 +20,24 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q516121
+      - url: https://d-nb.info/gnd/118577662
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/52556
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11940823j
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/munich
     sources:
       - accessed: 2026-11-12
         property: P937
         wikidata: Q516121
+      - url: https://d-nb.info/gnd/118577662
+        source: gnd
+        accessed: 2026-12-16
   - type: associated_with
     to: movement/symbolism
     sources:
@@ -52,7 +64,34 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q516121
+    - url: https://kulturnav.org/c62d8039-b0ac-4842-903d-ad352d414b0d
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118577662
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/52556
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n83204518.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q516121
+    - url: https://kulturnav.org/c62d8039-b0ac-4842-903d-ad352d414b0d
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118577662
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/52556
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n83204518.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11940823j
+      source: bnf
+      accessed: 2026-12-16

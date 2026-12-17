@@ -20,24 +20,42 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q41532
+      - url: https://d-nb.info/gnd/118558749
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79003358.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/kusnacht-zh
     sources:
       - accessed: 2026-11-10
         property: P20
         wikidata: Q41532
+      - url: https://d-nb.info/gnd/118558749
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79003358.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/basel
     sources:
       - accessed: 2026-11-10
         property: P937
         wikidata: Q41532
+      - url: https://d-nb.info/gnd/118558749
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/zurich
     sources:
       - accessed: 2026-11-10
         property: P937
         wikidata: Q41532
+      - url: https://d-nb.info/gnd/118558749
+        source: gnd
+        accessed: 2026-12-16
   - type: student_of
     to: person/pierre-janet
     period: 1902/1903
@@ -86,7 +104,31 @@ sources:
     - accessed: 2026-11-10
       property: P569
       wikidata: Q41532
+    - url: https://d-nb.info/gnd/118558749
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/295408
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79003358.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11909239m
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-10
       property: P570
       wikidata: Q41532
+    - url: https://d-nb.info/gnd/118558749
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/295408
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79003358.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11909239m
+      source: bnf
+      accessed: 2026-12-16

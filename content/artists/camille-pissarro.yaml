@@ -25,12 +25,27 @@ relationships:
       - accessed: 2026-10-18
         property: P19
         wikidata: Q134741
+      - url: https://d-nb.info/gnd/118594672
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/63696
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-10-18
         property: P20
         wikidata: Q134741
+      - url: https://d-nb.info/gnd/118594672
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/63696
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119199341
+        source: bnf
+        accessed: 2026-12-16
   - type: lived_in
     to: place/charlotte-amalie
     sources:
@@ -144,7 +159,19 @@ sources:
     - accessed: 2026-10-18
       property: P569
       wikidata: Q134741
+    - url: https://d-nb.info/gnd/118594672
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119199341
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-18
       property: P570
       wikidata: Q134741
+    - url: https://d-nb.info/gnd/118594672
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119199341
+      source: bnf
+      accessed: 2026-12-16

@@ -65,11 +65,20 @@ sources:
   creator:
     - source: cma-1985-275
       accessed: 2026-11-25
+    - url: https://clevelandart.org/art/1985.275
+      source: cleveland-museum-of-art-collection
+      accessed: 2026-12-16
   institution:
     - accessed: 2026-11-24
       property: P195
       wikidata: Q60475603
+    - url: https://clevelandart.org/art/1985.275
+      source: cleveland-museum-of-art-collection
+      accessed: 2026-12-16
   inventory_number:
     - accessed: 2026-11-24
       property: P217
       wikidata: Q60475603
+    - url: https://clevelandart.org/art/1985.275
+      source: cleveland-museum-of-art-collection
+      accessed: 2026-12-16

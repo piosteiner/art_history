@@ -79,6 +79,12 @@ sources:
     - accessed: 2026-11-09
       property: P569
       wikidata: Q27882879
+    - url: https://kulturnav.org/07c5e3c0-10b2-4ca1-989a-4d7af17a9275
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118771116
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-09
       property: P570

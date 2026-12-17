@@ -76,7 +76,19 @@ sources:
     - accessed: 2026-11-10
       property: P569
       wikidata: Q11368341
+    - url: https://d-nb.info/gnd/128133120
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n81022209.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-10
       property: P570
       wikidata: Q11368341
+    - url: https://rkd.nl/en/explore/artists/98691
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/128133120
+      source: gnd
+      accessed: 2026-12-16

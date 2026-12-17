@@ -21,6 +21,12 @@ relationships:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q84411289
+      - url: https://id.loc.gov/authorities/names/no2016001339.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/116670509
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "116670509"
   lc: no2016001339
@@ -35,7 +41,16 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q84411289
+    - url: https://rkd.nl/en/explore/artists/356869
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/no2016001339.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q84411289
+    - url: https://d-nb.info/gnd/116670509
+      source: gnd
+      accessed: 2026-12-16

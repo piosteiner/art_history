@@ -44,10 +44,25 @@ sources:
     - accessed: 2026-10-19
       property: P569
       wikidata: Q328245
+    - url: https://rkd.nl/en/explore/artists/348854
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr88003170.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/115103848
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q328245
+    - url: https://rkd.nl/en/explore/artists/348854
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/115103848
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-19
       property: P106

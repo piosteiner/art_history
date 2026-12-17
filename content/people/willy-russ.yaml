@@ -23,12 +23,21 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/1496/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://id.loc.gov/authorities/names/n2016059769.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/126877629
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/neuchatel
     sources:
       - url: https://collection.kunsthaus.ch/de/collection/item/1496/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://d-nb.info/gnd/126877629
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Hodler_-_Bildnis_Willy_Russ_-_1911.jpeg/1280px-Hodler_-_Bildnis_Willy_Russ_-_1911.jpeg
     source_url: https://commons.wikimedia.org/wiki/File:Hodler_-_Bildnis_Willy_Russ_-_1911.jpeg
@@ -53,6 +62,12 @@ sources:
     - note: „geboren am 5. September 1877 in Neuenburg NE“
       source: wikipedia-de-willy-russ-unternehmer
       accessed: 2026-12-01
+    - url: https://id.loc.gov/authorities/names/n2016059769.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/126877629
+      source: gnd
+      accessed: 2026-12-16
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/1496/
       source: kunsthaus-zurich-sammlung-online
@@ -60,3 +75,6 @@ sources:
     - note: „gestorben am 16. Januar 1959 ebendort“
       source: wikipedia-de-willy-russ-unternehmer
       accessed: 2026-12-01
+    - url: https://d-nb.info/gnd/126877629
+      source: gnd
+      accessed: 2026-12-16

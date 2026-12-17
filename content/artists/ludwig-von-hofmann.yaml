@@ -20,6 +20,15 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q318551
+      - url: https://rkd.nl/en/explore/artists/39019
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb12676523d
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118552708
+        source: gnd
+        accessed: 2026-12-16
   - type: student_of
     to: artist/pierre-puvis-de-chavannes
     sources:
@@ -52,7 +61,31 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q318551
+    - url: https://kulturnav.org/5efe59db-d38f-4d6a-8296-9f0f8bce37f0
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/39019
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12676523d
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118552708
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q318551
+    - url: https://kulturnav.org/5efe59db-d38f-4d6a-8296-9f0f8bce37f0
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/39019
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12676523d
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118552708
+      source: gnd
+      accessed: 2026-12-16

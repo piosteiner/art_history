@@ -35,6 +35,12 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q458816
+      - url: https://rkd.nl/en/explore/artists/70607
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118608088
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/0/07/Oskar_Schlemmer_by_Hugo_Erfurth%2C_1920.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Oskar_Schlemmer_by_Hugo_Erfurth,_1920.jpg
@@ -55,7 +61,25 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q458816
+    - url: https://kulturnav.org/448eb545-2a71-408e-ae72-a5ac29d87420
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/70607
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118608088
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q458816
+    - url: https://kulturnav.org/448eb545-2a71-408e-ae72-a5ac29d87420
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/70607
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118608088
+      source: gnd
+      accessed: 2026-12-16

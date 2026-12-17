@@ -21,6 +21,9 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/1487/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://d-nb.info/gnd/118633198
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Ferdinand_Hodler_-_General_Ulrich_Wille_%28Kunstmuseum_Bern%29.jpg/1280px-Ferdinand_Hodler_-_General_Ulrich_Wille_%28Kunstmuseum_Bern%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Ferdinand_Hodler_-_General_Ulrich_Wille_(Kunstmuseum_Bern).jpg

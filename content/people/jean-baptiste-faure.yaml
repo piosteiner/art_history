@@ -44,10 +44,22 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q320464
+    - url: https://id.loc.gov/authorities/names/n89644696.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/134852028
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q320464
+    - url: https://id.loc.gov/authorities/names/n89644696.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/134852028
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-20
       property: P106

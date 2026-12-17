@@ -52,12 +52,24 @@ relationships:
       - accessed: 2026-10-31
         property: P19
         wikidata: Q57653
+      - url: https://data.bnf.fr/ark:/12148/cb16297330n
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119131382
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/vienna
     sources:
       - accessed: 2026-10-31
         property: P20
         wikidata: Q57653
+      - url: https://data.bnf.fr/ark:/12148/cb16297330n
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119131382
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Stieler_Archduchess_1832.jpg/1280px-Stieler_Archduchess_1832.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Stieler_Archduchess_1832.jpg
@@ -79,10 +91,22 @@ sources:
     - accessed: 2026-10-19
       property: P569
       wikidata: Q57653
+    - url: https://data.bnf.fr/ark:/12148/cb16297330n
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119131382
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q57653
+    - url: https://data.bnf.fr/ark:/12148/cb16297330n
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119131382
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-19
       property: P106

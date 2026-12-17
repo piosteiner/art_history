@@ -51,6 +51,12 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q7198
+      - url: https://id.loc.gov/authorities/names/n79041738.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118590995
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/tomis
     sources:
@@ -87,10 +93,16 @@ sources:
     - accessed: 2026-11-10
       property: P569
       wikidata: Q7198
+    - url: https://d-nb.info/gnd/118590995
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-10
       property: P570
       wikidata: Q7198
+    - url: https://d-nb.info/gnd/118590995
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-10
       property: P106

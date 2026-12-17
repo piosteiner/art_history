@@ -20,6 +20,9 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4023433/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118764152
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/bern
     sources:
@@ -29,6 +32,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4023433/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118764152
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/82725
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/delft
     sources:
@@ -65,6 +74,15 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4023433/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/118764152
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/82725
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79002313.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
@@ -72,3 +90,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4023433/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/118764152
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/82725
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79002313.html
+      source: lc
+      accessed: 2026-12-16

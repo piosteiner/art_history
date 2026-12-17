@@ -20,6 +20,15 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q119788
+      - url: https://d-nb.info/gnd/119534274
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/82948
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/nb2018017832.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/zurich
     sources:
@@ -29,6 +38,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022965/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/119534274
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/82948
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/nb2018017832.html
+        source: lc
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Anna_Waser%2C_Selbstbildnis_mit_12_Jahren.jpg/1280px-Anna_Waser%2C_Selbstbildnis_mit_12_Jahren.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Anna_Waser,_Selbstbildnis_mit_12_Jahren.jpg
@@ -50,6 +68,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022965/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/119534274
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nb2018017832.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
@@ -57,3 +81,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022965/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/119534274
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/82948
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nb2018017832.html
+      source: lc
+      accessed: 2026-12-16

@@ -27,6 +27,9 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q47160
+      - url: https://kulturnav.org/e07cbe18-71ed-46bd-b40d-c7f70a1ef1d9
+        source: kulturnav
+        accessed: 2026-12-16
   - type: died_in
     to: place/rome
     sources:
@@ -59,6 +62,9 @@ sources:
     - accessed: 2026-11-10
       property: P570
       wikidata: Q47160
+    - url: https://d-nb.info/gnd/118594974
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-10
       property: P106

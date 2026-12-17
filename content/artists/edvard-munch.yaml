@@ -14,6 +14,12 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q41406
+      - url: https://kulturnav.org/fad5b908-b64d-4feb-ac06-c175ea1f5128
+        source: kulturnav
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79006348.html
+        source: lc
+        accessed: 2026-12-16
   - type: lived_in
     to: place/oslo
     sources:
@@ -78,7 +84,28 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q41406
+    - url: https://kulturnav.org/fad5b908-b64d-4feb-ac06-c175ea1f5128
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118585738
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/58436
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79006348.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q41406
+    - url: https://kulturnav.org/fad5b908-b64d-4feb-ac06-c175ea1f5128
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/58436
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79006348.html
+      source: lc
+      accessed: 2026-12-16

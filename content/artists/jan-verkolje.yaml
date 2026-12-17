@@ -20,12 +20,30 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q120609
+      - url: https://rkd.nl/en/explore/artists/80426
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/138807515
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/no2015136300.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/delft
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q120609
+      - url: https://rkd.nl/en/explore/artists/80426
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/138807515
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/no2015136300.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/delft
     sources:
@@ -56,7 +74,19 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q120609
+    - url: https://rkd.nl/en/explore/artists/80426
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q120609
+    - url: https://kulturnav.org/408473f0-fcf2-4157-bf9d-2baa810d4851
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/80426
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/138807515
+      source: gnd
+      accessed: 2026-12-16

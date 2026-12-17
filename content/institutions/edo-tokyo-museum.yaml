@@ -80,6 +80,9 @@ sources:
     - accessed: 2026-11-23
       property: P131
       wikidata: Q1191042
+    - url: https://d-nb.info/gnd/5295932-6
+      source: gnd
+      accessed: 2026-12-16
   address:
     - accessed: 2026-11-23
       property: P6375

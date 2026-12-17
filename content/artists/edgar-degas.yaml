@@ -24,6 +24,9 @@ relationships:
       - accessed: 2026-10-18
         property: P19
         wikidata: Q46373
+      - url: https://rkd.nl/en/explore/artists/21403
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
@@ -33,6 +36,9 @@ relationships:
       - accessed: 2026-10-18
         property: P20
         wikidata: Q46373
+      - url: https://rkd.nl/en/explore/artists/21403
+        source: rkd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/new-orleans
     period: 1872-10/1873-03
@@ -107,6 +113,12 @@ sources:
     - accessed: 2026-10-18
       property: P569
       wikidata: Q46373
+    - url: https://rkd.nl/en/explore/artists/21403
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79022903.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - url: https://d-nb.info/gnd/118524291
       source: gnd
@@ -114,3 +126,9 @@ sources:
     - accessed: 2026-10-18
       property: P570
       wikidata: Q46373
+    - url: https://rkd.nl/en/explore/artists/21403
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79022903.html
+      source: lc
+      accessed: 2026-12-16

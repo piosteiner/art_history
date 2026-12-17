@@ -27,12 +27,18 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/759958/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://d-nb.info/gnd/1080249060
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/turin
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q760758
+      - url: https://d-nb.info/gnd/1080249060
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/9/9d/August_Abegg.jpg
     source_url: https://commons.wikimedia.org/wiki/File:August_Abegg.jpg
@@ -52,7 +58,13 @@ sources:
     - url: https://collection.kunsthaus.ch/de/collection/item/759958/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://d-nb.info/gnd/1080249060
+      source: gnd
+      accessed: 2026-12-16
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/759958/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://d-nb.info/gnd/1080249060
+      source: gnd
+      accessed: 2026-12-16

@@ -33,6 +33,12 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q106851
+      - url: https://rkd.nl/en/explore/artists/55174
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119481733
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/brussels
     sources:
@@ -52,6 +58,9 @@ relationships:
       - accessed: 2026-11-12
         property: P937
         wikidata: Q106851
+      - url: https://d-nb.info/gnd/118580647
+        source: gnd
+        accessed: 2026-12-16
   - type: student_of
     to: artist/rogier-van-der-weyden
     sources:
@@ -83,6 +92,9 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q106851
+    - url: https://rkd.nl/en/explore/artists/55174
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570

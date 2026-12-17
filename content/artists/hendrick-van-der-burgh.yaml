@@ -51,6 +51,15 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q3065424
+    - url: https://kulturnav.org/81e692c5-374c-489b-a051-a01c6c2ca1eb
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/14204
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr93014356.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570

@@ -21,12 +21,18 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/2362/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://d-nb.info/gnd/119226634
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/berlin
     sources:
       - url: https://collection.kunsthaus.ch/de/collection/item/2362/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://d-nb.info/gnd/119226634
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Martha_Marckwald.jpg/1280px-Martha_Marckwald.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Martha_Marckwald.jpg

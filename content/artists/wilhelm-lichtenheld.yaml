@@ -20,18 +20,33 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q30051858
+      - url: https://rkd.nl/en/explore/artists/49906
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/136671764
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/munich
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q30051858
+      - url: https://rkd.nl/en/explore/artists/49906
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/136671764
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/munich
     sources:
       - accessed: 2026-11-12
         property: P937
         wikidata: Q30051858
+      - url: https://d-nb.info/gnd/136671764
+        source: gnd
+        accessed: 2026-12-16
   - type: studied_at
     to: institution/academy-of-fine-arts-munich
     sources:
@@ -54,7 +69,19 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q30051858
+    - url: https://rkd.nl/en/explore/artists/49906
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/136671764
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q30051858
+    - url: https://rkd.nl/en/explore/artists/49906
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/136671764
+      source: gnd
+      accessed: 2026-12-16

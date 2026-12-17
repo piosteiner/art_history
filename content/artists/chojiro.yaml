@@ -31,6 +31,9 @@ relationships:
       - accessed: 2026-11-02
         property: P20
         wikidata: Q2972132
+      - url: https://id.loc.gov/authorities/names/no2015082173.html
+        source: lc
+        accessed: 2026-12-16
 identifiers:
   gnd: "132912562"
   lc: no2015082173
@@ -41,7 +44,19 @@ sources:
     - accessed: 2026-11-01
       property: P569
       wikidata: Q2972132
+    - url: https://d-nb.info/gnd/132912562
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/no2015082173.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-01
       property: P570
       wikidata: Q2972132
+    - url: https://d-nb.info/gnd/132912562
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/no2015082173.html
+      source: lc
+      accessed: 2026-12-16

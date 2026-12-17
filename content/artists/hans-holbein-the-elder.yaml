@@ -162,12 +162,21 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4023081/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118552945
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/39108
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/basel
     sources:
       - accessed: 2026-12-09
         property: P20
         wikidata: Q49987
+      - url: https://d-nb.info/gnd/118552945
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/issenheim
     sources:
@@ -177,6 +186,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4023081/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118552945
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/39108
+        source: rkd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/augsburg
     sources:
@@ -223,3 +238,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4023081/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/118552945
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n88079337.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb13337604f
+      source: bnf
+      accessed: 2026-12-16

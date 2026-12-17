@@ -20,12 +20,24 @@ relationships:
       - accessed: 2026-10-18
         property: P19
         wikidata: Q23380
+      - url: https://rkd.nl/en/explore/artists/41067
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/11855560X
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-10-18
         property: P20
         wikidata: Q23380
+      - url: https://rkd.nl/en/explore/artists/41067
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/11855560X
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/ancona
     sources:
@@ -174,7 +186,25 @@ sources:
     - accessed: 2026-10-18
       property: P569
       wikidata: Q23380
+    - url: https://kulturnav.org/1f7fcc2d-3e4f-42ad-8a8c-3ac1bf25642d
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/41067
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/11855560X
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-18
       property: P570
       wikidata: Q23380
+    - url: https://kulturnav.org/1f7fcc2d-3e4f-42ad-8a8c-3ac1bf25642d
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/41067
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/11855560X
+      source: gnd
+      accessed: 2026-12-16

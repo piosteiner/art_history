@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q1714560
+      - url: https://rkd.nl/en/explore/artists/80762
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/amsterdam
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q1714560
+      - url: https://rkd.nl/en/explore/artists/80762
+        source: rkd
+        accessed: 2026-12-16
 identifiers:
   rkd: "80762"
   ulan: "500009568"
@@ -35,6 +41,9 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q1714560
+    - url: https://rkd.nl/en/explore/artists/80762
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570

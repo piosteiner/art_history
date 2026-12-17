@@ -14,6 +14,15 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q1969461
+      - url: https://rkd.nl/en/explore/artists/27475
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/124517161
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb13186457x
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/amsterdam
     sources:
@@ -26,6 +35,9 @@ relationships:
       - accessed: 2026-11-12
         property: P937
         wikidata: Q1969461
+      - url: https://d-nb.info/gnd/124517161
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/england
     sources:
@@ -45,6 +57,9 @@ relationships:
       - accessed: 2026-11-12
         property: P937
         wikidata: Q1969461
+      - url: https://d-nb.info/gnd/124517161
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/munich
     period: 1830/1832
@@ -77,7 +92,19 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q1969461
+    - url: https://rkd.nl/en/explore/artists/27475
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb13186457x
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q1969461
+    - url: https://rkd.nl/en/explore/artists/27475
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb13186457x
+      source: bnf
+      accessed: 2026-12-16

@@ -47,7 +47,19 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q164124
+    - url: https://d-nb.info/gnd/119139847
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/223274
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n94021123.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q164124
+    - url: https://d-nb.info/gnd/119139847
+      source: gnd
+      accessed: 2026-12-16

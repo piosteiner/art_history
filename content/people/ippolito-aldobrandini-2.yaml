@@ -16,12 +16,18 @@ relationships:
       - accessed: 2026-11-24
         property: P19
         wikidata: Q1050128
+      - url: https://d-nb.info/gnd/1089633815
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/rome
     sources:
       - accessed: 2026-11-24
         property: P20
         wikidata: Q1050128
+      - url: https://d-nb.info/gnd/1089633815
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/9/9f/Ippolito_Aldobrandini_%28d._1638%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Ippolito_Aldobrandini_(d._1638).jpg
@@ -41,7 +47,13 @@ sources:
     - accessed: 2026-11-24
       property: P569
       wikidata: Q1050128
+    - url: https://d-nb.info/gnd/1089633815
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-24
       property: P570
       wikidata: Q1050128
+    - url: https://d-nb.info/gnd/1089633815
+      source: gnd
+      accessed: 2026-12-16

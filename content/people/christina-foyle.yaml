@@ -29,6 +29,12 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/5782/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://data.bnf.fr/ark:/12148/cb15109215s
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/1021285234
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   bnf: 15109215s
   gnd: "1021285234"

@@ -23,12 +23,18 @@ relationships:
       - accessed: 2026-11-24
         property: P19
         wikidata: Q2520950
+      - url: https://d-nb.info/gnd/130812560
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/florence
     sources:
       - accessed: 2026-11-24
         property: P20
         wikidata: Q2520950
+      - url: https://d-nb.info/gnd/130812560
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/e/ea/Paul_Demidoff%2C_Prince_of_San_Donato%2C_by_Gustave_Ricard.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Demidoff,_Prince_of_San_Donato,_by_Gustave_Ricard.jpg
@@ -49,7 +55,13 @@ sources:
     - accessed: 2026-11-24
       property: P569
       wikidata: Q2520950
+    - url: https://d-nb.info/gnd/130812560
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-24
       property: P570
       wikidata: Q2520950
+    - url: https://d-nb.info/gnd/130812560
+      source: gnd
+      accessed: 2026-12-16

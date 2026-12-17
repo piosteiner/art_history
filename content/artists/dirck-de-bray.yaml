@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q1911486
+      - url: https://rkd.nl/en/explore/artists/12192
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/haarlem
     sources:
@@ -44,7 +47,16 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q1911486
+    - url: https://d-nb.info/gnd/132442876
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/12192
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q1911486
+    - url: https://id.loc.gov/authorities/names/n2009057014.html
+      source: lc
+      accessed: 2026-12-16

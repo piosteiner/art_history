@@ -22,12 +22,21 @@ relationships:
       - accessed: 2026-11-25
         property: P19
         wikidata: Q3107836
+      - url: https://rkd.nl/en/explore/artists/14697
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/123230829
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-11-25
         property: P20
         wikidata: Q3107836
+      - url: https://rkd.nl/en/explore/artists/14697
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/paris
     sources:
@@ -40,6 +49,9 @@ relationships:
       - accessed: 2026-11-25
         property: P937
         wikidata: Q3107836
+      - url: https://d-nb.info/gnd/123230829
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/7/7c/Adolf_Ulrik_Wertm%C3%BCller%2C_Portrait_of_Jean-Jacques_Caffieri_%281784%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Adolf_Ulrik_Wertm%C3%BCller,_Portrait_of_Jean-Jacques_Caffieri_(1784).jpg
@@ -63,3 +75,6 @@ sources:
     - accessed: 2026-11-25
       property: P570
       wikidata: Q3107836
+    - url: https://d-nb.info/gnd/123230829
+      source: gnd
+      accessed: 2026-12-16

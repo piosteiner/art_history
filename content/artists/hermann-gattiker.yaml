@@ -29,6 +29,9 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4000045/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/30421
+        source: rkd
+        accessed: 2026-12-16
 identifiers:
   dome: "11667"
   gnd: "1018068198"
@@ -45,6 +48,9 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000045/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/30421
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
@@ -52,3 +58,6 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000045/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/30421
+      source: rkd
+      accessed: 2026-12-16

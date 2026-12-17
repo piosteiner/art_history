@@ -45,12 +45,24 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q2395785
+      - url: https://id.loc.gov/authorities/names/no2010127368.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/139772561
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/moscow
     sources:
       - accessed: 2026-11-10
         property: P20
         wikidata: Q2395785
+      - url: https://id.loc.gov/authorities/names/no2010127368.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/139772561
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   bnf: "139917992"
   gnd: "139772561"

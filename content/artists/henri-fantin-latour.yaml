@@ -101,3 +101,12 @@ sources:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q310715
+    - url: https://d-nb.info/gnd/118683055
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/27304
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb120041778
+      source: bnf
+      accessed: 2026-12-16

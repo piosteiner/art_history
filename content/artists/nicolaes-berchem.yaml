@@ -20,12 +20,21 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q711737
+      - url: https://rkd.nl/en/explore/artists/6727
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/amsterdam
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q711737
+      - url: https://rkd.nl/en/explore/artists/6727
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118658336
+        source: gnd
+        accessed: 2026-12-16
   - type: student_of
     to: artist/jan-van-goyen
     sources:
@@ -57,7 +66,16 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q711737
+    - url: https://d-nb.info/gnd/118658336
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q711737
+    - url: https://rkd.nl/en/explore/artists/6727
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118658336
+      source: gnd
+      accessed: 2026-12-16

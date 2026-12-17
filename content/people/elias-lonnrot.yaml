@@ -28,12 +28,18 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q153159
+      - url: https://data.bnf.fr/ark:/12148/cb11913312m
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/sammatti-finland-kunta
     sources:
       - accessed: 2026-11-10
         property: P20
         wikidata: Q153159
+      - url: https://data.bnf.fr/ark:/12148/cb11913312m
+        source: bnf
+        accessed: 2026-12-16
   - type: lived_in
     to: place/grand-duchy-of-finland
     sources:
@@ -68,10 +74,28 @@ sources:
     - accessed: 2026-11-10
       property: P569
       wikidata: Q153159
+    - url: https://kulturnav.org/ea270331-6352-433b-958d-bbc9f634a0ef
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11913312m
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118780301
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-10
       property: P570
       wikidata: Q153159
+    - url: https://kulturnav.org/ea270331-6352-433b-958d-bbc9f634a0ef
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11913312m
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118780301
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-10
       property: P106

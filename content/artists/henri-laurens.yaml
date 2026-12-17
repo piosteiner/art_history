@@ -20,12 +20,24 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q738892
+      - url: https://rkd.nl/en/explore/artists/48315
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118726722
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q738892
+      - url: https://rkd.nl/en/explore/artists/48315
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118726722
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Jean_Vincent_de_Crozals_et_Henri_Laurens.jpg/1280px-Jean_Vincent_de_Crozals_et_Henri_Laurens.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jean_Vincent_de_Crozals_et_Henri_Laurens.jpg
@@ -45,7 +57,25 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q738892
+    - url: https://kulturnav.org/4a98cc74-6194-42b1-b64f-0f23448c6049
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/48315
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118726722
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q738892
+    - url: https://kulturnav.org/4a98cc74-6194-42b1-b64f-0f23448c6049
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/48315
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118726722
+      source: gnd
+      accessed: 2026-12-16

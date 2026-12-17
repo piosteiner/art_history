@@ -20,12 +20,24 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q335022
+      - url: https://d-nb.info/gnd/118907832
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/76786
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/brussels
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q335022
+      - url: https://d-nb.info/gnd/118907832
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/76786
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/brussels-capital-region
     sources:
@@ -45,6 +57,9 @@ relationships:
       - accessed: 2026-11-03
         property: P937
         wikidata: Q335022
+      - url: https://d-nb.info/gnd/118907832
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/brussels
     period: October 1650 – 1690
@@ -52,6 +67,9 @@ relationships:
       - accessed: 2026-11-03
         property: P937
         wikidata: Q335022
+      - url: https://d-nb.info/gnd/118907832
+        source: gnd
+        accessed: 2026-12-16
   - type: influenced_by
     to: artist/peter-paul-rubens
     sources:
@@ -84,7 +102,22 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q335022
+    - url: https://kulturnav.org/804dbca3-85ee-4973-85f6-b0d04e919111
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118907832
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/76786
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q335022
+    - url: https://d-nb.info/gnd/118907832
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/76786
+      source: rkd
+      accessed: 2026-12-16

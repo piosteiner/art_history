@@ -26,6 +26,9 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q432266
+      - url: https://rkd.nl/en/explore/artists/79794
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/greenwich
     sources:
@@ -84,3 +87,6 @@ sources:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q432266
+    - url: https://rkd.nl/en/explore/artists/79794
+      source: rkd
+      accessed: 2026-12-16

@@ -47,6 +47,12 @@ sources:
     - accessed: 2026-10-19
       property: P569
       wikidata: Q1858775
+    - url: https://rkd.nl/en/explore/artists/129580
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb16713503j
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-19
       property: P570

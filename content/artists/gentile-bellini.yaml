@@ -20,12 +20,30 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q290407
+      - url: https://d-nb.info/gnd/118655183
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/6266
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11952322h
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/venice
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q290407
+      - url: https://d-nb.info/gnd/118655183
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/6266
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11952322h
+        source: bnf
+        accessed: 2026-12-16
   - type: sibling_of
     to: artist/giovanni-bellini
     sources:
@@ -53,6 +71,12 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q290407
+    - url: https://d-nb.info/gnd/118655183
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11952322h
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570

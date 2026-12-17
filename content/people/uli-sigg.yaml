@@ -32,6 +32,9 @@ relationships:
       - accessed: 2026-12-09
         property: P19
         wikidata: Q2475016
+      - url: https://d-nb.info/gnd/10873594X
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/4/48/Uli_Sigg%2C_2010_%28cropped%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Uli_Sigg,_2010_(cropped).jpg

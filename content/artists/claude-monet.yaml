@@ -53,6 +53,9 @@ relationships:
       - url: https://id.loc.gov/authorities/names/n79055527.html
         source: lc
         accessed: 2026-10-13
+      - url: https://data.bnf.fr/ark:/12148/cb11916491r
+        source: bnf
+        accessed: 2026-12-16
   - type: lived_in
     to: place/argenteuil
     period: 1871-01/1878-08
@@ -168,6 +171,9 @@ sources:
     - url: https://id.loc.gov/authorities/names/n79055527.html
       source: lc
       accessed: 2026-10-13
+    - url: https://data.bnf.fr/ark:/12148/cb11916491r
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-05
       property: P570

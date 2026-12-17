@@ -62,6 +62,15 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000009/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/118503197
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/1928
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11966313q
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
@@ -69,3 +78,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000009/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/118503197
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/1928
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11966313q
+      source: bnf
+      accessed: 2026-12-16

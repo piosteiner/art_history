@@ -21,6 +21,9 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q1496426
+      - url: https://d-nb.info/gnd/119319233
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/3/30/Maurice_Wertheim_1922.png
     source_url: https://commons.wikimedia.org/wiki/File:Maurice_Wertheim_1922.png

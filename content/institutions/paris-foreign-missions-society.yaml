@@ -30,6 +30,9 @@ sources:
     - accessed: 2026-11-24
       property: P131
       wikidata: Q482622
+    - url: https://d-nb.info/gnd/5013983-6
+      source: gnd
+      accessed: 2026-12-16
   address:
     - note: Headquarters 128 Rue du Bac, 75007, Paris
       source: wikipedia-en-paris-foreign-missions-society

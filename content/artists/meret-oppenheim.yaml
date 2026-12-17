@@ -74,12 +74,24 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4000327/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118787136
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11918165v
+        source: bnf
+        accessed: 2026-12-16
   - type: born_in
     to: place/charlottenburg
     sources:
       - accessed: 2026-12-09
         property: P19
         wikidata: Q61594
+      - url: https://rkd.nl/en/explore/artists/60868
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n82233272.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/basel
     sources:
@@ -89,6 +101,18 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4000327/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/60868
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118787136
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n82233272.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11918165v
+        source: bnf
+        accessed: 2026-12-16
   - type: lived_in
     to: place/basel
     sources:
@@ -137,6 +161,9 @@ relationships:
       - accessed: 2026-12-09
         property: P937
         wikidata: Q61594
+      - url: https://d-nb.info/gnd/118787136
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/thun
     sources:
@@ -185,6 +212,18 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000327/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/60868
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118787136
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n82233272.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11918165v
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-12-09
       property: P570
@@ -192,3 +231,15 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000327/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/60868
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118787136
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n82233272.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11918165v
+      source: bnf
+      accessed: 2026-12-16

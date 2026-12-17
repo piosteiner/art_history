@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q1642541
+      - url: https://rkd.nl/en/explore/artists/39275
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/london
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q1642541
+      - url: https://rkd.nl/en/explore/artists/39275
+        source: rkd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/a/a7/Gustav_von_Holst_and_His_Brother%2C_Theodore.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Gustav_von_Holst_and_His_Brother,_Theodore.jpg
@@ -43,7 +49,19 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q1642541
+    - url: https://rkd.nl/en/explore/artists/39275
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119324180
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q1642541
+    - url: https://rkd.nl/en/explore/artists/39275
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119324180
+      source: gnd
+      accessed: 2026-12-16

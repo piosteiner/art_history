@@ -95,6 +95,15 @@ sources:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q78454
+    - url: https://rkd.nl/en/explore/artists/424324
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50017277.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118738062
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-19
       property: P106

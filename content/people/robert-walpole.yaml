@@ -31,6 +31,12 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/229/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://rkd.nl/en/explore/artists/344624
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb12006582f
+        source: bnf
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/8/82/Retuched_Painting_of_Robert_Walpole.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Retuched_Painting_of_Robert_Walpole.jpg
@@ -53,7 +59,13 @@ sources:
     - url: https://collection.kunsthaus.ch/de/collection/item/229/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://id.loc.gov/authorities/names/n50024509.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/229/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://id.loc.gov/authorities/names/n50024509.html
+      source: lc
+      accessed: 2026-12-16

@@ -21,12 +21,18 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q454671
+      - url: https://rkd.nl/en/explore/artists/85690
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/haarlem
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q454671
+      - url: https://rkd.nl/en/explore/artists/85690
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/hamburg
     period: 1638/1639
@@ -41,6 +47,9 @@ relationships:
       - accessed: 2026-11-03
         property: P937
         wikidata: Q454671
+      - url: https://d-nb.info/gnd/118969137
+        source: gnd
+        accessed: 2026-12-16
   - type: student_of
     to: artist/frans-hals
     sources:
@@ -70,3 +79,6 @@ sources:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q454671
+    - url: https://rkd.nl/en/explore/artists/85690
+      source: rkd
+      accessed: 2026-12-16

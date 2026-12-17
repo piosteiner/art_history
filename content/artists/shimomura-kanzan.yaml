@@ -25,6 +25,9 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q2113306
+      - url: https://id.loc.gov/authorities/names/n82057079.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/tokyo
     sources:
@@ -89,6 +92,12 @@ sources:
     - accessed: 2026-10-28
       property: P569
       wikidata: Q2113306
+    - url: https://d-nb.info/gnd/137006918
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n82057079.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - url: https://de.wikipedia.org/wiki/Shimomura_Kanzan
       source: de-wikipedia-org
@@ -96,3 +105,9 @@ sources:
     - accessed: 2026-10-28
       property: P570
       wikidata: Q2113306
+    - url: https://d-nb.info/gnd/137006918
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n82057079.html
+      source: lc
+      accessed: 2026-12-16

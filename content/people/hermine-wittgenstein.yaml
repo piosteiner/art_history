@@ -56,10 +56,19 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q96090154
+    - url: https://d-nb.info/gnd/13024984X
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q96090154
+    - url: https://data.bnf.fr/ark:/12148/cb128922163
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/13024984X
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-20
       property: P106

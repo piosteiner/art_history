@@ -20,6 +20,18 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q718975
+      - url: https://d-nb.info/gnd/119475804
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://recherche.sik-isea.ch/sik:person-4029859/in/sikart
+        source: sikart
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/81097
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb12490285r
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/former-10th-arrondissement-of-paris
     sources:
@@ -83,7 +95,22 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q718975
+    - url: https://d-nb.info/gnd/119475804
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-4029859/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/81097
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12490285r
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q718975
+    - url: https://d-nb.info/gnd/119475804
+      source: gnd
+      accessed: 2026-12-16

@@ -28,6 +28,9 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q15492951
+      - url: https://d-nb.info/gnd/1016142749
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/pacific-ocean
     sources:
@@ -54,6 +57,9 @@ sources:
     - accessed: 2026-11-10
       property: P569
       wikidata: Q15492951
+    - url: https://id.loc.gov/authorities/names/n82151528.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-10
       property: P570

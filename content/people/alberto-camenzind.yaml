@@ -37,10 +37,16 @@ sources:
     - accessed: 2026-12-15
       property: P569
       wikidata: Q125473
+    - url: https://d-nb.info/gnd/120611937
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-12-15
       property: P570
       wikidata: Q125473
+    - url: https://d-nb.info/gnd/120611937
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-12-15
       property: P106

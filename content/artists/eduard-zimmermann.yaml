@@ -20,6 +20,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4023842/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/1038591287
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/430725
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/zollikon
     sources:
@@ -29,6 +35,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4023842/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/1038591287
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/430725
+        source: rkd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/57/Eduard_Zimmermann.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Eduard_Zimmermann.jpg
@@ -49,6 +61,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4023842/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/1038591287
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/430725
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
@@ -56,3 +74,9 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4023842/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/1038591287
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/430725
+      source: rkd
+      accessed: 2026-12-16

@@ -33,6 +33,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-10623079/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/241658
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/129174432
+        source: gnd
+        accessed: 2026-12-16
   - type: studied_at
     to: institution/university-of-cambridge
     sources:

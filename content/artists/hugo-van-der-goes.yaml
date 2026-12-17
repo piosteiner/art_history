@@ -20,6 +20,12 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q215251
+      - url: https://rkd.nl/en/explore/artists/32366
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb133203141
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/red-cloister
     sources:
@@ -61,3 +67,12 @@ sources:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q215251
+    - url: https://rkd.nl/en/explore/artists/32366
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118695908
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb133203141
+      source: bnf
+      accessed: 2026-12-16

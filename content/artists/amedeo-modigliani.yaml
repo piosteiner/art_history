@@ -20,6 +20,18 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q120993
+      - url: https://d-nb.info/gnd/118582941
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/56464
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79059541.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11997616f
+        source: bnf
+        accessed: 2026-12-16
   - type: lived_in
     to: place/paris
     sources:
@@ -113,7 +125,31 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q120993
+    - url: https://d-nb.info/gnd/118582941
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/56464
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79059541.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11997616f
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://kulturnav.org/e7df5ead-7bb0-4c97-8b07-9c1c41c0b3f9
+      source: kulturnav
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q120993
+    - url: https://id.loc.gov/authorities/names/n79059541.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11997616f
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://kulturnav.org/e7df5ead-7bb0-4c97-8b07-9c1c41c0b3f9
+      source: kulturnav
+      accessed: 2026-12-16

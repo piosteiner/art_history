@@ -83,6 +83,9 @@ sources:
     - accessed: 2026-11-25
       property: P570
       wikidata: Q169794
+    - url: https://d-nb.info/gnd/120805138
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-25
       property: P106

@@ -20,12 +20,21 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q5483590
+      - url: https://d-nb.info/gnd/1131820231
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/50871
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/madrid
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q5483590
+      - url: https://rkd.nl/en/explore/artists/50871
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/seville
     sources:

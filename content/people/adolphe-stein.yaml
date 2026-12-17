@@ -15,6 +15,9 @@ relationships:
       - accessed: 2026-11-04
         property: P19
         wikidata: Q133791573
+      - url: https://d-nb.info/gnd/17368632X
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: 17368632X
   viaf: "213435470"
@@ -27,7 +30,13 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q133791573
+    - url: https://d-nb.info/gnd/17368632X
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q133791573
+    - url: https://d-nb.info/gnd/17368632X
+      source: gnd
+      accessed: 2026-12-16

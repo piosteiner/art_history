@@ -42,6 +42,15 @@ sources:
     - accessed: 2026-11-01
       property: P569
       wikidata: Q494712
+    - url: https://lod.nl.go.kr/page/KAC200207547
+      source: nlk
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/120908883
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n85073447.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-01
       property: P570

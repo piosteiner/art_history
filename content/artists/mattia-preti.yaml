@@ -160,7 +160,31 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q468632
+    - url: https://kulturnav.org/32e90dab-180a-4b56-a35e-f3eb0d29d9e9
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-4030277/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/64763
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119006472
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q468632
+    - url: https://kulturnav.org/32e90dab-180a-4b56-a35e-f3eb0d29d9e9
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-4030277/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/64763
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119006472
+      source: gnd
+      accessed: 2026-12-16

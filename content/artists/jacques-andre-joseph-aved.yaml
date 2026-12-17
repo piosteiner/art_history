@@ -43,6 +43,12 @@ relationships:
       - accessed: 2026-11-25
         property: P20
         wikidata: Q489437
+      - url: https://rkd.nl/en/explore/artists/3053
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb12557458f
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/amsterdam
     sources:
@@ -102,7 +108,19 @@ sources:
     - accessed: 2026-11-25
       property: P569
       wikidata: Q489437
+    - url: https://rkd.nl/en/explore/artists/3053
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12557458f
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-25
       property: P570
       wikidata: Q489437
+    - url: https://rkd.nl/en/explore/artists/3053
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12557458f
+      source: bnf
+      accessed: 2026-12-16

@@ -28,6 +28,9 @@ sources:
     - accessed: 2026-11-24
       property: P131
       wikidata: Q217717
+    - url: https://d-nb.info/gnd/1007948-8
+      source: gnd
+      accessed: 2026-12-16
   address:
     - note: '"200 Central Park West, New York, N.Y. 10024"'
       source: wikipedia-en-american-museum-of-natural-history

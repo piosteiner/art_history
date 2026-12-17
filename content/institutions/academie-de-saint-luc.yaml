@@ -18,10 +18,16 @@ sources:
     - accessed: 2026-10-28
       property: P131
       wikidata: Q337486
+    - url: https://d-nb.info/gnd/10060701-9
+      source: gnd
+      accessed: 2026-12-16
   founded:
     - accessed: 2026-10-28
       property: P571
       wikidata: Q337486
+    - url: https://d-nb.info/gnd/10060701-9
+      source: gnd
+      accessed: 2026-12-16
   dissolved:
     - accessed: 2026-10-28
       property: P576

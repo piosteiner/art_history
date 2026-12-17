@@ -46,10 +46,31 @@ sources:
     - accessed: 2026-11-01
       property: P569
       wikidata: Q469027
+    - url: https://kulturnav.org/f95b47bc-3f5e-46db-97ee-da743e3a262a
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb120093202
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118867571
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-01
       property: P570
       wikidata: Q469027
+    - url: https://kulturnav.org/f95b47bc-3f5e-46db-97ee-da743e3a262a
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n83142635.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb120093202
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118867571
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-01
       property: P106

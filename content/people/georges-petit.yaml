@@ -21,12 +21,18 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q44139
+      - url: https://rkd.nl/en/explore/artists/456342
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q44139
+      - url: https://rkd.nl/en/explore/artists/456342
+        source: rkd
+        accessed: 2026-12-16
   - type: founded
     to: institution/galerie-georges-petit
     sources:
@@ -54,7 +60,19 @@ sources:
     - accessed: 2026-10-28
       property: P569
       wikidata: Q44139
+    - url: https://rkd.nl/en/explore/artists/456342
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb154368642
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-28
       property: P570
       wikidata: Q44139
+    - url: https://rkd.nl/en/explore/artists/456342
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb154368642
+      source: bnf
+      accessed: 2026-12-16

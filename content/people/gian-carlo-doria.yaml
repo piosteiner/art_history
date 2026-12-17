@@ -22,12 +22,18 @@ relationships:
       - accessed: 2026-11-24
         property: P19
         wikidata: Q26222316
+      - url: https://rkd.nl/en/explore/artists/445394
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/genoa
     sources:
       - accessed: 2026-11-24
         property: P20
         wikidata: Q26222316
+      - url: https://rkd.nl/en/explore/artists/445394
+        source: rkd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Simon_Vouet_-_Prince_Giovan_Carlo_Doria_-_WGA25354.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Simon_Vouet_-_Prince_Giovan_Carlo_Doria_-_WGA25354.jpg
@@ -49,7 +55,19 @@ sources:
     - accessed: 2026-11-24
       property: P569
       wikidata: Q26222316
+    - url: https://rkd.nl/en/explore/artists/445394
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/124378331
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-24
       property: P570
       wikidata: Q26222316
+    - url: https://rkd.nl/en/explore/artists/445394
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/124378331
+      source: gnd
+      accessed: 2026-12-16

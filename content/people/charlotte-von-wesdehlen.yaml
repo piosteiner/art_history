@@ -29,12 +29,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q99452326
+      - url: https://d-nb.info/gnd/116881135
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/geneva
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q99452326
+      - url: https://d-nb.info/gnd/116881135
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "116881135"
   viaf: "57377975"

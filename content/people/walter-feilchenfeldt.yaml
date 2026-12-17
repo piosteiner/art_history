@@ -23,12 +23,18 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q2544162
+      - url: https://d-nb.info/gnd/131409085
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/zurich
     sources:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q2544162
+      - url: https://d-nb.info/gnd/131409085
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: institution/walter-feilchenfeldt-kunsthandel
     period: 1948/1953
@@ -68,6 +74,9 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q2544162
+    - url: https://d-nb.info/gnd/131409085
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570

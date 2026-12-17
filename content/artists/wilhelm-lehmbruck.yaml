@@ -26,30 +26,51 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q551282
+      - url: https://recherche.sik-isea.ch/sik:person-9608170/in/sikart
+        source: sikart
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/49130
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118571117
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/berlin
     sources:
       - accessed: 2026-11-13
         property: P937
         wikidata: Q551282
+      - url: https://d-nb.info/gnd/118571117
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/dusseldorf
     sources:
       - accessed: 2026-11-13
         property: P937
         wikidata: Q551282
+      - url: https://d-nb.info/gnd/118571117
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/paris
     sources:
       - accessed: 2026-11-13
         property: P937
         wikidata: Q551282
+      - url: https://d-nb.info/gnd/118571117
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/zurich
     sources:
       - accessed: 2026-11-13
         property: P937
         wikidata: Q551282
+      - url: https://d-nb.info/gnd/118571117
+        source: gnd
+        accessed: 2026-12-16
   - type: studied_at
     to: institution/kunstakademie-dusseldorf
     sources:
@@ -91,7 +112,31 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q551282
+    - url: https://kulturnav.org/2c3ad0c1-ee94-42b4-80c3-2b3685d27a06
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-9608170/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/49130
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118571117
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q551282
+    - url: https://kulturnav.org/2c3ad0c1-ee94-42b4-80c3-2b3685d27a06
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-9608170/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/49130
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118571117
+      source: gnd
+      accessed: 2026-12-16

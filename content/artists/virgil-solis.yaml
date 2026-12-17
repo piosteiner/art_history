@@ -119,6 +119,18 @@ sources:
     - accessed: 2026-11-09
       property: P569
       wikidata: Q563366
+    - url: https://kulturnav.org/8997667c-adcc-42b4-a3a4-b571295e063e
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/73826
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118615300
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12558061g
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-09
       property: P570

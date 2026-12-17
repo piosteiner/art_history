@@ -52,7 +52,13 @@ sources:
     - accessed: 2026-10-28
       property: P569
       wikidata: Q17522222
+    - url: https://data.bnf.fr/ark:/12148/cb13175069c
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-28
       property: P570
       wikidata: Q17522222
+    - url: https://data.bnf.fr/ark:/12148/cb13175069c
+      source: bnf
+      accessed: 2026-12-16

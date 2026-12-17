@@ -52,7 +52,16 @@ sources:
     - accessed: 2026-11-24
       property: P569
       wikidata: Q138545
+    - url: https://id.loc.gov/authorities/names/no97000810.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-24
       property: P570
       wikidata: Q138545
+    - url: https://id.loc.gov/authorities/names/no97000810.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb167076445
+      source: bnf
+      accessed: 2026-12-16

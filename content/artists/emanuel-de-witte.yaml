@@ -20,6 +20,15 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q711203
+      - url: https://d-nb.info/gnd/118634151
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/85180
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb14492160w
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/delft
     period: 1637/1639
@@ -27,6 +36,9 @@ relationships:
       - accessed: 2026-11-03
         property: P937
         wikidata: Q711203
+      - url: https://d-nb.info/gnd/118634151
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/rotterdam
     period: 1639/1640
@@ -41,6 +53,9 @@ relationships:
       - accessed: 2026-11-03
         property: P937
         wikidata: Q711203
+      - url: https://d-nb.info/gnd/118634151
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/b3/Portrait_of_Emanuel_de_Witte_by_Jan_Stolker.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_Emanuel_de_Witte_by_Jan_Stolker.jpg
@@ -60,7 +75,28 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q711203
+    - url: https://kulturnav.org/fabaed10-7a11-4ab9-9d5d-ed95cd21f09e
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118634151
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/85180
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb14492160w
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q711203
+    - url: https://kulturnav.org/fabaed10-7a11-4ab9-9d5d-ed95cd21f09e
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118634151
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb14492160w
+      source: bnf
+      accessed: 2026-12-16

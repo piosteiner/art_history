@@ -65,7 +65,22 @@ sources:
     - accessed: 2026-11-01
       property: P569
       wikidata: Q151794
+    - url: https://kulturnav.org/4dd49611-6bf2-4629-bb3a-5c5b2a273abe
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/314506
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118620673
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-01
       property: P570
       wikidata: Q151794
+    - url: https://rkd.nl/en/explore/artists/314506
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118620673
+      source: gnd
+      accessed: 2026-12-16

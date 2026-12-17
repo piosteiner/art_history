@@ -23,6 +23,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4000015/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/2885
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb127149380
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118504975
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/lausanne
     sources:
@@ -32,6 +41,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4000015/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/2885
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb127149380
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118504975
+        source: gnd
+        accessed: 2026-12-16
   - type: studied_at
     to: institution/beaux-arts-de-paris
     sources:
@@ -63,6 +81,15 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000015/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/2885
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb127149380
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118504975
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-02
       property: P570
@@ -70,3 +97,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000015/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/2885
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb127149380
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118504975
+      source: gnd
+      accessed: 2026-12-16

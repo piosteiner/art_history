@@ -23,6 +23,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022984/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/4101
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/125987471
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/4/40/Portrait_von_Wilhelm_Balmer_%281865%E2%80%931922%29_Maler.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_von_Wilhelm_Balmer_(1865%E2%80%931922)_Maler.jpg
@@ -45,6 +51,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022984/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/4101
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/125987471
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
@@ -52,3 +64,9 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022984/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/4101
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/125987471
+      source: gnd
+      accessed: 2026-12-16

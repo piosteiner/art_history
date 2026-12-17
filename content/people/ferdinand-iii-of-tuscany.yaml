@@ -43,12 +43,18 @@ relationships:
       - accessed: 2026-10-31
         property: P19
         wikidata: Q309605
+      - url: https://d-nb.info/gnd/118686763
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/florence
     sources:
       - accessed: 2026-10-31
         property: P20
         wikidata: Q309605
+      - url: https://d-nb.info/gnd/118686763
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Joseph_Dorffmeister_-_Gro%C3%9Fherzog_Ferdinand_III._%281769-1824%29%2C_Sohn_von_Leopold_II.%2C_in_seiner_Bibliothek_sitzend%2C_Kniest%C3%BCck.jpg/1280px-Joseph_Dorffmeister_-_Gro%C3%9Fherzog_Ferdinand_III._%281769-1824%29%2C_Sohn_von_Leopold_II.%2C_in_seiner_Bibliothek_sitzend%2C_Kniest%C3%BCck.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Joseph_Dorffmeister_-_Gro%C3%9Fherzog_Ferdinand_III._(1769-1824),_Sohn_von_Leopold_II.,_in_seiner_Bibliothek_sitzend,_Kniest%C3%BCck.jpg
@@ -69,10 +75,16 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q309605
+    - url: https://d-nb.info/gnd/118686763
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q309605
+    - url: https://d-nb.info/gnd/118686763
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-20
       property: P106

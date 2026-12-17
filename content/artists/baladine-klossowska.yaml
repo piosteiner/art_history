@@ -35,6 +35,9 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q3633193
+      - url: https://d-nb.info/gnd/119079062
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/bagneux
     sources:

@@ -21,6 +21,9 @@ relationships:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q192488
+      - url: https://rkd.nl/en/explore/artists/78647
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/florence
     sources:

@@ -21,6 +21,9 @@ relationships:
       - accessed: 2026-11-04
         property: P19
         wikidata: Q15434398
+      - url: https://rkd.nl/en/explore/artists/458200
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
@@ -55,3 +58,6 @@ sources:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q15434398
+    - url: https://rkd.nl/en/explore/artists/458200
+      source: rkd
+      accessed: 2026-12-16

@@ -41,6 +41,9 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4004324/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118902334
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/d/da/Felice_Varini.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Felice_Varini.jpg

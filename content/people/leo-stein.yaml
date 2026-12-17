@@ -21,6 +21,9 @@ relationships:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q260774
+      - url: https://d-nb.info/gnd/119365081
+        source: gnd
+        accessed: 2026-12-16
   - type: sibling_of
     to: person/gertrude-stein
     sources:
@@ -51,7 +54,13 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q260774
+    - url: https://d-nb.info/gnd/119365081
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q260774
+    - url: https://d-nb.info/gnd/119365081
+      source: gnd
+      accessed: 2026-12-16

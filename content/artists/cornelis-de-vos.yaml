@@ -20,6 +20,12 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q474934
+      - url: https://d-nb.info/gnd/119055252
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/81876
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/antwerp
     sources:
@@ -52,7 +58,19 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q474934
+    - url: https://kulturnav.org/1ea2e28d-ed3b-4bb1-8c8c-f4d10175cea3
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119055252
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/81876
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q474934
+    - url: https://rkd.nl/en/explore/artists/81876
+      source: rkd
+      accessed: 2026-12-16

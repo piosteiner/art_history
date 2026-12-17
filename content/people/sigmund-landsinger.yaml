@@ -15,6 +15,9 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/210/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://d-nb.info/gnd/116682736
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "116682736"
   rkd: "352712"
@@ -32,3 +35,6 @@ sources:
     - url: https://collection.kunsthaus.ch/de/collection/item/210/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://rkd.nl/en/explore/artists/352712
+      source: rkd
+      accessed: 2026-12-16

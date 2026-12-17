@@ -22,12 +22,18 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q337082
+      - url: https://d-nb.info/gnd/11856837X
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/london
     sources:
       - accessed: 2026-11-10
         property: P20
         wikidata: Q337082
+      - url: https://d-nb.info/gnd/11856837X
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/d/df/Kyd-SpanishTragedie-title.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Kyd-SpanishTragedie-title.JPG
@@ -49,6 +55,12 @@ sources:
     - accessed: 2026-11-10
       property: P569
       wikidata: Q337082
+    - url: https://lod.nl.go.kr/page/KAC200605142
+      source: nlk
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50058277.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-10
       property: P570

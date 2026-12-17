@@ -21,6 +21,12 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/2585/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://id.loc.gov/authorities/names/n80046148.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/129068454
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/4/40/Hal_B._Wallis_-_Universal_Pictures%2C_c._1971.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Hal_B._Wallis_-_Universal_Pictures,_c._1971.jpg

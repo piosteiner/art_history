@@ -21,6 +21,12 @@ relationships:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q450181
+      - url: https://rkd.nl/en/explore/artists/434687
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb12008789w
+        source: bnf
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/8/81/Joseph_Fesch.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Joseph_Fesch.jpg
@@ -43,7 +49,19 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q450181
+    - url: https://rkd.nl/en/explore/artists/434687
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12008789w
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q450181
+    - url: https://rkd.nl/en/explore/artists/434687
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12008789w
+      source: bnf
+      accessed: 2026-12-16

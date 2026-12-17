@@ -35,3 +35,9 @@ sources:
     - accessed: 2026-11-07
       property: P570
       wikidata: Q2835596
+    - url: https://d-nb.info/gnd/124669603
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/no2021117152.html
+      source: lc
+      accessed: 2026-12-16

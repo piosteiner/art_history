@@ -21,6 +21,9 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q106350089
+      - url: https://d-nb.info/gnd/1206010819
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Devanture_de_la_maison_H%C3%A9brard%2C_8_rue_Royale%2C_8%C3%A8me_arrondissement%2C_Paris._PH23412.jpg/1280px-Devanture_de_la_maison_H%C3%A9brard%2C_8_rue_Royale%2C_8%C3%A8me_arrondissement%2C_Paris._PH23412.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Devanture_de_la_maison_H%C3%A9brard,_8_rue_Royale,_8%C3%A8me_arrondissement,_Paris._PH23412.jpg
@@ -39,7 +42,13 @@ sources:
     - url: https://collection.kunsthaus.ch/de/collection/item/2848/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://d-nb.info/gnd/1206010819
+      source: gnd
+      accessed: 2026-12-16
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/2848/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://d-nb.info/gnd/1206010819
+      source: gnd
+      accessed: 2026-12-16

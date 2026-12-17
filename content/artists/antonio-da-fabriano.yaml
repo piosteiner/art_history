@@ -15,6 +15,9 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q3620356
+      - url: https://id.loc.gov/authorities/names/nr99003335.html
+        source: lc
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/e/ec/Antonio_Da_Fabriano_-_St_Jerome_in_His_Study_-_WGA00769.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Antonio_Da_Fabriano_-_St_Jerome_in_His_Study_-_WGA00769.jpg
@@ -32,7 +35,13 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q3620356
+    - url: https://d-nb.info/gnd/120941724
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q3620356
+    - url: https://d-nb.info/gnd/120941724
+      source: gnd
+      accessed: 2026-12-16

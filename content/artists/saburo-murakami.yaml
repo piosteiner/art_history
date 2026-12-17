@@ -30,6 +30,9 @@ relationships:
       - accessed: 2026-11-01
         property: P19
         wikidata: Q3460771
+      - url: https://rkd.nl/en/explore/artists/321680
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/kyoto
     sources:
@@ -60,6 +63,9 @@ sources:
     - accessed: 2026-11-01
       property: P569
       wikidata: Q3460771
+    - url: https://id.loc.gov/authorities/names/nr96039264.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-01
       property: P570

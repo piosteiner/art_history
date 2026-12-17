@@ -21,6 +21,9 @@ relationships:
       - accessed: 2026-10-18
         property: P19
         wikidata: Q6256854
+      - url: https://rkd.nl/en/explore/artists/20225
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/bedford-square
     sources:

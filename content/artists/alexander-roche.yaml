@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q281207
+      - url: https://rkd.nl/en/explore/artists/67463
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/edinburgh
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q281207
+      - url: https://rkd.nl/en/explore/artists/67463
+        source: rkd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/d/d5/Alexander_Ignatius_Roche.png
     source_url: https://commons.wikimedia.org/wiki/File:Alexander_Ignatius_Roche.png
@@ -46,3 +52,6 @@ sources:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q281207
+    - url: https://rkd.nl/en/explore/artists/67463
+      source: rkd
+      accessed: 2026-12-16

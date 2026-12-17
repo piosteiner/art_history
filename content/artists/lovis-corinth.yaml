@@ -41,12 +41,18 @@ relationships:
       - accessed: 2026-11-03
         property: P937
         wikidata: Q157610
+      - url: https://d-nb.info/gnd/118522140
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/berlin
     sources:
       - accessed: 2026-11-03
         property: P937
         wikidata: Q157610
+      - url: https://d-nb.info/gnd/118522140
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/haarlem
     sources:
@@ -59,12 +65,18 @@ relationships:
       - accessed: 2026-11-03
         property: P937
         wikidata: Q157610
+      - url: https://d-nb.info/gnd/118522140
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/paris
     sources:
       - accessed: 2026-11-03
         property: P937
         wikidata: Q157610
+      - url: https://d-nb.info/gnd/118522140
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/the-hague
     sources:
@@ -143,7 +155,22 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q157610
+    - url: https://rkd.nl/en/explore/artists/18353
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118522140
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q157610
+    - url: https://rkd.nl/en/explore/artists/18353
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118522140
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n80002302.html
+      source: lc
+      accessed: 2026-12-16

@@ -27,12 +27,24 @@ relationships:
       - accessed: 2026-11-04
         property: P19
         wikidata: Q395741
+      - url: https://rkd.nl/en/explore/artists/76559
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/123622115
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/rome
     sources:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q395741
+      - url: https://kulturnav.org/33c09b16-0d38-4d7c-acc3-1e8a4e15cf57
+        source: kulturnav
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/76559
+        source: rkd
+        accessed: 2026-12-16
 identifiers:
   bnf: 14564388v
   gnd: "123622115"
@@ -55,3 +67,12 @@ sources:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q395741
+    - url: https://kulturnav.org/33c09b16-0d38-4d7c-acc3-1e8a4e15cf57
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/76559
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/123622115
+      source: gnd
+      accessed: 2026-12-16

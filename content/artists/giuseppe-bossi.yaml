@@ -22,6 +22,18 @@ relationships:
       - accessed: 2026-10-31
         property: P20
         wikidata: Q428638
+      - url: https://d-nb.info/gnd/100429521
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/11189
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n84186659.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb12685581j
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: institution/brera-academy
     sources:
@@ -34,6 +46,9 @@ relationships:
       - accessed: 2026-10-31
         property: P937
         wikidata: Q428638
+      - url: https://d-nb.info/gnd/100429521
+        source: gnd
+        accessed: 2026-12-16
   - type: studied_at
     to: institution/brera-academy
     sources:
@@ -58,7 +73,16 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q428638
+    - url: https://d-nb.info/gnd/100429521
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q428638
+    - url: https://d-nb.info/gnd/100429521
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12685581j
+      source: bnf
+      accessed: 2026-12-16

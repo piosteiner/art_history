@@ -20,12 +20,27 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q554847
+      - url: https://rkd.nl/en/explore/artists/19500
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/123896452
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb14445319p
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/dordrecht
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q554847
+      - url: https://rkd.nl/en/explore/artists/19500
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/123896452
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/utrecht
     sources:
@@ -59,7 +74,19 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q554847
+    - url: https://rkd.nl/en/explore/artists/19500
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q554847
+    - url: https://kulturnav.org/ac787121-9482-401d-b363-3e0ebcefe79b
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/19500
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb14445319p
+      source: bnf
+      accessed: 2026-12-16

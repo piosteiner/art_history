@@ -28,12 +28,36 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q704661
+      - url: https://rkd.nl/en/explore/artists/49137
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118571222
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n82081829.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb125070736
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/wurzburg
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q704661
+      - url: https://rkd.nl/en/explore/artists/49137
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118571222
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n82081829.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb125070736
+        source: bnf
+        accessed: 2026-12-16
   - type: studied_at
     to: institution/academy-of-fine-arts-munich
     period: 1864
@@ -68,7 +92,28 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q704661
+    - url: https://rkd.nl/en/explore/artists/49137
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118571222
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n82081829.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb125070736
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q704661
+    - url: https://rkd.nl/en/explore/artists/49137
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n82081829.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb125070736
+      source: bnf
+      accessed: 2026-12-16

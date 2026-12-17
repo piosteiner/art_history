@@ -73,6 +73,12 @@ sources:
     - accessed: 2026-10-28
       property: P570
       wikidata: Q942995
+    - url: https://id.loc.gov/authorities/names/n81023171.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119180616
+      source: bnf
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-28
       property: P106

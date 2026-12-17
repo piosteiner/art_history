@@ -30,12 +30,18 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q328758
+      - url: https://data.bnf.fr/ark:/12148/cb13091496n
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-11-10
         property: P20
         wikidata: Q328758
+      - url: https://data.bnf.fr/ark:/12148/cb13091496n
+        source: bnf
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Janet%2C_Pierre_CIPB1848.jpg/1280px-Janet%2C_Pierre_CIPB1848.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Janet,_Pierre_CIPB1848.jpg
@@ -56,10 +62,19 @@ sources:
     - accessed: 2026-11-10
       property: P569
       wikidata: Q328758
+    - url: https://data.bnf.fr/ark:/12148/cb13091496n
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118775928
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-10
       property: P570
       wikidata: Q328758
+    - url: https://d-nb.info/gnd/118775928
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-10
       property: P106

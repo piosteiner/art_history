@@ -16,6 +16,9 @@ relationships:
       - accessed: 2026-11-24
         property: P20
         wikidata: Q3659304
+      - url: https://data.bnf.fr/ark:/12148/cb162655752
+        source: bnf
+        accessed: 2026-12-16
   - type: relative_of
     to: person/charlotte-de-lenoncourt
     label: cousin
@@ -46,3 +49,6 @@ sources:
     - accessed: 2026-11-24
       property: P570
       wikidata: Q3659304
+    - url: https://data.bnf.fr/ark:/12148/cb162655752
+      source: bnf
+      accessed: 2026-12-16

@@ -69,10 +69,19 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q105013
+    - url: https://rkd.nl/en/explore/artists/359656
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q105013
+    - url: https://rkd.nl/en/explore/artists/359656
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118535978
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-30
       property: P106

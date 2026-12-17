@@ -14,12 +14,24 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q7793
+      - url: https://d-nb.info/gnd/11851427X
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/11973
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/rome
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q7793
+      - url: https://d-nb.info/gnd/11851427X
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/11973
+        source: rkd
+        accessed: 2026-12-16
   - type: associated_with
     to: movement/high-renaissance
     sources:
@@ -45,6 +57,15 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q7793
+    - url: https://kulturnav.org/ed211711-527b-42ea-af0e-d001aadb6e0e
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/11851427X
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/11973
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570

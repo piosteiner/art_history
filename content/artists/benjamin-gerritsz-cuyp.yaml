@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q552910
+      - url: https://rkd.nl/en/explore/artists/19499
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/dordrecht
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q552910
+      - url: https://rkd.nl/en/explore/artists/19499
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/the-hague
     sources:
@@ -67,7 +73,16 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q552910
+    - url: https://d-nb.info/gnd/120607204
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://kulturnav.org/0dada095-830c-4ec4-9b6f-e9671d3a58df
+      source: kulturnav
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q552910
+    - url: https://kulturnav.org/0dada095-830c-4ec4-9b6f-e9671d3a58df
+      source: kulturnav
+      accessed: 2026-12-16

@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q473684
+      - url: https://rkd.nl/en/explore/artists/79783
+        source: rkd
+        accessed: 2026-12-16
 identifiers:
   bnf: 12489608c
   gnd: "118767909"
@@ -34,7 +37,25 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q473684
+    - url: https://kulturnav.org/39e8d7c6-cb6a-4635-a5a2-7e9316a98535
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/79783
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118767909
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12489608c
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q473684
+    - url: https://kulturnav.org/39e8d7c6-cb6a-4635-a5a2-7e9316a98535
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12489608c
+      source: bnf
+      accessed: 2026-12-16

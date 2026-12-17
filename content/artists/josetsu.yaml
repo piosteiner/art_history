@@ -18,6 +18,9 @@ relationships:
       - accessed: 2026-11-02
         property: P20
         wikidata: Q3089258
+      - url: https://d-nb.info/gnd/1053351658
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "1053351658"
   lc: no96030308

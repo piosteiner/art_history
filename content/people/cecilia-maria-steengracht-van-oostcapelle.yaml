@@ -21,12 +21,18 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/3084/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://rkd.nl/en/explore/artists/426316
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/the-hague
     sources:
       - url: https://collection.kunsthaus.ch/de/collection/item/3084/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://rkd.nl/en/explore/artists/426316
+        source: rkd
+        accessed: 2026-12-16
   - type: child_of
     to: person/johan-steengracht-van-oostkapelle
     sources:

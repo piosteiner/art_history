@@ -182,6 +182,9 @@ sources:
     - accessed: 2026-11-23
       property: P571
       wikidata: Q20173186
+    - url: https://www.nga.gov/collection/art-object-page.7.html
+      source: national-gallery-of-art-collection
+      accessed: 2026-12-16
   creator:
     - accessed: 2026-11-23
       property: P170
@@ -190,10 +193,16 @@ sources:
     - accessed: 2026-11-23
       property: P186
       wikidata: Q20173186
+    - url: https://www.nga.gov/collection/art-object-page.7.html
+      source: national-gallery-of-art-collection
+      accessed: 2026-12-16
   institution:
     - accessed: 2026-11-23
       property: P195
       wikidata: Q20173186
+    - url: https://www.nga.gov/collection/art-object-page.7.html
+      source: national-gallery-of-art-collection
+      accessed: 2026-12-16
   inventory_number:
     - accessed: 2026-11-23
       property: P217

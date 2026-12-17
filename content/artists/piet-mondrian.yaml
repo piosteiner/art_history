@@ -28,6 +28,12 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q151803
+      - url: https://rkd.nl/en/explore/artists/56854
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118583441
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/amsterdam
     sources:
@@ -103,7 +109,37 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q151803
+    - url: https://kulturnav.org/51111de3-4b91-45fb-9468-5eaf68387923
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/56854
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118583441
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79135254.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11916482s
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q151803
+    - url: https://kulturnav.org/51111de3-4b91-45fb-9468-5eaf68387923
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/56854
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118583441
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79135254.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11916482s
+      source: bnf
+      accessed: 2026-12-16

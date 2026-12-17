@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q672255
+      - url: https://rkd.nl/en/explore/artists/64993
+        source: rkd
+        accessed: 2026-12-16
 identifiers:
   gnd: 12231297X
   idref: "123709210"
@@ -36,3 +39,6 @@ sources:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q672255
+    - url: https://rkd.nl/en/explore/artists/64993
+      source: rkd
+      accessed: 2026-12-16

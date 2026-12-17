@@ -34,6 +34,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4000766/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118553402
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/39425
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n82256087.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/zurich
     sources:
@@ -43,6 +52,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4000766/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118553402
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/39425
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n82256087.html
+        source: lc
+        accessed: 2026-12-16
   - type: lived_in
     to: place/mouans-sartoux
     sources:
@@ -116,6 +134,15 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000766/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://kulturnav.org/ea9253cc-ed56-4be0-b389-5dddd6800fcf
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118553402
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/39425
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-12-09
       property: P570
@@ -123,3 +150,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000766/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://kulturnav.org/ea9253cc-ed56-4be0-b389-5dddd6800fcf
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118553402
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/39425
+      source: rkd
+      accessed: 2026-12-16

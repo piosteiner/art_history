@@ -22,12 +22,27 @@ relationships:
       - accessed: 2026-10-09
         property: P19
         wikidata: Q1542805
+      - url: https://rkd.nl/en/explore/artists/357045
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50007219.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119527162
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/upperville
     sources:
       - accessed: 2026-10-09
         property: P20
         wikidata: Q1542805
+      - url: https://rkd.nl/en/explore/artists/357045
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50007219.html
+        source: lc
+        accessed: 2026-12-16
   - type: founded
     to: institution/yale-center-for-british-art
     sources:
@@ -71,7 +86,19 @@ sources:
     - accessed: 2026-10-09
       property: P569
       wikidata: Q1542805
+    - url: https://rkd.nl/en/explore/artists/357045
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50007219.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-09
       property: P570
       wikidata: Q1542805
+    - url: https://rkd.nl/en/explore/artists/357045
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50007219.html
+      source: lc
+      accessed: 2026-12-16

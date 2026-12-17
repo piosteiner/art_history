@@ -105,7 +105,31 @@ sources:
     - accessed: 2026-11-07
       property: P569
       wikidata: Q107194
+    - url: https://d-nb.info/gnd/118542672
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/34262
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50032968.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119060291
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-07
       property: P570
       wikidata: Q107194
+    - url: https://d-nb.info/gnd/118542672
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/34262
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50032968.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119060291
+      source: bnf
+      accessed: 2026-12-16

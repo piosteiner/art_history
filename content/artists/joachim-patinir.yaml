@@ -20,6 +20,12 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q442491
+      - url: https://rkd.nl/en/explore/artists/62060
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118591975
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/antwerp
     sources:
@@ -45,7 +51,13 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q442491
+    - url: https://d-nb.info/gnd/118591975
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q442491
+    - url: https://d-nb.info/gnd/118591975
+      source: gnd
+      accessed: 2026-12-16

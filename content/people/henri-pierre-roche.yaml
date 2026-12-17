@@ -63,7 +63,16 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q1605686
+    - url: https://id.loc.gov/authorities/names/n82117695.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119222965
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q1605686
+    - url: https://data.bnf.fr/ark:/12148/cb119222965
+      source: bnf
+      accessed: 2026-12-16

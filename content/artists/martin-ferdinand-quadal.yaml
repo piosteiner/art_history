@@ -23,6 +23,12 @@ relationships:
       - url: https://collection.kunstsammlungenakademie.at/de/collection/item/536/
         source: akademie-sammlung-online
         accessed: 2026-10-21
+      - url: https://rkd.nl/en/explore/artists/65182
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/138364397
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/saint-petersburg
     sources:
@@ -32,6 +38,12 @@ relationships:
       - url: https://collection.kunstsammlungenakademie.at/de/collection/item/536/
         source: akademie-sammlung-online
         accessed: 2026-10-21
+      - url: https://rkd.nl/en/explore/artists/65182
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/138364397
+        source: gnd
+        accessed: 2026-12-16
   - type: student_of
     to: artist/francois-boucher
     sources:
@@ -62,7 +74,19 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q301665
+    - url: https://rkd.nl/en/explore/artists/65182
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/138364397
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q301665
+    - url: https://rkd.nl/en/explore/artists/65182
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/138364397
+      source: gnd
+      accessed: 2026-12-16

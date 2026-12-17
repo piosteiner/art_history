@@ -73,6 +73,18 @@ relationships:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q47906
+      - url: https://rkd.nl/en/explore/artists/462199
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n80061235.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11968086k
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118540157
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hermann_G%C3%B6ring_-_R%C3%B6hr.jpg/1280px-Hermann_G%C3%B6ring_-_R%C3%B6hr.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Hermann_G%C3%B6ring_-_R%C3%B6hr.jpg
@@ -96,7 +108,31 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q47906
+    - url: https://rkd.nl/en/explore/artists/462199
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n80061235.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11968086k
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118540157
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q47906
+    - url: https://rkd.nl/en/explore/artists/462199
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n80061235.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11968086k
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118540157
+      source: gnd
+      accessed: 2026-12-16

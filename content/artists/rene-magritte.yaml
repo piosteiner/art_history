@@ -25,12 +25,24 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q7836
+      - url: https://rkd.nl/en/explore/artists/51983
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118576208
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79086870.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/schaerbeek
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q7836
+      - url: https://rkd.nl/en/explore/artists/51983
+        source: rkd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/rene-magritte-house
     period: 1930/1954
@@ -119,7 +131,31 @@ sources:
     - accessed: 2026-10-09
       property: P569
       wikidata: Q7836
+    - url: https://kulturnav.org/43f34bff-8eea-4658-960d-cd38d20eb5b8
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/51983
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118576208
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79086870.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-09
       property: P570
       wikidata: Q7836
+    - url: https://kulturnav.org/43f34bff-8eea-4658-960d-cd38d20eb5b8
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/51983
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118576208
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79086870.html
+      source: lc
+      accessed: 2026-12-16

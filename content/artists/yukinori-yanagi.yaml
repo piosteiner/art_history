@@ -24,6 +24,9 @@ relationships:
       - accessed: 2026-11-02
         property: P19
         wikidata: Q11534312
+      - url: https://rkd.nl/en/explore/artists/223572
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/new-york-city
     sources:

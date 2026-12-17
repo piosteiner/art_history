@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q115997
+      - url: https://rkd.nl/en/explore/artists/29519
+        source: rkd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Hans_Fries_002.jpg/1280px-Hans_Fries_002.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Hans_Fries_002.jpg
@@ -44,3 +47,6 @@ sources:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q115997
+    - url: https://id.loc.gov/authorities/names/nr93051313.html
+      source: lc
+      accessed: 2026-12-16

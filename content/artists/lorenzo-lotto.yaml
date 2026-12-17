@@ -20,12 +20,24 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q310973
+      - url: https://rkd.nl/en/explore/artists/50989
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50042418.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/loreto
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q310973
+      - url: https://rkd.nl/en/explore/artists/50989
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50042418.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/ancona
     sources:
@@ -94,7 +106,25 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q310973
+    - url: https://kulturnav.org/ed2fbc98-f7e0-45f0-92a9-d3a52ecd295d
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/50989
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118780530
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q310973
+    - url: https://kulturnav.org/ed2fbc98-f7e0-45f0-92a9-d3a52ecd295d
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/50989
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118780530
+      source: gnd
+      accessed: 2026-12-16

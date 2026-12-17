@@ -20,6 +20,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4000011/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118502557
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/1538
+        source: rkd
+        accessed: 2026-12-16
   - type: studied_at
     to: institution/academy-of-fine-arts-munich
     sources:
@@ -63,6 +69,18 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000011/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/118502557
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/1538
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n83224756.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119354761
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
@@ -70,3 +88,15 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000011/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/118502557
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/1538
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n83224756.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119354761
+      source: bnf
+      accessed: 2026-12-16

@@ -40,7 +40,25 @@ sources:
     - accessed: 2026-11-01
       property: P569
       wikidata: Q484901
+    - url: https://lod.nl.go.kr/page/KAC201232324
+      source: nlk
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/1089621159
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n2013041022.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-01
       property: P570
       wikidata: Q484901
+    - url: https://lod.nl.go.kr/page/KAC201232324
+      source: nlk
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/1089621159
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n2013041022.html
+      source: lc
+      accessed: 2026-12-16

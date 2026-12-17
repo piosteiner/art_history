@@ -25,6 +25,9 @@ sources:
     - accessed: 2026-11-02
       property: P131
       wikidata: Q134513361
+    - url: https://d-nb.info/gnd/1003203-4
+      source: gnd
+      accessed: 2026-12-16
   address:
     - accessed: 2026-11-02
       property: P6375
@@ -36,6 +39,9 @@ sources:
     - note: ""
       source: wikidata-q134513361
       accessed: 2026-12-02
+    - url: https://d-nb.info/gnd/1003203-4
+      source: gnd
+      accessed: 2026-12-16
   location:
     - accessed: 2026-11-02
       property: P625

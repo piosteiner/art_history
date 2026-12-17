@@ -42,7 +42,25 @@ sources:
     - url: https://collection.kunsthaus.ch/de/collection/item/540/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://id.loc.gov/authorities/names/nr90026208.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12765074n
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/126252513
+      source: gnd
+      accessed: 2026-12-16
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/540/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://id.loc.gov/authorities/names/nr90026208.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12765074n
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/126252513
+      source: gnd
+      accessed: 2026-12-16

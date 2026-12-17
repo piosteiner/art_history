@@ -15,12 +15,18 @@ relationships:
       - accessed: 2026-11-04
         property: P19
         wikidata: Q60461097
+      - url: https://d-nb.info/gnd/118867679
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/frankfurt
     sources:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q60461097
+      - url: https://d-nb.info/gnd/118867679
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Max_Beckmann_-_Tannenbaum_geht_nach_New_York.jpg/1280px-Max_Beckmann_-_Tannenbaum_geht_nach_New_York.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Max_Beckmann_-_Tannenbaum_geht_nach_New_York.jpg
@@ -41,7 +47,19 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q60461097
+    - url: https://data.bnf.fr/ark:/12148/cb145329810
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118867679
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q60461097
+    - url: https://data.bnf.fr/ark:/12148/cb145329810
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118867679
+      source: gnd
+      accessed: 2026-12-16

@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q651521
+      - url: https://rkd.nl/en/explore/artists/33074
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/antwerp
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q651521
+      - url: https://rkd.nl/en/explore/artists/33074
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/antwerp
     sources:
@@ -55,3 +61,9 @@ sources:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q651521
+    - url: https://rkd.nl/en/explore/artists/33074
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb15037013h
+      source: bnf
+      accessed: 2026-12-16

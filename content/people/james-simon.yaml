@@ -30,12 +30,24 @@ relationships:
       - accessed: 2026-11-04
         property: P19
         wikidata: Q84859
+      - url: https://rkd.nl/en/explore/artists/361668
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb10594066s
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/117392634
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/berlin
     sources:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q84859
+      - url: https://data.bnf.fr/ark:/12148/cb10594066s
+        source: bnf
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/b8/James_Simon.png
     source_url: https://commons.wikimedia.org/wiki/File:James_Simon.png
@@ -57,7 +69,16 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q84859
+    - url: https://data.bnf.fr/ark:/12148/cb10594066s
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q84859
+    - url: https://rkd.nl/en/explore/artists/361668
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb10594066s
+      source: bnf
+      accessed: 2026-12-16

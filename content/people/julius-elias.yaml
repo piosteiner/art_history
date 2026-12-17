@@ -21,6 +21,9 @@ relationships:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q1712584
+      - url: https://d-nb.info/gnd/116447710
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/6/6e/Julius_Elias_%28Art_historian%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Julius_Elias_(Art_historian).jpg
@@ -41,7 +44,19 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q1712584
+    - url: https://data.bnf.fr/ark:/12148/cb128876433
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/116447710
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q1712584
+    - url: https://data.bnf.fr/ark:/12148/cb128876433
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/116447710
+      source: gnd
+      accessed: 2026-12-16

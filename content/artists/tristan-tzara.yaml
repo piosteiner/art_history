@@ -91,12 +91,21 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-13161760/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/105573
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119273045
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/7th-arrondissement-of-paris
     sources:
       - accessed: 2026-12-09
         property: P20
         wikidata: Q16409
+      - url: https://data.bnf.fr/ark:/12148/cb119273045
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
@@ -106,6 +115,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-13161760/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/105573
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118624938
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/bucharest
     sources:
@@ -124,6 +139,9 @@ relationships:
       - accessed: 2026-12-09
         property: P937
         wikidata: Q16409
+      - url: https://d-nb.info/gnd/118624938
+        source: gnd
+        accessed: 2026-12-16
   - type: influenced_by
     to: person/jules-laforgue
     sources:
@@ -165,7 +183,16 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-13161760/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/118624938
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-12-09
       property: P570
       wikidata: Q16409
+    - url: https://rkd.nl/en/explore/artists/105573
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119273045
+      source: bnf
+      accessed: 2026-12-16

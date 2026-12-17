@@ -55,6 +55,12 @@ sources:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q2007354
+    - url: https://id.loc.gov/authorities/names/nr96019755.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/12201149X
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-19
       property: P106

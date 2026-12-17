@@ -40,6 +40,9 @@ relationships:
       - url: https://id.loc.gov/authorities/names/n79021554.html
         source: lc
         accessed: 2026-10-13
+      - url: https://data.bnf.fr/ark:/12148/cb11898472f
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/figueres
     sources:
@@ -55,6 +58,9 @@ relationships:
       - url: https://id.loc.gov/authorities/names/n79021554.html
         source: lc
         accessed: 2026-10-13
+      - url: https://data.bnf.fr/ark:/12148/cb11898472f
+        source: bnf
+        accessed: 2026-12-16
   - type: lived_in
     to: place/figueres
     sources:
@@ -195,6 +201,9 @@ sources:
     - url: https://id.loc.gov/authorities/names/n79021554.html
       source: lc
       accessed: 2026-10-13
+    - url: https://kulturnav.org/a6d880ad-a6d4-4ff1-82a0-1b1ec8ca283f
+      source: kulturnav
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-09
       property: P570
@@ -205,3 +214,9 @@ sources:
     - url: https://id.loc.gov/authorities/names/n79021554.html
       source: lc
       accessed: 2026-10-13
+    - url: https://kulturnav.org/a6d880ad-a6d4-4ff1-82a0-1b1ec8ca283f
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11898472f
+      source: bnf
+      accessed: 2026-12-16

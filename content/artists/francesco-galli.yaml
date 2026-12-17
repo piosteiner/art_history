@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q3081033
+      - url: https://rkd.nl/en/explore/artists/28931
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/venice
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q3081033
+      - url: https://rkd.nl/en/explore/artists/28931
+        source: rkd
+        accessed: 2026-12-16
 identifiers:
   gnd: "124943063"
   kulturnav: c3681574-35a8-48f4-a93b-201f1380bc27
@@ -42,3 +48,6 @@ sources:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q3081033
+    - url: https://rkd.nl/en/explore/artists/28931
+      source: rkd
+      accessed: 2026-12-16

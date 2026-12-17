@@ -14,7 +14,14 @@ identifiers:
   ulan: "500450661"
   viaf: "151945708"
 sources:
+  place:
+    - url: https://d-nb.info/gnd/2083504-8
+      source: gnd
+      accessed: 2026-12-16
   founded:
     - accessed: 2026-10-28
       property: P571
       wikidata: Q53678062
+    - url: https://d-nb.info/gnd/2083504-8
+      source: gnd
+      accessed: 2026-12-16

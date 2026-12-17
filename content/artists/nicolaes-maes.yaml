@@ -20,12 +20,30 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q505150
+      - url: https://kulturnav.org/d5285c30-c502-495b-8d5e-5b4629749aed
+        source: kulturnav
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/51906
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/122131924
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/amsterdam
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q505150
+      - url: https://kulturnav.org/d5285c30-c502-495b-8d5e-5b4629749aed
+        source: kulturnav
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/51906
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/122131924
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/amsterdam
     period: 1648/1653
@@ -77,6 +95,9 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q505150
+    - url: https://rkd.nl/en/explore/artists/51906
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570

@@ -26,6 +26,9 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q367858
+      - url: https://rkd.nl/en/explore/artists/41157
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/bruges
     sources:
@@ -45,7 +48,19 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q367858
+    - url: https://id.loc.gov/authorities/names/nr99009818.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q367858
+    - url: https://d-nb.info/gnd/122718143
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/41157
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr99009818.html
+      source: lc
+      accessed: 2026-12-16

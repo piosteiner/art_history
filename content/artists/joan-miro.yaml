@@ -78,7 +78,34 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q152384
+    - url: https://kulturnav.org/cee6a6fe-b871-4682-a541-5692302c8746
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/56373
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118582712
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119162738
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q152384
+    - url: https://kulturnav.org/cee6a6fe-b871-4682-a541-5692302c8746
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/56373
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118582712
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79038450.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119162738
+      source: bnf
+      accessed: 2026-12-16

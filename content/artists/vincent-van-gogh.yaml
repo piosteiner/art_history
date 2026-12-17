@@ -25,9 +25,17 @@ relationships:
   - type: born_in
     to: place/zundert
     period: 1853-03-30
+    sources:
+      - url: https://d-nb.info/gnd/118540416
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/auvers-sur-oise
     period: 1890-07-29
+    sources:
+      - url: https://d-nb.info/gnd/118540416
+        source: gnd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/the-hague
     period: 1881-12/1883-09
@@ -102,7 +110,13 @@ sources:
     - accessed: 2026-10-29
       property: P569
       wikidata: Q5582
+    - url: https://d-nb.info/gnd/118540416
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-29
       property: P570
       wikidata: Q5582
+    - url: https://d-nb.info/gnd/118540416
+      source: gnd
+      accessed: 2026-12-16

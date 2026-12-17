@@ -21,6 +21,9 @@ relationships:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q463803
+      - url: https://d-nb.info/gnd/130011436
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Paul_C%C3%A9zanne_-_Madame_C%C3%A9zanne_in_Blue_-_Google_Art_Project.jpg/1280px-Paul_C%C3%A9zanne_-_Madame_C%C3%A9zanne_in_Blue_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Madame_C%C3%A9zanne_in_Blue_-_Google_Art_Project.jpg
@@ -41,7 +44,19 @@ sources:
     - accessed: 2026-10-18
       property: P569
       wikidata: Q463803
+    - url: https://data.bnf.fr/ark:/12148/cb155604033
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/130011436
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-18
       property: P570
       wikidata: Q463803
+    - url: https://data.bnf.fr/ark:/12148/cb155604033
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/130011436
+      source: gnd
+      accessed: 2026-12-16

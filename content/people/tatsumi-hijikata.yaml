@@ -36,10 +36,16 @@ sources:
     - accessed: 2026-11-01
       property: P569
       wikidata: Q2266040
+    - url: https://id.loc.gov/authorities/names/n83195285.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-01
       property: P570
       wikidata: Q2266040
+    - url: https://id.loc.gov/authorities/names/n83195285.html
+      source: lc
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-01
       property: P106

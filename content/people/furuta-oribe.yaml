@@ -40,6 +40,12 @@ sources:
     - accessed: 2026-11-01
       property: P569
       wikidata: Q1058793
+    - url: https://data.bnf.fr/ark:/12148/cb150462658
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/129306541
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-01
       property: P570

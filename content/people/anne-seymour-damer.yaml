@@ -22,6 +22,18 @@ relationships:
       - accessed: 2026-11-24
         property: P20
         wikidata: Q1246573
+      - url: https://rkd.nl/en/explore/artists/455554
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/nr00003596.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb165441091
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/140368124
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Anne_Seymour_Damer_%28n%C3%A9e_Conway%29_by_Sir_Joshua_Reynolds.jpg/1280px-Anne_Seymour_Damer_%28n%C3%A9e_Conway%29_by_Sir_Joshua_Reynolds.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Anne_Seymour_Damer_(n%C3%A9e_Conway)_by_Sir_Joshua_Reynolds.jpg
@@ -45,7 +57,22 @@ sources:
     - accessed: 2026-11-24
       property: P569
       wikidata: Q1246573
+    - url: https://data.bnf.fr/ark:/12148/cb165441091
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-24
       property: P570
       wikidata: Q1246573
+    - url: https://kulturnav.org/f7b09af3-5260-4c7d-b902-8506d292c60b
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/455554
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr00003596.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb165441091
+      source: bnf
+      accessed: 2026-12-16

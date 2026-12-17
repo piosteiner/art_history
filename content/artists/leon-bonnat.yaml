@@ -81,7 +81,31 @@ sources:
     - accessed: 2026-11-25
       property: P569
       wikidata: Q170259
+    - url: https://rkd.nl/en/explore/artists/10393
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/116241772
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n96008046.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb13509169v
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-25
       property: P570
       wikidata: Q170259
+    - url: https://rkd.nl/en/explore/artists/10393
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/116241772
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n96008046.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb13509169v
+      source: bnf
+      accessed: 2026-12-16

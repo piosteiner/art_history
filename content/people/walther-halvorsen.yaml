@@ -15,12 +15,24 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q12010372
+      - url: https://kulturnav.org/c3e771b9-ec29-410b-8ba7-848f9e4ce919
+        source: kulturnav
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/1244411655
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/oslo
     sources:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q12010372
+      - url: https://kulturnav.org/c3e771b9-ec29-410b-8ba7-848f9e4ce919
+        source: kulturnav
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/1244411655
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "1244411655"
   idref: "236637428"
@@ -36,7 +48,19 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q12010372
+    - url: https://kulturnav.org/c3e771b9-ec29-410b-8ba7-848f9e4ce919
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/1244411655
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q12010372
+    - url: https://kulturnav.org/c3e771b9-ec29-410b-8ba7-848f9e4ce919
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/1244411655
+      source: gnd
+      accessed: 2026-12-16

@@ -21,6 +21,9 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q1634926
+      - url: https://d-nb.info/gnd/11764840X
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/berlin
     sources:

@@ -20,18 +20,30 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q250194
+      - url: https://d-nb.info/gnd/118532731
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/27849
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/paris
     sources:
       - accessed: 2026-11-12
         property: P937
         wikidata: Q250194
+      - url: https://d-nb.info/gnd/118532731
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/rome
     sources:
       - accessed: 2026-11-12
         property: P937
         wikidata: Q250194
+      - url: https://d-nb.info/gnd/118532731
+        source: gnd
+        accessed: 2026-12-16
   - type: studied_at
     to: institution/kunstakademie-dusseldorf
     sources:
@@ -63,7 +75,19 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q250194
+    - url: https://d-nb.info/gnd/118532731
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/27849
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q250194
+    - url: https://d-nb.info/gnd/118532731
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/27849
+      source: rkd
+      accessed: 2026-12-16

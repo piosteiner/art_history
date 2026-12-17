@@ -29,6 +29,15 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q54019
+      - url: https://rkd.nl/en/explore/artists/434359
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50053726.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119095777
+        source: gnd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/saint-petersburg
     sources:

@@ -22,10 +22,19 @@ sources:
     - accessed: 2026-11-02
       property: P569
       wikidata: Q52148508
+    - url: https://rkd.nl/en/explore/artists/125526
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/1336993618
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-02
       property: P570
       wikidata: Q52148508
+    - url: https://rkd.nl/en/explore/artists/125526
+      source: rkd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-02
       property: P106

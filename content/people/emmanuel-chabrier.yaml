@@ -45,7 +45,19 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q313374
+    - url: https://id.loc.gov/authorities/names/n79105801.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/11866901X
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q313374
+    - url: https://id.loc.gov/authorities/names/n79105801.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/11866901X
+      source: gnd
+      accessed: 2026-12-16

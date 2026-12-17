@@ -43,6 +43,12 @@ relationships:
       - accessed: 2026-11-02
         property: P20
         wikidata: Q14633979
+      - url: https://d-nb.info/gnd/118520660
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/16773
+        source: rkd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/2/22/Christo_%28cropped%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Christo_(cropped).jpg
@@ -61,7 +67,25 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q14633979
+    - url: https://d-nb.info/gnd/118520660
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/16773
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50037641.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q14633979
+    - url: https://d-nb.info/gnd/118520660
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/16773
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50037641.html
+      source: lc
+      accessed: 2026-12-16

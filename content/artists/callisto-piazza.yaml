@@ -20,7 +20,19 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q2934270
+    - url: https://d-nb.info/gnd/123030048
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q2934270
+    - url: https://d-nb.info/gnd/123030048
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr91028764.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://kulturnav.org/6d4b701c-cd87-4467-b7a4-7949c14d6cf1
+      source: kulturnav
+      accessed: 2026-12-16

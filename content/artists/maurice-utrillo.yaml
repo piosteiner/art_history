@@ -46,7 +46,28 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q108301
+    - url: https://kulturnav.org/6de7b071-9afc-4590-9640-eb9f81321ebc
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/78861
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50046516.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q108301
+    - url: https://kulturnav.org/6de7b071-9afc-4590-9640-eb9f81321ebc
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/78861
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50046516.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119584498
+      source: bnf
+      accessed: 2026-12-16

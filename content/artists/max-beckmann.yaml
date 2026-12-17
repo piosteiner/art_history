@@ -32,24 +32,45 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q164683
+      - url: https://rkd.nl/en/explore/artists/5533
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118508210
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79139651.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/new-york-city
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q164683
+      - url: https://rkd.nl/en/explore/artists/5533
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118508210
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/amsterdam
     sources:
       - accessed: 2026-11-12
         property: P937
         wikidata: Q164683
+      - url: https://d-nb.info/gnd/118508210
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/berlin
     sources:
       - accessed: 2026-11-12
         property: P937
         wikidata: Q164683
+      - url: https://d-nb.info/gnd/118508210
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/brunswick
     sources:
@@ -68,6 +89,9 @@ relationships:
       - accessed: 2026-11-12
         property: P937
         wikidata: Q164683
+      - url: https://d-nb.info/gnd/118508210
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/london
     sources:
@@ -157,7 +181,28 @@ sources:
     - url: https://d-nb.info/gnd/118508210
       source: gnd
       accessed: 2026-11-13
+    - url: https://kulturnav.org/30bd42fc-bc0a-4e9f-b5bf-3204a02a641d
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/5533
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79139651.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q164683
+    - url: https://kulturnav.org/30bd42fc-bc0a-4e9f-b5bf-3204a02a641d
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/5533
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118508210
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79139651.html
+      source: lc
+      accessed: 2026-12-16

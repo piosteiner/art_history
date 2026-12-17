@@ -155,7 +155,31 @@ sources:
     - accessed: 2026-10-18
       property: P569
       wikidata: Q148475
+    - url: https://recherche.sik-isea.ch/sik:person-4023342/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/18465
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118522256
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12001264g
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-18
       property: P570
       wikidata: Q148475
+    - url: https://recherche.sik-isea.ch/sik:person-4023342/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/18465
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118522256
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12001264g
+      source: bnf
+      accessed: 2026-12-16

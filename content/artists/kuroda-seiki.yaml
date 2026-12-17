@@ -24,6 +24,12 @@ relationships:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q910913
+      - url: https://rkd.nl/en/explore/artists/301898
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/137363788
+        source: gnd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/paris
     period: 1884/1893-07
@@ -69,3 +75,15 @@ sources:
     - accessed: 2026-10-28
       property: P570
       wikidata: Q910913
+    - url: https://rkd.nl/en/explore/artists/301898
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/137363788
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n82139173.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb14527364r
+      source: bnf
+      accessed: 2026-12-16

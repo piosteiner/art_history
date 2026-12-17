@@ -48,7 +48,16 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q124171
+    - url: https://rkd.nl/en/explore/artists/362772
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/136064787
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q124171
+    - url: https://d-nb.info/gnd/136064787
+      source: gnd
+      accessed: 2026-12-16

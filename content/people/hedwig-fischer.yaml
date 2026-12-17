@@ -30,6 +30,9 @@ relationships:
       - accessed: 2026-11-25
         property: P20
         wikidata: Q94763749
+      - url: https://d-nb.info/gnd/118910671
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "118910671"
   idref: "056775946"
@@ -44,10 +47,16 @@ sources:
     - accessed: 2026-11-25
       property: P569
       wikidata: Q94763749
+    - url: https://d-nb.info/gnd/118910671
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-25
       property: P570
       wikidata: Q94763749
+    - url: https://d-nb.info/gnd/118910671
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-25
       property: P106

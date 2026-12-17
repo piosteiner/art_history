@@ -33,12 +33,21 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q237196
+      - url: https://data.bnf.fr/ark:/12148/cb118864973
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/london
     sources:
       - accessed: 2026-11-10
         property: P20
         wikidata: Q237196
+      - url: https://data.bnf.fr/ark:/12148/cb118864973
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/11870057X
+        source: gnd
+        accessed: 2026-12-16
   - type: influenced_by
     to: person/robert-louis-stevenson
     sources:
@@ -66,10 +75,28 @@ sources:
     - accessed: 2026-11-10
       property: P569
       wikidata: Q237196
+    - url: https://id.loc.gov/authorities/names/n80010495.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb118864973
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/11870057X
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-10
       property: P570
       wikidata: Q237196
+    - url: https://id.loc.gov/authorities/names/n80010495.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb118864973
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/11870057X
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-10
       property: P106

@@ -34,6 +34,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022879/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/69186
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118837281
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
@@ -43,6 +49,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022879/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/69186
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118837281
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Jacques_Sablet%2C_par_lui-m%C3%AAme.jpg/1280px-Jacques_Sablet%2C_par_lui-m%C3%AAme.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jacques_Sablet,_par_lui-m%C3%AAme.jpg
@@ -67,7 +79,19 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022879/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://kulturnav.org/15ac7861-871d-45d2-ba38-4f6f13872ae2
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/69186
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118837281
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q6120859
+    - url: https://rkd.nl/en/explore/artists/69186
+      source: rkd
+      accessed: 2026-12-16

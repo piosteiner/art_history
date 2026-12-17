@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q330848
+      - url: https://rkd.nl/en/explore/artists/7990
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/overschie
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q330848
+      - url: https://rkd.nl/en/explore/artists/7990
+        source: rkd
+        accessed: 2026-12-16
 identifiers:
   bnf: 14969709q
   dome: "3371"
@@ -41,7 +47,13 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q330848
+    - url: https://id.loc.gov/authorities/names/nr91043036.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q330848
+    - url: https://rkd.nl/en/explore/artists/7990
+      source: rkd
+      accessed: 2026-12-16

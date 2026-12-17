@@ -53,6 +53,12 @@ sources:
     - accessed: 2026-11-24
       property: P569
       wikidata: Q339645
+    - url: https://d-nb.info/gnd/119011808
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb13487387b
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-24
       property: P570

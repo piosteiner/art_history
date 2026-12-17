@@ -22,12 +22,24 @@ relationships:
       - accessed: 2026-11-24
         property: P19
         wikidata: Q2427237
+      - url: https://rkd.nl/en/explore/artists/434210
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/1023567490
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/amsterdam
     sources:
       - accessed: 2026-11-24
         property: P20
         wikidata: Q2427237
+      - url: https://rkd.nl/en/explore/artists/434210
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/1023567490
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Jacob_Xavery_and_Reinier_Vinkeles_-_Portrait_of_Gerrit_Braamcamp_with_items_from_his_collection_RP-P-OB-62.723.jpg/1280px-Jacob_Xavery_and_Reinier_Vinkeles_-_Portrait_of_Gerrit_Braamcamp_with_items_from_his_collection_RP-P-OB-62.723.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jacob_Xavery_and_Reinier_Vinkeles_-_Portrait_of_Gerrit_Braamcamp_with_items_from_his_collection_RP-P-OB-62.723.jpg
@@ -47,7 +59,13 @@ sources:
     - accessed: 2026-11-24
       property: P569
       wikidata: Q2427237
+    - url: https://rkd.nl/en/explore/artists/434210
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-24
       property: P570
       wikidata: Q2427237
+    - url: https://rkd.nl/en/explore/artists/434210
+      source: rkd
+      accessed: 2026-12-16

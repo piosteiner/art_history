@@ -56,6 +56,12 @@ sources:
     - accessed: 2026-11-01
       property: P569
       wikidata: Q3191951
+    - url: https://d-nb.info/gnd/1067274847
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n78027432.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-01
       property: P570

@@ -20,6 +20,12 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q1384461
+      - url: https://d-nb.info/gnd/132690616
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/48477
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/venice
     sources:
@@ -40,3 +46,6 @@ sources:
     - accessed: 2026-10-15
       property: P570
       wikidata: Q1384461
+    - url: https://d-nb.info/gnd/132690616
+      source: gnd
+      accessed: 2026-12-16

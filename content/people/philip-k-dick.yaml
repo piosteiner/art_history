@@ -49,12 +49,27 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q171091
+      - url: https://id.loc.gov/authorities/names/n79018147.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11900117v
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118678175
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/santa-ana
     sources:
       - accessed: 2026-11-10
         property: P20
         wikidata: Q171091
+      - url: https://data.bnf.fr/ark:/12148/cb11900117v
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118678175
+        source: gnd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/alameda
     sources:
@@ -134,10 +149,28 @@ sources:
     - accessed: 2026-11-10
       property: P569
       wikidata: Q171091
+    - url: https://id.loc.gov/authorities/names/n79018147.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11900117v
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118678175
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-10
       property: P570
       wikidata: Q171091
+    - url: https://id.loc.gov/authorities/names/n79018147.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11900117v
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118678175
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-10
       property: P106

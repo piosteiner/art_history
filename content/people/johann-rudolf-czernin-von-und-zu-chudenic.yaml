@@ -40,10 +40,28 @@ sources:
     - accessed: 2026-10-19
       property: P569
       wikidata: Q87623
+    - url: https://rkd.nl/en/explore/artists/348376
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n2015047721.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/130133469
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q87623
+    - url: https://rkd.nl/en/explore/artists/348376
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n2015047721.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/130133469
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-19
       property: P106

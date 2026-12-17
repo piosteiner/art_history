@@ -25,6 +25,10 @@ identifiers:
   ulan: "500224093"
   viaf: "136821676"
 sources:
+  place:
+    - url: https://d-nb.info/gnd/2012512-4
+      source: gnd
+      accessed: 2026-12-16
   founded:
     - accessed: 2026-10-19
       property: P571

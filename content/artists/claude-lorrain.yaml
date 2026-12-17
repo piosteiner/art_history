@@ -14,6 +14,12 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q214074
+      - url: https://rkd.nl/en/explore/artists/30816
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119360258
+        source: bnf
+        accessed: 2026-12-16
   - type: influenced_by
     to: artist/domenichino
     sources:
@@ -51,7 +57,25 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q214074
+    - url: https://kulturnav.org/38cf394e-1f05-425e-8fef-0a35709b3269
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118574450
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119360258
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q214074
+    - url: https://kulturnav.org/38cf394e-1f05-425e-8fef-0a35709b3269
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/30816
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119360258
+      source: bnf
+      accessed: 2026-12-16

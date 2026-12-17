@@ -35,12 +35,27 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q301
+      - url: https://d-nb.info/gnd/118722778
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n81070611.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/toledo
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q301
+      - url: https://d-nb.info/gnd/118722778
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/33505
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n81070611.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/madrid
     sources:
@@ -101,3 +116,9 @@ sources:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q301
+    - url: https://rkd.nl/en/explore/artists/33505
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n81070611.html
+      source: lc
+      accessed: 2026-12-16

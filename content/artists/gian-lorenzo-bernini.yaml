@@ -14,6 +14,15 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q160538
+      - url: https://d-nb.info/gnd/118509926
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/7527
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb118915810
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/palazzi-bernini
     sources:
@@ -26,6 +35,15 @@ relationships:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q160538
+      - url: https://d-nb.info/gnd/118509926
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/7527
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb118915810
+        source: bnf
+        accessed: 2026-12-16
   - type: lived_in
     to: place/palazzi-bernini
     sources:
@@ -89,7 +107,25 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q160538
+    - url: https://d-nb.info/gnd/118509926
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/7527
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb118915810
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q160538
+    - url: https://d-nb.info/gnd/118509926
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/7527
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb118915810
+      source: bnf
+      accessed: 2026-12-16

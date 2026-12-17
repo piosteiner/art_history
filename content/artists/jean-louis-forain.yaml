@@ -28,6 +28,18 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q719614
+      - url: https://rkd.nl/en/explore/artists/28589
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118684191
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n80022913.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11953694f
+        source: bnf
+        accessed: 2026-12-16
   - type: studied_at
     to: institution/beaux-arts-de-paris
     sources:
@@ -62,7 +74,25 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q719614
+    - url: https://rkd.nl/en/explore/artists/28589
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n80022913.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11953694f
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q719614
+    - url: https://rkd.nl/en/explore/artists/28589
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n80022913.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11953694f
+      source: bnf
+      accessed: 2026-12-16

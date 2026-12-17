@@ -42,6 +42,9 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q2596176
+      - url: https://d-nb.info/gnd/136128939
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/tokyo
     sources:

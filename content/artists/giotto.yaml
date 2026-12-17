@@ -29,6 +29,15 @@ relationships:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q7814
+      - url: https://d-nb.info/gnd/118539477
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/31840
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11943568d
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/assisi
     sources:
@@ -112,6 +121,9 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q7814
+    - url: https://lod.nl.go.kr/page/KAC199610145
+      source: nlk
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570

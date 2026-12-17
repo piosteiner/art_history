@@ -23,12 +23,30 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q184212
+      - url: https://rkd.nl/en/explore/artists/31065
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb12713851p
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118538675
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q184212
+      - url: https://rkd.nl/en/explore/artists/31065
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb12713851p
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118538675
+        source: gnd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/rouen
     sources:
@@ -87,7 +105,22 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q184212
+    - url: https://rkd.nl/en/explore/artists/31065
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12713851p
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q184212
+    - url: https://rkd.nl/en/explore/artists/31065
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12713851p
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118538675
+      source: gnd
+      accessed: 2026-12-16

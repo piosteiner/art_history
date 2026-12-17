@@ -16,6 +16,10 @@ sources:
     - accessed: 2026-11-03
       property: P31
       wikidata: Q18563658
+  place:
+    - url: https://d-nb.info/gnd/10039870-4
+      source: gnd
+      accessed: 2026-12-16
   location:
     - accessed: 2026-11-13
       property: P625

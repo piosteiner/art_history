@@ -90,7 +90,22 @@ sources:
     - accessed: 2026-11-07
       property: P569
       wikidata: Q55168
+    - url: https://id.loc.gov/authorities/names/n85048703.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb127306645
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-07
       property: P570
       wikidata: Q55168
+    - url: https://id.loc.gov/authorities/names/n85048703.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb127306645
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119013568
+      source: gnd
+      accessed: 2026-12-16

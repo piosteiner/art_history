@@ -14,6 +14,9 @@ relationships:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q95346084
+      - url: https://d-nb.info/gnd/124842771
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   bnf: "120380736"
   gnd: "124842771"
@@ -29,3 +32,6 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q95346084
+    - url: https://d-nb.info/gnd/124842771
+      source: gnd
+      accessed: 2026-12-16

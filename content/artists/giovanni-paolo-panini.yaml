@@ -14,6 +14,12 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q286670
+      - url: https://d-nb.info/gnd/119117851
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/61709
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/rome
     period: 1717/1765
@@ -46,7 +52,19 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q286670
+    - url: https://d-nb.info/gnd/119117851
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q286670
+    - url: https://kulturnav.org/c27985f6-2f54-4f58-850d-a521ddc5f4c1
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119117851
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/61709
+      source: rkd
+      accessed: 2026-12-16

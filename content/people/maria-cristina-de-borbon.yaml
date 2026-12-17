@@ -22,12 +22,18 @@ relationships:
       - accessed: 2026-11-24
         property: P19
         wikidata: Q2584497
+      - url: https://d-nb.info/gnd/1351707566
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/madrid
     sources:
       - accessed: 2026-11-24
         property: P20
         wikidata: Q2584497
+      - url: https://d-nb.info/gnd/1351707566
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/e/ea/Infanta_Maria_Cristina_of_Spain_%281833-1902%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Infanta_Maria_Cristina_of_Spain_(1833-1902).jpg
@@ -46,6 +52,9 @@ sources:
     - accessed: 2026-11-24
       property: P569
       wikidata: Q2584497
+    - url: https://d-nb.info/gnd/1351707566
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-24
       property: P570

@@ -36,7 +36,22 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q500465
+    - url: https://id.loc.gov/authorities/names/n86048374.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q500465
+    - url: https://d-nb.info/gnd/11860841X
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/70647
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n86048374.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://kulturnav.org/a35a6caa-ccd5-4de6-8dbd-c2b98988881f
+      source: kulturnav
+      accessed: 2026-12-16

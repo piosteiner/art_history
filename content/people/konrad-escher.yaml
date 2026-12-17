@@ -21,12 +21,30 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/3492/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://recherche.sik-isea.ch/sik:person-4024877/in/sikart
+        source: sikart
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/no2005098204.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/1015299733
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/zurich
     sources:
       - url: https://collection.kunsthaus.ch/de/collection/item/3492/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://recherche.sik-isea.ch/sik:person-4024877/in/sikart
+        source: sikart
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/no2005098204.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/1015299733
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   bnf: "127142111"
   dodis: P66009
@@ -45,6 +63,9 @@ sources:
     - url: https://collection.kunsthaus.ch/de/collection/item/3492/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://data.bnf.fr/ark:/12148/cb127142111
+      source: bnf
+      accessed: 2026-12-16
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/3492/
       source: kunsthaus-zurich-sammlung-online

@@ -75,10 +75,28 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q151826
+    - url: https://rkd.nl/en/explore/artists/482840
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119967979
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118535730
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q151826
+    - url: https://rkd.nl/en/explore/artists/482840
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119967979
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118535730
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-30
       property: P106

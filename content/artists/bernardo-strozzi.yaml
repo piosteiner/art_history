@@ -20,6 +20,12 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q437724
+      - url: https://d-nb.info/gnd/119332531
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/75824
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/rome
     sources:
@@ -33,6 +39,9 @@ relationships:
       - accessed: 2026-11-03
         property: P937
         wikidata: Q437724
+      - url: https://d-nb.info/gnd/119332531
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/venice
     period: 1630/1644
@@ -40,6 +49,9 @@ relationships:
       - accessed: 2026-11-03
         property: P937
         wikidata: Q437724
+      - url: https://d-nb.info/gnd/119332531
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bernardo_Strozzi_by_Guido_Galletti%2C_1939%2C_marble_-_Accademia_Ligustica_di_Belle_Arti_-_DSC02372.JPG/1280px-Bernardo_Strozzi_by_Guido_Galletti%2C_1939%2C_marble_-_Accademia_Ligustica_di_Belle_Arti_-_DSC02372.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Bernardo_Strozzi_by_Guido_Galletti,_1939,_marble_-_Accademia_Ligustica_di_Belle_Arti_-_DSC02372.JPG
@@ -59,7 +71,19 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q437724
+    - url: https://d-nb.info/gnd/119332531
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/75824
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://kulturnav.org/53c28304-de0f-48c6-8b93-68e44531fa18
+      source: kulturnav
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q437724
+    - url: https://d-nb.info/gnd/119332531
+      source: gnd
+      accessed: 2026-12-16

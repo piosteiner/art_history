@@ -21,12 +21,24 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q572163
+      - url: https://d-nb.info/gnd/132352109
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/121096
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/berlin
     sources:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q572163
+      - url: https://d-nb.info/gnd/132352109
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/121096
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/berlin
     sources:
@@ -66,7 +78,19 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q572163
+    - url: https://d-nb.info/gnd/132352109
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/121096
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q572163
+    - url: https://d-nb.info/gnd/132352109
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/121096
+      source: rkd
+      accessed: 2026-12-16

@@ -27,6 +27,12 @@ relationships:
       - accessed: 2026-10-31
         property: P20
         wikidata: Q731430
+      - url: https://rkd.nl/en/explore/artists/468035
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb127148063
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: institution/musee-rodin
     sources:
@@ -55,10 +61,19 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q731430
+    - url: https://data.bnf.fr/ark:/12148/cb127148063
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q731430
+    - url: https://rkd.nl/en/explore/artists/468035
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb127148063
+      source: bnf
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-20
       property: P106

@@ -23,12 +23,30 @@ relationships:
       - accessed: 2026-10-19
         property: P19
         wikidata: Q439081
+      - url: https://rkd.nl/en/explore/artists/1111
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n82110127.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119086395
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/pisa
     sources:
       - accessed: 2026-10-19
         property: P20
         wikidata: Q439081
+      - url: https://rkd.nl/en/explore/artists/1111
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n82110127.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119086395
+        source: gnd
+        accessed: 2026-12-16
   - type: sibling_of
     to: person/bonomo-algarotti
     sources:
@@ -57,7 +75,25 @@ sources:
     - accessed: 2026-10-19
       property: P569
       wikidata: Q439081
+    - url: https://rkd.nl/en/explore/artists/1111
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n82110127.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119086395
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q439081
+    - url: https://rkd.nl/en/explore/artists/1111
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n82110127.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119086395
+      source: gnd
+      accessed: 2026-12-16

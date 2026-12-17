@@ -27,7 +27,16 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q286441
+    - url: https://rkd.nl/en/explore/artists/314426
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q286441
+    - url: https://rkd.nl/en/explore/artists/314426
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/123088542
+      source: gnd
+      accessed: 2026-12-16

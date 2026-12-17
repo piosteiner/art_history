@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q3109427
+      - url: https://rkd.nl/en/explore/artists/129245
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/toledo
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q3109427
+      - url: https://rkd.nl/en/explore/artists/129245
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/toledo
     sources:
@@ -57,7 +63,16 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q3109427
+    - url: https://d-nb.info/gnd/122000927
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/129245
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q3109427
+    - url: https://rkd.nl/en/explore/artists/129245
+      source: rkd
+      accessed: 2026-12-16

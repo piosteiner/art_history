@@ -40,6 +40,10 @@ identifiers:
   lc: n82045103
   viaf: "145176756"
 sources:
+  place:
+    - url: https://d-nb.info/gnd/4126338-8
+      source: gnd
+      accessed: 2026-12-16
   founded:
     - source: wikipedia-en-citeaux-abbey
       accessed: 2026-11-10

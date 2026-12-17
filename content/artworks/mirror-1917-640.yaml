@@ -45,10 +45,16 @@ sources:
     - accessed: 2026-11-24
       property: P195
       wikidata: Q79482997
+    - url: https://clevelandart.org/art/1917.640
+      source: cleveland-museum-of-art-collection
+      accessed: 2026-12-16
   inventory_number:
     - accessed: 2026-11-24
       property: P217
       wikidata: Q79482997
+    - url: https://clevelandart.org/art/1917.640
+      source: cleveland-museum-of-art-collection
+      accessed: 2026-12-16
   attribution_label:
     - source: cma-1917-640
       accessed: 2026-11-25

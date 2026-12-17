@@ -26,6 +26,15 @@ relationships:
       - accessed: 2026-10-18
         property: P20
         wikidata: Q342467
+      - url: https://rkd.nl/en/explore/artists/16496
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n80051057.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb126479950
+        source: bnf
+        accessed: 2026-12-16
   - type: student_of
     to: artist/jean-auguste-dominique-ingres
     sources:
@@ -72,7 +81,25 @@ sources:
     - accessed: 2026-10-18
       property: P569
       wikidata: Q342467
+    - url: https://rkd.nl/en/explore/artists/16496
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n80051057.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb126479950
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-18
       property: P570
       wikidata: Q342467
+    - url: https://rkd.nl/en/explore/artists/16496
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n80051057.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb126479950
+      source: bnf
+      accessed: 2026-12-16

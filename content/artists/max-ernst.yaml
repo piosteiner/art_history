@@ -53,12 +53,24 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q154842
+      - url: https://rkd.nl/en/explore/artists/26545
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118530895
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119018489
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/7th-arrondissement-of-paris
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q154842
+      - url: https://data.bnf.fr/ark:/12148/cb119018489
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/berlin
     sources:
@@ -157,7 +169,28 @@ sources:
     - accessed: 2026-10-28
       property: P569
       wikidata: Q154842
+    - url: https://kulturnav.org/19a0eb0c-2d77-4ca6-b4b8-72dc7086cc23
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/26545
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118530895
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119018489
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-28
       property: P570
       wikidata: Q154842
+    - url: https://rkd.nl/en/explore/artists/26545
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118530895
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119018489
+      source: bnf
+      accessed: 2026-12-16

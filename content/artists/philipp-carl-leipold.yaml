@@ -41,7 +41,16 @@ sources:
     - accessed: 2026-11-13
       property: P569
       wikidata: Q1732132
+    - url: https://rkd.nl/en/explore/artists/49171
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/116883847
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-13
       property: P570
       wikidata: Q1732132
+    - url: https://rkd.nl/en/explore/artists/49171
+      source: rkd
+      accessed: 2026-12-16

@@ -40,10 +40,16 @@ sources:
     - accessed: 2026-10-27
       property: P569
       wikidata: Q24068581
+    - url: https://d-nb.info/gnd/116880988
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-27
       property: P570
       wikidata: Q24068581
+    - url: https://d-nb.info/gnd/116880988
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-27
       property: P106

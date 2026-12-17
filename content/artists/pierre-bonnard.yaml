@@ -20,12 +20,24 @@ relationships:
       - accessed: 2026-10-18
         property: P19
         wikidata: Q26408
+      - url: https://rkd.nl/en/explore/artists/10389
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118513281
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/le-cannet
     sources:
       - accessed: 2026-10-18
         property: P20
         wikidata: Q26408
+      - url: https://rkd.nl/en/explore/artists/10389
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118513281
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/algeria
     sources:
@@ -136,7 +148,16 @@ sources:
     - accessed: 2026-10-18
       property: P569
       wikidata: Q26408
+    - url: https://rkd.nl/en/explore/artists/10389
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118513281
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-18
       property: P570
       wikidata: Q26408
+    - url: https://rkd.nl/en/explore/artists/10389
+      source: rkd
+      accessed: 2026-12-16

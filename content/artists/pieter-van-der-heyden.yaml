@@ -54,12 +54,21 @@ relationships:
       - accessed: 2026-11-02
         property: P19
         wikidata: Q2094287
+      - url: https://rkd.nl/en/explore/artists/38237
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/no2010041362.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/antwerp
     sources:
       - accessed: 2026-11-02
         property: P937
         wikidata: Q2094287
+      - url: https://d-nb.info/gnd/129174327
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   bnf: 14966612m
   gnd: "129174327"
@@ -77,3 +86,6 @@ sources:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q2094287
+    - url: https://d-nb.info/gnd/129174327
+      source: gnd
+      accessed: 2026-12-16

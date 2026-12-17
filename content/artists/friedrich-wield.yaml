@@ -23,11 +23,29 @@ relationships:
     sources:
       - property: P19
         wikidata: Q1462823
+      - url: https://d-nb.info/gnd/118632493
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://recherche.sik-isea.ch/sik:person-4024341/in/sikart
+        source: sikart
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/279278
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/hamburg
     sources:
       - property: P20
         wikidata: Q1462823
+      - url: https://d-nb.info/gnd/118632493
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://recherche.sik-isea.ch/sik:person-4024341/in/sikart
+        source: sikart
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/279278
+        source: rkd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/bb/Friedrich_Wield.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Friedrich_Wield.jpg
@@ -43,6 +61,15 @@ sources:
   birth:
     - property: P569
       wikidata: Q1462823
+    - url: https://d-nb.info/gnd/118632493
+      source: gnd
+      accessed: 2026-12-16
   death:
     - property: P570
       wikidata: Q1462823
+    - url: https://d-nb.info/gnd/118632493
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/279278
+      source: rkd
+      accessed: 2026-12-16

@@ -115,10 +115,16 @@ sources:
     - accessed: 2026-11-03
       property: P170
       wikidata: Q18173387
+    - url: https://www.metmuseum.org/art/collection/search/55227
+      source: metropolitan-museum-collection
+      accessed: 2026-12-16
   dimensions:
     - accessed: 2026-11-03
       property: P2048
       wikidata: Q18173387
+    - url: https://www.metmuseum.org/art/collection/search/55227
+      source: metropolitan-museum-collection
+      accessed: 2026-12-16
   institution:
     - url: https://www.metmuseum.org/art/collection/search/55227
       source: metropolitan-museum-collection

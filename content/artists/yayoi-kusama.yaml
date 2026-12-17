@@ -21,6 +21,15 @@ relationships:
       - accessed: 2026-11-02
         property: P20
         wikidata: Q231121
+      - url: https://rkd.nl/en/explore/artists/122345
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119299755
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/nr91003643.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/kyoto
     sources:
@@ -39,6 +48,9 @@ relationships:
       - accessed: 2026-11-02
         property: P937
         wikidata: Q231121
+      - url: https://d-nb.info/gnd/119299755
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/tokyo
     period: 2000/2015
@@ -46,6 +58,9 @@ relationships:
       - accessed: 2026-11-02
         property: P937
         wikidata: Q231121
+      - url: https://d-nb.info/gnd/119299755
+        source: gnd
+        accessed: 2026-12-16
   - type: studied_at
     to: institution/kyoto-city-university-of-arts
     sources:
@@ -79,7 +94,22 @@ sources:
     - accessed: 2026-10-05
       property: P569
       wikidata: Q231121
+    - url: https://rkd.nl/en/explore/artists/122345
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119299755
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-05
       property: P570
       wikidata: Q231121
+    - url: https://rkd.nl/en/explore/artists/122345
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119299755
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr91003643.html
+      source: lc
+      accessed: 2026-12-16

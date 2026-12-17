@@ -48,10 +48,22 @@ sources:
     - accessed: 2026-10-19
       property: P569
       wikidata: Q691678
+    - url: https://data.bnf.fr/ark:/12148/cb14405295p
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/122362454
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q691678
+    - url: https://data.bnf.fr/ark:/12148/cb14405295p
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/122362454
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-19
       property: P106

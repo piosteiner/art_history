@@ -55,7 +55,37 @@ sources:
     - accessed: 2026-11-09
       property: P569
       wikidata: Q667671
+    - url: https://d-nb.info/gnd/118530879
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-4000298/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/26536
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79084296.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119018427
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-09
       property: P570
       wikidata: Q667671
+    - url: https://d-nb.info/gnd/118530879
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-4000298/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/26536
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79084296.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119018427
+      source: bnf
+      accessed: 2026-12-16

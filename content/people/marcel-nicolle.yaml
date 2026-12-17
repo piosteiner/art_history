@@ -33,12 +33,18 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q3289258
+      - url: https://d-nb.info/gnd/188390316
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q3289258
+      - url: https://d-nb.info/gnd/188390316
+        source: gnd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/paris
     sources:
@@ -66,7 +72,19 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q3289258
+    - url: https://data.bnf.fr/ark:/12148/cb13301695h
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/188390316
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q3289258
+    - url: https://data.bnf.fr/ark:/12148/cb13301695h
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/188390316
+      source: gnd
+      accessed: 2026-12-16

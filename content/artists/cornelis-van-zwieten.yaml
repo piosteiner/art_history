@@ -21,6 +21,9 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q18608192
+      - url: https://rkd.nl/en/explore/artists/86780
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/leiden
     sources:
@@ -34,6 +37,9 @@ relationships:
       - accessed: 2026-11-12
         property: P937
         wikidata: Q18608192
+      - url: https://d-nb.info/gnd/123864232
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "123864232"
   rkd: "86780"
@@ -48,3 +54,6 @@ sources:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q18608192
+    - url: https://rkd.nl/en/explore/artists/86780
+      source: rkd
+      accessed: 2026-12-16

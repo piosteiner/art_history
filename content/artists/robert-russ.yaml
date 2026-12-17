@@ -20,18 +20,33 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q1169604
+      - url: https://rkd.nl/en/explore/artists/68938
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/130139025
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/vienna
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q1169604
+      - url: https://rkd.nl/en/explore/artists/68938
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/130139025
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/vienna
     sources:
       - accessed: 2026-11-03
         property: P937
         wikidata: Q1169604
+      - url: https://d-nb.info/gnd/130139025
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   bnf: 17722119x
   dome: "10719"
@@ -49,3 +64,9 @@ sources:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q1169604
+    - url: https://rkd.nl/en/explore/artists/68938
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/130139025
+      source: gnd
+      accessed: 2026-12-16

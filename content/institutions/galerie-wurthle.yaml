@@ -14,6 +14,10 @@ metadata:
 identifiers:
   gnd: 2071964-4
 sources:
+  place:
+    - url: https://d-nb.info/gnd/2071964-4
+      source: gnd
+      accessed: 2026-12-16
   founded:
     - accessed: 2026-10-19
       property: P571

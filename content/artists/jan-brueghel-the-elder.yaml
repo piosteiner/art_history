@@ -30,12 +30,27 @@ relationships:
       - accessed: 2026-10-18
         property: P19
         wikidata: Q209050
+      - url: https://rkd.nl/en/explore/artists/13288
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118674005
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n81089670.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/antwerp
     sources:
       - accessed: 2026-10-18
         property: P20
         wikidata: Q209050
+      - url: https://rkd.nl/en/explore/artists/13288
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n81089670.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/antwerp
     sources:
@@ -143,7 +158,28 @@ sources:
     - accessed: 2026-10-09
       property: P569
       wikidata: Q209050
+    - url: https://kulturnav.org/316c99ca-590c-4614-9080-3d16c1b7cd24
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/13288
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118674005
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n81089670.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-09
       property: P570
       wikidata: Q209050
+    - url: https://rkd.nl/en/explore/artists/13288
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118674005
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n81089670.html
+      source: lc
+      accessed: 2026-12-16

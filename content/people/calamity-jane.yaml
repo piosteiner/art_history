@@ -82,6 +82,15 @@ sources:
     - accessed: 2026-11-25
       property: P570
       wikidata: Q236795
+    - url: https://id.loc.gov/authorities/names/n80132976.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11947166k
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118518356
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-25
       property: P106

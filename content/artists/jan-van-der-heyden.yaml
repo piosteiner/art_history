@@ -20,6 +20,12 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q370567
+      - url: https://rkd.nl/en/explore/artists/38227
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/101206003
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/amsterdam
     period: 1660/1712
@@ -46,7 +52,22 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q370567
+    - url: https://kulturnav.org/692f39aa-92c5-4dd6-9548-5e872610bc56
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/38227
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/101206003
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q370567
+    - url: https://kulturnav.org/692f39aa-92c5-4dd6-9548-5e872610bc56
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/38227
+      source: rkd
+      accessed: 2026-12-16

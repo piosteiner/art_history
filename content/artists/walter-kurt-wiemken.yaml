@@ -23,6 +23,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4000363/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/84201
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118632523
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/3/35/Walter_Kurt_Wiemken_Selbstbildnis.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Walter_Kurt_Wiemken_Selbstbildnis.jpg
@@ -46,6 +52,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000363/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/84201
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118632523
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570

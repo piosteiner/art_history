@@ -22,6 +22,9 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-10337103/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/129444944
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "129444944"
   idref: "120878380"

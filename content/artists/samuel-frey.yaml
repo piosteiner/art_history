@@ -23,6 +23,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4032271/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/127341
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/1038795923
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "1038795923"
   rkd: "127341"
@@ -36,6 +42,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4032271/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/127341
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/1038795923
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
@@ -43,3 +55,9 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4032271/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/127341
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/1038795923
+      source: gnd
+      accessed: 2026-12-16

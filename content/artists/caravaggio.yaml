@@ -27,12 +27,24 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q42207
+      - url: https://d-nb.info/gnd/118519034
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/porto-ercole
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q42207
+      - url: https://d-nb.info/gnd/118519034
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/15262
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119585157
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/genoa
     sources:
@@ -129,3 +141,12 @@ sources:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q42207
+    - url: https://d-nb.info/gnd/118519034
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/15262
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119585157
+      source: bnf
+      accessed: 2026-12-16

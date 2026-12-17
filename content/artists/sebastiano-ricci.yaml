@@ -20,6 +20,12 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q506483
+      - url: https://rkd.nl/en/explore/artists/66587
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118788655
+        source: gnd
+        accessed: 2026-12-16
   - type: associated_with
     to: movement/baroque-painting
     sources:
@@ -45,7 +51,22 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q506483
+    - url: https://kulturnav.org/bcfbab8b-f36d-4f78-b4be-6a117ccaabba
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118788655
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q506483
+    - url: https://kulturnav.org/bcfbab8b-f36d-4f78-b4be-6a117ccaabba
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/66587
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118788655
+      source: gnd
+      accessed: 2026-12-16

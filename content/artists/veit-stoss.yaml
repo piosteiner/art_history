@@ -155,6 +155,12 @@ sources:
     - accessed: 2026-11-09
       property: P569
       wikidata: Q163800
+    - url: https://rkd.nl/en/explore/artists/75562
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118618768
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-09
       property: P570

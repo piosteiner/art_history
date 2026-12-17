@@ -108,7 +108,16 @@ sources:
     - accessed: 2026-11-24
       property: P569
       wikidata: Q467712
+    - url: https://d-nb.info/gnd/118824856
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79056383.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-24
       property: P570
       wikidata: Q467712
+    - url: https://d-nb.info/gnd/118824856
+      source: gnd
+      accessed: 2026-12-16

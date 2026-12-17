@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q59661
+      - url: https://rkd.nl/en/explore/artists/56541
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/amsterdam
     period: 1612/1655

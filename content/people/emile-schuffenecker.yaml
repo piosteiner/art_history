@@ -21,6 +21,12 @@ relationships:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q286456
+      - url: https://rkd.nl/en/explore/artists/71296
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/121455432
+        source: gnd
+        accessed: 2026-12-16
   - type: influenced_by
     to: artist/paul-gauguin
     sources:
@@ -58,7 +64,16 @@ sources:
     - accessed: 2026-10-18
       property: P569
       wikidata: Q286456
+    - url: https://id.loc.gov/authorities/names/n78062740.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-18
       property: P570
       wikidata: Q286456
+    - url: https://rkd.nl/en/explore/artists/71296
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n78062740.html
+      source: lc
+      accessed: 2026-12-16

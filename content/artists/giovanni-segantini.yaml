@@ -29,12 +29,24 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q379300
+      - url: https://d-nb.info/gnd/118612700
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://recherche.sik-isea.ch/sik:person-4000079/in/sikart
+        source: sikart
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/71781
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/schafberg
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q379300
+      - url: https://recherche.sik-isea.ch/sik:person-4000079/in/sikart
+        source: sikart
+        accessed: 2026-12-16
   - type: studied_at
     to: institution/brera-academy
     sources:
@@ -83,7 +95,25 @@ sources:
     - accessed: 2026-10-09
       property: P569
       wikidata: Q379300
+    - url: https://d-nb.info/gnd/118612700
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-4000079/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/71781
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-09
       property: P570
       wikidata: Q379300
+    - url: https://d-nb.info/gnd/118612700
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-4000079/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/71781
+      source: rkd
+      accessed: 2026-12-16

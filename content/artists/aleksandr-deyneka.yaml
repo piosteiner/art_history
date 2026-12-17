@@ -168,7 +168,19 @@ sources:
     - accessed: 2026-11-07
       property: P569
       wikidata: Q620483
+    - url: https://d-nb.info/gnd/118524380
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n81097707.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-07
       property: P570
       wikidata: Q620483
+    - url: https://d-nb.info/gnd/118524380
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n81097707.html
+      source: lc
+      accessed: 2026-12-16

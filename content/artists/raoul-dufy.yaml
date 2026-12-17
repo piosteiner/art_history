@@ -29,6 +29,12 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q45205
+      - url: https://rkd.nl/en/explore/artists/24635
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118681125
+        source: gnd
+        accessed: 2026-12-16
   - type: influenced_by
     to: artist/claude-monet
     sources:
@@ -75,7 +81,22 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q45205
+    - url: https://kulturnav.org/a9565f08-ccec-4a0f-a752-b9a5e68e22b8
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/24635
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118681125
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n80082297.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q45205
+    - url: https://kulturnav.org/a9565f08-ccec-4a0f-a752-b9a5e68e22b8
+      source: kulturnav
+      accessed: 2026-12-16

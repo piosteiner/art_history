@@ -23,6 +23,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022918/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/38959
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118552724
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Samuel_Hoffmann.jpg/1280px-Samuel_Hoffmann.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Samuel_Hoffmann.jpg
@@ -43,7 +49,16 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q7411711
+    - url: https://rkd.nl/en/explore/artists/38959
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118552724
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q7411711
+    - url: https://rkd.nl/en/explore/artists/38959
+      source: rkd
+      accessed: 2026-12-16

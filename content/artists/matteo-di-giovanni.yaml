@@ -14,12 +14,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q1373474
+      - url: https://rkd.nl/en/explore/artists/54021
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/siena
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q1373474
+      - url: https://rkd.nl/en/explore/artists/54021
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/siena
     sources:
@@ -54,3 +60,12 @@ sources:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q1373474
+    - url: https://rkd.nl/en/explore/artists/54021
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr91029522.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119220806
+      source: gnd
+      accessed: 2026-12-16

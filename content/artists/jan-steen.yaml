@@ -29,12 +29,30 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q205863
+      - url: https://rkd.nl/en/explore/artists/74809
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118798545
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb13171235n
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/leiden
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q205863
+      - url: https://rkd.nl/en/explore/artists/74809
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118798545
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb13171235n
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/delft
     sources:
@@ -91,7 +109,25 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q205863
+    - url: https://kulturnav.org/02aade8f-2c17-4ca7-b77e-21f3ee58978a
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/74809
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118798545
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79021430.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb13171235n
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q205863
+    - url: https://data.bnf.fr/ark:/12148/cb13171235n
+      source: bnf
+      accessed: 2026-12-16

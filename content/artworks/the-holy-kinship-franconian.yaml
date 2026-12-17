@@ -66,14 +66,23 @@ sources:
     - accessed: 2026-11-24
       property: P2048
       wikidata: Q63861614
+    - url: https://www.nga.gov/collection/art-object-page.123018.html
+      source: national-gallery-of-art-collection
+      accessed: 2026-12-16
   institution:
     - accessed: 2026-11-24
       property: P195
       wikidata: Q63861614
+    - url: https://www.nga.gov/collection/art-object-page.123018.html
+      source: national-gallery-of-art-collection
+      accessed: 2026-12-16
   inventory_number:
     - accessed: 2026-11-24
       property: P217
       wikidata: Q63861614
+    - url: https://www.nga.gov/collection/art-object-page.123018.html
+      source: national-gallery-of-art-collection
+      accessed: 2026-12-16
   attribution_label:
     - source: nga-2002-13-1
       accessed: 2026-11-25

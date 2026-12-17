@@ -34,12 +34,27 @@ relationships:
       - accessed: 2026-11-24
         property: P19
         wikidata: Q116728
+      - url: https://rkd.nl/en/explore/artists/80886
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11574398z
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118626868
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/kronberg-im-taunus
     sources:
       - note: "infobox: died 5 August 1901, Schloss Friedrichshof, Cronberg"
         source: wikipedia-en-victoria-princess-royal
         accessed: 2026-12-01
+      - url: https://rkd.nl/en/explore/artists/80886
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118626868
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/8/80/Empress_Viktoria_of_Germany_%281840-1901%29.png
     source_url: https://commons.wikimedia.org/wiki/File:Empress_Viktoria_of_Germany_(1840-1901).png
@@ -63,7 +78,31 @@ sources:
     - accessed: 2026-11-24
       property: P569
       wikidata: Q116728
+    - url: https://rkd.nl/en/explore/artists/80886
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n81043124.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11574398z
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118626868
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-24
       property: P570
       wikidata: Q116728
+    - url: https://rkd.nl/en/explore/artists/80886
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n81043124.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11574398z
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118626868
+      source: gnd
+      accessed: 2026-12-16

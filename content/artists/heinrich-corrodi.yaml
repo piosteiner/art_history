@@ -23,6 +23,9 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4029670/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/123805
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/zurich
     sources:
@@ -32,6 +35,9 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4029670/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/123805
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/vienna
     sources:
@@ -45,6 +51,9 @@ relationships:
       - accessed: 2026-11-12
         property: P937
         wikidata: Q46998759
+      - url: https://d-nb.info/gnd/135724457
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "135724457"
   rkd: "123805"
@@ -58,6 +67,9 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4029670/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/135724457
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
@@ -65,3 +77,9 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4029670/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/135724457
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/123805
+      source: rkd
+      accessed: 2026-12-16

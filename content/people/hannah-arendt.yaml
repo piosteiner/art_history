@@ -80,10 +80,28 @@ sources:
     - accessed: 2026-11-07
       property: P569
       wikidata: Q60025
+    - url: https://id.loc.gov/authorities/names/n50023617.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb118890622
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/11850391X
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-07
       property: P570
       wikidata: Q60025
+    - url: https://id.loc.gov/authorities/names/n50023617.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb118890622
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/11850391X
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-07
       property: P106

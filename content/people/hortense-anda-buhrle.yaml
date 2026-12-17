@@ -42,6 +42,9 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q1630202
+      - url: https://d-nb.info/gnd/133234746
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/zurich
     sources:
@@ -79,7 +82,13 @@ sources:
     - accessed: 2026-10-28
       property: P569
       wikidata: Q1630202
+    - url: https://d-nb.info/gnd/133234746
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-28
       property: P570
       wikidata: Q1630202
+    - url: https://d-nb.info/gnd/133234746
+      source: gnd
+      accessed: 2026-12-16

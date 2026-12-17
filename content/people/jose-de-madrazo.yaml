@@ -22,6 +22,12 @@ relationships:
       - accessed: 2026-11-24
         property: P20
         wikidata: Q2343934
+      - url: https://rkd.nl/en/explore/artists/130431
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/117518360
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Autorretrato_%28Jos%C3%A9_de_Madrazo%29.jpg/1280px-Autorretrato_%28Jos%C3%A9_de_Madrazo%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Autorretrato_(Jos%C3%A9_de_Madrazo).jpg
@@ -44,7 +50,16 @@ sources:
     - accessed: 2026-11-24
       property: P569
       wikidata: Q2343934
+    - url: https://rkd.nl/en/explore/artists/130431
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/117518360
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-24
       property: P570
       wikidata: Q2343934
+    - url: https://d-nb.info/gnd/117518360
+      source: gnd
+      accessed: 2026-12-16

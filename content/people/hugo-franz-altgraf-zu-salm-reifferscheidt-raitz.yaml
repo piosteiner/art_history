@@ -15,12 +15,18 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/611/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://d-nb.info/gnd/139645594
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/vienna
     sources:
       - url: https://collection.kunsthaus.ch/de/collection/item/611/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://d-nb.info/gnd/139645594
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/9/9c/Hugo_Franti%C5%A1ek_Salm-Reifferscheidt_starohrab%C4%9B.gif
     source_url: https://commons.wikimedia.org/wiki/File:Hugo_Franti%C5%A1ek_Salm-Reifferscheidt_starohrab%C4%9B.gif

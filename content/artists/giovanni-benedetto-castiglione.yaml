@@ -20,12 +20,27 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q40823
+      - url: https://rkd.nl/en/explore/artists/15874
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n80098292.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb120038429
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/mantua
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q40823
+      - url: https://rkd.nl/en/explore/artists/15874
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n80098292.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/naples
     sources:
@@ -97,3 +112,6 @@ sources:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q40823
+    - url: https://data.bnf.fr/ark:/12148/cb120038429
+      source: bnf
+      accessed: 2026-12-16

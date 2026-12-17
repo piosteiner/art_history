@@ -22,12 +22,18 @@ relationships:
       - accessed: 2026-12-09
         property: P19
         wikidata: Q50143136
+      - url: https://d-nb.info/gnd/11930483X
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/cannes
     sources:
       - accessed: 2026-12-09
         property: P20
         wikidata: Q50143136
+      - url: https://d-nb.info/gnd/11930483X
+        source: gnd
+        accessed: 2026-12-16
   - type: lived_in
     to: institution/villa-flora
     sources:
@@ -59,6 +65,9 @@ sources:
     - accessed: 2026-12-09
       property: P570
       wikidata: Q50143136
+    - url: https://d-nb.info/gnd/11930483X
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-12-09
       property: P106

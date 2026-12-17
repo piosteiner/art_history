@@ -195,7 +195,13 @@ sources:
     - accessed: 2026-11-06
       property: P569
       wikidata: Q716222
+    - url: https://d-nb.info/gnd/137357427
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-06
       property: P570
       wikidata: Q716222
+    - url: https://id.loc.gov/authorities/names/n81090298.html
+      source: lc
+      accessed: 2026-12-16

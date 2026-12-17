@@ -70,6 +70,12 @@ relationships:
       - accessed: 2026-11-02
         property: P20
         wikidata: Q213739
+      - url: https://d-nb.info/gnd/118968696
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/29712
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/naples
     sources:
@@ -88,6 +94,9 @@ relationships:
       - accessed: 2026-11-02
         property: P937
         wikidata: Q213739
+      - url: https://d-nb.info/gnd/118968696
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Heinrich_Friedrich_F%C3%BCger.jpg/1280px-Heinrich_Friedrich_F%C3%BCger.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Heinrich_Friedrich_F%C3%BCger.jpg
@@ -107,7 +116,19 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q213739
+    - url: https://d-nb.info/gnd/118968696
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/29712
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q213739
+    - url: https://d-nb.info/gnd/118968696
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/29712
+      source: rkd
+      accessed: 2026-12-16

@@ -87,12 +87,24 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4026129/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118600435
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/66692
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50044733.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/locarno
     sources:
       - accessed: 2026-12-09
         property: P20
         wikidata: Q213597
+      - url: https://rkd.nl/en/explore/artists/66692
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/minusio
     sources:
@@ -102,6 +114,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4026129/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118600435
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50044733.html
+        source: lc
+        accessed: 2026-12-16
   - type: lived_in
     to: place/zurich
     sources:
@@ -157,6 +175,15 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4026129/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/118600435
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/66692
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50044733.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-12-09
       property: P570
@@ -164,3 +191,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4026129/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/118600435
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/66692
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50044733.html
+      source: lc
+      accessed: 2026-12-16

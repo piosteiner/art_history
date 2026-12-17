@@ -35,6 +35,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-10117710/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/244585
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/123297206
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/amsterdam
     period: 2002/2003

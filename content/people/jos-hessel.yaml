@@ -49,6 +49,12 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q3183961
+    - url: https://id.loc.gov/authorities/names/no2018176762.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb154365914
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570

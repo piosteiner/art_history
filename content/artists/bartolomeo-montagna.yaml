@@ -20,6 +20,12 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q809507
+      - url: https://d-nb.info/gnd/118784609
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/57356
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/bergamo
     sources:

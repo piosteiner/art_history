@@ -88,6 +88,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022816/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/22345
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118577379
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/nr91003610.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/bern
     sources:
@@ -97,6 +106,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022816/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118577379
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/nr91003610.html
+        source: lc
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/b1/%D0%9D%D0%B8%D0%BA%D0%BB%D0%B0%D1%83%D1%81_%D0%9C%D0%B0%D0%BD%D1%83%D1%8D%D0%BB%D1%8C_%D0%94%D0%BE%D0%B9%D1%87._%D0%90%D0%B2%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D0%B5%D1%82_%281520%2C_%D0%91%D0%B0%D0%B7%D0%B5%D0%BB%D1%8C%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B8%D0%BA%D0%BB%D0%B0%D1%83%D1%81_%D0%9C%D0%B0%D0%BD%D1%83%D1%8D%D0%BB%D1%8C_%D0%94%D0%BE%D0%B9%D1%87._%D0%90%D0%B2%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D0%B5%D1%82_(1520,_%D0%91%D0%B0%D0%B7%D0%B5%D0%BB%D1%8C).jpg
@@ -118,6 +133,15 @@ sources:
     - accessed: 2026-12-09
       property: P569
       wikidata: Q670805
+    - url: https://kulturnav.org/82f085f0-9df2-4f67-9ce1-6cb9c7bd25b8
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/22345
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118577379
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-12-09
       property: P570
@@ -125,3 +149,6 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022816/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/118577379
+      source: gnd
+      accessed: 2026-12-16

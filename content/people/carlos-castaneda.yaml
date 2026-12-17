@@ -30,12 +30,18 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q158878
+      - url: https://data.bnf.fr/ark:/12148/cb11895468g
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/los-angeles
     sources:
       - accessed: 2026-11-10
         property: P20
         wikidata: Q158878
+      - url: https://d-nb.info/gnd/118519530
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   bnf: 11895468g
   gnd: "118519530"
@@ -52,10 +58,25 @@ sources:
     - accessed: 2026-11-10
       property: P569
       wikidata: Q158878
+    - url: https://data.bnf.fr/ark:/12148/cb11895468g
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118519530
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-10
       property: P570
       wikidata: Q158878
+    - url: https://id.loc.gov/authorities/names/n80007692.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11895468g
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118519530
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-10
       property: P106

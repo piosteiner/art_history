@@ -32,6 +32,9 @@ relationships:
       - accessed: 2026-11-01
         property: P19
         wikidata: Q1421445
+      - url: https://d-nb.info/gnd/119075237
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/amagasaki
     sources:
@@ -75,6 +78,9 @@ sources:
     - accessed: 2026-11-01
       property: P569
       wikidata: Q1421445
+    - url: https://id.loc.gov/authorities/names/nr90010638.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-01
       property: P570

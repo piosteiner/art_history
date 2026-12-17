@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q1563526
+      - url: https://rkd.nl/en/explore/artists/81405
+        source: rkd
+        accessed: 2026-12-16
 identifiers:
   bnf: "119354401"
   gnd: "119471604"
@@ -37,3 +40,6 @@ sources:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q1563526
+    - url: https://rkd.nl/en/explore/artists/81405
+      source: rkd
+      accessed: 2026-12-16

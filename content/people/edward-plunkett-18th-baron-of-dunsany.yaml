@@ -64,12 +64,24 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q458658
+      - url: https://data.bnf.fr/ark:/12148/cb11920077v
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119241595
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/dublin-2
     sources:
       - accessed: 2026-11-10
         property: P20
         wikidata: Q458658
+      - url: https://data.bnf.fr/ark:/12148/cb11920077v
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119241595
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Lord_Edward_John_Moreton_Drax_Plunkett_Dunsany_by_Morrall-Hoole_Studios.jpg/1280px-Lord_Edward_John_Moreton_Drax_Plunkett_Dunsany_by_Morrall-Hoole_Studios.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Lord_Edward_John_Moreton_Drax_Plunkett_Dunsany_by_Morrall-Hoole_Studios.jpg
@@ -91,10 +103,22 @@ sources:
     - accessed: 2026-11-10
       property: P569
       wikidata: Q458658
+    - url: https://data.bnf.fr/ark:/12148/cb11920077v
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119241595
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-10
       property: P570
       wikidata: Q458658
+    - url: https://data.bnf.fr/ark:/12148/cb11920077v
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119241595
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-10
       property: P106

@@ -15,6 +15,12 @@ relationships:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q5934356
+      - url: https://rkd.nl/en/explore/artists/434284
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/124822177
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Edvard_Munch_-_K%C3%A4te_and_Hugo_Perls_-_MM.M.00259_-_Munch_Museum.jpg/1280px-Edvard_Munch_-_K%C3%A4te_and_Hugo_Perls_-_MM.M.00259_-_Munch_Museum.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_K%C3%A4te_and_Hugo_Perls_-_MM.M.00259_-_Munch_Museum.jpg

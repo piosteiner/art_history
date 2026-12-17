@@ -178,18 +178,39 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022817/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/55358
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118581090
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119156614
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/bad-schwalbach
     sources:
       - accessed: 2026-12-09
         property: P20
         wikidata: Q57968
+      - url: https://rkd.nl/en/explore/artists/55358
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118581090
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119156614
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/frankfurt
     sources:
       - accessed: 2026-12-09
         property: P937
         wikidata: Q57968
+      - url: https://d-nb.info/gnd/118581090
+        source: gnd
+        accessed: 2026-12-16
   - type: associated_with
     to: movement/baroque
     sources:
@@ -217,6 +238,15 @@ sources:
     - accessed: 2026-12-09
       property: P569
       wikidata: Q57968
+    - url: https://rkd.nl/en/explore/artists/55358
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118581090
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50035966.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-12-09
       property: P570
@@ -224,3 +254,18 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022817/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://kulturnav.org/9a58177e-0f87-4b1e-a38f-6b8eaf18ae61
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/55358
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118581090
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50035966.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119156614
+      source: bnf
+      accessed: 2026-12-16

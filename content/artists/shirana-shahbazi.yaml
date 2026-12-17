@@ -39,6 +39,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-10421495/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/232958
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/12369793X
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/no2005061714.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/dortmund
     sources:
@@ -51,6 +60,9 @@ relationships:
       - accessed: 2026-12-09
         property: P937
         wikidata: Q12054190
+      - url: https://d-nb.info/gnd/12369793X
+        source: gnd
+        accessed: 2026-12-16
   - type: associated_with
     to: movement/contemporary-art
     sources:

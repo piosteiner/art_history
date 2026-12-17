@@ -15,6 +15,15 @@ relationships:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q61504427
+      - url: https://rkd.nl/en/explore/artists/460585
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/no2017065835.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/127982434
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "127982434"
   idref: "196780241"

@@ -21,6 +21,12 @@ relationships:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q15650453
+      - url: https://data.bnf.fr/ark:/12148/cb127896631
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/116875380
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/c2/Rippl-R%C3%B3nai_J%C3%B3zsef_%281861-1927%29_Petrovics_Elek_%C3%A9s_Meller_Simon.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Rippl-R%C3%B3nai_J%C3%B3zsef_(1861-1927)_Petrovics_Elek_%C3%A9s_Meller_Simon.jpg
@@ -41,6 +47,12 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q15650453
+    - url: https://data.bnf.fr/ark:/12148/cb127896631
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/116875380
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570

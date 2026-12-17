@@ -99,6 +99,18 @@ sources:
     - accessed: 2026-11-09
       property: P569
       wikidata: Q262771
+    - url: https://kulturnav.org/9f56fd2f-4552-4fed-9e9d-c0f85cb6438b
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118771175
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n83227359.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb134750138
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-09
       property: P570

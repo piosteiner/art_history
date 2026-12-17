@@ -35,12 +35,33 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q892
+      - url: https://rkd.nl/en/explore/artists/309909
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79005673.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11926763j
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118623222
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/bournemouth
     sources:
       - accessed: 2026-11-10
         property: P20
         wikidata: Q892
+      - url: https://rkd.nl/en/explore/artists/309909
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79005673.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118623222
+        source: gnd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/birmingham
     sources:
@@ -124,10 +145,34 @@ sources:
     - accessed: 2026-11-10
       property: P569
       wikidata: Q892
+    - url: https://rkd.nl/en/explore/artists/309909
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79005673.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11926763j
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118623222
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-10
       property: P570
       wikidata: Q892
+    - url: https://rkd.nl/en/explore/artists/309909
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79005673.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11926763j
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118623222
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-10
       property: P106

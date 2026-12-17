@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q1133621
+      - url: https://rkd.nl/en/explore/artists/36837
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/antwerp
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q1133621
+      - url: https://rkd.nl/en/explore/artists/36837
+        source: rkd
+        accessed: 2026-12-16
   - type: child_of
     to: artist/jan-davidsz-de-heem
     sources:
@@ -48,6 +54,9 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q1133621
+    - url: https://kulturnav.org/75376df0-117b-4fe2-87dc-7a6ba2f7df13
+      source: kulturnav
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570

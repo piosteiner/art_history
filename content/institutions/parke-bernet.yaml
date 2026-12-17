@@ -32,6 +32,9 @@ sources:
     - accessed: 2026-10-28
       property: P131
       wikidata: Q15435609
+    - url: https://d-nb.info/gnd/2017360-X
+      source: gnd
+      accessed: 2026-12-16
   address:
     - accessed: 2026-10-28
       property: P6375
@@ -40,6 +43,9 @@ sources:
     - accessed: 2026-10-28
       property: P571
       wikidata: Q15435609
+    - url: https://d-nb.info/gnd/2017360-X
+      source: gnd
+      accessed: 2026-12-16
   dissolved:
     - accessed: 2026-10-28
       property: P576

@@ -29,12 +29,24 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q267858
+      - url: https://rkd.nl/en/explore/artists/52779
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50046354.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q267858
+      - url: https://rkd.nl/en/explore/artists/52779
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50046354.html
+        source: lc
+        accessed: 2026-12-16
   - type: influenced_by
     to: artist/henri-matisse
     sources:
@@ -79,7 +91,16 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q267858
+    - url: https://id.loc.gov/authorities/names/n50046354.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://kulturnav.org/c1a5f6e1-3b79-4a83-aba5-8bfc63bc8072
+      source: kulturnav
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q267858
+    - url: https://id.loc.gov/authorities/names/n50046354.html
+      source: lc
+      accessed: 2026-12-16

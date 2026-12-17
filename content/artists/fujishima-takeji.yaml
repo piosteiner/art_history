@@ -68,3 +68,9 @@ sources:
     - accessed: 2026-11-01
       property: P570
       wikidata: Q347220
+    - url: https://d-nb.info/gnd/141690291
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n82108827.html
+      source: lc
+      accessed: 2026-12-16

@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q6119594
+      - url: https://rkd.nl/en/explore/artists/82722
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/amsterdam
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q6119594
+      - url: https://rkd.nl/en/explore/artists/82722
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/amsterdam
     sources:
@@ -48,7 +54,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q6119594
+    - url: https://rkd.nl/en/explore/artists/82722
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q6119594
+    - url: https://rkd.nl/en/explore/artists/82722
+      source: rkd
+      accessed: 2026-12-16

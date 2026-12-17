@@ -23,12 +23,18 @@ relationships:
       - accessed: 2026-11-24
         property: P19
         wikidata: Q29701799
+      - url: https://rkd.nl/en/explore/artists/38841
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/the-hague
     sources:
       - accessed: 2026-11-24
         property: P20
         wikidata: Q29701799
+      - url: https://rkd.nl/en/explore/artists/38841
+        source: rkd
+        accessed: 2026-12-16
 identifiers:
   gnd: "1011455978"
   idref: "144291010"
@@ -49,3 +55,9 @@ sources:
     - accessed: 2026-11-24
       property: P570
       wikidata: Q29701799
+    - url: https://rkd.nl/en/explore/artists/38841
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/1011455978
+      source: gnd
+      accessed: 2026-12-16

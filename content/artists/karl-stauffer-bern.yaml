@@ -23,18 +23,33 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022842/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/11875288X
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/74755
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50054049.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/berlin
     sources:
       - accessed: 2026-11-03
         property: P937
         wikidata: Q117489
+      - url: https://d-nb.info/gnd/11875288X
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/bern
     sources:
       - accessed: 2026-11-03
         property: P937
         wikidata: Q117489
+      - url: https://d-nb.info/gnd/11875288X
+        source: gnd
+        accessed: 2026-12-16
   - type: studied_at
     to: institution/academy-of-fine-arts-munich
     period: 1876/1880
@@ -67,6 +82,15 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022842/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/11875288X
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/74755
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50054049.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
@@ -74,3 +98,9 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022842/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/11875288X
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50054049.html
+      source: lc
+      accessed: 2026-12-16

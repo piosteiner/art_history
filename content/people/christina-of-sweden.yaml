@@ -71,6 +71,15 @@ sources:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q52937
+    - url: https://rkd.nl/en/explore/artists/435081
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50047934.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118520652
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-20
       property: P106

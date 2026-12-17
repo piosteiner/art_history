@@ -73,10 +73,19 @@ sources:
     - accessed: 2026-12-01
       property: P569
       wikidata: Q2039
+    - url: https://d-nb.info/gnd/118573624
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-12-01
       property: P570
       wikidata: Q2039
+    - url: https://kulturnav.org/1754ff14-9dd2-4bec-86cd-65052f947a49
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118573624
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-12-01
       property: P106

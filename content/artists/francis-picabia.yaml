@@ -34,12 +34,36 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q157321
+      - url: https://d-nb.info/gnd/118594184
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/63256
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50019704.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11919632h
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q157321
+      - url: https://d-nb.info/gnd/118594184
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/63256
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50019704.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11919632h
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/barcelona
     sources:
@@ -103,7 +127,31 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q157321
+    - url: https://d-nb.info/gnd/118594184
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/63256
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50019704.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11919632h
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q157321
+    - url: https://d-nb.info/gnd/118594184
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/63256
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50019704.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11919632h
+      source: bnf
+      accessed: 2026-12-16

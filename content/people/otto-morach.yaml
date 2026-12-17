@@ -21,6 +21,15 @@ relationships:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q119369
+      - url: https://recherche.sik-isea.ch/sik:person-4000067/in/sikart
+        source: sikart
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/57581
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119127075
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/4/4d/Fritz_Baumann_Portr%C3%A4t_Otto_Morach_1913.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Fritz_Baumann_Portr%C3%A4t_Otto_Morach_1913.jpg
@@ -45,7 +54,22 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q119369
+    - url: https://recherche.sik-isea.ch/sik:person-4000067/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/57581
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119127075
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q119369
+    - url: https://recherche.sik-isea.ch/sik:person-4000067/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119127075
+      source: gnd
+      accessed: 2026-12-16

@@ -23,6 +23,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4032292/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/14031184X
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/29514
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/the-hague
     period: 1849/1859
@@ -55,6 +61,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4032292/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/14031184X
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/29514
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
@@ -62,3 +74,9 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4032292/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/14031184X
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/29514
+      source: rkd
+      accessed: 2026-12-16

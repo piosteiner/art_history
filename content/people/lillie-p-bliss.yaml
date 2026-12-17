@@ -23,6 +23,12 @@ relationships:
       - accessed: 2026-10-09
         property: P19
         wikidata: Q1825229
+      - url: https://id.loc.gov/authorities/names/nr97037876.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/1031984690
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/new-york-city
     sources:
@@ -49,10 +55,16 @@ sources:
     - accessed: 2026-10-09
       property: P569
       wikidata: Q1825229
+    - url: https://id.loc.gov/authorities/names/nr97037876.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-09
       property: P570
       wikidata: Q1825229
+    - url: https://id.loc.gov/authorities/names/nr97037876.html
+      source: lc
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-09
       property: P106

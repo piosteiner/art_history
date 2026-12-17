@@ -21,12 +21,24 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q282670
+      - url: https://d-nb.info/gnd/118792032
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119729368
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/venice
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q282670
+      - url: https://rkd.nl/en/explore/artists/63253
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119729368
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/venice
     period: 1698/1703
@@ -64,3 +76,9 @@ sources:
     - accessed: 2026-10-15
       property: P570
       wikidata: Q282670
+    - url: https://kulturnav.org/a4eda1a5-e92a-4147-aefc-0b3e5148077a
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118792032
+      source: gnd
+      accessed: 2026-12-16

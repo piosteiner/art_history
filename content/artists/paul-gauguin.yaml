@@ -32,12 +32,24 @@ relationships:
       - accessed: 2026-10-29
         property: P19
         wikidata: Q37693
+      - url: https://rkd.nl/en/explore/artists/30451
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118537822
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11904339p
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/fatu-hiva
     sources:
       - accessed: 2026-10-29
         property: P20
         wikidata: Q37693
+      - url: https://rkd.nl/en/explore/artists/30451
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/atuona
     period: 1903-05-08
@@ -45,6 +57,9 @@ relationships:
       - accessed: 2026-10-29
         property: P20
         wikidata: Q37693
+      - url: https://d-nb.info/gnd/118537822
+        source: gnd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/paris
     sources:
@@ -276,7 +291,16 @@ sources:
     - accessed: 2026-10-29
       property: P569
       wikidata: Q37693
+    - url: https://rkd.nl/en/explore/artists/30451
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11904339p
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-29
       property: P570
       wikidata: Q37693
+    - url: https://data.bnf.fr/ark:/12148/cb11904339p
+      source: bnf
+      accessed: 2026-12-16

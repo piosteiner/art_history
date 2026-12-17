@@ -13,12 +13,21 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q311469
+      - url: https://d-nb.info/gnd/118781863
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/madrid
     sources:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q311469
+      - url: https://id.loc.gov/authorities/names/n98032592.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118781863
+        source: gnd
+        accessed: 2026-12-16
   - type: sibling_of
     to: person/leopold-i-holy-roman-emperor
     sources:
@@ -53,3 +62,9 @@ sources:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q311469
+    - url: https://id.loc.gov/authorities/names/n98032592.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118781863
+      source: gnd
+      accessed: 2026-12-16

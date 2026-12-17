@@ -21,12 +21,18 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q123861621
+      - url: https://rkd.nl/en/explore/artists/497040
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/rotterdam
     sources:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q123861621
+      - url: https://rkd.nl/en/explore/artists/497040
+        source: rkd
+        accessed: 2026-12-16
 identifiers:
   rkd: "497040"
 sources:
@@ -38,7 +44,13 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q123861621
+    - url: https://rkd.nl/en/explore/artists/497040
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q123861621
+    - url: https://rkd.nl/en/explore/artists/497040
+      source: rkd
+      accessed: 2026-12-16

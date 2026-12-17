@@ -32,12 +32,24 @@ relationships:
       - accessed: 2026-12-09
         property: P19
         wikidata: Q599273
+      - url: https://rkd.nl/en/explore/artists/202382
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/120500280
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n97115277.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/new-york-city
     sources:
       - accessed: 2026-12-09
         property: P937
         wikidata: Q599273
+      - url: https://d-nb.info/gnd/120500280
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/zurich
     sources:

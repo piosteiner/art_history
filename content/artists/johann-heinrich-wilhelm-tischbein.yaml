@@ -60,7 +60,34 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q213973
+    - url: https://kulturnav.org/8c5b844a-9505-4538-808c-0f48121e102b
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118622897
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-4029502/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/77631
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb10723133r
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q213973
+    - url: https://d-nb.info/gnd/118622897
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-4029502/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/77631
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb10723133r
+      source: bnf
+      accessed: 2026-12-16

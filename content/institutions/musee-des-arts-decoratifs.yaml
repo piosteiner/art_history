@@ -43,10 +43,16 @@ sources:
     - accessed: 2026-10-20
       property: P131
       wikidata: Q1319378
+    - url: https://d-nb.info/gnd/2019186-8
+      source: gnd
+      accessed: 2026-12-16
   founded:
     - accessed: 2026-10-20
       property: P571
       wikidata: Q1319378
+    - url: https://d-nb.info/gnd/2019186-8
+      source: gnd
+      accessed: 2026-12-16
   location:
     - accessed: 2026-10-20
       property: P625

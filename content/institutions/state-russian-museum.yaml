@@ -94,6 +94,9 @@ sources:
     - accessed: 2026-11-07
       property: P131
       wikidata: Q211043
+    - url: https://d-nb.info/gnd/2050161-4
+      source: gnd
+      accessed: 2026-12-16
   address:
     - accessed: 2026-11-07
       property: P6375

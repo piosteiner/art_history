@@ -21,12 +21,18 @@ relationships:
       - accessed: 2026-11-04
         property: P19
         wikidata: Q1116944
+      - url: https://d-nb.info/gnd/117416673
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/brunswick
     sources:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q1116944
+      - url: https://d-nb.info/gnd/117416673
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "117416673"
   viaf: "47539332"
@@ -39,7 +45,13 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q1116944
+    - url: https://d-nb.info/gnd/117416673
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q1116944
+    - url: https://d-nb.info/gnd/117416673
+      source: gnd
+      accessed: 2026-12-16

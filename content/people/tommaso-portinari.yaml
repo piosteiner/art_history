@@ -43,6 +43,9 @@ sources:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q1646308
+    - url: https://d-nb.info/gnd/118741519
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-20
       property: P106

@@ -56,6 +56,9 @@ sources:
     - accessed: 2026-11-01
       property: P569
       wikidata: Q305477
+    - url: https://data.bnf.fr/ark:/12148/cb135323200
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-01
       property: P570

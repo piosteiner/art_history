@@ -28,12 +28,18 @@ relationships:
       - accessed: 2026-11-24
         property: P19
         wikidata: Q102605
+      - url: https://id.loc.gov/authorities/names/n82080187.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/rome
     sources:
       - accessed: 2026-11-24
         property: P20
         wikidata: Q102605
+      - url: https://id.loc.gov/authorities/names/n82080187.html
+        source: lc
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/3/37/Portrait_of_Paolo_II.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_Paolo_II.jpg

@@ -19,6 +19,9 @@ sources:
     - note: "Ort: Haarlem (Geschäftssitz)"
       source: gnd-5179081-6
       accessed: 2026-11-30
+    - url: https://d-nb.info/gnd/5179081-6
+      source: gnd
+      accessed: 2026-12-16
   address:
     - accessed: 2026-11-13
       property: P6375

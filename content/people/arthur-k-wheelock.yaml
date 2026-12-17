@@ -35,3 +35,12 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q4799309
+    - url: https://lod.nl.go.kr/page/KAC202251825
+      source: nlk
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n81015754.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/1018221905
+      source: gnd
+      accessed: 2026-12-16

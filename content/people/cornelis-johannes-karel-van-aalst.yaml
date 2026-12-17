@@ -21,6 +21,12 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/2062/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://rkd.nl/en/explore/artists/336706
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/1053542860
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Cornelis_Johannes_Karel_van_Aalst_%281912%29.jpg/1280px-Cornelis_Johannes_Karel_van_Aalst_%281912%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Cornelis_Johannes_Karel_van_Aalst_(1912).jpg
@@ -41,7 +47,13 @@ sources:
     - url: https://collection.kunsthaus.ch/de/collection/item/2062/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://d-nb.info/gnd/1053542860
+      source: gnd
+      accessed: 2026-12-16
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/2062/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://d-nb.info/gnd/1053542860
+      source: gnd
+      accessed: 2026-12-16

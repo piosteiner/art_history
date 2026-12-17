@@ -23,6 +23,9 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q16228969
+      - url: https://d-nb.info/gnd/1138568813
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "1138568813"
   lc: nr91013297
@@ -31,6 +34,9 @@ sources:
   birth:
     - property: P569
       wikidata: Q16228969
+    - url: https://d-nb.info/gnd/1138568813
+      source: gnd
+      accessed: 2026-12-16
   death:
     - url: https://www.wikidata.org/wiki/Q16228969
       source: wikidata-q109293376

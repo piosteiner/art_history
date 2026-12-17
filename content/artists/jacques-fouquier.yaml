@@ -26,12 +26,18 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q327364
+      - url: https://rkd.nl/en/explore/artists/28792
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q327364
+      - url: https://rkd.nl/en/explore/artists/28792
+        source: rkd
+        accessed: 2026-12-16
   - type: student_of
     to: artist/jan-brueghel-the-elder
     sources:

@@ -28,6 +28,12 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q440369
+      - url: https://rkd.nl/en/explore/artists/21955
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n82110229.html
+        source: lc
+        accessed: 2026-12-16
   - type: influenced_by
     to: artist/paul-gauguin
     sources:
@@ -84,7 +90,25 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q440369
+    - url: https://rkd.nl/en/explore/artists/21955
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118671464
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n82110229.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q440369
+    - url: https://rkd.nl/en/explore/artists/21955
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118671464
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n82110229.html
+      source: lc
+      accessed: 2026-12-16

@@ -19,12 +19,30 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q36234
+      - url: https://id.loc.gov/authorities/names/n79065283.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119389764
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118925059
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/madrid
     sources:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q36234
+      - url: https://id.loc.gov/authorities/names/n79065283.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119389764
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118925059
+        source: gnd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/royal-palace-of-madrid
     sources:
@@ -67,7 +85,25 @@ sources:
     - accessed: 2026-10-09
       property: P569
       wikidata: Q36234
+    - url: https://id.loc.gov/authorities/names/n79065283.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119389764
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118925059
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-09
       property: P570
       wikidata: Q36234
+    - url: https://id.loc.gov/authorities/names/n79065283.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119389764
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118925059
+      source: gnd
+      accessed: 2026-12-16

@@ -14,6 +14,9 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q55126375
+      - url: https://rkd.nl/en/explore/artists/70758
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/london
     sources:
@@ -23,6 +26,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-12627446/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/70758
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/13817668X
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: 13817668X
   rkd: "70758"
@@ -37,6 +46,9 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-12627446/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/70758
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
@@ -44,3 +56,6 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-12627446/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/13817668X
+      source: gnd
+      accessed: 2026-12-16

@@ -31,6 +31,9 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q121898124
+    - url: https://d-nb.info/gnd/1037505182
+      source: gnd
+      accessed: 2026-12-16
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/3084/
       source: kunsthaus-zurich-sammlung-online
@@ -38,3 +41,6 @@ sources:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q121898124
+    - url: https://d-nb.info/gnd/1037505182
+      source: gnd
+      accessed: 2026-12-16

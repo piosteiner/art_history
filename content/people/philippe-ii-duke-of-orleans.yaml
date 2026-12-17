@@ -66,10 +66,28 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q155596
+    - url: https://rkd.nl/en/explore/artists/60935
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11918201w
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118820214
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q155596
+    - url: https://rkd.nl/en/explore/artists/60935
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11918201w
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118820214
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-20
       property: P106

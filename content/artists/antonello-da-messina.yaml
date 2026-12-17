@@ -30,12 +30,30 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q5594
+      - url: https://d-nb.info/gnd/118645374
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/2093
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119525133
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/messina
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q5594
+      - url: https://d-nb.info/gnd/118645374
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/2093
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119525133
+        source: bnf
+        accessed: 2026-12-16
   - type: associated_with
     to: movement/early-renaissance
     sources:
@@ -60,6 +78,15 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q5594
+    - url: https://d-nb.info/gnd/118645374
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/2093
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119525133
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570

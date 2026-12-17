@@ -24,12 +24,21 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q241098
+      - url: https://rkd.nl/en/explore/artists/81419
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118768808
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/rueil-la-gadeliere
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q241098
+      - url: https://rkd.nl/en/explore/artists/81419
+        source: rkd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/rueil-la-gadeliere
     sources:
@@ -80,7 +89,19 @@ sources:
     - accessed: 2026-10-18
       property: P569
       wikidata: Q241098
+    - url: https://d-nb.info/gnd/118768808
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50014478.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-18
       property: P570
       wikidata: Q241098
+    - url: https://d-nb.info/gnd/118768808
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50014478.html
+      source: lc
+      accessed: 2026-12-16

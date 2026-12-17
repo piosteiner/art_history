@@ -40,7 +40,19 @@ sources:
     - accessed: 2026-10-19
       property: P569
       wikidata: Q3383022
+    - url: https://rkd.nl/en/explore/artists/238356
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr90010940.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q3383022
+    - url: https://rkd.nl/en/explore/artists/238356
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr90010940.html
+      source: lc
+      accessed: 2026-12-16

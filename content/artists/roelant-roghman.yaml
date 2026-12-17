@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q1777607
+      - url: https://rkd.nl/en/explore/artists/67731
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/amsterdam
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q1777607
+      - url: https://rkd.nl/en/explore/artists/67731
+        source: rkd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/5f/Portrait_of_the_artist_Roelant_Roghman_PK-T-AW-1415.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_the_artist_Roelant_Roghman_PK-T-AW-1415.jpg

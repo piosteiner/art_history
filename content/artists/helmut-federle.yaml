@@ -27,6 +27,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4000506/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118816314
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/27500
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/dusseldorf
     sources:
@@ -39,6 +45,9 @@ relationships:
       - accessed: 2026-12-09
         property: P937
         wikidata: Q688444
+      - url: https://d-nb.info/gnd/118816314
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/basel
     period: 1964/1969
@@ -63,3 +72,6 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000506/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/27500
+      source: rkd
+      accessed: 2026-12-16

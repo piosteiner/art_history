@@ -58,6 +58,18 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4006655/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/125276
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119215985
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n96110666.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb14440112h
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/basel
     sources:
@@ -76,6 +88,9 @@ relationships:
       - accessed: 2026-12-09
         property: P937
         wikidata: Q116054
+      - url: https://d-nb.info/gnd/119215985
+        source: gnd
+        accessed: 2026-12-16
   - type: studied_at
     to: institution/schule-fur-gestaltung-basel
     sources:
@@ -123,3 +138,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4006655/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://kulturnav.org/56c2ca8a-5057-4740-940e-92678ca237f0
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/125276
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119215985
+      source: gnd
+      accessed: 2026-12-16

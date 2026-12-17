@@ -60,10 +60,22 @@ sources:
     - accessed: 2026-10-28
       property: P569
       wikidata: Q933253
+    - url: https://id.loc.gov/authorities/names/n50001186.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12868407h
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-28
       property: P570
       wikidata: Q933253
+    - url: https://id.loc.gov/authorities/names/n50001186.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12868407h
+      source: bnf
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-28
       property: P106

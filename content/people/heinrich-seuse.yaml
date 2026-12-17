@@ -112,6 +112,12 @@ sources:
     - accessed: 2026-11-09
       property: P569
       wikidata: Q303435
+    - url: https://data.bnf.fr/ark:/12148/cb11887657n
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118613510
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-09
       property: P570

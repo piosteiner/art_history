@@ -31,7 +31,13 @@ sources:
     - url: https://collection.kunsthaus.ch/de/collection/item/3763/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://d-nb.info/gnd/120662957
+      source: gnd
+      accessed: 2026-12-16
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/3763/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://d-nb.info/gnd/120662957
+      source: gnd
+      accessed: 2026-12-16

@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q212593
+      - url: https://rkd.nl/en/explore/artists/3065
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/amsterdam
     period: 1607/1608

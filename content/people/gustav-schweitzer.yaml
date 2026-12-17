@@ -28,6 +28,12 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q139283961
+    - url: https://id.loc.gov/authorities/names/no2024055258.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/125478488
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570

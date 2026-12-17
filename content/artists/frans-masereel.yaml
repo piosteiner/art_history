@@ -43,6 +43,21 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q559297
+      - url: https://d-nb.info/gnd/118578669
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://recherche.sik-isea.ch/sik:person-4025906/in/sikart
+        source: sikart
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/53083
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50043654.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11914955s
+        source: bnf
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/cb/Jules_De_Bruycker_-_Frans_Masereel_in_his_studio.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jules_De_Bruycker_-_Frans_Masereel_in_his_studio.jpg
@@ -63,7 +78,37 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q559297
+    - url: https://d-nb.info/gnd/118578669
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-4025906/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/53083
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50043654.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11914955s
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q559297
+    - url: https://d-nb.info/gnd/118578669
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-4025906/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/53083
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50043654.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11914955s
+      source: bnf
+      accessed: 2026-12-16

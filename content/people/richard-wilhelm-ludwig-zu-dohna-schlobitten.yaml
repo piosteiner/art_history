@@ -21,6 +21,9 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q2151041
+      - url: https://d-nb.info/gnd/116171065
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/0/09/Richard_zu_Dohna_Schlobitten_1903.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Richard_zu_Dohna_Schlobitten_1903.jpg

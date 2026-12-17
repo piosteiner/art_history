@@ -204,7 +204,25 @@ sources:
     - accessed: 2026-11-07
       property: P569
       wikidata: Q152233
+    - url: https://kulturnav.org/505a2d2f-1424-4333-96df-a820022df38d
+      source: kulturnav
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-07
       property: P570
       wikidata: Q152233
+    - url: https://kulturnav.org/505a2d2f-1424-4333-96df-a820022df38d
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118573470
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-14158362/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/50383
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79132147.html
+      source: lc
+      accessed: 2026-12-16

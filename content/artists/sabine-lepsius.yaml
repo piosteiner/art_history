@@ -29,12 +29,21 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q530383
+      - url: https://rkd.nl/en/explore/artists/49526
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119437929
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/bayreuth
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q530383
+      - url: https://d-nb.info/gnd/119437929
+        source: gnd
+        accessed: 2026-12-16
   - type: member_of
     to: movement/berlin-secession
     sources:
@@ -59,6 +68,12 @@ sources:
     - accessed: 2026-10-27
       property: P569
       wikidata: Q530383
+    - url: https://rkd.nl/en/explore/artists/49526
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119437929
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-27
       property: P570

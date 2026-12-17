@@ -23,6 +23,9 @@ relationships:
       - accessed: 2026-10-09
         property: P19
         wikidata: Q93709
+      - url: https://rkd.nl/en/explore/artists/345640
+        source: rkd
+        accessed: 2026-12-16
   - type: founded
     to: institution/the-frick-collection
 images:
@@ -45,7 +48,16 @@ sources:
     - accessed: 2026-10-09
       property: P569
       wikidata: Q93709
+    - url: https://id.loc.gov/authorities/names/n88207762.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-09
       property: P570
       wikidata: Q93709
+    - url: https://rkd.nl/en/explore/artists/345640
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n88207762.html
+      source: lc
+      accessed: 2026-12-16

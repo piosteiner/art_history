@@ -19,6 +19,12 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q233196
+      - url: https://rkd.nl/en/explore/artists/422194
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n2010021457.html
+        source: lc
+        accessed: 2026-12-16
   - type: child_of
     to: person/maria-luisa-of-parma
     sources:
@@ -47,7 +53,19 @@ sources:
     - accessed: 2026-10-19
       property: P569
       wikidata: Q233196
+    - url: https://rkd.nl/en/explore/artists/422194
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n2010021457.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q233196
+    - url: https://rkd.nl/en/explore/artists/422194
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n2010021457.html
+      source: lc
+      accessed: 2026-12-16

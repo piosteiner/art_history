@@ -43,12 +43,24 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4000358/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/98135
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119465213
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n78068614.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/paris
     sources:
       - accessed: 2026-12-09
         property: P937
         wikidata: Q556530
+      - url: https://d-nb.info/gnd/119465213
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/f5/Niele_Toroni_%281995%29.png
     source_url: https://commons.wikimedia.org/wiki/File:Niele_Toroni_(1995).png
@@ -71,3 +83,6 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000358/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/98135
+      source: rkd
+      accessed: 2026-12-16

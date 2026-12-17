@@ -22,6 +22,9 @@ relationships:
       - accessed: 2026-11-24
         property: P20
         wikidata: Q961910
+      - url: https://d-nb.info/gnd/122314085
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/f/f8/Jean-Thomas_Arrighi_de_Casanova.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jean-Thomas_Arrighi_de_Casanova.jpg
@@ -42,7 +45,13 @@ sources:
     - accessed: 2026-11-24
       property: P569
       wikidata: Q961910
+    - url: https://data.bnf.fr/ark:/12148/cb13508866h
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-24
       property: P570
       wikidata: Q961910
+    - url: https://data.bnf.fr/ark:/12148/cb13508866h
+      source: bnf
+      accessed: 2026-12-16

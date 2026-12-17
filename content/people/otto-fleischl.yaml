@@ -27,6 +27,9 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/360/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://d-nb.info/gnd/1021285005
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "1021285005"
   lc: nr2001006557

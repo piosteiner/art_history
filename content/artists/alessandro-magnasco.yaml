@@ -26,6 +26,12 @@ relationships:
       - url: https://rkd.nl/en/explore/artists/51970
         source: rkd
         accessed: 2026-10-13
+      - url: https://data.bnf.fr/ark:/12148/cb13171311x
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://kulturnav.org/f9eb84cf-673c-4d05-b097-0a9597df142d
+        source: kulturnav
+        accessed: 2026-12-16
   - type: died_in
     to: place/genoa
     sources:
@@ -35,6 +41,12 @@ relationships:
       - url: https://rkd.nl/en/explore/artists/51970
         source: rkd
         accessed: 2026-10-13
+      - url: https://data.bnf.fr/ark:/12148/cb13171311x
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://kulturnav.org/f9eb84cf-673c-4d05-b097-0a9597df142d
+        source: kulturnav
+        accessed: 2026-12-16
   - type: worked_in
     to: place/genoa
     sources:
@@ -86,6 +98,12 @@ sources:
     - url: https://rkd.nl/en/explore/artists/51970
       source: rkd
       accessed: 2026-10-13
+    - url: https://data.bnf.fr/ark:/12148/cb13171311x
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://kulturnav.org/f9eb84cf-673c-4d05-b097-0a9597df142d
+      source: kulturnav
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-08
       property: P570
@@ -96,3 +114,9 @@ sources:
     - url: https://rkd.nl/en/explore/artists/51970
       source: rkd
       accessed: 2026-10-13
+    - url: https://data.bnf.fr/ark:/12148/cb13171311x
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://kulturnav.org/f9eb84cf-673c-4d05-b097-0a9597df142d
+      source: kulturnav
+      accessed: 2026-12-16

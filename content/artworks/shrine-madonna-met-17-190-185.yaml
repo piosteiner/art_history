@@ -75,6 +75,9 @@ sources:
   materials:
     - source: ganz-2024-aus-dem-wald
       locator: Sitzung 7 (14.11.2024)
+    - url: https://www.metmuseum.org/art/collection/search/464142
+      source: metropolitan-museum-collection
+      accessed: 2026-12-16
   dimensions:
     - source: ganz-2024-aus-dem-wald
       locator: Sitzung 7 (14.11.2024)
@@ -82,6 +85,9 @@ sources:
     - accessed: 2026-11-09
       property: P195
       wikidata: Q29385357
+    - url: https://www.metmuseum.org/art/collection/search/464142
+      source: metropolitan-museum-collection
+      accessed: 2026-12-16
   inventory_number:
     - accessed: 2026-11-09
       property: P217

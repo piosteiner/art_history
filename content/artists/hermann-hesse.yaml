@@ -75,6 +75,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4025371/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/11855042X
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/218786
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119074490
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/montagnola
     sources:
@@ -84,18 +93,33 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4025371/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/11855042X
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/218786
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119074490
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/bern
     sources:
       - accessed: 2026-12-09
         property: P937
         wikidata: Q25973
+      - url: https://d-nb.info/gnd/11855042X
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/montagnola
     sources:
       - accessed: 2026-12-09
         property: P937
         wikidata: Q25973
+      - url: https://d-nb.info/gnd/11855042X
+        source: gnd
+        accessed: 2026-12-16
   - type: studied_at
     to: institution/evangelical-seminaries-of-maulbronn-and-blaubeuren
     sources:
@@ -138,6 +162,15 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4025371/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/11855042X
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/218786
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119074490
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-12-09
       property: P570
@@ -145,3 +178,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4025371/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/11855042X
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/218786
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119074490
+      source: bnf
+      accessed: 2026-12-16

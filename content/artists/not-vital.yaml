@@ -33,12 +33,24 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4004342/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/126809
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/120523531
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n86853254.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/new-york-city
     sources:
       - accessed: 2026-12-09
         property: P937
         wikidata: Q2001713
+      - url: https://d-nb.info/gnd/120523531
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   bnf: 12248010v
   gnd: "120523531"

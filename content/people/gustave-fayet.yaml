@@ -39,10 +39,25 @@ sources:
     - accessed: 2026-10-31
       property: P569
       wikidata: Q2242900
+    - url: https://id.loc.gov/authorities/names/nr2007002152.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb10949689z
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-31
       property: P570
       wikidata: Q2242900
+    - url: https://rkd.nl/en/explore/artists/27471
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr2007002152.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb10949689z
+      source: bnf
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-31
       property: P106

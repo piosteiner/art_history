@@ -25,12 +25,18 @@ relationships:
       - accessed: 2026-10-31
         property: P19
         wikidata: Q2272284
+      - url: https://d-nb.info/gnd/1183416156
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/budapest
     sources:
       - accessed: 2026-10-31
         property: P20
         wikidata: Q2272284
+      - url: https://d-nb.info/gnd/1183416156
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/e/ef/Gustav_Klimt_057.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Gustav_Klimt_057.jpg
@@ -48,10 +54,16 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q2272284
+    - url: https://d-nb.info/gnd/1183416156
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q2272284
+    - url: https://d-nb.info/gnd/1183416156
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-20
       property: P106

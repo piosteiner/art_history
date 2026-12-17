@@ -79,10 +79,22 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q933765
+    - url: https://id.loc.gov/authorities/names/no89015510.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12737137k
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q933765
+    - url: https://id.loc.gov/authorities/names/no89015510.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12737137k
+      source: bnf
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-20
       property: P106

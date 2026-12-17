@@ -21,6 +21,9 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/1109/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://d-nb.info/gnd/107543176
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "107543176"
   hls: "041367"

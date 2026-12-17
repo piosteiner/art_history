@@ -21,12 +21,33 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q44032
+      - url: https://d-nb.info/gnd/118607499
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/70446
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50016083.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/vienna
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q44032
+      - url: https://d-nb.info/gnd/118607499
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/70446
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50016083.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb12012319c
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/cesky-krumlov
     sources:
@@ -45,6 +66,9 @@ relationships:
       - accessed: 2026-10-28
         property: P937
         wikidata: Q44032
+      - url: https://d-nb.info/gnd/118607499
+        source: gnd
+        accessed: 2026-12-16
   - type: influenced_by
     to: artist/gustav-klimt
     sources:
@@ -102,7 +126,34 @@ sources:
     - accessed: 2026-10-19
       property: P569
       wikidata: Q44032
+    - url: https://kulturnav.org/9886f521-4eca-44c6-a9fe-1d36059be853
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118607499
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/70446
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50016083.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12012319c
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q44032
+    - url: https://kulturnav.org/9886f521-4eca-44c6-a9fe-1d36059be853
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118607499
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/70446
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12012319c
+      source: bnf
+      accessed: 2026-12-16

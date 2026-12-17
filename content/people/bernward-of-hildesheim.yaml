@@ -100,6 +100,9 @@ sources:
     - accessed: 2026-11-09
       property: P569
       wikidata: Q702308
+    - url: https://d-nb.info/gnd/118510029
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-09
       property: P570

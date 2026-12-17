@@ -28,12 +28,18 @@ relationships:
       - accessed: 2026-11-04
         property: P19
         wikidata: Q312096
+      - url: https://rkd.nl/en/explore/artists/48440
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/london
     sources:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q312096
+      - url: https://rkd.nl/en/explore/artists/48440
+        source: rkd
+        accessed: 2026-12-16
   - type: studied_at
     to: institution/royal-academy-of-arts
     sources:
@@ -74,6 +80,12 @@ sources:
     - accessed: 2026-11-25
       property: P569
       wikidata: Q312096
+    - url: https://rkd.nl/en/explore/artists/48440
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118778994
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
@@ -81,3 +93,9 @@ sources:
     - accessed: 2026-11-25
       property: P570
       wikidata: Q312096
+    - url: https://rkd.nl/en/explore/artists/48440
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118778994
+      source: gnd
+      accessed: 2026-12-16

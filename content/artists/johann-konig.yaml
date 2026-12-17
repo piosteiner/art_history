@@ -20,30 +20,51 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q439439
+      - url: https://d-nb.info/gnd/122837916
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/45351
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/nuremberg
     sources:
       - accessed: 2026-11-10
         property: P20
         wikidata: Q439439
+      - url: https://d-nb.info/gnd/122837916
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/45351
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/augsburg
     sources:
       - accessed: 2026-11-10
         property: P937
         wikidata: Q439439
+      - url: https://d-nb.info/gnd/122837916
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/rome
     sources:
       - accessed: 2026-11-10
         property: P937
         wikidata: Q439439
+      - url: https://d-nb.info/gnd/122837916
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/venice
     sources:
       - accessed: 2026-11-10
         property: P937
         wikidata: Q439439
+      - url: https://d-nb.info/gnd/122837916
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "122837916"
   rkd: "45351"

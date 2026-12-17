@@ -23,6 +23,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022853/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/86636
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/124175511
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/lucerne
     sources:
@@ -32,6 +38,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022853/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/86636
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/124175511
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/lucerne
     sources:
@@ -68,6 +80,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022853/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/86636
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/124175511
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
@@ -75,3 +93,6 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022853/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/124175511
+      source: gnd
+      accessed: 2026-12-16

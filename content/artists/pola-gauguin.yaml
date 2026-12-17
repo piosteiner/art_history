@@ -21,12 +21,33 @@ relationships:
       - accessed: 2026-10-18
         property: P19
         wikidata: Q3784452
+      - url: https://kulturnav.org/8f1f4591-704c-460e-b05e-3ba4b5c289e2
+        source: kulturnav
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/30453
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/172093082
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb108993321
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/copenhagen
     sources:
       - accessed: 2026-10-18
         property: P20
         wikidata: Q3784452
+      - url: https://kulturnav.org/8f1f4591-704c-460e-b05e-3ba4b5c289e2
+        source: kulturnav
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/30453
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/172093082
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/copenhagen
     period: 1904/1905
@@ -69,7 +90,28 @@ sources:
     - accessed: 2026-10-18
       property: P569
       wikidata: Q3784452
+    - url: https://kulturnav.org/8f1f4591-704c-460e-b05e-3ba4b5c289e2
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/30453
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/172093082
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb108993321
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-18
       property: P570
       wikidata: Q3784452
+    - url: https://kulturnav.org/8f1f4591-704c-460e-b05e-3ba4b5c289e2
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/30453
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/172093082
+      source: gnd
+      accessed: 2026-12-16

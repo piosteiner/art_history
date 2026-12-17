@@ -71,6 +71,9 @@ sources:
     - accessed: 2026-11-09
       property: P131
       wikidata: Q464404
+    - url: https://d-nb.info/gnd/2022332-8
+      source: gnd
+      accessed: 2026-12-16
   address:
     - accessed: 2026-11-09
       property: P6375

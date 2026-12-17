@@ -23,6 +23,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4026586/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/1020827564
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/76048
+        source: rkd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/c0/David_Sulzer_%26_Julius_Karl_Emil_Sulzer_-_Doppelselbstbildnis_%28cropped%29_David_Sulzer.jpg
     source_url: https://commons.wikimedia.org/wiki/File:David_Sulzer_%26_Julius_Karl_Emil_Sulzer_-_Doppelselbstbildnis_(cropped)_David_Sulzer.jpg
@@ -43,6 +49,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4026586/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/1020827564
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/76048
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
@@ -50,3 +62,9 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4026586/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/1020827564
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/76048
+      source: rkd
+      accessed: 2026-12-16

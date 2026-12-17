@@ -12,10 +12,17 @@ identifiers:
   lc: nb2021007043
   viaf: "2714149844947502960009"
 sources:
+  place:
+    - url: https://d-nb.info/gnd/1135593000
+      source: gnd
+      accessed: 2026-12-16
   founded:
     - accessed: 2026-10-28
       property: P571
       wikidata: Q19295703
+    - url: https://d-nb.info/gnd/1135593000
+      source: gnd
+      accessed: 2026-12-16
   dissolved:
     - accessed: 2026-10-28
       property: P576

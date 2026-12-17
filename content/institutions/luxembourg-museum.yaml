@@ -40,6 +40,9 @@ sources:
     - accessed: 2026-10-20
       property: P131
       wikidata: Q1411180
+    - url: https://d-nb.info/gnd/514885-6
+      source: gnd
+      accessed: 2026-12-16
   founded:
     - accessed: 2026-10-20
       property: P571

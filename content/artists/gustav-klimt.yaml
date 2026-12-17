@@ -26,6 +26,18 @@ relationships:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q34661
+      - url: https://d-nb.info/gnd/118563289
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/44815
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79039898.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119392602
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/florence
     sources:
@@ -124,7 +136,31 @@ sources:
     - accessed: 2026-10-19
       property: P569
       wikidata: Q34661
+    - url: https://d-nb.info/gnd/118563289
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/44815
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79039898.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119392602
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q34661
+    - url: https://d-nb.info/gnd/118563289
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/44815
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79039898.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119392602
+      source: bnf
+      accessed: 2026-12-16

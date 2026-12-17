@@ -30,12 +30,30 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q5599
+      - url: https://rkd.nl/en/explore/artists/68737
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/11860354X
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79055561.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/antwerp
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q5599
+      - url: https://rkd.nl/en/explore/artists/68737
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/11860354X
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79055561.html
+        source: lc
+        accessed: 2026-12-16
   - type: lived_in
     to: place/antwerp
     sources:
@@ -114,6 +132,9 @@ relationships:
       - accessed: 2026-10-28
         property: P937
         wikidata: Q5599
+      - url: https://d-nb.info/gnd/11860354X
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/florence
     sources:
@@ -223,6 +244,9 @@ relationships:
       - accessed: 2026-10-28
         property: P937
         wikidata: Q5599
+      - url: https://d-nb.info/gnd/11860354X
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/antwerp
     period: 1590/1600-03-09
@@ -315,3 +339,15 @@ sources:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q5599
+    - url: https://kulturnav.org/56130060-4f7d-45cb-b5f9-1dd41a8951bd
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/68737
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/11860354X
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79055561.html
+      source: lc
+      accessed: 2026-12-16

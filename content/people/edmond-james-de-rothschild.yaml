@@ -21,12 +21,24 @@ relationships:
       - accessed: 2026-10-18
         property: P19
         wikidata: Q467167
+      - url: https://rkd.nl/en/explore/artists/450852
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119351526
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/boulogne-billancourt
     sources:
       - accessed: 2026-10-18
         property: P20
         wikidata: Q467167
+      - url: https://rkd.nl/en/explore/artists/450852
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119351526
+        source: bnf
+        accessed: 2026-12-16
   - type: sibling_of
     to: person/alphonse-james-de-rothschild
     sources:
@@ -58,7 +70,19 @@ sources:
     - accessed: 2026-10-18
       property: P569
       wikidata: Q467167
+    - url: https://rkd.nl/en/explore/artists/450852
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119351526
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-18
       property: P570
       wikidata: Q467167
+    - url: https://rkd.nl/en/explore/artists/450852
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119351526
+      source: bnf
+      accessed: 2026-12-16

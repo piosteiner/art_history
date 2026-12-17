@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q5681
+      - url: https://rkd.nl/en/explore/artists/52404
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/mantua
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q5681
+      - url: https://rkd.nl/en/explore/artists/52404
+        source: rkd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/casa-del-mantegna
     sources:
@@ -99,6 +105,15 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q5681
+    - url: https://d-nb.info/gnd/118577336
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79040004.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://kulturnav.org/4dde03c1-2c6a-498c-ae6f-1dd24c4d52b7
+      source: kulturnav
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570

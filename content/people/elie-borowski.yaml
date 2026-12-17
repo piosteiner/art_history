@@ -15,6 +15,9 @@ relationships:
       - accessed: 2026-11-04
         property: P19
         wikidata: Q383074
+      - url: https://data.bnf.fr/ark:/12148/cb125917261
+        source: bnf
+        accessed: 2026-12-16
 identifiers:
   bnf: "125917261"
   gnd: "122072170"
@@ -30,7 +33,13 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q383074
+    - url: https://data.bnf.fr/ark:/12148/cb125917261
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q383074
+    - url: https://data.bnf.fr/ark:/12148/cb125917261
+      source: bnf
+      accessed: 2026-12-16

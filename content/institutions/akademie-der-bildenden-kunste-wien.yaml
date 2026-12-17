@@ -34,6 +34,10 @@ identifiers:
   lc: n79138887
   viaf: "128478509"
 sources:
+  place:
+    - url: https://d-nb.info/gnd/2003761-2
+      source: gnd
+      accessed: 2026-12-16
   founded:
     - accessed: 2026-10-20
       property: P571

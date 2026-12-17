@@ -23,6 +23,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4031832/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/58401
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/124154301
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/rome
     sources:
@@ -32,6 +38,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4031832/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/58401
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/124154301
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/2/2d/Grave_of_Rudolf_Mueller_at_Cimitero_acattolico_Rome_%28portrait_cropped%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Grave_of_Rudolf_Mueller_at_Cimitero_acattolico_Rome_(portrait_cropped).jpg
@@ -51,6 +63,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4031832/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/58401
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/124154301
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
@@ -58,3 +76,6 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4031832/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/124154301
+      source: gnd
+      accessed: 2026-12-16

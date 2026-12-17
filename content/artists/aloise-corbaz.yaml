@@ -65,6 +65,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022676/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/11921363X
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/127250
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n80073075.html
+        source: lc
+        accessed: 2026-12-16
   - type: born_in
     to: place/le-mont-sur-lausanne
     sources:
@@ -80,6 +89,9 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022676/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/11921363X
+        source: gnd
+        accessed: 2026-12-16
   - type: associated_with
     to: movement/art-brut
     sources:
@@ -104,6 +116,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022676/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/11921363X
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n80073075.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-12-09
       property: P570
@@ -111,3 +129,9 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022676/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/11921363X
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n80073075.html
+      source: lc
+      accessed: 2026-12-16

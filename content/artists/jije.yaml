@@ -38,6 +38,15 @@ relationships:
       - accessed: 2026-11-10
         property: P20
         wikidata: Q741204
+      - url: https://rkd.nl/en/explore/artists/42288
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/115324631
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/nr2006010121.html
+        source: lc
+        accessed: 2026-12-16
   - type: studied_at
     to: institution/royal-academy-of-fine-arts-of-brussels
     sources:
@@ -73,7 +82,28 @@ sources:
     - accessed: 2026-11-10
       property: P569
       wikidata: Q741204
+    - url: https://rkd.nl/en/explore/artists/42288
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/115324631
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr2006010121.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11904909d
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-10
       property: P570
       wikidata: Q741204
+    - url: https://rkd.nl/en/explore/artists/42288
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/115324631
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr2006010121.html
+      source: lc
+      accessed: 2026-12-16

@@ -48,12 +48,27 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022809/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/11869703X
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n83219706.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/basel
     sources:
       - accessed: 2026-12-09
         property: P20
         wikidata: Q688304
+      - url: https://d-nb.info/gnd/11869703X
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n83219706.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb129278051
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/basel
     sources:
@@ -74,7 +89,16 @@ sources:
     - accessed: 2026-12-09
       property: P569
       wikidata: Q688304
+    - url: https://d-nb.info/gnd/11869703X
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb129278051
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-12-09
       property: P570
       wikidata: Q688304
+    - url: https://data.bnf.fr/ark:/12148/cb129278051
+      source: bnf
+      accessed: 2026-12-16

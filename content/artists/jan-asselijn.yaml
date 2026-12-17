@@ -37,12 +37,24 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q541976
+      - url: https://rkd.nl/en/explore/artists/2761
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/nr91001305.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/amsterdam
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q541976
+      - url: https://rkd.nl/en/explore/artists/2761
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/nr91001305.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/amsterdam
     sources:
@@ -92,6 +104,12 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q541976
+    - url: https://kulturnav.org/77f9dd7d-b106-40c5-b9b9-2e1e5df8239e
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/2761
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570

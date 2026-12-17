@@ -26,6 +26,9 @@ relationships:
       - source: wikipedia-it-cesare-andreoni
         locator: introduction
         accessed: 2026-11-13
+      - url: https://rkd.nl/en/explore/artists/131071
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/milan
     sources:

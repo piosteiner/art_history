@@ -17,12 +17,18 @@ relationships:
       - accessed: 2026-10-31
         property: P19
         wikidata: Q13736441
+      - url: https://d-nb.info/gnd/1049857143
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/munich
     sources:
       - accessed: 2026-10-31
         property: P20
         wikidata: Q13736441
+      - url: https://d-nb.info/gnd/1049857143
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "1049857143"
   viaf: "305807461"

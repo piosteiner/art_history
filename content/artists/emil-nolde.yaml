@@ -147,7 +147,40 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q152788
+    - url: https://kulturnav.org/fad3905d-65f2-4f88-b8b6-893b92f1daee
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118588494
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-4023354/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/59808
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79135037.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12704529q
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q152788
+    - url: https://kulturnav.org/fad3905d-65f2-4f88-b8b6-893b92f1daee
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118588494
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-4023354/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79135037.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12704529q
+      source: bnf
+      accessed: 2026-12-16

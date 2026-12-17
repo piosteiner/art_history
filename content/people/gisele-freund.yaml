@@ -61,7 +61,22 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q64354
+    - url: https://data.bnf.fr/ark:/12148/cb11903586h
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/11853534X
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q64354
+    - url: https://rkd.nl/en/explore/artists/206418
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11903586h
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/11853534X
+      source: gnd
+      accessed: 2026-12-16

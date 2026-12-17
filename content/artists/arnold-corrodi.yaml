@@ -22,12 +22,30 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q20738668
+      - url: https://d-nb.info/gnd/135724384
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://recherche.sik-isea.ch/sik:person-4023007/in/sikart
+        source: sikart
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/18486
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/rome
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q20738668
+      - url: https://d-nb.info/gnd/135724384
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://recherche.sik-isea.ch/sik:person-4023007/in/sikart
+        source: sikart
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/18486
+        source: rkd
+        accessed: 2026-12-16
 identifiers:
   gnd: "135724384"
   hls: "022193"
@@ -40,7 +58,25 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q20738668
+    - url: https://d-nb.info/gnd/135724384
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-4023007/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/18486
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q20738668
+    - url: https://d-nb.info/gnd/135724384
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-4023007/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/18486
+      source: rkd
+      accessed: 2026-12-16

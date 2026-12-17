@@ -117,7 +117,34 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q157183
+    - url: https://kulturnav.org/70346aec-7bb0-4aa7-90ff-3a00e868db7a
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118570994
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/49072
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79045173.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11912166r
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q157183
+    - url: https://kulturnav.org/70346aec-7bb0-4aa7-90ff-3a00e868db7a
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118570994
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79045173.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11912166r
+      source: bnf
+      accessed: 2026-12-16

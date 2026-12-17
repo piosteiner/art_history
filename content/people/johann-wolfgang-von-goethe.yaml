@@ -15,12 +15,30 @@ relationships:
       - url: https://d-nb.info/gnd/118540238
         source: gnd
         accessed: 2026-11-05
+      - url: https://rkd.nl/en/explore/artists/32385
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79003362.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11905269k
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/weimar
     sources:
       - url: https://d-nb.info/gnd/118540238
         source: gnd
         accessed: 2026-11-05
+      - url: https://rkd.nl/en/explore/artists/32385
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79003362.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11905269k
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/weimar
     sources:
@@ -55,6 +73,15 @@ sources:
     - url: https://d-nb.info/gnd/118540238
       source: gnd
       accessed: 2026-11-05
+    - url: https://kulturnav.org/0ae628fa-b9e1-4fc0-a78a-82265d31c0ab
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79003362.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11905269k
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-05
       property: P570
@@ -62,3 +89,15 @@ sources:
     - url: https://d-nb.info/gnd/118540238
       source: gnd
       accessed: 2026-11-05
+    - url: https://kulturnav.org/0ae628fa-b9e1-4fc0-a78a-82265d31c0ab
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/32385
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79003362.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11905269k
+      source: bnf
+      accessed: 2026-12-16

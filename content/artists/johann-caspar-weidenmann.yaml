@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q50134949
+      - url: https://d-nb.info/gnd/173301916
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/winterthur
     sources:
@@ -29,6 +32,9 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022966/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/173301916
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Johann_Caspar_Weidenmann%2C_Selbstbildnis.jpg/1280px-Johann_Caspar_Weidenmann%2C_Selbstbildnis.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Johann_Caspar_Weidenmann,_Selbstbildnis.jpg
@@ -52,3 +58,6 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022966/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/173301916
+      source: gnd
+      accessed: 2026-12-16

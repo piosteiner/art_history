@@ -37,12 +37,18 @@ relationships:
       - accessed: 2026-11-02
         property: P19
         wikidata: Q11673960
+      - url: https://rkd.nl/en/explore/artists/291064
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/tokyo
     sources:
       - accessed: 2026-11-02
         property: P20
         wikidata: Q11673960
+      - url: https://rkd.nl/en/explore/artists/291064
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/tokyo
     sources:
@@ -74,7 +80,19 @@ sources:
     - accessed: 2026-11-01
       property: P569
       wikidata: Q11673960
+    - url: https://kulturnav.org/24a60dd4-82fc-4cb9-86c6-96f2e51969aa
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119205157
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-01
       property: P570
       wikidata: Q11673960
+    - url: https://kulturnav.org/24a60dd4-82fc-4cb9-86c6-96f2e51969aa
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/291064
+      source: rkd
+      accessed: 2026-12-16

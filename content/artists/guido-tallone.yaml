@@ -29,6 +29,9 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q3779475
+      - url: https://rkd.nl/en/explore/artists/260161
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/milan
     sources:
@@ -53,6 +56,9 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q3779475
+    - url: https://rkd.nl/en/explore/artists/260161
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570

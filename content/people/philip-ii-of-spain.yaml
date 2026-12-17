@@ -90,6 +90,15 @@ sources:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q34417
+    - url: https://rkd.nl/en/explore/artists/435459
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n78067330.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118593862
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-19
       property: P106

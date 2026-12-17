@@ -27,6 +27,9 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q517792
+      - url: https://rkd.nl/en/explore/artists/56865
+        source: rkd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/1/1d/Daniel_Portrait_du_peintre.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Daniel_Portrait_du_peintre.jpg
@@ -49,7 +52,13 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q517792
+    - url: https://rkd.nl/en/explore/artists/56865
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q517792
+    - url: https://rkd.nl/en/explore/artists/56865
+      source: rkd
+      accessed: 2026-12-16

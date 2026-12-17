@@ -70,6 +70,12 @@ sources:
     - accessed: 2026-12-01
       property: P570
       wikidata: Q168962
+    - url: https://data.bnf.fr/ark:/12148/cb119260670
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118620916
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-12-01
       property: P106

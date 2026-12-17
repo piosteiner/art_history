@@ -26,12 +26,33 @@ relationships:
       - accessed: 2026-10-22
         property: P19
         wikidata: Q39931
+      - url: https://rkd.nl/en/explore/artists/66307
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118599755
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79055478.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb12529742r
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/cagnes-sur-mer
     sources:
       - accessed: 2026-10-22
         property: P20
         wikidata: Q39931
+      - url: https://rkd.nl/en/explore/artists/66307
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118599755
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb12529742r
+        source: bnf
+        accessed: 2026-12-16
   - type: lived_in
     to: place/limoges
     period: 25 February 1841 – 1844
@@ -105,7 +126,34 @@ sources:
     - accessed: 2026-10-16
       property: P569
       wikidata: Q39931
+    - url: https://kulturnav.org/3fe5453f-78c9-40b0-a0f7-233a57cd63ef
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/66307
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118599755
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79055478.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12529742r
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-16
       property: P570
       wikidata: Q39931
+    - url: https://kulturnav.org/3fe5453f-78c9-40b0-a0f7-233a57cd63ef
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118599755
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79055478.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12529742r
+      source: bnf
+      accessed: 2026-12-16

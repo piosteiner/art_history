@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q59620
+      - url: https://rkd.nl/en/explore/artists/57653
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/utrecht
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q59620
+      - url: https://rkd.nl/en/explore/artists/57653
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/delft
     sources:
@@ -65,7 +71,25 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q59620
+    - url: https://kulturnav.org/b5d1cd15-6d96-4a50-ae0d-3fe3ef210b58
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/57653
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/121745783
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr91019314.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q59620
+    - url: https://rkd.nl/en/explore/artists/57653
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr91019314.html
+      source: lc
+      accessed: 2026-12-16

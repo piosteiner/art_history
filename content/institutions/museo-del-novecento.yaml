@@ -61,6 +61,9 @@ sources:
     - accessed: 2026-11-07
       property: P131
       wikidata: Q261233
+    - url: https://d-nb.info/gnd/16164926-9
+      source: gnd
+      accessed: 2026-12-16
   address:
     - accessed: 2026-11-07
       property: P6375
@@ -69,6 +72,9 @@ sources:
     - accessed: 2026-11-07
       property: P571
       wikidata: Q261233
+    - url: https://d-nb.info/gnd/16164926-9
+      source: gnd
+      accessed: 2026-12-16
   location:
     - accessed: 2026-11-07
       property: P625

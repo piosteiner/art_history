@@ -62,6 +62,12 @@ sources:
     - accessed: 2026-11-25
       property: P570
       wikidata: Q1195391
+    - url: https://data.bnf.fr/ark:/12148/cb14561806b
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/132208482
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-25
       property: P106

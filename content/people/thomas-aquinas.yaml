@@ -134,6 +134,12 @@ sources:
     - accessed: 2026-11-25
       property: P569
       wikidata: Q9438
+    - url: https://data.bnf.fr/ark:/12148/cb11926496p
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118622110
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-25
       property: P570

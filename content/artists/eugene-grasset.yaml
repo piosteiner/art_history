@@ -89,6 +89,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022818/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/123520002
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/33380
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/sceaux
     sources:
@@ -98,6 +104,9 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022818/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/123520002
+        source: gnd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/paris
     period: 1871
@@ -114,6 +123,9 @@ relationships:
       - accessed: 2026-12-09
         property: P937
         wikidata: Q524154
+      - url: https://d-nb.info/gnd/123520002
+        source: gnd
+        accessed: 2026-12-16
   - type: student_of
     to: artist/francois-bocion
     sources:
@@ -156,6 +168,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022818/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://kulturnav.org/1b3a4b6f-5019-4f77-905c-d437dbed00eb
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/123520002
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-12-09
       property: P570
@@ -163,3 +181,9 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022818/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://kulturnav.org/1b3a4b6f-5019-4f77-905c-d437dbed00eb
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/33380
+      source: rkd
+      accessed: 2026-12-16

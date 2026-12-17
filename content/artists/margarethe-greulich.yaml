@@ -33,6 +33,9 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4026693/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/108959724X
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: 108959724X
   sikart: "4026693"
@@ -45,6 +48,9 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4026693/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/108959724X
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570

@@ -25,12 +25,18 @@ relationships:
       - accessed: 2026-12-09
         property: P937
         wikidata: Q51574564
+      - url: https://d-nb.info/gnd/1019767405
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/berlin
     sources:
       - accessed: 2026-12-09
         property: P937
         wikidata: Q51574564
+      - url: https://d-nb.info/gnd/1019767405
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "1019767405"
   idref: "200080016"

@@ -36,6 +36,9 @@ relationships:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q7127637
+      - url: https://id.loc.gov/authorities/names/no2015015161.html
+        source: lc
+        accessed: 2026-12-16
   - type: child_of
     to: person/henri-rouart
     sources:
@@ -67,7 +70,13 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q7127637
+    - url: https://id.loc.gov/authorities/names/no2015015161.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q7127637
+    - url: https://id.loc.gov/authorities/names/no2015015161.html
+      source: lc
+      accessed: 2026-12-16

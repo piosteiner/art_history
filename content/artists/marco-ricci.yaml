@@ -20,6 +20,12 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q930162
+      - url: https://rkd.nl/en/explore/artists/66580
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118835696
+        source: gnd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/rome
     sources:
@@ -65,7 +71,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q930162
+    - url: https://kulturnav.org/c23fc65f-c495-43a2-b5b2-3c95ddbcac71
+      source: kulturnav
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q930162
+    - url: https://d-nb.info/gnd/118835696
+      source: gnd
+      accessed: 2026-12-16

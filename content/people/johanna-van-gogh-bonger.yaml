@@ -55,6 +55,9 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q2554450
+      - url: https://rkd.nl/en/explore/artists/350056
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/laren
     sources:
@@ -92,7 +95,19 @@ sources:
     - accessed: 2026-10-18
       property: P569
       wikidata: Q2554450
+    - url: https://rkd.nl/en/explore/artists/350056
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/121380394
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-18
       property: P570
       wikidata: Q2554450
+    - url: https://rkd.nl/en/explore/artists/350056
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/121380394
+      source: gnd
+      accessed: 2026-12-16

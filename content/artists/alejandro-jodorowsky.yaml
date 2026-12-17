@@ -47,12 +47,21 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q263730
+      - url: https://d-nb.info/gnd/119015129
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/233129
+        source: rkd
+        accessed: 2026-12-16
   - type: born_in
     to: place/tocopilla
     sources:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q263730
+      - url: https://d-nb.info/gnd/119015129
+        source: gnd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/paris
     sources:

@@ -34,6 +34,9 @@ sources:
     - accessed: 2026-10-31
       property: P570
       wikidata: Q27908664
+    - url: https://data.bnf.fr/ark:/12148/cb119194428
+      source: bnf
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-31
       property: P106

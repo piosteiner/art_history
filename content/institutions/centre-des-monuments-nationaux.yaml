@@ -31,6 +31,10 @@ identifiers:
   lc: no2002017848
   viaf: "146675636"
 sources:
+  place:
+    - url: https://d-nb.info/gnd/10030331-6
+      source: gnd
+      accessed: 2026-12-16
   founded:
     - accessed: 2026-10-20
       property: P571

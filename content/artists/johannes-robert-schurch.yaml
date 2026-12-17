@@ -20,6 +20,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4000078/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118920456
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/71384
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb125316522
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/ascona
     sources:
@@ -29,6 +38,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4000078/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118920456
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/71384
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb125316522
+        source: bnf
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/3/37/Johann_Robert_Sch%C3%BCrch_Selbstportrait_1.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Johann_Robert_Sch%C3%BCrch_Selbstportrait_1.jpg
@@ -52,6 +70,15 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000078/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/118920456
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/71384
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb125316522
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
@@ -59,3 +86,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4000078/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/118920456
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/71384
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb125316522
+      source: bnf
+      accessed: 2026-12-16

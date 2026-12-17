@@ -80,6 +80,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4005522/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/41653
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n85173776.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb13191628w
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/ein-hod
     sources:
@@ -95,6 +104,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4005522/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/41653
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n85173776.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb13191628w
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/paris
     period: 1921/1923
@@ -150,6 +168,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4005522/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/41653
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n85173776.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-12-09
       property: P570
@@ -157,3 +181,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4005522/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/41653
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n85173776.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb13191628w
+      source: bnf
+      accessed: 2026-12-16

@@ -39,11 +39,26 @@ relationships:
     sources:
       - property: P19
         wikidata: Q90927
+      - url: https://recherche.sik-isea.ch/sik:person-12584137/in/sikart
+        source: sikart
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/236818
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118945335
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/zurich
     sources:
       - property: P20
         wikidata: Q90927
+      - url: https://rkd.nl/en/explore/artists/236818
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118945335
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: institution/walter-feilchenfeldt-kunsthandel
     period: 1953/1990
@@ -79,9 +94,27 @@ sources:
   birth:
     - property: P569
       wikidata: Q90927
+    - url: https://recherche.sik-isea.ch/sik:person-12584137/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/236818
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118945335
+      source: gnd
+      accessed: 2026-12-16
   death:
     - property: P570
       wikidata: Q90927
+    - url: https://recherche.sik-isea.ch/sik:person-12584137/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/236818
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118945335
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - property: P106
       wikidata: Q90927

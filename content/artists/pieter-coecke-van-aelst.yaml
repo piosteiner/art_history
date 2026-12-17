@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q434006
+      - url: https://rkd.nl/en/explore/artists/17468
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/antwerp
     sources:

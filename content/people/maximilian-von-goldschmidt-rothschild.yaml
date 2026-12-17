@@ -21,12 +21,24 @@ relationships:
       - accessed: 2026-11-04
         property: P19
         wikidata: Q1575206
+      - url: https://id.loc.gov/authorities/names/no2023141610.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/116757310
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/frankfurt
     sources:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q1575206
+      - url: https://id.loc.gov/authorities/names/no2023141610.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/116757310
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/a/ab/Max_von_Goldschmidt-Rothschild.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Max_von_Goldschmidt-Rothschild.jpg
@@ -45,6 +57,9 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q1575206
+    - url: https://id.loc.gov/authorities/names/no2023141610.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570

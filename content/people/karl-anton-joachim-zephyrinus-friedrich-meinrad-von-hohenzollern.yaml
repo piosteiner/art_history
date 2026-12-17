@@ -30,6 +30,9 @@ relationships:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q58012
+      - url: https://d-nb.info/gnd/131601598
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/ba/Richard_Lauchert_-_F%C3%BCrst_Karl_Anton_von_Hohenzollern-Sigmaringen_%281811%E2%80%931885%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Richard_Lauchert_-_F%C3%BCrst_Karl_Anton_von_Hohenzollern-Sigmaringen_(1811%E2%80%931885).jpg
@@ -50,7 +53,13 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q58012
+    - url: https://d-nb.info/gnd/131601598
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q58012
+    - url: https://d-nb.info/gnd/131601598
+      source: gnd
+      accessed: 2026-12-16

@@ -67,10 +67,16 @@ sources:
     - accessed: 2026-11-24
       property: P195
       wikidata: Q79489544
+    - url: https://clevelandart.org/art/1919.45
+      source: cleveland-museum-of-art-collection
+      accessed: 2026-12-16
   inventory_number:
     - accessed: 2026-11-24
       property: P217
       wikidata: Q79489544
+    - url: https://clevelandart.org/art/1919.45
+      source: cleveland-museum-of-art-collection
+      accessed: 2026-12-16
   attribution_label:
     - source: cma-1919-45
       accessed: 2026-11-25

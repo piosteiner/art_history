@@ -44,6 +44,9 @@ relationships:
       - accessed: 2026-11-02
         property: P937
         wikidata: Q399775
+      - url: https://d-nb.info/gnd/119257386
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/tokyo
     sources:
@@ -69,3 +72,9 @@ sources:
     - accessed: 2026-11-01
       property: P569
       wikidata: Q399775
+    - url: https://d-nb.info/gnd/119257386
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n88091654.html
+      source: lc
+      accessed: 2026-12-16

@@ -50,6 +50,10 @@ sources:
     - accessed: 2026-11-01
       property: P31
       wikidata: Q3077236
+  place:
+    - url: https://d-nb.info/gnd/5525116-X
+      source: gnd
+      accessed: 2026-12-16
   address:
     - accessed: 2026-11-01
       property: P6375

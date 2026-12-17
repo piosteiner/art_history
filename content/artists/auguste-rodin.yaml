@@ -30,12 +30,30 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q30755
+      - url: https://rkd.nl/en/explore/artists/67514
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79090126.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11922352t
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/meudon
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q30755
+      - url: https://rkd.nl/en/explore/artists/67514
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79090126.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11922352t
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/brussels
     sources:
@@ -144,7 +162,34 @@ sources:
     - accessed: 2026-10-24
       property: P569
       wikidata: Q30755
+    - url: https://d-nb.info/gnd/118601717
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/67514
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79090126.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11922352t
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://kulturnav.org/f8fcad3b-3c1c-4d2f-acdf-9cfccd6ac2c3
+      source: kulturnav
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-24
       property: P570
       wikidata: Q30755
+    - url: https://d-nb.info/gnd/118601717
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/67514
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11922352t
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://kulturnav.org/f8fcad3b-3c1c-4d2f-acdf-9cfccd6ac2c3
+      source: kulturnav
+      accessed: 2026-12-16

@@ -37,6 +37,15 @@ relationships:
       - accessed: 2026-11-10
         property: P20
         wikidata: Q2054
+      - url: https://id.loc.gov/authorities/names/n79004229.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11887555p
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118613200
+        source: gnd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/corsica
     sources:

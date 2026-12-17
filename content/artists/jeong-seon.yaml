@@ -32,7 +32,31 @@ sources:
     - accessed: 2026-11-01
       property: P569
       wikidata: Q489785
+    - url: https://lod.nl.go.kr/page/KAC201620676
+      source: nlk
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/135687845
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n78087391.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb15039033m
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-01
       property: P570
       wikidata: Q489785
+    - url: https://lod.nl.go.kr/page/KAC201620676
+      source: nlk
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/135687845
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n78087391.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb15039033m
+      source: bnf
+      accessed: 2026-12-16

@@ -30,7 +30,16 @@ sources:
     - accessed: 2026-11-13
       property: P569
       wikidata: Q1611243
+    - url: https://d-nb.info/gnd/118696882
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/218942
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-13
       property: P570
       wikidata: Q1611243
+    - url: https://d-nb.info/gnd/118696882
+      source: gnd
+      accessed: 2026-12-16

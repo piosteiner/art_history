@@ -56,6 +56,15 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q763368
+      - url: https://rkd.nl/en/explore/artists/16637
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118520431
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11966371w
+        source: bnf
+        accessed: 2026-12-16
   - type: lived_in
     to: place/montalcino
     sources:
@@ -87,3 +96,9 @@ sources:
     - accessed: 2026-11-07
       property: P569
       wikidata: Q763368
+    - url: https://rkd.nl/en/explore/artists/16637
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118520431
+      source: gnd
+      accessed: 2026-12-16

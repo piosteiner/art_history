@@ -36,6 +36,9 @@ sources:
     - accessed: 2026-11-24
       property: P131
       wikidata: Q688353
+    - url: https://d-nb.info/gnd/10000578-0
+      source: gnd
+      accessed: 2026-12-16
   founded:
     - accessed: 2026-11-24
       property: P571

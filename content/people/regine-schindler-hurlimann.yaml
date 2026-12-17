@@ -29,12 +29,24 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/1669/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://data.bnf.fr/ark:/12148/cb12638122m
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/129034703
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/urikon
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q2138078
+      - url: https://data.bnf.fr/ark:/12148/cb12638122m
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/129034703
+        source: gnd
+        accessed: 2026-12-16
   - type: child_of
     to: person/martin-hurlimann
     sources:

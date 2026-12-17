@@ -20,12 +20,21 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q2173609
+      - url: https://rkd.nl/en/explore/artists/229267
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/1027122035
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/neuilly-sur-seine
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q2173609
+      - url: https://d-nb.info/gnd/1027122035
+        source: gnd
+        accessed: 2026-12-16
   - type: student_of
     to: artist/alfred-sisley
     sources:
@@ -60,7 +69,16 @@ sources:
     - accessed: 2026-10-13
       property: P569
       wikidata: Q2173609
+    - url: https://rkd.nl/en/explore/artists/229267
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/1027122035
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-13
       property: P570
       wikidata: Q2173609
+    - url: https://d-nb.info/gnd/1027122035
+      source: gnd
+      accessed: 2026-12-16

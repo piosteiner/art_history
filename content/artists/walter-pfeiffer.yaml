@@ -22,12 +22,18 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4001239/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118827774
+        source: gnd
+        accessed: 2026-12-16
   - type: born_in
     to: place/zurich
     sources:
       - accessed: 2026-12-09
         property: P19
         wikidata: Q279824
+      - url: https://rkd.nl/en/explore/artists/321032
+        source: rkd
+        accessed: 2026-12-16
 identifiers:
   bnf: "121412785"
   gnd: "118827774"
@@ -45,3 +51,6 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4001239/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/321032
+      source: rkd
+      accessed: 2026-12-16

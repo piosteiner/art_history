@@ -52,6 +52,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4023401/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118710990
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/41201
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119083238
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/amsterdam
     sources:
@@ -109,6 +118,15 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4023401/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/118710990
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/41201
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119083238
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-06
       property: P570
@@ -116,3 +134,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4023401/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/118710990
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/41201
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119083238
+      source: bnf
+      accessed: 2026-12-16

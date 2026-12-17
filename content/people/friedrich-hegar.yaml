@@ -21,12 +21,24 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/1991/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://data.bnf.fr/ark:/12148/cb16268191x
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/11889112X
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/zurich
     sources:
       - url: https://collection.kunsthaus.ch/de/collection/item/1991/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://data.bnf.fr/ark:/12148/cb16268191x
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/11889112X
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/e/ef/Friedrich_Hegar.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Friedrich_Hegar.jpg

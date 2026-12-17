@@ -29,10 +29,17 @@ identifiers:
   lc: n80001441
   viaf: "122255956"
 sources:
+  place:
+    - url: https://d-nb.info/gnd/36190-2
+      source: gnd
+      accessed: 2026-12-16
   founded:
     - accessed: 2026-10-18
       property: P571
       wikidata: Q206702
+    - url: https://d-nb.info/gnd/36190-2
+      source: gnd
+      accessed: 2026-12-16
   location:
     - accessed: 2026-10-18
       property: P625

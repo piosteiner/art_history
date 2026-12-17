@@ -18,12 +18,27 @@ relationships:
       - accessed: 2026-10-19
         property: P19
         wikidata: Q359936
+      - url: https://rkd.nl/en/explore/artists/445440
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb15553919c
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118616226
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/castelnuovo-scrivia
     sources:
       - accessed: 2026-10-19
         property: P20
         wikidata: Q359936
+      - url: https://rkd.nl/en/explore/artists/445440
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118616226
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Peter_Paul_Rubens_-_Portrait_of_Ambrogio_Spinola_%28ca._1625%2C_National_Gallery_in_Prague%29.jpg/1280px-Peter_Paul_Rubens_-_Portrait_of_Ambrogio_Spinola_%28ca._1625%2C_National_Gallery_in_Prague%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Portrait_of_Ambrogio_Spinola_(ca._1625,_National_Gallery_in_Prague).jpg
@@ -45,7 +60,22 @@ sources:
     - accessed: 2026-10-19
       property: P569
       wikidata: Q359936
+    - url: https://rkd.nl/en/explore/artists/445440
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb15553919c
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118616226
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q359936
+    - url: https://rkd.nl/en/explore/artists/445440
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118616226
+      source: gnd
+      accessed: 2026-12-16

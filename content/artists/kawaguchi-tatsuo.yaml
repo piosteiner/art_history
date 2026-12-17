@@ -25,6 +25,12 @@ relationships:
       - accessed: 2026-11-02
         property: P19
         wikidata: Q3516100
+      - url: https://rkd.nl/en/explore/artists/430653
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/139040064
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   bnf: 16228543b
   gnd: "139040064"
@@ -39,3 +45,15 @@ sources:
     - accessed: 2026-11-01
       property: P569
       wikidata: Q3516100
+    - url: https://kulturnav.org/8bd1fe4d-322d-4a86-8b07-6a6203ea5358
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/430653
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n98029256.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/139040064
+      source: gnd
+      accessed: 2026-12-16

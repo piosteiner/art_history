@@ -40,10 +40,16 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q361362
+    - url: https://id.loc.gov/authorities/names/no94036176.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q361362
+    - url: https://id.loc.gov/authorities/names/no94036176.html
+      source: lc
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-20
       property: P106

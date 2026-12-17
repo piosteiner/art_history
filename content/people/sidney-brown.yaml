@@ -37,12 +37,18 @@ relationships:
       - accessed: 2026-12-09
         property: P19
         wikidata: Q2281881
+      - url: https://d-nb.info/gnd/120271095
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/baden
     sources:
       - accessed: 2026-12-09
         property: P20
         wikidata: Q2281881
+      - url: https://d-nb.info/gnd/120271095
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/6/65/Sydney_W_Brown_Brown_by_Max_Oppenheimer%2C_museum_Langmatt.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Sydney_W_Brown_Brown_by_Max_Oppenheimer,_museum_Langmatt.jpg
@@ -65,10 +71,16 @@ sources:
     - accessed: 2026-12-09
       property: P569
       wikidata: Q2281881
+    - url: https://d-nb.info/gnd/120271095
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-12-09
       property: P570
       wikidata: Q2281881
+    - url: https://d-nb.info/gnd/120271095
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-12-09
       property: P106

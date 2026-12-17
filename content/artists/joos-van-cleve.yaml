@@ -20,6 +20,12 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q153472
+      - url: https://d-nb.info/gnd/119024268
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/17248
+        source: rkd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Joos_van_Cleve_-_Self-Portrait_-_WGA5048.jpg/1280px-Joos_van_Cleve_-_Self-Portrait_-_WGA5048.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Joos_van_Cleve_-_Self-Portrait_-_WGA5048.jpg
@@ -39,6 +45,15 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q153472
+    - url: https://kulturnav.org/6e8e363e-4fa7-4db0-aca6-b884d547ceb9
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119024268
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/17248
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570

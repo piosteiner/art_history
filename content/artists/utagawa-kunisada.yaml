@@ -82,6 +82,18 @@ sources:
     - accessed: 2026-11-02
       property: P569
       wikidata: Q467427
+    - url: https://kulturnav.org/7fe815c9-b194-401a-8ccf-166d049a7872
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/301436
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118725378
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n82000979.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-02
       property: P570

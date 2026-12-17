@@ -22,12 +22,18 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q15790
+      - url: https://rkd.nl/en/explore/artists/16876
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/pisa
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q15790
+      - url: https://rkd.nl/en/explore/artists/16876
+        source: rkd
+        accessed: 2026-12-16
   - type: associated_with
     to: movement/trecento
     sources:
@@ -57,3 +63,6 @@ sources:
     - accessed: 2026-10-28
       property: P570
       wikidata: Q15790
+    - url: https://d-nb.info/gnd/119138883
+      source: gnd
+      accessed: 2026-12-16

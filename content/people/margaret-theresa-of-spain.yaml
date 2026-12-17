@@ -19,12 +19,18 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q158659
+      - url: https://d-nb.info/gnd/118730991
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/vienna
     sources:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q158659
+      - url: https://d-nb.info/gnd/118730991
+        source: gnd
+        accessed: 2026-12-16
   - type: child_of
     to: person/mariana-of-austria
     sources:
@@ -72,7 +78,13 @@ sources:
     - accessed: 2026-10-19
       property: P569
       wikidata: Q158659
+    - url: https://d-nb.info/gnd/118730991
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q158659
+    - url: https://d-nb.info/gnd/118730991
+      source: gnd
+      accessed: 2026-12-16

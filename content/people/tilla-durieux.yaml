@@ -30,6 +30,9 @@ relationships:
       - accessed: 2026-11-04
         property: P19
         wikidata: Q78793
+      - url: https://data.bnf.fr/ark:/12148/cb12770954h
+        source: bnf
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Hilsdorf%2C_Jacob_-_Tilla_Durieux_%28Zeno_Fotografie%29.jpg/1280px-Hilsdorf%2C_Jacob_-_Tilla_Durieux_%28Zeno_Fotografie%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Hilsdorf,_Jacob_-_Tilla_Durieux_(Zeno_Fotografie).jpg
@@ -51,7 +54,25 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q78793
+    - url: https://kulturnav.org/4611a031-722b-483c-bcc4-fbf84c680cf0
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12770954h
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118528262
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q78793
+    - url: https://kulturnav.org/4611a031-722b-483c-bcc4-fbf84c680cf0
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12770954h
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118528262
+      source: gnd
+      accessed: 2026-12-16

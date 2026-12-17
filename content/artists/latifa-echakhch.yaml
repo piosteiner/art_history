@@ -20,6 +20,9 @@ relationships:
       - accessed: 2026-12-09
         property: P19
         wikidata: Q11931203
+      - url: https://rkd.nl/en/explore/artists/336986
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/paris
     sources:

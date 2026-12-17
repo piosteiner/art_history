@@ -28,12 +28,18 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-11013301/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/133726886
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/zurich
     sources:
       - accessed: 2026-12-09
         property: P937
         wikidata: Q19974293
+      - url: https://d-nb.info/gnd/133726886
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/amsterdam
     period: 2011/2012

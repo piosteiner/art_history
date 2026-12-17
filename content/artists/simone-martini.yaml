@@ -15,12 +15,27 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q221043
+      - url: https://rkd.nl/en/explore/artists/53008
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118731394
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50066929.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/avignon
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q221043
+      - url: https://rkd.nl/en/explore/artists/53008
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118731394
+        source: gnd
+        accessed: 2026-12-16
   - type: student_of
     to: artist/giotto
     sources:
@@ -61,6 +76,9 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q221043
+    - url: https://kulturnav.org/a4324346-5b5f-4a0e-8879-4d97d823e6af
+      source: kulturnav
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570

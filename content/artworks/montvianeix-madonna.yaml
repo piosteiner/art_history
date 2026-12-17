@@ -51,6 +51,9 @@ sources:
     - accessed: 2026-11-09
       property: P571
       wikidata: Q20201067
+    - url: https://www.metmuseum.org/art/collection/search/471853
+      source: metropolitan-museum-collection
+      accessed: 2026-12-16
   materials:
     - accessed: 2026-11-09
       property: P186
@@ -61,14 +64,23 @@ sources:
     - accessed: 2026-11-09
       property: P2048
       wikidata: Q20201067
+    - url: https://www.metmuseum.org/art/collection/search/471853
+      source: metropolitan-museum-collection
+      accessed: 2026-12-16
   institution:
     - accessed: 2026-11-09
       property: P195
       wikidata: Q20201067
+    - url: https://www.metmuseum.org/art/collection/search/471853
+      source: metropolitan-museum-collection
+      accessed: 2026-12-16
   inventory_number:
     - accessed: 2026-11-09
       property: P217
       wikidata: Q20201067
+    - url: https://www.metmuseum.org/art/collection/search/471853
+      source: metropolitan-museum-collection
+      accessed: 2026-12-16
   attribution_label:
     - source: ganz-2024-aus-dem-wald
       locator: Sitzung 6 (7.11.2024), Folie 38

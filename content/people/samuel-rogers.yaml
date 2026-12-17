@@ -37,6 +37,9 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/413958/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://data.bnf.fr/ark:/12148/cb127577129
+        source: bnf
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/2/2c/Samuel_Rogers.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Samuel_Rogers.jpg
@@ -58,7 +61,13 @@ sources:
     - url: https://collection.kunsthaus.ch/de/collection/item/413958/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://d-nb.info/gnd/118810359
+      source: gnd
+      accessed: 2026-12-16
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/413958/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://d-nb.info/gnd/118810359
+      source: gnd
+      accessed: 2026-12-16

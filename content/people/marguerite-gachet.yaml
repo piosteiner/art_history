@@ -40,10 +40,22 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q16684190
+    - url: https://rkd.nl/en/explore/artists/496894
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/1325498076
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q16684190
+    - url: https://rkd.nl/en/explore/artists/496894
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/1325498076
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-20
       property: P106

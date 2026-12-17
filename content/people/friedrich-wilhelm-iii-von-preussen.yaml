@@ -65,10 +65,28 @@ sources:
     - accessed: 2026-10-27
       property: P569
       wikidata: Q37134
+    - url: https://rkd.nl/en/explore/artists/449467
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n81147121.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118535986
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-27
       property: P570
       wikidata: Q37134
+    - url: https://rkd.nl/en/explore/artists/449467
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n81147121.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118535986
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-27
       property: P106

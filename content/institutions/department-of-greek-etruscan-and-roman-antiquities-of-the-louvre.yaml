@@ -30,6 +30,10 @@ identifiers:
   lc: no92026837
   viaf: "128504936"
 sources:
+  place:
+    - url: https://d-nb.info/gnd/3017210-X
+      source: gnd
+      accessed: 2026-12-16
   location:
     - accessed: 2026-10-28
       property: P625

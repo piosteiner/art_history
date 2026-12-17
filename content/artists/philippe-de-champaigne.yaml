@@ -26,12 +26,24 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q314814
+      - url: https://rkd.nl/en/explore/artists/16305
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119233096
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q314814
+      - url: https://rkd.nl/en/explore/artists/16305
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119233096
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/brussels
     sources:
@@ -44,6 +56,9 @@ relationships:
       - accessed: 2026-11-12
         property: P937
         wikidata: Q314814
+      - url: https://d-nb.info/gnd/119233096
+        source: gnd
+        accessed: 2026-12-16
   - type: student_of
     to: artist/jacques-fouquier
     sources:
@@ -81,7 +96,16 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q314814
+    - url: https://d-nb.info/gnd/119233096
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q314814
+    - url: https://rkd.nl/en/explore/artists/16305
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119233096
+      source: gnd
+      accessed: 2026-12-16

@@ -15,6 +15,9 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q94927156
+      - url: https://d-nb.info/gnd/1072701197
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "1072701197"
   viaf: "316501768"
@@ -27,7 +30,13 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q94927156
+    - url: https://d-nb.info/gnd/1072701197
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q94927156
+    - url: https://d-nb.info/gnd/1072701197
+      source: gnd
+      accessed: 2026-12-16

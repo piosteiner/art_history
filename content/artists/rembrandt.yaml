@@ -22,12 +22,30 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q5598
+      - url: https://rkd.nl/en/explore/artists/66219
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/11859964X
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11940484n
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/amsterdam
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q5598
+      - url: https://rkd.nl/en/explore/artists/66219
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/11859964X
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11940484n
+        source: bnf
+        accessed: 2026-12-16
   - type: lived_in
     to: institution/rembrandt-house-museum
     period: 1639/1658
@@ -89,7 +107,28 @@ sources:
     - accessed: 2026-10-19
       property: P569
       wikidata: Q5598
+    - url: https://kulturnav.org/8532f189-bc32-4e33-a39e-feb041f07316
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/11859964X
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11940484n
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q5598
+    - url: https://kulturnav.org/8532f189-bc32-4e33-a39e-feb041f07316
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/66219
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/11859964X
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11940484n
+      source: bnf
+      accessed: 2026-12-16

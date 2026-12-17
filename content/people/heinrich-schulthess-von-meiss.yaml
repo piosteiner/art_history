@@ -21,12 +21,24 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/2731/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://id.loc.gov/authorities/names/no2017013648.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/1017338744
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/zurich
     sources:
       - url: https://collection.kunsthaus.ch/de/collection/item/2731/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://id.loc.gov/authorities/names/no2017013648.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/1017338744
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/b/b8/Schulthess-von_Meiss_Heinrich_%281813%E2%80%931898%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Schulthess-von_Meiss_Heinrich_(1813%E2%80%931898).jpg
@@ -49,7 +61,13 @@ sources:
     - url: https://collection.kunsthaus.ch/de/collection/item/2731/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://rkd.nl/en/explore/artists/450987
+      source: rkd
+      accessed: 2026-12-16
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/2731/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://rkd.nl/en/explore/artists/450987
+      source: rkd
+      accessed: 2026-12-16

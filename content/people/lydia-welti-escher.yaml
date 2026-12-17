@@ -21,6 +21,9 @@ relationships:
       - note: '"10.7.1858 Enge (heute Gemeinde Zürich)"'
         source: hls-welti-escher-lydia
         accessed: 2026-11-26
+      - url: https://d-nb.info/gnd/119048663
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/champel
     sources:
@@ -31,6 +34,9 @@ relationships:
         note: '"Lydia Welti-Escher (*1858 Zürich, +1891 Champel)"'
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-26
+      - url: https://d-nb.info/gnd/119048663
+        source: gnd
+        accessed: 2026-12-16
   - type: founded
     to: institution/gottfried-keller-stiftung
     sources:
@@ -75,7 +81,13 @@ sources:
     - accessed: 2026-10-28
       property: P569
       wikidata: Q117524
+    - url: https://d-nb.info/gnd/119048663
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-28
       property: P570
       wikidata: Q117524
+    - url: https://d-nb.info/gnd/119048663
+      source: gnd
+      accessed: 2026-12-16

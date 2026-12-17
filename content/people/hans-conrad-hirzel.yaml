@@ -37,7 +37,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q136639794
+    - url: https://d-nb.info/gnd/1074213904
+      source: gnd
+      accessed: 2026-12-16
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/2269/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://d-nb.info/gnd/1074213904
+      source: gnd
+      accessed: 2026-12-16

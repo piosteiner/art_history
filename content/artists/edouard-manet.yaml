@@ -33,6 +33,12 @@ relationships:
       - accessed: 2026-10-18
         property: P20
         wikidata: Q40599
+      - url: https://d-nb.info/gnd/11857700X
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/52303
+        source: rkd
+        accessed: 2026-12-16
   - type: lived_in
     to: place/8th-arrondissement-of-paris
     sources:
@@ -132,7 +138,16 @@ sources:
     - accessed: 2026-10-18
       property: P569
       wikidata: Q40599
+    - url: https://rkd.nl/en/explore/artists/52303
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-18
       property: P570
       wikidata: Q40599
+    - url: https://d-nb.info/gnd/11857700X
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/52303
+      source: rkd
+      accessed: 2026-12-16

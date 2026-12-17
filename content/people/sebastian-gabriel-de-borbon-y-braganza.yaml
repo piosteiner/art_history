@@ -28,6 +28,12 @@ relationships:
       - accessed: 2026-11-24
         property: P19
         wikidata: Q2603194
+      - url: https://id.loc.gov/authorities/names/no2025034090.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/1023758024
+        source: gnd
+        accessed: 2026-12-16
   - type: married_to
     to: person/maria-cristina-de-borbon
     kinship: marriage
@@ -51,6 +57,12 @@ sources:
     - accessed: 2026-11-24
       property: P569
       wikidata: Q2603194
+    - url: https://id.loc.gov/authorities/names/no2025034090.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/1023758024
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-24
       property: P570

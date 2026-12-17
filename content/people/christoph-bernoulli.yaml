@@ -21,12 +21,18 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q19822490
+      - url: https://d-nb.info/gnd/118509934
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/rheinfelden
     sources:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q19822490
+      - url: https://d-nb.info/gnd/118509934
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "118509934"
   idref: "152087265"
@@ -41,7 +47,13 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q19822490
+    - url: https://d-nb.info/gnd/118509934
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q19822490
+    - url: https://d-nb.info/gnd/118509934
+      source: gnd
+      accessed: 2026-12-16

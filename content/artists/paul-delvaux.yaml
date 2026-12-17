@@ -60,7 +60,19 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q164712
+    - url: https://rkd.nl/en/explore/artists/21850
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11899466r
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q164712
+    - url: https://rkd.nl/en/explore/artists/21850
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11899466r
+      source: bnf
+      accessed: 2026-12-16

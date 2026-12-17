@@ -77,6 +77,9 @@ sources:
     - accessed: 2026-10-19
       property: P569
       wikidata: Q195217
+    - url: https://id.loc.gov/authorities/names/nr2001000163.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-19
       property: P570

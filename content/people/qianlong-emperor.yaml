@@ -172,10 +172,28 @@ sources:
     - accessed: 2026-11-06
       property: P569
       wikidata: Q19133
+    - url: https://kulturnav.org/8a6484d9-93fa-45a2-8e29-9a67725f8b8e
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n83047720.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119080648
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-06
       property: P570
       wikidata: Q19133
+    - url: https://kulturnav.org/8a6484d9-93fa-45a2-8e29-9a67725f8b8e
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n83047720.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119080648
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-06
       property: P106

@@ -36,12 +36,24 @@ relationships:
       - accessed: 2026-11-04
         property: P19
         wikidata: Q215045
+      - url: https://rkd.nl/en/explore/artists/6760
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118655809
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/new-york-city
     sources:
       - accessed: 2026-11-04
         property: P20
         wikidata: Q215045
+      - url: https://rkd.nl/en/explore/artists/6760
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118655809
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/1/19/Lovis_Corinth_Portrait_Charlotte_Berend.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Lovis_Corinth_Portrait_Charlotte_Berend.jpg
@@ -65,7 +77,19 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q215045
+    - url: https://rkd.nl/en/explore/artists/6760
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118655809
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570
       wikidata: Q215045
+    - url: https://rkd.nl/en/explore/artists/6760
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118655809
+      source: gnd
+      accessed: 2026-12-16

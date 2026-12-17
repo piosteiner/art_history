@@ -21,12 +21,30 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q1347434
+      - url: https://rkd.nl/en/explore/artists/31339
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb13516386g
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/122094204
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/the-hague
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q1347434
+      - url: https://rkd.nl/en/explore/artists/31339
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb13516386g
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/122094204
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Portret_van_Jacques_de_Gheyn_Iacobus_de_Geyn%2C_Antverp._Pict._et_Sculpt._%28titel_op_object%29_Pictorum_Aliquot_Celebrium_Praecipuae_Germaniae_Inferioris_Effigies_%28serietitel%29%2C_RP-P-1907-365.jpg/1280px-thumbnail.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Portret_van_Jacques_de_Gheyn_Iacobus_de_Geyn,_Antverp._Pict._et_Sculpt._(titel_op_object)_Pictorum_Aliquot_Celebrium_Praecipuae_Germaniae_Inferioris_Effigies_(serietitel),_RP-P-1907-365.jpg
@@ -53,7 +71,22 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q1347434
+    - url: https://kulturnav.org/b1a52fd3-f20c-4603-8160-f0b32a3ea342
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/31339
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb13516386g
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/122094204
+      source: gnd
+      accessed: 2026-12-16
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/2481/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://kulturnav.org/b1a52fd3-f20c-4603-8160-f0b32a3ea342
+      source: kulturnav
+      accessed: 2026-12-16

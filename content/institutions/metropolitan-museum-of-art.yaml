@@ -32,10 +32,16 @@ sources:
     - accessed: 2026-10-28
       property: P131
       wikidata: Q160236
+    - url: https://d-nb.info/gnd/1008914-7
+      source: gnd
+      accessed: 2026-12-16
   founded:
     - accessed: 2026-10-28
       property: P571
       wikidata: Q160236
+    - url: https://d-nb.info/gnd/1008914-7
+      source: gnd
+      accessed: 2026-12-16
   location:
     - accessed: 2026-10-28
       property: P625

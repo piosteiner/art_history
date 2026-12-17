@@ -21,6 +21,9 @@ relationships:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q381801
+      - url: https://rkd.nl/en/explore/artists/59047
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/amsterdam
     period: 1632/1677
@@ -53,3 +56,6 @@ sources:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q381801
+    - url: https://rkd.nl/en/explore/artists/59047
+      source: rkd
+      accessed: 2026-12-16

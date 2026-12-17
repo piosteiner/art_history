@@ -38,6 +38,15 @@ sources:
     - accessed: 2026-11-02
       property: P569
       wikidata: Q324986
+    - url: https://lod.nl.go.kr/page/KAC199631217
+      source: nlk
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79107675.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118914707
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-02
       property: P570

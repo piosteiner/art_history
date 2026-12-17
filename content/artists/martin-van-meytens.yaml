@@ -21,12 +21,27 @@ relationships:
       - accessed: 2026-10-28
         property: P19
         wikidata: Q1082324
+      - url: https://rkd.nl/en/explore/artists/58696
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/no2015036625.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/vienna
     sources:
       - accessed: 2026-10-28
         property: P20
         wikidata: Q1082324
+      - url: https://rkd.nl/en/explore/artists/58696
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/121987000
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/no2015036625.html
+        source: lc
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/5/53/Meytens%2C_Martin_van_-_Self-portrait_-_1740s.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Meytens,_Martin_van_-_Self-portrait_-_1740s.jpg
@@ -46,7 +61,22 @@ sources:
     - accessed: 2026-10-20
       property: P569
       wikidata: Q1082324
+    - url: https://kulturnav.org/1ff94cac-7fcf-4188-995e-2e725334d2ad
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/no2015036625.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-20
       property: P570
       wikidata: Q1082324
+    - url: https://kulturnav.org/1ff94cac-7fcf-4188-995e-2e725334d2ad
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/58696
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/no2015036625.html
+      source: lc
+      accessed: 2026-12-16

@@ -39,10 +39,31 @@ sources:
     - accessed: 2026-10-19
       property: P569
       wikidata: Q87857
+    - url: https://kulturnav.org/dc7ad7ae-a216-44a9-a257-1db80f66f981
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb144686398
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119368129
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-19
       property: P570
       wikidata: Q87857
+    - url: https://kulturnav.org/dc7ad7ae-a216-44a9-a257-1db80f66f981
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n86138300.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb144686398
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119368129
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-19
       property: P106

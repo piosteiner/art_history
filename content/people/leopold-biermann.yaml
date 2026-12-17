@@ -41,6 +41,9 @@ sources:
     - accessed: 2026-11-04
       property: P569
       wikidata: Q1819583
+    - url: https://d-nb.info/gnd/116166339
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-04
       property: P570

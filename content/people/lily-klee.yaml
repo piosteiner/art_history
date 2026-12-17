@@ -29,12 +29,18 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/1464/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://d-nb.info/gnd/133496805
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/bern
     sources:
       - url: https://collection.kunsthaus.ch/de/collection/item/1464/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://d-nb.info/gnd/133496805
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "133496805"
   idref: "171144295"
@@ -49,7 +55,13 @@ sources:
     - url: https://collection.kunsthaus.ch/de/collection/item/1464/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://id.loc.gov/authorities/names/n2014026520.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - url: https://collection.kunsthaus.ch/de/collection/item/1464/
       source: kunsthaus-zurich-sammlung-online
       accessed: 2026-11-12
+    - url: https://id.loc.gov/authorities/names/n2014026520.html
+      source: lc
+      accessed: 2026-12-16

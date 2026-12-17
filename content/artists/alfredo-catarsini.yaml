@@ -24,7 +24,13 @@ sources:
     - accessed: 2026-11-07
       property: P569
       wikidata: Q94297901
+    - url: https://d-nb.info/gnd/122100026
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-07
       property: P570
       wikidata: Q94297901
+    - url: https://d-nb.info/gnd/122100026
+      source: gnd
+      accessed: 2026-12-16

@@ -91,6 +91,9 @@ sources:
     - accessed: 2026-11-24
       property: P186
       wikidata: Q20267558
+    - url: https://www.artic.edu/artworks/111453
+      source: art-institute-of-chicago-collection
+      accessed: 2026-12-16
   dimensions:
     - accessed: 2026-11-24
       property: P2048
@@ -99,10 +102,16 @@ sources:
     - accessed: 2026-11-24
       property: P195
       wikidata: Q20267558
+    - url: https://www.artic.edu/artworks/111453
+      source: art-institute-of-chicago-collection
+      accessed: 2026-12-16
   inventory_number:
     - accessed: 2026-11-24
       property: P217
       wikidata: Q20267558
+    - url: https://www.artic.edu/artworks/111453
+      source: art-institute-of-chicago-collection
+      accessed: 2026-12-16
   attribution_label:
     - source: aic-1953-27
       accessed: 2026-11-25

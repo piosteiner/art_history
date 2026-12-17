@@ -24,6 +24,10 @@ identifiers:
   lc: no2014154260
   viaf: "169296329"
 sources:
+  place:
+    - url: https://d-nb.info/gnd/2149252-9
+      source: gnd
+      accessed: 2026-12-16
   founded:
     - accessed: 2026-10-28
       property: P571

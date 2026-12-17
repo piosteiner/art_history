@@ -39,12 +39,30 @@ relationships:
       - accessed: 2026-10-18
         property: P19
         wikidata: Q104884
+      - url: https://d-nb.info/gnd/118535889
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/29498
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79059754.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/dresden
     sources:
       - accessed: 2026-10-18
         property: P20
         wikidata: Q104884
+      - url: https://d-nb.info/gnd/118535889
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/29498
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n79059754.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/copenhagen
     sources:
@@ -57,6 +75,9 @@ relationships:
       - accessed: 2026-10-18
         property: P937
         wikidata: Q104884
+      - url: https://d-nb.info/gnd/118535889
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/greifswald
     sources:
@@ -116,7 +137,31 @@ sources:
     - accessed: 2026-10-16
       property: P569
       wikidata: Q104884
+    - url: https://kulturnav.org/351378a6-1d4f-4478-9fae-ee1a11abfbfc
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118535889
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/29498
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79059754.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-16
       property: P570
       wikidata: Q104884
+    - url: https://kulturnav.org/351378a6-1d4f-4478-9fae-ee1a11abfbfc
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118535889
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/29498
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n79059754.html
+      source: lc
+      accessed: 2026-12-16

@@ -83,7 +83,13 @@ sources:
     - accessed: 2026-11-24
       property: P569
       wikidata: Q84541
+    - url: https://d-nb.info/gnd/118546597
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-24
       property: P570
       wikidata: Q84541
+    - url: https://d-nb.info/gnd/118546597
+      source: gnd
+      accessed: 2026-12-16

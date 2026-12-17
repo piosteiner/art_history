@@ -89,10 +89,34 @@ sources:
     - accessed: 2026-11-07
       property: P569
       wikidata: Q23559
+    - url: https://kulturnav.org/bb539634-ae20-4552-a837-42fe51887189
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n78095482.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11917297h
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118585967
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-07
       property: P570
       wikidata: Q23559
+    - url: https://kulturnav.org/bb539634-ae20-4552-a837-42fe51887189
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n78095482.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11917297h
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118585967
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-07
       property: P106

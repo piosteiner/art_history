@@ -120,6 +120,9 @@ sources:
     - accessed: 2026-11-25
       property: P570
       wikidata: Q192816
+    - url: https://d-nb.info/gnd/118506471
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-25
       property: P106

@@ -28,10 +28,16 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q19006298
+    - url: https://d-nb.info/gnd/119063999
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q19006298
+    - url: https://d-nb.info/gnd/119063999
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-10-30
       property: P106

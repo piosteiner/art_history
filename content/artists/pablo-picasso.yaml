@@ -31,6 +31,18 @@ relationships:
       - accessed: 2026-10-13
         property: P19
         wikidata: Q5593
+      - url: https://rkd.nl/en/explore/artists/63276
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n78086005.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11919660r
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118594206
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/mas-notre-dame-de-vie-de-mougins
     sources:
@@ -106,6 +118,9 @@ relationships:
       - accessed: 2026-10-13
         property: P937
         wikidata: Q5593
+      - url: https://d-nb.info/gnd/118594206
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/royan
     sources:
@@ -227,7 +242,28 @@ sources:
     - accessed: 2026-10-13
       property: P569
       wikidata: Q5593
+    - url: https://rkd.nl/en/explore/artists/63276
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n78086005.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb11919660r
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118594206
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-13
       property: P570
       wikidata: Q5593
+    - url: https://rkd.nl/en/explore/artists/63276
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n78086005.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118594206
+      source: gnd
+      accessed: 2026-12-16

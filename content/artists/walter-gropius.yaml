@@ -48,12 +48,33 @@ relationships:
       - accessed: 2026-10-18
         property: P19
         wikidata: Q61071
+      - url: https://rkd.nl/en/explore/artists/238763
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118542443
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n80076591.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/boston
     sources:
       - accessed: 2026-10-18
         property: P20
         wikidata: Q61071
+      - url: https://kulturnav.org/399bf4be-88a8-49af-ab7d-862d39ac9dc4
+        source: kulturnav
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/238763
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118542443
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n80076591.html
+        source: lc
+        accessed: 2026-12-16
   - type: lived_in
     to: place/cambridge-massachusetts
     sources:
@@ -112,7 +133,31 @@ sources:
     - accessed: 2026-10-18
       property: P569
       wikidata: Q61071
+    - url: https://kulturnav.org/399bf4be-88a8-49af-ab7d-862d39ac9dc4
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/238763
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118542443
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n80076591.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-18
       property: P570
       wikidata: Q61071
+    - url: https://kulturnav.org/399bf4be-88a8-49af-ab7d-862d39ac9dc4
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/238763
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118542443
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n80076591.html
+      source: lc
+      accessed: 2026-12-16

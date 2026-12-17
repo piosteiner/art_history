@@ -21,10 +21,16 @@ sources:
     - note: '"am 7. April 1828 in Dresden gestiftet"'
       source: wikipedia-de-sachsischer-kunstverein
       accessed: 2026-11-30
+    - url: https://d-nb.info/gnd/508973-6
+      source: gnd
+      accessed: 2026-12-16
   founded:
     - note: '"Der Sächsische Kunstverein wurde am 7. April 1828 in Dresden gestiftet."'
       source: wikipedia-de-sachsischer-kunstverein
       accessed: 2026-11-30
+    - url: https://d-nb.info/gnd/508973-6
+      source: gnd
+      accessed: 2026-12-16
   dissolved:
     - accessed: 2026-11-24
       property: P576

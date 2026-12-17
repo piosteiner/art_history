@@ -26,6 +26,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022820/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118721224
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/43630
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50044673.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/rome
     sources:
@@ -35,18 +44,33 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022820/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118721224
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/43630
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50044673.html
+        source: lc
+        accessed: 2026-12-16
   - type: worked_in
     to: place/london
     sources:
       - accessed: 2026-11-12
         property: P937
         wikidata: Q123098
+      - url: https://d-nb.info/gnd/118721224
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/rome
     sources:
       - accessed: 2026-11-12
         property: P937
         wikidata: Q123098
+      - url: https://d-nb.info/gnd/118721224
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/venice
     sources:
@@ -90,6 +114,15 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022820/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/118721224
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/43630
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50044673.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
@@ -97,3 +130,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022820/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://d-nb.info/gnd/118721224
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/43630
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50044673.html
+      source: lc
+      accessed: 2026-12-16

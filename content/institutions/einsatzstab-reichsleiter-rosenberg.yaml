@@ -15,6 +15,9 @@ sources:
     - accessed: 2026-10-28
       property: P571
       wikidata: Q673751
+    - url: https://d-nb.info/gnd/10169759-4
+      source: gnd
+      accessed: 2026-12-16
   dissolved:
     - accessed: 2026-10-28
       property: P576

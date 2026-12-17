@@ -60,12 +60,30 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q312632
+      - url: https://id.loc.gov/authorities/names/n79021250.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119276269
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119317842
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/oakland
     sources:
       - accessed: 2026-11-10
         property: P20
         wikidata: Q312632
+      - url: https://id.loc.gov/authorities/names/n79021250.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb119276269
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119317842
+        source: gnd
+        accessed: 2026-12-16
   - type: influenced_by
     to: person/james-branch-cabell
     sources:
@@ -99,10 +117,28 @@ sources:
     - accessed: 2026-11-10
       property: P569
       wikidata: Q312632
+    - url: https://id.loc.gov/authorities/names/n79021250.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119276269
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119317842
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-10
       property: P570
       wikidata: Q312632
+    - url: https://id.loc.gov/authorities/names/n79021250.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb119276269
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119317842
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-10
       property: P106

@@ -23,6 +23,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022896/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/119498731
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/29431
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/frascati
     sources:
@@ -32,12 +38,21 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022896/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/119498731
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/29431
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/rome
     sources:
       - accessed: 2026-11-12
         property: P937
         wikidata: Q1337730
+      - url: https://d-nb.info/gnd/119498731
+        source: gnd
+        accessed: 2026-12-16
   - type: child_of
     to: artist/samuel-frey
     sources:
@@ -71,6 +86,15 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022896/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://kulturnav.org/2c23be41-a5be-4286-b9ef-9460dfc1c236
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119498731
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/29431
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
@@ -78,3 +102,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022896/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://kulturnav.org/2c23be41-a5be-4286-b9ef-9460dfc1c236
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119498731
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/29431
+      source: rkd
+      accessed: 2026-12-16

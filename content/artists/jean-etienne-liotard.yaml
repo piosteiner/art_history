@@ -23,6 +23,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4023353/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/50314
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118780115
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb128611148
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/geneva
     sources:
@@ -32,6 +41,15 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4023353/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/50314
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118780115
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb128611148
+        source: bnf
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Jean-Etienne_Liotard_-_Self-portrait%2C_known_as_the_hand_on_the_chin.jpg/1280px-Jean-Etienne_Liotard_-_Self-portrait%2C_known_as_the_hand_on_the_chin.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jean-Etienne_Liotard_-_Self-portrait,_known_as_the_hand_on_the_chin.jpg
@@ -56,6 +74,15 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4023353/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/50314
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118780115
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb128611148
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
@@ -63,3 +90,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4023353/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/50314
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118780115
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb128611148
+      source: bnf
+      accessed: 2026-12-16

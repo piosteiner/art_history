@@ -21,6 +21,12 @@ relationships:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q3189563
+      - url: https://data.bnf.fr/ark:/12148/cb10403243d
+        source: bnf
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/113893044X
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/7/71/Julien_Leclercq_%281865%E2%80%931901%29.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Julien_Leclercq_(1865%E2%80%931901).jpg

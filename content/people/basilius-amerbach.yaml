@@ -35,12 +35,30 @@ relationships:
       - accessed: 2026-12-09
         property: P19
         wikidata: Q122171
+      - url: https://rkd.nl/en/explore/artists/440107
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/nr92001866.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118825720
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/basel
     sources:
       - accessed: 2026-12-09
         property: P20
         wikidata: Q122171
+      - url: https://rkd.nl/en/explore/artists/440107
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/nr92001866.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118825720
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Basilius_Amerbach.jpg/1280px-Basilius_Amerbach.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Basilius_Amerbach.jpg
@@ -64,10 +82,28 @@ sources:
     - accessed: 2026-12-09
       property: P569
       wikidata: Q122171
+    - url: https://rkd.nl/en/explore/artists/440107
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr92001866.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118825720
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-12-09
       property: P570
       wikidata: Q122171
+    - url: https://rkd.nl/en/explore/artists/440107
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/nr92001866.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118825720
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-12-09
       property: P106

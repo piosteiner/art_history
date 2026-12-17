@@ -20,12 +20,18 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q928466
+      - url: https://rkd.nl/en/explore/artists/71799
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/antwerp
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q928466
+      - url: https://rkd.nl/en/explore/artists/71799
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/utrecht
     period: 1605/1609
@@ -66,7 +72,13 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q928466
+    - url: https://rkd.nl/en/explore/artists/71799
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q928466
+    - url: https://rkd.nl/en/explore/artists/71799
+      source: rkd
+      accessed: 2026-12-16

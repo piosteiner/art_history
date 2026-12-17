@@ -75,7 +75,25 @@ sources:
     - accessed: 2026-11-24
       property: P569
       wikidata: Q20882
+    - url: https://d-nb.info/gnd/118688340
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n83210418.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12522897m
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-24
       property: P570
       wikidata: Q20882
+    - url: https://d-nb.info/gnd/118688340
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n83210418.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb12522897m
+      source: bnf
+      accessed: 2026-12-16

@@ -28,6 +28,12 @@ relationships:
       - accessed: 2026-11-25
         property: P20
         wikidata: Q1733464
+      - url: https://rkd.nl/en/explore/artists/475547
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/117414379
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Portret_van_Karl_With%2C_RP-F-1996-282.jpg/1280px-Portret_van_Karl_With%2C_RP-F-1996-282.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Portret_van_Karl_With,_RP-F-1996-282.jpg
@@ -50,10 +56,22 @@ sources:
     - accessed: 2026-11-06
       property: P569
       wikidata: Q1733464
+    - url: https://kulturnav.org/9e077b12-5a73-42f8-ac82-603215a13a0d
+      source: kulturnav
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-06
       property: P570
       wikidata: Q1733464
+    - url: https://kulturnav.org/9e077b12-5a73-42f8-ac82-603215a13a0d
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/475547
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/117414379
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-11-25
       property: P106

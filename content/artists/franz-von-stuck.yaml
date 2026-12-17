@@ -34,6 +34,12 @@ relationships:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q45006
+      - url: https://d-nb.info/gnd/118619543
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/75909
+        source: rkd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/munich
     sources:
@@ -72,7 +78,25 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q45006
+    - url: https://d-nb.info/gnd/118619543
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/75909
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n82050633.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q45006
+    - url: https://d-nb.info/gnd/118619543
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/75909
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n82050633.html
+      source: lc
+      accessed: 2026-12-16

@@ -14,12 +14,27 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q1448501
+      - url: https://recherche.sik-isea.ch/sik:person-4030852/in/sikart
+        source: sikart
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/47080
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/no2016124374.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q1448501
+      - url: https://rkd.nl/en/explore/artists/47080
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/no2016124374.html
+        source: lc
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/d/d5/Kymli_J%C3%A4ger.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Kymli_J%C3%A4ger.jpg
@@ -39,6 +54,21 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q1448501
+    - url: https://kulturnav.org/7ee321d5-5a61-4182-aba3-24f6f25b4970
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/136231225
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://recherche.sik-isea.ch/sik:person-4030852/in/sikart
+      source: sikart
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/47080
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/no2016124374.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570

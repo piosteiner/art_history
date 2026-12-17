@@ -59,6 +59,9 @@ relationships:
       - accessed: 2026-11-02
         property: P19
         wikidata: Q2034441
+      - url: https://d-nb.info/gnd/13940046X
+        source: gnd
+        accessed: 2026-12-16
   - type: visited
     to: place/india
     period: 1903
@@ -131,3 +134,9 @@ sources:
     - accessed: 2026-11-01
       property: P570
       wikidata: Q2034441
+    - url: https://d-nb.info/gnd/13940046X
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n82029415.html
+      source: lc
+      accessed: 2026-12-16

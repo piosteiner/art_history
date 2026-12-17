@@ -84,6 +84,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022826/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118512323
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb118925174
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
@@ -93,6 +99,9 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022826/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/118512323
+        source: gnd
+        accessed: 2026-12-16
   - type: influenced_by
     to: artist/charles-jacque
     sources:
@@ -141,6 +150,9 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022826/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/9570
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-12-09
       property: P570
@@ -148,3 +160,15 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022826/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://kulturnav.org/51c463f1-ce5f-4bb0-88f8-7fbfbaa8661b
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/9570
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50010061.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb118925174
+      source: bnf
+      accessed: 2026-12-16

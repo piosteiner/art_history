@@ -20,12 +20,30 @@ relationships:
       - accessed: 2026-11-12
         property: P19
         wikidata: Q467361
+      - url: https://d-nb.info/gnd/120640945
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/79769
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11975153c
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/the-hague
     sources:
       - accessed: 2026-11-12
         property: P20
         wikidata: Q467361
+      - url: https://d-nb.info/gnd/120640945
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/79769
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb11975153c
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/amsterdam
     period: 1587/1609
@@ -40,6 +58,9 @@ relationships:
       - accessed: 2026-11-12
         property: P937
         wikidata: Q467361
+      - url: https://d-nb.info/gnd/120640945
+        source: gnd
+        accessed: 2026-12-16
   - type: worked_in
     to: place/the-hague
     period: 1618/1630
@@ -65,7 +86,13 @@ sources:
     - accessed: 2026-11-12
       property: P569
       wikidata: Q467361
+    - url: https://kulturnav.org/f62a512d-f9de-452b-af47-705dfb668605
+      source: kulturnav
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
       wikidata: Q467361
+    - url: https://kulturnav.org/f62a512d-f9de-452b-af47-705dfb668605
+      source: kulturnav
+      accessed: 2026-12-16

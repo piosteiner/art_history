@@ -159,6 +159,9 @@ sources:
     - accessed: 2026-11-25
       property: P569
       wikidata: Q1405
+    - url: https://d-nb.info/gnd/118505122
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-25
       property: P570

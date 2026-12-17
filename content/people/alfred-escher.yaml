@@ -21,6 +21,9 @@ relationships:
       - url: https://collection.kunsthaus.ch/de/collection/item/1693/
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-12
+      - url: https://d-nb.info/gnd/118830295
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/zurich
     sources:

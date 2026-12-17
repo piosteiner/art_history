@@ -31,12 +31,27 @@ relationships:
       - accessed: 2026-11-10
         property: P19
         wikidata: Q159606
+      - url: https://d-nb.info/gnd/118783971
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/56135
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50041758.html
+        source: lc
+        accessed: 2026-12-16
   - type: died_in
     to: place/london
     sources:
       - accessed: 2026-11-10
         property: P20
         wikidata: Q159606
+      - url: https://d-nb.info/gnd/118783971
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://rkd.nl/en/explore/artists/56135
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/palace-gate
     sources:
@@ -177,7 +192,25 @@ sources:
     - accessed: 2026-11-10
       property: P569
       wikidata: Q159606
+    - url: https://d-nb.info/gnd/118783971
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/56135
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50041758.html
+      source: lc
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-10
       property: P570
       wikidata: Q159606
+    - url: https://d-nb.info/gnd/118783971
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/56135
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50041758.html
+      source: lc
+      accessed: 2026-12-16

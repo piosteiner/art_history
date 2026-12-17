@@ -28,10 +28,16 @@ sources:
     - accessed: 2026-10-28
       property: P131
       wikidata: Q209842
+    - url: https://d-nb.info/gnd/2025059-9
+      source: gnd
+      accessed: 2026-12-16
   founded:
     - accessed: 2026-10-28
       property: P571
       wikidata: Q209842
+    - url: https://d-nb.info/gnd/2025059-9
+      source: gnd
+      accessed: 2026-12-16
   location:
     - accessed: 2026-10-28
       property: P625

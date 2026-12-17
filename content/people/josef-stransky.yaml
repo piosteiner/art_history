@@ -21,6 +21,9 @@ relationships:
       - accessed: 2026-10-30
         property: P20
         wikidata: Q2347963
+      - url: https://d-nb.info/gnd/117307149
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Jos._Stransky_LCCN2014686067.jpg/1280px-Jos._Stransky_LCCN2014686067.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Jos._Stransky_LCCN2014686067.jpg
@@ -41,7 +44,19 @@ sources:
     - accessed: 2026-10-30
       property: P569
       wikidata: Q2347963
+    - url: https://data.bnf.fr/ark:/12148/cb10377385v
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/117307149
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-10-30
       property: P570
       wikidata: Q2347963
+    - url: https://data.bnf.fr/ark:/12148/cb10377385v
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/117307149
+      source: gnd
+      accessed: 2026-12-16

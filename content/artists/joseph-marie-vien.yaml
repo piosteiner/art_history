@@ -21,12 +21,18 @@ relationships:
       - accessed: 2026-11-25
         property: P19
         wikidata: Q647934
+      - url: https://rkd.nl/en/explore/artists/80924
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/paris
     sources:
       - accessed: 2026-11-25
         property: P20
         wikidata: Q647934
+      - url: https://rkd.nl/en/explore/artists/80924
+        source: rkd
+        accessed: 2026-12-16
   - type: studied_at
     to: institution/academie-royale-de-peinture-et-de-sculpture
     sources:
@@ -58,7 +64,13 @@ sources:
     - accessed: 2026-11-25
       property: P569
       wikidata: Q647934
+    - url: https://rkd.nl/en/explore/artists/80924
+      source: rkd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-25
       property: P570
       wikidata: Q647934
+    - url: https://rkd.nl/en/explore/artists/80924
+      source: rkd
+      accessed: 2026-12-16

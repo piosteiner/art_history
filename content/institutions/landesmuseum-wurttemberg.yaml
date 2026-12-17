@@ -48,6 +48,9 @@ sources:
     - accessed: 2026-11-09
       property: P131
       wikidata: Q1332706
+    - url: https://d-nb.info/gnd/10148439-2
+      source: gnd
+      accessed: 2026-12-16
   address:
     - accessed: 2026-11-09
       property: P6375

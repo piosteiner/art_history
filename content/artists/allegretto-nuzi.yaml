@@ -20,12 +20,21 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q2210937
+      - url: https://rkd.nl/en/explore/artists/60148
+        source: rkd
+        accessed: 2026-12-16
   - type: died_in
     to: place/fabriano
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q2210937
+      - url: https://rkd.nl/en/explore/artists/60148
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb15084178p
+        source: bnf
+        accessed: 2026-12-16
 identifiers:
   bnf: 15084178p
   gnd: "121440818"
@@ -39,7 +48,22 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q2210937
+    - url: https://d-nb.info/gnd/121440818
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb15084178p
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q2210937
+    - url: https://d-nb.info/gnd/121440818
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/60148
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb15084178p
+      source: bnf
+      accessed: 2026-12-16

@@ -29,6 +29,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022943/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/66911
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119150352
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/zurich
     sources:
@@ -38,6 +44,12 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4022943/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://rkd.nl/en/explore/artists/66911
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/119150352
+        source: gnd
+        accessed: 2026-12-16
 images:
   - url: https://upload.wikimedia.org/wikipedia/commons/3/3f/Sigismund_Righini_Selbstbildnis_des_K%C3%BCnstlers_mit_Brissago.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Sigismund_Righini_Selbstbildnis_des_K%C3%BCnstlers_mit_Brissago.jpg
@@ -61,6 +73,12 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022943/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/66911
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119150352
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-12
       property: P570
@@ -68,3 +86,9 @@ sources:
     - url: https://recherche.sik-isea.ch/sik:person-4022943/in/sikart
       source: sikart
       accessed: 2026-12-09
+    - url: https://rkd.nl/en/explore/artists/66911
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/119150352
+      source: gnd
+      accessed: 2026-12-16

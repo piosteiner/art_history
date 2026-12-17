@@ -14,6 +14,9 @@ relationships:
       - accessed: 2026-11-25
         property: P20
         wikidata: Q712650
+      - url: https://rkd.nl/en/explore/artists/48303
+        source: rkd
+        accessed: 2026-12-16
 identifiers:
   gnd: "118835491"
   idref: "082086656"
@@ -30,3 +33,12 @@ sources:
     - accessed: 2026-11-09
       property: P570
       wikidata: Q712650
+    - url: https://rkd.nl/en/explore/artists/48303
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118835491
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n96099722.html
+      source: lc
+      accessed: 2026-12-16

@@ -29,18 +29,45 @@ relationships:
       - accessed: 2026-11-03
         property: P19
         wikidata: Q234370
+      - url: https://rkd.nl/en/explore/artists/56463
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118582933
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50000154.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb118870032
+        source: bnf
+        accessed: 2026-12-16
   - type: died_in
     to: place/worpswede
     sources:
       - accessed: 2026-11-03
         property: P20
         wikidata: Q234370
+      - url: https://rkd.nl/en/explore/artists/56463
+        source: rkd
+        accessed: 2026-12-16
+      - url: https://d-nb.info/gnd/118582933
+        source: gnd
+        accessed: 2026-12-16
+      - url: https://id.loc.gov/authorities/names/n50000154.html
+        source: lc
+        accessed: 2026-12-16
+      - url: https://data.bnf.fr/ark:/12148/cb118870032
+        source: bnf
+        accessed: 2026-12-16
   - type: worked_in
     to: place/worpswede
     sources:
       - accessed: 2026-11-03
         property: P937
         wikidata: Q234370
+      - url: https://d-nb.info/gnd/118582933
+        source: gnd
+        accessed: 2026-12-16
   - type: influenced_by
     to: artist/paul-gauguin
     sources:
@@ -80,7 +107,28 @@ sources:
     - accessed: 2026-11-03
       property: P569
       wikidata: Q234370
+    - url: https://kulturnav.org/be75605b-b49e-4662-a41b-9b961c0dbfda
+      source: kulturnav
+      accessed: 2026-12-16
+    - url: https://rkd.nl/en/explore/artists/56463
+      source: rkd
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/118582933
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50000154.html
+      source: lc
+      accessed: 2026-12-16
+    - url: https://data.bnf.fr/ark:/12148/cb118870032
+      source: bnf
+      accessed: 2026-12-16
   death:
     - accessed: 2026-11-03
       property: P570
       wikidata: Q234370
+    - url: https://d-nb.info/gnd/118582933
+      source: gnd
+      accessed: 2026-12-16
+    - url: https://id.loc.gov/authorities/names/n50000154.html
+      source: lc
+      accessed: 2026-12-16

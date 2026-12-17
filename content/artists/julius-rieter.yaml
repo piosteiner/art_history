@@ -23,6 +23,9 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4023257/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/1150730056
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/zurich
     sources:
@@ -32,6 +35,9 @@ relationships:
       - url: https://recherche.sik-isea.ch/sik:person-4023257/in/sikart
         source: sikart
         accessed: 2026-12-09
+      - url: https://d-nb.info/gnd/1150730056
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   gnd: "1150730056"
   sikart: "4023257"

@@ -21,6 +21,9 @@ relationships:
       - accessed: 2026-12-09
         property: P19
         wikidata: Q94733228
+      - url: https://d-nb.info/gnd/120271184
+        source: gnd
+        accessed: 2026-12-16
 identifiers:
   bnf: 14403642q
   dodis: P28758
@@ -37,10 +40,22 @@ sources:
     - accessed: 2026-12-09
       property: P569
       wikidata: Q94733228
+    - url: https://data.bnf.fr/ark:/12148/cb14403642q
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/120271184
+      source: gnd
+      accessed: 2026-12-16
   death:
     - accessed: 2026-12-09
       property: P570
       wikidata: Q94733228
+    - url: https://data.bnf.fr/ark:/12148/cb14403642q
+      source: bnf
+      accessed: 2026-12-16
+    - url: https://d-nb.info/gnd/120271184
+      source: gnd
+      accessed: 2026-12-16
   occupations:
     - accessed: 2026-12-09
       property: P106

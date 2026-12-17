@@ -15,6 +15,9 @@ relationships:
       - accessed: 2026-10-30
         property: P19
         wikidata: Q7710871
+      - url: https://d-nb.info/gnd/125502688X
+        source: gnd
+        accessed: 2026-12-16
   - type: died_in
     to: place/oslo
     sources:
