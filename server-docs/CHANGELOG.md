@@ -2,6 +2,17 @@
 
 Format: date — what — why — how to revert.
 
+## 2026-12-18
+
+### New site meals.piogino.ch (not art history — recorded here because it shares the server)
+- **What:** `/var/www/meals-piogino` (own local git repo): plan a meal — courses, dishes, ingredients with pictures,
+  people eating, ticks, grocery list; edit password per meal; shared piogino accounts. pm2 app `meals` on
+  127.0.0.1:3018, nginx `/etc/nginx/sites-available/meals` (+ certbot TLS), systemd `meals-backup.timer` 04:35 UTC
+  (`~/backups/meals-piogino/`, 30 kept). Details in its README.
+- **Why:** owner (2026-12-18): "i want a new site called meals.piogino.ch where you can plan a meal".
+- **Revert:** `pm2 delete meals && pm2 save`; remove the nginx site link + `sudo certbot delete --cert-name meals.piogino.ch`;
+  `sudo systemctl disable --now meals-backup.timer`; the folder.
+
 ## 2026-12-16
 
 ### Better sources for the Wikidata/Wikipedia-only facts; their share on /statistik (migration 275); fates on part cards
