@@ -4,6 +4,23 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-28
 
+### Content: the groups of artists entered as groups (after migration 276)
+- **What** (script, audit source "script: groups of artists (276)", account pio):
+  - Fischli/Weiss: duo, active 1979–2012; members Peter Fischli and David Weiss (new, from Wikidata Q18618552 — dates
+    cited by GND, SIKART, RKD, LC, BnF) "member of" 1979–2012, cited with the new source "Solomon R. Guggenheim Museum,
+    website" (exhibition "How to Work Better", 2016: "From 1979 to 2012 … collaborated"). *The Way Things Go*: Peter
+    Fischli no longer co-creator beside the duo.
+  - Limbourg brothers: family; Paul, Herman and Johan Limbourg new from Wikidata (members by their own P463, cited W).
+    Their births stay as Wikidata gives them (1380s / 14th century) — the authority files disagree among themselves
+    (GND 1380, LC c. 1385, BnF 1385/1387): listed for Enrich, not chosen.
+  - Susse Frères: converted to an institution (a foundry, Paris — MAH); Napoleon's death mask (MAH 002793) re-credited
+    as the museum has it — no creator, "Unknown, after François Antommarchi" (Antommarchi: co-creator "author of the
+    model"), Susse Frères as the foundry step of its provenance, 1833 (?), probable; Wikidata's creator citation
+    removed; the type check acknowledged.
+  - Not done: Fischli/Weiss's SIKART number 9722363 is not found by SIKART's person lookup (a group record?) — left.
+- **Why:** owner (2026-12-28): "yes build it" — the groups modelled as groups, members not credited beside them.
+- **Revert:** History of the entries (audit_log, source above); convert Susse Frères back with `convert_entry()`.
+
 ### Groups of artists (migration 276): duos, collectives, workshops, families as creators with members
 - **What:** `artists.group_kind` (enum `artist_group_kind`: duo, collective, workshop, family) — an artist entry that is a
   group: no dates of life (Quality `artist_missing_dates` leaves it out; `group_without_period` asks for its active
