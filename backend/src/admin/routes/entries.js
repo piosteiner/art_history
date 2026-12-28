@@ -779,7 +779,16 @@ router.get('/:plural/:slug', async (req, res) => {
         alternatives: provAlternatives,
         cites: await citations.forProvenance(adminPool, [...provSteps.filter((s) => s.id).map((s) => s.id), ...[...provAlternatives.values()].flat().map((a) => a.id)]),
         marker: (c, target, back) => citations.marker(c, target, back, { recent }), back: `${here}#provenance` }) : ''}
-      ${t.type === 'artwork' ? phasesRoutes.section({ e, list: await phases.read(adminPool, e.id) }) : ''}
+      ${t.type === 'artwork' ? await (async () => {
+        // Building history only where it can apply (owner 2026-12-28): phases already recorded, a building (or a narrower
+        // kind), or a work in place (an exact location — castles without a type, a church door, a wall painting in situ)
+        const list = await phases.read(adminPool, e.id);
+        const { rows: [fit] } = list.length ? { rows: [{ ok: true }] } : await adminPool.query(
+          `SELECT a.location IS NOT NULL
+                  OR a.kind_term_id IN (SELECT glossary_with_narrower(g.id) FROM glossary g WHERE g.slug = 'building') AS ok
+             FROM artworks a WHERE a.id = $1`, [e.id]);
+        return fit && fit.ok ? phasesRoutes.section({ e, list }) : '';
+      })() : ''}
       <h2 id="relationships">Relationships</h2>
       ${await (async () => {
         const relCites = await citations.forRelationships(adminPool, [...otherRels.map((x) => x.id), ...incoming.rows.filter((r) => r.source === 'relationship').map((r) => r.id)]);

@@ -4,6 +4,14 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-28
 
+### CMS: Building history only on works it can apply to
+- **What:** the artwork page shows the section only when phases are recorded, the type is "building" or a narrower
+  term (`glossary_with_narrower`), or the work is in place (`artworks.location` set — the castles without a type, the
+  Bernward door, wall paintings in situ). All 15 works with phases keep it; ~3,900 movable works no longer show it.
+  To start one on an untyped building: set its type or its exact location. `routes/entries.js`; e2e `phases.spec.js`.
+- **Why:** owner: "maybe we can hide the building history section if the object type is not building?"
+- **Revert:** `git revert` of this commit + `backend/deploy.sh`.
+
 ### CMS: "show all / hide unused fields" on the entry page only while a section is open
 - **What:** `.ip:not(.ip-active) .form-relevance .relevance-toggle { display: none }` (`static/admin.css`, live from disk,
   new fingerprint at once); e2e `inplace.spec.js` checks it. "Everything is filled in" / "Still to fill in" stay.

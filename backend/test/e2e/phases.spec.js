@@ -7,7 +7,11 @@ const api = async (request, path) => (await request.get(`${API}${path}`, { heade
 test.afterAll(() => sql("DELETE FROM artworks WHERE slug = 'test-phase-palace'"));
 
 test('a building in phases: makers and patrons from the phases, in order, in the API and on their pages (169)', async ({ userA, request }) => {
-  sql("INSERT INTO artworks (slug, title) VALUES ('test-phase-palace', 'Test Phase Palace')");
+  // shown only where it can apply (2026-12-28): not on a painting, on a building or a work in place (exact location)
+  sql("INSERT INTO artworks (slug, title, kind) VALUES ('test-phase-palace', 'Test Phase Palace', 'painting')");
+  await userA.goto('/artworks/test-phase-palace');
+  await expect(userA.locator('#building-history')).toHaveCount(0);
+  sql("UPDATE artworks SET kind = NULL, location = 'SRID=4326;POINT(13.4024 52.5174)'::geography WHERE slug = 'test-phase-palace'");
   await userA.goto('/artworks/test-phase-palace');
   await expect(userA.locator('#building-history + p')).toContainText('For buildings');
 
