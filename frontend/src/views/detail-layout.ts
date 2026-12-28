@@ -31,6 +31,7 @@ export function foldNotes(main: HTMLElement) {
   if (notes) details.append(notes);
   if (lit) details.append(lit);
   const openFor = () => {
+    if (!details.isConnected) { window.removeEventListener('hashchange', openFor); return; } // another page by now
     const id = decodeURIComponent(location.hash.slice(1));
     if (id && details.querySelector(`[id="${CSS.escape(id)}"]`)) details.open = true;
   };

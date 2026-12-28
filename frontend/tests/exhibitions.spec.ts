@@ -1034,12 +1034,13 @@ test('ceiling lights; a work dragged onto another wall in 3D; walking slides alo
   // the visitor: looks at the work, then sits down on the bench
   await expect(host).toHaveAttribute('data-sitting', '1', { timeout: 60000 });   // slow in a headless browser
   // (the default view of this room: the work on the back wall in the middle, the right-hand wall's face beside the door)
-  await page.mouse.click(cb.x + 402, cb.y + 185);
+  // (points measured on a canvas 713 px high — the header of one line since 2026-12-28; the view scales with the height)
+  await page.mouse.click(cb.x + 404, cb.y + 217);
   await expect(panel.locator('h3').first()).toHaveText('Work');
-  await page.mouse.move(cb.x + 402, cb.y + 185);
+  await page.mouse.move(cb.x + 404, cb.y + 217);
   await page.mouse.down();
-  await page.mouse.move(cb.x + 520, cb.y + 195, { steps: 6 });
-  await page.mouse.move(cb.x + 627, cb.y + 202, { steps: 6 });
+  await page.mouse.move(cb.x + 542, cb.y + 228, { steps: 6 });
+  await page.mouse.move(cb.x + 667, cb.y + 237, { steps: 6 });
   await page.mouse.up();
   await expect.poll(() => (last(saves)!.items.find((i) => i.id === 'wk') as unknown as { wall: string }).wall).toBe('e');
   // walking: into the back wall, then along it to the right — sliding, not stuck — and out through the door although

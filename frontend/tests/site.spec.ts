@@ -510,6 +510,7 @@ test('through the same hands (088): grouped by holder, "at the same time", furth
 
 test('through whose hands 1933–1945 (088): holders, possessors in red, handovers; the window adjustable', async ({ page }) => {
   await page.goto('/artworks');
+  await page.locator('.filters-button').click();   // the filters' panel (2026-12-28)
   await page.locator('a', { hasText: 'Through whose hands, 1933–1945' }).click();
   await expect(page).toHaveURL(/\/provenance\/1933-1945$/);
   await expect(page.locator('h1')).toHaveText('Through whose hands, 1933–1945');
@@ -2299,16 +2300,19 @@ test('footnotes in texts: popovers for the note and the source; the jump keeps t
   await page.goto('/artworks/the-great-wave-off-kanagawa');
   await page.locator('.prose sup.fn-ref a').hover();
   await expect(page.locator('.popover-note')).toContainText('Busch 1993, S. 12');
-  await page.locator('.prose .footnote-list a.source-link').hover();
-  await expect(page.locator('.popover-source i')).toHaveText('Das sentimentalische Bild');
-  // clicking the number jumps to the note within the page (no re-render)
+  // the notes are folded under the text (2026-12-28): "Notes (1) and literature (1)", closed
+  await expect(page.locator('details#notes')).not.toHaveAttribute('open', '');
+  // clicking the number opens them and jumps to the note within the page (no re-render)
   await page.evaluate(() => document.querySelector('h1')!.setAttribute('data-marker', '1')); // a re-render would replace it
   await page.locator('.prose sup.fn-ref a').click();
   await expect(page).toHaveURL(/#nabc123-n1$/);
   await page.waitForTimeout(500);
   await expect(page.locator('h1')).toHaveAttribute('data-marker', '1');
   await expect(page.locator('h1')).toHaveText('The Great Wave off Kanagawa');
+  await expect(page.locator('details#notes')).toHaveAttribute('open', '');
   await expect(page.locator('#nabc123-n1')).toBeVisible();
+  await page.locator('.prose .footnote-list a.source-link').hover();
+  await expect(page.locator('.popover-source i')).toHaveText('Das sentimentalische Bild');
 });
 
 // ---- series and other wholes (API migration 037): a mock series of its own (the live one has other parts) ----
@@ -2919,9 +2923,11 @@ test('a tab left open sees entries added meanwhile (the lists are fetched again 
   await expect(page.locator('.card').first()).toBeVisible();
   await page.fill('.filter', 'Zz Test Fresh');
   await expect(page.locator('#items .card')).toHaveCount(0);
+  await page.locator('#nav .nav-menu-button', { hasText: 'Collection' }).click();   // the header's menu (2026-12-28)
   await page.locator('header a[href="/artists"]').first().click();              // elsewhere in the site, no reload
   await expect(page.locator('.card').first()).toBeVisible();
   await page.clock.fastForward('06:00');                                       // six minutes later
+  await page.locator('#nav .nav-menu-button', { hasText: 'Collection' }).click();
   await page.locator('header a[href="/artworks"]').first().click();
   await expect(page.locator('.card').first()).toBeVisible();
   await page.fill('.filter', 'Zz Test Fresh');
@@ -3891,6 +3897,7 @@ test('list filter: tick one or several categories, clear all, select all', async
   await page.goto('/glossary');
   const rows = page.locator('#items .row');
   await expect(rows).toHaveCount(3);
+  await page.locator('.filters-button').click();   // the filters' panel (2026-12-28)
   await page.locator('#categories button[data-category="religion"]').click();          // from All: religion alone
   await expect(page).toHaveURL(/category=religion$/);
   await expect(rows).toHaveCount(1);
