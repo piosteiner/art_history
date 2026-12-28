@@ -542,10 +542,12 @@ async function formContext(t, id = null) {
     suggestions.kind = [...new Set([...suggestions.kind, 'tale', 'novel', 'short story', 'poem', 'poetry anthology', 'play', 'Noh play',
       'Kabuki play', 'sutra', 'scripture', 'myth', 'legend', 'epic', 'diary', 'essay', 'chronicle', 'chapter'])].sort();
   }
-  // lists whose terms should repeat exactly (the API filters by them): show what is already in use
+  // lists whose terms should repeat exactly (the API filters by them): show what is already in use — the most used first
+  // (editor/materials.js shows the first ones, and the rest as you type)
   const used = {};
   for (const key of ['materials', 'occupations']) {
-    if (t.fields[key] === 'text[]') used[key] = (await adminPool.query(`SELECT DISTINCT unnest(${key}) AS v FROM ${t.table} ORDER BY 1 LIMIT 200`)).rows.map((r) => r.v);
+    if (t.fields[key] === 'text[]') used[key] = (await adminPool.query(`SELECT v FROM ${t.table}, unnest(${key}) AS v
+      GROUP BY v ORDER BY count(*) DESC, v LIMIT 1000`)).rows.map((r) => r.v);
   }
   // An artwork's type and materials are glossary terms (migration 071): every name of them, any language, is offered —
   // "Holzschnitt" as well as "woodblock print"; the database stores the term's main name. terms.<key>: name → main name.

@@ -286,7 +286,7 @@ test('object type, medium and materials are named and explained; materials in us
   await expect(field('f-kind')).toContainText('What sort of object it is');
   await expect(field('f-medium')).toContainText('worded like a museum label');
   await expect(field('f-materials')).toContainText('no techniques');
-  const usedBefore = field('f-materials').locator('.chips', { hasText: 'Used before' });
+  const usedBefore = field('f-materials').locator('.chips', { hasText: 'Most used' });
   await expect(usedBefore.locator('button.chip', { hasText: /^\+ ink$/ })).toHaveCount(1);
   await expect(usedBefore.locator('button.chip', { hasText: /^\+ paper$/ })).toHaveCount(1);
   await userA.goto('/places/arles/edit');
@@ -308,10 +308,36 @@ test('materials: suggested from the medium and from terms used before, added wit
   await suggested.first().click();
   await expect(ta).toHaveValue('oil paint');
   await expect(suggested).toHaveText(['+ canvas']);                           // what is in the list isn't offered again
-  await userA.locator('.chips', { hasText: 'Used before' }).locator('button.chip', { hasText: 'bronze' }).click();
+  await userA.locator('.chips', { hasText: 'Most used' }).locator('button.chip', { hasText: 'bronze' }).click();
   await ta.press('End');
   await ta.pressSequentially('\nwood', { delay: 10 });                         // typed by hand
   await expect(ta).toHaveValue('oil paint\nbronze\nwood');
+  await userA.goto('/artworks/the-starry-night/discard-changes');
+  await Promise.all([userA.waitForNavigation(), userA.click('button.danger')]);
+  sql("UPDATE artworks SET materials = '{}' WHERE slug = 'plum-park-in-kameido'");
+});
+
+test('materials: while a line is typed only the terms that fit it; Tab or a click takes one; a new word is pointed out', async ({ userA }) => {
+  sql("UPDATE artworks SET materials = '{bronze,brass,ink}' WHERE slug = 'plum-park-in-kameido'");
+  await userA.goto('/artworks/the-starry-night/edit');
+  const ta = userA.locator('#f-materials');
+  const box = userA.locator('.field:has(#f-materials) .material-suggestions');
+  await ta.fill('');
+  await ta.focus();
+  await expect(box.locator('.chips', { hasText: 'Most used' })).toBeVisible();
+  await ta.pressSequentially('br', { delay: 10 });
+  const matching = box.locator('.chips', { hasText: 'Matching “br”' });
+  await expect(matching.locator('button.chip', { hasText: 'bronze' })).toHaveCount(1);
+  await expect(matching.locator('button.chip', { hasText: /^\+ ink$/ })).toHaveCount(0);   // only what fits
+  await expect(box.locator('.chips', { hasText: 'Most used' })).toHaveCount(0);
+  await ta.press('Tab');                                                                   // the first one
+  await expect(ta).toHaveValue(/^br(onze|ass)\n$/);
+  await expect(ta).toBeFocused();
+  await ta.pressSequentially('i', { delay: 10 });
+  await box.locator('.chips', { hasText: 'Matching “i”' }).locator('button.chip', { hasText: /^\+ ink$/ }).click();
+  await expect(ta).toHaveValue(/^br(onze|ass)\nink\n$/);
+  await ta.pressSequentially('qqzx', { delay: 10 });
+  await expect(box).toContainText('a new term — not used on any work yet');
   await userA.goto('/artworks/the-starry-night/discard-changes');
   await Promise.all([userA.waitForNavigation(), userA.click('button.danger')]);
   sql("UPDATE artworks SET materials = '{}' WHERE slug = 'plum-park-in-kameido'");

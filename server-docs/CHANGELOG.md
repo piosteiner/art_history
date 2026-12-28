@@ -4,6 +4,15 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-28
 
+### CMS: materials suggested as you type instead of every term used before
+- **What:** the artwork form's Materials field (`src/admin/editor/materials.js`): while a line is typed, only the terms
+  that fit it — used on other works, or a glossary material under any of its names ("lein" → canvas (Leinwand)) —, the
+  best first (starts with › a word starts with › contains, then how often used); a click or Tab replaces the line and
+  leaves the cursor on a fresh line; a word found nowhere is pointed out as a new term. Otherwise the 12 most used,
+  "all N…" for the rest A–Z. Terms in use come most used first (`core.js`, up to 1,000; the occupations hint shows 30).
+- **Why:** owner (2026-12-28): "the used before list is getting too big … propose entries based on the user typing".
+- **Revert:** `git revert` of this commit + `backend/deploy.sh`.
+
 ### CMS: new layout and workflow — side menu, Your work, Inbox, entry header with tabs, Publish bar, Quality, Ctrl+K
 - **What** (no migration; `backend/src/admin/`):
   - Side menu instead of the top bar (`html.js` `sideMenu()`): Your work, Inbox (with its count), the four groups,

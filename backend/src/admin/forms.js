@@ -376,7 +376,7 @@ function fieldInput(key, kind, f, ctx) {
   if (kind === 'text[]' || kind === 'json') {
     return html`<div class="field${err}" data-key="${key}"><label for="${id}">${label}</label>
       <textarea id="${id}" name="${name}" rows="3"${key === 'materials' ? html` data-suggest-from="f-medium" data-used="${JSON.stringify(used || [])}" data-terms="${JSON.stringify((ctx.terms || {}).materials || {})}"` : ''}>${f[key]}</textarea>${hint(typeHint || HINTS[key] || HINTS[kind])}
-      ${used && used.length ? html`<div class="hint used-terms">Used so far: ${used.join(' · ')}</div>` : ''}</div>`;
+      ${used && used.length ? html`<div class="hint used-terms">Used so far (the most used first): ${used.slice(0, 30).join(' · ')}${used.length > 30 ? ` · … ${used.length} in all` : ''}</div>` : ''}</div>`;
   }
   if (kind === 'dimensions') {
     const box = (x, label) => html`<input name="${name}_${x}" value="${f[`${key}_${x}`]}" placeholder="${label}" inputmode="decimal" aria-label="${label} in cm">`;

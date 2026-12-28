@@ -1,7 +1,9 @@
 // Materials (artworks): the list stays free to type (one per line), and terms can be added with a click —
 //   "from the medium": terms found in the medium text ("Ink and colour on paper" → ink · paper; "Öl auf Leinwand" → oil paint ·
 //                      canvas, through the glossary terms' names in every language), re-checked as it changes
-//   "used before":     terms already used on other works, so the same word is reused (the API filters by exact terms)
+//   "matching …":      while a line is typed, the terms that fit it — used on other works, or a glossary material under
+//                      any of its names ("lein" → canvas) —, the best first; a click or Tab replaces the line with it
+//   "most used":       otherwise the 12 terms used most often (data-used comes most used first), "all N…" opens the rest A–Z
 // textarea[data-suggest-from] names the medium input; data-used holds the terms in use (src/admin/forms.js).
 import { fold } from '../../fold';  // accents and special letters off (src/fold.js)
 
@@ -55,8 +57,36 @@ export function initMaterials() {
     const usedHint = fieldBox.querySelector('.used-terms');
     if (usedHint) usedHint.hidden = true;  // replaced by the clickable list
     (usedHint || ta).after(box);
+    box.addEventListener('mousedown', (e) => { if (e.target.closest('button')) e.preventDefault(); });  // the field keeps the cursor
 
     const current = () => ta.value.split('\n').map((s) => s.trim()).filter(Boolean);
+    const rank = new Map(used.map((t, i) => [t, i]));  // the most used first
+    // every name a term can be found by: the terms in use, the glossary's materials under each of their names
+    const names = [...new Map([...used.map((t) => [fold(t), t]), ...Object.entries(terms).map(([n, m]) => [fold(n), m])]).entries()]
+      .map(([f, term]) => ({ f, term, label: Object.keys(terms).find((n) => fold(n) === f && fold(term) !== f) || '' }));
+    // the line the cursor is on, and where it starts and ends
+    const typing = () => {
+      const v = ta.value;
+      const at = ta.selectionStart ?? v.length;
+      const from = v.lastIndexOf('\n', at - 1) + 1;
+      const to = v.indexOf('\n', at) < 0 ? v.length : v.indexOf('\n', at);
+      return { from, to, text: v.slice(from, to).trim() };
+    };
+    const matches = (q) => {
+      const f = fold(q);
+      if (!f) return [];
+      const best = new Map();  // term → { score, label }
+      for (const n of names) {
+        const score = n.f.startsWith(f) ? 0 : n.f.split(/[^a-z0-9]+/).some((w) => w.startsWith(f)) ? 1 : n.f.includes(f) ? 2 : -1;
+        if (score < 0) continue;
+        const was = best.get(n.term);
+        if (!was || score < was.score) best.set(n.term, { score, label: n.label });
+      }
+      const have = new Set(current().map(fold));
+      return [...best].filter(([t]) => !have.has(fold(t)) || fold(t) === f)
+        .sort((a, b) => a[1].score - b[1].score || (rank.get(a[0]) ?? 1e6) - (rank.get(b[0]) ?? 1e6) || a[0].localeCompare(b[0]))
+        .slice(0, 10).map(([term, { label }]) => ({ term, label }));
+    };
     const add = (term) => {
       const list = current();
       if (list.some((t) => fold(t) === fold(term))) return;
@@ -64,25 +94,66 @@ export function initMaterials() {
       ta.dispatchEvent(new Event('input', { bubbles: true }));  // drafts / the shared working copy
       render();
     };
+    // the line being typed becomes the term; the cursor on a fresh line after it, ready for the next one
+    const take = (term) => {
+      const { from, to } = typing();
+      const v = ta.value;
+      const rest = v.slice(to).replace(/^\n/, '');
+      const before = v.slice(0, from);
+      ta.value = `${before}${term}\n${rest}`;
+      const caret = before.length + term.length + 1;
+      ta.setSelectionRange(caret, caret);
+      ta.focus();
+      ta.dispatchEvent(new Event('input', { bubbles: true }));
+      render();
+    };
+    const row = (label, chips, extra) => {
+      const r = Object.assign(document.createElement('div'), { className: 'chips' });
+      r.append(Object.assign(document.createElement('span'), { className: 'muted small', textContent: label }), ...chips);
+      if (extra) r.append(extra);
+      return r;
+    };
+    let showAll = false;
+    let first = null;  // what Tab takes
     const render = () => {
       const have = new Set(current().map(fold));
       const suggested = medium ? [...new Set(fromMedium(medium.value, [...new Set([...KNOWN, ...used, ...Object.keys(terms)])]).map(asTerm))]
         .filter((t) => !have.has(fold(t))) : [];
-      const others = used.filter((t) => !have.has(fold(t)) && !suggested.includes(t));
       box.replaceChildren();
-      if (suggested.length) {
-        const row = Object.assign(document.createElement('div'), { className: 'chips' });
-        row.append(Object.assign(document.createElement('span'), { className: 'muted small', textContent: 'From the medium:' }),
-          ...suggested.map((t) => chip(t, add, 'suggested')));
-        box.append(row);
+      if (suggested.length) box.append(row('From the medium:', suggested.map((t) => chip(t, add, 'suggested'))));
+      const q = document.activeElement === ta ? typing().text : '';
+      const exact = q && used.some((t) => fold(t) === fold(q));
+      const found = q && !exact ? matches(q) : [];
+      first = found[0] ? found[0].term : null;
+      if (q && !exact) {
+        box.append(found.length
+          ? row(`Matching “${q}”:`, found.map(({ term, label }) => {
+            const b = chip(term, take, 'match');
+            if (label) b.textContent = `+ ${term} (${label})`;
+            return b;
+          }), Object.assign(document.createElement('span'), { className: 'muted small', textContent: 'Tab takes the first' }))
+          : row(`“${q}”:`, [], Object.assign(document.createElement('span'), { className: 'muted small', textContent: 'a new term — not used on any work yet; check the spelling' })));
+        return;
       }
-      if (others.length) {
-        const row = Object.assign(document.createElement('div'), { className: 'chips' });
-        row.append(Object.assign(document.createElement('span'), { className: 'muted small', textContent: 'Used before:' }),
-          ...others.map((t) => chip(t, add)));
-        box.append(row);
+      const others = used.filter((t) => !have.has(fold(t)) && !suggested.includes(t));
+      if (!others.length) return;
+      const shown = showAll ? [...others].sort((a, b) => a.localeCompare(b)) : others.slice(0, 12);
+      let more = null;
+      if (others.length > 12) {
+        more = Object.assign(document.createElement('button'), { type: 'button', className: 'link small',
+          textContent: showAll ? 'fewer' : `all ${others.length}…` });
+        more.addEventListener('click', () => { showAll = !showAll; render(); });
       }
+      box.append(row(showAll ? 'Used before (A–Z):' : 'Most used:', shown.map((t) => chip(t, add)), more));
     };
+    ta.addEventListener('keydown', (e) => {
+      if (e.key === 'Tab' && !e.shiftKey && first) { e.preventDefault(); take(first); }
+    });
+    ta.addEventListener('keyup', (e) => { if (['ArrowUp', 'ArrowDown', 'Home', 'End'].includes(e.key)) render(); });
+    ta.addEventListener('click', render);
+    ta.addEventListener('focus', render);
+    // leaving the field: back to the most used — later, so a click on a chip still lands
+    ta.addEventListener('blur', () => setTimeout(() => { if (document.activeElement !== ta) render(); }, 200));
     for (const el of [medium, ta].filter(Boolean)) { el.addEventListener('input', render); el.addEventListener('change', render); }
     render();
   });
