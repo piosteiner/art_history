@@ -70,7 +70,8 @@ test('Quality: the check list beside, "OK…" asks why in a small box; O opens i
 test('entry header: tabs, More menu; the form\'s section list, the slug under Advanced, the Publish bar on screen', async ({ userA }) => {
   await userA.goto('/artworks/sunflowers-national-gallery');
   await expect(userA.locator('.entry-tabs a[data-tab="overview"]')).toHaveAttribute('aria-current', /.+/);
-  await expect(userA.locator('.entry-tabs a[data-tab="fields"]')).toHaveAttribute('href', /\/artworks\/sunflowers-national-gallery\/edit/);
+  await expect(userA.locator('.entry-tabs a[data-tab="fields"]')).toHaveCount(0);   // fields are edited on the page (2026-12-28)
+  await expect(userA.locator('.entry-title a.edit-all')).toHaveAttribute('href', /\/artworks\/sunflowers-national-gallery\/edit/);
   await expect(userA.locator('.more-box')).toBeHidden();
   await userA.click('.more-menu > summary');
   await expect(userA.locator('.more-box a')).toContainText(['History', 'Merge…', 'Delete…']);

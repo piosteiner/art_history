@@ -107,7 +107,7 @@ test('a term in further categories: ticked in the form, shown on its page, found
   await userA.fill('#f-definition', 'Test: the degenerate last age of the Buddhist law.');
   await submitForm(userA);
   await expect(userA).toHaveURL(/\/glossary\/test-mappo\?done=created/);
-  await expect(userA.locator('dl.fields')).toContainText('politics');
+  await expect(userA.locator('dl.fields', { hasText: 'politics' })).toBeVisible();
   expect(sql("SELECT also_in::text FROM glossary WHERE slug = 'test-mappo'")).toBe('{politics}');
   const term = await api(request, '/glossary/test-mappo');
   expect(term).toEqual(expect.objectContaining({ category: 'religion', also_in: ['politics'] }));

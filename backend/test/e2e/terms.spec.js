@@ -25,7 +25,7 @@ test('a type and materials typed in German are stored as the glossary terms and 
   await submitForm(userA);
   await expect(userA).toHaveURL(/\/artworks\/test-term-print\?done=created/);
   await expect(userA.locator('dl.fields a[href="/glossary/woodblock-print"]')).toHaveText('woodblock print');
-  await expect(userA.locator('dl.fields')).toContainText('paper · ink');               // main names, "paper" once
+  await expect(userA.locator('dl.fields', { hasText: 'paper · ink' })).toBeVisible();               // main names, "paper" once
 
   sql('SELECT refresh_quality()');                                                    // the stored search fields (111)
   const list = await api(request, '/artworks?kind=Holzschnitt');                      // any name of the term
@@ -53,7 +53,7 @@ test('a new word becomes a term to translate; a phrase is sorted out on the batc
   await expect(userA).toHaveURL(/\/artworks\/test-term-box\?done=created&auto=1/);
   expect(sql("SELECT category || ' ' || (SELECT count(*) FROM auto_created a WHERE a.entity_type = 'term' AND a.entity_id = g.id) FROM glossary g WHERE name = 'Lackmalerei'"))
     .toBe('object type 1');                                                          // flagged: translations to add
-  await expect(userA.locator('dl.fields')).toContainText('Öl auf Leinwand no term');
+  await expect(userA.locator('dl.fields', { hasText: 'Öl auf Leinwand no term' })).toBeVisible();
 
   await userA.goto('/quality/batch/terms');
   const form = userA.locator('form.term-fix', { hasText: 'material “Öl auf Leinwand”' });

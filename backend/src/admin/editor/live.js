@@ -28,7 +28,7 @@ export function initLive() {
     ? { type: body.dataset.pageType, slug: body.dataset.pageSlug || null, mode: body.dataset.pageMode || 'view' }
     : null;
   let form = document.querySelector('form[data-draft]');
-  const focusForm = document.querySelector('form[data-draft], form[data-collab]');
+  const focusForm = document.querySelector('form[data-draft], form[data-collab], form.inplace');
   const storeKey = page && `ah-draft:${page.type}:${page.slug || 'new'}`;
 
   // --- status indicator & presence bar ------------------------------------------------------------------------
@@ -186,5 +186,7 @@ export function initLive() {
     get username() { return username; },
     on(type, fn) { (listeners[type] ||= []).push(fn); },
     onOpen(fn) { openHandlers.push(fn); if (isOpen()) fn(); },
+    // the entry page starts editing in place (inplace.js): from now on this page counts as editing, may join the copy
+    setMode(mode) { if (!page || page.mode === mode) return; page.mode = mode; send({ t: 'hello', page }); },
   };
 }

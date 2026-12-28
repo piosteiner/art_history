@@ -52,7 +52,7 @@ test('change type: an institution becomes a person — preview, relationships an
   expect(sql("SELECT count(*) FROM institutions WHERE slug = 'henry-clay-frick'")).toBe('1');   // the preview changed nothing
   await Promise.all([userA.waitForNavigation(), userA.click('button.danger')]);
   await expect(userA).toHaveURL(/\/people\/henry-clay-frick\?done=converted/);
-  await expect(userA.locator('dl.fields')).toContainText('Collector.');
+  await expect(userA.locator('dl.fields', { hasText: 'Collector.' })).toBeVisible();
 
   expect(sql(`SELECT r.subject_type || ' founded ' || o.slug FROM relationships r JOIN institutions o ON o.id = r.object_id
               WHERE r.relationship_type = 'founded' AND r.subject_id = entity_id('person', 'henry-clay-frick')`)).toBe('person founded frick-collection-test');

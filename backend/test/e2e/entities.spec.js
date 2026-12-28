@@ -31,7 +31,7 @@ test('create with validation errors, then correctly', async ({ userA }) => {
   await userA.fill('#f-metadata', '');
   await submitForm(userA);
   await expect(userA).toHaveURL(/\/artists\/claude-monet\?done=created/);
-  await expect(userA.locator('dl.fields')).toContainText('14 November 1840');
+  await expect(userA.locator('dl.fields', { hasText: '14 November 1840' })).toBeVisible();
   expect(sql("SELECT source || ' ' || action FROM audit_log WHERE table_name = 'artists' ORDER BY id DESC LIMIT 1")).toBe('admin insert');
 });
 
@@ -119,8 +119,8 @@ test('artwork dimensions (2D and 3D) and materials: form, page, public API with 
   await userA.fill('#f-materials', 'ink\nwoodblock\npaper');
   await userA.fill('#f-dimensions_note', 'sheet');
   await Promise.all([userA.waitForNavigation(), userA.click('form.form > .actions button')]);
-  await expect(userA.locator('dl.fields')).toContainText('25.7 × 37.9 cm (sheet)');
-  await expect(userA.locator('dl.fields')).toContainText('ink · woodblock · paper');
+  await expect(userA.locator('dl.fields', { hasText: '25.7 × 37.9 cm (sheet)' })).toBeVisible();
+  await expect(userA.locator('dl.fields', { hasText: 'ink · woodblock · paper' })).toBeVisible();
 
   const api = (path) => request.get(`${API}/${path}`, { headers: { Host: 'api.localhost' } }).then((r) => r.json());
   const wave = await api('artworks/the-great-wave-off-kanagawa');
@@ -131,7 +131,7 @@ test('artwork dimensions (2D and 3D) and materials: form, page, public API with 
   await userA.goto('/artworks/the-great-wave-off-kanagawa/edit');                // 3D: all three
   await userA.fill('input[name="f.dimensions_d"]', '2.5');
   await Promise.all([userA.waitForNavigation(), userA.click('form.form > .actions button')]);
-  await expect(userA.locator('dl.fields')).toContainText('25.7 × 37.9 × 2.5 cm');
+  await expect(userA.locator('dl.fields', { hasText: '25.7 × 37.9 × 2.5 cm' })).toBeVisible();
 });
 
 test('an inventory number needs the institution (readable message, hint in the form)', async ({ userA }) => {
@@ -144,7 +144,7 @@ test('an inventory number needs the institution (readable message, hint in the f
   await userA.fill('#f-institution', 'van-gogh-museum');
   await userA.keyboard.press('Escape');
   await Promise.all([userA.waitForNavigation(), userA.click('form.form > .actions button')]);
-  await expect(userA.locator('dl.fields')).toContainText('JP 1234');
+  await expect(userA.locator('dl.fields', { hasText: 'JP 1234' })).toBeVisible();
 });
 
 test('a sculpture with only a height: a hint in the form, "(height)" on the page and in the API', async ({ userA, request }) => {
@@ -157,7 +157,7 @@ test('a sculpture with only a height: a hint in the form, "(height)" on the page
   await expect(hint).toBeHidden();
   await userA.fill('input[name="f.dimensions_w"]', '');
   await Promise.all([userA.waitForNavigation(), userA.click('form.form > .actions button')]);
-  await expect(userA.locator('dl.fields')).toContainText('50 cm (height)');
+  await expect(userA.locator('dl.fields', { hasText: '50 cm (height)' })).toBeVisible();
   const api = await (await request.get(`${API}/artworks/plum-park-in-kameido`, { headers: { Host: 'api.localhost' } })).json();
   expect(api.dimensions).toMatchObject({ height_cm: 50, width_cm: null, depth_cm: null, label: '50 cm (height)' });
   await userA.goto('/artworks/plum-park-in-kameido/edit');
@@ -173,7 +173,7 @@ test('dates by century: "13th century", "late 13th century" — kept as written,
   await userA.fill('#f-created', 'late 13th century');
   await Promise.all([userA.waitForNavigation(), userA.click('form.form > .actions button')]);
   await expect(userA).toHaveURL(/\/artworks\/test-reliquary\?done=created/);
-  await expect(userA.locator('dl.fields')).toContainText('late 13th century');
+  await expect(userA.locator('dl.fields', { hasText: 'late 13th century' })).toBeVisible();
   const api = await (await request.get(`${API}/artworks/test-reliquary`, { headers: { Host: 'api.localhost' } })).json();
   expect(api.created).toEqual({ label: 'late 13th century', from: '1267-01-01', to: '1300-12-31', from_year: 1267, to_year: 1300 });
   await userA.goto('/artworks/test-reliquary/edit');
@@ -349,7 +349,7 @@ test('circa dates: "ca. 1755" is c. 1755 = 1750–1760, kept as written', async 
   await userA.fill('#f-created', 'ca. 1755');
   await Promise.all([userA.waitForNavigation(), userA.click('form.form > .actions button')]);
   await expect(userA).toHaveURL(/\/artworks\/test-circa\?done=created/);
-  await expect(userA.locator('dl.fields')).toContainText('c. 1755');
+  await expect(userA.locator('dl.fields', { hasText: 'c. 1755' })).toBeVisible();
   const api = await (await request.get(`${API}/artworks/test-circa`, { headers: { Host: 'api.localhost' } })).json();
   expect(api.created).toEqual({ label: 'c. 1755', from: '1750-01-01', to: '1760-12-31', from_year: 1750, to_year: 1760 });
   await userA.goto('/artworks/test-circa/edit');
@@ -409,8 +409,8 @@ test('further measurements (mount, frame): rows with paste and conversion, on th
   await frame.locator('.d-num').nth(2).fill('6');
   await expect(userA.locator('#f-other_dimensions')).toHaveValue('mount | 180.02 × 95.57\nframe | 190 × 105,5 × 6');
   await Promise.all([userA.waitForNavigation(), userA.click('form.form > .actions button')]);
-  await expect(userA.locator('dl.fields')).toContainText('mount: 180.02 × 95.57 cm');
-  await expect(userA.locator('dl.fields')).toContainText('frame: 190 × 105.5 × 6 cm');
+  await expect(userA.locator('dl.fields', { hasText: 'mount: 180.02 × 95.57 cm' })).toBeVisible();
+  await expect(userA.locator('dl.fields', { hasText: 'frame: 190 × 105.5 × 6 cm' })).toBeVisible();
   const api = await (await request.get(`${API}/artworks/plum-park-in-kameido`, { headers: { Host: 'api.localhost' } })).json();
   expect(api.other_dimensions).toEqual([
     { part: 'mount', height_cm: 180.02, width_cm: 95.57, depth_cm: null, label: '180.02 × 95.57 cm', term: { slug: 'mount', name: 'mount' } },   // glossary terms (134)

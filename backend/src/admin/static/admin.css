@@ -1027,3 +1027,42 @@ body:has(.form-submit) .live-status { bottom: 4.2rem; }
   .top nav .nav-group { border-left: 0; padding-left: 0; }
 }
 .top .nav-count { display: inline-block; min-width: 1.2em; padding: 0 .35em; border-radius: 999px; background: var(--accent); color: var(--accent-fg); font-size: .75rem; text-align: center; }
+
+/* In-place editing on the entry page (2026-12-28): read cards (outside the form) and the form's sections interleave in
+   one column by `order` — the form and its layout wrappers take no box of their own. A section opens in place of its
+   card; the Publish bar appears only once something waits to be published. */
+.ip { display: flex; flex-direction: column; gap: .6rem; margin: 0 0 1.2rem; }
+.ip > form.inplace, .ip .form-layout, .ip .form-body { display: contents; }
+.ip form.inplace .form-layout .form-nav, .ip form.inplace details.form-advanced, .ip form.inplace .unpublished-summary { display: none; }
+.ip .form-relevance { order: -1; }
+.ip:not(.has-changes) .form-submit { display: none; }
+.ip.has-changes .form-submit { position: fixed; left: var(--side-w); right: 0; bottom: 0; margin: 0; z-index: 25;
+  padding: .6rem 1.2rem; box-shadow: 0 -4px 14px rgba(0,0,0,.08); }
+html[data-side="folded"] .ip.has-changes .form-submit { left: 52px; }
+@media (max-width: 900px) { .ip.has-changes .form-submit { left: 0; margin: 0; } }
+main:has(.ip.has-changes) { padding-bottom: 5rem; }
+body:has(.ip:not(.has-changes)) .live-status { bottom: 10px; }
+.ip-card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: .55rem .85rem .7rem; }
+.ip-card:hover { border-color: color-mix(in srgb, var(--accent) 35%, var(--line)); }
+.ip-card[hidden] { display: none; }
+/* open or closed is the class ip-open (editor/inplace.js) — `hidden` on sections and fields is editor/relevance.js's */
+.ip .form-section:not(.ip-open) { display: none; }
+.ip .form-section.ip-open { display: grid; }
+.ip .form-section.ip-all .field[hidden], .ip .form-section.ip-all details.field-group[hidden] { display: block; }
+.ip-head { display: flex; align-items: center; gap: .6rem; }
+.ip-title { margin: 0; font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+.ip-edit { margin-left: auto; }
+.ip-card .fields { margin: .45rem 0 0; }
+.ip-card .fields dd { cursor: text; }
+.ip-card .fields dd a, .ip-card .fields dd button { cursor: pointer; }
+.ip-empty { padding: .35rem .85rem; }
+.ip-empty .fields { display: none; }
+.ip-waiting { margin: .5rem 0 0; color: #9a3f07; }
+html[data-theme="dark"] .ip-waiting { color: #f0b37a; }
+@media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .ip-waiting { color: #f0b37a; } }
+.ip-waiting-tag { color: #9a3f07; border-color: #e7b98f; }
+.ip .form-section { background: var(--panel); border: 2px solid var(--accent); border-radius: 8px; padding: .7rem .9rem .9rem; }
+.ip-sec-head { display: flex; align-items: center; gap: .6rem; }
+.ip-sec-head .form-section-title { margin: 0; }
+.ip-sec-head .ip-done { margin-left: auto; }
+.ip-editing { color: var(--accent); text-transform: none; letter-spacing: 0; font-weight: 500; }

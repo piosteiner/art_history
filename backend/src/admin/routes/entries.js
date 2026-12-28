@@ -50,7 +50,7 @@ const bibliography = require('../../bibliography');
 const { thumbUrl } = require('../images');
 const collab = require('../collab');
 const { THRESHOLD, likeParam, scoreSql, altSql, fieldSearchSql } = require('../match');
-const { docToForm, formToDoc, entityForm, humanize, fieldLabel } = require('../forms');
+const { docToForm, formToDoc, entityForm, sectionsOf, humanize, fieldLabel } = require('../forms');
 const { PAGE, an, send, draftBanner, unpublishedBanner, unpublishedFields, restoredBanner, withTx, UserError, RULES, friendly, pager, pageParam, relationshipTypes, allEntities, relFromForm, relForm, kinshipKinds, anOf, typeWarning, CONVERTIBLE, stepFromBody, notFoundPage, formContext, findEntity, pluralParam } = require('../core');
 const { fillCredit } = require('../commons-credit');
 
@@ -582,6 +582,16 @@ function qaSlot(t, e, queue, qa, queued, { barOnly = false } = {}) {
   return html`<div class="qa-slot" data-qa-url="${url}">${q ? quality.queueBar(t, e, q, qa) : ''}${barOnly ? '' : quality.entityBox(qa, view, { queued })}</div>`;
 }
 
+// The shared working copy for the entry page's in-place editing (editor/inplace.js): fetched when the first section is
+// opened, so only editing opens (and stores) a working copy — the edit page embeds it instead.
+router.get('/:plural/:slug/working-copy', async (req, res) => {
+  const { t } = req;
+  const e = await findEntity(t, req.params.slug);
+  if (!e) return res.status(404).json({ error: 'not_found' });
+  const { form, epoch, state } = await collab.currentForm(t, e.id);
+  res.json({ key: `${t.type}:${e.id}:${epoch}`, state, version: form.version || null });
+});
+
 router.get('/:plural/:slug/quality-box', async (req, res) => {
   const { t } = req;
   const e = await findEntity(t, req.params.slug);
@@ -674,6 +684,45 @@ router.get('/:plural/:slug', async (req, res) => {
     SELECT DISTINCT e.type::text AS type, e.slug, e.name, e.sort_key COLLATE sort_natural AS sort_key FROM content_links_stored l JOIN entity_index e ON (e.type, e.id) = (l.entity_type, l.entity_id)
     WHERE l.target_type = $1 AND l.target_slug = $2 AND NOT (e.type = $1::entity_type AND e.id = $3) ORDER BY sort_key`, [t.type, e.slug, e.id])).rows;
   const main = imgs[0];
+  // The fields, section by section as in the form (forms.js sectionsOf), each read as published with its sources and
+  // an Edit that opens the section's part of the form in its place (editor/inplace.js, 2026-12-28 — one page per
+  // entry; …/edit stays: every section open). The form's sections sit hidden beside their read views (CSS order).
+  const readRow = (key, kind) => {
+    if (key === t.name) {
+      const lang = e.doc[`${t.name}_lang`];
+      return html`<dt>${fieldLabel(t.type, key)}</dt><dd class="main-name"${lang ? html` lang="${lang}"` : ''}>${names.hasRuby(e.doc[t.name]) ? raw(names.rubyHtml(e.doc[t.name])) : name}${lang ? html` <span class="tag" lang="en">${lang}</span>` : ''} ${mark(key)}</dd>`;
+    }
+    if (key === 'dimensions_note' && e.doc.dimensions) return '';
+    if (t.type === 'artwork' && key === 'creator') return creatorsRow(e, mainCreator, coCreators, mark('creator'));
+    const shown = key === 'boundary_code' && boundary
+      ? html`${boundary.code} — ${boundary.name} <span class="muted">(outline and marker from Natural Earth)</span>`
+      : termLinks && ((key === 'kind' && e.doc.kind) || (key === 'materials' && (e.doc.materials || []).length)) ? termValue(key)
+        : showValue(t, key, kind, e.doc, linkMap, undefined, refNames);
+    // the web page with the day the link was added (set by the database, migration 039)
+    if (key === 'web_url' && shown !== null && webAccessed) return html`<dt>${fieldLabel(t.type, key)}</dt><dd>${shown} <span class="muted small">· added ${webAccessed}</span></dd>`;
+    if (shown === null) return '';
+    if (kind === 'names') return html`<dt>${fieldLabel(t.type, key)}</dt><dd>${showValue(t, key, kind, e.doc, linkMap, nameMark)}</dd>`;
+    return html`<dt>${fieldLabel(t.type, key)}</dt><dd>${shown} ${mark(key)}</dd>`;
+  };
+  const secs = sectionsOf(t);
+  const orders = Object.fromEntries(secs.map((sec, i) => [sec.id, i]));
+  const cards = secs.map((sec, i) => {
+    const rows = sec.rows.flatMap((r) => (r.group ? r.group.keys : r)).filter((k) => k !== 'slug' && t.fields[k])
+      .map((k) => readRow(k, t.fields[k])).filter((r) => String(r).trim());
+    return html`<section class="ip-card${rows.length ? '' : ' ip-empty'}" data-sec="${sec.id}" style="order: ${String(i * 2)}">
+      <div class="ip-head"><h2 class="ip-title">${sec.title}</h2>${rows.length ? '' : html`<span class="muted small ip-none">nothing entered</span>`}
+        <span class="tag ip-waiting-tag" hidden>unpublished</span>
+        <button type="button" class="secondary small ip-edit" data-sec="${sec.id}" aria-controls="sec-${sec.id}" aria-expanded="false" title="Edit these fields here (or click a value)">Edit</button></div>
+      ${rows.length ? html`<dl class="fields">${rows}</dl>` : ''}
+      <div class="ip-waiting small" hidden></div></section>`;
+  });
+  const formCtx = await formContext(t, e.id);
+  formCtx.afterField = {};
+  // with unpublished changes the fields start from the working copy, so they are marked at once (editor/unpublished.js)
+  const startForm = pending ? (await collab.currentForm(t, e.id)).form : drafts.formKeys(e.doc, t, e.slug);
+  const inplaceArea = html`<div class="ip${pending ? ' has-changes' : ''}" data-inplace>${cards}${entityForm({ t, slug: startForm.slug || e.slug, f: formFromBody(startForm), ctx: formCtx,
+    action: here, errors: [], version: startForm.version || e.version, queue: queueOf(req),
+    inplace: { orders, published: drafts.formKeys(e.doc, t, e.slug) } })}</div>`;
   send(req, res, {
     title: name, page: { type: t.type, slug: e.slug, mode: 'view', webUrl: e.doc.web_url || e.doc.website_url || null },   // its web page: offered in the sources dialogs (editor/cites.js)
     body: html`${await entryHead({ t, e, mode: 'view', queue: queueOf(req) || '',
@@ -696,22 +745,7 @@ router.get('/:plural/:slug', async (req, res) => {
         <img referrerpolicy="strict-origin-when-cross-origin" src="${thumbUrl(main.url, 500)}" alt="${name}"></a>
         <figcaption class="muted small">${[main.caption, main.credit, main.license].filter(Boolean).join(' · ') || 'no credit / license yet'}
           ${imgs.length > 1 ? html` · <a href="#images">${imgs.length} images</a>` : ''}</figcaption></figure>` : ''}
-      ${names.hasRuby(e.doc[t.name]) || e.doc[`${t.name}_lang`] ? html`<p class="main-name"${e.doc[`${t.name}_lang`] ? html` lang="${e.doc[`${t.name}_lang`]}"` : ''}>
-        ${names.hasRuby(e.doc[t.name]) ? raw(names.rubyHtml(e.doc[t.name])) : name}
-        ${e.doc[`${t.name}_lang`] ? html` <span class="tag" lang="en">${e.doc[`${t.name}_lang`]}</span>` : ''}</p>` : ''}
-      <dl class="fields">${Object.entries(t.fields).filter(([k]) => k !== t.name && !(k === 'dimensions_note' && e.doc.dimensions)).map(([key, kind]) => {
-        if (t.type === 'artwork' && key === 'creator') return creatorsRow(e, mainCreator, coCreators, mark('creator'));
-        const shown = key === 'boundary_code' && boundary
-          ? html`${boundary.code} — ${boundary.name} <span class="muted">(outline and marker from Natural Earth)</span>`
-          : termLinks && ((key === 'kind' && e.doc.kind) || (key === 'materials' && (e.doc.materials || []).length)) ? termValue(key)
-            : showValue(t, key, kind, e.doc, linkMap, undefined, refNames);
-        // the web page with the day the link was added (set by the database, migration 039)
-        if (key === 'web_url' && shown !== null && webAccessed) return html`<dt>${fieldLabel(t.type, key)}</dt><dd>${shown} <span class="muted small">· added ${webAccessed}</span></dd>`;
-        if (shown === null) return '';
-        // dates and dimensions are shown under their own key; the label column belongs to the value before it
-        if (kind === 'names') return html`<dt>${fieldLabel(t.type, key)}</dt><dd>${showValue(t, key, kind, e.doc, linkMap, nameMark)}</dd>`;
-        return html`<dt>${fieldLabel(t.type, key)}</dt><dd>${shown} ${mark(key)}</dd>`;
-      })}</dl>
+      ${inplaceArea}
       ${Object.keys(citable).length ? html`<p class="cite-legend muted small">Sources: click a marker —
         <span class="cite-badge cite-none">+</span> none yet · <span class="cite-badge cite-database">W</span> Wikidata ·
         <span class="cite-badge cite-institution">M</span> museum / institution · <span class="cite-badge cite-scholarly">L</span> literature ·

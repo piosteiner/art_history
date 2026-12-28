@@ -44,14 +44,14 @@ test('an artwork\'s web page: saved, checked, in the API; the images section poi
   await expect(userA.locator('.flash.error, ul.errors')).toContainText('Web page: a link starting with https://');
   await userA.fill('#f-web_url', 'https://www.brooklynmuseum.org/opencollection/objects/121664');
   await submitForm(userA);
-  await expect(userA.locator('dl.fields')).toContainText('https://www.brooklynmuseum.org/opencollection/objects/121664');
+  await expect(userA.locator('dl.fields', { hasText: 'https://www.brooklynmuseum.org/opencollection/objects/121664' })).toBeVisible();
   await expect(userA.locator('#images ~ p.muted').first()).toContainText('the site links the work\'s web page instead');
   const w = await api(request, '/artworks/plum-park-in-kameido');
   expect(w.web_url).toBe('https://www.brooklynmuseum.org/opencollection/objects/121664');
   // the day the link was added, set by the database (migration 039) — kept when the entry is saved again unchanged
   const today = sql('SELECT current_date::text');
   expect(w.web_url_accessed).toBe(today);
-  await expect(userA.locator('dl.fields')).toContainText(`added ${sql("SELECT to_char(current_date, 'FMDD FMMonth YYYY')")}`);
+  await expect(userA.locator('dl.fields', { hasText: `added ${sql("SELECT to_char(current_date, 'FMDD FMMonth YYYY')")}` })).toBeVisible();
   sql("UPDATE artworks SET web_url_accessed = '2001-02-03' WHERE slug = 'plum-park-in-kameido'");  // refused: kept by the trigger
   expect(sql("SELECT web_url_accessed::text FROM artworks WHERE slug = 'plum-park-in-kameido'")).toBe(today);
   sql("UPDATE artworks SET web_url = NULL WHERE slug = 'plum-park-in-kameido'");
@@ -282,7 +282,7 @@ test('an institution has an online collection beside its website — saved and g
   await expect(userA.locator('label[for="f-collection_url"]')).toContainText('Online collection');
   await userA.fill('#f-collection_url', 'https://www.vangoghmuseum.nl/en/collection');
   await Promise.all([userA.waitForNavigation(), userA.click('form.form > .actions button')]);
-  await expect(userA.locator('dl.fields')).toContainText('https://www.vangoghmuseum.nl/en/collection');
+  await expect(userA.locator('dl.fields', { hasText: 'https://www.vangoghmuseum.nl/en/collection' })).toBeVisible();
   expect((await api(request, '/institutions/van-gogh-museum')).collection_url).toBe('https://www.vangoghmuseum.nl/en/collection');
   sql("UPDATE institutions SET collection_url = NULL WHERE slug = 'van-gogh-museum'");
 });

@@ -4,6 +4,28 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-28
 
+### CMS: an entry's fields edited in place on its page
+- **What** (no migration; `backend/src/admin/`): the entry page shows every section of the form (Title and names, Who
+  and when, Object, …) as a card read as published, each with Edit; Edit — or a click on a value — opens that
+  section's inputs right there (focused on the field clicked), Done or Esc closes it, several can be open. The page
+  carries the whole form (`forms.js` `entityForm({inplace})`: cards outside the form, sections inside, interleaved by
+  CSS `order` with the form as `display: contents`; `routes/entries.js`); the shared working copy is fetched from
+  `GET /<plural>/<slug>/working-copy` and joined only when a section first opens (`editor/inplace.js`,
+  `live.setMode('edit')`) — looking writes no `live_docs` row and others see "viewing" until then. After Done the card
+  keeps the published value and names what waits ("Waiting for Publish: Title"); the Publish bar (Publish, Discard)
+  appears at the bottom once something waits, Ctrl+S publishes. "Edit all fields" (the old edit page `/edit`, every
+  section open) stays — also where a refused Publish lands. CSS `.ip*` in `static/admin.css`. E2E `inplace.spec.js`;
+  `dl.fields` assertions in 9 specs now pick the card containing the text.
+- **Tests and budgets:** unit 98, e2e 411 (one run: 6 failures, all fixed — `.main-name` back on the title row,
+  two locators made exact, the static-dev hash check, two "too many connections" while a dev server ran); `npm run
+  perf`: artwork page 817 ms (budget 1000; the whole form is rendered with the page), edit page 473 ms, artist and
+  institution pages unchanged; 15 of 41 over in all, as on 2026-12-16 (Quality page, lists, worker — 📌 still open).
+- **Why:** owner (2026-12-28): relationships and provenance were edited right on the page, details needed another
+  click — "would it make sense to have it all on one page?"; mock-up before/after approved ("looks good so far.
+  implement it").
+- **Revert:** `git revert` of this commit + `backend/deploy.sh` (copy `src/admin/static/admin.css` from the reverted
+  tree — it is served live from disk).
+
 ### CMS: materials suggested as you type instead of every term used before
 - **What:** the artwork form's Materials field (`src/admin/editor/materials.js`): while a line is typed, only the terms
   that fit it — used on other works, or a glossary material under any of its names ("lein" → canvas (Leinwand)) —, the

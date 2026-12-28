@@ -585,7 +585,10 @@ function sectionsOf(t) {
 // A new entry asks where its details come from (citations.newEntrySection) — not a bibliography entry: it is the
 // source itself, its link is its own URL field (owner 2026-11-04).
 // queue: the Quality queue the page was opened from (?queue=…) — the form posts with it, so saving returns to the queue
-function entityForm({ t, slug, f, ctx, action, errors, isNew, version, collab = null, pendingImages = null, pendingCites = null, pendingIds = null, queue = null }) {
+// inplace: { orders: {section id: n}, published } — the entry's own page (2026-12-28): every section hidden in its slot
+// beside the section's read view (order n*2+1 in the page's .ip column), opened by its Edit (editor/inplace.js); the
+// shared working copy is fetched from …/working-copy when the first one opens, so looking at an entry starts nothing
+function entityForm({ t, slug, f, ctx, action, errors, isNew, version, collab = null, inplace = null, pendingImages = null, pendingCites = null, pendingIds = null, queue = null }) {
   let pending = [];
   try { pending = pendingImages ? JSON.parse(pendingImages) : []; } catch { pending = []; }
   ctx = { ...ctx, type: t.type, areaKey: Object.keys(t.fields).find((k) => t.fields[k] === 'area'),      // map draws into areaKey
@@ -597,7 +600,7 @@ function entityForm({ t, slug, f, ctx, action, errors, isNew, version, collab = 
   return html`
   ${errors.length ? html`<ul class="errors">${errors.map((e) => html`<li>${e}</li>`)}</ul>` : ''}
   ${ctx.errorKeys && ctx.errorKeys.size ? html`<p class="small error-fields">Marked in red: ${[...ctx.errorKeys].filter((k) => k === 'slug' || t.fields[k]).map((k, i) => html`${i ? ' · ' : ''}<a href="#f-${k}" data-error-field="${k}">${k === 'slug' ? 'Slug' : fieldLabel(t.type, k)}</a>`)}</p>` : ''}
-  <form method="post" action="${action}${queue ? `?queue=${encodeURIComponent(queue)}` : ''}" class="form"${ctx.groupKinds && ctx.groupKinds.length ? html` data-group-kinds="${ctx.groupKinds.join('|')}"` : ''}${(() => { const r = relevance.rulesFor(t.type, ctx); return r ? html` data-relevance="${JSON.stringify(r)}"` : ''; })()}${collab ? html` data-collab="${collab.key}" data-state="${collab.state}"` : html` data-draft="1"`}${collab && collab.published ? html` data-published="${Buffer.from(JSON.stringify(collab.published)).toString('base64')}" data-published-url="${action}/published.json"` : ''}>
+  <form method="post" action="${action}${queue ? `?queue=${encodeURIComponent(queue)}` : ''}" class="form${inplace ? ' inplace' : ''}"${ctx.groupKinds && ctx.groupKinds.length ? html` data-group-kinds="${ctx.groupKinds.join('|')}"` : ''}${(() => { const r = relevance.rulesFor(t.type, ctx); return r ? html` data-relevance="${JSON.stringify(r)}"` : ''; })()}${collab ? html` data-collab="${collab.key}" data-state="${collab.state}"` : inplace ? html` data-collab-url="${action}/working-copy"` : html` data-draft="1"`}${(collab && collab.published) || (inplace && inplace.published) ? html` data-published="${Buffer.from(JSON.stringify((collab || inplace).published)).toString('base64')}" data-published-url="${action}/published.json"` : ''}>
     ${version ? html`<input type="hidden" name="version" value="${version}">` : ''}
     ${isNew && ctx.duplicates ? duplicates.confirmBox(t, ctx.duplicates) : ''}
     ${isNew && ctx.typeCheck ? html`<div class="type-check">${ctx.typeCheck}</div>` : ''}
@@ -620,18 +623,20 @@ function entityForm({ t, slug, f, ctx, action, errors, isNew, version, collab = 
       // the sections' list beside the form on wide screens (staying in view, marked filled / needed by
       // editor/relevance.js, the one in view by editor/formnav.js), a line of links above it on narrow ones
       return html`<div class="form-layout${sections.length > 2 ? ' has-nav' : ''}">${sections.length > 2 ? html`<nav class="form-nav small" aria-label="Sections">${sections.map((sec) => html`<a href="#sec-${sec.id}">${sec.title}</a>`)}${slugLater ? html`<a href="#sec-advanced" class="form-nav-advanced">Advanced</a>` : ''}</nav>` : ''}
-        <div class="form-body">${sections.map((sec) => html`<section class="form-section" id="sec-${sec.id}"><h2 class="form-section-title">${sec.title}</h2>
+        <div class="form-body">${sections.map((sec) => html`<section class="form-section" id="sec-${sec.id}"${inplace ? html` data-sec="${sec.id}" style="order: ${String(((inplace.orders || {})[sec.id] ?? 50) * 2 + 1)}"` : ''}>${inplace
+          ? html`<div class="ip-sec-head"><h2 class="form-section-title">${sec.title} <span class="ip-editing">— editing</span></h2><span class="muted small">Esc closes</span><button type="button" class="small ip-done" data-sec="${sec.id}">Done</button></div>`
+          : html`<h2 class="form-section-title">${sec.title}</h2>`}
           ${sec.rows.map((r) => html`${r.group ? fieldGroup(r.group, t, f, ctx, one) : r.length > 1 ? html`<div class="field-pair">${r.map(one)}</div>` : one(r[0])}${
             (Array.isArray(r) ? r : []).map((k) => (ctx.afterField || {})[k] || '')}`)}</section>`)}
         ${slugLater ? html`<details class="form-advanced" id="sec-advanced"><summary>Advanced — the slug (the entry's address)</summary>${slugField}</details>` : ''}
         ${isNew && ctx.recentSources && t.type !== 'source' ? citations.newEntrySection(ctx.recentSources, ctx.citeValues || {}) : ''}</div></div>`;
     })()}
-    <div class="actions form-submit"><button>${isNew ? 'Create' : collab ? 'Publish' : 'Save'}</button>
-      <a class="button secondary" href="${isNew ? `/${t.folder}` : `/${t.folder}/${slug}`}">${collab ? 'Close' : 'Cancel'}</a>
-      ${collab ? html`<a class="button secondary" href="${action}/discard-changes">Discard<span class="wide-only"> unpublished changes</span>…</a>
+    <div class="actions form-submit"><button>${isNew ? 'Create' : collab || inplace ? 'Publish' : 'Save'}</button>
+      ${inplace ? '' : html`<a class="button secondary" href="${isNew ? `/${t.folder}` : `/${t.folder}/${slug}`}">${collab ? 'Close' : 'Cancel'}</a>`}
+      ${collab || inplace ? html`<a class="button secondary" href="${action}/discard-changes">Discard<span class="wide-only"> unpublished changes</span>…</a>
         <span class="muted small form-pending" aria-live="polite">Changes are shared live with everyone editing this entry; Publish makes them public.</span>` : ''}
-      <span class="muted small form-keys">Ctrl S ${isNew ? 'creates' : collab ? 'publishes' : 'saves'}</span></div>
+      <span class="muted small form-keys">Ctrl S ${isNew ? 'creates' : collab || inplace ? 'publishes' : 'saves'}</span></div>
   </form>`;
 }
 
-module.exports = { docToForm, formToDoc, entityForm, humanize, fieldLabel, HINTS, LANGS, SECTIONS };
+module.exports = { docToForm, formToDoc, entityForm, sectionsOf, humanize, fieldLabel, HINTS, LANGS, SECTIONS };

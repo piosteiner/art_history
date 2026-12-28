@@ -49,6 +49,7 @@ export function initUnpublished(form, live) {
         : pending.dataset.idle;
       pending.classList.toggle('has-pending', byField.size > 0);
     }
+    form.dispatchEvent(new CustomEvent('unpublished-checked'));   // the entry page's cards name them (inplace.js)
   };
 
   let timer = null;

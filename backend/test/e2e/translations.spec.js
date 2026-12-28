@@ -27,7 +27,7 @@ test('the title as an official translation with its source; other names with the
   await expect(userA.locator('#f-names')).toHaveValue('神奈川沖浪裏 | ja | original\nUnter der Welle | de | translation, own');
   await submitForm(userA);
   await expect(userA).toHaveURL(/\/artworks\/the-great-wave-off-kanagawa\?done=/);
-  await expect(userA.locator('dl.fields')).toContainText('common translation');
+  await expect(userA.locator('dl.fields', { hasText: 'common translation' })).toBeVisible();
   await expect(userA.locator('dl.fields .names-list')).toContainText('own translation');
 
   // held by an institution, the title only a common translation: worth looking up the institution's

@@ -24,6 +24,7 @@ import { guessLang } from '../../textlang';
 import { fold as foldText } from '../../fold';
 import { initNames } from './names';
 import { initUnpublished } from './unpublished';
+import { initInplace } from './inplace';
 import { initMaterials } from './materials';
 import { initDims } from './dims';
 import { initSourceForm } from './sourceform';
@@ -637,6 +638,8 @@ initFillChips();
     document.addEventListener('keydown', (e) => {
       if (!(e.ctrlKey || e.metaKey) || e.altKey || e.key.toLowerCase() !== 's') return;
       e.preventDefault();
+      // the entry page (fields edited in place): only when something waits for Publish
+      if (entryForm.classList.contains('inplace') && !entryForm.closest('.ip.has-changes')) return;
       if (document.activeElement && typeof document.activeElement.blur === 'function') document.activeElement.blur();   // a field's change event first (drafts, live copy)
       entryForm.requestSubmit(submit);
     }, true);
@@ -682,7 +685,13 @@ if (kindInput) {
 initWikidataBulk();
 const live = initLive();
 const collabForm = document.querySelector('form[data-collab]');
-if (collabForm && live) {
+const inplaceForm = document.querySelector('form.inplace');
+if (inplaceForm) {
+  // the entry page: the working copy is joined when a section is first opened (inplace.js), its Markdown editors then
+  initUnpublished(inplaceForm, live);
+  initInplace(live, enhance);
+  document.querySelectorAll('textarea.md').forEach((ta) => { if (!inplaceForm.contains(ta)) enhance(ta); });
+} else if (collabForm && live) {
   // Existing entry: bind the form to the shared working copy; the Markdown editors are created once it is synced.
   startCollab(collabForm, live, enhance);
   initUnpublished(collabForm, live);

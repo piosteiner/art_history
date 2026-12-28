@@ -51,7 +51,7 @@ test('a patron is a person with patronage relationships; old /patrons addresses 
   expect((await api(request, '/map/presence?from=1857&to=1857&types=patron')).features.length).toBeGreaterThan(0);
   await userA.goto('/patrons/theo-van-gogh');
   await expect(userA).toHaveURL(/\/people\/theo-van-gogh$/);
-  await expect(userA.locator('dl.fields')).toContainText('Art dealer in Paris');      // notes_md → description_md
+  await expect(userA.locator('dl.fields', { hasText: 'Art dealer in Paris' })).toBeVisible();      // notes_md → description_md
 });
 
 test('a person without dates has no lifespan: period null in the API, also as the other end of a relationship (065)', async ({ request }) => {

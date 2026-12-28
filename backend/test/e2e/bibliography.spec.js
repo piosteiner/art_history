@@ -22,7 +22,7 @@ test('a source: the form shows the fields of its kind; the citation is generated
   await userA.selectOption('#f-reading_status', 'read');
   await submitForm(userA);
   await expect(userA).toHaveURL(/\/bibliography\/busch-1993\?done=created/);
-  await expect(userA.locator('.citation')).toHaveText('Busch 1993: Werner Busch, Das sentimentalische Bild. Die Krise der Kunst im 18. Jahrhundert und die Geburt der Moderne, München 1993.');
+  await expect(userA.locator('.citation:not(.cited-as)')).toHaveText('Busch 1993: Werner Busch, Das sentimentalische Bild. Die Krise der Kunst im 18. Jahrhundert und die Geburt der Moderne, München 1993.');
   await userA.goto('/bibliography');
   await expect(userA.locator('main')).toContainText('1 sources — 1 read');
 });

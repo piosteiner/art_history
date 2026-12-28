@@ -38,7 +38,7 @@ test('a country needs only its code: outline and marker come from the boundary',
   await userA.fill('#f-country_code', 'IT');
   await submitForm(userA);                                                   // no point, no drawing
   await expect(userA).toHaveURL(/\/places\/italy\?done=created/);
-  await expect(userA.locator('dl.fields')).toContainText('IT — Italy (outline and marker from Natural Earth)');
+  await expect(userA.locator('dl.fields', { hasText: 'IT — Italy (outline and marker from Natural Earth)' })).toBeVisible();
   const p = await api(request, '/places/italy');
   expect(p.boundary_code).toBe('IT');                                        // set by the trigger from the country code
   expect(p.location).toEqual({ type: 'Point', coordinates: [12.5, 42.8] });  // the boundary's label point
