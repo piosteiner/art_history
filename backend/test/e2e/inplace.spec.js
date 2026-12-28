@@ -21,9 +21,11 @@ test('a section opens in place, Done shows what waits, Publish publishes it', as
   await expect(userA.locator('#sec-names')).toBeHidden();
   await expect(userA.locator('.ip .form-submit')).toBeHidden();       // nothing to publish yet
   expect(copies()).toBe('0');                                          // looking opens no working copy
+  await expect(userA.locator('.form-relevance .relevance-toggle')).toBeHidden();   // acts on open sections only
 
   await card.locator('.ip-edit').click();
   await expect(card).toBeHidden();
+  await expect(userA.locator('.form-relevance .relevance-toggle')).toBeVisible();
   await expect(userA.locator('#sec-names')).toBeVisible();
   await expect(userA.locator('form.inplace')).toHaveAttribute('data-collab', /^artwork:/);
   await expect(userA.locator('#f-title')).toBeFocused();

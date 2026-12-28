@@ -4,6 +4,12 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-28
 
+### CMS: "show all / hide unused fields" on the entry page only while a section is open
+- **What:** `.ip:not(.ip-active) .form-relevance .relevance-toggle { display: none }` (`static/admin.css`, live from disk,
+  new fingerprint at once); e2e `inplace.spec.js` checks it. "Everything is filled in" / "Still to fill in" stay.
+- **Why:** owner: the toggle did nothing on the overview — it acts on the form's sections, all closed there.
+- **Revert:** remove the rule from `backend/src/admin/static/admin.css`.
+
 ### CMS: an entry's fields edited in place on its page
 - **What** (no migration; `backend/src/admin/`): the entry page shows every section of the form (Title and names, Who
   and when, Object, …) as a card read as published, each with Edit; Edit — or a click on a value — opens that

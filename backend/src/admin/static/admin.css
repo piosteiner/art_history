@@ -1066,3 +1066,5 @@ html[data-theme="dark"] .ip-waiting { color: #f0b37a; }
 .ip-sec-head .form-section-title { margin: 0; }
 .ip-sec-head .ip-done { margin-left: auto; }
 .ip-editing { color: var(--accent); text-transform: none; letter-spacing: 0; font-weight: 500; }
+/* "show all / hide unused fields" acts on the open sections only — offered while one is open */
+.ip:not(.ip-active) .form-relevance .relevance-toggle { display: none; }
