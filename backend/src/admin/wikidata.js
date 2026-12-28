@@ -240,6 +240,17 @@ function lengthCm(e, ...props) {
 
 // P31 "instance of" heuristics
 const HUMAN = 'Q5';
+// Groups of artists (276), by Wikidata class: artistic duo, male duo, sibling duo; artist collective, art group, group;
+// group of siblings, father and son; workshop. Any other non-human item with two or more members (P527) — not a
+// family, dynasty or business (GROUP_CLASSES: those are people's groups) — is a collective.
+const ARTIST_GROUP_CLASSES = { Q85942930: 'duo', Q109288825: 'duo', Q14073567: 'duo', Q1400264: 'collective',
+  Q4502119: 'collective', Q16887380: 'collective', Q16979650: 'family', Q106925878: 'family', Q656720: 'workshop' };
+function groupKindOf(e) {
+  const classes = itemIds(e, 'P31');
+  if (classes.includes(HUMAN)) return null;
+  for (const c of classes) if (ARTIST_GROUP_CLASSES[c]) return ARTIST_GROUP_CLASSES[c];
+  return itemIds(e, 'P527').length >= 2 && !classes.some((c) => GROUP_CLASSES.includes(c)) && !isInstitutionLike(e) ? 'collective' : null;
+}
 function placeKind(e) {
   const ids = itemIds(e, 'P31');
   if (ids.some((id) => ['Q6256', 'Q3624078', 'Q7275'].includes(id))) return 'country';
@@ -360,10 +371,15 @@ function fieldsFor(t, e) {
   const text = (key, value) => { if (value && key in t.fields) f[key] = { kind: 'text', value }; };
   if (t.type === 'artist') {
     date('birth', 'P569'); date('death', 'P570');
-    // no dates of life: when active (147) — floruit (P1317), else the work period (P2031/P2032)
+    // a group of artists (276): Fischli/Weiss is an "artistic duo" with members (P527) — no dates of life
+    const group = groupKindOf(e);
+    if (group) text('group_kind', group);
+    // no dates of life: when active (147) — floruit (P1317), else the work period (P2031/P2032); a group's
+    // inception (P571) and end (P576) too
     if (!statements(e, 'P569').length && !statements(e, 'P570').length) {
       const fl = firstTime(e, 'P1317');
-      const start = fl || firstTime(e, 'P2031'); const end = fl || firstTime(e, 'P2032');
+      const start = fl || firstTime(e, 'P2031') || (group && firstTime(e, 'P571'));
+      const end = fl || firstTime(e, 'P2032') || (group && firstTime(e, 'P576'));
       if (start) f.active = { kind: 'date', start: start.value, value: `${start.value.split('/')[0]}/${end ? end.value.split('/').pop() : ''}`, label: fl ? fl.label || null : null };
     }
   }
@@ -469,7 +485,8 @@ function fieldsFor(t, e) {
 const REL_PROPS = {
   artist: [['P19', 'born_in'], ['P20', 'died_in'], ['P551', 'lived_in'], ['P937', 'worked_in'], ['P1066', 'student_of'],
     ['P802', '~student_of'], ['P135', 'associated_with'], ['P463', 'member_of'], ['P69', 'studied_at'], ['P737', 'influenced_by'],
-    ['P27', 'nationality']],  // country of citizenship, often dated (Russian Empire until 1917 …)
+    ['P27', 'nationality'],  // country of citizenship, often dated (Russian Empire until 1917 …)
+    ['P527', '~member_of']],  // a group's members (276): "has part" Peter Fischli = Peter Fischli member of Fischli/Weiss
   person: [['P19', 'born_in'], ['P20', 'died_in'], ['P551', 'lived_in'], ['P27', 'nationality'], ['P737', 'influenced_by']],
   // P180 "depicts" → a place (depicts) or a human (depicts_person); targetType() keeps each to its kind of target
   artwork: [['P1071', 'created_in'], ['P180', 'depicts'], ['P180', 'depicts_person'], ['P135', 'associated_with'], ['P88', '~commissioned'],  // P127 owned by: ownership is the provenance (031)
@@ -634,6 +651,31 @@ const describeDoc = (type, doc) => [type, doc.birth && `born ${doc.birth}`, doc.
 const same = (a, b) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null);
 
 // ours: flat form values of the entry (working copy) — {} for a new entry. entity: { type, id } or null.
+// A group and its members all named as creators (The Way Things Go: Fischli/Weiss, Peter Fischli, David Weiss —
+// owner 2026-12-28): the work is the group's; the members are members of the group (its own item says so), not
+// co-creators. Members known by the group's P527 or their own P463.
+async function groupOverMembers(e, fields, rels) {
+  const ids = creatorIds(e);
+  if (ids.length < 2) return;
+  const items = await getEntities(ids, { light: false });
+  const members = new Set();
+  for (const id of ids) {
+    const it = items[id] || {};
+    for (const m of itemIds(it, 'P527')) if (ids.includes(m) && m !== id) members.add(m);
+    for (const g of itemIds(it, 'P463')) if (ids.includes(g) && g !== id && groupKindOf(items[g] || {})) members.add(id);
+  }
+  if (!members.size) return;
+  const keep = ids.filter((id) => !members.has(id));
+  if (fields.creator && members.has(fields.creator.ref.qid) && keep.length) fields.creator.ref.qid = keep[0];
+  for (let i = rels.length - 1; i >= 0; i--) if (rels[i].type === 'co_creator' && members.has(rels[i].qid)) rels.splice(i, 1);
+  if (fields.creator && keep.length > 1) {   // the group became the creator: the others (not members) stay co-creators
+    for (const qid of keep.filter((q) => q !== fields.creator.ref.qid)) {
+      if (!rels.some((r) => r.type === 'co_creator' && r.qid === qid)) rels.push({ type: 'co_creator', prop: 'P170', qid, period: null, period_label: null });
+    }
+    for (let i = rels.length - 1; i >= 0; i--) if (rels[i].type === 'co_creator' && rels[i].qid === fields.creator.ref.qid) rels.splice(i, 1);
+  }
+}
+
 async function compare(db, t, qid, ours, entity) {
   const entities = await getEntities([qid]);
   const e = entities[qid];
@@ -642,6 +684,7 @@ async function compare(db, t, qid, ours, entity) {
   for (const w of Object.values(fields)) if (w.p131 && w.p131.length) w.ref.qid = await settlementOf(w.p131);
   if (fields.place && !fields.place.ref.qid) delete fields.place;  // P131 led to no settlement
   const rels = relsFor(t, e);
+  if (t.type === 'artwork') await groupOverMembers(e, fields, rels);
   // Everything referenced: our entries with these Q-ids, and Wikidata data for the rest (labels, coordinates …)
   const refQids = [...Object.values(fields).filter((f) => f.ref).map((f) => f.ref.qid), ...rels.map((r) => r.qid),
     ...(fields.country_code && fields.country_code.qid ? [fields.country_code.qid] : []),
@@ -1041,6 +1084,7 @@ async function typesOf(qid) {
   if (!e || e.missing !== undefined) return null;
   const p31 = itemIds(e, 'P31');
   if (p31.includes(HUMAN)) return ['artist', 'person'];
+  if (groupKindOf(e)) return ['artist', 'person'];   // a group of artists (276) — or of people
   if (isInstitutionLike(e)) return ['institution', 'place', 'artwork'];  // a museum building is also a place / a work
   if (isEventLike(e)) return ['event'];
   if (isMovementLike(e)) return ['movement'];

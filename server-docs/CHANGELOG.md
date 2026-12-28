@@ -4,6 +4,31 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-28
 
+### Groups of artists (migration 276): duos, collectives, workshops, families as creators with members
+- **What:** `artists.group_kind` (enum `artist_group_kind`: duo, collective, workshop, family) — an artist entry that is a
+  group: no dates of life (Quality `artist_missing_dates` leaves it out; `group_without_period` asks for its active
+  period unless a membership is dated), its name not split into given/family name (`fill_person_names()`, now also on
+  `UPDATE OF group_kind`). `member_of` may point at an artist (the group) — artist or person → group, with a period.
+  The works are credited to the group only: check `group_and_member_credited` (a work credited to a group and one of
+  its members), `member_of_not_group` (member of an artist not marked as a group). Members' names in a work's "Artist"
+  search field (`artwork_creator_match()` in `entry_search_fields`): "Weiss" finds Fischli/Weiss's works.
+  CMS: "A group of artists?" on the artist form (relevance: a group is asked for "Active", not birth). API artist
+  detail `group_kind`, `members` (a group's), `groups` (an artist's or person's, each with its works — not credited to
+  the member); site: "Artist duo · active …", Members / Member of, "As part of Fischli/Weiss" with the group's works
+  (`frontend/src/views/detail-facts.ts`). Wikidata (`src/admin/wikidata.js`): group kind from the item's class
+  (artistic duo, artist collective, group of siblings, workshop … — `groupKindOf()`), its members (P527) suggested as
+  "member of", inception/end as active; a work naming a group and its members as creators (P170) takes the group only
+  (`groupOverMembers()`). E2E `artist-groups.spec.js`.
+- **Migration note:** the `member_of` vocabulary change runs with `relationship_types`' trigger `derived_touch`
+  ('all.*') disabled for that one update — it would have queued every entry (243,000 on the 10× perf data: perf waited
+  14 minutes) and changes no derived row. **Perf:** 14 of 41 over, as before (API artist page 353 ms, admin artist
+  page 334 ms; the three new checks cost 0.17 s over the whole 10× data).
+- **Why:** owner (2026-12-28) on Fischli/Weiss: attributing a work to a duo and its members would be difficult — the
+  model of the Getty ULAN (a corporate body with members) instead of crediting both persons.
+- **Revert:** a migration dropping the checks from `quality_issues_live` (and the match from `entry_search_fields`),
+  `artwork_creator_match()`, the column and type, the old `fill_person_names()` and trigger, `member_of` without
+  artist objects; revert the commit; `backend/deploy.sh`.
+
 ### CMS: Building history only on works it can apply to
 - **What:** the artwork page shows the section only when phases are recorded, the type is "building" or a narrower
   term (`glossary_with_narrower`), or the work is in place (`artworks.location` set — the castles without a type, the

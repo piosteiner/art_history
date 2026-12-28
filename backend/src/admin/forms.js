@@ -77,7 +77,7 @@ const LABELS = {
   'artwork.web_url': 'Web page', 'artwork.other_web_url': 'Other web page', 'artwork.other_web_name': 'Its site', 'artwork.other_web_note': 'What it shows', 'artwork.institution': 'Institution (where it is now)', 'artwork.on_loan': 'On loan there',
   'artwork.on_loan_since': 'On loan since', 'artwork.parent': 'Part of', 'artwork.part_number': 'Number in it', 'artwork.parts_count': 'Number of parts',
   'artwork.location': 'Where it stands', 'artwork.area': 'Outline (gardens, parks, precincts)', 'artwork.other_dimensions': 'Further measurements', 'term.name': 'Term',
-  'term.definition': 'Short definition', 'term.parent': 'Broader term', 'artist.active': 'Active (when the dates of life are unknown)',
+  'term.definition': 'Short definition', 'term.parent': 'Broader term', 'artist.active': 'Active (when the dates of life are unknown)', 'artist.group_kind': 'A group of artists?',
   'source.name': 'Title', 'source.kind': 'Kind of source', 'source.names': 'Other titles (translations …)',
   'source.container': 'Appeared in', 'source.container_editors': 'Editors of that volume', 'source.volume': 'Volume (Jahrgang / Bd.)',
   'source.issue': 'Issue (Nr.)', 'source.issue_date': 'Issue date', 'source.volumes_total': 'Number of volumes',
@@ -151,6 +151,7 @@ const TYPE_HINTS = {
   'event.description_md': html`What happened and why it matters here. Link people, works and places with <code>[[type/slug]]</code>; who took part (and as what), what it depicts or concerns: relationships below.`,
   'term.category': 'What the glossary is browsed by: technique · material · object type · format · mounting (frames, mounts) · art style · iconography · architecture · performing arts · group of works (series, versions, cycle) · heritage designation · calendar (era names) · literary genre (kinds of literary works: epic poem › heroic epic …) · religion · philosophy · aesthetics · politics · society · language · arts and customs · mythology and legend (gods, heroes, saints, creatures and stories of myth, legend and folklore; art subjects also under iconography) · other. The main category does the work (an artwork\'s type is looked up among object types, a literary kind among genres …); further ones go under “Also in”.',
   'term.also_in': 'Further categories it is shown and found under when browsing the glossary — mappō: religion, also politics; chanoyu: arts and customs, also aesthetics. Only for browsing: every rule uses the main category.',
+  'artist.group_kind': 'A duo, collective, workshop or family working under one name (Fischli/Weiss, the Limbourg brothers): the works are credited to the group only — never to the group and a member side by side. Link the members to it with "member of" and their period; their pages then show the group\'s works. A group has a time it was active instead of dates of life.',
   'artist.active': html`Only when birth and death are unknown: when the artist is known to have worked — <code>first half of the 1st century BCE</code> · <code>-0100/-0050</code> · <code>1480/1510</code>. Leave birth and death empty rather than guessing them.`,
   'term.parent': 'The wider term this one belongs under (Yoroboshi → Noh → performing arts as a term …): one, or none. Not a category — the site shows the chain and, on the broader term, everything under it.',
   'term.definition': 'One or two sentences (max. 500 characters): shown as a tooltip wherever a text links the term, and in the A–Z list. Plain text.',
@@ -206,8 +207,10 @@ const TYPE_HINTS = {
 // The empty choice of a menu whose column may be empty, and readable names of some values.
 const EMPTY_CHOICE = { 'artwork.title_status': 'original — not a translation', 'artwork.provenance_status': 'not assessed',
   'artwork.fate': 'extant — as far as known',
-  'artwork.region': 'worked out', 'artist.region': 'worked out', 'movement.region': 'worked out', 'artwork.created_span': 'not stated', 'artwork.completion': 'finished — as far as known', 'artwork.authenticity': 'no doubts known' };
-const ENUM_LABELS = { 'artwork.title_status.official': 'official translation', 'artwork.title_status.common': 'common translation',
+  'artwork.region': 'worked out', 'artist.region': 'worked out', 'artist.group_kind': 'no — one person', 'movement.region': 'worked out', 'artwork.created_span': 'not stated', 'artwork.completion': 'finished — as far as known', 'artwork.authenticity': 'no doubts known' };
+const ENUM_LABELS = { 'artist.group_kind.duo': 'artist duo', 'artist.group_kind.collective': 'collective / group',
+  'artist.group_kind.workshop': 'workshop', 'artist.group_kind.family': 'family (brothers, father and sons …)',
+  'artwork.title_status.official': 'official translation', 'artwork.title_status.common': 'common translation',
   'artwork.title_status.own': 'own translation',
   // the categories of the Swiss Federal Office of Culture (BAK) for the provenance 1933–1945 (074)
   'artwork.provenance_status.a_clear': 'A — clarified: no looted art',
@@ -474,7 +477,7 @@ const SECTIONS = {
     IDS(),
   ],
   artist: [
-    { title: 'Name', id: 'names', rows: [['name'], ['given_name', 'family_name', 'sort_name'], ['names']] },
+    { title: 'Name', id: 'names', rows: [['name'], ['group_kind'], ['given_name', 'family_name', 'sort_name'], ['names']] },
     { title: 'Life', id: 'life', rows: [['birth', 'birth_place'], ['death', 'death_place'], ['active'], ['region']] },
     { title: 'Biography', id: 'text', rows: [['biography_md'], FLAG] },
     IDS(),

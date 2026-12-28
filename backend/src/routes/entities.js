@@ -89,7 +89,7 @@ const ENTITIES = {
                      WHERE aa.artist_id = t.id GROUP BY h.institution_id) c
               JOIN institutions i ON i.id = c.institution_id) AS collections`,
     detail: `t.sort_name, t.given_name, t.family_name, range_json(t.birth, t.birth_label) AS birth, range_json(t.death, t.death_label) AS death,
-             range_json(t.active, t.active_label) AS active,
+             range_json(t.active, t.active_label) AS active, t.group_kind,
              ${allImages('artist_id')}, t.biography_md, ${birthPlace('artist')}, ${countryCols('artist')}`,
     md: ['biography_md'],
     filters: countryFilters('artist'),
@@ -455,9 +455,9 @@ const ancestorsSql = (table) => `
   SELECT t.slug, t.name FROM up JOIN ${table} t ON t.id = up.parent_id ORDER BY up.depth`;
 
 // Type-specific additions to the detail response.
-const EXTRAS = {
-  artist: async (id) => ({
-    artworks: (await apiPool.query(`
+// An artist's works as the artist page lists them — one query for the artist's own and (276) a group's, shown on a
+// member's page without crediting the member
+const artistWorksSql = `
       SELECT w.slug, w.title, range_json(w.created, w.created_label) AS created, w.kind,
              co.role IS NOT NULL AS co_creator, co.label AS role,
              -- its picture for the artist's page (2026-11-02: the whole work at its own proportions), a whole's from its first part
@@ -474,8 +474,35 @@ const EXTRAS = {
                           WHERE ph.artwork_id = w.id AND pp.artist_id = $1) x
                           HAVING count(*) > 0) co ON w.creator_id IS DISTINCT FROM $1
       WHERE w.creator_id = $1 OR co.role IS NOT NULL
-      ORDER BY lower(w.created) NULLS LAST, ${sortKey('artwork', 'w', 'title')}`, [id])).rows,
+      ORDER BY lower(w.created) NULLS LAST, ${sortKey('artwork', 'w', 'title')}`;
+
+// Groups of artists (276): a group's members (member_of → it), and the groups an artist or person belonged to, each
+// with its works — the member's page shows them under the group's name, not as the member's own
+const membersOf = async (id) => (await apiPool.query(`
+  SELECT e.type, e.slug, e.name, e.public_id, range_json(r.period, r.period_label) AS period, r.label AS role
+    FROM relationships r JOIN entity_index e ON (e.type, e.id) = (r.subject_type, r.subject_id)
+   WHERE r.relationship_type = 'member_of' AND r.object_type = 'artist' AND r.object_id = $1
+   ORDER BY lower(r.period) NULLS LAST, e.name COLLATE sort_natural`, [id])).rows;
+async function groupsOf(type, id) {
+  const groups = (await apiPool.query(`
+    SELECT a.id, a.slug, a.name, a.public_id, a.group_kind, range_json(r.period, r.period_label) AS period, r.label AS role
+      FROM relationships r JOIN artists a ON a.id = r.object_id AND a.group_kind IS NOT NULL
+     WHERE r.relationship_type = 'member_of' AND r.subject_type = $1 AND r.subject_id = $2 AND r.object_type = 'artist'
+     ORDER BY lower(r.period) NULLS LAST, a.name COLLATE sort_natural`, [type, id])).rows;
+  for (const g of groups) {
+    g.artworks = (await apiPool.query(artistWorksSql, [g.id])).rows;
+    delete g.id;
+  }
+  return groups;
+}
+
+const EXTRAS = {
+  artist: async (id) => ({
+    members: await membersOf(id),
+    groups: await groupsOf('artist', id),
+    artworks: (await apiPool.query(artistWorksSql, [id])).rows,
   }),
+  person: async (id) => ({ groups: await groupsOf('person', id) }),  // a person in a group of artists (276)
   // the provenance (031, 063): the chain as it is read — kind "creation" (implied: the artist, from the creator and the
   // date), "step" (recorded), "loan" (implied: on loan at the current institution) — each with its computed period and
   // where its end comes from, the holder's role, joint owners and the price

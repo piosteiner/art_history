@@ -111,6 +111,14 @@ const RULES = {
     ],
   },
   artist: {
+    // a group of artists (276): no dates of life, no given/family name — when it was active
+    driver: 'group_kind',
+    values: {
+      ...Object.fromEntries(['duo', 'collective', 'workshop', 'family'].map((k) => [k, { label: 'a group of artists',
+        only: ['name', 'names', 'group_kind', 'sort_name', 'active', 'region', 'biography_md', 'wikidata_id', 'metadata', 'provenance_flag'],
+        need: ['active'], note: 'A group: credit its works to the group only, and link the members to it with “member of” and their period.' }])),
+      '*': { label: null },
+    },
     always: { need: ['name'] },
     // given and family name are split from the name on save; "filed as" and the region override what is worked out
     rare: ['given_name', 'family_name', 'sort_name', 'region'],
@@ -118,7 +126,7 @@ const RULES = {
     // birth first, active offered beside it; either one settles it
     when: [
       { allEmpty: ['birth', 'death'], show: ['active'] },
-      { allEmpty: ['birth', 'death', 'active'], need: ['birth'], note: 'Dates of life unknown? Then when they were active.' },
+      { allEmpty: ['birth', 'death', 'active', 'group_kind'], need: ['birth'], note: 'Dates of life unknown? Then when they were active.' },
     ],
   },
   person: {

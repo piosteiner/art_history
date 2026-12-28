@@ -352,7 +352,17 @@ export interface Artist extends DetailBase, Located, Named, PersonName {
   biography_html: string | null;
   images: Image[]; image_url: string | null;
   artworks: ArtworkSummary[];
+  /** a group of artists (API 276): duo, collective, workshop, family — null for one person */
+  group_kind?: GroupKind | null;
+  /** a group's members (member_of → it) */
+  members?: GroupMember[];
+  /** the groups the artist belonged to, each with its works (credited to the group, not to the member) */
+  groups?: ArtistGroup[];
 }
+
+export type GroupKind = 'duo' | 'collective' | 'workshop' | 'family';
+export interface GroupMember { type: 'artist' | 'person'; slug: string; name: string; public_id?: number; period: DateRange | null; role: string | null }
+export interface ArtistGroup { slug: string; name: string; public_id?: number; group_kind: GroupKind; period: DateRange | null; role: string | null; artworks: ArtworkSummary[] }
 
 export interface Dimensions { height_cm: number | null; width_cm: number | null; depth_cm: number | null; note: string | null; label: string | null }
 /** A further measured part next to the work itself: mount, frame, sheet, base … */
@@ -586,6 +596,8 @@ export interface Person extends DetailBase, Located, Named, PersonName {
   name: string; alt_names: string[]; kind: string | null; occupations: string[];
   birth: DateRange | null; death: DateRange | null; active: DateRange | null; roles: PersonRole[];
   description_html: string | null;
+  /** groups of artists the person belonged to (API 276), with their works */
+  groups?: ArtistGroup[];
   /** portraits (API 043: images.person_id) */
   images: Image[]; image_url: string | null;
 }

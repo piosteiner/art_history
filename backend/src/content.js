@@ -31,7 +31,8 @@ const TYPES = [
     description_md: 'md', wikidata_id: 'text', metadata: 'json' } },
   { type: 'artist', folder: 'artists', table: 'artists', name: 'name', fields: {
     // given/family name (066): sorted by family name; sort_name ("Filed as") overrides
-    name: 'name', given_name: 'text', family_name: 'text', sort_name: 'text', names: 'names', birth: 'date', birth_place: 'life:born_in', death: 'date', death_place: 'life:died_in',
+    // group_kind (276): a duo, collective, workshop or family of artists — works credited to it, members by member_of
+    name: 'name', group_kind: 'text', given_name: 'text', family_name: 'text', sort_name: 'text', names: 'names', birth: 'date', birth_place: 'life:born_in', death: 'date', death_place: 'life:died_in',
     active: 'period',  // when active, where the dates of life are unknown (147)
     region: 'text',  // world region set by hand (191); empty = worked out from where they worked, were born …
     biography_md: 'md', wikidata_id: 'text', metadata: 'json', provenance_flag: 'text' } },  // flag: 068, admin only

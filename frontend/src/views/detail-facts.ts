@@ -4,7 +4,7 @@ import {
 } from '../html';
 import type {
   EraDate, EraPart,
-  Artwork, Citation, CreatorRef, EntityType, ArtworkSummary, Country, Dimensions, Entity, Image, KindRef, Literature, PartDimensions, Phase, PolityLink, SourceNotes, Term,
+  Artwork, ArtistGroup, Citation, DateRange, GroupKind, GroupMember, CreatorRef, EntityType, ArtworkSummary, Country, Dimensions, Entity, Image, KindRef, Literature, PartDimensions, Phase, PolityLink, SourceNotes, Term,
 } from '../types';
 import { partsGrid } from '../series';
 import { STATUS_LABEL } from '../catalog';
@@ -147,13 +147,24 @@ const phasesSection = (phases: Phase[]) => (phases.length
  * the picture beside its title, date and type; a very wide work (more than WIDE × as wide as high — Monet's Two Willows)
  * on a line of its own, the text below. The shape is known once the picture has loaded (wireWorkPictures in detail.ts).
  */
-const worksGallery = (works: ArtworkSummary[]) => html`<section class="artist-works"><h2>Artworks <span class="muted small">${String(works.length)}</span></h2>
+const worksGallery = (works: ArtworkSummary[], heading: Html | string = 'Artworks') => html`<section class="artist-works"><h2>${heading} <span class="muted small">${String(works.length)}</span></h2>
   <ul class="work-list">${works.map((w) => html`<li class="work-row${previewImg(w.image_url, w.slug, 500) ? '' : ' no-picture'}">
     ${previewImg(w.image_url, w.slug, 500) ? html`<a class="work-picture" href="${href('artwork', w.slug)}" tabindex="-1" aria-hidden="true">${previewImg(w.image_url, w.slug, 500)}</a>` : ''}
     <div class="work-text">${link('artwork', w.slug, w.title)}
       ${w.created || w.kind ? html`<div class="muted small">${[w.created?.label, w.kind].filter(Boolean).join(' · ')}</div>` : ''}
       ${w.co_creator ? html`<span class="tag">co-creator${w.role ? ` · ${w.role}` : ''}</span>` : ''}</div>
   </li>`)}</ul></section>`;
+
+// Groups of artists (API 276): a group's members with their years; the groups a member belonged to, and their works
+// under the group's name — the member is not credited with them
+const GROUP_LABEL: Record<GroupKind, string> = { duo: 'Artist duo', collective: 'Artist collective', workshop: 'Workshop', family: 'Family of artists' };
+const yearsOf = (p: { period: DateRange | null; role: string | null }) => [p.role, p.period?.label].filter(Boolean).join(', ');
+const membersFact = (list: GroupMember[] | undefined) => (list && list.length
+  ? html`${list.map((m, i) => html`${i ? ', ' : ''}${link(m.type, m.slug, m.name)}${yearsOf(m) ? html` <span class="muted">(${yearsOf(m)})</span>` : ''}`)}` : null);
+const groupsFact = (list: ArtistGroup[] | undefined) => (list && list.length
+  ? html`${list.map((g, i) => html`${i ? ', ' : ''}${link('artist', g.slug, g.name)}${yearsOf(g) ? html` <span class="muted">(${yearsOf(g)})</span>` : ''}`)}` : null);
+const groupGalleries = (list: ArtistGroup[] | undefined) => (list ?? []).filter((g) => g.artworks.length)
+  .map((g) => worksGallery(g.artworks, html`As part of ${link('artist', g.slug, g.name)}`));
 
 const artworkList = (works: ArtworkSummary[], withCreator: boolean) => html`<ul class="plain-list">${works.map((w) => html`<li>
   ${link('artwork', w.slug, w.title)}${w.created ? html` <span class="muted">${w.created.label}</span>` : ''}
@@ -271,15 +282,18 @@ export function factsFor(e: Entity): { title: string; subtitle: string; facts: F
   switch (e.type) {
     case 'artist':
       return {
-        title: e.name, subtitle: personDates(e), text: e.biography_html, images: e.images,
+        title: e.name, subtitle: [e.group_kind ? GROUP_LABEL[e.group_kind] : '', personDates(e)].filter(Boolean).join(' · '),
+        text: e.biography_html, images: e.images,
         facts: [
           ['Born', withEra(dateLabel(e.birth), e.eras?.birth)], ['Died', withEra(dateLabel(e.death), e.eras?.death)],
           ['Active', e.birth || e.death ? '' : dateLabel(e.active)],  // API 147: dates of life unknown
+          ['Members', membersFact(e.members)],
+          ['Member of', groupsFact(e.groups)],
           ...polityFacts(e, 'nationality', 'Nationality', 'Country of birth'),
           ['Born as', otherNames(e, (n) => cite(n.sources, e.bibliography), (n) => n.kind === 'birth')],
           ['Also known as', otherNames(e, (n) => cite(n.sources, e.bibliography), (n) => n.kind !== 'birth')],
         ],
-        extra: e.artworks.length ? [worksGallery(e.artworks)] : [],
+        extra: [...(e.artworks.length ? [worksGallery(e.artworks)] : []), ...groupGalleries(e.groups)],
       };
     case 'artwork': {
       const coCreators = creatorsOf(e).filter((c) => !c.main);
@@ -372,11 +386,12 @@ export function factsFor(e: Entity): { title: string; subtitle: string; facts: F
           ['Kind', e.kind && e.kind !== 'person' ? e.kind : null],
           ['Occupations', e.occupations.length ? e.occupations.join(', ') : null],
           ['Roles', e.roles.length ? e.roles.map((r) => ROLE_LABEL[r] ?? r).join(', ') : null],
+          ['Member of', groupsFact(e.groups)],
           ...polityFacts(e, 'nationality', 'Nationality', 'Country of birth'),
           ['Born as', otherNames(e, (n) => cite(n.sources, e.bibliography), (n) => n.kind === 'birth')],
           ['Also known as', otherNames(e, (n) => cite(n.sources, e.bibliography), (n) => n.kind !== 'birth')],
         ],
-        extra: [],
+        extra: groupGalleries(e.groups),
       };
     case 'source':
       return {
