@@ -59,7 +59,7 @@ function send(req, res, { title, body, status = 200, flash, page = null }) {
     const city = req.query.city === '1' ? ` Its city was set from the location${n('places') ? ` — ${n('places')} new place${n('places') === 1 ? '' : 's'} created (OpenStreetMap / Wikidata, Natural Earth)` : ''}.` : '';
     flash = { kind: 'ok', text: DONE[req.query.done] + (extra ? ` (${extra})` : '') + auto + city };
   }
-  res.status(status).type('html').send(String(layout({ title, body, user: req.user, flash, page })));
+  res.status(status).type('html').send(String(layout({ title, body, user: req.user, flash, page, path: req.path })));
 }
 
 const when = (d) => d.toISOString().slice(0, 16).replace('T', ' ');

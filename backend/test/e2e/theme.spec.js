@@ -10,7 +10,7 @@ const colors = (page) => page.evaluate(() => {
 test('theme toggle: Auto → Light → Dark, remembered after a reload, set before the page is drawn', async ({ userA }) => {
   await userA.emulateMedia({ colorScheme: 'dark' });
   await userA.goto('/');
-  const toggle = userA.locator('header.top [data-theme-toggle]');
+  const toggle = userA.locator('.side [data-theme-toggle]');
   await expect(toggle).toHaveText('◐ Auto');
   expect(await colors(userA)).toMatchObject({ bg: 'rgb(23, 22, 20)', scheme: 'dark' });      // the system's dark
 

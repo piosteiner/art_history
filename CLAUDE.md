@@ -10,7 +10,7 @@ public GitHub repo `piosteiner/art_history`, running on the production VPS (Info
 2. **Document every server change** in `server-docs/CHANGELOG.md` (newest first: what / why / how to revert) and keep
    `server-docs/README.md` (inventory) current — then `scripts/save.sh "message"` (commit + pull --rebase + push).
 3. Other projects on this server (MySQL/calorie-tracker, adenai-admin, quiz-platform, obs-remote, gif-converter) — don't touch
-   unless asked; ports 3000–3003, 3007 (movies), 3008 (books-piogino), 3009 (news), 3016 (3d.piogino.ch), 3018 (meals.piogino.ch, 2026-12-18) and 5000 are taken (3010 + PostgreSQL :5433 = the art history test environment, `scripts/test-env.sh`; e2e shards :3006, :3021, :3022, fixtures :3017).
+   unless asked; ports 3000–3003, 3007 (movies), 3008 (books-piogino), 3009 (news), 3016 (3d.piogino.ch), 3018 (meals.piogino.ch, 2026-12-18) and 5000 are taken (3010 + PostgreSQL :5433 = the art history test environment, `scripts/test-env.sh`; e2e shards :3006, :3021, :3022, fixtures :3026 — 3017 is videos-piogino's since 2026-12-24).
 4. Owner wants to learn PostgreSQL: prefer idiomatic Postgres/PostGIS (ranges, recursive CTEs, JSONB, GiST) and explain choices.
 
 ## Layout
@@ -27,7 +27,7 @@ public GitHub repo `piosteiner/art_history`, running on the production VPS (Info
 - Dev: `cd backend && npm run dev` (port 3011 — 3005 is grimoire's since 2026-11-08 —, DB `arthistory_dev`). Never test against the live process.
 - Content: the **database is the source of truth** (admin panel, audit_log history). `npm run export` → `content/` YAML
   snapshot to commit; `npm run import` only for bulk loads (export first — import overwrites; `-- --dry-run --diff` shows what would change). Deploys don't import.
-- Admin panel: `backend/src/admin/` — pages in `routes/*.js` (mounted in order by `index.js`), shared helpers in `core.js`; forms come from `src/content.js` (shared with import/export). Dev login:
+- Admin panel: `backend/src/admin/` — pages in `routes/*.js` (mounted in order by `index.js`), shared helpers in `core.js`; layout (2026-12-28): side menu `html.js` `sideMenu()` (counts `nav-counts.js`), start page "Your work" (`routes/dashboard.js`), `/inbox`, entry header + tabs `entry-head.js`, Ctrl+K `editor/palette.js`, list keys `editor/rownav.js` (`[data-nav-row]`), form section list `editor/formnav.js`. **`static/admin.css` and `static/theme.js` are served live from disk by production — edit `static-dev/` copies while developing, copy them over at deploy;** forms come from `src/content.js` (shared with import/export). Dev login:
   `npm run admin:user:dev -- <name>`, then http://admin.localhost:3011/ (host-based routing). Markdown editor:
   `src/admin/editor/` (CodeMirror 6; map picker = Leaflet + Geoman) → `npm run build:admin` → `static/editor.js`,
   `map.js`, `map.css` (git-ignored; `deploy.sh` builds them). `npm run dev` builds into `static-dev/` instead — this checkout

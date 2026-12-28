@@ -57,6 +57,14 @@ const CHECKS = {
   weakly_sourced: { title: 'Facts without a good source', fix: 'Cite the museum, a catalogue raisonné or the literature for these fields (the W / ? markers on the entry’s page). Wikidata is a start, not a source.' },
   wiki_sourced: { title: 'Resting only on Wikidata or Wikipedia', fix: 'Find these facts in the museum’s record, an authority file (GND, SIKART, RKD …), a catalogue raisonné or the literature and cite that — keep Wikidata as a pointer, not as the source. Footnotes to Wikipedia in the text: cite what the article cites, after checking it.' },
   no_wikidata_id: { title: 'No Wikidata id', fix: 'Use "Wikidata…" on the entry to find and link it.' },
+  // a check without an entry here showed its key as the heading, and "Mark as OK" (ack) ignored it — every check of
+  // quality_issues_live needs one (test/quality-checks.test.js)
+  auto_created: { title: 'Created automatically, not filled in yet', fix: 'Made on the fly while adding another entry (a provenance holder, a relationship’s other end, a creator …) — it has little more than a name. Fill in its dates, a Wikidata item or a source; when nothing more is known, “it’s complete — remove the mark” on its page.' },
+  group_parts_missing: { title: 'Parts of a group not all entered', fix: 'The group says how many parts it has: enter the missing ones (“+ New part” on its page) — or correct the number of parts.' },
+  part_missing_data: { title: 'A part without what its whole has', fix: 'The whole has a date or a creator this part lacks: give the part its own (often the same as the whole’s).' },
+  provenance_forced_transfer: { title: 'Seized, with no restitution recorded', fix: 'A confiscation, seizure or forced sale with no later restitution or settlement: add the restitution if there was one — or mark as OK when there was none.' },
+  provenance_last_owner: { title: 'The provenance ends with someone other than the holder', fix: 'The last owner in the provenance is not the institution where the work is now: add the step that brought it there — or mark as OK when the holder only keeps it for the owner (a city’s chapel, a state’s museum).' },
+  provenance_map_end: { title: 'The provenance map ends far from the work', fix: 'The last place on the provenance map lies more than 50 km from the institution where the work is now: a step is probably missing — or a holder’s place is wrong.' },
 };
 const SEVERITIES = ['error', 'warning', 'info'];
 const SEVERITY_TEXT = { error: 'Errors — contradictions', warning: 'Warnings — probably a problem', info: 'Info — incomplete' };
@@ -502,11 +510,23 @@ function ackForm(r, back, acked) {
         <form method="post" action="/quality/ack" class="inline qa-ack"><input type="hidden" name="check_id" value="${r.check_id}">
         <input type="hidden" name="issue_key" value="${r.issue_key}"><input type="hidden" name="back" value="${back}">
         <input type="hidden" name="note" value="not the same"><button class="secondary">Not the same</button></form>`
-    : html`<form method="post" action="/quality/ack" class="inline qa-ack"><input type="hidden" name="check_id" value="${r.check_id}">
+    // "OK…" opens a small box asking why (owner 2026-12-28: one button per row instead of a text box and three
+    // buttons — the reason is still asked for); a case for what takes longer as a plain link beside it
+    : html`<details class="qa-ok"><summary class="button secondary" title="It is right as it is: hide the finding (asks why)">OK…</summary>
+        <form method="post" action="/quality/ack" class="qa-ack qa-ok-box"><input type="hidden" name="check_id" value="${r.check_id}">
         <input type="hidden" name="issue_key" value="${r.issue_key}"><input type="hidden" name="back" value="${back}">
-        <input name="note" placeholder="why it is right (optional)" aria-label="note"><button class="secondary">Mark as OK</button></form>
-      <a class="button secondary qa-case" title="Takes longer: move it to the open cases with a description"
+        <label>Why it is right <input name="note" placeholder="optional — e.g. checked: …" aria-label="note"></label>
+        <button>Mark as OK</button></form></details>
+      <a class="qa-case small" title="Takes longer: move it to the open cases with a description"
         href="/open-cases/new?type=${r.type}&amp;slug=${encodeURIComponent(r.slug)}&amp;check=${r.check_id}&amp;key=${encodeURIComponent(r.issue_key)}&amp;back=${encodeURIComponent(back)}">Open case…</a>`;
+}
+
+// a row's text in the list, where its check's title already says the rest
+function rowDetail(id, detail) {
+  if (id === 'auto_created' && detail) {
+    return detail.replace(/ — fill in the details$/, '').replace(/^created automatically while adding /, 'from ').replace(/^created automatically$/, '');
+  }
+  return detail;
 }
 
 function page({ rows, allCounts, filter, back, featured = 0, status: st = null, driftRows = [], failureRows = [], openCases = 0 }) {
@@ -535,7 +555,7 @@ function page({ rows, allCounts, filter, back, featured = 0, status: st = null, 
         (filter.check ? sortsOf(filter.check).filter((k) => k !== defaultSort(filter.check)) : GENERAL_SORTS).map((k) => html`<option value="${k}"${filter.sort === k ? ' selected' : ''}>${filter.check ? `sorted ${SORTS[k].label}` : `all sorted ${SORTS[k].label}`}</option>`)}</select>
       <label class="choice"><input type="checkbox" name="acked" value="1"${filter.acked ? ' checked' : ''}> show only entries marked OK</label>
       <button class="secondary">Filter</button></form>
-    <div data-live-results="quality">${!rows.length ? html`<p class="flash ok">${filter.acked ? 'Nothing marked as OK here.' : 'Nothing found — all clear for this filter.'}</p>` : ''}
+    <div class="qa-layout" data-live-results="quality">${checkList(allCounts, filter, q)}<div class="qa-main">${!rows.length ? html`<p class="flash ok">${filter.acked ? 'Nothing marked as OK here.' : 'Nothing found — all clear for this filter.'}</p>` : ''}
     ${Object.entries(groups).map(([id, list]) => {
       // the queue of this group: the page's filter narrowed to this check — positions among its entries
       const qf = { ...filterOf(filter), check: id };
@@ -556,19 +576,33 @@ function page({ rows, allCounts, filter, back, featured = 0, status: st = null, 
         ? html`<tr class="qa-group-row"><th colspan="3">${r.sort_label ?? SORTS[using].none ?? '—'} <span class="muted small">(${groupSize[r.sort_label ?? '']})</span></th></tr>` : '');
       const more = total > list.length ? html`<p class="muted small qa-more">The first ${list.length} of ${total} —
         ${filter.check ? 'narrow them by type above.' : html`<a href="${q({ check: id, severity: '' })}">all ${total} of this check</a>.`}</p>` : '';
-      const body = html`${CHECKS[id] ? html`<p class="muted small">${CHECKS[id].fix}</p>` : ''}
+      // the same sentence on every row ("no description / biography" 8,000 times) says nothing the heading doesn't
+      const same = list.length > 1 && list.every((r) => r.detail === list[0].detail);
+      const body = html`${CHECKS[id] ? html`<p class="qa-fix">${CHECKS[id].fix}</p>` : ''}${same && list[0].detail ? html`<p class="muted small qa-same">Every one: ${list[0].detail}</p>` : ''}
         ${!filter.acked ? html`<p class="actions qa-tools"><a class="button" href="${queueLink(list[0], qf, 0)}">Work through these →</a>
           ${BATCH[id] ? html`<a class="button secondary" href="${BATCH[id].href}${filter.type ? `${BATCH[id].href.includes('?') ? '&' : '?'}type=${filter.type}` : ''}">${BATCH[id].label}</a>` : ''}</p>` : ''}
-        ${sorter}<div class="table-wrap"><table><tbody>${list.map((r, i) => html`${groupRow(r, i)}<tr>
-          <td><a href="${filter.acked ? link(r) : queueLink(r, qf, posOf(r))}" target="_blank" rel="noopener">${r.name}</a> <span class="tag">${r.type}</span>${
-            SORTS[using] && SORTS[using].num && r.sort_num != null ? html` <span class="muted small qa-num">${SORTS[using].num(r.sort_num)}</span>` : ''}</td><td>${r.detail}
+        ${sorter}<div class="table-wrap"><table class="qa-rows"><tbody>${list.map((r, i) => html`${groupRow(r, i)}<tr data-nav-row>
+          <td><a href="${filter.acked ? link(r) : queueLink(r, qf, posOf(r))}" target="_blank" rel="noopener" data-nav-open>${r.name}</a> <span class="tag">${r.type}</span>${
+            SORTS[using] && SORTS[using].num && r.sort_num != null ? html` <span class="muted small qa-num">${SORTS[using].num(r.sort_num)}</span>` : ''}</td><td>${same ? '' : rowDetail(id, r.detail)}
             ${r.acked_at ? html`<div class="muted small">OK’d by ${r.acked_by || '?'} on ${r.acked_at.toISOString().slice(0, 10)}${r.note ? ` — ${r.note}` : ''}</div>` : ''}</td>
-          <td class="qa-actions">${ENRICH.includes(id) && !filter.acked ? html`<a class="button secondary" href="${link(r)}/enrich">Enrich…</a> ` : ''}${ackForm(r, back, !!r.acked_at)}</td></tr>`)}</tbody></table></div>${more}`;
+          <td class="qa-actions">${ENRICH.includes(id) && !filter.acked ? html`<a class="button secondary" href="${link(r)}/enrich" data-nav-enrich>Enrich…</a> ` : ''}${ackForm(r, back, !!r.acked_at)}</td></tr>`)}</tbody></table></div>${more}`;
       // completeness hints (info) folded away unless asked for: the errors and warnings first
       return list[0].severity === 'info' && filter.severity !== 'info' && !filter.check
         ? html`<details class="qa-group qa-folded"><summary>${head}</summary>${body}</details>`
         : html`<section class="qa-group">${head}${body}</section>`;
-    })}</div>`;
+    })}<p class="muted small qa-keys"><b>J</b> / <b>K</b> next / previous row · <b>Enter</b> open · <b>R</b> enrich · <b>O</b> OK… · <b>C</b> open a case</p></div></div>`;
+}
+
+// the checks with findings, by level, beside the groups: a jump list that narrows the page to one check
+function checkList(allCounts, filter, q) {
+  const levels = filter.severity ? [filter.severity] : ['error', 'warning'];
+  const rows = allCounts.filter((c) => levels.includes(c.severity)).sort((a, b) => SEVERITIES.indexOf(a.severity) - SEVERITIES.indexOf(b.severity) || b.n - a.n);
+  if (!rows.length) return '';
+  return html`<nav class="qa-checks" aria-label="Checks">${levels.map((lv) => {
+    const of = rows.filter((c) => c.severity === lv);
+    return of.length ? html`<div class="qa-checks-title">${SEVERITY_TEXT[lv].replace(/ —.*/, '')}</div>${of.map((c) => html`<a href="${q({ check: c.check_id, severity: lv })}"${filter.check === c.check_id && (!filter.severity || filter.severity === lv) ? html` aria-current="true"` : ''}>
+      <span>${CHECKS[c.check_id] ? CHECKS[c.check_id].title : c.check_id}</span><span class="nav-count${lv === 'error' ? ' nav-count-error' : ''}">${String(c.n)}</span></a>`)}` : '';
+  })}${filter.check ? html`<a href="${q({ check: '', severity: '' })}" class="qa-checks-all">← all checks</a>` : ''}</nav>`;
 }
 
 // How current the stored result is (125): a line for the quality page and the dashboard.
@@ -637,5 +671,5 @@ async function unack(db, { check_id: checkId, issue_key: issueKey }) {
   await db.query('DELETE FROM quality_acks WHERE check_id = $1 AND issue_key = $2', [checkId, issueKey]);
 }
 
-module.exports = { CHECKS, SEVERITIES, SORTS, sortsOf, defaultSort, issues, counts, page, entityBox, ack, unack, start, stop, current, isFresh, refresh, status, queued, settled, statusLine, stale, drift, failures,
+module.exports = { ackForm, ENRICH, link, CHECKS, SEVERITIES, SORTS, sortsOf, defaultSort, issues, counts, page, entityBox, ack, unack, start, stop, current, isFresh, refresh, status, queued, settled, statusLine, stale, drift, failures,
   filterOf, filterQuery, queue, next, queueLink, queueBar };

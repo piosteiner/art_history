@@ -27,7 +27,9 @@ export function initRelevance() {
   const bar = document.createElement('div');
   bar.className = 'form-relevance';
   bar.setAttribute('aria-live', 'polite');
-  (nav || form.querySelector('.form-section') || form).insertAdjacentElement(nav ? 'afterend' : 'beforebegin', bar);
+  const body = form.querySelector('.form-body');
+  if (body) body.prepend(bar);   // the sections' list stands beside the form (forms.js): the checklist heads the fields
+  else (nav || form.querySelector('.form-section') || form).insertAdjacentElement(nav ? 'afterend' : 'beforebegin', bar);
   const note = document.createElement('div');
   note.className = 'hint relevance-note';
   if (driver) driver.closest('.field').append(note); else bar.insertAdjacentElement('afterend', note);   // no driver: under the checklist
@@ -70,13 +72,17 @@ export function initRelevance() {
     const sorted = [...(ids || []).map((id) => byId.get(id)).filter(Boolean), ...sections.filter((s) => !(ids || []).includes(s.id.replace(/^sec-/, '')))];
     const anchor = sections[0];
     let after = anchor.previousSibling;   // keep the sections where the first one was
-    for (const s of sorted) { after ? after.after(s) : form.prepend(s); after = s; }
-    if (nav) nav.replaceChildren(...sorted.flatMap((s, i) => {
-      const a = document.createElement('a');
-      a.href = `#${s.id}`;
-      a.textContent = s.querySelector('.form-section-title')?.textContent || s.id;
-      return i ? [' · ', a] : [a];
-    }));
+    const parent = anchor.parentNode;
+    for (const s of sorted) { after ? after.after(s) : parent.prepend(s); after = s; }
+    if (nav) {
+      const extra = [...nav.querySelectorAll('.form-nav-advanced')];   // "Advanced" (the slug) stays last
+      nav.replaceChildren(...sorted.map((s) => {
+        const a = document.createElement('a');
+        a.href = `#${s.id}`;
+        a.textContent = s.querySelector('.form-section-title')?.textContent || s.id;
+        return a;
+      }), ...extra);
+    }
   }
 
   function update() {
@@ -128,12 +134,16 @@ export function initRelevance() {
     for (const sec of sections) sec.hidden = ![...sec.querySelectorAll('.field')].some((f) => !f.hidden);
     for (const d of groups) d.hidden = ![...d.querySelectorAll('.field')].some((f) => !f.hidden);
     order(set.sections);
-    // the jump links of hidden sections go with them (the separators too)
+    // the jump links of hidden sections go with them; the others say whether their section still needs something
+    // (n needed), has something filled in (✓) or nothing yet
     if (nav) for (const a of nav.querySelectorAll('a')) {
       const sec = document.getElementById(a.getAttribute('href').slice(1));
       a.hidden = !!(sec && sec.hidden);
-      const sep = a.previousSibling;
-      if (sep && sep.nodeType === Node.TEXT_NODE) sep.textContent = a.hidden ? '' : ' · ';
+      if (!sec || !sec.classList.contains('form-section')) continue;
+      const own = fields.filter((f) => sec.contains(f.el) && !f.el.hidden);
+      const need = own.filter((f) => f.el.classList.contains('needed')).length;
+      a.dataset.state = need ? 'needed' : own.some((f) => !isEmpty(f)) ? 'filled' : 'empty';
+      if (need) a.dataset.need = `${need} needed`; else delete a.dataset.need;
     }
     const hidden = fields.filter((f) => f.el.hidden).length;
     const hideable = fields.filter((f) => f.el.classList.contains('unusual') || f.el.hidden

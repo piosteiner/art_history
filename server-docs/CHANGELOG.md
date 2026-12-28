@@ -2,6 +2,44 @@
 
 Format: date — what — why — how to revert.
 
+## 2026-12-28
+
+### CMS: new layout and workflow — side menu, Your work, Inbox, entry header with tabs, Publish bar, Quality, Ctrl+K
+- **What** (no migration; `backend/src/admin/`):
+  - Side menu instead of the top bar (`html.js` `sideMenu()`): Your work, Inbox (with its count), the four groups,
+    "Public site" and "Admin" folded; the current page marked; folds to a rail (remembered, `static/theme.js`); on
+    phones behind ☰. Counts in `nav-counts.js` (cached a minute, fresh on the first page after any POST).
+  - Start page "Your work" (`routes/dashboard.js`): continue where you left off (unpublished working copies, your
+    unfinished new entries), the next item of the inbox, recent changes in words ("Changed Date, Medium of …") with
+    Mine / Everyone / Scripts.
+  - Inbox `/inbox` (`routes/inbox.js`): Quality errors, open cases, source notes to proofread, new feedback (warnings
+    on request) in one list with the detail beside; keys J/K, Enter/E, R, O, C, S (skip for today).
+  - Entry header (`entry-head.js`) on the view and edit page: Edit, Enrich…, Wikidata…, Open a case…, a More menu
+    (History, Merge…, Change type…, Delete…) and tabs (Overview, Fields, Provenance, Images, Relationships, Numbers,
+    History) that stay at the top and jump to their section.
+  - Edit form: the sections listed beside it with ✓ / "n needed" (≥ 1200 px), the slug under "Advanced" for existing
+    entries, a Publish bar at the bottom of the screen naming the unpublished changes, "saved at once" sections marked;
+    further numbers and reference records added and removed on the entry page itself.
+  - Quality: the checks listed beside the findings, compact rows, a detail shared by every row said once, "OK…"
+    opening a small box asking why; keys as in the inbox. Six checks had no title (`auto_created`,
+    `group_parts_missing`, `part_missing_data`, `provenance_forced_transfer`, `provenance_last_owner`,
+    `provenance_map_end`) — the page showed their keys and **"Mark as OK" silently did nothing for them** (`ack()`
+    ignores unknown checks); named now, and an e2e test makes sure every check of `quality_issues_live` has a title.
+  - Ctrl+K jump box (`editor/palette.js`): entries, pages, "New …", and on an entry its actions.
+  - Tests: `test/e2e/cms-layout.spec.js` (new), `menu.spec.js` rewritten, others adjusted.
+  - The e2e fixture server moves from :3017 to :3026 — :3017 is videos-piogino's since 2026-12-24, so the e2e run
+    could not start (`test/e2e/env.js`, `wikidata-fixtures.js`). The second shard's database `arthistory_test_1` had
+    `source_notes` from an early draft of migration 253 (key `source_id`, no `id`, so its audit failed); repaired by hand
+    (empty table: `id` identity as key, `source_id` unique), so it matches the other shards.
+  - `static/admin.css` keeps the old top bar's rules for the minutes in which old pages meet the new file during a deploy.
+- **Why:** owner (2026-12-28): workflow and design were their main concerns with the CMS; ten proposals shown as a
+  before/after mockup, "i like all changes, can you implement them?".
+- **Incident while building:** `src/admin/static/admin.css` and `static/theme.js` are served live from disk by
+  production. They were edited in place from about 15:10 to 15:54 UTC, so the live CMS showed the new CSS with the
+  old HTML (the top bar unstyled) until they were restored from git. Development now happens in `static-dev/` only;
+  the files are copied into `static/` at deploy.
+- **Revert:** `git revert` of this commit + `backend/deploy.sh`.
+
 ## 2026-12-18
 
 ### New site meals.piogino.ch (not art history — recorded here because it shares the server)

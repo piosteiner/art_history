@@ -37,8 +37,8 @@ test('further numbers: the owner\'s inventory number and a catalogue number; eac
   // the artwork's page lists them and links to the edit page
   await userA.goto('/artworks/sunflowers-national-gallery');
   await expect(userA.locator('#numbers table')).toContainText('F 454');
-  await expect(userA.locator('#numbers button[formaction]')).toHaveCount(0);  // removed on the edit page only
-  await expect(userA.locator('#numbers a', { hasText: 'edit page' })).toHaveAttribute('href', '/artworks/sunflowers-national-gallery/edit#numbers');
+  await expect(userA.locator('#numbers button[formaction]')).toHaveCount(0);  // not part of any entry form
+  await expect(userA.locator('#numbers .add-inline > summary')).toHaveText('+ Add a number');   // added here too (2026-12-28)
   // removed on the edit page, back there
   sql("INSERT INTO artwork_numbers (artwork_id, number, label) VALUES (entity_id('artwork', 'sunflowers-national-gallery'), 'X 1', 'to remove')");
   await userA.goto('/artworks/sunflowers-national-gallery/edit');

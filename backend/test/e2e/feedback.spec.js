@@ -22,7 +22,7 @@ test('feedback: sent through the API, checked; in the CMS with page and elements
 
   // the CMS: the menu counts the new one; the card with the page, the elements in words, the message, the address
   await userA.goto('/feedback');
-  await expect(userA.locator('header.top a[href="/feedback"] .nav-count')).toHaveText('1');
+  await expect(userA.locator('.side a[href="/feedback"] .nav-count')).toHaveText('1');
   const card = userA.locator('.feedback-card');
   await expect(card.locator('.fb-kind')).toHaveText('Bug');
   await expect(card.locator('.feedback-elements li')).toContainText(/list item.*in “Provenance”.*Bought at auction/);
@@ -37,7 +37,7 @@ test('feedback: sent through the API, checked; in the CMS with page and elements
   await card.locator('textarea[name=note_md]').fill('Check the auction catalogue.');
   await Promise.all([userA.waitForURL(/\/feedback/), card.locator('button:has-text("Save note")').click()]);
   expect(sql('SELECT status || \' \' || note_md FROM feedback')).toBe('read Check the auction catalogue.');
-  await expect(userA.locator('header.top a[href="/feedback"] .nav-count')).toHaveCount(0);
+  await expect(userA.locator('.side a[href="/feedback"] .nav-count')).toHaveCount(0);
 
   // to the roadmap: an unpublished item in Später with the message quoted, linked back; the feedback "on the roadmap"
   await Promise.all([userA.waitForURL(/\/roadmap\/\d+\/edit\?done=from-feedback/), userA.locator('.feedback-card button:has-text("Add to roadmap")').click()]);

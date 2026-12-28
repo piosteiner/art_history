@@ -47,3 +47,30 @@
     });
   });
 })();
+
+// The side menu (html.js): folded to a rail on wide screens — remembered, and set here before the page is drawn so
+// it doesn't jump; on a phone the menu button opens it over the page (Esc or a click outside closes it).
+(function () {
+  var KEY = 'arthistory-admin:side';
+  try { if (localStorage.getItem(KEY) === 'folded') document.documentElement.setAttribute('data-side', 'folded'); } catch (e) { /* unfolded */ }
+  document.addEventListener('DOMContentLoaded', function () {
+    var open = document.querySelector('[data-side-open]');
+    function setOpen(on) {
+      document.body.classList.toggle('side-open', on);
+      if (open) open.setAttribute('aria-expanded', on ? 'true' : 'false');
+    }
+    document.querySelectorAll('[data-side-fold]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var folded = document.documentElement.getAttribute('data-side') !== 'folded';
+        if (folded) document.documentElement.setAttribute('data-side', 'folded');
+        else document.documentElement.removeAttribute('data-side');
+        try { if (folded) localStorage.setItem(KEY, 'folded'); else localStorage.removeItem(KEY); } catch (e) { /* for this page */ }
+      });
+    });
+    if (open) open.addEventListener('click', function () { setOpen(!document.body.classList.contains('side-open')); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+    document.addEventListener('click', function (e) {
+      if (document.body.classList.contains('side-open') && !e.target.closest('.side, [data-side-open]')) setOpen(false);
+    });
+  });
+})();

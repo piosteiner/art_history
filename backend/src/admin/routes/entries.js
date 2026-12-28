@@ -41,6 +41,7 @@ const privateImages = require('./private-images');
 const sourceNotes = require('./source-notes');
 const provenance = require('../provenance');
 const numbers = require('../numbers');
+const { entryHead } = require('../entry-head');
 const citations = require('../citations');
 const identifiers = require('../identifiers');
 const imagesearch = require('../imagesearch');
@@ -675,17 +676,8 @@ router.get('/:plural/:slug', async (req, res) => {
   const main = imgs[0];
   send(req, res, {
     title: name, page: { type: t.type, slug: e.slug, mode: 'view', webUrl: e.doc.web_url || e.doc.website_url || null },   // its web page: offered in the sources dialogs (editor/cites.js)
-    body: html`<p class="muted"><a href="/${t.folder}">${humanize(t.folder)}</a> / ${e.slug}
-      <span class="small">· no. <b>${e.public_id}</b> · <a href="${SITE}/${t.folder}/${e.public_id}/${e.slug}" target="_blank" rel="noopener" title="the public address — the number stays when the name changes">public page ↗</a></span></p>
-      <div class="bar"><h1 class="grow">${name}</h1>
-        <a class="button" href="/${t.folder}/${e.slug}/edit${inQueue}">Edit</a>
-        <a class="button secondary" href="/${t.folder}/${e.slug}/enrich" title="Wikidata, the GND and SIKART on one page">Enrich…</a>
-        <a class="button secondary" href="/${t.folder}/${e.slug}/wikidata">Wikidata…</a>
-        <a class="button secondary" href="/open-cases/new?type=${t.type}&amp;slug=${encodeURIComponent(e.slug)}&amp;back=${encodeURIComponent(`/${t.folder}/${e.slug}`)}" title="Something to follow up — a book to consult, a museum to ask — also when the Quality page finds nothing">Open a case…</a>
-        <a class="button secondary" href="/${t.folder}/${e.slug}/history">History</a>
-        <a class="button secondary" href="/${t.folder}/${e.slug}/merge">Merge…</a>
-        ${CONVERTIBLE.includes(t.type) ? html`<a class="button secondary" href="/${t.folder}/${e.slug}/convert">Change type…</a>` : ''}
-        <a class="button secondary" href="/${t.folder}/${e.slug}/delete">Delete</a></div>
+    body: html`${await entryHead({ t, e, mode: 'view', queue: queueOf(req) || '',
+        counts: { provenance: provSteps.filter((p) => p.id).length, images: imgs.length, relationships: otherRels.length + incoming.rows.length } })}
       ${pending ? unpublishedBanner(t, e, { ...pending, fields: await unpublishedFields(t, e) }, false) : ''}
       ${autoFlag ? html`<div class="flash warn auto-banner"><b>To complete:</b> created automatically
         ${autoFlag.from ? html`while adding <a href="/${BY_TYPE[autoFlag.from.type].folder}/${autoFlag.from.slug}">${autoFlag.from.name}</a>` : ''}
@@ -743,7 +735,7 @@ router.get('/:plural/:slug', async (req, res) => {
       ${await (async () => {
         const ids = await identifiers.list(adminPool, t.type, e.id);
         const available = identifiers.forType(await identifiers.authorities(adminPool), t.type).filter((a) => !ids.some((x) => x.code === a.code));
-        return identifiers.forType(await identifiers.authorities(adminPool), t.type).length ? identifiers.section({ t, e, ids }) : '';
+        return identifiers.forType(await identifiers.authorities(adminPool), t.type).length ? identifiers.section({ t, e, ids, available }) : '';
       })()}
       ${t.imageFk ? images.section({ t, e, images: imgs, licenseList: await images.licenses(adminPool) }) : ''}
       ${t.type === 'artwork' ? await privateImages.section(e, req.user) : ''}
@@ -981,7 +973,7 @@ router.get('/:plural/:slug/edit', async (req, res) => {
     collab: { key: `${t.type}:${e.id}:${epoch}`, state, published: drafts.formKeys(e.doc, t, e.slug) }, queue: queueOf(req) });
   const bar = queueOf(req) ? qaSlot(t, e, queueOf(req), await quality.issues(adminPool, { entity: { type: t.type, id: e.id } }), false, { barOnly: true }) : '';
   send(req, res, { title: `Edit ${e.name}`, page: { type: t.type, slug: e.slug, mode: 'edit' },
-    body: html`<h1>Edit ${e.name}</h1>${bar}${banner}${form}${t.type === 'artwork' ? numbers.formsAfter(e) : ''}${authorityList.length ? identifiers.formsAfter(t, e) : ''}${await citeDialogs(t, e, req.user)}` });
+    body: html`${await entryHead({ t, e, mode: 'edit', queue: queueOf(req) || '' })}${bar}${banner}${form}${t.type === 'artwork' ? numbers.formsAfter(e) : ''}${authorityList.length ? identifiers.formsAfter(t, e) : ''}${await citeDialogs(t, e, req.user)}` });
 });
 
 // The sources of the fields on the edit page: one dialog per citable field, after the form (forms can't nest);
@@ -1025,7 +1017,7 @@ async function refusedEdit(req, res, t, e, result) {
   const form = entityForm({ t, slug: working.slug || e.slug, f: formFromBody(working), ctx,
     action: `/${t.folder}/${e.slug}`, errors: result.errors, version: working.version, collab: { key: `${t.type}:${e.id}:${epoch}`, state, published }, queue: queueOf(req) });
   return send(req, res, { title: `Edit ${e.name}`, status: 422, page: { type: t.type, slug: e.slug, mode: 'edit' },
-    body: html`<h1>Edit ${e.name}</h1>${form}` });
+    body: html`${await entryHead({ t, e, mode: 'edit', queue: queueOf(req) || '' })}${form}` });
 }
 
 // the Quality queue a page was opened from (?queue=…, quality.queueLink) — kept through Edit and Publish

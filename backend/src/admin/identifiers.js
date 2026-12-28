@@ -86,22 +86,29 @@ const COMPARE = ({ t, e, ids }) => {
       <span class="muted small">the lexicon of the Swiss Institute for Art Research (SIK-ISEA): life data, places, Heimatort, GND and VIAF — cited as the source</span></p>` : ''}`;
 };
 
-// The entry's page: the records with their links and the comparisons; added and removed on the edit page.
-function section({ t, e, ids }) {
+// The entry's page: the records with their links and the comparisons — added and removed right here (2026-12-28;
+// they are on the edit page too, marked as saved at once).
+function section({ t, e, ids, available = [] }) {
   return html`<section id="reference-records"><h2>Reference records</h2>
     <p class="muted small">The numbers of this ${t.type} in authority files — they say exactly who or what is meant, and lead to curated records.</p>
-    ${ids.length ? html`<ul class="identifiers">${ids.map((x) => html`<li><b>${x.name}</b>: <a href="${x.url}" target="_blank" rel="noopener">${x.value} ↗</a></li>`)}</ul>`
+    ${ids.length ? html`<ul class="identifiers">${ids.map((x) => html`<li><b>${x.name}</b>: <a href="${x.url}" target="_blank" rel="noopener">${x.value} ↗</a>
+      <form method="post" action="/identifiers/${x.id}/delete" class="inline"><button class="link small">remove</button></form></li>`)}</ul>`
       : html`<p class="muted small">None yet.</p>`}
     ${COMPARE({ t, e, ids })}
-    <p class="small"><a href="/${t.folder}/${e.slug}/edit#reference-records">Add or remove reference records on the edit page →</a></p>
+    ${available && available.length ? html`<details class="add-inline"><summary class="button secondary">+ Add a reference record</summary>
+      <form method="post" action="/${t.folder}/${e.slug}/identifiers" class="form bar">
+        <select name="authority" aria-label="authority">${available.map((a) => html`<option value="${a.code}">${a.name}</option>`)}</select>
+        <input name="value" class="grow" placeholder="the number — or paste the link of the record" aria-label="number or link" required>
+        <button>Add</button></form>
+      <div class="hint">Wikidata knows most of them: “Wikidata…” takes them over. Saved at once.</div></details>` : ''}
   </section>`;
 }
 
 // The edit page, under the Wikidata id: inside the entry's form, every control names a form of its own (formsAfter) —
 // saved at once, never part of the shared working copy (like numbers.js).
 function editSection({ e, t, ids, available }) {
-  return html`<div id="reference-records" class="identifiers-edit"><h3>Reference records</h3>
-    <p class="muted small">Numbers in authority files (GND, ULAN, SIKART …). Saved at once, not with Publish.</p>
+  return html`<div id="reference-records" class="identifiers-edit saved-at-once"><h3>Reference records <span class="saved-badge">saved at once — not part of Publish</span></h3>
+    <p class="muted small">Numbers in authority files (GND, ULAN, SIKART …).</p>
     ${ids.length ? html`<ul class="identifiers">${ids.map((x) => html`<li><b>${x.name}</b>: <a href="${x.url}" target="_blank" rel="noopener">${x.value} ↗</a>
       <button class="link small" form="identifiers-delete" formaction="/identifiers/${x.id}/delete?back=edit">remove</button></li>`)}</ul>` : ''}
     ${available.length ? html`<details><summary class="button secondary">+ Add a reference record</summary>

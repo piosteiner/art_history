@@ -8,7 +8,9 @@ const { html } = require('../html');
 const { search, resultsPage, lookup } = require('../search');
 const quality = require('../quality');
 const placefinder = require('../placefinder');
-const { humanize, formToDoc } = require('../forms');
+const { humanize, formToDoc, fieldLabel } = require('../forms');
+const navCounts = require('../nav-counts');
+const inbox = require('./inbox');
 const autocreate = require('../autocreate');
 const provenance = require('../provenance');
 const wikidata = require('../wikidata');
@@ -45,21 +47,53 @@ router.get('/geocode', async (req, res) => {
   }
 });
 
+// "Your work" (owner 2026-12-28, after the before/after mock-ups): what is in progress, what waits next, recent
+// changes in words — no longer the entry counts (they are on /statistik and under each list).
+const TABLE_NOUN = Object.fromEntries(TYPES.map((t) => [t.table, { type: t.type, noun: t.type === 'term' ? 'glossary term' : t.type === 'literature' ? 'literary work' : t.type }]));
+const OTHER_NOUN = { relationships: 'relationship', citations: 'source', images: 'image', provenance: 'provenance step', artwork_numbers: 'number',
+  provenance_records: 'provenance record', entry_names: 'name', changelog_entries: 'changelog day', changelog_items: 'changelog bullet', roadmap_items: 'roadmap item',
+  search_synonyms: 'search words', pages: 'page', open_cases: 'open case', authorities: 'reference record', entry_identifiers: 'reference record' };
+const VERB = { insert: 'Added', update: 'Changed', delete: 'Deleted' };
+const CHANGES = { mine: 'Mine', all: 'Everyone', scripts: 'Scripts' };
+
+// one line per saved change (a transaction): "Changed Date, Medium of <a>San Matteo …</a>" + how many rows it touched
+function recentLine(rows) {
+  const h = rows[0];
+  const ent = TABLE_NOUN[h.table_name];
+  const noun = ent ? ent.noun : OTHER_NOUN[h.table_name] || h.table_name.replace(/_/g, ' ');
+  const keys = h.action === 'update' ? [...new Set(Object.keys(h.diff || {}).map((k) => (ent ? fieldLabel(ent.type, k) : humanize(k)).replace(/ label$/i, '')))] : [];
+  const what = h.link && h.action !== 'delete' ? html`<a href="/${h.link}">${h.what || noun}</a>` : html`<b>${h.what || noun}</b>`;   // (history() names it: "source for names — Wikidata Q…")
+  const text = h.action === 'update' && keys.length
+    ? html`Changed ${keys.slice(0, 4).join(', ')}${keys.length > 4 ? ` and ${keys.length - 4} more` : ''} of ${ent ? '' : `the ${noun} `}${what}`
+    : ent ? html`${VERB[h.action] || h.action} the ${noun} ${what}` : html`${VERB[h.action] || h.action} ${h.what ? what : html`a ${noun}`}`;
+  const n = h.tx_rows || rows.length;
+  const who = h.username || (h.source === 'admin' ? '' : h.source);
+  return html`<li class="recent-line"><span class="muted recent-when" title="${h.changed_at.toISOString()}">${when(h.changed_at)}</span>
+    <span class="recent-what">${text}${n > 1 ? html` <span class="muted small">(${String(n)} changes in one save)</span>` : ''}${h.reverts ? html` <span class="tag">↩ revert</span>` : ''}</span>
+    <span class="muted small recent-who">${who}${h.source !== 'admin' && h.username ? html` <span class="tag">${h.source}</span>` : ''}</span>
+    <span class="recent-undo">${h.action === 'update' && h.link ? html`<a href="/${h.link.replace(/\/edit$/, '')}/history">see</a> · ` : ''}<a href="/revert/${h.txid}" title="See exactly what changed, and undo it">undo…</a></span></li>`;
+}
+
 router.get('/', async (req, res) => {
-  const counts = Object.fromEntries((await adminPool.query(
-    'SELECT type::text, count(*)::int AS n FROM entity_index GROUP BY type')).rows.map((r) => [r.type, r.n]));
-  const rels = (await adminPool.query('SELECT count(*)::int AS n FROM relationships')).rows[0].n;
-  const recent = await history(adminPool, 'true', [], { limit: 15 });
+  const changes = CHANGES[req.query.changes] ? req.query.changes : 'all';
+  const where = changes === 'mine' ? 'a.user_id = $1' : changes === 'scripts' ? "a.source <> 'admin'" : 'true';
+  const recentRows = (await history(adminPool, where, changes === 'mine' ? [req.user.id] : [], { limit: 80 })).rows;
+  const groups = [];
+  for (const r of recentRows) {
+    const last = groups[groups.length - 1];
+    if (last && last[0].txid === r.txid) last.push(r); else groups.push([r]);
+  }
   // the stored findings (never computed here: a page must not wait for the checks) — a moment behind after a change
   await quality.current(adminPool, { wait: 1500 });
-  const [qaCounts, qaStatus] = await Promise.all([quality.counts(adminPool), quality.status(adminPool)]);
-  const qaTotal = (s) => qaCounts.filter((c) => c.severity === s).reduce((n, c) => n + c.n, 0);
+  const qaStatus = await quality.status(adminPool);
+  await navCounts.refresh();
+  const c = navCounts.counts();
   const unpublishedRows = (await adminPool.query(`
     SELECT d.entity_type::text AS type, e.slug, e.name, d.contributors, d.updated_at FROM live_docs d
     JOIN entity_index e ON e.type = d.entity_type AND e.id = d.entity_id
     WHERE d.dirty ORDER BY d.updated_at DESC LIMIT 30`)).rows;
   const myDrafts = (await adminPool.query(`
-    SELECT d.entity_type::text AS type, d.updated_at, e.slug, e.name FROM admin_drafts d
+    SELECT d.entity_type::text AS type, d.updated_at, e.slug, coalesce(e.name, nullif(d.form->>'f.name', ''), nullif(d.form->>'f.title', '')) AS name FROM admin_drafts d
     LEFT JOIN entity_index e ON e.type = d.entity_type AND e.id = d.entity_id
     WHERE d.user_id = $1 AND d.entity_id IS NULL ORDER BY d.updated_at DESC`, [req.user.id])).rows;
   // planned provenance (096): steps dated after today — due ones ask whether they happened, the others wait
@@ -70,29 +104,46 @@ router.get('/', async (req, res) => {
     WHERE p.check_after IS NOT NULL ORDER BY p.check_after, w.title LIMIT 50`)).rows;
   const due = planned.filter((p) => p.check_due);
   const upcoming = planned.filter((p) => !p.check_due);
+  const next = (await inbox.items(adminPool, 'all', '/')).slice(0, 1)[0];
+  const counts = Object.fromEntries((await adminPool.query(
+    'SELECT type::text, count(*)::int AS n FROM entity_index GROUP BY type')).rows.map((r) => [r.type, r.n]));
+  const inProgress = unpublishedRows.length + myDrafts.length;
   send(req, res, {
-    title: 'Dashboard',
-    body: html`<h1>Dashboard</h1>
+    title: 'Your work',
+    body: html`<div class="bar"><h1 class="grow">Your work</h1><span class="muted small">${quality.statusLine(qaStatus)}</span></div>
       ${quality.stale(qaStatus) || qaStatus.failures ? html`<div class="flash error qa-alert"><b>Data quality needs attention:</b>
         ${quality.stale(qaStatus) ? html`the checks are stuck (${qaStatus.waiting} waiting)` : ''}${quality.stale(qaStatus) && qaStatus.failures ? ' · ' : ''}${
         qaStatus.failures ? html`${qaStatus.failures} ${qaStatus.failures === 1 ? 'entry' : 'entries'} could not be checked` : ''} — <a href="/quality">Data quality</a>.</div>` : ''}
-      ${unpublishedRows.length ? html`<div class="flash draft"><b>Unpublished changes:</b> ${unpublishedRows.map((d, i) => html`${i ? ' · ' : ''}<a href="/${BY_TYPE[d.type].folder}/${d.slug}/edit">${d.name}</a>
-        <span class="muted small">${d.contributors.join(', ')} · ${when(d.updated_at)}</span>`)}</div>` : ''}
-      ${myDrafts.length ? html`<div class="flash draft"><b>Your unsaved drafts:</b> ${myDrafts.map((d, i) => html`${i ? ' · ' : ''}<a href="/${BY_TYPE[d.type].folder}/${d.slug ? `${d.slug}/edit` : 'new'}?draft=1">${d.name || `new ${d.type}`}</a>
-        <span class="muted small">${when(d.updated_at)}</span>`)}</div>` : ''}
       ${due.length ? html`<div class="flash warn planned-reminder"><b>Planned provenance — did it happen?</b>
         <ul>${due.map((p) => html`<li><a href="/artworks/${p.slug}#provenance">${p.title}</a>${p.who ? html` · ${p.who}` : ''}
           <span class="muted small">planned for ${provenance.dayText(p.check_after)}</span>
           <form method="post" action="/provenance/${p.id}/confirm?back=dashboard" class="inline"><button class="small">Went as planned</button></form>
           <a class="small" href="/provenance/${p.id}/edit">edit</a></li>`)}</ul></div>` : ''}
-      ${upcoming.length ? html`<p class="muted small planned-upcoming">Planned provenance: ${upcoming.map((p, i) => html`${i ? ' · ' : ''}<a href="/artworks/${p.slug}#provenance">${p.title}</a>
-        (${provenance.dayText(p.check_after)})`)} — you will be asked after each date whether it happened as planned.</p>` : ''}
-      <div class="cards">${TYPES.map((t) => html`<a class="card" href="/${t.folder}"><b>${counts[t.type] || 0}</b>${humanize(t.folder)}</a>`)}
-        <div class="card"><b>${rels}</b>Relationships</div>
-        <a class="card qa-card" href="/quality"><b>${qaTotal('error')} · ${qaTotal('warning')}</b>Quality: errors · warnings${
-          qaStatus.waiting || !qaStatus.global_current ? html` <span class="muted small">(updating…)</span>` : ''}</a></div>
-      <h2>Recent changes</h2>${historyTable(recent.rows)}
-      <p><a href="/history">All changes →</a></p>`,
+      <div class="work-grid">
+        <section class="work-card work-continue"><h2>Continue where you left off <span class="muted small">${inProgress ? String(inProgress) : ''}</span></h2>
+          ${inProgress ? html`<ul class="work-list">
+            ${unpublishedRows.map((d) => html`<li class="unpublished-row"><span class="tag work-tag">unpublished changes</span><a href="/${BY_TYPE[d.type].folder}/${d.slug}/edit">${d.name}</a>
+              <span class="muted small">${d.contributors.join(', ')} · ${when(d.updated_at)}</span></li>`)}
+            ${myDrafts.map((d) => html`<li class="draft-row"><span class="tag">new ${d.type}, not created</span><a href="/${BY_TYPE[d.type].folder}/${d.slug ? `${d.slug}/edit` : 'new'}?draft=1">${d.name || `New ${d.type}`}</a>
+              <span class="muted small">${when(d.updated_at)}</span></li>`)}</ul>`
+          : html`<p class="muted">Nothing in progress — no unpublished changes, no unfinished new entries.</p>`}
+          ${upcoming.length ? html`<p class="muted small planned-upcoming">Planned provenance: ${upcoming.map((p, i) => html`${i ? ' · ' : ''}<a href="/artworks/${p.slug}#provenance">${p.title}</a>
+            (${provenance.dayText(p.check_after)})`)} — you will be asked after each date whether it happened as planned.</p>` : ''}</section>
+        <section class="work-card work-next"><h2>Next in your inbox <a class="small" href="/inbox">Open the inbox →</a></h2>
+          ${next ? html`<div class="work-next-item"><div><span class="tag inbox-${next.kind}">${next.label}</span> <b>${next.what}</b></div>
+            <div><a href="${next.href}">${next.name}</a>${next.note ? html` <span class="muted small">· ${next.note}</span>` : ''}</div>
+            <div class="actions">${next.actions}</div></div>` : html`<p class="flash ok">Nothing waiting.</p>`}
+          <div class="work-counts">
+            <a href="/inbox?kind=errors"><b class="${c.errors ? 'err' : ''}">${String(c.errors)}</b>Quality errors</a>
+            <a href="/inbox?kind=cases"><b>${String(c.cases)}</b>open cases</a>
+            <a href="/inbox?kind=notes"><b>${String(c.notes)}</b>notes to proofread</a>
+            <a href="/inbox?kind=feedback"><b>${String(c.feedback)}</b>new feedback</a></div></section>
+      </div>
+      <section class="work-card work-recent"><h2>Recent changes
+        <span class="chips">${Object.entries(CHANGES).map(([k, label]) => html`<a href="/${k === 'all' ? '' : `?changes=${k}`}"${k === changes ? html` aria-current="true"` : ''}>${label}</a>`)}</span>
+        <a class="small" href="/history">All changes →</a></h2>
+        ${groups.length ? html`<ul class="recent-list">${groups.slice(0, 15).map(recentLine)}</ul>` : html`<p class="muted">No changes yet.</p>`}</section>
+      <p class="muted small work-totals">${TYPES.map((t, i) => html`${i ? ' · ' : ''}<a href="/${t.folder}">${String(counts[t.type] || 0)} ${humanize(t.folder).toLowerCase()}</a>`)}</p>`,
   });
 });
 

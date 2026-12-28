@@ -23,7 +23,8 @@ test('a new entry\'s unsaved form survives leaving the page', async ({ userA }) 
   await userA.fill('#f-name', 'Impressionism');
   await expect(userA.locator('.live-status')).toHaveText(/Draft saved/);
   await userA.goto('/');
-  await expect(userA.locator('.flash.draft', { hasText: 'Your unsaved drafts' })).toContainText('new movement');
+  await expect(userA.locator('.work-continue .draft-row', { hasText: 'new movement' })).toContainText('new movement, not created');   // "Your work"
+  await expect(userA.locator('.work-continue .draft-row', { hasText: 'new movement' }).locator('a')).toHaveText('Impressionism');
   await userA.goto('/movements/new');
   await Promise.all([userA.waitForNavigation(), userA.click('.flash.draft a.button')]);
   await expect(userA.locator('#f-name')).toHaveValue('Impressionism');

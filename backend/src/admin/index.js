@@ -145,8 +145,10 @@ router.use((req, res, next) => {
 
 
 // The pages, in this order (the more specific addresses first: /artworks/:slug/numbers before /:plural/:slug/…)
+router.use(require('./nav-counts').fresh);   // the side menu's numbers fresh after a change
 router.use(require('./routes/revert'));
 router.use(require('./routes/dashboard'));
+router.use(require('./routes/inbox'));          // everything waiting, in one list (2026-12-28)
 router.use(require('./routes/queue'));
 router.use(require('./routes/featured'));
 router.use(require('./routes/pages'));

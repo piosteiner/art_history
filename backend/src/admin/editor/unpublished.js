@@ -39,6 +39,16 @@ export function initUnpublished(form, live) {
     }
     summary.hidden = !byField.size;
     summary.textContent = `${byField.size} field${byField.size === 1 ? '' : 's'} with unpublished changes — marked below. Publish makes them public.`;
+    // the same, in the Publish bar that stays at the bottom of the screen (forms.js .form-submit)
+    const pending = form.querySelector('.form-pending');
+    if (pending) {
+      if (!pending.dataset.idle) pending.dataset.idle = pending.textContent;
+      const names = [...byField.keys()].map((f) => (f.querySelector('label')?.textContent || '').replace(/\s+/g, ' ').trim()).filter(Boolean);
+      pending.textContent = byField.size
+        ? `${byField.size} unpublished change${byField.size === 1 ? '' : 's'} — ${names.slice(0, 3).join(', ')}${names.length > 3 ? ' …' : ''}`
+        : pending.dataset.idle;
+      pending.classList.toggle('has-pending', byField.size > 0);
+    }
   };
 
   let timer = null;

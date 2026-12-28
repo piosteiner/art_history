@@ -62,16 +62,26 @@ function errorText(err) {
 const whose = (n) => (n.institution_slug ? html`<a href="/institutions/${n.institution_slug}">${n.institution_name}</a>`
   : n.source_slug ? html`<a href="/bibliography/${n.source_slug}">${n.source_name}</a> <span class="tag">catalogue</span>` : html`<span class="muted">—</span>`);
 
-// The artwork's page: the list, to change on the edit page.
+// The artwork's page: the list, added to and removed from right here (2026-12-28).
 // Each number has its sources (081): the marker after it, as for a provenance step.
 const target = (n) => ({ number: n.id, label: `number ${n.number}` });
+// the fields of a new number, for a form of their own on the artwork's page (ids apart from the edit page's)
+const addFields = () => html`<div class="field-pair"><div class="field"><label for="nv-number">Number</label><input id="nv-number" name="number" required placeholder="e.g. 99 · 204 · 1923/5"></div>
+    <div class="field"><label for="nv-label">Note</label><input id="nv-label" name="label" placeholder="e.g. former inventory number · Lugt"></div></div>
+  <div class="field-pair"><div class="field"><label for="nv-institution">Institution (its inventory number)</label>
+      <input id="nv-institution" name="institution" data-lookup="institution" autocomplete="off" placeholder="the owner, a former holder"></div>
+    <div class="field"><label for="nv-source">or catalogue (a source)</label>
+      <input id="nv-source" name="source" data-lookup="source" autocomplete="off" placeholder="the catalogue raisonné"></div></div>
+  <div class="actions"><button>Add</button> <span class="muted small">Saved at once.</span></div>`;
 function listSection({ e, numbers, cites = {}, recent = [] }) {
   const back = `/artworks/${e.slug}#numbers`;
   return html`<section id="numbers"><h2>Further numbers</h2>
-    ${numbers.length ? html`<div class="table-wrap"><table><thead><tr><th>Number</th><th>Whose</th><th>Note</th></tr></thead><tbody>
-      ${numbers.map((n) => html`<tr><td><b>${n.number}</b> ${citations.marker(cites[n.id], target(n), back, { recent })}</td><td>${whose(n)}</td><td>${n.label || ''}</td></tr>`)}
+    ${numbers.length ? html`<div class="table-wrap"><table><thead><tr><th>Number</th><th>Whose</th><th>Note</th><th></th></tr></thead><tbody>
+      ${numbers.map((n) => html`<tr><td><b>${n.number}</b> ${citations.marker(cites[n.id], target(n), back, { recent })}</td><td>${whose(n)}</td><td>${n.label || ''}</td>
+        <td><form method="post" action="/numbers/${n.id}/delete" class="inline"><button class="link small">remove</button></form></td></tr>`)}
       </tbody></table></div>` : html`<p class="muted small">None.</p>`}
-    <p class="small"><a href="/artworks/${e.slug}/edit#numbers">Add or remove numbers on the edit page →</a></p></section>`;
+    <details class="add-inline"><summary class="button secondary">+ Add a number</summary>
+      <form method="post" action="/artworks/${e.slug}/numbers" class="form">${addFields()}</form></details></section>`;
 }
 
 // The edit page (inside the entry's form, so every control names its own form: formsAfter() renders those) — or, with
@@ -88,9 +98,9 @@ function section({ e, numbers, cites = {}, values = {}, standalone = false }) {
           <div class="field"><label for="n-source">or catalogue (a source)</label>
             <input id="n-source" name="source" value="${v('source')}" data-lookup="source" autocomplete="off" placeholder="the catalogue raisonné"${own}></div></div>
         <div class="actions"><button${own}>Add</button></div>`;
-  return html`<div id="numbers" class="numbers-edit"><h3>Further numbers</h3>
+  return html`<div id="numbers" class="numbers-edit${standalone ? '' : ' saved-at-once'}"><h3>Further numbers ${standalone ? '' : html`<span class="saved-badge">saved at once — not part of Publish</span>`}</h3>
     <p class="muted small">Besides the main inventory number (the institution where it is now): the owner's number when it is
-      on loan, former inventory numbers, the number in a catalogue raisonné. Saved at once, not with Publish.</p>
+      on loan, former inventory numbers, the number in a catalogue raisonné.</p>
     ${numbers.length ? html`<div class="table-wrap"><table><thead><tr><th>Number</th><th>Whose</th><th>Note</th><th></th></tr></thead><tbody>
       ${numbers.map((n) => html`<tr><td><b>${n.number}</b>${standalone ? '' : html` ${citations.trigger(cites[n.id], target(n))}`}</td><td>${whose(n)}</td><td>${n.label || ''}</td>
         <td>${standalone ? '' : html`<button class="link" form="numbers-delete" formaction="/numbers/${n.id}/delete${back}">remove</button>`}</td></tr>`)}

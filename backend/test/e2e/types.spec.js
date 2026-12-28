@@ -42,6 +42,7 @@ test('change type: an institution becomes a person — preview, relationships an
               AND entity_id = entity_id('institution', 'henry-clay-frick')`)).toContain('looks like a person');
 
   await userA.goto('/institutions/henry-clay-frick');
+  await userA.click('.more-menu > summary');
   await Promise.all([userA.waitForNavigation(), userA.click('a:has-text("Change type…")')]);
   await userA.selectOption('#to', 'person');
   await Promise.all([userA.waitForNavigation(), userA.click('button:has-text("Preview")')]);

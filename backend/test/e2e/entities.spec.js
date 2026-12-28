@@ -271,6 +271,7 @@ test('slug: typed text is cleaned as you type; a new entry\'s slug follows the t
   await userA.goto('/artworks/pine-trees-in-the-snow-durer-again/edit');  // existing entry: slug no longer follows
   await typeAtEnd(userA, '#f-title', ' x');
   await expect(slug).toHaveValue('pine-trees-in-the-snow-durer-again');
+  await userA.click('details.form-advanced > summary');   // the slug: under Advanced on an existing entry
   await typeAtEnd(userA, '#f-slug', ' Two');               // …but is still cleaned
   await expect(slug).toHaveValue('pine-trees-in-the-snow-durer-again-two');
   sql("DELETE FROM artworks WHERE slug = 'pine-trees-in-the-snow-durer-again'");
@@ -405,6 +406,7 @@ test('an existing entry: an emptied slug follows the title; the old address redi
   const slug = userA.locator('#f-slug');
   await typeAtEnd(userA, '#f-title', ' Test');
   await expect(slug).toHaveValue('plum-park-in-kameido');                    // not touched: stays (public address)
+  await userA.click('details.form-advanced > summary');   // the slug: under Advanced on an existing entry
   await slug.fill('');                                                       // emptied on purpose: now it follows
   await typeAtEnd(userA, '#f-title', 's');
   await expect(slug).toHaveValue('plum-park-in-kameido-tests');
@@ -413,6 +415,7 @@ test('an existing entry: an emptied slug follows the title; the old address redi
 
   // a working copy whose slug was emptied earlier: on opening the page, it follows the title right away
   await userA.goto('/artworks/plum-park-in-kameido-tests/edit');
+  await userA.click('details.form-advanced > summary');   // the slug: under Advanced on an existing entry
   await userA.locator('#f-slug').fill('');
   await userA.goto('/artworks/plum-park-in-kameido-tests/edit');
   await expect(userA.locator('#f-slug')).toHaveValue('');
@@ -437,6 +440,7 @@ test('a renamed slug: [[links]] in every text follow it; a stale text saved late
   const before = sql(`SELECT translate(encode(convert_to(description_md, 'UTF8'), 'base64'), E'\\n', '') FROM movements WHERE slug = 'post-impressionism'`);  // exact, trailing newline too
   sql(`UPDATE movements SET description_md = 'Seen in [[artwork/the-starry-night|the Night]] and [[artwork/the-starry-night]].' WHERE slug = 'post-impressionism'`);
   await userA.goto('/artworks/the-starry-night/edit');
+  await userA.click('details.form-advanced > summary');   // the slug: under Advanced on an existing entry
   await userA.locator('#f-slug').fill('starry-night');
   await Promise.all([userA.waitForNavigation(), userA.click('form.form > .actions button')]);
   await expect(userA).toHaveURL(/\/artworks\/starry-night\?done=published/);

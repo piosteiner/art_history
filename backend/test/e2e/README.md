@@ -15,7 +15,7 @@ npx playwright show-trace test/e2e/.results/<…>/trace.zip   # what the browser
   :3021 (`arthistory_test_2` + :3022 for a third; 3008 and 3009 belong to other projects since 2026-11-13) — created once with `db/setup.sh <name>`, reset before every run
   (`reset.sql`) and filled from the frozen sample `fixtures/content/` (not the live `content/` snapshot); two users with
   passwords generated per run (stored in the OS temp dir, never in the repo). Dev (`arthistory_dev`, :3011) and
-  production are never touched. The fixture server (:3017 — :3007 belongs to another project since 2026-11-10) is shared. Use `API` / `BASE` from `helpers.js` — never a port.
+  production are never touched. The fixture server (:3026 — :3007 and :3017 belong to other projects since 2026-11-10 and 2026-12-24) is shared. Use `API` / `BASE` from `helpers.js` — never a port.
 - **Offline:** OpenStreetMap tiles are intercepted and answered with a blank image.
 - **deploy.sh runs them** before migrating/reloading production; a failure stops the deploy
   (`deploy.sh --skip-tests` for emergencies only).

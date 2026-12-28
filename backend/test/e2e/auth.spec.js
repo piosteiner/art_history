@@ -21,8 +21,8 @@ test('wrong password is rejected with a message', async ({ page }) => {
 test('login, dashboard, logout', async ({ browser }) => {
   // its own login: logging out ends the session, so not the shared one of the other tests (helpers.js)
   const userA = await login(browser, 'tester');
-  await expect(userA.locator('h1')).toHaveText('Dashboard');
-  await expect(userA.locator('.card').first()).toBeVisible();
+  await expect(userA.locator('h1')).toHaveText('Your work');
+  await expect(userA.locator('.work-card').first()).toBeVisible();
   await userA.click('form[action="/logout"] button');
   await expect(userA).toHaveURL(/\/login$/);
   await userA.goto('/');

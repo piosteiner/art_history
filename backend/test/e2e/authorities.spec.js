@@ -26,7 +26,7 @@ test('reference records: a number or the record\'s link; one number names one en
   await userA.goto('/artists/paul-gauguin');
   await expect(section.locator('a[href="https://d-nb.info/gnd/118538489"]')).toBeVisible();
   await expect(section.locator('a:has-text("Compare with the GND…")')).toBeVisible();
-  await expect(section.locator('button')).toHaveCount(0);
+  await expect(section.locator('button:has-text("remove")')).toHaveCount(1);       // and removes or adds there too (2026-12-28)
 
   // the same number on another entry: refused, naming the entry it belongs to
   await userA.goto('/artists/vincent-van-gogh/edit');

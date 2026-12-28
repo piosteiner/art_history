@@ -13,7 +13,7 @@ test('the queue: info folded, work through a check entry by entry, then back to 
   await userA.goto('/quality');
   const folded = userA.locator('details.qa-folded', { hasText: 'No Wikidata id' });
   await expect(folded).not.toHaveAttribute('open', '');
-  await folded.locator('summary').click();
+  await folded.locator(':scope > summary').click();
   await expect(folded.locator('a:has-text("Find Wikidata items for these…")')).toBeVisible();
 
   await userA.goto('/quality?check=no_wikidata_id&type=person');

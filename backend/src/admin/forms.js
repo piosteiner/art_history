@@ -612,18 +612,25 @@ function entityForm({ t, slug, f, ctx, action, errors, isNew, version, collab = 
         <div class="hint">Added with the entry when you press Create.</div></div>` : ''}
 
     ${(() => {
-      const one = (key) => (key === 'slug' ? slugField : fieldInput(key, t.fields[key], f, ctx));
+      // an existing entry's slug (its address) is rarely changed: under "Advanced" at the end (2026-12-28) — a new
+      // entry's stays first, made from its name as it is typed; a slug the server refused stays where it is seen
+      const slugLater = !isNew && !ctx.errorKeys.has('slug');
+      const one = (key) => (key === 'slug' ? (slugLater ? '' : slugField) : fieldInput(key, t.fields[key], f, ctx));
       const sections = sectionsOf(t);
-      return html`${sections.length > 2 ? html`<nav class="form-nav small" aria-label="Sections">${sections.map((sec, i) => html`${i ? ' · ' : ''}<a href="#sec-${sec.id}">${sec.title}</a>`)}</nav>` : ''}
-        ${sections.map((sec) => html`<section class="form-section" id="sec-${sec.id}"><h2 class="form-section-title">${sec.title}</h2>
+      // the sections' list beside the form on wide screens (staying in view, marked filled / needed by
+      // editor/relevance.js, the one in view by editor/formnav.js), a line of links above it on narrow ones
+      return html`<div class="form-layout${sections.length > 2 ? ' has-nav' : ''}">${sections.length > 2 ? html`<nav class="form-nav small" aria-label="Sections">${sections.map((sec) => html`<a href="#sec-${sec.id}">${sec.title}</a>`)}${slugLater ? html`<a href="#sec-advanced" class="form-nav-advanced">Advanced</a>` : ''}</nav>` : ''}
+        <div class="form-body">${sections.map((sec) => html`<section class="form-section" id="sec-${sec.id}"><h2 class="form-section-title">${sec.title}</h2>
           ${sec.rows.map((r) => html`${r.group ? fieldGroup(r.group, t, f, ctx, one) : r.length > 1 ? html`<div class="field-pair">${r.map(one)}</div>` : one(r[0])}${
-            (Array.isArray(r) ? r : []).map((k) => (ctx.afterField || {})[k] || '')}`)}</section>`)}`;
+            (Array.isArray(r) ? r : []).map((k) => (ctx.afterField || {})[k] || '')}`)}</section>`)}
+        ${slugLater ? html`<details class="form-advanced" id="sec-advanced"><summary>Advanced — the slug (the entry's address)</summary>${slugField}</details>` : ''}
+        ${isNew && ctx.recentSources && t.type !== 'source' ? citations.newEntrySection(ctx.recentSources, ctx.citeValues || {}) : ''}</div></div>`;
     })()}
-    ${isNew && ctx.recentSources && t.type !== 'source' ? citations.newEntrySection(ctx.recentSources, ctx.citeValues || {}) : ''}
-    <div class="actions"><button>${isNew ? 'Create' : collab ? 'Publish' : 'Save'}</button>
+    <div class="actions form-submit"><button>${isNew ? 'Create' : collab ? 'Publish' : 'Save'}</button>
       <a class="button secondary" href="${isNew ? `/${t.folder}` : `/${t.folder}/${slug}`}">${collab ? 'Close' : 'Cancel'}</a>
-      ${collab ? html`<a class="button secondary" href="${action}/discard-changes">Discard unpublished changes…</a>
-        <span class="muted small">Changes are shared live with everyone editing this entry; Publish makes them public.</span>` : ''}</div>
+      ${collab ? html`<a class="button secondary" href="${action}/discard-changes">Discard<span class="wide-only"> unpublished changes</span>…</a>
+        <span class="muted small form-pending" aria-live="polite">Changes are shared live with everyone editing this entry; Publish makes them public.</span>` : ''}
+      <span class="muted small form-keys">Ctrl S ${isNew ? 'creates' : collab ? 'publishes' : 'saves'}</span></div>
   </form>`;
 }
 

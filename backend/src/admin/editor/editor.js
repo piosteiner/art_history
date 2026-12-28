@@ -39,6 +39,9 @@ import { initErrorFields } from './errors';
 import { imageHandlers, initImageUploads } from './uploads';
 import { initFormDrafts } from './formdrafts';
 import { initHints, initFillChips } from './hints';
+import { initPalette } from './palette';
+import { initRowNav } from './rownav';
+import { initFormNav } from './formnav';
 
 // Colours come from the admin stylesheet's CSS variables, so light/dark mode just works.
 const liveStyle = HighlightStyle.define([
@@ -640,6 +643,9 @@ initFillChips();
   }
 }
 initLiveSearch();
+initPalette();
+initRowNav();
+initFormNav();
 initInfinite();
 initDuplicates();
 initSortable();

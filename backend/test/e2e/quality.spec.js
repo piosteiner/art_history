@@ -17,6 +17,7 @@ test('a contradiction appears on /quality and on the entry; "Mark as OK" hides i
   const box = userA.locator('.qa-box');
   await expect(box).toHaveClass(/has-error/);
   await expect(box).toContainText('created 1895');
+  await box.locator('.qa-ok > summary').first().click();          // "OK…" opens a small box asking why
   await box.locator('input[name=note]').first().fill('test: deliberate');
   await Promise.all([userA.waitForNavigation(), box.locator('button', { hasText: 'Mark as OK' }).first().click()]);
   await expect(userA).toHaveURL(/\/artworks\/sunflowers-national-gallery$/);  // back where it was clicked
@@ -132,4 +133,14 @@ test('sorting: works without a web page grouped by museum by default; A–Z on r
   } finally {
     sql("DELETE FROM artworks WHERE slug LIKE 'test-sort-%'");
   }
+});
+
+// Every check of the view has a title and an explanation (quality.js CHECKS): without one the Quality page showed its
+// key ("auto_created") and "Mark as OK" did nothing — ack() ignores checks it doesn't know (fixed 2026-12-28).
+test('every check of quality_issues_live is named, and can be marked as OK', async () => {
+  const { CHECKS } = require('../../src/admin/quality');
+  const def = sql("SELECT pg_get_viewdef('quality_issues_live')");
+  const ids = [...new Set([...def.matchAll(/'([a-z_0-9]+)'::text AS check_id/g)].map((m) => m[1]))];
+  expect(ids.length).toBeGreaterThan(40);
+  expect(ids.filter((id) => !CHECKS[id])).toEqual([]);
 });
