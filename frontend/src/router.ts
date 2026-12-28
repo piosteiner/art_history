@@ -33,6 +33,8 @@ export type Route =
   | { name: 'exhibitions'; id: string | null; code: string | null; browse: boolean; join?: string }
   /** The logged-in account's own settings (220): public name, password, sessions, deleting it */
   | { name: 'account'; params: URLSearchParams }
+  /** "Your space" (2026-12-28): a logged-in visitor's sets, cards due, boards, exhibitions and views on one page */
+  | { name: 'space' }
   /** Friends and chat (224): /friends, /friends/<id> (a chat), /friends/<id>/profile (public name, sets in common, public
    *  sets — 2026-11-07), /friends/add/<code> (a friend link) */
   | { name: 'friends'; id: string | null; add: string | null; profile?: boolean }
@@ -56,6 +58,7 @@ export function parse(pathname: string, search: string): Route {
   if (parts.length === 1 && parts[0] === 'roadmap') return { name: 'roadmap' };
   if (parts.length === 1 && parts[0] === 'statistik') return { name: 'stats' };
   if (parts.length === 1 && parts[0] === 'account') return { name: 'account', params: query };
+  if (parts.length === 1 && parts[0] === 'space') return { name: 'space' };
   if (parts[0] === 'friends' && parts.length === 1) return { name: 'friends', id: null, add: null };
   if (parts[0] === 'friends' && parts.length === 2 && /^[1-9][0-9]{0,17}$/.test(parts[1])) return { name: 'friends', id: parts[1], add: null };
   if (parts[0] === 'friends' && parts.length === 3 && parts[2] === 'profile' && /^[1-9][0-9]{0,17}$/.test(parts[1])) return { name: 'friends', id: parts[1], add: null, profile: true };

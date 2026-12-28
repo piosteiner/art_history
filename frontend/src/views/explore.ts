@@ -14,7 +14,7 @@ import { createSetWith, deleteMyView, getClusters, getGraph, getEntityMap, getEv
 import { account } from '../account';
 import { wireTextLinks } from '../glossary';
 import { entries } from '../catalog';
-import { creatorsOf, href, html, linksInNewTab, PLURAL_LABEL, render, trusted } from '../html';
+import { creatorsOf, href, html, linksInNewTab, PLURAL_LABEL, render, thumb, trusted } from '../html';
 import { plural } from '../format';
 import { listOf, onMap, selectionOf, type EntryRef } from '../selection-actions';
 import { compareUrl, encounterLine } from '../crossings';
@@ -202,6 +202,28 @@ export function explore(main: HTMLElement, params: URLSearchParams) {
   };
 }
 
+/** A curated view's picture: its first artwork's (else its first artist's), all in one request to the previews. */
+let featuredPics: Promise<Record<string, string>> | null = null;
+function featuredPictures(el: HTMLElement, views: FeaturedView[]) {
+  const refOf = (v: FeaturedView) => {
+    const q = new URLSearchParams(v.query);
+    const first = (k: string) => (q.get(k) ?? '').split(',').map((x) => x.trim()).find((x) => x && x !== 'none' && x !== 'by-artists');
+    const a = first('artworks');
+    return a ? `artwork/${a}` : first('artists') ? `artist/${first('artists')!}` : null;
+  };
+  const refs = new Map(views.map((v) => [v.slug, refOf(v)]));
+  featuredPics ??= getPreviews([...new Set([...refs.values()].filter((r): r is string => !!r))].slice(0, 100))
+    .then((data) => Object.fromEntries(Object.entries(data).flatMap(([k, h]) => (h.image_url ? [[k, h.image_url]] : []))))
+    .catch(() => ({}));
+  void featuredPics.then((pics) => {
+    el.querySelectorAll<HTMLElement>('.featured-card').forEach((card) => {
+      const url = pics[refs.get(card.dataset.view!) ?? ''];
+      const box = card.querySelector<HTMLElement>('.featured-pic');
+      if (url && box && !box.firstChild) { const img = document.createElement('img'); img.src = thumb(url, 250); img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; box.append(img); }
+    });
+  });
+}
+
 /** `home`: shown at a plain / — offers the reader's last own view. */
 function start(main: HTMLElement, params: URLSearchParams, curated: Curated | null, home = curated?.home ?? false) {
   let sel: Selection = parseSelection(params);
@@ -376,8 +398,11 @@ function start(main: HTMLElement, params: URLSearchParams, curated: Curated | nu
     if (!curated) return;
     featuredEl.hidden = !curated.views.length && !curated.mine;
     const at = (v: FeaturedView) => (v === curated.views[0] ? '/' : `/?featured=${encodeURIComponent(v.slug)}`);
-    render(featuredEl, html`${curated.views.map((v) => html`<a class="chip${!own && v === curated.view ? ' on' : ''}" href="${at(v)}"${!own && v === curated.view ? html` aria-current="page"` : ''}>${v.title}</a>`)}
-      <a class="featured-all" href="/?all">Explore everything →</a>`);
+    // one row of cards with a picture each, swiped sideways (2026-12-28; was chips over several lines)
+    render(featuredEl, html`<div class="featured-row">${curated.views.map((v) => html`<a class="chip featured-card${!own && v === curated.view ? ' on' : ''}" href="${at(v)}" data-view="${v.slug}"${!own && v === curated.view ? html` aria-current="page"` : ''}><span class="featured-pic" aria-hidden="true"></span><span class="featured-title">${v.title}</span></a>`)}
+      <a class="featured-all" href="/?all">Explore everything →</a></div>`);
+    featuredPictures(featuredEl, curated.views);
+    featuredEl.querySelector('.featured-card.on')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     featuredIntro.hidden = own;
     if (own) return;
     render(featuredIntro, html`<h2>${curated.view.title}</h2>${curated.view.intro_html ? html`<div class="prose">${trusted(curated.view.intro_html)}</div>` : ''}`);

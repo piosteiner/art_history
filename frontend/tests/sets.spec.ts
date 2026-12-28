@@ -202,10 +202,11 @@ test('study sets: "+ Set" on an entry creates a set and fills it; the list and t
   await page.locator('.set-menu summary').click();
   await page.locator('.set-menu-list input[type=checkbox]').first().check();
   await expect(page.locator('.set-menu-msg')).toHaveText('Added.');
-  // fixed at the bottom right, above the feedback button; a locked set hidden until asked for (2026-11-07)
-  const slot = await page.locator('.set-slot').boundingBox();
-  const fab = await page.locator('.fb-fab').boundingBox();
-  expect(slot!.y + slot!.height).toBeLessThan(fab!.y);
+  // fixed at the bottom right, clear of the feedback tab at the edge (2026-12-28); a locked set hidden until asked for (2026-11-07)
+  const slot = (await page.locator('.set-slot').boundingBox())!;
+  const fab = (await page.locator('.fb-fab').boundingBox())!;
+  expect(slot.y + slot.height > fab.y && slot.y < fab.y + fab.height && slot.x + slot.width > fab.x).toBe(false);   // no overlap
+  expect(slot.y + slot.height).toBeGreaterThan(page.viewportSize()!.height - 80);   // at the bottom
   account.sets.push({ id: '77', name: 'Old exam', topic: null, description: null, visibility: 'private', code: null, items: [], locked: true } as FakeSet);
   await page.goto('/glossary/nishiki-e');
   await page.locator('.set-menu summary').click();
@@ -876,11 +877,11 @@ test('the account menu in the header: logged out Log in and Sign up; logged in t
   await expect(button.locator('.account-dot')).toHaveAttribute('title', '1 friend request, 2 unread messages');
   await expect(page.locator('.account-items .unread-badge')).toHaveText('3');
   await expect(page.locator('.site-footer .account')).toHaveCount(0);                    // no longer in the footer
-  await expect(page.locator('.nav a', { hasText: 'Sets' })).toHaveAttribute('href', '/sets');
+  await expect(page.locator('.nav a.nav-sets')).toHaveAttribute('href', '/sets');
   await expect(page.locator('.account-items')).toBeHidden();
   await button.click();
   await expect(button).toHaveAttribute('aria-expanded', 'true');
-  await expect(page.locator('.account-items [role=menuitem]')).toHaveText(['Study sets', 'Your results', 'Boards', 'Exhibitions', 'Your views', /^Friends/, 'Your account', 'Log out']);
+  await expect(page.locator('.account-items [role=menuitem]')).toHaveText(['Your space', 'Study sets', 'Your results', 'Boards', 'Exhibitions', 'Your views', /^Friends/, 'Your account', 'Log out']);
   await page.keyboard.press('Escape');                                                    // closed (focus in the menu first)
   await button.press('ArrowDown');
   await expect(page.locator('.account-items a').first()).toBeFocused();
@@ -892,7 +893,7 @@ test('the account menu in the header: logged out Log in and Sign up; logged in t
   await expect(page.locator('.account-items')).toBeHidden();
   await expect(page.locator('.nav a.current')).toHaveCount(0);
   await page.goto('/sets');
-  await expect(page.locator('.nav a.current')).toHaveText('Sets');
+  await expect(page.locator('.nav a.current .nav-label')).toHaveText('Sets');
 
   // visitors: Log in and Sign up, both back to the page they were on; Sets leads to the shared sets
   const visitor = await browser.newPage();
@@ -906,7 +907,7 @@ test('the account menu in the header: logged out Log in and Sign up; logged in t
   await visitor.locator('.account-login').dispatchEvent('pointerdown');
   await expect(visitor.locator('.account-login')).toHaveAttribute('href', /&theme=light$/);
   await expect(visitor.locator('.account-signup')).toHaveAttribute('href', /&theme=light$/);
-  await expect(visitor.locator('.nav a', { hasText: 'Sets' })).toHaveAttribute('href', '/sets/shared');
+  await expect(visitor.locator('.nav a.nav-sets')).toHaveAttribute('href', '/sets/shared');
   await visitor.close();
   expect(errors).toEqual([]);
 });

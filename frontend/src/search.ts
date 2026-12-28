@@ -55,12 +55,28 @@ export async function findAll(q: string): Promise<{ local: { e: Entry; m: Match 
     .sort((a, b) => lastIfSource(a.type) - lastIfSource(b.type)) };
 }
 
+/** The site's own pages, offered by name in the jump box (2026-12-28: "boa" → Boards). */
+const PAGES: [string, string][] = [
+  ['Map and timeline', '/'], ['Network', '/graph'], ['Periods', '/periods'], ['Quiz', '/quiz'], ['Your space', '/space'],
+  ['Study sets', '/sets'], ['Boards', '/boards'], ['Exhibitions', '/exhibitions'], ['Search all texts', '/search'],
+  ['Provenance 1933–1945', '/provenance/1933-1945'], ['Provenance numbers', '/provenance-numbers'], ['Documentation', '/dokumentation'],
+  ['Changelog', '/changelog'], ['Roadmap', '/roadmap'], ['Statistics', '/statistik'], ['Privacy', '/privacy'],
+  ['Artworks', '/artworks'], ['Artists', '/artists'], ['People', '/people'], ['Institutions', '/institutions'], ['Events', '/events'],
+  ['Movements', '/movements'], ['Places', '/places'], ['Polities', '/polities'], ['Literature', '/literary-works'], ['Glossary', '/glossary'],
+  ['Bibliography', '/bibliography'],
+];
+const pagesFor = (q: string) => {
+  const f = q.toLowerCase();
+  return PAGES.filter(([name]) => name.toLowerCase().split(/\s+/).some((w) => w.startsWith(f)) || name.toLowerCase().startsWith(f)).slice(0, 3);
+};
+
 export const searchUrl = (q: string) => `/search?${new URLSearchParams({ q })}`;
 
 export function mountSearch(root: HTMLElement) {
   render(root, html`<form class="search-form" role="search">
-    <input type="search" placeholder="Search artists, works, places…" aria-label="Search" autocomplete="off"
-      aria-controls="search-results" aria-expanded="false">
+    <input type="search" placeholder="Search everything…" aria-label="Search" autocomplete="off"
+      aria-controls="search-results" aria-expanded="false" aria-keyshortcuts="Control+K /">
+    <kbd class="search-key" aria-hidden="true">Ctrl K</kbd>
     <ul class="search-results" id="search-results" role="listbox" hidden></ul>
   </form>`);
   const form = root.querySelector('form')!;
@@ -86,14 +102,17 @@ export function mountSearch(root: HTMLElement) {
     // a query with a digit may be a lot, stock, ERR, Munich … number (API 077): offer the lookup after the hits
     const number = /\d/.test(query) ? html`<li class="hit-number"><a href="/provenance-numbers?${String(new URLSearchParams({ number: query }))}">
       <span class="hit-name">“${query}” as a provenance number</span><span class="hit-meta">lot, stock, ERR, Munich, Linz, Lugt …</span></a></li>` : '';
+    const pages = pagesFor(query);
+    const pageHits = pages.length ? html`<li class="hit-heading" aria-hidden="true">Pages</li>${pages.map(([name, to]) => html`<li class="hit-page"><a href="${to}">
+      <span class="hit-name">${name}</span><span class="hit-meta">page of this site</span></a></li>`)}` : '';
     render(results, hits.length
       ? html`${hits.map((h, i) => html`${i === similarFrom ? html`<li class="hit-heading" aria-hidden="true">Similar names</li>` : ''}
         <li role="option" aria-selected="${String(i === active)}" class="${i === active ? 'active' : ''}">
           <a href="${href(h.type, h.slug)}"><span class="hit-name"${langAttr(h.lang)}>${h.name}</span>
           <span class="hit-meta">${TYPE_LABEL[h.type]}${h.meta ? html` · ${h.meta}` : ''}</span>
           ${h.why ? html`<span class="hit-why">${h.why}</span>` : ''}</a>
-        </li>`)}${number}${all}`
-      : html`${number ? '' : html`<li class="muted hit-empty">No matches</li>`}${number}`);
+        </li>`)}${pageHits}${number}${all}`
+      : html`${number || pageHits ? '' : html`<li class="muted hit-empty">No matches</li>`}${pageHits}${number}`);
     results.hidden = false;
     input.setAttribute('aria-expanded', 'true');
   }
@@ -119,6 +138,17 @@ export function mountSearch(root: HTMLElement) {
   }
 
   input.addEventListener('focus', () => void loadLibrary().catch(() => {}), { once: true });
+  // Ctrl+K / ⌘K anywhere, "/" outside a text field: the search (the CMS palette's keys)
+  document.addEventListener('keydown', (e) => {
+    const t = e.target as HTMLElement;
+    const typing = t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName);
+    if (((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') || (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey && !e.altKey)) {
+      if (!root.offsetParent && !root.getClientRects().length) return;   // no search on this page's layout
+      e.preventDefault();
+      input.focus();
+      input.select();
+    }
+  });
 
   input.addEventListener('input', () => {
     clearTimeout(timer);

@@ -7,7 +7,6 @@ import { mountSearch } from './search';
 import { mountFeedback } from './feedback';
 import { mountHoverImages } from './hoverimage';
 import { mountAccount } from './account';
-import type { Plural } from './types';
 import { detail } from './views/detail';
 import { loading, showError } from './views/common';
 import { list } from './views/list';
@@ -15,11 +14,35 @@ import { provenanceNumbers } from './views/numbers';
 import { handsPage } from './views/hands';
 import { searchPage } from './views/search';
 
-// The same groups as the admin panel's menu: the collection · context (when and where) · reference
-const NAV: { title: string; plurals: Plural[] }[] = [
-  { title: 'The collection: works and who made, owned and kept them', plurals: ['artworks', 'artists', 'people', 'institutions'] },
-  { title: 'Context: when and where', plurals: ['events', 'movements', 'places', 'polities'] },
-  { title: 'Literature and reference', plurals: ['literary-works', 'glossary', 'bibliography'] },
+// Five menus (2026-12-28, the CMS side menu's groups): looking around · the collection · context · reference · the
+// visitor's own things. Each link with a line saying what is in it; on phones the ☰ menu shows all five open.
+interface NavLink { href: string; label: string; line: string; section?: string; cls?: string }
+const NAV: { title: string; links: NavLink[] }[] = [
+  { title: 'Explore', links: [
+    { href: '/', label: 'Map and timeline', line: 'Works, people and their journeys on the map' },
+    { href: '/graph', label: 'Network', line: 'Who and what is connected, step by step' },
+    { href: '/periods', label: 'Periods', line: 'Movements and periods with their artists' }] },
+  { title: 'Collection', links: [
+    { href: '/artworks', label: PLURAL_LABEL.artworks, line: 'Paintings, prints, buildings, series' },
+    { href: '/artists', label: PLURAL_LABEL.artists, line: 'and groups of artists' },
+    { href: '/people', label: PLURAL_LABEL.people, line: 'Collectors, patrons, sitters, dealers' },
+    { href: '/institutions', label: PLURAL_LABEL.institutions, line: 'Museums, collections, firms' }] },
+  { title: 'Context', links: [
+    { href: '/events', label: PLURAL_LABEL.events, line: 'Exhibitions, wars, thefts, turning points' },
+    { href: '/movements', label: PLURAL_LABEL.movements, line: 'Movements, periods, schools' },
+    { href: '/places', label: PLURAL_LABEL.places, line: 'Cities, regions, roads' },
+    { href: '/polities', label: PLURAL_LABEL.polities, line: 'States and their changing borders' }] },
+  { title: 'Reference', links: [
+    { href: '/literary-works', label: PLURAL_LABEL['literary-works'], line: 'Literary works and the art around them' },
+    { href: '/glossary', label: PLURAL_LABEL.glossary, line: 'Terms, materials, techniques, eras' },
+    { href: '/bibliography', label: PLURAL_LABEL.bibliography, line: 'The sources cited on this site' }] },
+  { title: 'Your space', links: [
+    { href: '/space', label: 'Your space', line: 'Everything of yours in one place', section: 'space', cls: 'nav-space' },
+    // "Sets": the shared study sets for visitors, the account's own once it is known to be logged in (account.ts)
+    { href: '/sets/shared', label: 'Sets', line: 'Study sets with index cards', section: 'sets', cls: 'nav-sets' },
+    { href: '/boards', label: 'Boards', line: 'Arrange entries on a canvas', section: 'boards' },
+    { href: '/exhibitions', label: 'Exhibitions', line: 'Plan an exhibition in 3D', section: 'exhibitions' },
+    { href: '/quiz', label: 'Quiz', line: 'Test yourself on works, artists, terms' }] },
 ];
 
 const main = document.getElementById('app')!;
@@ -35,10 +58,26 @@ const nav = document.getElementById('nav')!;
   setHeight();
   new ResizeObserver(setHeight).observe(header);
 }
-// two groups (owner 2026-12-15): looking around (Explore, Network, Periods) · learning and making (Quiz, Sets, Boards, Exhibitions)
-// "Sets": the shared study sets for visitors, the account's own once it is known to be logged in (account.ts)
-render(nav, html`<span class="nav-group"><a href="/">Explore</a><a href="/graph">Network</a><a href="/periods">Periods</a></span><span class="nav-group"><a href="/quiz">Quiz</a><a href="/sets/shared" data-section="sets" class="nav-sets">Sets</a><a href="/boards" data-section="boards">Boards</a><a href="/exhibitions" data-section="exhibitions">Exhibitions</a></span>
-  ${NAV.map((g) => html`<span class="nav-group" title="${g.title}">${g.plurals.map((p) => html`<a href="/${p}">${PLURAL_LABEL[p]}</a>`)}</span>`)}`);
+render(nav, html`${NAV.map((g, i) => html`<div class="nav-group" data-group="${String(i)}">
+  <button type="button" class="nav-menu-button" aria-expanded="false" aria-controls="nav-panel-${String(i)}">${g.title}</button>
+  <div class="nav-panel" id="nav-panel-${String(i)}">${g.links.map((l) => html`<a href="${l.href}"${l.section ? html` data-section="${l.section}"` : ''}${l.cls ? html` class="${l.cls}"` : ''}><span class="nav-label">${l.label}</span><span class="nav-line">${l.line}</span></a>`)}</div>
+</div>`)}`);
+// desktop: a menu opens on click (and stays open while the pointer is over it), closes on Escape, a click elsewhere or a link
+{
+  const groups = [...nav.querySelectorAll<HTMLElement>('.nav-group')];
+  const setMenu = (open: HTMLElement | null) => groups.forEach((g) => {
+    g.classList.toggle('open', g === open);
+    g.querySelector('.nav-menu-button')!.setAttribute('aria-expanded', String(g === open));
+  });
+  groups.forEach((g) => g.querySelector('.nav-menu-button')!.addEventListener('click', () => setMenu(g.classList.contains('open') ? null : g)));
+  nav.addEventListener('click', (e) => { if ((e.target as Element).closest('a')) setMenu(null); });
+  document.addEventListener('click', (e) => { if (!nav.contains(e.target as Node)) setMenu(null); });
+  nav.addEventListener('keydown', (e) => {
+    const open = groups.find((g) => g.classList.contains('open'));
+    if (e.key === 'Escape' && open) { setMenu(null); open.querySelector<HTMLElement>('.nav-menu-button')!.focus(); }
+  });
+  nav.addEventListener('focusout', (e) => { if (!nav.contains(e.relatedTarget as Node | null)) setMenu(null); });
+}
 // phones: the menu folds behind a "Menu" button (style.css, ≤ 640 px) — opened and closed here, closed again after a link
 {
   const header = document.querySelector<HTMLElement>('.site-header')!;
@@ -133,8 +172,9 @@ function onRoute(route: Route) {
   if (typeof cleanup === 'function') cleanup();
   cleanup = undefined;
   document.title = 'Art History';
-  const section = route.name === 'list' || route.name === 'detail' ? route.plural : route.name === 'explore' ? '' : route.name === 'graph' ? 'graph' : route.name === 'periods' ? 'periods' : route.name === 'quiz' ? 'quiz' : route.name === 'sets' ? 'sets' : route.name === 'boards' ? 'boards' : route.name === 'exhibitions' ? 'exhibitions' : null;
+  const section = route.name === 'list' || route.name === 'detail' ? route.plural : route.name === 'explore' ? '' : route.name === 'graph' ? 'graph' : route.name === 'periods' ? 'periods' : route.name === 'quiz' ? 'quiz' : route.name === 'sets' ? 'sets' : route.name === 'boards' ? 'boards' : route.name === 'exhibitions' ? 'exhibitions' : route.name === 'space' ? 'space' : null;
   nav.querySelectorAll('a').forEach((a) => a.classList.toggle('current', (a.dataset.section ? `/${a.dataset.section}` : a.getAttribute('href')) === `/${section ?? '-'}`));
+  nav.querySelectorAll('.nav-group').forEach((g) => g.classList.toggle('current', !!g.querySelector('a.current')));
 
   if (!firstRoute) queueMicrotask(focusHeading); // after the view's first render
   firstRoute = false;
@@ -182,6 +222,10 @@ function onRoute(route: Route) {
     case 'account':
       document.title = 'Your account · Art History';
       cleanup = lazyView(() => import('./views/account').then((m) => () => m.accountPage(main, route.params)));
+      break;
+    case 'space':
+      document.title = 'Your space · Art History';
+      cleanup = lazyView(() => import('./views/space').then((m) => () => m.spacePage(main)));
       break;
     case 'friends':
       document.title = 'Friends · Art History';

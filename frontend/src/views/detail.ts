@@ -16,7 +16,8 @@ import { wireTextLinks } from '../glossary';
 import { knownPreviews } from '../previews';
 import { partNav, seriesLine } from '../series';
 import { cite, resetCitations, wireCitations } from '../cite';
-import { accessedNote, factsFor, otherWebPage, webKindNote, webPage, webPageLink, withSources } from './detail-facts';
+import { accessedNote, factsFor, otherWebPage, sourceSummary, webKindNote, webPage, webPageLink, withSources } from './detail-facts';
+import { foldNotes, foldLongLists, placeMap, wireTabs } from './detail-layout';
 import { wireWorkPictures } from './work-pictures';
 import { backlinks, crossedPaths, holdingsSections, relationshipSections, shownElsewhere } from './detail-sections';
 import { familyTree } from './family-tree';
@@ -31,6 +32,7 @@ export function detail(main: HTMLElement, plural: Plural, key: string) {
   const current = guard();
   let cleanup: (() => void) | undefined;
   let observer: IntersectionObserver | undefined;
+  let tabsCleanup: (() => void) | undefined;
   // started together with the entry rather than after it: one round trip less (terms and sources have no map,
   // places and events show their own point; the route data is for the others)
   const mapModule = plural === 'glossary' || plural === 'bibliography' || plural === 'literary-works' ? null : import('../map');
@@ -55,6 +57,7 @@ export function detail(main: HTMLElement, plural: Plural, key: string) {
       const v = factsFor(e);
       document.title = `${v.title} · Art History`;
       const facts = withSources(e, v.facts.filter(([, value]) => value));
+      const summary = sourceSummary(e, v.facts.filter(([, value]) => value));
       // a holder (collector, dealer, museum): what it held, one line per work, instead of every provenance link
       const listed = e.relationships.filter((r) => (e.type === 'polity' || r.category !== 'polity') && !shownElsewhere(e, r));
       const holdings = e.type === 'artwork' ? null : holdingsSections(listed, e.bibliography);
@@ -78,17 +81,29 @@ export function detail(main: HTMLElement, plural: Plural, key: string) {
           <span class="set-slot"></span>
         </p>
         ${otherWebPage(e)}
-        <div class="detail-grid">
-          <div class="detail-main">
-            ${v.images.length ? gallery(v.images, v.title)
-              : web ? html`<div class="web-panel"><p>There is no freely licensed image of this work we can show here.</p>
-                  <p>${webPageLink(web)}</p>${web.site ? html`<p>${webKindNote(web)}</p>` : ''}${web.accessed ? html`<p>${accessedNote(web)}</p>` : ''}</div>` : ''}
-            ${e.type === 'artwork' ? html`<div id="private-images" hidden></div>` : ''}
+        <nav class="entry-tabs" aria-label="On this page" hidden></nav>
+        <div class="detail-main">
+          <div class="detail-top${v.images.length || web ? '' : ' no-picture'}" id="overview">
+            ${v.images.length || web || e.type === 'artwork' ? html`<div class="detail-picture">
+              ${v.images.length ? gallery(v.images, v.title)
+                : web ? html`<div class="web-panel"><p>There is no freely licensed image of this work we can show here.</p>
+                    <p>${webPageLink(web)}</p>${web.site ? html`<p>${webKindNote(web)}</p>` : ''}${web.accessed ? html`<p>${accessedNote(web)}</p>` : ''}</div>` : ''}
+              ${e.type === 'artwork' ? html`<div id="private-images" hidden></div>` : ''}
+            </div>` : ''}
+            ${facts.length || summary ? html`<aside class="detail-facts" aria-label="At a glance">
+              <h2 class="facts-head">At a glance</h2>
+              ${facts.length ? html`<dl class="facts">${facts.map(([k, value]) => html`<dt>${k}</dt><dd>${value}</dd>`)}</dl>` : ''}
+              ${summary}
+              ${referenceRecords(e)}
+            </aside>` : html`<div>${referenceRecords(e)}</div>`}
+          </div>
+          <div class="detail-body">
             ${v.lead ? html`<p class="lead">${v.lead}</p>` : ''}
             ${v.leadHtml ? html`<p class="lead citation">${trusted(v.leadHtml)}</p>` : ''}
             ${v.text ? html`<div class="prose">${trusted(v.text)}</div>` : ''}
-            ${facts.length ? html`<dl class="facts">${facts.map(([k, value]) => html`<dt>${k}</dt><dd>${value}</dd>`)}</dl>` : ''}
-            ${referenceRecords(e)}
+            ${hasMap ? html`<section class="map-section" id="map-section"><h2>Map</h2>
+              <div class="detail-side"><div class="map map-small" id="map"></div><div class="legend" id="legend"></div></div>
+            </section>` : ''}
             ${v.extra}
             <div id="crossed-anchor"></div><section id="crossed" class="crossed" hidden></section>
             ${e.type === 'artwork' ? html`<section id="shared-hands" class="shared" hidden></section>` : ''}
@@ -102,12 +117,11 @@ export function detail(main: HTMLElement, plural: Plural, key: string) {
             <section id="connect" class="connect"></section>
             <section id="cite-version" class="cite-version" hidden></section>
           </div>
-          ${hasMap ? html`<aside class="detail-side">
-            <div class="map map-small" id="map"></div>
-            <div class="legend" id="legend"></div>
-          </aside>` : ''}
         </div>
       </article>`);
+      // the map beside its chain: an artwork's map goes into its Provenance section (2026-12-28)
+      placeMap(main);
+      foldNotes(main);
       wireImageFallbacks(main);
       wireWorkPictures(main);
       wireLightbox(main);
@@ -131,6 +145,7 @@ export function detail(main: HTMLElement, plural: Plural, key: string) {
           if (!current() || !box || !images.length) return;
           render(box, privateImagesSection(images));
           box.hidden = false;
+          box.closest('.detail-top')?.classList.remove('no-picture');
           wireGalleries(box);
           wireLightbox(box);   // like the public pictures: opened large, zoom and move
         });
@@ -143,6 +158,8 @@ export function detail(main: HTMLElement, plural: Plural, key: string) {
       if (tree) familyTree(tree, e.type === 'artist' ? 'artists' : 'people', e.slug, current);
       addToSetButton(main.querySelector<HTMLElement>('.set-slot'), e.type, e.slug, v.title);   // logged in: keep it in a study set
       citeSection(main.querySelector<HTMLElement>('#cite-version')!, plural, e, v.title, current);
+      tabsCleanup = wireTabs(main);
+      foldLongLists(main);
       // a search hit (src/views/search.ts): its provenance step, else the Provenance section, with the matched words
       // (?hl=) marked there — or, for a hit in the texts, marked on the page and the first one in view
       const step = location.hash.startsWith('#provenance-') ? main.querySelector(`[id="${CSS.escape(location.hash.slice(1))}"]`) : null;
@@ -202,7 +219,7 @@ export function detail(main: HTMLElement, plural: Plural, key: string) {
               return;
             }
             if (!stops.length && !prov && !parts) {
-              main.querySelector('.detail-side')?.remove();
+              main.querySelector('#map-section')?.remove();
               map.remove();
               cleanup = undefined;
               return;
@@ -260,6 +277,7 @@ export function detail(main: HTMLElement, plural: Plural, key: string) {
 
   return () => {
     observer?.disconnect();
+    tabsCleanup?.();
     cleanup?.();
   };
 }

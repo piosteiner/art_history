@@ -128,9 +128,11 @@ function preview(plural: Plural, item: AnyItem, image: string | null | undefined
  */
 export function card(plural: Plural, item: AnyItem, words: string[] = [], why: Html | null = null, typeLabel = '', extra: Html | null = null, to = ''): Html {
   const { name, date, detail, image } = cardParts(plural, item);
-  return html`<li class="card">
+  // without a picture: a text card with a coloured edge instead of an empty striped box (2026-12-28)
+  const pic = preview(plural, item, image, 250, 'card-img');
+  return html`<li class="card${pic ? '' : ' card-textonly'}">
     <a class="card-link" href="${href(plural, item.slug)}${to}">
-      ${preview(plural, item, image, 250, 'card-img') ?? html`<span class="card-img card-img-empty" aria-hidden="true"></span>`}
+      ${pic ?? ''}
       <span class="card-text">
         ${typeLabel ? html`<span class="card-type">${typeLabel}</span>` : ''}
         <span class="card-name"${langAttr(displayName(item as never).lang)}>${highlight(name, words)}</span>
@@ -169,14 +171,19 @@ export function list(main: HTMLElement, plural: Plural) {
     <div class="list-tools">
       <input class="filter" type="search" placeholder="Search ${PLURAL_LABEL[plural].toLowerCase()}…" aria-label="Search">
       <label class="list-sort" hidden>Sort <select aria-label="Sort"></select></label>
+      <button type="button" class="filters-button" aria-expanded="false" aria-controls="filter-panel" hidden>Filters</button>
       <span class="view-switch" role="group" aria-label="Show as">
         <button type="button" data-view="cards" title="Cards with pictures">▦ Cards</button><button type="button" data-view="rows" title="A compact list">☰ List</button>
       </span>
     </div>
     <p class="muted small" id="stats"></p>
-    <div class="category-filter" id="categories" hidden role="group" aria-label="Filter"></div>
-    <div class="category-filter" id="gap-filter" hidden></div>
-    <div class="rel-filter" id="relations"></div>
+    <div class="active-filters" id="active-filters" hidden></div>
+    <div class="filter-panel" id="filter-panel" hidden role="region" aria-label="Filters">
+      <div class="category-filter" id="categories" hidden role="group" aria-label="Filter"></div>
+      <div class="category-filter" id="gap-filter" hidden></div>
+      <div class="rel-filter" id="relations"></div>
+      <p class="filter-panel-end"><button type="button" class="button-link filter-done">Show the results</button></p>
+    </div>
     <p class="muted" id="count"></p>
     <p class="selection-bar small" id="selection-bar" hidden><span class="selection-what"></span>
       <button type="button" class="link-button selection-map" hidden>Show on the start map →</button>
@@ -209,6 +216,18 @@ export function list(main: HTMLElement, plural: Plural) {
     draw();
   });
   filter.value = new URLSearchParams(location.search).get('q') ?? '';
+  // one "Filters" button (2026-12-28): the categories, open questions and relationships in a panel; what is on shows as chips
+  const filtersButton = main.querySelector<HTMLButtonElement>('.filters-button')!;
+  const panel = main.querySelector<HTMLElement>('#filter-panel')!;
+  const activeEl = main.querySelector<HTMLElement>('#active-filters')!;
+  const openPanel = (on: boolean) => {
+    panel.hidden = !on;
+    filtersButton.setAttribute('aria-expanded', String(on));
+    filtersButton.classList.toggle('on', on);
+  };
+  filtersButton.addEventListener('click', () => openPanel(panel.hidden === true));
+  panel.querySelector('.filter-done')!.addEventListener('click', () => { openPanel(false); filtersButton.focus(); });
+  panel.addEventListener('keydown', (e) => { if (e.key === 'Escape') { openPanel(false); filtersButton.focus(); } });
 
   let sort = '';
   let all: Entry<AnyItem>[] = [];
@@ -275,6 +294,35 @@ export function list(main: HTMLElement, plural: Plural) {
     if (query) q.set('q', query);  // the search too: back from an entry returns to it
     return `/${plural}${q.size ? `?${q}` : ''}`;
   };
+  /** The chips of what is on, each with × to take it off; the button says how many and shows only when there is a filter. */
+  function drawActive() {
+    const chips: { label: Html | string; off: string }[] = [];
+    if (FILTER && chosen) chips.push({ label: html`${plural === 'artworks' ? 'Provenance 1933–1945: ' : ''}${chosen.length ? chosen.map(labelOf).join(', ') : 'nothing ticked'}`, off: 'categories' });
+    if (gapOnly) chips.push({ label: 'Open questions 1933–1945', off: 'gap' });
+    if (relState.conditions.length) chips.push({ label: `${String(relState.conditions.length)} ${relState.conditions.length === 1 ? 'relationship' : 'relationships'}${relState.conditions.length > 1 ? ` (${relState.match})` : ''}`, off: 'relations' });
+    activeEl.hidden = !chips.length;
+    render(activeEl, html`${chips.map((c) => html`<span class="active-chip">${c.label} <button type="button" data-off="${c.off}" aria-label="Remove this filter">×</button></span>`)}
+      ${chips.length > 1 ? html`<button type="button" class="link-button" data-off="all">Clear all</button>` : ''}`);
+    const available = !categoriesEl.hidden || !gapEl.hidden || !!main.querySelector('#relations')!.childElementCount;
+    filtersButton.hidden = !available && !chips.length;
+    render(filtersButton, html`Filters${chips.length ? html` <span class="filters-count">${String(chips.length)}</span>` : ''}`);
+  }
+  activeEl.addEventListener('click', (ev) => {
+    const off = (ev.target as Element).closest<HTMLElement>('[data-off]')?.dataset.off;
+    if (!off) return;
+    if (off === 'categories' || off === 'all') { chosen = null; if (FILTER) drawCategories(); }
+    if (off === 'gap' || off === 'all') { gapOnly = false; if (plural === 'artworks') drawGapFilter(); }
+    if (off === 'relations' || off === 'all') {
+      relState = { conditions: [], match: relState.match };
+      relSlugs = null;
+      stopRelations?.();
+      stopRelations = mountRelations();
+    }
+    replaceUrl(urlNow());
+    drawActive();
+    draw();
+  });
+
   function drawGapFilter() {
     const n = all.filter(openQuestion).length;
     gapEl.hidden = !n && !gapOnly;
@@ -287,6 +335,7 @@ export function list(main: HTMLElement, plural: Plural) {
     gapOnly = !gapOnly;
     replaceUrl(urlNow());
     drawGapFilter();
+    drawActive();
     draw();
   });
   function drawCategories() {
@@ -321,6 +370,7 @@ export function list(main: HTMLElement, plural: Plural) {
     }
     replaceUrl(urlNow());
     drawCategories();
+    drawActive();
     draw();
   });
 
@@ -476,9 +526,8 @@ export function list(main: HTMLElement, plural: Plural) {
       all = entries(plural, res.data as ItemByPlural[typeof plural][]) as Entry<AnyItem>[];
       if (FILTER) drawCategories();
       if (plural === 'artworks') drawGapFilter();
-      stopRelations = mountRelationFilter(main.querySelector<HTMLElement>('#relations')!, plural, relState,
-        (slugs) => { relSlugs = slugs; if (current()) draw(); },
-        (s) => { relState = s; replaceUrl(urlNow()); });
+      stopRelations = mountRelations();
+      drawActive();
       if (partOf) {
         const whole = all.find((x) => x.slug === partOf);
         render(main.querySelector('#stats')!, html`Parts of ${whole ? link('artwork', partOf, whole.name) : partOf} · <a href="/artworks">all artworks</a>`);
@@ -498,6 +547,12 @@ export function list(main: HTMLElement, plural: Plural) {
       search(filter.value.trim());
     })
     .catch((err) => showError(items, err));
+
+  function mountRelations() {
+    return mountRelationFilter(main.querySelector<HTMLElement>('#relations')!, plural, relState,
+      (slugs) => { relSlugs = slugs; if (current()) draw(); },
+      (st) => { relState = st; replaceUrl(urlNow()); drawActive(); });
+  }
 
   sortSelect.addEventListener('change', () => {
     sort = sortSelect.value;

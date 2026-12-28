@@ -4,6 +4,34 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-28
 
+### Site: the redesign after the CMS's — menus, entry page, lists, start page, "Your space", sources, feedback tab
+- **What** (frontend only, published by GitHub Pages):
+  - Header: five menus (Explore · Collection · Context · Reference · Your space), each link with a line saying what is in
+    it; on phones the ☰ menu shows all five open. Ctrl+K / "/" focus the search, which also finds the site's own pages.
+  - Entry page: "At a glance" (the facts) beside the picture; sticky tabs under the title that jump to the page's
+    sections and follow the one in view (`views/detail-layout.ts`); an artwork's map inside its Provenance section,
+    beside the chain (above it on phones); other entries' map a "Map" section after the text; notes and literature
+    folded under the text ("Notes (3) and literature (2)", a footnote number opens them); phones: buttons in one row,
+    long lists show three lines and "Show all".
+  - Sources: a line under the facts — "N facts · a from museums and literature · b only from Wikidata · …" with a bar
+    (`sourceSummary()` in `views/detail-facts.ts`; a fact whose every source is Wikidata/Wikipedia = "only Wikidata",
+    as the backend's `wiki_sourced`).
+  - Lists: one "Filters" button with a panel (provenance categories, open questions 1933–45, relationships), what is
+    on as chips with × above the results.
+  - Cards without a picture: text only with a coloured edge (no striped box).
+  - Start page: the curated views as one row of picture cards (each view's first artwork, else artist, via
+    `/v1/previews`), swiped sideways; on phones without the intro paragraph.
+  - "Your space" (`/space`, `views/space.ts`; also first in the account menu): cards due today per set (study plan),
+    sets, what's new (invitations, unread chat, proposals to vote on or decide, friends' messages), boards,
+    exhibitions, saved map views — read from the existing `/site/…` routes, nothing new stored.
+  - Feedback: a slim tab at the right edge instead of the round "F" over the text, plus "Feedback on this page" in the
+    footer; "+ Set" moved to the bottom right beside it.
+  - Tests: `tests/redesign.spec.ts` (new), list/feedback/menu tests adjusted to the panel and the menus.
+- **Why:** owner (2026-12-28): "i like all changes … implement everything for me to test on the live build" (the
+  feedback tab too: "id rather test it and revert it than not change it").
+- **Open:** the first start view's intro (the owner's own text) is German — not translated without asking.
+- **Revert:** `git revert` of this commit; Pages rebuilds from main.
+
 ### Content: the groups of artists entered as groups (after migration 276)
 - **What** (script, audit source "script: groups of artists (276)", account pio):
   - Fischli/Weiss: duo, active 1979–2012; members Peter Fischli and David Weiss (new, from Wikidata Q18618552 — dates

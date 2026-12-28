@@ -544,3 +544,42 @@ export function withSources(e: Entity, facts: Fact[]): Fact[] {
   }
   return [...facts.map(([label, value], i): Fact => (by.has(i) ? [label, html`${value || ''}${cite(by.get(i), e.bibliography)}`] : [label, value])), ...extra];
 }
+
+/** How a fact is sourced, the strongest of its current citations deciding (2026-12-28; the backend's `wiki_sourced`
+ *  check reads the same way: a fact whose every source is Wikidata or Wikipedia is "only Wikidata"). */
+type Basis = 'strong' | 'wiki' | 'database' | 'assumed' | 'none';
+const wikiOnly = (c: Citation) => c.kind === 'wikidata' || /(^|\.)wiki(pedia|data)\.org/.test((() => { try { return new URL(c.url ?? '').hostname; } catch { return ''; } })());
+function basisOf(list: Citation[]): Basis {
+  const current = list.filter((c) => !c.outdated);
+  if (!current.length) return 'none';
+  if (current.some((c) => c.kind === 'source' && !wikiOnly(c) && ['primary', 'scholarly', 'institution'].includes(c.reliability ?? ''))) return 'strong';
+  if (current.every(wikiOnly)) return 'wiki';
+  if (current.every((c) => c.kind === 'assumption')) return 'assumed';
+  return 'database';
+}
+const BASIS_TEXT: Record<Basis, (n: number) => string> = {
+  strong: (n) => `${String(n)} from museums and literature`, wiki: (n) => `${String(n)} only from Wikidata`,
+  database: (n) => `${String(n)} from other databases or notes`, assumed: (n) => `${String(n)} ${n === 1 ? 'is an assumption' : 'are assumptions'}`,
+  none: (n) => `${String(n)} without a source`,
+};
+
+/** The line under "At a glance": how many of the facts rest on what — with a bar in the same order. */
+export function sourceSummary(e: Entity, facts: Fact[]): Html | '' {
+  const by = new Map<number, Citation[]>();
+  for (const [field, list] of Object.entries(e.sources ?? {})) {
+    if (field === 'title_status' || field === 'provenance_status') continue;
+    const labels = FIELD_FACT[e.type]?.[field] ?? NAMES_FACT[field] ?? [];
+    const i = facts.findIndex(([label]) => labels.includes(label));
+    if (i >= 0) by.set(i, [...(by.get(i) ?? []), ...(list as Citation[])]);
+  }
+  if (!by.size) return '';   // an entry without any cited fact says nothing about sources (most glossary terms)
+  const counts: Record<Basis, number> = { strong: 0, wiki: 0, database: 0, assumed: 0, none: 0 };
+  facts.forEach((_, i) => { counts[basisOf(by.get(i) ?? [])] += 1; });
+  const order: Basis[] = ['strong', 'database', 'wiki', 'assumed', 'none'];
+  const shown = order.filter((b) => counts[b]);
+  return html`<div class="source-summary">
+    <p><b>${String(facts.length)} ${facts.length === 1 ? 'fact' : 'facts'}</b>${shown.map((b) => html` · <span class="basis-${b}">${BASIS_TEXT[b](counts[b])}</span>`)}</p>
+    <div class="basis-bar" aria-hidden="true">${shown.map((b) => html`<i class="basis-${b}" style="flex:${String(counts[b])}"></i>`)}</div>
+    <p class="muted small">The letters after each fact name its sources: M museum, L literature, P archive, D database, W Wikidata. <a href="/dokumentation">How sources are rated</a></p>
+  </div>`;
+}

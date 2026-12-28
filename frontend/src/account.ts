@@ -54,6 +54,7 @@ export function mountAccount(slot: HTMLElement, setsLink: HTMLAnchorElement | nu
         ${label(a)}<span class="account-dot" hidden></span></button>
       <div class="account-items" id="account-items" role="menu" hidden>
         <p class="account-who">${a.public_name ?? a.username} <span class="muted small">· ${a.cms ? 'site and CMS' : 'site account'}</span></p>
+        <a role="menuitem" href="/space">Your space</a>
         <a role="menuitem" href="/sets">Study sets</a>
         <a role="menuitem" href="/sets/results">Your results</a>
         <a role="menuitem" href="/boards">Boards</a>

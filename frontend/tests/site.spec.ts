@@ -1274,6 +1274,7 @@ test('glossary: A–Z with category buttons, term page with definition, related 
   await page.goto('/glossary');
   await expect(page.locator('#items .row')).toHaveCount(2);
   await expect(page.locator('.cards-heading').first()).toHaveText('T'); // letter headings
+  await page.locator('.filters-button').click();   // the filters' panel (2026-12-28)
   await page.locator('#categories button', { hasText: 'technique' }).click();
   await expect(page).toHaveURL(/\/glossary\?category=technique$/);
   await expect(page.locator('#items .row')).toHaveCount(1);
@@ -2086,6 +2087,7 @@ test('artworks list: "Works with open questions 1933–1945", also with a catego
     }
   });
   await page.goto('/artworks');
+  await page.locator('.filters-button').click();   // the filters' panel (2026-12-28)
   const toggle = page.locator('#gap-filter button');
   await expect(toggle).toContainText('Works with open questions 1933–1945 1');
   await toggle.click();
@@ -2107,6 +2109,7 @@ test('artworks list: a filter by the 1933–1945 provenance category', async ({ 
     for (const a of b.data as Record<string, unknown>[]) a.provenance_category = a.slug === 'the-great-wave-off-kanagawa' ? 'D' : null;
   });
   await page.goto('/artworks');
+  await page.locator('.filters-button').click();   // the filters' panel (2026-12-28)
   const filter = page.locator('#categories');
   await expect(filter).toContainText('Provenance 1933–1945');
   await filter.locator('button', { hasText: 'D · looted / seized' }).click();
@@ -2279,6 +2282,7 @@ test('bibliography: A–Z by short reference with reading statistics and status 
   // a citation's quotes read as quotes, its long address wraps instead of widening the page (2026-11-03)
   await expect(page.locator('.row', { hasText: 'Kat. Paris 2007' }).locator('.row-detail')).toContainText('Hokusai o "La gran ola"');
   expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
+  await page.locator('.filters-button').click();   // the filters' panel (2026-12-28)
   await page.locator('#categories button', { hasText: 'to read' }).click();
   await expect(page).toHaveURL(/\/bibliography\?status=to_read$/);
   await expect(page.locator('#items .row')).toHaveCount(1);
@@ -2503,6 +2507,7 @@ test('events list: cards with date and place, filter by kind', async ({ page }) 
   await page.goto('/events');
   await expect(page.locator('.card')).toHaveCount(2);
   await expect(page.locator('.card', { hasText: 'Bührle trial' })).toContainText('Lausanne');
+  await page.locator('.filters-button').click();   // the filters' panel (2026-12-28)
   await page.locator('#categories button', { hasText: 'trial' }).click();
   await expect(page.locator('.card')).toHaveCount(1);
   await expect(page).toHaveURL(/\/events\?kind=trial$/);
@@ -3348,18 +3353,21 @@ test('provenance records (API 104): the inventories under a step, the doubts tag
   await expect(items.nth(3)).toContainText('— without number');
 });
 
-test('feedback (API 141): the F widens to "Feedback"; a message with a picked element is sent with the page; #fb= outlines it', async ({ page }) => {
+test('feedback (API 141): a slim tab at the edge and a footer link; a message with a picked element is sent with the page; #fb= outlines it', async ({ page }) => {
   let sent: Record<string, unknown> | null = null;
   await page.route(/\/v1\/feedback$/, async (r) => { sent = r.request().postDataJSON(); await r.fulfill({ status: 201, json: { id: 7 } }); });
   await page.goto('/artists');
   await expect(page.locator('.card').first()).toBeVisible();
   const fab = page.locator('.fb-fab');
-  await expect(fab.locator('.fb-rest')).toHaveCSS('max-width', '0px');
-  // the F in the middle of the round bubble (owner 2026-11-05)
-  const [b, f] = [await fab.boundingBox(), await fab.locator('.fb-f').boundingBox()];
-  expect(Math.abs((f!.x + f!.width / 2) - (b!.x + b!.width / 2))).toBeLessThan(1.5);
-  await fab.hover();
-  await expect.poll(async () => (await fab.boundingBox())!.width).toBeGreaterThan(80);   // "Feedback"
+  // a slim tab at the right edge (2026-12-28): "Feedback" written upwards, never over the text
+  const b = (await fab.boundingBox())!;
+  expect(b.x + b.width).toBeGreaterThan(page.viewportSize()!.width - 1);
+  expect(b.width).toBeLessThan(40);
+  expect(b.height).toBeGreaterThan(50);
+  // the footer's link opens the same panel
+  await page.locator('.site-footer .fb-footer').click();
+  await expect(page.locator('#fb-message')).toBeFocused();
+  await page.locator('.fb-close').click();
   await fab.click();
   await page.locator('.fb-kinds [data-kind=content]').click();
   await page.fill('#fb-message', 'Van Gogh should be first.');
@@ -3560,7 +3568,7 @@ test('quiz: name a picture — typed answers in any of its names, with typos, a 
   await page.goto('/quiz');
   await expect(page.locator('main h1')).toHaveText('Quiz');
   await expect(page.locator('.quiz-card h2')).toHaveText(['Name the picture', 'Whose works?', 'Movements and periods', 'Glossary']);
-  await expect(page.locator('#nav a.current')).toHaveText('Quiz');
+  await expect(page.locator('#nav a.current .nav-label')).toHaveText('Quiz');
   await page.locator('.quiz-card', { hasText: 'Name the picture' }).getByRole('link', { name: 'Start' }).click();
   await expect(page).toHaveURL(/\/quiz\/picture$/);
   await expect(page.locator('.quiz-figure figcaption')).toHaveText('Credit shown after answering');   // the credit names the artist
@@ -3866,6 +3874,7 @@ test('glossary: a term also in other categories is counted and listed there, its
   await page.goto('/glossary');
   await expect(page.locator('#categories button[data-category="politics"]')).toContainText('2');
   await expect(page.locator('#categories button[data-category="religion"]')).toContainText('2');
+  await page.locator('.filters-button').click();   // the filters' panel (2026-12-28)
   await page.locator('#categories button[data-category="politics"]').click();
   await expect(page).toHaveURL(/category=politics/);
   await expect(page.locator('main')).toContainText('mappō');
@@ -4279,6 +4288,7 @@ test('artists filtered by relationships: born in or of Swiss nationality, not wo
   });
   await page.goto('/artists');
   await expect(page.locator('#count')).toContainText(/\d+ entries/);
+  await page.locator('.filters-button').click();   // the filters' panel (2026-12-28)
   await page.getByRole('button', { name: '+ Filter by relationship' }).click();
   await page.locator('.rel-rel').selectOption('born_in');
   await page.locator('.rel-target').fill('switz');
@@ -4315,7 +4325,9 @@ test('artists filtered by relationships: born in or of Swiss nationality, not wo
   await expect(page.locator('#count')).toHaveText(/^2 of \d+ entries · with these relationships$/);
   await page.locator('.filter').fill('klee');
   await expect(page.locator('#count')).toContainText('1 of 2 match');
-  // removing every condition: the whole list again
+  // removing every condition: the whole list again — in the filters' panel, its chip above the list says so too
+  await expect(page.locator('.active-chip')).toContainText('3 relationships (any)');
+  await page.locator('.filters-button').click();
   await page.getByRole('button', { name: 'Clear', exact: true }).click();
   await expect(page.locator('.rel-chip')).toHaveCount(0);
   await expect(page).not.toHaveURL(/has=/);

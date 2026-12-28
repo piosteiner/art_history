@@ -186,6 +186,13 @@ export function mountFeedback() {
     if (rm) { const [c] = chosen.splice(Number(rm.dataset.i), 1); c?.el.classList.remove('fb-chosen'); draw(); return; }
     if (t.closest('.fb-submit')) void submit();
   });
+  // the footer's "Feedback on this page" (2026-12-28): the same panel
+  document.addEventListener('click', (e) => {
+    if (!(e.target as Element).closest?.('.fb-footer')) return;
+    e.preventDefault();
+    open = true; status = ''; draw();
+    root.querySelector<HTMLElement>('#fb-message')?.focus();
+  });
   root.addEventListener('input', (e) => {
     const t = e.target as HTMLInputElement;
     if (t.id === 'fb-message') message = t.value;
