@@ -26,6 +26,20 @@ Format: date — what — why — how to revert.
   2026-12-29 03:39, or delete the artworks created since 07:28 (`created_at`) and the artists/people/places created by
   them (`auto_created`).
 
+### Sources for the chapter "Ontologie, Semantik und Ikonografie"; 13 bibliography entries, 11 private files
+- **What:** the owner's uploads (13 files) in `/home/ubuntu/books/ikonografie-ontologie/` (600; the van Straten got an
+  OCR layer, `ocrmypdf -l eng`; one Harpring copy was a duplicate) and as working copies in `/home/ubuntu/sources/<slug>/`,
+  registered in `source_files` with the PDF → printed page mapping in the label. Bibliography (by SQL): Harpring 2010,
+  Doerr 2003, Gill 2008 (in Baca, *Introduction to Metadata*), van Straten 1994, Salvini 1984 (review of Imdahl), Imdahl
+  1980, Panofsky 1939 and 1975, van de Waal 1976 (Iconclass 4/I), *Lexikon der christlichen Ikonographie*, Stöhr 2010, the
+  CIDOC CRM 7.1.3 definition and Iconclass 73D24 (both checked online today). The chapter cites them in short form
+  "(Harpring 2010, S. 24–25)" with a list "Literatur" (linked to the sources' pages) — the documentation's renderer
+  (`src/pages.js`) has no `[[source/…]]` footnotes. New in the text: Panofsky's levels after van Straten, Iconclass as a
+  classification of what is shown (levels 1–2), CRM shortcuts (Doerr), Iconclass's Western religious/mythological focus
+  (Harpring), Imdahl's *Ikonik* (after Salvini's review). Panofsky himself is not among the files: further reading only.
+- **Why:** owner: sources for the draft chapter, from their reading material.
+- **Revert:** the page's history in the CMS; `DELETE FROM source_files` / `bibliography` for ids 14985–14997.
+
 ### Documentation: new chapter "Ontologie, Semantik und Ikonografie"
 - **What:** CMS page `projekt-dokumentation` (by SQL, audit source `sql`; no drafts open): a chapter after "Bilder und
   Bildrechte" — the three terms (ontology, semantics, Panofsky's three levels), how the project covers them today
