@@ -1,4 +1,5 @@
-// Creators from Wikidata (2026-11-13): the best rank only, and attributions are no creators. The case: the Città ideale
+// Creators from Wikidata (2026-11-13): the best rank only, and attributions are no plain creators (since 2026-12-29: an
+// attribution-only creator comes with its wording, see below). The case: the Città ideale
 // (Q1113938) — "unknown value" preferred, Piero della Francesca and Luciano Laurana as normal-rank attributions.
 const test = require('node:test');
 const assert = require('node:assert/strict');
@@ -19,9 +20,17 @@ test('"unknown value" preferred: no creator, no co-creators — not the attribut
   assert.deepEqual(co(e), []);
 });
 
-test('an attribution is no creator, even as the only statement', () => {
-  assert.equal(creator(entity([p170('normal', 'Q5822', 'Q230768')])), null);
-  assert.equal(creator(entity([p170('normal', 'Q5822', 'Q56644435')])), null);   // "probably"
+// 2026-12-29 (attributions, 278): when every best-ranked statement is an attribution, the first one comes in as the
+// creator with its wording in the attribution field — the database makes it a qualifier / certainty, not a plain creator
+test('only attributions: the first as creator with its wording ("attributed to", "probably")', () => {
+  const label = (e) => (fieldsFor(T, e).attribution_label || {}).value || null;
+  const a = entity([p170('normal', 'Q5822', 'Q230768')]);
+  assert.equal(creator(a), 'Q5822');
+  assert.equal(label(a), 'attributed to');
+  const p = entity([p170('normal', 'Q5822', 'Q56644435')]);   // "probably"
+  assert.equal(creator(p), 'Q5822');
+  assert.equal(label(p), 'probably');
+  assert.deepEqual(co(a), []);
 });
 
 test('creators as before: the first, the others co-creators; a preferred one wins over normal ones', () => {

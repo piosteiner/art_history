@@ -37,6 +37,7 @@ async function freshMarkers(req, refresh) {
   const rels = await citations.forRelationships(adminPool, relIds);
   const provs = await citations.forProvenance(adminPool, provIds);
   const nums = await citations.forNumbers(adminPool, list.map((r) => /^num:(\d+)$/.exec(r.key)).filter(Boolean).map((m) => m[1]));
+  const attrs = await citations.forAttributions(adminPool, list.map((r) => /^attr:(\d+)$/.exec(r.key)).filter(Boolean).map((m) => m[1]));
   const nameCites = await citations.forNames(adminPool, list.map((r) => /^name:(\d+)$/.exec(r.key)).filter(Boolean).map((m) => m[1]));
   let waiting = null;
   for (const r of list) {
@@ -50,6 +51,8 @@ async function freshMarkers(req, refresh) {
       out[r.key] = String(citations.marker(provs[m[1]], { provenance: m[1], label }, back, { recent }));
     } else if ((m = /^num:(\d+)$/.exec(r.key))) {
       out[r.key] = String(citations.marker(nums[m[1]], { number: m[1], label }, back, { recent }));
+    } else if ((m = /^attr:(\d+)$/.exec(r.key))) {
+      out[r.key] = String(citations.marker(attrs[m[1]], { attribution: m[1], label }, back, { recent }));
     } else if ((m = /^name:(\d+)$/.exec(r.key))) {
       out[r.key] = String(citations.marker(nameCites[m[1]], { name: m[1], label }, back, { recent }));    } else if ((m = /^pname:(.+)$/.exec(r.key)) && ent) {   // a name not published yet (190)
       let nameText = '';

@@ -49,6 +49,11 @@ category `collaboration`; the main creator is the derived graph edge `creator`);
 probable · possible · disputed. `attribution_label` (detail only) is free text: "Workshop of Rubens", "Attributed to …",
 "Anonymous". With a creator it qualifies the creator; show it **instead of** the name, linked to the creator
 ("Workshop of Rubens" → Rubens). Without a creator, show it on its own.
+**`attributions`** (detail only, 278): the history of who it was given to, current first, then alternative, former,
+rejected — `[{status, qualifier, qualifier_label, artist: {slug, name} | null, maker, label, certainty, attributed_by,
+period (the usual date object) | null, note_md, sources}]`. `label` is the wording to show: as the source wrote it,
+else the qualifier around the name ("attributed to Giorgione"), else `maker`. The current one is the same as `creator`
++ `attribution_label`.
 
 Artworks, artists, institutions and people (since 2026-10-08) carry an `image_url`: the main image (https, hotlinked — often Wikimedia Commons;
 for a smaller version replace `/NNNNpx-` in a Commons thumbnail URL with a standard width such as `/250px-`), `null`

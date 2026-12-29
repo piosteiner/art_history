@@ -48,6 +48,8 @@ async function main() {
           if (steps.length) doc.provenance = steps;
           const nums = await readNumbers(client, id);
           if (nums.length) doc.numbers = nums;
+          const atts = (await client.query('SELECT attribution_docs($1) AS d', [id])).rows[0].d;   // attributions (278)
+          if (atts.length) doc.attributions = atts;
           const history = await require('../src/phases').docs(client, id);  // the building history (169)
           if (history.length) doc.phases = history;
         }

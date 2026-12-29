@@ -4,7 +4,7 @@ import {
 } from '../html';
 import type {
   EraDate, EraPart,
-  Artwork, ArtistGroup, Citation, DateRange, GroupKind, GroupMember, CreatorRef, EntityType, ArtworkSummary, Country, Dimensions, Entity, Image, KindRef, Literature, PartDimensions, Phase, PolityLink, SourceNotes, Term,
+  Artwork, ArtistGroup, Attribution, Citation, DateRange, GroupKind, GroupMember, CreatorRef, EntityType, ArtworkSummary, Country, Dimensions, Entity, Image, KindRef, Literature, PartDimensions, Phase, PolityLink, SourceNotes, Term,
 } from '../types';
 import { partsGrid } from '../series';
 import { STATUS_LABEL } from '../catalog';
@@ -180,8 +180,24 @@ const namesCreator = (label: string, name: string) => {
   const words = new Set(label.toLowerCase().split(/[^\p{L}]+/u));
   return name.toLowerCase().split(/[^\p{L}]+/u).some((w) => w.length >= 4 && words.has(w));
 };
+/** The current attribution (API 278); undefined from an older answer. */
+const currentAttribution = (e: Artwork) => e.attributions?.find((a) => a.status === 'current');
+/**
+ * How the label and the creator's name go together: the label naming the creator stands as it is ("Workshop of Rubens");
+ * a bare qualifier ("Workshop of") goes before the name; a label of the creator's own work that names someone else
+ * ("copy after Vincent van Gogh" on Judith Gérard's copy — qualifier "by", API 278) after the name, in brackets.
+ */
+type Wording = 'label' | 'before' | 'after';
+function wording(e: Artwork, label: string, name: string): Wording {
+  if (namesCreator(label, name)) return 'label';
+  const cur = currentAttribution(e);
+  return cur && cur.qualifier === 'by' && cur.label === label ? 'after' : 'before';
+}
 /** "Workshop of Francisco Goya" from the qualifier "Workshop of"; a label naming the creator as it is. */
-const attributed = (label: string, name: string) => (namesCreator(label, name) ? label : `${label} ${name}`);
+const attributed = (e: Artwork, label: string, name: string) => {
+  const w = wording(e, label, name);
+  return w === 'label' ? label : w === 'before' ? `${label} ${name}` : `${name} (${label})`;
+};
 
 /**
  * Who made it, one per line: the main creator first, then co-creators with their part ("landscape").
@@ -191,10 +207,17 @@ const attributed = (label: string, name: string) => (namesCreator(label, name) ?
 function creatorsFact(e: Artwork): Html | string | null {
   const all = creatorsOf(e);
   const label = e.attribution_label;
-  const name = (c: CreatorRef) => (!c.main || !label ? link('artist', c.slug, c.name)
-    : namesCreator(label, c.name) ? link('artist', c.slug, label) : html`${label} ${link('artist', c.slug, c.name)}`);
-  const lines = all.map((c) => html`${name(c)}${c.role ? html` <span class="muted">(${c.role})</span>` : ''}${uncertain(c.certainty)}`);
-  if (e.attribution_label && !all.some((c) => c.main)) lines.unshift(html`${e.attribution_label}`);
+  const name = (c: CreatorRef) => {
+    if (!c.main || !label) return link('artist', c.slug, c.name);
+    const w = wording(e, label, c.name);
+    return w === 'label' ? link('artist', c.slug, label) : w === 'before' ? html`${label} ${link('artist', c.slug, c.name)}`
+      : html`${link('artist', c.slug, c.name)} <span class="muted">(${label})</span>`;
+  };
+  // the current attribution's own doubts, author and sources (API 278) after the main creator
+  const cur = currentAttribution(e);
+  const about = cur ? html`${uncertain(cur.certainty)}${cur.attributed_by || cur.period ? html` <span class="muted small">— ${[cur.attributed_by, cur.period?.label].filter(Boolean).join(', ')}</span>` : ''}${cite(cur.sources, e.bibliography)}` : '';
+  const lines = all.map((c) => html`${name(c)}${c.role ? html` <span class="muted">(${c.role})</span>` : ''}${uncertain(c.certainty)}${c.main ? about : ''}`);
+  if (e.attribution_label && !all.some((c) => c.main)) lines.unshift(html`${e.attribution_label}${about}`);
   return lines.length ? html`${lines.map((l, i) => html`${i ? html`<br>` : ''}${l}`)}` : null;
 }
 
@@ -215,6 +238,20 @@ function collectionFact(e: Artwork): Html | null {
   return owner
     ? html`${owner}, on loan to ${withArticle(e.institution.name)}${holder}${since}`
     : html`On loan to ${withArticle(e.institution.name)}${holder}${since}`;
+}
+
+const ATTRIBUTION_STATUS: Record<string, string> = { alternative: 'also', former: 'formerly', rejected: 'rejected' };
+/**
+ * Other readings held today, former and rejected attributions (API 278), one per line: "formerly · Attributed to
+ * Giorgione — Gustav Glück, 1900–1968 [sources]"; null when there are none.
+ */
+function otherAttributionsFact(e: Artwork): Html | null {
+  const others = (e.attributions ?? []).filter((a) => a.status !== 'current');
+  if (!others.length) return null;
+  const who = (a: Attribution) => (a.artist ? (a.label === a.artist.name ? link('artist', a.artist.slug, a.artist.name)
+    : namesCreator(a.label, a.artist.name) ? link('artist', a.artist.slug, a.label) : html`${a.label} (${link('artist', a.artist.slug, a.artist.name)})`) : html`${a.label}`);
+  return html`${others.map((a, i) => html`${i ? html`<br>` : ''}<span class="tag tag-attribution tag-${a.status}">${ATTRIBUTION_STATUS[a.status]}</span>
+    ${a.status === 'rejected' ? html`<s>${who(a)}</s>` : who(a)}${uncertain(a.certainty)}${a.attributed_by || a.period ? html` <span class="muted small">— ${[a.attributed_by, a.period?.label].filter(Boolean).join(', ')}</span>` : ''}${cite(a.sources, e.bibliography)}`)}`;
 }
 
 /**
@@ -297,7 +334,7 @@ export function factsFor(e: Entity): { title: string; subtitle: string; facts: F
       };
     case 'artwork': {
       const coCreators = creatorsOf(e).filter((c) => !c.main);
-      const byline = [e.creator ? (e.attribution_label ? attributed(e.attribution_label, e.creator.name) : e.creator.name) : e.attribution_label, ...coCreators.map((c) => c.name)];
+      const byline = [e.creator ? (e.attribution_label ? attributed(e, e.attribution_label, e.creator.name) : e.creator.name) : e.attribution_label, ...coCreators.map((c) => c.name)];
       return {
         title: displayName(e).text, // an official translation preferred, an own one in [brackets]
         // destroyed or lost (API 103): said at once, under the title — "…, c. 1817 · destroyed 1945"
@@ -307,6 +344,7 @@ export function factsFor(e: Entity): { title: string; subtitle: string; facts: F
         text: e.description_html, images: e.images,
         facts: [
           [creatorsOf(e).length > 1 ? 'Artists' : 'Artist', creatorsFact(e)],
+          ['Other attributions', otherAttributionsFact(e)],
           ['Date', withEra(dateFact(e), e.eras?.created)],
           ['Completion', completionFact(e)],
           ['Authenticity', authenticityFact(e)],

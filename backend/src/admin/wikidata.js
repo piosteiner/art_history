@@ -142,6 +142,18 @@ function truthy(e, prop) {
 // "anonymous" (Q4233718) as a creator item says the same as "unknown value" — no creator, never an artist entry
 // (2026-12-09: five Geneva antiquities had made an artist "anonymous").
 const ANONYMOUS = new Set(['Q4233718']);
+// When the best-ranked creator statements are all attributions (278, 2026-12-29): the first one as the creator with
+// its wording in the attribution field — "attributed to" (Q230768), "probably" (Q56644435), "presumably" (Q18122778),
+// "possibly" (Q30230067), "hypothetically" (Q18603603); the database reads the qualifier and certainty from it.
+const ATTRIBUTION_WORDS = { Q230768: 'attributed to', Q56644435: 'probably', Q18122778: 'presumably', Q30230067: 'possibly', Q18603603: 'hypothetically' };
+function attributedCreator(e) {
+  const best = truthy(e, 'P170');
+  if (!best.length || best.some((s) => !attributed(s))) return null;
+  const s = best.find((x) => x.mainsnak.datavalue.value.id && !ANONYMOUS.has(x.mainsnak.datavalue.value.id));
+  if (!s) return null;
+  const q = (s.qualifiers.P1480 || []).map((x) => x.datavalue && x.datavalue.value.id).find((id) => ATTRIBUTION_WORDS[id]);
+  return { qid: s.mainsnak.datavalue.value.id, label: ATTRIBUTION_WORDS[q] };
+}
 const creatorIds = (e) => [...new Set(truthy(e, 'P170').filter((s) => !attributed(s)).map((s) => s.mainsnak.datavalue.value.id).filter((id) => id && !ANONYMOUS.has(id)))];
 const itemIds = (e, prop) => [...new Set(statements(e, prop).map((s) => s.mainsnak.datavalue.value.id).filter(Boolean))];
 const firstString = (e, prop) => { const s = statements(e, prop)[0]; return s ? String(s.mainsnak.datavalue.value) : null; };
@@ -448,7 +460,9 @@ function fieldsFor(t, e) {
   if (t.type === 'literature') date('written', 'P571');
   if (t.type === 'artwork') {
     date('created', 'P571');
-    { const id = creatorIds(e)[0]; if (id && 'creator' in t.fields) f.creator = { kind: 'ref', ref: { type: 'artist', qid: id } }; }
+    { const id = creatorIds(e)[0]; if (id && 'creator' in t.fields) f.creator = { kind: 'ref', ref: { type: 'artist', qid: id } };
+      const att = id ? null : attributedCreator(e);
+      if (att && 'creator' in t.fields) { f.creator = { kind: 'ref', ref: { type: 'artist', qid: att.qid } }; text('attribution_label', att.label); } }
     // the collection now: one without an end (P582) — Wikidata keeps former collections under P195 too (2026-12-09)
     { const now = statements(e, 'P195').find((st) => !((st.qualifiers || {}).P582 || []).length && st.mainsnak.datavalue.value.id);
       const id = now ? now.mainsnak.datavalue.value.id : itemIds(e, 'P195')[0];

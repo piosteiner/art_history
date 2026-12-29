@@ -220,6 +220,30 @@ graph walks this view instead of the table. Postgres pushes a `WHERE object_id =
 `UNION ALL` view, so each branch still uses its own index. Derived types can't be stored (trigger
 `relationships_not_derived`) and the admin form doesn't offer them, so the creator is entered in one place only.
 
+## Attributions (migration 278)
+Who made a work is often an attribution by someone, at a time — "attributed to Titian; formerly attributed to
+Giorgione". Every attribution is a row of **`artwork_attributions`**: the maker (`artist_id`, or `maker_text` as
+written when there is no entry), a `qualifier` from the lookup table `attribution_qualifiers` (by, attributed to, and
+workshop, workshop of, circle of, follower of, school of, manner of, after — CDWA 4.1.1; a table, not an enum, so a new
+qualifier is a row plus its ontology mapping), `certainty`, a `status` (enum: `current` — the work is shown under it,
+at most one per work by a partial unique index —, `alternative` — sources disagree today —, `former`, `rejected`),
+`label` as written ("Workshop of Rubens"), `attributed_by`, `period` + `period_label`, `note_md`, sources through
+`citations.attribution_id`. In CIDOC CRM an E13 Attribute Assignment.
+
+`artworks.creator_id` / `attribution_label` stay — every form, script and check reads them — and two triggers keep
+them in step with the current row both ways (`artwork_attribution_from_artwork`: an edit of the work corrects the
+current row in place, the qualifier re-read from the label; `artwork_attribution_to_artwork`: the current row writes
+the work). The setting `arthistory.attr_sync = 'on'` keeps them from answering each other — the revert sets it for
+the whole run, so rows come back exactly as they were. A reattribution = the current row demoted to former + a new
+current one (CMS "make current"). A BEFORE trigger drops a label that no longer fits (maker or qualifier changed,
+or the row left current without naming its artist). `merge_entries()` moving rows to another work keeps identical
+ones out and adds the rest as alternatives. Co-creators are still relationships `co_creator` (028) — moving them here
+is a later step (they reach into the graph, `artwork_creators()` and eleven views).
+
+`attribution_docs(artwork)` = the YAML list (the current item only with what the work's own fields don't say);
+checks `attribution_contradicts_creator` (warning: a creator with a label "Anonymous"/"Unknown …") and
+`attribution_without_source` (info: an alternative, former or rejected attribution without a source).
+
 ## Provenance (migration 031)
 Sources record **events** ("bought 1952", "gift 1952"), not ownership periods. Typing an event into a period field
 would claim too much: a year means the whole year, and the end of an ownership is usually only *implied* by the next

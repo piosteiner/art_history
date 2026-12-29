@@ -95,6 +95,16 @@ async function forNumbers(db, ids) {  // further numbers of an artwork (081)
   return byNumber;
 }
 
+async function forAttributions(db, ids) {  // attributions of an artwork (278)
+  if (!ids.length) return {};
+  const { rows } = await db.query(`SELECT c.id, c.attribution_id, c.reliability, c.source_text, c.source_slug, c.locator, c.note,
+      c.accessed, c.wikidata_item, c.url, c.assumed_by, c.assumed_by_name, false AS outdated, false AS pending FROM citation_status c
+    WHERE c.attribution_id = ANY ($1::bigint[]) ORDER BY c.reliability DESC NULLS LAST, c.id`, [ids]);
+  const byAttribution = {};
+  for (const r of await shortForms(db, rows)) (byAttribution[r.attribution_id] ||= []).push(r);
+  return byAttribution;
+}
+
 // The "Sources" box of the relationship and provenance forms: one free-text citation per line (050). Lines that stay
 // keep their citation, removed ones go, new ones are added.
 async function syncText(db, target, lines) {
@@ -150,7 +160,7 @@ async function add(db, body, userId, { pending = null, pendingByField = null } =
     const { rows: [b] } = await db.query('SELECT coalesce(siglum, name) AS name FROM bibliography WHERE id = $1', [sourceId]);
     return new CitationError(`${b ? b.name : 'This source'} is already a source here — a source is cited once. To add a page or a quote, remove that citation and add it again with both.`);
   };
-  for (const [key, col] of [['relationship', 'relationship_id'], ['provenance', 'provenance_id'], ['number', 'number_id'], ['name', 'name_id']]) {
+  for (const [key, col] of [['relationship', 'relationship_id'], ['provenance', 'provenance_id'], ['number', 'number_id'], ['name', 'name_id'], ['attribution', 'attribution_id']]) {
     if (!text(key)) continue;
     if (await already(`${col} = $2`, [text(key)])) throw await twice();
     await db.query(`INSERT INTO citations (${col}, source_id, text, locator, note, accessed, url, created_by) VALUES ($1, $2, $3, $4, $5, $6, $7, $8)`,
@@ -193,7 +203,7 @@ async function add(db, body, userId, { pending = null, pendingByField = null } =
 async function addAssumption(db, body, reasoning, userId) {
   const text = (k) => String(body[k] ?? '').trim() || null;
   if (!userId) throw new CitationError('An assumption needs an account to say whose it is.');
-  for (const [key, col] of [['relationship', 'relationship_id'], ['provenance', 'provenance_id'], ['number', 'number_id'], ['name', 'name_id']]) {
+  for (const [key, col] of [['relationship', 'relationship_id'], ['provenance', 'provenance_id'], ['number', 'number_id'], ['name', 'name_id'], ['attribution', 'attribution_id']]) {
     if (!text(key)) continue;
     const { rowCount } = await db.query(`UPDATE citations SET note = $2, updated_at = now() WHERE ${col} = $1 AND assumed_by = $3`, [text(key), reasoning, userId]);
     if (!rowCount) await db.query(`INSERT INTO citations (${col}, assumed_by, note, created_by) VALUES ($1, $3, $2, $3)`, [text(key), reasoning, userId]);
@@ -478,7 +488,7 @@ function recentChips(recent = [], cited = []) {
 // (editor/sortable.js — no reload). edit: on the edit page (rendered after the entry's form; a button with the same
 // badges goes next to the field's label, and `expect` gets the field's form values on submit).
 const keyOf = (target) => (target.relationship ? `rel:${target.relationship}` : target.provenance ? `prov:${target.provenance}`
-  : target.number ? `num:${target.number}` : target.name ? `name:${target.name}`
+  : target.number ? `num:${target.number}` : target.name ? `name:${target.name}` : target.attribution ? `attr:${target.attribution}`
   : target.nameText ? `pname:${encodeURIComponent(target.nameText)}` : `field:${target.field}`);
 function badges(cites = []) {
   // every logged source shows its kind — also one still in the working copy (dotted: becomes a citation on Publish),
@@ -520,6 +530,7 @@ function marker(cites = [], target, back, { edit = false, recent = [] } = {}) {
           : target.provenance ? html`<input type="hidden" name="provenance" value="${target.provenance}">`
           : target.number ? html`<input type="hidden" name="number" value="${target.number}">`
           : target.name ? html`<input type="hidden" name="name" value="${target.name}">`
+          : target.attribution ? html`<input type="hidden" name="attribution" value="${target.attribution}">`
           : target.nameText ? html`<input type="hidden" name="type" value="${target.type}"><input type="hidden" name="id" value="${target.id}"><input type="hidden" name="name_text" value="${target.nameText}">`
           : html`<input type="hidden" name="type" value="${target.type}"><input type="hidden" name="id" value="${target.id}"><input type="hidden" name="field" value="${target.field}">`}
         <input type="hidden" name="back" value="${back}">
@@ -546,6 +557,6 @@ function marker(cites = [], target, back, { edit = false, recent = [] } = {}) {
       </form></div></details>`;
 }
 
-module.exports = { citeNames, CitationError, citeNew, newEntrySection, citableFields, forEntity, forRelationships, forProvenance, forNumbers, forNames, forWaitingNames, syncText, add, byId, remove, confirm, pendingFromWikidata, settle,
+module.exports = { citeNames, CitationError, citeNew, newEntrySection, citableFields, forEntity, forRelationships, forProvenance, forNumbers, forAttributions, forNames, forWaitingNames, syncText, add, byId, remove, confirm, pendingFromWikidata, settle,
   pendingFromSource, citeAgreeingSource, citeRelationshipFromSource,
   citeAllFromWikidata, citeAgreeing, citeRelationshipFromWikidata, marker, trigger, recentSources, recentChips, keyOf };

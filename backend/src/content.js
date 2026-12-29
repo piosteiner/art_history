@@ -100,6 +100,9 @@ const REL_KEYS = new Set(['type', 'to', 'period', 'period_label', 'label', 'cert
 const IMAGE_KEYS = ['url', 'source_url', 'license', 'credit', 'caption'];
 // A further number of an artwork in YAML (migration 048): whose it is — an institution or a catalogue (source) slug — or a label.
 const NUMBER_KEYS = ['number', 'institution', 'source', 'label', 'sources'];
+// An attribution of an artwork in YAML (278): the current one only with what the creator / attribution fields can't say.
+const ATTRIBUTION_KEYS = ['status', 'artist', 'maker', 'qualifier', 'label', 'certainty', 'attributed_by', 'period', 'note_md', 'sources'];
+const ATTRIBUTION_STATUSES = ['current', 'alternative', 'former', 'rejected'];
 // A provenance step in YAML (migration 031): owner "type/slug" and/or owner_label, dates as fuzzy text, place = slug.
 // 063: role (owner · dealer · agent · estate · custodian), co_owners ["person/gertrude-stein", …], price {amount,
 // currency, note}.
@@ -128,7 +131,7 @@ function toRow(doc, fields) {
   const life = [];   // places of birth / death sent (kind life:…)
 
   for (const key of Object.keys(doc)) {
-    if (['relationships', 'images', 'provenance', 'numbers', 'phases', 'sources', 'identifiers', 'slug'].includes(key)) continue;  // their own parts, below
+    if (['relationships', 'images', 'provenance', 'numbers', 'attributions', 'phases', 'sources', 'identifiers', 'slug'].includes(key)) continue;  // their own parts, below
     // the public number (085): kept as exported, so the addresses survive an import into another database
     if (key === 'public_id') {
       if (doc.public_id === null || doc.public_id === undefined) continue;
@@ -344,6 +347,33 @@ function toRow(doc, fields) {
       });
     }
   }
+  // attributions (278): [{status, artist | maker, qualifier, label, certainty, attributed_by, period, note_md, sources}];
+  // the current one carries only certainty, attributed_by, period, note_md, sources. null = key absent
+  let attributions = null;
+  if (doc.attributions !== undefined) {
+    if (!fields.creator) errors.push('attributions: only artworks have attributions');
+    else if (!Array.isArray(doc.attributions)) errors.push('attributions must be a list');
+    else {
+      attributions = doc.attributions;
+      let current = 0;
+      attributions.forEach((x, i) => {
+        const at = `attributions[${i}]`;
+        if (!x || typeof x !== 'object' || Array.isArray(x)) { errors.push(`${at}: must be a mapping`); return; }
+        const extra = Object.keys(x).filter((k) => !ATTRIBUTION_KEYS.includes(k));
+        if (extra.length) errors.push(`${at}: unknown field(s) ${extra.join(', ')}`);
+        if (!ATTRIBUTION_STATUSES.includes(x.status)) errors.push(`${at}.status: one of ${ATTRIBUTION_STATUSES.join(', ')}`);
+        if (x.status === 'current') {
+          current += 1;
+          const own = ['artist', 'maker', 'qualifier', 'label'].filter((k) => x[k] !== undefined);
+          if (own.length) errors.push(`${at}: the current attribution's ${own.join(', ')} are the creator and attribution fields`);
+        } else if (!x.artist === !x.maker) errors.push(`${at}: an artist (slug) or a maker as written — one of them`);
+        if (x.artist !== undefined && !SLUG.test(String(x.artist))) errors.push(`${at}.artist: a slug`);
+        if (x.certainty !== undefined && !['attested', 'probable', 'possible', 'disputed'].includes(x.certainty)) errors.push(`${at}.certainty: attested, probable, possible or disputed`);
+        if (x.sources !== undefined && !Array.isArray(x.sources)) errors.push(`${at}.sources: a list (as for relationships)`);
+      });
+      if (current > 1) errors.push('attributions: one current attribution at most');
+    }
+  }
   // the building history (169): [{kind, title, part, period, notes_md, people: [{who: 'artist/slug', role, patron}]}] in order;
   // null = key absent (left as it is), [] = none
   let phases = null;
@@ -365,7 +395,7 @@ function toRow(doc, fields) {
     if (typeof doc.identifiers !== 'object' || Array.isArray(doc.identifiers)) errors.push('identifiers must be a mapping authority → number');
     else identifiers = Object.fromEntries(Object.entries(doc.identifiers).map(([k, v]) => [k, String(v)]));
   }
-  return { cols, refs, parent, relationships: Array.isArray(relationships) ? relationships : [], images, provenance, numbers, phases, sources, identifiers, nameSources, life, errors };
+  return { cols, refs, parent, relationships: Array.isArray(relationships) ? relationships : [], images, provenance, numbers, attributions, phases, sources, identifiers, nameSources, life, errors };
 }
 
 // Stored date → { value: '1886-03/1888-02-20', label } where label is null when it is just the generated one.
@@ -564,4 +594,4 @@ async function readProvenance(db, artworkId) {
   });
 }
 
-module.exports = { IMAGE_FK, IMAGE_KEYS, NUMBER_KEYS, PROVENANCE_KEYS, RECORD_KEYS, readImages, readProvenance, readNumbers, TYPES, BY_TYPE, BY_FOLDER, REF_COLUMNS, REL_KEYS, SLUG, toRow, readDocs, readRelationships, dateToDoc, docFromJson };
+module.exports = { IMAGE_FK, IMAGE_KEYS, NUMBER_KEYS, ATTRIBUTION_KEYS, PROVENANCE_KEYS, RECORD_KEYS, readImages, readProvenance, readNumbers, TYPES, BY_TYPE, BY_FOLDER, REF_COLUMNS, REL_KEYS, SLUG, toRow, readDocs, readRelationships, dateToDoc, docFromJson };

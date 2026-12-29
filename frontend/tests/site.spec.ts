@@ -1438,6 +1438,37 @@ test('a bare qualifier as attribution ("Workshop of") goes before the linked nam
   await expect(facts.locator('dt', { hasText: /Attribution label|On loan/ })).toHaveCount(0);
 });
 
+test('attributions (API 278): a label naming another artist after the name; other, former, rejected attributions with their sources', async ({ page }) => {
+  await patch(page, GREAT_WAVE, (b) => {
+    const main = b.creator as { slug: string; name: string };
+    b.attribution_label = 'copy after Utagawa Hiroshige';
+    const att = (o: object) => ({ qualifier: 'by', qualifier_label: 'by', artist: null, maker: null, certainty: 'attested', attributed_by: null, period: null, note_md: null, sources: [], ...o });
+    b.attributions = [
+      att({ status: 'current', artist: main, label: 'copy after Utagawa Hiroshige', certainty: 'probable', attributed_by: 'A. Scholar' }),
+      att({ status: 'alternative', qualifier: 'workshop_of', qualifier_label: 'workshop of', artist: main, label: `Workshop of ${main.name}` }),
+      att({ status: 'former', qualifier: 'attributed_to', qualifier_label: 'attributed to', artist: { slug: 'utagawa-hiroshige', name: 'Utagawa Hiroshige' },
+        label: 'Attributed to Utagawa Hiroshige', attributed_by: 'Museum catalogue', period: { label: '1900–1968', from: '1900-01-01', to: '1968-12-31' },
+        sources: [cited({ text: 'Catalogue 1912, p. 4' })] }),
+      att({ status: 'rejected', maker: 'Anonymous, Edo', label: 'Anonymous, Edo' }),
+    ];
+  });
+  await page.goto('/artworks/the-great-wave-off-kanagawa');
+  const facts = page.locator('.facts');
+  const artist = facts.locator('dt', { hasText: /^Artist$/ }).locator('+ dd');
+  await expect(artist).toContainText('Katsushika Hokusai (copy after Utagawa Hiroshige)');
+  await expect(artist.locator('.tag', { hasText: 'probable' })).toBeVisible();
+  await expect(artist).toContainText('A. Scholar');
+  await expect(page.locator('.subtitle')).toContainText('Katsushika Hokusai (copy after Utagawa Hiroshige)');
+  const others = facts.locator('dt', { hasText: /^Other attributions$/ }).locator('+ dd');
+  await expect(others.locator('.tag-alternative')).toHaveText('also');
+  await expect(others.locator('a', { hasText: 'Workshop of Katsushika Hokusai' })).toHaveAttribute('href', /^\/artists\//);
+  await expect(others).toContainText('formerly');
+  await expect(others.locator('a', { hasText: 'Attributed to Utagawa Hiroshige' })).toBeVisible();
+  await expect(others).toContainText('Museum catalogue, 1900–1968');
+  await expect(others.locator('.cite-ref')).toHaveCount(1);
+  await expect(others.locator('s')).toHaveText('Anonymous, Edo');
+});
+
 test('an artist page marks co-created works', async ({ page }) => {
   await patch(page, /\/v1\/artists\/vincent-van-gogh$/, (b) => {
     (b.artworks as unknown[]).push({ slug: 'a-shared-work', title: 'A shared work', created: null, kind: null, co_creator: true, role: 'landscape' });

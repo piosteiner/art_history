@@ -4,6 +4,36 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-29
 
+### Attributions (migration 278): who a work was given to, by whom, when — CMS, API, site, YAML, Wikidata
+- **What:** table `artwork_attributions` (artist or maker as written, qualifier from the new lookup table
+  `attribution_qualifiers` after CDWA 4.1.1, status current / alternative / former / rejected, certainty,
+  attributed_by, period, note, sources via the new `citations.attribution_id`); one current row per work, kept in step
+  with `artworks.creator_id` / `attribution_label` by triggers both ways. Backfill: 4,198 current rows (qualifiers read
+  from the labels: 31 attributed to, 12 and workshop, 11 circle of, 5 workshop of, 4 after, 1 manner of) and 10 former
+  ones parsed from "formerly attributed to …" in the labels. CMS: section "Attributions" on the artwork page (add,
+  edit, "make current" = reattribution, remove, sources; history and revert — the revert switches the sync triggers off
+  for its run). API detail `attributions`; site: certainty / by whom / when after the creator and a fact "Other
+  attributions" (also / formerly / rejected) — also fixes a byline that read "copy after Van Gogh Judith Gérard". YAML
+  `attributions:` (export/import round trip unchanged). Wikidata: a work whose every best P170 statement is an
+  attribution (P1480) now gets the first as creator with its wording ("Attributed to", "Probably") instead of none.
+  Quality checks `attribution_contradicts_creator` (warning — e.g. a creator with the label "Anonymous") and
+  `attribution_without_source` (info). Ontology: qualifiers and statuses mapped to CIDOC CRM (E13 Attribute
+  Assignment). E2E `attributions.spec.js`, site test in `site.spec.ts`. Co-creators stay `co_creator` relationships
+  for now (moving them touches the graph and eleven views — a step of its own).
+- **Tests and budgets:** unit 98/98; e2e attributions + related specs pass; revert of a reattribution restores the rows
+  exactly (tested on dev); YAML export → import unchanged, a changed item replaced and exported back identical.
+  `npm run perf`: 18 of 41 over (16 Dec: 14, 📌 pinned there) — 278's own parts at 10× take 0.6 ms (detail) and < 0.1 ms
+  (both checks for one work); the rest is the data grown since and the presence cache cold (503 at 5 s). On scale_test
+  the worker's nightly full run had queued every entry again (132k) on top of the backfill's 71k: queue cleared,
+  `full_at` set by hand (a throwaway copy).
+- **Why:** owner, after the data-model review: attributions are claims with a history, not one creator field.
+- **Revert:** `backend/deploy.sh` of the previous commit, then as owner: `DROP TABLE artwork_attributions,
+  attribution_qualifiers CASCADE; DROP TYPE attribution_status; ALTER TABLE citations DROP COLUMN attribution_id`
+  (recreate `citations_one_per_source` / `citations_one_assumption` / the citations `derived_touch` trigger and the
+  `quality_issues_live` / `ontology_unmapped` views from migrations 277 and earlier), drop the functions
+  `attribution_*`, `artwork_attribution_*`, delete the ontology rows of kinds attribution_qualifier / attribution_status
+  and the `schema_migrations` row `278_artwork_attributions.sql`. `artworks` itself is unchanged.
+
 ### Documentation: Panofsky cited from *Studies in Iconology* (1939); three more Panofsky/Białostocki sources
 - **What:** the owner's next uploads: Panofsky, *Studies in Iconology* (Oxford University Press 1939, first edition) and
   *Idea. A Concept in Art Theory* (Icon Editions, Harper & Row 1968, tr. Peake), plus the earlier Panofsky 1944

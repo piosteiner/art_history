@@ -490,6 +490,46 @@ async function main() {
       }
     }
 
+    // 3d'. Attributions of artworks (278), for files with an attributions: list. The current one follows the creator /
+    //      attribution fields (a trigger, written above); the list gives its certainty, who, when, note and sources,
+    //      and the other readings, former and rejected ones — replaced as a whole when they differ from what is stored.
+    for (const e of entities.filter((x) => x.attributions !== null && x.attributions !== undefined)) {
+      const artworkId = ids.get(`${e.type}/${e.slug}`);
+      if (artworkId === undefined) continue;
+      const now = (await client.query('SELECT attribution_docs($1) AS d', [artworkId])).rows[0].d;
+      if (JSON.stringify(now) === JSON.stringify(e.attributions)) { count('attributions unchanged'); continue; }
+      try {
+        await client.query('SAVEPOINT att');
+        const period = (x) => { if (!x.period) return [null, null]; const d = parseFuzzyDate(String(x.period)); return d ? [d.range, d.label] : [null, null]; };
+        await client.query("DELETE FROM artwork_attributions WHERE artwork_id = $1 AND status <> 'current'", [artworkId]);
+        const cur = (await client.query("SELECT id, coalesce(label, maker_text) AS wording FROM artwork_attributions WHERE artwork_id = $1 AND status = 'current'", [artworkId])).rows[0];
+        const docCur = e.attributions.find((x) => x.status === 'current') || {};
+        if (cur) {
+          const [range, label] = period(docCur);
+          await client.query(`UPDATE artwork_attributions SET certainty = coalesce($2::certainty, attribution_certainty_of($3)), attributed_by = $4,
+            period = $5::daterange, period_label = $6, note_md = $7 WHERE id = $1`,
+          [cur.id, docCur.certainty || null, cur.wording, docCur.attributed_by ?? null, range, label, docCur.note_md ?? null]);
+          await importCitations(client, { attribution: cur.id }, docCur.sources || []);
+        } else if (docCur.status) fail(e.file, 'attributions: a current attribution, but the work has no creator or attribution');
+        for (const [i, x] of e.attributions.entries()) {
+          if (x.status === 'current') continue;
+          const artistId = x.artist ? await idOf('artist', x.artist) : null;
+          if (x.artist && artistId === null) { fail(e.file, `attributions[${i}]: artist ${x.artist} does not exist`); continue; }
+          const [range, label] = period(x);
+          const ins = await client.query(`INSERT INTO artwork_attributions (artwork_id, artist_id, maker_text, qualifier, status, certainty, label,
+              attributed_by, period, period_label, note_md, position) VALUES ($1, $2, $3, $4, $5::attribution_status, $6::certainty, $7, $8, $9::daterange, $10, $11, $12) RETURNING id`,
+          [artworkId, artistId, artistId ? null : x.maker, x.qualifier || 'by', x.status, x.certainty || 'attested', x.label ?? null,
+            x.attributed_by ?? null, range, label, x.note_md ?? null, i + 1]);
+          if (x.sources) await importCitations(client, { attribution: ins.rows[0].id }, x.sources);
+        }
+        await client.query('RELEASE SAVEPOINT att');
+        count('attributions replaced');
+      } catch (err) {
+        await client.query('ROLLBACK TO SAVEPOINT att');
+        fail(e.file, `attributions: ${err.message}`);
+      }
+    }
+
     // 3e. The building history of artworks (169), for files with a phases: list: replaced as a whole when it differs
     //     from what is stored (compared in doc shape), else nothing written.
     const phaseUtil = require('../src/phases');

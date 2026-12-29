@@ -38,6 +38,7 @@ const DONE = {
   enrich: 'Applied — the field values are in the working copy: check them below and Publish.', 'enrich-applied': 'Applied — agreeing values are cited.', 'id-added': 'Reference record added.', 'id-deleted': 'Reference record removed.', gnd: 'Values applied — the field values are in the working copy: check them below and Publish.',
   'cite-added': 'Source added.', 'cite-deleted': 'Source removed.', 'featured-problems': 'Saved — not published: the view has problems (below).', 'cite-confirmed': 'Noted: the source still supports it.',
   'num-added': 'Number added.', 'num-deleted': 'Number removed.',
+  'attribution-added': 'Attribution added.', 'attribution-saved': 'Attribution saved.', 'attribution-current': 'Attribution made current — the one before is now former.', 'attribution-removed': 'Attribution removed.',
   'prov-added': 'Provenance step added.', 'prov-saved': 'Provenance step saved.', 'prov-deleted': 'Provenance step removed.', 'prov-moved': 'Order changed.',
   'prov-confirmed': 'Marked as happened as planned — no more reminder.',
   'draft-discarded': 'Draft discarded.',
@@ -199,6 +200,9 @@ async function history(db, where, params, { limit = PAGE, offset = 0 } = {}) {
              THEN concat_ws(' ', 'source for', coalesce(r->>'field', 'a relationship'), coalesce('— Wikidata ' || (r->>'wikidata_item'), ''))
              WHEN a.table_name = 'artwork_numbers'
              THEN concat_ws(' ', 'number', r->>'number', 'of', coalesce(pa.name, ${gone("'artwork'", "r->>'artwork_id'")}))
+             WHEN a.table_name = 'artwork_attributions'
+             THEN concat_ws(' ', (r->>'status') || ' attribution of', coalesce(pa.name, ${gone("'artwork'", "r->>'artwork_id'")}), '—',
+                            coalesce(r->>'label', (SELECT x.name FROM artists x WHERE x.id = (r->>'artist_id')::bigint), r->>'maker_text'))
              WHEN a.table_name = 'provenance'
              THEN concat_ws(' ', 'provenance of', coalesce(pa.name, ${gone("'artwork'", "r->>'artwork_id'")}), '—',
                             coalesce(po.name, r->>'owner_label', 'owner #' || px.id), nullif(r->>'acquired_label', ''))
@@ -213,7 +217,7 @@ async function history(db, where, params, { limit = PAGE, offset = 0 } = {}) {
              ELSE coalesce(r->>'name', r->>'title', r->>'slug') END AS what,
            CASE WHEN a.table_name = 'relationships' THEN s.type::text || 's/' || s.slug
                 WHEN a.table_name = 'images' THEN ie.type::text || 's/' || ie.slug
-                WHEN a.table_name IN ('provenance', 'artwork_numbers') THEN 'artworks/' || pa.slug
+                WHEN a.table_name IN ('provenance', 'artwork_numbers', 'artwork_attributions') THEN 'artworks/' || pa.slug
                 WHEN a.table_name = 'provenance_records' AND prx.slug IS NOT NULL THEN 'artworks/' || prx.slug
                 WHEN a.table_name = 'search_synonyms' AND a.action <> 'delete' THEN 'search-words/' || a.row_id || '/edit'
                 WHEN a.table_name = 'changelog_entries' AND a.action <> 'delete' THEN 'changelog/' || a.row_id || '/edit'
@@ -240,7 +244,7 @@ async function history(db, where, params, { limit = PAGE, offset = 0 } = {}) {
     LEFT JOIN LATERAL (SELECT w.slug, w.title FROM provenance p JOIN artworks w ON w.id = p.artwork_id
                        WHERE p.id = (r->>'provenance_id')::bigint) prx ON a.table_name = 'provenance_records'
     -- a provenance step (031): its artwork, and its owner from whichever arm of the owner arc is set
-    LEFT JOIN entity_index pa ON a.table_name IN ('provenance', 'artwork_numbers') AND pa.type = 'artwork' AND pa.id = (r->>'artwork_id')::bigint
+    LEFT JOIN entity_index pa ON a.table_name IN ('provenance', 'artwork_numbers', 'artwork_attributions') AND pa.type = 'artwork' AND pa.id = (r->>'artwork_id')::bigint
     LEFT JOIN LATERAL (SELECT CASE WHEN r->>'owner_artist_id' IS NOT NULL THEN 'artist' WHEN r->>'owner_person_id' IS NOT NULL THEN 'person'
                                    WHEN r->>'owner_institution_id' IS NOT NULL THEN 'institution' ELSE 'place' END AS type,
                               coalesce(r->>'owner_artist_id', r->>'owner_person_id', r->>'owner_institution_id', r->>'owner_place_id') AS id) px

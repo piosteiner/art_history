@@ -396,6 +396,9 @@ export interface Artwork extends DetailBase, Located, Titled {
   other_web_url?: string | null; other_web_name?: string | null; other_web_note?: string | null; other_web_accessed?: string | null;
   /** Further numbers besides `inventory_number` (migration 048): the owner's, former ones, catalogue raisonné numbers. */
   numbers?: ArtworkNumber[];
+  /** Attributions (API 278): the current one first (= creator + attribution_label), then other readings held today,
+   *  former and rejected ones — each with its qualifier, wording, certainty, who made it, when, and sources. */
+  attributions?: Attribution[];
   /** Lent to (deposited at) `institution` — since when; the lender is the provenance's last owner. */
   on_loan?: boolean; on_loan_since?: DateRange | null;
   /** The 1933–1945 provenance status (API 074), null when not assessed; `note`: the source's own wording. */
@@ -456,6 +459,13 @@ export interface ArtworkCompletion { status: 'unfinished' | 'completed_by_anothe
 export interface ArtworkFate { status: 'destroyed' | 'partly_destroyed' | 'lost'; label: string; date: DateRange | null; note: string | null; event?: { slug: string; name: string } | null }
 
 /** "18" at the Foundation E.G. Bührle Collection, "658" in Rewald's catalogue raisonné … */
+export type AttributionStatus = 'current' | 'alternative' | 'former' | 'rejected';
+export interface Attribution {
+  status: AttributionStatus; qualifier: string; qualifier_label: string;
+  artist: Ref | null; maker: string | null; label: string;
+  certainty: 'attested' | 'probable' | 'possible' | 'disputed'; attributed_by: string | null; period: DateRange | null;
+  note_md: string | null; sources?: Citation[];
+}
 export interface ArtworkNumber { number: string; label: string | null; institution: Ref | null; source: Ref | null; sources?: Citation[] }
 
 export type AcquisitionMethod =

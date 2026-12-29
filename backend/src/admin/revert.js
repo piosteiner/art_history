@@ -26,11 +26,11 @@ const crypto = require('crypto');
 const { merge3 } = require('./textdiff');
 const { IMAGE_FK: BY_IMAGE_FK, BY_TYPE, BY_FOLDER } = require('../content');
 
-const TABLES = ['places', 'movements', 'polities', 'artists', 'people', 'institutions', 'glossary', 'literary_works', 'bibliography', 'events', 'artworks', 'relationships', 'images', 'provenance', 'artwork_numbers', 'provenance_records'];
+const TABLES = ['places', 'movements', 'polities', 'artists', 'people', 'institutions', 'glossary', 'literary_works', 'bibliography', 'events', 'artworks', 'relationships', 'images', 'provenance', 'artwork_numbers', 'provenance_records', 'artwork_attributions'];
 // table → type and back (polities ↔ polity: not always + 's')
 const typeOf = (table) => BY_FOLDER[table].type;
 const tableOf = (type) => BY_TYPE[type].table;
-const DEPENDENT = new Set(['relationships', 'images', 'provenance', 'artwork_numbers', 'provenance_records']);
+const DEPENDENT = new Set(['relationships', 'images', 'provenance', 'artwork_numbers', 'provenance_records', 'artwork_attributions']);
 // A provenance step's owner: whichever arm of its owner arc is set (migration 031).
 const PROV_OWNER = { owner_artist_id: 'artists', owner_person_id: 'people', owner_institution_id: 'institutions', owner_place_id: 'places', location_id: 'places' };
 // An image row belongs to the entity in whichever of its three foreign keys is set (migration 017).
@@ -74,6 +74,7 @@ async function describe(db, table, row) {
     return `image of ${await name(owner.type, owner.id)} “${row.caption || String(row.url).replace(/^.*\//, '')}”`;
   }
   if (table === 'artwork_numbers') return `number ${row.number} of ${await name('artwork', row.artwork_id)}`;
+  if (table === 'artwork_attributions') return `${row.status} attribution of ${await name('artwork', row.artwork_id)} to ${row.artist_id ? await name('artist', row.artist_id) : row.maker_text}`;
   if (table === 'provenance_records') {  // 104: the evidence under a step
     const w = (await db.query('SELECT artwork_id FROM provenance WHERE id = $1', [row.provenance_id])).rows[0];
     return `record ${[row.date_label, row.document, row.number && `no. ${row.number}`].filter(Boolean).join(', ') || row.kind}${w ? ` of ${await name('artwork', w.artwork_id)}` : ''}`;
@@ -163,6 +164,13 @@ async function planRestore(db, item, row, choices) {
     }
   } else if (table === 'artwork_numbers') {
     for (const [col, refTable] of [['artwork_id', 'artworks'], ['institution_id', 'institutions'], ['source_id', 'bibliography']]) {
+      if (json[col] == null) continue;
+      if (!(await db.query(`SELECT 1 FROM ${refTable} WHERE id = $1`, [json[col]])).rows.length && !item.plannedIds.has(`${refTable}:${json[col]}`)) {
+        item.blocked = `its ${col.replace('_id', '')} (#${json[col]}) no longer exists and is not restored here`;
+      }
+    }
+  } else if (table === 'artwork_attributions') {
+    for (const [col, refTable] of [['artwork_id', 'artworks'], ['artist_id', 'artists']]) {
       if (json[col] == null) continue;
       if (!(await db.query(`SELECT 1 FROM ${refTable} WHERE id = $1`, [json[col]])).rows.length && !item.plannedIds.has(`${refTable}:${json[col]}`)) {
         item.blocked = `its ${col.replace('_id', '')} (#${json[col]}) no longer exists and is not restored here`;
@@ -323,7 +331,14 @@ const PHASE = (i) => ({
 // applying refuses to start while any included item is unconfirmed (see unconfirmed()).
 async function execute(db, items) {
   const results = {};
-  const todo = items.filter((i) => i.include && i.op !== 'none' && !i.blocked).sort((a, b) => PHASE(a) - PHASE(b));
+  // An attribution becoming current again goes after the one leaving it (one current per work).
+  const becomesCurrent = (i) => i.table === 'artwork_attributions' && i.fields.some((f) => f.name === 'status' && f.before === 'current') ? 1 : 0;
+  const todo = items.filter((i) => i.include && i.op !== 'none' && !i.blocked)
+    .sort((a, b) => PHASE(a) - PHASE(b) || becomesCurrent(a) - becomesCurrent(b));
+  // Attributions and the artwork's creator/label are restored row by row as they were: the sync triggers between
+  // them (278) would otherwise answer each step and write over the next one.
+  const attrSync = todo.some((i) => i.table === 'artwork_attributions');
+  if (attrSync) await db.query(`SELECT set_config('arthistory.attr_sync', 'on', true)`);
   for (const item of todo) {
     await db.query('SAVEPOINT item');
     try {
@@ -349,6 +364,7 @@ async function execute(db, items) {
       results[item.key] = { ok: false, error: err };
     }
   }
+  if (attrSync) await db.query(`SELECT set_config('arthistory.attr_sync', '', true)`);
   return results;
 }
 

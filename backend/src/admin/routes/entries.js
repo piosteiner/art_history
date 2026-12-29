@@ -41,6 +41,7 @@ const privateImages = require('./private-images');
 const sourceNotes = require('./source-notes');
 const provenance = require('../provenance');
 const numbers = require('../numbers');
+const attributions = require('../attributions');
 const { entryHead } = require('../entry-head');
 const citations = require('../citations');
 const identifiers = require('../identifiers');
@@ -774,6 +775,10 @@ router.get('/:plural/:slug', async (req, res) => {
       ${t.imageFk ? images.section({ t, e, images: imgs, licenseList: await images.licenses(adminPool) }) : ''}
       ${t.type === 'artwork' ? await privateImages.section(e, req.user) : ''}
       ${t.type === 'source' ? await sourceNotes.section(e, req.user) : ''}
+      ${t.type === 'artwork' ? await (async () => {
+        const list = await attributions.list(adminPool, e.id);
+        return attributions.listSection({ e, list, qs: await attributions.qualifiers(adminPool), cites: await citations.forAttributions(adminPool, list.map((x) => x.id)), recent });
+      })() : ''}
       ${t.type === 'artwork' ? numbers.listSection({ e, numbers: nums, cites: await citations.forNumbers(adminPool, nums.map((n) => n.id)), recent }) : ''}
       ${t.type === 'artwork' ? provenance.section({ e, steps: provSteps, names: linkMap, gaps: await provenance.coverage(adminPool, e.id), fate: await provenance.fate(adminPool, e.id),
         alternatives: provAlternatives,

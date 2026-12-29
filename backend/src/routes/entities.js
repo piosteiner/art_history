@@ -163,6 +163,19 @@ const ENTITIES = {
                        'institution', (SELECT jsonb_build_object('slug', i.slug, 'name', i.name) FROM institutions i WHERE i.id = n.institution_id),
                        'source', (SELECT jsonb_build_object('slug', b.slug, 'name', b.name) FROM bibliography b WHERE b.id = n.source_id))
                      ORDER BY n.position, n.id), '[]'::jsonb) FROM artwork_numbers n WHERE n.artwork_id = t.id) AS numbers,
+             -- attributions (278): current first, then other readings held today, former, rejected — each with its maker
+             -- (artist or as written), qualifier and its wording, certainty, who made it and when; sources below
+             (SELECT coalesce(jsonb_agg(jsonb_build_object('_attr_id', x.id, 'status', x.status, 'qualifier', x.qualifier,
+                       'qualifier_label', q.label,
+                       'artist', CASE WHEN a.id IS NOT NULL THEN jsonb_build_object('slug', a.slug, 'name', a.name) END,
+                       'maker', x.maker_text,
+                       'label', coalesce(x.label, CASE WHEN a.id IS NULL THEN x.maker_text ELSE attribution_text(x.qualifier, a.name) END),
+                       'certainty', x.certainty, 'attributed_by', x.attributed_by,
+                       'period', CASE WHEN x.period IS NOT NULL OR x.period_label IS NOT NULL THEN range_json(x.period, x.period_label) END,
+                       'note_md', x.note_md)
+                     ORDER BY array_position(ARRAY['current', 'alternative', 'former', 'rejected'], x.status::text), x.position, x.id), '[]'::jsonb)
+                FROM artwork_attributions x JOIN attribution_qualifiers q ON q.code = x.qualifier LEFT JOIN artists a ON a.id = x.artist_id
+               WHERE x.artwork_id = t.id) AS attributions,
              t.web_url, iso_date(t.web_url_accessed) AS web_url_accessed, web_link_site(t.web_url) AS web_site,  -- not the holder's own page (263)
              t.other_web_url, t.other_web_name, t.other_web_note, iso_date(t.other_web_accessed) AS other_web_accessed,  -- the other web page (250)
              ${allImages('artwork_id')}, t.description_md, t.parts_count,
@@ -935,11 +948,11 @@ for (const [plural, e] of Object.entries(ENTITIES)) {
       SELECT c.*, b.kind::text AS source_kind FROM citation_status c LEFT JOIN bibliography b ON b.id = c.source_id
       WHERE c.pending IS NULL AND ((c.entity_type = $1 AND c.entity_id = $2) OR c.relationship_id = ANY ($3::bigint[])
                                    OR c.provenance_id = ANY ($4::bigint[]) OR c.number_id = ANY ($5::bigint[])
-                                   OR c.name_id = ANY ($6::bigint[]))
+                                   OR c.name_id = ANY ($6::bigint[]) OR c.attribution_id = ANY ($7::bigint[]))
       ORDER BY c.reliability DESC NULLS LAST, c.id`,
     [e.type, id, rels.map((r) => r._rel_id).filter(Boolean),
       [...rels.map((r) => r._prov_id), ...steps.map((p) => p._prov_id), ...steps.flatMap((p) => (p.alternatives || []).map((a) => a._prov_id))].filter(Boolean),
-      (body.numbers || []).map((n) => n._num_id), nameRows.map((n) => n.id)]);
+      (body.numbers || []).map((n) => n._num_id), nameRows.map((n) => n.id), (body.attributions || []).map((x) => x._attr_id)]);
     const shape = (c) => {
       const out = { kind: c.wikidata_item ? 'wikidata' : c.source_id ? 'source' : c.assumed_by ? 'assumption' : 'text', reliability: c.reliability };
       if (c.assumed_by) {   // 255: our own conclusion, not a source — whose (public name), and why (note)
@@ -971,6 +984,8 @@ for (const [plural, e] of Object.entries(ENTITIES)) {
     });
     const byNum = group((c) => c.number_id)(citeRows.filter((c) => c.number_id !== null));
     (body.numbers || []).forEach((n) => { n.sources = byNum[n._num_id] || []; delete n._num_id; });  // further numbers (081)
+    const byAttr = group((c) => c.attribution_id)(citeRows.filter((c) => c.attribution_id !== null));
+    (body.attributions || []).forEach((x) => { x.sources = byAttr[x._attr_id] || []; delete x._attr_id; });  // attributions (278)
     const byName = group((c) => c.name_id)(citeRows.filter((c) => c.name_id !== null));
     (body.names || []).forEach((n, i) => {  // 152: when in use, the context, its sources
       const r = nameRows.find((x) => x.position === i);
