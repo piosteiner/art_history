@@ -4,6 +4,26 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-29
 
+### Full-text search on stored vectors (migration 279): "painting" 5 s+ → ≈ 1 s
+- **What:** table `search_vectors` (src, src_id, doc) with the tsvector of every searched row (11 entry tables,
+  `provenance`, `provenance_records`), written by triggers `search_vectors_sync` (rows and TRUNCATE) from
+  `search_vector_of(src, id)` — now the one definition of what is searched; one partial GIN index per table instead of
+  the 13 expression indexes `*_search_idx`; view `search_documents` reads `v.doc` and adds `src`/`src_id`.
+  `/v1/search/text` computes `search_query(q)` first and passes it in as a parameter, and builds the passage text
+  (`body`) only for the hits it returns. Ties in the ranking are broken (entry text before provenance steps, then by
+  id), so the same query gives the same order every time. E2E: a test that the vectors follow edits and deletions.
+- **Why:** the site's Pages build failed on its search test: `?q=painting` (4,813 documents since the European import)
+  took ≈ 3 s on a quiet server and over the API's 5 s limit under load (503). The expression indexes found the rows,
+  but every hit's vector was built again (≈ 0.3 ms each) for the recheck and the ranking. On a copy of production:
+  "painting" > 5 s (503) → 0.98 s, five at once 3.7 s each (all answered), "zürich" 1.35 → 0.32 s, "museum" 1.3 →
+  0.45 s; the same entries for 17 test queries with the same score sequence — only ties ordered differently.
+  `npm run perf` at 10×: full-text search 701 → 504 ms; the other budgets as before or worse, measured while
+  production served ≈ 400 API requests a minute from many addresses (a crawler or a surge).
+- **Revert:** `git revert` the commit and deploy, then as owner: recreate the 13 expression indexes from migrations
+  087/104/193 (`CREATE INDEX <table>_search_idx ON <table> USING gin (search_vector(…))`), the view from 193, and
+  `DROP TABLE search_vectors; DROP FUNCTION search_vectors_sync(), search_vector_of(text, bigint)` (drops the
+  triggers with `CASCADE` on the function), `DELETE FROM schema_migrations WHERE name = '279_search_vectors.sql'`.
+
 ### Attributions (migration 278): who a work was given to, by whom, when — CMS, API, site, YAML, Wikidata
 - **What:** table `artwork_attributions` (artist or maker as written, qualifier from the new lookup table
   `attribution_qualifiers` after CDWA 4.1.1, status current / alternative / former / rejected, certainty,

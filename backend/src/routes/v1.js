@@ -119,13 +119,17 @@ router.get('/search/text', searchLimit, async (req, res) => {
   const coll = `(SELECT lower(f_unaccent(concat_ws(' ', i.name, name_alt_text(i.name_ruby, i.names), pl.name))) FROM artworks w
     JOIN institutions i ON i.id = w.current_institution_id LEFT JOIN places pl ON pl.id = i.place_id WHERE w.id = e.id)`;
   const has = () => `coalesce((SELECT bool_and(strpos(coalesce(${coll}, ''), x) > 0) FROM regexp_split_to_table(ph, '\\s+') x), false)`;
+  // The tsquery first, on its own (279): passed in as $7 it is a constant to the planner — the stored vectors are
+  // found through their GIN indexes and search_query() runs once. From a CTE (q.q) or called in the WHERE, every
+  // table was joined to its vectors first (36,000 rows), or search_query() ran again for every row (2026-12-29).
+  const { rows: [tq] } = await apiPool.query('SELECT search_query($1)::text AS q', [q]);
   const { rows } = await apiPool.query(`
-    WITH q AS (SELECT search_query($1) AS q, search_spelling_query($1) AS spellings),   -- other spellings: 267
-    -- the documents that match: one per entry, one per provenance step (GIN indexes, 087)
+    WITH q AS (SELECT search_spelling_query($1) AS spellings),   -- other spellings: 267
+    -- the documents that match: one per entry, one per provenance step (stored vectors, 279)
     hits AS (
-      SELECT d.type, d.id, d.part, d.provenance_id, d.body, ts_rank_cd(d.doc, q.q, 32) AS rank,
-             ts_filter(d.doc, '{a,b}') @@ q.q AS in_name     -- the name or another name (weights A, B) matched
-      FROM search_documents d, q WHERE d.doc @@ q.q AND ($2::entity_type IS NULL OR d.type = $2)),
+      SELECT d.type, d.id, d.part, d.provenance_id, d.src, d.src_id, ts_rank_cd(d.doc, $7::tsquery, 32) AS rank,
+             ts_filter(d.doc, '{a,b}') @@ $7::tsquery AS in_name     -- the name or another name (weights A, B) matched
+      FROM search_documents d WHERE d.doc @@ $7::tsquery AND ($2::entity_type IS NULL OR d.type = $2)),
     per_entry AS (
       -- the provenance counts as one match: its best step plus a little for each further one — nine steps naming the
       -- Gauguin family must not outrank the artist's own name (2026-11-01)
@@ -133,8 +137,12 @@ router.get('/search/text', searchLimit, async (req, res) => {
                + coalesce(max(rank) FILTER (WHERE provenance_id IS NOT NULL), 0)
                + 0.05 * ln(greatest(count(*) FILTER (WHERE provenance_id IS NOT NULL), 1)) AS rank,
              bool_or(in_name) AS in_name,
-             (array_agg(part ORDER BY rank DESC))[1] AS part, (array_agg(body ORDER BY rank DESC))[1] AS body,
-             array_agg(provenance_id ORDER BY rank DESC) FILTER (WHERE provenance_id IS NOT NULL) AS provenance_ids
+             -- equal ranks (a tie): the entry's own text first, then the steps in order — the same answer every time
+             (array_agg(part ORDER BY rank DESC, provenance_id NULLS FIRST))[1] AS part,
+             -- the best document's row: its passage text (body) is built only for the hits shown (279)
+             (array_agg(src ORDER BY rank DESC, provenance_id NULLS FIRST))[1] AS src,
+             (array_agg(src_id ORDER BY rank DESC, provenance_id NULLS FIRST))[1] AS src_id,
+             array_agg(provenance_id ORDER BY rank DESC, provenance_id) FILTER (WHERE provenance_id IS NOT NULL) AS provenance_ids
       FROM hits GROUP BY type, id),
     -- names that are close without matching a word: typos, partial names (trigram, 080)
     near AS (
@@ -142,13 +150,14 @@ router.get('/search/text', searchLimit, async (req, res) => {
       WHERE ($2::entity_type IS NULL OR type = $2)
         -- alt_text as the view defines it, without coalesce: only so the trigram indexes on the other names answer
         -- (with the coalesce every table was scanned — 1.5 s at 10× today's data, 2026-11-07); NULL OR false drops the row as before
-        AND (f_unaccent($1) <% f_unaccent(name) OR f_unaccent($1) <% f_unaccent(alt_text)))
+        AND (f_unaccent($1) <% f_unaccent(name) OR f_unaccent($1) <% f_unaccent(alt_text))),
+    page AS (
     SELECT e.type, e.slug, e.public_id, e.name, e.kind, range_json(e.period, e.period_label) AS period,
            CASE WHEN p.id IS NULL OR p.in_name THEN 'name' WHEN p.part = 'entry' THEN 'text' ELSE 'provenance' END AS matched_in,
            coalesce(p.provenance_ids, '{}') AS provenance_ids,
            round((coalesce(p.rank, 0) + 0.5 * greatest(word_similarity(f_unaccent($1), f_unaccent(e.name)),
                                                       0.9 * word_similarity(f_unaccent($1), f_unaccent(coalesce(e.alt_text, '')))))::numeric, 3) AS score,
-           search_headline(p.body, $1, (SELECT spellings FROM q)) AS headline,
+           p.src, p.src_id, e.type = 'source' AS is_source, e.sort_key AS sort_key, e.id AS entry_id,
            count(*) OVER () AS total,
            count(*) FILTER (WHERE e.type = 'source') OVER () AS source_total   -- the site heads them "In the bibliography"
     -- the candidates first, then the view for them only: with "p.id IS NOT NULL OR … IN (near)" the OR kept the filter
@@ -160,14 +169,18 @@ router.get('/search/text', searchLimit, async (req, res) => {
     WHERE ($5::text[] IS NULL OR (e.type = 'artwork' AND NOT EXISTS (SELECT 1 FROM unnest($5::text[]) ph WHERE NOT ${has()})))
       AND ($6::text[] IS NULL OR e.type <> 'artwork' OR NOT EXISTS (SELECT 1 FROM unnest($6::text[]) ph WHERE ${has()}))
     -- sources after every other entry (owner, 2026-10-28): the person Kleomenes before the lexicon article "Kleomenes"
-    ORDER BY e.type = 'source', score DESC, e.sort_key COLLATE sort_natural
-    LIMIT $3 OFFSET $4`, [q, type, limit, offset, within && within.length ? within : null, without && without.length ? without : null]);
+    ORDER BY e.type = 'source', score DESC, e.sort_key COLLATE sort_natural, e.id
+    LIMIT $3 OFFSET $4)
+    -- the passages of this page only
+    SELECT page.*, search_headline((SELECT b.body FROM search_documents b WHERE b.src = page.src AND b.src_id = page.src_id),
+                                   $1, (SELECT spellings FROM q)) AS headline
+    FROM page ORDER BY is_source, score DESC, sort_key COLLATE sort_natural, entry_id`, [q, type, limit, offset, within && within.length ? within : null, without && without.length ? without : null, tq.q]);
   const plural = Object.fromEntries(Object.entries(ENTITIES).map(([k, v]) => [v.type, k]));
   const preview = await previewsOfHits(rows);
   res.json({
     total: rows.length ? Number(rows[0].total) : 0,
     sources: rows.length ? Number(rows[0].source_total) : 0,
-    data: rows.map(({ total, source_total: _s, headline, public_id: pid, provenance_ids: ids, ...r }) => ({
+    data: rows.map(({ total, source_total: _s, headline, public_id: pid, provenance_ids: ids, src: _src, src_id: _sid, is_source: _is, sort_key: _sk, entry_id: _eid, ...r }) => ({
       ...r, public_id: Number(pid), path: `/${plural[r.type]}/${pid}/${r.slug}`, score: Number(r.score),
       ...preview(r),
       provenance_ids: ids.map(Number),

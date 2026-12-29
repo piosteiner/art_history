@@ -7,5 +7,5 @@ TRUNCATE relationships, images, artworks, glossary, bibliography, polities, inst
          audit_log, live_docs, admin_drafts, admin_sessions, admin_users,
          -- derived data (125): no trigger saw the TRUNCATE — the import queues every entry again
          derived_queue, derived_drift, dup_entries, dup_keys, dup_pairs, entry_search_fields_stored, graph_links,
-         entry_list_rows, list_queue
+         entry_list_rows, list_queue, search_vectors
   RESTART IDENTITY CASCADE;

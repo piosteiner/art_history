@@ -758,11 +758,20 @@ was then, and their stays — merged, without the uncertain first and last year 
 ## Full-text search (migration 087)
 Text search configurations `search_simple` / `search_en` / `search_de` / `search_fr` (Postgres' own with `unaccent` in
 front of the stemmer). `search_vector(a, b, c, d)` = weighted A name, B other names, C texts, D the rest, each read in
-all four (`search_lexemes()`); one GIN **expression index** per entry table and on `provenance` — no stored column (the
-audit log copies whole rows). View `search_documents` (type, id, part `entry`/`provenance`, provenance_id, doc, body)
-repeats the indexed expressions, so `doc @@ search_query(q)` uses the indexes. `md_plain()` turns Markdown into text;
-`search_join()` / `search_method()` are IMMUTABLE wrappers (array_to_string, concat_ws and enum labels are only STABLE —
-renaming an acquisition method needs `REINDEX INDEX provenance_search_idx`). `search_headline()`: `ts_headline` in the
+all four (`search_lexemes()`). **Stored vectors (279):** table `search_vectors` (src = the table, src_id = the row,
+doc), one row per searched row of the 11 entry tables, `provenance` and `provenance_records`, written by the triggers
+`search_vectors_sync` (row and TRUNCATE) from **`search_vector_of(src, id)` — the one definition of what is searched:
+change it there, then refill** (`UPDATE search_vectors SET doc = search_vector_of(src, src_id) WHERE src = …`). A
+table of its own, not a generated column: the audit log copies whole rows. One partial GIN index per table
+(`WHERE src = '<table>'`) — each branch of the view reads only its own. Until 279 the vectors were GIN *expression*
+indexes: the index found the rows, but every hit's vector was built again for the recheck and `ts_rank_cd` (≈ 0.3 ms
+each — "painting", 4,813 documents, past the API's 5 s limit). View `search_documents` (type, id, part
+`entry`/`provenance`, provenance_id, doc, body, src, src_id). **Pass the tsquery in as a parameter**
+(`/v1/search/text` computes `search_query(q)` first): from a CTE the planner joined every table to its vectors
+before filtering, and `search_query()` in the WHERE ran again for every row. `body` (the passage text) is built only
+for the hits shown, through `src`/`src_id`. `md_plain()` turns Markdown into text; `search_join()` /
+`search_method()` are IMMUTABLE wrappers (array_to_string, concat_ws and enum labels are only STABLE — renaming an
+acquisition method needs the provenance vectors refilled). `search_headline()`: `ts_headline` in the
 configuration that matched, marks `\x01…\x02`.
 
 ## Network (migration 088)

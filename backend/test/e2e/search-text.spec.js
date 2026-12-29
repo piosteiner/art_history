@@ -148,3 +148,23 @@ test('words written together or apart find each other; the passage marks them; "
     sql(`DELETE FROM artworks WHERE slug IN ('test-sp-joined', 'test-sp-apart')`);
   }
 });
+
+// Stored vectors (279): the triggers keep search_vectors in step with every edit, a deleted row leaves none behind,
+// and a tie between the entry's own text and a provenance step names the text (the same answer every time).
+test('stored vectors follow edits and deletions (279)', async ({ request }) => {
+  const slugs = async (q) => (await search(request, q)).data.map((h) => h.slug);
+  expect(await slugs('lagoon')).toContain('test-fts-work');
+  sql(`UPDATE artworks SET description_md = 'Painted beside a quiet fjord.' WHERE slug = 'test-fts-work'`);
+  expect(await slugs('fjord')).toContain('test-fts-work');          // the new word at once
+  expect(await slugs('lagoon')).not.toContain('test-fts-work');     // the old one gone
+  sql(`UPDATE provenance SET notes_md = 'Seen in Trondheim' WHERE artwork_id = entity_id('artwork', 'test-fts-work') AND position = 1`);
+  expect(await slugs('trondheim')).toContain('test-fts-work');      // a provenance step too
+  // every searched row has its vector, and no vector is left without its row
+  expect(sql(`SELECT count(*) FROM search_vectors v WHERE v.src = 'artworks' AND NOT EXISTS (SELECT 1 FROM artworks w WHERE w.id = v.src_id)`)).toBe('0');
+  expect(sql(`SELECT count(*) FROM artworks w WHERE NOT EXISTS (SELECT 1 FROM search_vectors v WHERE v.src = 'artworks' AND v.src_id = w.id)`)).toBe('0');
+  const id = sql(`SELECT id FROM artworks WHERE slug = 'test-fts-work'`);
+  sql(`DELETE FROM artworks WHERE slug = 'test-fts-work'`);
+  expect(sql(`SELECT count(*) FROM search_vectors WHERE src = 'artworks' AND src_id = ${id}`)).toBe('0');
+  expect(sql(`SELECT count(*) FROM search_vectors v WHERE v.src = 'provenance' AND NOT EXISTS (SELECT 1 FROM provenance p WHERE p.id = v.src_id)`)).toBe('0');
+  expect(await slugs('fjord')).not.toContain('test-fts-work');
+});
