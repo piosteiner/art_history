@@ -2607,6 +2607,8 @@ test('artworks list: searching a museum lists what is there now first, then what
     // a request the page dropped meanwhile (it loads the list again when the search starts): nothing to answer
     const body = res && await res.json().catch(() => null);
     if (!res || !body) return route.abort().catch(() => {});
+    // the list comes in pages of 500: the later ones empty (a last page of one work would otherwise show unmocked)
+    if (/[?&]offset=[1-9]/.test(route.request().url())) return route.fulfill({ response: res, json: { ...body, data: [] } });
     if (body.data.length < 2) return route.fulfill({ response: res });
     const [a, b] = body.data.slice(0, 2);
     // the museums as the API's search fields say them (API 110: view entry_search_fields)
