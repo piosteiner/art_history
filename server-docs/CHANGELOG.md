@@ -23,7 +23,10 @@ Format: date — what — why — how to revert.
 - **Tests and budgets:** unit 98/98; e2e attributions + related specs pass; revert of a reattribution restores the rows
   exactly (tested on dev); first deploy stopped by its tests (Quality titles for the two checks missing; deleting
   an artist named the table `artwork_attributions` — now "Still used by artworks — as their creator or in their
-  attributions"), fixed; YAML export → import unchanged, a changed item replaced and exported back identical.
+  attributions"), fixed. Deployed 0f878b86; the backlog (8,820 entries) took ~35 min, during it the API answered slowly.
+  The site's Pages run (e1ace8e5) failed on `search page (087)`: `/v1/search/text?q=painting` takes ≈ 3 s on a quiet
+  server and over the 5 s limit under load (503) — not 278, the word matches far more since the European import; 📌 to
+  look at. The site part comes with the next Pages run (nightly 02:17 UTC or by hand). YAML export → import unchanged, a changed item replaced and exported back identical.
   `npm run perf`: 18 of 41 over (16 Dec: 14, 📌 pinned there) — 278's own parts at 10× take 0.6 ms (detail) and < 0.1 ms
   (both checks for one work); the rest is the data grown since and the presence cache cold (503 at 5 s). On scale_test
   the worker's nightly full run had queued every entry again (132k) on top of the backfill's 71k: queue cleared,
