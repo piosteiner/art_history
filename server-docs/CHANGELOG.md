@@ -12,6 +12,8 @@ Format: date — what — why — how to revert.
   `/v1/search/text` computes `search_query(q)` first and passes it in as a parameter, and builds the passage text
   (`body`) only for the hits it returns. Ties in the ranking are broken (entry text before provenance steps, then by
   id), so the same query gives the same order every time. E2E: a test that the vectors follow edits and deletions.
+  First deploy stopped by its tests: a provenance step with nothing to search had a NULL vector (the column is NOT
+  NULL) — `search_vector_of()` now returns an empty one.
 - **Why:** the site's Pages build failed on its search test: `?q=painting` (4,813 documents since the European import)
   took ≈ 3 s on a quiet server and over the API's 5 s limit under load (503). The expression indexes found the rows,
   but every hit's vector was built again (≈ 0.3 ms each) for the recheck and the ranking. On a copy of production:

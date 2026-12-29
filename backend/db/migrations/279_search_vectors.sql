@@ -38,7 +38,7 @@ BEGIN
     WHEN 'provenance' THEN SELECT search_vector(NULL::text, NULL::text, search_join(ARRAY[provenance.owner_label, provenance.label, provenance.exchanged_for_text, md_plain(provenance.notes_md)]), search_join(ARRAY[search_method(provenance.method), provenance.price_note])) INTO v FROM provenance WHERE provenance.id = p_id;
     WHEN 'provenance_records' THEN SELECT search_vector(NULL::text, NULL::text, search_join(ARRAY[r.room, r.document, r.note, r.date_label]), r.number) INTO v FROM provenance_records r WHERE r.id = p_id;
   END CASE;
-  RETURN v;
+  RETURN coalesce(v, ''::tsvector);   -- a row with nothing to search (a step without text): an empty vector
 END $$;
 COMMENT ON FUNCTION search_vector_of(text, bigint) IS
   'What full-text search finds in a row (279; the expressions of 087/104/193): weights A name, B other names, C text, D numbers and notes';
