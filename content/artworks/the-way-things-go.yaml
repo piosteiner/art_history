@@ -17,7 +17,7 @@ names:
         wikidata: Q290919
   - lang: es
     role: translation
-    text: Der Lauf der Dinge (Así son las cosas)
+    text: Así son las cosas
     sources:
       - accessed: 2026-12-09
         wikidata: Q290919
@@ -38,13 +38,6 @@ institution: institut-valencia-d-art-modern
 wikidata_id: Q290919
 metadata:
   sources: [Wikidata Q290919 (retrieved 2026-12-09)]
-relationships:
-  - type: co_creator
-    to: artist/peter-fischli
-    sources:
-      - accessed: 2026-12-09
-        property: P170
-        wikidata: Q290919
 sources:
   creator:
     - accessed: 2026-12-09

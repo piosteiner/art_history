@@ -1,0 +1,131 @@
+public_id: 143523
+name: Paul Limbourg
+given_name: Paul
+family_name: Limbourg
+names:
+  - text: Paul de Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Pol de Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Paul de Limbourc
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Master of the Tres Belles
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Tres Riches Heures Of The Duc De Berry Limbourc
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Paul Limbourc
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Paul de Limburg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Paul Limburg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Master of the Tres Riches Heures of the Duc de Berry
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Pol De Limburg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Tres Riches Heures Of The Duc De Berry Limburg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Pol De Limbourc
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Master Of The Tres Belles Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Tres Riches Heures Of The Duc De Berry Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Master Of The Tres Belles Limburg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Master Of The Tres Belles Limbourc
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Pol Limburg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Pol Limbourc
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Paulequin de Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - text: Polequin de Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+  - lang: ja
+    role: translation
+    text: ポル・リンブルク
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823875
+birth: 1380s
+death: 1416
+wikidata_id: Q23823875
+metadata:
+  sources: [Wikidata Q23823875 (retrieved 2026-12-28)]
+relationships:
+  - type: born_in
+    to: place/nijmegen
+    sources:
+      - accessed: 2026-12-28
+        property: P19
+        wikidata: Q23823875
+  - type: member_of
+    to: artist/limbourg-brothers
+    sources:
+      - accessed: 2026-12-28
+        property: P463
+        wikidata: Q23823875
+identifiers:
+  bnf: 12349661t
+  gnd: "118821075"
+  idref: "032473206"
+  lc: n50080610
+  ulan: "500005726"
+  viaf: "100161934"
+sources:
+  birth:
+    - accessed: 2026-12-28
+      property: P569
+      wikidata: Q23823875
+  death:
+    - accessed: 2026-12-28
+      property: P570
+      wikidata: Q23823875
+    - url: https://d-nb.info/gnd/118821075
+      source: gnd
+      accessed: 2026-12-28
+    - url: https://data.bnf.fr/ark:/12148/cb12349661t
+      source: bnf
+      accessed: 2026-12-28

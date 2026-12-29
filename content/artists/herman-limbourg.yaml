@@ -1,0 +1,100 @@
+public_id: 143525
+name: Herman Limbourg
+given_name: Herman
+family_name: Limbourg
+names:
+  - text: Manuel Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823878
+  - text: Armand De Limburg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823878
+  - text: Hermann Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823878
+  - text: Hermanus Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823878
+  - text: Armand De Limbourc
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823878
+  - text: Armand Limburg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823878
+  - text: Armand Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823878
+  - text: Hermanus Limburg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823878
+  - text: Armand Limbourc
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823878
+  - text: Armand De Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823878
+  - text: Herman de Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823878
+  - text: Hermanus Limbourc
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823878
+  - text: Limbourg, Herman de, approximately 1385-approximately 1416
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823878
+  - lang: de
+    role: translation
+    text: Herman von Limburg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823878
+  - lang: ja
+    role: translation
+    text: ヘルマン・リンブルク
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823878
+birth: 14th century
+death: 1416
+wikidata_id: Q23823878
+metadata:
+  sources: [Wikidata Q23823878 (retrieved 2026-12-28)]
+relationships:
+  - type: member_of
+    to: artist/limbourg-brothers
+    sources:
+      - accessed: 2026-12-28
+        property: P463
+        wikidata: Q23823878
+identifiers:
+  bnf: 12349667w
+  gnd: "118821059"
+  idref: "032473281"
+  lc: nr00002959
+  ulan: "500024987"
+  viaf: "262121252"
+sources:
+  birth:
+    - accessed: 2026-12-28
+      property: P569
+      wikidata: Q23823878
+  death:
+    - accessed: 2026-12-28
+      property: P570
+      wikidata: Q23823878
+    - url: https://d-nb.info/gnd/118821059
+      source: gnd
+      accessed: 2026-12-28

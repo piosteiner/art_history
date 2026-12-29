@@ -1,0 +1,109 @@
+public_id: 143526
+name: Johan Limbourg
+given_name: Johan
+family_name: Limbourg
+names:
+  - text: Jean de Limbourc
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823886
+  - text: Hennequin de Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823886
+  - text: Jean de Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823886
+  - text: Jean Limbourc
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823886
+  - text: Jean de Limburg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823886
+  - text: Jeannequin De Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823886
+  - text: Jean Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823886
+  - text: Jeannequin de Limbourc
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823886
+  - text: Jeannequin De Limburg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823886
+  - text: Jean Limburg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823886
+  - text: Janequin de Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823886
+  - text: Jannechin de Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823886
+  - text: Jennekin de Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823886
+  - text: Hannequin de Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823886
+  - text: Jehanequin de Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823886
+  - text: Jehannequin de Limbourg
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823886
+  - lang: ja
+    role: translation
+    text: ヨハン・リンブルク
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q23823886
+birth: 14th century
+death: 1416
+wikidata_id: Q23823886
+metadata:
+  sources: [Wikidata Q23823886 (retrieved 2026-12-28)]
+relationships:
+  - type: member_of
+    to: artist/limbourg-brothers
+    sources:
+      - accessed: 2026-12-28
+        property: P463
+        wikidata: Q23823886
+identifiers:
+  bnf: 12349664v
+  gnd: "118821067"
+  idref: "032473230"
+  lc: nr00003212
+  ulan: "500024815"
+  viaf: "314780621"
+sources:
+  birth:
+    - accessed: 2026-12-28
+      property: P569
+      wikidata: Q23823886
+  death:
+    - accessed: 2026-12-28
+      property: P570
+      wikidata: Q23823886
+    - url: https://d-nb.info/gnd/118821067
+      source: gnd
+      accessed: 2026-12-28
+    - url: https://data.bnf.fr/ark:/12148/cb12349664v
+      source: bnf
+      accessed: 2026-12-28

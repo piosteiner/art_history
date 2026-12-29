@@ -1,0 +1,121 @@
+public_id: 143522
+name: David Weiss
+given_name: David
+family_name: Weiss
+names:
+  - lang: ru
+    role: translation
+    text: Давид Вайсс
+    sources:
+      - accessed: 2026-12-28
+        wikidata: Q18618552
+birth: 1946-06-21
+death: 2012-04-27
+wikidata_id: Q18618552
+metadata:
+  sources: [Wikidata Q18618552 (retrieved 2026-12-28)]
+relationships:
+  - type: nationality
+    to: polity/switzerland
+    sources:
+      - accessed: 2026-12-28
+        property: P27
+        wikidata: Q18618552
+  - type: born_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-28
+        property: P19
+        wikidata: Q18618552
+      - url: https://d-nb.info/gnd/11863044X
+        source: gnd
+        accessed: 2026-12-28
+      - url: https://recherche.sik-isea.ch/sik:person-4004472/in/sikart
+        source: sikart
+        accessed: 2026-12-28
+      - url: https://rkd.nl/en/explore/artists/221521
+        source: rkd
+        accessed: 2026-12-28
+  - type: died_in
+    to: place/zurich
+    sources:
+      - accessed: 2026-12-28
+        property: P20
+        wikidata: Q18618552
+      - url: https://d-nb.info/gnd/11863044X
+        source: gnd
+        accessed: 2026-12-28
+      - url: https://recherche.sik-isea.ch/sik:person-4004472/in/sikart
+        source: sikart
+        accessed: 2026-12-28
+      - url: https://rkd.nl/en/explore/artists/221521
+        source: rkd
+        accessed: 2026-12-28
+  - type: worked_in
+    to: place/zurich
+    period: 1963/2012
+    sources:
+      - accessed: 2026-12-28
+        property: P937
+        wikidata: Q18618552
+  - type: member_of
+    to: artist/fischli-weiss
+    period: 1979/2012
+    sources:
+      - accessed: 2026-12-28
+        property: P463
+        wikidata: Q18618552
+      - url: https://www.guggenheim.org/exhibition/peter-fischli-david-weiss-how-to-work-better
+        note: “From 1979 to 2012, Swiss artists Peter Fischli (b. 1952) and David Weiss (1946–2012) collaborated on a body of work …”
+        source: solomon-r-guggenheim-museum-website
+        locator: "exhibition “Peter Fischli David Weiss: How to Work Better” (2016)"
+        accessed: 2026-12-28
+identifiers:
+  bnf: "123067172"
+  gnd: 11863044X
+  hls: "049934"
+  idref: "031945082"
+  lc: n83208833
+  rkd: "221521"
+  sikart: "4004472"
+  ulan: "500060883"
+  viaf: "115865222"
+sources:
+  birth:
+    - accessed: 2026-12-28
+      property: P569
+      wikidata: Q18618552
+    - url: https://d-nb.info/gnd/11863044X
+      source: gnd
+      accessed: 2026-12-28
+    - url: https://recherche.sik-isea.ch/sik:person-4004472/in/sikart
+      source: sikart
+      accessed: 2026-12-28
+    - url: https://rkd.nl/en/explore/artists/221521
+      source: rkd
+      accessed: 2026-12-28
+    - url: https://id.loc.gov/authorities/names/n83208833.html
+      source: lc
+      accessed: 2026-12-28
+    - url: https://data.bnf.fr/ark:/12148/cb123067172
+      source: bnf
+      accessed: 2026-12-28
+  death:
+    - accessed: 2026-12-28
+      property: P570
+      wikidata: Q18618552
+    - url: https://d-nb.info/gnd/11863044X
+      source: gnd
+      accessed: 2026-12-28
+    - url: https://recherche.sik-isea.ch/sik:person-4004472/in/sikart
+      source: sikart
+      accessed: 2026-12-28
+    - url: https://rkd.nl/en/explore/artists/221521
+      source: rkd
+      accessed: 2026-12-28
+    - url: https://id.loc.gov/authorities/names/n83208833.html
+      source: lc
+      accessed: 2026-12-28
+    - url: https://data.bnf.fr/ark:/12148/cb123067172
+      source: bnf
+      accessed: 2026-12-28

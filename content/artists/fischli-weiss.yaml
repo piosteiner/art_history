@@ -1,5 +1,6 @@
 public_id: 134825
 name: Fischli/Weiss
+group_kind: duo
 names:
   - text: Fischli & Weiss
     sources:
@@ -49,6 +50,7 @@ names:
     sources:
       - accessed: 2026-12-09
         wikidata: Q568809
+active: 1979/2012
 wikidata_id: Q568809
 metadata:
   sources: [Wikidata Q568809 (retrieved 2026-12-09)]
@@ -66,3 +68,10 @@ identifiers:
   sikart: "9722363"
   ulan: "500124629"
   viaf: "121294891"
+sources:
+  active:
+    - url: https://www.guggenheim.org/exhibition/peter-fischli-david-weiss-how-to-work-better
+      note: “From 1979 to 2012, Swiss artists Peter Fischli (b. 1952) and David Weiss (1946–2012) collaborated on a body of work …”
+      source: solomon-r-guggenheim-museum-website
+      locator: "exhibition “Peter Fischli David Weiss: How to Work Better” (2016)"
+      accessed: 2026-12-28

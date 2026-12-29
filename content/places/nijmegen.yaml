@@ -1,0 +1,16 @@
+public_id: 143524
+name: Nijmegen
+kind: settlement
+location: [5.8625, 51.8475]
+wikidata_id: Q47887
+metadata:
+  sources: [Wikidata Q47887 (retrieved 2026-12-28)]
+sources:
+  kind:
+    - accessed: 2026-12-28
+      property: P31
+      wikidata: Q47887
+  location:
+    - accessed: 2026-12-28
+      property: P625
+      wikidata: Q47887

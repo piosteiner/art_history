@@ -6,6 +6,16 @@ birth: 1952-06-08
 wikidata_id: Q18618551
 metadata:
   sources: [Wikidata Q18618551 (retrieved 2026-12-09)]
+relationships:
+  - type: member_of
+    to: artist/fischli-weiss
+    period: 1979/2012
+    sources:
+      - url: https://www.guggenheim.org/exhibition/peter-fischli-david-weiss-how-to-work-better
+        note: “From 1979 to 2012, Swiss artists Peter Fischli (b. 1952) and David Weiss (1946–2012) collaborated on a body of work …”
+        source: solomon-r-guggenheim-museum-website
+        locator: "exhibition “Peter Fischli David Weiss: How to Work Better” (2016)"
+        accessed: 2026-12-28
 sources:
   birth:
     - accessed: 2026-12-09

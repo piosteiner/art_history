@@ -8,7 +8,7 @@ names:
     sources:
       - accessed: 2026-12-09
         wikidata: Q121775195
-creator: susse-freres
+attribution_label: Unknown, after François Antommarchi
 created: c. 1833
 created_span: uncertain
 materials: [plaster]
@@ -28,16 +28,30 @@ relationships:
         wikidata: Q121775195
   - type: co_creator
     to: artist/francois-antommarchi
+    label: author of the model
     sources:
       - accessed: 2026-12-09
         property: P170
         wikidata: Q121775195
+      - url: https://www.mahmah.ch/collection/oeuvres/masque-mortuaire-de-napoleon-1769-1821/002793
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-28
 images:
   - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Death_mask_of_Napoleon-MAHG_002793-IMG_8871.JPG/1280px-Death_mask_of_Napoleon-MAHG_002793-IMG_8871.JPG
     source_url: https://commons.wikimedia.org/wiki/File:Death_mask_of_Napoleon-MAHG_002793-IMG_8871.JPG
     license: CC BY-SA 3.0 fr
     credit: Rama
 provenance:
+  - owner: institution/susse-freres
+    role: foundry
+    acquired: 1833
+    acquired_label: 1833 (?)
+    method: creation
+    certainty: probable
+    sources:
+      - url: https://www.mahmah.ch/collection/oeuvres/masque-mortuaire-de-napoleon-1769-1821/002793
+        source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+        accessed: 2026-12-28
   - owner: person/mme-diodati-eynard
     sources:
       - url: https://www.mahmah.ch/collection/oeuvres/masque-mortuaire-de-napoleon-1769-1821/002793
@@ -66,10 +80,6 @@ sources:
     - accessed: 2026-12-09
       property: P571
       wikidata: Q121775195
-  creator:
-    - accessed: 2026-12-09
-      property: P170
-      wikidata: Q121775195
   materials:
     - accessed: 2026-12-09
       property: P186
@@ -86,3 +96,7 @@ sources:
     - accessed: 2026-12-09
       property: P217
       wikidata: Q121775195
+  attribution_label:
+    - url: https://www.mahmah.ch/collection/oeuvres/masque-mortuaire-de-napoleon-1769-1821/002793
+      source: musee-d-art-et-d-histoire-de-geneve-collection-en-ligne-mahm
+      accessed: 2026-12-28
