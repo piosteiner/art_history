@@ -560,6 +560,12 @@ top-level headings, the text before the first is the introduction:
   every kind of relationship and every provenance option with how often it is used (`src/vocabulary.js`; enums listed with
   `enum_range()`, so new values appear by themselves; `description` of the provenance options in German). Not `/v1/vocabulary`
   (the graph's relationship types).
+- `GET /v1/ontology` → `{schemes: [{code, name, version, url, note}], elements: [{kind, element, label, mappings: [{scheme,
+  match, target, uri, path, note}]}], counts: {exact, close, broader, narrower, related, own}, unmapped: [{kind, element}]}` —
+  the data model against CIDOC CRM 7.1.3, LRMoo, CRMsci, SKOS, Linked Art and the BAK categories (migration 277): kinds
+  `entry_type`, `relationship`, `acquisition_method`, `holder_role`, `movement_kind`, `provenance_status`, `field`; an
+  element's best match first, counted once by it; `uri` = the scheme's base + the target with underscores (or an explicit
+  one, e.g. an AAT concept); `own` = no standard has it, `note` says why. Site: `/ontology`.
 - `GET /v1/pages/<slug>/search?q=…` → `{q, terms, total, hits: [{chapter: {id, title, index} | null, heading: {id, text} | null, passage_html, matches}]}` —
   paragraphs in which every query word begins a word (accents and case alike), in text order, at most 100; `passage_html` with `<mark>`s.
   (`chars`: characters with spaces as the text reads — no Markdown, images or line breaks)

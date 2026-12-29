@@ -181,6 +181,16 @@ export interface ModelVocabulary {
 }
 export const getModelVocabulary = () => get<ModelVocabulary>('/stats/vocabulary');
 
+/** The data model against standards (GET /v1/ontology, migration 277): per element its mappings, best match first. */
+export type OntologyMatch = 'exact' | 'close' | 'broader' | 'narrower' | 'related' | 'own';
+export interface OntologyMapping { scheme: string; match: OntologyMatch; target: string | null; uri: string | null; path: string | null; note: string | null }
+export interface OntologyElement { kind: string; element: string; label: string | null; mappings: OntologyMapping[] }
+export interface Ontology {
+  schemes: { code: string; name: string; version: string | null; url: string; note: string | null }[];
+  elements: OntologyElement[]; counts: Partial<Record<OntologyMatch, number>>; unmapped: { kind: string; element: string }[];
+}
+export const getOntology = () => get<Ontology>('/ontology');
+
 /** The public changelog (API 118): entries newest first, each with its bullet points (kind, rendered HTML). */
 export type ChangeKind = 'neu' | 'verbessert' | 'behoben' | 'inhalt' | 'technik';
 /** `area`/`area_color`: the bullet's topic (API 137) — the roadmap's list and colours. */

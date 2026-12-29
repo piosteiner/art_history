@@ -923,3 +923,13 @@ Kept up to date so that pages never compute them over the whole database:
 - `entry_words` — the words of each entry's names, by triggers (`entry_words_touch`); `search_words` counts them.
 - `encounters(…, etype, eid)` computes only that entry's stays and the others' at its places (203).
 
+## Ontology mappings (migration 277)
+The model is our own; `ontology_mappings` says for each part of it which concept of a standard it corresponds to
+(`ontology_schemes`: CIDOC CRM 7.1.3, LRMoo 1.0, CRMsci, SKOS, Linked Art 1.0, BAK categories) and how closely
+(enum `ontology_match` after the SKOS mapping properties: exact, close, broader = the standard's is broader, narrower,
+related, `own` = no standard has it — then no target and a required note). `path` gives the CRM chain a shortcut stands
+for (born_in = E21 —P98i→ E67 Birth —P7→ E53). View `ontology_unmapped` lists every entry type, relationship type,
+acquisition method, holder role, movement kind and 1933–45 status without a row (enum values via `enum_range()`) —
+**a migration adding one of these adds its mapping too**; `test/e2e/ontology.spec.js` fails otherwise. Fields are
+mapped by name (`field` rows, not checked). API `/v1/ontology`, site `/ontology`.
+

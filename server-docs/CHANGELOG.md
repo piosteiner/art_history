@@ -2,6 +2,55 @@
 
 Format: date — what — why — how to revert.
 
+## 2026-12-29
+
+### Content: 1,000 works from eight European museums, each with a picture and the museum's own page
+- **What:** 1,013 new artworks (1,000 + 4 wholes and the 9 that needed `--trust-type` or a slug of their own),
+  346 new artists, by `scripts/from-wikidata.js --links --skip=created_in_polity` (`--prefer-lang=de` for the Städel and
+  Karlsruhe): Rijksmuseum 250 (190 paintings, 60 drawings/prints), SMK 175, Städel 125, Mauritshuis 100, Finnish
+  National Gallery 100, Kunsthalle Karlsruhe 100, National Museum in Warsaw 75, Thyssen-Bornemisza 75 — picked from
+  Wikidata by: the museum as collection without an end, a Commons picture, a "described at" page on the museum's own
+  site, paintings/drawings/prints, most sitelinks first, none we had. Corrections after the run: 35 works whose first
+  open collection on Wikidata was another one (a print's other impressions, a lender, an owner) set to the chosen
+  museum with its inventory number (the other number kept in `artwork_numbers`); 65 `web_url`s that pointed elsewhere
+  (rembrandtdatabase, vggallery, a portal) set to the museum's page; 242 titles from English to the holder's language
+  (Wikidata's label in it — the English one kept as a name); the Mauritshuis given its Wikidata item Q221092.
+  Wholes: Frankfurt Dominican high altar (winged altarpiece, 2 parts), Karlsruher Passion (cycle, 6), Zeuthen/Dahl
+  sketchbook (album, 6 with page numbers), Soolmans/Coppit pendants (pair, 2); parts joined to the Jabach altarpiece and
+  Klinger's *Vom Tode I* (series). Left as they are: wholes with only one part with us (Ecce Homo triptych, Messkirch
+  high altar, Sangallo and Bellinghausen diptychs …), the Flémalle panels and Messkirch side altars (what kind of whole
+  is unclear), the Tauberbischofsheim altarpiece (its two sides are our two works).
+- **Why:** owner: "1'000 more artworks from museums in Europe", each with a picture and a museum link; eight museums
+  whose pictures are free on Commons (documentation "Bildrechte der Museen" has a row for each since today).
+- **Revert:** audit_log ids 353587–370339 (2026-12-29 07:28 onwards, sources admin/wikidata/sql — the 8 `7tv live` rows among them are not part of it) — restore the backup of
+  2026-12-29 03:39, or delete the artworks created since 07:28 (`created_at`) and the artists/people/places created by
+  them (`auto_created`).
+
+### Documentation: "Bildrechte der Museen" — six museums added
+- **What:** CMS page `projekt-dokumentation`, section "Bildrechte der Museen" (by SQL, audit source `sql`; no drafts
+  open): Städel (Public Domain Mark), Kunsthalle Karlsruhe (CC0), Finnish National Gallery (CC0), National Museum in
+  Warsaw (free after 70 years) under "Frei verwendbar"; Mauritshuis (non-commercial; read from search excerpts — to be
+  checked in a browser) under "Verwendbar mit Auflagen"; Thyssen-Bornemisza (non-commercial, web pages need permission)
+  under "Nicht öffentlich verwendbar". The owner's text otherwise unchanged.
+- **Why:** the rule that the section lists every museum used, for the import above.
+- **Revert:** the page's history in the CMS (audit_log of `pages`).
+
+### Ontology step 1: the data model mapped to CIDOC CRM, LRMoo, SKOS, Linked Art (migration 277, API, site /ontology)
+- **What:** new tables `ontology_schemes` (6 standards with versions: CIDOC CRM 7.1.3, LRMoo 1.0, CRMsci 2.0, SKOS,
+  Linked Art 1.0, the BAK's categories 1933–1945) and `ontology_mappings` (140 rows: all 11 entry types, all 55
+  relationship types, 22 acquisition methods, 10 holder roles, 4 movement kinds, 4 statuses A–D and 22 fields; match
+  exact/close/broader/narrower/related after SKOS, or `own` with the reason; CRM paths for shortcuts such as born_in),
+  enum `ontology_match`, view `ontology_unmapped` (every live value without a mapping — empty). Both tables public and
+  audited. `GET /v1/ontology`; site page `/ontology` "Data model and ontology" (Reference menu, footer, jump box;
+  `frontend/src/views/ontology.ts`), tests `test/e2e/ontology.spec.js`, `frontend/tests/ontology.spec.ts`. Best match per
+  element: 48 exact, 58 close, 13 related, 9 own (contemporary_of, student_of, studied_at, sibling_of, relative_of,
+  associated_with, patron_of, holder roles estate and event).
+- **Why:** owner (2026-12-28), after a conversation with the Kunsthaus Zürich: a clear and reliable ontology — and
+  visible where there is none. Steps 2 (AAT/TGN/Iconclass numbers for terms and places) and 3 (a Linked Art JSON-LD
+  export) follow.
+- **Revert:** `DROP VIEW ontology_unmapped; DROP TABLE ontology_mappings, ontology_schemes; DROP TYPE ontology_match;`
+  and `git revert` the commit (API route, site page, tests).
+
 ## 2026-12-28
 
 ### Site: the redesign after the CMS's — menus, entry page, lists, start page, "Your space", sources, feedback tab

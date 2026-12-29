@@ -1,0 +1,77 @@
+// "Data model and ontology" (/ontology, API /v1/ontology, migration 277 — owner 2026-12-28, after the Kunsthaus Zürich
+// asked for a clear and reliable ontology): for every entry type, relationship, provenance option and field, the
+// concept of CIDOC CRM / LRMoo / SKOS / Linked Art / the BAK categories it corresponds to, and how closely — or that
+// it is our own, with the reason. Nothing is computed here; the page lays the API's list out by kind.
+import { getOntology, type OntologyElement, type OntologyMatch } from '../api';
+import { html, render, TYPE_LABEL, type Html } from '../html';
+import type { EntityType } from '../types';
+import { showError } from './common';
+
+const KINDS: [string, string, string][] = [
+  ['entry_type', 'Kinds of entries', 'What each page of the site describes.'],
+  ['relationship', 'Relationships', 'The links between entries. Where ours is a shortcut, the path gives the chain CIDOC CRM uses (born in = a birth event that took place at a place).'],
+  ['acquisition_method', 'Provenance: how a work changed hands', 'The method of each provenance step.'],
+  ['holder_role', 'Provenance: in what role it was held', 'Owner, dealer, custodian … of each step.'],
+  ['movement_kind', 'Kinds of periods and movements', ''],
+  ['provenance_status', 'Provenance 1933–1945', 'The categories A–D of the Swiss Federal Office of Culture.'],
+  ['field', 'Fields and how facts are recorded', 'Dates, measurements, numbers, names, sources and assumptions.'],
+];
+
+export const MATCH: Record<OntologyMatch, { sign: string; label: string; text: string }> = {
+  exact: { sign: '✓', label: 'exact', text: 'the same concept' },
+  close: { sign: '≈', label: 'close', text: 'nearly the same; the note says where they differ' },
+  broader: { sign: '⊃', label: 'broader', text: 'the standard’s concept is broader than ours' },
+  narrower: { sign: '⊂', label: 'narrower', text: 'the standard’s concept is narrower than ours' },
+  related: { sign: '~', label: 'related', text: 'related, but not the same kind of thing' },
+  own: { sign: '◆', label: 'own', text: 'no standard has it: our own concept, with the reason' },
+};
+
+const name = (e: OntologyElement) => (e.kind === 'entry_type' ? TYPE_LABEL[e.element as EntityType] ?? e.element
+  : e.label ?? e.element.replace(/_/g, ' ').replace(/^([a-d]) /, (_, l: string) => `${l.toUpperCase()} — `));
+
+const badge = (m: OntologyMatch) => html`<span class="onto-match onto-${m}" title="${MATCH[m].text}">${MATCH[m].sign} ${MATCH[m].label}</span>`;
+
+export function ontologyPage(main: HTMLElement) {
+  document.title = 'Data model and ontology · Art History';
+  render(main, html`<section class="page ontology"><h1>Data model and ontology</h1><p class="muted">Loading…</p></section>`);
+  getOntology().then((o) => {
+    const scheme = Object.fromEntries(o.schemes.map((s) => [s.code, s]));
+    const total = o.elements.length;
+    const order: OntologyMatch[] = ['exact', 'close', 'broader', 'narrower', 'related', 'own'];
+    const section = ([kind, title, intro]: [string, string, string]): Html => {
+      const rows = o.elements.filter((e) => e.kind === kind);
+      if (kind !== 'provenance_status') rows.sort((a, b) => name(a).localeCompare(name(b), 'en'));   // by the name shown, not the code
+      if (!rows.length) return html``;
+      return html`<section class="onto-kind" id="${kind.replace(/_/g, '-')}"><h2>${title} <span class="muted">(${rows.length})</span></h2>
+        ${intro ? html`<p class="muted">${intro}</p>` : ''}
+        <table class="onto-table"><thead><tr><th>Here</th><th>Match</th><th>Standard</th><th>Note</th></tr></thead><tbody>
+        ${rows.flatMap((e) => e.mappings.map((m, i) => html`<tr class="${i ? 'onto-more' : ''}">
+          <td>${i ? '' : html`<b>${name(e)}</b>`}</td>
+          <td>${badge(m.match)}</td>
+          <td>${m.target ? html`<span class="onto-scheme">${scheme[m.scheme]?.name ?? m.scheme}</span>
+              ${m.uri ? html`<a href="${m.uri}" rel="noopener" target="_blank">${m.target}</a>` : m.target}
+              ${m.path ? html`<div class="onto-path">${m.path}</div>` : ''}` : html`<span class="muted">—</span>`}</td>
+          <td>${m.note ?? ''}</td></tr>`))}
+        </tbody></table></section>`;
+    };
+    render(main, html`<section class="page ontology">
+      <h1>Data model and ontology</h1>
+      <p class="lead">The database has its own model: kinds of entries, relationships and value lists that grew with the
+        project. This page says, for each of them, which concept of an established standard it corresponds to and how
+        closely, and where there is none. Data exchanged with museums and archives can be translated through it.</p>
+      <div class="onto-summary">
+        <div class="onto-bar" role="img" aria-label="${order.filter((m) => o.counts[m]).map((m) => `${o.counts[m]} ${MATCH[m].label}`).join(', ')}">
+          ${order.filter((m) => o.counts[m]).map((m) => html`<span class="onto-${m}" style="flex:${o.counts[m]}"></span>`)}</div>
+        <p>${total} elements, each counted by its best match:
+          ${order.filter((m) => o.counts[m]).map((m, i) => html`${i ? ' · ' : ''}${badge(m)} ${o.counts[m]}`)}</p>
+        <ul class="onto-legend">${order.map((m) => html`<li>${badge(m)} ${MATCH[m].text}</li>`)}</ul>
+      </div>
+      ${o.unmapped.length ? html`<p class="onto-unmapped">Not mapped yet: ${o.unmapped.map((u) => `${u.element} (${u.kind.replace(/_/g, ' ')})`).join(', ')}</p>` : ''}
+      <nav class="onto-toc">${KINDS.filter(([k]) => o.elements.some((e) => e.kind === k)).map(([k, t]) => html`<a href="#${k.replace(/_/g, '-')}">${t}</a>`)}</nav>
+      ${KINDS.map(section)}
+      <section class="onto-kind" id="standards"><h2>The standards</h2><dl class="onto-schemes">
+        ${o.schemes.map((s) => html`<dt><a href="${s.url}" rel="noopener" target="_blank">${s.name}</a>${s.version ? ` ${s.version}` : ''}</dt><dd>${s.note ?? ''}</dd>`)}
+      </dl></section>
+    </section>`);
+  }).catch((err) => showError(main, err));
+}

@@ -245,6 +245,33 @@ router.get('/stats/vocabulary', async (req, res) => {
   res.json(await vocabulary(apiPool));
 });
 
+// GET /v1/ontology — how the data model corresponds to CIDOC CRM, LRMoo, SKOS, Linked Art … (migration 277):
+// {schemes: [{code, name, version, url, note}], elements: [{kind, element, label, mappings: [{scheme, match, target,
+// uri, path, note}]}], counts: {exact, close, …}, unmapped: [{kind, element}]} — an element's best match first.
+router.get('/ontology', async (req, res) => {
+  const [{ rows: schemes }, { rows: maps }, { rows: unmapped }] = await Promise.all([
+    apiPool.query('SELECT code, name, version, url, note FROM ontology_schemes ORDER BY position, code'),
+    apiPool.query(`SELECT m.element_kind AS kind, m.element, rt.label, m.scheme, m.match::text AS match, m.target, m.path, m.note,
+        coalesce(m.target_uri, CASE WHEN s.base_uri IS NOT NULL AND m.target IS NOT NULL
+          THEN s.base_uri || replace(m.target, ' ', '_') END) AS uri
+      FROM ontology_mappings m JOIN ontology_schemes s ON s.code = m.scheme
+      LEFT JOIN relationship_types rt ON m.element_kind = 'relationship' AND rt.code = m.element
+      ORDER BY m.element_kind, m.element, m.match, s.position`),
+    apiPool.query('SELECT element_kind AS kind, element FROM ontology_unmapped ORDER BY 1, 2'),
+  ]);
+  const elements = [];
+  for (const m of maps) {
+    let e = elements[elements.length - 1];
+    if (!e || e.kind !== m.kind || e.element !== m.element) elements.push(e = { kind: m.kind, element: m.element, label: m.label, mappings: [] });
+    e.mappings.push({ scheme: m.scheme, match: m.match, target: m.target, uri: m.uri, path: m.path, note: m.note });
+  }
+  // an element counts once, by its best match (the mappings are sorted exact … own)
+  const counts = {};
+  for (const e of elements) counts[e.mappings[0].match] = (counts[e.mappings[0].match] || 0) + 1;
+  res.set('Cache-Control', 'public, max-age=300');
+  res.json({ schemes, elements, counts, unmapped });
+});
+
 // GET /v1/pages/<slug>/search?q=… — the page searched paragraph by paragraph (src/pages.js searchPage): {q, terms, total,
 // hits: [{chapter: {id, title, index} | null (introduction), heading: {id, text} | null, passage_html, matches}]}
 router.get('/pages/:slug/search', async (req, res) => {

@@ -21,6 +21,8 @@ export type Route =
   | { name: 'roadmap' }
   /** The project's numbers (API /v1/stats): /statistik. */
   | { name: 'stats' }
+  /** The data model against CIDOC CRM, Linked Art … (API /v1/ontology, 277): /ontology. */
+  | { name: 'ontology' }
   | { name: 'search'; params: URLSearchParams }
   /** The quiz (API /v1/quiz): /quiz = the games, /quiz/<kind>?mode=… one of them. */
   | { name: 'quiz'; kind: string | null; params: URLSearchParams }
@@ -57,6 +59,7 @@ export function parse(pathname: string, search: string): Route {
   if (parts.length === 1 && parts[0] === 'changelog') return { name: 'changelog', params: query };
   if (parts.length === 1 && parts[0] === 'roadmap') return { name: 'roadmap' };
   if (parts.length === 1 && parts[0] === 'statistik') return { name: 'stats' };
+  if (parts.length === 1 && parts[0] === 'ontology') return { name: 'ontology' };
   if (parts.length === 1 && parts[0] === 'account') return { name: 'account', params: query };
   if (parts.length === 1 && parts[0] === 'space') return { name: 'space' };
   if (parts[0] === 'friends' && parts.length === 1) return { name: 'friends', id: null, add: null };

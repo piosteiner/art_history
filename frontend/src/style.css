@@ -2100,3 +2100,40 @@ a.tag.friend-shared:hover { border-color: var(--accent); }
 .space-big { font: 700 1.6rem/1.2 var(--serif); margin: 0 0 .2rem; }
 .space-card p { margin: 0 0 .5rem; }
 .space-list { list-style: none; padding: 0; margin: .3rem 0 .6rem; display: grid; gap: .3rem; }
+
+/* ---- Data model and ontology (/ontology, 2026-12-29) ---- */
+.ontology { max-width: 72rem; }
+.onto-summary { margin: 1rem 0 1.4rem; }
+.onto-bar { display: flex; height: .7rem; border-radius: 4px; overflow: hidden; background: var(--line); max-width: 36rem; }
+.onto-bar .onto-exact { background: #3d7a55; }
+.onto-bar .onto-close { background: #7fae8e; }
+.onto-bar .onto-broader, .onto-bar .onto-narrower { background: #6f8fb0; }
+.onto-bar .onto-related { background: #d9a441; }
+.onto-bar .onto-own { background: #9a8fbf; }
+.onto-match { display: inline-block; white-space: nowrap; font-size: .82em; padding: 0 .45em; border-radius: 999px; border: 1px solid currentColor; }
+.onto-match.onto-exact { color: #2f6b47; } .onto-match.onto-close { color: #4f8a63; }
+.onto-match.onto-broader, .onto-match.onto-narrower { color: #4f6f90; }
+.onto-match.onto-related { color: #9a6a0c; } .onto-match.onto-own { color: #6b5fa0; }
+:root[data-theme="dark"] .onto-match.onto-exact, :root[data-theme="dark"] .onto-match.onto-close { color: #8fcaa3; }
+:root[data-theme="dark"] .onto-match.onto-related { color: #e2b85e; }
+:root[data-theme="dark"] .onto-match.onto-own { color: #b9aee6; }
+:root[data-theme="dark"] .onto-match.onto-broader, :root[data-theme="dark"] .onto-match.onto-narrower { color: #9db9d6; }
+.onto-legend { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-size: .9em; color: var(--muted); }
+.onto-toc { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin: 0 0 1rem; font-size: .95em; }
+.onto-unmapped { color: #a33; }
+.onto-table { width: 100%; border-collapse: collapse; font-size: .93em; }
+.onto-table th { text-align: left; font-weight: 600; color: var(--muted); border-bottom: 1px solid var(--line); padding: .3rem .5rem; }
+.onto-table td { vertical-align: top; padding: .4rem .5rem; border-top: 1px solid var(--line); }
+.onto-table tr.onto-more td { border-top: 1px dashed var(--line); }
+.onto-table td:first-child { width: 14rem; }
+.onto-scheme { display: block; font-size: .8em; color: var(--muted); }
+.onto-path { font-family: ui-monospace, monospace; font-size: .82em; color: var(--muted); margin-top: .15rem; }
+.onto-schemes dt { font-weight: 600; margin-top: .6rem; }
+.onto-schemes dd { margin: .1rem 0 0; color: var(--muted); }
+@media (max-width: 700px) {
+  .onto-table thead { display: none; }
+  .onto-table, .onto-table tbody, .onto-table tr, .onto-table td { display: block; width: auto; }
+  .onto-table td:first-child { width: auto; }
+  .onto-table td { border: 0; padding: .15rem 0; }
+  .onto-table tr { border-top: 1px solid var(--line); padding: .4rem 0; }
+}

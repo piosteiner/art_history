@@ -35,7 +35,8 @@ const NAV: { title: string; links: NavLink[] }[] = [
   { title: 'Reference', links: [
     { href: '/literary-works', label: PLURAL_LABEL['literary-works'], line: 'Literary works and the art around them' },
     { href: '/glossary', label: PLURAL_LABEL.glossary, line: 'Terms, materials, techniques, eras' },
-    { href: '/bibliography', label: PLURAL_LABEL.bibliography, line: 'The sources cited on this site' }] },
+    { href: '/bibliography', label: PLURAL_LABEL.bibliography, line: 'The sources cited on this site' },
+    { href: '/ontology', label: 'Data model', line: 'How the data matches CIDOC CRM and Linked Art' }] },
   { title: 'Your space', links: [
     { href: '/space', label: 'Your space', line: 'Everything of yours in one place', section: 'space', cls: 'nav-space' },
     // "Sets": the shared study sets for visitors, the account's own once it is known to be logged in (account.ts)
@@ -214,6 +215,9 @@ function onRoute(route: Route) {
       break;
     case 'stats':
       cleanup = lazyView(() => import('./views/stats').then((m) => () => m.statsPage(main)));
+      break;
+    case 'ontology':
+      cleanup = lazyView(() => import('./views/ontology').then((m) => () => m.ontologyPage(main)));
       break;
     case 'quiz':
       document.title = 'Quiz · Art History';

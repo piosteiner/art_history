@@ -63,7 +63,7 @@ const PAGES: [string, string][] = [
   ['Changelog', '/changelog'], ['Roadmap', '/roadmap'], ['Statistics', '/statistik'], ['Privacy', '/privacy'],
   ['Artworks', '/artworks'], ['Artists', '/artists'], ['People', '/people'], ['Institutions', '/institutions'], ['Events', '/events'],
   ['Movements', '/movements'], ['Places', '/places'], ['Polities', '/polities'], ['Literature', '/literary-works'], ['Glossary', '/glossary'],
-  ['Bibliography', '/bibliography'],
+  ['Bibliography', '/bibliography'], ['Data model and ontology', '/ontology'],
 ];
 const pagesFor = (q: string) => {
   const f = q.toLowerCase();
