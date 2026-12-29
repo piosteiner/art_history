@@ -26,6 +26,16 @@ Format: date — what — why — how to revert.
   2026-12-29 03:39, or delete the artworks created since 07:28 (`created_at`) and the artists/people/places created by
   them (`auto_created`).
 
+### Documentation: new chapter "Ontologie, Semantik und Ikonografie"
+- **What:** CMS page `projekt-dokumentation` (by SQL, audit source `sql`; no drafts open): a chapter after "Bilder und
+  Bildrechte" — the three terms (ontology, semantics, Panofsky's three levels), how the project covers them today
+  (relationships, glossary category iconography, interpretation in texts with sources or marked assumptions), the
+  standards (CIDOC CRM, Linked Art, AAT/TGN/GND/ULAN, Iconclass) with step 1 of the ontology linked to `/ontology`,
+  limits (own concepts, Iconclass for East Asian Buddhist subjects, the third level stays text), further reading.
+- **Why:** owner: semantics, iconography and iconology belong with the ontology question raised by the Kunsthaus Zürich.
+- **Revert:** the page's history in the CMS, or remove the chapter (from "# Ontologie, Semantik und Ikonografie" to the
+  line before "# Content Management System").
+
 ### Documentation: "Bildrechte der Museen" — six museums added
 - **What:** CMS page `projekt-dokumentation`, section "Bildrechte der Museen" (by SQL, audit source `sql`; no drafts
   open): Städel (Public Domain Mark), Kunsthalle Karlsruhe (CC0), Finnish National Gallery (CC0), National Museum in
