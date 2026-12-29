@@ -126,7 +126,8 @@ Archaeology* (scan, OCR). Under copyright: never into the repo or a public page;
 Also course materials: `War and Peace FS19/` (Thomsen lecture) and `art-and-totalitarianism/` (seminar Beatrice/Marinho,
 UZH HS 2024 — readings, programmes, slides, the owner's notes and paper; downloaded 2026-11-07 from the owner's shared
 Google Drive folder, 37 files, 461 MB). `ikonografie-ontologie/` (2026-12-29, uploaded by the owner): Harpring, Baca/Gill, Doerr, van Straten
-(OCR added), van de Waal *Iconclass* 4/I, Salvini's review of Imdahl, Jauss, Stöhr, *Lexikon der christlichen Ikonographie* 1–4.
+(OCR added), van de Waal *Iconclass* 4/I, Salvini's review of Imdahl, Jauss, Stöhr, *Lexikon der christlichen Ikonographie* 1–4, Panofsky 1939
+(*Studies in Iconology*, 1st ed.), 1944 (*Renaissance and Renascences*) and 1968 (*Idea*, English), Białostocki 1967 (*Ars auro prior*).
 
 **Working copies (since 2026-11-16, migration 253):** `/home/ubuntu/sources/<source slug>/` — the same files compressed
 (scans: Ghostscript 200 dpi, JPEG q65, then `ocrmypdf` in the source's language — Tesseract eng/deu/fra/ita/jpn/kor;

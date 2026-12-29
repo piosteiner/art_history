@@ -4,6 +4,23 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-29
 
+### Documentation: Panofsky cited from *Studies in Iconology* (1939); three more Panofsky/Białostocki sources
+- **What:** the owner's next uploads: Panofsky, *Studies in Iconology* (Oxford University Press 1939, first edition) and
+  *Idea. A Concept in Art Theory* (Icon Editions, Harper & Row 1968, tr. Peake), plus the earlier Panofsky 1944
+  ("Renaissance and Renascences", *Kenyon Review* 6/2) and Białostocki 1967 ("Ars auro prior", in *Mélanges … offerts à
+  Mieczysław Brahmer*) — in `/home/ubuntu/books/ikonografie-ontologie/` and `/home/ubuntu/sources/<slug>/` (600),
+  `source_files` with the page mappings (Studies: plates bound in, Introductory = PDF − 44). New bibliography entries
+  `panofsky-1968-idea`, `panofsky-1944-renaissance-and-renascences`, `bialostocki-1967-ars-auro-prior` (public ids
+  145316–145318). The third upload, labelled Kaemmerling, *Ikonographie und Ikonologie* (1979), is in fact Harry A.
+  Franck, *I Discover Greece* (1929) — a mislabelled Internet Archive scan; not kept. Chapter "Ontologie, Semantik und
+  Ikonografie" (by SQL, no drafts open, headings unchanged): the three levels cited from Panofsky 1939 (pp. 5–7, 14–15)
+  beside van Straten; new paragraph: the third level's 1939 name "iconographical interpretation in a deeper sense
+  (iconographical synthesis)" (p. 14), "iconological" only from 1955 (van Straten p. 18), the levels as one "organic and
+  indivisible process" (pp. 16–17); Panofsky 1939 moved from further reading to "Literatur".
+- **Why:** owner: the books to cite Panofsky directly instead of through van Straten.
+- **Revert:** the page's history in the CMS; `DELETE FROM source_files WHERE source_id IN (14991, <ids of the three new
+  slugs>)`, then the three bibliography rows.
+
 ### Content: 1,000 works from eight European museums, each with a picture and the museum's own page
 - **What:** 1,013 new artworks (1,000 + 4 wholes and the 9 that needed `--trust-type` or a slug of their own),
   346 new artists, by `scripts/from-wikidata.js --links --skip=created_in_polity` (`--prefer-lang=de` for the Städel and
@@ -36,7 +53,7 @@ Format: date — what — why — how to revert.
   "(Harpring 2010, S. 24–25)" with a list "Literatur" (linked to the sources' pages) — the documentation's renderer
   (`src/pages.js`) has no `[[source/…]]` footnotes. New in the text: Panofsky's levels after van Straten, Iconclass as a
   classification of what is shown (levels 1–2), CRM shortcuts (Doerr), Iconclass's Western religious/mythological focus
-  (Harpring), Imdahl's *Ikonik* (after Salvini's review). Panofsky himself is not among the files: further reading only.
+  (Harpring), Imdahl's *Ikonik* (after Salvini's review). Panofsky himself was not among these files (see the entry above).
 - **Why:** owner: sources for the draft chapter, from their reading material.
 - **Revert:** the page's history in the CMS; `DELETE FROM source_files` / `bibliography` for ids 14985–14997.
 
