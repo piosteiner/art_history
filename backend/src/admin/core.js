@@ -168,6 +168,7 @@ function friendly(err) {
   if (err.code === '23503' || err.code === '23001') {
     const m = /referenced from table "(\w+)"/.exec(err.detail || '');
     if (m && m[1] === 'provenance') return 'Still named in the provenance of an artwork (as owner or place) — change those steps first.';
+    if (m && m[1] === 'artwork_attributions') return 'Still used by artworks — as their creator or in their attributions (278) — change those first.';
     return m ? `Still used by ${m[1]} (e.g. an artwork's creator or an institution's place) — change those first.` : `Still in use: ${err.detail || err.message}`;
   }
   if (err.code === '23514') return RULES[err.constraint] || `Not allowed by the rule "${err.constraint}".`;

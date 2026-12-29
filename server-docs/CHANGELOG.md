@@ -21,7 +21,9 @@ Format: date — what — why — how to revert.
   Assignment). E2E `attributions.spec.js`, site test in `site.spec.ts`. Co-creators stay `co_creator` relationships
   for now (moving them touches the graph and eleven views — a step of its own).
 - **Tests and budgets:** unit 98/98; e2e attributions + related specs pass; revert of a reattribution restores the rows
-  exactly (tested on dev); YAML export → import unchanged, a changed item replaced and exported back identical.
+  exactly (tested on dev); first deploy stopped by its tests (Quality titles for the two checks missing; deleting
+  an artist named the table `artwork_attributions` — now "Still used by artworks — as their creator or in their
+  attributions"), fixed; YAML export → import unchanged, a changed item replaced and exported back identical.
   `npm run perf`: 18 of 41 over (16 Dec: 14, 📌 pinned there) — 278's own parts at 10× take 0.6 ms (detail) and < 0.1 ms
   (both checks for one work); the rest is the data grown since and the presence cache cold (503 at 5 s). On scale_test
   the worker's nightly full run had queued every entry again (132k) on top of the backfill's 71k: queue cleared,
