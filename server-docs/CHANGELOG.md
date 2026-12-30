@@ -4,6 +4,14 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-30
 
+### Lists only where they are needed: API `GET /v1/rows` (step 1, backend)
+- **What:** `GET /v1/rows?refs=type/slug,…` (≤ 300) — the stored list rows of just those entries, by plural, and every
+  list's length (`src/routes/entities.js`; `backend/docs/api.md`; e2e in `incremental.spec.js`). Step 2 = the site using
+  it (the start map with chosen entries, the network view) — deployed after this, since the site's tests run against
+  the live API.
+- **Why:** every start-map view loaded all seven lists (≈ 37 requests, 3 MB) — the scraper's load (entry below).
+- **Revert:** the route only adds; remove it with the commit.
+
 ### nginx cache in front of the art history API
 - **What:** `proxy_cache` for `api.arthistory.piogino.ch/v1/` — new `/etc/nginx/conf.d/arthistory-api-cache.conf`
   (cache zone `arthistory_api` in `/var/cache/nginx/arthistory-api`, ≤ 1 GB, 10 min inactive; maps: never store 5xx /

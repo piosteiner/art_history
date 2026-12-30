@@ -768,6 +768,32 @@ async function listOrder(plural, e) {
   return ids;
 }
 
+// GET /v1/rows?refs=artist/paul-gauguin,artwork/sunflowers — the list rows of some entries (≤ 300), the same rows
+// the lists serve, by plural: {data: {artists: [...], artworks: [...]}, totals: {artists: 1640, …}} (totals = every
+// list's length). For a page that needs a few entries' rows, not whole lists: the start map with chosen entries
+// (2026-12-30 — it loaded every list, ≈ 37 requests and 3 MB a view). Entries that don't exist are left out.
+router.get('/rows', async (req, res) => {
+  const refs = [...new Set(String(req.query.refs || '').split(',').map((r) => r.trim()).filter(Boolean))];
+  if (refs.length > 300) throw badRequest('at most 300 refs');
+  const pluralOf = Object.fromEntries(Object.entries(ENTITIES).map(([k, v]) => [v.type, k]));
+  const bad = refs.filter((r) => !/^[a-z]+\/[a-z0-9]+(-[a-z0-9]+)*$/.test(r) || !pluralOf[r.split('/')[0]]);
+  if (bad.length) throw badRequest(`not "type/slug": ${bad.slice(0, 3).join(', ')}`);
+  const byPlural = {};
+  for (const r of refs) (byPlural[pluralOf[r.split('/')[0]]] ??= []).push(r.split('/')[1]);
+  const data = {};
+  for (const [plural, slugs] of Object.entries(byPlural)) {
+    const e = ENTITIES[plural];
+    const { rows: hits } = await apiPool.query(`SELECT t.id::text AS id, r.row FROM ${e.table} t
+        LEFT JOIN entry_list_rows r ON r.type = '${e.type}' AND r.id = t.id WHERE t.slug = ANY ($1::text[])`, [slugs]);
+    const missing = hits.filter((h) => !h.row).map((h) => h.id);
+    const live = missing.length ? await listRows(apiPool, plural, missing) : new Map();
+    data[plural] = hits.map((h) => h.row || live.get(h.id)).filter(Boolean);
+  }
+  const totals = {};
+  for (const [plural, e] of Object.entries(ENTITIES)) if (e.type !== 'source') totals[plural] = (await listOrder(plural, e)).length;
+  res.json({ data, totals });
+});
+
 for (const [plural, e] of Object.entries(ENTITIES)) {
   router.get(`/${plural}`, async (req, res) => {
     const limit = intParam(req.query, 'limit', { min: 1, max: 500, fallback: 100 });

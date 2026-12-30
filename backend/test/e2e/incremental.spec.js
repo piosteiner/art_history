@@ -139,3 +139,18 @@ test('the nightly full run corrects what the triggers missed and shows it as dri
   await expect(userA.locator('.qa-drift')).toContainText('Sunflowers');
   await expect(userA.locator('.qa-status')).toContainText('Up to date');
 });
+
+// GET /v1/rows (2026-12-30): some entries' list rows, the same as the whole list's, and every list's length — what the
+// start map loads instead of whole lists when entries are chosen
+test('rows of some entries: the same rows as the lists, by plural, with every list\'s length', async ({ request }) => {
+  await settled();
+  const get = async (path) => (await request.get(`${API}${path}`, { headers: { Host: 'api.localhost' } }));
+  const res = await (await get('/rows?refs=artwork/sunflowers-national-gallery,artist/vincent-van-gogh,artist/no-such-artist')).json();
+  const list = (await (await get('/artworks?limit=500')).json());
+  expect(res.data.artworks).toEqual([list.data.find((w) => w.slug === 'sunflowers-national-gallery')]);
+  expect(res.data.artists.map((a) => a.slug)).toEqual(['vincent-van-gogh']);   // one that doesn't exist is left out
+  expect(res.totals.artworks).toBe(list.total);
+  expect(res.totals.artists).toBe(Number(sql('SELECT count(*) FROM artists')));
+  expect((await get('/rows?refs=nonsense')).status()).toBe(400);
+  expect((await get(`/rows?refs=${Array.from({ length: 301 }, (_, i) => `artist/a${i}`).join(',')}`)).status()).toBe(400);
+});

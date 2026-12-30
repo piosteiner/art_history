@@ -170,6 +170,13 @@ excerpt}}}`; entries that don't exist are left out. For popovers on every intern
 (artist, collection, country), relationships, lists, map popups: collect the page's `/artists/…`, `/places/…` …
 links, ask once, show on hover. Cached 60 s like the rest of the API.
 
+**`GET /v1/rows?refs=artist/paul-gauguin,artwork/sunflowers-national-gallery`** (2026-12-30) — the *list rows* of some
+entries (max. 300 refs; not sources): exactly what `/v1/<plural>` serves for them, by plural, plus every list's length:
+`{data: {artists: [...], artworks: [...]}, totals: {artists: 1640, artworks: 5283, …}}`; entries that don't exist are
+left out. For a page that needs a few entries' rows rather than whole lists — the start map with chosen entries loads
+these instead of every list (whole lists only when a picker shows everything or is opened to choose), the network
+view its works' creators.
+
 ### Sites: institutions and immovable artworks (migration 034)
 - Institutions: `location` (their own point, GeoJSON, or `null`), `address`; `place` stays the city.
 - Artworks that don't move (buildings, gardens, bridges …): `location` and/or `area` — where they stand.
