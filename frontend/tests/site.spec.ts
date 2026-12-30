@@ -2556,6 +2556,17 @@ test('events list: cards with date and place, filter by kind', async ({ page }) 
   await expect(page).toHaveURL(/\/events\?kind=trial$/);
 });
 
+/** Every row name on the start map's timeline, drawn or not (above 300 rows only those near the screen are drawn). */
+/** Scrolls a timeline's row (the first whose name contains `text`) into view, so that it is drawn. */
+async function scrollToRow(page: Page, text: string) {
+  await expect.poll(() => page.locator('.timeline-svg').first().evaluate((el, t) => (el as unknown as { __rowY?: (t: string) => number | null }).__rowY?.(t) ?? null, text)).not.toBeNull();
+  await page.locator('.timeline-svg').first().evaluate((el, t) => {
+    const y = (el as unknown as { __rowY: (t: string) => number }).__rowY(t);
+    window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY + y - window.innerHeight / 2);
+  }, text);
+}
+const timelineLabels = (page: Page) => page.locator('.timeline-svg').evaluate((el) => (el as unknown as { __labels?: () => string[] }).__labels?.() ?? []);
+
 async function sampleEvents(page: Page) {
   await page.route(/\/v1\/map\/events$/, (r) => r.fulfill({ json: { type: 'FeatureCollection', features: [
     { type: 'Feature', geometry: FIRE.area, properties: { type: 'event', slug: FIRE.slug, name: FIRE.name, kind: 'fire', period: FIRE_PERIOD, place: { slug: 'edo', name: 'Edo' }, precision: 'area' } },
@@ -2571,7 +2582,7 @@ test('explore: an events layer that follows the time window, and events on the t
   await page.goto('/?all');
   const key = page.locator('#events-toggle');
   await expect(key).toContainText(/Events \(2\b/);
-  await expect(page.locator('#timeline')).toContainText('Bührle trial');
+  await expect.poll(() => timelineLabels(page)).toContain('Bührle trial');
   // the window typed in and applied — again if the page was still filling in its own years (a slow CI runner, 2026-12-12)
   await expect(async () => {
     await page.fill('input[name=from]', '1960');
@@ -2586,7 +2597,7 @@ test('explore: an events layer that follows the time window, and events on the t
   await expect(events.locator('.pick-item', { hasText: 'Bührle trial' }).locator('input')).toBeChecked();
   await events.locator('[data-act=none]').click();
   await expect(key).toContainText('Events (0');
-  await expect(page.locator('#timeline')).not.toContainText('Bührle trial');
+  await expect.poll(() => timelineLabels(page)).not.toContain('Bührle trial');
   await expect(page).toHaveURL(/events=none/);
 });
 
@@ -2859,6 +2870,22 @@ test('accessibility: after a navigation the new heading has focus; skip link; th
   expect(await pos()).toBe(first);
 });
 
+test('timeline with every entry: only the rows near the screen are drawn, scrolling draws the others (2026-12-30)', async ({ page }) => {
+  test.slow(); // the start map with every entry
+  await page.goto('/?all');
+  await expect(page.locator('.row-label').first()).toBeVisible();
+  const all = await timelineLabels(page);
+  expect(all.length).toBeGreaterThan(300);
+  expect(await page.locator('.row-label').count()).toBeLessThan(Math.min(all.length, 400));
+  // scrolled to the timeline's end: its last row drawn, the first ones no longer
+  await page.evaluate(() => {
+    const svg = document.querySelector('.timeline-svg')!;
+    window.scrollTo(0, svg.getBoundingClientRect().bottom + window.scrollY - window.innerHeight);
+  });
+  await expect(page.locator('.row-label', { hasText: all.at(-1)! }).first()).toBeAttached();
+  await expect(page.locator('.row-label', { hasText: all[0] })).toHaveCount(0);
+});
+
 test('timeline: changing the picks replaces its rows, zoom and half-typed years stay; none selected shows a note', async ({ page }) => {
   await page.goto('/?all');
   await expect(page.locator('.row-label').first()).toBeVisible();
@@ -2872,12 +2899,12 @@ test('timeline: changing the picks replaces its rows, zoom and half-typed years 
   const view = await page.locator('.timeline-view').textContent();
   expect(view).toContain('showing');
   await page.fill('input[name=from]', '1850'); // not applied
-  const rows = await page.locator('.row-label').count();
+  const rows = (await timelineLabels(page)).length;
 
   const movements = page.locator('details[data-group=movement]');
   await movements.locator('summary').click();
   await movements.locator('[data-act=none]').click();
-  await expect.poll(() => page.locator('.row-label').count()).toBeLessThan(rows);
+  await expect.poll(async () => (await timelineLabels(page)).length).toBeLessThan(rows);
   await expect(page.locator('input[name=from]')).toHaveValue('1850');
   await expect(page.locator('.timeline-view')).toContainText('showing');
 
@@ -3098,6 +3125,7 @@ test('periods: switched to artists — lifespans under their periods, their work
   await expect(page.locator('.periods-controls button[data-show="artists"]')).toHaveAttribute('aria-pressed', 'true');
   // an artist's row: a thin bar from birth to death, linked to the artist, under the period (indented)
   const monet = page.locator('.row-label', { hasText: 'Claude Monet' }).first();
+  await scrollToRow(page, 'Claude Monet');   // more than 300 rows: only those near the screen are drawn
   await expect(monet).toBeVisible();
   await expect(page.locator('a:has(.row-label:has-text("Claude Monet"))').first()).toHaveAttribute('href', /\/artists\//);
   await expect(page.locator('rect.bar-thin').first()).toBeVisible();
@@ -3112,6 +3140,7 @@ test('periods: switched to artists — lifespans under their periods, their work
   await expect(page.locator('#periods-window .periods-works')).toContainText('Claude Monet');
   // reloaded: still artists; back to works
   await page.reload();
+  await scrollToRow(page, 'Claude Monet');
   await expect(page.locator('.row-label', { hasText: 'Claude Monet' }).first()).toBeVisible();
   await page.click('.periods-controls button[data-show="works"]');
   await expect(page.locator('.row-label', { hasText: 'Claude Monet' })).toHaveCount(0);
@@ -3768,12 +3797,20 @@ test('timeline: a name longer than its column slides on hover until its end show
   // the timeline is drawn again as its data arrives: hold on to a label only once the page has loaded (CI 2026-11-03:
   // "element is not attached")
   await page.waitForLoadState('networkidle');
-  await long.scrollIntoViewIfNeeded();
-  const box = (await long.boundingBox())!;
+  // the timeline's top in view, then a long name on the screen (scrolling draws the rows near it anew — 2026-12-30)
+  await page.locator('.timeline-svg').evaluate((el) => window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - 80));
+  await page.waitForTimeout(300);
+  await page.evaluate(() => {
+    const t = [...document.querySelectorAll('.row-label-long')].find((e) => { const r = e.getBoundingClientRect(); return r.top > 0 && r.bottom < window.innerHeight; });
+    t?.setAttribute('data-test-long', '');
+  });
+  const onScreen = page.locator('.row-label-long[data-test-long]');
+  await expect(onScreen).toHaveCount(1);
+  const box = (await onScreen.boundingBox())!;
   await page.mouse.move(box.x + 10, box.y + box.height / 2);
-  await expect.poll(() => long.evaluate((t) => Number(/translateX\((-?[\d.]+)px\)/.exec((t as SVGElement).style.transform)?.[1] ?? 0))).toBeLessThan(-1);
+  await expect.poll(() => onScreen.evaluate((t) => Number(/translateX\((-?[\d.]+)px\)/.exec((t as SVGElement).style.transform)?.[1] ?? 0))).toBeLessThan(-1);
   await page.mouse.move(5, 5);
-  await expect.poll(() => long.evaluate((t) => (t as SVGElement).style.transform)).toBe('translateX(0px)');
+  await expect.poll(() => onScreen.evaluate((t) => (t as SVGElement).style.transform)).toBe('translateX(0px)');
 });
 
 test('explore: "Clear" empties every picker; a link to an entry in the view\'s text opens in a new tab, the view switches stay', async ({ page, context }) => {

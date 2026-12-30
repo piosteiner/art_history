@@ -55,6 +55,9 @@ const NOW = new Date().getFullYear();
 const ROW = 22;
 const GROUP_GAP = 18;
 const AXIS_H = 26;
+/** Above this many rows only those near the screen are drawn (2026-12-30: every entry is ≈ 5,000 rows, 25,000
+ *  elements, a page 110,000 px tall — each redraw and every layout went through all of them). */
+const DRAW_NEAR_FROM = 300;
 const MIN_SPAN = 5; // years visible at the deepest zoom
 const STEPS = [1, 2, 5, 10, 25, 50, 100, 200, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000]; // to deep prehistory (API 174)
 
@@ -203,6 +206,28 @@ export function renderTimeline(container: HTMLElement, rows: TimelineRow[], opts
   };
   const pan = (share: number) => setView(v0 + (v1 - v0) * share, v1 + (v1 - v0) * share);
 
+  let drawnBand: [number, number] | null = null;   // the rows' y range drawn (many rows), else null = all
+  // scrolled out of the drawn band (with half a screen to spare): drawn again, once per frame
+  let scrollFrame = 0;
+  const onScroll = () => {
+    if (!svg.isConnected) return window.removeEventListener('scroll', onScroll);
+    if (!drawnBand || scrollFrame) return;
+    scrollFrame = requestAnimationFrame(() => {
+      scrollFrame = 0;
+      if (!drawnBand) return;
+      const top = -svg.getBoundingClientRect().top;
+      const screen = window.innerHeight || 900;
+      if (top - screen / 2 < drawnBand[0] && drawnBand[0] > 0 || top + 1.5 * screen > drawnBand[1] && drawnBand[1] < height) draw();
+    });
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  // the dev build lets the tests read every row's name, drawn or not (as window.__maps for the map)
+  if (import.meta.env.DEV) {
+    const dev = svg as unknown as { __labels: () => string[]; __rowY: (text: string) => number | null };
+    dev.__labels = () => placed.map((p) => p.label);
+    dev.__rowY = (text) => placed.find((p) => p.label.includes(text))?.y ?? null;   // where a row is, to scroll to it
+  }
+
   function draw() {
     // nothing to show: only the note (the controls come back with the rows, typed years and all)
     empty.hidden = placed.length > 0;
@@ -224,12 +249,21 @@ export function renderTimeline(container: HTMLElement, rows: TimelineRow[], opts
         ${x(t) - labelW() < 16 ? '' : `<text class="tick-label" x="${x(t)}" y="${AXIS_H - 10}">${yearLabel(t)}</text>`}`); // too close to the edge: would be cut in half
     }
 
+    // many rows: only those within a screen above and two below what is in view (the SVG keeps its whole height)
+    const near = placed.length > DRAW_NEAR_FROM;
+    if (near) {
+      const top = -svg.getBoundingClientRect().top;
+      const screen = window.innerHeight || 900;
+      drawnBand = [top - screen, top + 2 * screen];
+    } else drawnBand = null;
+    const inBand = (y: number, h: number) => !drawnBand || (y + h >= drawnBand[0] && y <= drawnBand[1]);
     const groups = new Set<string>();
     const labels: string[] = [];
     const bars: string[] = [];
     placed.forEach((s, i) => {
-      if (!groups.has(s.group)) labels.push(`<text class="group-label" x="4" y="${s.heading + 13}">${escape(s.group)}</text>`);
+      if (!groups.has(s.group) && inBand(s.heading, 18)) labels.push(`<text class="group-label" x="4" y="${s.heading + 13}">${escape(s.group)}</text>`);
       groups.add(s.group);
+      if (!inBand(s.y, ROW)) return;
       // a name too long for the column (owner 2026-11-02): written out whole, clipped at the column's edge, and on
       // hover it slides along until its end shows (wireLongLabels); short names stay right-aligned
       const maxChars = Math.floor((labelW() - 12) / 6.6) - (s.indent ?? 0) * 2;
@@ -412,6 +446,6 @@ export function renderTimeline(container: HTMLElement, rows: TimelineRow[], opts
       setView(min, max);
       openOn(opts.extent ? null : recentView(next, opts.openFrom));   // not zoomed by the visitor: the new rows' own default
     },
-    destroy: () => ro.disconnect(),
+    destroy: () => { ro.disconnect(); window.removeEventListener('scroll', onScroll); },
   };
 }
