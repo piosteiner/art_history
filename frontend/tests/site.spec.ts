@@ -1052,6 +1052,7 @@ test('start map: a chosen artwork shows its provenance as on its own page, in it
 });
 
 test('start map overview: artworks follow their provenance (chain order, dashed where undocumented), not a route by date', async ({ page }) => {
+  test.slow(); // the start map with every entry: 40–60 s on a CI runner since the 1,013 European works (2026-12-29)
   await page.goto('/?artists=none&movements=none&polities=none&people=none');
   // the provenances come after the first drawing (one request for all): the legend names them when they are drawn
   await expect(page.locator('#legend')).toContainText('artworks: their provenance in its order', { timeout: 30000 });
@@ -1094,6 +1095,7 @@ test('stop popups count a stop with an open start ("until 1912") in route order'
 });
 
 test('crossed paths: listed under the map, on detail pages, and "only these two"', async ({ page }) => {
+  test.slow(); // the start map with every entry: 40–60 s on a CI runner since the 1,013 European works (2026-12-29)
   // fixed point in the curated content: Gauguin and Van Gogh both lived in Arles in late 1888
   await page.goto('/?all');
   const list = page.locator('#encounters');
@@ -2558,6 +2560,7 @@ async function sampleEvents(page: Page) {
 }
 
 test('explore: an events layer that follows the time window, and events on the timeline', async ({ page }) => {
+  test.slow(); // the start map with every entry: 40–60 s on a CI runner since the 1,013 European works (2026-12-29)
   await sampleEvents(page);
   await page.goto('/?all');
   const key = page.locator('#events-toggle');
@@ -2799,6 +2802,7 @@ test('back to a list returns to where the reader was; a new page starts at the t
 });
 
 test('switching to dark keeps the page: only the base map changes, the overlays stay', async ({ page }) => {
+  test.slow(); // the start map with every entry: 40–60 s on a CI runner since the 1,013 European works (2026-12-29)
   const errors = noErrors(page);
   await page.emulateMedia({ colorScheme: 'light' });
   await page.goto('/?all');
@@ -2915,6 +2919,7 @@ test('type and materials in any language: "Holzschnitt" finds the woodblock prin
 });
 
 test('a long selection gets a short address; the short address opens the same selection', async ({ page }) => {
+  test.slow(); // the start map with every entry: 40–60 s on a CI runner since the 1,013 European works (2026-12-29)
   // many artists picked (built from the live list, so it doesn't depend on exact entries)
   await page.goto('/artists');
   await expect(page.locator('.card').first()).toBeVisible();
