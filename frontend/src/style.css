@@ -2011,6 +2011,8 @@ a.tag.friend-shared:hover { border-color: var(--accent); }
 .site-dialog.password-required { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; border: none; border-radius: 0; box-shadow: none; background: var(--bg); }
 .site-dialog.password-required[open] { display: grid; place-items: center; }
 .site-dialog.password-required::backdrop { background: var(--bg); }
+/* the page behind can't be reached: it doesn't scroll either, and no scrollbar narrows the form's page (2026-12-30) */
+html:has(dialog.password-required[open]) { overflow: hidden; }
 .password-required-form { width: min(28rem, calc(100vw - 2rem)); border: 1px solid var(--line); border-radius: 14px; background: var(--surface); box-shadow: var(--shadow); }
 .password-required-form input { width: 100%; }
 .password-required-form .account-msg:empty { display: none; }
