@@ -6,8 +6,11 @@ const PORT = 5180;
 
 export default defineConfig({
   testDir: 'tests',
-  timeout: 60_000,   // 45 s until 2026-11-26: the header search loads every list (≈ 7 MB) on first use, 15–20 s on the CI runner
-  expect: { timeout: 30_000 },
+  // 45 s until 2026-11-26: the header search loads every list (≈ 7 MB) on first use, 15–20 s on the CI runner. Twice as long
+  // on CI since 2026-12-30: with ≈ 5,300 works a page with every entry loads 3–7 MB from Switzerland to a US runner and
+  // draws in software — tests that take 5–25 s here ran past 60 s there (one green run of six that day)
+  timeout: process.env.CI ? 120_000 : 60_000,
+  expect: { timeout: process.env.CI ? 60_000 : 30_000 },
   retries: process.env.CI ? 1 : 0,
   // in CI also 'github': failures become annotations on the run, readable without signing in
   reporter: process.env.CI ? [['list'], ['github'], ['html', { open: 'never' }]] : 'list',
