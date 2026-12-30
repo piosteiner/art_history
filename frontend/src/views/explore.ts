@@ -540,7 +540,9 @@ function start(main: HTMLElement, params: URLSearchParams, curated: Curated | nu
   const SHOW_FIRST = 6;
   let crossed: Encounter[] = [];
   let crossedCoords: (slug: string) => [number, number] | undefined = () => undefined;
-  let showAllCrossed = false;
+  // a hundred more at a time (2026-12-30): every entry crosses paths 11,000 times — all at once was 9.5 MB of HTML
+  const SHOW_MORE = 100;
+  let crossedShown = SHOW_FIRST;
   // they need each artwork's artists (a work with its own artist is no encounter): held back until the lists are in
   let artistsKnown = false;
   let pendingCrossings: Parameters<typeof crossings> | null = null;
@@ -557,18 +559,20 @@ function start(main: HTMLElement, params: URLSearchParams, curated: Curated | nu
   function drawCrossings() {
     encountersEl.hidden = !crossed.length;
     if (!crossed.length) return;
-    const shown = showAllCrossed ? crossed : crossed.slice(0, SHOW_FIRST);
+    const shown = crossed.slice(0, crossedShown);
     render(encountersEl, html`<h2>Crossed paths <span class="muted small">at the same place at the same time, marked with a yellow halo on the map${win ? ` · ${win.from === win.to ? win.from : `${win.from}–${win.to}`}` : ''}</span></h2>
       <ul class="encounters-list">${shown.map((e, i) => encounterLine(e, { actions: html`<div class="encounter-actions">
         <button type="button" class="link-button" data-encounter="${String(i)}">show on the map</button>
         <a href="${compareUrl(e)}">only these two →</a></div>` }))}</ul>
-      ${crossed.length > SHOW_FIRST ? html`<button type="button" class="link-button" data-crossed-all>${showAllCrossed ? 'show fewer' : `show all ${crossed.length}`}</button>` : ''}`);
+      ${crossed.length > shown.length ? html`<button type="button" class="link-button" data-crossed-more>${crossed.length - shown.length <= SHOW_MORE ? `show all ${crossed.length}` : `show ${SHOW_MORE} more`}</button>
+        <span class="muted small">${shown.length.toLocaleString('en-GB')} of ${crossed.length.toLocaleString('en-GB')}</span>` : ''}
+      ${shown.length > SHOW_FIRST ? html` <button type="button" class="link-button" data-crossed-fewer>show fewer</button>` : ''}`);
   }
   encountersEl.addEventListener('click', (ev) => {
     const b = (ev.target as Element).closest<HTMLButtonElement>('button');
     if (!b) return;
-    if (b.dataset.crossedAll !== undefined) {
-      showAllCrossed = !showAllCrossed;
+    if (b.dataset.crossedMore !== undefined || b.dataset.crossedFewer !== undefined) {
+      crossedShown = b.dataset.crossedMore !== undefined ? crossedShown + SHOW_MORE : SHOW_FIRST;
       return drawCrossings();
     }
     const e = crossed[Number(b.dataset.encounter)];

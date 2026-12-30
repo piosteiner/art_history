@@ -13,7 +13,9 @@ export default defineConfig({
   reporter: process.env.CI ? [['list'], ['github'], ['html', { open: 'never' }]] : 'list',
   use: {
     baseURL: `http://localhost:${PORT}/`,
-    trace: 'retain-on-failure',
+    // a trace only on the retry (2026-12-30): recorded on every test it snapshots the page at every step — the start map
+    // with every entry has ≈ 25,000 elements, and a click took 32 s instead of 2.5 s. Locally: --trace on.
+    trace: 'on-first-retry',
     channel: process.env.PW_CHANNEL || undefined,
     // MapLibre needs WebGL; headless browsers provide it through SwiftShader
     launchOptions: { args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] },

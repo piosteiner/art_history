@@ -1103,10 +1103,12 @@ test('crossed paths: listed under the map, on detail pages, and "only these two"
   // fixed point in the curated content: Gauguin and Van Gogh both lived in Arles in late 1888
   await page.goto('/?all');
   const list = page.locator('#encounters');
-  // the first six are shown; more data puts others first — open the whole list
-  await list.locator('[data-crossed-all]').click();
+  // the first six are shown, then a hundred more at a time; more data puts others first — opened until it shows
   const arles = list.locator('.encounter', { hasText: 'Arles' }).filter({ hasText: 'Paul Gauguin' }).filter({ hasText: 'Vincent van Gogh' });
+  await expect(list.locator('[data-crossed-more]')).toBeVisible();
+  for (let i = 0; i < 30 && !(await arles.count()); i++) await list.locator('[data-crossed-more]').click();
   await expect(arles).toContainText('1888');
+  await expect(list).toContainText(/\d+ of [\d,]+/);
   await arles.getByRole('link', { name: 'only these two →' }).click();
   await expect(page).toHaveURL(/artists=paul-gauguin,vincent-van-gogh&from=1888&to=1888/);
   await expect(page.locator('#map-status')).toContainText('in 1888');

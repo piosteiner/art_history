@@ -160,7 +160,9 @@ export function renderTimeline(container: HTMLElement, rows: TimelineRow[], opts
   let v1 = max;
 
   // narrow screens get a narrower name column (long names are shortened, the full name is in the tooltip)
-  const svgWidth = () => Math.max(container.clientWidth - 16, 280);
+  // measured once per draw (a layout read per row made a redraw of thousands of rows slow), else as it is now
+  let drawnWidth = 0;
+  const svgWidth = () => drawnWidth || Math.max(container.clientWidth - 16, 280);
   const labelW = () => (svgWidth() < 560 ? 112 : 170);
   const plotWidth = () => svgWidth() - labelW() - 8;
   const x = (year: number) => labelW() + ((year - v0) / (v1 - v0)) * plotWidth();
@@ -206,7 +208,9 @@ export function renderTimeline(container: HTMLElement, rows: TimelineRow[], opts
     empty.hidden = placed.length > 0;
     parts.forEach((el) => el.toggleAttribute('hidden', !placed.length));
     if (!placed.length) return;
+    drawnWidth = 0;
     const width = svgWidth();
+    drawnWidth = width;
     const plotW = plotWidth();
     svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
     svg.setAttribute('width', String(width));
