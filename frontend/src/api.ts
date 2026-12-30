@@ -73,6 +73,25 @@ async function fetchRetry(url: string, init: RequestInit, waits = [1500, 4000]):
   }
 }
 
+// At most six requests at once, each holding its place until its body is in (2026-12-30): the browser sends no more
+// than six over HTTP/1.1 anyway (the dev server, the tests) and the rest wait unseen — a page with every entry asks
+// ≈ 100 things at once, and on a slow line the last ones ran past TIMEOUT_MS before they were even sent. Queued here,
+// the time limit starts when a request goes out.
+const AT_ONCE = 6;
+let running = 0;
+const waiting: (() => void)[] = [];
+async function inTurn<T>(work: () => Promise<T>): Promise<T> {
+  if (running < AT_ONCE) running++;
+  else await new Promise<void>((resolve) => waiting.push(resolve));   // the place is handed over, running stays
+  try {
+    return await work();
+  } finally {
+    const next = waiting.shift();
+    if (next) next();
+    else running--;
+  }
+}
+
 function get<T>(path: string, params: Params = {}): Promise<T> {
   const qs = new URLSearchParams();
   for (const [k, v] of Object.entries(params)) {
@@ -84,8 +103,10 @@ function get<T>(path: string, params: Params = {}): Promise<T> {
   let p = cache.get(url) as Promise<T> | undefined;
   if (!p) {
     fetchedAt.set(url, Date.now());
-    p = fetchRetry(url, { headers: { Accept: 'application/json' } }).then(async (res) => {
-      const body = await res.json().catch(() => null);
+    p = inTurn(async () => {
+      const res = await fetchRetry(url, { headers: { Accept: 'application/json' } });
+      return { res, body: await res.json().catch(() => null) };
+    }).then(({ res, body }) => {
       if (!res.ok) throw new ApiError(res.status, body?.error ?? 'internal_error', body?.message ?? res.statusText, body);
       remember(body, listPlural(path));
       return body as T;
