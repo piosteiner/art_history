@@ -16,6 +16,12 @@ Format: date — what — why — how to revert.
   Iconclass also its preferred name, for TGN the distance —, or Getty's name search with a single hit of our preferred
   name) and writes the rest to the review table. Keyless: `data.getty.edu/vocab/…`, `services.getty.edu/vocab/reconcile/`,
   `iconclass.org/<notation>.json`.
+- **Run on production (2026-12-30, after the deploy):** 1,509 numbers — AAT 341 (134 from Wikidata, 207 by name
+  search), TGN 1,121 (730 / 391), Iconclass 47; 862 candidates to review (AAT 352, TGN 407, Iconclass 103). Checked by
+  hand afterwards: four name-search hits were another sense of the word (car → "Car (language)", hessian → "Hessian
+  (culture)", lime → "lime (color)", woodblock → "woodblocks (slit drums)") — removed and put up for review; seven set to
+  close/broader (sanggam → inlay, pastel crayon, anime, bronzeguss, tile, pointillism, divisionism). A facet check
+  (each AAT number's top facet against our category) is no guard: AAT files wares under objects, ours are materials.
 - **Why:** owner (after the Kunsthaus Zürich: "a clear and reliable ontology") — the model said what kind of thing an
   entry is (277); the vocabularies say which thing, in the terms museums catalogue with.
 - **Revert:** `DELETE FROM entry_identifiers WHERE authority IN ('aat','tgn','iconclass'); DROP TABLE
