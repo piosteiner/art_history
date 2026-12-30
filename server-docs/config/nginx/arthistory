@@ -30,6 +30,12 @@ server {
         proxy_no_cache $arthistory_api_no_store $arthistory_api_skip;
         proxy_cache_bypass $arthistory_api_skip;
         add_header X-Cache $upstream_cache_status always;
+        # The cache file's header holds the key (the whole address — up to ~30 KB for 300 entries in /v1/rows or 100
+        # works in /v1/map/provenances) and must fit in the header buffer with the response's headers, else 502
+        # "upstream sent too big header" (2,500 such answers on 2026-12-30 before this).
+        proxy_buffer_size 64k;
+        proxy_buffers 8 64k;
+        proxy_busy_buffers_size 128k;
 
         proxy_pass http://127.0.0.1:3004;
         proxy_http_version 1.1;

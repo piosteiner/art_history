@@ -54,7 +54,9 @@ BYPASS; `-` = not cacheable). Requests over 2 s in a time window, e.g. the night
 5xx and 429 answers, `/v1/thumb` (the app's own disk cache), anything marked no-store (health, quiz). One request
 fetches while identical ones wait (lock); the last good answer is served while refreshing and when the app fails. The
 app's `Vary: Origin` is ignored for the cache (one fixed CORS origin). Response header `X-Cache`. An edit shows on the
-site within a minute (as before in browsers). Empty it: `sudo find /var/cache/nginx/arthistory-api -type f -delete`.
+site within a minute (as before in browsers). Header buffers 64k (`proxy_buffer_size`): the cache file's header holds
+the whole address — long ones (`/v1/rows`, `/v1/map/provenances`) got 502 "upstream sent too big header" with the
+default 4k. Empty it: `sudo find /var/cache/nginx/arthistory-api -type f -delete`.
 **Caches on disk** (`backend/var/`, git-ignored, safe to delete): `thumbs/` (museum thumbnails, `/v1/thumb`) and
 `emote-cache/` (chat emote pictures fetched once from 7TV, `/site/emotes/img/…`, since 2026-11-10).
 **Long-lived outgoing connection** (since 2026-11-09): `arthistory-api` (production only) listens to 7TV's event feed

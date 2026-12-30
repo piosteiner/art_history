@@ -4,6 +4,15 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-30
 
+### API cache: header buffers 64k — long addresses answered 502
+- **What:** `proxy_buffer_size 64k; proxy_buffers 8 64k; proxy_busy_buffers_size 128k;` in the API's `location /v1/`
+  (`sites-available/arthistory`, copy in `config/nginx/`).
+- **Why:** with the cache on, the cache file's header holds the key (the whole address) and must fit in the header
+  buffer — addresses over ~3 KB (the start map's `/v1/map/provenances` for 100 works, `/v1/previews`, `/v1/rows`) got
+  502 "upstream sent too big header" in 5 ms: ≈ 2,500 answers between the cache going in (00:38 UTC) and 02:01 UTC,
+  visitors' start maps without provenance lines; found by the Pages tests (start map overview).
+- **Revert:** remove the three lines (only with the cache removed too), `sudo nginx -t && sudo systemctl reload nginx`.
+
 ### Lists only where they are needed (step 2, site)
 - **What:** the start map loads the seven whole lists only when a picker shows everything or "by chosen artists", or
   when a picker is opened; otherwise only the chosen entries' rows from `/v1/rows` (pickers show "N of total" from its
