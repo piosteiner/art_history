@@ -2,6 +2,29 @@
 
 Format: date — what — why — how to revert.
 
+## 2026-12-30
+
+### nginx cache in front of the art history API
+- **What:** `proxy_cache` for `api.arthistory.piogino.ch/v1/` — new `/etc/nginx/conf.d/arthistory-api-cache.conf`
+  (cache zone `arthistory_api` in `/var/cache/nginx/arthistory-api`, ≤ 1 GB, 10 min inactive; maps: never store 5xx /
+  429 answers, skip `/v1/thumb`), the API's `location /v1/` in `sites-available/arthistory` (key scheme+host+URI, lock,
+  background update, stale on error/timeout/5xx, `Vary` ignored, header `X-Cache`), log format `arthistory_timed` + `cs=`
+  (cache status). The cache follows the app's `Cache-Control` (mostly 60 s; no-store answers never cached).
+- **Why:** a scraper — headless Chrome 159 on Linux with an ordinary user agent, about 5,000 addresses a day from
+  proxy ranges (EGIHosting, Subnet Digital) and home connections, ≈ 25 requests each — renders the site in bursts
+  (20–22 Dec: 172k / 704k / 246k API requests a day; 29 Dec: 123k requests, 10 GB, at 17, 19, 21, 23 h; 30 Dec from
+  00:00). Each page view = ≈ 37 API requests / 3 MB, since the site loads every list and map layer; up to 20,000 s of
+  app time in one hour on 2 CPUs — the API slowed, search answered 503, deploy tests timed out. Neither the app's limit
+  per address (1,200/min) nor a user-agent block can tell it from visitors. Also in the log: our own GitHub Actions
+  site tests (`node` and Playwright's Chrome 156.0.8078.4 from Azure addresses, ≈ 20–47k requests a day), ExaSearchBot
+  (17k) and Meta's crawlers (8k). Test: a replay of one of its page views, 20 times, 10 at once — 740 requests, all
+  HIT, median 0.19 s, max 0.4 s, 17 s in all (before: each page view ≈ 6–10 s of app time). The same JSON plain and
+  gzipped, ETag → 304 from the cache, health/quiz never cached, thumbnails bypassed.
+- **Revert:** `sudo cp server-docs/config/nginx/arthistory /etc/nginx/sites-available/arthistory` of the previous
+  commit (or delete the cache lines in `location /v1/`), `sudo rm /etc/nginx/conf.d/arthistory-api-cache.conf`, drop
+  ` cs=$upstream_cache_status` from `conf.d/arthistory-timing.conf`, `sudo nginx -t && sudo systemctl reload nginx`,
+  `sudo rm -r /var/cache/nginx/arthistory-api`.
+
 ## 2026-12-29
 
 ### Full-text search on stored vectors (migration 279): "painting" 5 s+ → ≈ 1 s

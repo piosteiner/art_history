@@ -43,9 +43,18 @@ Slow-query log: statements over 1 s and lock waits (`conf.d/arthistory.conf`) in
 ones, and the pg_stat_statements top lists.
 **Request times** (2026-10-28): the API's nginx log (`/var/log/nginx/arthistory-api.access.log`, format
 `arthistory_timed` in `/etc/nginx/conf.d/arthistory-timing.conf`, copy in `config/nginx/`) ends each line with
-`rt=` (the whole request, s) and `urt=` (the app's part). Requests over 2 s in a time window, e.g. the nightly site build:
-`sudo grep '28/Oct/2026:03:[23]' /var/log/nginx/arthistory-api.access.log | awk '{for (i = NF-1; i <= NF; i++) if ($i ~ /^rt=/ && substr($i, 4) + 0 > 2) print}'`
-— `urt` near `rt`: the app was slow; `rt` much larger: the network or the client.
+`rt=` (the whole request, s), `urt=` (the app's part) and since 2026-12-30 `cs=` (the cache: HIT, MISS, STALE, UPDATING,
+BYPASS; `-` = not cacheable). Requests over 2 s in a time window, e.g. the nightly site build:
+`sudo grep '28/Oct/2026:03:[23]' /var/log/nginx/arthistory-api.access.log | awk '{for (i = NF-2; i <= NF; i++) if ($i ~ /^rt=/ && substr($i, 4) + 0 > 2) print}'`
+— `urt` near `rt`: the app was slow; `rt` much larger: the network or the client. Share answered from cache:
+`grep -o 'cs=[A-Z-]*' /var/log/nginx/arthistory-api.access.log | sort | uniq -c`.
+**API cache** (2026-12-30): nginx keeps the API's GET answers as long as the app's `Cache-Control` says (mostly
+`max-age=60`, `src/routes/v1.js`) in `/var/cache/nginx/arthistory-api` (zone `arthistory_api`, ≤ 1 GB, dropped after
+10 min unused; `conf.d/arthistory-api-cache.conf` + the API's `location /v1/`, copies in `config/nginx/`). Never stored:
+5xx and 429 answers, `/v1/thumb` (the app's own disk cache), anything marked no-store (health, quiz). One request
+fetches while identical ones wait (lock); the last good answer is served while refreshing and when the app fails. The
+app's `Vary: Origin` is ignored for the cache (one fixed CORS origin). Response header `X-Cache`. An edit shows on the
+site within a minute (as before in browsers). Empty it: `sudo find /var/cache/nginx/arthistory-api -type f -delete`.
 **Caches on disk** (`backend/var/`, git-ignored, safe to delete): `thumbs/` (museum thumbnails, `/v1/thumb`) and
 `emote-cache/` (chat emote pictures fetched once from 7TV, `/site/emotes/img/…`, since 2026-11-10).
 **Long-lived outgoing connection** (since 2026-11-09): `arthistory-api` (production only) listens to 7TV's event feed
