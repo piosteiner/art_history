@@ -143,8 +143,9 @@ interface DetailBase {
   /** The public number (API 085: from 100001, never changed) and the canonical address "/artworks/100476/<slug>". */
   public_id: number; path: string;
   wikidata_id: string | null;
-  /** Numbers in authority files (API 053: GND, ULAN, VIAF, LC, BnF …), each with its record's address when it has one. */
-  identifiers?: { authority: string; name: string; value: string; url: string | null }[];
+  /** Numbers in authority files (API 053: GND, ULAN, VIAF, LC, BnF …; 280: AAT, TGN, Iconclass), each with its record's
+   *  address when it has one, and how closely a vocabulary's concept matches (exact for all others). */
+  identifiers?: { authority: string; name: string; value: string; url: string | null; match?: MatchKind }[];
   /** Questions about the entry being checked (API 248, open cases): the public note (null = no topic given) and days. */
   open_cases?: { note: string | null; opened: string; last_update: string | null }[];
   metadata: Record<string, unknown>;
@@ -973,3 +974,6 @@ export interface Phase {
   kind: PhaseKind; title: string; part: string | null; period: DateRange | null; notes_html: string | null;
   people: { type: 'artist' | 'person' | 'institution'; slug: string; name: string; public_id: number | null; role: string | null; patron: boolean }[];
 }
+
+/** How closely a vocabulary's concept matches an entry (API 280, the SKOS mapping strengths). */
+export type MatchKind = 'exact' | 'close' | 'broader' | 'narrower' | 'related';

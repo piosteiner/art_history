@@ -260,9 +260,10 @@ router.get('/stats/vocabulary', async (req, res) => {
 
 // GET /v1/ontology — how the data model corresponds to CIDOC CRM, LRMoo, SKOS, Linked Art … (migration 277):
 // {schemes: [{code, name, version, url, note}], elements: [{kind, element, label, mappings: [{scheme, match, target,
-// uri, path, note}]}], counts: {exact, close, …}, unmapped: [{kind, element}]} — an element's best match first.
+// uri, path, note}]}], counts: {exact, close, …}, unmapped: [{kind, element}], vocabularies: [{authority, name, type,
+// category, entries, numbered, exact}] (280)} — an element's best match first.
 router.get('/ontology', async (req, res) => {
-  const [{ rows: schemes }, { rows: maps }, { rows: unmapped }] = await Promise.all([
+  const [{ rows: schemes }, { rows: maps }, { rows: unmapped }, { rows: vocabularies }] = await Promise.all([
     apiPool.query('SELECT code, name, version, url, note FROM ontology_schemes ORDER BY position, code'),
     apiPool.query(`SELECT m.element_kind AS kind, m.element, rt.label, m.scheme, m.match::text AS match, m.target, m.path, m.note,
         coalesce(m.target_uri, CASE WHEN s.base_uri IS NOT NULL AND m.target IS NOT NULL
@@ -271,6 +272,24 @@ router.get('/ontology', async (req, res) => {
       LEFT JOIN relationship_types rt ON m.element_kind = 'relationship' AND rt.code = m.element
       ORDER BY m.element_kind, m.element, m.match, s.position`),
     apiPool.query('SELECT element_kind AS kind, element FROM ontology_unmapped ORDER BY 1, 2'),
+    // how far the vocabulary numbers reach (280): per vocabulary and kind of entry (the glossary by category — those
+    // a vocabulary covers), how many entries have a number and how many of those are the same concept
+    apiPool.query(`
+      SELECT v.authority, a.name, v.type, v.category, count(g.id)::int AS entries, count(i.value)::int AS numbered,
+        (count(*) FILTER (WHERE i.match = 'exact'))::int AS exact
+      FROM (VALUES ('aat', 'term', 'material', 1), ('aat', 'term', 'object type', 2), ('aat', 'term', 'technique', 3),
+                   ('aat', 'term', 'format', 4), ('aat', 'term', 'mounting', 5), ('aat', 'term', 'art style', 6),
+                   ('aat', 'term', 'architecture', 7), ('aat', 'term', 'group of works', 8), ('aat', 'movement', NULL, 9),
+                   ('tgn', 'place', NULL, 10), ('tgn', 'polity', NULL, 11),
+                   ('iconclass', 'term', 'iconography', 12), ('iconclass', 'term', 'mythology and legend', 13),
+                   ('iconclass', 'term', 'religion', 14)) v (authority, type, category, pos)
+      JOIN authorities a ON a.code = v.authority
+      JOIN LATERAL (SELECT id FROM glossary WHERE v.type = 'term' AND category::text = v.category
+                    UNION ALL SELECT id FROM movements WHERE v.type = 'movement'
+                    UNION ALL SELECT id FROM places WHERE v.type = 'place'
+                    UNION ALL SELECT id FROM polities WHERE v.type = 'polity') g ON true
+      LEFT JOIN entry_identifiers i ON (i.entity_type, i.entity_id, i.authority) = (v.type::entity_type, g.id, v.authority)
+      GROUP BY v.pos, v.authority, a.name, v.type, v.category ORDER BY v.pos`),
   ]);
   const elements = [];
   for (const m of maps) {
@@ -282,7 +301,7 @@ router.get('/ontology', async (req, res) => {
   const counts = {};
   for (const e of elements) counts[e.mappings[0].match] = (counts[e.mappings[0].match] || 0) + 1;
   res.set('Cache-Control', 'public, max-age=300');
-  res.json({ schemes, elements, counts, unmapped });
+  res.json({ schemes, elements, counts, unmapped, vocabularies });
 });
 
 // GET /v1/pages/<slug>/search?q=… — the page searched paragraph by paragraph (src/pages.js searchPage): {q, terms, total,

@@ -28,6 +28,16 @@ test('ontology: nothing in the live lists is unmapped; /v1/ontology gives scheme
   const term = o.elements.find((e) => e.kind === 'entry_type' && e.element === 'term');
   expect(term.mappings[0].match).toBe('exact');
   expect(Object.values(o.counts).reduce((a, b) => a + b, 0)).toBe(o.elements.length);
+  // how far the vocabulary numbers reach (280): materials (glossary) under AAT with one exact and one broader number
+  sql(`DELETE FROM entry_identifiers WHERE authority = 'aat';
+       INSERT INTO entry_identifiers (entity_type, entity_id, authority, value, match) VALUES
+         ('term', entity_id('term', 'canvas'), 'aat', '300014078', 'exact'), ('term', entity_id('term', 'paper'), 'aat', '300014109', 'broader')`);
+  const v = (await (await request.get(`${API}/ontology`, { headers: { Host: 'api.localhost' } })).json()).vocabularies;
+  const materials = v.find((r) => r.authority === 'aat' && r.category === 'material');
+  expect(materials).toMatchObject({ numbered: 2, exact: 1 });
+  expect(materials.entries).toBeGreaterThanOrEqual(2);
+  expect(v.find((r) => r.authority === 'tgn' && r.type === 'place').entries).toBeGreaterThan(0);
+  sql("DELETE FROM entry_identifiers WHERE authority = 'aat'");
 
   // the table's rules: own ⇔ no target, own needs a note
   expect(() => sql("INSERT INTO ontology_mappings (element_kind, element, scheme, match) VALUES ('field', 'test', 'crm', 'own')")).toThrow();

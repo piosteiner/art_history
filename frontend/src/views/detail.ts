@@ -10,7 +10,7 @@ import {
   titleStatusLine, displayName, langAttr, originalLine, gallery, html, PLURAL_LABEL, render, trusted, TYPE_LABEL, wireGalleries, wireImageFallbacks, wireLightbox, href, link,
 } from '../html';
 import { COLORS } from '../colors';
-import type { DetailByPlural, Plural } from '../types';
+import type { DetailByPlural, MatchKind, Plural } from '../types';
 import { guard, loading, showError } from './common';
 import { wireTextLinks } from '../glossary';
 import { knownPreviews } from '../previews';
@@ -302,16 +302,21 @@ function underReview(e: { open_cases?: { note: string | null; opened: string; la
   </aside>`;
 }
 
-function referenceRecords(e: { wikidata_id: string | null; identifiers?: { authority: string; name: string; value: string; url: string | null }[] }) {
+// a vocabulary's concept that is not the same as the entry (280): said beside the number
+const MATCH_TEXT: Record<MatchKind, string> = {
+  exact: '', close: 'close match', broader: 'a broader concept', narrower: 'a narrower concept', related: 'a related concept',
+};
+
+function referenceRecords(e: { wikidata_id: string | null; identifiers?: { authority: string; name: string; value: string; url: string | null; match?: MatchKind }[] }) {
   const rows = [
-    ...(e.wikidata_id ? [{ name: 'Wikidata', value: e.wikidata_id, url: `https://www.wikidata.org/wiki/${e.wikidata_id}` }] : []),
-    ...(e.identifiers ?? []).map((i) => ({ name: i.name, value: i.value, url: i.url && /^https:\/\//.test(i.url) ? i.url : null })),
+    ...(e.wikidata_id ? [{ name: 'Wikidata', value: e.wikidata_id, url: `https://www.wikidata.org/wiki/${e.wikidata_id}`, match: '' }] : []),
+    ...(e.identifiers ?? []).map((i) => ({ name: i.name, value: i.value, url: i.url && /^https:\/\//.test(i.url) ? i.url : null, match: MATCH_TEXT[i.match ?? 'exact'] ?? '' })),
   ];
   if (!rows.length) return '';
   return html`<details class="ref-records">
     <summary>Reference records <span class="muted">(${String(rows.length)})</span></summary>
     <p class="muted small">This entry's numbers in Wikidata and in authority files — they say exactly who or what is meant and lead to curated records.</p>
     <ul>${rows.map((r) => html`<li><strong>${r.name}</strong>: ${r.url
-      ? html`<a href="${r.url}" target="_blank" rel="noopener">${r.value} ↗</a>` : r.value}</li>`)}</ul>
+      ? html`<a href="${r.url}" target="_blank" rel="noopener">${r.value} ↗</a>` : r.value}${r.match ? html` <span class="muted small">(${r.match})</span>` : ''}</li>`)}</ul>
   </details>`;
 }

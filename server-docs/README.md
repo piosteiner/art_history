@@ -161,6 +161,11 @@ Sources of the admin panel's image search that need a key of our own — without
 | Paris Musées | CC0 images of the 14 Paris city museums | https://apicollections.parismusees.paris.fr/ (account → token) | — | not built yet: needs the token first |
 | National Museum of Korea (e-museum) | Korean collections | https://www.data.go.kr/ (open API "e뮤지엄", in Korean) | — | not built yet: needs the key first |
 
+Without a key (2026-12-30, `backend/scripts/vocab-numbers.js`, migration 280): the Getty vocabularies' records
+(`https://data.getty.edu/vocab/<aat|tgn|ulan>/<id>`, Linked Art JSON-LD, CC0) and name search (OpenRefine
+reconciliation, `https://services.getty.edu/vocab/reconcile/`), Iconclass (`https://iconclass.org/<notation>.json`).
+The old Getty endpoints refused this server (403, 2026-10); the new ones answer.
+
 
 - `boundaries` — country and first-level region outlines from **Natural Earth** (public domain; 50m countries,
   10m admin-1, simplified ~1 km), loaded by `cd backend && npm run boundaries` (as owner; idempotent upsert, downloads

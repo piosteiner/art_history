@@ -4023,16 +4023,20 @@ test('reference records: folded, Wikidata first, each number linked to its recor
     identifiers: [
       { authority: 'gnd', name: 'GND (Deutsche Nationalbibliothek)', value: '118540416', url: 'https://d-nb.info/gnd/118540416' },
       { authority: 'x', name: 'Without address', value: '123', url: null },
+      { authority: 'aat', name: 'Getty AAT', value: '300033618', url: 'https://vocab.getty.edu/aat/300033618', match: 'broader' },
     ],
   } }));
   await page.goto('/glossary/test-ref-term');
   const box = page.locator('details.ref-records');
-  await expect(box.locator('summary')).toHaveText('Reference records (3)');
+  await expect(box.locator('summary')).toHaveText('Reference records (4)');
   await expect(box).not.toHaveAttribute('open', '');
   await box.locator('summary').click();
   await expect(box.locator('li').first()).toContainText('Wikidata: Q42');
   await expect(box.locator('a', { hasText: '118540416' })).toHaveAttribute('href', 'https://d-nb.info/gnd/118540416');
   await expect(box.locator('li', { hasText: 'Without address' }).locator('a')).toHaveCount(0);
+  // a vocabulary's concept that is not the same (280): said beside the number; exact ones say nothing
+  await expect(box.locator('li', { hasText: 'Getty AAT' })).toContainText('(a broader concept)');
+  await expect(box.locator('li', { hasText: 'GND' }).locator('.muted')).toHaveCount(0);
 });
 
 test('open cases (API 248): "Being checked" under the title with each public note and its days; none without cases', async ({ page }) => {

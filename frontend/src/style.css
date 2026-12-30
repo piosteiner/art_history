@@ -2111,6 +2111,10 @@ html:has(dialog.password-required[open]) { overflow: hidden; }
 .onto-bar .onto-close { background: #7fae8e; }
 .onto-bar .onto-broader, .onto-bar .onto-narrower { background: #6f8fb0; }
 .onto-bar .onto-related { background: #d9a441; }
+/* vocabulary numbers (280): the share of entries with a number as a small bar */
+.onto-vocab .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.onto-share { display: inline-block; width: 4rem; height: .5rem; border-radius: 3px; vertical-align: middle; margin-right: .3rem;
+  background: linear-gradient(to right, #3d7a55 calc(var(--share) * 100%), var(--line) 0); }
 .onto-bar .onto-own { background: #9a8fbf; }
 .onto-match { display: inline-block; white-space: nowrap; font-size: .82em; padding: 0 .45em; border-radius: 999px; border: 1px solid currentColor; }
 .onto-match.onto-exact { color: #2f6b47; } .onto-match.onto-close { color: #4f8a63; }

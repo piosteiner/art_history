@@ -393,7 +393,15 @@ function toRow(doc, fields) {
   let identifiers = null;
   if (doc.identifiers !== undefined && doc.identifiers !== null) {
     if (typeof doc.identifiers !== 'object' || Array.isArray(doc.identifiers)) errors.push('identifiers must be a mapping authority → number');
-    else identifiers = Object.fromEntries(Object.entries(doc.identifiers).map(([k, v]) => [k, String(v)]));
+    else {
+      // a vocabulary number that is not an exact match (280): {value, match}
+      const MATCH = ['exact', 'close', 'broader', 'narrower', 'related'];
+      identifiers = Object.fromEntries(Object.entries(doc.identifiers).map(([k, v]) => {
+        if (!v || typeof v !== 'object') return [k, String(v)];
+        if (v.value === undefined || (v.match !== undefined && !MATCH.includes(v.match))) errors.push(`identifiers.${k}: {value, match} with match one of ${MATCH.join(', ')}`);
+        return [k, { value: String(v.value), match: v.match || 'exact' }];
+      }));
+    }
   }
   return { cols, refs, parent, relationships: Array.isArray(relationships) ? relationships : [], images, provenance, numbers, attributions, phases, sources, identifiers, nameSources, life, errors };
 }

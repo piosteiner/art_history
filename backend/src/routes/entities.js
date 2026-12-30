@@ -1019,10 +1019,13 @@ for (const [plural, e] of Object.entries(ENTITIES)) {
     });
     body.sources = byField;
     // its numbers in authority files (053), with the links to the records
+    // match (280): how closely a vocabulary's concept (AAT, TGN, Iconclass) matches — exact for every other authority;
+    // the number encoded in the link like the CMS's (Iconclass has brackets and spaces, ColBase's slashes stay)
     body.identifiers = (await apiPool.query(`
-      SELECT a.code AS authority, a.name, i.value, replace(a.url_template, '{id}', i.value) AS url
+      SELECT a.code AS authority, a.name, i.value, i.match::text AS match, a.url_template
       FROM entry_identifiers i JOIN authorities a ON a.code = i.authority
-      WHERE i.entity_type = $1 AND i.entity_id = $2 ORDER BY a.position`, [e.type, id])).rows;
+      WHERE i.entity_type = $1 AND i.entity_id = $2 ORDER BY a.position`, [e.type, id])).rows
+      .map(({ url_template: t, ...r }) => ({ ...r, url: t.replace('{id}', encodeURIComponent(r.value).replace(/%2F/gi, '/')) }));
     res.json({ type: e.type, ...body, ...extras, relationships, glossary, bibliography: cited, entries });
   };
   router.get(`/${plural}/:slug`, detail);

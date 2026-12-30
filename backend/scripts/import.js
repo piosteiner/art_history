@@ -397,12 +397,16 @@ async function main() {
     for (const e of entities.filter((x) => x.identifiers)) {
       const entityId = ids.get(`${e.type}/${e.slug}`);
       if (entityId === undefined) continue;
-      for (const [authority, value] of Object.entries(e.identifiers)) {
+      for (const [authority, given] of Object.entries(e.identifiers)) {
+        // a number, or {value, match} for a vocabulary concept that is not an exact match (280)
+        const value = given && typeof given === 'object' ? given.value : given;
+        const match = (given && typeof given === 'object' && given.match) || 'exact';
         try {
           await client.query('SAVEPOINT idf');
-          const { rowCount } = await client.query(`INSERT INTO entry_identifiers (entity_type, entity_id, authority, value) VALUES ($1, $2, $3, $4)
-            ON CONFLICT (entity_type, entity_id, authority) DO UPDATE SET value = EXCLUDED.value WHERE entry_identifiers.value IS DISTINCT FROM EXCLUDED.value`,
-          [e.type, entityId, authority, value]);
+          const { rowCount } = await client.query(`INSERT INTO entry_identifiers (entity_type, entity_id, authority, value, match) VALUES ($1, $2, $3, $4, $5)
+            ON CONFLICT (entity_type, entity_id, authority) DO UPDATE SET value = EXCLUDED.value, match = EXCLUDED.match
+            WHERE (entry_identifiers.value, entry_identifiers.match) IS DISTINCT FROM (EXCLUDED.value, EXCLUDED.match)`,
+          [e.type, entityId, authority, value, match]);
           await client.query('RELEASE SAVEPOINT idf');
           count(rowCount ? 'identifiers set' : 'identifiers unchanged');
         } catch (err) {

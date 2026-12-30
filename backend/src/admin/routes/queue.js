@@ -14,6 +14,7 @@ const { thumbUrl } = require('../images');
 const { fieldLabel } = require('../forms');
 const { send, withTx, findEntity } = require('../core');
 const autocreate = require('../autocreate');
+const identifiers = require('../identifiers');
 
 const router = express.Router();
 const PER_PAGE = 10;
@@ -429,6 +430,83 @@ router.get('/quality/provenance-gaps', async (req, res) => {
           ${r.undated ? html`<div>change of owner not dated or not documented as direct: ${r.undated}</div>` : ''}</td>
         ${all ? html`<td>${r.status ? STATUS_SHORT[r.status] : html`<span class="muted">—</span>`}</td>` : ''}</tr>`)}
       </tbody></table></div>` : html`<p class="flash ok">${all ? 'No work has a gap in 1933–1945.' : 'Every work with a gap in 1933–1945 has a status.'}</p>`}` });
+});
+
+// ---------------------------------------------------------------------------------------------------------------
+// Vocabulary numbers to review (280/281, ontology step 2): what scripts/vocab-numbers.js could not take as certain —
+// Wikidata's AAT/Iconclass number whose name isn't ours, several numbers, Getty's name-search hits none or several of
+// which fit. For each entry: pick a candidate with how closely it matches (exact = the same concept; close; broader =
+// their concept is broader than ours; narrower; related), or "None fits". The number is saved like one added on the
+// entry's page (audited); the decision stays, so the script doesn't offer it again.
+// ---------------------------------------------------------------------------------------------------------------
+const VOCAB_NAMES = { aat: 'AAT', tgn: 'TGN', iconclass: 'Iconclass' };
+const VOCAB_PER_PAGE = 20;
+router.get('/quality/batch/vocabulary', async (req, res) => {
+  const { rows: counts } = await adminPool.query(`SELECT authority, count(*)::int AS n FROM vocabulary_candidates c
+    JOIN entity_index e ON (e.type, e.id) = (c.entity_type, c.entity_id) WHERE decided_at IS NULL GROUP BY 1`);
+  const n = Object.fromEntries(counts.map((r) => [r.authority, r.n]));
+  const code = VOCAB_NAMES[req.query.authority] ? req.query.authority : Object.keys(VOCAB_NAMES).find((c) => n[c]) || 'aat';
+  const p = pageOf(req);
+  const { rows } = await adminPool.query(`
+    SELECT c.id, c.why, c.found_by, c.candidates, e.type::text AS type, e.slug, e.name, e.kind,
+      coalesce((SELECT wikidata_id FROM glossary WHERE c.entity_type = 'term' AND id = c.entity_id),
+               (SELECT wikidata_id FROM movements WHERE c.entity_type = 'movement' AND id = c.entity_id),
+               (SELECT wikidata_id FROM places WHERE c.entity_type = 'place' AND id = c.entity_id),
+               (SELECT wikidata_id FROM polities WHERE c.entity_type = 'polity' AND id = c.entity_id)) AS wikidata_id
+    FROM vocabulary_candidates c JOIN entity_index e ON (e.type, e.id) = (c.entity_type, c.entity_id)
+    WHERE c.authority = $1 AND c.decided_at IS NULL
+    ORDER BY e.type, e.kind NULLS LAST, e.name COLLATE sort_natural LIMIT $2 OFFSET $3`, [code, VOCAB_PER_PAGE, p * VOCAB_PER_PAGE]);
+  const a = (await identifiers.authorities(adminPool)).find((x) => x.code === code);
+  const total = n[code] || 0;
+  const base = `/quality/batch/vocabulary?authority=${code}&`;
+  const buttons = (i) => Object.keys(identifiers.MATCHES).map((m) => html`<button name="pick" value="${i}:${m}" class="${m === 'exact' ? '' : 'secondary'} small"
+    title="${identifiers.MATCHES[m]}">${m}</button>`);
+  send(req, res, { title: 'Vocabulary numbers to review', body: html`<p class="muted"><a href="/quality">← Quality</a></p>
+    <h1>Vocabulary numbers to review</h1>
+    <p class="muted">Numbers in the Getty AAT, the Getty TGN and Iconclass that could not be taken as certain. For each
+      entry, pick the record that is meant and say how closely it matches: <b>exact</b> — the same concept;
+      <b>close</b>; <b>broader</b> — their concept is broader than ours; <b>narrower</b>; <b>related</b>. Or say that
+      none fits. Open the record (↗) when in doubt.</p>
+    <nav class="entry-tabs" aria-label="Vocabulary">${Object.entries(VOCAB_NAMES).map(([c, name]) => html`<a href="/quality/batch/vocabulary?authority=${c}"${c === code ? html` aria-current="page"` : ''}>${name} <span class="muted">(${n[c] || 0})</span></a>`)}</nav>
+    ${req.query.done ? html`<p class="flash ok">Saved.</p>` : ''}
+    ${req.query.error ? html`<p class="flash error">${String(req.query.error).slice(0, 300)}</p>` : ''}
+    ${!rows.length ? html`<p class="flash ok">Nothing to review for ${VOCAB_NAMES[code]}.</p>` : ''}
+    ${rows.map((r) => html`<form method="post" action="/quality/batch/vocabulary" class="form vocab-review" data-vocab="${r.type}/${r.slug}">
+      <input type="hidden" name="id" value="${r.id}"><input type="hidden" name="authority" value="${code}"><input type="hidden" name="p" value="${p}">
+      <h2 class="form-section-title"><a href="/${BY_TYPE[r.type].folder}/${r.slug}" target="_blank">${r.name}</a>
+        <span class="muted small">${r.type === 'term' ? 'term' : r.type}${r.kind ? ` · ${r.kind}` : ''}${r.wikidata_id ? html` · <a href="https://www.wikidata.org/wiki/${r.wikidata_id}" target="_blank" rel="noopener">${r.wikidata_id} ↗</a>` : ''}</span></h2>
+      <p class="muted small">${r.why}</p>
+      <ul class="vocab-candidates">${r.candidates.map((c, i) => html`<li>
+        <a href="${identifiers.urlOf(a, c.value)}" target="_blank" rel="noopener">${c.value} ↗</a> <b>${c.label || ''}</b>
+        ${c.parent ? html`<span class="muted small"> — under ${c.parent}</span>` : ''}${c.kinds ? html`<span class="muted small"> · ${c.kinds.join(', ')}</span>` : ''}${c.km !== undefined ? html`<span class="muted small"> · ${c.km} km from ours</span>` : ''}
+        <span class="vocab-buttons">${buttons(i)}</span></li>`)}</ul>
+      <div class="actions"><button name="pick" value="none" class="secondary">None fits</button></div>
+    </form>`)}
+    ${total > VOCAB_PER_PAGE ? html`<p class="actions">${p > 0 ? html`<a class="button secondary" href="${base}p=${p - 1}">← previous</a>` : ''}
+      <span class="muted">${p * VOCAB_PER_PAGE + 1}–${Math.min(total, (p + 1) * VOCAB_PER_PAGE)} of ${total}</span>
+      ${(p + 1) * VOCAB_PER_PAGE < total ? html`<a class="button secondary" href="${base}p=${p + 1}">next →</a>` : ''}</p>` : ''}` });
+});
+
+router.post('/quality/batch/vocabulary', async (req, res) => {
+  const code = VOCAB_NAMES[req.body.authority] ? req.body.authority : 'aat';
+  const back = (q) => res.redirect(303, `/quality/batch/vocabulary?authority=${code}&p=${pageOf(req)}&${q}#`);
+  const { rows: [c] } = await adminPool.query('SELECT * FROM vocabulary_candidates WHERE id = $1 AND decided_at IS NULL', [Number.parseInt(req.body.id, 10) || 0]);
+  if (!c) return back('done=1');
+  const pick = String(req.body.pick || '');
+  const [idx, match] = pick.split(':');
+  const cand = pick === 'none' ? null : c.candidates[Number.parseInt(idx, 10)];
+  if (pick !== 'none' && (!cand || !identifiers.MATCHES[match])) return back('error=Pick a candidate and a match.');
+  try {
+    await withTx(req.user, async (db) => {
+      if (cand) await identifiers.add(db, c.entity_type, c.entity_id, { authority: c.authority, value: cand.value, match });
+      await db.query('UPDATE vocabulary_candidates SET decided_at = now(), decided_by = $2, decision = $3 WHERE id = $1',
+        [c.id, req.user.id, cand ? `${match}:${cand.value}` : 'none']);
+    });
+  } catch (err) {
+    if (err instanceof identifiers.IdentifierError) return back(`error=${encodeURIComponent(err.message)}`);
+    throw err;
+  }
+  back('done=1');
 });
 
 module.exports = router;

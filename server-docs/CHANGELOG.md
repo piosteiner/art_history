@@ -4,6 +4,25 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-30
 
+### Ontology step 2: vocabulary numbers — AAT, TGN, Iconclass (migrations 280, 281)
+- **What:** three authorities in `authorities` — Getty AAT (terms, movements), Getty TGN (places, polities), Iconclass
+  (terms); `entry_identifiers.match` (exact, close, broader, narrower, related) — only exact numbers are unique now
+  (partial unique index), so two terms may share a broader concept. CMS: the match chosen beside the number
+  (`src/admin/identifiers.js`), review page `/quality/batch/vocabulary` (`routes/queue.js`) over the private table
+  `vocabulary_candidates` (281, revoked from the API role). API: `identifiers[].match`, links with the number encoded;
+  `/v1/ontology` `vocabularies` (how many entries of each kind have a number). Site: "(a broader concept)" beside such
+  a number, a "Vocabularies" table on `/ontology`. YAML: `aat: {value, match}` for non-exact numbers.
+  `scripts/vocab-numbers.js` fills them where certain (Wikidata's number checked against the vocabulary — for AAT and
+  Iconclass also its preferred name, for TGN the distance —, or Getty's name search with a single hit of our preferred
+  name) and writes the rest to the review table. Keyless: `data.getty.edu/vocab/…`, `services.getty.edu/vocab/reconcile/`,
+  `iconclass.org/<notation>.json`.
+- **Why:** owner (after the Kunsthaus Zürich: "a clear and reliable ontology") — the model said what kind of thing an
+  entry is (277); the vocabularies say which thing, in the terms museums catalogue with.
+- **Revert:** `DELETE FROM entry_identifiers WHERE authority IN ('aat','tgn','iconclass'); DROP TABLE
+  vocabulary_candidates; DROP INDEX entry_identifiers_unique, entry_identifiers_value; ALTER TABLE entry_identifiers DROP
+  COLUMN match, ADD CONSTRAINT entry_identifiers_unique UNIQUE (authority, value); DELETE FROM authorities WHERE code
+  IN ('aat','tgn','iconclass'); DELETE FROM ontology_mappings WHERE element = 'vocabulary numbers'`, then revert the commit.
+
 ### API cache: header buffers 64k — long addresses answered 502
 - **What:** `proxy_buffer_size 64k; proxy_buffers 8 64k; proxy_busy_buffers_size 128k;` in the API's `location /v1/`
   (`sites-available/arthistory`, copy in `config/nginx/`).

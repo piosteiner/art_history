@@ -2,7 +2,7 @@
 // asked for a clear and reliable ontology): for every entry type, relationship, provenance option and field, the
 // concept of CIDOC CRM / LRMoo / SKOS / Linked Art / the BAK categories it corresponds to, and how closely — or that
 // it is our own, with the reason. Nothing is computed here; the page lays the API's list out by kind.
-import { getOntology, type OntologyElement, type OntologyMatch } from '../api';
+import { getOntology, type OntologyElement, type OntologyMatch, type OntologyVocabulary } from '../api';
 import { html, render, TYPE_LABEL, type Html } from '../html';
 import type { EntityType } from '../types';
 import { showError } from './common';
@@ -30,6 +30,27 @@ const name = (e: OntologyElement) => (e.kind === 'entry_type' ? TYPE_LABEL[e.ele
   : e.label ?? e.element.replace(/_/g, ' ').replace(/^([a-d]) /, (_, l: string) => `${l.toUpperCase()} — `));
 
 const badge = (m: OntologyMatch) => html`<span class="onto-match onto-${m}" title="${MATCH[m].text}">${MATCH[m].sign} ${MATCH[m].label}</span>`;
+
+// The vocabulary numbers (280): for each vocabulary and kind of entry, how many have a number — exact or only close
+const TYPE_NAMES: Record<string, string> = { movement: 'movements', place: 'places', polity: 'states and territories' };
+function vocabularies(rows: OntologyVocabulary[]): Html {
+  if (!rows.length) return html``;
+  const percent = (n: number, of: number) => (of ? `${Math.round((100 * n) / of)} %` : '—');
+  return html`<section class="onto-kind" id="vocabularies"><h2>Vocabularies</h2>
+    <p class="muted">The model says what kind of thing an entry is; a vocabulary says which thing. Terms, movements and
+      places carry their numbers in the Getty <i>Art &amp; Architecture Thesaurus</i> (AAT), the Getty <i>Thesaurus of
+      Geographic Names</i> (TGN) and Iconclass, the classification of subjects. A number is an exact match (the same
+      concept) or a close, broader, narrower or related one — shown on the entry under “Reference records”. Numbers are
+      taken only where they are certain: from the entry's Wikidata item and checked against the vocabulary, or found by
+      name in the Getty vocabularies with a single fitting record.</p>
+    <table class="onto-table onto-vocab"><thead><tr><th>Vocabulary</th><th>Entries</th><th class="num">With a number</th><th class="num">Exact</th><th class="num">Share</th></tr></thead><tbody>
+    ${rows.map((r, i) => html`<tr class="${i && rows[i - 1].authority === r.authority ? 'onto-more' : ''}">
+      <td>${i && rows[i - 1].authority === r.authority ? '' : html`<b>${r.name}</b>`}</td>
+      <td>${r.category ? `${r.category} (glossary)` : TYPE_NAMES[r.type] ?? r.type}</td>
+      <td class="num">${r.numbered} of ${r.entries}</td><td class="num">${r.exact}</td>
+      <td class="num"><span class="onto-share" style="--share:${r.entries ? r.numbered / r.entries : 0}"></span> ${percent(r.numbered, r.entries)}</td></tr>`)}
+    </tbody></table></section>`;
+}
 
 export function ontologyPage(main: HTMLElement) {
   document.title = 'Data model and ontology · Art History';
@@ -67,8 +88,9 @@ export function ontologyPage(main: HTMLElement) {
         <ul class="onto-legend">${order.map((m) => html`<li>${badge(m)} ${MATCH[m].text}</li>`)}</ul>
       </div>
       ${o.unmapped.length ? html`<p class="onto-unmapped">Not mapped yet: ${o.unmapped.map((u) => `${u.element} (${u.kind.replace(/_/g, ' ')})`).join(', ')}</p>` : ''}
-      <nav class="onto-toc">${KINDS.filter(([k]) => o.elements.some((e) => e.kind === k)).map(([k, t]) => html`<a href="#${k.replace(/_/g, '-')}">${t}</a>`)}</nav>
+      <nav class="onto-toc">${KINDS.filter(([k]) => o.elements.some((e) => e.kind === k)).map(([k, t]) => html`<a href="#${k.replace(/_/g, '-')}">${t}</a>`)}${o.vocabularies?.length ? html`<a href="#vocabularies">Vocabularies</a>` : ''}</nav>
       ${KINDS.map(section)}
+      ${vocabularies(o.vocabularies ?? [])}
       <section class="onto-kind" id="standards"><h2>The standards</h2><dl class="onto-schemes">
         ${o.schemes.map((s) => html`<dt><a href="${s.url}" rel="noopener" target="_blank">${s.name}</a>${s.version ? ` ${s.version}` : ''}</dt><dd>${s.note ?? ''}</dd>`)}
       </dl></section>

@@ -278,7 +278,10 @@ one: `/v1/institutions/henry-clay-frick` → `/v1/people/henry-clay-frick`.
 ### Reference records (every detail, migration 053)
 `identifiers`: the entry's numbers in authority files, `[{authority, name, value, url}]` — `ulan` (Getty ULAN), `gnd`
 (Deutsche Nationalbibliothek), `viaf`, `sikart` (Swiss Institute for Art Research), `rkd` (RKDartists), `lc` (Library
-of Congress); `url` is the record's page. Show them as "Reference records" / "Normdaten" links.
+of Congress); `url` is the record's page. Show them as "Reference records" / "Normdaten" links. Vocabulary numbers
+(280): `aat` (Getty AAT — terms, movements), `tgn` (Getty TGN — places, polities), `iconclass` (terms); `match` says how
+closely the vocabulary's concept matches — `exact` (the same; every other authority), `close`, `broader` (their concept
+is broader than ours), `narrower`, `related`.
 
 ### Sources for facts (every detail, migrations 049/050)
 Where each fact comes from. The detail has `sources`: `{field: [citation]}` for its fields (`birth`, `created`,
@@ -577,7 +580,9 @@ top-level headings, the text before the first is the introduction:
   the data model against CIDOC CRM 7.1.3, LRMoo, CRMsci, SKOS, Linked Art and the BAK categories (migration 277): kinds
   `entry_type`, `relationship`, `acquisition_method`, `holder_role`, `movement_kind`, `provenance_status`, `field`; an
   element's best match first, counted once by it; `uri` = the scheme's base + the target with underscores (or an explicit
-  one, e.g. an AAT concept); `own` = no standard has it, `note` says why. Site: `/ontology`.
+  one, e.g. an AAT concept); `own` = no standard has it, `note` says why. `vocabularies: [{authority, name, type,
+  category, entries, numbered, exact}]` (280): how many entries of a kind (the glossary by category) have an AAT, TGN or
+  Iconclass number, and how many of those are exact. Site: `/ontology`.
 - `GET /v1/pages/<slug>/search?q=…` → `{q, terms, total, hits: [{chapter: {id, title, index} | null, heading: {id, text} | null, passage_html, matches}]}` —
   paragraphs in which every query word begins a word (accents and case alike), in text order, at most 100; `passage_html` with `<mark>`s.
   (`chars`: characters with spaces as the text reads — no Markdown, images or line breaks)

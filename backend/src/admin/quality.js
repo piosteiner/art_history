@@ -548,6 +548,7 @@ function page({ rows, allCounts, filter, back, featured = 0, status: st = null, 
       <a href="/quality/batch/wikidata?only=auto">… for entries created automatically</a> ·
       <a href="/quality/batch/images">images for artworks without one</a> ·
       <a href="/quality/batch/terms">types and materials to sort out</a> ·
+      <a href="/quality/batch/vocabulary">vocabulary numbers to review</a> ·
       <a href="/provenance/numbers">provenance numbers</a> ·
       <a href="/quality/provenance-gaps">provenance research 1933–1945</a></p>
     <div class="cards" data-live-results="cards">${SEVERITIES.map((s) => html`<a class="card qa-${s}${filter.severity === s ? ' active' : ''}" href="${q({ severity: filter.severity === s ? '' : s, check: '' })}">

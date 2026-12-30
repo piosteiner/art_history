@@ -44,7 +44,7 @@ test('reference records: a number or the record\'s link; one number names one en
   await expect(userA.locator('.flash.error')).toContainText('12345 is not a Getty ULAN number');
 
   const g = await api(request, '/artists/paul-gauguin');
-  expect(g.identifiers).toEqual([{ authority: 'gnd', name: 'GND (Deutsche Nationalbibliothek)', value: '118538489', url: 'https://d-nb.info/gnd/118538489' }]);
+  expect(g.identifiers).toEqual([{ authority: 'gnd', name: 'GND (Deutsche Nationalbibliothek)', value: '118538489', match: 'exact', url: 'https://d-nb.info/gnd/118538489' }]);
   // removed on the edit page
   await userA.goto('/artists/paul-gauguin/edit');
   await Promise.all([userA.waitForNavigation(), userA.locator('#reference-records button:has-text("remove")').click()]);
@@ -158,4 +158,40 @@ test('national museums of Japan (254): ColBase, e-Museum and TNM numbers from pa
   const w = await (await request.get(`${API}/artworks/sunflowers-national-gallery`, { headers: { Host: 'api.localhost' } })).json();
   expect(w.identifiers.map((i) => i.authority).sort()).toEqual(expect.arrayContaining(['colbase', 'emuseum', 'tnm']));
   sql("DELETE FROM entry_identifiers WHERE authority IN ('colbase', 'emuseum', 'tnm')");
+});
+
+test('vocabulary numbers (280): AAT, TGN, Iconclass with how closely they match; only exact numbers are unique', async ({ userA, request }) => {
+  sql("DELETE FROM entry_identifiers WHERE authority IN ('aat', 'tgn', 'iconclass')");
+  const add = async (path, code, value, match) => {
+    await userA.goto(path);
+    const section = userA.locator('#reference-records');
+    await section.locator('summary:has-text("+ Add a reference record")').click();
+    await section.locator('select[name=authority]').selectOption(code);
+    await section.locator('input[name=value]').fill(value);
+    if (match) await section.locator('select[name=match]').selectOption(match);
+    await Promise.all([userA.waitForNavigation(), section.locator('button:has-text("Add")').click()]);
+  };
+  // a term: the AAT number from Getty's page address, an exact match (the test database's few terms)
+  await add('/glossary/painting/edit', 'aat', 'https://www.getty.edu/research/vocabularies/aat/300033618');
+  await expect(userA).toHaveURL(/done=id-added/);
+  // a narrower term under the same AAT concept: allowed as "their concept is broader", refused as exact
+  await add('/glossary/woodblock-print/edit', 'aat', '300033618');
+  await expect(userA.locator('.flash.error')).toContainText('is already the number of “painting”');
+  await add('/glossary/woodblock-print/edit', 'aat', '300033618', 'broader');
+  await expect(userA).toHaveURL(/done=id-added/);
+  await expect(userA.locator('#reference-records')).toContainText('their concept is broader');
+  // Iconclass: a notation with a name in brackets, pasted as Iconclass's encoded page address
+  await add('/glossary/cycle/edit', 'iconclass', 'https://iconclass.org/en/95A%28ACHILLES%2921');
+  await expect(userA).toHaveURL(/done=id-added/);
+  // TGN for a place; the match select is offered only where a vocabulary is
+  await add('/places/arles/edit', 'tgn', '7008320');
+  await expect(userA).toHaveURL(/done=id-added/);
+  await userA.goto('/artists/paul-gauguin/edit');
+  await expect(userA.locator('#reference-records select[name=match]')).toHaveCount(0);
+
+  const print = await (await request.get(`${API}/glossary/woodblock-print`, { headers: { Host: 'api.localhost' } })).json();
+  expect(print.identifiers).toEqual([{ authority: 'aat', name: 'Getty AAT (Art & Architecture Thesaurus)', value: '300033618', match: 'broader', url: 'https://vocab.getty.edu/aat/300033618' }]);
+  const cycle = await (await request.get(`${API}/glossary/cycle`, { headers: { Host: 'api.localhost' } })).json();
+  expect(cycle.identifiers[0]).toMatchObject({ authority: 'iconclass', value: '95A(ACHILLES)21', url: 'https://iconclass.org/95A(ACHILLES)21' });
+  sql("DELETE FROM entry_identifiers WHERE authority IN ('aat', 'tgn', 'iconclass')");
 });

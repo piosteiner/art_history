@@ -478,6 +478,14 @@ created on Apply like a city found on save; every item is ticked by default and 
 059 adds `bnf`, `idref`, `hls`, `dodis`, `fotoch` to `authorities`. Persons are also compared with RKD (`rkd.js`,
 CIDOC-CRM birth/death events whose places carry their Wikidata item), the Library of Congress (`lc.js`, EDTF dates)
 and the BnF (`bnf.js`, SPARQL) — each reader produces one record shape that `records.js` turns into the comparison.
+Vocabularies (280, ontology step 2): `aat` (terms, movements), `tgn` (places, polities), `iconclass` (terms), with
+`entry_identifiers.match` (ontology_match without `own`) — a term of ours often only comes close to a vocabulary's
+concept; only `exact` numbers are unique (partial unique index `entry_identifiers_unique … WHERE match = 'exact'`), so
+two terms may share a broader AAT concept. `scripts/vocab-numbers.js` fills them where certain: the Wikidata item's
+number checked against the vocabulary (a TGN point ≤ 25 km from ours), or Getty's name search (OpenRefine
+reconciliation, `services.getty.edu/vocab/reconcile/`) with exactly one hit whose English name is one of ours (TGN ≤ 10
+km); the rest `--review` → `var/vocab-review.json`. Getty's new data service (`data.getty.edu/vocab/<aat|tgn|ulan>/<id>`,
+Linked Art JSON-LD, 2026) answers this server — the 403 above was the old one.
 Metagrid (`metagrid.js`) finds the numbers by name: the Enrich page adds them as reference records.
 060 adds `kulturnav` and `nlk`; their readers (`kulturnav.js`, `nlk.js`) use the same record shape, which can carry
 other names (offered as checkboxes, appended to `names`). ArCo (`arco.js`) lists the works Italy's national catalogue
@@ -964,5 +972,6 @@ related, `own` = no standard has it — then no target and a required note). `pa
 for (born_in = E21 —P98i→ E67 Birth —P7→ E53). View `ontology_unmapped` lists every entry type, relationship type,
 acquisition method, holder role, movement kind and 1933–45 status without a row (enum values via `enum_range()`) —
 **a migration adding one of these adds its mapping too**; `test/e2e/ontology.spec.js` fails otherwise. Fields are
-mapped by name (`field` rows, not checked). API `/v1/ontology`, site `/ontology`.
+mapped by name (`field` rows, not checked). API `/v1/ontology`, site `/ontology`. Step 2 (280): the vocabularies' numbers for
+terms, movements, places and polities with their match (→ Authority files); `/v1/ontology` `vocabularies` counts them.
 

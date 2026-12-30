@@ -162,7 +162,7 @@ The import matches images by `url` per entry (order and the other fields are upd
 removed only with `--prune`. Files without an `images:` key leave the entry's images alone.
 
 ## Reference records
-Numbers in authority files: `identifiers: {gnd: '118559737', ulan: '500021093', viaf: '…', sikart: '…', rkd: '…', lc: '…'}`
+Numbers in authority files: `identifiers: {gnd: '118559737', ulan: '500021093', viaf: '…', sikart: '…', rkd: '…', lc: '…'}`; a vocabulary number (AAT, TGN, Iconclass — terms, movements, places, polities) that is not an exact match as `aat: {value: '300014657', match: narrower}` (match: close, broader = their concept is broader, narrower, related; 280)
 — checked by the database (format, and one number per entry).
 
 ## Sources

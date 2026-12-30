@@ -50,3 +50,21 @@ test('ontology page: matches by kind, sorted by the name shown, paths and own co
   await expect(page.locator('#standards dt').first()).toContainText('CIDOC CRM 7.1.3');
   await expect(page.locator('.site-footer a[href="/ontology"]')).toHaveText('Data model');
 });
+
+test('ontology page: how far the vocabulary numbers reach (AAT, TGN, Iconclass — API 280)', async ({ page }) => {
+  await page.route(/\/v1\/ontology$/, (route) => route.fulfill({ json: { ...SAMPLE, vocabularies: [
+    { authority: 'aat', name: 'Getty AAT (Art & Architecture Thesaurus)', type: 'term', category: 'material', entries: 234, numbered: 117, exact: 110 },
+    { authority: 'aat', name: 'Getty AAT (Art & Architecture Thesaurus)', type: 'movement', category: null, entries: 192, numbered: 0, exact: 0 },
+    { authority: 'tgn', name: 'Getty TGN (Thesaurus of Geographic Names)', type: 'place', category: null, entries: 1814, numbered: 900, exact: 900 },
+  ] } }));
+  await page.goto('/ontology');
+  const rows = page.locator('#vocabularies tbody tr');
+  await expect(rows).toHaveCount(3);
+  await expect(rows.nth(0)).toContainText('material (glossary)');
+  await expect(rows.nth(0)).toContainText('117 of 234');
+  await expect(rows.nth(0)).toContainText('50 %');
+  await expect(rows.nth(1)).toHaveClass(/onto-more/);       // the vocabulary named once
+  await expect(rows.nth(1)).toContainText('movements');
+  await expect(rows.nth(2)).toContainText('Getty TGN');
+  await expect(page.locator('.onto-toc a[href="#vocabularies"]')).toBeVisible();
+});

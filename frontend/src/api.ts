@@ -209,7 +209,10 @@ export interface OntologyElement { kind: string; element: string; label: string 
 export interface Ontology {
   schemes: { code: string; name: string; version: string | null; url: string; note: string | null }[];
   elements: OntologyElement[]; counts: Partial<Record<OntologyMatch, number>>; unmapped: { kind: string; element: string }[];
+  /** How far the vocabulary numbers reach (API 280): AAT, TGN, Iconclass per kind of entry / glossary category. */
+  vocabularies?: OntologyVocabulary[];
 }
+export interface OntologyVocabulary { authority: string; name: string; type: string; category: string | null; entries: number; numbered: number; exact: number }
 export const getOntology = () => get<Ontology>('/ontology');
 
 /** The public changelog (API 118): entries newest first, each with its bullet points (kind, rendered HTML). */
