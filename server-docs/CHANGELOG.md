@@ -18,7 +18,8 @@ Format: date — what — why — how to revert.
   when a picker is opened; otherwise only the chosen entries' rows from `/v1/rows` (pickers show "N of total" from its
   `totals`; opening one loads the lists and reopens it). The network view no longer loads the whole artwork list for
   the works' creators — it asks `/v1/rows` for the works it shows (`frontend/src/views/explore.ts`, `picker.ts`,
-  `views/graph.ts`, `api.ts` `getRows`).
+  `views/graph.ts`, `api.ts` `getRows` — in requests of ≤ 3,500 characters of refs: a curated view's long work slugs
+  reached nginx's 8 KB address limit (414) below 300 refs, found by the Pages tests).
 - **Why:** a curated start view cost ≈ 37 requests and 3 MB, thousands of times a day by the scraper.
 - **Revert:** revert the commit (the site then loads every list again; `/v1/rows` can stay).
 

@@ -230,8 +230,24 @@ export const listAll = async <P extends Plural>(plural: P): Promise<List<ItemByP
  * The list rows of some entries only (refs "artist/paul-gauguin", ≤ 300), by plural, and every list's length — for a
  * page that needs a few rows rather than whole lists (the start map with chosen entries, 2026-12-30).
  */
-export const getRows = (refs: string[]) =>
-  get<{ data: Partial<{ [P in Plural]: ItemByPlural[P][] }>; totals: Partial<Record<Plural, number>> }>('/rows', { refs: refs.join(',') });
+type Rows = { data: Partial<{ [P in Plural]: ItemByPlural[P][] }>; totals: Partial<Record<Plural, number>> };
+/** Some entries' list rows (API /v1/rows) — in requests of ≤ 3,500 characters of refs: nginx refuses an address over
+ *  8 KB with 414, and long slugs (works' titles) reach that well below the API's 300 refs (2026-12-30). */
+export async function getRows(refs: string[]): Promise<Rows> {
+  const chunks: string[][] = [];
+  let len = Infinity;
+  for (const r of refs) {
+    const n = encodeURIComponent(r).length + 3;
+    if (len + n > 3500 || chunks.at(-1)!.length >= 300) { chunks.push([]); len = 0; }
+    chunks.at(-1)!.push(r);
+    len += n;
+  }
+  if (!chunks.length) chunks.push([]);
+  const parts = await Promise.all(chunks.map((c) => get<Rows>('/rows', { refs: c.join(',') })));
+  const data: Record<string, unknown[]> = {};
+  for (const p of parts) for (const [k, v] of Object.entries(p.data)) (data[k] ??= []).push(...(v as unknown[]));
+  return { data: data as Rows['data'], totals: parts[0].totals };
+}
 
 /** An entry by its slug or its public number (API 085; a number under another type answers with that type's entry). */
 export const getEntity = <P extends Plural>(plural: P, slugOrNumber: string) =>

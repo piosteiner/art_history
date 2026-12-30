@@ -243,10 +243,11 @@ test('list search ignores accents and special letters: "soren gross" finds Søre
 });
 
 test('header search finds fields and typos', async ({ page }) => {
+  test.slow(); // the header search loads every list first (≈ 7 MB) — over 30 s on a CI runner since the 1,013 European works
   await page.goto('/?all');
   const input = page.locator('.search-form input');
   await input.fill('zundert');
-  await expect(page.locator('.search-results')).toContainText('Born in');
+  await expect(page.locator('.search-results')).toContainText('Born in', { timeout: 90_000 });
   await input.fill('hokusia');
   await expect(page.locator('.search-results')).toContainText('Hokusai');
   await input.press('ArrowDown');            // a hit chosen with the arrow keys: Enter opens it
@@ -257,12 +258,14 @@ test('header search finds fields and typos', async ({ page }) => {
 test('header search: an entry found by another of its names ranks with the names, not with the texts', async ({ page }) => {
   // "Wildenstein number" is another name of the catalogue raisonné (owner 2026-11-30): it comes before the entries that
   // only mention Wildenstein somewhere in a field
+  test.slow(); // the header search loads every list first (see above)
   await page.goto('/?all');
   await page.locator('.search-form input').fill('wildenstein');
   const hits = page.locator('.search-results a');
-  await expect(hits.filter({ hasText: 'catalogue raisonné' })).toBeVisible();
-  const names = await hits.allTextContents();
-  const at = names.findIndex((t) => t.includes('catalogue raisonné'));
+  // the glossary term (a source "Monet. Catalogue raisonné" by Wildenstein matches by its text, 2026-12-29)
+  await expect(hits.filter({ hasText: 'catalogue raisonné' }).and(page.locator('[href*="/glossary/"]'))).toBeVisible({ timeout: 90_000 });
+  const hrefs = await hits.evaluateAll((as) => as.map((a) => a.getAttribute('href') ?? ''));
+  const at = hrefs.findIndex((h) => h.includes('/glossary/') && h.includes('catalogue-raisonne'));
   expect(at).toBeGreaterThanOrEqual(0);
   expect(at).toBeLessThan(8);
 });
@@ -892,6 +895,7 @@ test('"Show on the map and timeline" from an entry: the entry and what is linked
 });
 
 test('start map: routes of the selection, a place lists what happened there', async ({ page }) => {
+  test.slow(); // the start map with every entry: 40–60 s on a CI runner since the 1,013 European works (2026-12-29)
   // the place itself, not an event or a museum drawn on it (Paris has the 1878 World's Fair): both layers off
   await page.goto('/?events=none&institutions=none');
   await expect(page.locator('#map-status')).toContainText('Click a place to see what happened there');
