@@ -1,0 +1,47 @@
+public_id: 144144
+title_lang: da
+title: En korvet, som indtager reb i merssejlene i en tiltagende kuling og nogle andre sejlere
+names:
+  - lang: en
+    role: translation
+    text: A Corvette Reefing Sails in a Freshening Wind and some other Ships
+creator: christoffer-wilhelm-eckersberg
+created: 1836
+materials: [oil paint, canvas]
+dimensions: [47.5, 63]
+institution: statens-museum-for-kunst
+inventory_number: KMS1125
+web_url: https://collection.smk.dk/#/en/detail/KMS1125
+wikidata_id: Q20267196
+metadata:
+  sources: [Wikidata Q20267196 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/70/Eckersberg%2C_CW_-_En_korvet%2C_som_indtager_reb_i_merssejlene_i_en_tiltagende_kuling_og_nogle_andre_sejlere_-_1836.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Eckersberg,_CW_-_En_korvet,_som_indtager_reb_i_merssejlene_i_en_tiltagende_kuling_og_nogle_andre_sejlere_-_1836.jpeg
+    license: Public domain
+    credit: Christoffer Wilhelm Eckersberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20267196
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20267196
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20267196
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20267196
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20267196
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20267196

@@ -1,0 +1,56 @@
+public_id: 145180
+title_lang: de
+title: Häuser in Le Pouldu
+names:
+  - lang: fr
+    role: original
+    text: Entrée de ferme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q93162266
+  - lang: en
+    role: translation
+    text: Houses in Le Pouldu
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q93162266
+creator: paul-gauguin
+created: 1890
+materials: [oil paint, canvas]
+dimensions: [92, 73]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2503"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Paul-Gauguin/H%C3%A4user-in-Le-Pouldu/A80F0323437B4793605003B5612B2854/
+wikidata_id: Q93162266
+metadata:
+  sources: [Wikidata Q93162266 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Paul_Gauguin_-_H%C3%A4user_in_Le_Pouldu_-_2503_-_Staatliche_Kunsthalle_Karlsruhe.jpg/1280px-Paul_Gauguin_-_H%C3%A4user_in_Le_Pouldu_-_2503_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Gauguin_-_H%C3%A4user_in_Le_Pouldu_-_2503_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Paul Gauguin
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q93162266
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q93162266
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q93162266
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q93162266
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q93162266
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q93162266

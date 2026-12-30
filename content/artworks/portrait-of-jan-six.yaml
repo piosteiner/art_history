@@ -1,0 +1,47 @@
+public_id: 143903
+title: Portrait of Jan Six
+names:
+  - lang: fr
+    role: translation
+    text: Portrait de Jan Six (gravure)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q53961986
+  - lang: de
+    role: translation
+    text: Porträt von Jan Six
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q53961986
+creator: rembrandt
+created: 1647
+institution: rijksmuseum
+web_url: http://www.rijksmuseum.nl/en/collection/RP-P-1987-206
+wikidata_id: Q53961986
+metadata:
+  sources: [Wikidata Q53961986 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jan-six-i
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q53961986
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/8d/B285_Rembrandt.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:B285_Rembrandt.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q53961986
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q53961986
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q53961986

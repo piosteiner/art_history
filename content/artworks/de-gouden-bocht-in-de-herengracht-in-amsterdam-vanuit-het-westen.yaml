@@ -1,0 +1,69 @@
+public_id: 143688
+title_lang: nl
+title: De Gouden Bocht in de Herengracht in Amsterdam vanuit het westen
+names:
+  - lang: en
+    role: original
+    text: The ‘Golden Bend’ in the Herengracht, Amsterdam, Seen from the West
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17340804
+  - lang: ru
+    role: translation
+    text: Золотой поворот на канале Херенграхт в Амстердаме, вид с востока
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17340804
+creator: gerrit-adriaenszoon-berckheyde
+created: 1672
+materials: [oil paint, panel]
+dimensions: [40.5, 63]
+institution: rijksmuseum
+inventory_number: SK-A-4750
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4750
+wikidata_id: Q17340804
+metadata:
+  sources: [Wikidata Q17340804 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/gouden-bocht
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17340804
+  - type: depicts
+    to: place/herengracht
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17340804
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Berckheyde_-_De_bocht_van_de_Herengracht.png/1280px-Berckheyde_-_De_bocht_van_de_Herengracht.png
+    source_url: https://commons.wikimedia.org/wiki/File:Berckheyde_-_De_bocht_van_de_Herengracht.png
+    license: Public domain
+    credit: Gerrit Adriaenszoon Berckheyde
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17340804
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17340804
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17340804
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17340804
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17340804
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17340804

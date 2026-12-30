@@ -1,0 +1,18 @@
+public_id: 145231
+name: Jacques de Claeuw
+given_name: Jacques
+family_name: de Claeuw
+birth: 1623-05
+death: 1694-11-07
+wikidata_id: Q721301
+metadata:
+  sources: [Wikidata Q721301 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q721301
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q721301

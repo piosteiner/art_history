@@ -1,0 +1,18 @@
+public_id: 143621
+name: Hercules Seghers
+given_name: Hercules
+family_name: Seghers
+birth: c. 1589
+death: c. 1638
+wikidata_id: Q931846
+metadata:
+  sources: [Wikidata Q931846 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q931846
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q931846

@@ -1,0 +1,18 @@
+public_id: 143624
+name: Adriaen van de Venne
+given_name: Adriaen
+family_name: van de Venne
+birth: 1590
+death: 1662-11-12
+wikidata_id: Q367865
+metadata:
+  sources: [Wikidata Q367865 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q367865
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q367865

@@ -1,0 +1,63 @@
+public_id: 145049
+title_lang: de
+title: Ansicht von Antwerpen mit zugefrorener Schelde
+names:
+  - lang: en
+    role: original
+    text: View of Antwerp with Frozen Schelde
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q62390339
+  - lang: en
+    role: original
+    text: Zicht op Antwerpen met de bevroren Schelde
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q62390339
+creator: lucas-van-valckenborch
+created: 1593
+materials: [oil paint, panel]
+dimensions: [42.5, 63.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "668"
+web_url: https://sammlung.staedelmuseum.de/en/work/view-of-antwerp-with-frozen-schelde
+wikidata_id: Q62390339
+metadata:
+  sources: [Wikidata Q62390339 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/antwerp-2
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q62390339
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/1593_Valckenborch_Ansicht_von_Antwerpen_mit_zugefrorener_Schelde_anagoria.JPG/1280px-1593_Valckenborch_Ansicht_von_Antwerpen_mit_zugefrorener_Schelde_anagoria.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:1593_Valckenborch_Ansicht_von_Antwerpen_mit_zugefrorener_Schelde_anagoria.JPG
+    license: Public domain
+    credit: Lucas van Valckenborch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q62390339
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q62390339
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q62390339
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q62390339
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q62390339
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q62390339

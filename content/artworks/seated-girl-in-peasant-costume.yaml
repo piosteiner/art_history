@@ -1,0 +1,66 @@
+public_id: 143667
+title_lang: nl
+title: Zittende jonge vrouw in het kostuum van een boerenmeisje
+names:
+  - lang: fr
+    role: translation
+    text: Fille assise en costume de paysanne
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17335985
+  - lang: de
+    role: translation
+    text: Junges Mädchen, einen Brief in der Hand haltend
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17335985
+  - lang: es
+    role: translation
+    text: Joven sentada con traje de campesina
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17335985
+  - lang: en
+    role: translation
+    text: Seated Girl in Peasant Costume
+creator: gerard-ter-borch
+created: c. 1650
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [28, 23]
+institution: rijksmuseum
+inventory_number: SK-A-4038
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4038
+wikidata_id: Q17335985
+metadata:
+  sources: [Wikidata Q17335985 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Gerard_ter_Borch.Zittende_jonge_vrouw.jpg/1280px-Gerard_ter_Borch.Zittende_jonge_vrouw.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch.Zittende_jonge_vrouw.jpg
+    license: Public domain
+    credit: Gerard ter Borch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17335985
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17335985
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17335985
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17335985
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17335985
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17335985

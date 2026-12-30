@@ -1,0 +1,27 @@
+public_id: 143923
+title: Huizen aan een gracht te Amsterdam
+creator: willem-witsen
+institution: rijksmuseum
+inventory_number: RP-T-00-3115
+web_url: https://www.rijksmuseum.nl/en/collection/RP-T-00-3115
+wikidata_id: Q22572433
+metadata:
+  sources: [Wikidata Q22572433 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Witsen%2C_Amsterdam.jpg/1280px-Witsen%2C_Amsterdam.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Witsen,_Amsterdam.jpg
+    license: Public domain
+    credit: Willem Witsen
+sources:
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q22572433
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q22572433
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q22572433

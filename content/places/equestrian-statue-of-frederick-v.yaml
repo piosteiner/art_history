@@ -1,0 +1,16 @@
+public_id: 144036
+name: Equestrian statue of Frederick V
+kind: site
+location: [12.59319, 55.68399]
+wikidata_id: Q3424549
+metadata:
+  sources: [Wikidata Q3424549 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q3424549
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q3424549

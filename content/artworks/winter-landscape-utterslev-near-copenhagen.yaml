@@ -1,0 +1,53 @@
+public_id: 144242
+title_lang: da
+title: Vinterdag ved Utterslev
+names:
+  - lang: fr
+    role: translation
+    text: Paysage d'hiver. Utterslev près de Copenhague
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20540224
+  - lang: en
+    role: translation
+    text: Winter Landscape. Utterslev near Copenhagen
+creator: albert-gottschalk
+created: 1887
+materials: [oil paint, canvas]
+dimensions: [33, 48.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS3294
+web_url: https://collection.smk.dk/#/en/detail/KMS3294
+wikidata_id: Q20540224
+metadata:
+  sources: [Wikidata Q20540224 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Vinterdag_ved_Utterslev.jpg/1280px-Vinterdag_ved_Utterslev.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vinterdag_ved_Utterslev.jpg
+    license: Public domain
+    credit: Albert Gottschalk
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20540224
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20540224
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20540224
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20540224
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20540224
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20540224

@@ -1,0 +1,18 @@
+public_id: 144830
+name: Jusepe de Ribera
+given_name: Jusepe
+family_name: de Ribera
+birth: 1591-01-12
+death: 1652-09-03
+wikidata_id: Q297838
+metadata:
+  sources: [Wikidata Q297838 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q297838
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q297838

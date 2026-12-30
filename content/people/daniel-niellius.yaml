@@ -1,0 +1,23 @@
+public_id: 143861
+name: Daniël Niëllius
+given_name: Daniël
+family_name: Niëllius
+kind: person
+birth: 1610
+death: 1689
+wikidata_id: Q56247627
+metadata:
+  sources: [Wikidata Q56247627 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q56247627
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q56247627
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q56247627

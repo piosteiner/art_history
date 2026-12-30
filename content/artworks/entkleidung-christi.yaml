@@ -1,0 +1,53 @@
+public_id: 145159
+title_lang: de
+title: Entkleidung Christi
+names:
+  - lang: en
+    role: translation
+    text: The Disrobing of Christ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104522104
+parent: the-karlsruhe-passion
+creator: master-of-the-karlsruhe-passion
+created: 1450/1455
+created_label: c. 1450s
+created_span: uncertain
+materials: [oil paint, tempera, walnut panel]
+dimensions: [66, 47]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "1497"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Meister-der-Karlsruher-Passion/Entkleidung-Christi/DBF20296423EA31F8069A58A09DD57D9/
+wikidata_id: Q104522104
+metadata:
+  sources: [Wikidata Q104522104 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Meister_der_Karlsruher_Passion_-_Entkleidung_Christi_-_1497_-_Staatliche_Kunsthalle_Karlsruhe.jpg/1280px-Meister_der_Karlsruher_Passion_-_Entkleidung_Christi_-_1497_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Meister_der_Karlsruher_Passion_-_Entkleidung_Christi_-_1497_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Master of the Karlsruhe Passion
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104522104
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104522104
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104522104
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104522104
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104522104
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104522104

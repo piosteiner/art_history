@@ -1,0 +1,63 @@
+public_id: 144986
+title_lang: de
+title: Walterchens Spielsachen
+names:
+  - lang: en
+    role: original
+    text: Little Walter’s Toys
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q55663584
+  - lang: ru
+    role: translation
+    text: Игрушки маленького Вальтера
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q55663584
+creator: august-macke
+created: 1912
+materials: [oil paint, canvas]
+dimensions: [50, 60]
+institution: stadelsches-kunstinstitut
+inventory_number: SG 1192
+web_url: https://www.staedelmuseum.de/go/ds/sg1192
+wikidata_id: Q55663584
+metadata:
+  sources: [Wikidata Q55663584 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q55663584
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/1912_Macke_Walterchens_Spielsachen_anagoria.JPG/1280px-1912_Macke_Walterchens_Spielsachen_anagoria.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:1912_Macke_Walterchens_Spielsachen_anagoria.JPG
+    license: Public domain
+    credit: August Macke
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q55663584
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q55663584
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q55663584
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q55663584
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q55663584
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q55663584

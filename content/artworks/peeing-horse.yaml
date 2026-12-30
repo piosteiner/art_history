@@ -1,0 +1,62 @@
+public_id: 143972
+title_lang: nl
+title: Pissend paard
+names:
+  - lang: fr
+    role: translation
+    text: Le cheval qui pose
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q112236529
+  - lang: de
+    role: translation
+    text: Pissendes Pferd
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q112236529
+  - lang: en
+    role: translation
+    text: Peeing horse
+parent: different-horses
+part_number: "3"
+creator: pieter-van-laer
+created: 1609/1642
+created_label: c. 17th century
+created_span: uncertain
+dimensions: [8.3, 9.8]
+institution: rijksmuseum
+inventory_number: RP-P-1936-370
+web_url: https://www.rijksmuseum.nl/nl/collectie/RP-P-OB-46.830
+wikidata_id: Q112236529
+metadata:
+  sources: [Wikidata Q112236529 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Pissend_paard_Paarden_%28serietitel%29%2C_RP-P-1936-370.jpg/1280px-Pissend_paard_Paarden_%28serietitel%29%2C_RP-P-1936-370.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pissend_paard_Paarden_(serietitel),_RP-P-1936-370.jpg
+    license: CC0
+    credit: Pieter van Laer
+sources:
+  parent:
+    - accessed: 2026-12-29
+      property: P179
+      wikidata: Q112236529
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q112236529
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q112236529
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q112236529
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q112236529
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q112236529

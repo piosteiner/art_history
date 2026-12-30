@@ -1,0 +1,23 @@
+public_id: 144679
+name: Mikołaj Dzierzgowski
+given_name: Mikołaj
+family_name: Dzierzgowski
+kind: person
+birth: 1490
+death: 1559-03-04
+wikidata_id: Q4108872
+metadata:
+  sources: [Wikidata Q4108872 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q4108872
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q4108872
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q4108872

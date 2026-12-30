@@ -1,0 +1,18 @@
+public_id: 143997
+name: Johannes Anspach
+given_name: Johannes
+family_name: Anspach
+birth: 1752-09-25
+death: 1823-01-25
+wikidata_id: Q20857487
+metadata:
+  sources: [Wikidata Q20857487 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q20857487
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q20857487

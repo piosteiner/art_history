@@ -1,0 +1,67 @@
+public_id: 145154
+title_lang: de
+title: Anbetung des Kindes vor nächtlicher Landschaft mit Hieronymus, Maria Magdalena, Eustachius u Julian
+names:
+  - lang: it
+    role: translation
+    text: Adorazione del Bambino con i santi Girolamo, Maddalena ed Eustachio
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q38833937
+  - lang: en
+    role: translation
+    text: Adoration of the Child with Saints Jerome, Mary Magdalene, Eustace and Julian
+creator: paolo-uccello
+created: c. 1436
+created_span: uncertain
+materials: [mixed technique, poplar panel]
+dimensions: [110, 48]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "404"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Paolo-Uccello/Anbetung-des-Kindes-vor-nächtlicher-Landschaft-mit-den-Heiligen-Hieronymus-Magdalena-und-Eustachius/182D4DE845B9A21DD398C49F3AE7B8B3/
+wikidata_id: Q38833937
+metadata:
+  sources: [Wikidata Q38833937 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jerome
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q38833937
+  - type: depicts_person
+    to: person/mary-magdalene
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q38833937
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Paolo_uccello%2C_adoration_of_the_child.jpg/1280px-Paolo_uccello%2C_adoration_of_the_child.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paolo_uccello,_adoration_of_the_child.jpg
+    license: Public domain
+    credit: Paolo Uccello
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q38833937
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q38833937
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q38833937
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q38833937
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q38833937
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q38833937

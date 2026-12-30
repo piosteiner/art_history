@@ -1,0 +1,83 @@
+public_id: 143626
+title_lang: nl
+title: De Singelbrug bij de Paleisstraat in Amsterdam
+names:
+  - lang: en
+    role: original
+    text: The Singel Bridge at the Paleisstraat in Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13107541
+  - lang: fr
+    role: translation
+    text: Le Pont Sigel près de la Paleisstraat à Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13107541
+  - lang: de
+    role: translation
+    text: Die Singelbrücke bei der Paleisstraat in Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13107541
+creator: george-hendrik-breitner
+created: 1898
+materials: [oil paint, canvas]
+dimensions: [100, 152]
+institution: rijksmuseum
+inventory_number: SK-A-3580
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3580
+wikidata_id: Q13107541
+metadata:
+  sources: [Wikidata Q13107541 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q13107541
+  - type: depicts
+    to: place/paleisstraat
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q13107541
+  - type: associated_with
+    to: movement/amsterdam-impressionism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q13107541
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/De_Singelbrug_bij_de_Paleisstraat_in_Amsterdam_De_Singelbrug_bij_de_Paleisstraat_te_Amsterdam%2C_SK-A-3580.jpg/1280px-De_Singelbrug_bij_de_Paleisstraat_in_Amsterdam_De_Singelbrug_bij_de_Paleisstraat_te_Amsterdam%2C_SK-A-3580.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:De_Singelbrug_bij_de_Paleisstraat_in_Amsterdam_De_Singelbrug_bij_de_Paleisstraat_te_Amsterdam,_SK-A-3580.jpg
+    license: CC0
+    credit: George Hendrik Breitner
+identifiers:
+  gnd: "1063073774"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q13107541
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q13107541
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q13107541
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q13107541
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q13107541
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q13107541

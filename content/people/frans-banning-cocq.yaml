@@ -1,0 +1,23 @@
+public_id: 143540
+name: Frans Banning Cocq
+given_name: Frans Banning
+family_name: Cocq
+kind: person
+birth: 1605-02-23
+death: 1655-12-09
+wikidata_id: Q935192
+metadata:
+  sources: [Wikidata Q935192 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q935192
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q935192
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q935192

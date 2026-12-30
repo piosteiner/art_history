@@ -1,0 +1,91 @@
+public_id: 144361
+title_lang: nl
+title: Apelles schildert Campaspe
+names:
+  - lang: en
+    role: original
+    text: Apelles Painting Campaspe
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11685128
+  - text: Alexander the Great visits the studio of Apelles
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11685128
+  - lang: en
+    role: original
+    text: Appelles painting Campaspe
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11685128
+  - lang: fr
+    role: translation
+    text: Apelle peignant Campaspe
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11685128
+  - lang: de
+    role: translation
+    text: Appelles malt Campaspe
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11685128
+  - lang: it
+    role: translation
+    text: Apelle dipinge Campaspe
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11685128
+creator: willem-van-haecht
+created: 1630
+materials: [oil paint, panel]
+dimensions: [104.9, 148.7]
+institution: mauritshuis
+inventory_number: "266"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/apelles-schildert-campaspe-266/
+wikidata_id: Q11685128
+metadata:
+  sources: [Wikidata Q11685128 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: artwork/diana-and-her-nymphs-domenichino
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11685128
+  - type: depicts
+    to: artwork/venus-blindfolding-cupid
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11685128
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/5a/Willem_van_Haecht_%28II%29_-_Apelles_painting_Campaspe_-_2.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Willem_van_Haecht_(II)_-_Apelles_painting_Campaspe_-_2.jpg
+    license: Public domain
+    credit: Willem van Haecht
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11685128
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11685128
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11685128
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11685128
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11685128
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11685128

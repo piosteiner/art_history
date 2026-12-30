@@ -1,0 +1,63 @@
+public_id: 144725
+title_lang: pl
+title: Caritas
+names:
+  - lang: en
+    role: original
+    text: Allegory of Caritas.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28813476
+  - lang: fr
+    role: translation
+    text: Allégorie de Caritas.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28813476
+creator: hendrik-gerritsz-pot
+created: 1561
+materials: [oil paint, oak panel]
+dimensions: [72.6, 126]
+institution: national-museum-in-warsaw
+inventory_number: M.Ob.1763
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=36708&show_nav=true
+wikidata_id: Q28813476
+metadata:
+  sources: [Wikidata Q28813476 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/mannerism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q28813476
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Nieznany_malarz_niderlandzki_-_Caritas_-_M.Ob.1763_-_National_Museum_in_Warsaw.jpg/1280px-Nieznany_malarz_niderlandzki_-_Caritas_-_M.Ob.1763_-_National_Museum_in_Warsaw.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nieznany_malarz_niderlandzki_-_Caritas_-_M.Ob.1763_-_National_Museum_in_Warsaw.jpg
+    license: Public domain
+    credit: Hendrik Gerritsz Pot
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q28813476
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q28813476
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q28813476
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q28813476
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q28813476
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q28813476

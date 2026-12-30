@@ -1,0 +1,93 @@
+public_id: 143881
+title_lang: nl
+title: Het stadhuis op de Dam in Amsterdam
+names:
+  - lang: en
+    role: original
+    text: The Town Hall on Dam Square, Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319688
+  - lang: nl
+    role: original
+    text: Gezigt van den Dam, het voormalig Stadhuis en de Nieuwe Kerk te Amsterdam; eigenaardig gestoffeerd
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319688
+  - lang: nl
+    role: original
+    text: Het Stadhuis op den Dam te Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319688
+  - lang: en
+    role: original
+    text: The town hall on Dam Square in Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319688
+  - lang: fr
+    role: translation
+    text: La Mairie sur la place du Dam, Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319688
+  - lang: de
+    role: translation
+    text: Das Amsterdamer Rathaus am Dam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319688
+  - lang: it
+    role: translation
+    text: Municipio nella piazza Dam a Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319688
+creator: gerrit-adriaenszoon-berckheyde
+created: 1672
+materials: [canvas, oil paint]
+dimensions: [33.5, 41.5]
+institution: rijksmuseum
+inventory_number: SK-A-34
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-34
+wikidata_id: Q17319688
+metadata:
+  sources: [Wikidata Q17319688 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/royal-palace-of-amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319688
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Het_stadhuis_op_de_Dam_in_Amsterdam_Rijksmuseum_SK-A-34.jpeg/1280px-Het_stadhuis_op_de_Dam_in_Amsterdam_Rijksmuseum_SK-A-34.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Het_stadhuis_op_de_Dam_in_Amsterdam_Rijksmuseum_SK-A-34.jpeg
+    license: Public domain
+    credit: Gerrit Adriaenszoon Berckheyde
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319688
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319688
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319688
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319688
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319688
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319688

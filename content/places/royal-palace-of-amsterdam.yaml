@@ -1,0 +1,16 @@
+public_id: 143882
+name: Royal Palace of Amsterdam
+kind: site
+location: [4.89136, 52.37317]
+wikidata_id: Q1056152
+metadata:
+  sources: [Wikidata Q1056152 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1056152
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1056152

@@ -1,0 +1,56 @@
+public_id: 144573
+title_lang: fi
+title: Syksyinen raita
+names:
+  - lang: en
+    role: original
+    text: Sallow in Autumn
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20773742
+  - lang: sv
+    role: original
+    text: Sälg om hösten
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20773742
+creator: pekka-halonen
+created: 1907
+materials: [oil paint, canvas]
+dimensions: [92, 67]
+institution: finnish-national-gallery
+inventory_number: A III 2628
+web_url: http://kokoelmat.fng.fi/app?si=A+III+2628
+wikidata_id: Q20773742
+metadata:
+  sources: [Wikidata Q20773742 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Pekka_Halonen_-_Sallow_in_Autumn_-_A_III_2628_-_Finnish_National_Gallery.jpg/1280px-Pekka_Halonen_-_Sallow_in_Autumn_-_A_III_2628_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pekka_Halonen_-_Sallow_in_Autumn_-_A_III_2628_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Pekka Halonen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20773742
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20773742
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20773742
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20773742
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20773742
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20773742

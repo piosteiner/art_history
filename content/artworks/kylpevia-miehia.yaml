@@ -1,0 +1,76 @@
+public_id: 144505
+title_lang: fi
+title: Kylpeviä miehiä
+names:
+  - lang: en
+    role: original
+    text: Bathing Men ; Middle Age
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11873950
+  - lang: sv
+    role: original
+    text: Badande män
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11873950
+  - lang: en
+    role: original
+    text: Bathing Men
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11873950
+  - lang: fr
+    role: translation
+    text: Hommes se baignant
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11873950
+  - lang: es
+    role: translation
+    text: Bañistas masculinos
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11873950
+creator: edvard-munch
+created: 1900/1909
+created_label: 1900s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [206, 227.5]
+institution: finnish-national-gallery
+inventory_number: A II 908
+web_url: http://kokoelmat.fng.fi/app?si=A+II+908
+wikidata_id: Q11873950
+metadata:
+  sources: [Wikidata Q11873950 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Edvard_Munch_-_Bathing_Men_%28Ateneum%29.jpg/1280px-Edvard_Munch_-_Bathing_Men_%28Ateneum%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Bathing_Men_(Ateneum).jpg
+    license: Public domain
+    credit: Edvard Munch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11873950
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11873950
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11873950
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11873950
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11873950
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11873950

@@ -1,0 +1,87 @@
+public_id: 143805
+title_lang: nl
+title: Schutters van wijk VIII in Amsterdam onder leiding van kapitein Roelof Bicker
+names:
+  - lang: en
+    role: original
+    text: Militia Company of District VIII under the Command of Captain Roelof Bicker
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342554
+  - lang: nl
+    role: original
+    text: Schutters van Wijk VII onder kapitein Roelof Bicker en luitenant Jan Michielsz. Blaeuw
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342554
+  - text: Officers and other Civic Guardsmen of the VIII District in Amsterdam under the command of Captain Roelof Bicker and Lieutenant Jan Michielsz Blaeuw
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342554
+  - lang: de
+    role: translation
+    text: Schützen von Bezirk VIII unter dem Kommando von Kapitän Roelof Bicker
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342554
+  - lang: ru
+    role: translation
+    text: Офицеры и прочие стрелки милиции VIII округа Амстердама во главе с капитаном Рулофом Биккером и лейтенантом Яном Михилшом Блау
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342554
+creator: bartholomeus-van-der-helst
+created: 1639/1643
+created_label: c. 17th century
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [235, 750]
+institution: rijksmuseum
+inventory_number: SK-C-375
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-375
+wikidata_id: Q17342554
+metadata:
+  sources: [Wikidata Q17342554 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/bartholomeus-van-der-helst
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17342554
+  - type: depicts_person
+    to: person/roelof-bicker
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17342554
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Officieren_en_andere_schutters_van_wijk_VIII_in_Amsterdam_onder_leiding_van_kapitein_Roelof_Bicker_en_luitenant_Jan_Michielsz_Blaeuw_Rijksmuseum_SK-C-375.jpeg/1280px-Officieren_en_andere_schutters_van_wijk_VIII_in_Amsterdam_onder_leiding_van_kapitein_Roelof_Bicker_en_luitenant_Jan_Michielsz_Blaeuw_Rijksmuseum_SK-C-375.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Officieren_en_andere_schutters_van_wijk_VIII_in_Amsterdam_onder_leiding_van_kapitein_Roelof_Bicker_en_luitenant_Jan_Michielsz_Blaeuw_Rijksmuseum_SK-C-375.jpeg
+    license: Public domain
+    credit: Bartholomeus van der Helst
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17342554
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17342554
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17342554
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17342554
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17342554
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17342554

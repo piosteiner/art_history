@@ -1,0 +1,16 @@
+public_id: 143866
+name: IJ
+kind: site
+location: [4.91642, 52.37976]
+wikidata_id: Q338137
+metadata:
+  sources: [Wikidata Q338137 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q338137
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q338137

@@ -1,0 +1,18 @@
+public_id: 144344
+name: Salomon Koninck
+given_name: Salomon
+family_name: Koninck
+birth: 1609
+death: 1656-08-08
+wikidata_id: Q1344948
+metadata:
+  sources: [Wikidata Q1344948 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1344948
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1344948

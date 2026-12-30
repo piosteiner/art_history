@@ -1,0 +1,16 @@
+public_id: 144267
+name: Kongsberg
+kind: site
+location: [9.64741, 59.66347]
+wikidata_id: Q3916095
+metadata:
+  sources: [Wikidata Q3916095 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q3916095
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q3916095

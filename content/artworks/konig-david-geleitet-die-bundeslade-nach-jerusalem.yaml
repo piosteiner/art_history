@@ -1,0 +1,56 @@
+public_id: 145221
+title_lang: de
+title: König David geleitet die Bundeslade nach Jerusalem
+names:
+  - lang: en
+    role: translation
+    text: David Playing the Harp
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104522212
+  - lang: nl
+    role: translation
+    text: David loopt harpspelend en dansend voor de ark des verbonds in een linnen hemd  (2 Samuel 6:11-14)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104522212
+creator: jan-de-bray
+created: 1670
+materials: [oil paint, canvas]
+dimensions: [146, 157]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2962"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Jan-de-Bray/König-David-geleitet-die-Bundeslade-nach-Jerusalem/76E36B173FFF4038BB5D6B66101D676E/
+wikidata_id: Q104522212
+metadata:
+  sources: [Wikidata Q104522212 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/cc/Jan_de_Bray_-_K%C3%B6nig_David_geleitet_die_Bundeslade_nach_Jerusalem_-_2962_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_de_Bray_-_K%C3%B6nig_David_geleitet_die_Bundeslade_nach_Jerusalem_-_2962_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Jan de Bray
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104522212
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104522212
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104522212
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104522212
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104522212
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104522212

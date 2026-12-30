@@ -1,0 +1,47 @@
+public_id: 144200
+title_lang: da
+title: Nøgen kvindelig model
+names:
+  - lang: en
+    role: translation
+    text: Seated Female Nude
+creator: vilhelm-hammershoi
+created: 1889
+materials: [oil paint, canvas]
+dimensions: [126, 93]
+institution: statens-museum-for-kunst
+inventory_number: KMS3766
+web_url: https://collection.smk.dk/#/en/detail/KMS3766
+wikidata_id: Q20355557
+metadata:
+  sources: [Wikidata Q20355557 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Vilhelm_Hammersh%C3%B8i_-_Seated_Female_Nude_-_Google_Art_Project.jpg/1280px-Vilhelm_Hammersh%C3%B8i_-_Seated_Female_Nude_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i_-_Seated_Female_Nude_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Vilhelm Hammershøi
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20355557
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20355557
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20355557
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20355557
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20355557
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20355557

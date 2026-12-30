@@ -1,0 +1,56 @@
+public_id: 144565
+title_lang: fi
+title: Suuri hauki
+names:
+  - lang: en
+    role: original
+    text: The Giant Pike
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20792319
+  - lang: sv
+    role: original
+    text: Den stora gäddan
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20792319
+creator: akseli-gallen-kallela
+created: 1904
+materials: [oil paint, canvas]
+dimensions: [66.5, 62]
+institution: finnish-national-gallery
+inventory_number: A III 2151
+web_url: http://kokoelmat.fng.fi/app?si=A+III+2151
+wikidata_id: Q20792319
+metadata:
+  sources: [Wikidata Q20792319 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Akseli_Gallen-Kallela_-_Suuri_hauki_%281904%29.jpg/1280px-Akseli_Gallen-Kallela_-_Suuri_hauki_%281904%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-_Suuri_hauki_(1904).jpg
+    license: Public domain
+    credit: Akseli Gallen-Kallela
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20792319
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20792319
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20792319
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20792319
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20792319
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20792319

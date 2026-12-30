@@ -1,0 +1,18 @@
+public_id: 144515
+name: Yrjö Ollila
+given_name: Yrjö
+family_name: Ollila
+birth: 1887-07-20
+death: 1932-11-14
+wikidata_id: Q14417101
+metadata:
+  sources: [Wikidata Q14417101 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q14417101
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q14417101

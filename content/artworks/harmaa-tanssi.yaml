@@ -1,0 +1,75 @@
+public_id: 144511
+title_lang: fi
+title: Harmaa tanssi
+names:
+  - lang: en
+    role: translation
+    text: The Grey Dance
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20796266
+  - lang: nl
+    role: translation
+    text: De grijze dans
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20796266
+  - lang: de
+    role: translation
+    text: Der graue Tanz
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20796266
+  - lang: es
+    role: translation
+    text: La danza gris
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20796266
+creator: vaino-kunnas
+created: 1928
+materials: [oil paint, canvas]
+dimensions: [63.5, 57]
+institution: finnish-national-gallery
+inventory_number: A II 1701
+web_url: http://kokoelmat.fng.fi/app?si=A+II+1701
+wikidata_id: Q20796266
+metadata:
+  sources: [Wikidata Q20796266 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/modernism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q20796266
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/V%C3%A4in%C3%B6_Kunnas_-_The_Grey_Dance.jpg/1280px-V%C3%A4in%C3%B6_Kunnas_-_The_Grey_Dance.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:V%C3%A4in%C3%B6_Kunnas_-_The_Grey_Dance.jpg
+    license: Public domain
+    credit: Väinö Kunnas
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20796266
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20796266
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20796266
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20796266
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20796266
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20796266

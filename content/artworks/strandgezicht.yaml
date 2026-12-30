@@ -1,0 +1,56 @@
+public_id: 144385
+title_lang: nl
+title: Strandgezicht
+names:
+  - lang: en
+    role: original
+    text: Beach View
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275980
+  - lang: de
+    role: translation
+    text: Strandansicht
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275980
+creator: simon-de-vlieger
+created: 1643
+materials: [oil paint, panel]
+dimensions: [60.6, 83.5]
+institution: mauritshuis
+inventory_number: "558"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/strandgezicht-558/
+wikidata_id: Q17275980
+metadata:
+  sources: [Wikidata Q17275980 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Beach_view%2C_by_Simon_de_Vlieger.jpg/1280px-Beach_view%2C_by_Simon_de_Vlieger.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Beach_view,_by_Simon_de_Vlieger.jpg
+    license: Public domain
+    credit: Simon de Vlieger
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275980
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275980
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275980
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275980
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275980
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275980

@@ -1,0 +1,89 @@
+public_id: 143589
+title_lang: nl
+title: Lezende oude vrouw
+names:
+  - lang: en
+    role: original
+    text: Old Woman Reading
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16913580
+  - lang: en
+    role: original
+    text: Portrait of an old woman reading
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16913580
+  - lang: fr
+    role: translation
+    text: Vieille Femme lisant un livre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16913580
+  - lang: de
+    role: translation
+    text: Ein Buch lesende alte Frau
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16913580
+  - lang: es
+    role: translation
+    text: Anciana leyendo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16913580
+  - lang: ja
+    role: translation
+    text: 読書をする老婦人
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16913580
+creator: gerrit-dou
+created: 1631/1632
+created_label: c. 1630s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [71.2, 55.2]
+institution: rijksmuseum
+inventory_number: SK-A-2627
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2627
+wikidata_id: Q16913580
+metadata:
+  sources: [Wikidata Q16913580 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q16913580
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Gerard_Dou_005.jpg/1280px-Gerard_Dou_005.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gerard_Dou_005.jpg
+    license: Public domain
+    credit: Gerrit Dou
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q16913580
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q16913580
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q16913580
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q16913580
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q16913580
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q16913580

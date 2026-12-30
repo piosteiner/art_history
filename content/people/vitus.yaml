@@ -1,0 +1,21 @@
+public_id: 145185
+name: Vitus
+kind: person
+birth: 290
+death: 303
+wikidata_id: Q212850
+metadata:
+  sources: [Wikidata Q212850 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q212850
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q212850
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q212850

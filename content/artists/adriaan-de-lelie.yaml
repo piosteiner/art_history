@@ -1,0 +1,18 @@
+public_id: 143673
+name: Adriaan de Lelie
+given_name: Adriaan
+family_name: de Lelie
+birth: 1755-05-19
+death: 1820-11-30
+wikidata_id: Q616083
+metadata:
+  sources: [Wikidata Q616083 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q616083
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q616083

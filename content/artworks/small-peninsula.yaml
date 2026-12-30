@@ -1,0 +1,72 @@
+public_id: 144265
+title_lang: da
+title: Den lille halvø
+names:
+  - lang: nl
+    role: translation
+    text: Het kleine schiereiland
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q132128084
+  - lang: fr
+    role: translation
+    text: La langue de terre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q132128084
+  - lang: de
+    role: translation
+    text: Kleine Halbinsel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q132128084
+  - lang: en
+    role: translation
+    text: Small Peninsula
+creator: simon-de-vlieger
+created: 17th century
+created_span: uncertain
+dimensions: [8.9, 13.3]
+institution: statens-museum-for-kunst
+inventory_number: KKSgb17942
+web_url: https://open.smk.dk/en/artwork/image/KKSgb17942
+wikidata_id: Q132128084
+metadata:
+  sources: [Wikidata Q132128084 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/netherlands
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q132128084
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Het_kleine_schiereiland%2C_RP-P-OB-5631.jpg/1280px-Het_kleine_schiereiland%2C_RP-P-OB-5631.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Het_kleine_schiereiland,_RP-P-OB-5631.jpg
+    license: CC0
+    credit: Simon de Vlieger
+numbers:
+  - number: RP-P-OB-5631
+    institution: rijksmuseum
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q132128084
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q132128084
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q132128084
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q132128084
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q132128084

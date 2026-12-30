@@ -1,0 +1,102 @@
+public_id: 144038
+title_lang: da
+title: Mandsportræt
+names:
+  - lang: nl
+    role: translation
+    text: Portret van een man (Kopenhagen)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11824955
+  - lang: fr
+    role: translation
+    text: Portrait d'homme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11824955
+  - lang: de
+    role: translation
+    text: Porträt eines Mannes (1575)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11824955
+  - lang: it
+    role: translation
+    text: Ritratto di un uomo.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11824955
+  - lang: es
+    role: translation
+    text: Retrato de un hombre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11824955
+  - lang: ja
+    role: translation
+    text: 男の肖像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11824955
+  - lang: ru
+    role: translation
+    text: Мужской портрет
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11824955
+  - lang: en
+    role: translation
+    text: Portrait of a Man
+creator: el-greco
+created: 1570
+materials: [oil paint, canvas]
+dimensions: [116, 98]
+institution: statens-museum-for-kunst
+inventory_number: KMSsp146
+web_url: https://collection.smk.dk/#/en/detail/KMSsp146
+wikidata_id: Q11824955
+metadata:
+  sources: [Wikidata Q11824955 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/andrea-palladio
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11824955
+  - type: associated_with
+    to: movement/mannerism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q11824955
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Mandsportr%C3%A6t_%28Portr%C3%A6t_af_arkitekten_Andrea_Palladio%29.jpg/1280px-Mandsportr%C3%A6t_%28Portr%C3%A6t_af_arkitekten_Andrea_Palladio%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Mandsportr%C3%A6t_(Portr%C3%A6t_af_arkitekten_Andrea_Palladio).jpg
+    license: Public domain
+    credit: El Greco
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11824955
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11824955
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11824955
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11824955
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11824955
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11824955

@@ -1,0 +1,16 @@
+public_id: 143884
+name: Waag
+kind: site
+location: [4.64, 52.38028]
+wikidata_id: Q979494
+metadata:
+  sources: [Wikidata Q979494 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q979494
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q979494

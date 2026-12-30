@@ -1,0 +1,77 @@
+public_id: 143768
+title_lang: nl
+title: Het feestmaal van Cleopatra
+names:
+  - lang: en
+    role: original
+    text: Cleopatra’s Banquet
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16741676
+  - lang: en
+    role: original
+    text: The Banquet of Cleopatra
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16741676
+  - lang: fr
+    role: translation
+    text: Le Banquet de Cléopâtre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16741676
+  - lang: de
+    role: translation
+    text: Das Bankett der Kleopatra
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16741676
+creator: gerard-de-lairesse
+created: 1675/1680
+created_label: c. 17th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [74, 95.5]
+institution: rijksmuseum
+inventory_number: SK-A-2115
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2115
+wikidata_id: Q16741676
+metadata:
+  sources: [Wikidata Q16741676 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/cleopatra
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q16741676
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Het_feestmaal_van_Cleopatra_Rijksmuseum_SK-A-2115.jpeg/1280px-Het_feestmaal_van_Cleopatra_Rijksmuseum_SK-A-2115.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Het_feestmaal_van_Cleopatra_Rijksmuseum_SK-A-2115.jpeg
+    license: Public domain
+    credit: Gerard de Lairesse
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q16741676
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q16741676
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q16741676
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q16741676
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q16741676
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q16741676

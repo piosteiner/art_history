@@ -1,0 +1,18 @@
+public_id: 145069
+name: Giulio Carpioni
+given_name: Giulio
+family_name: Carpioni
+birth: 1613
+death: 1678-01-29
+wikidata_id: Q1528009
+metadata:
+  sources: [Wikidata Q1528009 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1528009
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1528009

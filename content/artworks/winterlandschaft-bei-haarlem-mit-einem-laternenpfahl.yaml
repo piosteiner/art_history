@@ -1,0 +1,74 @@
+public_id: 144999
+title_lang: de
+title: Winterlandschaft bei Haarlem mit einem Laternenpfahl
+names:
+  - lang: en
+    role: original
+    text: Winter Landscape near Haarlem
+  - lang: nl
+    role: translation
+    text: Winter landschap bij Haarlem
+  - lang: fr
+    role: translation
+    text: Paysage d'hiver près de Haarlem
+  - lang: es
+    role: translation
+    text: Paisaje de invierno cerca de Haarlem
+  - lang: en
+    role: translation
+    text: Winter Landscape near Haarlem with a Lamppost
+creator: jacob-van-ruisdael
+created: 1670/1679
+created_label: c. 1670s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [36.2, 31.2]
+institution: stadelsches-kunstinstitut
+inventory_number: "1109"
+web_url: https://staedelmuseum.de/go/ds/1109
+wikidata_id: Q20856063
+metadata:
+  sources: [Wikidata Q20856063 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/grote-kerk
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20856063
+  - type: depicts
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20856063
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Winter_Landscape_near_Haarlem_with_a_Lamppost_%28SM_1109%29.png/1280px-Winter_Landscape_near_Haarlem_with_a_Lamppost_%28SM_1109%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Winter_Landscape_near_Haarlem_with_a_Lamppost_(SM_1109).png
+    license: PDM-owner
+    credit: Jacob van Ruisdael
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20856063
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20856063
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20856063
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20856063
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20856063
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20856063

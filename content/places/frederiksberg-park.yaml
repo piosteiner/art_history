@@ -1,0 +1,16 @@
+public_id: 144114
+name: Frederiksberg Park
+kind: site
+location: [12.5253, 55.6743]
+wikidata_id: Q513382
+metadata:
+  sources: [Wikidata Q513382 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q513382
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q513382

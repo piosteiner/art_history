@@ -1,0 +1,62 @@
+public_id: 143802
+title_lang: nl
+title: Portret van een oude man, waarschijnlijk Vercellino Olivazzi. Senator van Bergamo
+names:
+  - lang: en
+    role: original
+    text: Portrait of an Old Man, probably Vercellino Olivazzi, Senator from Bergamo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343139
+  - text: Portrait of Vercellino Olivazzi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343139
+  - lang: it
+    role: translation
+    text: Ritratto di Vercellino Olivazzi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343139
+creator: giovanni-battista-moroni
+created: 1560/1570
+created_label: c. 16th century
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [98, 81]
+institution: rijksmuseum
+inventory_number: SK-C-1365
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-1365
+wikidata_id: Q17343139
+metadata:
+  sources: [Wikidata Q17343139 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Portret_van_een_oude_man%2C_waarschijnlijk_Vercellino_Olivazzi._Senator_van_Bergamo_Rijksmuseum_SK-C-1365.jpeg/1280px-Portret_van_een_oude_man%2C_waarschijnlijk_Vercellino_Olivazzi._Senator_van_Bergamo_Rijksmuseum_SK-C-1365.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Portret_van_een_oude_man,_waarschijnlijk_Vercellino_Olivazzi._Senator_van_Bergamo_Rijksmuseum_SK-C-1365.jpeg
+    license: Public domain
+    credit: Anonymous
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17343139
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17343139
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17343139
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17343139
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17343139
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17343139

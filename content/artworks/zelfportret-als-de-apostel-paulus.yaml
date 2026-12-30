@@ -1,0 +1,99 @@
+public_id: 143574
+title_lang: nl
+title: Zelfportret als de apostel Paulus
+names:
+  - lang: en
+    role: original
+    text: Self-portrait as the Apostle Paul
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2267759
+  - lang: fr
+    role: translation
+    text: Autoportrait en apôtre Paul
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2267759
+  - lang: de
+    role: translation
+    text: Selbstporträt als Apostel Paulus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2267759
+  - lang: it
+    role: translation
+    text: Autoritratto come San Paolo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2267759
+  - lang: ja
+    role: translation
+    text: 使徒パウロに扮した自画像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2267759
+  - lang: ru
+    role: translation
+    text: Автопортрет в образе апостола Павла
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2267759
+creator: rembrandt
+created: 1661
+materials: [canvas, oil paint]
+dimensions: [91, 77]
+institution: rijksmuseum
+inventory_number: SK-A-4050
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4050
+wikidata_id: Q2267759
+metadata:
+  sources: [Wikidata Q2267759 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/paul-the-apostle
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2267759
+  - type: depicts_person
+    to: artist/rembrandt
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2267759
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q2267759
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Rembrandt_Harmensz._van_Rijn_-_Zelfportret_als_de_apostel_Paulus_-_Google_Art_Project.jpg/1280px-Rembrandt_Harmensz._van_Rijn_-_Zelfportret_als_de_apostel_Paulus_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Zelfportret_als_de_apostel_Paulus_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q2267759
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q2267759
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q2267759
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q2267759
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q2267759
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q2267759

@@ -1,0 +1,18 @@
+public_id: 144066
+name: Nicolai Abildgaard
+given_name: Nicolai
+family_name: Abildgaard
+birth: 1743-09-11
+death: 1809-06-04
+wikidata_id: Q319854
+metadata:
+  sources: [Wikidata Q319854 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q319854
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q319854

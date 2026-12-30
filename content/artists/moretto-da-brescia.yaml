@@ -1,0 +1,18 @@
+public_id: 144957
+name: Moretto da Brescia
+given_name: Moretto
+family_name: da Brescia
+birth: c. 1498
+death: 1554-11-19/1555-01-01
+wikidata_id: Q954504
+metadata:
+  sources: [Wikidata Q954504 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q954504
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q954504

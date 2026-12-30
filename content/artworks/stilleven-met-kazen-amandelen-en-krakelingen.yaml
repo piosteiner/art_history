@@ -1,0 +1,96 @@
+public_id: 144325
+title_lang: nl
+title: Stilleven met kazen, amandelen en krakelingen
+names:
+  - text: Still life with cheesestack, bread roll and glass goblet
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19318363
+  - text: Still life with cheese, bread and drinking vessels
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19318363
+  - lang: en
+    role: translation
+    text: Still Life with Cheeses, Almonds and Pretzels
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19318363
+  - lang: fr
+    role: translation
+    text: Nature morte aux fromages, amandes et bretzels
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19318363
+  - lang: de
+    role: translation
+    text: Stilleben mit Käse, Mandeln und Bretzeln
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19318363
+  - lang: it
+    role: translation
+    text: Natura morta con formaggi, mandorle e salatini
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19318363
+  - lang: es
+    role: translation
+    text: Bodegón con queso, pan y utensilios para beber
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19318363
+  - lang: ru
+    role: translation
+    text: Натюрморт с сырами, миндалём и кренделями
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19318363
+creator: clara-peeters
+created: c. 1615
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [34.5, 49.5]
+institution: mauritshuis
+inventory_number: "1203"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/stilleven-met-kazen-amandelen-en-krakelingen-1203/
+wikidata_id: Q19318363
+metadata:
+  sources: [Wikidata Q19318363 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: artwork/yablonska-bread
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q19318363
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Clara_Peeters_-_Still_Life_with_Cheeses%2C_Almonds_and_Pretzels.jpg/1280px-Clara_Peeters_-_Still_Life_with_Cheeses%2C_Almonds_and_Pretzels.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Clara_Peeters_-_Still_Life_with_Cheeses,_Almonds_and_Pretzels.jpg
+    license: Public domain
+    credit: Clara Peeters
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19318363
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19318363
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19318363
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19318363
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19318363
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19318363

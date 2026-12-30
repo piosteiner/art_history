@@ -1,0 +1,16 @@
+public_id: 144312
+name: Nieuwe Kerk Delft
+kind: building
+location: [4.36019, 52.01214]
+wikidata_id: Q678611
+metadata:
+  sources: [Wikidata Q678611 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q678611
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q678611

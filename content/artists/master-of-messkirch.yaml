@@ -1,0 +1,16 @@
+public_id: 145182
+name: Master of Messkirch
+birth: c. 1500
+death: c. 1543
+wikidata_id: Q568760
+metadata:
+  sources: [Wikidata Q568760 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q568760
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q568760

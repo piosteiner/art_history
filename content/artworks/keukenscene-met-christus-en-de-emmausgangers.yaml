@@ -1,0 +1,70 @@
+public_id: 144417
+title_lang: nl
+title: Keukenscène met Christus en de Emmaüsgangers
+names:
+  - lang: en
+    role: original
+    text: Kitchen Scene with Christ at Emmaus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276215
+  - lang: fr
+    role: translation
+    text: Scène de cuisine avec le Christ à Emmaüs
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276215
+  - lang: de
+    role: translation
+    text: Küchenszene mit Christuus in Emmaus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276215
+creator: joachim-beuckelaer
+created: 1560s
+created_span: uncertain
+materials: [oil paint, wood]
+dimensions: [109.5, 169]
+institution: mauritshuis
+inventory_number: "965"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/keukenscène-met-christus-en-de-emmaüsgangers-965/
+wikidata_id: Q17276215
+metadata:
+  sources: [Wikidata Q17276215 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17276215
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Joachim_Beuckelaer_-_Keukensc%C3%A8ne_met_Christus_en_de_Emma%C3%BCsgangers.jpg/1280px-Joachim_Beuckelaer_-_Keukensc%C3%A8ne_met_Christus_en_de_Emma%C3%BCsgangers.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Joachim_Beuckelaer_-_Keukensc%C3%A8ne_met_Christus_en_de_Emma%C3%BCsgangers.jpg
+    license: Public domain
+    credit: Joachim Beuckelaer
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276215
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276215
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276215
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276215
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276215
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276215

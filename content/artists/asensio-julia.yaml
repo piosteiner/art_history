@@ -1,0 +1,18 @@
+public_id: 144886
+name: Asensio Juliá
+given_name: Asensio
+family_name: Juliá
+birth: 1760-11-08
+death: 1832-10-25
+wikidata_id: Q3268501
+metadata:
+  sources: [Wikidata Q3268501 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q3268501
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q3268501

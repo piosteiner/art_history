@@ -1,0 +1,18 @@
+public_id: 145188
+name: Meister von Sigmaringen
+given_name: Meister
+family_name: von Sigmaringen
+birth: 1500
+death: 1501/1600
+wikidata_id: Q1918722
+metadata:
+  sources: [Wikidata Q1918722 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1918722
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1918722

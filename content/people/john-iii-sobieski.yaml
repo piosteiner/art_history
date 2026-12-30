@@ -1,0 +1,23 @@
+public_id: 144732
+name: John III Sobieski
+given_name: John III
+family_name: Sobieski
+kind: person
+birth: 1629-08-17
+death: 1696-06-17
+wikidata_id: Q53454
+metadata:
+  sources: [Wikidata Q53454 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q53454
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q53454
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q53454

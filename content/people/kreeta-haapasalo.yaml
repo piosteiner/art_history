@@ -1,0 +1,23 @@
+public_id: 144502
+name: Kreeta Haapasalo
+given_name: Kreeta
+family_name: Haapasalo
+kind: person
+birth: 1813-11-13
+death: 1893-03-29
+wikidata_id: Q4412755
+metadata:
+  sources: [Wikidata Q4412755 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q4412755
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q4412755
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q4412755

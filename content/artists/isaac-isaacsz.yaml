@@ -1,0 +1,18 @@
+public_id: 144190
+name: Isaac Isaacsz
+given_name: Isaac
+family_name: Isaacsz
+birth: 1598-03
+death: 1649-07
+wikidata_id: Q4582157
+metadata:
+  sources: [Wikidata Q4582157 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q4582157
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q4582157

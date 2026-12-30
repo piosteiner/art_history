@@ -1,0 +1,50 @@
+public_id: 143925
+title_lang: nl
+title: Sir William Ponsonby (1704-93), 2de graaf van Bessborough, vriend en reisgenoot van Liotard
+names:
+  - lang: en
+    role: translation
+    text: Sir William Ponsonby
+creator: jean-etienne-liotard
+created: 1750s
+created_span: uncertain
+materials: [pastel crayon, parchment]
+institution: rijksmuseum
+inventory_number: SK-A-237
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-237
+wikidata_id: Q17319968
+metadata:
+  sources: [Wikidata Q17319968 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/william-ponsonby-2nd-earl-of-bessborough
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319968
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Jean-%C3%89tienne_Liotard_-_Sir_William_Ponsonby.jpg/1280px-Jean-%C3%89tienne_Liotard_-_Sir_William_Ponsonby.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jean-%C3%89tienne_Liotard_-_Sir_William_Ponsonby.jpg
+    license: Public domain
+    credit: Jean-Étienne Liotard
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319968
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319968
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319968
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319968
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319968

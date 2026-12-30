@@ -1,0 +1,63 @@
+public_id: 145299
+title: Pendant portraits of Maerten Soolmans and Oopjen Coppit
+names:
+  - lang: nl
+    role: translation
+    text: Maerten Soolmans en Oopjen Coppit
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21032805
+  - lang: fr
+    role: translation
+    text: Portraits de Maerten Soolmans et d'Oopjen Coppit
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21032805
+  - lang: de
+    role: translation
+    text: Porträts von Maerten Soolmans und Oopjen Coppit
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21032805
+  - lang: es
+    role: translation
+    text: Marten Soolmans y Oopjen Coppit
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21032805
+  - lang: ru
+    role: translation
+    text: Парные портреты Мартена Солманса и Опьен Коппит
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21032805
+creator: rembrandt
+created: 1634
+kind: pair
+materials: [oil paint, canvas]
+institution: rijksmuseum
+wikidata_id: Q21032805
+metadata:
+  sources: [Wikidata Q21032805 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Pendant_portraits_of_Maerten_Soolmans_and_Oopjen_Coppit.jpeg/1280px-Pendant_portraits_of_Maerten_Soolmans_and_Oopjen_Coppit.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Pendant_portraits_of_Maerten_Soolmans_and_Oopjen_Coppit.jpeg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21032805
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21032805
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21032805
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21032805

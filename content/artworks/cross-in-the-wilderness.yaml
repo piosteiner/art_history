@@ -1,0 +1,59 @@
+public_id: 144905
+title_lang: es
+title: Cruz en un paisaje agreste
+names:
+  - lang: fr
+    role: translation
+    text: Croix dans un paysage agreste
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20201642
+  - lang: de
+    role: translation
+    text: Kreuz in einer ländlichen Landschaft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20201642
+  - lang: en
+    role: translation
+    text: Cross in the Wilderness
+creator: frederic-edwin-church
+created: 1857
+materials: [oil paint, canvas]
+dimensions: [41.3, 61.5]
+institution: thyssen-bornemisza-museum
+inventory_number: 508 (1981.12)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/344
+wikidata_id: Q20201642
+metadata:
+  sources: [Wikidata Q20201642 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Frederic_Edwin_Church_-_Cross_in_the_Wilderness.jpg/1280px-Frederic_Edwin_Church_-_Cross_in_the_Wilderness.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Cross_in_the_Wilderness.jpg
+    license: Public domain
+    credit: Frederic Edwin Church
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20201642
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20201642
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20201642
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20201642
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20201642
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20201642

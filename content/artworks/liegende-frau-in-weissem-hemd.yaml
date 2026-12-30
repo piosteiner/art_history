@@ -1,0 +1,57 @@
+public_id: 145073
+title_lang: de
+title: Liegende Frau in weißem Hemd
+names:
+  - lang: en
+    role: original
+    text: Reclining Woman in a White Chemise
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64212272
+creator: ernst-ludwig-kirchner
+created: 1909
+materials: [oil paint, canvas]
+dimensions: [95, 121]
+institution: stadelsches-kunstinstitut
+inventory_number: SG 1123R
+web_url: https://www.staedelmuseum.de/go/ds/sg1123r
+wikidata_id: Q64212272
+metadata:
+  sources: [Wikidata Q64212272 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q64212272
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/1909_Kirchner_Ruhende_Frau_in_wei%C3%9Fem_Hemd_anagoria.JPG/1280px-1909_Kirchner_Ruhende_Frau_in_wei%C3%9Fem_Hemd_anagoria.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:1909_Kirchner_Ruhende_Frau_in_wei%C3%9Fem_Hemd_anagoria.JPG
+    license: Public domain
+    credit: Ernst Ludwig Kirchner
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64212272
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64212272
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64212272
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64212272
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64212272
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64212272

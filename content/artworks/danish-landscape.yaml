@@ -1,0 +1,47 @@
+public_id: 144139
+title_lang: da
+title: Dansk landskab
+names:
+  - lang: en
+    role: translation
+    text: Danish Landscape
+creator: harald-slott-moller
+created: 1891
+materials: [gypsum, oil paint]
+dimensions: [43, 72.5]
+institution: statens-museum-for-kunst
+inventory_number: DEP297
+web_url: https://collection.smk.dk/#/en/detail/DEP297
+wikidata_id: Q20202429
+metadata:
+  sources: [Wikidata Q20202429 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Harald_Slott-M%C3%B8ller%2C_Dansk_landskab%2C_1891%2C_DEP297%2C_Statens_Museum_for_Kunst.jpg/1280px-Harald_Slott-M%C3%B8ller%2C_Dansk_landskab%2C_1891%2C_DEP297%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Harald_Slott-M%C3%B8ller,_Dansk_landskab,_1891,_DEP297,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Harald Slott-Møller
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20202429
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20202429
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20202429
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20202429
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20202429
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20202429

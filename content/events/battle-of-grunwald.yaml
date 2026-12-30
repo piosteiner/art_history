@@ -1,0 +1,16 @@
+public_id: 144644
+name: Battle of Grunwald
+period: 1410-07-24
+location: [20.12472, 53.48611]
+wikidata_id: Q33570
+metadata:
+  sources: [Wikidata Q33570 (retrieved 2026-12-29)]
+sources:
+  period:
+    - accessed: 2026-12-29
+      property: P585
+      wikidata: Q33570
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q33570

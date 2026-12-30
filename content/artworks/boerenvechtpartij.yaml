@@ -1,0 +1,75 @@
+public_id: 143793
+title_lang: nl
+title: Boerenvechtpartij
+names:
+  - lang: en
+    role: original
+    text: Peasant Brawl
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276195
+  - text: Fighting Peasants
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276195
+  - lang: fr
+    role: translation
+    text: Bagarre paysanne
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276195
+  - lang: de
+    role: translation
+    text: Bauernkampf
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276195
+creator: adriaen-brouwer
+created: 1620/1630
+created_label: c. 1620s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [25.8, 34.2]
+institution: rijksmuseum
+inventory_number: SK-A-65
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-65
+wikidata_id: Q17276195
+metadata:
+  sources: [Wikidata Q17276195 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17276195
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Peasant_Brawl_by_Adriaen_Brouwer_Mauritshuis_919.jpg/1280px-Peasant_Brawl_by_Adriaen_Brouwer_Mauritshuis_919.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Peasant_Brawl_by_Adriaen_Brouwer_Mauritshuis_919.jpg
+    license: CC0
+    credit: Adriaen Brouwer
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276195
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276195
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276195
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276195
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276195
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276195

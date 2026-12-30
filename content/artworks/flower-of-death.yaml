@@ -1,0 +1,48 @@
+public_id: 144610
+title_lang: fi
+title: Kalman kukka
+names:
+  - lang: fr
+    role: translation
+    text: La Fleur de la Mort
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11869499
+  - lang: en
+    role: translation
+    text: Flower of Death
+creator: akseli-gallen-kallela
+created: 1895
+materials: [paper]
+institution: finnish-national-gallery
+inventory_number: A II 1254:143
+web_url: http://kokoelmat.fng.fi/app?si=A+II+1254:143
+wikidata_id: Q11869499
+metadata:
+  sources: [Wikidata Q11869499 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Akseli_Gallen-Kallela_-_Flower_of_Death_-_Google_Art_Project.jpg/1280px-Akseli_Gallen-Kallela_-_Flower_of_Death_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-_Flower_of_Death_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Akseli Gallen-Kallela
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11869499
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11869499
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11869499
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11869499
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11869499

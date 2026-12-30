@@ -1,0 +1,47 @@
+public_id: 144201
+title_lang: da
+title: En dansk korvet, som ligger bi for at tale med en dansk orlogsbrig. Scenen er tænkt at foregå i Vestindien
+names:
+  - lang: en
+    role: translation
+    text: "A Danish Corvette Laying t in order to Confer with a Danish Brig: The Scene Being Set in West Indian Waters"
+creator: christoffer-wilhelm-eckersberg
+created: 1827
+materials: [oil paint, canvas]
+dimensions: [71.6, 101.2]
+institution: statens-museum-for-kunst
+inventory_number: KMS1664
+web_url: https://collection.smk.dk/#/en/detail/KMS1664
+wikidata_id: Q20550402
+metadata:
+  sources: [Wikidata Q20550402 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/74/Eckersberg%2C_CW_-_En_dansk_korvet%2C_som_ligger_bi_for_at_tale_med_en_dansk_orlogsbrig_-_1827.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Eckersberg,_CW_-_En_dansk_korvet,_som_ligger_bi_for_at_tale_med_en_dansk_orlogsbrig_-_1827.jpeg
+    license: Public domain
+    credit: Christoffer Wilhelm Eckersberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20550402
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20550402
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20550402
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20550402
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20550402
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20550402

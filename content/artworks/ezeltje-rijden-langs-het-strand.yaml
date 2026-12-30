@@ -1,0 +1,76 @@
+public_id: 143596
+title_lang: nl
+title: Ezeltje rijden langs het strand
+names:
+  - lang: en
+    role: original
+    text: Donkey Rides on the Beach
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q14627564
+  - lang: en
+    role: original
+    text: Donkeyrides on the Beach
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q14627564
+  - lang: de
+    role: translation
+    text: Eselreiten am Strand
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q14627564
+  - lang: it
+    role: translation
+    text: Passeggiate con l’asino sulla spiaggia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q14627564
+  - lang: ru
+    role: translation
+    text: Верхом на ослике вдоль пляжа
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q14627564
+creator: isaac-israels
+created: 1901/2000
+created_label: c. 20th century
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [51, 70]
+institution: rijksmuseum
+inventory_number: SK-A-3597
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3597
+wikidata_id: Q14627564
+metadata:
+  sources: [Wikidata Q14627564 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Isaac_Israels_-_Donkeyride.jpg/1280px-Isaac_Israels_-_Donkeyride.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Isaac_Israels_-_Donkeyride.jpg
+    license: Public domain
+    credit: Isaac Israëls
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q14627564
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q14627564
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q14627564
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q14627564
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q14627564
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q14627564

@@ -1,0 +1,39 @@
+public_id: 145194
+title_lang: de
+title: Don Quijote und Sancho Panza
+creator: honore-daumier
+created: c. 1865
+created_span: uncertain
+dimensions: [25.3, 20.1]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2981"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Honoré-Daumier/Don-Quijote-und-Sancho-Panza/824CCB09882642FEAA3166B9613085C2/
+wikidata_id: Q104530565
+metadata:
+  sources: [Wikidata Q104530565 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/2a/Honor%C3%A9_Daumier_-_Don_Quijote_und_Sancho_Panza_-_2981_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Honor%C3%A9_Daumier_-_Don_Quijote_und_Sancho_Panza_-_2981_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Honoré Daumier
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104530565
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104530565
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104530565
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104530565
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104530565

@@ -1,0 +1,23 @@
+public_id: 144955
+name: Désiré Dihau
+given_name: Désiré
+family_name: Dihau
+kind: person
+birth: 1833-08-02
+death: 1909-08-20
+wikidata_id: Q17505774
+metadata:
+  sources: [Wikidata Q17505774 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q17505774
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q17505774
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q17505774

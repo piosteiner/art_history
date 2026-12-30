@@ -1,0 +1,18 @@
+public_id: 144803
+name: Louis-François Marteau
+given_name: Louis-François
+family_name: Marteau
+birth: 1715
+death: 1804-11-02
+wikidata_id: Q11763844
+metadata:
+  sources: [Wikidata Q11763844 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q11763844
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q11763844

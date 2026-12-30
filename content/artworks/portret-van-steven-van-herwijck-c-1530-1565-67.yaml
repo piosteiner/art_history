@@ -1,0 +1,69 @@
+public_id: 144457
+title_lang: nl
+title: Portret van Steven van Herwijck (c.1530-1565/67)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Steven van Herwijck (c.1530-1565/67)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275802
+  - lang: en
+    role: original
+    text: Steven van Herwijck
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275802
+  - lang: nl
+    role: original
+    text: Portret van Steven van Herwijck (ca. 1530-1565/1567)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275802
+creator: antonis-mor
+created: 1564
+materials: [oil paint, panel]
+dimensions: [118, 89]
+institution: mauritshuis
+inventory_number: "117"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/portret-van-steven-van-herwijck-c1530-156567-117/
+wikidata_id: Q17275802
+metadata:
+  sources: [Wikidata Q17275802 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/steven-van-herwijck
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17275802
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Anthonis_Mor_van_Dashorst_-_Portrait_of_Steven_van_Herwijck_%28c.1530-1565-67%29_-_117_-_Mauritshuis.jpg/1280px-Anthonis_Mor_van_Dashorst_-_Portrait_of_Steven_van_Herwijck_%28c.1530-1565-67%29_-_117_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Anthonis_Mor_van_Dashorst_-_Portrait_of_Steven_van_Herwijck_(c.1530-1565-67)_-_117_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Antonis Mor
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275802
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275802
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275802
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275802
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275802
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275802

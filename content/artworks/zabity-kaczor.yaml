@@ -1,0 +1,51 @@
+public_id: 144720
+title_lang: pl
+title: Zabity kaczor
+names:
+  - lang: en
+    role: original
+    text: Dead drake
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28933268
+creator: jan-weenix
+created: 17th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [85, 66]
+institution: national-museum-in-warsaw
+inventory_number: M.Ob.445
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=23491&show_nav=true
+wikidata_id: Q28933268
+metadata:
+  sources: [Wikidata Q28933268 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Jan_Weenix_-_Zabity_kaczor.jpg/1280px-Jan_Weenix_-_Zabity_kaczor.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Weenix_-_Zabity_kaczor.jpg
+    license: Public domain
+    credit: Jan Weenix
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q28933268
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q28933268
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q28933268
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q28933268
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q28933268
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q28933268

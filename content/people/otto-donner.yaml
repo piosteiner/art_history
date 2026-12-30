@@ -1,0 +1,23 @@
+public_id: 144637
+name: Otto Donner
+given_name: Otto
+family_name: Donner
+kind: person
+birth: 1871-08-03
+death: 1932-07-12
+wikidata_id: Q20254159
+metadata:
+  sources: [Wikidata Q20254159 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q20254159
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q20254159
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q20254159

@@ -1,0 +1,16 @@
+public_id: 144568
+name: Karelia
+kind: region
+location: [32, 63]
+wikidata_id: Q192273
+metadata:
+  sources: [Wikidata Q192273 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q192273
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q192273

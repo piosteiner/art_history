@@ -1,0 +1,18 @@
+public_id: 143831
+name: Thérèse Schwartze
+given_name: Thérèse
+family_name: Schwartze
+birth: 1851-12-20
+death: 1918-12-23
+wikidata_id: Q457001
+metadata:
+  sources: [Wikidata Q457001 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q457001
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q457001

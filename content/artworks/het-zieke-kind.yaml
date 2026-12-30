@@ -1,0 +1,80 @@
+public_id: 143601
+title_lang: nl
+title: Het zieke kind
+names:
+  - lang: en
+    role: original
+    text: The Sick Child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9019441
+  - lang: fr
+    role: translation
+    text: L'Enfant malade
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9019441
+  - lang: de
+    role: translation
+    text: Das kranke Kind
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9019441
+  - lang: es
+    role: translation
+    text: La niña enferma
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9019441
+  - lang: ja
+    role: translation
+    text: 病気の子供 (メツー)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9019441
+  - lang: zh
+    role: translation
+    text: 病童
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9019441
+creator: gabriel-metsu
+created: 1660
+materials: [canvas, oil paint]
+dimensions: [32.2, 27.2]
+institution: rijksmuseum
+inventory_number: SK-A-3059
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3059
+wikidata_id: Q9019441
+metadata:
+  sources: [Wikidata Q9019441 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Gabri%C3%ABl_Metsu_-_Het_zieke_kind_-_Google_Art_Project.jpg/1280px-Gabri%C3%ABl_Metsu_-_Het_zieke_kind_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gabri%C3%ABl_Metsu_-_Het_zieke_kind_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Gabriel Metsu
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q9019441
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q9019441
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q9019441
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q9019441
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q9019441
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q9019441

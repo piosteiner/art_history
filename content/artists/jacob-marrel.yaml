@@ -1,0 +1,18 @@
+public_id: 144150
+name: Jacob Marrel
+given_name: Jacob
+family_name: Marrel
+birth: 1614
+death: 1681-11-11
+wikidata_id: Q472562
+metadata:
+  sources: [Wikidata Q472562 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q472562
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q472562

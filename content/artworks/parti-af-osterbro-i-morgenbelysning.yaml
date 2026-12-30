@@ -1,0 +1,69 @@
+public_id: 144096
+title_lang: da
+title: Parti af Østerbro i morgenbelysning
+names:
+  - lang: en
+    role: original
+    text: View of a Street in Østerbro outside Copenhagen. Morning Light
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20268761
+  - lang: nl
+    role: translation
+    text: Gezicht op Østerbro bij ochtend licht
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20268761
+  - lang: fr
+    role: translation
+    text: Élémetnts d'Østerbro dans l'éclairage du matin
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20268761
+creator: christen-kobke
+created: 1836
+materials: [oil paint, canvas]
+dimensions: [106.5, 161.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS844
+web_url: https://collection.smk.dk/#/en/detail/KMS844
+wikidata_id: Q20268761
+metadata:
+  sources: [Wikidata Q20268761 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/osterbro
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20268761
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Parti_af_%C3%98sterbro_i_morgenbelysning.jpg/1280px-Parti_af_%C3%98sterbro_i_morgenbelysning.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Parti_af_%C3%98sterbro_i_morgenbelysning.jpg
+    license: Public domain
+    credit: Christen Købke
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20268761
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20268761
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20268761
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20268761
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20268761
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20268761

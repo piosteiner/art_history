@@ -1,0 +1,21 @@
+public_id: 145146
+name: Philip I, Margrave of Baden
+kind: person
+birth: 1479-11-15
+death: 1533-09-27
+wikidata_id: Q90443
+metadata:
+  sources: [Wikidata Q90443 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q90443
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q90443
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q90443

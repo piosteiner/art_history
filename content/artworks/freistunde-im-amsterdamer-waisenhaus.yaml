@@ -1,0 +1,81 @@
+public_id: 144959
+title_lang: de
+title: Freistunde im Amsterdamer Waisenhaus
+names:
+  - lang: en
+    role: original
+    text: "The Courtyard of the Orphanage in Amsterdam: Free Period in the Amsterdam Orphanage"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16070549
+  - text: The Courtyard of the Orphanage in Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16070549
+  - lang: en
+    role: original
+    text: Free Period in the Amsterdam Orphanage
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16070549
+  - lang: nl
+    role: translation
+    text: Pauze in het Amsterdamse weeshuis
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16070549
+creator: max-liebermann
+created: 1881/1882
+created_label: c. 1880s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [78.5, 107.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "1351"
+web_url: https://www.staedelmuseum.de/go/ds/1351
+wikidata_id: Q16070549
+metadata:
+  sources: [Wikidata Q16070549 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q16070549
+  - type: depicts
+    to: place/burgerweeshuis
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q16070549
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/The_Courtyard_of_the_Orphanage_in_Amsterdam-_Free_Period_in_the_Amsterdam_Orphanage_%28SM_1351%29.png/1280px-The_Courtyard_of_the_Orphanage_in_Amsterdam-_Free_Period_in_the_Amsterdam_Orphanage_%28SM_1351%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:The_Courtyard_of_the_Orphanage_in_Amsterdam-_Free_Period_in_the_Amsterdam_Orphanage_(SM_1351).png
+    license: PDM-owner
+    credit: Max Liebermann
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q16070549
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q16070549
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q16070549
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q16070549
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q16070549
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q16070549

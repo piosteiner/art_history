@@ -1,0 +1,23 @@
+public_id: 144022
+name: Gottlieb Bindesbøll
+given_name: Gottlieb
+family_name: Bindesbøll
+kind: person
+birth: 1800-09-05
+death: 1856-07-14
+wikidata_id: Q2566180
+metadata:
+  sources: [Wikidata Q2566180 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2566180
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2566180
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2566180

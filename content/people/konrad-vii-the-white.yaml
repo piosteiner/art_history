@@ -1,0 +1,23 @@
+public_id: 144649
+name: Konrad VII the White
+given_name: Konrad VII the
+family_name: White
+kind: person
+birth: c. 1396
+death: 1452-02-14
+wikidata_id: Q526114
+metadata:
+  sources: [Wikidata Q526114 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q526114
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q526114
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q526114

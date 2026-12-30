@@ -1,0 +1,75 @@
+public_id: 143860
+title_lang: nl
+title: Daniel Niellius. Remonstrants ouderling en staalmeester te Alkmaar
+names:
+  - lang: en
+    role: original
+    text: Daniel Niellius. Elder of the Remonstrant Church and Sampling Official of Alkmaar
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319654
+  - lang: en
+    role: original
+    text: Portrait of Daniel Nellius, elder of the Remonstrant church and sampling official of Alkmaar
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319654
+  - lang: nl
+    role: original
+    text: Daniel Niellius, remonstrants ouderling en staalmeester te Alkmaar.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319654
+  - lang: de
+    role: translation
+    text: Porträt von Daniel Nellius, Ältester der Remonstranten und Stallmeister von Alkmaar
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319654
+creator: adriaen-backer
+created: 1671
+materials: [canvas, oil paint]
+dimensions: [107, 89]
+institution: rijksmuseum
+inventory_number: SK-A-7
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-7
+wikidata_id: Q17319654
+metadata:
+  sources: [Wikidata Q17319654 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/daniel-niellius
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319654
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Adriaen_Backer_-_Daniel_Niellius_staalmeester_van_Alkmaar.jpg/1280px-Adriaen_Backer_-_Daniel_Niellius_staalmeester_van_Alkmaar.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Adriaen_Backer_-_Daniel_Niellius_staalmeester_van_Alkmaar.jpg
+    license: Public domain
+    credit: Adriaen Backer
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319654
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319654
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319654
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319654
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319654
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319654

@@ -1,0 +1,63 @@
+public_id: 145166
+title_lang: de
+title: Gemüsestilleben
+names:
+  - lang: en
+    role: original
+    text: Still life of vegetables in a landscape
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104525366
+  - lang: nl
+    role: translation
+    text: Stilleven met groenten in een landschap
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104525366
+  - lang: fr
+    role: translation
+    text: Nature morte aux légumes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104525366
+creator: frans-snyders
+created: c. 1610
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [144, 157]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "213"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Frans-Snyders/Gemüsestilleben/D81B0C664F7BC1892419D9B64F923CB8/
+wikidata_id: Q104525366
+metadata:
+  sources: [Wikidata Q104525366 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Frans_Snyders_-_Still_life_of_vegetables_in_a_landscape.jpg/1280px-Frans_Snyders_-_Still_life_of_vegetables_in_a_landscape.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frans_Snyders_-_Still_life_of_vegetables_in_a_landscape.jpg
+    license: Public domain
+    credit: Frans Snyders
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104525366
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104525366
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104525366
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104525366
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104525366
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104525366

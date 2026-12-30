@@ -1,0 +1,66 @@
+public_id: 143710
+title_lang: nl
+title: Een schip in volle zee bij vliegende storm, bekend als ‘De windstoot’
+names:
+  - lang: en
+    role: original
+    text: A Ship on the High Seas Caught by a Squall, Known as ‘The Gust’
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324873
+  - text: A Storm at Sea
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324873
+  - lang: fr
+    role: translation
+    text: La Rafale
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324873
+  - lang: ko
+    role: translation
+    text: 돌풍
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324873
+creator: willem-van-de-velde-ii
+created: 1680
+materials: [canvas, oil paint]
+dimensions: [77, 63.5]
+institution: rijksmuseum
+inventory_number: SK-A-1848
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-1848
+wikidata_id: Q17324873
+metadata:
+  sources: [Wikidata Q17324873 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/De_Windstoot_-_A_ship_in_need_in_a_raging_storm_%28Willem_van_de_Velde_II%2C_1707%29.jpg/1280px-De_Windstoot_-_A_ship_in_need_in_a_raging_storm_%28Willem_van_de_Velde_II%2C_1707%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:De_Windstoot_-_A_ship_in_need_in_a_raging_storm_(Willem_van_de_Velde_II,_1707).jpg
+    license: Public domain
+    credit: Willem van de Velde the Younger
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17324873
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17324873
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17324873
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17324873
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17324873
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17324873

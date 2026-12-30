@@ -1,0 +1,81 @@
+public_id: 143585
+title_lang: nl
+title: Stilleven met pauwen
+names:
+  - lang: en
+    role: original
+    text: Still Life with Peacocks
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3633621
+  - lang: fr
+    role: translation
+    text: Nature morte aux paons
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3633621
+  - lang: de
+    role: translation
+    text: Stilleben mit zwei Pfauen und einem Mädchen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3633621
+  - lang: it
+    role: translation
+    text: Bambina con pavoni morti
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3633621
+  - lang: ja
+    role: translation
+    text: クジャクのある静物
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3633621
+creator: rembrandt
+created: 1636
+materials: [canvas, oil paint]
+dimensions: [145, 135.5]
+institution: rijksmuseum
+inventory_number: SK-A-3981
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3981
+wikidata_id: Q3633621
+metadata:
+  sources: [Wikidata Q3633621 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q3633621
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Stilleven_met_pauwen_Rijksmuseum_SK-A-3981.jpeg/1280px-Stilleven_met_pauwen_Rijksmuseum_SK-A-3981.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Stilleven_met_pauwen_Rijksmuseum_SK-A-3981.jpeg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3633621
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3633621
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3633621
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3633621
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3633621
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3633621

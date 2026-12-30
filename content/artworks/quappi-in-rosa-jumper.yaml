@@ -1,0 +1,82 @@
+public_id: 144836
+title_lang: de
+title: Quappi in rosa Jumper
+names:
+  - lang: en
+    role: translation
+    text: Quappi in a Pink Jumper
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712392
+  - lang: fr
+    role: translation
+    text: Quappi en rose
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712392
+  - lang: es
+    role: translation
+    text: Quappi con suéter rosa
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712392
+  - lang: ru
+    role: translation
+    text: Кваппи в розовом свитере
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712392
+creator: max-beckmann
+created: 1930s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [105, 73]
+institution: thyssen-bornemisza-museum
+inventory_number: 464 (1969.19)
+web_url: https://www.museothyssen.org/en/collection/artists/beckmann-max/quappi-pink-jumper
+wikidata_id: Q21712392
+metadata:
+  sources: [Wikidata Q21712392 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/berlin
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q21712392
+  - type: created_in
+    to: place/frankfurt
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q21712392
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Quappi_con_su%C3%A9ter_rosa_%28Max_Beckmann%2C_1932%E2%80%941934%29.jpg/1280px-Quappi_con_su%C3%A9ter_rosa_%28Max_Beckmann%2C_1932%E2%80%941934%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Quappi_con_su%C3%A9ter_rosa_(Max_Beckmann,_1932%E2%80%941934).jpg
+    license: Public domain
+    credit: Max Beckmann
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21712392
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21712392
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21712392
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21712392
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21712392
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21712392

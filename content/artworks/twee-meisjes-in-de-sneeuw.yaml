@@ -1,0 +1,76 @@
+public_id: 143629
+title_lang: nl
+title: Twee meisjes in de sneeuw
+names:
+  - lang: en
+    role: original
+    text: Two Young Women in the Snow
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q14509379
+  - lang: en
+    role: original
+    text: Two girls in the snow
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q14509379
+  - lang: fr
+    role: translation
+    text: Deux filles dans la neige
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q14509379
+  - lang: de
+    role: translation
+    text: Zwei Mädchen im Schnee
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q14509379
+  - lang: ru
+    role: translation
+    text: Две девушки в снегу
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q14509379
+creator: isaac-israels
+created: 1890/1899
+created_label: c. 1890s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [65, 36]
+institution: rijksmuseum
+inventory_number: SK-A-3591
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3591
+wikidata_id: Q14509379
+metadata:
+  sources: [Wikidata Q14509379 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Isaac_Isra%C3%ABls_-_Twee_meisjes_in_de_sneeuw.jpg/1280px-Isaac_Isra%C3%ABls_-_Twee_meisjes_in_de_sneeuw.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Isaac_Isra%C3%ABls_-_Twee_meisjes_in_de_sneeuw.jpg
+    license: Public domain
+    credit: Isaac Israëls
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q14509379
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q14509379
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q14509379
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q14509379
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q14509379
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q14509379

@@ -1,0 +1,16 @@
+public_id: 144035
+name: Amalienborg
+kind: site
+location: [12.59333, 55.68403]
+wikidata_id: Q211053
+metadata:
+  sources: [Wikidata Q211053 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q211053
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q211053

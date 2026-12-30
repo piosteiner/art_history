@@ -1,0 +1,18 @@
+public_id: 143778
+name: Giovanni Battista Cima da Conegliano
+given_name: Giovanni Battista Cima
+family_name: da Conegliano
+birth: 1459
+death: 1517
+wikidata_id: Q8453
+metadata:
+  sources: [Wikidata Q8453 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q8453
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q8453

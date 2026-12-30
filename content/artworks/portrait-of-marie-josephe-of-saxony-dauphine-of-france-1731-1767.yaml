@@ -1,0 +1,54 @@
+public_id: 143927
+title_lang: nl
+title: Portret van Marie Josèphe van Saksen (1731-67), dauphine van Frankrijk
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Marie-Josèphe of Saxony, Dauphine of France (1731–1767)
+creator: jean-etienne-liotard
+created: 1749
+materials: [pastel crayon, vellum]
+dimensions: [41, 32.5]
+institution: rijksmuseum
+inventory_number: SK-A-238
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-238
+wikidata_id: Q17319969
+metadata:
+  sources: [Wikidata Q17319969 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/marie-josephe-of-saxony
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319969
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Jean-%C3%89tienne_Liotard_-_Portret_van_Marie_Jos%C3%A8phe_van_Saksen.jpg/1280px-Jean-%C3%89tienne_Liotard_-_Portret_van_Marie_Jos%C3%A8phe_van_Saksen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jean-%C3%89tienne_Liotard_-_Portret_van_Marie_Jos%C3%A8phe_van_Saksen.jpg
+    license: Public domain
+    credit: Jean-Étienne Liotard
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319969
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319969
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319969
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319969
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319969
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319969

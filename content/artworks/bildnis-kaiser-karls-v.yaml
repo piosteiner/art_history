@@ -1,0 +1,97 @@
+public_id: 144901
+title_lang: de
+title: Bildnis Kaiser Karls V.
+names:
+  - text: Portrait of Emperor Charles V
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713317
+  - lang: en
+    role: translation
+    text: Portrait of the Emperor Charles V
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713317
+  - lang: nl
+    role: translation
+    text: Portret Keizer Karel V.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713317
+  - lang: fr
+    role: translation
+    text: Portrait de l'empereur Charles V.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713317
+  - lang: it
+    role: translation
+    text: Ritratto di Carlo V d'Asburgo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713317
+  - lang: es
+    role: translation
+    text: Retrato del emperador Carlos V
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713317
+  - lang: ja
+    role: translation
+    text: 神聖ローマ皇帝カール5世 (クラナッハの絵画)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713317
+  - lang: ru
+    role: translation
+    text: Портрет императора Карла V
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713317
+creator: lucas-cranach-the-elder
+created: 1533
+materials: [paint, beech wood]
+dimensions: [51.2, 36]
+institution: thyssen-bornemisza-museum
+inventory_number: 112 (1933.7)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/1117
+wikidata_id: Q21713317
+metadata:
+  sources: [Wikidata Q21713317 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/charles-v
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21713317
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Portrait_of_the_Emperor_Charles_V_%28Lucas_Cranach_the_Elder%29.jpg/1280px-Portrait_of_the_Emperor_Charles_V_%28Lucas_Cranach_the_Elder%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_the_Emperor_Charles_V_(Lucas_Cranach_the_Elder).jpg
+    license: Public domain
+    credit: Lucas Cranach the Elder
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21713317
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21713317
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21713317
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21713317
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21713317
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21713317

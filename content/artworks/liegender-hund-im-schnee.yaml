@@ -1,0 +1,58 @@
+public_id: 145017
+title_lang: de
+title: Liegender Hund im Schnee
+names:
+  - lang: en
+    role: original
+    text: Dog Lying in the Snow
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q46937777
+creator: franz-marc
+created: c. 1911
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [62.5, 105]
+institution: stadelsches-kunstinstitut
+inventory_number: "2085"
+web_url: https://staedelmuseum.de/go/ds/2085
+wikidata_id: Q46937777
+metadata:
+  sources: [Wikidata Q46937777 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q46937777
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Dog_Lying_in_the_Snow_by_Franz_Marc_%28SM_2085%29.png/1280px-Dog_Lying_in_the_Snow_by_Franz_Marc_%28SM_2085%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Dog_Lying_in_the_Snow_by_Franz_Marc_(SM_2085).png
+    license: PDM-owner
+    credit: Franz Marc
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q46937777
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q46937777
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q46937777
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q46937777
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q46937777
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q46937777

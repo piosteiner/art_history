@@ -1,0 +1,73 @@
+public_id: 144525
+title_lang: fi
+title: Ruokolahden eukkoja kirkonmäellä
+names:
+  - text: Women of Ruokolahti on the Church Hill
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11891414
+  - lang: en
+    role: translation
+    text: Women Outside the Church at Ruokolahti
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11891414
+  - lang: fr
+    role: translation
+    text: Femmes devant l'église de Ruokolaks
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11891414
+  - lang: de
+    role: translation
+    text: Frauen von Ruokolahti vor der Kirche
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11891414
+creator: albert-edelfelt
+created: 1887
+materials: [oil paint, canvas]
+dimensions: [129.5, 158.5]
+institution: finnish-national-gallery
+inventory_number: A I 217
+web_url: http://kokoelmat.fng.fi/app?si=A+I+217
+wikidata_id: Q11891414
+metadata:
+  sources: [Wikidata Q11891414 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/ruokolahti-church
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11891414
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Albert_Edelfelt_-_Women_outside_the_Church_at_Ruokolahti_-_Google_Art_Project.jpg/1280px-Albert_Edelfelt_-_Women_outside_the_Church_at_Ruokolahti_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Women_outside_the_Church_at_Ruokolahti_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Albert Edelfelt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11891414
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11891414
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11891414
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11891414
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11891414
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11891414

@@ -1,0 +1,68 @@
+public_id: 144335
+title_lang: nl
+title: De oude kantwerkster
+names:
+  - lang: en
+    role: original
+    text: The Old Lacemaker
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276269
+  - lang: de
+    role: translation
+    text: Die alte Spitzenklöpplerin
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276269
+  - lang: es
+    role: translation
+    text: La anciana encajera
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276269
+  - lang: ja
+    role: translation
+    text: レースを編む老女
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276269
+creator: nicolaes-maes
+created: 1655
+materials: [oil paint, panel]
+dimensions: [38.8, 35.9]
+institution: mauritshuis
+inventory_number: "1101"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/de-oude-kantwerkster-1101/
+wikidata_id: Q17276269
+metadata:
+  sources: [Wikidata Q17276269 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nicolaes_Maes_-_The_Old_Lacemaker_-_1101_-_Mauritshuis.jpg/1280px-Nicolaes_Maes_-_The_Old_Lacemaker_-_1101_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nicolaes_Maes_-_The_Old_Lacemaker_-_1101_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Nicolaes Maes
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276269
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276269
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276269
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276269
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276269
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276269

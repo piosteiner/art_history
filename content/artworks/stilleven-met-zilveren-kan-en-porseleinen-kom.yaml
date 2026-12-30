@@ -1,0 +1,85 @@
+public_id: 143654
+title_lang: nl
+title: Stilleven met zilveren kan en porseleinen kom
+names:
+  - lang: en
+    role: original
+    text: Still Life with a Silver Jug and a Porcelain Bowl
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319913
+  - text: Still Life with Silver Ewer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319913
+  - lang: fr
+    role: translation
+    text: Nature morte avec cruche d'argent
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319913
+  - lang: de
+    role: translation
+    text: Stilleben mit Silberkanne und Porzellanschüssel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319913
+  - lang: ru
+    role: translation
+    text: Натюрморт с серебряным кувшином
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319913
+creator: willem-kalf
+created: 1656
+materials: [canvas, oil paint]
+dimensions: [73.8, 65.2]
+institution: rijksmuseum
+inventory_number: SK-A-199
+web_url: https://www.rijksmuseum.nl/en/collection/SK-A-199
+wikidata_id: Q17319913
+metadata:
+  sources: [Wikidata Q17319913 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17319913
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17319913
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Willem_Kalf_-_Stilleven_met_zilveren_schenkkan_-_Google_Art_Project.jpg/1280px-Willem_Kalf_-_Stilleven_met_zilveren_schenkkan_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Willem_Kalf_-_Stilleven_met_zilveren_schenkkan_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Willem Kalf
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319913
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319913
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319913
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319913
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319913
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319913

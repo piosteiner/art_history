@@ -1,0 +1,18 @@
+public_id: 143671
+name: Jan Lievens
+given_name: Jan
+family_name: Lievens
+birth: 1607-10-24
+death: 1674-06-04
+wikidata_id: Q430783
+metadata:
+  sources: [Wikidata Q430783 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q430783
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q430783

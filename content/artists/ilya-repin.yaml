@@ -1,0 +1,18 @@
+public_id: 144553
+name: Ilya Repin
+given_name: Ilya
+family_name: Repin
+birth: 1844-08-05
+death: 1930-09-29
+wikidata_id: Q172911
+metadata:
+  sources: [Wikidata Q172911 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q172911
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q172911

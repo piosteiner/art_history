@@ -1,0 +1,85 @@
+public_id: 144837
+title_lang: fr
+title: Les Vessenots à Auvers
+names:
+  - text: Les Vessenots a Auvers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9372585
+  - lang: en
+    role: translation
+    text: View of Vessenots Near Auvers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9372585
+  - lang: de
+    role: translation
+    text: Blick auf den Ortsteil Vessenots in Auvers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9372585
+  - lang: es
+    role: translation
+    text: '"Les Vessenots" en Auvers'
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9372585
+  - lang: ko
+    role: translation
+    text: 오베르 근처의 베스노
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9372585
+  - lang: ru
+    role: translation
+    text: Вид на Вессно близ Овера
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9372585
+creator: vincent-van-gogh
+created: 1890
+materials: [oil paint, canvas]
+dimensions: [55, 65]
+institution: thyssen-bornemisza-museum
+inventory_number: 559 (1978.41)
+web_url: http://www.museothyssen.org/thyssen/ficha_obra/395
+wikidata_id: Q9372585
+metadata:
+  sources: [Wikidata Q9372585 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/auvers-sur-oise
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q9372585
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Vincent_van_Gogh_-_Les_Vessenots_%C3%A0_Auvers_%281890%29.jpg/1280px-Vincent_van_Gogh_-_Les_Vessenots_%C3%A0_Auvers_%281890%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Les_Vessenots_%C3%A0_Auvers_(1890).jpg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q9372585
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q9372585
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q9372585
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q9372585
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q9372585
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q9372585

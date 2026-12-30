@@ -1,0 +1,56 @@
+public_id: 145246
+title_lang: de
+title: Girlande von Blumen und Früchten
+names:
+  - lang: en
+    role: translation
+    text: Still life of fruits and flowers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60645398
+  - lang: nl
+    role: translation
+    text: Stilleven van vruchten en bloemen, ca. 1672
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60645398
+creator: jan-davidsz-de-heem
+created: 1672
+materials: [oil paint, canvas]
+dimensions: [58.8, 80]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "361"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Jan-Davidsz--de-Heem/Girlande-von-Blumen-und-Früchten/ADEBA25A42B17C8EBDF4788FCD1C31CC/
+wikidata_id: Q60645398
+metadata:
+  sources: [Wikidata Q60645398 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/eb/Jan_Davidsz._de_Heem_-_Girlande_von_Blumen_und_Fr%C3%BCchten_-_361_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Davidsz._de_Heem_-_Girlande_von_Blumen_und_Fr%C3%BCchten_-_361_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Jan Davidsz. de Heem
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60645398
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60645398
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60645398
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60645398
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60645398
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60645398

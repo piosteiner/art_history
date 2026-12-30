@@ -1,0 +1,139 @@
+public_id: 144304
+title_lang: nl
+title: Meisje met de parel
+names:
+  - lang: nl
+    role: original
+    text: Meisje met de tulband
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q185372
+  - lang: ru
+    role: original
+    text: Девушка с жемчужной сережкой
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q185372
+  - lang: pl
+    role: original
+    text: Dziewczyna w perłowych kolczykach
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q185372
+  - lang: pt
+    role: original
+    text: Rapariga com o Brinco de Pérola
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q185372
+  - lang: pt-BR
+    role: original
+    text: Moça com o Brinco de Pérola
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q185372
+  - lang: en
+    role: original
+    text: Girl with a Pearl Earring
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q185372
+  - lang: fr
+    role: translation
+    text: La Jeune Fille à la perle
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q185372
+  - lang: de
+    role: translation
+    text: Das Mädchen mit dem Perlenohrring
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q185372
+  - lang: it
+    role: translation
+    text: Ragazza con l'orecchino di perla
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q185372
+  - lang: es
+    role: translation
+    text: La joven de la perla
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q185372
+  - lang: ja
+    role: translation
+    text: 真珠の耳飾りの少女
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q185372
+  - lang: zh
+    role: translation
+    text: 戴珍珠耳環的少女
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q185372
+  - lang: ko
+    role: translation
+    text: 진주 귀고리를 한 소녀
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q185372
+  - lang: ru
+    role: original
+    text: Девушка с жемчужной серёжкой
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q185372
+creator: johannes-vermeer
+created: c. 1665
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [44.5, 39]
+institution: mauritshuis
+inventory_number: "670"
+web_url: https://www.mauritshuis.nl/ontdek-collectie/kunstwerken/670-meisje-met-de-parel/
+wikidata_id: Q185372
+metadata:
+  sources: [Wikidata Q185372 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q185372
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/1280px-1665_Girl_with_a_Pearl_Earring.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg
+    license: Public domain
+    credit: Johannes Vermeer
+identifiers:
+  gnd: 4388184-1
+  viaf: "174026082"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q185372
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q185372
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q185372
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q185372
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q185372
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q185372

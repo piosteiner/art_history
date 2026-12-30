@@ -1,0 +1,18 @@
+public_id: 145099
+name: Massimo Stanzione
+given_name: Massimo
+family_name: Stanzione
+birth: 1585
+death: 1656
+wikidata_id: Q982384
+metadata:
+  sources: [Wikidata Q982384 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q982384
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q982384

@@ -1,0 +1,94 @@
+public_id: 144393
+title_lang: nl
+title: Een jachtstoet bij de Hofvijver in Den Haag, gezien vanaf de Plaats
+names:
+  - lang: en
+    role: original
+    text: A Hunting Party near the Hofvijver in The Hague, seen from the Plaats
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276079
+  - lang: en
+    role: original
+    text: A hunting party near the Hofvijver in The Hague, seen from the South
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276079
+  - lang: nl
+    role: original
+    text: Een jachtstoet bij de Hofvijver in Den Haag, gezien vanaf het Buitenhof
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276079
+  - lang: fr
+    role: translation
+    text: Partie de chasse près de Hofvijver à La Haye, vue depuis le Plaats
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276079
+  - lang: de
+    role: translation
+    text: Jagdpartie nahe dem Hofsee und Binnenhof in Den Haag vom Süden gesehe
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276079
+  - lang: ja
+    role: translation
+    text: デン・ハーグのホフフェイフェル池のそばの狩猟の一行
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276079
+creator: gerrit-adriaenszoon-berckheyde
+created: c. 1690
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [58, 68.5]
+institution: mauritshuis
+inventory_number: "796"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/een-jachtstoet-bij-de-hofvijver-in-den-haag-gezien-vanaf-de-plaats-796/
+wikidata_id: Q17276079
+metadata:
+  sources: [Wikidata Q17276079 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/gevangenpoort
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17276079
+  - type: depicts
+    to: place/hofvijver
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17276079
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Gerrit_Adriaensz_Berckheyde_-_A_Hunting_Party_near_the_Hofvijver_in_The_Hague%2C_seen_from_the_Plaats_-_796_-_Mauritshuis.jpg/1280px-Gerrit_Adriaensz_Berckheyde_-_A_Hunting_Party_near_the_Hofvijver_in_The_Hague%2C_seen_from_the_Plaats_-_796_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gerrit_Adriaensz_Berckheyde_-_A_Hunting_Party_near_the_Hofvijver_in_The_Hague,_seen_from_the_Plaats_-_796_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Gerrit Adriaenszoon Berckheyde
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276079
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276079
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276079
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276079
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276079
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276079

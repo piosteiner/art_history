@@ -1,0 +1,16 @@
+public_id: 144465
+name: Finnish National Gallery
+kind: museum
+founded: 2014-01-01
+wikidata_id: Q2983474
+metadata:
+  sources: [Wikidata Q2983474 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2983474
+  founded:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q2983474

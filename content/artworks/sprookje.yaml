@@ -1,0 +1,62 @@
+public_id: 143775
+title_lang: nl
+title: Sprookje
+names:
+  - lang: en
+    role: original
+    text: Fairytale
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12987673
+  - lang: en
+    role: original
+    text: A Fairytale
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12987673
+  - lang: fr
+    role: translation
+    text: Conte de fées
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12987673
+creator: matthijs-maris
+created: 1875
+materials: [oil paint, panel]
+dimensions: [18, 38]
+institution: rijksmuseum
+inventory_number: SK-A-2705
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2705
+wikidata_id: Q12987673
+metadata:
+  sources: [Wikidata Q12987673 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Matthijs_Maris_-_Sprookje_-_SK-A-2705_-_Rijksmuseum.jpg/1280px-Matthijs_Maris_-_Sprookje_-_SK-A-2705_-_Rijksmuseum.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Matthijs_Maris_-_Sprookje_-_SK-A-2705_-_Rijksmuseum.jpg
+    license: Public domain
+    credit: Matthijs Maris
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q12987673
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q12987673
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q12987673
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q12987673
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q12987673
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q12987673

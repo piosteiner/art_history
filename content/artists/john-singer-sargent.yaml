@@ -1,0 +1,18 @@
+public_id: 144919
+name: John Singer Sargent
+given_name: John Singer
+family_name: Sargent
+birth: 1856-01-12
+death: 1925-04-14
+wikidata_id: Q155626
+metadata:
+  sources: [Wikidata Q155626 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q155626
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q155626

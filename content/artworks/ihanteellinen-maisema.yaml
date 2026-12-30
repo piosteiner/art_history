@@ -1,0 +1,51 @@
+public_id: 144581
+title_lang: fi
+title: Ihanteellinen maisema
+names:
+  - lang: en
+    role: original
+    text: Ideal Landscape
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5407790
+  - lang: sv
+    role: original
+    text: Idealiskt landskap
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5407790
+creator: werner-holmberg
+created: 1860
+materials: [oil paint, canvas]
+institution: finnish-national-gallery
+inventory_number: A I 96
+web_url: http://kokoelmat.fng.fi/app?si=A+I+96
+wikidata_id: Q5407790
+metadata:
+  sources: [Wikidata Q5407790 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Werner_Holmberg_-_Ideal_Landscape_%281860%29.jpg/1280px-Werner_Holmberg_-_Ideal_Landscape_%281860%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Werner_Holmberg_-_Ideal_Landscape_(1860).jpg
+    license: Public domain
+    credit: Werner Holmberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q5407790
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q5407790
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q5407790
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q5407790
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q5407790

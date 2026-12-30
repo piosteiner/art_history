@@ -1,0 +1,47 @@
+public_id: 143981
+title_lang: nl
+title: Markt te Beauvais
+names:
+  - lang: en
+    role: translation
+    text: Market in Beauvais
+creator: siebe-johannes-ten-cate
+created: 1897
+materials: [pastel crayon, paper]
+dimensions: [27.8, 35]
+institution: rijksmuseum
+inventory_number: SK-A-2284
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2284
+wikidata_id: Q17328076
+metadata:
+  sources: [Wikidata Q17328076 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Markt_te_Beauvais_Rijksmuseum_SK-A-2284.jpeg/1280px-Markt_te_Beauvais_Rijksmuseum_SK-A-2284.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Markt_te_Beauvais_Rijksmuseum_SK-A-2284.jpeg
+    license: Public domain
+    credit: Siebe Johannes ten Cate
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17328076
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17328076
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17328076
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17328076
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17328076
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17328076

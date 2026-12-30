@@ -1,0 +1,18 @@
+public_id: 144028
+name: Anna Ancher
+given_name: Anna
+family_name: Ancher
+birth: 1859-08-18
+death: 1935-04-15
+wikidata_id: Q253446
+metadata:
+  sources: [Wikidata Q253446 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q253446
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q253446

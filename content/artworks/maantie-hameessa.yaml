@@ -1,0 +1,89 @@
+public_id: 144488
+title_lang: fi
+title: Maantie Hämeessä
+names:
+  - text: A Hot Summer Day
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11880391
+  - text: Road in Häme (A Hot Summer Day)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11880391
+  - lang: en
+    role: translation
+    text: Road in Häme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11880391
+  - lang: nl
+    role: translation
+    text: Weg in Häme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11880391
+  - lang: de
+    role: translation
+    text: Straße in Häme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11880391
+  - lang: es
+    role: translation
+    text: Carretera en Häme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11880391
+  - lang: ru
+    role: translation
+    text: Дорога в Хяме
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11880391
+creator: werner-holmberg
+created: 1860
+materials: [oil paint, canvas]
+dimensions: [88.5, 103.5]
+institution: finnish-national-gallery
+inventory_number: A II 1002
+web_url: http://kokoelmat.fng.fi/app?si=A+II+1002
+wikidata_id: Q11880391
+metadata:
+  sources: [Wikidata Q11880391 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q11880391
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Werner_Holmberg_Maantie_H%C3%A4meess%C3%A4_%28Helteinen_kes%C3%A4p%C3%A4iv%C3%A4%29.JPG/1280px-Werner_Holmberg_Maantie_H%C3%A4meess%C3%A4_%28Helteinen_kes%C3%A4p%C3%A4iv%C3%A4%29.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Werner_Holmberg_Maantie_H%C3%A4meess%C3%A4_(Helteinen_kes%C3%A4p%C3%A4iv%C3%A4).JPG
+    license: Public domain
+    credit: Werner Holmberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11880391
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11880391
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11880391
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11880391
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11880391
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11880391

@@ -1,0 +1,63 @@
+public_id: 145263
+title_lang: de
+title: Italienische Berglandschaft mit Christus und den beiden Jüngern auf dem Weg nach Emmaus
+names:
+  - lang: en
+    role: translation
+    text: Italianate landscape with Christ and two disciples on the road to Emmaus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60649423
+  - lang: nl
+    role: translation
+    text: Italianiserend landschap met Christus en twee dicipelen op weg naar Emmaüs
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60649423
+creator: cornelius-van-poelenburgh
+created: 1628
+materials: [oil paint, canvas]
+dimensions: [35, 45.1]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "227"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Cornelis-van-Poelenburg/Italienische-Berglandschaft-mit-Christus-und-den-beiden-Jüngern-auf-dem-Weg-nach-Emmaus/9975B8254DA13AED2810AFA3BDF34D1E/
+wikidata_id: Q60649423
+metadata:
+  sources: [Wikidata Q60649423 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q60649423
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d1/Cornelis_van_Poelenburg_-_Emmaus_goers_kunstobjekt_00107.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Cornelis_van_Poelenburg_-_Emmaus_goers_kunstobjekt_00107.jpg
+    license: Public domain
+    credit: Cornelius van Poelenburgh
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60649423
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60649423
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60649423
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60649423
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60649423
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60649423

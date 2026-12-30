@@ -1,0 +1,56 @@
+public_id: 145013
+title_lang: de
+title: Mädchen mit blondem Haar
+names:
+  - lang: en
+    role: original
+    text: Girl with Blonde Hair
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21285711
+  - lang: fr
+    role: translation
+    text: Fille à la chevelure blonde
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21285711
+creator: helene-schjerfbeck
+created: 1916
+materials: [oil paint, canvas]
+dimensions: [56.5, 44.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "2463"
+web_url: https://staedelmuseum.de/go/ds/2463
+wikidata_id: Q21285711
+metadata:
+  sources: [Wikidata Q21285711 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Girl_with_Blonde_Hair_%28SM_2463%29.png/1280px-Girl_with_Blonde_Hair_%28SM_2463%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Girl_with_Blonde_Hair_(SM_2463).png
+    license: PDM-owner
+    credit: Helene Schjerfbeck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21285711
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21285711
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21285711
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21285711
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21285711
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21285711

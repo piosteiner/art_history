@@ -1,0 +1,84 @@
+public_id: 144977
+title_lang: de
+title: Idealbildnis einer Kurtisane als Flora
+names:
+  - lang: en
+    role: original
+    text: Idealised Portrait of a Courtesan as Flora
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787057
+  - text: Lucrezia Borgia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787057
+  - text: Idealised Portrait of a Young Woman as Flora
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787057
+  - lang: nl
+    role: translation
+    text: Geïdealiseerd portret van een courtisane als Flora
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787057
+  - lang: fr
+    role: translation
+    text: Portrait idéalisé d'une courtisane en Flore
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787057
+  - lang: it
+    role: translation
+    text: Ritratto idealizzato di Flora. La dama forse è Lucrezia Borgia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787057
+creator: bartolomeo-veneto
+created: c. 1520
+created_span: uncertain
+materials: [paint, poplar panel]
+dimensions: [43.6, 34.6, 0.9]
+institution: stadelsches-kunstinstitut
+inventory_number: "1077"
+web_url: https://sammlung.staedelmuseum.de/en/work/idealised-portrait-of-a-young-woman-as-flora
+wikidata_id: Q64787057
+metadata:
+  sources: [Wikidata Q64787057 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/lucrezia-borgia
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64787057
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/1520_Veneto_Idealbildnis_einer_Kurtisane_als_Flora_anagoria.JPG/1280px-1520_Veneto_Idealbildnis_einer_Kurtisane_als_Flora_anagoria.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:1520_Veneto_Idealbildnis_einer_Kurtisane_als_Flora_anagoria.JPG
+    license: Public domain
+    credit: Bartolomeo Veneto
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64787057
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64787057
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64787057
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64787057
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64787057
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64787057

@@ -1,0 +1,16 @@
+public_id: 143675
+name: Huis de Neufville
+kind: site
+location: [4.89016, 52.36618]
+wikidata_id: Q17235367
+metadata:
+  sources: [Wikidata Q17235367 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q17235367
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q17235367

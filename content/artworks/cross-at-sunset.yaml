@@ -1,0 +1,55 @@
+public_id: 144840
+title: Cross at Sunset
+names:
+  - lang: fr
+    role: translation
+    text: Croix au coucher du soleil
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19900707
+  - lang: zh
+    role: translation
+    text: 日落時的十字架
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19900707
+creator: thomas-cole
+created: 1848
+materials: [oil paint, canvas]
+dimensions: [81.8, 122.4]
+institution: thyssen-bornemisza-museum
+inventory_number: 96 (1980.15)
+web_url: https://www.museothyssen.org/en/collection/artists/cole-thomas/cross-sunset
+wikidata_id: Q19900707
+metadata:
+  sources: [Wikidata Q19900707 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Thomas_Cole_-_Cross_at_Sunset_%28c._1848%29.jpg/1280px-Thomas_Cole_-_Cross_at_Sunset_%28c._1848%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_Cross_at_Sunset_(c._1848).jpg
+    license: Public domain
+    credit: Thomas Cole
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19900707
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19900707
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19900707
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19900707
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19900707
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19900707

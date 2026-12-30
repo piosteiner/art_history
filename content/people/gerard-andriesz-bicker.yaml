@@ -1,0 +1,23 @@
+public_id: 143746
+name: Gerard Andriesz. Bicker
+given_name: Gerard Andriesz.
+family_name: Bicker
+kind: person
+birth: 1622
+death: 1666
+wikidata_id: Q17386802
+metadata:
+  sources: [Wikidata Q17386802 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q17386802
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q17386802
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q17386802

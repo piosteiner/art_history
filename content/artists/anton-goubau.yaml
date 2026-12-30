@@ -1,0 +1,18 @@
+public_id: 145237
+name: Anton Goubau
+given_name: Anton
+family_name: Goubau
+birth: 1616-05-27
+death: 1698-03-11
+wikidata_id: Q4775777
+metadata:
+  sources: [Wikidata Q4775777 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q4775777
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q4775777

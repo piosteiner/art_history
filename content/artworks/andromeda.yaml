@@ -1,0 +1,93 @@
+public_id: 144315
+title_lang: it
+title: Andromeda
+names:
+  - lang: en
+    role: original
+    text: Andromeda Chained to the Rocks
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1130734
+  - lang: nl
+    role: translation
+    text: Andromeda aan de rots geketend
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1130734
+  - lang: fr
+    role: translation
+    text: Andromède enchaînée
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1130734
+  - lang: de
+    role: translation
+    text: Die gefesselte Andromeda
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1130734
+  - lang: es
+    role: translation
+    text: Andrómeda
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1130734
+  - lang: ja
+    role: translation
+    text: アンドロメダ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1130734
+  - lang: ru
+    role: translation
+    text: Андромеда
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1130734
+creator: rembrandt
+created: 1630
+materials: [oil paint, panel]
+dimensions: [34, 24.5]
+institution: mauritshuis
+inventory_number: "707"
+web_url: http://www.mauritshuis.nl/en/explore/the-collection/artworks/andromeda-707/detailgegevens/
+wikidata_id: Q1130734
+metadata:
+  sources: [Wikidata Q1130734 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q1130734
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Andromeda%2C_Rembrandt_van_Rijn%2C_1630-1631%2C_Mauritshuis%2C_The_Hague.jpg/1280px-Andromeda%2C_Rembrandt_van_Rijn%2C_1630-1631%2C_Mauritshuis%2C_The_Hague.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Andromeda,_Rembrandt_van_Rijn,_1630-1631,_Mauritshuis,_The_Hague.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q1130734
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q1130734
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q1130734
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q1130734
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q1130734
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q1130734

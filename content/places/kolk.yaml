@@ -1,0 +1,16 @@
+public_id: 144311
+name: Kolk
+kind: street
+location: [4.35368, 52.01553]
+wikidata_id: Q2752010
+metadata:
+  sources: [Wikidata Q2752010 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2752010
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q2752010

@@ -1,0 +1,115 @@
+public_id: 144326
+title_lang: nl
+title: ‘Het oestereetstertje’
+names:
+  - lang: en
+    role: original
+    text: Girl Eating Oysters
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q653607
+  - text: Girl Offering Oysters
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q653607
+  - text: The Oyster Eater
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q653607
+  - lang: nl
+    role: original
+    text: Meisje oesters aanbiedend, bekend als 'het oestereetstertje'
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q653607
+  - lang: fr
+    role: translation
+    text: La Mangeuse d'huîtres
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q653607
+  - lang: de
+    role: translation
+    text: Mädchen mit Austern.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q653607
+  - lang: it
+    role: translation
+    text: Mangiatrice di ostriche
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q653607
+  - lang: es
+    role: translation
+    text: Joven comiendo ostras
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q653607
+  - lang: ja
+    role: translation
+    text: 牡蠣を食べる少女
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q653607
+  - lang: ru
+    role: translation
+    text: Девушка с устрицами
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q653607
+creator: jan-steen
+created: 1658/1660
+created_label: c. 17th century
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [20.5, 14.5]
+institution: mauritshuis
+inventory_number: "818"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/het-oestereetstertje-818/
+wikidata_id: Q653607
+metadata:
+  sources: [Wikidata Q653607 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: artwork/yablonska-bread
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q653607
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q653607
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Jan_Steen_008.jpg/1280px-Jan_Steen_008.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Steen_008.jpg
+    license: Public domain
+    credit: Jan Steen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q653607
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q653607
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q653607
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q653607
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q653607
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q653607

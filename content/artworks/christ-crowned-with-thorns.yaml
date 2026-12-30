@@ -1,0 +1,72 @@
+public_id: 144103
+title_lang: da
+title: Kristi tornekroning
+names:
+  - lang: nl
+    role: translation
+    text: De doornenkroning
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20276432
+  - lang: de
+    role: translation
+    text: Dornenkrönung
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20276432
+  - lang: it
+    role: translation
+    text: Cristo incoronato di spine
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20276432
+  - lang: en
+    role: translation
+    text: Christ Crowned with Thorns
+creator: hendrick-ter-brugghen
+created: 1620
+materials: [oil paint, canvas]
+dimensions: [207, 240]
+institution: statens-museum-for-kunst
+inventory_number: KMSsp365
+web_url: https://collection.smk.dk/#/en/detail/KMSsp365
+wikidata_id: Q20276432
+metadata:
+  sources: [Wikidata Q20276432 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20276432
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Hendrick_Brugghen_-_Christ_Crowned_with_Thorns_%28Kristi_Tornekroning%29_-_c_1620_-_National_Gallery_of_Denmark.jpg/1280px-Hendrick_Brugghen_-_Christ_Crowned_with_Thorns_%28Kristi_Tornekroning%29_-_c_1620_-_National_Gallery_of_Denmark.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hendrick_Brugghen_-_Christ_Crowned_with_Thorns_(Kristi_Tornekroning)_-_c_1620_-_National_Gallery_of_Denmark.jpg
+    license: CC0
+    credit: Hendrick ter Brugghen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20276432
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20276432
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20276432
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20276432
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20276432
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20276432

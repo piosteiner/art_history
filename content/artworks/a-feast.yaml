@@ -1,0 +1,53 @@
+public_id: 144191
+title_lang: da
+title: Et gæstebud
+names:
+  - lang: nl
+    role: translation
+    text: Een banket
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20440915
+  - lang: en
+    role: translation
+    text: A Feast
+creator: isaac-isaacsz
+created: 1622
+materials: [oil paint, canvas]
+dimensions: [251, 308]
+institution: statens-museum-for-kunst
+inventory_number: KMSsp228
+web_url: https://collection.smk.dk/#/en/detail/KMSsp228
+wikidata_id: Q20440915
+metadata:
+  sources: [Wikidata Q20440915 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/8e/Isaac_Isaacsz_-_A_Feast_-_KMSsp228_-_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Isaac_Isaacsz_-_A_Feast_-_KMSsp228_-_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Isaac Isaacsz
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20440915
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20440915
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20440915
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20440915
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20440915
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20440915

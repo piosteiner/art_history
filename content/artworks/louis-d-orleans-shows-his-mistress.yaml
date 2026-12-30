@@ -1,0 +1,70 @@
+public_id: 144845
+title_lang: es
+title: El duque de Orléans mostrando a su amante
+names:
+  - text: Louis d'Orléans montrant sa maîtresse
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17280639
+  - text: The Duke of Orléans showing his Lover
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17280639
+  - lang: en
+    role: translation
+    text: Louis d'Orleans shows his mistress
+creator: eugene-delacroix
+created: 1825/1826
+created_label: c. 1820s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [35, 25.5]
+institution: thyssen-bornemisza-museum
+inventory_number: 127 (1977.19)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/455
+wikidata_id: Q17280639
+metadata:
+  sources: [Wikidata Q17280639 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/louis-i-duke-of-orleans
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17280639
+  - type: depicts_person
+    to: person/mariette-d-enghien
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17280639
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Delacroix_Louis_dOrleans_devoilant_une_maitresse.jpg/1280px-Delacroix_Louis_dOrleans_devoilant_une_maitresse.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Delacroix_Louis_dOrleans_devoilant_une_maitresse.jpg
+    license: Public domain
+    credit: Eugène Delacroix
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17280639
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17280639
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17280639
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17280639
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17280639
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17280639

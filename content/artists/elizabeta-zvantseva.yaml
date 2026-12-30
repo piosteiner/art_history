@@ -1,0 +1,18 @@
+public_id: 144555
+name: Elizabeta Zvantseva
+given_name: Elizabeta
+family_name: Zvantseva
+birth: 1864-11-30
+death: 1921-08-22
+wikidata_id: Q4189311
+metadata:
+  sources: [Wikidata Q4189311 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q4189311
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q4189311

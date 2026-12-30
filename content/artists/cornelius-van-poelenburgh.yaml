@@ -1,0 +1,18 @@
+public_id: 145260
+name: Cornelius van Poelenburgh
+given_name: Cornelius
+family_name: van Poelenburgh
+birth: 1594
+death: 1667-08-12
+wikidata_id: Q247183
+metadata:
+  sources: [Wikidata Q247183 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q247183
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q247183

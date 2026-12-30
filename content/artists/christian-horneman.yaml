@@ -1,0 +1,18 @@
+public_id: 144820
+name: Christian Horneman
+given_name: Christian
+family_name: Horneman
+birth: 1765-08-15
+death: 1844-03-07
+wikidata_id: Q4993676
+metadata:
+  sources: [Wikidata Q4993676 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q4993676
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q4993676

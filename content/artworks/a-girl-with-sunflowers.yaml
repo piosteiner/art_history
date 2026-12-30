@@ -1,0 +1,66 @@
+public_id: 144104
+title_lang: da
+title: Pigen med solsikkerne
+names:
+  - lang: fr
+    role: translation
+    text: Jeune fille aux tournesols
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20275891
+  - lang: de
+    role: translation
+    text: Mädchen mit Sonnenblumen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20275891
+  - lang: en
+    role: translation
+    text: A Girl with Sunflowers
+creator: michael-ancher
+created: 1889
+materials: [oil paint, canvas]
+dimensions: [101, 95]
+institution: statens-museum-for-kunst
+inventory_number: KMS3820
+web_url: https://collection.smk.dk/#/en/detail/KMS3820
+wikidata_id: Q20275891
+metadata:
+  sources: [Wikidata Q20275891 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/maren-brems
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20275891
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Pigen_med_solsikkerne_%28Michael_Ancher%29.jpg/1280px-Pigen_med_solsikkerne_%28Michael_Ancher%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pigen_med_solsikkerne_(Michael_Ancher).jpg
+    license: Public domain
+    credit: Michael Ancher
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20275891
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20275891
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20275891
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20275891
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20275891
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20275891

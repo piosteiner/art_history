@@ -1,0 +1,46 @@
+public_id: 145052
+title_lang: de
+title: Adam und Eva
+names:
+  - lang: en
+    role: original
+    text: Adam and Eve
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64798508
+creator: franz-von-stuck
+created: c. 1920
+created_span: uncertain
+dimensions: [98, 93.7]
+institution: stadelsches-kunstinstitut
+inventory_number: SG 1156
+web_url: https://sammlung.staedelmuseum.de/en/work/adam-and-eve-1
+wikidata_id: Q64798508
+metadata:
+  sources: [Wikidata Q64798508 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Adam_and_Eve_%28SM_sg1156%29.png/1280px-Adam_and_Eve_%28SM_sg1156%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Adam_and_Eve_(SM_sg1156).png
+    license: PDM-owner
+    credit: Stuck, Franz von Franz von Stuck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64798508
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64798508
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64798508
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64798508
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64798508

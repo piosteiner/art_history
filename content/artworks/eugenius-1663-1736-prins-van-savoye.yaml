@@ -1,0 +1,75 @@
+public_id: 143752
+title_lang: nl
+title: Eugenius (1663-1736), prins van Savoye
+names:
+  - lang: en
+    role: original
+    text: Portrait of Eugene, Prince of Savoy
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320370
+  - lang: de
+    role: original
+    text: Prinz Eugen von Savoyen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320370
+  - lang: fr
+    role: translation
+    text: Portrait d'Eugène, prince de Savoie
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320370
+  - lang: de
+    role: original
+    text: Prinz Eugen von Savoyen nach der Schlacht von Belgrad am 16. August 1717
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320370
+creator: jacob-van-schuppen
+created: 1718
+materials: [canvas, oil paint]
+dimensions: [146, 119]
+institution: rijksmuseum
+inventory_number: SK-A-373
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-373
+wikidata_id: Q17320370
+metadata:
+  sources: [Wikidata Q17320370 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/eugene-of-savoy
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17320370
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Eugenius_%281663-1736%29%2C_prins_van_Savoye_Rijksmuseum_SK-A-373.jpeg/1280px-Eugenius_%281663-1736%29%2C_prins_van_Savoye_Rijksmuseum_SK-A-373.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Eugenius_(1663-1736),_prins_van_Savoye_Rijksmuseum_SK-A-373.jpeg
+    license: Public domain
+    credit: Jacob van Schuppen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17320370
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17320370
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17320370
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17320370
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17320370
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17320370

@@ -1,0 +1,81 @@
+public_id: 144349
+title_lang: nl
+title: Het loflied van Simeon
+names:
+  - lang: en
+    role: original
+    text: Simeon's Song of Praise
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275824
+  - lang: fr
+    role: translation
+    text: La Prière de Siméon
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275824
+  - lang: de
+    role: translation
+    text: Simeons Lobgesang
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275824
+  - lang: it
+    role: translation
+    text: La preghiera di Simeone
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275824
+  - lang: ja
+    role: translation
+    text: シメオンの賛歌 (レンブラント)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275824
+creator: rembrandt
+created: 1631
+materials: [oil paint, oak panel]
+dimensions: [60.9, 47.9]
+institution: mauritshuis
+inventory_number: "145"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/het-loflied-van-simeon-145/
+wikidata_id: Q17275824
+metadata:
+  sources: [Wikidata Q17275824 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17275824
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Het_loflied_van_Simeon%2C_Rembrandt_van_Rijn%2C_1631%2C_Mauritshuis%2C_The_Hague.jpg/1280px-Het_loflied_van_Simeon%2C_Rembrandt_van_Rijn%2C_1631%2C_Mauritshuis%2C_The_Hague.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Het_loflied_van_Simeon,_Rembrandt_van_Rijn,_1631,_Mauritshuis,_The_Hague.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275824
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275824
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275824
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275824
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275824
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275824

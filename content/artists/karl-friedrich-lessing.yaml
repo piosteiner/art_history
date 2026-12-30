@@ -1,0 +1,18 @@
+public_id: 145019
+name: Karl Friedrich Lessing
+given_name: Karl Friedrich
+family_name: Lessing
+birth: 1808-02-15
+death: 1880-06-05
+wikidata_id: Q821537
+metadata:
+  sources: [Wikidata Q821537 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q821537
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q821537

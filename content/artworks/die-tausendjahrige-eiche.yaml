@@ -1,0 +1,56 @@
+public_id: 145102
+title_lang: de
+title: Die tausendjährige Eiche
+names:
+  - lang: en
+    role: original
+    text: The Thousand-Year-Old Oak
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790231
+  - lang: nl
+    role: translation
+    text: De Duizendjarige eik
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790231
+creator: karl-friedrich-lessing
+created: 1837
+materials: [oil paint, canvas]
+dimensions: [123, 165.7]
+institution: stadelsches-kunstinstitut
+inventory_number: "1011"
+web_url: https://sammlung.staedelmuseum.de/en/work/the-thousand-year-old-oak
+wikidata_id: Q64790231
+metadata:
+  sources: [Wikidata Q64790231 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Carl_Friedrich_Lessing_-_Die_tausendj%C3%A4hrige_Eiche_%281837%29.jpg/1280px-Carl_Friedrich_Lessing_-_Die_tausendj%C3%A4hrige_Eiche_%281837%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Lessing_-_Die_tausendj%C3%A4hrige_Eiche_(1837).jpg
+    license: Public domain
+    credit: Karl Friedrich Lessing
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64790231
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64790231
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64790231
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64790231
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64790231
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64790231

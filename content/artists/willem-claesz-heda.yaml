@@ -1,0 +1,18 @@
+public_id: 144412
+name: Willem Claesz. Heda
+given_name: Willem Claesz.
+family_name: Heda
+birth: 1594-12-14
+death: 1680-08
+wikidata_id: Q40150
+metadata:
+  sources: [Wikidata Q40150 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q40150
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q40150

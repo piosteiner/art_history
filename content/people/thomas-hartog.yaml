@@ -1,0 +1,18 @@
+public_id: 143695
+name: Thomas Hartog
+given_name: Thomas
+family_name: Hartog
+kind: person
+birth: 1947
+wikidata_id: Q112453008
+metadata:
+  sources: [Wikidata Q112453008 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q112453008
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q112453008

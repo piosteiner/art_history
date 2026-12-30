@@ -1,0 +1,16 @@
+public_id: 144371
+name: Damrak
+kind: street
+location: [4.89711, 52.37607]
+wikidata_id: Q901461
+metadata:
+  sources: [Wikidata Q901461 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q901461
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q901461

@@ -1,0 +1,79 @@
+public_id: 143851
+title_lang: nl
+title: Vanitasstilleven met zonnebloem
+names:
+  - lang: nl
+    role: original
+    text: Vanitas stilleven
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q123739592
+  - text: Roses, tulips, irises and other flowers in a vase, a skull with a wreath of morning glory, and oranges, roses, a book, a pocket watch, an opened chest with biblical scenes and a pair of stone tablets bearing the Ten Commandments on a marble ledge
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q123739592
+  - text: Still life with sunflower and jewelry box
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q123739592
+  - lang: en
+    role: translation
+    text: Vanitas Still Life with a Sunflower
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q123739592
+  - lang: de
+    role: translation
+    text: Vanitas-Stilleben
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q123739592
+creator: maria-van-oosterwijck
+created: 1670/1679
+created_label: c. 1670s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [78.7, 103.2]
+institution: rijksmuseum
+inventory_number: SK-A-5104
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-5104
+wikidata_id: Q123739592
+metadata:
+  sources: [Wikidata Q123739592 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q123739592
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Vanitas_Still_Life_with_a_Sun_Flower_by_Maria_van_Oosterwijck_Rijksmuseum_Amsterdam_SK-A-5104.jpg/1280px-Vanitas_Still_Life_with_a_Sun_Flower_by_Maria_van_Oosterwijck_Rijksmuseum_Amsterdam_SK-A-5104.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vanitas_Still_Life_with_a_Sun_Flower_by_Maria_van_Oosterwijck_Rijksmuseum_Amsterdam_SK-A-5104.jpg
+    license: Public domain
+    credit: Maria van Oosterwijck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q123739592
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q123739592
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q123739592
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q123739592
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q123739592
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q123739592

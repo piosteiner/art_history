@@ -1,0 +1,18 @@
+public_id: 144611
+name: Albert Gebhard
+given_name: Albert
+family_name: Gebhard
+birth: 1869-04-29
+death: 1937-05-15
+wikidata_id: Q5753919
+metadata:
+  sources: [Wikidata Q5753919 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q5753919
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q5753919

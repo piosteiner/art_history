@@ -1,0 +1,64 @@
+public_id: 144726
+title_lang: nl
+title: Portret van de stichter Mathias Laurin (binnenzijde linkerluik), Maria met de symbolen van de Onbevlekte Ontvangenis (middenpaneel), portret van de stichtster Françoise Ruffault (binnenzijde rechterluik)
+names:
+  - lang: en
+    role: original
+    text: Portrait of the donor Mathias Laurin (Lauwerin) (left wing), The immaculate conception (centre panel) and portrait of the donor's wife Françoise Ruffault (right wing)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22081490
+  - lang: en
+    role: original
+    text: Triptych of Immaculate Conception
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22081490
+creator: adriaen-isenbrant
+created: c. 1530
+created_span: uncertain
+materials: [tempera, panel]
+dimensions: [113, 72]
+institution: national-museum-in-warsaw
+inventory_number: M.Ob.16 MNW
+web_url: https://cyfrowe.mnw.art.pl/en/catalog/442342
+wikidata_id: Q22081490
+metadata:
+  sources: [Wikidata Q22081490 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q22081490
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Isenbrant_Immaculate_Conception.jpg/1280px-Isenbrant_Immaculate_Conception.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Isenbrant_Immaculate_Conception.jpg
+    license: Public domain
+    credit: Adriaen Isenbrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q22081490
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q22081490
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q22081490
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q22081490
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q22081490
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q22081490

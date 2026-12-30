@@ -1,0 +1,18 @@
+public_id: 144766
+name: Walenty Wańkowicz
+given_name: Walenty
+family_name: Wańkowicz
+birth: 1800-05-24
+death: 1842-05-12
+wikidata_id: Q1795226
+metadata:
+  sources: [Wikidata Q1795226 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1795226
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1795226

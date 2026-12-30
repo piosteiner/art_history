@@ -1,0 +1,18 @@
+public_id: 143980
+name: Siebe Johannes ten Cate
+given_name: Siebe Johannes
+family_name: ten Cate
+birth: 1858-02-27
+death: 1908-12-19
+wikidata_id: Q13137792
+metadata:
+  sources: [Wikidata Q13137792 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q13137792
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q13137792

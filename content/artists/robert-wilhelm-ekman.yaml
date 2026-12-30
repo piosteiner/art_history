@@ -1,0 +1,18 @@
+public_id: 144500
+name: Robert Wilhelm Ekman
+given_name: Robert Wilhelm
+family_name: Ekman
+birth: 1808-08-13
+death: 1873-02-19
+wikidata_id: Q938282
+metadata:
+  sources: [Wikidata Q938282 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q938282
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q938282

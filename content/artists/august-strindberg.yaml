@@ -1,0 +1,18 @@
+public_id: 144204
+name: August Strindberg
+given_name: August
+family_name: Strindberg
+birth: 1849-01-22
+death: 1912-05-14
+wikidata_id: Q7724
+metadata:
+  sources: [Wikidata Q7724 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q7724
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q7724

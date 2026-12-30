@@ -1,0 +1,18 @@
+public_id: 145039
+name: Barthel Beham
+given_name: Barthel
+family_name: Beham
+birth: 1502
+death: 1540
+wikidata_id: Q499934
+metadata:
+  sources: [Wikidata Q499934 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q499934
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q499934

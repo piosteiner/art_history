@@ -1,0 +1,68 @@
+public_id: 143613
+title_lang: nl
+title: Binnenhuis met vrouwen bij een linnenkast
+names:
+  - lang: en
+    role: original
+    text: Interior with Women beside a Linen Cupboard
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9376181
+  - lang: fr
+    role: translation
+    text: L'Armoire à linge
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9376181
+  - lang: es
+    role: translation
+    text: El armario de la ropa blanca
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9376181
+  - lang: ja
+    role: translation
+    text: リネン箪笥の側に立つ女性たちのいる室内
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9376181
+creator: pieter-de-hooch
+created: 1663
+materials: [canvas, oil paint]
+dimensions: [70, 75.5]
+institution: rijksmuseum
+inventory_number: SK-C-1191
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-1191
+wikidata_id: Q9376181
+metadata:
+  sources: [Wikidata Q9376181 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Pieter_de_Hooch_-_At_the_Linen_Closet.jpg/1280px-Pieter_de_Hooch_-_At_the_Linen_Closet.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pieter_de_Hooch_-_At_the_Linen_Closet.jpg
+    license: Public domain
+    credit: Pieter de Hooch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q9376181
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q9376181
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q9376181
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q9376181
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q9376181
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q9376181

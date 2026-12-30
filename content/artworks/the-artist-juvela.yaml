@@ -1,0 +1,49 @@
+public_id: 144617
+title_lang: fi
+title: Taiteilija Juvela
+names:
+  - lang: en
+    role: translation
+    text: The artist Juvela
+creator: onni-muusari
+created: 1912
+dimensions: [8.5, 13]
+institution: finnish-national-gallery
+inventory_number: A-2002-356
+web_url: http://kokoelmat.fng.fi/app?si=A-2002-356
+wikidata_id: Q11896061
+metadata:
+  sources: [Wikidata Q11896061 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/lennu-juvela
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11896061
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Onni_Muusari_-_The_artist_Juvela_-_A-2002-356_-_Finnish_National_Gallery.jpg/1280px-Onni_Muusari_-_The_artist_Juvela_-_A-2002-356_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Onni_Muusari_-_The_artist_Juvela_-_A-2002-356_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Onni Muusari
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11896061
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11896061
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11896061
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11896061
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11896061

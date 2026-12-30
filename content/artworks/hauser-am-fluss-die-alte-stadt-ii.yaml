@@ -1,0 +1,63 @@
+public_id: 144897
+title_lang: de
+title: Häuser am Fluss (Die alte Stadt II)
+names:
+  - lang: en
+    role: translation
+    text: Houses on the River (The Old Town)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712898
+  - lang: es
+    role: translation
+    text: Casas junto al río. La ciudad vieja
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712898
+creator: egon-schiele
+created: 1914
+materials: [oil paint, canvas]
+dimensions: [100, 120.5]
+institution: thyssen-bornemisza-museum
+inventory_number: 739 (1978.81)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/890
+wikidata_id: Q21712898
+metadata:
+  sources: [Wikidata Q21712898 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/cesky-krumlov
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21712898
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Egon_Schiele_-_H%C3%A4user_am_Fluss.jpg/1280px-Egon_Schiele_-_H%C3%A4user_am_Fluss.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_H%C3%A4user_am_Fluss.jpg
+    license: Public domain
+    credit: Egon Schiele
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21712898
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21712898
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21712898
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21712898
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21712898
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21712898

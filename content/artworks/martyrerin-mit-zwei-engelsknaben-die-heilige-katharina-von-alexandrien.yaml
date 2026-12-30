@@ -1,0 +1,69 @@
+public_id: 144961
+title_lang: de
+title: Märtyrerin mit zwei Engelsknaben (Die heilige Katharina von Alexandrien?)
+names:
+  - lang: en
+    role: original
+    text: Female Martyr with Angels (Saint Catherine of Alexandria?)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3949270
+  - lang: en
+    role: original
+    text: Saint with two angels
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3949270
+  - lang: it
+    role: translation
+    text: Santa con due angeli
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3949270
+creator: parmigianino
+created: 1523
+materials: [oil paint, panel]
+dimensions: [26, 19]
+institution: stadelsches-kunstinstitut
+inventory_number: "1496"
+web_url: https://sammlung.staedelmuseum.de/en/work/female-martyr-with-angels
+wikidata_id: Q3949270
+metadata:
+  sources: [Wikidata Q3949270 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q3949270
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Parmigianino%2C_Santa_con_due_angeli.jpg/1280px-Parmigianino%2C_Santa_con_due_angeli.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Parmigianino,_Santa_con_due_angeli.jpg
+    license: Public domain
+    credit: Parmigianino
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3949270
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3949270
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3949270
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3949270
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3949270
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3949270

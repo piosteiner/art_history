@@ -1,0 +1,18 @@
+public_id: 144879
+name: Tobias Verhaecht
+given_name: Tobias
+family_name: Verhaecht
+birth: 1561
+death: 1631
+wikidata_id: Q1860598
+metadata:
+  sources: [Wikidata Q1860598 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1860598
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1860598

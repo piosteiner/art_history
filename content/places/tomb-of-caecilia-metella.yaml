@@ -1,0 +1,16 @@
+public_id: 144950
+name: Tomb of Caecilia Metella
+kind: archaeological
+location: [12.5207, 41.85201]
+wikidata_id: Q1540920
+metadata:
+  sources: [Wikidata Q1540920 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1540920
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1540920

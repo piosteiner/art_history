@@ -1,0 +1,67 @@
+public_id: 145072
+title_lang: de
+title: Taufe Christi
+names:
+  - lang: en
+    role: original
+    text: The Baptism of Christ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64799399
+  - text: Baptism of Jesus Christ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64799399
+creator: giovanni-battista-crespi
+created: 1601
+materials: [oil paint, canvas]
+dimensions: [209, 265.7]
+institution: stadelsches-kunstinstitut
+inventory_number: "1527"
+web_url: https://sammlung.staedelmuseum.de/en/work/the-baptism-of-christ
+wikidata_id: Q64799399
+metadata:
+  sources: [Wikidata Q64799399 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64799399
+  - type: depicts_person
+    to: person/john-the-baptist
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64799399
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/The_Baptism_of_Christ_%28SM_1527%29.png/1280px-The_Baptism_of_Christ_%28SM_1527%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:The_Baptism_of_Christ_(SM_1527).png
+    license: PDM-owner
+    credit: Giovanni Battista Crespi
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64799399
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64799399
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64799399
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64799399
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64799399
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64799399

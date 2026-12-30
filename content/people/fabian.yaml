@@ -1,0 +1,21 @@
+public_id: 145105
+name: Fabian
+kind: person
+birth: 200/209
+death: 250-01-20
+wikidata_id: Q131159
+metadata:
+  sources: [Wikidata Q131159 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q131159
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q131159
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q131159

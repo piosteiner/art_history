@@ -1,0 +1,58 @@
+public_id: 144733
+title_lang: pl
+title: Portret konny Paskiewicza
+names:
+  - lang: en
+    role: original
+    text: Equestrian portrait of Mr. Paskiewicz
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17749862
+creator: january-suchodolski
+created: c. 1841
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [86.5, 71]
+institution: national-museum-in-warsaw
+inventory_number: MP 2801
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=5103&from=latest
+wikidata_id: Q17749862
+metadata:
+  sources: [Wikidata Q17749862 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/ivan-paskevich
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17749862
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e0/Ivan_Paskevich_on_horseback.PNG
+    source_url: https://commons.wikimedia.org/wiki/File:Ivan_Paskevich_on_horseback.PNG
+    license: Public domain
+    credit: January Suchodolski
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17749862
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17749862
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17749862
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17749862
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17749862
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17749862

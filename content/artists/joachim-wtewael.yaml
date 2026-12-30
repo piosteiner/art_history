@@ -1,0 +1,18 @@
+public_id: 144333
+name: Joachim Wtewael
+given_name: Joachim
+family_name: Wtewael
+birth: 1566
+death: 1638-08-01
+wikidata_id: Q541644
+metadata:
+  sources: [Wikidata Q541644 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q541644
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q541644

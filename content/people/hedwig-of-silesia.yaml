@@ -1,0 +1,21 @@
+public_id: 144713
+name: Hedwig of Silesia
+kind: person
+birth: 1174-10-23
+death: 1243-10-15
+wikidata_id: Q57520
+metadata:
+  sources: [Wikidata Q57520 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q57520
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q57520
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q57520

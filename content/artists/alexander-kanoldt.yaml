@@ -1,0 +1,18 @@
+public_id: 145202
+name: Alexander Kanoldt
+given_name: Alexander
+family_name: Kanoldt
+birth: 1881-09-29
+death: 1939-01-24
+wikidata_id: Q62544
+metadata:
+  sources: [Wikidata Q62544 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q62544
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q62544

@@ -1,0 +1,23 @@
+public_id: 144306
+name: Nicolaes Tulp
+given_name: Nicolaes
+family_name: Tulp
+kind: person
+birth: 1593-10-09
+death: 1674-09-12
+wikidata_id: Q630646
+metadata:
+  sources: [Wikidata Q630646 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q630646
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q630646
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q630646

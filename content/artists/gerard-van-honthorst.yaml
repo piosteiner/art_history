@@ -1,0 +1,18 @@
+public_id: 143757
+name: Gerard van Honthorst
+given_name: Gerard
+family_name: van Honthorst
+birth: 1592-11-04
+death: 1656-04-27
+wikidata_id: Q314548
+metadata:
+  sources: [Wikidata Q314548 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q314548
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q314548

@@ -1,0 +1,93 @@
+public_id: 144947
+title_lang: de
+title: Goethe in der römischen Campagna
+names:
+  - Portrait of Goethe in the Roman Campagna
+  - lang: nl
+    role: translation
+    text: Goethe in de Campagna
+  - lang: fr
+    role: translation
+    text: Goethe dans la campagne romaine
+  - lang: de
+    role: original
+    text: Goethe in der Campagna
+  - lang: it
+    role: translation
+    text: Goethe nella campagna romana
+  - lang: es
+    role: translation
+    text: Goethe en la campiña romana
+  - lang: ru
+    role: translation
+    text: Портрет Гете в Кампаньи
+  - lang: en
+    role: translation
+    text: Goethe in the Roman Campagna
+creator: johann-heinrich-wilhelm-tischbein
+created: 1787
+materials: [oil paint, canvas]
+dimensions: [166, 210.3]
+institution: stadelsches-kunstinstitut
+inventory_number: "1157"
+web_url: https://www.staedelmuseum.de/go/ds/1157
+wikidata_id: Q481447
+metadata:
+  sources: [Wikidata Q481447 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/monte-cavo
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q481447
+  - type: depicts
+    to: place/roman-campagna
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q481447
+  - type: depicts
+    to: place/tomb-of-caecilia-metella
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q481447
+  - type: depicts_person
+    to: person/johann-wolfgang-von-goethe
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q481447
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Goethe_in_the_Roman_Campagna_%28SM_1157%29.png/1280px-Goethe_in_the_Roman_Campagna_%28SM_1157%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Goethe_in_the_Roman_Campagna_(SM_1157).png
+    license: PDM-owner
+    credit: Johann Heinrich Wilhelm Tischbein
+identifiers:
+  gnd: 4415344-2
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q481447
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q481447
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q481447
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q481447
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q481447
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q481447

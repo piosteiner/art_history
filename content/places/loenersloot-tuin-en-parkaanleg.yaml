@@ -1,0 +1,16 @@
+public_id: 145044
+name: "Loenersloot: tuin- en parkaanleg"
+kind: site
+location: [4.99594, 52.22943]
+wikidata_id: Q17463333
+metadata:
+  sources: [Wikidata Q17463333 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q17463333
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q17463333

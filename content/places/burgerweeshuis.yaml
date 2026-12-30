@@ -1,0 +1,16 @@
+public_id: 144960
+name: Burgerweeshuis
+kind: site
+location: [4.89059, 52.37042]
+wikidata_id: Q1909968
+metadata:
+  sources: [Wikidata Q1909968 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1909968
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1909968

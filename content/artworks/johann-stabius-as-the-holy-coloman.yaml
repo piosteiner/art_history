@@ -1,0 +1,45 @@
+public_id: 143910
+title_lang: nl
+title: Heilige KolomanS. Colomanni effigies
+names:
+  - text: Heilige Koloman
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q100905723
+  - text: S. Colomanni effigies
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q100905723
+  - lang: en
+    role: translation
+    text: Johann Stabius as the Holy Coloman
+creator: hans-springinklee
+created: 1513
+institution: rijksmuseum
+inventory_number: RP-P-1905-2499
+web_url: https://www.rijksmuseum.nl/en/collection/RP-P-1905-2499
+wikidata_id: Q100905723
+metadata:
+  sources: [Wikidata Q100905723 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Heilige_Koloman_S._Colomanni_effigies_%28titel_op_object%29%2C_RP-P-1905-2499.jpg/1280px-Heilige_Koloman_S._Colomanni_effigies_%28titel_op_object%29%2C_RP-P-1905-2499.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Heilige_Koloman_S._Colomanni_effigies_(titel_op_object),_RP-P-1905-2499.jpg
+    license: CC0
+    credit: Rijksmuseum
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q100905723
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q100905723
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q100905723
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q100905723

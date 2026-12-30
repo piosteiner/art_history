@@ -1,0 +1,16 @@
+public_id: 144126
+name: Amalfi Cathedral
+kind: site
+location: [14.60306, 40.63444]
+wikidata_id: Q686306
+metadata:
+  sources: [Wikidata Q686306 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q686306
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q686306

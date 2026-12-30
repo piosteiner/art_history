@@ -1,0 +1,75 @@
+public_id: 145110
+title_lang: de
+title: Madonna mit Kind und den Heiligen Hieronymus und Franziskus
+names:
+  - lang: en
+    role: original
+    text: Virgin and Child with Saints Jerome and Francis
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790982
+  - lang: nl
+    role: translation
+    text: Maria met kind, de HH. Hieronymus en Franciscus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790982
+  - lang: fr
+    role: translation
+    text: Vierge à l'Enfant, avec saint Jérôme et saint François
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790982
+creator: petrus-christus
+created: 1457
+materials: [oil paint, panel]
+dimensions: [46.7, 44.6]
+institution: stadelsches-kunstinstitut
+inventory_number: "920"
+web_url: https://sammlung.staedelmuseum.de/en/work/virgin-and-child-with-saints-jerome-and-francis
+wikidata_id: Q64790982
+metadata:
+  sources: [Wikidata Q64790982 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jerome
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64790982
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64790982
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Petrus_Christus_-_Virgin_and_Child_with_Saints_Jerome_and_Francis.jpg/1280px-Petrus_Christus_-_Virgin_and_Child_with_Saints_Jerome_and_Francis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Petrus_Christus_-_Virgin_and_Child_with_Saints_Jerome_and_Francis.jpg
+    license: Public domain
+    credit: Petrus Christus
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64790982
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64790982
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64790982
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64790982
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64790982
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64790982

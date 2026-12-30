@@ -1,0 +1,52 @@
+public_id: 143837
+title_lang: nl
+title: Oranjefeest ca. 1890
+names:
+  - lang: en
+    role: original
+    text: Orange Festival
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17331164
+creator: jacobus-van-looy
+created: 1890/1892
+created_label: c. 1890s
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [112, 160]
+institution: rijksmuseum
+inventory_number: SK-A-2909
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2909
+wikidata_id: Q17331164
+metadata:
+  sources: [Wikidata Q17331164 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Jacobus_van_Looy-Oranjefest-03909_%28cropped%29.jpg/1280px-Jacobus_van_Looy-Oranjefest-03909_%28cropped%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jacobus_van_Looy-Oranjefest-03909_(cropped).jpg
+    license: CC0
+    credit: Jacobus van Looy
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17331164
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17331164
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17331164
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17331164
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17331164
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17331164

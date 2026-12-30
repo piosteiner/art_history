@@ -1,0 +1,83 @@
+public_id: 143640
+title_lang: nl
+title: De Vaandeldrager
+names:
+  - text: The Flag Bearer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21467444
+  - text: A Standard-Bearer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21467444
+  - lang: en
+    role: translation
+    text: The Standard Bearer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21467444
+  - lang: fr
+    role: translation
+    text: Le Porte-drapeau
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21467444
+  - lang: de
+    role: translation
+    text: Der Fahnenträger
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21467444
+creator: rembrandt
+created: 1636
+materials: [oil paint, canvas]
+dimensions: [118.8, 96.8]
+institution: rijksmuseum
+inventory_number: SK-A-5092
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-5092
+wikidata_id: Q21467444
+metadata:
+  sources: [Wikidata Q21467444 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q21467444
+  - type: depicts_person
+    to: artist/rembrandt
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21467444
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/cc/Rembrandt_-_De_vaandeldrager_%28Q21467444%29.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_-_De_vaandeldrager_(Q21467444).jpeg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21467444
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21467444
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21467444
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21467444
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21467444
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21467444

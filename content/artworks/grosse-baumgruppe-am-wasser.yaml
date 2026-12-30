@@ -1,0 +1,68 @@
+public_id: 145206
+title_lang: de
+title: Grosse Baumgruppe am Wasser
+names:
+  - lang: en
+    role: translation
+    text: Grove of Large Oak Trees at the Edge of a Pond
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20857280
+  - lang: nl
+    role: translation
+    text: Eikenbos bij een vijver
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20857280
+  - lang: fr
+    role: translation
+    text: Bosquet du grand chêne arbres au bord d'un étang
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20857280
+  - lang: es
+    role: translation
+    text: Bosque de grandes árboles de roble en el borde de un estanque
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20857280
+creator: jacob-van-ruisdael
+created: 1665
+materials: [oil paint, canvas]
+dimensions: [101, 123]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2565"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Jacob-Isaackszoon-van-Ruisdael/Grosse-Baumgruppe-am-Wasser/9A65BA0F498B13DBD6A95E8C4FF280D0/
+wikidata_id: Q20857280
+metadata:
+  sources: [Wikidata Q20857280 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Jacob_van_Ruisdael_-_Grove_of_Large_Oak_Trees_at_the_Edge_of_a_Pond.jpg/1280px-Jacob_van_Ruisdael_-_Grove_of_Large_Oak_Trees_at_the_Edge_of_a_Pond.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jacob_van_Ruisdael_-_Grove_of_Large_Oak_Trees_at_the_Edge_of_a_Pond.jpg
+    license: Public domain
+    credit: Jacob van Ruisdael
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20857280
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20857280
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20857280
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20857280
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20857280
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20857280

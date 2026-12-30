@@ -1,0 +1,33 @@
+public_id: 145134
+title: Caryatid
+creator: raphael
+created: c. 1520
+created_span: uncertain
+institution: stadelsches-kunstinstitut
+inventory_number: 421 Z
+web_url: https://sammlung.staedelmuseum.de/en/work/caryatid-1
+wikidata_id: Q114697788
+metadata:
+  sources: [Wikidata Q114697788 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Raphael_-_Caryatid%2C_c1520_-%28SM_421Z%29.png/1280px-Raphael_-_Caryatid%2C_c1520_-%28SM_421Z%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Raphael_-_Caryatid,_c1520_-(SM_421Z).png
+    license: PDM-owner
+    credit: Raphael
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q114697788
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q114697788
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q114697788
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q114697788

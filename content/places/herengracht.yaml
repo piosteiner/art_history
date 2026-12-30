@@ -1,0 +1,16 @@
+public_id: 143690
+name: Herengracht
+kind: street
+location: [4.8868, 52.36759]
+wikidata_id: Q2623129
+metadata:
+  sources: [Wikidata Q2623129 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2623129
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q2623129

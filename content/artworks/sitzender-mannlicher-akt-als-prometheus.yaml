@@ -1,0 +1,57 @@
+public_id: 145162
+title_lang: de
+title: Sitzender männlicher Akt als Prometheus
+names:
+  - lang: en
+    role: translation
+    text: Prometheus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60668275
+  - lang: fr
+    role: translation
+    text: Prométhée enchaîné
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60668275
+creator: jean-baptiste-marie-pierre
+created: c. 1737
+created_span: uncertain
+materials: [oil paint]
+dimensions: [151, 105]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "482"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Jean-Baptiste-Marie-Pierre/Sitzender-männlicher-Akt-als-Prometheus/70F992854866B8104BF82CAA28256C2C/
+wikidata_id: Q60668275
+metadata:
+  sources: [Wikidata Q60668275 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c5/Jean-Baptiste_Marie_Pierre_-_Sitzender_m%C3%A4nnlicher_Akt_als_Prometheus_-_482_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Marie_Pierre_-_Sitzender_m%C3%A4nnlicher_Akt_als_Prometheus_-_482_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Jean-Baptiste Marie Pierre
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60668275
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60668275
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60668275
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60668275
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60668275
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60668275

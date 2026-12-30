@@ -1,0 +1,73 @@
+public_id: 145042
+title_lang: de
+title: Schloss Loenersloot in Holland
+names:
+  - lang: nl
+    role: translation
+    text: Gezicht op kasteel Loenersloot, ca. 1665-1670
+  - lang: de
+    role: original
+    text: Schloß Loenersloot in Holland
+  - lang: en
+    role: translation
+    text: Loenerslot Castle in Holland
+creator: jan-van-der-heyden
+created: c. 1668
+created_span: uncertain
+materials: [oil paint, oak panel]
+dimensions: [22, 29]
+institution: stadelsches-kunstinstitut
+inventory_number: "590"
+web_url: https://sammlung.staedelmuseum.de/en/work/loenerslot-castle-in-holland
+wikidata_id: Q57399688
+metadata:
+  sources: [Wikidata Q57399688 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/angstel-river
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q57399688
+  - type: depicts
+    to: place/loenersloot
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q57399688
+  - type: depicts
+    to: place/loenersloot-tuin-en-parkaanleg
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q57399688
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/1668_van_der_Heyden_Schloss_Loenersloot_in_Holland_anagoria.JPG/1280px-1668_van_der_Heyden_Schloss_Loenersloot_in_Holland_anagoria.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:1668_van_der_Heyden_Schloss_Loenersloot_in_Holland_anagoria.JPG
+    license: Public domain
+    credit: Jan van der Heyden
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q57399688
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q57399688
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q57399688
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q57399688
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q57399688
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q57399688

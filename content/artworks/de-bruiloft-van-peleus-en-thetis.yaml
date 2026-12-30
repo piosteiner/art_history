@@ -1,0 +1,75 @@
+public_id: 144448
+title_lang: nl
+title: De bruiloft van Peleus en Thetis
+names:
+  - lang: en
+    role: original
+    text: The Wedding of Peleus and Thetis
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17524356
+  - lang: en
+    role: original
+    text: The Marriage of Peleus and Thetis
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17524356
+  - lang: de
+    role: translation
+    text: Die Hochzeit von Peleus und Thetis
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17524356
+  - lang: it
+    role: translation
+    text: nozze di peleo e teti
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17524356
+creator: cornelis-van-haarlem
+created: 1592
+materials: [oil paint, canvas]
+dimensions: [246, 419]
+institution: mauritshuis
+inventory_number: "23"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/de-bruiloft-van-peleus-en-thetis-23/
+wikidata_id: Q17524356
+metadata:
+  sources: [Wikidata Q17524356 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17524356
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Cornelis_Cornelisz_van_Haarlem_-_The_Wedding_of_Peleus_and_Thetis_-_23_-_Mauritshuis.jpg/1280px-Cornelis_Cornelisz_van_Haarlem_-_The_Wedding_of_Peleus_and_Thetis_-_23_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Cornelis_Cornelisz_van_Haarlem_-_The_Wedding_of_Peleus_and_Thetis_-_23_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Cornelis van Haarlem
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17524356
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17524356
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17524356
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17524356
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17524356
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17524356

@@ -1,0 +1,23 @@
+public_id: 144498
+name: Klaus Fleming
+given_name: Klaus
+family_name: Fleming
+kind: person
+birth: 1535
+death: 1597-04-13
+wikidata_id: Q553569
+metadata:
+  sources: [Wikidata Q553569 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q553569
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q553569
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q553569

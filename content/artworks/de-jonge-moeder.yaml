@@ -1,0 +1,98 @@
+public_id: 144323
+title_lang: nl
+title: "'De jonge moeder'"
+names:
+  - lang: en
+    role: original
+    text: "'The Young Mother'"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11787973
+  - lang: en
+    role: original
+    text: The Young Mother
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11787973
+  - lang: nl
+    role: original
+    text: De jonge moeder
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11787973
+  - lang: fr
+    role: translation
+    text: La Jeune Mère
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11787973
+  - lang: de
+    role: translation
+    text: Die junge Mutter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11787973
+  - lang: it
+    role: translation
+    text: La giovane madre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11787973
+  - lang: es
+    role: translation
+    text: La joven madre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11787973
+  - lang: ja
+    role: translation
+    text: 若き母 (ドウ)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11787973
+  - lang: ru
+    role: translation
+    text: Молодая мать
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11787973
+creator: gerrit-dou
+created: 1658
+materials: [oil paint, panel]
+dimensions: [73.7, 55.5]
+institution: mauritshuis
+inventory_number: "32"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/de-jonge-moeder-32/
+wikidata_id: Q11787973
+metadata:
+  sources: [Wikidata Q11787973 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Gerrit_Dou_-_%27The_Young_Mother%27_-_32_-_Mauritshuis.jpg/1280px-Gerrit_Dou_-_%27The_Young_Mother%27_-_32_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gerrit_Dou_-_%27The_Young_Mother%27_-_32_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Gerrit Dou
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11787973
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11787973
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11787973
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11787973
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11787973
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11787973

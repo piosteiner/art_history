@@ -1,0 +1,109 @@
+public_id: 144321
+title_lang: nl
+title: Man die een vrouw geld aanbiedt
+names:
+  - lang: en
+    role: original
+    text: Man Offering Money to a Young Woman
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5901183
+  - text: Interior with a man offering money to a young woman
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5901183
+  - lang: en
+    role: original
+    text: The Proposition
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5901183
+  - lang: fr
+    role: translation
+    text: La Proposition
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5901183
+  - lang: de
+    role: translation
+    text: Der Vorschlag
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5901183
+  - lang: it
+    role: translation
+    text: Un uomo offre denaro a una giovane donna
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5901183
+  - lang: es
+    role: translation
+    text: Hombre ofreciendo dinero a una mujer joven
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5901183
+  - lang: ja
+    role: translation
+    text: 誘い (レイステル)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5901183
+  - lang: ru
+    role: translation
+    text: Мужчина, предлагающий деньги молодой женщине
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5901183
+creator: judith-leyster
+created: 1631
+materials: [oil paint, panel]
+dimensions: [30.8, 24.2]
+institution: mauritshuis
+inventory_number: "564"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/man-die-een-vrouw-geld-aanbiedt-564/
+wikidata_id: Q5901183
+metadata:
+  sources: [Wikidata Q5901183 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q5901183
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q5901183
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Judith_Leyster_-_Man_Offering_Money_to_a_Young_Woman_-_564_-_Mauritshuis.jpg/1280px-Judith_Leyster_-_Man_Offering_Money_to_a_Young_Woman_-_564_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Judith_Leyster_-_Man_Offering_Money_to_a_Young_Woman_-_564_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Judith Leyster
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q5901183
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q5901183
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q5901183
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q5901183
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q5901183
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q5901183

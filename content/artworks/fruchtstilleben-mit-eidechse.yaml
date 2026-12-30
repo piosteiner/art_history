@@ -1,0 +1,69 @@
+public_id: 145258
+title_lang: de
+title: Fruchtstilleben mit Eidechse
+names:
+  - lang: en
+    role: translation
+    text: Fruit Still life with Lizard
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646597
+  - lang: nl
+    role: translation
+    text: Vruchtenstilleven met hagedis
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646597
+  - lang: de
+    role: original
+    text: Fruchtstillleben von Trauben und Pfirsichen mit einer Eidechse
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646597
+creator: abraham-mignon
+created: 1670
+materials: [oil paint, oak panel]
+dimensions: [40.5, 35.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "373"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Abraham-Mignon/Fruchtstilleben-mit-Eidechse/DB0CC0AA4124B90C8880C38A779D1A8B/
+wikidata_id: Q60646597
+metadata:
+  sources: [Wikidata Q60646597 (retrieved 2026-12-29)]
+relationships:
+  - type: co_creator
+    to: artist/jacob-van-walscapelle
+    sources:
+      - accessed: 2026-12-29
+        property: P170
+        wikidata: Q60646597
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/40/Abraham_Mignon_-_Fruit_still_life_with_lizard.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Abraham_Mignon_-_Fruit_still_life_with_lizard.jpg
+    license: Public domain
+    credit: Abraham Mignon
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60646597
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60646597
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60646597
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60646597
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60646597
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60646597

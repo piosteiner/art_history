@@ -1,0 +1,16 @@
+public_id: 144081
+name: Seine
+kind: natural
+location: [0.1175, 49.43472]
+wikidata_id: Q1471
+metadata:
+  sources: [Wikidata Q1471 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1471
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1471

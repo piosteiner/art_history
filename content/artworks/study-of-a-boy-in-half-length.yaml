@@ -1,0 +1,58 @@
+public_id: 143930
+title_lang: nl
+title: Studie van een jongen ten halven lijve
+names:
+  - text: Portrait of a boy at half-length
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319985
+  - lang: de
+    role: translation
+    text: Studie eines Jungen in halber Länge
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319985
+  - lang: en
+    role: translation
+    text: Study of a boy in half-length
+creator: jean-etienne-liotard
+created: 1730s
+created_span: uncertain
+materials: [pastel crayon, paper]
+dimensions: [46, 35.5]
+institution: rijksmuseum
+inventory_number: SK-A-243
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-243
+wikidata_id: Q17319985
+metadata:
+  sources: [Wikidata Q17319985 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Jean-%C3%89tienne_Liotard_-_Studie_van_een_jongen_ter_halve_lijve.jpg/1280px-Jean-%C3%89tienne_Liotard_-_Studie_van_een_jongen_ter_halve_lijve.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jean-%C3%89tienne_Liotard_-_Studie_van_een_jongen_ter_halve_lijve.jpg
+    license: Public domain
+    credit: Jean-Étienne Liotard
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319985
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319985
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319985
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319985
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319985
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319985

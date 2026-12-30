@@ -1,0 +1,18 @@
+public_id: 144171
+name: Lorenz Frølich
+given_name: Lorenz
+family_name: Frølich
+birth: 1820-10-25
+death: 1908-10-25
+wikidata_id: Q373753
+metadata:
+  sources: [Wikidata Q373753 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q373753
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q373753

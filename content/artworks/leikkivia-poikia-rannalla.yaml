@@ -1,0 +1,66 @@
+public_id: 144506
+title_lang: fi
+title: Leikkiviä poikia rannalla
+names:
+  - text: Children Playing on the Shore
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11875353
+  - lang: en
+    role: translation
+    text: Boys Playing on the Shore
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11875353
+  - lang: fr
+    role: translation
+    text: Garçons qui jouent à la plage
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11875353
+  - lang: de
+    role: translation
+    text: Spielende Jungen am Strand
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11875353
+creator: albert-edelfelt
+created: 1884
+materials: [oil paint, canvas]
+dimensions: [90, 107.5]
+institution: finnish-national-gallery
+inventory_number: A III 1755
+web_url: http://kokoelmat.fng.fi/app?si=A+III+1755
+wikidata_id: Q11875353
+metadata:
+  sources: [Wikidata Q11875353 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Albert_Edelfelt_-_Boys_Playing_on_the_Shore_-_Google_Art_Project.jpg/1280px-Albert_Edelfelt_-_Boys_Playing_on_the_Shore_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Boys_Playing_on_the_Shore_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Albert Edelfelt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11875353
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11875353
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11875353
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11875353
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11875353
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11875353

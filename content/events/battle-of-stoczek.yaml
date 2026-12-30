@@ -1,0 +1,16 @@
+public_id: 144741
+name: Battle of Stoczek
+period: 1831-02-14
+location: [21.96667, 51.96667]
+wikidata_id: Q2288966
+metadata:
+  sources: [Wikidata Q2288966 (retrieved 2026-12-29)]
+sources:
+  period:
+    - accessed: 2026-12-29
+      property: P585
+      wikidata: Q2288966
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q2288966

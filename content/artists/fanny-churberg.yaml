@@ -1,0 +1,18 @@
+public_id: 144556
+name: Fanny Churberg
+given_name: Fanny
+family_name: Churberg
+birth: 1845-12-12
+death: 1892-05-10
+wikidata_id: Q139836
+metadata:
+  sources: [Wikidata Q139836 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q139836
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q139836

@@ -1,0 +1,63 @@
+public_id: 145058
+title_lang: de
+title: Ansicht des Bacino di San Marco in Venedig
+names:
+  - Bacino di San Marco in Venedig
+  - lang: en
+    role: original
+    text: Venice Viewed from the San Giorgio Maggiore
+  - lang: fr
+    role: translation
+    text: Venise vue de San Giorgio Maggiore
+  - lang: en
+    role: translation
+    text: Seen from the Bacino di San Marco in Venice
+creator: canaletto
+created: 1730/1740
+created_label: c. 18th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [77, 97]
+institution: stadelsches-kunstinstitut
+inventory_number: "851"
+web_url: https://www.staedelmuseum.de/go/ds/851
+wikidata_id: Q19660687
+metadata:
+  sources: [Wikidata Q19660687 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/venice
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q19660687
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/1735_Canaletto_Bacino_di_San_Marco_in_Venedig_anagoria.JPG/1280px-1735_Canaletto_Bacino_di_San_Marco_in_Venedig_anagoria.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:1735_Canaletto_Bacino_di_San_Marco_in_Venedig_anagoria.JPG
+    license: Public domain
+    credit: Giovanni Antonio Canal
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19660687
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19660687
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19660687
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19660687
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19660687
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19660687

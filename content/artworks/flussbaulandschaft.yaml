@@ -1,0 +1,50 @@
+public_id: 145213
+title_lang: de
+title: Flussbaulandschaft
+names:
+  - lang: en
+    role: translation
+    text: River Construction Landscape
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104522086
+creator: paul-klee
+created: 1924
+materials: [oil paint, canvas, paper]
+dimensions: [36, 53.7]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2361"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Paul-Klee/Flussbaulandschaft/188A74D2AC1C482D9FCBBE8112ADB1D1/
+wikidata_id: Q104522086
+metadata:
+  sources: [Wikidata Q104522086 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/River_Construction_Landscape%2C_1924_-_Paul_Klee.jpg/1280px-River_Construction_Landscape%2C_1924_-_Paul_Klee.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:River_Construction_Landscape,_1924_-_Paul_Klee.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104522086
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104522086
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104522086
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104522086
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104522086
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104522086

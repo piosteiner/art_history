@@ -1,0 +1,75 @@
+public_id: 144516
+title_lang: fi
+title: Läksyn kuulustelu
+names:
+  - lang: en
+    role: translation
+    text: Hearing the Homework
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20799751
+  - lang: nl
+    role: translation
+    text: Het huiswerk overhoren
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20799751
+  - lang: de
+    role: translation
+    text: Anhören der Hausaufgaben
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20799751
+  - lang: es
+    role: translation
+    text: Comprobación de la tarea
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20799751
+creator: yrjo-ollila
+created: 1923
+materials: [oil paint, canvas]
+dimensions: [120, 131]
+institution: finnish-national-gallery
+inventory_number: A II 1683
+web_url: http://kokoelmat.fng.fi/app?si=A+II+1683
+wikidata_id: Q20799751
+metadata:
+  sources: [Wikidata Q20799751 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/classicism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q20799751
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Yrj%C3%B6_Ollila_-_Hearing_the_Homework.jpg/1280px-Yrj%C3%B6_Ollila_-_Hearing_the_Homework.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Yrj%C3%B6_Ollila_-_Hearing_the_Homework.jpg
+    license: Public domain
+    credit: Yrjö Ollila
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20799751
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20799751
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20799751
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20799751
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20799751
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20799751

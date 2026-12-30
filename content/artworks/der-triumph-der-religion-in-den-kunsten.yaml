@@ -1,0 +1,113 @@
+public_id: 145104
+title_lang: de
+title: Der Triumph der Religion in den Künsten
+names:
+  - lang: en
+    role: original
+    text: The Triumph of Religion in the Arts
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790534
+  - lang: fr
+    role: translation
+    text: Le Triomphe de la religion dans les arts
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790534
+creator: johann-friedrich-overbeck
+created: 1829/1840
+created_label: c. 19th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [392, 392]
+institution: stadelsches-kunstinstitut
+inventory_number: "892"
+web_url: https://staedelmuseum.de/go/ds/892
+wikidata_id: Q64790534
+metadata:
+  sources: [Wikidata Q64790534 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/agnes-of-rome
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64790534
+  - type: depicts_person
+    to: person/augustine-of-hippo
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64790534
+  - type: depicts_person
+    to: person/dante-alighieri
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64790534
+  - type: depicts_person
+    to: person/david
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64790534
+  - type: depicts_person
+    to: person/fabian
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64790534
+  - type: depicts_person
+    to: person/jerome
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64790534
+  - type: depicts_person
+    to: person/john-the-evangelist
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64790534
+  - type: depicts_person
+    to: person/saint-cecilia
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64790534
+  - type: associated_with
+    to: movement/nazarene-movement
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q64790534
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/The_Triumph_of_Religion_in_the_Arts_%28SM_892%29.png/1280px-The_Triumph_of_Religion_in_the_Arts_%28SM_892%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:The_Triumph_of_Religion_in_the_Arts_(SM_892).png
+    license: PDM-owner
+    credit: Johann Friedrich Overbeck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64790534
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64790534
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64790534
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64790534
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64790534
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64790534

@@ -1,0 +1,59 @@
+public_id: 145184
+title_lang: de
+title: Der Heilige Veit
+names:
+  - lang: en
+    role: translation
+    text: Saint Vitus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104527937
+creator: master-of-messkirch
+created: 1535/1540
+created_label: c. 16th century
+created_span: uncertain
+materials: [softwood]
+dimensions: [64, 24.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "100"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Meister-von-Messkirch/Der-Heilige-Veit/5E7463D346F08F32F5B210AD700A10A8/
+wikidata_id: Q104527937
+metadata:
+  sources: [Wikidata Q104527937 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/vitus
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q104527937
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/63/Meister_von_Messkirch_-_Der_Heilige_Veit_-_100_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Meister_von_Messkirch_-_Der_Heilige_Veit_-_100_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Master of Messkirch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104527937
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104527937
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104527937
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104527937
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104527937
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104527937

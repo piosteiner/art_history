@@ -1,0 +1,16 @@
+public_id: 144688
+name: Kuklówka Zarzeczna
+kind: site
+location: [20.60669, 52.03967]
+wikidata_id: Q1764223
+metadata:
+  sources: [Wikidata Q1764223 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1764223
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1764223

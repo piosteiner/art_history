@@ -1,0 +1,61 @@
+public_id: 143919
+title_lang: nl
+title: Profiel van Amsterdam met aanvullende prenten en teksten
+names:
+  - lang: de
+    role: translation
+    text: Profil von Amsterdam mit ergänzenden Drucken und Texten
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19884248
+  - lang: en
+    role: translation
+    text: View of Amsterdam
+creator: pieter-jacobsz-bast
+created: 1611
+dimensions: [25.6, 115.4]
+institution: rijksmuseum
+inventory_number: RP-P-AO-20-22-1
+web_url: https://www.rijksmuseum.nl/en/collection/RP-P-AO-20-22
+wikidata_id: Q19884248
+metadata:
+  sources: [Wikidata Q19884248 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q19884248
+  - type: co_creator
+    to: artist/claes-jansz-visscher
+    sources:
+      - accessed: 2026-12-29
+        property: P170
+        wikidata: Q19884248
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Profile_of_Amsterdam%2C_1611.jpg/1280px-Profile_of_Amsterdam%2C_1611.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Profile_of_Amsterdam,_1611.jpg
+    license: Public domain
+    credit: Pieter Jacobsz Bast / Claes Janszoon Visscher II
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19884248
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19884248
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19884248
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19884248
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19884248

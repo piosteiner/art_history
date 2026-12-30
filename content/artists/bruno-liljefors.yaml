@@ -1,0 +1,18 @@
+public_id: 144255
+name: Bruno Liljefors
+given_name: Bruno
+family_name: Liljefors
+birth: 1860-05-14
+death: 1939-12-18
+wikidata_id: Q730008
+metadata:
+  sources: [Wikidata Q730008 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q730008
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q730008

@@ -1,0 +1,21 @@
+public_id: 143663
+name: Sir George Cooke
+kind: person
+birth: 1768
+death: 1837-02-03
+wikidata_id: Q5538102
+metadata:
+  sources: [Wikidata Q5538102 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q5538102
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q5538102
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q5538102

@@ -1,0 +1,79 @@
+public_id: 144327
+title_lang: nl
+title: Homerus
+names:
+  - lang: en
+    role: original
+    text: Homer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11710021
+  - text: Homer Dictating his Verses
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11710021
+  - lang: fr
+    role: translation
+    text: Homère
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11710021
+  - lang: ja
+    role: translation
+    text: 詩を口述するホメロス
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11710021
+creator: rembrandt
+created: 1663
+materials: [oil paint, canvas]
+dimensions: [107, 82]
+institution: mauritshuis
+inventory_number: "584"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/homerus-584/
+wikidata_id: Q11710021
+metadata:
+  sources: [Wikidata Q11710021 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/homer
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11710021
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q11710021
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Rembrandt_Harmensz._van_Rijn_061.jpg/1280px-Rembrandt_Harmensz._van_Rijn_061.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_061.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11710021
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11710021
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11710021
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11710021
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11710021
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11710021

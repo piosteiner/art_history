@@ -1,0 +1,92 @@
+public_id: 145145
+title_lang: de
+title: Markgraf Christoph I. von Baden mit seiner Familie in Anbetung vor der Heiligen Anna Selbdritt
+names:
+  - text: Margrave Christoph I of Baden with his family in adoration before Saint Anne with the Virgin and Child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1900711
+  - lang: en
+    role: translation
+    text: Margrave, Mother and child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1900711
+  - lang: fr
+    role: translation
+    text: Le Margrave Christophe Ier de Bade avec sa famille, en prière devant sainte Anne trinitaire
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1900711
+  - lang: de
+    role: original
+    text: Markgrafentafel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1900711
+  - lang: es
+    role: translation
+    text: Tabla del Margrave
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1900711
+creator: hans-baldung-grien
+created: c. 1510
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [67.4, 219.2]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "88"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Hans-Baldung/Markgraf-Christoph-I--von-Baden-mit-seiner-Familie-in-Anbetung-vor-der-Heiligen-Anna-Selbdritt/8FA49A454410097861468FA976D1C237/
+wikidata_id: Q1900711
+metadata:
+  sources: [Wikidata Q1900711 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/christopher-i-margrave-of-baden
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q1900711
+  - type: depicts_person
+    to: person/ottilie-of-katzenelnbogen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q1900711
+  - type: depicts_person
+    to: person/philip-i-margrave-of-baden
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q1900711
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Hans_Baldung_-_Markgraf_Christoph_I._von_Baden_mit_seiner_Familie_in_Anbetung_vor_der_Heiligen_Anna_Selbdritt_-_88_-_Staatliche_Kunsthalle_Karlsruhe.jpg/1280px-Hans_Baldung_-_Markgraf_Christoph_I._von_Baden_mit_seiner_Familie_in_Anbetung_vor_der_Heiligen_Anna_Selbdritt_-_88_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hans_Baldung_-_Markgraf_Christoph_I._von_Baden_mit_seiner_Familie_in_Anbetung_vor_der_Heiligen_Anna_Selbdritt_-_88_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Hans Baldung Grien
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q1900711
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q1900711
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q1900711
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q1900711
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q1900711
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q1900711

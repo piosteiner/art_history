@@ -1,0 +1,21 @@
+public_id: 144180
+name: Fulvia
+kind: person
+birth: -77
+death: -40
+wikidata_id: Q233077
+metadata:
+  sources: [Wikidata Q233077 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q233077
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q233077
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q233077

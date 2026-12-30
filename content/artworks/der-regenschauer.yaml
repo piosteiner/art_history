@@ -1,0 +1,46 @@
+public_id: 145085
+title_lang: de
+title: Der Regenschauer
+names:
+  - lang: en
+    role: original
+    text: The Rain Shower
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64788498
+creator: antoine-chintreuil
+created: c. 1868
+created_span: uncertain
+dimensions: [96, 133.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "1371"
+web_url: https://sammlung.staedelmuseum.de/en/work/the-rain-shower
+wikidata_id: Q64788498
+metadata:
+  sources: [Wikidata Q64788498 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/The_Rain_Shower_%28SM_1371%29.png/1280px-The_Rain_Shower_%28SM_1371%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:The_Rain_Shower_(SM_1371).png
+    license: Public domain
+    credit: Antoine Chintreuil
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64788498
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64788498
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64788498
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64788498
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64788498

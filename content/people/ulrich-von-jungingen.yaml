@@ -1,0 +1,23 @@
+public_id: 144646
+name: Ulrich von Jungingen
+given_name: Ulrich
+family_name: von Jungingen
+kind: person
+birth: 1360
+death: 1410-07-24
+wikidata_id: Q330895
+metadata:
+  sources: [Wikidata Q330895 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q330895
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q330895
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q330895

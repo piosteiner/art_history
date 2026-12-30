@@ -1,0 +1,126 @@
+public_id: 144305
+title_lang: nl
+title: De anatomische les van Dr Nicolaes Tulp
+names:
+  - lang: en
+    role: original
+    text: The Anatomy Lesson of Dr Nicolaes Tulp
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q661378
+  - lang: en
+    role: original
+    text: The Anatomy Lesson of Dr. Nicolaes Tulp
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q661378
+  - lang: nl
+    role: original
+    text: De anatomische les van Dr. Nicolaes Tulp
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q661378
+  - lang: fr
+    role: translation
+    text: La Leçon d'anatomie du docteur Tulp
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q661378
+  - lang: de
+    role: translation
+    text: Die Anatomie des Dr. Tulp
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q661378
+  - lang: it
+    role: translation
+    text: Lezione di anatomia del dottor Nicolaes Tulp
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q661378
+  - lang: es
+    role: translation
+    text: Lección de anatomía del Dr. Nicolaes Tulp
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q661378
+  - lang: ja
+    role: translation
+    text: テュルプ博士の解剖学講義
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q661378
+  - lang: zh
+    role: translation
+    text: 尼古拉斯·杜爾博士的解剖學課
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q661378
+  - lang: ko
+    role: translation
+    text: 니콜라스 튈프 박사의 해부학 수업
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q661378
+  - lang: ru
+    role: translation
+    text: Урок анатомии доктора Тульпа
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q661378
+creator: rembrandt
+created: 1632
+materials: [oil paint, canvas]
+dimensions: [169.5, 216.5]
+institution: mauritshuis
+inventory_number: "146"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/de-anatomische-les-van-dr-nicolaes-tulp-146/
+wikidata_id: Q661378
+metadata:
+  sources: [Wikidata Q661378 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/nicolaes-tulp
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q661378
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q661378
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg/1280px-Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg
+    license: Public domain
+    credit: Rembrandt
+identifiers:
+  gnd: 4300692-9
+  viaf: "175916183"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q661378
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q661378
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q661378
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q661378
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q661378
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q661378

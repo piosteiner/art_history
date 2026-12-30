@@ -1,0 +1,23 @@
+public_id: 144499
+name: Ebba Stenbock
+given_name: Ebba
+family_name: Stenbock
+kind: person
+birth: c. 1550
+death: 1614-03-08
+wikidata_id: Q4353330
+metadata:
+  sources: [Wikidata Q4353330 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q4353330
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q4353330
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q4353330

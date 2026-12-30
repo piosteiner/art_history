@@ -1,0 +1,60 @@
+public_id: 144920
+title_lang: es
+title: Retrato de Millicent, duquesa de Sutherland
+names:
+  - lang: de
+    role: translation
+    text: Portrait von Millicent, Herzogin von Sutherland
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712082
+  - lang: en
+    role: translation
+    text: Portrait of Millicent, Duchess of Sutherland
+creator: john-singer-sargent
+created: 1904
+materials: [oil paint, canvas]
+dimensions: [254, 146]
+institution: thyssen-bornemisza-museum
+inventory_number: 732 (1983.12)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/622
+wikidata_id: Q21712082
+metadata:
+  sources: [Wikidata Q21712082 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/millicent-leveson-gower-duchess-of-sutherland
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21712082
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/John_Singer_Sargent_-_Portrait_of_Millicent_Leveson-Gower%2C_Duchess_of_Sutherland.jpg/1280px-John_Singer_Sargent_-_Portrait_of_Millicent_Leveson-Gower%2C_Duchess_of_Sutherland.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_-_Portrait_of_Millicent_Leveson-Gower,_Duchess_of_Sutherland.jpg
+    license: Public domain
+    credit: John Singer Sargent
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21712082
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21712082
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21712082
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21712082
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21712082
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21712082

@@ -1,0 +1,74 @@
+public_id: 145021
+title_lang: de
+title: Hiob auf dem Misthaufen
+names:
+  - lang: en
+    role: original
+    text: Job on the Dungheap
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787121
+  - text: "Jabach Altar: Job and his Wife"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787121
+  - lang: en
+    role: original
+    text: "Jabach Altar: Job on the Dungheap"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787121
+  - lang: nl
+    role: translation
+    text: Job op de mesthoop
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787121
+  - lang: de
+    role: original
+    text: "Jabach-Altar: Hiob auf dem Misthaufen"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787121
+parent: jabach-altarpiece
+creator: albrecht-durer
+created: c. 1505
+created_span: uncertain
+materials: [mixed technique, lime panel]
+dimensions: [96, 51.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "890"
+web_url: https://www.staedelmuseum.de/go/ds/890
+wikidata_id: Q64787121
+metadata:
+  sources: [Wikidata Q64787121 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c8/Albrecht_D%C3%BCrer_043.png
+    source_url: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_043.png
+    license: Public domain
+    credit: Albrecht Dürer
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64787121
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64787121
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64787121
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64787121
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64787121
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64787121

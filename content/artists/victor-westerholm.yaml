@@ -1,0 +1,18 @@
+public_id: 144583
+name: Victor Westerholm
+given_name: Victor
+family_name: Westerholm
+birth: 1860-01-04
+death: 1919-11-19
+wikidata_id: Q29746
+metadata:
+  sources: [Wikidata Q29746 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q29746
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q29746

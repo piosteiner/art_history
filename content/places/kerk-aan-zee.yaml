@@ -1,0 +1,16 @@
+public_id: 144925
+name: Kerk aan Zee
+kind: building
+location: [5.11421, 52.32899]
+wikidata_id: Q2912253
+metadata:
+  sources: [Wikidata Q2912253 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2912253
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q2912253

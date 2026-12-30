@@ -1,0 +1,55 @@
+public_id: 144210
+title_lang: da
+title: En glas-koralfabrik
+names:
+  - lang: nl
+    role: translation
+    text: De Italiaanse glasfabriek in Amsterdam (?)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20539520
+  - lang: en
+    role: translation
+    text: A Glass and Coral Factory
+creator: jacob-van-loo
+created: 1629/1670
+created_label: c. 17th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [163, 215]
+institution: statens-museum-for-kunst
+inventory_number: KMSsp291
+web_url: https://collection.smk.dk/#/en/detail/KMSsp291
+wikidata_id: Q20539520
+metadata:
+  sources: [Wikidata Q20539520 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e8/Jacob_van_Loo_-_A_Glass_and_Coral_Factory_-_KMSsp291_-_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jacob_van_Loo_-_A_Glass_and_Coral_Factory_-_KMSsp291_-_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Jacob van Loo
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20539520
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20539520
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20539520
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20539520
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20539520
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20539520

@@ -1,0 +1,94 @@
+public_id: 143760
+title_lang: nl
+title: De boom van Jesse
+names:
+  - lang: en
+    role: original
+    text: The Tree of Jesse
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17335351
+  - lang: fr
+    role: translation
+    text: L’arbre de Jessé
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17335351
+  - lang: de
+    role: translation
+    text: Der Baum Jesse
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17335351
+  - lang: it
+    role: translation
+    text: Albero di Jesse (Amsterdam)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17335351
+created: 1500
+materials: [oil paint, panel]
+dimensions: [89.8, 60.6]
+institution: rijksmuseum
+inventory_number: SK-A-3901
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3901
+wikidata_id: Q17335351
+metadata:
+  sources: [Wikidata Q17335351 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17335351
+  - type: depicts
+    to: place/isai
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17335351
+  - type: depicts_person
+    to: person/david
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17335351
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17335351
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17335351
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/De_boom_van_Jesse%2C_SK-A-3901.jpg/1280px-De_boom_van_Jesse%2C_SK-A-3901.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:De_boom_van_Jesse,_SK-A-3901.jpg
+    license: CC0
+    credit: Circle of Geertgen tot Sint Jans
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17335351
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17335351
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17335351
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17335351
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17335351

@@ -1,0 +1,62 @@
+public_id: 144535
+title_lang: fi
+title: Viulunsoittaja
+names:
+  - lang: en
+    role: original
+    text: The Violinist
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20796468
+  - lang: sv
+    role: original
+    text: Fiolspelare
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20796468
+  - lang: fr
+    role: translation
+    text: Le Violoniste
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20796468
+creator: pekka-halonen
+created: 1900
+materials: [oil paint, canvas]
+dimensions: [43, 50]
+institution: finnish-national-gallery
+inventory_number: A III 2071
+web_url: http://kokoelmat.fng.fi/app?si=A+III+2071
+wikidata_id: Q20796468
+metadata:
+  sources: [Wikidata Q20796468 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Le_Violoniste%2C_par_Pekka_Halonen.jpg/1280px-Le_Violoniste%2C_par_Pekka_Halonen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Le_Violoniste,_par_Pekka_Halonen.jpg
+    license: Public domain
+    credit: Pekka Halonen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20796468
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20796468
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20796468
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20796468
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20796468
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20796468

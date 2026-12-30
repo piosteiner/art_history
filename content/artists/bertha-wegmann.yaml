@@ -1,0 +1,18 @@
+public_id: 144193
+name: Bertha Wegmann
+given_name: Bertha
+family_name: Wegmann
+birth: 1847-12-16
+death: 1926-02-22
+wikidata_id: Q827752
+metadata:
+  sources: [Wikidata Q827752 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q827752
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q827752

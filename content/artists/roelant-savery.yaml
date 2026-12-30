@@ -1,0 +1,18 @@
+public_id: 144432
+name: Roelant Savery
+given_name: Roelant
+family_name: Savery
+birth: 1576
+death: 1639-02-25
+wikidata_id: Q142710
+metadata:
+  sources: [Wikidata Q142710 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q142710
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q142710

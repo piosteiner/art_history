@@ -1,0 +1,57 @@
+public_id: 144690
+title_lang: pl
+title: Krucjata dziecięca
+names:
+  - lang: en
+    role: original
+    text: Children's crusade
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25720666
+creator: witold-wojtkiewicz
+created: 1905
+materials: [oil paint, canvas]
+dimensions: [90.5, 90.5]
+institution: national-museum-in-warsaw
+inventory_number: MP 356
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=4743&show_nav=true
+wikidata_id: Q25720666
+metadata:
+  sources: [Wikidata Q25720666 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: event/children-s-crusade
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q25720666
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Witold_Wojtkiewicz_-_Children%27s_crusade_-_MP_356_-_National_Museum_in_Warsaw_%28cropped%29.jpg/1280px-Witold_Wojtkiewicz_-_Children%27s_crusade_-_MP_356_-_National_Museum_in_Warsaw_%28cropped%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Witold_Wojtkiewicz_-_Children%27s_crusade_-_MP_356_-_National_Museum_in_Warsaw_(cropped).jpg
+    license: Public domain
+    credit: Unknown author
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q25720666
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q25720666
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q25720666
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q25720666
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q25720666
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q25720666

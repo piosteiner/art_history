@@ -1,0 +1,50 @@
+public_id: 145157
+title_lang: de
+title: E IV (Konstruktion VII)
+names:
+  - lang: en
+    role: translation
+    text: E IV (Construction VII)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104522022
+creator: laszlo-moholy-nagy
+created: 1922
+materials: [oil paint, canvas]
+dimensions: [101, 80.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2752"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/L-szl--Moholy-Nagy/E-IV--Konstruktion-VII/03F982A64250825423B6A9B40D5B70D1/
+wikidata_id: Q104522022
+metadata:
+  sources: [Wikidata Q104522022 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/L%C3%A1szl%C3%B3_Moholy-Nagy_-_E_IV_%28Konstruktion_VII%29_-_2752_-_Staatliche_Kunsthalle_Karlsruhe.jpg/1280px-L%C3%A1szl%C3%B3_Moholy-Nagy_-_E_IV_%28Konstruktion_VII%29_-_2752_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:L%C3%A1szl%C3%B3_Moholy-Nagy_-_E_IV_(Konstruktion_VII)_-_2752_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: László Moholy-Nagy
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104522022
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104522022
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104522022
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104522022
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104522022
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104522022

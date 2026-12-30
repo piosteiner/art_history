@@ -1,0 +1,18 @@
+public_id: 143833
+name: Lizzy Ansingh
+given_name: Lizzy
+family_name: Ansingh
+birth: 1875-03-13
+death: 1959-12-14
+wikidata_id: Q2565025
+metadata:
+  sources: [Wikidata Q2565025 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2565025
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2565025

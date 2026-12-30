@@ -1,0 +1,23 @@
+public_id: 145176
+name: George Spalatin
+given_name: George
+family_name: Spalatin
+kind: person
+birth: 1484-02-04
+death: 1545-02-05
+wikidata_id: Q65368
+metadata:
+  sources: [Wikidata Q65368 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q65368
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q65368
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q65368

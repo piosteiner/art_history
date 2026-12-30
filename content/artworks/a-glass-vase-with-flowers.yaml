@@ -1,0 +1,55 @@
+public_id: 144151
+title_lang: da
+title: En glasvase med blomster
+names:
+  - lang: nl
+    role: translation
+    text: Bloemen in een glazen vaas, met een rups en een hommel, op een marmeren blad
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20267579
+  - lang: en
+    role: translation
+    text: A Glass Vase with Flowers
+creator: jacob-marrel
+created: 1640/1665
+created_label: c. 17th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [34, 26.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS767
+web_url: https://collection.smk.dk/#/en/detail/KMS767
+wikidata_id: Q20267579
+metadata:
+  sources: [Wikidata Q20267579 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a8/Jacob_Marrel_-_A_Glass_Vase_with_Flowers_-_KMS767_-_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jacob_Marrel_-_A_Glass_Vase_with_Flowers_-_KMS767_-_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Jacob Marrel
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20267579
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20267579
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20267579
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20267579
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20267579
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20267579

@@ -1,0 +1,70 @@
+public_id: 144869
+title_lang: es
+title: Los descargadores en Arles
+names:
+  - text: Coal barges
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711763
+  - lang: nl
+    role: translation
+    text: De aflader in Arles
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711763
+  - lang: de
+    role: translation
+    text: Hafenarbeiter in Arles
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711763
+  - lang: en
+    role: translation
+    text: The Stevedores in Arles
+creator: vincent-van-gogh
+created: 1888-08
+materials: [oil paint, canvas]
+dimensions: [54, 64]
+institution: thyssen-bornemisza-museum
+inventory_number: 557 (1965.7)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/394
+wikidata_id: Q21711763
+metadata:
+  sources: [Wikidata Q21711763 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/arles
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q21711763
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Vincent_van_Gogh_-_De_aflader_in_Arles.jpg/1280px-Vincent_van_Gogh_-_De_aflader_in_Arles.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_aflader_in_Arles.jpg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711763
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711763
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711763
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711763
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711763
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711763

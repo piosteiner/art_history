@@ -1,0 +1,92 @@
+public_id: 144054
+title_lang: da
+title: Trompe l'oeil. Bagsiden af et indrammet maleri.
+names:
+  - lang: da
+    role: original
+    text: Trompe l'oeil. Bagsiden af et indrammet maleri
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2203407
+  - lang: en
+    role: original
+    text: Trompe l'oeil. The Reverse of a Framed Painting
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2203407
+  - lang: en
+    role: original
+    text: Trompe l'oeil. The reverse of a framed painting.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2203407
+  - lang: nl
+    role: translation
+    text: Rugzijde van een schilderij
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2203407
+  - lang: fr
+    role: translation
+    text: "Trompe-l'œil : Dos d'un tableau"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2203407
+  - lang: de
+    role: translation
+    text: Trompe l'oeil. Die Rückseite eines gerahmten Gemäldes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2203407
+  - lang: es
+    role: translation
+    text: Trompe l'oeil. En el reverso de una pintura enmarcada.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2203407
+  - lang: ru
+    role: translation
+    text: Оборотная сторона картины в раме
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2203407
+creator: cornelis-norbertus-gijsbrechts
+created: 1670
+materials: [oil paint, canvas]
+dimensions: [66.4, 87]
+institution: statens-museum-for-kunst
+inventory_number: KMS1989
+web_url: https://collection.smk.dk/#/en/detail/KMS1989
+wikidata_id: Q2203407
+metadata:
+  sources: [Wikidata Q2203407 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Trompe_l%27oeil._Bagsiden_af_et_indrammet_maleri.jpg/1280px-Trompe_l%27oeil._Bagsiden_af_et_indrammet_maleri.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Trompe_l%27oeil._Bagsiden_af_et_indrammet_maleri.jpg
+    license: Public domain
+    credit: Cornelis Norbertus Gijsbrechts
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q2203407
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q2203407
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q2203407
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q2203407
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q2203407
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q2203407

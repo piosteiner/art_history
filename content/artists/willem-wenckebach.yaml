@@ -1,0 +1,18 @@
+public_id: 143958
+name: Willem Wenckebach
+given_name: Willem
+family_name: Wenckebach
+birth: 1860-01-12
+death: 1937-06-25
+wikidata_id: Q1895785
+metadata:
+  sources: [Wikidata Q1895785 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1895785
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1895785

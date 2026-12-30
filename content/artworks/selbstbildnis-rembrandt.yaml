@@ -1,0 +1,85 @@
+public_id: 145153
+title_lang: de
+title: Selbstbildnis
+names:
+  - text: Self-portrait with Beret and Red Cloak
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21409402
+  - lang: en
+    role: translation
+    text: Self portrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21409402
+  - lang: nl
+    role: translation
+    text: Zelfportret
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21409402
+  - lang: fr
+    role: translation
+    text: Autoportrait au béret et manteau rouge
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21409402
+  - lang: ja
+    role: translation
+    text: 自画像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21409402
+  - lang: ru
+    role: translation
+    text: Автопортрет
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21409402
+creator: rembrandt
+created: 1646
+materials: [oil paint, oak panel]
+dimensions: [68.5, 56.5, 0.8]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "238"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Rembrandt/Selbstbildnis/D2547DA04968708EEADD74992CB4F5F6/
+wikidata_id: Q21409402
+metadata:
+  sources: [Wikidata Q21409402 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/rembrandt
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21409402
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Rembrandt_van_Rijn_-_Zelfportret_%28ca._1645%29_-_Kunsthalle_Karlsruhe.jpg/1280px-Rembrandt_van_Rijn_-_Zelfportret_%28ca._1645%29_-_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Zelfportret_(ca._1645)_-_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21409402
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21409402
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21409402
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21409402
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21409402
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21409402

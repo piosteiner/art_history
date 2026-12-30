@@ -1,0 +1,18 @@
+public_id: 144714
+name: Marcello Bacciarelli
+given_name: Marcello
+family_name: Bacciarelli
+birth: 1731-02-16
+death: 1818-01-05
+wikidata_id: Q380717
+metadata:
+  sources: [Wikidata Q380717 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q380717
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q380717

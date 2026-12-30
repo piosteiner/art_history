@@ -1,0 +1,23 @@
+public_id: 144654
+name: Jan Žižka
+given_name: Jan
+family_name: Žižka
+kind: person
+birth: c. 1360
+death: 1424-10-20
+wikidata_id: Q215968
+metadata:
+  sources: [Wikidata Q215968 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q215968
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q215968
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q215968

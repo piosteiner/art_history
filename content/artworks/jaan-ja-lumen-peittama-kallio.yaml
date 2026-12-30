@@ -1,0 +1,69 @@
+public_id: 144566
+title_lang: fi
+title: Jään ja lumen peittämä kallio
+names:
+  - lang: en
+    role: original
+    text: Rock Covered in Ice and Snow
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20791919
+  - lang: sv
+    role: original
+    text: Af is och snö höljd klippa
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20791919
+  - lang: fr
+    role: translation
+    text: Rochers couverts de neige et de glace
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20791919
+creator: pekka-halonen
+created: 1911
+materials: [oil paint, canvas]
+dimensions: [96.5, 155.5]
+institution: finnish-national-gallery
+inventory_number: A II 1006
+web_url: http://kokoelmat.fng.fi/app?si=A+II+1006
+wikidata_id: Q20791919
+metadata:
+  sources: [Wikidata Q20791919 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/halosenniemi
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q20791919
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Rochers_couverts_de_neige_et_de_glace%2C_par_Pekka_Halonen.jpg/1280px-Rochers_couverts_de_neige_et_de_glace%2C_par_Pekka_Halonen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rochers_couverts_de_neige_et_de_glace,_par_Pekka_Halonen.jpg
+    license: Public domain
+    credit: Pekka Halonen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20791919
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20791919
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20791919
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20791919
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20791919
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20791919

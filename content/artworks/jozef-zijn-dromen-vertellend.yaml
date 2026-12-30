@@ -1,0 +1,81 @@
+public_id: 143813
+title_lang: nl
+title: Jozef zijn dromen vertellend
+names:
+  - lang: en
+    role: original
+    text: Joseph telling his dreams
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334391
+  - lang: en
+    role: original
+    text: Joseph relating his dreams to his parents and brothers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334391
+  - lang: nl
+    role: original
+    text: Jozef vertelt zijn dromen aan zijn ouders en zijn broers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334391
+  - lang: fr
+    role: translation
+    text: Joseph racontant ses rêves à ses parents et ses frères
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334391
+  - lang: de
+    role: translation
+    text: Joseph erzählt seine Träume seinen Verwandten und seinen Brüdern
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334391
+creator: rembrandt
+created: 1633
+materials: [oil paint, paper]
+dimensions: [51, 39]
+institution: rijksmuseum
+inventory_number: SK-A-3477
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3477
+wikidata_id: Q17334391
+metadata:
+  sources: [Wikidata Q17334391 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/joseph
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17334391
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Jozef_vertelt_zijn_dromen_aan_zijn_ouders_en_zijn_broers_Rijksmuseum_SK-A-3477.jpeg/1280px-Jozef_vertelt_zijn_dromen_aan_zijn_ouders_en_zijn_broers_Rijksmuseum_SK-A-3477.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Jozef_vertelt_zijn_dromen_aan_zijn_ouders_en_zijn_broers_Rijksmuseum_SK-A-3477.jpeg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17334391
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17334391
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17334391
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17334391
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17334391
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17334391

@@ -1,0 +1,62 @@
+public_id: 145259
+title_lang: de
+title: Stilleben mit Kastanien auf einem Teller, einer Tonpfeife und Rauchzubehör
+names:
+  - lang: en
+    role: translation
+    text: Still life with chestnuts on a plate, a clay pipe and smoking accessories
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60649263
+  - lang: nl
+    role: translation
+    text: Stilleven met kastanjes op een plaat, een kleipijp en rook toebehoren, 1678 gedateerd
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60649263
+  - lang: de
+    role: original
+    text: Stillleben mit Kastanien auf einem Teller, einer Tonpfeife und Rauchzubehör
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60649263
+creator: jacob-van-walscapelle
+created: 1678
+materials: [oil paint, canvas]
+dimensions: [49, 41, 2.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "372"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Jacob-van-Walscapelle/Stilleben-mit-Kastanien-auf-einem-Teller--einer-Tonpfeife-und-Rauchzubehör/B5CD5F684B99E984E3E23BA459EC623F/
+wikidata_id: Q60649263
+metadata:
+  sources: [Wikidata Q60649263 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/cd/Jacob_van_Walscapelle_-_Still_life_with_smoking_paraphernalia.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jacob_van_Walscapelle_-_Still_life_with_smoking_paraphernalia.jpg
+    license: Public domain
+    credit: Jacob van Walscapelle
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60649263
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60649263
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60649263
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60649263
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60649263
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60649263

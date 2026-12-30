@@ -1,0 +1,56 @@
+public_id: 144247
+title_lang: da
+title: Loke og Sigyn
+names:
+  - lang: en
+    role: translation
+    text: Loki and Sigyn
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20379567
+  - lang: nl
+    role: translation
+    text: Loki en Sigyn
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20379567
+creator: christoffer-wilhelm-eckersberg
+created: 1810
+materials: [oil paint, canvas]
+dimensions: [134, 162.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS39
+web_url: https://collection.smk.dk/#/en/detail/KMS39
+wikidata_id: Q20379567
+metadata:
+  sources: [Wikidata Q20379567 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Eckersberg%2C_CW_-_Loke_og_Sigyn_-_1810.jpg/1280px-Eckersberg%2C_CW_-_Loke_og_Sigyn_-_1810.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Eckersberg,_CW_-_Loke_og_Sigyn_-_1810.jpg
+    license: Public domain
+    credit: Christoffer Wilhelm Eckersberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20379567
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20379567
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20379567
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20379567
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20379567
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20379567

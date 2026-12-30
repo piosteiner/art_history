@@ -1,0 +1,18 @@
+public_id: 144152
+name: Albert Gottschalk
+given_name: Albert
+family_name: Gottschalk
+birth: 1866-07-03
+death: 1906-02-13
+wikidata_id: Q120354
+metadata:
+  sources: [Wikidata Q120354 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q120354
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q120354

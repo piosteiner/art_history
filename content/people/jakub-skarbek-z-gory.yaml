@@ -1,0 +1,23 @@
+public_id: 144651
+name: Jakub Skarbek z Góry
+given_name: Jakub Skarbek z
+family_name: Góry
+kind: person
+birth: 1301/1400
+death: 1438
+wikidata_id: Q11716586
+metadata:
+  sources: [Wikidata Q11716586 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q11716586
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q11716586
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q11716586

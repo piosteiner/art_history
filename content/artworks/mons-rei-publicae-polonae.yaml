@@ -1,0 +1,49 @@
+public_id: 144788
+title_lang: pl
+title: Mons Reipublicae Polonae
+names:
+  - lang: en
+    role: translation
+    text: Mons Rei Publicae Polonae
+created: 1578
+materials: [ink, watercolor paint]
+dimensions: [23.5, 34]
+institution: national-museum-in-warsaw
+inventory_number: Rys.Pol.4269
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=33017
+wikidata_id: Q25408674
+metadata:
+  sources: [Wikidata Q25408674 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/stephen-bathory
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q25408674
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Mons_Reipublicae_Polonae.jpg/1280px-Mons_Reipublicae_Polonae.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Mons_Reipublicae_Polonae.jpg
+    license: Public domain
+    credit: Unknown author
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q25408674
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q25408674
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q25408674
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q25408674
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q25408674

@@ -1,0 +1,18 @@
+public_id: 144287
+name: Hans Simon Holtzbecker
+given_name: Hans Simon
+family_name: Holtzbecker
+birth: 1610
+death: 1671-03-21
+wikidata_id: Q17123520
+metadata:
+  sources: [Wikidata Q17123520 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q17123520
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q17123520

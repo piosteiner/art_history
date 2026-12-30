@@ -1,0 +1,71 @@
+public_id: 143892
+title_lang: nl
+title: Italiaans landschap met de Ponte Molle
+names:
+  - lang: en
+    role: original
+    text: Italian Landscape with the Ponte Molle
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319710
+  - lang: de
+    role: translation
+    text: Italienische Landschaft mit der Ponte Molle
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319710
+creator: jan-both
+created: 1640/1652
+created_label: c. 17th century
+created_span: uncertain
+materials: [oil paint, copper]
+dimensions: [45.5, 58.5]
+institution: rijksmuseum
+inventory_number: SK-A-51
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-51
+wikidata_id: Q17319710
+metadata:
+  sources: [Wikidata Q17319710 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/ponte-lucano
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319710
+  - type: depicts
+    to: place/ponte-milvio
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319710
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Italiaans_landschap_met_de_Ponte_Molle_Rijksmuseum_SK-A-51.jpeg/1280px-Italiaans_landschap_met_de_Ponte_Molle_Rijksmuseum_SK-A-51.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Italiaans_landschap_met_de_Ponte_Molle_Rijksmuseum_SK-A-51.jpeg
+    license: Public domain
+    credit: Jan Both
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319710
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319710
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319710
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319710
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319710
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319710

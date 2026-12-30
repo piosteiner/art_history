@@ -1,0 +1,18 @@
+public_id: 144822
+name: Jan Rembowski
+given_name: Jan
+family_name: Rembowski
+birth: 1879-01-12
+death: 1923-01-26
+wikidata_id: Q8864621
+metadata:
+  sources: [Wikidata Q8864621 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q8864621
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q8864621

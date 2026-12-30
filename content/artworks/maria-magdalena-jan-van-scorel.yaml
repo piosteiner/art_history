@@ -1,0 +1,63 @@
+public_id: 143756
+title_lang: nl
+title: Maria Magdalena
+names:
+  - lang: en
+    role: original
+    text: Mary Magdalene
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320369
+  - lang: fr
+    role: translation
+    text: Marie-Madeleine
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320369
+creator: jan-van-scorel
+created: 1530
+materials: [oil paint, panel]
+dimensions: [66.3, 76]
+institution: rijksmuseum
+inventory_number: SK-A-372
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-372
+wikidata_id: Q17320369
+metadata:
+  sources: [Wikidata Q17320369 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary-magdalene
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17320369
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Maria_Magdalena_Rijksmuseum_SK-A-372.jpeg/1280px-Maria_Magdalena_Rijksmuseum_SK-A-372.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Maria_Magdalena_Rijksmuseum_SK-A-372.jpeg
+    license: CC0
+    credit: Jan van Scorel
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17320369
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17320369
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17320369
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17320369
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17320369
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17320369

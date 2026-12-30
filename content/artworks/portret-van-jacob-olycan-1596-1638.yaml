@@ -1,0 +1,93 @@
+public_id: 144380
+title_lang: nl
+title: Portret van Jacob Olycan (1596-1638)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Jacob Olycan (1596-1638)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275956
+  - lang: en
+    role: original
+    text: Portrait of Jacob Pietersz Olycan (1596-1638)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275956
+  - lang: nl
+    role: original
+    text: Portret van Jacob Pietersz Olycan (1596-1638)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275956
+  - lang: fr
+    role: translation
+    text: Portrait de Jacob Pietersz. Olycan (1596-1638)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275956
+  - lang: de
+    role: translation
+    text: Porträt von Jacob Pietersz Olycan (1596-1638)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275956
+  - lang: it
+    role: translation
+    text: Ritratto di Jacob Pietersz Olycan (1596-1638)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275956
+creator: frans-hals
+created: 1625
+materials: [oil paint, canvas]
+dimensions: [124.8, 97.5]
+institution: mauritshuis
+inventory_number: "459"
+web_url: https://www.mauritshuis.nl/ontdek-collectie/kunstwerken/459-portret-van-jacob-olycan-1596-1638/
+wikidata_id: Q17275956
+metadata:
+  sources: [Wikidata Q17275956 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17275956
+  - type: depicts_person
+    to: person/jacob-pietersz-olycan
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17275956
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Frans_Hals_-_Portrait_of_Jacob_Olycan_%281596-1638%29_-_459_-_Mauritshuis.jpg/1280px-Frans_Hals_-_Portrait_of_Jacob_Olycan_%281596-1638%29_-_459_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portrait_of_Jacob_Olycan_(1596-1638)_-_459_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Frans Hals
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275956
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275956
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275956
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275956
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275956
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275956

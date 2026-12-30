@@ -1,0 +1,63 @@
+public_id: 145193
+title_lang: de
+title: Anna von Österreich
+names:
+  - lang: en
+    role: original
+    text: Portrait of Anne of Austria
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104530385
+  - lang: nl
+    role: translation
+    text: Portret van Anna van Oostenrijk (1601-1666)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104530385
+creator: frans-pourbus-the-younger
+created: 1616
+materials: [canvas, oil paint]
+dimensions: [100, 76]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2804"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Frans-Pourbus/Anna-von-Österreich/DCB6210E48207394BEDE2D97722EA368/
+wikidata_id: Q104530385
+metadata:
+  sources: [Wikidata Q104530385 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/anne-of-austria
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q104530385
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/4d/Frans_Pourbus_%281569%29_-_Anna_von_%C3%96sterreich_-_2804_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frans_Pourbus_(1569)_-_Anna_von_%C3%96sterreich_-_2804_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Frans Pourbus the Younger
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104530385
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104530385
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104530385
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104530385
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104530385
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104530385

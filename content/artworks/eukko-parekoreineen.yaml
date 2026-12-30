@@ -1,0 +1,66 @@
+public_id: 144550
+title_lang: fi
+title: Eukko pärekoreineen
+names:
+  - lang: en
+    role: original
+    text: Old Woman with a Chip Basket
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689606
+  - lang: sv
+    role: original
+    text: Gumma med pärtkorg
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689606
+  - text: Old Woman with a Splint Basket
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689606
+  - lang: de
+    role: translation
+    text: Alte Frau mit Spankorb
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689606
+creator: albert-edelfelt
+created: 1882
+materials: [oil paint, canvas]
+dimensions: [83, 60.5]
+institution: finnish-national-gallery
+inventory_number: A I 213
+web_url: http://kokoelmat.fng.fi/app?si=A+I+213
+wikidata_id: Q18689606
+metadata:
+  sources: [Wikidata Q18689606 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Albert_Edelfelt_-_Eukko_p%C3%A4rekoreineen.jpg/1280px-Albert_Edelfelt_-_Eukko_p%C3%A4rekoreineen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Eukko_p%C3%A4rekoreineen.jpg
+    license: Public domain
+    credit: Albert Edelfelt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18689606
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18689606
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18689606
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18689606
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18689606
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18689606

@@ -1,0 +1,16 @@
+public_id: 143552
+name: Wijk bij Duurstede
+kind: settlement
+location: [5.3369, 51.9761]
+wikidata_id: Q10053
+metadata:
+  sources: [Wikidata Q10053 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q10053
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q10053

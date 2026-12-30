@@ -1,0 +1,116 @@
+public_id: 144676
+title_lang: pl
+title: Bociany
+names:
+  - lang: en
+    role: original
+    text: Storks
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23458843
+  - lang: pl
+    role: original
+    text: Odlot bocianów
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23458843
+  - lang: it
+    role: original
+    text: Cigogne – Primavera in Polonia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23458843
+  - lang: fr
+    role: original
+    text: Le cigogne
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23458843
+  - lang: pl
+    role: original
+    text: Aisty
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23458843
+  - lang: pl
+    role: original
+    text: Les cigognes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23458843
+  - lang: pl
+    role: original
+    text: Odlot żurawi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23458843
+  - lang: pl
+    role: original
+    text: Przylot bocianów
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23458843
+  - lang: pl
+    role: original
+    text: Wiosna idzie
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23458843
+  - lang: de
+    role: original
+    text: Störche
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23458843
+  - lang: sv
+    role: original
+    text: Storkar
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23458843
+  - lang: ru
+    role: translation
+    text: Аисты
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23458843
+creator: jozef-chelmonski
+created: 1900
+materials: [oil paint, canvas]
+dimensions: [150.7, 198.3]
+institution: national-museum-in-warsaw
+inventory_number: MP 561
+web_url: https://cyfrowe.mnw.art.pl/pl/zbiory/447756
+wikidata_id: Q23458843
+metadata:
+  sources: [Wikidata Q23458843 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/J%C3%B3zef_Che%C5%82mo%C5%84ski_-_Bociany_-_01_%28MP_561_MNW%29.jpg/1280px-J%C3%B3zef_Che%C5%82mo%C5%84ski_-_Bociany_-_01_%28MP_561_MNW%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:J%C3%B3zef_Che%C5%82mo%C5%84ski_-_Bociany_-_01_(MP_561_MNW).jpg
+    license: Public domain
+    credit: Józef Chełmoński
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q23458843
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q23458843
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q23458843
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q23458843
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q23458843
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q23458843

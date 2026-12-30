@@ -1,0 +1,18 @@
+public_id: 144324
+name: Clara Peeters
+given_name: Clara
+family_name: Peeters
+birth: 1587
+death: 1657
+wikidata_id: Q265398
+metadata:
+  sources: [Wikidata Q265398 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q265398
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q265398

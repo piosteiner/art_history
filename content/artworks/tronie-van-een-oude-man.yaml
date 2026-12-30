@@ -1,0 +1,69 @@
+public_id: 144387
+title_lang: nl
+title: Tronie van een oude man
+names:
+  - lang: en
+    role: original
+    text: "'Tronie' of an Old Man"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275984
+  - lang: en
+    role: original
+    text: Study of an old man (Rembrandt's father)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275984
+creator: rembrandt
+created: 1630
+materials: [oil paint, oak panel]
+dimensions: [46.9, 38.8]
+institution: mauritshuis
+inventory_number: "565"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/tronie-van-een-oude-man-565/
+wikidata_id: Q17275984
+metadata:
+  sources: [Wikidata Q17275984 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/rembrandt-s-father
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17275984
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17275984
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Tronie_van_een_oude_man%2C_Rembrandt_van_Rijn%2C_c._1630%2C_Mauritshuis%2C_The_Hague.jpg/1280px-Tronie_van_een_oude_man%2C_Rembrandt_van_Rijn%2C_c._1630%2C_Mauritshuis%2C_The_Hague.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Tronie_van_een_oude_man,_Rembrandt_van_Rijn,_c._1630,_Mauritshuis,_The_Hague.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275984
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275984
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275984
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275984
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275984
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275984

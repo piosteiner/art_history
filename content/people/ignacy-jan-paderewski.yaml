@@ -1,0 +1,23 @@
+public_id: 144711
+name: Ignacy Jan Paderewski
+given_name: Ignacy Jan
+family_name: Paderewski
+kind: person
+birth: 1860-11-18
+death: 1941-06-29
+wikidata_id: Q191957
+metadata:
+  sources: [Wikidata Q191957 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q191957
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q191957
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q191957

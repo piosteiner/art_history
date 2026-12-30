@@ -1,0 +1,57 @@
+public_id: 145266
+title_lang: de
+title: Die Fischhändlerin
+names:
+  - lang: en
+    role: translation
+    text: Fish Seller in a Window
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60649439
+  - lang: nl
+    role: translation
+    text: Visverkoopster in een stenen boognis, ca. 1690-1700
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60649439
+creator: carel-de-moor
+created: c. 1700
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [32, 24.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "284"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Carel-de-Moor/Die-Fischhändlerin/DAA8B937437E222CEB9010B1C45110E4/
+wikidata_id: Q60649439
+metadata:
+  sources: [Wikidata Q60649439 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/cd/Carel_de_Moor_%281656%29_-_Die_Fischh%C3%A4ndlerin_-_284_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Carel_de_Moor_(1656)_-_Die_Fischh%C3%A4ndlerin_-_284_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Carel de Moor
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60649439
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60649439
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60649439
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60649439
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60649439
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60649439

@@ -1,0 +1,21 @@
+public_id: 144921
+name: Millicent Leveson-Gower, Duchess of Sutherland
+kind: person
+birth: 1867-10-20
+death: 1955-08-20
+wikidata_id: Q1935518
+metadata:
+  sources: [Wikidata Q1935518 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1935518
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1935518
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1935518

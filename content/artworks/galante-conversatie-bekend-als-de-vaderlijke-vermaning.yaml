@@ -1,0 +1,103 @@
+public_id: 143557
+title_lang: nl
+title: Galante conversatie, bekend als ‘De vaderlijke vermaning’
+names:
+  - lang: en
+    role: original
+    text: Gallant Conversation, Known as ‘The Paternal Admonition’
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5227835
+  - lang: fr
+    role: original
+    text: La Remontrance paternelle
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5227835
+  - lang: hu
+    role: original
+    text: Gáláns beszélgetés
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5227835
+  - text: The Paternal Admonition
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5227835
+  - lang: en
+    role: original
+    text: The Gallant Conversation, known as Paternal Admonition
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5227835
+  - lang: de
+    role: translation
+    text: Galante Konversation
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5227835
+  - lang: it
+    role: translation
+    text: Conversazione galante
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5227835
+  - lang: es
+    role: translation
+    text: Conversación galante
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5227835
+  - lang: ja
+    role: translation
+    text: 意味ありげな会話
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5227835
+  - lang: ru
+    role: translation
+    text: Галантная беседа
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5227835
+creator: gerard-ter-borch
+created: c. 1654
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [71, 73]
+institution: rijksmuseum
+inventory_number: SK-A-404
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-404
+wikidata_id: Q5227835
+metadata:
+  sources: [Wikidata Q5227835 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Gerard_ter_Borch_-_Interieur_met_drie_figuren_die_met_elkaar_in_gesprek_zijn%3B_bekend_als_%27De_vaderlijke_vermaning%27_-_Google_Art_Project.jpg/1280px-Gerard_ter_Borch_-_Interieur_met_drie_figuren_die_met_elkaar_in_gesprek_zijn%3B_bekend_als_%27De_vaderlijke_vermaning%27_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch_-_Interieur_met_drie_figuren_die_met_elkaar_in_gesprek_zijn;_bekend_als_%27De_vaderlijke_vermaning%27_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Gerard ter Borch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q5227835
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q5227835
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q5227835
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q5227835
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q5227835
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q5227835

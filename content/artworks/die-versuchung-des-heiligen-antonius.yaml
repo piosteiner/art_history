@@ -1,0 +1,92 @@
+public_id: 145151
+title_lang: de
+title: Die Versuchung des Heiligen Antonius
+names:
+  - text: elojorealihta
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q59604621
+  - lang: en
+    role: translation
+    text: The Temptation of Saint Anthony
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q59604621
+  - lang: nl
+    role: translation
+    text: De verzoeking van de H. Antonius, ca. 1650
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q59604621
+  - lang: fr
+    role: translation
+    text: La Tentation de saint Antoine
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q59604621
+  - lang: es
+    role: translation
+    text: Las tentaciones de San Antonio
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q59604621
+  - lang: ja
+    role: translation
+    text: 背アントニウスの誘惑
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q59604621
+creator: joos-van-craesbeeck
+created: c. 1650
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [78, 116]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2764"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Joos-van-Craesbeeck/Die-Versuchung-des-Heiligen-Antonius/F9CD805745F2A888F9F7C3BD65DDEE11/
+wikidata_id: Q59604621
+metadata:
+  sources: [Wikidata Q59604621 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: artwork/yayoi-pitcher-nara
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q59604621
+  - type: depicts_person
+    to: person/anthony-the-great
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q59604621
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Joos_van_Craesbeeck_-The_Temptation_of_St_Anthony.jpg/1280px-Joos_van_Craesbeeck_-The_Temptation_of_St_Anthony.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Joos_van_Craesbeeck_-The_Temptation_of_St_Anthony.jpg
+    license: Public domain
+    credit: Joos van Craesbeeck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q59604621
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q59604621
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q59604621
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q59604621
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q59604621
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q59604621

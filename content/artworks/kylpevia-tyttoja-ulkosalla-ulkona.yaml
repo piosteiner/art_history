@@ -1,0 +1,56 @@
+public_id: 144564
+title_lang: fi
+title: Kylpeviä tyttöjä ulkosalla (Ulkona)
+names:
+  - lang: en
+    role: original
+    text: Girls Bathing in the Open Air (Out of Doors) ; Bathing Girls, Outside ; Outdoors
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11873948
+  - lang: sv
+    role: original
+    text: Badande flickor (Utomhus) ; Ute
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11873948
+creator: anders-zorn
+created: 1890
+materials: [oil paint, canvas]
+dimensions: [69, 101.5]
+institution: finnish-national-gallery
+inventory_number: A I 535
+web_url: http://kokoelmat.fng.fi/app?si=A+I+535
+wikidata_id: Q11873948
+metadata:
+  sources: [Wikidata Q11873948 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Anders_Zorn_-_Girls_Bathing_in_the_Open_Air_%28Out_of_Doors%29_%2C_Bathing_Girls%2C_Outside_%2C_Outdoors_-_A_I_535_-_Finnish_National_Gallery.jpg/1280px-Anders_Zorn_-_Girls_Bathing_in_the_Open_Air_%28Out_of_Doors%29_%2C_Bathing_Girls%2C_Outside_%2C_Outdoors_-_A_I_535_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Anders_Zorn_-_Girls_Bathing_in_the_Open_Air_(Out_of_Doors)_,_Bathing_Girls,_Outside_,_Outdoors_-_A_I_535_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Anders Zorn
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11873948
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11873948
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11873948
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11873948
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11873948
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11873948

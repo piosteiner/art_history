@@ -1,0 +1,18 @@
+public_id: 143718
+name: Benvenuto Tisi
+given_name: Benvenuto
+family_name: Tisi
+birth: 1481
+death: 1559-09-06
+wikidata_id: Q728512
+metadata:
+  sources: [Wikidata Q728512 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q728512
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q728512

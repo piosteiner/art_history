@@ -1,0 +1,68 @@
+public_id: 144456
+title_lang: nl
+title: Kruidenierswinkel
+names:
+  - lang: en
+    role: original
+    text: A Grocer's Shop
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275795
+  - lang: nl
+    role: original
+    text: Een kruidenierswinkel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275795
+  - lang: fr
+    role: translation
+    text: Une Épicerie
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275795
+  - lang: de
+    role: translation
+    text: Der Kräuterladen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275795
+creator: willem-van-mieris
+created: 1717
+materials: [oil paint, panel]
+dimensions: [49.5, 40.9]
+institution: mauritshuis
+inventory_number: "109"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/kruidenierswinkel-109/
+wikidata_id: Q17275795
+metadata:
+  sources: [Wikidata Q17275795 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Willem_van_Mieris_-_A_Grocer%27s_Shop_-_109_-_Mauritshuis.jpg/1280px-Willem_van_Mieris_-_A_Grocer%27s_Shop_-_109_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Willem_van_Mieris_-_A_Grocer%27s_Shop_-_109_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Willem van Mieris
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275795
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275795
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275795
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275795
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275795
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275795

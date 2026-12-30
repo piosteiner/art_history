@@ -1,0 +1,71 @@
+public_id: 144447
+title_lang: nl
+title: Allegorie op de Natuur als voedster van de Kunst
+names:
+  - lang: en
+    role: original
+    text: Allegory of Nature as the Mother of Art
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17347362
+  - text: Allegorical Scene, possibly the Personification of Poetry with a Poet
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17347362
+  - lang: en
+    role: original
+    text: Allegory (Nature as the Nursemaid of Art)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17347362
+  - lang: fr
+    role: translation
+    text: Allégorie de Catharina van Hemessen en Chrétien de Morien
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17347362
+creator: jan-van-hemessen
+created: c. 1550
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [159, 189]
+institution: mauritshuis
+inventory_number: "1067"
+web_url: https://www.mauritshuis.nl/ontdek-collectie/kunstwerken/1067-allegorische-voorstelling-mogelijk-de-personificatie-van-de-poezie-met-een-dichter/
+wikidata_id: Q17347362
+metadata:
+  sources: [Wikidata Q17347362 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Jan_van_Hemessen_003.jpg/1280px-Jan_van_Hemessen_003.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_van_Hemessen_003.jpg
+    license: Public domain
+    credit: Jan van Hemessen
+numbers:
+  - number: SK-C-1657
+    institution: rijksmuseum
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17347362
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17347362
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17347362
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17347362
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17347362
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17347362

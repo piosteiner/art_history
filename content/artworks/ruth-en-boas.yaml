@@ -1,0 +1,70 @@
+public_id: 143880
+title_lang: nl
+title: Ruth en Boas
+names:
+  - lang: en
+    role: original
+    text: Ruth and Boas
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319685
+  - lang: fr
+    role: translation
+    text: Ruth et Boaz
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319685
+  - lang: de
+    role: translation
+    text: Ruth und Boas
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319685
+  - lang: ru
+    role: translation
+    text: Руфь и Вооз
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319685
+creator: nicolaes-berchem
+created: 1640/1650
+created_label: c. 17th century
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [109.5, 136]
+institution: rijksmuseum
+inventory_number: SK-A-32
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-32
+wikidata_id: Q17319685
+metadata:
+  sources: [Wikidata Q17319685 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Nicolaes_Pietersz._Berchem_022.jpg/1280px-Nicolaes_Pietersz._Berchem_022.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nicolaes_Pietersz._Berchem_022.jpg
+    license: Public domain
+    credit: Nicolaes Pieterszoon Berchem
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319685
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319685
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319685
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319685
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319685
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319685

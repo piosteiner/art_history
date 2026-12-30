@@ -1,0 +1,18 @@
+public_id: 144705
+name: January Suchodolski
+given_name: January
+family_name: Suchodolski
+birth: 1797-09-19
+death: 1875-03-20
+wikidata_id: Q1259182
+metadata:
+  sources: [Wikidata Q1259182 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1259182
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1259182

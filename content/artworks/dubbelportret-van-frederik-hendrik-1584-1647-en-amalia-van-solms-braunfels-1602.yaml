@@ -1,0 +1,77 @@
+public_id: 144451
+title_lang: nl
+title: Dubbelportret van Frederik Hendrik (1584- 1647) en Amalia van Solms-Braunfels (1602- 1675)
+names:
+  - lang: en
+    role: original
+    text: Double Portrait of Frederik Hendrik (1584- 1647) and Amalia of Solms-Braunfels (1602- 1675)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275790
+  - lang: nl
+    role: original
+    text: Dubbelportret van Frederik Hendrik, prins van Oranje (1584-1647) en zijn echtgenote Amalia van Solms-Braunfels (1602-1675)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275790
+  - lang: de
+    role: translation
+    text: Prinz Frederik Hendrik und seine Gattin Amalia van Solms
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275790
+creator: gerard-van-honthorst
+created: 1637/1638
+created_label: c. 1630s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [213.2, 201.7]
+institution: mauritshuis
+inventory_number: "104"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/dubbelportret-van-frederik-hendrik-1584-1647-en-amalia-van-solmsbraunfels-1602-1675-104/
+wikidata_id: Q17275790
+metadata:
+  sources: [Wikidata Q17275790 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/amalia-of-solms-braunfels
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17275790
+  - type: depicts_person
+    to: person/frederick-henry-of-orange-nassau
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17275790
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Gerrit_van_Honthorst_-_Double_Portrait_of_Frederik_Hendrik_%281584-_1647%29_and_Amalia_of_Solms-Braunfels_%281602-_1675%29_-_104_-_Mauritshuis.jpg/1280px-Gerrit_van_Honthorst_-_Double_Portrait_of_Frederik_Hendrik_%281584-_1647%29_and_Amalia_of_Solms-Braunfels_%281602-_1675%29_-_104_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gerrit_van_Honthorst_-_Double_Portrait_of_Frederik_Hendrik_(1584-_1647)_and_Amalia_of_Solms-Braunfels_(1602-_1675)_-_104_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Gerard van Honthorst
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275790
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275790
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275790
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275790
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275790
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275790

@@ -1,0 +1,85 @@
+public_id: 144868
+title_lang: es
+title: El descanso en la huida a Egipto
+names:
+  - lang: nl
+    role: translation
+    text: Rust op de vlucht naar Egypte
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711404
+  - lang: fr
+    role: translation
+    text: Le Repos pendant la fuite en Égypte
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711404
+  - lang: de
+    role: translation
+    text: Ruhe auf der Flucht nach Ägypten
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711404
+  - lang: it
+    role: translation
+    text: Riposo durante la fuga in Egitto
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711404
+  - lang: ja
+    role: translation
+    text: エジプトへの逃避途上の休息
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711404
+  - lang: ru
+    role: translation
+    text: Отдых Святого Семейства на пути в Египет
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711404
+  - lang: en
+    role: translation
+    text: The Rest on the Flight into Egypt
+creator: giambattista-pittoni
+created: 1725/1726
+created_label: c. 1720s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [108, 135]
+institution: thyssen-bornemisza-museum
+inventory_number: 323 (1976.31)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/89
+wikidata_id: Q21711404
+metadata:
+  sources: [Wikidata Q21711404 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_Battista_Pittoni_-_The_Rest_on_the_Flight_into_Egypt_-_WGA17975.jpg/1280px-Giovanni_Battista_Pittoni_-_The_Rest_on_the_Flight_into_Egypt_-_WGA17975.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Pittoni_-_The_Rest_on_the_Flight_into_Egypt_-_WGA17975.jpg
+    license: Public domain
+    credit: Giambattista Pittoni
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711404
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711404
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711404
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711404
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711404
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711404

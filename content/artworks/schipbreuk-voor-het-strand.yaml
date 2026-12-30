@@ -1,0 +1,63 @@
+public_id: 144419
+title_lang: nl
+title: Schipbreuk voor het strand
+names:
+  - lang: en
+    role: original
+    text: Shipwreck off the Coast
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276218
+  - lang: nl
+    role: original
+    text: Schipbreuk voor de kust
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276218
+creator: jan-porcellis
+created: 1631
+materials: [oil paint, panel]
+dimensions: [36.5, 66.5]
+institution: mauritshuis
+inventory_number: "969"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/schipbreuk-voor-het-strand-969/
+wikidata_id: Q17276218
+metadata:
+  sources: [Wikidata Q17276218 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17276218
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Jan_Porcellis_-_Shipwreck_off_the_Coast_-_969_-_Mauritshuis.jpg/1280px-Jan_Porcellis_-_Shipwreck_off_the_Coast_-_969_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Porcellis_-_Shipwreck_off_the_Coast_-_969_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Jan Porcellis
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276218
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276218
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276218
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276218
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276218
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276218

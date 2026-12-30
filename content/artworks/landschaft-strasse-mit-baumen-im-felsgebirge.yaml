@@ -1,0 +1,59 @@
+public_id: 145060
+title_lang: de
+title: Landschaft. Straße mit Bäumen im Felsgebirge
+names:
+  - lang: en
+    role: original
+    text: Landscape. Road with Trees in Rocky Mountains
+  - Landscape
+  - lang: en
+    role: original
+    text: Road with Trees in Rocky Mountains
+  - lang: de
+    role: original
+    text: Straße mit Bäumen im Felsgebirge
+  - lang: fr
+    role: translation
+    text: La Route forestière
+creator: paul-cezanne
+created: 1870/1871
+created_label: c. 1870s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [65.2, 65.2]
+institution: stadelsches-kunstinstitut
+inventory_number: SG 458
+web_url: https://staedelmuseum.de/go/ds/sg458
+wikidata_id: Q19820260
+metadata:
+  sources: [Wikidata Q19820260 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/C%C3%A9zanne_-_Landschaft._Stra%C3%9Fe_mit_B%C3%A4umen_im_Felsgebirge%2C_1870_%E2%80%93_1871%2C_SG_458.png/1280px-C%C3%A9zanne_-_Landschaft._Stra%C3%9Fe_mit_B%C3%A4umen_im_Felsgebirge%2C_1870_%E2%80%93_1871%2C_SG_458.png
+    source_url: https://commons.wikimedia.org/wiki/File:C%C3%A9zanne_-_Landschaft._Stra%C3%9Fe_mit_B%C3%A4umen_im_Felsgebirge,_1870_%E2%80%93_1871,_SG_458.png
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19820260
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19820260
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19820260
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19820260
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19820260
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19820260

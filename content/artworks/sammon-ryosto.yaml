@@ -1,0 +1,62 @@
+public_id: 144600
+title_lang: fi
+title: Sammon ryöstö
+names:
+  - lang: en
+    role: original
+    text: The Theft of the Sampo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20771374
+  - lang: sv
+    role: original
+    text: Samporovet
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20771374
+  - lang: de
+    role: translation
+    text: Der Raub des Sampo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20771374
+creator: akseli-gallen-kallela
+created: 1905
+materials: [oil paint, canvas]
+dimensions: [307.5, 158]
+institution: finnish-national-gallery
+inventory_number: A-1994-192
+web_url: http://kokoelmat.fng.fi/app?si=A-1994-192
+wikidata_id: Q20771374
+metadata:
+  sources: [Wikidata Q20771374 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/04/Akseli_Gallen-Kallela_-_Sammon_ry%C3%B6st%C3%B6.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-_Sammon_ry%C3%B6st%C3%B6.jpg
+    license: Public domain
+    credit: Akseli Gallen-Kallela
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20771374
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20771374
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20771374
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20771374
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20771374
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20771374

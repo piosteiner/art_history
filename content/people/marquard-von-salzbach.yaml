@@ -1,0 +1,23 @@
+public_id: 144653
+name: Marquard von Salzbach
+given_name: Marquard
+family_name: von Salzbach
+kind: person
+birth: 1301/1400
+death: 1410
+wikidata_id: Q470465
+metadata:
+  sources: [Wikidata Q470465 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q470465
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q470465
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q470465

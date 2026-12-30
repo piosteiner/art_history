@@ -1,0 +1,18 @@
+public_id: 144033
+name: Vilhelm Hammershøi
+given_name: Vilhelm
+family_name: Hammershøi
+birth: 1864-05-15
+death: 1916-02-13
+wikidata_id: Q380706
+metadata:
+  sources: [Wikidata Q380706 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q380706
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q380706

@@ -1,0 +1,16 @@
+public_id: 144854
+name: City hall, Viciebsk
+kind: site
+location: [30.20594, 55.1956]
+wikidata_id: Q2499495
+metadata:
+  sources: [Wikidata Q2499495 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2499495
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q2499495

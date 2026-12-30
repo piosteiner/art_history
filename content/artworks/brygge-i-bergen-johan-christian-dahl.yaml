@@ -1,0 +1,52 @@
+public_id: 144271
+title_lang: da
+title: Brygge i Bergen
+creator: johan-christian-dahl
+created: 1800/1812
+created_label: c. 1800s
+created_span: uncertain
+materials: [pen, ink, watercolor paint, paper]
+dimensions: [26.4, 41.5]
+institution: statens-museum-for-kunst
+inventory_number: KKSgb4951
+web_url: https://collection.smk.dk/#/detail/KKSgb4951
+wikidata_id: Q64841065
+metadata:
+  sources: [Wikidata Q64841065 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/bergen-2
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64841065
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Johan_Christian_Dahl_-_Brygge_i_Bergen_-_Statens_Museum_for_Kunst_-_2020903_KKSgb4951.jpg/1280px-Johan_Christian_Dahl_-_Brygge_i_Bergen_-_Statens_Museum_for_Kunst_-_2020903_KKSgb4951.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Brygge_i_Bergen_-_Statens_Museum_for_Kunst_-_2020903_KKSgb4951.jpg
+    license: CC0
+    credit: Johan Christian Dahl
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64841065
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64841065
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64841065
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64841065
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64841065
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64841065

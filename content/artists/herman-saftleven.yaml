@@ -1,0 +1,18 @@
+public_id: 145239
+name: Herman Saftleven
+given_name: Herman
+family_name: Saftleven
+birth: 1609
+death: 1685-01-05
+wikidata_id: Q539074
+metadata:
+  sources: [Wikidata Q539074 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q539074
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q539074

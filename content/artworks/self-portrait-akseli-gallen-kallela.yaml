@@ -1,0 +1,45 @@
+public_id: 144639
+title_lang: en
+title: Self-Portrait
+creator: akseli-gallen-kallela
+created: 1897
+dimensions: [10.6, 8]
+institution: finnish-national-gallery
+inventory_number: C III B I 163:9
+web_url: https://www.kansallisgalleria.fi/en/object/561234
+wikidata_id: Q116233646
+metadata:
+  sources: [Wikidata Q116233646 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/akseli-gallen-kallela
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q116233646
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/69/Akseli_Gallen-Kallela_-_Self-Portrait_-_C_III_B_I_1639_-_Finnish_National_Gallery_%28cropped%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-_Self-Portrait_-_C_III_B_I_1639_-_Finnish_National_Gallery_(cropped).jpg
+    license: Public domain
+    credit: Akseli Gallen-Kallela
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q116233646
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q116233646
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q116233646
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q116233646
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q116233646

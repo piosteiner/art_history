@@ -1,0 +1,23 @@
+public_id: 144768
+name: Stanisław Chomiński
+given_name: Stanisław
+family_name: Chomiński
+kind: person
+birth: 1807
+death: 1886-05-31
+wikidata_id: Q16714384
+metadata:
+  sources: [Wikidata Q16714384 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q16714384
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q16714384
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q16714384

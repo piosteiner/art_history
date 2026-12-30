@@ -1,0 +1,59 @@
+public_id: 144904
+title_lang: es
+title: Otoño
+names:
+  - lang: fr
+    role: translation
+    text: Automne
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20199398
+  - lang: de
+    role: translation
+    text: Herbst
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20199398
+  - lang: en
+    role: translation
+    text: Autumn
+creator: frederic-edwin-church
+created: 1875
+materials: [oil paint, canvas]
+dimensions: [39, 61]
+institution: thyssen-bornemisza-museum
+inventory_number: 507 (1980.86)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/343
+wikidata_id: Q20199398
+metadata:
+  sources: [Wikidata Q20199398 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Frederic_Edwin_Church_-_Autumn.jpg/1280px-Frederic_Edwin_Church_-_Autumn.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Autumn.jpg
+    license: Public domain
+    credit: Frederic Edwin Church
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20199398
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20199398
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20199398
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20199398
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20199398
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20199398

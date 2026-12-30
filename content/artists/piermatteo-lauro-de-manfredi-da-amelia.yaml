@@ -1,0 +1,18 @@
+public_id: 145003
+name: Piermatteo Lauro de' Manfredi da Amelia
+given_name: Piermatteo Lauro de' Manfredi
+family_name: da Amelia
+birth: 1445
+death: 1508
+wikidata_id: Q2256294
+metadata:
+  sources: [Wikidata Q2256294 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2256294
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2256294

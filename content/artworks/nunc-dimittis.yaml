@@ -1,0 +1,84 @@
+public_id: 144848
+title_lang: la
+title: Nunc Dimittis
+names:
+  - lang: en
+    role: translation
+    text: Sacred conversation
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712112
+  - lang: nl
+    role: translation
+    text: Sacra conservazione
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712112
+  - lang: fr
+    role: translation
+    text: La Conversation sacrée
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712112
+  - lang: de
+    role: translation
+    text: Sacra conversazione
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712112
+  - lang: es
+    role: translation
+    text: Asunto Místico ("Nunc dimittis")
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712112
+  - lang: ja
+    role: translation
+    text: 聖会話 (ベッリーニ、マドリード)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712112
+creator: giovanni-bellini
+created: 1505/1510
+created_label: c. 1500s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [62, 83]
+institution: thyssen-bornemisza-museum
+inventory_number: 39 (1964.3)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/646
+wikidata_id: Q21712112
+metadata:
+  sources: [Wikidata Q21712112 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Giovanni_Bellini_-_Nunc_Dimittis_-_Madrid_Thyssen.jpg/1280px-Giovanni_Bellini_-_Nunc_Dimittis_-_Madrid_Thyssen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Giovanni_Bellini_-_Nunc_Dimittis_-_Madrid_Thyssen.jpg
+    license: Public domain
+    credit: Giovanni Bellini
+identifiers:
+  gnd: 4673671-2
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21712112
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21712112
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21712112
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21712112
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21712112
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21712112

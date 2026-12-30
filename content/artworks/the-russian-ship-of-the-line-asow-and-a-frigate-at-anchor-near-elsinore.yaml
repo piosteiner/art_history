@@ -1,0 +1,78 @@
+public_id: 144047
+title_lang: da
+title: Det russiske linjeskib "Asow" og en fregat til ankers på Helsingørs red
+names:
+  - lang: en
+    role: original
+    text: The Russian Ship of the Line "Asow" and a Frigate at Anchor in the Roads of Elsinore
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7761901
+  - lang: nl
+    role: translation
+    text: Het Russische linieschip "Asow" en een fregat voor anker op de rede van Helsingør
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7761901
+  - lang: de
+    role: translation
+    text: Das russische Linienschiff "Asow" und eine Fregatte in der Straße von Helsingør
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7761901
+  - lang: ru
+    role: translation
+    text: Русский линейный корабль «Азов» и фрегат на рейде Эльсинора
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7761901
+  - lang: en
+    role: translation
+    text: The Russian Ship of the Line "Asow" and a Frigate at Anchor near Elsinore
+creator: christoffer-wilhelm-eckersberg
+created: 1828
+materials: [oil paint, canvas]
+dimensions: [63, 51]
+institution: statens-museum-for-kunst
+inventory_number: KMS608
+web_url: https://collection.smk.dk/#/en/detail/KMS608
+wikidata_id: Q7761901
+metadata:
+  sources: [Wikidata Q7761901 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/kronborg
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q7761901
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Det_russiske_linieskib_%22Assow%22_og_en_fregat_til_ankers_p%C3%A5_Helsing%C3%B8r_red.jpg/1280px-Det_russiske_linieskib_%22Assow%22_og_en_fregat_til_ankers_p%C3%A5_Helsing%C3%B8r_red.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Det_russiske_linieskib_%22Assow%22_og_en_fregat_til_ankers_p%C3%A5_Helsing%C3%B8r_red.jpg
+    license: Public domain
+    credit: Christoffer Wilhelm Eckersberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q7761901
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q7761901
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q7761901
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q7761901
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q7761901
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q7761901

@@ -1,0 +1,40 @@
+public_id: 145030
+title_lang: de
+title: Maria, das Kind anbetend
+names:
+  - lang: en
+    role: original
+    text: Mary worshiping the Child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787661
+creator: giovanni-battista-salvi-da-sassoferrato
+dimensions: [73.4, 62.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "1281"
+web_url: https://sammlung.staedelmuseum.de/en/work/mary-worshiping-the-child
+wikidata_id: Q64787661
+metadata:
+  sources: [Wikidata Q64787661 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mary_worshiping_the_Child_%28SM_1281%29.png/1280px-Mary_worshiping_the_Child_%28SM_1281%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Mary_worshiping_the_Child_(SM_1281).png
+    license: PDM-owner
+    credit: Sassoferrato (Giovanni Battista Salvi) Giovanni Battista Salvi da Sassoferrato
+sources:
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64787661
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64787661
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64787661
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64787661

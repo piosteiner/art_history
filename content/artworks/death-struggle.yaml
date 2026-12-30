@@ -1,0 +1,59 @@
+public_id: 144157
+title_lang: da
+title: Dødskamp
+names:
+  - lang: fr
+    role: translation
+    text: Lutte contre la mort
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18889712
+  - lang: it
+    role: translation
+    text: Lotta contro la morte
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18889712
+  - lang: en
+    role: translation
+    text: Death Struggle
+creator: edvard-munch
+created: 1915
+materials: [canvas, oil paint]
+dimensions: [140.3, 182.4]
+institution: statens-museum-for-kunst
+inventory_number: KMS3325
+web_url: https://collection.smk.dk/#/en/detail/KMS3325
+wikidata_id: Q18889712
+metadata:
+  sources: [Wikidata Q18889712 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Edvard_Munch%2C_D%C3%B8dskamp.JPG/1280px-Edvard_Munch%2C_D%C3%B8dskamp.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Edvard_Munch,_D%C3%B8dskamp.JPG
+    license: Public domain
+    credit: Edvard Munch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18889712
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18889712
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18889712
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18889712
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18889712
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18889712

@@ -1,0 +1,56 @@
+public_id: 144168
+title_lang: da
+title: En egyptisk Fellahkvinna med sit barn
+names:
+  - lang: en
+    role: original
+    text: An Egyptian Fellah Woman with her Baby
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20355403
+  - lang: fr
+    role: translation
+    text: Une Fellah égyptienne avec son enfant
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20355403
+creator: elisabeth-baumann
+created: 1872
+materials: [oil paint, canvas]
+dimensions: [98.5, 129.2]
+institution: statens-museum-for-kunst
+inventory_number: KMS8589
+web_url: https://collection.smk.dk/#/en/detail/KMS8589
+wikidata_id: Q20355403
+metadata:
+  sources: [Wikidata Q20355403 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Egyptian_fellah_woman_%281872_painting%29.jpg/1280px-Egyptian_fellah_woman_%281872_painting%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Egyptian_fellah_woman_(1872_painting).jpg
+    license: Public domain
+    credit: Elisabeth Baumann
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20355403
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20355403
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20355403
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20355403
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20355403
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20355403

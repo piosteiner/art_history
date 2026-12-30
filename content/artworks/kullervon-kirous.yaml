@@ -1,0 +1,68 @@
+public_id: 144486
+title_lang: fi
+title: Kullervon kirous
+names:
+  - lang: en
+    role: original
+    text: Kullervo Cursing
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11873274
+  - lang: sv
+    role: original
+    text: Kullervo förbannande
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11873274
+  - lang: fr
+    role: translation
+    text: La Malédiction de Kullervo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11873274
+  - lang: es
+    role: translation
+    text: La maldición de Kullervo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11873274
+creator: akseli-gallen-kallela
+created: 1899
+materials: [oil paint, canvas]
+dimensions: [184, 102.5]
+institution: finnish-national-gallery
+inventory_number: A II 765
+web_url: http://kokoelmat.fng.fi/app?si=A+II+765
+wikidata_id: Q11873274
+metadata:
+  sources: [Wikidata Q11873274 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Akseli_Gallen-Kallela_-_Kullervon_kirous_-_A_II_765_-_Finnish_National_Gallery.jpg/1280px-Akseli_Gallen-Kallela_-_Kullervon_kirous_-_A_II_765_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-_Kullervon_kirous_-_A_II_765_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Akseli Gallen-Kallela
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11873274
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11873274
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11873274
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11873274
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11873274
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11873274

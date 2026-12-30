@@ -1,0 +1,18 @@
+public_id: 145219
+name: Lorenzo di Credi
+given_name: Lorenzo
+family_name: di Credi
+birth: c. 1459
+death: 1537-01-22
+wikidata_id: Q8511
+metadata:
+  sources: [Wikidata Q8511 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q8511
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q8511

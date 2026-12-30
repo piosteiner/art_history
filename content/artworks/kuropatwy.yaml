@@ -1,0 +1,79 @@
+public_id: 144687
+title_lang: pl
+title: Kuropatwy
+names:
+  - lang: en
+    role: original
+    text: Partridges
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23457865
+  - text: Partridges in the snow
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23457865
+  - lang: fr
+    role: translation
+    text: Perdrix dans la neige (détail).
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23457865
+  - lang: de
+    role: translation
+    text: Rebhühner
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23457865
+creator: jozef-chelmonski
+created: 1891
+materials: [oil paint, canvas]
+dimensions: [123, 199]
+institution: national-museum-in-warsaw
+inventory_number: MP 424 (128112)
+web_url: https://cyfrowe.mnw.art.pl/pl/zbiory/446665
+wikidata_id: Q23457865
+metadata:
+  sources: [Wikidata Q23457865 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/kuklowka-zarzeczna
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q23457865
+  - type: associated_with
+    to: movement/french-realism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q23457865
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/J%C3%B3zef_Che%C5%82mo%C5%84ski_-_Partridges_-_MP_424_MNW_-_National_Museum_in_Warsaw.jpg/1280px-J%C3%B3zef_Che%C5%82mo%C5%84ski_-_Partridges_-_MP_424_MNW_-_National_Museum_in_Warsaw.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:J%C3%B3zef_Che%C5%82mo%C5%84ski_-_Partridges_-_MP_424_MNW_-_National_Museum_in_Warsaw.jpg
+    license: Public domain
+    credit: Józef Chełmoński
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q23457865
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q23457865
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q23457865
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q23457865
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q23457865
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q23457865

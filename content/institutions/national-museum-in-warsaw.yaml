@@ -1,0 +1,16 @@
+public_id: 144642
+name: National Museum in Warsaw
+kind: museum
+founded: 1862-05-20
+wikidata_id: Q153306
+metadata:
+  sources: [Wikidata Q153306 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q153306
+  founded:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q153306

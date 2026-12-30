@@ -1,0 +1,68 @@
+public_id: 144791
+title_lang: pl
+title: Dziewczyna z gołąbkiem
+names:
+  - lang: fr
+    role: translation
+    text: Une fille avec colombe (Allégorie de l'innocence perdue?).
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23199649
+  - lang: de
+    role: translation
+    text: Mädchen mit Taube (Allegorie der verlorenen Unschuld?).
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23199649
+  - lang: en
+    role: translation
+    text: A girl with a dove (Allegory of the lost innocence?).
+creator: anna-rajecka
+created: 1789/1790
+created_label: c. 1780s
+created_span: uncertain
+materials: [pastel crayon, paper]
+dimensions: [64, 53]
+institution: national-museum-in-warsaw
+inventory_number: Rys.Pol.8468
+web_url: http://www.mnw.art.pl/index.php/pl/info/anna_rajecka_dziewczyna_z_golab/
+wikidata_id: Q23199649
+metadata:
+  sources: [Wikidata Q23199649 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/rozalia-lubomirska
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q23199649
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Dziewczyna_z_go%C5%82%C4%85bkiem_%28Alegoryczny_portret_Rozalii_z_Chodkiewicz%C3%B3w_Lubomirskiej%3F%29.jpg/1280px-Dziewczyna_z_go%C5%82%C4%85bkiem_%28Alegoryczny_portret_Rozalii_z_Chodkiewicz%C3%B3w_Lubomirskiej%3F%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Dziewczyna_z_go%C5%82%C4%85bkiem_(Alegoryczny_portret_Rozalii_z_Chodkiewicz%C3%B3w_Lubomirskiej%3F).jpg
+    license: Public domain
+    credit: Anna Rajecka
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q23199649
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q23199649
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q23199649
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q23199649
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q23199649
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q23199649

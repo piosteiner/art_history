@@ -1,0 +1,23 @@
+public_id: 143693
+name: Cornelis Jan Witsen
+given_name: Cornelis Jan
+family_name: Witsen
+kind: person
+birth: 1605-09-08
+death: 1669-03-12
+wikidata_id: Q474519
+metadata:
+  sources: [Wikidata Q474519 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q474519
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q474519
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q474519

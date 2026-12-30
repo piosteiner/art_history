@@ -1,0 +1,18 @@
+public_id: 143721
+name: Joseph Paelinck
+given_name: Joseph
+family_name: Paelinck
+birth: 1781-03-20
+death: 1839-06-19
+wikidata_id: Q1418901
+metadata:
+  sources: [Wikidata Q1418901 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1418901
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1418901

@@ -1,0 +1,61 @@
+public_id: 145101
+title_lang: de
+title: Die Synagoge in Frankfurt am Main
+names:
+  - lang: en
+    role: original
+    text: The Synagogue in Frankfurt am Main
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790103
+  - text: The Synagogue
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790103
+creator: max-beckmann
+created: 1919
+materials: [oil paint, canvas]
+dimensions: [89.8, 140.4]
+institution: stadelsches-kunstinstitut
+inventory_number: SG 1239
+web_url: https://sammlung.staedelmuseum.de/en/work/the-synagogue-in-frankfurt-am-main
+wikidata_id: Q64790103
+metadata:
+  sources: [Wikidata Q64790103 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/frankfurt
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q64790103
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Synagogue_in_Frankfurt_am_Main_.PNG
+    source_url: https://commons.wikimedia.org/wiki/File:The_Synagogue_in_Frankfurt_am_Main_.PNG
+    license: Public domain
+    credit: Max Beckmann
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64790103
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64790103
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64790103
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64790103
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64790103
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64790103

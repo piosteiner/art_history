@@ -1,0 +1,18 @@
+public_id: 144613
+name: Jalmari Ruokokoski
+given_name: Jalmari
+family_name: Ruokokoski
+birth: 1886-12-03
+death: 1936-04-01
+wikidata_id: Q6083861
+metadata:
+  sources: [Wikidata Q6083861 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q6083861
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q6083861

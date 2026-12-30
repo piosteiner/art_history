@@ -1,0 +1,88 @@
+public_id: 143822
+title_lang: nl
+title: Anna van Oostenrijk (1601-1666). Echtgenote van Lodewijk XIII, koning van Frankrijk
+names:
+  - lang: en
+    role: original
+    text: Anne of Austria (1601-1666). Wife of Louis XIII, king of France
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342476
+  - lang: nl
+    role: original
+    text: Anna van Oostenrijk (1601-1666)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342476
+  - text: Portrait of Anna van Habsburg (1601-1666)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342476
+  - lang: en
+    role: original
+    text: Anne of Austria (1601-66). Wife of Louis XIII, king of France
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342476
+  - lang: nl
+    role: original
+    text: Anna van Oostenrijk (1601-66). Echtgenote van Lodewijk XIII, koning van Frankrijk
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342476
+  - lang: de
+    role: translation
+    text: Anna van Österreich, Königin von Frankreich
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342476
+created: 1625/1626
+created_label: c. 1620s
+created_span: uncertain
+materials: [oil paint, panel, canvas]
+dimensions: [105, 74]
+institution: rijksmuseum
+inventory_number: SK-C-296
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-296
+wikidata_id: Q17342476
+metadata:
+  sources: [Wikidata Q17342476 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/antwerp
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17342476
+  - type: depicts_person
+    to: person/anne-of-austria
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17342476
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Workshop_of_Peter_Paul_Rubens_-_Anna_van_Oostenrijk.jpg/1280px-Workshop_of_Peter_Paul_Rubens_-_Anna_van_Oostenrijk.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Workshop_of_Peter_Paul_Rubens_-_Anna_van_Oostenrijk.jpg
+    license: Public domain
+    credit: Workshop of Peter Paul Rubens
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17342476
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17342476
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17342476
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17342476
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17342476

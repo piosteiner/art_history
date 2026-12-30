@@ -1,0 +1,18 @@
+public_id: 144140
+name: P. C. Skovgaard
+given_name: P. C.
+family_name: Skovgaard
+birth: 1817-04-04
+death: 1875-04-13
+wikidata_id: Q2761358
+metadata:
+  sources: [Wikidata Q2761358 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2761358
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2761358

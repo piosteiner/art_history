@@ -1,0 +1,75 @@
+public_id: 144386
+title_lang: nl
+title: Studie van een oude man
+names:
+  - lang: en
+    role: original
+    text: Study of an Old Man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275981
+  - lang: en
+    role: original
+    text: Portrait of an older man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275981
+  - lang: nl
+    role: original
+    text: Portret van een oudere man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275981
+  - lang: fr
+    role: translation
+    text: Portrait d'un vieil homme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275981
+creator: rembrandt
+created: 1650
+materials: [oil paint, canvas]
+dimensions: [80.5, 66.5]
+institution: mauritshuis
+inventory_number: "560"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/studie-van-een-oude-man-560/
+wikidata_id: Q17275981
+metadata:
+  sources: [Wikidata Q17275981 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17275981
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Rembrandt_van_Rijn_-_Study_of_an_Old_Man_-_560_-_Mauritshuis.jpg/1280px-Rembrandt_van_Rijn_-_Study_of_an_Old_Man_-_560_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Study_of_an_Old_Man_-_560_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275981
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275981
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275981
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275981
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275981
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275981

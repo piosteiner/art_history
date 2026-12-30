@@ -1,0 +1,16 @@
+public_id: 144512
+name: modernism
+kind: movement
+period: 1900/1909
+wikidata_id: Q878985
+metadata:
+  sources: [Wikidata Q878985 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q878985
+  period:
+    - accessed: 2026-12-29
+      property: P580
+      wikidata: Q878985

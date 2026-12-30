@@ -1,0 +1,74 @@
+public_id: 143625
+title_lang: nl
+title: De zielenvisserij
+names:
+  - lang: en
+    role: original
+    text: Fishing for Souls
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320929
+  - lang: fr
+    role: translation
+    text: La Pêche aux âmes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320929
+  - lang: de
+    role: translation
+    text: Seelenfischerei
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320929
+  - lang: it
+    role: translation
+    text: Pesca delle anime
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320929
+  - lang: ru
+    role: translation
+    text: Ловля душ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320929
+creator: adriaen-van-de-venne
+created: 1614
+materials: [oil paint, panel]
+dimensions: [98.5, 187.8]
+institution: rijksmuseum
+inventory_number: SK-A-447
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-447
+wikidata_id: Q17320929
+metadata:
+  sources: [Wikidata Q17320929 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/De_zielenvisserij_Rijksmuseum_SK-A-447.jpeg/1280px-De_zielenvisserij_Rijksmuseum_SK-A-447.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:De_zielenvisserij_Rijksmuseum_SK-A-447.jpeg
+    license: Public domain
+    credit: Adriaen van de Venne
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17320929
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17320929
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17320929
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17320929
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17320929
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17320929

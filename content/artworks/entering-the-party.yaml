@@ -1,0 +1,32 @@
+public_id: 144629
+title_lang: fi
+title: Tulo juhlaan
+names:
+  - lang: en
+    role: translation
+    text: Entering the party
+creator: jean-louis-forain
+institution: finnish-national-gallery
+inventory_number: A-2002-237
+web_url: http://kokoelmat.fng.fi/app?si=A-2002-237
+wikidata_id: Q18689744
+metadata:
+  sources: [Wikidata Q18689744 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/9b/Jean-Louis_Forain_-_Entering_the_party_-_A-2002-237_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jean-Louis_Forain_-_Entering_the_party_-_A-2002-237_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Jean-Louis Forain
+sources:
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18689744
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18689744
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18689744

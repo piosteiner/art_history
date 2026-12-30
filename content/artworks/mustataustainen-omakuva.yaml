@@ -1,0 +1,81 @@
+public_id: 144533
+title_lang: fi
+title: Mustataustainen omakuva
+names:
+  - lang: en
+    role: original
+    text: Self-Portrait, Black Background
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11883548
+  - lang: sv
+    role: original
+    text: Självporträtt. Bröstbild
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11883548
+  - lang: en
+    role: original
+    text: Self-Portrait with Black Background
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11883548
+  - lang: nl
+    role: translation
+    text: Zelfportret met zwarte achtergrond
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11883548
+  - lang: es
+    role: translation
+    text: Autorretrato con fondo negro
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11883548
+creator: helene-schjerfbeck
+created: 1915
+materials: [oil paint, canvas]
+dimensions: [45.5, 36]
+institution: finnish-national-gallery
+inventory_number: A II 1065
+web_url: http://kokoelmat.fng.fi/app?si=A+II+1065
+wikidata_id: Q11883548
+metadata:
+  sources: [Wikidata Q11883548 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/helene-schjerfbeck
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11883548
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Helene_Schjerfbeck%2C_Self-Portrait%2C_Black_Background%2C_1915.jpg/1280px-Helene_Schjerfbeck%2C_Self-Portrait%2C_Black_Background%2C_1915.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Helene_Schjerfbeck,_Self-Portrait,_Black_Background,_1915.jpg
+    license: Public domain
+    credit: Helene Schjerfbeck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11883548
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11883548
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11883548
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11883548
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11883548
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11883548

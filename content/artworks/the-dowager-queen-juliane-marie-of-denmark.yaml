@@ -1,0 +1,78 @@
+public_id: 144258
+title_lang: da
+title: Enkedronning Juliane Marie
+names:
+  - lang: nl
+    role: translation
+    text: Portret van koningin Juliane Marie van Denemarken
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20354189
+  - lang: fr
+    role: translation
+    text: Portrait de la reine Juliane Marie de Danemark
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20354189
+  - lang: de
+    role: translation
+    text: Königinwitwe Juliane Marie von Dänemark
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20354189
+  - lang: it
+    role: translation
+    text: Ritratto de la regina Juliane Marie di Danimarca
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20354189
+  - lang: en
+    role: translation
+    text: The Dowager Queen Juliane Marie of Denmark
+creator: vigilius-eriksen
+created: 1778
+materials: [oil paint, canvas]
+dimensions: [72.5, 55]
+institution: statens-museum-for-kunst
+inventory_number: KMS1138
+web_url: https://collection.smk.dk/#/en/detail/KMS1138
+wikidata_id: Q20354189
+metadata:
+  sources: [Wikidata Q20354189 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/juliana-maria-of-brunswick-wolfenbuttel
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20354189
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/3f/Vigilius_Eriksen%2C_Enkedronning_Juliane_Marie%2C_1778%2C_KMS1138%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vigilius_Eriksen,_Enkedronning_Juliane_Marie,_1778,_KMS1138,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Vigilius Eriksen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20354189
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20354189
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20354189
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20354189
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20354189
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20354189

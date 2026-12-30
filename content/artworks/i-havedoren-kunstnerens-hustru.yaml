@@ -1,0 +1,80 @@
+public_id: 144013
+title_lang: da
+title: I havedøren. Kunstnerens hustru
+names:
+  - lang: en
+    role: translation
+    text: At the French Windows. The Artist's Wife
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20537703
+  - lang: nl
+    role: translation
+    text: In de tuindeur. De echtgenote van de kunstenaar.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20537703
+  - lang: fr
+    role: translation
+    text: À la porte du jardin, la femme de l'artiste
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20537703
+  - lang: it
+    role: translation
+    text: Alla porta del giardino. La moglie dell'artista
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20537703
+  - lang: es
+    role: translation
+    text: En la puerta del jardín. La esposa del artista
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20537703
+  - lang: ru
+    role: translation
+    text: У французского окна. Жена художника
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20537703
+creator: laurits-andersen-ring
+created: 1897
+materials: [oil paint, canvas]
+dimensions: [191, 144]
+institution: statens-museum-for-kunst
+inventory_number: KMS3716
+web_url: https://open.smk.dk/artwork/image/KMS3716
+wikidata_id: Q20537703
+metadata:
+  sources: [Wikidata Q20537703 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/I_haved%C3%B8ren._Kunstnerens_hustru.jpg/1280px-I_haved%C3%B8ren._Kunstnerens_hustru.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:I_haved%C3%B8ren._Kunstnerens_hustru.jpg
+    license: Public domain
+    credit: Laurits Andersen Ring
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20537703
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20537703
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20537703
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20537703
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20537703
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20537703

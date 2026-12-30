@@ -1,0 +1,56 @@
+public_id: 144433
+title_lang: nl
+title: Orpheus betovert de dieren met zijn muziek
+names:
+  - lang: en
+    role: original
+    text: Orpheus Charming the Animals with his Music
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28113838
+  - lang: de
+    role: translation
+    text: Orpheus verzaubert die Tiere mit seiner Musik
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28113838
+creator: roelant-savery
+created: 1627
+materials: [oil paint, panel]
+dimensions: [62, 131.5]
+institution: mauritshuis
+inventory_number: "157"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/orpheus-betovert-de-dieren-met-zijn-muziek-157/
+wikidata_id: Q28113838
+metadata:
+  sources: [Wikidata Q28113838 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Orpheus_Charming_the_Animals_with_His_Music_by_Roelant_Savery_Mauritshuis_157.jpg/1280px-Orpheus_Charming_the_Animals_with_His_Music_by_Roelant_Savery_Mauritshuis_157.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Orpheus_Charming_the_Animals_with_His_Music_by_Roelant_Savery_Mauritshuis_157.jpg
+    license: Public domain
+    credit: Roelant Savery
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q28113838
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q28113838
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q28113838
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q28113838
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q28113838
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q28113838

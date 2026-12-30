@@ -1,0 +1,70 @@
+public_id: 143730
+title_lang: nl
+title: Hollandse schepen op een kalme zee
+names:
+  - lang: en
+    role: original
+    text: Dutch Ships in a Calm Sea
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17347662
+  - lang: en
+    role: original
+    text: Dutch Ships in a Calm
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17347662
+  - lang: de
+    role: translation
+    text: Holländische Schiffe in einer Flaute
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17347662
+creator: willem-van-de-velde-ii
+created: c. 1665
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [86.8, 120]
+institution: rijksmuseum
+inventory_number: SK-C-1707
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-1707
+wikidata_id: Q17347662
+metadata:
+  sources: [Wikidata Q17347662 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/netherlands
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17347662
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Willem_van_de_Velde_II_-_Dutch_men-o%27-war_and_other_shipping_in_a_calm.jpg/1280px-Willem_van_de_Velde_II_-_Dutch_men-o%27-war_and_other_shipping_in_a_calm.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Willem_van_de_Velde_II_-_Dutch_men-o%27-war_and_other_shipping_in_a_calm.jpg
+    license: Public domain
+    credit: Willem van de Velde the Younger
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17347662
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17347662
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17347662
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17347662
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17347662
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17347662

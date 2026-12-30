@@ -1,0 +1,50 @@
+public_id: 145205
+title_lang: de
+title: Stilleben mit Gummibaum
+names:
+  - lang: fr
+    role: translation
+    text: Nature morte au caoutchouc (Nature morte III)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104524911
+creator: alexander-kanoldt
+created: 1921
+materials: [oil paint, canvas]
+dimensions: [72.5, 51.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "1429"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Alexander-Kanoldt/Stilleben-mit-Gummibaum/A78518FFF53549B780FA8E66F1EE00A6/
+wikidata_id: Q104524911
+metadata:
+  sources: [Wikidata Q104524911 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/97/Alexander_Kanoldt_-_Stilleben_mit_Gummibaum_-_1429_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Alexander_Kanoldt_-_Stilleben_mit_Gummibaum_-_1429_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Alexander Kanoldt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104524911
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104524911
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104524911
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104524911
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104524911
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104524911

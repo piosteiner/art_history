@@ -1,0 +1,105 @@
+public_id: 144217
+title_lang: da
+title: Paris' dom
+names:
+  - lang: de
+    role: original
+    text: Das Parisurteil
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278181
+  - text: painting by Lucas Cranach (I) in the Kunsthistorisches Museum in the Statens Museum for Kunst
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278181
+  - lang: nl
+    role: translation
+    text: Het ordeel van Paris
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278181
+  - lang: fr
+    role: translation
+    text: Le Jugement de Pâris
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278181
+  - lang: de
+    role: original
+    text: Das Urteil des Paris
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278181
+  - lang: it
+    role: translation
+    text: Il giudizio di Paride
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278181
+  - lang: es
+    role: translation
+    text: El Juicio de Paris
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278181
+  - lang: ja
+    role: translation
+    text: パリスの審判
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278181
+  - lang: zh
+    role: translation
+    text: 帕里斯的评判
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278181
+  - lang: ru
+    role: translation
+    text: Суд Париса
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278181
+  - lang: en
+    role: translation
+    text: The Judgement of Paris
+creator: lucas-cranach-the-elder
+created: 1527
+materials: [oil paint, panel]
+dimensions: [50.5, 38]
+institution: statens-museum-for-kunst
+inventory_number: KMSsp718
+web_url: https://collection.smk.dk/#/en/detail/KMSsp718
+wikidata_id: Q20278181
+metadata:
+  sources: [Wikidata Q20278181 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Lucas_Cranach_d.%C3%84._-_Das_Urteil_des_Paris_%28Statens_Museum_for_Kunst%29.jpg/1280px-Lucas_Cranach_d.%C3%84._-_Das_Urteil_des_Paris_%28Statens_Museum_for_Kunst%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Das_Urteil_des_Paris_(Statens_Museum_for_Kunst).jpg
+    license: Public domain
+    credit: Lucas Cranach the Elder
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20278181
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20278181
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20278181
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20278181
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20278181
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20278181

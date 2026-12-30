@@ -1,0 +1,16 @@
+public_id: 144761
+name: Ortolano
+birth: 1485/1487
+death: 1501/1600
+wikidata_id: Q3356826
+metadata:
+  sources: [Wikidata Q3356826 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q3356826
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q3356826

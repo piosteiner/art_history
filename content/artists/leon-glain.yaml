@@ -1,0 +1,18 @@
+public_id: 144794
+name: Léon Glain
+given_name: Léon
+family_name: Glain
+birth: 1723-03-28
+death: 1788
+wikidata_id: Q28837023
+metadata:
+  sources: [Wikidata Q28837023 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q28837023
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q28837023

@@ -1,0 +1,80 @@
+public_id: 144484
+title_lang: fi
+title: Aino-taru, triptyykki
+names:
+  - lang: en
+    role: original
+    text: Aino Myth, Triptych
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3210167
+  - lang: sv
+    role: original
+    text: Ainomyten, triptyk
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3210167
+  - lang: en
+    role: original
+    text: Aino Myth
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3210167
+  - lang: fr
+    role: translation
+    text: La Légende d'Aïno
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3210167
+  - lang: es
+    role: translation
+    text: El mito de Aino
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3210167
+  - lang: ru
+    role: translation
+    text: Легенда об Айно
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3210167
+creator: akseli-gallen-kallela
+created: 1891
+materials: [oil paint, canvas]
+dimensions: [200, 413]
+institution: finnish-national-gallery
+inventory_number: A I 518
+web_url: http://kokoelmat.fng.fi/app?si=A+I+518
+wikidata_id: Q3210167
+metadata:
+  sources: [Wikidata Q3210167 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Gallen_Kallela_The_Aino_Triptych.jpg/1280px-Gallen_Kallela_The_Aino_Triptych.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gallen_Kallela_The_Aino_Triptych.jpg
+    license: Public domain
+    credit: Akseli Gallen-Kallela
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3210167
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3210167
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3210167
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3210167
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3210167
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3210167

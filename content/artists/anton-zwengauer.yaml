@@ -1,0 +1,18 @@
+public_id: 145024
+name: Anton Zwengauer
+given_name: Anton
+family_name: Zwengauer
+birth: 1810-10-11
+death: 1884-06-13
+wikidata_id: Q595959
+metadata:
+  sources: [Wikidata Q595959 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q595959
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q595959

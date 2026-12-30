@@ -1,0 +1,16 @@
+public_id: 143699
+name: Amsterdam
+kind: settlement
+location: [4.88333, 52.36667]
+wikidata_id: Q9899
+metadata:
+  sources: [Wikidata Q9899 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q9899
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q9899

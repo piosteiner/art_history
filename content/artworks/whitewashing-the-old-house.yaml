@@ -1,0 +1,47 @@
+public_id: 144161
+title_lang: da
+title: Kalkemanden. Det gamle hus bliver pudset op
+names:
+  - lang: en
+    role: translation
+    text: Whitewashing the Old House
+creator: laurits-andersen-ring
+created: 1908
+materials: [oil paint, canvas]
+dimensions: [140.5, 114.8]
+institution: statens-museum-for-kunst
+inventory_number: KMS4223
+web_url: https://open.smk.dk/artwork/image/KMS4223
+wikidata_id: Q20355259
+metadata:
+  sources: [Wikidata Q20355259 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/L.A._Ring%2C_Kalkemanden%2C_1908%2C_KMS4223%2C_Statens_Museum_for_Kunst.jpg/1280px-L.A._Ring%2C_Kalkemanden%2C_1908%2C_KMS4223%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:L.A._Ring,_Kalkemanden,_1908,_KMS4223,_Statens_Museum_for_Kunst.jpg
+    license: CC0
+    credit: Laurits Andersen Ring
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20355259
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20355259
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20355259
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20355259
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20355259
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20355259

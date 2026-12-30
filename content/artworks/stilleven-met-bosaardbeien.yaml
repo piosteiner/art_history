@@ -1,0 +1,74 @@
+public_id: 144374
+title_lang: nl
+title: Stilleven met bosaardbeien
+names:
+  - lang: en
+    role: original
+    text: Still Life with Wild Strawberries
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12158721
+  - lang: en
+    role: original
+    text: Still Life with Strawberries
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12158721
+  - lang: fr
+    role: translation
+    text: Nature morte aux fraises
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12158721
+  - lang: de
+    role: translation
+    text: Stillleben mit Erdbeeren
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12158721
+  - lang: it
+    role: translation
+    text: natura morta con fragoline selvatiche
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12158721
+creator: adriaen-coorte
+created: 1705
+materials: [oil paint, paper, panel]
+dimensions: [16.5, 14]
+institution: mauritshuis
+inventory_number: "1106"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/stilleven-met-bosaardbeien-1106/
+wikidata_id: Q12158721
+metadata:
+  sources: [Wikidata Q12158721 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Adriaen_Coorte_-_Still_Life_with_Wild_Strawberries_-_1106_-_Mauritshuis.jpg/1280px-Adriaen_Coorte_-_Still_Life_with_Wild_Strawberries_-_1106_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Adriaen_Coorte_-_Still_Life_with_Wild_Strawberries_-_1106_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Adriaen Coorte
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q12158721
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q12158721
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q12158721
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q12158721
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q12158721
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q12158721

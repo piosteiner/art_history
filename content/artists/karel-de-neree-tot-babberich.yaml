@@ -1,0 +1,18 @@
+public_id: 143947
+name: Karel de Nerée tot Babberich
+given_name: Karel de Nerée tot
+family_name: Babberich
+birth: 1880-03-18
+death: 1909-10-19
+wikidata_id: Q2938145
+metadata:
+  sources: [Wikidata Q2938145 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2938145
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2938145

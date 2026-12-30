@@ -1,0 +1,91 @@
+public_id: 143731
+title_lang: nl
+title: Marten Soolmans (1613-1641)
+names:
+  - text: Maerten Soolmans
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19421105
+  - text: Portrait of Marten Soolmans
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19421105
+  - lang: en
+    role: original
+    text: Portrait of Maerten Soolmans
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19421105
+  - lang: nl
+    role: original
+    text: Portret van Maerten Soolmans
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19421105
+  - lang: fr
+    role: translation
+    text: Portrait de Marten Soolmans
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19421105
+parent: pendant-portraits-of-maerten-soolmans-and-oopjen-coppit
+part_number: "1"
+creator: rembrandt
+created: 1634
+materials: [oil paint, canvas]
+dimensions: [207, 132.5]
+institution: rijksmuseum
+inventory_number: SK-A-5033
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-5033
+wikidata_id: Q19421105
+metadata:
+  sources: [Wikidata Q19421105 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q19421105
+  - type: depicts_person
+    to: person/marten-soolmans-ii
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q19421105
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q19421105
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Marten_Soolmans_%281613-1641%29%2C_by_Rembrandt.jpg/1280px-Marten_Soolmans_%281613-1641%29%2C_by_Rembrandt.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Marten_Soolmans_(1613-1641),_by_Rembrandt.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19421105
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19421105
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19421105
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19421105
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19421105
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19421105

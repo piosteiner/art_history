@@ -1,0 +1,72 @@
+public_id: 144098
+title_lang: da
+title: Udsigt fra Kronborg Vold over flagbatteriet og Sundet til den svenske kyst
+names:
+  - lang: nl
+    role: translation
+    text: Uitzicht vanaf de wallen van kasteel Kronborg op de Zweedse kust
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20354992
+  - lang: de
+    role: translation
+    text: Ein Blick von den Stadtmauern der Burg Kronborg auf die schwedische Küste
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20354992
+  - lang: en
+    role: translation
+    text: A View towards the Swedish Coast from the Ramparts of Kronborg Castle
+creator: christoffer-wilhelm-eckersberg
+created: 1829
+materials: [oil paint, canvas]
+dimensions: [47, 66]
+institution: statens-museum-for-kunst
+inventory_number: KMS3241
+web_url: https://collection.smk.dk/#/en/detail/KMS3241
+wikidata_id: Q20354992
+metadata:
+  sources: [Wikidata Q20354992 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/kronborg
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20354992
+  - type: depicts
+    to: place/oresund
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20354992
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Eckersberg_Udsigt_fra_Kronborg_Vold.jpg/1280px-Eckersberg_Udsigt_fra_Kronborg_Vold.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Eckersberg_Udsigt_fra_Kronborg_Vold.jpg
+    license: Public domain
+    credit: Christoffer Wilhelm Eckersberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20354992
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20354992
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20354992
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20354992
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20354992
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20354992

@@ -1,0 +1,18 @@
+public_id: 144063
+name: Abraham Grapheus
+given_name: Abraham
+family_name: Grapheus
+birth: 1560/1569
+death: 1620/1629
+wikidata_id: Q27238383
+metadata:
+  sources: [Wikidata Q27238383 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q27238383
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q27238383

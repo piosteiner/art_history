@@ -1,0 +1,97 @@
+public_id: 144985
+title_lang: de
+title: Gnadenstuhl
+names:
+  - lang: en
+    role: original
+    text: Throne of Mercy
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3998895
+  - lang: fr
+    role: original
+    text: Trône de Grâce
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3998895
+  - text: Trinity of the Broken Body
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3998895
+  - text: "The Flémalle Panel: The Trinity"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3998895
+  - lang: en
+    role: original
+    text: The Trinity
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3998895
+  - lang: nl
+    role: translation
+    text: De Heilige Drieëenheid
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3998895
+  - lang: it
+    role: translation
+    text: Trinità
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3998895
+creator: robert-campin
+created: 1428/1430
+created_label: c. 15th century
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [148.7, 61]
+institution: stadelsches-kunstinstitut
+inventory_number: 939B
+web_url: https://sammlung.staedelmuseum.de/en/work/throne-of-mercy
+wikidata_id: Q3998895
+metadata:
+  sources: [Wikidata Q3998895 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3998895
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q3998895
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c9/Robert_campin%2C_trinity.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Robert_campin,_trinity.jpg
+    license: Public domain
+    credit: Robert Campin
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3998895
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3998895
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3998895
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3998895
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3998895
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3998895

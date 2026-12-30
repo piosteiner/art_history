@@ -1,0 +1,16 @@
+public_id: 144400
+name: Rhine
+kind: natural
+location: [4.09306, 51.98083]
+wikidata_id: Q584
+metadata:
+  sources: [Wikidata Q584 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q584
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q584

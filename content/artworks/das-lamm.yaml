@@ -1,0 +1,50 @@
+public_id: 145023
+title_lang: de
+title: Das Lamm
+names:
+  - lang: en
+    role: original
+    text: The Lamb
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787178
+creator: paul-klee
+created: 1920
+materials: [oil paint, drawing, cardboard, pen and ink drawing]
+dimensions: [31.3, 40.7]
+institution: stadelsches-kunstinstitut
+inventory_number: "2104"
+web_url: https://www.staedelmuseum.de/go/ds/2104
+wikidata_id: Q64787178
+metadata:
+  sources: [Wikidata Q64787178 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Paul_Klee_-_The_Lamb_-_Google_Art_Project.jpg/1280px-Paul_Klee_-_The_Lamb_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Klee_-_The_Lamb_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64787178
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64787178
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64787178
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64787178
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64787178
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64787178

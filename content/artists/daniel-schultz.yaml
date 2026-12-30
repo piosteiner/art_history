@@ -1,0 +1,18 @@
+public_id: 144730
+name: Daniel Schultz
+given_name: Daniel
+family_name: Schultz
+birth: 1615-01
+death: 1683-10-22
+wikidata_id: Q552280
+metadata:
+  sources: [Wikidata Q552280 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q552280
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q552280

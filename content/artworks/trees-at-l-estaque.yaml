@@ -1,0 +1,60 @@
+public_id: 144182
+title_lang: da
+title: Træerne
+names:
+  - lang: fr
+    role: translation
+    text: Arbres à L'Estaque
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20426820
+  - lang: en
+    role: translation
+    text: Trees at l'Estaque
+creator: georges-braque
+created: 1908
+materials: [oil paint, canvas]
+dimensions: [73, 60]
+institution: statens-museum-for-kunst
+inventory_number: KMSr7
+web_url: https://collection.smk.dk/#/en/detail/KMSr7
+wikidata_id: Q20426820
+metadata:
+  sources: [Wikidata Q20426820 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/cezannian-cubism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q20426820
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/GeorgesBraqueTreesAtEstaque.jpg/1280px-GeorgesBraqueTreesAtEstaque.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:GeorgesBraqueTreesAtEstaque.jpg
+    license: Public domain
+    credit: Agnes Weinrich
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20426820
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20426820
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20426820
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20426820
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20426820
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20426820

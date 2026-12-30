@@ -1,0 +1,53 @@
+public_id: 144213
+title_lang: da
+title: En begravelse
+names:
+  - lang: de
+    role: translation
+    text: Ein Begräbnis
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20546289
+  - lang: en
+    role: translation
+    text: A Funeral
+creator: frants-henningsen
+created: 1883
+materials: [oil paint, canvas]
+dimensions: [95, 141.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS1218
+web_url: https://collection.smk.dk/#/en/detail/KMS1218
+wikidata_id: Q20546289
+metadata:
+  sources: [Wikidata Q20546289 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/En_begravelse_%28Frants_Henningsen%29.jpg/1280px-En_begravelse_%28Frants_Henningsen%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:En_begravelse_(Frants_Henningsen).jpg
+    license: Public domain
+    credit: Frants Henningsen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20546289
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20546289
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20546289
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20546289
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20546289
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20546289

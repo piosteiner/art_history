@@ -1,0 +1,18 @@
+public_id: 144623
+name: Ernst Josephson
+given_name: Ernst
+family_name: Josephson
+birth: 1851-04-16
+death: 1906-11-22
+wikidata_id: Q709853
+metadata:
+  sources: [Wikidata Q709853 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q709853
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q709853

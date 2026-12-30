@@ -1,0 +1,64 @@
+public_id: 144383
+title_lang: nl
+title: Portret van Johan van Beverwijck (1594-1647) in zijn studeerkamer
+names:
+  - lang: en
+    role: original
+    text: Portrait of Johan van Beverwijck (1594-1647) in his Study
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275971
+  - lang: nl
+    role: original
+    text: Portret van een geleerde
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275971
+creator: jan-olis
+created: c. 1640
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [25.7, 20.5]
+institution: mauritshuis
+inventory_number: "537"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/portret-van-johan-van-beverwijck-15941647-in-zijn-studeerkamer-537/
+wikidata_id: Q17275971
+metadata:
+  sources: [Wikidata Q17275971 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/johan-van-beverwijck
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17275971
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Jan_Olis_-_Portrait_of_Johan_van_Beverwijck_%281594-1647%29_in_his_Study_-_537_-_Mauritshuis.jpg/1280px-Jan_Olis_-_Portrait_of_Johan_van_Beverwijck_%281594-1647%29_in_his_Study_-_537_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Olis_-_Portrait_of_Johan_van_Beverwijck_(1594-1647)_in_his_Study_-_537_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Jan Olis
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275971
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275971
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275971
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275971
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275971
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275971

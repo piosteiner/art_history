@@ -1,0 +1,68 @@
+public_id: 144534
+title_lang: fi
+title: Nyländska Jaktklubbenin soutusatama Helsingissä
+names:
+  - lang: en
+    role: original
+    text: The Nyländska Jaktklubben Harbour in Helsinki
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20792387
+  - lang: sv
+    role: original
+    text: Nyländska Jaktklubbens båthamn i Helsingfors ; Nyländska Jaktklubbens roddhamn i Helsingfors
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20792387
+  - lang: fr
+    role: translation
+    text: Le port de plaisance de Nyländska Jaktklubben à Helsinki
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20792387
+  - lang: de
+    role: translation
+    text: Der Bootshafen von Nyländska Jaktklubben in Helsinki
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20792387
+creator: albert-edelfelt
+created: 1899
+materials: [oil paint, canvas]
+dimensions: [125, 175.5]
+institution: finnish-national-gallery
+inventory_number: A II 782:7
+web_url: http://kokoelmat.fng.fi/app?si=A+II+782%3A7
+wikidata_id: Q20792387
+metadata:
+  sources: [Wikidata Q20792387 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Albert_Edelfelt_-_The_Nyl%C3%A4ndska_Jaktklubben_Harbour_in_Helsinki_-_A_II_782-7_-_Finnish_National_Gallery.jpg/1280px-Albert_Edelfelt_-_The_Nyl%C3%A4ndska_Jaktklubben_Harbour_in_Helsinki_-_A_II_782-7_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_The_Nyl%C3%A4ndska_Jaktklubben_Harbour_in_Helsinki_-_A_II_782-7_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Albert Edelfelt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20792387
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20792387
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20792387
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20792387
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20792387
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20792387

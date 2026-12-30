@@ -1,0 +1,64 @@
+public_id: 145033
+title_lang: de
+title: Narziss am Brunnen
+names:
+  - lang: en
+    role: original
+    text: Narcissus at the Fountain
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787765
+  - lang: nl
+    role: translation
+    text: Narcissus bij de bron
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787765
+  - lang: fr
+    role: translation
+    text: Narcisse a la fontaine
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787765
+creator: altobello-melone
+created: 1510/1511
+created_label: c. 1510s
+created_span: uncertain
+materials: [paint, poplar panel]
+dimensions: [39.7, 35.3, 2]
+institution: stadelsches-kunstinstitut
+inventory_number: "879"
+web_url: https://sammlung.staedelmuseum.de/en/work/narcissus-at-the-fountain
+wikidata_id: Q64787765
+metadata:
+  sources: [Wikidata Q64787765 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a3/Toegeschreven_aan_Altobello_Meloni_-_Narcissus_bij_de_bron_-_879_-_St%C3%A4del_Museum.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Toegeschreven_aan_Altobello_Meloni_-_Narcissus_bij_de_bron_-_879_-_St%C3%A4del_Museum.jpg
+    license: Public domain
+    credit: Altobello Melone
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64787765
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64787765
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64787765
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64787765
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64787765
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64787765

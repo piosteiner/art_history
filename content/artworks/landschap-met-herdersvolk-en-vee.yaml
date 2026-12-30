@@ -1,0 +1,52 @@
+public_id: 143888
+title_lang: nl
+title: Landschap met herdersvolk en vee
+names:
+  - lang: en
+    role: original
+    text: Landscape with Herdsmen and Cattle
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319692
+creator: dirck-van-der-bergen
+created: 1660/1690
+created_label: c. 17th century
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [41.5, 52.5]
+institution: rijksmuseum
+inventory_number: SK-A-37
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-37
+wikidata_id: Q17319692
+metadata:
+  sources: [Wikidata Q17319692 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Dirck_van_Bergen_-_herders_met_vee.jpg/1280px-Dirck_van_Bergen_-_herders_met_vee.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Dirck_van_Bergen_-_herders_met_vee.jpg
+    license: Public domain
+    credit: Dirck van der Bergen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319692
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319692
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319692
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319692
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319692
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319692

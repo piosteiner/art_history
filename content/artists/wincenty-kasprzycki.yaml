@@ -1,0 +1,18 @@
+public_id: 144692
+name: Wincenty Kasprzycki
+given_name: Wincenty
+family_name: Kasprzycki
+birth: 1802
+death: 1849-05-27
+wikidata_id: Q2583344
+metadata:
+  sources: [Wikidata Q2583344 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2583344
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2583344

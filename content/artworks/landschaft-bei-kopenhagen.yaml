@@ -1,0 +1,51 @@
+public_id: 145281
+title: Landschaft bei Kopenhagen
+creator: caspar-david-friedrich
+created: c. 1797
+created_span: uncertain
+dimensions: [20.3]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: 1979-5
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Caspar-David-Friedrich/Landschaft-bei-Kopenhagen/346D4BC7410FADECC8C2399A2C2C6567/
+wikidata_id: Q132740108
+metadata:
+  sources: [Wikidata Q132740108 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/baltic-sea
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q132740108
+  - type: depicts
+    to: place/copenhagen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q132740108
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Friedrich%2C_Caspar_David-Landschaft_bei_Kopenhagen-Kunsthalle_Karlsruhe.jpg/1280px-Friedrich%2C_Caspar_David-Landschaft_bei_Kopenhagen-Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Friedrich,_Caspar_David-Landschaft_bei_Kopenhagen-Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Caspar David Friedrich
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q132740108
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q132740108
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q132740108
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q132740108
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q132740108

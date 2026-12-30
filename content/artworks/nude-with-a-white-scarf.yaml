@@ -1,0 +1,63 @@
+public_id: 144120
+title_lang: da
+title: Nøgen kvinde med hvidt klæde
+names:
+  - lang: pl
+    role: original
+    text: Akt z białym szalem
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20491656
+  - text: Nude with White Scarf
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20491656
+  - lang: fr
+    role: translation
+    text: Nu à l'écharpe blanche
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20491656
+  - lang: en
+    role: translation
+    text: Nude with a White Scarf
+creator: henri-matisse
+created: 1909
+materials: [oil paint, canvas]
+dimensions: [116.5, 89]
+institution: statens-museum-for-kunst
+inventory_number: KMSr81
+web_url: https://collection.smk.dk/#/en/detail/KMSr81
+wikidata_id: Q20491656
+metadata:
+  sources: [Wikidata Q20491656 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Nu_%C3%A0_l%27%C3%A9charpe_blanche%2C_par_Henri_Matisse.jpg/1280px-Nu_%C3%A0_l%27%C3%A9charpe_blanche%2C_par_Henri_Matisse.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nu_%C3%A0_l%27%C3%A9charpe_blanche,_par_Henri_Matisse.jpg
+    license: Public domain
+    credit: Henri Matisse
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20491656
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20491656
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20491656
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20491656
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20491656
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20491656

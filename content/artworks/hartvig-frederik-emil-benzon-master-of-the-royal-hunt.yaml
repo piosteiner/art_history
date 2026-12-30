@@ -1,0 +1,42 @@
+public_id: 144234
+title_lang: da
+title: Hofjægermester Hartvig Frederik Emil Benzon
+names:
+  - lang: en
+    role: translation
+    text: Hartvig Frederik Emil Benzon, Master of the Royal Hunt
+creator: emil-baerentzen
+materials: [oil paint, canvas]
+dimensions: [29, 25]
+institution: statens-museum-for-kunst
+inventory_number: KMS8811
+web_url: https://collection.smk.dk/#/en/detail/KMS8811
+wikidata_id: Q48449349
+metadata:
+  sources: [Wikidata Q48449349 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Emil_B%C3%A6rentzen_-_Portrait_of_Hartvig_Frederik_Emil_Benzon.jpg/1280px-Emil_B%C3%A6rentzen_-_Portrait_of_Hartvig_Frederik_Emil_Benzon.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Emil_B%C3%A6rentzen_-_Portrait_of_Hartvig_Frederik_Emil_Benzon.jpg
+    license: Public domain
+    credit: Emil Bærentzen
+sources:
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q48449349
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q48449349
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q48449349
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q48449349
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q48449349

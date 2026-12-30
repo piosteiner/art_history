@@ -1,0 +1,51 @@
+public_id: 144434
+title_lang: nl
+title: Dansende boeren voor een Boheemse herberg
+names:
+  - lang: en
+    role: original
+    text: Peasants Dancing outside a Bohemian Inn
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28113283
+creator: roelant-savery
+created: c. 1610
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [47, 61]
+institution: mauritshuis
+inventory_number: "1129"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/dansende-boeren-voor-een-boheemse-herberg-1129/
+wikidata_id: Q28113283
+metadata:
+  sources: [Wikidata Q28113283 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Peasants_Dancing_outside_a_Bohemian_Inn_by_Roelant_Savery_Mauritshuis_1129.jpg/1280px-Peasants_Dancing_outside_a_Bohemian_Inn_by_Roelant_Savery_Mauritshuis_1129.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Peasants_Dancing_outside_a_Bohemian_Inn_by_Roelant_Savery_Mauritshuis_1129.jpg
+    license: Public domain
+    credit: Roelant Savery
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q28113283
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q28113283
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q28113283
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q28113283
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q28113283
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q28113283

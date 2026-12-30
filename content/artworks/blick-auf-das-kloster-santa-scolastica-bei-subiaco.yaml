@@ -1,0 +1,50 @@
+public_id: 145210
+title_lang: de
+title: Blick auf das Kloster Santa Scolastica bei Subiaco
+names:
+  - lang: en
+    role: translation
+    text: The monastery of Santa Scolastica near Subiaco
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104521947
+creator: carl-blechen
+created: 1832
+materials: [oil paint, canvas]
+dimensions: [63.4, 51.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2590"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Karl-Blechen/Blick-auf-das-Kloster-Santa-Scolastica-bei-Subiaco/609824224ABC9DCC9F89078B9326984E/
+wikidata_id: Q104521947
+metadata:
+  sources: [Wikidata Q104521947 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Carl_Blechen_-_Blick_auf_das_Kloster_Santa_Scolastica_bei_Subiaco_%28ca._1832%29.jpg/1280px-Carl_Blechen_-_Blick_auf_das_Kloster_Santa_Scolastica_bei_Subiaco_%28ca._1832%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Carl_Blechen_-_Blick_auf_das_Kloster_Santa_Scolastica_bei_Subiaco_(ca._1832).jpg
+    license: Public domain
+    credit: Carl Blechen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104521947
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104521947
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104521947
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104521947
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104521947
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104521947

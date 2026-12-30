@@ -1,0 +1,49 @@
+public_id: 144275
+title: Vandfald
+creator: johan-christian-dahl
+created: 1817
+materials: [pen, ink, paper]
+dimensions: [23.5, 33.3]
+institution: statens-museum-for-kunst
+inventory_number: KKSgb4948
+web_url: https://collection.smk.dk/#/detail/KKSgb4948
+wikidata_id: Q64868059
+metadata:
+  sources: [Wikidata Q64868059 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q64868059
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/0a/Johan_Christian_Dahl_-_Vandfald_-_Statens_Museum_for_Kunst_-_2020903_KKSgb4948.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Vandfald_-_Statens_Museum_for_Kunst_-_2020903_KKSgb4948.jpg
+    license: CC0
+    credit: Johan Christian Dahl
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64868059
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64868059
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64868059
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64868059
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64868059
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64868059

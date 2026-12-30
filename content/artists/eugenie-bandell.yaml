@@ -1,0 +1,18 @@
+public_id: 145092
+name: Eugenie Bandell
+given_name: Eugenie
+family_name: Bandell
+birth: 1858-12-21
+death: 1918-04-02
+wikidata_id: Q44280638
+metadata:
+  sources: [Wikidata Q44280638 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q44280638
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q44280638

@@ -1,0 +1,61 @@
+public_id: 144481
+title_lang: fi
+title: Démasquée
+names:
+  - lang: sv
+    role: original
+    text: Naken qvinna ; Kvinnlig modell, Démasquée
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3043474
+  - text: Demasquee
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3043474
+creator: akseli-gallen-kallela
+created: 1888
+materials: [oil paint, canvas]
+dimensions: [65.5, 54.5]
+institution: finnish-national-gallery
+inventory_number: A I 562
+web_url: http://kokoelmat.fng.fi/app?si=A+I+562
+wikidata_id: Q3043474
+metadata:
+  sources: [Wikidata Q3043474 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q3043474
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Akseli_Gallen-Kallela_-_D%C3%A9masqu%C3%A9e_-_Google_Art_Project.jpg/1280px-Akseli_Gallen-Kallela_-_D%C3%A9masqu%C3%A9e_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-_D%C3%A9masqu%C3%A9e_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Akseli Gallen-Kallela
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3043474
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3043474
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3043474
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3043474
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3043474
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3043474

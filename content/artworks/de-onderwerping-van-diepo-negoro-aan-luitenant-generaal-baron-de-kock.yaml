@@ -1,0 +1,90 @@
+public_id: 143579
+title_lang: nl
+title: De onderwerping van Diepo Negoro aan luitenant-generaal baron de Kock
+names:
+  - lang: en
+    role: original
+    text: The Arrest of Diepo Negoro by Lieutenant-General Baron De Kock
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17327791
+  - text: The Submission of Prince Dipo Negoro to General De Kock
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17327791
+  - text: The Arrest of Diponegoro by Lieutenant General De Kock
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17327791
+  - lang: fr
+    role: translation
+    text: La Soumission du prince Dipo Negoro au général De Kock
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17327791
+  - lang: it
+    role: translation
+    text: La sottomissione del principe Diponegoro al generale De Kock
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17327791
+  - lang: es
+    role: translation
+    text: La rendición del príncipe Diponegoro ante el general De Kock
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17327791
+  - lang: ja
+    role: translation
+    text: デ・コック将軍に降伏するディポヌゴロ王子
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17327791
+  - lang: ru
+    role: translation
+    text: Пленение принца Дипонегоро генерал-лейтенантом бароном де Коком
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17327791
+creator: nicolaas-pieneman
+created: 1830/1835
+created_label: c. 1830s
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [77, 100]
+institution: rijksmuseum
+inventory_number: SK-A-2238
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2238
+wikidata_id: Q17327791
+metadata:
+  sources: [Wikidata Q17327791 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Nicolaas_Pieneman_-_The_Submission_of_Prince_Dipo_Negoro_to_General_De_Kock.jpg/1280px-Nicolaas_Pieneman_-_The_Submission_of_Prince_Dipo_Negoro_to_General_De_Kock.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nicolaas_Pieneman_-_The_Submission_of_Prince_Dipo_Negoro_to_General_De_Kock.jpg
+    license: Public domain
+    credit: Nicolaas Pieneman
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17327791
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17327791
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17327791
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17327791
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17327791
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17327791

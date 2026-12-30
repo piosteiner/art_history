@@ -1,0 +1,18 @@
+public_id: 144543
+name: Verner Thomé
+given_name: Verner
+family_name: Thomé
+birth: 1878-07-04
+death: 1953-06-01
+wikidata_id: Q4411288
+metadata:
+  sources: [Wikidata Q4411288 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q4411288
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q4411288

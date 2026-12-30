@@ -1,0 +1,23 @@
+public_id: 143608
+name: Martin Luther
+given_name: Martin
+family_name: Luther
+kind: person
+birth: 1483-11-19
+death: 1546-02-28
+wikidata_id: Q9554
+metadata:
+  sources: [Wikidata Q9554 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q9554
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q9554
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q9554

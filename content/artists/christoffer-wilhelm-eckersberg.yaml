@@ -1,0 +1,18 @@
+public_id: 144014
+name: Christoffer Wilhelm Eckersberg
+given_name: Christoffer Wilhelm
+family_name: Eckersberg
+birth: 1783-01-02
+death: 1853-07-22
+wikidata_id: Q363823
+metadata:
+  sources: [Wikidata Q363823 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q363823
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q363823

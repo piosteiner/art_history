@@ -1,0 +1,18 @@
+public_id: 143604
+name: Melchior d'Hondecoeter
+given_name: Melchior
+family_name: d'Hondecoeter
+birth: 1636
+death: 1695-04-03
+wikidata_id: Q304411
+metadata:
+  sources: [Wikidata Q304411 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q304411
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q304411

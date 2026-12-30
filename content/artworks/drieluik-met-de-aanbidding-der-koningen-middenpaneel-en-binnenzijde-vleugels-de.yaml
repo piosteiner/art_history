@@ -1,0 +1,85 @@
+public_id: 144443
+title_lang: nl
+title: Drieluik met de aanbidding der koningen (middenpaneel en binnenzijde vleugels), de heilige Antonius Abt (buitenzijde linkervleugel) en de heilige Adrianus (buitenzijde rechtervleugel)
+names:
+  - lang: en
+    role: original
+    text: Triptych with Adoration of the Magi (center and inner wings), Saint Antony Abbot (left, outer wing) and Saint Adrian (right, outer wing)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343135
+  - text: Triptych with the Adoration of the Magi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343135
+  - lang: en
+    role: original
+    text: Triptych with the adoration of the Magi (centre panel and inner wings), St Antony Abbot (outer left wing) and St Adrian (outer right wing)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343135
+  - lang: de
+    role: translation
+    text: Triptychon mit der Anbetung der Heiligen Drei Könige, Antonius dem Großen (linker Außenflügel) und Adrian von Nikomedien (rechter Außenflügel)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343135
+creator: master-of-alkmaar
+created: 1500/1504
+created_label: c. 1500s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [48.5, 14]
+institution: mauritshuis
+inventory_number: "790"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/triptiek-met-de-aanbidding-van-de-koningen-790/
+wikidata_id: Q17343135
+metadata:
+  sources: [Wikidata Q17343135 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/anthony-the-great
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17343135
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17343135
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Drieluik_met_de_aanbidding_der_koningen_%28middenpaneel_en_binnenzijde_vleugels%29%2C_de_heilige_Antonius_Abt_%28buitenzijde_linkervleugel%29_en_de_heilige_Adrianus_%28buitenzijde_rechtervleugel%29_Rijksmuseum_SK-C-1364.jpeg/1280px-thumbnail.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Drieluik_met_de_aanbidding_der_koningen_(middenpaneel_en_binnenzijde_vleugels),_de_heilige_Antonius_Abt_(buitenzijde_linkervleugel)_en_de_heilige_Adrianus_(buitenzijde_rechtervleugel)_Rijksmuseum_SK-C-1364.jpeg
+    license: Public domain
+    credit: Anonymous Meester van Alkmaar Meester van Alkmaar
+numbers:
+  - number: SK-C-1364
+    institution: rijksmuseum
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17343135
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17343135
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17343135
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17343135
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17343135
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17343135

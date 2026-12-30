@@ -1,0 +1,89 @@
+public_id: 144379
+title_lang: nl
+title: Twee Afrikaanse mannen
+names:
+  - lang: en
+    role: original
+    text: Two African Men
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276026
+  - text: Two negroes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276026
+  - text: Two moors
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276026
+  - lang: nl
+    role: original
+    text: Twee moren
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276026
+  - lang: fr
+    role: translation
+    text: Deux noirs
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276026
+  - lang: de
+    role: translation
+    text: Zwei Afrikanische Männer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276026
+  - lang: ja
+    role: translation
+    text: 二人のアフリカ人男性 (レンブラントの絵画)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276026
+creator: rembrandt
+created: 1661
+materials: [oil paint, canvas]
+dimensions: [77.8, 64.4]
+institution: mauritshuis
+inventory_number: "685"
+web_url: https://www.mauritshuis.nl/en/our-collection/artworks/685-two-african-men/
+wikidata_id: Q17276026
+metadata:
+  sources: [Wikidata Q17276026 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17276026
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Rembrandt_Harmensz._van_Rijn_157.jpg/1280px-Rembrandt_Harmensz._van_Rijn_157.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_157.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276026
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276026
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276026
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276026
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276026
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276026

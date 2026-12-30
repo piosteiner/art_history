@@ -1,0 +1,50 @@
+public_id: 145000
+title_lang: de
+title: Simson und Delila
+names:
+  - lang: en
+    role: original
+    text: Samson and Delilah
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64788653
+creator: max-liebermann
+created: 1902
+materials: [oil paint, canvas]
+dimensions: [151.2, 212]
+institution: stadelsches-kunstinstitut
+inventory_number: SG 171
+web_url: https://sammlung.staedelmuseum.de/en/work/samson-and-delilah
+wikidata_id: Q64788653
+metadata:
+  sources: [Wikidata Q64788653 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Samson_and_Delilah_%28SM_sg171%29.png/1280px-Samson_and_Delilah_%28SM_sg171%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Samson_and_Delilah_(SM_sg171).png
+    license: PDM-owner
+    credit: Max Liebermann
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64788653
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64788653
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64788653
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64788653
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64788653
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64788653

@@ -1,0 +1,16 @@
+public_id: 143615
+name: Sint-Odulphuskerk
+kind: building
+location: [4.74617, 52.47494]
+wikidata_id: Q2364666
+metadata:
+  sources: [Wikidata Q2364666 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2364666
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q2364666

@@ -1,0 +1,64 @@
+public_id: 144942
+title_lang: de
+title: Ecce Homo
+names:
+  - lang: ja
+    role: translation
+    text: この人を見よ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q430069
+creator: hieronymus-bosch
+created: c. 1490
+created_span: uncertain
+materials: [oak panel, oil paint, mixed technique]
+dimensions: [71.1, 61, 0.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "1577"
+web_url: https://staedelmuseum.de/go/ds/1577
+wikidata_id: Q430069
+metadata:
+  sources: [Wikidata Q430069 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q430069
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q430069
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ecce_Homo_%28SM_1577%29.png/1280px-Ecce_Homo_%28SM_1577%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Ecce_Homo_(SM_1577).png
+    license: PDM-owner
+    credit: Hieronymus Bosch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q430069
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q430069
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q430069
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q430069
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q430069
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q430069

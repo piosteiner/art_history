@@ -1,0 +1,23 @@
+public_id: 144826
+name: Giovanna degli Albizzi
+given_name: Giovanna degli
+family_name: Albizzi
+kind: person
+birth: 1468-12-18
+death: 1488-10-07
+wikidata_id: Q3106972
+metadata:
+  sources: [Wikidata Q3106972 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q3106972
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q3106972
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q3106972

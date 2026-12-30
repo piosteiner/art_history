@@ -1,0 +1,57 @@
+public_id: 143912
+title_lang: nl
+title: Kat bespiedt vogels bij een slapende hond
+names:
+  - text: Cat spies birds on a sleeping dog
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q115738752
+  - lang: es
+    role: translation
+    text: Suelo peligroso
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q115738752
+  - lang: en
+    role: translation
+    text: Dangerous Ground
+creator: henriette-ronner-knip
+created: 1821/1909
+materials: [watercolor paint, paper]
+dimensions: [38, 56]
+institution: rijksmuseum
+inventory_number: RP-T-1892-A-2662
+web_url: https://www.rijksmuseum.nl/nl/collectie/RP-T-1892-A-2662
+wikidata_id: Q115738752
+metadata:
+  sources: [Wikidata Q115738752 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Henriette_ronner-knip_dangerous_ground_d6353047114347%29.jpg/1280px-Henriette_ronner-knip_dangerous_ground_d6353047114347%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Henriette_ronner-knip_dangerous_ground_d6353047114347).jpg
+    license: Public domain
+    credit: Henriëtte Ronner-Knip
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q115738752
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q115738752
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q115738752
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q115738752
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q115738752
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q115738752

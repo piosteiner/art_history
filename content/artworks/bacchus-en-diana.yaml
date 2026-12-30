@@ -1,0 +1,74 @@
+public_id: 143872
+title_lang: nl
+title: Bacchus en Diana
+names:
+  - lang: en
+    role: original
+    text: Bacchus and Diana
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319665
+  - lang: en
+    role: original
+    text: Diana Offered Wine and Fruit by the Young Bacchus and his Retinue
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319665
+  - lang: nl
+    role: original
+    text: Bacchus en zijn gevolg bieden Diana wijn en fruit aan
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319665
+  - lang: fr
+    role: translation
+    text: Bacchus et Diana
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319665
+  - lang: de
+    role: translation
+    text: Bacchus und sein Gefolge bieten Diana Wein und Früchte an
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319665
+creator: hendrick-van-balen-the-elder
+created: 1632
+materials: [oil paint, panel]
+dimensions: [39.5, 52]
+institution: rijksmuseum
+inventory_number: SK-A-17
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-17
+wikidata_id: Q17319665
+metadata:
+  sources: [Wikidata Q17319665 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Hendrick_van_Balen_%28I%29_-_Bacchus_and_Diana.jpg/1280px-Hendrick_van_Balen_%28I%29_-_Bacchus_and_Diana.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hendrick_van_Balen_(I)_-_Bacchus_and_Diana.jpg
+    license: Public domain
+    credit: Hendrick van Balen the Elder
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319665
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319665
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319665
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319665
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319665
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319665

@@ -1,0 +1,69 @@
+public_id: 144774
+title_lang: pl
+title: Portret pani Herse
+names:
+  - lang: en
+    role: original
+    text: Portrait of Mrs. Herse
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28173180
+  - lang: en
+    role: original
+    text: Portrait of Mrs Herse.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28173180
+  - lang: fr
+    role: translation
+    text: Portrait de Mme Herse.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28173180
+creator: edward-okun
+created: 1908
+materials: [oil paint, canvas]
+dimensions: [135, 100]
+institution: national-museum-in-warsaw
+inventory_number: MP 191
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=4653&show_nav=true
+wikidata_id: Q28173180
+metadata:
+  sources: [Wikidata Q28173180 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/young-poland
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q28173180
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Oku%C5%84_Portrait_of_Mrs_Herse.jpg/1280px-Oku%C5%84_Portrait_of_Mrs_Herse.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Oku%C5%84_Portrait_of_Mrs_Herse.jpg
+    license: Public domain
+    credit: Edward Okuń
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q28173180
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q28173180
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q28173180
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q28173180
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q28173180
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q28173180

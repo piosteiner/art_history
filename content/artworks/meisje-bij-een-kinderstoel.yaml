@@ -1,0 +1,68 @@
+public_id: 144368
+title_lang: nl
+title: Meisje bij een kinderstoel
+names:
+  - lang: en
+    role: original
+    text: Girl by a High Chair
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276021
+  - lang: fr
+    role: translation
+    text: Fillette à côté d'une chaise d'enfant
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276021
+  - lang: de
+    role: translation
+    text: Kind am KInderstuhl
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276021
+  - lang: ja
+    role: translation
+    text: 椅子の傍らの少女
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276021
+creator: govert-flinck
+created: 1640
+materials: [oil paint, canvas]
+dimensions: [114.3, 87.1]
+institution: mauritshuis
+inventory_number: "676"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/meisje-bij-een-kinderstoel-676/
+wikidata_id: Q17276021
+metadata:
+  sources: [Wikidata Q17276021 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Govert_Flinck_010.jpg/1280px-Govert_Flinck_010.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Govert_Flinck_010.jpg
+    license: Public domain
+    credit: Govert Flinck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276021
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276021
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276021
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276021
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276021
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276021

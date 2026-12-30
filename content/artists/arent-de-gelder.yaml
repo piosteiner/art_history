@@ -1,0 +1,18 @@
+public_id: 144426
+name: Arent de Gelder
+given_name: Arent
+family_name: de Gelder
+birth: 1645-10-26
+death: 1727-08-27
+wikidata_id: Q19034
+metadata:
+  sources: [Wikidata Q19034 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q19034
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q19034

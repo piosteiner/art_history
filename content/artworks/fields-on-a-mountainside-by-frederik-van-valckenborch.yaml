@@ -1,0 +1,49 @@
+public_id: 144813
+title_lang: pl
+title: Pola uprawne na zboczu góry
+names:
+  - lang: en
+    role: translation
+    text: Fields on a mountainside by Frederik van Valckenborch
+creator: frederik-van-valckenborch
+created: 1598/1599
+created_label: c. 1590s
+created_span: uncertain
+materials: [ink, paper]
+dimensions: [14.8, 27.5]
+institution: national-museum-in-warsaw
+inventory_number: Rys.Ob.d.1753
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=38166&show_nav=true
+wikidata_id: Q30067739
+metadata:
+  sources: [Wikidata Q30067739 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/32/Valckenborch_Fields_on_a_mountainside.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Valckenborch_Fields_on_a_mountainside.jpg
+    license: Public domain
+    credit: Frederik van Valckenborch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q30067739
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q30067739
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q30067739
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q30067739
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q30067739
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q30067739

@@ -1,0 +1,18 @@
+public_id: 143576
+name: Adam Willaerts
+given_name: Adam
+family_name: Willaerts
+birth: 1577
+death: 1664-04-04
+wikidata_id: Q2824028
+metadata:
+  sources: [Wikidata Q2824028 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2824028
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2824028

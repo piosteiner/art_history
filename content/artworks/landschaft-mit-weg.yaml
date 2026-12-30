@@ -1,0 +1,45 @@
+public_id: 145135
+title_lang: de
+title: Landschaft mit Weg
+names:
+  - lang: en
+    role: translation
+    text: Road leading to a village
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q137795436
+creator: esaias-van-de-velde
+created: 1616
+materials: [ink, paper]
+institution: stadelsches-kunstinstitut
+inventory_number: 2805 Z
+web_url: https://sammlung.staedelmuseum.de/en/work/road-leading-to-a-village
+wikidata_id: Q137795436
+metadata:
+  sources: [Wikidata Q137795436 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Road_leading_to_a_village_%28SM_2805z%29.png/1280px-Road_leading_to_a_village_%28SM_2805z%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Road_leading_to_a_village_(SM_2805z).png
+    license: PDM-owner
+    credit: Esaias van de Velde
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q137795436
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q137795436
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q137795436
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q137795436
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q137795436

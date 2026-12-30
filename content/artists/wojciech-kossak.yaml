@@ -1,0 +1,18 @@
+public_id: 144739
+name: Wojciech Kossak
+given_name: Wojciech
+family_name: Kossak
+birth: 1856-12-31
+death: 1942-07-29
+wikidata_id: Q727637
+metadata:
+  sources: [Wikidata Q727637 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q727637
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q727637

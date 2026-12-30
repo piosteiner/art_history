@@ -1,0 +1,32 @@
+public_id: 143921
+title: Profiel van Amsterdam aan het IJ
+creator: jan-saenredam
+created: 1606
+institution: rijksmuseum
+inventory_number: RP-P-1898-A-20079
+web_url: https://www.rijksmuseum.nl/nl/collectie/RP-P-1898-A-20079
+wikidata_id: Q18922995
+metadata:
+  sources: [Wikidata Q18922995 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Profile_of_Amsterdam_on_the_IJ%2C_1606.jpg/1280px-Profile_of_Amsterdam_on_the_IJ%2C_1606.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Profile_of_Amsterdam_on_the_IJ,_1606.jpg
+    license: Public domain
+    credit: Attributed to Jan Saenredam / Attributed to Hans Rem / Petrus Scriverius
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18922995
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18922995
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18922995
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18922995

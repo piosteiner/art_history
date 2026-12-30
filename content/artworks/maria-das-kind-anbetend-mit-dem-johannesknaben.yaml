@@ -1,0 +1,41 @@
+public_id: 145220
+title_lang: de
+title: Maria, das Kind anbetend, mit dem Johannesknaben
+names:
+  - lang: en
+    role: translation
+    text: Mary adoring the Child with the young St John the Baptist
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104522204
+creator: lorenzo-di-credi
+created: c. 1480
+created_span: uncertain
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "409"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Lorenzo-di-Credi/Maria--das-Kind-anbetend--mit-dem-Johannesknaben/5399F1A54E8D0A0F19E65CA7A69D1CE3/
+wikidata_id: Q104522204
+metadata:
+  sources: [Wikidata Q104522204 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Lorenzo_di_Credi_-_Maria%2C_das_Kind_anbetend%2C_mit_dem_Johannesknaben_-_409_-_Staatliche_Kunsthalle_Karlsruhe.jpg/1280px-Lorenzo_di_Credi_-_Maria%2C_das_Kind_anbetend%2C_mit_dem_Johannesknaben_-_409_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lorenzo_di_Credi_-_Maria,_das_Kind_anbetend,_mit_dem_Johannesknaben_-_409_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Lorenzo di Credi
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104522204
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104522204
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104522204
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104522204

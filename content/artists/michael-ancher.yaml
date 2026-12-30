@@ -1,0 +1,18 @@
+public_id: 144084
+name: Michael Ancher
+given_name: Michael
+family_name: Ancher
+birth: 1849-06-09
+death: 1927-09-19
+wikidata_id: Q468252
+metadata:
+  sources: [Wikidata Q468252 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q468252
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q468252

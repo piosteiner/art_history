@@ -1,0 +1,23 @@
+public_id: 143790
+name: Louis Bonaparte
+given_name: Louis
+family_name: Bonaparte
+kind: person
+birth: 1778-09-02
+death: 1846-07-25
+wikidata_id: Q7729
+metadata:
+  sources: [Wikidata Q7729 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q7729
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q7729
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q7729

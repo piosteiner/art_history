@@ -1,0 +1,23 @@
+public_id: 143819
+name: Scipio Africanus
+given_name: Scipio
+family_name: Africanus
+kind: person
+birth: c. 235 BCE
+death: -183
+wikidata_id: Q2253
+metadata:
+  sources: [Wikidata Q2253 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2253
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2253
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2253

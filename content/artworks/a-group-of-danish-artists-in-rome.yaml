@@ -1,0 +1,120 @@
+public_id: 144021
+title_lang: da
+title: Et selskab af danske kunstnere i Rom
+names:
+  - lang: nl
+    role: translation
+    text: Een gezelschap van Deense kunstenaars in Rome
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2015484
+  - lang: fr
+    role: translation
+    text: Un groupe d'artistes danois à Rome
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2015484
+  - lang: it
+    role: translation
+    text: Un gruppo di artisti danesi a Roma
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2015484
+  - lang: es
+    role: translation
+    text: Artistas daneses en Roma
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2015484
+  - lang: ru
+    role: translation
+    text: Компания датских художников в Риме
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2015484
+  - lang: en
+    role: translation
+    text: A Group of Danish Artists in Rome
+creator: constantin-hansen
+created: 1837
+materials: [oil paint, canvas]
+dimensions: [62, 74]
+institution: statens-museum-for-kunst
+inventory_number: KMS3236
+web_url: https://collection.smk.dk/#/detail/KMS3236
+wikidata_id: Q2015484
+metadata:
+  sources: [Wikidata Q2015484 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/albert-kuchler
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2015484
+  - type: depicts_person
+    to: artist/constantin-hansen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2015484
+  - type: depicts_person
+    to: artist/ditlev-blunck
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2015484
+  - type: depicts_person
+    to: person/gottlieb-bindesboll
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2015484
+  - type: depicts_person
+    to: artist/jorgen-sonne
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2015484
+  - type: depicts_person
+    to: artist/martinus-rorbye
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2015484
+  - type: depicts_person
+    to: artist/wilhelm-marstrand
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2015484
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Constantin_Hansen%2C_Et_selskab_af_danske_kunstnere_i_Rom%2C_1837%2C_KMS3236%2C_Statens_Museum_for_Kunst.jpg/1280px-Constantin_Hansen%2C_Et_selskab_af_danske_kunstnere_i_Rom%2C_1837%2C_KMS3236%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Constantin_Hansen,_Et_selskab_af_danske_kunstnere_i_Rom,_1837,_KMS3236,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Constantin Hansen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q2015484
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q2015484
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q2015484
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q2015484
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q2015484
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q2015484

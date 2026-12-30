@@ -1,0 +1,87 @@
+public_id: 144738
+title_lang: pl
+title: Autoportret w stroju prokuratora weneckiego
+names:
+  - lang: en
+    role: original
+    text: Self-portrait in the attire of the Venetian Procurator
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19681656
+  - lang: de
+    role: original
+    text: Architekturfantasie mit venezianischem Edelmann
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19681656
+  - lang: en
+    role: original
+    text: Self-portrait as Venetian ambassador
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19681656
+  - lang: nl
+    role: translation
+    text: Zelfportret als ambassadeur van Venetië
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19681656
+  - lang: fr
+    role: translation
+    text: Autoportrait comme ambassadeur vénitien.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19681656
+  - lang: de
+    role: original
+    text: Selbstporträt als venezianischer Botschafter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19681656
+creator: bernardo-bellotto
+created: 1765
+materials: [oil paint, canvas]
+dimensions: [153, 114]
+institution: national-museum-in-warsaw
+inventory_number: Dep.2438 MNW
+web_url: http://www.cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=35734&show_nav=true
+wikidata_id: Q19681656
+metadata:
+  sources: [Wikidata Q19681656 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/bernardo-bellotto
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q19681656
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Bernardo_Bellotto_-_Self-portrait_in_the_attire_of_the_Venetian_Procurator_-_Dep.2438_MNW_-_National_Museum_in_Warsaw.jpg/1280px-Bernardo_Bellotto_-_Self-portrait_in_the_attire_of_the_Venetian_Procurator_-_Dep.2438_MNW_-_National_Museum_in_Warsaw.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bernardo_Bellotto_-_Self-portrait_in_the_attire_of_the_Venetian_Procurator_-_Dep.2438_MNW_-_National_Museum_in_Warsaw.jpg
+    license: Public domain
+    credit: Bernardo Bellotto
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19681656
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19681656
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19681656
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19681656
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19681656
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19681656

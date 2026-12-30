@@ -1,0 +1,89 @@
+public_id: 145141
+title_lang: de
+title: Selbstbildnis
+names:
+  - Self Portrait Painting David's Belisarius
+  - Self-portrait Copying David's Belisarius and the child's half-body
+  - lang: en
+    role: translation
+    text: Self-portrait
+  - lang: nl
+    role: translation
+    text: Zelfportret
+  - lang: fr
+    role: original
+    text: Autoportrait copiant le Bélisaire et l’enfant à mi-corps de David
+  - lang: it
+    role: translation
+    text: Autoritratto
+  - lang: es
+    role: translation
+    text: Autorretrato
+  - lang: ja
+    role: translation
+    text: 自画像
+  - lang: ru
+    role: translation
+    text: Автопортрет
+  - lang: fr
+    role: translation
+    text: L'artiste, copiant le Bélisaire et l'enfant à mi-corps de David
+creator: marie-guillemine-benoist
+created: 1786
+materials: [oil paint, canvas]
+dimensions: [95.7, 78.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "3029"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Marie-Guilhelmine-Benoist/Selbstbildnis/16570C711689471788F89DED6A20014C/
+wikidata_id: Q23039042
+metadata:
+  sources: [Wikidata Q23039042 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/marie-guillemine-benoist
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q23039042
+  - type: associated_with
+    to: movement/neoclassicism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q23039042
+  - type: associated_with
+    to: movement/rococo
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q23039042
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Marie-Guillemine_Benoist_-_Self-portrait%2C_1786.jpg/1280px-Marie-Guillemine_Benoist_-_Self-portrait%2C_1786.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Marie-Guillemine_Benoist_-_Self-portrait,_1786.jpg
+    license: Public domain
+    credit: Marie-Guillemine Benoist
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q23039042
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q23039042
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q23039042
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q23039042
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q23039042
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q23039042

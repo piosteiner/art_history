@@ -1,0 +1,53 @@
+public_id: 144252
+title_lang: da
+title: En bygning ved Tor di Quinto uden for Rom
+names:
+  - lang: de
+    role: translation
+    text: Turmbau in der römischen Campagna
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20496617
+  - lang: en
+    role: translation
+    text: A Building near Tor di Quinto outside Rome
+creator: christoffer-wilhelm-eckersberg
+created: 1815
+materials: [oil paint, canvas]
+dimensions: [38.1, 41.9]
+institution: statens-museum-for-kunst
+inventory_number: KMS720
+web_url: https://collection.smk.dk/#/en/detail/KMS720
+wikidata_id: Q20496617
+metadata:
+  sources: [Wikidata Q20496617 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/87/Eckersberg%2C_CW_-_En_bygning_ved_Tor_di_Quinto_uden_for_Rom_-_1815.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Eckersberg,_CW_-_En_bygning_ved_Tor_di_Quinto_uden_for_Rom_-_1815.jpeg
+    license: Public domain
+    credit: Christoffer Wilhelm Eckersberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20496617
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20496617
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20496617
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20496617
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20496617
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20496617

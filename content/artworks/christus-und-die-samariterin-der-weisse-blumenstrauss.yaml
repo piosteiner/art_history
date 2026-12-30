@@ -1,0 +1,70 @@
+public_id: 145078
+title_lang: de
+title: Christus und die Samariterin (Der weiße Blumenstrauß)
+names:
+  - lang: en
+    role: original
+    text: Christ and the Samaritan Woman (The White Flower Bouquet)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64799851
+  - lang: nl
+    role: translation
+    text: Christus en de Samaritaanse vrouw (Het boeket witte bloemen)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64799851
+  - lang: fr
+    role: translation
+    text: Le Christ et la Samaritaine (Le bouquet de fleurs blanches)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64799851
+creator: odilon-redon
+created: c. 1895
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [64.8, 50]
+institution: stadelsches-kunstinstitut
+inventory_number: SG 1198
+web_url: https://www.staedelmuseum.de/go/ds/sg1198
+wikidata_id: Q64799851
+metadata:
+  sources: [Wikidata Q64799851 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/symbolism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q64799851
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/1895_Redon_Christus_und_Samariterin_anagoria.JPG/1280px-1895_Redon_Christus_und_Samariterin_anagoria.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:1895_Redon_Christus_und_Samariterin_anagoria.JPG
+    license: Public domain
+    credit: Odilon Redon
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64799851
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64799851
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64799851
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64799851
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64799851
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64799851

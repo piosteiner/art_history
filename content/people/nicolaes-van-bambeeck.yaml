@@ -1,0 +1,23 @@
+public_id: 143567
+name: Nicolaes van Bambeeck
+given_name: Nicolaes
+family_name: van Bambeeck
+kind: person
+birth: 1596-05-17
+death: 1661-08-30
+wikidata_id: Q4625873
+metadata:
+  sources: [Wikidata Q4625873 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q4625873
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q4625873
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q4625873

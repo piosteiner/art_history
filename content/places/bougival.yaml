@@ -1,0 +1,16 @@
+public_id: 144079
+name: Bougival
+kind: settlement
+location: [2.13944, 48.865]
+wikidata_id: Q399342
+metadata:
+  sources: [Wikidata Q399342 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q399342
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q399342

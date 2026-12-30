@@ -1,0 +1,66 @@
+public_id: 145137
+title_lang: fr
+title: Le petit Lange
+names:
+  - lang: en
+    role: translation
+    text: Little Lange
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1810341
+  - lang: ko
+    role: translation
+    text: 어린 랑주
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1810341
+creator: edouard-manet
+created: 1861
+materials: [oil paint, canvas]
+dimensions: [117, 71]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2482"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Edouard-Manet/Kinderbildnis/E0415A434DBF292AF0AE7BB26D197C3E/
+wikidata_id: Q1810341
+metadata:
+  sources: [Wikidata Q1810341 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q1810341
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/%C3%89douard_Manet_-_Le_petit_Lange.jpg/1280px-%C3%89douard_Manet_-_Le_petit_Lange.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Le_petit_Lange.jpg
+    license: Public domain
+    credit: Édouard Manet
+identifiers:
+  gnd: 7720335-5
+  viaf: "198616311"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q1810341
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q1810341
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q1810341
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q1810341
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q1810341
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q1810341

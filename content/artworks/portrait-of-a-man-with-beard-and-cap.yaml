@@ -1,0 +1,43 @@
+public_id: 143967
+title_lang: nl
+title: Portret van een voorname man met baard en goudkleurige muts
+names:
+  - lang: en
+    role: translation
+    text: Portrait of a man with beard and cap
+creator: hans-burgkmair-the-elder
+created: c. 1506
+created_span: uncertain
+materials: [chalk, paper]
+institution: rijksmuseum
+inventory_number: RP-T-1948-140
+web_url: https://www.rijksmuseum.nl/nl/collectie/RP-T-1948-140
+wikidata_id: Q110116302
+metadata:
+  sources: [Wikidata Q110116302 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Portret_van_een_voorname_man_met_baard_en_goudkleurige_muts%2C_RP-T-1948-140.jpg/1280px-Portret_van_een_voorname_man_met_baard_en_goudkleurige_muts%2C_RP-T-1948-140.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portret_van_een_voorname_man_met_baard_en_goudkleurige_muts,_RP-T-1948-140.jpg
+    license: CC0
+    credit: Rijksmuseum
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q110116302
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q110116302
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q110116302
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q110116302
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q110116302

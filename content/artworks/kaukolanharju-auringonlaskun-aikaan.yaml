@@ -1,0 +1,69 @@
+public_id: 144522
+title_lang: fi
+title: Kaukolanharju auringonlaskun aikaan
+names:
+  - lang: en
+    role: original
+    text: Kaukola Ridge at Sunset
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18681964
+  - lang: sv
+    role: original
+    text: Kaukola ås i solnedgång
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18681964
+  - lang: de
+    role: translation
+    text: Kaukola-Grat bei Sonnenuntergang
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18681964
+creator: albert-edelfelt
+created: 1890
+materials: [oil paint, canvas]
+dimensions: [116.5, 83]
+institution: finnish-national-gallery
+inventory_number: A IV 4248
+web_url: http://kokoelmat.fng.fi/app?si=A+IV+4248
+wikidata_id: Q18681964
+metadata:
+  sources: [Wikidata Q18681964 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/kaukolanharju
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18681964
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Albert_Edelfelt_-_Kaukola_Ridge_at_Sunset_-_Google_Art_Project.jpg/1280px-Albert_Edelfelt_-_Kaukola_Ridge_at_Sunset_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Kaukola_Ridge_at_Sunset_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Albert Edelfelt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18681964
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18681964
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18681964
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18681964
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18681964
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18681964

@@ -1,0 +1,50 @@
+public_id: 144843
+title: El tío Paquete
+names:
+  - lang: ja
+    role: translation
+    text: ティオ・パケーテ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711730
+creator: francisco-goya
+created: c. 1820
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [39.1, 31.1]
+institution: thyssen-bornemisza-museum
+inventory_number: 165 (1935.8)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/371
+wikidata_id: Q21711730
+metadata:
+  sources: [Wikidata Q21711730 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Francisco_de_Goya_-_El_t%C3%ADo_Paquete.jpg/1280px-Francisco_de_Goya_-_El_t%C3%ADo_Paquete.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_-_El_t%C3%ADo_Paquete.jpg
+    license: Public domain
+    credit: Francisco Goya
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711730
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711730
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711730
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711730
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711730
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711730

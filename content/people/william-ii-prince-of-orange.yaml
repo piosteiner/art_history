@@ -1,0 +1,21 @@
+public_id: 143782
+name: William II, Prince of Orange
+kind: person
+birth: 1626-05-27
+death: 1650-11-06
+wikidata_id: Q311455
+metadata:
+  sources: [Wikidata Q311455 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q311455
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q311455
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q311455

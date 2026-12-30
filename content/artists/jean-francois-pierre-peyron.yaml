@@ -1,0 +1,18 @@
+public_id: 144206
+name: Jean-François Pierre Peyron
+given_name: Jean-François Pierre
+family_name: Peyron
+birth: 1744-12-15
+death: 1814-01-20
+wikidata_id: Q2559361
+metadata:
+  sources: [Wikidata Q2559361 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2559361
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2559361

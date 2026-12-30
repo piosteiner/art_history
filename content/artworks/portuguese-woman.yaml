@@ -1,0 +1,63 @@
+public_id: 144871
+title_lang: es
+title: Portuguesa (La gran portuguesa)
+names:
+  - text: Tall Portuguese Woman
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711949
+  - lang: de
+    role: translation
+    text: Portugiesische Frau
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711949
+  - lang: ru
+    role: translation
+    text: Португалка
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711949
+  - lang: en
+    role: translation
+    text: Portuguese Woman
+creator: robert-delaunay
+created: 1916
+materials: [wax paint, canvas, oil paint]
+dimensions: [180, 205]
+institution: thyssen-bornemisza-museum
+inventory_number: (CTB.1998.8)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/495
+wikidata_id: Q21711949
+metadata:
+  sources: [Wikidata Q21711949 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Robert_Delaunay_-_Portuguese_Woman_-_1916_-_Thyssen-Bornemisza_Museum.jpg/1280px-Robert_Delaunay_-_Portuguese_Woman_-_1916_-_Thyssen-Bornemisza_Museum.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Portuguese_Woman_-_1916_-_Thyssen-Bornemisza_Museum.jpg
+    license: Public domain
+    credit: Robert Delaunay
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711949
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711949
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711949
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711949
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711949
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711949

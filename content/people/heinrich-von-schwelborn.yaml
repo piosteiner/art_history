@@ -1,0 +1,23 @@
+public_id: 144655
+name: Heinrich von Schwelborn
+given_name: Heinrich
+family_name: von Schwelborn
+kind: person
+birth: 1301/1400
+death: 1410-07-15
+wikidata_id: Q9287144
+metadata:
+  sources: [Wikidata Q9287144 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q9287144
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q9287144
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q9287144

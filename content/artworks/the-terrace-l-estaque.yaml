@@ -1,0 +1,53 @@
+public_id: 144199
+title_lang: da
+title: Terrassen ved L'Estaque
+names:
+  - lang: fr
+    role: translation
+    text: La terrasse, L'Estaque
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20355555
+  - lang: en
+    role: translation
+    text: The Terrace, L'Estaque
+creator: albert-marquet
+created: 1918
+materials: [oil paint, canvas]
+dimensions: [65, 81]
+institution: statens-museum-for-kunst
+inventory_number: KMSr148
+web_url: https://collection.smk.dk/#/en/detail/KMSr148
+wikidata_id: Q20355555
+metadata:
+  sources: [Wikidata Q20355555 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ea/Albert_Marquet%2C_1918_-_L%27Estaque.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Marquet,_1918_-_L%27Estaque.jpg
+    license: Public domain
+    credit: Albert Marquet
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20355555
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20355555
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20355555
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20355555
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20355555
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20355555

@@ -1,0 +1,75 @@
+public_id: 144685
+title_lang: pl
+title: Ucieczka Henryka Walezego z Polski
+names:
+  - lang: en
+    role: original
+    text: Henry de Valois Fleeing from Poland
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17631974
+  - lang: en
+    role: original
+    text: The Escape of Henry of Valois from Poland.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17631974
+  - lang: fr
+    role: translation
+    text: La Fuite d'Henri de Valois de Pologne
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17631974
+  - lang: ru
+    role: translation
+    text: Побег Генриха Валуа из Польши
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17631974
+creator: artur-grottger
+created: 1860
+materials: [oil paint, canvas]
+dimensions: [100.3, 158.7]
+institution: national-museum-in-warsaw
+inventory_number: 35754 MNW
+web_url: http://www.cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=5367&show_nav=true
+wikidata_id: Q17631974
+metadata:
+  sources: [Wikidata Q17631974 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/henry-iii-of-france
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17631974
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/03/Grottger_Escape_of_Henry_of_Valois.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Grottger_Escape_of_Henry_of_Valois.jpg
+    license: Public domain
+    credit: Artur Grottger
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17631974
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17631974
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17631974
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17631974
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17631974
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17631974

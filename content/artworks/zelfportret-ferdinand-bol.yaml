@@ -1,0 +1,99 @@
+public_id: 143748
+title_lang: nl
+title: Zelfportret
+names:
+  - lang: en
+    role: original
+    text: Self Portrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319699
+  - lang: en
+    role: original
+    text: Self-portrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319699
+  - lang: fr
+    role: translation
+    text: Autoportrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319699
+  - lang: de
+    role: translation
+    text: Selbstporträt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319699
+  - lang: it
+    role: translation
+    text: Autoritratto
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319699
+  - lang: es
+    role: translation
+    text: Autorretrato
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319699
+  - lang: ja
+    role: translation
+    text: 自画像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319699
+  - lang: ru
+    role: translation
+    text: Автопортрет
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319699
+creator: ferdinand-bol
+created: 1669
+materials: [canvas, oil paint]
+dimensions: [127, 102]
+institution: rijksmuseum
+inventory_number: SK-A-42
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-42
+wikidata_id: Q17319699
+metadata:
+  sources: [Wikidata Q17319699 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/ferdinand-bol
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319699
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ferdinand_Bol.Self-portrait.jpg/1280px-Ferdinand_Bol.Self-portrait.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ferdinand_Bol.Self-portrait.jpg
+    license: Public domain
+    credit: Ferdinand Bol
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319699
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319699
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319699
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319699
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319699
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319699

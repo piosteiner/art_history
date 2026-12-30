@@ -1,0 +1,18 @@
+public_id: 143712
+name: Johannes van der Beeck
+given_name: Johannes
+family_name: van der Beeck
+birth: 1589
+death: 1644-02-17
+wikidata_id: Q2459649
+metadata:
+  sources: [Wikidata Q2459649 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2459649
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2459649

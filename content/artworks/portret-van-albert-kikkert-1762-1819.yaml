@@ -1,0 +1,56 @@
+public_id: 143998
+title_lang: nl
+title: Portret van Albert Kikkert (1762-1819)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Albert Kikkert (1762-1819)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17340547
+  - lang: nl
+    role: original
+    text: Albert Kikkert (1762-1819). Vice-admiraal en gouverneur-generaal van Curaçao, Aruba en Bonaire
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17340547
+creator: johannes-anspach
+created: 1782/1819
+materials: [pastel crayon, parchment]
+dimensions: [12.4, 9.6]
+institution: rijksmuseum
+inventory_number: SK-A-4660
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4660
+wikidata_id: Q17340547
+metadata:
+  sources: [Wikidata Q17340547 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Albert_Kikkert_%281762-1819%29._Vice-admiraal_en_gouverneur-generaal_van_Cura%C3%A7ao%2C_Aruba_en_Bonaire_Rijksmuseum_SK-A-4660.jpeg/1280px-Albert_Kikkert_%281762-1819%29._Vice-admiraal_en_gouverneur-generaal_van_Cura%C3%A7ao%2C_Aruba_en_Bonaire_Rijksmuseum_SK-A-4660.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Kikkert_(1762-1819)._Vice-admiraal_en_gouverneur-generaal_van_Cura%C3%A7ao,_Aruba_en_Bonaire_Rijksmuseum_SK-A-4660.jpeg
+    license: Public domain
+    credit: Johannes Anspach
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17340547
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17340547
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17340547
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17340547
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17340547
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17340547

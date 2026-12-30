@@ -1,0 +1,23 @@
+public_id: 144018
+name: Lorenzo Cybo
+given_name: Lorenzo
+family_name: Cybo
+kind: person
+birth: 1500-07-20
+death: 1549-03-24
+wikidata_id: Q3836933
+metadata:
+  sources: [Wikidata Q3836933 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q3836933
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q3836933
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q3836933

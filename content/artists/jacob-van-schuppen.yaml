@@ -1,0 +1,18 @@
+public_id: 143751
+name: Jacob van Schuppen
+given_name: Jacob
+family_name: van Schuppen
+birth: 1670-01-26
+death: 1751-01-29
+wikidata_id: Q1677705
+metadata:
+  sources: [Wikidata Q1677705 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1677705
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1677705

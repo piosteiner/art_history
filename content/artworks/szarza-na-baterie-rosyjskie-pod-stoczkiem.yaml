@@ -1,0 +1,57 @@
+public_id: 144740
+title_lang: pl
+title: Szarża na baterie rosyjskie pod Stoczkiem
+names:
+  - lang: en
+    role: original
+    text: Charging at the Russian batteries at Stoczek
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19886528
+creator: wojciech-kossak
+created: 1907
+materials: [oil paint, canvas]
+dimensions: [69.5, 119]
+institution: national-museum-in-warsaw
+inventory_number: MP 3746
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=15265&show_nav=true
+wikidata_id: Q19886528
+metadata:
+  sources: [Wikidata Q19886528 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: event/battle-of-stoczek
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q19886528
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/15/Kossak_Szar%C5%BCa_na_baterie_rosyjskie_pod_Stoczkiem.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Kossak_Szar%C5%BCa_na_baterie_rosyjskie_pod_Stoczkiem.jpg
+    license: Public domain
+    credit: Wojciech Kossak
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19886528
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19886528
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19886528
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19886528
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19886528
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19886528

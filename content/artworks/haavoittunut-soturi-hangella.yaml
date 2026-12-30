@@ -1,0 +1,60 @@
+public_id: 144524
+title_lang: fi
+title: Haavoittunut soturi hangella
+names:
+  - lang: en
+    role: original
+    text: Wounded Warrior in the Snow
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689608
+  - lang: sv
+    role: original
+    text: En sårad finsk krigare utsträckt på snön
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689608
+  - text: Wounded soldier
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689608
+creator: helene-schjerfbeck
+created: 1880
+materials: [oil paint, canvas]
+dimensions: [39, 59.5]
+institution: finnish-national-gallery
+inventory_number: A I 221
+web_url: http://kokoelmat.fng.fi/app?si=A+I+221
+wikidata_id: Q18689608
+metadata:
+  sources: [Wikidata Q18689608 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Helene_Schjerfbeck_-_Wounded_Warrior_in_the_Snow.jpg/1280px-Helene_Schjerfbeck_-_Wounded_Warrior_in_the_Snow.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Helene_Schjerfbeck_-_Wounded_Warrior_in_the_Snow.jpg
+    license: Public domain
+    credit: Helene Schjerfbeck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18689608
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18689608
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18689608
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18689608
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18689608
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18689608

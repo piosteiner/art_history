@@ -1,0 +1,90 @@
+public_id: 143733
+title_lang: nl
+title: Oopjen Coppit (1611-1689)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Oopjen Coppit
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19421160
+  - lang: nl
+    role: original
+    text: Portret van Oopjen Coppit
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19421160
+  - lang: fr
+    role: translation
+    text: Portrait d'Oopjen Coppit
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19421160
+  - lang: de
+    role: translation
+    text: Porträt von Oopjen Coppit
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19421160
+parent: pendant-portraits-of-maerten-soolmans-and-oopjen-coppit
+part_number: "2"
+creator: rembrandt
+created: c. 1634
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [207, 132, 15.5]
+institution: rijksmuseum
+inventory_number: SK-C-1768
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-1768
+wikidata_id: Q19421160
+metadata:
+  sources: [Wikidata Q19421160 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q19421160
+  - type: depicts_person
+    to: person/oopjen-coppit
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q19421160
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q19421160
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Oopjen_Coppit_%281611-1689%29_Portret_van_Oopjen_Coppit%2C_SK-C-1768.jpg/1280px-Oopjen_Coppit_%281611-1689%29_Portret_van_Oopjen_Coppit%2C_SK-C-1768.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Oopjen_Coppit_(1611-1689)_Portret_van_Oopjen_Coppit,_SK-C-1768.jpg
+    license: CC0
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19421160
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19421160
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19421160
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19421160
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19421160
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19421160

@@ -1,0 +1,40 @@
+public_id: 144291
+title_lang: da
+title: To små hunde
+names:
+  - lang: en
+    role: translation
+    text: Two small dogs
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20968194
+creator: jacob-matham
+dimensions: [8.9, 14.1]
+institution: statens-museum-for-kunst
+inventory_number: KKSgb8008
+web_url: http://www.smk.dk/en/explore-the-art/search-smk/#/detail/KKSgb8008
+wikidata_id: Q20968194
+metadata:
+  sources: [Wikidata Q20968194 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Jacob_Matham%2C_To_sm%C3%A5_hunde%2C_%2C_KKSgb8008%2C_Statens_Museum_for_Kunst.jpg/1280px-Jacob_Matham%2C_To_sm%C3%A5_hunde%2C_%2C_KKSgb8008%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jacob_Matham,_To_sm%C3%A5_hunde,_,_KKSgb8008,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Jacob Matham
+sources:
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20968194
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20968194
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20968194
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20968194

@@ -1,0 +1,56 @@
+public_id: 144626
+title_lang: fi
+title: Poika ja pääkallo
+names:
+  - lang: en
+    role: translation
+    text: Boy with Skull
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689694
+  - lang: fr
+    role: translation
+    text: Garçon avec un crâne
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689694
+creator: magnus-enckell
+created: 1893
+materials: [charcoal, watercolor paint, paper]
+dimensions: [66, 95]
+institution: finnish-national-gallery
+inventory_number: A I 516
+web_url: https://www.kansallisgalleria.fi/fi/object/391466
+wikidata_id: Q18689694
+metadata:
+  sources: [Wikidata Q18689694 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Magnus_Enckell_-_Boy_with_Skull_-_Google_Art_Project.jpg/1280px-Magnus_Enckell_-_Boy_with_Skull_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Magnus_Enckell_-_Boy_with_Skull_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Magnus Enckell
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18689694
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18689694
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18689694
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18689694
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18689694
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18689694

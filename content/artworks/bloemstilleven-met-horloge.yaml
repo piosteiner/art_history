@@ -1,0 +1,74 @@
+public_id: 144353
+title_lang: nl
+title: Bloemstilleven met horloge
+names:
+  - lang: en
+    role: original
+    text: Flower Still Life with a Timepiece
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12109360
+  - lang: en
+    role: original
+    text: Flower still life with a watch
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12109360
+  - lang: fr
+    role: translation
+    text: Nature morte aux fleurs avec une montre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12109360
+  - lang: de
+    role: translation
+    text: Blumenstilleben mit Uhr
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12109360
+  - lang: it
+    role: translation
+    text: natura morta floreale con orologio
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12109360
+creator: willem-van-aelst
+created: 1663
+materials: [oil paint, canvas]
+dimensions: [62.5, 49]
+institution: mauritshuis
+inventory_number: "2"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/bloemstilleven-met-horloge-2/
+wikidata_id: Q12109360
+metadata:
+  sources: [Wikidata Q12109360 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Willem_van_Aelst_-_Flower_Still_Life_with_a_Timepiece_-_2_-_Mauritshuis.jpg/1280px-Willem_van_Aelst_-_Flower_Still_Life_with_a_Timepiece_-_2_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Willem_van_Aelst_-_Flower_Still_Life_with_a_Timepiece_-_2_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Willem van Aelst
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q12109360
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q12109360
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q12109360
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q12109360
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q12109360
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q12109360

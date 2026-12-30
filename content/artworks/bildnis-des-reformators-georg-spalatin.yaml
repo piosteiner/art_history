@@ -1,0 +1,69 @@
+public_id: 145175
+title_lang: de
+title: Bildnis des Reformators Georg Spalatin
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Georg Spalatin
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104526038
+  - lang: nl
+    role: translation
+    text: Portret van George Spalatin
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104526038
+  - lang: ru
+    role: translation
+    text: Портрет Георга Спалатина
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104526038
+creator: lucas-cranach-the-elder
+created: 1537
+materials: [oil paint, beech wood]
+dimensions: [34.6, 22.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "941"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Lucas-Cranach/Bildnis-des-Reformators-Georg-Spalatin/1E73565B443AB5F5A622E7939EB5ECCB/
+wikidata_id: Q104526038
+metadata:
+  sources: [Wikidata Q104526038 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/george-spalatin
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q104526038
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Lucas_Cranach_%281472%29_-_Bildnis_des_Reformators_Georg_Spalatin_-_941_-_Staatliche_Kunsthalle_Karlsruhe.jpg/1280px-Lucas_Cranach_%281472%29_-_Bildnis_des_Reformators_Georg_Spalatin_-_941_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lucas_Cranach_(1472)_-_Bildnis_des_Reformators_Georg_Spalatin_-_941_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Lucas Cranach the Elder
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104526038
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104526038
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104526038
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104526038
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104526038
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104526038

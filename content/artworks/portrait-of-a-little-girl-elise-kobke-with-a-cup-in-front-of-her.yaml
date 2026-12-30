@@ -1,0 +1,54 @@
+public_id: 144121
+title_lang: da
+title: En lille pige, Elise Købke, med en kop foran sig
+names:
+  - lang: nl
+    role: translation
+    text: Een klein meisje, Elise Købke, met een kop voor zich
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20536597
+  - lang: fr
+    role: translation
+    text: Petite Fille, Elise Købke, avec une tasse
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20536597
+  - lang: en
+    role: translation
+    text: Portrait of a Little Girl, Elise Købke, with a Cup in front of her
+creator: constantin-hansen
+created: 1850
+dimensions: [39, 35.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS3388
+web_url: https://collection.smk.dk/#/en/detail/KMS3388
+wikidata_id: Q20536597
+metadata:
+  sources: [Wikidata Q20536597 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Constantin_Hansen%2C_En_lille_pige%2C_Elise_K%C3%B8bke_2.tif/lossy-page1-1280px-Constantin_Hansen%2C_En_lille_pige%2C_Elise_K%C3%B8bke_2.tif.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Constantin_Hansen,_En_lille_pige,_Elise_K%C3%B8bke_2.tif
+    license: Public domain
+    credit: Constantin Hansen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20536597
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20536597
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20536597
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20536597
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20536597

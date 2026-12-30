@@ -1,0 +1,18 @@
+public_id: 143920
+name: Jan Saenredam
+given_name: Jan
+family_name: Saenredam
+birth: 1565
+death: 1607-04-06
+wikidata_id: Q711775
+metadata:
+  sources: [Wikidata Q711775 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q711775
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q711775

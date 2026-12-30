@@ -1,0 +1,35 @@
+public_id: 145296
+title: Skitsebog af Baron C.F.Zeuthen med bidrag af J.C. Dahl
+creator: christian-frederik-zeuthen
+created: 1800/1809
+created_label: 1800s
+created_span: uncertain
+kind: album
+dimensions: [11.3, 16.5]
+institution: statens-museum-for-kunst
+inventory_number: KKS12485
+web_url: https://collection.smk.dk/#/detail/KKS12485
+wikidata_id: Q64868389
+metadata:
+  sources: [Wikidata Q64868389 (retrieved 2026-12-29)]
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64868389
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64868389
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64868389
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64868389
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64868389

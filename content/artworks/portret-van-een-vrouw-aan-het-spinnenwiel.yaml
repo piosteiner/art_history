@@ -1,0 +1,63 @@
+public_id: 144934
+title_lang: nl
+title: Portret van een vrouw aan het spinnenwiel
+names:
+  - lang: en
+    role: original
+    text: Portrait of a Lady spinning
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711653
+  - lang: de
+    role: translation
+    text: Porträt einer Dame am Spinnrad
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711653
+  - lang: es
+    role: translation
+    text: Retrato de una dama hilando
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711653
+creator: maarten-van-heemskerck
+created: c. 1531
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [105, 86]
+institution: thyssen-bornemisza-museum
+inventory_number: 183 (1969.14)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/305
+wikidata_id: Q21711653
+metadata:
+  sources: [Wikidata Q21711653 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Maerten_van_Heemskerck_-_Portrait_of_a_Lady_spinning_%28Museo_Thyssen-Bornemisza%29.jpg/1280px-Maerten_van_Heemskerck_-_Portrait_of_a_Lady_spinning_%28Museo_Thyssen-Bornemisza%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Maerten_van_Heemskerck_-_Portrait_of_a_Lady_spinning_(Museo_Thyssen-Bornemisza).jpg
+    license: Public domain
+    credit: Maarten van Heemskerck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711653
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711653
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711653
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711653
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711653
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711653

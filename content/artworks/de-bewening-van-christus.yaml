@@ -1,0 +1,94 @@
+public_id: 144336
+title_lang: nl
+title: De bewening van Christus
+names:
+  - lang: en
+    role: original
+    text: The Lamentation of Christ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275914
+  - lang: nl
+    role: original
+    text: Bewening met prelaat in gebed en heiligen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275914
+  - lang: en
+    role: original
+    text: Lamentation of Christ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275914
+  - lang: fr
+    role: translation
+    text: La Lamentation du Christ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275914
+  - lang: de
+    role: translation
+    text: Beweinung Christi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275914
+  - lang: it
+    role: translation
+    text: Lamento sul Cristo morto
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275914
+creator: rogier-van-der-weyden
+created: 1460s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [80.6, 130.1]
+institution: mauritshuis
+inventory_number: "264"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/de-bewening-van-christus-264/
+wikidata_id: Q17275914
+metadata:
+  sources: [Wikidata Q17275914 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17275914
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17275914
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/En_atelier_Rogier_van_der_Weyden_-_The_Lamentation_of_Christ_-_264_-_Mauritshuis.jpg/1280px-En_atelier_Rogier_van_der_Weyden_-_The_Lamentation_of_Christ_-_264_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:En_atelier_Rogier_van_der_Weyden_-_The_Lamentation_of_Christ_-_264_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Rogier van der Weyden
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275914
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275914
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275914
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275914
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275914
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275914

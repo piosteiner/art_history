@@ -1,0 +1,65 @@
+public_id: 144810
+title_lang: pl
+title: Chochoły
+names:
+  - lang: fr
+    role: translation
+    text: Les Paillis ("Planty" par la nuit).
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q29645912
+creator: stanislaw-wyspianski
+created: 1898/1899
+created_label: c. 1890s
+created_span: uncertain
+materials: [pastel crayon, paper]
+dimensions: [69, 107]
+institution: national-museum-in-warsaw
+inventory_number: 75564 MNW
+web_url: https://cyfrowe.mnw.art.pl/en/catalog/899785
+wikidata_id: Q29645912
+metadata:
+  sources: [Wikidata Q29645912 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/krakow
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q29645912
+  - type: depicts
+    to: place/planty-park
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q29645912
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Stanis%C5%82aw_Wyspia%C5%84ski_-_The_Mulchs_-_Google_Art_Project.jpg/1280px-Stanis%C5%82aw_Wyspia%C5%84ski_-_The_Mulchs_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Stanis%C5%82aw_Wyspia%C5%84ski_-_The_Mulchs_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Stanisław Wyspiański
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q29645912
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q29645912
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q29645912
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q29645912
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q29645912
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q29645912

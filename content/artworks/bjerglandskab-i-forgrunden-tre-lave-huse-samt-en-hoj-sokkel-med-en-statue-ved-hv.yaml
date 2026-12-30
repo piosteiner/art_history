@@ -1,0 +1,53 @@
+public_id: 144278
+title_lang: da
+title: Bjerglandskab. I forgrunden tre lave huse samt en høj sokkel med en statue ved hvis fod græsser et æsel. Endvidere ses længst i forgrunden to samtalende mennesker, den ene med en stok i hånden
+parent: skitsebog-af-baron-c-f-zeuthen-med-bidrag-af-j-c-dahl
+part_number: "27"
+creator: christian-frederik-zeuthen
+created: c. 1822
+created_span: uncertain
+materials: [pencil, paintbrush, watercolor paint]
+dimensions: [11, 16, 1]
+institution: statens-museum-for-kunst
+inventory_number: KKS12485/6
+web_url: https://collection.smk.dk/#/detail/KKS12485%2F6
+wikidata_id: Q64868409
+metadata:
+  sources: [Wikidata Q64868409 (retrieved 2026-12-29)]
+relationships:
+  - type: co_creator
+    to: artist/johan-christian-dahl
+    sources:
+      - accessed: 2026-12-29
+        property: P170
+        wikidata: Q64868409
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d3/C.F._Zeuthen_-_Johan_Christian_Dahl_-_Bjerglandskab._I_forgrunden_tre_lave_huse_samt_en_h%C3%B8j_sokkel_med_en_statue_ved_hvis_fod_gr%C3%A6sser_et_%C3%A6sel._-_Statens_Museum_for_Kunst_-_2020903_KKS12485_6.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:C.F._Zeuthen_-_Johan_Christian_Dahl_-_Bjerglandskab._I_forgrunden_tre_lave_huse_samt_en_h%C3%B8j_sokkel_med_en_statue_ved_hvis_fod_gr%C3%A6sser_et_%C3%A6sel._-_Statens_Museum_for_Kunst_-_2020903_KKS12485_6.jpg
+    license: CC0
+    credit: Christian Frederik Zeuthen / Attributed to Johan Christian Dahl
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64868409
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64868409
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64868409
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64868409
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64868409
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64868409

@@ -1,0 +1,18 @@
+public_id: 143857
+name: Ludolf Bakhuizen
+given_name: Ludolf
+family_name: Bakhuizen
+birth: 1630-12-28
+death: 1708-11-07
+wikidata_id: Q468214
+metadata:
+  sources: [Wikidata Q468214 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q468214
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q468214

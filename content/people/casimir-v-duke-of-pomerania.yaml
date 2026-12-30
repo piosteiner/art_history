@@ -1,0 +1,21 @@
+public_id: 144650
+name: Casimir V, Duke of Pomerania
+kind: person
+birth: 1381
+death: 1435-04-13
+wikidata_id: Q825148
+metadata:
+  sources: [Wikidata Q825148 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q825148
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q825148
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q825148

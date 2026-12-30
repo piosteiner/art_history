@@ -1,0 +1,112 @@
+public_id: 143571
+title_lang: nl
+title: Zelfportret
+names:
+  - lang: en
+    role: original
+    text: Self-portrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3630753
+  - lang: en
+    role: original
+    text: Self-portrait with dishevelled hair
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3630753
+  - lang: fr
+    role: translation
+    text: Autoportrait aux cheveux ébouriffés
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3630753
+  - lang: de
+    role: translation
+    text: Selbstporträt mit zerzaustem Haar
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3630753
+  - lang: it
+    role: translation
+    text: Autoritratto con capelli scompigliati
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3630753
+  - lang: es
+    role: translation
+    text: Autorretrato de Rembrandt de 1628
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3630753
+  - lang: ja
+    role: translation
+    text: 自画像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3630753
+  - lang: zh
+    role: translation
+    text: 自畫像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3630753
+  - lang: ru
+    role: translation
+    text: Автопортрет с растрёпанными волосами
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3630753
+creator: rembrandt
+created: c. 1628
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [22.6, 18.7]
+institution: rijksmuseum
+inventory_number: SK-A-4691
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4691
+wikidata_id: Q3630753
+metadata:
+  sources: [Wikidata Q3630753 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/rembrandt
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3630753
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q3630753
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Rembrandt_Harmensz._van_Rijn_-_Zelfportret_op_jeugdige_leeftijd_-_Google_Art_Project.jpg/1280px-Rembrandt_Harmensz._van_Rijn_-_Zelfportret_op_jeugdige_leeftijd_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Zelfportret_op_jeugdige_leeftijd_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3630753
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3630753
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3630753
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3630753
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3630753
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3630753

@@ -1,0 +1,68 @@
+public_id: 143686
+title_lang: nl
+title: Portret van een gewonde KNIL-militair
+names:
+  - lang: en
+    role: original
+    text: Portrait of a Wounded KNIL Soldier
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341499
+  - lang: nl
+    role: original
+    text: Portret van gewonde KNIL-militair
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341499
+  - lang: de
+    role: translation
+    text: Porträt eines verwundeten KNIL Soldaten
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341499
+  - lang: es
+    role: translation
+    text: Retrato de un soldado KNIL herido
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341499
+creator: isaac-israels
+created: 1882
+materials: [oil paint, hardboard]
+dimensions: [37, 23]
+institution: rijksmuseum
+inventory_number: SK-A-4954
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4954
+wikidata_id: Q17341499
+metadata:
+  sources: [Wikidata Q17341499 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Gewonde_KNIL-militair_door_Isaac_Israels.jpg/1280px-Gewonde_KNIL-militair_door_Isaac_Israels.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gewonde_KNIL-militair_door_Isaac_Israels.jpg
+    license: Public domain
+    credit: Isaac Israëls
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17341499
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17341499
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17341499
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17341499
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17341499
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17341499

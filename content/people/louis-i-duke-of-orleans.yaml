@@ -1,0 +1,21 @@
+public_id: 144847
+name: Louis I, Duke of Orléans
+kind: person
+birth: 1372-03-21
+death: 1407-12-02
+wikidata_id: Q337057
+metadata:
+  sources: [Wikidata Q337057 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q337057
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q337057
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q337057

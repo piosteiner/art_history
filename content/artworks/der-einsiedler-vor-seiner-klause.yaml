@@ -1,0 +1,50 @@
+public_id: 145077
+title_lang: de
+title: Der Einsiedler vor seiner Klause
+names:
+  - lang: en
+    role: translation
+    text: The Hermit in front of His Retreat
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64786996
+creator: carl-spitzweg
+created: 1844
+materials: [oil paint, canvas]
+dimensions: [30.5, 34.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "1354"
+web_url: https://www.staedelmuseum.de/go/ds/1354
+wikidata_id: Q64786996
+metadata:
+  sources: [Wikidata Q64786996 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Carl_Spitzweg_-_Der_Einsiedler_vor_seiner_Klause_%281844%29.jpg/1280px-Carl_Spitzweg_-_Der_Einsiedler_vor_seiner_Klause_%281844%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_-_Der_Einsiedler_vor_seiner_Klause_(1844).jpg
+    license: Public domain
+    credit: Carl Spitzweg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64786996
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64786996
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64786996
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64786996
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64786996
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64786996

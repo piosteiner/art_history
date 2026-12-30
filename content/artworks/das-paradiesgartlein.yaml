@@ -1,0 +1,116 @@
+public_id: 144945
+title_lang: de
+title: Das Paradiesgärtlein
+names:
+  - Little Garden of Paradise/Garden of Paradise
+  - lang: en
+    role: original
+    text: Paradiesgärtlein
+  - lang: fr
+    role: translation
+    text: Le Jardin de Paradis
+  - lang: it
+    role: translation
+    text: Madonna e santi nel giardino del Paradiso
+  - lang: es
+    role: translation
+    text: Jardín del Paraíso
+  - lang: ru
+    role: translation
+    text: Райский сад
+  - lang: en
+    role: translation
+    text: The Little Garden of Paradise
+creator: upper-rhenish-master
+created: 1410/1420
+created_label: c. 1410s
+created_span: uncertain
+materials: [oak panel, mixed technique, egg tempera, oil paint]
+dimensions: [26.3, 33.4]
+institution: stadelsches-kunstinstitut
+inventory_number: HM 54
+web_url: https://staedelmuseum.de/go/ds/hm54
+wikidata_id: Q463392
+metadata:
+  sources: [Wikidata Q463392 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/catherine-of-alexandria
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q463392
+  - type: depicts_person
+    to: person/dorothea-of-caesarea
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q463392
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q463392
+  - type: depicts_person
+    to: person/michael
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q463392
+  - type: depicts_person
+    to: person/oswald-of-northumbria
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q463392
+  - type: depicts_person
+    to: person/saint-barbara
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q463392
+  - type: depicts_person
+    to: person/saint-cecilia
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q463392
+  - type: depicts_person
+    to: person/saint-george
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q463392
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Hm_54-oberrheinischer_meister_um_141020-das_paradiesgartlein-1410.png/1280px-Hm_54-oberrheinischer_meister_um_141020-das_paradiesgartlein-1410.png
+    source_url: https://commons.wikimedia.org/wiki/File:Hm_54-oberrheinischer_meister_um_141020-das_paradiesgartlein-1410.png
+    license: Public domain
+    credit: Upper Rhenish Master
+identifiers:
+  gnd: 4658681-7
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q463392
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q463392
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q463392
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q463392
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q463392
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q463392

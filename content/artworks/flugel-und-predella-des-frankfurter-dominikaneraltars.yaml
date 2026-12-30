@@ -1,0 +1,47 @@
+public_id: 145293
+title_lang: de
+title: Flügel und Predella des Frankfurter Dominikaneraltars
+names:
+  - lang: en
+    role: original
+    text: High Altar of the Dominican Church in Frankfurt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787006
+  - lang: de
+    role: original
+    text: Hochaltar der Frankfurter Dominikanerkirche
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787006
+creator: hans-holbein-the-elder
+created: 1501
+kind: winged altarpiece
+institution: stadelsches-kunstinstitut
+inventory_number: HM 6-20; LG 1
+web_url: https://sammlung.staedelmuseum.de/en/work/high-altar-of-the-dominican-church-in-frankfurt-1
+wikidata_id: Q64787006
+metadata:
+  sources: [Wikidata Q64787006 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Exterior_Wings_of_the_Frankfurt_Dominican_Altarpiece_%28SM_hm6-9%29.png/1280px-Exterior_Wings_of_the_Frankfurt_Dominican_Altarpiece_%28SM_hm6-9%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Exterior_Wings_of_the_Frankfurt_Dominican_Altarpiece_(SM_hm6-9).png
+    license: PDM-owner
+    credit: Holbein the Elder, Hans
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64787006
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64787006
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64787006
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64787006

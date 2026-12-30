@@ -1,0 +1,56 @@
+public_id: 143867
+title_lang: nl
+title: Het IJ voor Amsterdam
+names:
+  - lang: en
+    role: original
+    text: The Y off Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319660
+  - lang: de
+    role: translation
+    text: Das IJ vor Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319660
+creator: ludolf-bakhuizen
+created: 1680/1709
+materials: [canvas, oil paint]
+dimensions: [61, 75.5]
+institution: rijksmuseum
+inventory_number: SK-A-12
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-12
+wikidata_id: Q17319660
+metadata:
+  sources: [Wikidata Q17319660 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ludolf_Bakhuizen_006.jpg/1280px-Ludolf_Bakhuizen_006.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ludolf_Bakhuizen_006.jpg
+    license: Public domain
+    credit: Ludolf Bakhuizen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319660
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319660
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319660
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319660
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319660
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319660

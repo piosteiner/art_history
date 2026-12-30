@@ -1,0 +1,16 @@
+public_id: 144857
+name: Sindelsdorf
+kind: site
+location: [11.3325, 47.72333]
+wikidata_id: Q510777
+metadata:
+  sources: [Wikidata Q510777 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q510777
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q510777

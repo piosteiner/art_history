@@ -1,0 +1,69 @@
+public_id: 144425
+title_lang: nl
+title: Fantasielandschap met Johannes de Evangelist op Patmos
+names:
+  - lang: en
+    role: original
+    text: Imaginary Landscape with St. John on Patmos
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276229
+  - lang: it
+    role: original
+    text: pesaggio immaginario con san giovbanni a patmos
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276229
+  - lang: fr
+    role: translation
+    text: Fantastique Paysage avec saint Jean l'Evangéliste à Patmos
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276229
+  - lang: de
+    role: translation
+    text: Fantasielandschaft mit Johannes dem Evangelisten auf Patmos
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276229
+  - lang: it
+    role: original
+    text: pesaggio immaginario con san giovanni a patmos
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276229
+creator: hans-bol
+created: 1564
+dimensions: [50.5, 85.5]
+institution: mauritshuis
+inventory_number: "1043"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/fantasielandschap-met-johannes-de-evangelist-op-patmos-1043/
+wikidata_id: Q17276229
+metadata:
+  sources: [Wikidata Q17276229 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Imaginary_Landscape_with_St._John_on_Patmos_by_Hans_Bol_Mauritshuis_1043.jpg/1280px-Imaginary_Landscape_with_St._John_on_Patmos_by_Hans_Bol_Mauritshuis_1043.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Imaginary_Landscape_with_St._John_on_Patmos_by_Hans_Bol_Mauritshuis_1043.jpg
+    license: Public domain
+    credit: Hans Bol
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276229
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276229
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276229
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276229
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276229

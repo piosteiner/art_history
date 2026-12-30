@@ -1,0 +1,18 @@
+public_id: 144933
+name: Maarten van Heemskerck
+given_name: Maarten
+family_name: van Heemskerck
+birth: 1498-06-10
+death: 1574-10-11
+wikidata_id: Q538350
+metadata:
+  sources: [Wikidata Q538350 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q538350
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q538350

@@ -1,0 +1,32 @@
+public_id: 145186
+title_lang: de
+title: Drei Pferde an der Tränke
+names:
+  - lang: en
+    role: translation
+    text: Three horses at the watering place
+creator: franz-marc
+created: 1913
+institution: staatliche-kunsthalle-karlsruhe
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Franz-Marc/Drei-Pferde-am-Waldwasser/AEEFE0424959C78AA744C9BEFFB0458B/
+wikidata_id: Q52087059
+metadata:
+  sources: [Wikidata Q52087059 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Marc_-_Drei_Pferde_an_der_Tr%C3%A4nke.jpg/1280px-Marc_-_Drei_Pferde_an_der_Tr%C3%A4nke.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Marc_-_Drei_Pferde_an_der_Tr%C3%A4nke.jpg
+    license: Public domain
+    credit: Franz Marc
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q52087059
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q52087059
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q52087059

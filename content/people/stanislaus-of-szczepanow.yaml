@@ -1,0 +1,21 @@
+public_id: 144659
+name: Stanislaus of Szczepanów
+kind: person
+birth: 1030-08-01
+death: 1079-04-17
+wikidata_id: Q351635
+metadata:
+  sources: [Wikidata Q351635 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q351635
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q351635
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q351635

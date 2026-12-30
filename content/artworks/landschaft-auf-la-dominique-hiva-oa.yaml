@@ -1,0 +1,74 @@
+public_id: 144477
+title_lang: de
+title: Landschaft auf La Dominique (Hiva Oa)
+names:
+  - lang: fr
+    role: original
+    text: Paysage de la Dominique, ou Paysage avec Cochon et Cheval
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5412116
+  - text: Landscape with a Pig and a Horse
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5412116
+  - lang: en
+    role: translation
+    text: Hiva Oa
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5412116
+  - lang: fr
+    role: original
+    text: Paysage avec un cochon et un cheval
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5412116
+  - lang: ko
+    role: translation
+    text: 돼지와 말이 있는 풍경
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5412116
+creator: paul-gauguin
+created: 1903
+materials: [oil paint, canvas]
+dimensions: [75, 67]
+institution: finnish-national-gallery
+inventory_number: A II 854
+web_url: http://kokoelmat.fng.fi/app?si=A+II+854
+wikidata_id: Q5412116
+metadata:
+  sources: [Wikidata Q5412116 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Paul_Gauguin_-_Landscape_with_a_Pig_and_a_Horse_%28Hiva_Oa%29_-_Google_Art_Project.jpg/1280px-Paul_Gauguin_-_Landscape_with_a_Pig_and_a_Horse_%28Hiva_Oa%29_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Gauguin_-_Landscape_with_a_Pig_and_a_Horse_(Hiva_Oa)_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Paul Gauguin
+identifiers:
+  wpi: "66623"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q5412116
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q5412116
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q5412116
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q5412116
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q5412116
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q5412116

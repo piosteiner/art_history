@@ -1,0 +1,97 @@
+public_id: 144478
+title_lang: fi
+title: Kuningatar Blanka
+names:
+  - lang: en
+    role: original
+    text: Queen Bianca
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q10476958
+  - lang: sv
+    role: original
+    text: Drottning Blanka
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q10476958
+  - text: Queen Blanche de Namur
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q10476958
+  - lang: en
+    role: original
+    text: Queen Blanche
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q10476958
+  - lang: fr
+    role: translation
+    text: La Reine Blanche
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q10476958
+  - lang: de
+    role: translation
+    text: Königin Blanka von Namur
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q10476958
+  - lang: es
+    role: translation
+    text: Reina Blanca
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q10476958
+creator: albert-edelfelt
+created: 1877
+materials: [oil paint, canvas]
+dimensions: [96.5, 75.5]
+institution: finnish-national-gallery
+inventory_number: A II 1405
+web_url: http://kokoelmat.fng.fi/app?si=A+II+1405
+wikidata_id: Q10476958
+metadata:
+  sources: [Wikidata Q10476958 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/blanche-of-namur
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q10476958
+  - type: depicts_person
+    to: person/haakon-vi-of-norway
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q10476958
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Albert_Edelfelt_-_Queen_Bianca_-_Google_Art_Project.jpg/1280px-Albert_Edelfelt_-_Queen_Bianca_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Queen_Bianca_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Albert Edelfelt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q10476958
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q10476958
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q10476958
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q10476958
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q10476958
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q10476958

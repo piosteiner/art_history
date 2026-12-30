@@ -1,0 +1,18 @@
+public_id: 143588
+name: Gerrit Dou
+given_name: Gerrit
+family_name: Dou
+birth: 1613-04-07
+death: 1675-02-09
+wikidata_id: Q335927
+metadata:
+  sources: [Wikidata Q335927 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q335927
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q335927

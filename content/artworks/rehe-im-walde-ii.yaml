@@ -1,0 +1,45 @@
+public_id: 145144
+title_lang: de
+title: Rehe im Walde II
+names:
+  - lang: en
+    role: translation
+    text: Deer in the forest II
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104523555
+creator: franz-marc
+created: 1914
+dimensions: [110.5, 100.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2322"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Franz-Marc/Rehe-im-Walde-II/E26D5D4985FB4D03B1172A2D4E91C881/
+wikidata_id: Q104523555
+metadata:
+  sources: [Wikidata Q104523555 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Franz_Marc_-_Rehe_im_Walde_II_-_2322_-_Staatliche_Kunsthalle_Karlsruhe.jpg/1280px-Franz_Marc_-_Rehe_im_Walde_II_-_2322_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Rehe_im_Walde_II_-_2322_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Franz Marc
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104523555
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104523555
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104523555
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104523555
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104523555

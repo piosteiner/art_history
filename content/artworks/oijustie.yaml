@@ -1,0 +1,62 @@
+public_id: 144521
+title_lang: fi
+title: Oijustie
+names:
+  - lang: en
+    role: original
+    text: The Short-Cut
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18346893
+  - lang: sv
+    role: original
+    text: Genvägen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18346893
+  - lang: fr
+    role: translation
+    text: Le Raccourci
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18346893
+creator: pekka-halonen
+created: 1892
+materials: [oil paint, canvas]
+dimensions: [145, 92]
+institution: finnish-national-gallery
+inventory_number: A IV 2940
+web_url: http://kokoelmat.fng.fi/app?si=A+IV+2940
+wikidata_id: Q18346893
+metadata:
+  sources: [Wikidata Q18346893 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Le_Raccourci%2C_par_Pekka_Halonen.jpg/1280px-Le_Raccourci%2C_par_Pekka_Halonen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Le_Raccourci,_par_Pekka_Halonen.jpg
+    license: Public domain
+    credit: Pekka Halonen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18346893
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18346893
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18346893
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18346893
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18346893
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18346893

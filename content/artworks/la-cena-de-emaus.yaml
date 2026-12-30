@@ -1,0 +1,71 @@
+public_id: 144888
+title_lang: es
+title: La Cena de Emaús
+names:
+  - lang: nl
+    role: original
+    text: De maaltijd te Emmaus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711430
+  - lang: en
+    role: translation
+    text: The Supper at Emmaus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711430
+  - lang: ja
+    role: translation
+    text: エマオの晩餐 (ストーム、マドリード)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711430
+creator: matthias-stom
+created: 1632/1639
+created_label: c. 1630s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [111.8, 152.4]
+institution: thyssen-bornemisza-museum
+inventory_number: 375 (1976.66)
+web_url: https://www.museothyssen.org/coleccion/artistas/stom-matthias/cena-emaus
+wikidata_id: Q21711430
+metadata:
+  sources: [Wikidata Q21711430 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21711430
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Matthias_Stom_-_The_supper_at_Emmaus.jpg/1280px-Matthias_Stom_-_The_supper_at_Emmaus.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Matthias_Stom_-_The_supper_at_Emmaus.jpg
+    license: Public domain
+    credit: Matthias Stom
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711430
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711430
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711430
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711430
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711430
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711430

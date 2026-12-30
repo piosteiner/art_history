@@ -1,0 +1,56 @@
+public_id: 145124
+title_lang: de
+title: Singender junger Mann
+names:
+  - lang: en
+    role: original
+    text: Young Man Singing
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64792162
+  - lang: nl
+    role: translation
+    text: Jonge zingende man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64792162
+creator: dirck-van-baburen
+created: 1622
+materials: [oil paint, canvas]
+dimensions: [71, 58.8]
+institution: stadelsches-kunstinstitut
+inventory_number: "2242"
+web_url: https://staedelmuseum.de/go/ds/2242
+wikidata_id: Q64792162
+metadata:
+  sources: [Wikidata Q64792162 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Young_Man_Singing_%28SM_2242%29.png/1280px-Young_Man_Singing_%28SM_2242%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Young_Man_Singing_(SM_2242).png
+    license: PDM-owner
+    credit: Dirck van Baburen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64792162
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64792162
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64792162
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64792162
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64792162
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64792162

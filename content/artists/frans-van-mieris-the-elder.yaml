@@ -1,0 +1,18 @@
+public_id: 144330
+name: Frans van Mieris the Elder
+given_name: Frans, the Elder
+family_name: van Mieris
+birth: 1635-04-16
+death: 1681-03-12
+wikidata_id: Q959236
+metadata:
+  sources: [Wikidata Q959236 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q959236
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q959236

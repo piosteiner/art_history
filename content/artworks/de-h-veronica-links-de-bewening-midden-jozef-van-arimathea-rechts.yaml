@@ -1,0 +1,68 @@
+public_id: 145284
+title_lang: de
+title: Triptychon mit der Beweinung Christi
+names:
+  - lang: en
+    role: original
+    text: Veronica (left); the lamentation (middle); Joseph of Arimathea (right)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787130
+  - lang: en
+    role: original
+    text: Triptych with the Lamentation of Christ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787130
+  - lang: nl
+    role: original
+    text: Triptiek met de bewening van Christus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787130
+  - lang: fr
+    role: translation
+    text: Triptyque de la déploration du Christ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787130
+creator: joos-van-cleve
+created: 1524
+materials: [oak panel]
+dimensions: [113.5, 38.4]
+institution: stadelsches-kunstinstitut
+inventory_number: "803"
+web_url: https://sammlung.staedelmuseum.de/en/work/tripytych-with-the-lamentation
+wikidata_id: Q64787130
+metadata:
+  sources: [Wikidata Q64787130 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/803-joos_van_cleve-triptychon_mit_der_beweinung_christi-1524.png/1280px-803-joos_van_cleve-triptychon_mit_der_beweinung_christi-1524.png
+    source_url: https://commons.wikimedia.org/wiki/File:803-joos_van_cleve-triptychon_mit_der_beweinung_christi-1524.png
+    license: Public domain
+    credit: Joos van Cleve
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64787130
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64787130
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64787130
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64787130
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64787130
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64787130

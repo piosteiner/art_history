@@ -1,0 +1,62 @@
+public_id: 143971
+title_lang: nl
+title: Paard en hond in een weide
+names:
+  - lang: fr
+    role: translation
+    text: Le cheval et le chien
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q112236377
+  - lang: de
+    role: translation
+    text: Pferd und Hund auf einer Weide
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q112236377
+  - lang: en
+    role: translation
+    text: The Horse and the Dog
+parent: different-horses
+part_number: "4"
+creator: pieter-van-laer
+created: 1609/1642
+created_label: c. 17th century
+created_span: uncertain
+dimensions: [8.2, 9.9]
+institution: rijksmuseum
+inventory_number: RP-P-H-R-75
+web_url: https://www.rijksmuseum.nl/nl/collectie/RP-P-H-R-75
+wikidata_id: Q112236377
+metadata:
+  sources: [Wikidata Q112236377 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Paard_en_hond_in_een_weide_Paarden_%28serietitel%29%2C_RP-P-H-R-75.jpg/1280px-Paard_en_hond_in_een_weide_Paarden_%28serietitel%29%2C_RP-P-H-R-75.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paard_en_hond_in_een_weide_Paarden_(serietitel),_RP-P-H-R-75.jpg
+    license: CC0
+    credit: Pieter van Laer
+sources:
+  parent:
+    - accessed: 2026-12-29
+      property: P179
+      wikidata: Q112236377
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q112236377
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q112236377
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q112236377
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q112236377
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q112236377

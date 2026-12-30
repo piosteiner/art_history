@@ -1,0 +1,16 @@
+public_id: 144011
+name: Danish Golden Age
+kind: movement
+period: 1800
+wikidata_id: Q934618
+metadata:
+  sources: [Wikidata Q934618 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q934618
+  period:
+    - accessed: 2026-12-29
+      property: P580
+      wikidata: Q934618

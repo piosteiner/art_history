@@ -1,0 +1,81 @@
+public_id: 144415
+title_lang: nl
+title: Stilleven met boeken en een viool
+names:
+  - lang: en
+    role: original
+    text: Still Life with Books and a Violin
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276005
+  - lang: en
+    role: original
+    text: Still-Life of Books
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276005
+  - lang: nl
+    role: original
+    text: Stilleven met boeken
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276005
+  - lang: fr
+    role: translation
+    text: Nature morte aux livres
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276005
+  - lang: de
+    role: translation
+    text: Stilleben mit Büchern
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276005
+creator: jan-davidsz-de-heem
+created: 1628
+materials: [oil paint, panel]
+dimensions: [36.1, 48.5]
+institution: mauritshuis
+inventory_number: "613"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/stilleven-met-boeken-en-een-viool-613/
+wikidata_id: Q17276005
+metadata:
+  sources: [Wikidata Q17276005 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17276005
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Jan_Davidsz_de_Heem_-_Still_Life_with_Books_and_a_Violin_-_613_-_Mauritshuis.jpg/1280px-Jan_Davidsz_de_Heem_-_Still_Life_with_Books_and_a_Violin_-_613_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Davidsz_de_Heem_-_Still_Life_with_Books_and_a_Violin_-_613_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Jan Davidsz. de Heem
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276005
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276005
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276005
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276005
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276005
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276005

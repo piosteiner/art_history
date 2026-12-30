@@ -1,0 +1,18 @@
+public_id: 144339
+name: Gesina ter Borch
+given_name: Gesina
+family_name: ter Borch
+birth: 1631-11-15
+death: 1690-04-16
+wikidata_id: Q1519218
+metadata:
+  sources: [Wikidata Q1519218 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1519218
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1519218

@@ -1,0 +1,23 @@
+public_id: 144030
+name: Ane Hedvig Brøndum
+given_name: Ane Hedvig
+family_name: Brøndum
+kind: person
+birth: 1826-01-16
+death: 1916-04-17
+wikidata_id: Q141665175
+metadata:
+  sources: [Wikidata Q141665175 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q141665175
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q141665175
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q141665175

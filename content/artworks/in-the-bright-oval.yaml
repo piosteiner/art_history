@@ -1,0 +1,53 @@
+public_id: 144894
+title_lang: es
+title: En el óvalo claro
+names:
+  - lang: ru
+    role: translation
+    text: В ярком овале
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713179
+  - lang: en
+    role: translation
+    text: In the Bright Oval
+creator: wassily-kandinsky
+created: 1925
+materials: [oil paint, cardboard]
+dimensions: [73, 59]
+institution: thyssen-bornemisza-museum
+inventory_number: 608 (1975.31)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/985
+wikidata_id: Q21713179
+metadata:
+  sources: [Wikidata Q21713179 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Kandinsky_-_En_el_%C3%B3valo_claro%2C_1925.jpg/1280px-Kandinsky_-_En_el_%C3%B3valo_claro%2C_1925.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Kandinsky_-_En_el_%C3%B3valo_claro,_1925.jpg
+    license: Public domain
+    credit: Wassily Kandinsky
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21713179
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21713179
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21713179
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21713179
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21713179
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21713179

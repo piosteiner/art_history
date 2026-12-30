@@ -1,0 +1,16 @@
+public_id: 144394
+name: Gevangenpoort
+kind: site
+location: [4.31028, 52.07967]
+wikidata_id: Q1520230
+metadata:
+  sources: [Wikidata Q1520230 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1520230
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1520230

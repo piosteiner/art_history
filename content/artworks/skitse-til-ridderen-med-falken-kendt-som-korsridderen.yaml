@@ -1,0 +1,77 @@
+public_id: 144060
+title_lang: da
+title: Skitse til Ridderen med falken, kendt som "Korsridderen"
+names:
+  - text: Korsridderen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19973906
+  - text: Sketch for "Man with a Falcon", called the Crusader
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19973906
+  - text: Sketch for The Knight with the Falcon, known as "The Crusader"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19973906
+  - lang: en
+    role: translation
+    text: Man in plumed beret
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19973906
+  - lang: nl
+    role: translation
+    text: Man met gepluimde baret
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19973906
+creator: rembrandt
+created: 1659/1661
+created_label: c. 17th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [68.5, 55.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS1384
+web_url: https://collection.smk.dk/#/en/detail/KMS1384
+wikidata_id: Q19973906
+metadata:
+  sources: [Wikidata Q19973906 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/saint-bavo
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q19973906
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Skitse_til_Ridderen_med_falken%2C_kendt_som_%22Korsridderen%22.jpg/1280px-Skitse_til_Ridderen_med_falken%2C_kendt_som_%22Korsridderen%22.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Skitse_til_Ridderen_med_falken,_kendt_som_%22Korsridderen%22.jpg
+    license: Public domain
+    credit: Attributed to Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19973906
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19973906
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19973906
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19973906
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19973906
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19973906

@@ -1,0 +1,119 @@
+public_id: 143544
+title_lang: nl
+title: Gezicht op huizen in Delft, bekend als ‘Het straatje’
+names:
+  - lang: en
+    role: original
+    text: View of Houses in Delft, Known as ‘The Little Street’
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q586035
+  - text: View of Houses in Delft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q586035
+  - lang: en
+    role: original
+    text: The Little Street
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q586035
+  - lang: fr
+    role: translation
+    text: La Ruelle
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q586035
+  - lang: de
+    role: translation
+    text: Straße in Delft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q586035
+  - lang: it
+    role: translation
+    text: Stradina di Delft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q586035
+  - lang: es
+    role: translation
+    text: La callejuela
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q586035
+  - lang: ja
+    role: translation
+    text: 小路
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q586035
+  - lang: zh
+    role: translation
+    text: 小街
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q586035
+  - lang: ru
+    role: translation
+    text: Маленькая улица
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q586035
+creator: johannes-vermeer
+created: c. 1658
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [54.3, 44]
+institution: rijksmuseum
+inventory_number: SK-A-2860
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2860
+wikidata_id: Q586035
+metadata:
+  sources: [Wikidata Q586035 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/vlamingstraat
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q586035
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q586035
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Johannes_Vermeer_-_Gezicht_op_huizen_in_Delft%2C_bekend_als_%27Het_straatje%27_-_Google_Art_Project.jpg/1280px-Johannes_Vermeer_-_Gezicht_op_huizen_in_Delft%2C_bekend_als_%27Het_straatje%27_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Gezicht_op_huizen_in_Delft,_bekend_als_%27Het_straatje%27_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Johannes Vermeer
+identifiers:
+  gnd: 7685249-0
+  viaf: "180125787"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q586035
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q586035
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q586035
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q586035
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q586035
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q586035

@@ -1,0 +1,76 @@
+public_id: 144406
+title_lang: nl
+title: Ruiterportret van Pieter de Roovere (1602- 1652)
+names:
+  - lang: en
+    role: original
+    text: Equestrian Portrait of Pieter de Roovere (1602-1652)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275734
+  - lang: en
+    role: original
+    text: Equestrian Portrait of Pieter de Roovere
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275734
+  - lang: nl
+    role: original
+    text: Ruiterportret van Pieter de Roovere (1602-1652)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275734
+  - lang: fr
+    role: translation
+    text: Pieter de Roovere
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275734
+creator: aelbert-cuyp
+created: c. 1650
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [123.5, 154]
+institution: mauritshuis
+inventory_number: "25"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/ruiterportret-van-pieter-de-roovere-1602-1652-25/
+wikidata_id: Q17275734
+metadata:
+  sources: [Wikidata Q17275734 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/pieter-de-roovere
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17275734
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Aelbert_Cuyp_-_Equestrian_Portrait_of_Pieter_de_Roovere_%281602-1652%29_-_25_-_Mauritshuis.jpg/1280px-Aelbert_Cuyp_-_Equestrian_Portrait_of_Pieter_de_Roovere_%281602-1652%29_-_25_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Aelbert_Cuyp_-_Equestrian_Portrait_of_Pieter_de_Roovere_(1602-1652)_-_25_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Aelbert Cuyp
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275734
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275734
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275734
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275734
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275734
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275734

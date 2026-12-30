@@ -1,0 +1,79 @@
+public_id: 143862
+title_lang: nl
+title: Nederlandse schepen op de rede van Texel; in het midden de 'Gouden Leeuw', het vlaggeschip van Cornelis Tromp
+names:
+  - lang: en
+    role: original
+    text: Dutch Ships in the Roads of Texel; in the middle the 'Gouden Leeuw',  the Flagship of Cornelis Tromp
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319655
+  - text: De Raadpensionaris Johan de Witt, als gemachtigde der Staten-Generaal aan boord gaande van de Nederlandsche vloot op 13 September 1665
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319655
+  - lang: en
+    role: original
+    text: Dutch ships in the roads of Texel; in the middle the 'Gouden Leeuw,' the flagship of Cornelis Tromp
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319655
+  - lang: de
+    role: translation
+    text: Niederländische Schiffe in der Strasse von Texel; In der Mitte der 'Gouden Leeuw,' Flaggschiff von Cornelis Tromp
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319655
+creator: ludolf-bakhuizen
+created: 1671
+materials: [canvas, oil paint]
+dimensions: [92, 140]
+institution: rijksmuseum
+inventory_number: SK-A-8
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-8
+wikidata_id: Q17319655
+metadata:
+  sources: [Wikidata Q17319655 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/vlissingen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319655
+  - type: depicts_person
+    to: person/willem-joseph-van-ghent
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319655
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Nederlandse_schepen_op_de_rede_van_Texel%3B_in_het_midden_de_%27Gouden_Leeuw%27%2C_het_vlaggeschip_van_Cornelis_Tromp_Rijksmuseum_SK-A-8.jpeg/1280px-Nederlandse_schepen_op_de_rede_van_Texel%3B_in_het_midden_de_%27Gouden_Leeuw%27%2C_het_vlaggeschip_van_Cornelis_Tromp_Rijksmuseum_SK-A-8.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Nederlandse_schepen_op_de_rede_van_Texel;_in_het_midden_de_%27Gouden_Leeuw%27,_het_vlaggeschip_van_Cornelis_Tromp_Rijksmuseum_SK-A-8.jpeg
+    license: Public domain
+    credit: Ludolf Bakhuizen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319655
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319655
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319655
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319655
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319655
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319655

@@ -1,0 +1,18 @@
+public_id: 143907
+name: Johann Friedrich August Tischbein
+given_name: Johann Friedrich August
+family_name: Tischbein
+birth: 1750-03-09
+death: 1812-06-21
+wikidata_id: Q213795
+metadata:
+  sources: [Wikidata Q213795 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q213795
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q213795

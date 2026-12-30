@@ -1,0 +1,57 @@
+public_id: 145083
+title_lang: de
+title: Bildnis eines jungen Mannes
+names:
+  - lang: en
+    role: original
+    text: Portrait of a Young Man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64788454
+  - lang: nl
+    role: translation
+    text: Portret van een jonge man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64788454
+  - lang: it
+    role: translation
+    text: ritratto di giovane gentiluomo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64788454
+creator: ferdinand-bol
+created: 1644
+dimensions: [95.7, 79.4]
+institution: stadelsches-kunstinstitut
+inventory_number: "918"
+web_url: https://sammlung.staedelmuseum.de/en/work/portrait-of-a-young-man-1
+wikidata_id: Q64788454
+metadata:
+  sources: [Wikidata Q64788454 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Portrait_of_a_Young_Man_%28SM_918%29.png/1280px-Portrait_of_a_Young_Man_%28SM_918%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_a_Young_Man_(SM_918).png
+    license: PDM-owner
+    credit: Ferdinand Bol
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64788454
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64788454
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64788454
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64788454
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64788454

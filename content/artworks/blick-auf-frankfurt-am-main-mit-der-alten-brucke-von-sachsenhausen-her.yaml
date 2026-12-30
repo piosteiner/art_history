@@ -1,0 +1,68 @@
+public_id: 144996
+title_lang: de
+title: Blick auf Frankfurt am Main mit der Alten Brücke von Sachsenhausen her
+names:
+  - lang: en
+    role: original
+    text: View of Frankfurt with the Old Bridge from Sachsenhausen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19820270
+  - lang: en
+    role: original
+    text: View of Frankfurt am Main
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19820270
+  - lang: fr
+    role: translation
+    text: Vue de Francfort-sur-le-Main
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19820270
+  - lang: de
+    role: original
+    text: Blick auf Frankfurt am Main
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19820270
+creator: gustave-courbet
+created: 1858
+materials: [oil paint, canvas]
+dimensions: [54, 78]
+institution: stadelsches-kunstinstitut
+inventory_number: SG 1140
+web_url: https://sammlung.staedelmuseum.de/en/work/view-of-frankfurt-with-the-old-bridge-from-sachsenhausen
+wikidata_id: Q19820270
+metadata:
+  sources: [Wikidata Q19820270 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ed/Gustave_Courbet_-_View_of_Frankfurt_am_Main_-_WGA5510.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_View_of_Frankfurt_am_Main_-_WGA5510.jpg
+    license: Public domain
+    credit: Gustave Courbet
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19820270
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19820270
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19820270
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19820270
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19820270
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19820270

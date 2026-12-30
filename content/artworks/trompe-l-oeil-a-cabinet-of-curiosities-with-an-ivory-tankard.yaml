@@ -1,0 +1,65 @@
+public_id: 144254
+title_lang: da
+title: Et kunstkammerskab med elfenbenskrus og andre kunstkammergenstande
+names:
+  - lang: en
+    role: original
+    text: A Cabinet of Curiosities with an Ivory Tankard
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20536822
+  - lang: nl
+    role: translation
+    text: Trompe l'oeil van glas-in-lood venster waaraan brieven en schrijfgerei zijn bevestigd
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20536822
+  - lang: de
+    role: translation
+    text: Kuriositätenkabinett mit Elfenbeinkrug
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20536822
+  - lang: en
+    role: translation
+    text: Trompe l'Oeil. A Cabinet of Curiosities with an Ivory Tankard
+creator: cornelis-norbertus-gijsbrechts
+created: 1670
+materials: [oil paint, canvas]
+dimensions: [102.5, 92.7]
+institution: statens-museum-for-kunst
+inventory_number: KMS3076
+web_url: https://collection.smk.dk/#/en/detail/KMS3076
+wikidata_id: Q20536822
+metadata:
+  sources: [Wikidata Q20536822 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Cornelius_Norbertus_Gijsbrechts_%281657-1683%29%2C_Et_kunstkammerskab_med_elfenbenskrus_og_andre_kunstkammergenstande%2C_1670_Kms3076.jpg/1280px-Cornelius_Norbertus_Gijsbrechts_%281657-1683%29%2C_Et_kunstkammerskab_med_elfenbenskrus_og_andre_kunstkammergenstande%2C_1670_Kms3076.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Cornelius_Norbertus_Gijsbrechts_(1657-1683),_Et_kunstkammerskab_med_elfenbenskrus_og_andre_kunstkammergenstande,_1670_Kms3076.jpg
+    license: CC0
+    credit: Cornelis Norbertus Gijsbrechts
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20536822
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20536822
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20536822
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20536822
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20536822
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20536822

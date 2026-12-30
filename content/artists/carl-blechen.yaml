@@ -1,0 +1,18 @@
+public_id: 145209
+name: Carl Blechen
+given_name: Carl
+family_name: Blechen
+birth: 1798-07-29
+death: 1840-07-23
+wikidata_id: Q149571
+metadata:
+  sources: [Wikidata Q149571 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q149571
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q149571

@@ -1,0 +1,62 @@
+public_id: 144536
+title_lang: fi
+title: Tienraivaajia Karjalassa
+names:
+  - lang: en
+    role: original
+    text: Pioneers in Karelia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20800156
+  - lang: sv
+    role: original
+    text: Vägröjare i Karelen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20800156
+  - lang: fr
+    role: original
+    text: Pionniers en Carélie
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20800156
+creator: pekka-halonen
+created: 1900
+materials: [oil paint, canvas]
+dimensions: [200, 237]
+institution: finnish-national-gallery
+inventory_number: A I 696
+web_url: http://kokoelmat.fng.fi/app?si=A+I+696
+wikidata_id: Q20800156
+metadata:
+  sources: [Wikidata Q20800156 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Pionniers_en_Car%C3%A9lie%2C_par_Pekka_Halonen.jpg/1280px-Pionniers_en_Car%C3%A9lie%2C_par_Pekka_Halonen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pionniers_en_Car%C3%A9lie,_par_Pekka_Halonen.jpg
+    license: Public domain
+    credit: Pekka Halonen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20800156
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20800156
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20800156
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20800156
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20800156
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20800156

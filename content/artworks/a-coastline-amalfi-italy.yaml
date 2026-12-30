@@ -1,0 +1,47 @@
+public_id: 144203
+title_lang: da
+title: Ved kysten. Amalfi
+names:
+  - lang: en
+    role: translation
+    text: A coastline. Amalfi, Italy
+creator: theodor-philipsen
+created: 1878
+materials: [oil paint, canvas]
+dimensions: [29.5, 39]
+institution: statens-museum-for-kunst
+inventory_number: KMS4768
+web_url: https://collection.smk.dk/#/en/detail/KMS4768
+wikidata_id: Q20551355
+metadata:
+  sources: [Wikidata Q20551355 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Theodor_Philipsen%2C_Ved_kysten_Amalfi%2C_1878%2C_KMS4768%2C_Statens_Museum_for_Kunst.jpg/1280px-Theodor_Philipsen%2C_Ved_kysten_Amalfi%2C_1878%2C_KMS4768%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Theodor_Philipsen,_Ved_kysten_Amalfi,_1878,_KMS4768,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Theodor Philipsen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20551355
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20551355
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20551355
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20551355
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20551355
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20551355

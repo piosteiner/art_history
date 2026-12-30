@@ -1,0 +1,48 @@
+public_id: 144218
+title_lang: da
+title: Pige med frugter i en kurv
+names:
+  - lang: en
+    role: translation
+    text: A Girl with Fruits in a Basket
+creator: constantin-hansen
+created: c. 1827
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [59, 48.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS3336
+web_url: https://collection.smk.dk/#/en/detail/KMS3336
+wikidata_id: Q20440959
+metadata:
+  sources: [Wikidata Q20440959 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Constantin_Hansen%2C_Pige_med_frugter_i_en_kurv_2.tif/lossy-page1-1280px-Constantin_Hansen%2C_Pige_med_frugter_i_en_kurv_2.tif.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Constantin_Hansen,_Pige_med_frugter_i_en_kurv_2.tif
+    license: CC0
+    credit: Constantin Hansen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20440959
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20440959
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20440959
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20440959
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20440959
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20440959

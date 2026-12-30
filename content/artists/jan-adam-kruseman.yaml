@@ -1,0 +1,18 @@
+public_id: 143820
+name: Jan Adam Kruseman
+given_name: Jan Adam
+family_name: Kruseman
+birth: 1804-02-12
+death: 1862-03-17
+wikidata_id: Q576824
+metadata:
+  sources: [Wikidata Q576824 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q576824
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q576824

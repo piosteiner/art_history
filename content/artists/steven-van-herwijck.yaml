@@ -1,0 +1,18 @@
+public_id: 144458
+name: Steven van Herwijck
+given_name: Steven
+family_name: van Herwijck
+birth: 1530
+death: 1567
+wikidata_id: Q7615415
+metadata:
+  sources: [Wikidata Q7615415 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q7615415
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q7615415

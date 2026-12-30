@@ -1,0 +1,37 @@
+public_id: 144621
+title_lang: fi
+title: Mies telkien takana
+names:
+  - lang: en
+    role: translation
+    text: Man under lock and key
+creator: honore-daumier
+dimensions: [32.5, 24.5]
+institution: finnish-national-gallery
+inventory_number: A-2002-174
+web_url: http://kokoelmat.fng.fi/app?si=A-2002-174
+wikidata_id: Q18346868
+metadata:
+  sources: [Wikidata Q18346868 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/6c/Honor%C3%A9_Daumier_-_Man_under_lock_and_key_-_A-2002-174_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Honor%C3%A9_Daumier_-_Man_under_lock_and_key_-_A-2002-174_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Honoré Daumier
+sources:
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18346868
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18346868
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18346868
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18346868

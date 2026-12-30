@@ -1,0 +1,16 @@
+public_id: 145045
+name: Angstel river
+kind: natural
+location: [5.00056, 52.23694]
+wikidata_id: Q2264925
+metadata:
+  sources: [Wikidata Q2264925 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2264925
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q2264925

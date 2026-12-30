@@ -1,0 +1,68 @@
+public_id: 144435
+title_lang: nl
+title: Portret van een echtpaar
+names:
+  - lang: en
+    role: original
+    text: Portrait of a Married Couple
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276118
+  - lang: nl
+    role: original
+    text: Portret van een verloofd paar
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276118
+  - lang: fr
+    role: translation
+    text: Portrait d'un couple
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276118
+  - lang: de
+    role: translation
+    text: Porträt eines Ehepaares
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276118
+creator: pieter-codde
+created: 1634
+materials: [oil paint, panel]
+dimensions: [43, 35]
+institution: mauritshuis
+inventory_number: "857"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/portret-van-een-verloofd-paar-857/
+wikidata_id: Q17276118
+metadata:
+  sources: [Wikidata Q17276118 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Portrait_of_a_Married_Couple_by_Pieter_Codde_Mauritshuis_857.jpg/1280px-Portrait_of_a_Married_Couple_by_Pieter_Codde_Mauritshuis_857.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_a_Married_Couple_by_Pieter_Codde_Mauritshuis_857.jpg
+    license: Public domain
+    credit: Pieter Codde
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276118
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276118
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276118
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276118
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276118
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276118

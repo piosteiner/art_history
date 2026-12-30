@@ -1,0 +1,50 @@
+public_id: 143713
+title_lang: nl
+title: Emblematisch stilleven met kan, glas, kruik en breidel
+names:
+  - lang: en
+    role: translation
+    text: Emblematic Still Life with Flagon, Glass, Jug and Bridle
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11770773
+creator: johannes-van-der-beeck
+created: 1614
+materials: [oil paint, panel]
+dimensions: [52, 50.5]
+institution: rijksmuseum
+inventory_number: SK-A-2813
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2813
+wikidata_id: Q11770773
+metadata:
+  sources: [Wikidata Q11770773 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Emblematisch_stilleven_met_kan%2C_glas%2C_kruik_en_breidel%2C_SK-A-2813.jpg/1280px-Emblematisch_stilleven_met_kan%2C_glas%2C_kruik_en_breidel%2C_SK-A-2813.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Emblematisch_stilleven_met_kan,_glas,_kruik_en_breidel,_SK-A-2813.jpg
+    license: CC0
+    credit: Johannes van der Beeck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11770773
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11770773
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11770773
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11770773
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11770773
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11770773

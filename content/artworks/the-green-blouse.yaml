@@ -1,0 +1,53 @@
+public_id: 144195
+title_lang: da
+title: Den grønne bluse
+names:
+  - lang: fr
+    role: translation
+    text: La Blouse verte
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20355763
+  - lang: en
+    role: translation
+    text: The Green Blouse
+creator: henri-matisse
+created: 1936
+materials: [oil paint, canvas]
+dimensions: [81, 65]
+institution: statens-museum-for-kunst
+inventory_number: KMSr174
+web_url: https://collection.smk.dk/#/en/detail/KMSr174
+wikidata_id: Q20355763
+metadata:
+  sources: [Wikidata Q20355763 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Henri_matisse%2C_la_camicetta_verde%2C_1936.jpg/1280px-Henri_matisse%2C_la_camicetta_verde%2C_1936.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Henri_matisse,_la_camicetta_verde,_1936.jpg
+    license: CC BY-SA 4.0
+    credit: Francesco Bini
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20355763
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20355763
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20355763
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20355763
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20355763
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20355763

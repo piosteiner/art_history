@@ -1,0 +1,74 @@
+public_id: 144609
+title_lang: fi
+title: Omakuva
+names:
+  - lang: fr
+    role: translation
+    text: Autoportrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11885511
+  - lang: it
+    role: translation
+    text: Autoritratto
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11885511
+  - lang: ru
+    role: translation
+    text: Автопортрет
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11885511
+  - lang: en
+    role: translation
+    text: Self-Portrait
+creator: ellen-thesleff
+created: 1894/1895
+created_label: c. 1890s
+created_span: uncertain
+materials: [pencil, paper, sepia]
+dimensions: [31.5, 23.5]
+institution: finnish-national-gallery
+inventory_number: A III 1867
+web_url: https://www.kansallisgalleria.fi/en/object/439436
+wikidata_id: Q11885511
+metadata:
+  sources: [Wikidata Q11885511 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/ellen-thesleff
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11885511
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Omakuva_Ellen_Thesleff_1894-1895_Ateneum.webp/1280px-Omakuva_Ellen_Thesleff_1894-1895_Ateneum.webp
+    source_url: https://commons.wikimedia.org/wiki/File:Omakuva_Ellen_Thesleff_1894-1895_Ateneum.webp
+    license: Public domain
+    credit: Ellen Thesleff
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11885511
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11885511
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11885511
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11885511
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11885511
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11885511

@@ -1,0 +1,71 @@
+public_id: 144858
+title_lang: es
+title: Santa Casilda
+names:
+  - text: St. Elizabeth of Portugal
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711372
+  - lang: fr
+    role: translation
+    text: Sainte Casilda
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711372
+  - lang: ja
+    role: translation
+    text: 聖カシルダ (スルバラン)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711372
+  - lang: en
+    role: translation
+    text: Saint Casilda
+creator: francisco-de-zurbaran
+created: c. 1635
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [171, 107]
+institution: thyssen-bornemisza-museum
+inventory_number: 448 (1979.26)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/65
+wikidata_id: Q21711372
+metadata:
+  sources: [Wikidata Q21711372 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/casilda-of-toledo
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21711372
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Francisco_de_Zurbar%C3%A1n_-_Santa_Casilda.jpg/1280px-Francisco_de_Zurbar%C3%A1n_-_Santa_Casilda.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_-_Santa_Casilda.jpg
+    license: Public domain
+    credit: Francisco de Zurbarán
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711372
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711372
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711372
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711372
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711372
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711372

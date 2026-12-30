@@ -1,0 +1,54 @@
+public_id: 143977
+title_lang: nl
+title: Portret van een jonge vrouw
+names:
+  - lang: fr
+    role: translation
+    text: Portrait d'une jeune femme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17327390
+  - lang: it
+    role: translation
+    text: Ritratto di giovane donna
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17327390
+  - lang: en
+    role: translation
+    text: Portrait of a young woman
+creator: madeleine-francoise-basseporte
+created: 1727
+materials: [pastel crayon, paper]
+institution: rijksmuseum
+inventory_number: SK-A-2119
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2119
+wikidata_id: Q17327390
+metadata:
+  sources: [Wikidata Q17327390 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Portret_van_een_jonge_vrouw%2C_SK-A-2119.jpg/1280px-Portret_van_een_jonge_vrouw%2C_SK-A-2119.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portret_van_een_jonge_vrouw,_SK-A-2119.jpg
+    license: CC0
+    credit: Rijksmuseum
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17327390
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17327390
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17327390
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17327390
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17327390

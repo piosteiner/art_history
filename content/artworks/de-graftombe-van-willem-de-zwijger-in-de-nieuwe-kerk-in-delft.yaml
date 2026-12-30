@@ -1,0 +1,87 @@
+public_id: 144461
+title_lang: nl
+title: De graftombe van Willem de Zwijger in de Nieuwe Kerk in Delft
+names:
+  - lang: en
+    role: original
+    text: The Tomb of William the Silent in the Nieuwe Kerk in Delft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275761
+  - lang: nl
+    role: original
+    text: Het grafmonument van Willem I, prins van Oranje, in the Nieuwe Kerk te Delft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275761
+  - lang: fr
+    role: translation
+    text: Le tombeau de Guillaume Ier, prince d'Orange, dans le Nieuwe Kerk à Delft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275761
+  - lang: de
+    role: translation
+    text: Das Grabmal von Wilhelm I., Prinz von Oranien, in der Nieuwe Kerk in Delft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275761
+  - lang: es
+    role: translation
+    text: La tumba de Guillermo I, príncipe de Orange, en la Nieuwe Kerk de Delft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275761
+  - lang: ja
+    role: translation
+    text: デルフト新教会のウィレム沈黙公墓廟
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275761
+creator: gerard-houckgeest
+created: 1651
+materials: [oil paint, panel]
+dimensions: [56, 38]
+institution: mauritshuis
+inventory_number: "58"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/de-graftombe-van-willem-de-zwijger-in-de-nieuwe-kerk-in-delft-58/
+wikidata_id: Q17275761
+metadata:
+  sources: [Wikidata Q17275761 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/tomb-of-william-the-silent
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17275761
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Gerard_Houckgeest_-_The_Tomb_of_William_the_Silent_in_the_Nieuwe_Kerk_in_Delft_-_58_-_Mauritshuis.jpg/1280px-Gerard_Houckgeest_-_The_Tomb_of_William_the_Silent_in_the_Nieuwe_Kerk_in_Delft_-_58_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gerard_Houckgeest_-_The_Tomb_of_William_the_Silent_in_the_Nieuwe_Kerk_in_Delft_-_58_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Gerard Houckgeest
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275761
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275761
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275761
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275761
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275761
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275761

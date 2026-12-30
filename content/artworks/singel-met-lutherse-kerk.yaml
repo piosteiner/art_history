@@ -1,0 +1,80 @@
+public_id: 143826
+title_lang: nl
+title: Singel met Lutherse Kerk
+names:
+  - lang: nl
+    role: original
+    text: Het Singel bij de Lutherse Kerk te Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17780730
+  - lang: en
+    role: translation
+    text: View of Amsterdam from Central Station
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17780730
+  - lang: de
+    role: translation
+    text: Blick auf Amsterdam vom Hauptbahnhof
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17780730
+parent: paintings-of-amsterdam-by-vincent-van-gogh
+creator: vincent-van-gogh
+created: 1885-10
+materials: [oil paint, canvas, panel]
+dimensions: [19, 25.5]
+institution: rijksmuseum
+inventory_number: SK-C-1843
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-1843
+wikidata_id: Q17780730
+metadata:
+  sources: [Wikidata Q17780730 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17780730
+  - type: depicts
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17780730
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Van_Gogh_-_Blick_auf_Amsterdam_vom_Hauptbahnhof.jpeg/1280px-Van_Gogh_-_Blick_auf_Amsterdam_vom_Hauptbahnhof.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Blick_auf_Amsterdam_vom_Hauptbahnhof.jpeg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  parent:
+    - accessed: 2026-12-29
+      property: P179
+      wikidata: Q17780730
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17780730
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17780730
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17780730
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17780730
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17780730
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17780730

@@ -1,0 +1,61 @@
+public_id: 145290
+title_lang: de
+title: Flügel des Frankfurter Dominikaneraltars, Innenseite (Passion Christi; Auferstehung)
+names:
+  - lang: en
+    role: original
+    text: Inside of the Outer Wings, Passion of Christ (High Altarpiece of the Dominican Church)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787068
+  - text: High Altar of the Dominican Church in Frankfurt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787068
+  - text: Sunday view of the Frankfurt Dominican Altarpiece
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787068
+  - lang: en
+    role: original
+    text: "Frankfurt Dominican Altarpiece: Sunday view"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787068
+  - lang: de
+    role: original
+    text: "Frankfurter Dominikaneraltar: Sonntagsansicht"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787068
+parent: flugel-und-predella-des-frankfurter-dominikaneraltars
+creator: hans-holbein-the-elder
+created: 1501
+institution: stadelsches-kunstinstitut
+inventory_number: HM 10-16
+web_url: https://sammlung.staedelmuseum.de/en/work/inside-of-the-outer-wings
+wikidata_id: Q64787068
+metadata:
+  sources: [Wikidata Q64787068 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Inside_of_the_Outer_Wings%2C_Passion_of_Christ_%28High_Altarpiece_of_the_Dominican_Church%29_%28SM_hm10-16%29.png/1280px-Inside_of_the_Outer_Wings%2C_Passion_of_Christ_%28High_Altarpiece_of_the_Dominican_Church%29_%28SM_hm10-16%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Inside_of_the_Outer_Wings,_Passion_of_Christ_(High_Altarpiece_of_the_Dominican_Church)_(SM_hm10-16).png
+    license: PDM-owner
+    credit: Holbein the Elder, Hans
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64787068
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64787068
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64787068
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64787068

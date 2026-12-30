@@ -1,0 +1,16 @@
+public_id: 144263
+name: Charlottenborg Palace
+kind: building
+location: [12.5875, 55.68028]
+wikidata_id: Q1280223
+metadata:
+  sources: [Wikidata Q1280223 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1280223
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1280223

@@ -1,0 +1,100 @@
+public_id: 144445
+title_lang: nl
+title: Maria met kind
+names:
+  - lang: en
+    role: original
+    text: Virgin and Child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343143
+  - text: Madonna and Child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343143
+  - text: The virgin and child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343143
+  - lang: fr
+    role: translation
+    text: Vierge à l'Enfant.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343143
+  - lang: de
+    role: translation
+    text: Die heilige Jungfrau mit dem Kinde
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343143
+  - lang: it
+    role: translation
+    text: Vergine e il Bambino
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343143
+  - lang: es
+    role: translation
+    text: La virgen y el Niño
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343143
+  - lang: ja
+    role: translation
+    text: 聖母子
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343143
+creator: bartolome-esteban-murillo
+created: c. 1660
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [188, 137.5]
+institution: mauritshuis
+inventory_number: "296"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/maria-met-kind-296/
+wikidata_id: Q17343143
+metadata:
+  sources: [Wikidata Q17343143 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17343143
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Bartolom%C3%A9_Esteban_Perez_Murillo_017.jpg/1280px-Bartolom%C3%A9_Esteban_Perez_Murillo_017.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteban_Perez_Murillo_017.jpg
+    license: Public domain
+    credit: Bartolomé Esteban Murillo
+numbers:
+  - number: SK-C-1366
+    institution: rijksmuseum
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17343143
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17343143
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17343143
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17343143
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17343143
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17343143

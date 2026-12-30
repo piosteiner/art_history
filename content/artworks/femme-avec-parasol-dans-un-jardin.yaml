@@ -1,0 +1,62 @@
+public_id: 144923
+title_lang: fr
+title: Femme avec parasol dans un jardin
+names:
+  - lang: en
+    role: translation
+    text: Woman with a Parasol in a Garden
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18683369
+  - lang: es
+    role: translation
+    text: Mujer con una sombrilla en un jardín
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18683369
+  - lang: ja
+    role: translation
+    text: 夏の風景
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18683369
+creator: pierre-auguste-renoir
+created: 1875
+materials: [oil paint, canvas]
+dimensions: [54.5, 65]
+institution: thyssen-bornemisza-museum
+inventory_number: 724 (1974.43)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/832
+wikidata_id: Q18683369
+metadata:
+  sources: [Wikidata Q18683369 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Pierre-Auguste_Renoir_-_Femme_avec_parasol_dans_un_jardin_-_Google_Art_Project.jpg/1280px-Pierre-Auguste_Renoir_-_Femme_avec_parasol_dans_un_jardin_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Femme_avec_parasol_dans_un_jardin_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18683369
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18683369
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18683369
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18683369
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18683369
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18683369

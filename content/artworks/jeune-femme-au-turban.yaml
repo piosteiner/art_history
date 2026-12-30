@@ -97,6 +97,10 @@ numbers:
     label: Cuzin Nr. (catalogue raisonné)
   - number: "152"
     label: Die Sammlung Emil Bührle (SIK-ISEA 2021), catalogue no.
+attributions:
+  - artist: jean-honore-fragonard
+    status: former
+    qualifier: attributed_to
 sources:
   kind:
     - url: https://collection.kunsthaus.ch/de/collection/item/752963/

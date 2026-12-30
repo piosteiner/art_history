@@ -1,0 +1,66 @@
+public_id: 144123
+title_lang: da
+title: Salomons dom
+names:
+  - lang: nl
+    role: translation
+    text: "Het oordeel van Salomo: Salomo beveelt een soldaat het levende kind in tweeën te snijden ; De ware moeder smeekt het levende kind zeker niet te doden (1 Koningen 3:25-27)"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20396156
+  - lang: de
+    role: translation
+    text: Das Urteil Salomons
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20396156
+  - lang: en
+    role: translation
+    text: The Judgement of Solomon
+creator: peter-paul-rubens
+created: 1617
+materials: [oil paint, canvas]
+dimensions: [234, 303]
+institution: statens-museum-for-kunst
+inventory_number: KMSsp185
+web_url: https://collection.smk.dk/#/en/detail/KMSsp185
+wikidata_id: Q20396156
+metadata:
+  sources: [Wikidata Q20396156 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/solomon
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20396156
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Workshop_of_Peter_Paul_Rubens_-The_Judgement_of_Solomon.jpg/1280px-Workshop_of_Peter_Paul_Rubens_-The_Judgement_of_Solomon.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Workshop_of_Peter_Paul_Rubens_-The_Judgement_of_Solomon.jpg
+    license: CC BY-SA 3.0
+    credit: Workshop of Peter Paul Rubens
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20396156
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20396156
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20396156
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20396156
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20396156
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20396156

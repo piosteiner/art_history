@@ -1,0 +1,58 @@
+public_id: 145080
+title_lang: de
+title: An einer Landstraße
+names:
+  - lang: en
+    role: original
+    text: On a Country Road
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64800028
+  - lang: nl
+    role: translation
+    text: Boeren op een landweg bij boerderijen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64800028
+creator: jan-van-der-heyden
+created: 1666/1668
+created_label: c. 1660s
+created_span: uncertain
+materials: [oil paint, oak panel]
+dimensions: [23.9, 31]
+institution: stadelsches-kunstinstitut
+inventory_number: "1126"
+web_url: https://sammlung.staedelmuseum.de/en/work/on-a-country-road
+wikidata_id: Q64800028
+metadata:
+  sources: [Wikidata Q64800028 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/On_a_Country_Road_%28SM_1126%29.png/1280px-On_a_Country_Road_%28SM_1126%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:On_a_Country_Road_(SM_1126).png
+    license: PDM-owner
+    credit: Jan van der Heyden
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64800028
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64800028
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64800028
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64800028
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64800028
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64800028

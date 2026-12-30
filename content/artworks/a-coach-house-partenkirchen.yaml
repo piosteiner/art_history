@@ -1,0 +1,47 @@
+public_id: 144160
+title_lang: da
+title: En vognport. Partenkirchen
+names:
+  - lang: en
+    role: translation
+    text: A Coach House. Partenkirchen
+creator: wilhelm-bendz
+created: 1831
+materials: [paper, canvas, oil paint]
+dimensions: [33, 26.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS4081
+web_url: https://collection.smk.dk/#/en/detail/KMS4081
+wikidata_id: Q20354945
+metadata:
+  sources: [Wikidata Q20354945 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Wilhelm_Bendz_-_A_Coach_House._Partenkirchen_-_KMS4081_-_Statens_Museum_for_Kunst.jpg/1280px-Wilhelm_Bendz_-_A_Coach_House._Partenkirchen_-_KMS4081_-_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Wilhelm_Bendz_-_A_Coach_House._Partenkirchen_-_KMS4081_-_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Wilhelm Bendz
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20354945
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20354945
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20354945
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20354945
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20354945
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20354945

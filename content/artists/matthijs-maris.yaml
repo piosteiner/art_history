@@ -1,0 +1,18 @@
+public_id: 143774
+name: Matthijs Maris
+given_name: Matthijs
+family_name: Maris
+birth: 1839-08-17
+death: 1917-08-22
+wikidata_id: Q1375830
+metadata:
+  sources: [Wikidata Q1375830 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1375830
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1375830

@@ -1,0 +1,50 @@
+public_id: 145230
+title_lang: de
+title: Das Geroldsauertal bei Baden-Baden
+names:
+  - lang: en
+    role: translation
+    text: Geroldsau Valley near Baden-Baden
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104522551
+creator: johann-wilhelm-schirmer
+created: 1855
+materials: [oil paint, canvas]
+dimensions: [59.5, 82.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2283"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Johann-Wilhelm-Schirmer/Das-Geroldsauertal-bei-Baden-Baden/E8ACC83348C438A06415BB8879E5C426/
+wikidata_id: Q104522551
+metadata:
+  sources: [Wikidata Q104522551 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Schirmer_Das_Geroldsauer_Tal_bei_Baden-Baden_1855.jpg/1280px-Schirmer_Das_Geroldsauer_Tal_bei_Baden-Baden_1855.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Schirmer_Das_Geroldsauer_Tal_bei_Baden-Baden_1855.jpg
+    license: Public domain
+    credit: Johann Wilhelm Schirmer
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104522551
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104522551
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104522551
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104522551
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104522551
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104522551

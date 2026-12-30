@@ -1,0 +1,18 @@
+public_id: 145252
+name: Alexandre-François Desportes
+given_name: Alexandre-François
+family_name: Desportes
+birth: 1661-02-24
+death: 1743-04-20
+wikidata_id: Q1359864
+metadata:
+  sources: [Wikidata Q1359864 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1359864
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1359864

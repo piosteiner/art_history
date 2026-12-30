@@ -1,0 +1,69 @@
+public_id: 143745
+title_lang: nl
+title: Portret van Gerard Andriesz Bicker
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Gerard Andriesz Bicker, son of Andries Bicker and lord of Muiden
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319853
+  - lang: de
+    role: translation
+    text: Bildnis des Gerard Andriesz. Bicker (1622-1666), Herr von Engelenburg, Landrichter von Muiden
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319853
+  - lang: ru
+    role: translation
+    text: Портрет Герарда Андриса Биккера, сына Андриса Биккера и ленддроста Мёйдена
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319853
+creator: bartholomeus-van-der-helst
+created: 1642
+materials: [oil paint, panel]
+dimensions: [94, 70.5]
+institution: rijksmuseum
+inventory_number: SK-A-147
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-147
+wikidata_id: Q17319853
+metadata:
+  sources: [Wikidata Q17319853 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/gerard-andriesz-bicker
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319853
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/ae/Bartholomeus_van_der_Helst_-_Gerard_Andriesz_Bicker.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bartholomeus_van_der_Helst_-_Gerard_Andriesz_Bicker.jpg
+    license: Public domain
+    credit: Bartholomeus van der Helst
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319853
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319853
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319853
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319853
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319853
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319853

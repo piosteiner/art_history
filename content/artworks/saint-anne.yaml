@@ -1,0 +1,86 @@
+public_id: 144673
+title_lang: pl
+title: Święta Anna
+names:
+  - lang: fr
+    role: translation
+    text: Sainte Anne (détail)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25415445
+  - lang: de
+    role: translation
+    text: Heilige Anna
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25415445
+  - lang: it
+    role: translation
+    text: Santa Anna
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25415445
+  - lang: es
+    role: translation
+    text: Santa Ana
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25415445
+  - lang: ru
+    role: translation
+    text: Святая Анна
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25415445
+  - lang: en
+    role: translation
+    text: Saint Anne
+created: 8th century
+created_span: uncertain
+materials: [plasterwork]
+dimensions: [69, 68.5, 3.5]
+institution: national-museum-in-warsaw
+inventory_number: 234058 MNW
+web_url: https://cyfrowe.mnw.art.pl/pl/zbiory/496374
+wikidata_id: Q25415445
+metadata:
+  sources: [Wikidata Q25415445 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/nubia
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q25415445
+  - type: depicts_person
+    to: person/saint-anne
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q25415445
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Autor_nieznany%2C_%C5%9Bw._Anna_-_fragment_postaci._Malowid%C5%82o_%C5%9Bcienne.jpg/1280px-Autor_nieznany%2C_%C5%9Bw._Anna_-_fragment_postaci._Malowid%C5%82o_%C5%9Bcienne.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Autor_nieznany,_%C5%9Bw._Anna_-_fragment_postaci._Malowid%C5%82o_%C5%9Bcienne.jpg
+    license: Public domain
+    credit: Unknown author
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q25415445
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q25415445
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q25415445
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q25415445
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q25415445

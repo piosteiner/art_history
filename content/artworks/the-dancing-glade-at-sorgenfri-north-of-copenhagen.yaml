@@ -1,0 +1,66 @@
+public_id: 144135
+title_lang: da
+title: Dansebakken ved Sorgenfri
+names:
+  - lang: en
+    role: original
+    text: The Dancing Glade at Sorgenfri
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20033232
+  - lang: nl
+    role: translation
+    text: Open veld  in Sorgenfri ten noorden van Kopenhagen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20033232
+  - lang: en
+    role: translation
+    text: The Dancing Glade at Sorgenfri, North of Copenhagen
+creator: jens-juel
+created: 1800
+materials: [oil paint, canvas]
+dimensions: [42, 61]
+institution: statens-museum-for-kunst
+inventory_number: KMS7661
+web_url: http://www.smk.dk/udforsk-kunsten/highlights/jens-juel-dansebakken-ved-sorgenfri/
+wikidata_id: Q20033232
+metadata:
+  sources: [Wikidata Q20033232 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/dansebakken
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20033232
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Dansebakken_ved_Sorgenfri.jpg/1280px-Dansebakken_ved_Sorgenfri.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Dansebakken_ved_Sorgenfri.jpg
+    license: Public domain
+    credit: Jens Juel
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20033232
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20033232
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20033232
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20033232
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20033232
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20033232

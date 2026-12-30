@@ -1,0 +1,65 @@
+public_id: 145009
+title_lang: de
+title: Gebirge bei aufsteigendem Nebel
+names:
+  - Landscape with the Rosenberg in the Bohemian Mountains
+  - lang: fr
+    role: translation
+    text: Paysage avec le mont Rose dans la Suisse bohémienne
+  - lang: en
+    role: translation
+    text: Mountains in the Rising Fog
+creator: caspar-david-friedrich
+created: c. 1835
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [34.9, 48.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "1821"
+web_url: https://sammlung.staedelmuseum.de/en/work/mountains-in-the-rising-fog
+wikidata_id: Q18602553
+metadata:
+  sources: [Wikidata Q18602553 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/ruzovsky-vrch
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18602553
+  - type: associated_with
+    to: movement/romanticism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18602553
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Caspar_David_Friedrich_-_Landscape_with_the_Rosenberg_in_the_Bohemian_Mountains_-_Google_Art_Project.jpg/1280px-Caspar_David_Friedrich_-_Landscape_with_the_Rosenberg_in_the_Bohemian_Mountains_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Landscape_with_the_Rosenberg_in_the_Bohemian_Mountains_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Caspar David Friedrich
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18602553
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18602553
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18602553
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18602553
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18602553
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18602553

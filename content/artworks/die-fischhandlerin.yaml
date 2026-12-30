@@ -1,0 +1,56 @@
+public_id: 145250
+title_lang: de
+title: Die Fischhändlerin
+names:
+  - lang: en
+    role: translation
+    text: Fish Seller selling a Herring to a Boy
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646389
+  - lang: nl
+    role: translation
+    text: Visverkoopster
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646389
+creator: louis-de-moni
+created: 1750
+materials: [oil paint, oak panel]
+dimensions: [37, 30.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "287"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Louis-de-Moni/Die-Fischhändlerin/409CD2EF25794960BA5F8F20662A8B4E/
+wikidata_id: Q60646389
+metadata:
+  sources: [Wikidata Q60646389 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c5/Louis_de_Moni_-_Fish_Seller_kunstobjekt_00078.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Louis_de_Moni_-_Fish_Seller_kunstobjekt_00078.jpg
+    license: Public domain
+    credit: Louis de Moni
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60646389
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60646389
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60646389
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60646389
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60646389
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60646389

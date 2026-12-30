@@ -1,0 +1,18 @@
+public_id: 145235
+name: Edmund Kanoldt
+given_name: Edmund
+family_name: Kanoldt
+birth: 1845-03-13
+death: 1904-06-27
+wikidata_id: Q1286508
+metadata:
+  sources: [Wikidata Q1286508 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1286508
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1286508

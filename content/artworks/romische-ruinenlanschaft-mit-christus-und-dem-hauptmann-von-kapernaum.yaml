@@ -1,0 +1,69 @@
+public_id: 145242
+title_lang: de
+title: Römische Ruinenlanschaft mit Christus und dem Hauptmann von Kapernaum
+names:
+  - lang: en
+    role: translation
+    text: Roman landscape with Christ and the centurion of Capernaum
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60643590
+  - lang: nl
+    role: translation
+    text: Italianiserend landschap met Christus en de hoofdman van Kafarnaüm, 1637 gedateerd
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60643590
+  - lang: de
+    role: original
+    text: Römische Ruinenlandschaft mit Christus und dem Hauptmann von Kapernaum
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60643590
+creator: bartholomeus-breenbergh
+created: 1637
+materials: [oil paint, oak panel]
+dimensions: [95.5, 133]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "228"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Bartholomeus-Breenbergh/Römische-Ruinenlanschaft-mit-Christus-und-dem-Hauptmann-von-Kapernaum/99B28435437D23CCD6DAB7B1720FAFB2/
+wikidata_id: Q60643590
+metadata:
+  sources: [Wikidata Q60643590 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q60643590
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a0/Bartholomeus_Breenbergh_-_Roman_Landscape_kunstobjekt_00018.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bartholomeus_Breenbergh_-_Roman_Landscape_kunstobjekt_00018.jpg
+    license: Public domain
+    credit: Bartholomeus Breenbergh
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60643590
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60643590
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60643590
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60643590
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60643590
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60643590

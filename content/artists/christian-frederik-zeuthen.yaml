@@ -1,0 +1,18 @@
+public_id: 144276
+name: Christian Frederik Zeuthen
+given_name: Christian Frederik
+family_name: Zeuthen
+birth: 1794-12-14
+death: 1850-10-12
+wikidata_id: Q12305947
+metadata:
+  sources: [Wikidata Q12305947 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q12305947
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q12305947

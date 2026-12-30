@@ -1,0 +1,56 @@
+public_id: 145143
+title_lang: de
+title: Leute am blauen See
+names:
+  - lang: en
+    role: translation
+    text: People by a Blue Lake
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q41704998
+  - lang: ru
+    role: translation
+    text: Люди на голубом озере
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q41704998
+creator: august-macke
+created: 1913
+materials: [oil paint, canvas]
+dimensions: [60, 48.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2321"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/August-Macke/Leute-am-blauen-See/AAA653B14FA93035E973C0A43B4D200F/
+wikidata_id: Q41704998
+metadata:
+  sources: [Wikidata Q41704998 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/August_Macke_-_Leute_am_blauen_See_%281913%29.jpg/1280px-August_Macke_-_Leute_am_blauen_See_%281913%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:August_Macke_-_Leute_am_blauen_See_(1913).jpg
+    license: Public domain
+    credit: August Macke
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q41704998
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q41704998
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q41704998
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q41704998
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q41704998
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q41704998

@@ -1,0 +1,16 @@
+public_id: 144050
+name: Copenhagen Court House
+kind: site
+location: [12.57274, 55.67718]
+wikidata_id: Q3436369
+metadata:
+  sources: [Wikidata Q3436369 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q3436369
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q3436369

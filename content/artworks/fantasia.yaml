@@ -1,0 +1,51 @@
+public_id: 144563
+title_lang: fi
+title: Fantasia
+names:
+  - lang: en
+    role: original
+    text: Fantasy
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19702932
+  - lang: sv
+    role: original
+    text: Fantasi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19702932
+creator: magnus-enckell
+created: 1895
+dimensions: [47, 44]
+institution: finnish-national-gallery
+inventory_number: A II 949
+web_url: http://kokoelmat.fng.fi/app?si=A+II+949
+wikidata_id: Q19702932
+metadata:
+  sources: [Wikidata Q19702932 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Magnus_Enckell_-_Fantasia.jpg/1280px-Magnus_Enckell_-_Fantasia.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Magnus_Enckell_-_Fantasia.jpg
+    license: Public domain
+    credit: Magnus Enckell
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19702932
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19702932
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19702932
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19702932
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19702932

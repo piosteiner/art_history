@@ -1,0 +1,65 @@
+public_id: 144821
+title_lang: pl
+title: Miniatura Portret burmistrza von Schon, prowincja Treupen (1773-1856)
+names:
+  - lang: pl
+    role: original
+    text: Miniatura burmistrza von Schona (1773-1856), prowincja Treupen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q29582952
+  - lang: en
+    role: original
+    text: Miniature of Mayor von Schon (1773-1856), province of Treupen.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q29582952
+  - lang: fr
+    role: translation
+    text: Miniature de maire von Schon (1773-1856), province de Treupen.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q29582952
+  - lang: en
+    role: translation
+    text: Miniature of Mayor von Schon (1773-1856), province of Treupen
+creator: christian-horneman
+created: 1840
+materials: [gouache paint, ivory, watercolor paint]
+dimensions: [7.6, 5.6]
+institution: national-museum-in-warsaw
+inventory_number: Min.105
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=25348&show_nav=true
+wikidata_id: Q29582952
+metadata:
+  sources: [Wikidata Q29582952 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/2e/Horneman_Mayor_von_Schon.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Horneman_Mayor_von_Schon.jpg
+    license: Public domain
+    credit: Christian Horneman
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q29582952
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q29582952
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q29582952
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q29582952
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q29582952
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q29582952

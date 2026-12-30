@@ -1,0 +1,18 @@
+public_id: 144202
+name: Theodor Philipsen
+given_name: Theodor
+family_name: Philipsen
+birth: 1840-06-10
+death: 1920-03-03
+wikidata_id: Q1393242
+metadata:
+  sources: [Wikidata Q1393242 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1393242
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1393242

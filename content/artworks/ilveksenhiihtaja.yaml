@@ -1,0 +1,62 @@
+public_id: 144569
+title_lang: fi
+title: Ilveksenhiihtäjä
+names:
+  - lang: en
+    role: original
+    text: The Lynx Hunter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20782792
+  - lang: sv
+    role: original
+    text: Lojägare på skidor
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20782792
+  - lang: fr
+    role: translation
+    text: Le Chasseur de lynx
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20782792
+creator: pekka-halonen
+created: 1900
+materials: [oil paint, canvas]
+dimensions: [125, 180]
+institution: finnish-national-gallery
+inventory_number: A II 782:12
+web_url: http://kokoelmat.fng.fi/app?si=A+II+782%3A12
+wikidata_id: Q20782792
+metadata:
+  sources: [Wikidata Q20782792 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Le_Chasseur_de_lynx%2C_par_Pekka_Halonen.jpg/1280px-Le_Chasseur_de_lynx%2C_par_Pekka_Halonen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Le_Chasseur_de_lynx,_par_Pekka_Halonen.jpg
+    license: Public domain
+    credit: Pekka Halonen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20782792
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20782792
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20782792
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20782792
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20782792
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20782792

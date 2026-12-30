@@ -1,0 +1,16 @@
+public_id: 143754
+name: Janskerk
+kind: church
+founded: 1310/1319
+wikidata_id: Q2555661
+metadata:
+  sources: [Wikidata Q2555661 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2555661
+  founded:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q2555661

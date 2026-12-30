@@ -1,0 +1,90 @@
+public_id: 145196
+title_lang: de
+title: Die Geißelung Christi
+names:
+  - lang: en
+    role: translation
+    text: The Flagellation of Christ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q114390049
+  - lang: nl
+    role: translation
+    text: De geseling van Christus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q114390049
+  - lang: fr
+    role: translation
+    text: La Flagellation du Christ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q114390049
+  - lang: it
+    role: translation
+    text: Flagellazione di cristo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q114390049
+  - lang: es
+    role: translation
+    text: La flagelación de Cristo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q114390049
+  - lang: ru
+    role: translation
+    text: Бичевание Иисуса Христа
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q114390049
+parent: the-karlsruhe-passion
+creator: master-of-the-karlsruhe-passion
+created: 1450/1455
+created_label: c. 1450s
+created_span: uncertain
+materials: [oil paint, tempera, walnut panel]
+dimensions: [66.7, 46.7]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2911"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Meister-der-Karlsruher-Passion/Die-Geißelung-Christi/B024458A4B1A95F750B57DB5AD97AED3/
+wikidata_id: Q114390049
+metadata:
+  sources: [Wikidata Q114390049 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q114390049
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Meister_der_Karlsruher_Passion_-_Die_Gei%C3%9Felung_Christi_-_2911_-_Staatliche_Kunsthalle_Karlsruhe.jpg/1280px-Meister_der_Karlsruher_Passion_-_Die_Gei%C3%9Felung_Christi_-_2911_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Meister_der_Karlsruher_Passion_-_Die_Gei%C3%9Felung_Christi_-_2911_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Master of the Karlsruhe Passion
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q114390049
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q114390049
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q114390049
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q114390049
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q114390049
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q114390049

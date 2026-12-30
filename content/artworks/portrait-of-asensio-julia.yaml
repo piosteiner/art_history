@@ -1,0 +1,67 @@
+public_id: 144885
+title_lang: es
+title: Retrato de Asensio Julià
+names:
+  - lang: fr
+    role: translation
+    text: Asensio Julià
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11824906
+  - lang: de
+    role: translation
+    text: Porträt des Asensio Julià
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11824906
+  - lang: en
+    role: translation
+    text: Portrait of Asensio Julià
+creator: francisco-goya
+created: c. 1798
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [54.5, 41]
+institution: thyssen-bornemisza-museum
+inventory_number: 166 (1971.1)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/370
+wikidata_id: Q11824906
+metadata:
+  sources: [Wikidata Q11824906 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/asensio-julia
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11824906
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Francisco_de_Goya_-_Retrato_de_Asensio_Juli%C3%A0.jpg/1280px-Francisco_de_Goya_-_Retrato_de_Asensio_Juli%C3%A0.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_-_Retrato_de_Asensio_Juli%C3%A0.jpg
+    license: Public domain
+    credit: Francisco Goya
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11824906
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11824906
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11824906
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11824906
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11824906
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11824906

@@ -1,0 +1,100 @@
+public_id: 143795
+title_lang: nl
+title: De gevangenneming van Christus
+names:
+  - lang: en
+    role: original
+    text: The Arrest of Christ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2329981
+  - lang: fr
+    role: translation
+    text: L'arrestation du Christ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2329981
+  - lang: de
+    role: translation
+    text: Gefangennahme Christi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2329981
+  - lang: it
+    role: translation
+    text: Arrestazione di cristo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2329981
+created: 1530/1550
+created_label: c. 1530s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [51.2, 80.8]
+institution: rijksmuseum
+inventory_number: SK-A-3113
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3113
+wikidata_id: Q2329981
+metadata:
+  sources: [Wikidata Q2329981 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/caiaphas
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2329981
+  - type: depicts_person
+    to: person/judas-iscariot
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2329981
+  - type: depicts_person
+    to: person/malchus
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2329981
+  - type: depicts_person
+    to: person/saint-peter
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2329981
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q2329981
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/De_gevangenneming_van_Christus._Rijksmuseum_SK-A-3113.jpeg/1280px-De_gevangenneming_van_Christus._Rijksmuseum_SK-A-3113.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:De_gevangenneming_van_Christus._Rijksmuseum_SK-A-3113.jpeg
+    license: Public domain
+    credit: Manner of Hieronymus Bosch
+numbers:
+  - number: "15800"
+    institution: noordbrabants-museum
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q2329981
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q2329981
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q2329981
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q2329981
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q2329981

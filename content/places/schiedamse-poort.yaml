@@ -1,0 +1,16 @@
+public_id: 144309
+name: Schiedamse poort
+kind: site
+location: [4.36056, 52.00556]
+wikidata_id: Q2802348
+metadata:
+  sources: [Wikidata Q2802348 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2802348
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q2802348

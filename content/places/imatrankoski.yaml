@@ -1,0 +1,16 @@
+public_id: 144580
+name: Imatrankoski
+kind: site
+location: [28.77167, 61.16833]
+wikidata_id: Q1418090
+metadata:
+  sources: [Wikidata Q1418090 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1418090
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1418090

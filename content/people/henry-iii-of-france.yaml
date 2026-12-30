@@ -1,0 +1,21 @@
+public_id: 144686
+name: Henry III of France
+kind: person
+birth: 1551-09-29
+death: 1589-08-02
+wikidata_id: Q53448
+metadata:
+  sources: [Wikidata Q53448 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q53448
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q53448
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q53448

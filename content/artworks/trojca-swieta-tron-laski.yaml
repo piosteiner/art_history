@@ -1,0 +1,100 @@
+public_id: 144728
+title_lang: pl
+title: Trójca Święta (Tron Łaski)
+names:
+  - lang: en
+    role: original
+    text: Holy Trinity (Throne of Grace)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22081806
+  - lang: en
+    role: original
+    text: Holy Trinity
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22081806
+  - lang: nl
+    role: translation
+    text: Drie-eenheid
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22081806
+  - lang: fr
+    role: translation
+    text: La Sainte Trinité
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22081806
+  - lang: de
+    role: translation
+    text: Die Heilige Dreifaltigkeit
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22081806
+  - lang: it
+    role: translation
+    text: Trinità
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22081806
+  - lang: es
+    role: translation
+    text: Trinidad
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22081806
+  - lang: zh
+    role: translation
+    text: 聖三位一體
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22081806
+creator: master-of-the-lille-adoration
+created: 1530s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [51.3, 39.2]
+institution: national-museum-in-warsaw
+inventory_number: M.Ob.2497
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=36862&show_nav=true&full_screen=true#
+wikidata_id: Q22081806
+metadata:
+  sources: [Wikidata Q22081806 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q22081806
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Master_of_the_Lille_Adoration_Holy_Trinity.jpg/1280px-Master_of_the_Lille_Adoration_Holy_Trinity.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Master_of_the_Lille_Adoration_Holy_Trinity.jpg
+    license: Public domain
+    credit: Master of the Lille Adoration / Formerly attributed to Georg Pencz
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q22081806
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q22081806
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q22081806
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q22081806
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q22081806
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q22081806

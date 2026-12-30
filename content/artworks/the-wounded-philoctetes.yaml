@@ -1,0 +1,53 @@
+public_id: 144067
+title_lang: da
+title: Den sårede Filoktet
+names:
+  - lang: fr
+    role: translation
+    text: Philoctète blessé
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7776245
+  - lang: en
+    role: translation
+    text: The Wounded Philoctetes
+creator: nicolai-abildgaard
+created: 1775
+materials: [oil paint, canvas]
+dimensions: [123, 175.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS586
+web_url: https://collection.smk.dk/#/en/detail/KMS586
+wikidata_id: Q7776245
+metadata:
+  sources: [Wikidata Q7776245 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Nicolai_Abildgaard_-_The_Wounded_Philoctetes_-_Google_Art_Project.jpg/1280px-Nicolai_Abildgaard_-_The_Wounded_Philoctetes_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nicolai_Abildgaard_-_The_Wounded_Philoctetes_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Nicolai Abildgaard
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q7776245
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q7776245
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q7776245
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q7776245
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q7776245
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q7776245

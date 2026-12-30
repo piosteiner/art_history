@@ -1,0 +1,97 @@
+public_id: 144938
+title_lang: de
+title: Lucca-Madonna
+names:
+  - lang: en
+    role: original
+    text: Lucca Madonna
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q474409
+  - lang: fr
+    role: translation
+    text: Vierge de Lucques
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q474409
+  - lang: it
+    role: translation
+    text: Madonna di Lucca
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q474409
+  - lang: es
+    role: translation
+    text: Virgen de Lucca
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q474409
+  - lang: ja
+    role: translation
+    text: ルッカの聖母
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q474409
+  - lang: ru
+    role: translation
+    text: Луккская мадонна
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q474409
+creator: jan-van-eyck
+created: c. 1437
+created_span: uncertain
+materials: [oak panel, mixed technique, oil paint]
+dimensions: [65.7, 49.6, 0.8]
+institution: stadelsches-kunstinstitut
+inventory_number: "944"
+web_url: https://staedelmuseum.de/go/ds/944
+wikidata_id: Q474409
+metadata:
+  sources: [Wikidata Q474409 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q474409
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q474409
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Lucca_Madonna_%28SM_944%29.png/1280px-Lucca_Madonna_%28SM_944%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Lucca_Madonna_(SM_944).png
+    license: PDM-owner
+    credit: Jan van Eyck
+identifiers:
+  gnd: 4589604-5
+  viaf: "198557897"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q474409
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q474409
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q474409
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q474409
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q474409
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q474409

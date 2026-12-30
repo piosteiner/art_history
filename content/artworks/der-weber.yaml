@@ -1,0 +1,50 @@
+public_id: 145121
+title_lang: de
+title: Der Weber
+names:
+  - lang: en
+    role: original
+    text: The Weaver
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64791197
+creator: max-liebermann
+created: 1882
+materials: [oil paint, canvas]
+dimensions: [57, 78]
+institution: stadelsches-kunstinstitut
+inventory_number: "1812"
+web_url: https://www.staedelmuseum.de/go/ds/1812
+wikidata_id: Q64791197
+metadata:
+  sources: [Wikidata Q64791197 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/1882_Liebermann_Weber_anagoria.JPG/1280px-1882_Liebermann_Weber_anagoria.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:1882_Liebermann_Weber_anagoria.JPG
+    license: Public domain
+    credit: Max Liebermann
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64791197
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64791197
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64791197
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64791197
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64791197
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64791197

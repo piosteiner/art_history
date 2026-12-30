@@ -1,0 +1,87 @@
+public_id: 143592
+title_lang: nl
+title: Meisje in witte kimono
+names:
+  - lang: en
+    role: original
+    text: Girl in a White Kimono
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13418238
+  - lang: fr
+    role: translation
+    text: Fille en kimono blanc
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13418238
+  - lang: de
+    role: translation
+    text: Mädchen in weissem Kimono
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13418238
+  - lang: es
+    role: translation
+    text: Chica en kimono blanco
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13418238
+creator: george-hendrik-breitner
+created: 1894
+materials: [oil paint, canvas]
+dimensions: [59, 57]
+institution: rijksmuseum
+inventory_number: SK-A-3584
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3584
+wikidata_id: Q13418238
+metadata:
+  sources: [Wikidata Q13418238 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q13418238
+  - type: depicts_person
+    to: person/geesje-kwak
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q13418238
+  - type: associated_with
+    to: movement/japonisme
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q13418238
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/George_Hendrik_Breitner_-_Meisje_in_witte_kimono_%28Geesje_Kwak%29.jpg/1280px-George_Hendrik_Breitner_-_Meisje_in_witte_kimono_%28Geesje_Kwak%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:George_Hendrik_Breitner_-_Meisje_in_witte_kimono_(Geesje_Kwak).jpg
+    license: Public domain
+    credit: George Hendrik Breitner
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q13418238
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q13418238
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q13418238
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q13418238
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q13418238
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q13418238

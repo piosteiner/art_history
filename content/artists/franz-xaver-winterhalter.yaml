@@ -1,0 +1,18 @@
+public_id: 145215
+name: Franz Xaver Winterhalter
+given_name: Franz Xaver
+family_name: Winterhalter
+birth: 1805-04-20
+death: 1873-07-08
+wikidata_id: Q168659
+metadata:
+  sources: [Wikidata Q168659 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q168659
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q168659

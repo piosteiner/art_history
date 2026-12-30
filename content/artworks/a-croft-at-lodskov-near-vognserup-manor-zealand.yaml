@@ -1,0 +1,47 @@
+public_id: 144198
+title_lang: da
+title: Et boelsted ved Lodskov nær Vognserup
+names:
+  - lang: en
+    role: translation
+    text: A Croft at Lodskov near Vognserup Manor, Zealand
+creator: johan-lundbye
+created: 1847
+materials: [oil paint, canvas]
+dimensions: [71, 93]
+institution: statens-museum-for-kunst
+inventory_number: KMS1644
+web_url: https://collection.smk.dk/#/en/detail/KMS1644
+wikidata_id: Q20551977
+metadata:
+  sources: [Wikidata Q20551977 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Johan_Thomas_Lundbye_-_A_Croft_at_Lodskov_near_Vognserup_Manor%2C_Zealand_-_KMS1644_-_Statens_Museum_for_Kunst.jpg/1280px-Johan_Thomas_Lundbye_-_A_Croft_at_Lodskov_near_Vognserup_Manor%2C_Zealand_-_KMS1644_-_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johan_Thomas_Lundbye_-_A_Croft_at_Lodskov_near_Vognserup_Manor,_Zealand_-_KMS1644_-_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Johan Lundbye
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20551977
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20551977
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20551977
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20551977
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20551977
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20551977

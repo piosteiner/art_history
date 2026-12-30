@@ -1,0 +1,81 @@
+public_id: 144404
+title_lang: nl
+title: Portret van Engel de Ruyter (1649-1683)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Engel de Ruyter (1649-1683)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275729
+  - lang: en
+    role: original
+    text: Portrait of Engel de Ruyter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275729
+  - lang: fr
+    role: translation
+    text: Engel de Ruyter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275729
+  - lang: de
+    role: translation
+    text: Porträt von Engel de Ruyter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275729
+creator: ferdinand-bol
+created: 1669
+materials: [oil paint, canvas]
+dimensions: [131, 112]
+institution: mauritshuis
+inventory_number: "19"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/portret-van-engel-de-ruyter-16491683-19/
+wikidata_id: Q17275729
+metadata:
+  sources: [Wikidata Q17275729 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/engel-de-ruyter
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17275729
+  - type: co_creator
+    to: artist/willem-van-de-velde-ii
+    sources:
+      - accessed: 2026-12-29
+        property: P170
+        wikidata: Q17275729
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Ferdinand_Bol_-_Portrait_of_Engel_de_Ruyter_%281649-1683%29_-_19_-_Mauritshuis.jpg/1280px-Ferdinand_Bol_-_Portrait_of_Engel_de_Ruyter_%281649-1683%29_-_19_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ferdinand_Bol_-_Portrait_of_Engel_de_Ruyter_(1649-1683)_-_19_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Ferdinand Bol / Willem van de Velde the Younger
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275729
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275729
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275729
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275729
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275729
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275729

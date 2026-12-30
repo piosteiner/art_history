@@ -1,0 +1,112 @@
+public_id: 145155
+title_lang: de
+title: Maria mit dem Kinde
+names:
+  - lang: nl
+    role: original
+    text: Maria met kind
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104521869
+  - lang: en
+    role: original
+    text: Virgin and Child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104521869
+  - lang: en
+    role: original
+    text: Madonna and Child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104521869
+  - lang: nl
+    role: original
+    text: Madonna met kind
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104521869
+  - lang: fr
+    role: translation
+    text: Vierge à l'Enfant dans un paysage luxuriant
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104521869
+  - lang: it
+    role: translation
+    text: Madonna col Bambino
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104521869
+  - lang: es
+    role: translation
+    text: La Virgen con el Niño
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104521869
+  - lang: ja
+    role: translation
+    text: 聖母子
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104521869
+  - lang: zh
+    role: translation
+    text: 與孩子的聖母
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104521869
+  - lang: ru
+    role: translation
+    text: Мадонна с младенцем
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104521869
+creator: lucas-cranach-the-elder
+created: c. 1518
+created_span: uncertain
+materials: [lime panel, mixed technique]
+dimensions: [35, 24]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "108"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Lucas-Cranach/Maria-mit-dem-Kinde/2E35A5034F83F1FF528CD08C70536B00/
+wikidata_id: Q104521869
+metadata:
+  sources: [Wikidata Q104521869 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q104521869
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Lucas_Cranach_%281472%29_-_Maria_mit_dem_Kinde_-_108_-_Staatliche_Kunsthalle_Karlsruhe.jpg/1280px-Lucas_Cranach_%281472%29_-_Maria_mit_dem_Kinde_-_108_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lucas_Cranach_(1472)_-_Maria_mit_dem_Kinde_-_108_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Lucas Cranach the Elder
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104521869
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104521869
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104521869
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104521869
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104521869
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104521869

@@ -1,0 +1,93 @@
+public_id: 144896
+title_lang: de
+title: Madonna mit Kind und Trauben
+names:
+  - text: Virgin and Child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711840
+  - lang: en
+    role: translation
+    text: The Virgin and Child with a Bunch of Grapes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711840
+  - lang: nl
+    role: translation
+    text: Maria met kind met druiven
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711840
+  - lang: fr
+    role: translation
+    text: La Vierge aux raisins
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711840
+  - lang: it
+    role: translation
+    text: Madonna col bambino con un grappolo d'uva
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711840
+  - lang: es
+    role: translation
+    text: La Virgen y el Niño con un racimo de uvas
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711840
+  - lang: ja
+    role: translation
+    text: ブドウを持った聖母
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711840
+creator: lucas-cranach-the-elder
+created: 1509/1510
+created_label: c. 16th century
+created_span: uncertain
+materials: [paint, beech wood, softwood]
+dimensions: [71.5, 44.2]
+institution: thyssen-bornemisza-museum
+inventory_number: 114 (1936.1)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/452
+wikidata_id: Q21711840
+metadata:
+  sources: [Wikidata Q21711840 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21711840
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Lucas_Cranach_d._%C3%84._-_Virgin_and_Child_with_a_Bunch_of_Grapes_-_WGA05659.jpg/1280px-Lucas_Cranach_d._%C3%84._-_Virgin_and_Child_with_a_Bunch_of_Grapes_-_WGA05659.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d._%C3%84._-_Virgin_and_Child_with_a_Bunch_of_Grapes_-_WGA05659.jpg
+    license: Public domain
+    credit: Lucas Cranach the Elder
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711840
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711840
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711840
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711840
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711840
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711840

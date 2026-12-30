@@ -1,0 +1,63 @@
+public_id: 144587
+title_lang: fi
+title: Kyröskoski
+names:
+  - lang: en
+    role: original
+    text: The Kyrö Rapids
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5484961
+  - lang: sv
+    role: original
+    text: Kyrofors
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5484961
+creator: werner-holmberg
+created: 1854
+materials: [oil paint, canvas]
+dimensions: [110, 102]
+institution: finnish-national-gallery
+inventory_number: A I 90
+web_url: http://kokoelmat.fng.fi/app?si=A+I+90
+wikidata_id: Q5484961
+metadata:
+  sources: [Wikidata Q5484961 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/kyroskoski
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q5484961
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/73/Werner_Holmberg_-_Kyr%C3%B6skoski_%281856%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Werner_Holmberg_-_Kyr%C3%B6skoski_(1856).jpg
+    license: Public domain
+    credit: Werner Holmberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q5484961
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q5484961
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q5484961
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q5484961
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q5484961
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q5484961

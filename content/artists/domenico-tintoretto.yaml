@@ -1,0 +1,18 @@
+public_id: 144225
+name: Domenico Tintoretto
+given_name: Domenico
+family_name: Tintoretto
+birth: 1560
+death: 1635-05-17
+wikidata_id: Q706519
+metadata:
+  sources: [Wikidata Q706519 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q706519
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q706519

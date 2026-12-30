@@ -1,0 +1,74 @@
+public_id: 143656
+title_lang: nl
+title: De dood van de eerstgeborene van de farao
+names:
+  - lang: en
+    role: original
+    text: The Death of the Pharaoh’s Firstborn Son
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q15874385
+  - lang: en
+    role: original
+    text: Death of the Pharaoh's Firstborn Son
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q15874385
+  - lang: fr
+    role: translation
+    text: La Mort du premier-né de Pharaon
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q15874385
+  - lang: it
+    role: translation
+    text: Morte del figlio primogenito del faraone
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q15874385
+  - lang: ru
+    role: translation
+    text: Смерть первенца фараона (Исх. 12:29)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q15874385
+creator: lawrence-alma-tadema
+created: 1872
+materials: [canvas, oil paint]
+dimensions: [77, 124.5]
+institution: rijksmuseum
+inventory_number: SK-A-2664
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2664
+wikidata_id: Q15874385
+metadata:
+  sources: [Wikidata Q15874385 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/1872_Lawrence_Alma-Tadema_-_Death_of_the_Pharaoh_Firstborn_son.jpg/1280px-1872_Lawrence_Alma-Tadema_-_Death_of_the_Pharaoh_Firstborn_son.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:1872_Lawrence_Alma-Tadema_-_Death_of_the_Pharaoh_Firstborn_son.jpg
+    license: Public domain
+    credit: Lawrence Alma-Tadema
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q15874385
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q15874385
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q15874385
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q15874385
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q15874385
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q15874385

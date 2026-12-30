@@ -1,0 +1,59 @@
+public_id: 145035
+title_lang: de
+title: Der Heilige Jakobus der Ältere
+names:
+  - lang: en
+    role: original
+    text: Saint James the Greater
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64788627
+creator: jusepe-de-ribera
+created: 1615/1616
+created_label: c. 1610s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [133.1, 99.1]
+institution: stadelsches-kunstinstitut
+inventory_number: "2443"
+web_url: https://staedelmuseum.de/go/ds/2443
+wikidata_id: Q64788627
+metadata:
+  sources: [Wikidata Q64788627 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/saint-james-the-elder
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64788627
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Saint_James_the_Greater_%28SM_2443%29.png/1280px-Saint_James_the_Greater_%28SM_2443%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Saint_James_the_Greater_(SM_2443).png
+    license: PDM-owner
+    credit: Jusepe de Ribera
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64788627
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64788627
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64788627
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64788627
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64788627
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64788627

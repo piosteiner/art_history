@@ -1,0 +1,54 @@
+public_id: 144192
+title_lang: da
+title: Landevej ved herregården Vognserup. Lundbye sidder ved vejkanten og tegner
+names:
+  - lang: en
+    role: translation
+    text: A Country Road near Vognserup Manor, Zealand. The Painter J.Th. Lundbye Sketching by the Roadside
+creator: p-c-skovgaard
+created: 1849
+materials: [oil paint, canvas]
+dimensions: [133.5, 184]
+institution: statens-museum-for-kunst
+inventory_number: KMS580
+web_url: https://collection.smk.dk/#/en/detail/KMS580
+wikidata_id: Q20276363
+metadata:
+  sources: [Wikidata Q20276363 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/johan-lundbye
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20276363
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/cb/Landevej_ved_Herregaarden_Vognserup_1849.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Landevej_ved_Herregaarden_Vognserup_1849.jpg
+    license: Public domain
+    credit: P. C. Skovgaard
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20276363
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20276363
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20276363
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20276363
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20276363
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20276363

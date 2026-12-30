@@ -1,0 +1,33 @@
+public_id: 145295
+title_lang: de
+title: Karlsruher Passion
+names:
+  - lang: en
+    role: translation
+    text: The Karlsruhe Passion
+creator: master-of-the-karlsruhe-passion
+created: 1450s
+created_span: uncertain
+kind: cycle
+materials: [oil paint, tempera, walnut panel]
+wikidata_id: Q79890337
+metadata:
+  sources: [Wikidata Q79890337 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Die_Karlsruher_Passion_%281%29.jpg/1280px-Die_Karlsruher_Passion_%281%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Die_Karlsruher_Passion_(1).jpg
+    license: CC BY-SA 4.0
+    credit: Edelseider
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q79890337
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q79890337
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q79890337

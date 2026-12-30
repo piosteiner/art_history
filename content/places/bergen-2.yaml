@@ -1,0 +1,16 @@
+public_id: 144269
+name: Bergen
+kind: settlement
+location: [5.32333, 60.3925]
+wikidata_id: Q26793
+metadata:
+  sources: [Wikidata Q26793 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q26793
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q26793

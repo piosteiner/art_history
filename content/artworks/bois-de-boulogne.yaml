@@ -1,0 +1,37 @@
+public_id: 143986
+title_lang: nl
+title: In het Bois de Boulogne bij Parijs
+names:
+  - lang: en
+    role: translation
+    text: Bois de Boulogne
+creator: isaac-israels
+materials: [pastel crayon, paper]
+institution: rijksmuseum
+inventory_number: SK-A-3664
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3664
+wikidata_id: Q17334634
+metadata:
+  sources: [Wikidata Q17334634 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Isaac_Isra%C3%ABls_-_In_het_Bois_de_Boulogne_bij_Parijs2.jpg/1280px-Isaac_Isra%C3%ABls_-_In_het_Bois_de_Boulogne_bij_Parijs2.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Isaac_Isra%C3%ABls_-_In_het_Bois_de_Boulogne_bij_Parijs2.jpg
+    license: Public domain
+    credit: Isaac Israëls
+sources:
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17334634
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17334634
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17334634
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17334634

@@ -1,0 +1,45 @@
+public_id: 144640
+title_lang: en
+title: Gallen-Kallela "Mäster"
+creator: hugo-simberg
+created: 1897
+dimensions: [7.8, 7.5]
+institution: finnish-national-gallery
+inventory_number: C IV 802
+web_url: https://www.kansallisgalleria.fi/en/object/572456
+wikidata_id: Q116234335
+metadata:
+  sources: [Wikidata Q116234335 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/akseli-gallen-kallela
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q116234335
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Hugo_Simberg_-_Gallen-Kallela_M%C3%A4ster_-_C_IV_802_-_Finnish_National_Gallery.jpg/1280px-Hugo_Simberg_-_Gallen-Kallela_M%C3%A4ster_-_C_IV_802_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hugo_Simberg_-_Gallen-Kallela_M%C3%A4ster_-_C_IV_802_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Hugo Simberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q116234335
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q116234335
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q116234335
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q116234335
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q116234335

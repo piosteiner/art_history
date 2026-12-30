@@ -1,0 +1,77 @@
+public_id: 143985
+title_lang: nl
+title: Portret van Abrahamina Arnolda Louise Hubrecht (1855-1913)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Abrahamina Arnolda Louise Hubrecht (1855-1913)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17330832
+  - lang: en
+    role: original
+    text: Self-portrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17330832
+  - lang: nl
+    role: original
+    text: Zelfportret
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17330832
+  - lang: fr
+    role: translation
+    text: Autoportrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17330832
+creator: bramine-hubrecht
+created: 1900/1909
+created_label: 1900s
+created_span: uncertain
+materials: [paper, pastel crayon]
+dimensions: [62.5, 48]
+institution: rijksmuseum
+inventory_number: SK-A-2797
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2797
+wikidata_id: Q17330832
+metadata:
+  sources: [Wikidata Q17330832 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/bramine-hubrecht
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17330832
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Zelfportret_van_Bramine_Grandmont-Hubrecht.jpg/1280px-Zelfportret_van_Bramine_Grandmont-Hubrecht.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Zelfportret_van_Bramine_Grandmont-Hubrecht.jpg
+    license: Public domain
+    credit: Bramine Hubrecht
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17330832
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17330832
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17330832
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17330832
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17330832
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17330832

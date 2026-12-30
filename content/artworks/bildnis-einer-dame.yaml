@@ -1,0 +1,63 @@
+public_id: 145247
+title_lang: de
+title: Bildnis einer Dame
+names:
+  - lang: en
+    role: translation
+    text: Portrait of a Lady Plucking Flowers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646197
+  - lang: nl
+    role: translation
+    text: Portret van een vrouw
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646197
+  - lang: fr
+    role: translation
+    text: Portrait de Madame Adélaïde en Flore
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646197
+creator: nicolas-de-largilliere
+created: 1710s
+created_span: uncertain
+materials: [oil paint]
+dimensions: [139, 105.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "473"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Nicolas-de-Largillière/Bildnis-einer-Dame/F088B7BC466F48D2C65AB9BAFF8541C6/
+wikidata_id: Q60646197
+metadata:
+  sources: [Wikidata Q60646197 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a1/Nicolas-de-Largilli%C3%A8re-Bildnis-einer-Dame-INVNR-473.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nicolas-de-Largilli%C3%A8re-Bildnis-einer-Dame-INVNR-473.jpg
+    license: Public domain
+    credit: Nicolas de Largillière
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60646197
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60646197
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60646197
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60646197
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60646197
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60646197

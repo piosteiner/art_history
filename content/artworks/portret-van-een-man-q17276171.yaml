@@ -1,0 +1,82 @@
+public_id: 144440
+title_lang: nl
+title: Portret van een man
+names:
+  - lang: en
+    role: original
+    text: Portrait of a Man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276171
+  - lang: en
+    role: original
+    text: Portrait of a Man with a Red Beard
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276171
+  - lang: nl
+    role: original
+    text: Portret van een man met een rode baard
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276171
+  - lang: fr
+    role: translation
+    text: Portrait d'homme à la barbe rousse
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276171
+  - lang: de
+    role: translation
+    text: Bildnis eines Mannes mit rotem Bart
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276171
+  - lang: ru
+    role: translation
+    text: Портрет мужчины с рыжей бородой
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276171
+created: 1548
+materials: [oil paint, panel]
+dimensions: [64, 48]
+institution: mauritshuis
+inventory_number: "890"
+web_url: https://www.mauritshuis.nl/ontdek-collectie/kunstwerken/890-portret-van-een-man-met-een-rode-baard/
+wikidata_id: Q17276171
+metadata:
+  sources: [Wikidata Q17276171 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17276171
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Lucas_Cranach_d.J._-_Portr%C3%A4t_eines_Mannes.jpg/1280px-Lucas_Cranach_d.J._-_Portr%C3%A4t_eines_Mannes.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.J._-_Portr%C3%A4t_eines_Mannes.jpg
+    license: Public domain
+    credit: Attributed to Lucas Cranach the Younger
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276171
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276171
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276171
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276171
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276171

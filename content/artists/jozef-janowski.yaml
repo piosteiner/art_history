@@ -1,0 +1,18 @@
+public_id: 144818
+name: Józef Janowski
+given_name: Józef
+family_name: Janowski
+birth: c. 1859
+death: c. 1938
+wikidata_id: Q29545491
+metadata:
+  sources: [Wikidata Q29545491 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q29545491
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q29545491

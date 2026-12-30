@@ -1,0 +1,18 @@
+public_id: 143641
+name: Jan Mostaert
+given_name: Jan
+family_name: Mostaert
+birth: 1475
+death: 1555
+wikidata_id: Q577279
+metadata:
+  sources: [Wikidata Q577279 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q577279
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q577279

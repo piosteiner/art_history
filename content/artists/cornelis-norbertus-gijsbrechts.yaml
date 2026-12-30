@@ -1,0 +1,18 @@
+public_id: 144053
+name: Cornelis Norbertus Gijsbrechts
+given_name: Cornelis Norbertus
+family_name: Gijsbrechts
+birth: c. 1630
+death: c. 1675
+wikidata_id: Q955671
+metadata:
+  sources: [Wikidata Q955671 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q955671
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q955671

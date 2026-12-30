@@ -1,0 +1,56 @@
+public_id: 143681
+title_lang: nl
+title: Jagerswoning
+names:
+  - lang: en
+    role: original
+    text: The Home of a Hunter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17323829
+  - lang: en
+    role: original
+    text: Hunter's Dwelling
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17323829
+creator: henry-voordecker
+created: 1826
+materials: [oil paint, panel]
+dimensions: [62, 78]
+institution: rijksmuseum
+inventory_number: SK-A-1157
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-1157
+wikidata_id: Q17323829
+metadata:
+  sources: [Wikidata Q17323829 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Jagerswoning_Rijksmuseum_SK-A-1157.jpeg/1280px-Jagerswoning_Rijksmuseum_SK-A-1157.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Jagerswoning_Rijksmuseum_SK-A-1157.jpeg
+    license: Public domain
+    credit: Henry Voordecker
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17323829
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17323829
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17323829
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17323829
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17323829
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17323829

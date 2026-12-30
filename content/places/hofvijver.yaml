@@ -1,0 +1,16 @@
+public_id: 144395
+name: Hofvijver
+kind: site
+location: [4.31177, 52.08022]
+wikidata_id: Q2290298
+metadata:
+  sources: [Wikidata Q2290298 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2290298
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q2290298

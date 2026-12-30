@@ -1,0 +1,59 @@
+public_id: 144106
+title_lang: da
+title: Eudamidas' testamente
+names:
+  - lang: fr
+    role: translation
+    text: Le Testament d'Eudamidas
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20275988
+  - lang: ja
+    role: translation
+    text: エウダミダスの遺書
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20275988
+  - lang: en
+    role: translation
+    text: The Testament of Eudamidas
+creator: nicolas-poussin
+created: 1644
+materials: [oil paint, canvas]
+dimensions: [111, 139]
+institution: statens-museum-for-kunst
+inventory_number: KMS3889
+web_url: https://collection.smk.dk/#/en/detail/KMS3889
+wikidata_id: Q20275988
+metadata:
+  sources: [Wikidata Q20275988 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Eudamidas%27_testamente.jpg/1280px-Eudamidas%27_testamente.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Eudamidas%27_testamente.jpg
+    license: Public domain
+    credit: Nicolas Poussin
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20275988
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20275988
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20275988
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20275988
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20275988
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20275988

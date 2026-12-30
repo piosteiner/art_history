@@ -1,0 +1,49 @@
+public_id: 145076
+title_lang: de
+title: Heiliger Eremit (Paulus Eremita?)
+names:
+  - lang: en
+    role: translation
+    text: Hermit Saint (Paul the Hermit?)
+creator: giacinto-brandi
+created: 1670/1680
+created_label: c. 17th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [111, 89]
+institution: stadelsches-kunstinstitut
+inventory_number: "2492"
+web_url: https://sammlung.staedelmuseum.de/en/work/hermit-saint-paul-the-hermit
+wikidata_id: Q64786998
+metadata:
+  sources: [Wikidata Q64786998 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Hermit_Saint_%28Paul_the_Hermit%3F%29_%28SM_2492%29.png/1280px-Hermit_Saint_%28Paul_the_Hermit%3F%29_%28SM_2492%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Hermit_Saint_(Paul_the_Hermit%3F)_(SM_2492).png
+    license: PDM-owner
+    credit: Giacinto Brandi
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64786998
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64786998
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64786998
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64786998
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64786998
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64786998

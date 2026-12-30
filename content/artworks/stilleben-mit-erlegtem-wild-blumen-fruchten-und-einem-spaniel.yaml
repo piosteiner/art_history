@@ -1,0 +1,57 @@
+public_id: 145248
+title_lang: de
+title: Stilleben mit erlegtem Wild, Blumen, Früchten und einem Spaniel
+names:
+  - lang: en
+    role: translation
+    text: Still-life with Flowers, Dead Hare, and a Spaniel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646289
+  - lang: de
+    role: original
+    text: Stillleben mit erlegtem Wild, Blumen, Früchten und einem Spaniel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646289
+creator: nicolas-de-largilliere
+created: c. 1680
+created_span: uncertain
+materials: [oil paint]
+dimensions: [73, 94.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "349"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Nicolas-de-Largillière/Stilleben-mit-erlegtem-Wild--Blumen--Früchten-und-einem-Spaniel/5069DBAA45A9C7741BFAB880AF6F2BBB/
+wikidata_id: Q60646289
+metadata:
+  sources: [Wikidata Q60646289 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Largillierre_nature_morte_Karlsruhe.jpg/1280px-Largillierre_nature_morte_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Largillierre_nature_morte_Karlsruhe.jpg
+    license: Public domain
+    credit: Nicolas de Largillierre
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60646289
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60646289
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60646289
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60646289
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60646289
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60646289

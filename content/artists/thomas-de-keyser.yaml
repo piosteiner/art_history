@@ -1,0 +1,18 @@
+public_id: 143807
+name: Thomas de Keyser
+given_name: Thomas
+family_name: de Keyser
+birth: 1596
+death: 1667-06/1667-06-07
+wikidata_id: Q932263
+metadata:
+  sources: [Wikidata Q932263 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q932263
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q932263

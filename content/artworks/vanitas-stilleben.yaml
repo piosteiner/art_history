@@ -1,0 +1,50 @@
+public_id: 145232
+title_lang: de
+title: Vanitas Stilleben
+names:
+  - lang: en
+    role: translation
+    text: Vanitas stilleven met een beeltenis van Van Dyck
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104523010
+creator: jacques-de-claeuw
+created: 1679
+materials: [oil paint, oak panel]
+dimensions: [52.5, 64.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "765"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Jacques-Adolphsz--de-Claeuw/Vanitas-Stilleben/AA1561114A23BF60380A18BB8ABAD5A1/
+wikidata_id: Q104523010
+metadata:
+  sources: [Wikidata Q104523010 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/8b/Jacques_de_Claeuw_-_Vanitas_stilleven_met_een_beeltenis_van_Van_Dyck_-_765_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jacques_de_Claeuw_-_Vanitas_stilleven_met_een_beeltenis_van_Van_Dyck_-_765_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Jacques de Claeuw
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104523010
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104523010
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104523010
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104523010
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104523010
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104523010

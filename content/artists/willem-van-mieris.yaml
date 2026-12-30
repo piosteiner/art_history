@@ -1,0 +1,18 @@
+public_id: 144455
+name: Willem van Mieris
+given_name: Willem
+family_name: van Mieris
+birth: 1662-06-03
+death: 1747-01-26
+wikidata_id: Q1348950
+metadata:
+  sources: [Wikidata Q1348950 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1348950
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1348950

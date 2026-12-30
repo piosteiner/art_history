@@ -1,0 +1,56 @@
+public_id: 143962
+title_lang: nl
+title: Drinkend paard
+names:
+  - lang: de
+    role: translation
+    text: Trinkendes Pferd
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q109421346
+  - lang: en
+    role: translation
+    text: Drinking horse
+parent: different-horses
+part_number: "2"
+creator: pieter-van-laer
+created: 1609/1642
+created_label: c. 17th century
+created_span: uncertain
+dimensions: [8.2, 9.9]
+institution: rijksmuseum
+inventory_number: RP-P-H-R-78
+web_url: https://www.rijksmuseum.nl/nl/collectie/RP-P-H-R-78
+wikidata_id: Q109421346
+metadata:
+  sources: [Wikidata Q109421346 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Drinkend_paard_Paarden_%28serietitel%29%2C_RP-P-H-R-78.jpg/1280px-Drinkend_paard_Paarden_%28serietitel%29%2C_RP-P-H-R-78.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Drinkend_paard_Paarden_(serietitel),_RP-P-H-R-78.jpg
+    license: CC0
+    credit: Pieter van Laer
+sources:
+  parent:
+    - accessed: 2026-12-29
+      property: P179
+      wikidata: Q109421346
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q109421346
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q109421346
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q109421346
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q109421346
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q109421346

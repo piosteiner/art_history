@@ -1,0 +1,16 @@
+public_id: 144855
+name: Church of Saint Anthony of Padua in Viciebsk
+kind: site
+location: [30.20681, 55.19494]
+wikidata_id: Q13031049
+metadata:
+  sources: [Wikidata Q13031049 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q13031049
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q13031049

@@ -1,0 +1,18 @@
+public_id: 144090
+name: Jens Juel
+given_name: Jens
+family_name: Juel
+birth: 1745-05-12
+death: 1802-12-27
+wikidata_id: Q581361
+metadata:
+  sources: [Wikidata Q581361 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q581361
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q581361

@@ -1,0 +1,90 @@
+public_id: 144017
+title_lang: da
+title: Portræt af Lorenzo Cybo
+names:
+  - lang: nl
+    role: translation
+    text: Portret van Lorenzo Cybo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937595
+  - lang: fr
+    role: translation
+    text: Portrait de Lorenzo Cybo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937595
+  - lang: it
+    role: translation
+    text: Ritratto di Lorenzo Cybo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937595
+  - lang: es
+    role: translation
+    text: Retrato de Lorenzo Cybo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937595
+  - lang: ru
+    role: translation
+    text: Портрет Лоренцо Чибо
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937595
+  - lang: en
+    role: translation
+    text: Portrait of Lorenzo Cybo
+creator: parmigianino
+created: 1523
+materials: [wood, oil paint]
+dimensions: [126.5, 104.5]
+institution: statens-museum-for-kunst
+inventory_number: KMSsp73
+web_url: https://collection.smk.dk/#/en/detail/KMSsp73
+wikidata_id: Q3937595
+metadata:
+  sources: [Wikidata Q3937595 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/lorenzo-cybo
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3937595
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q3937595
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Portr%C3%A6t_af_Lorenzo_Cybo.jpg/1280px-Portr%C3%A6t_af_Lorenzo_Cybo.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portr%C3%A6t_af_Lorenzo_Cybo.jpg
+    license: Public domain
+    credit: Parmigianino
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3937595
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3937595
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3937595
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3937595
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3937595
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3937595

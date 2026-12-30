@@ -1,0 +1,69 @@
+public_id: 144431
+title_lang: nl
+title: Boslandschap met boerenhoeven
+names:
+  - lang: en
+    role: original
+    text: Wooded Landscape with Cottages
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276271
+  - lang: fr
+    role: translation
+    text: Paysage boisé avec des fermes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276271
+  - lang: ja
+    role: translation
+    text: 農家のある森
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276271
+creator: meindert-hobbema
+created: 1665
+materials: [oil paint, canvas]
+dimensions: [88, 120.7]
+institution: mauritshuis
+inventory_number: "1105"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/boslandschap-met-boerenhoeven-1105/
+wikidata_id: Q17276271
+metadata:
+  sources: [Wikidata Q17276271 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17276271
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Meindert_Hobbema_-_Wooded_Landscape_with_Cottages_-_1105_-_Mauritshuis.jpg/1280px-Meindert_Hobbema_-_Wooded_Landscape_with_Cottages_-_1105_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Meindert_Hobbema_-_Wooded_Landscape_with_Cottages_-_1105_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Meindert Hobbema
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276271
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276271
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276271
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276271
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276271
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276271

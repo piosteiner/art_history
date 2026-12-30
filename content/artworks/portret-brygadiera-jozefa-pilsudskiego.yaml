@@ -1,0 +1,79 @@
+public_id: 144703
+title_lang: pl
+title: Portret brygadiera Józefa Piłsudskiego
+names:
+  - lang: en
+    role: original
+    text: Portrait of brigadier Józef Piłsudski
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23869238
+  - text: Portrait of brigadier Jozef Pilsudski
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23869238
+  - lang: fr
+    role: translation
+    text: Portrait de brigadier Józef Piłsudski.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23869238
+  - lang: it
+    role: translation
+    text: Ritratto del brigadiere Jozef Pilsudski
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23869238
+creator: jacek-malczewski
+created: 1916
+materials: [oil paint, oak panel]
+dimensions: [58, 73.5]
+institution: national-museum-in-warsaw
+inventory_number: MP 1191
+web_url: https://cyfrowe.mnw.art.pl/pl/katalog/507740
+wikidata_id: Q23869238
+metadata:
+  sources: [Wikidata Q23869238 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jozef-pilsudski
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q23869238
+  - type: associated_with
+    to: movement/symbolism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q23869238
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Malczewski_Brigadier_J%C3%B3zef_Pi%C5%82sudski.jpg/1280px-Malczewski_Brigadier_J%C3%B3zef_Pi%C5%82sudski.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Malczewski_Brigadier_J%C3%B3zef_Pi%C5%82sudski.jpg
+    license: Public domain
+    credit: Jacek Malczewski
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q23869238
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q23869238
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q23869238
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q23869238
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q23869238
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q23869238

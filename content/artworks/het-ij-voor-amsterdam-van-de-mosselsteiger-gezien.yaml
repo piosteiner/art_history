@@ -1,0 +1,63 @@
+public_id: 143865
+title_lang: nl
+title: Het IJ voor Amsterdam, van de Mosselsteiger gezien
+names:
+  - lang: en
+    role: original
+    text: The Y at Amsterdam, seen from the Mosselsteiger (mussel pier)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319656
+  - lang: de
+    role: translation
+    text: Das Y in Amsterdam vom Mosselsteiger (mussel pier)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319656
+creator: ludolf-bakhuizen
+created: 1673
+materials: [canvas, oil paint]
+dimensions: [81, 67]
+institution: rijksmuseum
+inventory_number: SK-A-9
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-9
+wikidata_id: Q17319656
+metadata:
+  sources: [Wikidata Q17319656 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/ij
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319656
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/The_Y_at_Amsterdam_viewed_from_Mussel_Pier.jpg/1280px-The_Y_at_Amsterdam_viewed_from_Mussel_Pier.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:The_Y_at_Amsterdam_viewed_from_Mussel_Pier.jpg
+    license: Public domain
+    credit: Ludolf Bakhuizen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319656
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319656
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319656
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319656
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319656
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319656

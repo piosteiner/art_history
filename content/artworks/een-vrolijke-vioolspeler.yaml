@@ -1,0 +1,68 @@
+public_id: 143758
+title_lang: nl
+title: Een vrolijke vioolspeler
+names:
+  - lang: en
+    role: original
+    text: The Merry Fiddler
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319890
+  - lang: de
+    role: translation
+    text: Der lustige Musikant
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319890
+  - lang: it
+    role: translation
+    text: L’allegro musicista
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319890
+  - lang: ja
+    role: translation
+    text: 陽気なヴァイオリン弾き (ホントホルスト)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319890
+creator: gerard-van-honthorst
+created: 1623
+materials: [canvas, oil paint]
+dimensions: [107.2, 88.3]
+institution: rijksmuseum
+inventory_number: SK-A-180
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-180
+wikidata_id: Q17319890
+metadata:
+  sources: [Wikidata Q17319890 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Een_vrolijke_vioolspeler_Rijksmuseum_SK-A-180.jpeg/1280px-Een_vrolijke_vioolspeler_Rijksmuseum_SK-A-180.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Een_vrolijke_vioolspeler_Rijksmuseum_SK-A-180.jpeg
+    license: Public domain
+    credit: Gerard van Honthorst
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319890
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319890
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319890
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319890
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319890
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319890

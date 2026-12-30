@@ -1,0 +1,82 @@
+public_id: 143644
+title_lang: nl
+title: De lijken van de gebroeders De Witt
+names:
+  - lang: en
+    role: original
+    text: The Corpses of the De Witt Brothers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319663
+  - text: The corpses of the brothers De Witt, on the Groene Zoodje at the Lange Vijverberg in The Hague, 20 August 1672
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319663
+  - lang: de
+    role: translation
+    text: Die Leichname der de Witt Brüder
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319663
+  - lang: es
+    role: translation
+    text: Los cadáveres de los hermanos De Witt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319663
+created: 1672/1675
+created_label: c. 1670s
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [69.5, 56]
+institution: rijksmuseum
+inventory_number: SK-A-15
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-15
+wikidata_id: Q17319663
+metadata:
+  sources: [Wikidata Q17319663 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: event/assassination-of-the-de-witt-brothers
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319663
+  - type: depicts_person
+    to: person/cornelis-de-witt
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319663
+  - type: depicts_person
+    to: person/johan-de-witt
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319663
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Jan_de_Baen-_De_lijken_van_de_gebroeders_de_Witt.jpg/1280px-Jan_de_Baen-_De_lijken_van_de_gebroeders_de_Witt.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_de_Baen-_De_lijken_van_de_gebroeders_de_Witt.jpg
+    license: Public domain
+    credit: Attributed to Jan de Baen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319663
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319663
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319663
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319663
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319663

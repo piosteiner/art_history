@@ -1,0 +1,42 @@
+public_id: 144174
+title_lang: da
+title: De gamle ved stranden
+names:
+  - lang: en
+    role: translation
+    text: The Old People by the Beach
+creator: richard-bergh
+created: 1903
+dimensions: [173.5, 241.2]
+institution: statens-museum-for-kunst
+inventory_number: KMS1800
+web_url: https://collection.smk.dk/#/en/detail/KMS1800
+wikidata_id: Q20354959
+metadata:
+  sources: [Wikidata Q20354959 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/a8/Richard_Bergh_-_The_Old_People_by_the_Beach_-_KMS1800_-_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Richard_Bergh_-_The_Old_People_by_the_Beach_-_KMS1800_-_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Richard Bergh
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20354959
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20354959
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20354959
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20354959
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20354959

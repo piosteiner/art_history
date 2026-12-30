@@ -1,0 +1,66 @@
+public_id: 145172
+title_lang: de
+title: Im Schlafzimmer
+names:
+  - text: The Bedroom
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19961186
+  - lang: en
+    role: translation
+    text: Bedroom
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19961186
+  - lang: nl
+    role: translation
+    text: Slaapkamer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19961186
+  - lang: fr
+    role: translation
+    text: Chambre à coucher
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19961186
+creator: pieter-de-hooch
+created: 1658
+materials: [oil paint, canvas]
+dimensions: [50.8, 61]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "259"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Pieter-de-Hooch/Im-Schlafzimmer/114749F44AD996E418FE1FAA3EC39BBA/
+wikidata_id: Q19961186
+metadata:
+  sources: [Wikidata Q19961186 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/10/Pieter_de_Hooch_-_The_Bedroom_-_WGA11695.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pieter_de_Hooch_-_The_Bedroom_-_WGA11695.jpg
+    license: Public domain
+    credit: Pieter de Hooch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19961186
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19961186
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19961186
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19961186
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19961186
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19961186

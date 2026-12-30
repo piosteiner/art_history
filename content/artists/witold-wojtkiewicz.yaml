@@ -1,0 +1,18 @@
+public_id: 144689
+name: Witold Wojtkiewicz
+given_name: Witold
+family_name: Wojtkiewicz
+birth: 1879-12-29
+death: 1909-06-14
+wikidata_id: Q2093769
+metadata:
+  sources: [Wikidata Q2093769 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2093769
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2093769

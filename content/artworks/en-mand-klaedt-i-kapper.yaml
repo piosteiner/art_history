@@ -1,0 +1,45 @@
+public_id: 144283
+title_lang: da
+title: En mand klædt i kapper
+parent: skitsebog-af-baron-c-f-zeuthen-med-bidrag-af-j-c-dahl
+part_number: "21"
+creator: johan-christian-dahl
+created: 1820
+materials: [pencil, paintbrush, paper]
+dimensions: [11, 16, 1]
+institution: statens-museum-for-kunst
+inventory_number: KKS12485/5
+web_url: https://collection.smk.dk/#/detail/KKS12485%2F5
+wikidata_id: Q64885612
+metadata:
+  sources: [Wikidata Q64885612 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/00/Johan_Christian_Dahl_-_En_mand_kl%C3%A6dt_i_kapper_-_Statens_Museum_for_Kunst_-_2020903_KKS12485_5.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_En_mand_kl%C3%A6dt_i_kapper_-_Statens_Museum_for_Kunst_-_2020903_KKS12485_5.jpg
+    license: CC0
+    credit: Johan Christian Dahl
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64885612
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64885612
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64885612
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64885612
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64885612
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64885612

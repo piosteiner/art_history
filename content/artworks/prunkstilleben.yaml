@@ -1,0 +1,70 @@
+public_id: 145207
+title_lang: de
+title: Prunkstilleben
+names:
+  - lang: en
+    role: translation
+    text: Still life with fruit, roast, silver- and glassware, porcelain and columbine cup on a dark tablecloth with white serviette
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20963006
+  - lang: nl
+    role: translation
+    text: Pronkstilleven met fruit, gebraad, zilver- en glaswerk, porselein en akeleibeker op donker kleed met wit servet.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20963006
+  - lang: de
+    role: original
+    text: Prunkstilleben.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20963006
+creator: abraham-van-beyeren
+created: 1660s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [110, 98]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2737"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Abraham-Hendricksz--van-Beyeren/Prunkstilleben/2F18A62048A707C5D5D7D9EB4DB59DB/
+wikidata_id: Q20963006
+metadata:
+  sources: [Wikidata Q20963006 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: artwork/yayoi-pitcher-nara
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20963006
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/4f/Abraham_Hendriksz._van_Beyeren_002.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Abraham_Hendriksz._van_Beyeren_002.jpg
+    license: Public domain
+    credit: Abraham van Beijeren
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20963006
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20963006
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20963006
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20963006
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20963006
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20963006

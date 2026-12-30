@@ -1,0 +1,76 @@
+public_id: 144887
+title_lang: it
+title: Cristo e la Samaritana al pozzo
+names:
+  - lang: en
+    role: translation
+    text: Christ and the Woman of Samaria at the Well
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711646
+  - lang: fr
+    role: translation
+    text: Christ et la samaritaine
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711646
+  - lang: de
+    role: translation
+    text: Christus und die Samariterin
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711646
+  - lang: es
+    role: translation
+    text: Jesús y la samaritana en el pozo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711646
+  - lang: ja
+    role: translation
+    text: キリストとサマリアの女 (グエルチーノ)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711646
+creator: guercino
+created: 1640/1641
+created_label: c. 1640s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [116, 156]
+institution: thyssen-bornemisza-museum
+inventory_number: 176 (1976.55)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/298
+wikidata_id: Q21711646
+metadata:
+  sources: [Wikidata Q21711646 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Guercino_Christ_et_la_samaritaine.jpg/1280px-Guercino_Christ_et_la_samaritaine.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Guercino_Christ_et_la_samaritaine.jpg
+    license: Public domain
+    credit: Guercino
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711646
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711646
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711646
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711646
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711646
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711646

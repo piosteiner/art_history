@@ -1,0 +1,105 @@
+public_id: 144015
+title_lang: da
+title: Udsigt gennem tre buer i Colosseums tredje stokværk
+names:
+  - lang: en
+    role: original
+    text: A View through Three Arches of the Third Storey of the Colosseum
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3079004
+  - lang: en
+    role: original
+    text: A View through Three of the North-Western Arches of the Third Storey of the Coliseum
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3079004
+  - lang: nl
+    role: translation
+    text: Vergezicht door drie bogen op de derde verdieping van het Colosseum
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3079004
+  - lang: fr
+    role: translation
+    text: Vue à travers trois arches du Colisée à Rome
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3079004
+  - lang: de
+    role: translation
+    text: Blick durch drei der nordwestlichen Bögen des dritten Stockwerks im Colosseum
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3079004
+  - lang: it
+    role: translation
+    text: Vista attraverso tre archi del terzo piano del Colosseo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3079004
+  - lang: ru
+    role: translation
+    text: Вид через три северо-западные арки третьего яруса Колизея
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3079004
+creator: christoffer-wilhelm-eckersberg
+created: 1815
+materials: [oil paint, canvas]
+dimensions: [32, 49.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS3123
+web_url: https://collection.smk.dk/#/en/detail/KMS3123
+wikidata_id: Q3079004
+metadata:
+  sources: [Wikidata Q3079004 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/colosseum
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3079004
+  - type: depicts
+    to: place/rome
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3079004
+  - type: associated_with
+    to: movement/danish-golden-age
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q3079004
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/C.W._Eckersberg_-_A_View_through_Three_Arches_of_the_Third_Storey_of_the_Colosseum_-_Google_Art_Project.jpg/1280px-C.W._Eckersberg_-_A_View_through_Three_Arches_of_the_Third_Storey_of_the_Colosseum_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:C.W._Eckersberg_-_A_View_through_Three_Arches_of_the_Third_Storey_of_the_Colosseum_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: C.W. Eckersberg (1783 Blåkrog near Aabenraa - 1853 København) – Creator (Danish) Born in Blåkrog near Aabenraa. Died in København. Details on Google Art Project
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3079004
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3079004
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3079004
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3079004
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3079004
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3079004

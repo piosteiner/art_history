@@ -1,0 +1,27 @@
+public_id: 145133
+title: Study of a Warrior on Horseback
+creator: raphael
+institution: stadelsches-kunstinstitut
+inventory_number: 1797 Z
+web_url: https://sammlung.staedelmuseum.de/en/work/study-of-a-warrior-on-horseback
+wikidata_id: Q114697462
+metadata:
+  sources: [Wikidata Q114697462 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Raphael_-_Study_of_a_Warrior_on_Horseback%2C_c1511%E2%80%931512_-%28SM_1797Z%29.png/1280px-Raphael_-_Study_of_a_Warrior_on_Horseback%2C_c1511%E2%80%931512_-%28SM_1797Z%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Raphael_-_Study_of_a_Warrior_on_Horseback,_c1511%E2%80%931512_-(SM_1797Z).png
+    license: PDM-owner
+    credit: Raphael
+sources:
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q114697462
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q114697462
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q114697462

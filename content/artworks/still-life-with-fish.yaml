@@ -1,0 +1,47 @@
+public_id: 144132
+title_lang: da
+title: Et køkkenbord
+names:
+  - lang: en
+    role: translation
+    text: Still Life with Fish
+creator: carl-bloch
+created: 1878
+materials: [oil paint, canvas]
+dimensions: [76.5, 111.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS1117
+web_url: https://collection.smk.dk/#/en/detail/KMS1117
+wikidata_id: Q20267795
+metadata:
+  sources: [Wikidata Q20267795 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Carl_Bloch%2C_Et_k%C3%B8kkenbord%2C_1878%2C_KMS1117%2C_Statens_Museum_for_Kunst.jpg/1280px-Carl_Bloch%2C_Et_k%C3%B8kkenbord%2C_1878%2C_KMS1117%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Carl_Bloch,_Et_k%C3%B8kkenbord,_1878,_KMS1117,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Carl Bloch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20267795
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20267795
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20267795
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20267795
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20267795
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20267795

@@ -1,0 +1,63 @@
+public_id: 145229
+title_lang: de
+title: Bildnis Max J. Friedländer
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Max J. Friedländer (1867-1958)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104522490
+  - lang: nl
+    role: translation
+    text: Portret van Max J. Friedländer (1867-1958)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104522490
+creator: rudolf-schulte-im-hofe
+created: 1907
+materials: [oil paint, canvas]
+dimensions: [93, 72]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2252"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Rudolf-Schulte-im-Hofe/Bildnis-Max-J--Friedländer/9FF99D4640928581A40191B502F6F772/
+wikidata_id: Q104522490
+metadata:
+  sources: [Wikidata Q104522490 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/max-j-friedlander
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q104522490
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/5a/Rudolf_Schulte_im_Hofe_-_Bildnis_Max_J._Friedl%C3%A4nder_-_2252_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rudolf_Schulte_im_Hofe_-_Bildnis_Max_J._Friedl%C3%A4nder_-_2252_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Rudolf Schulte im Hofe
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104522490
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104522490
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104522490
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104522490
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104522490
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104522490

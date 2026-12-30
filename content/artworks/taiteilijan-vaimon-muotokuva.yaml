@@ -1,0 +1,69 @@
+public_id: 144548
+title_lang: fi
+title: Taiteilijan vaimon muotokuva
+names:
+  - lang: en
+    role: translation
+    text: Portrait of the Artist's Wife Ellan Edelfelt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689603
+  - lang: fr
+    role: translation
+    text: Portrait de l'épouse de l'artiste
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689603
+  - lang: de
+    role: translation
+    text: Porträt der Ehefrau des Künstlers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689603
+creator: albert-edelfelt
+created: 1896
+materials: [oil paint, canvas]
+dimensions: [100, 60]
+institution: finnish-national-gallery
+inventory_number: A II 1508
+web_url: http://kokoelmat.fng.fi/app?si=A+II+1508
+wikidata_id: Q18689603
+metadata:
+  sources: [Wikidata Q18689603 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/ellan-de-la-chapelle
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18689603
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/ce/The_artist%27s_wife_Ellan_Edelfelt%2C_by_Albert_Edelfelt.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:The_artist%27s_wife_Ellan_Edelfelt,_by_Albert_Edelfelt.jpg
+    license: Public domain
+    credit: Albert Edelfelt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18689603
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18689603
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18689603
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18689603
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18689603
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18689603

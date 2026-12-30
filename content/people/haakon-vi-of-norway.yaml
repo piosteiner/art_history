@@ -1,0 +1,21 @@
+public_id: 144480
+name: Haakon VI of Norway
+kind: person
+birth: 1340-08
+death: 1380-09-19
+wikidata_id: Q313015
+metadata:
+  sources: [Wikidata Q313015 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q313015
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q313015
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q313015

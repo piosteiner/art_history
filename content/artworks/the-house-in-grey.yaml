@@ -1,0 +1,84 @@
+public_id: 144852
+title_lang: es
+title: La casa gris
+names:
+  - lang: fr
+    role: translation
+    text: La Maison grise
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711833
+  - lang: ko
+    role: translation
+    text: 회색 집
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711833
+  - lang: ru
+    role: translation
+    text: Серый дом
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711833
+  - lang: en
+    role: translation
+    text: The House in Grey
+creator: marc-chagall
+created: 1917
+materials: [oil paint, canvas]
+dimensions: [68, 74]
+institution: thyssen-bornemisza-museum
+inventory_number: 500 (1982.26)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/445
+wikidata_id: Q21711833
+metadata:
+  sources: [Wikidata Q21711833 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/church-of-christ-resurrection-in-viciebsk
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21711833
+  - type: depicts
+    to: place/church-of-saint-anthony-of-padua-in-viciebsk
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21711833
+  - type: depicts
+    to: place/city-hall-viciebsk
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21711833
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Marc_Chagall_The_Grey_House_1917_Museo_Nacional_Thyssen-Bornemisza%2C_Madrid_Inv._no._500.jpg/1280px-Marc_Chagall_The_Grey_House_1917_Museo_Nacional_Thyssen-Bornemisza%2C_Madrid_Inv._no._500.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Marc_Chagall_The_Grey_House_1917_Museo_Nacional_Thyssen-Bornemisza,_Madrid_Inv._no._500.jpg
+    license: Public domain
+    credit: Marc Chagall
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711833
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711833
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711833
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711833
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711833
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711833

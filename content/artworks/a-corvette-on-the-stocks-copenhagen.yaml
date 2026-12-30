@@ -1,0 +1,53 @@
+public_id: 144116
+title_lang: da
+title: En korvet på stabelen. Nyholm med spanteloftbygningen i baggrunden
+names:
+  - lang: de
+    role: translation
+    text: Eine Korvette auf dem Helgen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20355625
+  - lang: en
+    role: translation
+    text: A Corvette on the Stocks. Copenhagen
+creator: christoffer-wilhelm-eckersberg
+created: 1828
+materials: [oil paint, canvas]
+dimensions: [275, 369]
+institution: statens-museum-for-kunst
+inventory_number: KMS6439
+web_url: https://collection.smk.dk/#/en/detail/KMS6439
+wikidata_id: Q20355625
+metadata:
+  sources: [Wikidata Q20355625 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Eckersberg%2C_CW_-_En_korvet_p%C3%A5_stabelen%2C_Nyholm_med_spanteloftsbygningen_i_baggrunden_-_1828.jpeg/1280px-Eckersberg%2C_CW_-_En_korvet_p%C3%A5_stabelen%2C_Nyholm_med_spanteloftsbygningen_i_baggrunden_-_1828.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Eckersberg,_CW_-_En_korvet_p%C3%A5_stabelen,_Nyholm_med_spanteloftsbygningen_i_baggrunden_-_1828.jpeg
+    license: Public domain
+    credit: Christoffer Wilhelm Eckersberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20355625
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20355625
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20355625
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20355625
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20355625
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20355625

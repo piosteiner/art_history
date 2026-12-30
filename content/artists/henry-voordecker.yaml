@@ -1,0 +1,18 @@
+public_id: 143680
+name: Henry Voordecker
+given_name: Henry
+family_name: Voordecker
+birth: 1779-08-26
+death: 1861-12-03
+wikidata_id: Q1895117
+metadata:
+  sources: [Wikidata Q1895117 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1895117
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1895117

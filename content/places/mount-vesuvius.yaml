@@ -1,0 +1,16 @@
+public_id: 145038
+name: Mount Vesuvius
+kind: natural
+location: [14.42919, 40.82261]
+wikidata_id: Q524
+metadata:
+  sources: [Wikidata Q524 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q524
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q524

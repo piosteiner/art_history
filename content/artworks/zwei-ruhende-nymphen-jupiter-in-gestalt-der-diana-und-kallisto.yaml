@@ -1,0 +1,65 @@
+public_id: 145107
+title_lang: de
+title: Zwei ruhende Nymphen (Jupiter in Gestalt der Diana und Kallisto?)
+names:
+  - lang: en
+    role: original
+    text: Two Nymphs at Rest (Jupiter and Callisto?)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790663
+  - lang: en
+    role: original
+    text: Two Nymphs at Rest
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790663
+  - lang: nl
+    role: translation
+    text: Twee rustende nimfen (Jupiter als Diana, en Kallisto?)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790663
+  - lang: de
+    role: original
+    text: Zwei ruhende Nymphen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790663
+creator: palma-vecchio
+created: 1520/1530
+created_label: c. 16th century
+created_span: uncertain
+dimensions: [98.3, 152.4, 1.7]
+institution: stadelsches-kunstinstitut
+inventory_number: "1417"
+web_url: https://sammlung.staedelmuseum.de/en/work/two-nymphs-at-rest
+wikidata_id: Q64790663
+metadata:
+  sources: [Wikidata Q64790663 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Two_Nymphs_at_Rest_%28Jupiter_and_Callisto%3F%29_%28SM_1417%29.png/1280px-Two_Nymphs_at_Rest_%28Jupiter_and_Callisto%3F%29_%28SM_1417%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Two_Nymphs_at_Rest_(Jupiter_and_Callisto%3F)_(SM_1417).png
+    license: PDM-owner
+    credit: Palma Vecchio
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64790663
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64790663
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64790663
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64790663
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64790663

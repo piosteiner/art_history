@@ -1,0 +1,79 @@
+public_id: 144571
+title_lang: fi
+title: Istuva nainen (Taiteilijan sisar Ina Rosenberg)
+names:
+  - text: Istuva nainen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20800123
+  - lang: en
+    role: translation
+    text: Seated Lady
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20800123
+  - lang: nl
+    role: translation
+    text: Zittende dame
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20800123
+  - lang: de
+    role: translation
+    text: Sitzende Dame
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20800123
+  - lang: es
+    role: translation
+    text: Señora sentada
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20800123
+creator: valle-rosenberg
+created: 1913
+materials: [oil paint, canvas]
+dimensions: [47.5, 40.5]
+institution: finnish-national-gallery
+inventory_number: A II 1477
+web_url: http://kokoelmat.fng.fi/app?si=A+II+1477
+wikidata_id: Q20800123
+metadata:
+  sources: [Wikidata Q20800123 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/modernism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q20800123
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Valle_Rosenberg_sittande_dam_1913_02.jpg/1280px-Valle_Rosenberg_sittande_dam_1913_02.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Valle_Rosenberg_sittande_dam_1913_02.jpg
+    license: Public domain
+    credit: Valle Rosenberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20800123
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20800123
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20800123
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20800123
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20800123
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20800123

@@ -1,0 +1,47 @@
+public_id: 144787
+title_lang: pl
+title: Martwa natura z czaszką (grafika Ignacego Łopieńskiego)
+names:
+  - lang: en
+    role: translation
+    text: Still Life with Skull by Ignacy Łopieński
+creator: ignacy-lopienski
+created: 1905
+materials: [paper]
+dimensions: [19.7, 14.8]
+institution: national-museum-in-warsaw
+inventory_number: Gr.Pol.169811
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=13553&show_nav=true
+wikidata_id: Q19838964
+metadata:
+  sources: [Wikidata Q19838964 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/ff/%C5%81opie%C5%84ski_Martwa_natura_z_czaszk%C4%85.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:%C5%81opie%C5%84ski_Martwa_natura_z_czaszk%C4%85.jpg
+    license: Public domain
+    credit: Ignacy Łopieński
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19838964
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19838964
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19838964
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19838964
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19838964
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19838964

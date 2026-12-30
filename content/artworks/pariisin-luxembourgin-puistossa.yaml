@@ -1,0 +1,103 @@
+public_id: 144473
+title_lang: fi
+title: Pariisin Luxembourgin puistossa
+names:
+  - text: The Luxembourg Garden
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18346884
+  - lang: en
+    role: translation
+    text: The Luxembourg Gardens, Paris
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18346884
+  - lang: nl
+    role: translation
+    text: De Jardin du Luxembourg
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18346884
+  - lang: fr
+    role: translation
+    text: Au jardin du Luxembourg
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18346884
+  - lang: de
+    role: translation
+    text: Im Jardin du Luxembourg
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18346884
+  - lang: es
+    role: translation
+    text: El jardín de Luxemburgo, París
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18346884
+  - lang: ko
+    role: translation
+    text: 파리 뤽상부르 공원
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18346884
+creator: albert-edelfelt
+created: 1887
+materials: [oil paint, canvas]
+dimensions: [141.5, 186.5]
+institution: finnish-national-gallery
+inventory_number: A II 835
+web_url: http://kokoelmat.fng.fi/app?si=A+II+835
+wikidata_id: Q18346884
+metadata:
+  sources: [Wikidata Q18346884 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/jardin-du-luxembourg
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18346884
+  - type: depicts
+    to: place/luxembourg-palace
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18346884
+  - type: associated_with
+    to: movement/naturalism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18346884
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Albert_Edelfelt_-_The_Luxembourg_Gardens%2C_Paris.jpg/1280px-Albert_Edelfelt_-_The_Luxembourg_Gardens%2C_Paris.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_The_Luxembourg_Gardens,_Paris.jpg
+    license: Public domain
+    credit: Albert Edelfelt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18346884
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18346884
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18346884
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18346884
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18346884
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18346884

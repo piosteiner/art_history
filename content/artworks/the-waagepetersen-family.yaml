@@ -1,0 +1,60 @@
+public_id: 144051
+title_lang: da
+title: Familien Waagepetersen
+names:
+  - lang: nl
+    role: translation
+    text: De familie Waagepetersen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20354976
+  - lang: en
+    role: translation
+    text: The Waagepetersen Family
+creator: wilhelm-bendz
+created: 1830
+materials: [oil paint, canvas]
+dimensions: [99.5, 88.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS8003
+web_url: https://collection.smk.dk/#/en/detail/KMS8003
+wikidata_id: Q20354976
+metadata:
+  sources: [Wikidata Q20354976 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/christian-waagepetersen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20354976
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Familien_Waagepetersen_1830_by_Wilhelm_Bendz.jpg/1280px-Familien_Waagepetersen_1830_by_Wilhelm_Bendz.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Familien_Waagepetersen_1830_by_Wilhelm_Bendz.jpg
+    license: CC0
+    credit: Wilhelm Bendz
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20354976
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20354976
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20354976
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20354976
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20354976
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20354976

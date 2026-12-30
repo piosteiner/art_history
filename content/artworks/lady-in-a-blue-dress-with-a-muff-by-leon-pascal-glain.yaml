@@ -1,0 +1,47 @@
+public_id: 144795
+title_lang: pl
+title: Portret damy w błękitnej sukni z mufką
+names:
+  - lang: en
+    role: translation
+    text: Lady in a blue dress with a muff by Léon-Pascal Glain
+creator: leon-glain
+created: 1755
+materials: [pastel crayon, paper]
+dimensions: [70, 60.3]
+institution: national-museum-in-warsaw
+inventory_number: Rys.Ob.d.635
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=31063
+wikidata_id: Q28837021
+metadata:
+  sources: [Wikidata Q28837021 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Glain_Lady_in_a_blue_dress_with_a_muff.jpg/1280px-Glain_Lady_in_a_blue_dress_with_a_muff.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Glain_Lady_in_a_blue_dress_with_a_muff.jpg
+    license: Public domain
+    credit: Léon Glain
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q28837021
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q28837021
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q28837021
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q28837021
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q28837021
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q28837021

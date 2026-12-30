@@ -1,0 +1,94 @@
+public_id: 144983
+title_lang: de
+title: Bildnis eines jungen Mannes
+names:
+  - lang: en
+    role: translation
+    text: Portrait of a Young Man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937717
+  - lang: nl
+    role: translation
+    text: Ritratto di giovane dal berretto rosso
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937717
+  - lang: fr
+    role: translation
+    text: Portrait d'un jeune homme.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937717
+  - lang: de
+    role: original
+    text: Porträt eine jungen Mannes mit rotem Barrett
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937717
+  - lang: es
+    role: translation
+    text: Retrato de un hombre joven
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937717
+  - lang: ru
+    role: translation
+    text: Портрет молодого человека
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937717
+creator: titian
+created: c. 1510
+created_span: uncertain
+materials: [paint, poplar panel]
+dimensions: [20, 17, 0.4]
+institution: stadelsches-kunstinstitut
+inventory_number: "1133"
+web_url: https://staedelmuseum.de/go/ds/1133
+wikidata_id: Q3937717
+metadata:
+  sources: [Wikidata Q3937717 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q3937717
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q3937717
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Portrait_of_a_Young_Man_%28SM_1133%29.png/1280px-Portrait_of_a_Young_Man_%28SM_1133%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_a_Young_Man_(SM_1133).png
+    license: PDM-owner
+    credit: Titian
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3937717
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3937717
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3937717
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3937717
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3937717
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3937717

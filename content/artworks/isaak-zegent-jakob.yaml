@@ -1,0 +1,81 @@
+public_id: 143590
+title_lang: nl
+title: Isaak zegent Jakob
+names:
+  - lang: en
+    role: original
+    text: Isaac Blessing Jacob
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13107392
+  - lang: fr
+    role: translation
+    text: Isaac bénit Jacob
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13107392
+  - lang: de
+    role: translation
+    text: Isaak segnet Jakob
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13107392
+  - lang: es
+    role: translation
+    text: Isaac bendiciendo a Jacob
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13107392
+  - lang: ja
+    role: translation
+    text: ヤコブを祝福するイサク (ホーファールト・フリンク)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13107392
+creator: govert-flinck
+created: 1638
+materials: [canvas, oil paint]
+dimensions: [117, 141]
+institution: rijksmuseum
+inventory_number: SK-A-110
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-110
+wikidata_id: Q13107392
+metadata:
+  sources: [Wikidata Q13107392 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jacob
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q13107392
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Isaak_zegent_Jakob_Rijksmuseum_SK-A-110.jpeg/1280px-Isaak_zegent_Jakob_Rijksmuseum_SK-A-110.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Isaak_zegent_Jakob_Rijksmuseum_SK-A-110.jpeg
+    license: Public domain
+    credit: Govert Flinck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q13107392
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q13107392
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q13107392
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q13107392
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q13107392
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q13107392

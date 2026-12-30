@@ -1,0 +1,45 @@
+public_id: 144295
+title_lang: da
+title: Marklandskab. I forgrunden en vej med træer
+names:
+  - lang: en
+    role: translation
+    text: Trees lining a road leading to fields
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q30051986
+creator: johan-rohde
+created: 1893
+dimensions: [30.5, 43.7]
+institution: statens-museum-for-kunst
+inventory_number: KKS9513
+web_url: https://collection.smk.dk/#/detail/KKS9513
+wikidata_id: Q30051986
+metadata:
+  sources: [Wikidata Q30051986 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Johan_Rohde_-_Marklandskab._I_forgrunden_en_vej_med_tr%C3%A6er_-_kks9513.tif/lossy-page1-1280px-Johan_Rohde_-_Marklandskab._I_forgrunden_en_vej_med_tr%C3%A6er_-_kks9513.tif.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johan_Rohde_-_Marklandskab._I_forgrunden_en_vej_med_tr%C3%A6er_-_kks9513.tif
+    license: Public domain
+    credit: Johan Rohde
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q30051986
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q30051986
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q30051986
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q30051986
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q30051986

@@ -1,0 +1,16 @@
+public_id: 144320
+name: Oude Kerk (Rijswijk)
+kind: building
+location: [4.33426, 52.05569]
+wikidata_id: Q2173606
+metadata:
+  sources: [Wikidata Q2173606 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2173606
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q2173606

@@ -1,0 +1,63 @@
+public_id: 144881
+title_lang: nl
+title: Een woest berglandschap met Venus en Adonis rustend aan de kant van de weg; in het dal op de achtergrond een  paleis met een grote formele tuin
+names:
+  - lang: en
+    role: translation
+    text: Mountainous Landscape with Venus and Adonis
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711327
+  - lang: nl
+    role: original
+    text: Berglandschap met Venus en Adonis
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711327
+  - lang: es
+    role: translation
+    text: Paisaje montañoso con Venus y Adonis
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711327
+creator: tobias-verhaecht
+created: c. 1600
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [40, 68]
+institution: thyssen-bornemisza-museum
+inventory_number: (CTB.1996.177)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/29
+wikidata_id: Q21711327
+metadata:
+  sources: [Wikidata Q21711327 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Tobias_Verhaecht_-_Landscape_with_Venus_and_Adonis.jpg/1280px-Tobias_Verhaecht_-_Landscape_with_Venus_and_Adonis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Tobias_Verhaecht_-_Landscape_with_Venus_and_Adonis.jpg
+    license: Public domain
+    credit: Tobias Verhaecht
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711327
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711327
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711327
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711327
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711327
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711327

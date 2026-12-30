@@ -1,0 +1,63 @@
+public_id: 144514
+title_lang: fi
+title: Kellot
+names:
+  - lang: en
+    role: translation
+    text: The Bells
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20792756
+  - lang: es
+    role: translation
+    text: Las campanas
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20792756
+creator: ilmari-aalto
+created: 1914
+materials: [oil paint, canvas]
+dimensions: [50, 40]
+institution: finnish-national-gallery
+inventory_number: A IV 3919
+web_url: http://kokoelmat.fng.fi/app?si=A+IV+3919
+wikidata_id: Q20792756
+metadata:
+  sources: [Wikidata Q20792756 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/cubism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q20792756
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ilmari_Aalto_-The_Bells%2C_1914.jpg/1280px-Ilmari_Aalto_-The_Bells%2C_1914.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ilmari_Aalto_-The_Bells,_1914.jpg
+    license: Public domain
+    credit: Ilmari Aalto
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20792756
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20792756
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20792756
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20792756
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20792756
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20792756

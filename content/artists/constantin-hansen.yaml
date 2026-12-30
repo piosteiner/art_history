@@ -1,0 +1,18 @@
+public_id: 144020
+name: Constantin Hansen
+given_name: Constantin
+family_name: Hansen
+birth: 1804-11-03
+death: 1880-03-29
+wikidata_id: Q539474
+metadata:
+  sources: [Wikidata Q539474 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q539474
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q539474

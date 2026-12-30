@@ -1,0 +1,18 @@
+public_id: 145160
+name: Jean-Baptiste Marie Pierre
+given_name: Jean-Baptiste Marie
+family_name: Pierre
+birth: 1714-03-06
+death: 1789-05-15
+wikidata_id: Q2327270
+metadata:
+  sources: [Wikidata Q2327270 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2327270
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2327270

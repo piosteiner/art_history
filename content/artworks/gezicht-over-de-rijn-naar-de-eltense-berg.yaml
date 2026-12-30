@@ -1,0 +1,75 @@
+public_id: 144399
+title_lang: nl
+title: Gezicht over de Rijn naar de Eltense berg
+names:
+  - lang: en
+    role: original
+    text: View of the Rhine near Hoog-Elten
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276108
+  - lang: ja
+    role: translation
+    text: ホーホ＝エルテン近くのライン川の眺望
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276108
+creator: jan-van-goyen
+created: 1653
+materials: [oil paint, canvas]
+dimensions: [81, 152]
+institution: mauritshuis
+inventory_number: "838"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/gezicht-over-de-rijn-naar-de-eltense-berg-838/
+wikidata_id: Q17276108
+metadata:
+  sources: [Wikidata Q17276108 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/hochelten
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17276108
+  - type: depicts
+    to: place/rhine
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17276108
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17276108
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/View_of_the_Rhine_near_Hoog-Elten_by_Jan_van_Goyen_Mauritshuis_838.jpg/1280px-View_of_the_Rhine_near_Hoog-Elten_by_Jan_van_Goyen_Mauritshuis_838.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:View_of_the_Rhine_near_Hoog-Elten_by_Jan_van_Goyen_Mauritshuis_838.jpg
+    license: Public domain
+    credit: Jan van Goyen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276108
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276108
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276108
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276108
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276108
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276108

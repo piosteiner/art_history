@@ -1,0 +1,56 @@
+public_id: 145234
+title_lang: de
+title: Waldlandschaft mit einer vom Blitz getroffenen Buche
+names:
+  - lang: en
+    role: translation
+    text: Wooded landscape
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104523017
+  - lang: nl
+    role: translation
+    text: Boslandschap
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104523017
+creator: the-other-jan-van-kessel
+created: 1669
+materials: [oil paint, canvas]
+dimensions: [118, 106]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "773"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Jan-van-Kessel/Waldlandschaft-mit-einer-vom-Blitz-getroffenen-Buche/91FCDD36434EA1487E70FCB633D2E044/
+wikidata_id: Q104523017
+metadata:
+  sources: [Wikidata Q104523017 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/28/Jan_van_Kessel_%281641%29_-_Waldlandschaft_mit_einer_vom_Blitz_getroffenen_Buche_-_773_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_van_Kessel_(1641)_-_Waldlandschaft_mit_einer_vom_Blitz_getroffenen_Buche_-_773_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: "'the other' Jan van Kessel"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104523017
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104523017
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104523017
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104523017
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104523017
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104523017

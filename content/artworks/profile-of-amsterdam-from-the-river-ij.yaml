@@ -1,0 +1,56 @@
+public_id: 143973
+title_lang: nl
+title: Profiel van Amsterdam, gezien vanaf het IJ
+names:
+  - lang: de
+    role: translation
+    text: Profil von Amsterdam vom IJ gesehen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q112299816
+  - lang: en
+    role: translation
+    text: Profile of Amsterdam  from the River IJ
+creator: claes-jansz-visscher
+created: 1611
+institution: rijksmuseum
+inventory_number: RP-P-OB-103.723
+web_url: https://www.rijksmuseum.nl/nl/collectie/RP-P-OB-103.723
+wikidata_id: Q112299816
+metadata:
+  sources: [Wikidata Q112299816 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/northern-low-countries
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q112299816
+  - type: co_creator
+    to: artist/pieter-jacobsz-bast
+    sources:
+      - accessed: 2026-12-29
+        property: P170
+        wikidata: Q112299816
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Profiel_van_Amsterdam%2C_gezien_vanaf_het_IJ%2C_RP-P-OB-103.723.jpg/1280px-Profiel_van_Amsterdam%2C_gezien_vanaf_het_IJ%2C_RP-P-OB-103.723.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Profiel_van_Amsterdam,_gezien_vanaf_het_IJ,_RP-P-OB-103.723.jpg
+    license: CC0
+    credit: Claes Janszoon Visscher II / Pieter Jacobsz Bast
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q112299816
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q112299816
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q112299816
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q112299816

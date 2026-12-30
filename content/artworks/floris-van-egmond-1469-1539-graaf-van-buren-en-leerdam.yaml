@@ -1,0 +1,75 @@
+public_id: 144397
+title_lang: nl
+title: Floris van Egmond (1469-1539), graaf van Buren en Leerdam
+names:
+  - lang: en
+    role: original
+    text: Floris van Egmond (1469-1539), Count of Buren en Leerdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276110
+  - lang: en
+    role: original
+    text: Portrait of Floris van Egmond (1469-1539), Count of Buren and Leerdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276110
+  - lang: nl
+    role: original
+    text: Portret van Floris van Egmond (1469-1539), graaf van Buren en Leerdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276110
+  - lang: de
+    role: translation
+    text: Porträt von Floris van Egmond (1469-1539), Graf v Buren und Leerdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276110
+creator: jan-gossaert
+created: 1519
+materials: [oil paint, panel]
+dimensions: [39.8, 29.3]
+institution: mauritshuis
+inventory_number: "841"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/portret-van-floris-van-egmond-14691539-841/
+wikidata_id: Q17276110
+metadata:
+  sources: [Wikidata Q17276110 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/floris-van-egmont
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17276110
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Jan_Gossaert_-_Portrait_of_Floris_van_Egmond_%281469-1539%29_-_841_-_Rijksmuseum.jpg/1280px-Jan_Gossaert_-_Portrait_of_Floris_van_Egmond_%281469-1539%29_-_841_-_Rijksmuseum.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Gossaert_-_Portrait_of_Floris_van_Egmond_(1469-1539)_-_841_-_Rijksmuseum.jpg
+    license: Public domain
+    credit: Jan Gossaert
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276110
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276110
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276110
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276110
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276110
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276110

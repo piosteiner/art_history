@@ -1,0 +1,75 @@
+public_id: 144043
+title_lang: da
+title: Mænd af Skagen en sommeraften i godt vejr
+names:
+  - lang: en
+    role: translation
+    text: Men of Skagen on a Summer Evening in Fair Weather
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18343802
+  - lang: nl
+    role: translation
+    text: Mannen van Skagen bij goed weer in de zomer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18343802
+  - lang: fr
+    role: translation
+    text: Hommes de Skagen un soir d'été par beau temps
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18343802
+creator: martinus-rorbye
+created: 1848
+materials: [oil paint, canvas]
+dimensions: [87, 124]
+institution: statens-museum-for-kunst
+inventory_number: KMS535
+web_url: https://collection.smk.dk/#/en/detail/KMS535
+wikidata_id: Q18343802
+metadata:
+  sources: [Wikidata Q18343802 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/skagen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18343802
+  - type: associated_with
+    to: movement/danish-golden-age
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18343802
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Martinus_R%C3%B8rbye%2C_M%C3%A6nd_af_Skagen_en_sommeraften_i_godt_vejr%2C_1848%2C_KMS535%2C_Statens_Museum_for_Kunst.jpg/1280px-Martinus_R%C3%B8rbye%2C_M%C3%A6nd_af_Skagen_en_sommeraften_i_godt_vejr%2C_1848%2C_KMS535%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Martinus_R%C3%B8rbye,_M%C3%A6nd_af_Skagen_en_sommeraften_i_godt_vejr,_1848,_KMS535,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Martinus Rørbye
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18343802
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18343802
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18343802
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18343802
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18343802
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18343802

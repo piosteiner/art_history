@@ -1,0 +1,18 @@
+public_id: 145084
+name: Antoine Chintreuil
+given_name: Antoine
+family_name: Chintreuil
+birth: 1814-05-15
+death: 1873-08-08
+wikidata_id: Q2615268
+metadata:
+  sources: [Wikidata Q2615268 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2615268
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2615268

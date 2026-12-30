@@ -1,0 +1,66 @@
+public_id: 144074
+title_lang: da
+title: Udsigt fra Dosseringen ved Sortedamssøen mod Nørrebro
+names:
+  - lang: nl
+    role: translation
+    text: Uitzicht vanaf Dosseringen bij het Sortedamse Meer te Nørrebro
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19630834
+  - lang: en
+    role: translation
+    text: A View of Lake Sortedam from Dosseringen Looking towards the Suburb Nørrebro outside Copenhagen
+creator: christen-kobke
+created: 1838
+materials: [oil paint, canvas]
+dimensions: [53, 71.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS359
+web_url: http://www.smk.dk/udforsk-kunsten/highlights/christen-koebke-udsigt-fra-dosseringen-ved-sortedamssoeen-mod/
+wikidata_id: Q19630834
+metadata:
+  sources: [Wikidata Q19630834 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/sortedam-dossering
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q19630834
+  - type: depicts
+    to: place/sortedam-lake
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q19630834
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Udsigt_fra_Dosseringen_ved_Sortedamss%C3%B8en_mod_N%C3%B8rrebro.jpg/1280px-Udsigt_fra_Dosseringen_ved_Sortedamss%C3%B8en_mod_N%C3%B8rrebro.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Udsigt_fra_Dosseringen_ved_Sortedamss%C3%B8en_mod_N%C3%B8rrebro.jpg
+    license: Public domain
+    credit: Christen Købke
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19630834
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19630834
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19630834
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19630834
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19630834
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19630834

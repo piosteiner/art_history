@@ -1,0 +1,83 @@
+public_id: 143606
+title_lang: nl
+title: De Vrede maant de kerken tot verdraagzaamheid
+names:
+  - lang: en
+    role: original
+    text: Peace Urging the Churches to be Tolerant
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338285
+  - lang: nl
+    role: original
+    text: Vrede maant de kerken tot verdraagzaamheid
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338285
+  - lang: en
+    role: original
+    text: Peace Urges the Churches to Tolerance
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338285
+  - lang: es
+    role: translation
+    text: La Paz insta a las iglesias a la tolerancia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338285
+created: c. 1620
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [131.5, 162.5]
+institution: rijksmuseum
+inventory_number: SK-A-4152
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4152
+wikidata_id: Q17338285
+metadata:
+  sources: [Wikidata Q17338285 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/low-countries
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17338285
+  - type: depicts_person
+    to: person/john-calvin
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17338285
+  - type: depicts_person
+    to: person/martin-luther
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17338285
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/De_Vrede_maant_de_kerken_tot_verdraagzaamheid_Rijksmuseum_SK-A-4152.jpeg/1280px-De_Vrede_maant_de_kerken_tot_verdraagzaamheid_Rijksmuseum_SK-A-4152.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:De_Vrede_maant_de_kerken_tot_verdraagzaamheid_Rijksmuseum_SK-A-4152.jpeg
+    license: Public domain
+    credit: Anonymous
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17338285
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17338285
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17338285
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17338285
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17338285

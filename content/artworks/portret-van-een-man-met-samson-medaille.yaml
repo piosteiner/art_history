@@ -1,0 +1,69 @@
+public_id: 144390
+title_lang: nl
+title: Portret van een man met Samson-medaille
+names:
+  - text: Portrait of a Man in a Red Hat with a Red Carnation
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276059
+  - lang: en
+    role: translation
+    text: Portrait of a Man with a Samson Medal
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276059
+  - lang: nl
+    role: original
+    text: Portret van een man met een Samson-medaille op zijn muts
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276059
+  - lang: fr
+    role: translation
+    text: Portrait d'un homme coiffé d'une toque écarlate
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276059
+  - lang: de
+    role: translation
+    text: Porträt eines Mannes mit einer Samson Medaille
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276059
+created: 1515/1530
+created_label: c. 16th century
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [33.8, 24.4]
+institution: mauritshuis
+inventory_number: "752"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/portret-van-een-man-met-samsonmedaille-752/
+wikidata_id: Q17276059
+metadata:
+  sources: [Wikidata Q17276059 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Voorheen_toegeschreven_aan_Meester_van_het_Brandon-portret_-_Portrait_of_a_Man_with_a_Samson_Medal_-_752_-_Mauritshuis.jpg/1280px-Voorheen_toegeschreven_aan_Meester_van_het_Brandon-portret_-_Portrait_of_a_Man_with_a_Samson_Medal_-_752_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Voorheen_toegeschreven_aan_Meester_van_het_Brandon-portret_-_Portrait_of_a_Man_with_a_Samson_Medal_-_752_-_Mauritshuis.jpg
+    license: Public domain
+    credit: School of Southern Netherlands
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276059
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276059
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276059
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276059
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276059

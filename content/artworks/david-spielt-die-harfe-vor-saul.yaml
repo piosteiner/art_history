@@ -1,0 +1,88 @@
+public_id: 145008
+title_lang: de
+title: David spielt die Harfe vor Saul
+names:
+  - lang: en
+    role: original
+    text: David Playing the Harp in front of Saul
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9202853
+  - lang: nl
+    role: translation
+    text: David speelt harp voor Saul
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9202853
+  - lang: fr
+    role: translation
+    text: David jouant de la harpe devant Saül
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9202853
+  - lang: ru
+    role: translation
+    text: Давид, играющий на арфе перед Саулом
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9202853
+creator: rembrandt
+created: c. 1630
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [62, 50]
+institution: stadelsches-kunstinstitut
+inventory_number: "498"
+web_url: https://sammlung.staedelmuseum.de/en/work/david-playing-the-harp-in-front-of-saul
+wikidata_id: Q9202853
+metadata:
+  sources: [Wikidata Q9202853 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/david
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q9202853
+  - type: depicts_person
+    to: person/saul
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q9202853
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q9202853
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/80/Saul_and_David_rembrandt.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Saul_and_David_rembrandt.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q9202853
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q9202853
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q9202853
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q9202853
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q9202853
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q9202853

@@ -1,0 +1,23 @@
+public_id: 143561
+name: Isaac Massa
+given_name: Isaac
+family_name: Massa
+kind: person
+birth: 1586-10-07
+death: 1643
+wikidata_id: Q93394
+metadata:
+  sources: [Wikidata Q93394 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q93394
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q93394
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q93394

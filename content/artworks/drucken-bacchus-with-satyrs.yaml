@@ -1,0 +1,60 @@
+public_id: 143952
+title_lang: nl
+title: Dronken Bacchus met saters
+names:
+  - lang: de
+    role: translation
+    text: Betrunkener Bacchus mit Satyrn
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q98227963
+  - lang: en
+    role: translation
+    text: Drucken Bacchus with Satyrs
+creator: pieter-soutman
+created: 1642
+materials: [paper]
+dimensions: [44.5, 49.1]
+institution: rijksmuseum
+inventory_number: RP-P-H-OB-75.556
+web_url: https://www.rijksmuseum.nl/en/collection/RP-P-H-OB-75.556
+wikidata_id: Q98227963
+metadata:
+  sources: [Wikidata Q98227963 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q98227963
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Dronken_Bacchus_met_saters%2C_RP-P-H-OB-75.556.jpg/1280px-Dronken_Bacchus_met_saters%2C_RP-P-H-OB-75.556.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Dronken_Bacchus_met_saters,_RP-P-H-OB-75.556.jpg
+    license: CC0
+    credit: After Peter Paul Rubens / Pieter Soutman
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q98227963
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q98227963
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q98227963
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q98227963
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q98227963
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q98227963

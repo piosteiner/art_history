@@ -1,0 +1,18 @@
+public_id: 143559
+name: Titus van Rijn
+given_name: Titus
+family_name: van Rijn
+birth: 1641-09-22
+death: 1668-09-07
+wikidata_id: Q200817
+metadata:
+  sources: [Wikidata Q200817 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q200817
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q200817

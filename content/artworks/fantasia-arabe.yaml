@@ -1,0 +1,50 @@
+public_id: 145059
+title_lang: de
+title: Fantasia arabe
+names:
+  - lang: en
+    role: original
+    text: Arab Fantasia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19820263
+creator: eugene-delacroix
+created: 1833
+materials: [oil paint, canvas]
+dimensions: [60.5, 74.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "1466"
+web_url: https://staedelmuseum.de/go/ds/1466
+wikidata_id: Q19820263
+metadata:
+  sources: [Wikidata Q19820263 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Fantasia_arabe_%28SM_1466%29.png/1280px-Fantasia_arabe_%28SM_1466%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Fantasia_arabe_(SM_1466).png
+    license: PDM-owner
+    credit: Eugène Delacroix
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19820263
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19820263
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19820263
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19820263
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19820263
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19820263

@@ -1,0 +1,67 @@
+public_id: 145057
+title_lang: de
+title: Stillleben mit Saxofonen
+names:
+  - lang: en
+    role: original
+    text: Still Life with Saxophones
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64789679
+  - lang: de
+    role: original
+    text: Großes Stilleben mit Musikinstrumenten
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64789679
+  - text: Large Still Life with Musical Instruments
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64789679
+creator: max-beckmann
+created: 1926
+materials: [oil paint, canvas]
+dimensions: [85.5, 195.3]
+institution: stadelsches-kunstinstitut
+inventory_number: SG 1159
+web_url: https://sammlung.staedelmuseum.de/en/work/still-life-with-saxophones
+wikidata_id: Q64789679
+metadata:
+  sources: [Wikidata Q64789679 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/frankfurt
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q64789679
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Max_Beckmann%2C_Stillleben_mit_Saxofonen%2C_1926.png/1280px-Max_Beckmann%2C_Stillleben_mit_Saxofonen%2C_1926.png
+    source_url: https://commons.wikimedia.org/wiki/File:Max_Beckmann,_Stillleben_mit_Saxofonen,_1926.png
+    license: Public domain
+    credit: Max Beckmann
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64789679
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64789679
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64789679
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64789679
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64789679
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64789679

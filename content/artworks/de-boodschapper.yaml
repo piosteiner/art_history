@@ -1,0 +1,56 @@
+public_id: 144375
+title_lang: nl
+title: De boodschapper
+names:
+  - lang: en
+    role: original
+    text: The Messenger
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q15991785
+  - lang: de
+    role: translation
+    text: Der Brief, Interieur mit drei Personen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q15991785
+creator: jan-verkolje
+created: 1674
+materials: [oil paint, canvas]
+dimensions: [59.7, 53.4]
+institution: mauritshuis
+inventory_number: "865"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/de-boodschapper-t-kan-verkeren-865/
+wikidata_id: Q15991785
+metadata:
+  sources: [Wikidata Q15991785 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Jan_Verkolje_%28I%29_002.jpg/1280px-Jan_Verkolje_%28I%29_002.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Verkolje_(I)_002.jpg
+    license: Public domain
+    credit: Jan Verkolje
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q15991785
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q15991785
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q15991785
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q15991785
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q15991785
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q15991785

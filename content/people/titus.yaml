@@ -1,0 +1,21 @@
+public_id: 144701
+name: Titus
+kind: person
+birth: 39-12-28
+death: 81-09-11
+wikidata_id: Q1421
+metadata:
+  sources: [Wikidata Q1421 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1421
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1421
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1421

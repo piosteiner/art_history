@@ -1,0 +1,111 @@
+public_id: 143564
+title_lang: nl
+title: Portret van een vrouw, mogelijk Maria Trip
+names:
+  - lang: en
+    role: original
+    text: Portrait of a Woman, Possibly Maria Trip
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4373336
+  - lang: en
+    role: original
+    text: Portrait of Maria Trip
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4373336
+  - lang: nl
+    role: original
+    text: Portret van Maria Trip
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4373336
+  - lang: fr
+    role: translation
+    text: Portrait de Maria Trip
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4373336
+  - lang: de
+    role: translation
+    text: Porträt von Maria Trip
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4373336
+  - lang: it
+    role: translation
+    text: Ritratto di Maria Trip
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4373336
+  - lang: es
+    role: translation
+    text: Retrato de Maria Trip
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4373336
+  - lang: ja
+    role: translation
+    text: マリア・トリップの肖像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4373336
+  - lang: ru
+    role: translation
+    text: Портрет Марии Трип
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4373336
+creator: rembrandt
+created: 1639
+materials: [oil paint, poplar panel]
+dimensions: [107, 82]
+institution: rijksmuseum
+inventory_number: SK-C-597
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-597
+wikidata_id: Q4373336
+metadata:
+  sources: [Wikidata Q4373336 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/maria-trip
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q4373336
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q4373336
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Portret_van_een_vrouw%2C_mogelijk_Maria_Trip_Rijksmuseum_SK-C-597.jpeg/1280px-Portret_van_een_vrouw%2C_mogelijk_Maria_Trip_Rijksmuseum_SK-C-597.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Portret_van_een_vrouw,_mogelijk_Maria_Trip_Rijksmuseum_SK-C-597.jpeg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q4373336
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q4373336
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q4373336
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q4373336
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q4373336
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q4373336

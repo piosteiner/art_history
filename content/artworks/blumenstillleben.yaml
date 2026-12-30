@@ -1,0 +1,56 @@
+public_id: 145047
+title_lang: de
+title: Blumenstillleben
+names:
+  - lang: en
+    role: original
+    text: Still Life with Bouquet of Flowers, 1698
+  - lang: nl
+    role: translation
+    text: Bloemen in een glazen vaas, met een rups, op een marmeren tafel
+  - lang: de
+    role: original
+    text: Blumenstrauß in einer bauchigen Flasche
+  - lang: en
+    role: translation
+    text: Still Life with Bouquet of Flowers
+creator: rachel-ruysch
+created: 1698
+materials: [oil paint, canvas]
+dimensions: [58.3, 44.7]
+institution: stadelsches-kunstinstitut
+inventory_number: "540"
+web_url: https://sammlung.staedelmuseum.de/en/work/still-life-with-bouquet-of-flowers
+wikidata_id: Q61278430
+metadata:
+  sources: [Wikidata Q61278430 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Rachel_Ruysch_-_Flowers_in_a_Glass_Vase%2C_St%C3%A4del.jpg/1280px-Rachel_Ruysch_-_Flowers_in_a_Glass_Vase%2C_St%C3%A4del.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rachel_Ruysch_-_Flowers_in_a_Glass_Vase,_St%C3%A4del.jpg
+    license: Public domain
+    credit: Rachel Ruysch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q61278430
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q61278430
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q61278430
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q61278430
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q61278430
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q61278430

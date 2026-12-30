@@ -1,0 +1,147 @@
+public_id: 143547
+title_lang: nl
+title: De waardijns van het Amsterdamse lakenbereidersgilde, bekend als ‘De Staalmeesters’
+names:
+  - lang: en
+    role: original
+    text: The Sampling Officials of the Amsterdam Drapers’ Guild, Known as ‘The Syndics’
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - text: The Wardens of the Amsterdam Drapers’ Guild, Known as ‘The Syndics’
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - text: De Staalmeesters
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - text: The Sampling Officials
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - text: Sampling Officials of the Drapers' Guild
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - text: The Syndics of the Amsterdam Drapers' Guild 1662
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - text: The Staalmeesters
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - text: Syndics of the Drapers’ Guild (The Staalmeesters)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - text: Syndics of the Drapers’ Guild
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - text: Staalmeesters
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - lang: en
+    role: original
+    text: Syndics of the Drapers' Guild
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - lang: fr
+    role: translation
+    text: Le Syndic de la guilde des drapiers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - lang: de
+    role: translation
+    text: Die Vorsteher der Tuchmacherzunft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - lang: it
+    role: translation
+    text: Sei sindaci dei drappieri di Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - lang: es
+    role: translation
+    text: Los síndicos de los pañeros
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - lang: ja
+    role: translation
+    text: 布地商組合の見本調査官たち
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - lang: zh
+    role: translation
+    text: 布商行会理事
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - lang: ko
+    role: translation
+    text: 직물 길드 이사회
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+  - lang: ru
+    role: translation
+    text: Синдики
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1170480
+creator: rembrandt
+created: 1662
+materials: [oil paint, canvas]
+dimensions: [191.5, 279]
+institution: rijksmuseum
+inventory_number: SK-C-6
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-6
+wikidata_id: Q1170480
+metadata:
+  sources: [Wikidata Q1170480 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q1170480
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg/1280px-Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_(waardijns)_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q1170480
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q1170480
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q1170480
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q1170480
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q1170480
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q1170480

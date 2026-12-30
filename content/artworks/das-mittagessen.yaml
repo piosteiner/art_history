@@ -1,0 +1,80 @@
+public_id: 144962
+title_lang: de
+title: Das Mittagessen
+names:
+  - lang: fr
+    role: translation
+    text: Déjeuner
+  - lang: ja
+    role: translation
+    text: 午餐
+  - lang: en
+    role: translation
+    text: The Luncheon
+creator: claude-monet
+created: 1868/1869
+created_label: c. 1860s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [231.5, 151.5]
+institution: stadelsches-kunstinstitut
+inventory_number: SG 170
+web_url: https://staedelmuseum.de/go/ds/sg170
+wikidata_id: Q12900365
+metadata:
+  sources: [Wikidata Q12900365 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/etretat
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q12900365
+  - type: depicts
+    to: artwork/yablonska-bread
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q12900365
+  - type: depicts_person
+    to: person/camille-doncieux
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q12900365
+  - type: depicts_person
+    to: person/jean-monet
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q12900365
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Claude_Monet_-_The_Luncheon_-_Google_Art_Project.jpg/1280px-Claude_Monet_-_The_Luncheon_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Luncheon_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Claude Monet
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q12900365
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q12900365
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q12900365
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q12900365
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q12900365
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q12900365

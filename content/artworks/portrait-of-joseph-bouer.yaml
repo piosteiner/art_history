@@ -1,0 +1,47 @@
+public_id: 143924
+title_lang: nl
+title: Portret van Joseph Bouër, koopman te Genua
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Joseph Bouër
+creator: jean-etienne-liotard
+created: 1746
+materials: [pastel crayon, parchment]
+dimensions: [62.6, 49]
+institution: rijksmuseum
+inventory_number: SK-A-232
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-232
+wikidata_id: Q17319960
+metadata:
+  sources: [Wikidata Q17319960 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Jean-%C3%89tienne_Liotard_-_Portret_van_Monsieur_Bo%C3%A8re%2C_koopman_te_Genua.jpg/1280px-Jean-%C3%89tienne_Liotard_-_Portret_van_Monsieur_Bo%C3%A8re%2C_koopman_te_Genua.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jean-%C3%89tienne_Liotard_-_Portret_van_Monsieur_Bo%C3%A8re,_koopman_te_Genua.jpg
+    license: Public domain
+    credit: Jean-Étienne Liotard
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319960
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319960
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319960
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319960
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319960
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319960

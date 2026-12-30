@@ -1,0 +1,43 @@
+public_id: 144249
+title_lang: da
+title: Kristus velsigner børnene
+names:
+  - lang: de
+    role: translation
+    text: Christus segnet die Kinder
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278608
+  - lang: en
+    role: translation
+    text: Christ Blessing the Children
+creator: lucas-cranach-the-elder
+dimensions: [56.5, 74]
+institution: statens-museum-for-kunst
+inventory_number: KMS2087
+web_url: https://collection.smk.dk/#/en/detail/KMS2087
+wikidata_id: Q20278608
+metadata:
+  sources: [Wikidata Q20278608 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Lucas_Cranach_d.%C3%84._-_Christ_Blessing_the_Children_-_KMS2087_-_Statens_Museum_for_Kunst.jpg/1280px-Lucas_Cranach_d.%C3%84._-_Christ_Blessing_the_Children_-_KMS2087_-_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Christ_Blessing_the_Children_-_KMS2087_-_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Lucas Cranach the Elder
+sources:
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20278608
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20278608
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20278608
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20278608

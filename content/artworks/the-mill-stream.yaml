@@ -1,0 +1,55 @@
+public_id: 144111
+title_lang: da
+title: Mølleåen
+names:
+  - lang: ru
+    role: translation
+    text: Мельничный ручей (картина)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20441019
+  - lang: en
+    role: translation
+    text: The Mill Stream
+creator: john-constable
+created: 1791/1837
+dimensions: [31.5, 49]
+institution: statens-museum-for-kunst
+inventory_number: KMS3094
+web_url: https://collection.smk.dk/#/detail/KMS3094
+wikidata_id: Q20441019
+metadata:
+  sources: [Wikidata Q20441019 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/willy-lott-s-cottage
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20441019
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/4b/John_Constable_-_The_Mill_Stream_-_KMS3094_-_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:John_Constable_-_The_Mill_Stream_-_KMS3094_-_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: John Constable
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20441019
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20441019
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20441019
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20441019
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20441019

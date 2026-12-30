@@ -1,0 +1,18 @@
+public_id: 143874
+name: Jan Abrahamsz Beerstraaten
+given_name: Jan Abrahamsz
+family_name: Beerstraaten
+birth: 1622-03-01
+death: 1666-07-01
+wikidata_id: Q2604246
+metadata:
+  sources: [Wikidata Q2604246 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2604246
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2604246

@@ -1,0 +1,152 @@
+public_id: 144307
+title_lang: nl
+title: Gezicht op Delft
+names:
+  - lang: en
+    role: original
+    text: View of Delft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q523974
+  - lang: fr
+    role: translation
+    text: Vue de Delft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q523974
+  - lang: de
+    role: translation
+    text: Ansicht von Delft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q523974
+  - lang: it
+    role: translation
+    text: Veduta di Delft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q523974
+  - lang: es
+    role: translation
+    text: Vista de Delft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q523974
+  - lang: ja
+    role: translation
+    text: デルフト眺望
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q523974
+  - lang: zh
+    role: translation
+    text: 台夫特風景
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q523974
+  - lang: ko
+    role: translation
+    text: 델프트 풍경
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q523974
+  - lang: ru
+    role: translation
+    text: Вид Делфта
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q523974
+creator: johannes-vermeer
+created: 1660/1661
+created_label: c. 1660s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [96.5, 115.7]
+institution: mauritshuis
+inventory_number: "92"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/gezicht-op-delft-92/
+wikidata_id: Q523974
+metadata:
+  sources: [Wikidata Q523974 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/delft
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q523974
+  - type: created_in
+    to: place/stadsherberg-buyten
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q523974
+  - type: depicts
+    to: place/delft
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q523974
+  - type: depicts
+    to: place/kolk
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q523974
+  - type: depicts
+    to: place/nieuwe-kerk-delft
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q523974
+  - type: depicts
+    to: place/rotterdamse-poort
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q523974
+  - type: depicts
+    to: place/schiedamse-poort
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q523974
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q523974
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Johannes_Vermeer_-_View_of_Delft_-_92_-_Mauritshuis.jpg/1280px-Johannes_Vermeer_-_View_of_Delft_-_92_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_View_of_Delft_-_92_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Johannes Vermeer
+identifiers:
+  gnd: 4440057-3
+  viaf: "180478765"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q523974
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q523974
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q523974
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q523974
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q523974
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q523974

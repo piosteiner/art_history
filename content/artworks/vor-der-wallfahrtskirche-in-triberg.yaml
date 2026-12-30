@@ -1,0 +1,56 @@
+public_id: 145169
+title_lang: de
+title: Vor der Wallfahrtskirche in Triberg
+names:
+  - lang: en
+    role: translation
+    text: In front of the pilgrimage church in Triberg
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104525432
+  - lang: fr
+    role: translation
+    text: Devant l'église de pèlerinage de Triberg
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104525432
+creator: wilhelm-hasemann
+created: 1891
+materials: [oil paint, canvas]
+dimensions: [153, 120]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "827"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Wilhelm-Gustav-Friedrich-Hasemann/Vor-der-Wallfahrtskirche-in-Triberg/BAB9AE7F42A4BBCE4533929F29B6AD18/
+wikidata_id: Q104525432
+metadata:
+  sources: [Wikidata Q104525432 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Vor_der_Wallfahrtskirche_in_Triberg%2C_Wilhelm_Hasemann.jpg/1280px-Vor_der_Wallfahrtskirche_in_Triberg%2C_Wilhelm_Hasemann.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vor_der_Wallfahrtskirche_in_Triberg,_Wilhelm_Hasemann.jpg
+    license: Public domain
+    credit: Wilhelm Hasemann
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104525432
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104525432
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104525432
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104525432
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104525432
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104525432

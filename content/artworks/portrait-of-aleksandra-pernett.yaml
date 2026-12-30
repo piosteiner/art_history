@@ -1,0 +1,61 @@
+public_id: 144804
+title_lang: pl
+title: Portret Aleksandry z Pernettów
+names:
+  - lang: fr
+    role: translation
+    text: Portrait d'Aleksandra Pernett.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28874461
+  - lang: en
+    role: translation
+    text: Portrait of Aleksandra Pernett.
+creator: louis-francois-marteau
+created: c. 1780
+created_span: uncertain
+materials: [pastel crayon, parchment]
+dimensions: [38, 28]
+institution: national-museum-in-warsaw
+inventory_number: "181367"
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=32629&show_nav=true&full_screen=true#
+wikidata_id: Q28874461
+metadata:
+  sources: [Wikidata Q28874461 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/aleksandra-zajaczkowa
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q28874461
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Marteau_Aleksandra_Pernett.jpg/1280px-Marteau_Aleksandra_Pernett.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Marteau_Aleksandra_Pernett.jpg
+    license: Public domain
+    credit: Louis-François Marteau
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q28874461
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q28874461
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q28874461
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q28874461
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q28874461
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q28874461

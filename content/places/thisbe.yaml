@@ -1,0 +1,16 @@
+public_id: 145115
+name: Thisbe
+kind: site
+location: [22.96833, 38.25972]
+wikidata_id: Q57374186
+metadata:
+  sources: [Wikidata Q57374186 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q57374186
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q57374186

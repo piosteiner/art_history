@@ -1,0 +1,16 @@
+public_id: 144044
+name: Skagen
+kind: settlement
+location: [10.58778, 57.72222]
+wikidata_id: Q215177
+metadata:
+  sources: [Wikidata Q215177 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q215177
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q215177

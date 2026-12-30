@@ -1,0 +1,78 @@
+public_id: 144700
+title_lang: pl
+title: Cesarz Tytus nadaje prawa Rzymowi
+names:
+  - lang: pl
+    role: original
+    text: Cesarz Tytus nadaje prawa Rzymianom
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22916438
+  - lang: en
+    role: original
+    text: Emperor Titus granting rights to Rome
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22916438
+  - lang: fr
+    role: translation
+    text: Empereur Titus donnant droit à Rome
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22916438
+  - lang: de
+    role: translation
+    text: Kaiser Titus verleiht Rom das Recht
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22916438
+  - lang: en
+    role: translation
+    text: Emperor Titus granting rights to the Romans
+creator: franciszek-smuglewicz
+created: 1785
+materials: [oil paint, canvas]
+dimensions: [161, 138]
+institution: national-museum-in-warsaw
+inventory_number: MP 3174
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=3605&show_nav=true
+wikidata_id: Q22916438
+metadata:
+  sources: [Wikidata Q22916438 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/titus
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q22916438
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Smuglewicz_Emperor_Titus.jpg/1280px-Smuglewicz_Emperor_Titus.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Smuglewicz_Emperor_Titus.jpg
+    license: Public domain
+    credit: Franciszek Smuglewicz
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q22916438
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q22916438
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q22916438
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q22916438
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q22916438
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q22916438

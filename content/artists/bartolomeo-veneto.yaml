@@ -1,0 +1,18 @@
+public_id: 144976
+name: Bartolomeo Veneto
+given_name: Bartolomeo
+family_name: Veneto
+birth: 1502
+death: 1555
+wikidata_id: Q809520
+metadata:
+  sources: [Wikidata Q809520 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q809520
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q809520

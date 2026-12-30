@@ -1,0 +1,62 @@
+public_id: 144538
+title_lang: fi
+title: Talvimaisema Myllykylästä
+names:
+  - lang: en
+    role: original
+    text: Winter Landscape, Myllykylä
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5494828
+  - lang: sv
+    role: original
+    text: Vinterlandskap från Myllykylä
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5494828
+  - lang: fr
+    role: translation
+    text: Paysage d'hiver, Myllykylä
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5494828
+creator: pekka-halonen
+created: 1896
+materials: [oil paint, canvas]
+dimensions: [69, 48]
+institution: finnish-national-gallery
+inventory_number: A II 1438
+web_url: http://kokoelmat.fng.fi/app?si=A+II+1438
+wikidata_id: Q5494828
+metadata:
+  sources: [Wikidata Q5494828 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Pekka_Halonen_-_Talvimaisema_Myllykyl%C3%A4st%C3%A4_%281896%29.jpg/1280px-Pekka_Halonen_-_Talvimaisema_Myllykyl%C3%A4st%C3%A4_%281896%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pekka_Halonen_-_Talvimaisema_Myllykyl%C3%A4st%C3%A4_(1896).jpg
+    license: Public domain
+    credit: Pekka Halonen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q5494828
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q5494828
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q5494828
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q5494828
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q5494828
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q5494828

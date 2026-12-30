@@ -1,0 +1,68 @@
+public_id: 145142
+title_lang: de
+title: Römischer Ringkampf
+names:
+  - lang: en
+    role: translation
+    text: The Wrestling Match
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16038453
+  - lang: nl
+    role: translation
+    text: Worstelwedstrijd met toeschouwers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16038453
+  - lang: fr
+    role: translation
+    text: Le Combat de lutteurs
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16038453
+  - lang: it
+    role: translation
+    text: Lottatori romani
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16038453
+creator: michiel-sweerts
+created: 1648
+materials: [oil paint, canvas]
+dimensions: [86, 128]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2496"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Michiel-Sweerts/Römischer-Ringkampf/EBF467584E898512CD19C78631297557/
+wikidata_id: Q16038453
+metadata:
+  sources: [Wikidata Q16038453 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/fa/Sweerts%2C_Michael_-1649-_-_Wrestling_Match.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Sweerts,_Michael_-1649-_-_Wrestling_Match.jpg
+    license: Public domain
+    credit: Michiel Sweerts
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q16038453
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q16038453
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q16038453
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q16038453
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q16038453
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q16038453

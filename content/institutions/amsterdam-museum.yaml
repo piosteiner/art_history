@@ -1,0 +1,16 @@
+public_id: 144369
+name: Amsterdam Museum
+kind: museum
+founded: 1926
+wikidata_id: Q1820897
+metadata:
+  sources: [Wikidata Q1820897 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1820897
+  founded:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q1820897

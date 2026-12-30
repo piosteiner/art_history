@@ -1,0 +1,16 @@
+public_id: 144911
+name: Genneper Watermolen
+kind: site
+location: [5.47, 51.42306]
+wikidata_id: Q1969755
+metadata:
+  sources: [Wikidata Q1969755 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1969755
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1969755

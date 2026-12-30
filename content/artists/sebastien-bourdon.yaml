@@ -1,0 +1,18 @@
+public_id: 143897
+name: Sébastien Bourdon
+given_name: Sébastien
+family_name: Bourdon
+birth: 1616-02-02
+death: 1671-05-08
+wikidata_id: Q553795
+metadata:
+  sources: [Wikidata Q553795 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q553795
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q553795

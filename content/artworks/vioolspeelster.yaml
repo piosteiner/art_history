@@ -1,0 +1,80 @@
+public_id: 144347
+title_lang: nl
+title: Vioolspeelster
+names:
+  - lang: en
+    role: original
+    text: The Violin Player
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276273
+  - lang: nl
+    role: original
+    text: De vioolspeelster
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276273
+  - lang: fr
+    role: translation
+    text: La Violoniste
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276273
+  - lang: de
+    role: translation
+    text: Die Geigerin
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276273
+  - lang: es
+    role: translation
+    text: El violinista
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276273
+  - lang: ja
+    role: translation
+    text: ヴァイオリン弾き (ホントホルスト)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276273
+creator: gerard-van-honthorst
+created: 1626
+materials: [oil paint, canvas]
+dimensions: [84.5, 66.1]
+institution: mauritshuis
+inventory_number: "1107"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/vioolspeelster-1107/
+wikidata_id: Q17276273
+metadata:
+  sources: [Wikidata Q17276273 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/The_Violin_Player_by_Gerard_van_Honthorst_Mauritshuis_1107.jpg/1280px-The_Violin_Player_by_Gerard_van_Honthorst_Mauritshuis_1107.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:The_Violin_Player_by_Gerard_van_Honthorst_Mauritshuis_1107.jpg
+    license: Public domain
+    credit: Gerard van Honthorst
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276273
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276273
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276273
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276273
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276273
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276273

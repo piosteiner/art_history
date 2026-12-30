@@ -1,0 +1,56 @@
+public_id: 143939
+title_lang: nl
+title: Landschap met koeien, schapen en herderin
+names:
+  - lang: en
+    role: original
+    text: Landscape with cattle, sheep and a shepherdess
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17323864
+  - lang: fr
+    role: translation
+    text: Paysage avec des vaches
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17323864
+creator: jean-etienne-liotard
+created: 1761
+materials: [pastel crayon, parchment]
+dimensions: [37, 46]
+institution: rijksmuseum
+inventory_number: SK-A-1196
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-1196
+wikidata_id: Q17323864
+metadata:
+  sources: [Wikidata Q17323864 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Jean-%C3%89tienne_Liotard_-_Landschap_met_koeien%2C_schapen_en_herderin.jpg/1280px-Jean-%C3%89tienne_Liotard_-_Landschap_met_koeien%2C_schapen_en_herderin.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jean-%C3%89tienne_Liotard_-_Landschap_met_koeien,_schapen_en_herderin.jpg
+    license: Public domain
+    credit: Jean-Étienne Liotard
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17323864
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17323864
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17323864
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17323864
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17323864
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17323864

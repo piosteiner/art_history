@@ -1,0 +1,99 @@
+public_id: 143610
+title_lang: nl
+title: De vrolijke drinker
+names:
+  - lang: en
+    role: original
+    text: The Jolly Drinker
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324463
+  - text: Pekelharing
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324463
+  - text: The Jolly Toper
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324463
+  - text: The Merry Drinker
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324463
+  - lang: fr
+    role: translation
+    text: Le Joyeux Buveur
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324463
+  - lang: de
+    role: translation
+    text: Der fröhliche Trinker
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324463
+  - lang: it
+    role: translation
+    text: Il bevitore allegro
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324463
+  - lang: es
+    role: translation
+    text: El alegre bebedor
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324463
+  - lang: ja
+    role: translation
+    text: 陽気な酒飲み (レイステル)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324463
+creator: judith-leyster
+created: 1629
+materials: [canvas, oil paint]
+dimensions: [87, 81.5]
+institution: rijksmuseum
+inventory_number: SK-A-1685
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-1685
+wikidata_id: Q17324463
+metadata:
+  sources: [Wikidata Q17324463 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17324463
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/De_vrolijke_drinker_Rijksmuseum_SK-A-1685.jpeg/1280px-De_vrolijke_drinker_Rijksmuseum_SK-A-1685.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:De_vrolijke_drinker_Rijksmuseum_SK-A-1685.jpeg
+    license: Public domain
+    credit: Judith Leyster
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17324463
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17324463
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17324463
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17324463
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17324463
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17324463

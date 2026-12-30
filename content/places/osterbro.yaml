@@ -1,0 +1,16 @@
+public_id: 144097
+name: Østerbro
+kind: site
+location: [12.56905, 55.70656]
+wikidata_id: Q308345
+metadata:
+  sources: [Wikidata Q308345 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q308345
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q308345

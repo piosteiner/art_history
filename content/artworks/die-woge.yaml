@@ -1,0 +1,63 @@
+public_id: 145065
+title_lang: de
+title: Die Woge
+names:
+  - lang: en
+    role: original
+    text: The Wave
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19820272
+  - lang: fr
+    role: translation
+    text: La Vague
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19820272
+parent: the-wave
+creator: gustave-courbet
+created: 1869/1870
+created_label: c. 1860s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [65.6, 92.4]
+institution: stadelsches-kunstinstitut
+inventory_number: "1433"
+web_url: https://staedelmuseum.de/go/ds/1433
+wikidata_id: Q19820272
+metadata:
+  sources: [Wikidata Q19820272 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/The_Wave_%28SM_1433%29.png/1280px-The_Wave_%28SM_1433%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:The_Wave_(SM_1433).png
+    license: PDM-owner
+    credit: Gustave Courbet
+sources:
+  parent:
+    - accessed: 2026-12-29
+      property: P179
+      wikidata: Q19820272
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19820272
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19820272
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19820272
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19820272
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19820272
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19820272

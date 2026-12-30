@@ -1,0 +1,113 @@
+public_id: 143556
+title_lang: nl
+title: Het Sint-Nicolaasfeest
+names:
+  - lang: en
+    role: original
+    text: The Feast of St Nicholas
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q764831
+  - lang: en
+    role: original
+    text: The Feast of Saint Nicholas
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q764831
+  - lang: nl
+    role: original
+    text: Het Sint Nicolaasfeest
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q764831
+  - lang: fr
+    role: translation
+    text: La Fête de la Saint-Nicolas
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q764831
+  - lang: de
+    role: translation
+    text: Fest des hl.Nikolaus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q764831
+  - lang: it
+    role: translation
+    text: La festa di San Nicola
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q764831
+  - lang: es
+    role: translation
+    text: La fiesta de San Nicolás
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q764831
+  - lang: ja
+    role: translation
+    text: 聖ニコラウスのお祭り
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q764831
+  - lang: zh
+    role: translation
+    text: 圣尼古拉斯节的盛宴
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q764831
+  - lang: ru
+    role: translation
+    text: Праздник святого Николая
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q764831
+creator: jan-steen
+created: 1665/1668
+created_label: c. 1660s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [82, 70.5]
+institution: rijksmuseum
+inventory_number: SK-A-385
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-385
+wikidata_id: Q764831
+metadata:
+  sources: [Wikidata Q764831 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q764831
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Jan_Havicksz._Steen_%E2%80%93_Het_Sint-Nicolaasfeest_%E2%80%93_Google_Art_Project.jpg/1280px-Jan_Havicksz._Steen_%E2%80%93_Het_Sint-Nicolaasfeest_%E2%80%93_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Havicksz._Steen_%E2%80%93_Het_Sint-Nicolaasfeest_%E2%80%93_Google_Art_Project.jpg
+    license: Public domain
+    credit: Jan Steen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q764831
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q764831
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q764831
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q764831
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q764831
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q764831

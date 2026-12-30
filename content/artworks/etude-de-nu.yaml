@@ -1,0 +1,105 @@
+public_id: 144005
+title_lang: fr
+title: Étude de nu
+names:
+  - text: Woman Sewing
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4528214
+  - text: Suzanne sewing
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4528214
+  - lang: en
+    role: translation
+    text: Study of a Nude
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4528214
+  - lang: fr
+    role: original
+    text: Femme cousant
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4528214
+  - lang: de
+    role: translation
+    text: Aktstudie
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4528214
+  - lang: it
+    role: translation
+    text: Nudo di donna che cuce
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4528214
+  - lang: es
+    role: translation
+    text: Estudio de un desnudo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4528214
+  - lang: ko
+    role: translation
+    text: 누드 습작
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4528214
+  - lang: ru
+    role: translation
+    text: Шьющая женщина
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4528214
+creator: paul-gauguin
+created: 1880
+materials: [oil paint, canvas]
+dimensions: [114.5, 79.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS3453
+web_url: https://collection.smk.dk/#/en/detail/KMS3453
+wikidata_id: Q4528214
+metadata:
+  sources: [Wikidata Q4528214 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/impressionism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q4528214
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Paul_Gauguin_001.jpg/1280px-Paul_Gauguin_001.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Gauguin_001.jpg
+    license: Public domain
+    credit: Paul Gauguin
+numbers:
+  - number: MIN smk-3453
+    institution: ny-carlsberg-glyptotek
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q4528214
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q4528214
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q4528214
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q4528214
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q4528214
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q4528214

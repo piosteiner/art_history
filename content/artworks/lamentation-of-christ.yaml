@@ -1,0 +1,83 @@
+public_id: 144760
+title_lang: pl
+title: Opłakiwanie Chrystusa
+names:
+  - text: Mourning of Christ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21558889
+  - lang: nl
+    role: translation
+    text: Beweining van Christus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21558889
+  - lang: fr
+    role: translation
+    text: La Déploration du Christ (détail).
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21558889
+  - lang: de
+    role: translation
+    text: Beweinung Christi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21558889
+  - lang: it
+    role: translation
+    text: Lamentatione di Christo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21558889
+  - lang: en
+    role: translation
+    text: Lamentation of Christ
+creator: pasqualino-di-niccolo
+created: 1490s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [68, 75]
+institution: national-museum-in-warsaw
+inventory_number: M.Ob.5 (6) MNW
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=21260&show_nav=true
+wikidata_id: Q21558889
+metadata:
+  sources: [Wikidata Q21558889 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21558889
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/91/Veneziano_Lamentation_of_Christ.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Veneziano_Lamentation_of_Christ.jpg
+    license: Public domain
+    credit: Pasqualino di Niccolò
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21558889
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21558889
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21558889
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21558889
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21558889
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21558889

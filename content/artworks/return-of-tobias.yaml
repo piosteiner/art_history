@@ -1,0 +1,47 @@
+public_id: 144823
+title_lang: pl
+title: Powrót Tobiasza
+names:
+  - lang: en
+    role: translation
+    text: Return of Tobias
+creator: jan-rembowski
+created: 1919
+materials: [pastel crayon, cardboard]
+dimensions: [70.7, 99.5]
+institution: national-museum-in-warsaw
+inventory_number: "212473"
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=30587
+wikidata_id: Q29623472
+metadata:
+  sources: [Wikidata Q29623472 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Jan_Rembowski_-_Powr%C3%B3t_Tobiasza.jpg/1280px-Jan_Rembowski_-_Powr%C3%B3t_Tobiasza.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Rembowski_-_Powr%C3%B3t_Tobiasza.jpg
+    license: Public domain
+    credit: Jan Rembowski
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q29623472
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q29623472
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q29623472
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q29623472
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q29623472
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q29623472

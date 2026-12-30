@@ -1,0 +1,72 @@
+public_id: 143668
+title_lang: nl
+title: Het dronken paar
+names:
+  - lang: en
+    role: original
+    text: The Drunken Couple
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342259
+  - text: A Drunken Couple
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342259
+  - lang: fr
+    role: translation
+    text: Le Couple ivre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342259
+  - lang: de
+    role: translation
+    text: Das betrunkene Paar
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342259
+  - lang: es
+    role: translation
+    text: La pareja borracha
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342259
+creator: jan-steen
+created: 1660
+materials: [oil paint, panel]
+dimensions: [52.5, 64]
+institution: rijksmuseum
+inventory_number: SK-C-232
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-232
+wikidata_id: Q17342259
+metadata:
+  sources: [Wikidata Q17342259 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Het_dronken_paar_Rijksmuseum_SK-C-232.jpeg/1280px-Het_dronken_paar_Rijksmuseum_SK-C-232.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Het_dronken_paar_Rijksmuseum_SK-C-232.jpeg
+    license: Public domain
+    credit: Jan Steen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17342259
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17342259
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17342259
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17342259
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17342259
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17342259

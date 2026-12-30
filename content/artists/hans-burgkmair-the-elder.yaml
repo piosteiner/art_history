@@ -1,0 +1,18 @@
+public_id: 143966
+name: Hans Burgkmair the Elder
+given_name: Hans, the Elder
+family_name: Burgkmair
+birth: 1473
+death: 1531
+wikidata_id: Q313163
+metadata:
+  sources: [Wikidata Q313163 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q313163
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q313163

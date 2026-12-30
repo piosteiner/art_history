@@ -1,0 +1,18 @@
+public_id: 144173
+name: Richard Bergh
+given_name: Richard
+family_name: Bergh
+birth: 1858-12-28
+death: 1919-01-29
+wikidata_id: Q1356488
+metadata:
+  sources: [Wikidata Q1356488 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1356488
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1356488

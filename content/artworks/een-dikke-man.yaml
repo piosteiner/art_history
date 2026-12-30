@@ -1,0 +1,64 @@
+public_id: 144414
+title_lang: nl
+title: Een dikke man
+names:
+  - lang: en
+    role: original
+    text: A Fat Man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276002
+  - lang: fr
+    role: translation
+    text: Un gros homme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276002
+  - lang: de
+    role: translation
+    text: Kräftiger Mann
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276002
+creator: adriaen-brouwer
+created: 1634/1637
+created_label: c. 1630s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [22.9, 16.1]
+institution: mauritshuis
+inventory_number: "607"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/een-dikke-man-607/
+wikidata_id: Q17276002
+metadata:
+  sources: [Wikidata Q17276002 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Adriaen_Brouwer_-_Luxuria.jpg/1280px-Adriaen_Brouwer_-_Luxuria.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Adriaen_Brouwer_-_Luxuria.jpg
+    license: Public domain
+    credit: Adriaen Brouwer
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276002
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276002
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276002
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276002
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276002
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276002

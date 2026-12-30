@@ -1,0 +1,56 @@
+public_id: 144814
+title_lang: pl
+title: Portret generała
+names:
+  - lang: fr
+    role: translation
+    text: Portrait de Fu Youde.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q30349046
+  - lang: en
+    role: translation
+    text: Portrait of Fu Youde
+created: 15th century
+created_span: uncertain
+materials: [ink, watercolor paint, silk]
+dimensions: [150, 86.7]
+institution: national-museum-in-warsaw
+inventory_number: SKAZmr 293
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=2751&from=pubstats
+wikidata_id: Q30349046
+metadata:
+  sources: [Wikidata Q30349046 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/fu-youde
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q30349046
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/35/Portrait_of_Fu_Youde.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_Fu_Youde.jpg
+    license: Public domain
+    credit: Anonymous (Category:Ming dynasty)
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q30349046
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q30349046
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q30349046
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q30349046
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q30349046

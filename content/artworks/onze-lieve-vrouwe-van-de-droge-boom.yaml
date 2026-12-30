@@ -1,0 +1,88 @@
+public_id: 144834
+title_lang: nl
+title: Onze-Lieve-Vrouwe van de droge boom
+names:
+  - lang: en
+    role: translation
+    text: Madonna of the Dry Tree
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3213777
+  - lang: fr
+    role: translation
+    text: La Vierge à l'Arbre Sec
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3213777
+  - lang: it
+    role: translation
+    text: Madonna dell'albero secco
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3213777
+  - lang: es
+    role: translation
+    text: Virgen del Árbol Seco
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3213777
+  - lang: ru
+    role: translation
+    text: Мадонна сухого древа
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3213777
+creator: petrus-christus
+created: c. 1465
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [14.7, 12.4]
+institution: thyssen-bornemisza-museum
+inventory_number: 121 (1965.10)
+web_url: https://www.museothyssen.org/en/thyssen/ficha_obra/428
+wikidata_id: Q3213777
+metadata:
+  sources: [Wikidata Q3213777 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3213777
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q3213777
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Petrus_Christus_-_The_Virgin_of_the_dry_Tree_-_1465.jpg/1280px-Petrus_Christus_-_The_Virgin_of_the_dry_Tree_-_1465.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Petrus_Christus_-_The_Virgin_of_the_dry_Tree_-_1465.jpg
+    license: Public domain
+    credit: Petrus Christus
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3213777
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3213777
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3213777
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3213777
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3213777
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3213777

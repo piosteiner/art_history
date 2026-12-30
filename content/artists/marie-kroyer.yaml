@@ -1,0 +1,18 @@
+public_id: 144216
+name: Marie Krøyer
+given_name: Marie
+family_name: Krøyer
+birth: 1867-06-11
+death: 1940-05-25
+wikidata_id: Q273933
+metadata:
+  sources: [Wikidata Q273933 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q273933
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q273933

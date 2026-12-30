@@ -1,0 +1,56 @@
+public_id: 144430
+title_lang: nl
+title: Vaas met bloemen
+names:
+  - lang: en
+    role: original
+    text: Vase of Flowers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276267
+  - lang: fr
+    role: translation
+    text: Vase de fleurs
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276267
+creator: jan-davidsz-de-heem
+created: 1670
+materials: [oil paint, canvas]
+dimensions: [74.2, 52.6]
+institution: mauritshuis
+inventory_number: "1099"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/vaas-met-bloemen-1099/
+wikidata_id: Q17276267
+metadata:
+  sources: [Wikidata Q17276267 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Jan_Davidsz_de_Heem_-_Vase_of_Flowers_-_1099_-_Mauritshuis.jpg/1280px-Jan_Davidsz_de_Heem_-_Vase_of_Flowers_-_1099_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Davidsz_de_Heem_-_Vase_of_Flowers_-_1099_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Jan Davidsz. de Heem
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276267
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276267
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276267
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276267
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276267
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276267

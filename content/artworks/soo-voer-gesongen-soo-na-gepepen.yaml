@@ -1,0 +1,79 @@
+public_id: 144328
+title_lang: nl
+title: Soo voer gesongen, soo na gepepen
+names:
+  - lang: en
+    role: original
+    text: As the Old Sing, So Pipe the Young
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276053
+  - text: As the old sing, so the young pipe
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276053
+  - lang: fr
+    role: translation
+    text: Ce que chantent les vieux, les jeunes le fredonnent
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276053
+  - lang: es
+    role: translation
+    text: Como cantan los viejos, tocan los niños
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276053
+  - lang: ja
+    role: translation
+    text: 親に倣って子も歌う
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276053
+creator: jan-steen
+created: 1665
+materials: [oil paint, canvas]
+dimensions: [133.7, 162.5]
+institution: mauritshuis
+inventory_number: "742"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/soo-voer-gesongen-soo-na-gepepen-742/
+wikidata_id: Q17276053
+metadata:
+  sources: [Wikidata Q17276053 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17276053
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Jan_Steen_-_%27As_the_Old_Sing%2C_So_Pipe_the_Young%27_-_742_-_Mauritshuis.jpg/1280px-Jan_Steen_-_%27As_the_Old_Sing%2C_So_Pipe_the_Young%27_-_742_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Steen_-_%27As_the_Old_Sing,_So_Pipe_the_Young%27_-_742_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Jan Steen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276053
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276053
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276053
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276053
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276053
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276053

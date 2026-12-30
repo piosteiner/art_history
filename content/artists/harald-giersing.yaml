@@ -1,0 +1,18 @@
+public_id: 144237
+name: Harald Giersing
+given_name: Harald
+family_name: Giersing
+birth: 1881-04-24
+death: 1927-01-15
+wikidata_id: Q4994489
+metadata:
+  sources: [Wikidata Q4994489 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q4994489
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q4994489

@@ -1,0 +1,18 @@
+public_id: 144833
+name: Petrus Christus
+given_name: Petrus
+family_name: Christus
+birth: c. 1410
+death: 1475-09-02
+wikidata_id: Q312616
+metadata:
+  sources: [Wikidata Q312616 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q312616
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q312616

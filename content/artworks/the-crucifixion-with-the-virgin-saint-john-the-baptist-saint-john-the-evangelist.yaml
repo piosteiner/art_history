@@ -1,0 +1,82 @@
+public_id: 144835
+title_lang: es
+title: La Crucifixión con la Virgen, los santos Juanes y san Francisco
+names:
+  - text: Crucifixion of Christ with Saints
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3698199
+  - text: Crucifixion
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3698199
+  - lang: nl
+    role: translation
+    text: Crocifissione
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3698199
+  - lang: de
+    role: translation
+    text: Christus am Kreuz, Maria, Hl. Johannes der Täufer, Hl. Johannes Evangelist und Hl. Franziskus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3698199
+  - lang: en
+    role: translation
+    text: The Crucifixion with the Virgin, Saint John the Baptist, Saint John the Evangelist and Saint Francis
+creator: paolo-uccello
+created: 1460/1465
+created_label: c. 1460s
+created_span: uncertain
+materials: [tempera, panel]
+dimensions: [45, 67]
+institution: thyssen-bornemisza-museum
+inventory_number: 411 (1930.118)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/139
+wikidata_id: Q3698199
+metadata:
+  sources: [Wikidata Q3698199 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3698199
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3698199
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Paolo_Uccello_015.jpg/1280px-Paolo_Uccello_015.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paolo_Uccello_015.jpg
+    license: Public domain
+    credit: Paolo Uccello
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3698199
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3698199
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3698199
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3698199
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3698199
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3698199

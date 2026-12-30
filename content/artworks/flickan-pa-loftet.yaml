@@ -1,0 +1,74 @@
+public_id: 144542
+title_lang: sv
+title: Flickan på loftet
+names:
+  - lang: fi
+    role: original
+    text: Luhdin ovella
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18238863
+  - lang: en
+    role: original
+    text: At the Door of the Loft ; Girl in the Loft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18238863
+  - lang: sv
+    role: original
+    text: '"Loftsdörren"'
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18238863
+  - lang: en
+    role: original
+    text: Girl in the Loft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18238863
+  - lang: fr
+    role: translation
+    text: La Fille dans le sauna
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18238863
+creator: anders-zorn
+created: 1905
+materials: [oil paint, canvas]
+dimensions: [100.5, 80]
+institution: finnish-national-gallery
+inventory_number: A II 817
+web_url: http://kokoelmat.fng.fi/app?si=A+II+817
+wikidata_id: Q18238863
+metadata:
+  sources: [Wikidata Q18238863 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/62/Anders_Zorn_-_Flickan_p%C3%A5_loftet_%28Girl_in_the_Loft%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Anders_Zorn_-_Flickan_p%C3%A5_loftet_(Girl_in_the_Loft).jpg
+    license: Public domain
+    credit: Unknown author
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18238863
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18238863
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18238863
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18238863
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18238863
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18238863

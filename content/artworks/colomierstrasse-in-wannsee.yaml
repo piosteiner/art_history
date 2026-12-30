@@ -1,0 +1,68 @@
+public_id: 144806
+title_lang: pl
+title: Colomierstrasse w Wannsee
+names:
+  - lang: fr
+    role: translation
+    text: La rue Colomier à Wannsee.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q29535145
+  - lang: de
+    role: translation
+    text: Colomierstraße in Wannsee.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q29535145
+  - lang: en
+    role: translation
+    text: Colomierstrasse in Wannsee.
+creator: max-liebermann
+created: 1920/1925
+created_label: c. 1920s
+created_span: uncertain
+materials: [pastel crayon, paper]
+dimensions: [23, 30.7]
+institution: national-museum-in-warsaw
+inventory_number: Rys.Nm.XIX 2636
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=3920
+wikidata_id: Q29535145
+metadata:
+  sources: [Wikidata Q29535145 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/wannsee
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q29535145
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/86/Liebermann_Colomierstrasse.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Liebermann_Colomierstrasse.jpg
+    license: Public domain
+    credit: Max Liebermann
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q29535145
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q29535145
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q29535145
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q29535145
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q29535145
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q29535145

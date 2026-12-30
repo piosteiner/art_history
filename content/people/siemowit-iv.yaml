@@ -1,0 +1,21 @@
+public_id: 144666
+name: Siemowit IV
+kind: person
+birth: 1352
+death: 1426-01-21
+wikidata_id: Q1980579
+metadata:
+  sources: [Wikidata Q1980579 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1980579
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1980579
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1980579

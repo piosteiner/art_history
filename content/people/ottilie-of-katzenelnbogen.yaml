@@ -1,0 +1,21 @@
+public_id: 145147
+name: Ottilie of Katzenelnbogen
+kind: person
+birth: 1451
+death: 1517-08-25
+wikidata_id: Q95593
+metadata:
+  sources: [Wikidata Q95593 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q95593
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q95593
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q95593

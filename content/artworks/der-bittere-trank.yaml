@@ -1,0 +1,93 @@
+public_id: 144979
+title_lang: de
+title: Der bittere Trank
+names:
+  - lang: en
+    role: original
+    text: The Bitter Potion
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q43388981
+  - lang: en
+    role: original
+    text: The Bitter Draught (The Bitter Tonic)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q43388981
+  - lang: pl
+    role: original
+    text: Gorzki łyk
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q43388981
+  - text: The Bitter Tonic
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q43388981
+  - lang: en
+    role: original
+    text: The Bitter Draught
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q43388981
+  - lang: nl
+    role: translation
+    text: Bittere drank
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q43388981
+creator: adriaen-brouwer
+created: 1630/1639
+created_label: c. 1630s
+created_span: uncertain
+materials: [oak panel, oil paint, panel]
+dimensions: [47.3, 35.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "1076"
+web_url: https://staedelmuseum.de/go/ds/1076
+wikidata_id: Q43388981
+metadata:
+  sources: [Wikidata Q43388981 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q43388981
+  - type: associated_with
+    to: movement/flemish-people
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q43388981
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/The_Bitter_Potion_%28SM_1076%29.png/1280px-The_Bitter_Potion_%28SM_1076%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:The_Bitter_Potion_(SM_1076).png
+    license: PDM-owner
+    credit: Adriaen Brouwer
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q43388981
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q43388981
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q43388981
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q43388981
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q43388981
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q43388981

@@ -1,0 +1,75 @@
+public_id: 143683
+title_lang: nl
+title: Johannes Wtenbogaert
+names:
+  - lang: en
+    role: original
+    text: Portrait of Johannes Wtenbogaert
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341268
+  - lang: nl
+    role: original
+    text: Portret van Johannes Wtenbogaert
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341268
+  - lang: de
+    role: translation
+    text: Porträt von Johannes Wtenbogaert
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341268
+  - lang: ja
+    role: translation
+    text: ヨハネス・ウテンボハールトの肖像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341268
+creator: rembrandt
+created: 1633
+materials: [oil paint, canvas]
+dimensions: [130, 103]
+institution: rijksmuseum
+inventory_number: SK-A-4885
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4885
+wikidata_id: Q17341268
+metadata:
+  sources: [Wikidata Q17341268 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/johannes-wtenbogaert
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17341268
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Rembrandt_Harmensz._van_Rijn_-_Portret_van_Johannes_Wtenbogaert_%281557-1644%29%2C_Remonstrants_predikant_-_Google_Art_Project.jpg/1280px-Rembrandt_Harmensz._van_Rijn_-_Portret_van_Johannes_Wtenbogaert_%281557-1644%29%2C_Remonstrants_predikant_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Portret_van_Johannes_Wtenbogaert_(1557-1644),_Remonstrants_predikant_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17341268
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17341268
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17341268
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17341268
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17341268
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17341268

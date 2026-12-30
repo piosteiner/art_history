@@ -1,0 +1,56 @@
+public_id: 143720
+title_lang: nl
+title: Jongenskopje
+names:
+  - lang: en
+    role: original
+    text: Head of a Boy
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17328722
+  - lang: de
+    role: translation
+    text: Kopf eines Jungen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17328722
+creator: rembrandt
+created: 1643
+materials: [oil paint, panel]
+dimensions: [27.5, 20]
+institution: rijksmuseum
+inventory_number: SK-A-2391
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2391
+wikidata_id: Q17328722
+metadata:
+  sources: [Wikidata Q17328722 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Jongenskopje_Rijksmuseum_SK-A-2391.jpeg/1280px-Jongenskopje_Rijksmuseum_SK-A-2391.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Jongenskopje_Rijksmuseum_SK-A-2391.jpeg
+    license: Public domain
+    credit: Circle of Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17328722
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17328722
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17328722
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17328722
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17328722
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17328722

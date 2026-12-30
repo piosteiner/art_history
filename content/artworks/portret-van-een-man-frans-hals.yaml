@@ -1,0 +1,105 @@
+public_id: 144367
+title_lang: nl
+title: Portret van een man
+names:
+  - lang: en
+    role: original
+    text: Portrait of a Man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276007
+  - lang: en
+    role: original
+    text: Portrait of a man with a hat
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276007
+  - lang: fr
+    role: translation
+    text: Portrait d'homme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276007
+  - lang: de
+    role: translation
+    text: Porträt eins Mannes mit Hut
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276007
+  - lang: it
+    role: translation
+    text: Ritratto d'un uomo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276007
+  - lang: es
+    role: translation
+    text: Retrato de un hombre.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276007
+  - lang: ja
+    role: translation
+    text: 男の肖像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276007
+  - lang: ru
+    role: translation
+    text: Мужской портрет
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276007
+creator: frans-hals
+created: 1634
+materials: [oil paint, panel]
+dimensions: [24.7, 19.7]
+institution: mauritshuis
+inventory_number: "618"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/portret-van-een-man-618/
+wikidata_id: Q17276007
+metadata:
+  sources: [Wikidata Q17276007 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17276007
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17276007
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Frans_Hals_-_Portrait_of_a_Man_-_618_-_Mauritshuis.jpg/1280px-Frans_Hals_-_Portrait_of_a_Man_-_618_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portrait_of_a_Man_-_618_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Frans Hals
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276007
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276007
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276007
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276007
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276007
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276007

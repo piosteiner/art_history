@@ -1,0 +1,55 @@
+public_id: 143950
+title_lang: nl
+title: Vogelvluchtkaart van Venetië
+names:
+  - lang: de
+    role: translation
+    text: Blick auf Venedig
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q98085988
+  - lang: it
+    role: translation
+    text: Veduta di Venezia (RP-P-OB-76.772)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q98085988
+  - lang: en
+    role: translation
+    text: View of Venice
+creator: jacopo-de-barbari
+created: c. 1500
+created_span: uncertain
+dimensions: [163]
+institution: rijksmuseum
+inventory_number: RP-P-OB-76.772
+web_url: https://www.rijksmuseum.nl/nl/collectie/RP-P-OB-76.772
+wikidata_id: Q98085988
+metadata:
+  sources: [Wikidata Q98085988 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Vogelvluchtkaart_van_Veneti%C3%AB%2C_RP-P-OB-76.772.jpg/1280px-Vogelvluchtkaart_van_Veneti%C3%AB%2C_RP-P-OB-76.772.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vogelvluchtkaart_van_Veneti%C3%AB,_RP-P-OB-76.772.jpg
+    license: Public domain
+    credit: Jacopo de' Barbari
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q98085988
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q98085988
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q98085988
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q98085988
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q98085988

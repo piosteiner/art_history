@@ -1,0 +1,47 @@
+public_id: 144635
+title_lang: fi
+title: Alaston miesmalli, akatemiaharjoitelma
+names:
+  - lang: en
+    role: translation
+    text: Nude Male Model, academy study
+creator: albert-edelfelt
+created: 1874
+materials: [charcoal]
+dimensions: [61.5, 43]
+institution: finnish-national-gallery
+inventory_number: A II 1047
+web_url: http://kokoelmat.fng.fi/app?si=A+II+1047
+wikidata_id: Q28808282
+metadata:
+  sources: [Wikidata Q28808282 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/76/Albert_Edelfelt_-_Alaston_miesmalli%2C_akatemiaharjoitelma.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Alaston_miesmalli,_akatemiaharjoitelma.jpg
+    license: Public domain
+    credit: Albert Edelfelt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q28808282
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q28808282
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q28808282
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q28808282
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q28808282
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q28808282

@@ -1,0 +1,61 @@
+public_id: 144763
+title_lang: pl
+title: Pokłon Trzech Króli
+names:
+  - lang: fr
+    role: translation
+    text: L'Adoration des mages
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21996262
+  - lang: en
+    role: translation
+    text: The Adoration of the Magi
+creator: ortolano
+created: 1530s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [88.8, 69.6]
+institution: national-museum-in-warsaw
+inventory_number: M.Ob.622 (34689)
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=21386&show_nav=true
+wikidata_id: Q21996262
+metadata:
+  sources: [Wikidata Q21996262 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21996262
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d6/Ortolano_Adoration_of_the_Magi.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ortolano_Adoration_of_the_Magi.jpg
+    license: Public domain
+    credit: Ortolano
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21996262
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21996262
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21996262
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21996262
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21996262
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21996262

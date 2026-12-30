@@ -1,0 +1,16 @@
+public_id: 143706
+name: Burg Bentheim
+kind: site
+location: [7.15722, 52.30222]
+wikidata_id: Q877031
+metadata:
+  sources: [Wikidata Q877031 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q877031
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q877031

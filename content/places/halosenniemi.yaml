@@ -1,0 +1,16 @@
+public_id: 144531
+name: Halosenniemi
+kind: building
+location: [25.05468, 60.43555]
+wikidata_id: Q6351302
+metadata:
+  sources: [Wikidata Q6351302 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q6351302
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q6351302

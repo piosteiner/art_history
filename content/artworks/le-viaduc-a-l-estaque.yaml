@@ -1,0 +1,54 @@
+public_id: 144532
+title_lang: fr
+title: Le Viaduc à l'Estaque
+names:
+  - text: The Viaduct near L'Estaque
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11880397
+  - lang: en
+    role: translation
+    text: The Road Bridge at L'Estaque
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11880397
+creator: paul-cezanne
+created: 1882
+materials: [oil paint, canvas]
+dimensions: [56, 65.5]
+institution: finnish-national-gallery
+inventory_number: A II 906
+web_url: http://kokoelmat.fng.fi/app?si=A+II+906
+wikidata_id: Q11880397
+metadata:
+  sources: [Wikidata Q11880397 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Paul_C%C3%A9zanne_-_The_Road_Bridge_at_L%27Estaque_-_Google_Art_Project.jpg/1280px-Paul_C%C3%A9zanne_-_The_Road_Bridge_at_L%27Estaque_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_The_Road_Bridge_at_L%27Estaque_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11880397
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11880397
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11880397
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11880397
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11880397
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11880397

@@ -1,0 +1,65 @@
+public_id: 144055
+title_lang: da
+title: Midas' dom ved Apollons og Marsyas' musikalske væddestrid
+names:
+  - lang: fr
+    role: translation
+    text: Le Jugement de Midas
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3769191
+  - lang: it
+    role: translation
+    text: Giudizio di Mida tra Apollo e Marsia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3769191
+  - lang: es
+    role: translation
+    text: La sentencia de Midas
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3769191
+  - lang: en
+    role: translation
+    text: The Judgement of Midas. The Musical Contest between Apollo and Marsyas
+creator: giovanni-battista-cima-da-conegliano
+created: 1507
+materials: [oil paint]
+dimensions: [43, 73]
+institution: statens-museum-for-kunst
+inventory_number: KMS4514
+web_url: https://collection.smk.dk/#/en/detail/KMS4514
+wikidata_id: Q3769191
+metadata:
+  sources: [Wikidata Q3769191 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/73/Cima_da_Conegliano%2C_The_Judgement_of_Midas._The_Musical_Contest_between_Apollo_and_Marsyas%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Cima_da_Conegliano,_The_Judgement_of_Midas._The_Musical_Contest_between_Apollo_and_Marsyas,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Giovanni Battista Cima da Conegliano
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3769191
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3769191
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3769191
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3769191
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3769191
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3769191

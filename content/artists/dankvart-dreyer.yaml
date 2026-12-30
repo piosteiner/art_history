@@ -1,0 +1,18 @@
+public_id: 144162
+name: Dankvart Dreyer
+given_name: Dankvart
+family_name: Dreyer
+birth: 1816-06-13
+death: 1852-11-04
+wikidata_id: Q3365368
+metadata:
+  sources: [Wikidata Q3365368 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q3365368
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q3365368

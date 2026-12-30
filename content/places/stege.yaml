@@ -1,0 +1,16 @@
+public_id: 144154
+name: Stege
+kind: settlement
+location: [12.2856, 54.9861]
+wikidata_id: Q2301524
+metadata:
+  sources: [Wikidata Q2301524 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2301524
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q2301524

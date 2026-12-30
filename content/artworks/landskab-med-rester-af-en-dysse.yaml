@@ -1,0 +1,49 @@
+public_id: 144274
+title: Landskab med rester af en dysse
+creator: johan-christian-dahl
+created: 1814
+materials: [pen, ink, paper]
+dimensions: [18.9, 30.1]
+institution: statens-museum-for-kunst
+inventory_number: KKS10412
+web_url: https://collection.smk.dk/#/detail/KKS10412
+wikidata_id: Q64867622
+metadata:
+  sources: [Wikidata Q64867622 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q64867622
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/6e/Johan_Christian_Dahl_-_Landskab_med_rester_af_en_dysse_-_Statens_Museum_for_Kunst_-_2020903_KKS10412.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Landskab_med_rester_af_en_dysse_-_Statens_Museum_for_Kunst_-_2020903_KKS10412.jpg
+    license: CC0
+    credit: Johan Christian Dahl
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64867622
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64867622
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64867622
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64867622
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64867622
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64867622

@@ -1,0 +1,88 @@
+public_id: 145027
+title_lang: de
+title: Bildnis des Papstes Julius II.
+names:
+  - lang: en
+    role: original
+    text: Portrait of Pope Julius II
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64788403
+  - lang: nl
+    role: translation
+    text: Portret van paus Julius II
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64788403
+  - lang: fr
+    role: translation
+    text: Portrait du pape Jules II
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64788403
+  - lang: it
+    role: translation
+    text: Ritratto di Papa Giulio II
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64788403
+  - lang: ru
+    role: translation
+    text: Портрет папы Юлия II
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64788403
+parent: portrait-of-pope-julius-ii
+creator: raphael
+created: 1511/1512
+created_label: c. 1510s
+created_span: uncertain
+materials: [oil paint, poplar panel]
+dimensions: [105.6, 78.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "2337"
+web_url: https://sammlung.staedelmuseum.de/en/work/portrait-of-pope-julius-ii
+wikidata_id: Q64788403
+metadata:
+  sources: [Wikidata Q64788403 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/julius-ii
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64788403
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Raphael_and_Workshop_-_Portrait_of_Pope_Julius_II_-_Google_Art_Project.jpg/1280px-Raphael_and_Workshop_-_Portrait_of_Pope_Julius_II_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Raphael_and_Workshop_-_Portrait_of_Pope_Julius_II_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Raphael and workshop
+sources:
+  parent:
+    - accessed: 2026-12-29
+      property: P179
+      wikidata: Q64788403
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64788403
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64788403
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64788403
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64788403
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64788403
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64788403

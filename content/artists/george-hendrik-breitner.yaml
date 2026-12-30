@@ -1,0 +1,18 @@
+public_id: 143591
+name: George Hendrik Breitner
+given_name: George Hendrik
+family_name: Breitner
+birth: 1857-09-12
+death: 1923-06-05
+wikidata_id: Q289441
+metadata:
+  sources: [Wikidata Q289441 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q289441
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q289441

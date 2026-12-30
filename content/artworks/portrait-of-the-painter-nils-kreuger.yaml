@@ -1,0 +1,54 @@
+public_id: 144177
+title_lang: da
+title: Portræt af maleren Nils Kreuger
+names:
+  - lang: en
+    role: translation
+    text: Portrait of the Painter Nils Kreuger
+creator: richard-bergh
+created: 1883
+materials: [oil paint, canvas]
+dimensions: [120.5, 102.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS1228
+web_url: https://collection.smk.dk/#/en/detail/KMS1228
+wikidata_id: Q20355443
+metadata:
+  sources: [Wikidata Q20355443 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/nils-kreuger
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20355443
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d6/Portrait_of_painter_Nils_Kreuger_1883.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_painter_Nils_Kreuger_1883.jpg
+    license: Public domain
+    credit: Richard Bergh
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20355443
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20355443
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20355443
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20355443
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20355443
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20355443

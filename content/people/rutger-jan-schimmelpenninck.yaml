@@ -1,0 +1,23 @@
+public_id: 143996
+name: Rutger Jan Schimmelpenninck
+given_name: Rutger Jan
+family_name: Schimmelpenninck
+kind: person
+birth: 1761-10-31
+death: 1825-03-25
+wikidata_id: Q281640
+metadata:
+  sources: [Wikidata Q281640 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q281640
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q281640
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q281640

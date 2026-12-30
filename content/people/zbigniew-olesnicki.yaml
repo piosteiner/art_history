@@ -1,0 +1,23 @@
+public_id: 144658
+name: Zbigniew Oleśnicki
+given_name: Zbigniew
+family_name: Oleśnicki
+kind: person
+birth: 1389-12-13
+death: 1455-04-10
+wikidata_id: Q168150
+metadata:
+  sources: [Wikidata Q168150 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q168150
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q168150
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q168150

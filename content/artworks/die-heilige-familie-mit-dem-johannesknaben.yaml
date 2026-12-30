@@ -1,0 +1,75 @@
+public_id: 145179
+title_lang: de
+title: Die Heilige Familie mit dem Johannesknaben
+names:
+  - lang: en
+    role: translation
+    text: The Holy Family with St. John
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q93162240
+  - lang: fr
+    role: translation
+    text: La Sainte Famille
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q93162240
+  - lang: ja
+    role: translation
+    text: 聖家族と幼児洗礼者聖ヨハネ (プッサン)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q93162240
+creator: nicolas-poussin
+created: 1629
+materials: [oil paint, canvas]
+dimensions: [101, 76]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2485"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Nicolas-Poussin/Die-Heilige-Familie-mit-dem-Johannesknaben/2D13D33346C7965B9DACDC8E5DC125E4/
+wikidata_id: Q93162240
+metadata:
+  sources: [Wikidata Q93162240 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q93162240
+  - type: depicts_person
+    to: person/saint-joseph
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q93162240
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c9/Sainte_Famille_avec_st_Jean_Baptiste_-_Poussin_-_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Sainte_Famille_avec_st_Jean_Baptiste_-_Poussin_-_Karlsruhe.jpg
+    license: Public domain
+    credit: Nicolas Poussin
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q93162240
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q93162240
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q93162240
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q93162240
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q93162240
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q93162240

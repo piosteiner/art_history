@@ -1,0 +1,18 @@
+public_id: 144698
+name: Aleksander Kokular
+given_name: Aleksander
+family_name: Kokular
+birth: 1793-08-09
+death: 1846-04-06
+wikidata_id: Q4227488
+metadata:
+  sources: [Wikidata Q4227488 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q4227488
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q4227488

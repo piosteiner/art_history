@@ -1,0 +1,75 @@
+public_id: 145128
+title_lang: de
+title: Madonna auf der Rasenbank
+names:
+  - lang: nl
+    role: translation
+    text: Maria met kind aan de borst bij een hek
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18338440
+  - lang: fr
+    role: translation
+    text: La Vierge allaitant l'enfant Jésus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18338440
+  - lang: en
+    role: translation
+    text: The Virgin and Child on a Grassy Bench
+creator: albrecht-durer
+created: 1503
+materials: [ribbed paper]
+dimensions: [11.5, 7.1]
+institution: stadelsches-kunstinstitut
+web_url: https://sammlung.staedelmuseum.de/en/work/madonna-on-a-grassy-bench
+wikidata_id: Q18338440
+metadata:
+  sources: [Wikidata Q18338440 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18338440
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18338440
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Albrecht_D%C3%BCrer%2C_The_Virgin_and_Child_on_a_Grassy_Bench%2C_1503%2C_NGA_6605.jpg/1280px-Albrecht_D%C3%BCrer%2C_The_Virgin_and_Child_on_a_Grassy_Bench%2C_1503%2C_NGA_6605.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Virgin_and_Child_on_a_Grassy_Bench,_1503,_NGA_6605.jpg
+    license: CC0
+    credit: Albrecht Dürer
+numbers:
+  - number: 1943.3.3487
+    institution: national-gallery-of-art
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18338440
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18338440
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18338440
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18338440
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18338440
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18338440

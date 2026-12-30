@@ -1,0 +1,23 @@
+public_id: 144734
+name: Ivan Paskevich
+given_name: Ivan
+family_name: Paskevich
+kind: person
+birth: 1782-05-19
+death: 1856-02-01
+wikidata_id: Q126656
+metadata:
+  sources: [Wikidata Q126656 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q126656
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q126656
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q126656

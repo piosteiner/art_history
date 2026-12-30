@@ -1,0 +1,18 @@
+public_id: 144137
+name: Harald Slott-Møller
+given_name: Harald
+family_name: Slott-Møller
+birth: 1864-08-17
+death: 1937-10-20
+wikidata_id: Q4027439
+metadata:
+  sources: [Wikidata Q4027439 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q4027439
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q4027439

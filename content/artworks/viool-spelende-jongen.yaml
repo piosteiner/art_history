@@ -1,0 +1,90 @@
+public_id: 144449
+title_lang: nl
+title: Viool spelende jongen
+names:
+  - lang: en
+    role: original
+    text: Boy playing the violin
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17818339
+  - lang: en
+    role: original
+    text: Boy playing a violin
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17818339
+  - lang: nl
+    role: original
+    text: Jonge vioolspeler
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17818339
+  - lang: fr
+    role: translation
+    text: Jeune violist
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17818339
+  - lang: de
+    role: translation
+    text: Violine spielender Junge
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17818339
+creator: frans-hals
+created: 1628
+materials: [oil paint, panel]
+dimensions: [18.4, 18.8]
+institution: mauritshuis
+web_url: https://www.mauritshuis.nl/en/our-collection/new-and-on-tour/new-arrivals/two-little-frans-hals-paintings
+wikidata_id: Q17818339
+metadata:
+  sources: [Wikidata Q17818339 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17818339
+  - type: depicts_person
+    to: artist/frans-hals-junior
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17818339
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c2/Frans_Hals_088_WGA_version.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frans_Hals_088_WGA_version.jpg
+    license: Public domain
+    credit: Frans Hals
+numbers:
+  - number: L2020.6.15
+    institution: virginia-museum-of-fine-arts
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17818339
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17818339
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17818339
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17818339
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17818339
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17818339

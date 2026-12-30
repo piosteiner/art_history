@@ -1,0 +1,55 @@
+public_id: 144251
+title_lang: da
+title: En charlatan sælger blanksværte på Piazza Barberini i Rom
+names:
+  - lang: nl
+    role: translation
+    text: Kwakzalver prijst zijn waren aan op Piazza Barberini in Rome
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20404534
+  - lang: en
+    role: translation
+    text: A Charlatan Selling Blacking in the Piazza Barberini in Rome
+creator: wilhelm-marstrand
+created: 1840/1849
+created_label: c. 1840s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [37, 47.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS3770
+web_url: https://collection.smk.dk/#/en/detail/KMS3770
+wikidata_id: Q20404534
+metadata:
+  sources: [Wikidata Q20404534 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Wilhelm_Marstrand%2C_En_charlatan_s%C3%A6lger_blanksv%C3%A6rte_p%C3%A5_Piazza_Barberini_i_Rom%2C_%2C_KMS3770%2C_Statens_Museum_for_Kunst.jpg/1280px-Wilhelm_Marstrand%2C_En_charlatan_s%C3%A6lger_blanksv%C3%A6rte_p%C3%A5_Piazza_Barberini_i_Rom%2C_%2C_KMS3770%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Wilhelm_Marstrand,_En_charlatan_s%C3%A6lger_blanksv%C3%A6rte_p%C3%A5_Piazza_Barberini_i_Rom,_,_KMS3770,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Wilhelm Marstrand
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20404534
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20404534
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20404534
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20404534
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20404534
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20404534

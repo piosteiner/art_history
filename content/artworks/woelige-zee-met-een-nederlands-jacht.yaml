@@ -1,0 +1,68 @@
+public_id: 143864
+title_lang: nl
+title: Woelige zee met een Nederlands jacht
+names:
+  - lang: en
+    role: original
+    text: Rough Sea with a Dutch Yacht
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319659
+  - lang: en
+    role: original
+    text: Rough sea with a Dutch yacht under sail
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319659
+  - lang: nl
+    role: original
+    text: Woelige zee met Nederlands jacht onder zeil.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319659
+  - lang: de
+    role: translation
+    text: Rauhe See mit einer niederländischen Jacht unter Segeln
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319659
+creator: ludolf-bakhuizen
+created: 1694
+materials: [canvas, oil paint]
+dimensions: [37, 46]
+institution: rijksmuseum
+inventory_number: SK-A-11
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-11
+wikidata_id: Q17319659
+metadata:
+  sources: [Wikidata Q17319659 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Woelige_zee_met_Nederlands_jacht_onder_zeil._-_Rough_seas_with_a_Dutch_yacht_under_sail_%28Ludolf_Backhuysen%2C_1694%29.jpg/1280px-Woelige_zee_met_Nederlands_jacht_onder_zeil._-_Rough_seas_with_a_Dutch_yacht_under_sail_%28Ludolf_Backhuysen%2C_1694%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Woelige_zee_met_Nederlands_jacht_onder_zeil._-_Rough_seas_with_a_Dutch_yacht_under_sail_(Ludolf_Backhuysen,_1694).jpg
+    license: Public domain
+    credit: Ludolf Bakhuizen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319659
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319659
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319659
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319659
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319659
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319659

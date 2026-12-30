@@ -1,0 +1,50 @@
+public_id: 145031
+title_lang: de
+title: Nacktes Mädchen mit Kopftuch
+names:
+  - lang: en
+    role: original
+    text: Naked Girl with Headscarf
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787764
+creator: august-macke
+created: 1910
+materials: [oil paint, canvas]
+dimensions: [75, 58]
+institution: stadelsches-kunstinstitut
+inventory_number: "2162"
+web_url: https://sammlung.staedelmuseum.de/en/work/naked-girl-with-headscarf
+wikidata_id: Q64787764
+metadata:
+  sources: [Wikidata Q64787764 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Naked_Girl_with_Headscarf_%28SM_2162%29.png/1280px-Naked_Girl_with_Headscarf_%28SM_2162%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Naked_Girl_with_Headscarf_(SM_2162).png
+    license: PDM-owner
+    credit: August Macke
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64787764
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64787764
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64787764
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64787764
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64787764
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64787764

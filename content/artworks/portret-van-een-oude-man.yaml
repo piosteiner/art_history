@@ -1,0 +1,75 @@
+public_id: 144378
+title_lang: nl
+title: Portret van een oude man
+names:
+  - lang: en
+    role: original
+    text: Portrait of an Elderly Man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276280
+  - lang: en
+    role: original
+    text: Portrait of an old man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276280
+  - lang: de
+    role: translation
+    text: Porträt eines alten Mannes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276280
+  - lang: ja
+    role: translation
+    text: 老人の肖像 (レンブラント)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276280
+creator: rembrandt
+created: 1667
+materials: [oil paint, canvas]
+dimensions: [81.9, 67.7]
+institution: mauritshuis
+inventory_number: "1118"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/portret-van-een-oude-man-1118/
+wikidata_id: Q17276280
+metadata:
+  sources: [Wikidata Q17276280 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17276280
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Rembrandt_van_Rijn_-_Portrait_of_an_Elderly_Man_-_1118_-_Mauritshuis.jpg/1280px-Rembrandt_van_Rijn_-_Portrait_of_an_Elderly_Man_-_1118_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Portrait_of_an_Elderly_Man_-_1118_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276280
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276280
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276280
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276280
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276280
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276280

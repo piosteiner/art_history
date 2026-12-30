@@ -1,0 +1,75 @@
+public_id: 143633
+title_lang: nl
+title: Het oude stadhuis in Amsterdam
+names:
+  - lang: en
+    role: original
+    text: The Old Town Hall of Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12157300
+  - lang: fr
+    role: translation
+    text: L'ancien hôtel de ville à Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12157300
+  - lang: de
+    role: translation
+    text: Altes Rathaus von Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12157300
+  - lang: ru
+    role: translation
+    text: Старая ратуша в Амстердаме
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12157300
+creator: pieter-jansz-saenredam
+created: 1657
+materials: [oil paint, panel]
+dimensions: [65.5, 84.5]
+institution: rijksmuseum
+inventory_number: SK-C-1409
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-1409
+wikidata_id: Q12157300
+metadata:
+  sources: [Wikidata Q12157300 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/old-city-hall-of-amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q12157300
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Het_oude_stadhuis_in_Amsterdam_Rijksmuseum_SK-C-1409.jpeg/1280px-Het_oude_stadhuis_in_Amsterdam_Rijksmuseum_SK-C-1409.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Het_oude_stadhuis_in_Amsterdam_Rijksmuseum_SK-C-1409.jpeg
+    license: Public domain
+    credit: Pieter Jansz. Saenredam
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q12157300
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q12157300
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q12157300
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q12157300
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q12157300
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q12157300

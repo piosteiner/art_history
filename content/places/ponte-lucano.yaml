@@ -1,0 +1,16 @@
+public_id: 143893
+name: Ponte Lucano
+kind: site
+location: [12.76183, 41.95487]
+wikidata_id: Q3396627
+metadata:
+  sources: [Wikidata Q3396627 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q3396627
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q3396627

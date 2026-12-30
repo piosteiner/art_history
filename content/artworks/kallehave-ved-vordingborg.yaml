@@ -1,0 +1,43 @@
+public_id: 144284
+title_lang: da
+title: Kallehave ved Vordingborg.
+creator: johan-christian-dahl
+created: 1818-03-25
+materials: [ink, paper]
+dimensions: [63, 89]
+institution: statens-museum-for-kunst
+inventory_number: KKSgb4953
+web_url: https://collection.smk.dk/#/en/detail/KKSgb4953
+wikidata_id: Q105006813
+metadata:
+  sources: [Wikidata Q105006813 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/5a/Johan_Christian_Dahl_-_Kallehave_ved_Vordingborg._-_Statens_Museum_for_Kunst_-_2020903_KKSgb4953.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Kallehave_ved_Vordingborg._-_Statens_Museum_for_Kunst_-_2020903_KKSgb4953.jpeg
+    license: CC0
+    credit: Johan Christian Dahl
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q105006813
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q105006813
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q105006813
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q105006813
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q105006813
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q105006813

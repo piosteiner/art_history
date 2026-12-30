@@ -1,0 +1,76 @@
+public_id: 144226
+title_lang: da
+title: Kristus og synderinden
+names:
+  - lang: en
+    role: original
+    text: Christ and the Adulteress
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20441085
+  - lang: fr
+    role: translation
+    text: Jésus et la femme adultère
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20441085
+  - lang: it
+    role: translation
+    text: Cristo e l´adultera
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20441085
+creator: domenico-tintoretto
+created: 17th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [133.5, 245]
+institution: statens-museum-for-kunst
+inventory_number: KMS3925
+web_url: https://open.smk.dk/artwork/image/KMS3925
+wikidata_id: Q20441085
+metadata:
+  sources: [Wikidata Q20441085 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20441085
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q20441085
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Domenico_Tintoretto_-_Christ_and_the_Adulteress%2C_KMS3925.jpg/1280px-Domenico_Tintoretto_-_Christ_and_the_Adulteress%2C_KMS3925.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Domenico_Tintoretto_-_Christ_and_the_Adulteress,_KMS3925.jpg
+    license: Public domain
+    credit: Domenico Tintoretto
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20441085
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20441085
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20441085
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20441085
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20441085
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20441085

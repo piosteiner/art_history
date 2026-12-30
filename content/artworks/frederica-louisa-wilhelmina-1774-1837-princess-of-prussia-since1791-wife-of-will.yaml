@@ -1,0 +1,55 @@
+public_id: 143908
+title_lang: nl
+title: Frederica Louisa Wilhelmina (1774-1837), prinses van Pruisen. Sedert 1791 echtgenote van Willem Frederik, prins van Oranje-Nassau
+names:
+  - lang: en
+    role: original
+    text: Frederica Louisa Wilhelmina of Prussia, wife of Willem Frederik, prince of Oranje-Nassau
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320886
+  - lang: en
+    role: translation
+    text: Frederica Louisa Wilhelmina (1774-1837), princess of Prussia. Since1791 wife of Willem Frederik, prince of Oranje-Nassau
+creator: johann-friedrich-august-tischbein
+created: 1785/1795
+created_label: c. 18th century
+created_span: uncertain
+materials: [pastel crayon, parchment]
+dimensions: [61.5, 50]
+institution: rijksmuseum
+inventory_number: SK-A-413
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-413
+wikidata_id: Q17320886
+metadata:
+  sources: [Wikidata Q17320886 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Frederica_Louisa_Wilhelmina_%281774-1837%29%2C_prinses_van_Pruisen._Sedert_1791_echtgenote_van_Willem_Frederik%2C_prins_van_Oranje-Nassau_Rijksmuseum_SK-A-413.jpeg/1280px-Frederica_Louisa_Wilhelmina_%281774-1837%29%2C_prinses_van_Pruisen._Sedert_1791_echtgenote_van_Willem_Frederik%2C_prins_van_Oranje-Nassau_Rijksmuseum_SK-A-413.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Frederica_Louisa_Wilhelmina_(1774-1837),_prinses_van_Pruisen._Sedert_1791_echtgenote_van_Willem_Frederik,_prins_van_Oranje-Nassau_Rijksmuseum_SK-A-413.jpeg
+    license: Public domain
+    credit: Johann Friedrich August Tischbein
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17320886
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17320886
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17320886
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17320886
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17320886
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17320886

@@ -1,0 +1,76 @@
+public_id: 144077
+title_lang: da
+title: Landskab fra Saint Rémy
+names:
+  - lang: en
+    role: original
+    text: Mountainous Landscape Behind Saint-Paul Hospital
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11747755
+  - lang: fr
+    role: translation
+    text: Paysage de montagne derrière l'hôpital Saint-Paul
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11747755
+  - lang: de
+    role: translation
+    text: Berglandschaft hinter dem Hospital Saint-Paul
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11747755
+  - lang: en
+    role: translation
+    text: Landscape from Saint-Rémy
+creator: vincent-van-gogh
+created: 1889
+materials: [oil paint, canvas]
+dimensions: [70.5, 88.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS1840
+web_url: https://collection.smk.dk/#/en/detail/KMS1840
+wikidata_id: Q11747755
+metadata:
+  sources: [Wikidata Q11747755 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/saint-remy-de-provence
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q11747755
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Vincent_van_Gogh_-_Landscape_from_Saint-R%C3%A9my_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_Landscape_from_Saint-R%C3%A9my_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Landscape_from_Saint-R%C3%A9my_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Vincent van Gogh
+numbers:
+  - number: SMK 1840
+    institution: ny-carlsberg-glyptotek
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11747755
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11747755
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11747755
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11747755
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11747755
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11747755

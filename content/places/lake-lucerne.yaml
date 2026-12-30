@@ -1,0 +1,16 @@
+public_id: 144746
+name: Lake Lucerne
+kind: natural
+location: [8.4011, 47.0194]
+wikidata_id: Q14381
+metadata:
+  sources: [Wikidata Q14381 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q14381
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q14381

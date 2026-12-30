@@ -1,0 +1,18 @@
+public_id: 143943
+name: Pieter van Laer
+given_name: Pieter
+family_name: van Laer
+birth: 1613
+death: 1642
+wikidata_id: Q576907
+metadata:
+  sources: [Wikidata Q576907 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q576907
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q576907

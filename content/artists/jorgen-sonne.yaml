@@ -1,0 +1,18 @@
+public_id: 144026
+name: Jørgen Sonne
+given_name: Jørgen
+family_name: Sonne
+birth: 1801-06-24
+death: 1890-09-24
+wikidata_id: Q2362227
+metadata:
+  sources: [Wikidata Q2362227 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2362227
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2362227

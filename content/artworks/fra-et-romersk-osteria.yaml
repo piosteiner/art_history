@@ -1,0 +1,111 @@
+public_id: 144001
+title_lang: da
+title: Fra et romersk osteria
+names:
+  - lang: en
+    role: translation
+    text: In a Roman Osteria
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16965482
+  - lang: nl
+    role: translation
+    text: In een Romeinse osteria
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16965482
+  - lang: fr
+    role: translation
+    text: Dans une osteria romaine
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16965482
+  - lang: de
+    role: translation
+    text: In einer römischen Osteria
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16965482
+  - lang: it
+    role: translation
+    text: In un'osteria romana
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16965482
+  - lang: es
+    role: translation
+    text: En una hostería romana
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16965482
+  - lang: ja
+    role: translation
+    text: ローマのオステリアにて
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16965482
+  - lang: ru
+    role: translation
+    text: В римской остерии
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16965482
+creator: carl-bloch
+created: 1866
+materials: [oil paint, canvas]
+dimensions: [148.5, 177.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS4087
+web_url: https://www.smk.dk/en/highlight/in-a-roman-osteria-1866/
+wikidata_id: Q16965482
+metadata:
+  sources: [Wikidata Q16965482 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: artwork/yablonska-bread
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q16965482
+  - type: depicts_person
+    to: artist/carl-bloch
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q16965482
+  - type: depicts_person
+    to: person/moritz-g-melchior
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q16965482
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Fra_et_romersk_osteria.jpg/1280px-Fra_et_romersk_osteria.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Fra_et_romersk_osteria.jpg
+    license: Public domain
+    credit: Carl Bloch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q16965482
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q16965482
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q16965482
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q16965482
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q16965482
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q16965482

@@ -1,0 +1,18 @@
+public_id: 145068
+name: Gherardo Starnina
+given_name: Gherardo
+family_name: Starnina
+birth: 1354
+death: 1413
+wikidata_id: Q2254774
+metadata:
+  sources: [Wikidata Q2254774 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2254774
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2254774

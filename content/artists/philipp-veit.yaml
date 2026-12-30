@@ -1,0 +1,18 @@
+public_id: 144967
+name: Philipp Veit
+given_name: Philipp
+family_name: Veit
+birth: 1793-02-13
+death: 1877-12-18
+wikidata_id: Q548914
+metadata:
+  sources: [Wikidata Q548914 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q548914
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q548914

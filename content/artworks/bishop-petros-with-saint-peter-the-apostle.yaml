@@ -1,0 +1,67 @@
+public_id: 144675
+title_lang: pl
+title: Św. Piotr Apostoł z biskupem Petrosem
+names:
+  - lang: fr
+    role: translation
+    text: L'évêque Petros avec Saint Pierre.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21374914
+  - lang: es
+    role: translation
+    text: El obispo Petros con san Pedro Apóstol
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21374914
+  - lang: ru
+    role: translation
+    text: Епископ Петрос со святым апостолом Петром
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21374914
+  - lang: en
+    role: translation
+    text: Bishop Petros with Saint Peter the Apostle
+created: 997
+materials: [tempera, gypsum, plasterwork]
+dimensions: [244, 113]
+institution: national-museum-in-warsaw
+inventory_number: "234031"
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=32813
+wikidata_id: Q21374914
+metadata:
+  sources: [Wikidata Q21374914 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/saint-peter
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21374914
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nieznany_-_Malowid%C5%82o_%C5%9Bcienne_-_Biskup_Petros_pod_opiek%C4%85_%C5%9Aw._Piotra-1.jpg/1280px-Nieznany_-_Malowid%C5%82o_%C5%9Bcienne_-_Biskup_Petros_pod_opiek%C4%85_%C5%9Aw._Piotra-1.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nieznany_-_Malowid%C5%82o_%C5%9Bcienne_-_Biskup_Petros_pod_opiek%C4%85_%C5%9Aw._Piotra-1.jpg
+    license: Public domain
+    credit: Unknown author
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21374914
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21374914
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21374914
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21374914
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21374914

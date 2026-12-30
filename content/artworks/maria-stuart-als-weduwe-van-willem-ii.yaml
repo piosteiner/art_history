@@ -1,0 +1,63 @@
+public_id: 143855
+title_lang: nl
+title: Maria Stuart als weduwe van Willem II
+names:
+  - lang: en
+    role: original
+    text: Mary Stuart, Princess of Orange, as Widow of William II
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319846
+  - lang: de
+    role: translation
+    text: Maria Stuart, Prinzessin von Oranien, als Witwe Wilhelms II.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319846
+creator: bartholomeus-van-der-helst
+created: 1652
+materials: [canvas, oil paint]
+dimensions: [199.5, 170]
+institution: rijksmuseum
+inventory_number: SK-A-142
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-142
+wikidata_id: Q17319846
+metadata:
+  sources: [Wikidata Q17319846 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary-henrietta-princess-royal
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319846
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Maria_Stuart_als_weduwe_van_Willem_II_Rijksmuseum_SK-A-142.jpeg/1280px-Maria_Stuart_als_weduwe_van_Willem_II_Rijksmuseum_SK-A-142.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Maria_Stuart_als_weduwe_van_Willem_II_Rijksmuseum_SK-A-142.jpeg
+    license: Public domain
+    credit: Bartholomeus van der Helst
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319846
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319846
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319846
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319846
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319846
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319846

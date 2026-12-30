@@ -1,0 +1,23 @@
+public_id: 143694
+name: Joan van Waveren
+given_name: Joan
+family_name: van Waveren
+kind: person
+birth: 1613-08-11
+death: 1670-02-14
+wikidata_id: Q57152241
+metadata:
+  sources: [Wikidata Q57152241 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q57152241
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q57152241
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q57152241

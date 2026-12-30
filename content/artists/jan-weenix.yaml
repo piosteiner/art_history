@@ -1,0 +1,18 @@
+public_id: 144719
+name: Jan Weenix
+given_name: Jan
+family_name: Weenix
+birth: 1642-06
+death: 1719-09-19
+wikidata_id: Q1346044
+metadata:
+  sources: [Wikidata Q1346044 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1346044
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1346044

@@ -1,0 +1,60 @@
+public_id: 144793
+title_lang: pl
+title: Mężczyzna w renesansowym stroju
+names:
+  - lang: fr
+    role: translation
+    text: Étude d'homme à la fraise
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28833055
+  - lang: de
+    role: translation
+    text: Männliche Studienkopf mit Halskrause
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28833055
+  - lang: en
+    role: translation
+    text: study of a man with a ruff collar
+creator: adolph-von-menzel
+created: c. 1850
+created_span: uncertain
+materials: [pastel crayon, paper]
+dimensions: [57.3, 43.2]
+institution: national-museum-in-warsaw
+inventory_number: "186077"
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=27951&show_nav=true&full_screen=true#
+wikidata_id: Q28833055
+metadata:
+  sources: [Wikidata Q28833055 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Menzel_Study_of_a_man_with_a_ruff_collar.jpg/1280px-Menzel_Study_of_a_man_with_a_ruff_collar.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Menzel_Study_of_a_man_with_a_ruff_collar.jpg
+    license: Public domain
+    credit: Adolph von Menzel
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q28833055
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q28833055
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q28833055
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q28833055
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q28833055
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q28833055

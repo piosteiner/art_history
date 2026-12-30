@@ -1,0 +1,16 @@
+public_id: 144080
+name: Machine de Marly
+kind: site
+location: [2.12472, 48.87111]
+wikidata_id: Q1466299
+metadata:
+  sources: [Wikidata Q1466299 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1466299
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1466299

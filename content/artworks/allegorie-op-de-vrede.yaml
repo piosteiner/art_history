@@ -1,0 +1,56 @@
+public_id: 143709
+title_lang: nl
+title: Allegorie op de vrede
+names:
+  - lang: en
+    role: original
+    text: Allegory of Peace
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17321516
+  - lang: ja
+    role: translation
+    text: 平和の寓意 (リーフェンス)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17321516
+creator: jan-lievens
+created: 1652
+materials: [canvas, oil paint]
+dimensions: [217, 211]
+institution: rijksmuseum
+inventory_number: SK-A-612
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-612
+wikidata_id: Q17321516
+metadata:
+  sources: [Wikidata Q17321516 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Allegorie_op_de_vrede_Rijksmuseum_SK-A-612.jpeg/1280px-Allegorie_op_de_vrede_Rijksmuseum_SK-A-612.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Allegorie_op_de_vrede_Rijksmuseum_SK-A-612.jpeg
+    license: Public domain
+    credit: Jan Lievens
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17321516
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17321516
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17321516
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17321516
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17321516
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17321516

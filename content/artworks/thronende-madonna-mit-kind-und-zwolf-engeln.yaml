@@ -1,0 +1,70 @@
+public_id: 145018
+title_lang: de
+title: Thronende Madonna mit Kind und zwölf Engeln
+names:
+  - lang: en
+    role: original
+    text: Madonna and Child Enthroned and Twelve Angels
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3842504
+  - lang: nl
+    role: translation
+    text: Madonna col Bambino e dodici angeli
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3842504
+creator: fra-angelico
+created: 1420s
+created_span: uncertain
+materials: [tempera, panel]
+dimensions: [37, 28, 0.8]
+institution: stadelsches-kunstinstitut
+inventory_number: "838"
+web_url: https://sammlung.staedelmuseum.de/en/work/madonna-and-child-enthroned-and-twelve-angels
+wikidata_id: Q3842504
+metadata:
+  sources: [Wikidata Q3842504 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3842504
+  - type: associated_with
+    to: movement/italian-renaissance
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q3842504
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Madonna_and_Child_Enthroned_and_Twelve_Angels_%28SM_838%29.png/1280px-Madonna_and_Child_Enthroned_and_Twelve_Angels_%28SM_838%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Madonna_and_Child_Enthroned_and_Twelve_Angels_(SM_838).png
+    license: PDM-owner
+    credit: Fra Angelico
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3842504
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3842504
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3842504
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3842504
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3842504
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3842504

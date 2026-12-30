@@ -1,0 +1,23 @@
+public_id: 144708
+name: Cyprian Godebski
+given_name: Cyprian
+family_name: Godebski
+kind: person
+birth: 1765
+death: 1809-04-19
+wikidata_id: Q2628368
+metadata:
+  sources: [Wikidata Q2628368 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2628368
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2628368
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2628368

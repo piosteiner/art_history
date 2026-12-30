@@ -1,0 +1,42 @@
+public_id: 144245
+title_lang: da
+title: Ung pige, der betragter havet
+names:
+  - lang: en
+    role: translation
+    text: Young Woman Looking at the Sea, Stormy Weather
+creator: henri-matisse
+created: 1923
+materials: [oil paint, canvas]
+institution: statens-museum-for-kunst
+inventory_number: KMSr85
+web_url: https://collection.smk.dk/#/en/detail/KMSr85
+wikidata_id: Q20392004
+metadata:
+  sources: [Wikidata Q20392004 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Henri_matisse%2C_giovane_donna_che_guarda_il_mare_da_una_finestra%2C_tempo_burrascoso%2C_1928.jpg/1280px-Henri_matisse%2C_giovane_donna_che_guarda_il_mare_da_una_finestra%2C_tempo_burrascoso%2C_1928.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Henri_matisse,_giovane_donna_che_guarda_il_mare_da_una_finestra,_tempo_burrascoso,_1928.jpg
+    license: CC BY-SA 4.0
+    credit: Francesco Bini
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20392004
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20392004
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20392004
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20392004
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20392004

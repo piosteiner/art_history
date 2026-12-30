@@ -1,0 +1,57 @@
+public_id: 144228
+title_lang: da
+title: Frederik V i salvingsdragt
+names:
+  - lang: en
+    role: original
+    text: Portrait of Frederik V in Anointment Robe
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20553194
+creator: carl-gustaf-pilo
+created: 1750
+materials: [oil paint, canvas]
+dimensions: [231.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS856
+web_url: https://collection.smk.dk/#/detail/KMS856
+wikidata_id: Q20553194
+metadata:
+  sources: [Wikidata Q20553194 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/frederick-v-of-denmark
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20553194
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/C.G._Pilo_-_Portrait_of_Frederik_V_in_Anointment_Robe_-_Google_Art_Project.jpg/1280px-C.G._Pilo_-_Portrait_of_Frederik_V_in_Anointment_Robe_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:C.G._Pilo_-_Portrait_of_Frederik_V_in_Anointment_Robe_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Carl Gustaf Pilo
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20553194
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20553194
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20553194
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20553194
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20553194
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20553194

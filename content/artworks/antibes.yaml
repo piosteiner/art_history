@@ -1,0 +1,55 @@
+public_id: 144601
+title_lang: fi
+title: Antibes
+names:
+  - text: Cachin 516
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20771387
+  - lang: en
+    role: translation
+    text: Antibes, Bacon's small harbour
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20771387
+  - lang: fr
+    role: translation
+    text: Antibes, Petit port de Bacon
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20771387
+creator: paul-signac
+materials: [oil paint, canvas]
+dimensions: [54.5, 65]
+institution: finnish-national-gallery
+inventory_number: A II 1455
+web_url: http://kokoelmat.fng.fi/app?si=A+II+1455
+wikidata_id: Q20771387
+metadata:
+  sources: [Wikidata Q20771387 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Signac_-_Antibes%2C_A_II_1455.jpg/1280px-Signac_-_Antibes%2C_A_II_1455.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Signac_-_Antibes,_A_II_1455.jpg
+    license: Public domain
+    credit: Paul Signac
+sources:
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20771387
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20771387
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20771387
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20771387
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20771387

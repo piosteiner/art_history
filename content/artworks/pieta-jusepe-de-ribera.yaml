@@ -1,0 +1,84 @@
+public_id: 144832
+title_lang: es
+title: La Piedad
+names:
+  - lang: nl
+    role: translation
+    text: De Piëta
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20017050
+  - lang: fr
+    role: translation
+    text: La Pietà
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20017050
+  - lang: ja
+    role: translation
+    text: ピエタ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20017050
+  - lang: ru
+    role: translation
+    text: Пьета
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20017050
+  - lang: en
+    role: translation
+    text: Pietà
+creator: jusepe-de-ribera
+created: 1633
+materials: [oil paint, canvas]
+dimensions: [157, 210]
+institution: thyssen-bornemisza-museum
+inventory_number: 336 (1984.12)
+web_url: https://www.museothyssen.org/coleccion/artistas/ribera-jose/piedad
+wikidata_id: Q20017050
+metadata:
+  sources: [Wikidata Q20017050 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20017050
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q20017050
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d0/Jos%C3%A9_de_Ribera_-_La_Piedad.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jos%C3%A9_de_Ribera_-_La_Piedad.jpg
+    license: Public domain
+    credit: Jusepe de Ribera
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20017050
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20017050
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20017050
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20017050
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20017050
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20017050

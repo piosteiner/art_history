@@ -1,0 +1,104 @@
+public_id: 143848
+title_lang: nl
+title: Willem van Oranje
+names:
+  - lang: en
+    role: original
+    text: William of Orange
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17331788
+  - lang: en
+    role: original
+    text: William I, Prince of Orange
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17331788
+  - lang: nl
+    role: original
+    text: Willem I, prins van Oranje
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17331788
+  - lang: fr
+    role: translation
+    text: Guillaume Ier d'Orange-Nassau
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17331788
+  - lang: de
+    role: translation
+    text: Prinz Wilhelm I. von Oranien
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17331788
+  - lang: it
+    role: translation
+    text: Guglielmo I d'Orange
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17331788
+  - lang: ru
+    role: translation
+    text: Портрет Вильгельма I Оранского
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17331788
+parent: portraits-of-william-the-silent
+creator: adriaen-thomasz-key
+created: 1579
+materials: [oil paint, panel]
+dimensions: [48, 35]
+institution: rijksmuseum
+inventory_number: SK-A-3148
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3148
+wikidata_id: Q17331788
+metadata:
+  sources: [Wikidata Q17331788 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17331788
+  - type: depicts_person
+    to: person/william-the-silent
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17331788
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/WilliamOfOrange1580.jpg/1280px-WilliamOfOrange1580.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:WilliamOfOrange1580.jpg
+    license: Public domain
+    credit: Adriaen Thomasz. Key
+sources:
+  parent:
+    - accessed: 2026-12-29
+      property: P179
+      wikidata: Q17331788
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17331788
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17331788
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17331788
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17331788
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17331788
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17331788

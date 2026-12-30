@@ -1,0 +1,18 @@
+public_id: 144093
+name: Kristian Zahrtmann
+given_name: Kristian
+family_name: Zahrtmann
+birth: 1843-03-31
+death: 1917-06-22
+wikidata_id: Q2361850
+metadata:
+  sources: [Wikidata Q2361850 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2361850
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2361850

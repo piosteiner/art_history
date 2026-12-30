@@ -1,0 +1,23 @@
+public_id: 144660
+name: Werner von Tettingen
+given_name: Werner
+family_name: von Tettingen
+kind: person
+birth: 1350
+death: 1413
+wikidata_id: Q2563061
+metadata:
+  sources: [Wikidata Q2563061 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2563061
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2563061
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2563061

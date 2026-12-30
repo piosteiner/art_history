@@ -1,0 +1,73 @@
+public_id: 144438
+title_lang: nl
+title: Portret van Elisabeth Bellinghausen (1493-1555)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Elisabeth Bellinghausen (1493-1555)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276163
+  - text: Portret van een jonge vrouw
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276163
+  - lang: en
+    role: original
+    text: Portrait of Elisabeth Bellinghausen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276163
+  - lang: nl
+    role: original
+    text: Portret van Elisabeth Bellinghausen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276163
+  - lang: fr
+    role: translation
+    text: Elisabeth Bellinghausen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276163
+creator: bartholomaeus-bruyn-the-elder
+created: 1530s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [34.5, 24]
+institution: mauritshuis
+inventory_number: "889"
+web_url: https://www.mauritshuis.nl/ontdek-collectie/kunstwerken/889-portret-van-elisabeth-bellinghausen-c-1520-na-1570/
+wikidata_id: Q17276163
+metadata:
+  sources: [Wikidata Q17276163 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Elisabeth_Bellinghausen_by_Bartholom%C3%A4us_Bruyn_de_Oude.jpg/1280px-Elisabeth_Bellinghausen_by_Bartholom%C3%A4us_Bruyn_de_Oude.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Elisabeth_Bellinghausen_by_Bartholom%C3%A4us_Bruyn_de_Oude.jpg
+    license: Public domain
+    credit: Bartholomaeus Bruyn the Elder
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276163
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276163
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276163
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276163
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276163
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276163

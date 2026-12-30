@@ -1,0 +1,56 @@
+public_id: 145261
+title_lang: de
+title: Der Jäger
+names:
+  - lang: en
+    role: translation
+    text: The Hunter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60649353
+  - lang: nl
+    role: translation
+    text: De Jager
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60649353
+creator: cornelius-van-poelenburgh
+created: 1625
+materials: [oil paint, copper]
+dimensions: [38, 31]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "302"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Nach-Cornelis-van-Poelenburgh/Der-Jäger/3D150366F5334122B556B870287C0759/
+wikidata_id: Q60649353
+metadata:
+  sources: [Wikidata Q60649353 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c9/Nach_Cornelis_van_Poelenburgh_%5E_-_Der_J%C3%A4ger_-_302_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nach_Cornelis_van_Poelenburgh_%5E_-_Der_J%C3%A4ger_-_302_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Cornelius van Poelenburgh
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60649353
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60649353
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60649353
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60649353
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60649353
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60649353

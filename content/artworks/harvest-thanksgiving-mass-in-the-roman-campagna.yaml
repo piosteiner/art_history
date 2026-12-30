@@ -1,0 +1,47 @@
+public_id: 144221
+title_lang: da
+title: Høstmesse i den romerske Campagne
+names:
+  - lang: en
+    role: translation
+    text: Harvest Thanksgiving Mass in the Roman Campagna
+creator: jorgen-sonne
+created: 1843
+materials: [oil paint, canvas]
+dimensions: [69, 108.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS411
+web_url: https://collection.smk.dk/#/en/detail/KMS411
+wikidata_id: Q20380482
+metadata:
+  sources: [Wikidata Q20380482 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/J%C3%B8rgen_V_Sonne%2C_H%C3%B8stmesse_i_den_romerske_Campagne%2C_1843%2C_KMS411%2C_Statens_Museum_for_Kunst.jpg/1280px-J%C3%B8rgen_V_Sonne%2C_H%C3%B8stmesse_i_den_romerske_Campagne%2C_1843%2C_KMS411%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:J%C3%B8rgen_V_Sonne,_H%C3%B8stmesse_i_den_romerske_Campagne,_1843,_KMS411,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Jørgen Sonne
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20380482
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20380482
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20380482
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20380482
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20380482
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20380482

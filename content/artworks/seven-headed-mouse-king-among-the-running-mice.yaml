@@ -1,0 +1,53 @@
+public_id: 143959
+title_lang: nl
+title: Zevenkoppige Muizenkoning tussen de rennende muizen
+names:
+  - lang: es
+    role: original
+    text: Rey rata de 7 cabezas entre ratones que corren
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q107482951
+  - lang: en
+    role: translation
+    text: Seven-headed Mouse King among the Running Mice
+creator: willem-wenckebach
+created: 1898
+materials: [India ink, paper, pencil]
+dimensions: [23, 165]
+institution: rijksmuseum
+inventory_number: RP-T-1926-83
+web_url: https://www.rijksmuseum.nl/en/collection/RP-T-1926-83
+wikidata_id: Q107482951
+metadata:
+  sources: [Wikidata Q107482951 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/5c/Willem_Wenckebach_-_Seven-headed_Mouse_King.png
+    source_url: https://commons.wikimedia.org/wiki/File:Willem_Wenckebach_-_Seven-headed_Mouse_King.png
+    license: Public domain
+    credit: Willem Wenckebach
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q107482951
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q107482951
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q107482951
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q107482951
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q107482951
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q107482951

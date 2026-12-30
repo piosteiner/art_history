@@ -1,0 +1,21 @@
+public_id: 143783
+name: Mary Henrietta, Princess Royal
+kind: person
+birth: 1631-11-14
+death: 1660-12-24
+wikidata_id: Q236930
+metadata:
+  sources: [Wikidata Q236930 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q236930
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q236930
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q236930

@@ -1,0 +1,56 @@
+public_id: 145034
+title_lang: de
+title: Der Rosenfreund
+names:
+  - lang: en
+    role: original
+    text: The Rose Lover
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64788576
+  - text: Rose scent memory
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64788576
+creator: carl-spitzweg
+created: 1847/1850
+created_label: c. 19th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [38.2, 30.8]
+institution: stadelsches-kunstinstitut
+inventory_number: SG 1153
+web_url: https://www.staedelmuseum.de/go/ds/sg1153
+wikidata_id: Q64788576
+metadata:
+  sources: [Wikidata Q64788576 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Spitzweg_Der_Rosenfreund%40St%C3%A4del_Museum_Frankfurt20170818.jpg/1280px-Spitzweg_Der_Rosenfreund%40St%C3%A4del_Museum_Frankfurt20170818.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Spitzweg_Der_Rosenfreund@St%C3%A4del_Museum_Frankfurt20170818.jpg
+    license: Public domain
+    credit: Carl Spitzweg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64788576
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64788576
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64788576
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64788576
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64788576
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64788576

@@ -1,0 +1,18 @@
+public_id: 145071
+name: Giovanni Battista Crespi
+given_name: Giovanni Battista
+family_name: Crespi
+birth: 1574-01-02
+death: 1632-10-23
+wikidata_id: Q1525857
+metadata:
+  sources: [Wikidata Q1525857 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1525857
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1525857

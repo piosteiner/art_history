@@ -1,0 +1,18 @@
+public_id: 144186
+name: Santi di Tito
+given_name: Santi
+family_name: di Tito
+birth: 1536-12-15
+death: 1603-07-25
+wikidata_id: Q206697
+metadata:
+  sources: [Wikidata Q206697 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q206697
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q206697

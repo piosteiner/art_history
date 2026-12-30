@@ -1,0 +1,16 @@
+public_id: 144824
+name: Thyssen-Bornemisza Museum
+kind: museum
+founded: 1992
+wikidata_id: Q176251
+metadata:
+  sources: [Wikidata Q176251 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q176251
+  founded:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q176251

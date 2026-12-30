@@ -1,0 +1,75 @@
+public_id: 143605
+title_lang: nl
+title: Een pelikaan en ander gevogelte bij een waterbassin, bekend als ‘Het drijvend veertje’
+names:
+  - lang: en
+    role: original
+    text: A Pelican and other Birds near a Pool, Known as ‘The Floating Feather’
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1219357
+  - lang: en
+    role: original
+    text: The Floating Feather
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1219357
+  - lang: nl
+    role: original
+    text: Het drijvend veertje
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1219357
+  - lang: fr
+    role: translation
+    text: La plume flottante
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1219357
+  - lang: de
+    role: translation
+    text: Die schwimmende Feder
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1219357
+creator: melchior-d-hondecoeter
+created: 1680s
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [159, 144]
+institution: rijksmuseum
+inventory_number: SK-A-175
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-175
+wikidata_id: Q1219357
+metadata:
+  sources: [Wikidata Q1219357 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Melchior_d%27Hondecoeter_-_Een_pelikaan_en_ander_gevogelte_bij_een_waterbassin%2C_bekend_als_%27Het_drijvend_veertje%27_-_Google_Art_Project.jpg/1280px-Melchior_d%27Hondecoeter_-_Een_pelikaan_en_ander_gevogelte_bij_een_waterbassin%2C_bekend_als_%27Het_drijvend_veertje%27_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Melchior_d%27Hondecoeter_-_Een_pelikaan_en_ander_gevogelte_bij_een_waterbassin,_bekend_als_%27Het_drijvend_veertje%27_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Melchior d'Hondecoeter
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q1219357
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q1219357
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q1219357
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q1219357
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q1219357
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q1219357

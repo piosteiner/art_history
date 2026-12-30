@@ -1,0 +1,60 @@
+public_id: 144231
+title_lang: da
+title: Kunstkammerforvalter Gerhard Morell (ca. 1710-1771)
+names:
+  - lang: nl
+    role: translation
+    text: Portret van Gerhard Morell (ca. 1710-1771), conservator van de koninklijke Deense kunstgalerij
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20469015
+  - lang: en
+    role: translation
+    text: Gerhard Morell, Keeper of the Royal Danish Kunstkammer
+creator: johann-salomon-wahl
+created: 1765
+materials: [oil paint, canvas]
+dimensions: [78, 62.5]
+institution: statens-museum-for-kunst
+inventory_number: KMSsp844
+web_url: https://collection.smk.dk/#/en/detail/KMSsp844
+wikidata_id: Q20469015
+metadata:
+  sources: [Wikidata Q20469015 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/gerhard-morell
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20469015
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Johann_Salomon_Wahl_-_Gerhard_Morell%2C_Keeper_of_the_Royal_Danish_Kunstkammer_-_Google_Art_Project.jpg/1280px-Johann_Salomon_Wahl_-_Gerhard_Morell%2C_Keeper_of_the_Royal_Danish_Kunstkammer_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johann_Salomon_Wahl_-_Gerhard_Morell,_Keeper_of_the_Royal_Danish_Kunstkammer_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Johann Salomon Wahl
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20469015
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20469015
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20469015
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20469015
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20469015
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20469015

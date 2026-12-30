@@ -1,0 +1,16 @@
+public_id: 143573
+name: Oude Delft
+kind: street
+location: [4.3601, 52.0062]
+wikidata_id: Q19400139
+metadata:
+  sources: [Wikidata Q19400139 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q19400139
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q19400139

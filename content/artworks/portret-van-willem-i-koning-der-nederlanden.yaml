@@ -1,0 +1,75 @@
+public_id: 143722
+title_lang: nl
+title: Portret van Willem I, koning der Nederlanden
+names:
+  - lang: en
+    role: original
+    text: Portrait of William I, King of the Netherlands
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343191
+  - lang: fr
+    role: translation
+    text: Guillaume Ier, roi des Pays-Bas
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343191
+  - lang: de
+    role: translation
+    text: Wilhelm I., König der Niederlande
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343191
+  - lang: es
+    role: translation
+    text: Guillermo I, rey de los Países Bajos
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17343191
+creator: joseph-paelinck
+created: 1819
+materials: [canvas, oil paint]
+dimensions: [227, 155.5]
+institution: rijksmuseum
+inventory_number: SK-C-1460
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-1460
+wikidata_id: Q17343191
+metadata:
+  sources: [Wikidata Q17343191 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/william-i-of-the-netherlands
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17343191
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Portret_van_Willem_I%2C_koning_der_Nederlanden_Rijksmuseum_SK-C-1460.jpeg/1280px-Portret_van_Willem_I%2C_koning_der_Nederlanden_Rijksmuseum_SK-C-1460.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Portret_van_Willem_I,_koning_der_Nederlanden_Rijksmuseum_SK-C-1460.jpeg
+    license: Public domain
+    credit: Joseph Paelinck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17343191
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17343191
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17343191
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17343191
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17343191
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17343191

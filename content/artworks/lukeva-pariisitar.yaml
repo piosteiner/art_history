@@ -1,0 +1,74 @@
+public_id: 144545
+title_lang: fi
+title: Lukeva pariisitar
+names:
+  - lang: en
+    role: original
+    text: Parisienne Reading
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689674
+  - lang: sv
+    role: original
+    text: Läsande parisiska
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689674
+  - lang: en
+    role: original
+    text: Reading Parisienne
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689674
+  - lang: fr
+    role: translation
+    text: Parisienne lisant
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689674
+  - lang: de
+    role: translation
+    text: Lesende Pariserin
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689674
+creator: albert-edelfelt
+created: 1880
+materials: [oil paint, canvas]
+dimensions: [81, 100]
+institution: finnish-national-gallery
+inventory_number: A I 536
+web_url: http://kokoelmat.fng.fi/app?si=A+I+536
+wikidata_id: Q18689674
+metadata:
+  sources: [Wikidata Q18689674 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Albert_Edelfelt_-_Reading_Parisienne.jpg/1280px-Albert_Edelfelt_-_Reading_Parisienne.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Reading_Parisienne.jpg
+    license: Public domain
+    credit: Albert Edelfelt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18689674
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18689674
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18689674
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18689674
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18689674
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18689674

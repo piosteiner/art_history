@@ -1,0 +1,18 @@
+public_id: 144633
+name: Ester Helenius
+given_name: Ester
+family_name: Helenius
+birth: 1875-05-16
+death: 1955-10-12
+wikidata_id: Q11858846
+metadata:
+  sources: [Wikidata Q11858846 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q11858846
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q11858846

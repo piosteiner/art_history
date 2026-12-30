@@ -1,0 +1,75 @@
+public_id: 144372
+title_lang: nl
+title: Vanitas-stilleve
+names:
+  - lang: en
+    role: original
+    text: Vanitas Still Life
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276208
+  - lang: nl
+    role: original
+    text: Vanitas-stilleven
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276208
+  - lang: fr
+    role: translation
+    text: Vanité
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276208
+  - lang: ja
+    role: translation
+    text: ヴァニタスの静物
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276208
+creator: pieter-claesz
+created: 1632
+materials: [oil paint, panel]
+dimensions: [39.5, 56]
+institution: mauritshuis
+inventory_number: "943"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/vanitasstilleven-943/
+wikidata_id: Q17276208
+metadata:
+  sources: [Wikidata Q17276208 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17276208
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Pieter_Claesz_-_Vanitas_Still_Life_-_943_-_Mauritshuis.jpg/1280px-Pieter_Claesz_-_Vanitas_Still_Life_-_943_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pieter_Claesz_-_Vanitas_Still_Life_-_943_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Pieter Claesz
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276208
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276208
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276208
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276208
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276208
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276208

@@ -1,0 +1,105 @@
+public_id: 144958
+title_lang: de
+title: Thronende Madonna mit Kind und den vier lateinischen Kirchenvätern
+names:
+  - lang: en
+    role: original
+    text: Virgin and Child Enthroned with the Four Fathers of the Latin Church
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3842512
+  - text: Madonna with child in glory with saints
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3842512
+  - lang: en
+    role: original
+    text: Madonna and Child with Four Doctors of the Church
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3842512
+  - lang: nl
+    role: translation
+    text: Madonna col Bambino e quattro Dottori della Chiesa
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3842512
+  - lang: es
+    role: translation
+    text: La Virgen con el Niño Jesús y los cuatro doctores de la Iglesia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3842512
+creator: moretto-da-brescia
+created: 1540/1550
+created_label: c. 16th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [285, 187]
+institution: stadelsches-kunstinstitut
+inventory_number: "916"
+web_url: https://sammlung.staedelmuseum.de/en/work/virgin-and-child-enthroned-with-the-four-fathers-of-the-lati
+wikidata_id: Q3842512
+metadata:
+  sources: [Wikidata Q3842512 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/ambrose
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3842512
+  - type: depicts_person
+    to: person/augustine-of-hippo
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3842512
+  - type: depicts_person
+    to: person/gregory-i
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3842512
+  - type: depicts_person
+    to: person/jerome
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3842512
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3842512
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/78/Madonna_col_Bambino_in_gloria_con_i_santi_Gregorio_Magno%2C_Girolamo%2C_Ambrogio_e_Agostino.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Madonna_col_Bambino_in_gloria_con_i_santi_Gregorio_Magno,_Girolamo,_Ambrogio_e_Agostino.jpg
+    license: Public domain
+    credit: Moretto da Brescia
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3842512
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3842512
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3842512
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3842512
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3842512
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3842512

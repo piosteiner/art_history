@@ -1,0 +1,56 @@
+public_id: 145122
+title_lang: de
+title: Der Witwer
+names:
+  - lang: en
+    role: original
+    text: The Widower
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64791507
+  - lang: fr
+    role: translation
+    text: Le Veuf
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64791507
+creator: carl-spitzweg
+created: 1844
+materials: [oil paint, canvas]
+dimensions: [58, 66.5]
+institution: stadelsches-kunstinstitut
+inventory_number: SG 328
+web_url: https://www.staedelmuseum.de/go/ds/sg328
+wikidata_id: Q64791507
+metadata:
+  sources: [Wikidata Q64791507 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Carl_Spitzweg_-_Der_Witwer_%281844%29.jpg/1280px-Carl_Spitzweg_-_Der_Witwer_%281844%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_-_Der_Witwer_(1844).jpg
+    license: Public domain
+    credit: Carl Spitzweg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64791507
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64791507
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64791507
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64791507
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64791507
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64791507

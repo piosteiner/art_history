@@ -1,0 +1,78 @@
+public_id: 143617
+title_lang: nl
+title: Rivierlandschap met everzwijnjacht
+names:
+  - lang: en
+    role: original
+    text: River Landscape with Boar Hunt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6057345
+  - text: Riverscape with Boar Hunt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6057345
+  - lang: fr
+    role: translation
+    text: Paysage fluvial avec chasse au sanglier
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6057345
+  - lang: de
+    role: translation
+    text: Landschaft mit Eberjagd
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6057345
+  - lang: it
+    role: translation
+    text: Paesaggio fluviale con caccia al cinghiale
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6057345
+  - lang: es
+    role: translation
+    text: Paisaje fluvial con cacería de jabalíes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6057345
+creator: joos-de-momper-the-younger
+created: 1600
+materials: [oil paint, panel]
+dimensions: [121, 196.5]
+institution: rijksmuseum
+inventory_number: SK-A-3949
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3949
+wikidata_id: Q6057345
+metadata:
+  sources: [Wikidata Q6057345 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Rivierlandschap_met_everzwijnjacht_Rijksmuseum_SK-A-3949.jpeg/1280px-Rivierlandschap_met_everzwijnjacht_Rijksmuseum_SK-A-3949.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Rivierlandschap_met_everzwijnjacht_Rijksmuseum_SK-A-3949.jpeg
+    license: Public domain
+    credit: Joos de Momper the Younger
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q6057345
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q6057345
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q6057345
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q6057345
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q6057345
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q6057345

@@ -1,0 +1,62 @@
+public_id: 144179
+title_lang: da
+title: Julia og Fulvia
+names:
+  - lang: en
+    role: translation
+    text: Julia and Fulvia
+creator: nicolai-abildgaard
+created: 1803/1809
+created_label: c. 1800s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [47.7, 48.2]
+institution: statens-museum-for-kunst
+inventory_number: KMS3723
+web_url: https://collection.smk.dk/#/en/detail/KMS3723
+wikidata_id: Q20429131
+metadata:
+  sources: [Wikidata Q20429131 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/fulvia
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20429131
+  - type: depicts_person
+    to: person/julia
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20429131
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/2e/Elev_af_Nicolai_Abildgaard_-_Julia_and_Fulvia_-_KMS3723_-_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Elev_af_Nicolai_Abildgaard_-_Julia_and_Fulvia_-_KMS3723_-_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Nicolai Abildgaard
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20429131
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20429131
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20429131
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20429131
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20429131
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20429131

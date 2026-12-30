@@ -1,0 +1,56 @@
+public_id: 143858
+title_lang: nl
+title: De menagerie
+names:
+  - lang: en
+    role: original
+    text: The Menagerie
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319882
+  - lang: de
+    role: translation
+    text: Die Menagerie
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319882
+creator: melchior-d-hondecoeter
+created: 1690
+materials: [canvas, oil paint]
+dimensions: [135, 116.5]
+institution: rijksmuseum
+inventory_number: SK-A-173
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-173
+wikidata_id: Q17319882
+metadata:
+  sources: [Wikidata Q17319882 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/De_menagerie%2C_Melchior_d%27_Hondecoeter%2C_ca._1690_-_Rijksmuseum.jpg/1280px-De_menagerie%2C_Melchior_d%27_Hondecoeter%2C_ca._1690_-_Rijksmuseum.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:De_menagerie,_Melchior_d%27_Hondecoeter,_ca._1690_-_Rijksmuseum.jpg
+    license: Public domain
+    credit: Melchior d'Hondecoeter
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319882
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319882
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319882
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319882
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319882
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319882

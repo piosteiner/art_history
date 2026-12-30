@@ -1,0 +1,56 @@
+public_id: 144578
+title_lang: fi
+title: Kesäyö
+names:
+  - lang: en
+    role: original
+    text: Summer Night
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5404552
+  - lang: sv
+    role: original
+    text: Sommarnatt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5404552
+creator: otto-makila
+created: 1938
+materials: [oil paint, canvas]
+dimensions: [70, 90]
+institution: finnish-national-gallery
+inventory_number: A III 2320
+web_url: http://kokoelmat.fng.fi/app?si=A+III+2320
+wikidata_id: Q5404552
+metadata:
+  sources: [Wikidata Q5404552 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Otto_M%C3%A4kil%C3%A4_-_Summer_Night_-_A_III_2320_-_Finnish_National_Gallery.jpg/1280px-Otto_M%C3%A4kil%C3%A4_-_Summer_Night_-_A_III_2320_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Otto_M%C3%A4kil%C3%A4_-_Summer_Night_-_A_III_2320_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Otto Mäkilä
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q5404552
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q5404552
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q5404552
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q5404552
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q5404552
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q5404552

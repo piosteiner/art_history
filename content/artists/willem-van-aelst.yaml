@@ -1,0 +1,18 @@
+public_id: 144352
+name: Willem van Aelst
+given_name: Willem
+family_name: van Aelst
+birth: 1627-05-16
+death: 1683-05/1683-05-22
+wikidata_id: Q553273
+metadata:
+  sources: [Wikidata Q553273 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q553273
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q553273

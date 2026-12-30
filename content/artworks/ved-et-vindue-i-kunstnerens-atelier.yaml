@@ -1,0 +1,75 @@
+public_id: 144262
+title_lang: da
+title: Ved et vindue i kunstnerens atelier
+names:
+  - lang: en
+    role: original
+    text: At a Window in the Artist's Studio
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4812449
+  - lang: fr
+    role: translation
+    text: À la fenêtre de l'atelier de l'artiste
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4812449
+  - lang: it
+    role: translation
+    text: Alla finestra nello studio dell'artista
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4812449
+  - lang: ru
+    role: translation
+    text: У окна в мастерской художника
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4812449
+creator: christoffer-wilhelm-eckersberg
+created: 1852
+materials: [paper, ink, watercolor paint]
+dimensions: [27.4, 23.1]
+institution: statens-museum-for-kunst
+inventory_number: KKS1196
+web_url: https://collection.smk.dk/#/detail/KKS1196
+wikidata_id: Q4812449
+metadata:
+  sources: [Wikidata Q4812449 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/charlottenborg-palace
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q4812449
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ved_et_vindue_i_kunstnerens_atelier.jpg/1280px-Ved_et_vindue_i_kunstnerens_atelier.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ved_et_vindue_i_kunstnerens_atelier.jpg
+    license: Public domain
+    credit: Christoffer Wilhelm Eckersberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q4812449
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q4812449
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q4812449
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q4812449
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q4812449
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q4812449

@@ -1,0 +1,93 @@
+public_id: 143715
+title_lang: nl
+title: Portret van Daniele Barbaro
+names:
+  - lang: en
+    role: original
+    text: Portrait of Daniele Barbaro
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7232266
+  - lang: fr
+    role: translation
+    text: Portrait de Daniele Barbaro
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7232266
+  - lang: de
+    role: translation
+    text: Porträt des Daniele Barbaro
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7232266
+  - lang: it
+    role: translation
+    text: Ritratto di Daniele Barbaro
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7232266
+creator: paolo-veronese
+created: 1565
+materials: [canvas, oil paint]
+dimensions: [118, 104]
+institution: rijksmuseum
+inventory_number: SK-A-4011
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4011
+wikidata_id: Q7232266
+metadata:
+  sources: [Wikidata Q7232266 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/venice
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q7232266
+  - type: depicts_person
+    to: person/daniele-barbaro
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q7232266
+  - type: associated_with
+    to: movement/mannerism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q7232266
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q7232266
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Daniele_Barbaro.jpg/1280px-Daniele_Barbaro.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Daniele_Barbaro.jpg
+    license: Public domain
+    credit: Paolo Veronese
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q7232266
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q7232266
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q7232266
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q7232266
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q7232266
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q7232266

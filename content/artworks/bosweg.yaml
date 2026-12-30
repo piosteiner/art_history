@@ -1,0 +1,70 @@
+public_id: 143891
+title_lang: nl
+title: Bosweg
+names:
+  - lang: en
+    role: original
+    text: Forest Road
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319705
+  - lang: en
+    role: original
+    text: Path in the woods
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319705
+  - lang: fr
+    role: translation
+    text: Sentier dans les bois
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319705
+  - lang: de
+    role: translation
+    text: Waldweg
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319705
+creator: jan-looten
+created: 1650/1674
+created_label: c. 17th century
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [97, 82.4]
+institution: rijksmuseum
+inventory_number: SK-A-48
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-48
+wikidata_id: Q17319705
+metadata:
+  sources: [Wikidata Q17319705 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Forest_Road_by_Jan_Looten_with_figures_attributed_to_Johannes_Lingelbach_Rijksmuseum_Amsterdam_SK-A-48.jpg/1280px-Forest_Road_by_Jan_Looten_with_figures_attributed_to_Johannes_Lingelbach_Rijksmuseum_Amsterdam_SK-A-48.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Forest_Road_by_Jan_Looten_with_figures_attributed_to_Johannes_Lingelbach_Rijksmuseum_Amsterdam_SK-A-48.jpg
+    license: Public domain
+    credit: Jan Looten / Attributed to Johannes Lingelbach
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319705
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319705
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319705
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319705
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319705
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319705

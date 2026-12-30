@@ -1,0 +1,56 @@
+public_id: 143841
+title_lang: nl
+title: Drie meisjes uit het Amsterdamse Burgerweeshuis
+names:
+  - lang: en
+    role: original
+    text: Three girls from the Amsterdam Orphanage
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17323857
+  - lang: es
+    role: translation
+    text: Tres niñas del orfanato cívico de Ámsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17323857
+creator: therese-schwartze
+created: 1885
+materials: [canvas, oil paint]
+dimensions: [81.5, 96]
+institution: rijksmuseum
+inventory_number: SK-A-1190
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-1190
+wikidata_id: Q17323857
+metadata:
+  sources: [Wikidata Q17323857 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Th%C3%A9r%C3%A8se_Schwartze_-_Drie_meisjes_uit_het_Amsterdamse_Burgerweeshuis.jpg/1280px-Th%C3%A9r%C3%A8se_Schwartze_-_Drie_meisjes_uit_het_Amsterdamse_Burgerweeshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Th%C3%A9r%C3%A8se_Schwartze_-_Drie_meisjes_uit_het_Amsterdamse_Burgerweeshuis.jpg
+    license: Public domain
+    credit: Thérèse Schwartze
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17323857
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17323857
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17323857
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17323857
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17323857
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17323857

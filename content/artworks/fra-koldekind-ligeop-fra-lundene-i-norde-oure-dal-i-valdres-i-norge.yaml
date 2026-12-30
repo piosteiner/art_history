@@ -1,0 +1,56 @@
+public_id: 144300
+title_lang: da
+title: Fra Koldekind ligeop fra Lundene i Norde Oure dal i Valdres i Norge
+names:
+  - lang: en
+    role: translation
+    text: From Koldekind directly up from Lundene in the northern Oure valley to Valdres in Norway
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64841114
+  - lang: de
+    role: translation
+    text: Von Koldekind direkt hinauf von Lundene im Norde Oure-Tal in Valdres in Norwegen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64841114
+creator: johan-christian-dahl
+created: 1830
+materials: [watercolor paint, paper]
+dimensions: [10.4, 28.1]
+institution: statens-museum-for-kunst
+inventory_number: KKS9906
+web_url: https://collection.smk.dk/#/detail/KKS9906
+wikidata_id: Q64841114
+metadata:
+  sources: [Wikidata Q64841114 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/46/Johan_Christian_Dahl_-_Fra_Koldekind_ligeop_fra_Lundene_i_Norde_Oure_dal_i_Valdres_i_Norge_-_Statens_Museum_for_Kunst_-_2020903_KKS9906.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Fra_Koldekind_ligeop_fra_Lundene_i_Norde_Oure_dal_i_Valdres_i_Norge_-_Statens_Museum_for_Kunst_-_2020903_KKS9906.jpg
+    license: CC0
+    credit: Johan Christian Dahl
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64841114
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64841114
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64841114
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64841114
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64841114
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64841114

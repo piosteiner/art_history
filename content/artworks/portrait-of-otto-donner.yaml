@@ -1,0 +1,49 @@
+public_id: 144636
+title_lang: fi
+title: Maisteri Otto Donnerin muotokuva
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Otto Donner
+creator: hugo-simberg
+created: 1905
+dimensions: [30.5, 24]
+institution: finnish-national-gallery
+inventory_number: A IV 3028
+web_url: http://kokoelmat.fng.fi/app?si=A+IV+3028
+wikidata_id: Q56752442
+metadata:
+  sources: [Wikidata Q56752442 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/otto-donner
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q56752442
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/b5/Otto_Donner_jr.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Otto_Donner_jr.jpg
+    license: CC BY-SA 4.0
+    credit: Hugo Simberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q56752442
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q56752442
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q56752442
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q56752442
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q56752442

@@ -1,0 +1,21 @@
+public_id: 144229
+name: Frederick V of Denmark
+kind: person
+birth: 1723-03-31
+death: 1766-01-14
+wikidata_id: Q156187
+metadata:
+  sources: [Wikidata Q156187 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q156187
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q156187
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q156187

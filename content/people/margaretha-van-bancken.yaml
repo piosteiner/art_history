@@ -1,0 +1,23 @@
+public_id: 143742
+name: Margaretha van Bancken
+given_name: Margaretha
+family_name: van Bancken
+kind: person
+birth: 1628
+death: 1694
+wikidata_id: Q17419131
+metadata:
+  sources: [Wikidata Q17419131 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q17419131
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q17419131
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q17419131

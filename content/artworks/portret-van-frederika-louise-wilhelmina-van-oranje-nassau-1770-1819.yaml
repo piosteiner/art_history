@@ -1,0 +1,64 @@
+public_id: 143937
+title_lang: nl
+title: Portret van Frederika Louise Wilhelmina van Oranje-Nassau (1770-1819)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Frederika Louise Wilhelmina van Oranje-Nassau (1770-1819)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320888
+  - lang: en
+    role: original
+    text: Frederica Louisa Wilhelmina, Princess of Orange-Nassau
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320888
+  - lang: nl
+    role: original
+    text: Frederica Louisa Wilhelmina (Louise; 1770-1819), prinses van Oranje-Nassau. Dochter van prins Willem V, echtgenote van Carel George August, erfprins van Brunswijk-Wolfenbüttel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320888
+creator: johann-friedrich-august-tischbein
+created: 1785/1795
+created_label: c. 18th century
+created_span: uncertain
+materials: [pastel crayon, parchment]
+dimensions: [60.5, 48.5]
+institution: rijksmuseum
+inventory_number: SK-A-415
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-415
+wikidata_id: Q17320888
+metadata:
+  sources: [Wikidata Q17320888 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Frederica_Louisa_Wilhelmina_%28Louise%3B_1770-1819%29%2C_prinses_van_Oranje-Nassau._Dochter_van_prins_Willem_V%2C_echtgenote_van_Carel_George_August%2C_erfprins_van_Brunswijk-Wolfenb%C3%BCttel_Rijksmuseum_SK-A-415.jpeg/1280px-thumbnail.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Frederica_Louisa_Wilhelmina_(Louise;_1770-1819),_prinses_van_Oranje-Nassau._Dochter_van_prins_Willem_V,_echtgenote_van_Carel_George_August,_erfprins_van_Brunswijk-Wolfenb%C3%BCttel_Rijksmuseum_SK-A-415.jpeg
+    license: Public domain
+    credit: Johann Friedrich August Tischbein
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17320888
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17320888
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17320888
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17320888
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17320888
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17320888

@@ -1,0 +1,56 @@
+public_id: 145270
+title_lang: de
+title: Seeleute
+names:
+  - lang: en
+    role: translation
+    text: Seeleute (Sailors), Vom Tode Teil I, Opus XI, No. 2
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q80006330
+  - lang: de
+    role: original
+    text: Seeleute, Vom Tode Teil I Opus XI, No. 2
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q80006330
+parent: on-death-part-i-opus-xi
+creator: max-klinger
+created: 1889
+materials: [paper]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: 1951-1063
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Max-Klinger/Seeleute-Vom-Tode-Erster-Theil-Opus-XI--Blatt/45635594407643AAF870E6B16C04D137/
+wikidata_id: Q80006330
+metadata:
+  sources: [Wikidata Q80006330 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Max_Klinger_-_Vom_Tode_I%2C_%28Opus_II%2C_1889%29_No._2_-_1933.126.2_-_Cleveland_Museum_of_Art.jpg/1280px-Max_Klinger_-_Vom_Tode_I%2C_%28Opus_II%2C_1889%29_No._2_-_1933.126.2_-_Cleveland_Museum_of_Art.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Max_Klinger_-_Vom_Tode_I,_(Opus_II,_1889)_No._2_-_1933.126.2_-_Cleveland_Museum_of_Art.jpg
+    license: CC0
+    credit: Max Klinger
+numbers:
+  - number: 1933.126.2
+    institution: cleveland-museum-of-art
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q80006330
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q80006330
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q80006330
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q80006330
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q80006330

@@ -1,0 +1,75 @@
+public_id: 144346
+title_lang: nl
+title: De aanbidding der koningen
+names:
+  - lang: en
+    role: original
+    text: The Adoration of the Magi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275744
+  - lang: nl
+    role: original
+    text: De aanbidding van de koningen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275744
+  - lang: fr
+    role: translation
+    text: L’adoration des mages
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275744
+  - lang: de
+    role: translation
+    text: Anbetung der Könige
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275744
+  - lang: ja
+    role: translation
+    text: 東方三博士の礼拝 (サロモン・コニンク)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275744
+creator: salomon-koninck
+created: c. 1650
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [81, 66]
+institution: mauritshuis
+inventory_number: "36"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/de-aanbidding-der-koningen-36/
+wikidata_id: Q17275744
+metadata:
+  sources: [Wikidata Q17275744 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Salomon_Koninck_-_The_Adoration_of_the_Magi_-_36_-_Mauritshuis.jpg/1280px-Salomon_Koninck_-_The_Adoration_of_the_Magi_-_36_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Salomon_Koninck_-_The_Adoration_of_the_Magi_-_36_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Salomon Koninck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275744
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275744
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275744
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275744
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275744
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275744

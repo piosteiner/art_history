@@ -1,0 +1,63 @@
+public_id: 144776
+title_lang: pl
+title: Noc
+names:
+  - lang: en
+    role: original
+    text: Night
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28482498
+  - lang: en
+    role: original
+    text: Night.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28482498
+  - lang: fr
+    role: translation
+    text: La Nuit.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28482498
+creator: maksymilian-gierymski
+created: c. 1872
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [46, 80]
+institution: national-museum-in-warsaw
+inventory_number: MP 416
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=2863&show_nav=true
+wikidata_id: Q28482498
+metadata:
+  sources: [Wikidata Q28482498 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Gierymski_Night.jpg/1280px-Gierymski_Night.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gierymski_Night.jpg
+    license: Public domain
+    credit: Maksymilian Gierymski
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q28482498
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q28482498
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q28482498
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q28482498
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q28482498
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q28482498

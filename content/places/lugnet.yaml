@@ -1,0 +1,16 @@
+public_id: 144575
+name: Lugnet
+kind: settlement
+location: [27.53337, 62.85174]
+wikidata_id: Q114779021
+metadata:
+  sources: [Wikidata Q114779021 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q114779021
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q114779021

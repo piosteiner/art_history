@@ -1,0 +1,16 @@
+public_id: 143689
+name: Gouden Bocht
+kind: site
+location: [4.89, 52.36556]
+wikidata_id: Q1165334
+metadata:
+  sources: [Wikidata Q1165334 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1165334
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1165334

@@ -1,0 +1,79 @@
+public_id: 143717
+title_lang: nl
+title: Interieur van de Sint-Bavokerk in Haarlem
+names:
+  - lang: en
+    role: original
+    text: Interior of the Church of St Bavo in Haarlem
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9008977
+  - text: Interior of Grote Kerk in Haarlem
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9008977
+  - lang: fr
+    role: translation
+    text: Intérieur de l'église Saint-Bavon de Haarlem
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9008977
+  - lang: de
+    role: translation
+    text: Inneres der St. Bavokirche in Haarlem
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9008977
+  - lang: es
+    role: translation
+    text: Interior de la iglesia de San Bavón en Haarlem
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9008977
+creator: pieter-jansz-saenredam
+created: 1636
+materials: [oil paint, panel]
+dimensions: [94, 55]
+institution: rijksmuseum
+inventory_number: SK-A-359
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-359
+wikidata_id: Q9008977
+metadata:
+  sources: [Wikidata Q9008977 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/grote-kerk
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q9008977
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Interieur_van_de_Sint-Bavokerk_in_Haarlem_Rijksmuseum_SK-A-359.jpeg/1280px-Interieur_van_de_Sint-Bavokerk_in_Haarlem_Rijksmuseum_SK-A-359.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Interieur_van_de_Sint-Bavokerk_in_Haarlem_Rijksmuseum_SK-A-359.jpeg
+    license: Public domain
+    credit: Pieter Jansz. Saenredam
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q9008977
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q9008977
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q9008977
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q9008977
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q9008977
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q9008977

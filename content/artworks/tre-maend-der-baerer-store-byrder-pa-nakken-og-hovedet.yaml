@@ -1,0 +1,47 @@
+public_id: 144282
+title_lang: da
+title: Tre mænd, der bærer store byrder på nakken og hovedet
+parent: skitsebog-af-baron-c-f-zeuthen-med-bidrag-af-j-c-dahl
+part_number: "17"
+creator: johan-christian-dahl
+created: 1820/1826
+created_label: c. 1800s
+created_span: uncertain
+materials: [pencil, paintbrush, paper]
+dimensions: [11, 16, 1]
+institution: statens-museum-for-kunst
+inventory_number: KKS12485/1
+web_url: https://collection.smk.dk/#/detail/KKS12485%2F1
+wikidata_id: Q64884071
+metadata:
+  sources: [Wikidata Q64884071 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/fa/Johan_Christian_Dahl_-_Tre_m%C3%A6nd%2C_der_b%C3%A6rer_store_byrder_p%C3%A5_nakken_og_hovedet_-_Statens_Museum_for_Kunst_-_2020903_KKS12485_1.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Tre_m%C3%A6nd,_der_b%C3%A6rer_store_byrder_p%C3%A5_nakken_og_hovedet_-_Statens_Museum_for_Kunst_-_2020903_KKS12485_1.jpg
+    license: CC0
+    credit: Johan Christian Dahl
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64884071
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64884071
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64884071
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64884071
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64884071
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64884071

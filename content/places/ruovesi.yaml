@@ -1,0 +1,16 @@
+public_id: 144552
+name: Ruovesi
+kind: site
+location: [24.08333, 61.98333]
+wikidata_id: Q510636
+metadata:
+  sources: [Wikidata Q510636 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q510636
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q510636

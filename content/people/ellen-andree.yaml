@@ -1,0 +1,23 @@
+public_id: 144972
+name: Ellen Andrée
+given_name: Ellen
+family_name: Andrée
+kind: person
+birth: 1856-03-07
+death: 1933-12-09
+wikidata_id: Q299949
+metadata:
+  sources: [Wikidata Q299949 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q299949
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q299949
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q299949

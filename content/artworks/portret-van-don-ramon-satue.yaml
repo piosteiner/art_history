@@ -1,0 +1,86 @@
+public_id: 143583
+title_lang: nl
+title: Portret van Don Ramón Satué
+names:
+  - lang: en
+    role: original
+    text: Portrait of Don Ramón Satué
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16594979
+  - lang: fr
+    role: translation
+    text: Portrait de Don Ramón Satué
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16594979
+  - lang: de
+    role: translation
+    text: Don Ramón Satué
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16594979
+  - lang: es
+    role: translation
+    text: Retrato de Don Ramón Satué
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16594979
+  - lang: ja
+    role: translation
+    text: ドン・ラモン・サトゥエの肖像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16594979
+  - lang: ko
+    role: translation
+    text: 돈 라몬 사투에의 초상
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16594979
+  - lang: ru
+    role: translation
+    text: Портрет дона Рамона Сатуэ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16594979
+creator: francisco-goya
+created: 1823
+materials: [canvas, oil paint]
+dimensions: [104, 81.3]
+institution: rijksmuseum
+inventory_number: SK-A-2963
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2963
+wikidata_id: Q16594979
+metadata:
+  sources: [Wikidata Q16594979 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Portret_van_Don_Ram%C3%B3n_Satu%C3%A9_Rijksmuseum_SK-A-2963.jpeg/1280px-Portret_van_Don_Ram%C3%B3n_Satu%C3%A9_Rijksmuseum_SK-A-2963.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Portret_van_Don_Ram%C3%B3n_Satu%C3%A9_Rijksmuseum_SK-A-2963.jpeg
+    license: Public domain
+    credit: Francisco Goya
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q16594979
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q16594979
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q16594979
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q16594979
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q16594979
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q16594979

@@ -1,0 +1,16 @@
+public_id: 143660
+name: Battle of Waterloo
+period: 1815-06-18
+location: [4.41222, 50.67806]
+wikidata_id: Q48314
+metadata:
+  sources: [Wikidata Q48314 (retrieved 2026-12-29)]
+sources:
+  period:
+    - accessed: 2026-12-29
+      property: P585
+      wikidata: Q48314
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q48314

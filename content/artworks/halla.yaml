@@ -1,0 +1,63 @@
+public_id: 144551
+title_lang: fi
+title: Halla
+names:
+  - lang: en
+    role: original
+    text: Frost
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689609
+  - lang: sv
+    role: original
+    text: Frosten
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689609
+creator: hugo-simberg
+created: 1895
+materials: [watercolor paint]
+dimensions: [27, 18]
+institution: finnish-national-gallery
+inventory_number: A II 968:3
+web_url: http://kokoelmat.fng.fi/app?si=A+II+968%3A3
+wikidata_id: Q18689609
+metadata:
+  sources: [Wikidata Q18689609 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/ruovesi
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q18689609
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Hugo_Simberg_-_Frost.jpg/1280px-Hugo_Simberg_-_Frost.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hugo_Simberg_-_Frost.jpg
+    license: Public domain
+    credit: Hugo Simberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18689609
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18689609
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18689609
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18689609
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18689609
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18689609

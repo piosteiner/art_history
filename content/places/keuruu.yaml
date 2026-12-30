@@ -1,0 +1,16 @@
+public_id: 144483
+name: Keuruu
+kind: settlement
+location: [24.70694, 62.25972]
+wikidata_id: Q742854
+metadata:
+  sources: [Wikidata Q742854 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q742854
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q742854

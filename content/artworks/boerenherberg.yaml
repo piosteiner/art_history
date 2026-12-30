@@ -1,0 +1,68 @@
+public_id: 143896
+title_lang: nl
+title: Boerenherberg
+names:
+  - lang: en
+    role: original
+    text: Country Inn
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319715
+  - lang: nl
+    role: original
+    text: Boerenherberg.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319715
+  - lang: fr
+    role: translation
+    text: Auberge du pays
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319715
+  - lang: de
+    role: translation
+    text: Bauernherberge
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319715
+creator: richard-brakenburgh
+created: 1660/1702
+materials: [oil paint, panel]
+dimensions: [35, 28.5]
+institution: rijksmuseum
+inventory_number: SK-A-55
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-55
+wikidata_id: Q17319715
+metadata:
+  sources: [Wikidata Q17319715 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Boerenherberg._Rijksmuseum_SK-A-55.jpeg/1280px-Boerenherberg._Rijksmuseum_SK-A-55.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Boerenherberg._Rijksmuseum_SK-A-55.jpeg
+    license: Public domain
+    credit: Richard Brakenburgh
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319715
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319715
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319715
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319715
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319715
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319715

@@ -1,0 +1,56 @@
+public_id: 144590
+title_lang: fi
+title: Aliluutnantti Anton af Tengström
+names:
+  - lang: en
+    role: original
+    text: Sublieutenant Anton af Tengström
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5486677
+  - lang: sv
+    role: original
+    text: Underlöjtnant Anton af Tengström
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5486677
+creator: gustaf-wilhelm-finnberg
+created: 1826
+materials: [oil paint, canvas]
+dimensions: [85, 66.5]
+institution: finnish-national-gallery
+inventory_number: A I 497
+web_url: http://kokoelmat.fng.fi/app?si=A+I+497
+wikidata_id: Q5486677
+metadata:
+  sources: [Wikidata Q5486677 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sublieutenant_Anton_af_Tengstr%C3%B6m%2C_by_Gustaf_Wilhelm_Finnberg.jpg/1280px-Sublieutenant_Anton_af_Tengstr%C3%B6m%2C_by_Gustaf_Wilhelm_Finnberg.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Sublieutenant_Anton_af_Tengstr%C3%B6m,_by_Gustaf_Wilhelm_Finnberg.jpg
+    license: Public domain
+    credit: Gustaf Wilhelm Finnberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q5486677
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q5486677
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q5486677
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q5486677
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q5486677
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q5486677

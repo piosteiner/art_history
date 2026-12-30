@@ -1,0 +1,153 @@
+public_id: 144671
+title_lang: pl
+title: Babie lato
+names:
+  - lang: en
+    role: original
+    text: Indian summer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21290541
+  - lang: en
+    role: original
+    text: Gossamer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21290541
+  - lang: de
+    role: original
+    text: Altweibersommer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21290541
+  - lang: cs
+    role: original
+    text: Babí léto
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21290541
+  - lang: pl
+    role: original
+    text: Babskie lato
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21290541
+  - lang: de
+    role: original
+    text: Das Hirtenmädel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21290541
+  - lang: it
+    role: original
+    text: L’estate di San Marino
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21290541
+  - lang: fr
+    role: original
+    text: L'été indien
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21290541
+  - lang: fr
+    role: original
+    text: L'Été de la Saint-Martin
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21290541
+  - lang: fr
+    role: original
+    text: Les Fils de la Vierge
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21290541
+  - lang: de
+    role: original
+    text: Hirtenmädchen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21290541
+  - lang: en
+    role: original
+    text: Gossamer Season
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21290541
+  - lang: en
+    role: original
+    text: The Gossamer Season
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21290541
+  - lang: es
+    role: original
+    text: El veranillo de San Martín
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21290541
+  - lang: ja
+    role: original
+    text: インディアンサマー
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21290541
+  - lang: de
+    role: original
+    text: Weibersommer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21290541
+  - lang: ru
+    role: translation
+    text: Бабье лето
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21290541
+creator: jozef-chelmonski
+created: 1875
+materials: [oil paint, canvas]
+dimensions: [119.5, 156]
+institution: national-museum-in-warsaw
+inventory_number: MP 423
+web_url: https://cyfrowe.mnw.art.pl/en/catalog/446650
+wikidata_id: Q21290541
+metadata:
+  sources: [Wikidata Q21290541 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/french-realism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q21290541
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/J%C3%B3zef_Che%C5%82mo%C5%84ski_-_Indian_summer_-_Google_Art_Project.jpg/1280px-J%C3%B3zef_Che%C5%82mo%C5%84ski_-_Indian_summer_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:J%C3%B3zef_Che%C5%82mo%C5%84ski_-_Indian_summer_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Józef Chełmoński
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21290541
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21290541
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21290541
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21290541
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21290541
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21290541

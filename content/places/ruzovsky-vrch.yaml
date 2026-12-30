@@ -1,0 +1,16 @@
+public_id: 145010
+name: Růžovský vrch
+kind: natural
+location: [14.33111, 50.83278]
+wikidata_id: Q668282
+metadata:
+  sources: [Wikidata Q668282 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q668282
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q668282

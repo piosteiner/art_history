@@ -1,0 +1,63 @@
+public_id: 145170
+title_lang: de
+title: Felsenriff am Meeresstrand
+names:
+  - lang: en
+    role: translation
+    text: Reefs by the Seashore
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18602488
+  - lang: fr
+    role: translation
+    text: Récif rocheux au bord de la mer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18602488
+creator: caspar-david-friedrich
+created: 1824
+materials: [oil paint, canvas]
+dimensions: [22, 31]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2261"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Caspar-David-Friedrich/Felsenriff-am-Meeresstrand/0C3519DA4BC388DB571C6A8C3849C9B6/
+wikidata_id: Q18602488
+metadata:
+  sources: [Wikidata Q18602488 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/romanticism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18602488
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Caspar_David_Friedrich_-_Felsenriff_am_Meeresstrand_%281824%29.jpg/1280px-Caspar_David_Friedrich_-_Felsenriff_am_Meeresstrand_%281824%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Felsenriff_am_Meeresstrand_(1824).jpg
+    license: Public domain
+    credit: Caspar David Friedrich
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18602488
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18602488
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18602488
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18602488
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18602488
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18602488

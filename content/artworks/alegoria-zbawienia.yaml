@@ -1,0 +1,76 @@
+public_id: 144765
+title_lang: pl
+title: Alegoria Zbawienia
+names:
+  - lang: en
+    role: original
+    text: Allegory of Salvation
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21996858
+  - lang: fr
+    role: translation
+    text: Allégorie de la Rédemption
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21996858
+  - lang: de
+    role: translation
+    text: Allegorie der Erlösung des Menschen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21996858
+creator: antonius-heusler
+created: c. 1555
+created_span: uncertain
+materials: [oil paint, oak panel]
+dimensions: [47, 34.5]
+institution: national-museum-in-warsaw
+inventory_number: M.Ob.2151
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=9779&show_nav=true
+wikidata_id: Q21996858
+metadata:
+  sources: [Wikidata Q21996858 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21996858
+  - type: depicts_person
+    to: person/john-the-baptist
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21996858
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Lucas_Cranach_-_Allegory_of_Salvation_-_M.Ob.2151_-_National_Museum_in_Warsaw.jpg/1280px-Lucas_Cranach_-_Allegory_of_Salvation_-_M.Ob.2151_-_National_Museum_in_Warsaw.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lucas_Cranach_-_Allegory_of_Salvation_-_M.Ob.2151_-_National_Museum_in_Warsaw.jpg
+    license: Public domain
+    credit: Circle of Lucas Cranach the Elder / Antonius Heusler
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21996858
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21996858
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21996858
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21996858
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21996858
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21996858

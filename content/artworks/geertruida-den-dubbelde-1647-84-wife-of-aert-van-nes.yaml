@@ -1,0 +1,72 @@
+public_id: 143856
+title_lang: nl
+title: Geertruida den Dubbelde (1647-84). Echtgenote van Aert van Nes
+names:
+  - lang: en
+    role: original
+    text: Portrait of Geertruida den Dubbelde (1647-84), wife of Aert van Nes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319845
+  - lang: fr
+    role: translation
+    text: Portrait de Geertruida den Dubbelde (1647-84), femme de Aert van Nes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319845
+  - lang: de
+    role: translation
+    text: Porträt der Geertruida den Dubbelde (1647-1684)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319845
+  - lang: en
+    role: translation
+    text: Geertruida den Dubbelde (1647-84), Wife of Aert van Nes
+creator: bartholomeus-van-der-helst
+created: 1668
+materials: [canvas, oil paint]
+dimensions: [139, 125]
+institution: rijksmuseum
+inventory_number: SK-A-141
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-141
+wikidata_id: Q17319845
+metadata:
+  sources: [Wikidata Q17319845 (retrieved 2026-12-29)]
+relationships:
+  - type: co_creator
+    to: artist/ludolf-bakhuizen
+    sources:
+      - accessed: 2026-12-29
+        property: P170
+        wikidata: Q17319845
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Geertruida_den_Dubbelde%2C_de_echtgenote_van_luitenant-admiraal_Aert_van_Nes%2C_by_Bartholomeus_van_der_Helst.jpg/1280px-Geertruida_den_Dubbelde%2C_de_echtgenote_van_luitenant-admiraal_Aert_van_Nes%2C_by_Bartholomeus_van_der_Helst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Geertruida_den_Dubbelde,_de_echtgenote_van_luitenant-admiraal_Aert_van_Nes,_by_Bartholomeus_van_der_Helst.jpg
+    license: Public domain
+    credit: Bartholomeus van der Helst / Ludolf Bakhuizen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319845
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319845
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319845
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319845
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319845
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319845

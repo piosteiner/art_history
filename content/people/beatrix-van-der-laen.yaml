@@ -1,0 +1,23 @@
+public_id: 143562
+name: Beatrix van der Laen
+given_name: Beatrix
+family_name: van der Laen
+kind: person
+birth: 1592
+death: 1639
+wikidata_id: Q15121372
+metadata:
+  sources: [Wikidata Q15121372 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q15121372
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q15121372
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q15121372

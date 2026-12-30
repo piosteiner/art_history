@@ -1,0 +1,16 @@
+public_id: 144076
+name: Sortedam Lake
+kind: natural
+location: [12.57162, 55.69239]
+wikidata_id: Q7563773
+metadata:
+  sources: [Wikidata Q7563773 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q7563773
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q7563773

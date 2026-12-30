@@ -1,0 +1,18 @@
+public_id: 143784
+name: Lucas van Leyden
+given_name: Lucas
+family_name: van Leyden
+birth: 1494-05
+death: 1533
+wikidata_id: Q320980
+metadata:
+  sources: [Wikidata Q320980 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q320980
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q320980

@@ -1,0 +1,16 @@
+public_id: 144707
+name: Battle of Raszyn
+period: 1809-04-19
+location: [20.9147, 52.1494]
+wikidata_id: Q516282
+metadata:
+  sources: [Wikidata Q516282 (retrieved 2026-12-29)]
+sources:
+  period:
+    - accessed: 2026-12-29
+      property: P585
+      wikidata: Q516282
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q516282

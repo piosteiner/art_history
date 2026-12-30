@@ -1,0 +1,105 @@
+public_id: 143603
+title_lang: nl
+title: De eierdans
+names:
+  - lang: en
+    role: original
+    text: The Egg Dance
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319633
+  - lang: en
+    role: original
+    text: The egg-dance
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319633
+  - lang: fr
+    role: translation
+    text: La Danse des œufs
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319633
+  - lang: de
+    role: translation
+    text: Der Eiertanz
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319633
+  - lang: it
+    role: translation
+    text: La danza dell’uovo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319633
+  - lang: zh
+    role: translation
+    text: 蛋舞
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319633
+  - lang: ko
+    role: translation
+    text: 달걀춤
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319633
+  - lang: ru
+    role: translation
+    text: Яичный танец
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319633
+creator: pieter-aertsen
+created: 1552
+materials: [oil paint, panel]
+dimensions: [84, 172]
+institution: rijksmuseum
+inventory_number: SK-A-3
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3
+wikidata_id: Q17319633
+metadata:
+  sources: [Wikidata Q17319633 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/antwerp
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17319633
+  - type: depicts
+    to: artwork/yablonska-bread
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319633
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/De_eierdans_Rijksmuseum_SK-A-3.jpeg/1280px-De_eierdans_Rijksmuseum_SK-A-3.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:De_eierdans_Rijksmuseum_SK-A-3.jpeg
+    license: Public domain
+    credit: Pieter Aertsen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319633
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319633
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319633
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319633
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319633
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319633

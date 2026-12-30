@@ -1,0 +1,52 @@
+public_id: 145100
+title_lang: de
+title: Susanna und die beiden Alten
+names:
+  - lang: en
+    role: original
+    text: Susanna and the Elders
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790089
+creator: massimo-stanzione
+created: 1630/1635
+created_label: c. 1630s
+created_span: uncertain
+materials: [paint, canvas]
+dimensions: [151.9, 203.6]
+institution: stadelsches-kunstinstitut
+inventory_number: "1061"
+web_url: https://sammlung.staedelmuseum.de/en/work/susanna-and-the-elders
+wikidata_id: Q64790089
+metadata:
+  sources: [Wikidata Q64790089 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/1643_Stanzione_Susanna_und_die_beiden_Alten_anagoria.JPG/1280px-1643_Stanzione_Susanna_und_die_beiden_Alten_anagoria.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:1643_Stanzione_Susanna_und_die_beiden_Alten_anagoria.JPG
+    license: Public domain
+    credit: Massimo Stanzione
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64790089
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64790089
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64790089
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64790089
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64790089
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64790089

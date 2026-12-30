@@ -1,0 +1,18 @@
+public_id: 143578
+name: Nicolaas Pieneman
+given_name: Nicolaas
+family_name: Pieneman
+birth: 1809-01-01
+death: 1860-12-30
+wikidata_id: Q720035
+metadata:
+  sources: [Wikidata Q720035 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q720035
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q720035

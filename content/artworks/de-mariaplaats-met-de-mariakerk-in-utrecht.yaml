@@ -1,0 +1,81 @@
+public_id: 144420
+title_lang: nl
+title: De Mariaplaats met de Mariakerk in Utrecht
+names:
+  - lang: en
+    role: original
+    text: The Mariaplaats with the Mariakerk in Utrecht
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276224
+  - lang: nl
+    role: original
+    text: De Mariaplaats met de Mariakerk te Utrecht
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276224
+  - lang: de
+    role: translation
+    text: Marienplatz mit der Marienkirche in Utrecht
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276224
+creator: pieter-jansz-saenredam
+created: 1659
+materials: [oil paint, oak panel]
+dimensions: [44, 63]
+institution: mauritshuis
+inventory_number: "974"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/de-mariaplaats-met-de-mariakerk-in-utrecht-974/
+wikidata_id: Q17276224
+metadata:
+  sources: [Wikidata Q17276224 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/mariaplaats
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17276224
+  - type: depicts
+    to: place/st-mary-s-church
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17276224
+  - type: depicts
+    to: place/utrecht
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17276224
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Pieter_Saenredam_-_The_Mariaplaats_with_the_Mariakerk_in_Utrecht_-_974_-_Mauritshuis.jpg/1280px-Pieter_Saenredam_-_The_Mariaplaats_with_the_Mariakerk_in_Utrecht_-_974_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pieter_Saenredam_-_The_Mariaplaats_with_the_Mariakerk_in_Utrecht_-_974_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Pieter Jansz. Saenredam
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276224
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276224
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276224
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276224
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276224
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276224

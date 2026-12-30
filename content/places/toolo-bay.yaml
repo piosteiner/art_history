@@ -1,0 +1,16 @@
+public_id: 144467
+name: Töölö bay
+kind: natural
+location: [24.93611, 60.18056]
+wikidata_id: Q3087729
+metadata:
+  sources: [Wikidata Q3087729 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q3087729
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q3087729

@@ -1,0 +1,70 @@
+public_id: 144745
+title_lang: pl
+title: Jezioro Czterech Kantonów
+names:
+  - lang: en
+    role: original
+    text: Lake of the Four Cantons
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23005094
+  - lang: fr
+    role: translation
+    text: Le Lac des Quatre-Cantons
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23005094
+  - lang: de
+    role: translation
+    text: Vierwaldstättersee
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23005094
+creator: alexandre-calame
+created: c. 1850
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [142, 111]
+institution: national-museum-in-warsaw
+inventory_number: "129200"
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=21347
+wikidata_id: Q23005094
+metadata:
+  sources: [Wikidata Q23005094 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/lake-lucerne
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q23005094
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Calame_Lake_of_the_four_Cantons_02.jpg/1280px-Calame_Lake_of_the_four_Cantons_02.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Calame_Lake_of_the_four_Cantons_02.jpg
+    license: CC0
+    credit: Alexandre Calame
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q23005094
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q23005094
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q23005094
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q23005094
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q23005094
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q23005094

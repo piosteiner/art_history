@@ -1,0 +1,84 @@
+public_id: 143946
+title_lang: nl
+title: Drie paarden en een boer
+names:
+  - text: Three horses and a farmer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q74877913
+  - text: Three Horses, to the left a Peasant Seated
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q74877913
+  - lang: fr
+    role: translation
+    text: Groupe de trois chevaux de charrue
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q74877913
+  - lang: de
+    role: translation
+    text: Drei Pferde auf einem Feld
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q74877913
+  - lang: en
+    role: translation
+    text: Three Horses in a Field
+parent: different-animals
+part_number: "2"
+creator: pieter-van-laer
+created: 1636
+materials: [ribbed paper]
+dimensions: [12.3, 17.1]
+institution: rijksmuseum
+inventory_number: RP-P-H-R-68
+web_url: http://hdl.handle.net/10934/RM0001.COLLECT.134774
+wikidata_id: Q74877913
+metadata:
+  sources: [Wikidata Q74877913 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/rome
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q74877913
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Pieter_van_Laer%2C_Three_Horses_in_a_Field%2C_1636%2C_NGA_70348.jpg/1280px-Pieter_van_Laer%2C_Three_Horses_in_a_Field%2C_1636%2C_NGA_70348.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pieter_van_Laer,_Three_Horses_in_a_Field,_1636,_NGA_70348.jpg
+    license: CC0
+    credit: Pieter van Laer
+numbers:
+  - number: 1988.20.19
+    institution: national-gallery-of-art
+    label: inventory number
+sources:
+  parent:
+    - accessed: 2026-12-29
+      property: P179
+      wikidata: Q74877913
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q74877913
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q74877913
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q74877913
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q74877913
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q74877913
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q74877913

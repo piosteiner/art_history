@@ -1,0 +1,50 @@
+public_id: 143771
+title_lang: nl
+title: Familiegroep op het terras van een buitenverblijf
+names:
+  - lang: en
+    role: original
+    text: A family on the terrace of a country house
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320044
+creator: hendrick-ten-oever
+created: 1669
+materials: [canvas, oil paint]
+dimensions: [194, 208]
+institution: rijksmuseum
+inventory_number: SK-A-295
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-295
+wikidata_id: Q17320044
+metadata:
+  sources: [Wikidata Q17320044 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/36/A_family_on_the_terrace_of_a_country_house_by_Hendrick_ten_Oever_Stedelijk_Museum_Zwolle.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:A_family_on_the_terrace_of_a_country_house_by_Hendrick_ten_Oever_Stedelijk_Museum_Zwolle.jpg
+    license: Public domain
+    credit: Hendrick ten Oever
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17320044
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17320044
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17320044
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17320044
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17320044
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17320044

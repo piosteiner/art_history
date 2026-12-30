@@ -1,0 +1,18 @@
+public_id: 144494
+name: Helene Schjerfbeck
+given_name: Helene
+family_name: Schjerfbeck
+birth: 1862-07-10
+death: 1946-01-23
+wikidata_id: Q236985
+metadata:
+  sources: [Wikidata Q236985 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q236985
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q236985

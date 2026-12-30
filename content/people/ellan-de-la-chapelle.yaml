@@ -1,0 +1,23 @@
+public_id: 144549
+name: Ellan de la Chapelle
+given_name: Ellan
+family_name: de la Chapelle
+kind: person
+birth: 1857-01-15
+death: 1921-12-21
+wikidata_id: Q115471295
+metadata:
+  sources: [Wikidata Q115471295 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q115471295
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q115471295
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q115471295

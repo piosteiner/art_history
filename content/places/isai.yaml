@@ -1,0 +1,16 @@
+public_id: 143761
+name: Isai
+kind: site
+location: [23.11417, 49.22667]
+wikidata_id: Q4203608
+metadata:
+  sources: [Wikidata Q4203608 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q4203608
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q4203608

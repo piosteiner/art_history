@@ -1,0 +1,18 @@
+public_id: 144846
+name: Mariette d'Enghien
+given_name: Mariette
+family_name: d'Enghien
+kind: person
+birth: 1301/1400
+wikidata_id: Q3293033
+metadata:
+  sources: [Wikidata Q3293033 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q3293033
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q3293033

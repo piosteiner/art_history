@@ -1,0 +1,83 @@
+public_id: 143875
+title_lang: nl
+title: De puinhopen van het Oude Stadhuis te Amsterdam na de brand van 7 juli 1652
+names:
+  - lang: en
+    role: original
+    text: The Ruins of the Old Town Hall of Amsterdam after the Fire of 7 July 1652
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319672
+  - lang: nl
+    role: original
+    text: De puinhopen van het Oude Stadhuis te Amsterdam na de brand van 7 juli 1652.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319672
+  - lang: fr
+    role: translation
+    text: Les ruines du vieil hôtel de ville d'Amsterdam après l'incendie du 7 juillet 1652
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319672
+  - lang: de
+    role: translation
+    text: Ruine des alten Rathauses von Amsterdam nach dem Feuer vom 7. Juli 1652
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319672
+creator: jan-abrahamsz-beerstraaten
+created: 1652/1666
+created_label: c. 17th century
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [110, 145]
+institution: rijksmuseum
+inventory_number: SK-A-21
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-21
+wikidata_id: Q17319672
+metadata:
+  sources: [Wikidata Q17319672 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/dam-square
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319672
+  - type: depicts
+    to: place/old-city-hall-of-amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319672
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Jan_Abrahamsz._Beerstraaten_001.jpg/1280px-Jan_Abrahamsz._Beerstraaten_001.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Abrahamsz._Beerstraaten_001.jpg
+    license: Public domain
+    credit: Jan Abrahamsz Beerstraaten
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319672
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319672
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319672
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319672
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319672
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319672

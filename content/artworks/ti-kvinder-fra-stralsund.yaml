@@ -1,0 +1,89 @@
+public_id: 144261
+title_lang: da
+title: Ti kvinder fra Stralsund
+names:
+  - text: Ten Women of Stralsund in contemporary costume
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21204267
+  - text: Ti kvinder fra Stralsund i samtidige dragter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21204267
+  - lang: en
+    role: translation
+    text: Ten Women of Stralsund
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21204267
+  - lang: nl
+    role: translation
+    text: Tien vrouwen uit Stralsund
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21204267
+  - lang: fr
+    role: translation
+    text: Dix Femmes de Stralsund
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21204267
+  - lang: it
+    role: translation
+    text: Dieci donne di Stralsund
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21204267
+  - lang: es
+    role: translation
+    text: Diez mujeres de Stralsund
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21204267
+  - lang: ru
+    role: translation
+    text: Десять женщин из Штральзунда
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21204267
+creator: melchior-lorck
+created: c. 1571
+created_span: uncertain
+materials: [ink]
+dimensions: [22.2, 31.3]
+institution: statens-museum-for-kunst
+inventory_number: kks1966-13
+web_url: http://www.smk.dk/en/explore-the-art/highlights/melchior-lorck-ten-women-of-stralsund/
+wikidata_id: Q21204267
+metadata:
+  sources: [Wikidata Q21204267 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Melchior_Lorck_-_Ten_Women_from_Stralsund_-_Google_Art_Project.jpg/1280px-Melchior_Lorck_-_Ten_Women_from_Stralsund_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Melchior_Lorck_-_Ten_Women_from_Stralsund_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Melchior Lorck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21204267
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21204267
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21204267
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21204267
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21204267
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21204267

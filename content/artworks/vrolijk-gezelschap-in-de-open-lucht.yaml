@@ -1,0 +1,81 @@
+public_id: 144388
+title_lang: nl
+title: Vrolijk gezelschap in de open lucht
+names:
+  - lang: en
+    role: original
+    text: Merry Company on a Terrace
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3633809
+  - lang: en
+    role: original
+    text: An Elegant Party in the Open
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3633809
+  - lang: nl
+    role: original
+    text: Vrolijk gezelschap in de openlucht
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3633809
+  - lang: fr
+    role: translation
+    text: Banquet en plein air
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3633809
+  - lang: de
+    role: translation
+    text: Fröhliche Gesellschaft auf einer Gartenterrasse
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3633809
+  - lang: it
+    role: translation
+    text: Banchetto all'aria aperta
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3633809
+creator: willem-pieterszoon-buytewech
+created: c. 1616
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [71, 94]
+institution: mauritshuis
+inventory_number: "1218"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/vrolijk-gezelschap-in-de-open-lucht-1218/
+wikidata_id: Q3633809
+metadata:
+  sources: [Wikidata Q3633809 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Willem_Buytewech_-_Merry_Company_on_a_Terrace_-_1218_-_Mauritshuis.jpg/1280px-Willem_Buytewech_-_Merry_Company_on_a_Terrace_-_1218_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Willem_Buytewech_-_Merry_Company_on_a_Terrace_-_1218_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Willem Pieterszoon Buytewech
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3633809
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3633809
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3633809
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3633809
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3633809
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3633809

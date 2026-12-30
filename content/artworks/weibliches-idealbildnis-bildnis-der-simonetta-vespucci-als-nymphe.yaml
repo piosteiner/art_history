@@ -1,0 +1,101 @@
+public_id: 144940
+title_lang: de
+title: Weibliches Idealbildnis (Bildnis der Simonetta Vespucci als Nymphe)
+names:
+  - lang: en
+    role: original
+    text: Idealised Portrait of a Lady (Portrait of Simonetta Vespucci as Nymph)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4373363
+  - lang: en
+    role: original
+    text: Idealized Portrait of a Lady (Portrait of Simonetta Vespucci as Nymph)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4373363
+  - lang: nl
+    role: translation
+    text: Ideaalportret van een jonge vrouw (Simonetta Vespucci?)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4373363
+  - lang: fr
+    role: translation
+    text: Portrait ideale d'une jeune femme (Simonetta Vespucci?)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4373363
+  - lang: it
+    role: translation
+    text: Ritratto di giovane donna
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4373363
+  - lang: es
+    role: translation
+    text: Retrato de una joven (Botticelli)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4373363
+  - lang: ru
+    role: translation
+    text: Портрет молодой женщины
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4373363
+creator: sandro-botticelli
+created: 1480/1485
+created_label: c. 1480s
+created_span: uncertain
+materials: [tempera, poplar, mixed technique, Banana]
+dimensions: [81.3, 54, 0.3]
+institution: stadelsches-kunstinstitut
+inventory_number: "936"
+web_url: https://staedelmuseum.de/go/ds/936
+wikidata_id: Q4373363
+metadata:
+  sources: [Wikidata Q4373363 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/simonetta-vespucci
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q4373363
+  - type: associated_with
+    to: movement/early-renaissance
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q4373363
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Idealised_Portrait_of_a_Lady_%28Portrait_of_Simonetta_Vespucci_as_Nymph%29_%28SM_936%29.png/1280px-Idealised_Portrait_of_a_Lady_%28Portrait_of_Simonetta_Vespucci_as_Nymph%29_%28SM_936%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Idealised_Portrait_of_a_Lady_(Portrait_of_Simonetta_Vespucci_as_Nymph)_(SM_936).png
+    license: Public domain
+    credit: Sandro Botticelli
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q4373363
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q4373363
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q4373363
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q4373363
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q4373363
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q4373363

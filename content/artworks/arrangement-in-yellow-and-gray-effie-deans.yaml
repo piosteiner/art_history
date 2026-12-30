@@ -1,0 +1,67 @@
+public_id: 143786
+title_lang: nl
+title: "‘Arrangement in Yellow and Gray’: Effie Deans"
+names:
+  - text: "Arrangement in Yellow and Grey: Effie Deans"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324918
+  - text: Effie Deans
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324918
+  - lang: en
+    role: original
+    text: "Arrangement in Yellow and Gray: Effie Deans"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324918
+creator: james-mcneill-whistler
+created: 1876/1878
+created_label: c. 1870s
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [194, 93]
+institution: rijksmuseum
+inventory_number: SK-A-1902
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-1902
+wikidata_id: Q17324918
+metadata:
+  sources: [Wikidata Q17324918 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/maud-franklin
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17324918
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/%E2%80%98Arrangement_in_Yellow_and_Gray%E2%80%99%3B_Effie_Deans_Rijksmuseum_SK-A-1902.jpeg/1280px-%E2%80%98Arrangement_in_Yellow_and_Gray%E2%80%99%3B_Effie_Deans_Rijksmuseum_SK-A-1902.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:%E2%80%98Arrangement_in_Yellow_and_Gray%E2%80%99;_Effie_Deans_Rijksmuseum_SK-A-1902.jpeg
+    license: Public domain
+    credit: James McNeill Whistler
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17324918
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17324918
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17324918
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17324918
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17324918
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17324918

@@ -1,0 +1,104 @@
+public_id: 144849
+title_lang: nl
+title: Portret van een familie
+names:
+  - lang: en
+    role: original
+    text: Portrait of a family
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18010880
+  - text: Family Group in a Landscape
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18010880
+  - lang: nl
+    role: original
+    text: Familiegroep in landschap
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18010880
+  - lang: fr
+    role: translation
+    text: Portrait de famille dans un paysage
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18010880
+  - lang: de
+    role: translation
+    text: Familiengruppe in einer Landschaft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18010880
+  - lang: it
+    role: translation
+    text: gruppo familiare in un paesaggio
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18010880
+  - lang: es
+    role: translation
+    text: Grupo familiar ante un paisaje
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18010880
+  - lang: ja
+    role: translation
+    text: 風景の中の家族
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18010880
+  - lang: ru
+    role: translation
+    text: Семейный портрет на фоне пейзажа
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18010880
+creator: frans-hals
+created: 1640s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [202, 285]
+institution: thyssen-bornemisza-museum
+inventory_number: 179 (1934.8)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/300
+wikidata_id: Q18010880
+metadata:
+  sources: [Wikidata Q18010880 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q18010880
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Frans_Hals_-_Familiegroep_in_een_landschap.jpg/1280px-Frans_Hals_-_Familiegroep_in_een_landschap.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Familiegroep_in_een_landschap.jpg
+    license: Public domain
+    credit: Frans Hals
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18010880
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18010880
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18010880
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18010880
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18010880
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18010880

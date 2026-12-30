@@ -1,0 +1,18 @@
+public_id: 144130
+name: Otto Carl Bentzon Haslund
+given_name: Otto Carl Bentzon
+family_name: Haslund
+birth: 1842-11-04
+death: 1917-08-30
+wikidata_id: Q5359654
+metadata:
+  sources: [Wikidata Q5359654 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q5359654
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q5359654

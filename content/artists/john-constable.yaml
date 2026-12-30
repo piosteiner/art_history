@@ -1,0 +1,18 @@
+public_id: 144110
+name: John Constable
+given_name: John
+family_name: Constable
+birth: 1776-06-11
+death: 1837-03-31
+wikidata_id: Q159297
+metadata:
+  sources: [Wikidata Q159297 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q159297
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q159297

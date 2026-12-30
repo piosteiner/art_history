@@ -1,0 +1,66 @@
+public_id: 144389
+title_lang: nl
+title: Een moeder die het haar van haar kind kamt, bekend als 'De luizenjacht'
+names:
+  - lang: en
+    role: original
+    text: Mother Combing Her Child's Hair, known as 'Hunting for Lice'
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276054
+  - text: Hunting for lice
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276054
+  - lang: en
+    role: original
+    text: Mother Delousing her Child’s Hair
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276054
+  - lang: nl
+    role: original
+    text: Een moeder die het haar van haar kind kamt, beter bekend als 'De luizenjacht'
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276054
+creator: gerard-ter-borch
+created: 1652
+materials: [oil paint, panel]
+dimensions: [33.2, 28.7]
+institution: mauritshuis
+inventory_number: "744"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/een-moeder-die-het-haar-van-haar-kind-kamt-de-luizenjacht-744/
+wikidata_id: Q17276054
+metadata:
+  sources: [Wikidata Q17276054 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Gerard_ter_Borch_-_Mother_Combing_Her_Child%27s_Hair%2C_known_as_%27Hunting_for_Lice%27_-_744_-_Mauritshuis.jpg/1280px-Gerard_ter_Borch_-_Mother_Combing_Her_Child%27s_Hair%2C_known_as_%27Hunting_for_Lice%27_-_744_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch_-_Mother_Combing_Her_Child%27s_Hair,_known_as_%27Hunting_for_Lice%27_-_744_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Gerard ter Borch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276054
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276054
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276054
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276054
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276054
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276054

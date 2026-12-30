@@ -1,0 +1,69 @@
+public_id: 143832
+title_lang: nl
+title: Portret van Lizzy Ansingh
+names:
+  - lang: en
+    role: original
+    text: Portrait of Lizzy Ansingh
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17340664
+  - lang: es
+    role: translation
+    text: Retrato de Lizzy Ansingh, pintora
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17340664
+creator: therese-schwartze
+created: 1902
+materials: [canvas, oil paint]
+dimensions: [78, 62]
+institution: rijksmuseum
+inventory_number: SK-A-4700
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4700
+wikidata_id: Q17340664
+metadata:
+  sources: [Wikidata Q17340664 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/netherlands
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17340664
+  - type: depicts_person
+    to: artist/lizzy-ansingh
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17340664
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Portret_van_Lizzy_Ansingh_Rijksmuseum_SK-A-4700.jpeg/1280px-Portret_van_Lizzy_Ansingh_Rijksmuseum_SK-A-4700.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Portret_van_Lizzy_Ansingh_Rijksmuseum_SK-A-4700.jpeg
+    license: Public domain
+    credit: Thérèse Schwartze
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17340664
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17340664
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17340664
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17340664
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17340664
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17340664

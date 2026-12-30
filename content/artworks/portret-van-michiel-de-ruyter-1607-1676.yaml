@@ -1,0 +1,63 @@
+public_id: 144409
+title_lang: nl
+title: Portret van Michiel de Ruyter (1607-1676)
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Michiel de Ruyter (1607-1676)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275995
+  - lang: de
+    role: translation
+    text: Porträt von Michiel de Ruyter (1607-1676)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275995
+creator: ferdinand-bol
+created: 1667
+materials: [oil paint, canvas]
+dimensions: [157, 135]
+institution: mauritshuis
+inventory_number: "585"
+web_url: https://www.mauritshuis.nl/ontdek-collectie/kunstwerken/585-portret-van-michiel-de-ruyter-1607-1676/
+wikidata_id: Q17275995
+metadata:
+  sources: [Wikidata Q17275995 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/michiel-de-ruyter
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17275995
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Bol%2C_Ferdinand_-_Portrait_of_Michiel_de_Ruyter_-_Mauritshuis.jpg/1280px-Bol%2C_Ferdinand_-_Portrait_of_Michiel_de_Ruyter_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bol,_Ferdinand_-_Portrait_of_Michiel_de_Ruyter_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Ferdinand Bol
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275995
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275995
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275995
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275995
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275995
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275995

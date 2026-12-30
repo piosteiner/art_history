@@ -1,0 +1,127 @@
+public_id: 144316
+title_lang: nl
+title: Het aardse paradijs met de zondeval van Adam en Eva
+names:
+  - lang: en
+    role: original
+    text: The Garden of Eden with the Fall of Man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3898507
+  - lang: pt
+    role: original
+    text: O jardim do Éden e a queda do homem
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3898507
+  - text: The fall of man (Genesis 3:4)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3898507
+  - lang: nl
+    role: original
+    text: Het hof van Eden met de zondeval
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3898507
+  - lang: fr
+    role: translation
+    text: Le Jardin d'Éden
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3898507
+  - lang: de
+    role: translation
+    text: Der Garten Eden mit dem Sündenfall
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3898507
+  - lang: it
+    role: translation
+    text: Peccato originale
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3898507
+  - lang: es
+    role: translation
+    text: El Jardín del Edén con la caída del hombre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3898507
+  - lang: ja
+    role: translation
+    text: 人間の堕落のあるエデンの園
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3898507
+  - lang: zh
+    role: translation
+    text: 伊甸園與亞當的墮落
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3898507
+  - lang: ko
+    role: translation
+    text: 에덴 동산과 인간의 타락
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3898507
+  - lang: ru
+    role: translation
+    text: Эдемский сад с грехопадением человека
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3898507
+creator: peter-paul-rubens
+created: 1615
+materials: [oil paint, panel]
+dimensions: [74.3, 114.7]
+institution: mauritshuis
+inventory_number: "253"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/het-aardse-paradijs-met-de-zondeval-van-adam-en-eva-253/
+wikidata_id: Q3898507
+metadata:
+  sources: [Wikidata Q3898507 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: event/fall-of-man
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3898507
+  - type: co_creator
+    to: artist/jan-brueghel-the-elder
+    sources:
+      - accessed: 2026-12-29
+        property: P170
+        wikidata: Q3898507
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Jan_Brueghel_de_Oude_en_Peter_Paul_Rubens_-_Het_aards_paradijs_met_de_zondeval_van_Adam_en_Eva.jpg/1280px-Jan_Brueghel_de_Oude_en_Peter_Paul_Rubens_-_Het_aards_paradijs_met_de_zondeval_van_Adam_en_Eva.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Brueghel_de_Oude_en_Peter_Paul_Rubens_-_Het_aards_paradijs_met_de_zondeval_van_Adam_en_Eva.jpg
+    license: Public domain
+    credit: Peter Paul Rubens / Jan Brueghel the Elder
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3898507
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3898507
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3898507
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3898507
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3898507
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3898507

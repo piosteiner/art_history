@@ -1,0 +1,23 @@
+public_id: 143904
+name: Jan Six I
+given_name: Jan, I
+family_name: Six
+kind: person
+birth: 1618-01-14
+death: 1700-05-28
+wikidata_id: Q327109
+metadata:
+  sources: [Wikidata Q327109 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q327109
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q327109
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q327109

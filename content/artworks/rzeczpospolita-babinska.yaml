@@ -1,0 +1,93 @@
+public_id: 144677
+title_lang: pl
+title: Rzeczpospolita Babińska
+names:
+  - lang: en
+    role: original
+    text: The Babin Republic
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q24035044
+  - lang: fr
+    role: translation
+    text: La République de Babin.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q24035044
+  - lang: ru
+    role: translation
+    text: Бабинская республика (картина)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q24035044
+creator: jan-matejko
+created: 1881
+materials: [oil paint, canvas]
+dimensions: [96, 200]
+institution: national-museum-in-warsaw
+inventory_number: MP 3013
+web_url: https://cyfrowe.mnw.art.pl/pl/zbiory/445880
+wikidata_id: Q24035044
+metadata:
+  sources: [Wikidata Q24035044 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: event/16th-century
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q24035044
+  - type: depicts_person
+    to: person/andrzej-trzecieski-the-younger
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q24035044
+  - type: depicts_person
+    to: person/mikolaj-dzierzgowski
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q24035044
+  - type: depicts_person
+    to: person/mikolaj-rej
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q24035044
+  - type: depicts_person
+    to: person/stanislaw-pszonka
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q24035044
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Jan_Matejko_-_Rzeczpospolita_Babi%C5%84ska.jpg/1280px-Jan_Matejko_-_Rzeczpospolita_Babi%C5%84ska.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Matejko_-_Rzeczpospolita_Babi%C5%84ska.jpg
+    license: Public domain
+    credit: Jan Matejko
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q24035044
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q24035044
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q24035044
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q24035044
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q24035044
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q24035044

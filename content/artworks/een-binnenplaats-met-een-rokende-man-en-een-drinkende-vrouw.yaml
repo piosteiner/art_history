@@ -1,0 +1,97 @@
+public_id: 144350
+title_lang: nl
+title: Een binnenplaats met een rokende man en een drinkende vrouw
+names:
+  - lang: en
+    role: original
+    text: A Man Smoking and a Woman Drinking in a Courtyard
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276106
+  - text: A man smoking and a woman drinking in a court yard
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276106
+  - text: Courtyard with a man smoking and a woman drinking
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276106
+  - lang: en
+    role: original
+    text: Figures in a Courtyard
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276106
+  - lang: nl
+    role: original
+    text: Een binnenplaats met figuren
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276106
+  - lang: fr
+    role: translation
+    text: Une cour avec un homme fumant et une femme buvant
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276106
+  - lang: de
+    role: translation
+    text: Hof mit Figuren
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276106
+  - lang: ja
+    role: translation
+    text: 中庭で喫煙する男と飲酒する女
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276106
+creator: pieter-de-hooch
+created: 1658/1660
+created_label: c. 17th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [78, 65]
+institution: mauritshuis
+inventory_number: "835"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/een-binnenplaats-met-een-rokende-man-en-een-drinkende-vrouw-835/
+wikidata_id: Q17276106
+metadata:
+  sources: [Wikidata Q17276106 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/delft
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17276106
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Pieter_de_Hooch_-_A_Man_Smoking_and_a_Woman_Drinking_in_a_Courtyard_-1658-1660.jpg/1280px-Pieter_de_Hooch_-_A_Man_Smoking_and_a_Woman_Drinking_in_a_Courtyard_-1658-1660.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pieter_de_Hooch_-_A_Man_Smoking_and_a_Woman_Drinking_in_a_Courtyard_-1658-1660.jpg
+    license: Public domain
+    credit: Pieter de Hooch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276106
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276106
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276106
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276106
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276106
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276106

@@ -1,0 +1,81 @@
+public_id: 144872
+title_lang: ty
+title: Mata Mua
+names:
+  - text: In Olden Times
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18688325
+  - lang: fr
+    role: translation
+    text: Autrefois
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18688325
+  - lang: de
+    role: translation
+    text: In alten Zeiten
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18688325
+  - lang: es
+    role: translation
+    text: Érase una vez
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18688325
+  - lang: ru
+    role: translation
+    text: В прежние времена
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18688325
+creator: paul-gauguin
+created: 1892
+materials: [oil paint, canvas]
+dimensions: [91, 69]
+institution: thyssen-bornemisza-museum
+inventory_number: (CTB.1984.8)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/710
+wikidata_id: Q18688325
+metadata:
+  sources: [Wikidata Q18688325 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/post-impressionism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18688325
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Paul_Gauguin_-_Mata_Mua_%28In_Olden_Times%29_-_Google_Art_Project.jpg/1280px-Paul_Gauguin_-_Mata_Mua_%28In_Olden_Times%29_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Gauguin_-_Mata_Mua_(In_Olden_Times)_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Paul Gauguin
+identifiers:
+  wpi: "71644"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18688325
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18688325
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18688325
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18688325
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18688325
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18688325

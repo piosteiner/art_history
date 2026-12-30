@@ -1,0 +1,50 @@
+public_id: 144272
+title_lang: da
+title: Gaardinteriør fra Sorø
+creator: johan-christian-dahl
+created: 1818
+materials: [pen, ink, paper]
+dimensions: [16.7, 20.6]
+institution: statens-museum-for-kunst
+inventory_number: KKSgb5281
+web_url: https://collection.smk.dk/#/detail/KKSgb5281
+wikidata_id: Q64842014
+metadata:
+  sources: [Wikidata Q64842014 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/soro
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64842014
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/7c/Johan_Christian_Dahl_-_Gaardinteri%C3%B8r_fra_Sor%C3%B8_-_Statens_Museum_for_Kunst_-_2020903_KKSgb5281.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Gaardinteri%C3%B8r_fra_Sor%C3%B8_-_Statens_Museum_for_Kunst_-_2020903_KKSgb5281.jpg
+    license: CC0
+    credit: Johan Christian Dahl
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64842014
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64842014
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64842014
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64842014
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64842014
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64842014

@@ -1,0 +1,54 @@
+public_id: 144802
+title_lang: pl
+title: Akt kobiecy
+names:
+  - lang: fr
+    role: translation
+    text: Étude d'une femme nue (Vénus drapée) (détail).
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28839175
+  - lang: en
+    role: translation
+    text: Study of a female nude (Venus in a drapery) (detail).
+creator: bartholomeus-spranger
+created: c. 1605
+created_span: uncertain
+materials: [charcoal, paper]
+dimensions: [18, 10.5]
+institution: national-museum-in-warsaw
+inventory_number: Rys.Ob.d.721 (MNW 146564/257)
+web_url: http://www.mnw.art.pl/wystawy/w-warsztacie-niderlandzkiego-mistrza-brholenderskie-i-flamandzkie-rysunki-z-kolekcji-muzeum-narodowego-w-warszawie,203.html
+wikidata_id: Q28839175
+metadata:
+  sources: [Wikidata Q28839175 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Spranger_Study_of_a_female_nude.jpg/1280px-Spranger_Study_of_a_female_nude.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Spranger_Study_of_a_female_nude.jpg
+    license: Public domain
+    credit: Bartholomeus Spranger / Formerly attributed to Hendrik Goltzius
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q28839175
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q28839175
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q28839175
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q28839175
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q28839175
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q28839175

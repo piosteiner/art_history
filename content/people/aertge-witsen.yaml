@@ -1,0 +1,23 @@
+public_id: 143870
+name: Aertge Witsen
+given_name: Aertge
+family_name: Witsen
+kind: person
+birth: 1599
+death: 1652
+wikidata_id: Q18379895
+metadata:
+  sources: [Wikidata Q18379895 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q18379895
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q18379895
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q18379895

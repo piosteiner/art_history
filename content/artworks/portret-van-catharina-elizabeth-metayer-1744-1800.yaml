@@ -1,0 +1,64 @@
+public_id: 143979
+title_lang: nl
+title: Portret van Catharina Elizabeth Metayer (1744-1800)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Catharina Elizabeth Metayer (1744-1800)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17327475
+  - lang: en
+    role: original
+    text: Catharine Elisabeth Metayer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17327475
+  - lang: nl
+    role: original
+    text: Catharine Elisabeth Metayer (geb 1744)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17327475
+creator: jean-baptiste-perronneau
+created: 1765/1775
+created_label: c. 18th century
+created_span: uncertain
+materials: [pastel crayon, parchment]
+dimensions: [59, 46]
+institution: rijksmuseum
+inventory_number: SK-A-2142
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2142
+wikidata_id: Q17327475
+metadata:
+  sources: [Wikidata Q17327475 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Catharine_Elisabeth_Metayer_%28geb_1744%29_Rijksmuseum_SK-A-2142.jpeg/1280px-Catharine_Elisabeth_Metayer_%28geb_1744%29_Rijksmuseum_SK-A-2142.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Catharine_Elisabeth_Metayer_(geb_1744)_Rijksmuseum_SK-A-2142.jpeg
+    license: Public domain
+    credit: Jean Baptiste Perroneau
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17327475
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17327475
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17327475
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17327475
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17327475
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17327475

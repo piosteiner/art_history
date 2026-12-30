@@ -1,0 +1,50 @@
+public_id: 145087
+title_lang: de
+title: Bildnis des Gilbrecht von Holzhausen (1514-1550)
+names:
+  - lang: nl
+    role: translation
+    text: Portret van Gilbrecht von Holzhausen
+  - lang: en
+    role: translation
+    text: Portrait of Gilbrecht von Holzhausen (1514-1550)
+creator: conrad-faber-von-kreuznach
+created: 1535
+materials: [paint, lime panel]
+dimensions: [59.4, 44.4]
+institution: stadelsches-kunstinstitut
+inventory_number: "1716"
+web_url: https://sammlung.staedelmuseum.de/en/work/portrait-of-gilbrecht-von-holzhausen
+wikidata_id: Q64788144
+metadata:
+  sources: [Wikidata Q64788144 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/1f/Conrad_Faber_von_Kreuznach_-_Portret_van_Gilbrecht_von_Holzhausen_-_1716_-_St%C3%A4del_Museum.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Conrad_Faber_von_Kreuznach_-_Portret_van_Gilbrecht_von_Holzhausen_-_1716_-_St%C3%A4del_Museum.jpg
+    license: Public domain
+    credit: Conrad Faber von Kreuznach
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64788144
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64788144
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64788144
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64788144
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64788144
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64788144

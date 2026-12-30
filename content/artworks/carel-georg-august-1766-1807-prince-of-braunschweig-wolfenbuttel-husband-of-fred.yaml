@@ -1,0 +1,44 @@
+public_id: 143935
+title_lang: nl
+title: Carel Georg August (1766-1807), erfprins van Braunschweig-Wolfenbüttel. Echtgenoot van Frederica Louisa Wilhelmina (Louise), prinses van Oranje-Nassau
+names:
+  - lang: en
+    role: translation
+    text: Carel Georg August (1766-1807), prince of Braunschweig-Wolfenbüttel. husband of Frederica Louisa Wilhelmina (Louise), princess of Oranje-Nassau
+creator: johann-friedrich-august-tischbein
+created: 1785/1795
+created_label: c. 18th century
+created_span: uncertain
+materials: [pastel crayon, parchment]
+institution: rijksmuseum
+inventory_number: SK-A-411
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-411
+wikidata_id: Q17320884
+metadata:
+  sources: [Wikidata Q17320884 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Carel_Georg_August_%281766-1807%29%2C_erfprins_van_Braunschweig-Wolfenb%C3%BCttel._Echtgenoot_van_Frederica_Louisa_Wilhelmina_%28Louise%29%2C_prinses_van_Oranje-Nassau%2C_SK-A-411.jpg/1280px-thumbnail.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Carel_Georg_August_(1766-1807),_erfprins_van_Braunschweig-Wolfenb%C3%BCttel._Echtgenoot_van_Frederica_Louisa_Wilhelmina_(Louise),_prinses_van_Oranje-Nassau,_SK-A-411.jpg
+    license: CC0
+    credit: Johann Friedrich August Tischbein
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17320884
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17320884
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17320884
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17320884
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17320884

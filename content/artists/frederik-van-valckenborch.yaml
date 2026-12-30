@@ -1,0 +1,18 @@
+public_id: 144812
+name: Frederik van Valckenborch
+given_name: Frederik
+family_name: van Valckenborch
+birth: 1566
+death: 1623-08-28
+wikidata_id: Q9263641
+metadata:
+  sources: [Wikidata Q9263641 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q9263641
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q9263641

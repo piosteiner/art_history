@@ -1,0 +1,55 @@
+public_id: 144264
+title_lang: da
+title: Klippeformation og planter
+names:
+  - lang: de
+    role: translation
+    text: Felsformationen und Pflanzen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q131286349
+  - lang: en
+    role: translation
+    text: Rocks and Plants
+creator: caspar-david-friedrich
+created: 1800/1809
+created_label: 1800s
+created_span: uncertain
+materials: [pencil]
+dimensions: [23.8, 15.8]
+institution: statens-museum-for-kunst
+inventory_number: KKS1972-38/34
+web_url: https://open.smk.dk/en/artwork/image/KKS1972-38/34
+wikidata_id: Q131286349
+metadata:
+  sources: [Wikidata Q131286349 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/30/Caspar_David_Friedrich%2C_Klippeformation_og_planter%2C_%2C_KKS1972-38-34%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich,_Klippeformation_og_planter,_,_KKS1972-38-34,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Caspar David Friedrich
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q131286349
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q131286349
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q131286349
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q131286349
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q131286349
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q131286349

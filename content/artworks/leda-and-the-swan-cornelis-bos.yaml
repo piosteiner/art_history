@@ -1,0 +1,50 @@
+public_id: 143970
+title: Leda and the Swan
+names:
+  - lang: de
+    role: translation
+    text: Leda und der Schwan
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q111337046
+creator: cornelis-bos
+created: 1544/1566
+created_label: c. 16th century
+created_span: uncertain
+dimensions: [30.2, 41.3]
+institution: rijksmuseum
+inventory_number: RP-P-BI-2785
+web_url: https://www.rijksmuseum.nl/nl/collectie/RP-P-BI-2785
+wikidata_id: Q111337046
+metadata:
+  sources: [Wikidata Q111337046 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Leda_en_de_zwaan%2C_RP-P-BI-2785.jpg/1280px-Leda_en_de_zwaan%2C_RP-P-BI-2785.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Leda_en_de_zwaan,_RP-P-BI-2785.jpg
+    license: CC0
+    credit: Cornelis Bos / After Michelangelo
+numbers:
+  - number: 57.658.153
+    institution: metropolitan-museum-of-art
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q111337046
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q111337046
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q111337046
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q111337046
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q111337046

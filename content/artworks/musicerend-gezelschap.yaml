@@ -1,0 +1,84 @@
+public_id: 143631
+title_lang: nl
+title: Musicerend gezelschap
+names:
+  - lang: en
+    role: original
+    text: Musical Company
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3686099
+  - lang: de
+    role: original
+    text: Musizierende Gesellschaft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3686099
+  - text: The Music Party
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3686099
+  - lang: fr
+    role: translation
+    text: Compagnie musicale
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3686099
+  - lang: it
+    role: translation
+    text: Concerto di musici in costume
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3686099
+  - lang: ru
+    role: translation
+    text: Концерт
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3686099
+created: 1626
+materials: [oak panel, oil paint, panel]
+dimensions: [63.5, 48]
+institution: rijksmuseum
+inventory_number: SK-A-4674
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4674
+wikidata_id: Q3686099
+metadata:
+  sources: [Wikidata Q3686099 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q3686099
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Musicerend_gezelschap_Rijksmuseum_SK-A-4674.jpeg/1280px-Musicerend_gezelschap_Rijksmuseum_SK-A-4674.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Musicerend_gezelschap_Rijksmuseum_SK-A-4674.jpeg
+    license: Public domain
+    credit: Rembrandt
+numbers:
+  - number: B 1594
+    institution: museum-de-lakenhal
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3686099
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3686099
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3686099
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3686099
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3686099

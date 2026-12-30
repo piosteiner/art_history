@@ -1,0 +1,75 @@
+public_id: 143835
+title_lang: nl
+title: De aanbidding van de drie koningen
+names:
+  - lang: en
+    role: original
+    text: The Adoration of the Magi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17340681
+  - lang: fr
+    role: translation
+    text: L'Adoration des mages
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17340681
+  - lang: de
+    role: translation
+    text: Anbetung der Könige
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17340681
+creator: jacob-cornelisz-van-oostsanen
+created: 1517
+materials: [oil paint, panel]
+dimensions: [82.2, 23.6]
+institution: rijksmuseum
+inventory_number: SK-A-4706
+web_url: https://www.rijksmuseum.nl/en/collection/SK-A-4706
+wikidata_id: Q17340681
+metadata:
+  sources: [Wikidata Q17340681 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17340681
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17340681
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/De_aanbidding_van_de_drie_koningen_Rijksmuseum_SK-A-4706.jpeg/1280px-De_aanbidding_van_de_drie_koningen_Rijksmuseum_SK-A-4706.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:De_aanbidding_van_de_drie_koningen_Rijksmuseum_SK-A-4706.jpeg
+    license: Public domain
+    credit: Jacob Cornelisz van Oostsanen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17340681
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17340681
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17340681
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17340681
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17340681
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17340681

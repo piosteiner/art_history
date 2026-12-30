@@ -1,0 +1,66 @@
+public_id: 143948
+title_lang: nl
+title: Henri van Booven als jonge priester (Van Booven’s Priesterbeeld)
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Henri van Booven
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q87138910
+  - lang: nl
+    role: original
+    text: Henri van Booven als jonge priester
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q87138910
+creator: karel-de-neree-tot-babberich
+created: 1900/1901
+created_label: c. 1900s
+created_span: uncertain
+dimensions: [81.5, 57]
+institution: rijksmuseum
+inventory_number: SK-A-5063
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-5063
+wikidata_id: Q87138910
+metadata:
+  sources: [Wikidata Q87138910 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/the-hague
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q87138910
+  - type: depicts_person
+    to: person/henri-van-booven
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q87138910
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Henri_van_Booven_as_a_Young_Priest_by_Karel_de_Ner%C3%A9e_tot_Babberich_Rijksmuseum_Amsterdam_SK-A-5063.jpg/1280px-Henri_van_Booven_as_a_Young_Priest_by_Karel_de_Ner%C3%A9e_tot_Babberich_Rijksmuseum_Amsterdam_SK-A-5063.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Henri_van_Booven_as_a_Young_Priest_by_Karel_de_Ner%C3%A9e_tot_Babberich_Rijksmuseum_Amsterdam_SK-A-5063.jpg
+    license: Public domain
+    credit: Karel de Nerée tot Babberich
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q87138910
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q87138910
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q87138910
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q87138910
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q87138910

@@ -1,0 +1,23 @@
+public_id: 144941
+name: Simonetta Vespucci
+given_name: Simonetta
+family_name: Vespucci
+kind: person
+birth: 1453-02-15
+death: 1476-04-26
+wikidata_id: Q234125
+metadata:
+  sources: [Wikidata Q234125 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q234125
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q234125
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q234125

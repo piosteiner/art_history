@@ -1,0 +1,18 @@
+public_id: 144890
+name: Michiel Sweerts
+given_name: Michiel
+family_name: Sweerts
+birth: 1618-09
+death: 1664-06-01
+wikidata_id: Q1342328
+metadata:
+  sources: [Wikidata Q1342328 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1342328
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1342328

@@ -1,0 +1,16 @@
+public_id: 143885
+name: Spaarne
+kind: natural
+location: [4.68, 52.41194]
+wikidata_id: Q738230
+metadata:
+  sources: [Wikidata Q738230 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q738230
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q738230

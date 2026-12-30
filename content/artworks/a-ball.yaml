@@ -1,0 +1,53 @@
+public_id: 144175
+title_lang: da
+title: Et bal
+names:
+  - lang: nl
+    role: translation
+    text: Elegant gezelschap met dansend paar en drie muzikanten in een interieur
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20355004
+  - lang: en
+    role: translation
+    text: A Ball
+creator: dirck-hals
+created: 1643
+materials: [oil paint, panel]
+dimensions: [55.5, 84]
+institution: statens-museum-for-kunst
+inventory_number: KMS639
+web_url: https://collection.smk.dk/#/en/detail/KMS639
+wikidata_id: Q20355004
+metadata:
+  sources: [Wikidata Q20355004 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/5f/Dirck_Hals_-_A_Ball_-_KMS639_-_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Dirck_Hals_-_A_Ball_-_KMS639_-_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Dirck Hals
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20355004
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20355004
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20355004
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20355004
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20355004
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20355004

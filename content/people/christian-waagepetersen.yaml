@@ -1,0 +1,23 @@
+public_id: 144052
+name: Christian Waagepetersen
+given_name: Christian
+family_name: Waagepetersen
+kind: person
+birth: 1787-09-06
+death: 1840-11-23
+wikidata_id: Q12306215
+metadata:
+  sources: [Wikidata Q12306215 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q12306215
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q12306215
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q12306215

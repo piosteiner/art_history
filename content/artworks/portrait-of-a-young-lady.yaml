@@ -1,0 +1,71 @@
+public_id: 144185
+title_lang: da
+title: Portræt af ung dame
+names:
+  - lang: nl
+    role: translation
+    text: Portret van een jonge dame
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20440516
+  - lang: fr
+    role: translation
+    text: Portrait d'une jeune dame
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20440516
+  - lang: de
+    role: translation
+    text: Porträt einer jungen Dame
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20440516
+  - lang: es
+    role: translation
+    text: Retrato de una dama joven
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20440516
+  - lang: en
+    role: translation
+    text: Portrait of a Young Lady
+creator: federico-barocci
+created: 1600
+materials: [oil paint, canvas]
+dimensions: [119.5, 83]
+institution: statens-museum-for-kunst
+inventory_number: KMSsp44
+web_url: https://collection.smk.dk/#/en/detail/KMSsp44
+wikidata_id: Q20440516
+metadata:
+  sources: [Wikidata Q20440516 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Federico_Barocci_-_Portrait_of_a_Young_Lady_-_Google_Art_Project.jpg/1280px-Federico_Barocci_-_Portrait_of_a_Young_Lady_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Federico_Barocci_-_Portrait_of_a_Young_Lady_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Federico Barocci
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20440516
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20440516
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20440516
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20440516
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20440516
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20440516

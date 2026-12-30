@@ -1,0 +1,72 @@
+public_id: 144141
+title_lang: da
+title: Bøgeskov i maj. Motiv fra Iselingen
+names:
+  - lang: fr
+    role: translation
+    text: Une hêtraie en mai
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20267166
+  - lang: de
+    role: translation
+    text: Ein Buchenwald in Mai beim Herrenhaus Iselingen, Seeland
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20267166
+  - lang: en
+    role: translation
+    text: A Beech Wood in May near Iselingen Manor, Zealand
+creator: p-c-skovgaard
+created: 1857
+materials: [oil paint, canvas]
+dimensions: [214.1, 183.1]
+institution: statens-museum-for-kunst
+inventory_number: KMS4580
+web_url: https://collection.smk.dk/#/detail/KMS4580
+wikidata_id: Q20267166
+metadata:
+  sources: [Wikidata Q20267166 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/iselingen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20267166
+  - type: depicts_person
+    to: person/martin-hammerich
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20267166
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/PC_Skovgaard%2C_B%C3%B8geskov_i_maj_Motiv_fra_Iselingen%2C_1857%2C_KMS4580%2C_Statens_Museum_for_Kunst.jpg/1280px-PC_Skovgaard%2C_B%C3%B8geskov_i_maj_Motiv_fra_Iselingen%2C_1857%2C_KMS4580%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:PC_Skovgaard,_B%C3%B8geskov_i_maj_Motiv_fra_Iselingen,_1857,_KMS4580,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: P. C. Skovgaard
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20267166
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20267166
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20267166
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20267166
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20267166
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20267166

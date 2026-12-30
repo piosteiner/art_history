@@ -1,0 +1,59 @@
+public_id: 143873
+title_lang: nl
+title: Een geleerde in zijn studeerkamer
+names:
+  - lang: en
+    role: original
+    text: A Scholar in his Study
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319674
+  - lang: fr
+    role: translation
+    text: Érudit dans son cabinet
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319674
+  - lang: de
+    role: translation
+    text: Gelehrter in seinem Studierzimmer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319674
+created: 1635/1656
+created_label: c. 17th century
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [41, 34]
+institution: rijksmuseum
+inventory_number: SK-A-23
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-23
+wikidata_id: Q17319674
+metadata:
+  sources: [Wikidata Q17319674 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/A_Scholar_in_His_Study_Rijksmuseum_Amsterdam_SK-A-23.jpg/1280px-A_Scholar_in_His_Study_Rijksmuseum_Amsterdam_SK-A-23.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:A_Scholar_in_His_Study_Rijksmuseum_Amsterdam_SK-A-23.jpg
+    license: Public domain
+    credit: Attributed to Willem de Poorter
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319674
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319674
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319674
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319674
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319674

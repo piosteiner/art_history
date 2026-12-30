@@ -1,0 +1,16 @@
+public_id: 144948
+name: Roman Campagna
+kind: site
+location: [12.59107, 41.68907]
+wikidata_id: Q1030086
+metadata:
+  sources: [Wikidata Q1030086 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1030086
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1030086

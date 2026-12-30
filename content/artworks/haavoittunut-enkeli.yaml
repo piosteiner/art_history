@@ -1,0 +1,125 @@
+public_id: 144466
+title_lang: fi
+title: Haavoittunut enkeli
+names:
+  - lang: en
+    role: original
+    text: The Wounded Angel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q471289
+  - lang: nl
+    role: translation
+    text: De gewonde Engel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q471289
+  - lang: fr
+    role: translation
+    text: L'Ange blessé
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q471289
+  - lang: de
+    role: translation
+    text: Der verwundete Engel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q471289
+  - lang: it
+    role: translation
+    text: L'angelo ferito
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q471289
+  - lang: es
+    role: translation
+    text: El ángel herido
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q471289
+  - lang: ja
+    role: translation
+    text: 傷ついた天使
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q471289
+  - lang: zh
+    role: translation
+    text: 受伤天使
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q471289
+  - lang: ko
+    role: translation
+    text: 상처 입은 천사
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q471289
+  - lang: ru
+    role: translation
+    text: Раненый ангел
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q471289
+creator: hugo-simberg
+created: 1903
+materials: [oil paint, canvas]
+dimensions: [127, 154]
+institution: finnish-national-gallery
+inventory_number: A II 1703
+web_url: http://kokoelmat.fng.fi/app?si=A+II+1703
+wikidata_id: Q471289
+metadata:
+  sources: [Wikidata Q471289 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/elaintarha
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q471289
+  - type: depicts
+    to: place/toolo-bay
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q471289
+  - type: associated_with
+    to: movement/symbolism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q471289
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/The_Wounded_Angel_-_Hugo_Simberg.jpg/1280px-The_Wounded_Angel_-_Hugo_Simberg.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:The_Wounded_Angel_-_Hugo_Simberg.jpg
+    license: Public domain
+    credit: Hugo Simberg
+identifiers:
+  viaf: "201878968"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q471289
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q471289
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q471289
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q471289
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q471289
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q471289

@@ -1,0 +1,16 @@
+public_id: 144989
+name: Grata of Bergamo
+kind: person
+death: 307
+wikidata_id: Q3775842
+metadata:
+  sources: [Wikidata Q3775842 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q3775842
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q3775842

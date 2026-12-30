@@ -1,0 +1,18 @@
+public_id: 144786
+name: Ignacy Łopieński
+given_name: Ignacy
+family_name: Łopieński
+birth: 1865-02-01
+death: 1941-11-23
+wikidata_id: Q28935993
+metadata:
+  sources: [Wikidata Q28935993 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q28935993
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q28935993

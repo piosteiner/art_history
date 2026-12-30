@@ -1,0 +1,21 @@
+public_id: 144988
+name: Alexander of Bergamo
+kind: person
+birth: 201/300
+death: 303-08-26
+wikidata_id: Q561838
+metadata:
+  sources: [Wikidata Q561838 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q561838
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q561838
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q561838

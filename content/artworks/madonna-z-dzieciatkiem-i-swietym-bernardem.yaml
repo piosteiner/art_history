@@ -1,0 +1,118 @@
+public_id: 144758
+title_lang: pl
+title: Madonna z Dzieciątkiem i świętym Bernardem
+names:
+  - lang: en
+    role: original
+    text: Madonna with Child Jesus and St. Bernard
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21406283
+  - lang: en
+    role: original
+    text: Madonna and Child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21406283
+  - lang: nl
+    role: translation
+    text: Madonna met kind
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21406283
+  - lang: fr
+    role: translation
+    text: Vierge à l'Enfant
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21406283
+  - lang: de
+    role: translation
+    text: Madonna mit Kind
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21406283
+  - lang: it
+    role: translation
+    text: Madonna col Bambino.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21406283
+  - lang: es
+    role: translation
+    text: La Virgen con el Niño.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21406283
+  - lang: ja
+    role: translation
+    text: 聖母子
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21406283
+  - lang: zh
+    role: translation
+    text: 與孩子的聖母
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21406283
+  - lang: ru
+    role: translation
+    text: Мадонна с младенцем
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21406283
+creator: lorenzo-veneziano
+created: 1370s
+created_span: uncertain
+materials: [tempera]
+dimensions: [74.7, 40]
+institution: national-museum-in-warsaw
+inventory_number: M.Ob.619
+web_url: https://cyfrowe.mnw.art.pl/en/catalog/506873
+wikidata_id: Q21406283
+metadata:
+  sources: [Wikidata Q21406283 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21406283
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21406283
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Veneziano_Lorenzo_-_Madonna_with_Child_Jesus_and_St._Bernard_-_M.Ob.619_-_National_Museum_in_Warsaw.jpg/1280px-Veneziano_Lorenzo_-_Madonna_with_Child_Jesus_and_St._Bernard_-_M.Ob.619_-_National_Museum_in_Warsaw.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Veneziano_Lorenzo_-_Madonna_with_Child_Jesus_and_St._Bernard_-_M.Ob.619_-_National_Museum_in_Warsaw.jpg
+    license: Public domain
+    credit: Lorenzo Veneziano
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21406283
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21406283
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21406283
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21406283
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21406283
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21406283

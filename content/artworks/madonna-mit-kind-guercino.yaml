@@ -1,0 +1,65 @@
+public_id: 145007
+title_lang: de
+title: Madonna mit Kind
+names:
+  - lang: en
+    role: original
+    text: Virgin and Child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790968
+  - lang: it
+    role: translation
+    text: Madonna col Bambino
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790968
+creator: guercino
+created: 1621/1622
+created_label: c. 1620s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [64, 50]
+institution: stadelsches-kunstinstitut
+inventory_number: "2336"
+web_url: https://staedelmuseum.de/go/ds/2336
+wikidata_id: Q64790968
+metadata:
+  sources: [Wikidata Q64790968 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64790968
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f3/Guercino_-_Virgin_and_Child%2C_1621_%E2%80%93_1622.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Guercino_-_Virgin_and_Child,_1621_%E2%80%93_1622.jpg
+    license: Public domain
+    credit: Guercino
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64790968
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64790968
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64790968
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64790968
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64790968
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64790968

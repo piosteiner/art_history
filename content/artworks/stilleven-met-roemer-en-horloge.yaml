@@ -1,0 +1,85 @@
+public_id: 144413
+title_lang: nl
+title: Stilleven met roemer en horloge
+names:
+  - lang: en
+    role: original
+    text: Still Life with a Roemer and Watch
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275996
+  - text: Still life (Breakfast)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275996
+  - lang: en
+    role: original
+    text: Still Life with a Roemer and a Watch
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275996
+  - lang: fr
+    role: translation
+    text: Nature morte au römer et à la montre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275996
+  - lang: de
+    role: translation
+    text: Stilleben mit Römer und Uhr
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275996
+  - lang: ja
+    role: translation
+    text: レーマーグラスと懐中時計のある静物
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275996
+creator: willem-claesz-heda
+created: 1629
+materials: [oil paint, panel]
+dimensions: [46, 69.2]
+institution: mauritshuis
+inventory_number: "596"
+web_url: https://www.mauritshuis.nl/en/our-collection/artworks/596-still-life-with-a-roemer-and-watch/
+wikidata_id: Q17275996
+metadata:
+  sources: [Wikidata Q17275996 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17275996
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Willem_Claesz_Heda_-_Still_Life_with_a_Roemer_and_Watch_-_596_-_Mauritshuis.jpg/1280px-Willem_Claesz_Heda_-_Still_Life_with_a_Roemer_and_Watch_-_596_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Willem_Claesz_Heda_-_Still_Life_with_a_Roemer_and_Watch_-_596_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Willem Claesz. Heda
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275996
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275996
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275996
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275996
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275996
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275996

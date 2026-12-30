@@ -1,0 +1,59 @@
+public_id: 144922
+title_lang: es
+title: Los acantilados de Le Pouldu
+names:
+  - lang: fr
+    role: translation
+    text: Les Falaises du Pouldu
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712091
+  - lang: it
+    role: translation
+    text: Le scogliere a Le Pouldu
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712091
+  - lang: en
+    role: translation
+    text: The Cliffs at Le Pouldu
+creator: emile-bernard
+created: 1887
+materials: [oil paint, canvas]
+dimensions: [57, 77.5]
+institution: thyssen-bornemisza-museum
+inventory_number: (CTB.2000.55)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/629
+wikidata_id: Q21712091
+metadata:
+  sources: [Wikidata Q21712091 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/77/BERNARD_Emile_-_Falaises%2C_Le_Pouldu.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:BERNARD_Emile_-_Falaises,_Le_Pouldu.jpg
+    license: Public domain
+    credit: Émile Bernard
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21712091
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21712091
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21712091
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21712091
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21712091
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21712091

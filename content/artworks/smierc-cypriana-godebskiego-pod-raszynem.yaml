@@ -1,0 +1,75 @@
+public_id: 144706
+title_lang: pl
+title: Śmierć Cypriana Godebskiego pod Raszynem
+names:
+  - lang: en
+    role: original
+    text: Death of Cyprian Godebski at Raszyn
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q24292488
+  - lang: en
+    role: original
+    text: Death of Cyprian Godebski in the Battle of Raszyn
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q24292488
+creator: january-suchodolski
+created: 1855
+materials: [oil paint, canvas]
+dimensions: [140, 185]
+institution: national-museum-in-warsaw
+inventory_number: MP 3813
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=5178&show_nav=true
+wikidata_id: Q24292488
+metadata:
+  sources: [Wikidata Q24292488 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: event/battle-of-raszyn
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q24292488
+  - type: depicts_person
+    to: person/cyprian-godebski
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q24292488
+  - type: depicts_person
+    to: person/joseph-poniatowski
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q24292488
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Smierc_Godebskiego.jpg/1280px-Smierc_Godebskiego.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Smierc_Godebskiego.jpg
+    license: Public domain
+    credit: January Suchodolski
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q24292488
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q24292488
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q24292488
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q24292488
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q24292488
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q24292488

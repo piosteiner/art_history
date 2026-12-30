@@ -1,0 +1,32 @@
+public_id: 144631
+title: Ratsastajia
+creator: hippolyte-flandrin
+dimensions: [14, 19]
+institution: finnish-national-gallery
+inventory_number: A-2002-236
+web_url: http://kokoelmat.fng.fi/app?si=A-2002-236
+wikidata_id: Q18689702
+metadata:
+  sources: [Wikidata Q18689702 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Hippolyte_Flandrin_-_Ratsastajia_-_A-2002-236_-_Finnish_National_Gallery.jpg/1280px-Hippolyte_Flandrin_-_Ratsastajia_-_A-2002-236_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hippolyte_Flandrin_-_Ratsastajia_-_A-2002-236_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Hippolyte Flandrin
+sources:
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18689702
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18689702
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18689702
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18689702

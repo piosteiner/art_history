@@ -1,0 +1,23 @@
+public_id: 143565
+name: Maria Trip
+given_name: Maria
+family_name: Trip
+kind: person
+birth: 1619-01-16
+death: 1683-10-14
+wikidata_id: Q24327971
+metadata:
+  sources: [Wikidata Q24327971 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q24327971
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q24327971
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q24327971

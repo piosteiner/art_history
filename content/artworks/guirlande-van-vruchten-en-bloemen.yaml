@@ -1,0 +1,64 @@
+public_id: 144408
+title_lang: nl
+title: Guirlande van vruchten en bloemen
+names:
+  - lang: en
+    role: translation
+    text: Garland of Fruit and Flowers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275754
+  - lang: nl
+    role: original
+    text: Guirlande met vruchten
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275754
+  - lang: fr
+    role: translation
+    text: Fruits en guirlande
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275754
+creator: jan-davidsz-de-heem
+created: 1650/1660
+created_label: c. 17th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [60.2, 74.7]
+institution: mauritshuis
+inventory_number: "49"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/guirlande-van-vruchten-met-enkele-bloemen-49/
+wikidata_id: Q17275754
+metadata:
+  sources: [Wikidata Q17275754 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Jan_Davidsz_de_Heem_-_Garland_of_Fruit_and_Flowers_-_49_-_Mauritshuis.jpg/1280px-Jan_Davidsz_de_Heem_-_Garland_of_Fruit_and_Flowers_-_49_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Davidsz_de_Heem_-_Garland_of_Fruit_and_Flowers_-_49_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Jan Davidsz. de Heem
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275754
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275754
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275754
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275754
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275754
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275754

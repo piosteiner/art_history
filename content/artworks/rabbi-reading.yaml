@@ -1,0 +1,42 @@
+public_id: 144625
+title_lang: fi
+title: Lukeva rabbiini
+names:
+  - lang: en
+    role: translation
+    text: Rabbi Reading
+creator: albert-edelfelt
+created: 1899
+dimensions: [16, 11.9]
+institution: finnish-national-gallery
+inventory_number: A II 771:3
+web_url: http://kokoelmat.fng.fi/app?si=A+II+771:3
+wikidata_id: Q18689675
+metadata:
+  sources: [Wikidata Q18689675 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/16/Albert_Edelfelt_-_Rabbi_Reading_-_A_II_771_3_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Rabbi_Reading_-_A_II_771_3_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Albert Edelfelt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18689675
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18689675
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18689675
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18689675
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18689675

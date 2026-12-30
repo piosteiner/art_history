@@ -1,0 +1,43 @@
+public_id: 144968
+title_lang: de
+title: Germania
+creator: philipp-veit
+created: 1836
+materials: [oil paint, canvas]
+dimensions: [285, 192]
+institution: stadelsches-kunstinstitut
+inventory_number: "1116"
+web_url: https://sammlung.staedelmuseum.de/en/work/germania
+wikidata_id: Q265201
+metadata:
+  sources: [Wikidata Q265201 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/90/Philipp_Veit_008.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Philipp_Veit_008.jpg
+    license: Public domain
+    credit: Philipp Veit
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q265201
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q265201
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q265201
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q265201
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q265201
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q265201

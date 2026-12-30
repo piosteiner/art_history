@@ -1,0 +1,18 @@
+public_id: 143664
+name: Piero di Cosimo
+given_name: Piero
+family_name: di Cosimo
+birth: 1462-01-11
+death: 1522-04-22
+wikidata_id: Q280851
+metadata:
+  sources: [Wikidata Q280851 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q280851
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q280851

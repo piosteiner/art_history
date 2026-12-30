@@ -1,0 +1,65 @@
+public_id: 144683
+title_lang: pl
+title: Ogród w Kissingen
+names:
+  - lang: fr
+    role: translation
+    text: Jardin à Kissingen.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25388435
+  - lang: de
+    role: translation
+    text: Spaziergängerin am Springbrunnen im Kurgarten in Kissingen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25388435
+  - lang: es
+    role: translation
+    text: Mujer paseando cerca de la fuente en los jardines del balneario de Kissingen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25388435
+  - lang: en
+    role: translation
+    text: Garden in Kissingen
+creator: adolph-von-menzel
+created: 1885
+materials: [gouache paint, paper]
+dimensions: [17.7, 11.6]
+institution: national-museum-in-warsaw
+inventory_number: Rys.Nm.XIX 1361
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=1521
+wikidata_id: Q25388435
+metadata:
+  sources: [Wikidata Q25388435 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/69/Menzel_Garden_in_Kissingen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Menzel_Garden_in_Kissingen.jpg
+    license: Public domain
+    credit: Adolph von Menzel
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q25388435
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q25388435
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q25388435
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q25388435
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q25388435
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q25388435

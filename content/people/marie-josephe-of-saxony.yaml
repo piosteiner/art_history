@@ -1,0 +1,21 @@
+public_id: 143928
+name: Marie Josèphe of Saxony
+kind: person
+birth: 1731-11-04
+death: 1767-03-13
+wikidata_id: Q163043
+metadata:
+  sources: [Wikidata Q163043 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q163043
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q163043
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q163043

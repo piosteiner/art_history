@@ -1,0 +1,107 @@
+public_id: 144956
+title_lang: de
+title: Der Evangelist Markus
+names:
+  - lang: en
+    role: original
+    text: St Mark the Evangelist
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q534108
+  - lang: de
+    role: original
+    text: Hl. Markus, Evangelist
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q534108
+  - lang: en
+    role: original
+    text: Saint Mark
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q534108
+  - lang: nl
+    role: translation
+    text: Heilige Marcus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q534108
+  - lang: fr
+    role: translation
+    text: Saint Marc
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q534108
+  - lang: de
+    role: original
+    text: Der heilige Markus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q534108
+  - lang: it
+    role: translation
+    text: San Marco
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q534108
+  - lang: ru
+    role: translation
+    text: Святой Марк евангелист
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q534108
+creator: andrea-mantegna
+created: 1448/1451
+created_label: c. 15th century
+created_span: uncertain
+materials: [tempera, canvas, mixed technique]
+dimensions: [82, 64.3]
+institution: stadelsches-kunstinstitut
+inventory_number: "1046"
+web_url: https://staedelmuseum.de/go/ds/1046
+wikidata_id: Q534108
+metadata:
+  sources: [Wikidata Q534108 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mark-the-evangelist
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q534108
+  - type: associated_with
+    to: movement/early-renaissance
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q534108
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Andrea_Mantegna_-_St._Mark_the_Evangelist_-_Google_Art_Project.jpg/1280px-Andrea_Mantegna_-_St._Mark_the_Evangelist_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_-_St._Mark_the_Evangelist_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Andrea Mantegna
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q534108
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q534108
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q534108
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q534108
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q534108
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q534108

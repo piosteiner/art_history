@@ -1,0 +1,80 @@
+public_id: 144785
+title_lang: pl
+title: Portret rudobrodego mężczyzny
+names:
+  - lang: en
+    role: original
+    text: Portrait of red-bearded man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22006048
+  - lang: en
+    role: original
+    text: Portrait of a bearded Man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22006048
+  - lang: fr
+    role: translation
+    text: Portrait d'un homme barbu
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22006048
+  - lang: de
+    role: translation
+    text: Porträt eines bärtigen Mannes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22006048
+  - lang: es
+    role: translation
+    text: Retrato de un hombre barbudo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22006048
+  - lang: ru
+    role: translation
+    text: Портрет бородатого мужчины
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22006048
+creator: lucas-cranach-the-younger
+created: 1546
+materials: [oil paint, lime panel]
+dimensions: [64.5, 49]
+institution: national-museum-in-warsaw
+inventory_number: M.Ob.836
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=9783&show_nav=true
+wikidata_id: Q22006048
+metadata:
+  sources: [Wikidata Q22006048 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Cranach_the_Younger_Portrait_of_a_bearded_man.jpg/1280px-Cranach_the_Younger_Portrait_of_a_bearded_man.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Cranach_the_Younger_Portrait_of_a_bearded_man.jpg
+    license: Public domain
+    credit: Lucas Cranach the Younger
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q22006048
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q22006048
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q22006048
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q22006048
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q22006048
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q22006048

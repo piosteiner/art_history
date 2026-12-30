@@ -1,0 +1,64 @@
+public_id: 144994
+title_lang: de
+title: Dorfausgang im Winter
+names:
+  - lang: en
+    role: translation
+    text: Village Street in Winter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19820261
+  - lang: fr
+    role: translation
+    text: Rue de village en hiver
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19820261
+creator: gustave-courbet
+created: c. 1868
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [44.5, 54]
+institution: stadelsches-kunstinstitut
+inventory_number: "1406"
+web_url: https://sammlung.staedelmuseum.de/en/work/village-edge-in-winter
+wikidata_id: Q19820261
+metadata:
+  sources: [Wikidata Q19820261 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/french-realism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q19820261
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Gustave_Courbet_021.jpg/1280px-Gustave_Courbet_021.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gustave_Courbet_021.jpg
+    license: Public domain
+    credit: Gustave Courbet
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19820261
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19820261
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19820261
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19820261
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19820261
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19820261

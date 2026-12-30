@@ -1,0 +1,62 @@
+public_id: 145149
+title_lang: de
+title: Stilleben mit Blumen und Goldpokalen
+names:
+  - lang: en
+    role: translation
+    text: Still life with flowers and gilt goblets
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19318865
+  - lang: nl
+    role: translation
+    text: Stilleven met Siegburg-kan met bloemen en pronkbekers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19318865
+  - lang: fr
+    role: translation
+    text: Nature morte aux fleurs et aux coupes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19318865
+creator: clara-peeters
+created: 1612
+materials: [oil paint, panel]
+dimensions: [59.5, 49]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2222"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Clara-Peeters/Stilleben-mit-Blumen-und-Goldpokalen/5FD98F2F43326A9D8C0252AE6C774C59/
+wikidata_id: Q19318865
+metadata:
+  sources: [Wikidata Q19318865 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Still_Life_with_Flowers_and_Gold_Cups_of_Honour_-_Clara_Peeters_-_Google_Cultural_Institute.jpg/1280px-Still_Life_with_Flowers_and_Gold_Cups_of_Honour_-_Clara_Peeters_-_Google_Cultural_Institute.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Still_Life_with_Flowers_and_Gold_Cups_of_Honour_-_Clara_Peeters_-_Google_Cultural_Institute.jpg
+    license: Public domain
+    credit: Clara Peeters
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19318865
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19318865
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19318865
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19318865
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19318865
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19318865

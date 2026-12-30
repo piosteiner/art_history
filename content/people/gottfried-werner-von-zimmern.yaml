@@ -1,0 +1,23 @@
+public_id: 145223
+name: Gottfried Werner von Zimmern
+given_name: Gottfried Werner
+family_name: von Zimmern
+kind: person
+birth: 1484-01-13
+death: 1554-04-02
+wikidata_id: Q1539506
+metadata:
+  sources: [Wikidata Q1539506 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1539506
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1539506
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1539506

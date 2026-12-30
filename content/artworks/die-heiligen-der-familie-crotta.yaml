@@ -1,0 +1,82 @@
+public_id: 144987
+title_lang: de
+title: Die Heiligen der Familie Crotta
+names:
+  - lang: it
+    role: translation
+    text: The Patron santi del Crotta Family
+  - lang: en
+    role: translation
+    text: The Patron Saints of the Crotta Family
+creator: giovanni-battista-tiepolo
+created: c. 1750
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [194, 318.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "1441"
+web_url: https://staedelmuseum.de/go/ds/1441
+wikidata_id: Q59342381
+metadata:
+  sources: [Wikidata Q59342381 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/alexander-of-bergamo
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q59342381
+  - type: depicts_person
+    to: person/firmus
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q59342381
+  - type: depicts_person
+    to: person/firmus-and-rusticus
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q59342381
+  - type: depicts_person
+    to: person/grata-of-bergamo
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q59342381
+  - type: depicts_person
+    to: person/rusticus
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q59342381
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/The_Patron_Saints_of_the_Crotta_Family_%28SM_1441%29.png/1280px-The_Patron_Saints_of_the_Crotta_Family_%28SM_1441%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:The_Patron_Saints_of_the_Crotta_Family_(SM_1441).png
+    license: PDM-owner
+    credit: Giovanni Battista Tiepolo
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q59342381
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q59342381
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q59342381
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q59342381
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q59342381
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q59342381

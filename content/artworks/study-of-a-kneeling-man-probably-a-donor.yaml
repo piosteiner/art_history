@@ -1,0 +1,49 @@
+public_id: 143964
+title_lang: nl
+title: Studie van een knielende man, waarschijnlijk een stichter
+names:
+  - lang: de
+    role: translation
+    text: Studie eines knieenden Mannes, wahrscheinlich ein Stifter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q110112035
+  - lang: en
+    role: translation
+    text: Study of a kneeling man, probably a donor
+creator: dieric-bouts
+created: c. 1490
+created_span: uncertain
+materials: [brown ink, black chalk, prepared paper]
+institution: rijksmuseum
+inventory_number: RP-T-1957-249(R)
+web_url: https://www.rijksmuseum.nl/nl/collectie/RP-T-1957-249(R)
+wikidata_id: Q110112035
+metadata:
+  sources: [Wikidata Q110112035 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Studie_van_een_knielende_man%2C_waarschijnlijk_een_stichter%2C_RP-T-1957-249%28R%29.jpg/1280px-Studie_van_een_knielende_man%2C_waarschijnlijk_een_stichter%2C_RP-T-1957-249%28R%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Studie_van_een_knielende_man,_waarschijnlijk_een_stichter,_RP-T-1957-249(R).jpg
+    license: CC0
+    credit: Rijksmuseum
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q110112035
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q110112035
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q110112035
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q110112035
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q110112035

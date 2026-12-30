@@ -1,0 +1,68 @@
+public_id: 143899
+title: Faust
+names:
+  - text: A Scholar in his Study
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4481543
+  - lang: fr
+    role: translation
+    text: Le Docteur Fautrieus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4481543
+  - lang: ja
+    role: translation
+    text: 書斎の学者（またはファウスト）
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4481543
+  - lang: ru
+    role: translation
+    text: Фауст
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4481543
+creator: rembrandt
+created: c. 1652
+created_span: uncertain
+dimensions: [20.8, 16]
+institution: rijksmuseum
+inventory_number: RP-P-OB-521
+web_url: https://www.rijksmuseum.nl/nl/collectie/RP-P-1939-119
+wikidata_id: Q4481543
+metadata:
+  sources: [Wikidata Q4481543 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/johann-georg-faust
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q4481543
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/B270_Rembrandt.jpg/1280px-B270_Rembrandt.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:B270_Rembrandt.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q4481543
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q4481543
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q4481543
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q4481543
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q4481543

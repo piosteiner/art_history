@@ -1,0 +1,59 @@
+public_id: 144909
+title_lang: es
+title: Retrato de Madame Bouret como Diana
+names:
+  - lang: fr
+    role: translation
+    text: Portrait de madame Bouret en Diane
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711556
+  - lang: ru
+    role: translation
+    text: Портрет мадам Буре в образе Дианы
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711556
+  - lang: en
+    role: translation
+    text: Portrait of Madame Bouret as Diana
+creator: jean-marc-nattier
+created: 1745
+materials: [oil paint, canvas]
+dimensions: [138, 105]
+institution: thyssen-bornemisza-museum
+inventory_number: 297 (1959.4)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/232
+wikidata_id: Q21711556
+metadata:
+  sources: [Wikidata Q21711556 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Jean-Marc_Nattier%2C_Retrato_de_Madame_Bouret_como_Diana_%281745%29.jpg/1280px-Jean-Marc_Nattier%2C_Retrato_de_Madame_Bouret_como_Diana_%281745%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jean-Marc_Nattier,_Retrato_de_Madame_Bouret_como_Diana_(1745).jpg
+    license: Public domain
+    credit: Jean-Marc Nattier
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711556
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711556
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711556
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711556
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711556
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711556

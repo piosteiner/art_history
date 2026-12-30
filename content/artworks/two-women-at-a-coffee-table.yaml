@@ -1,0 +1,37 @@
+public_id: 144624
+title_lang: fi
+title: Kaksi naista kahvipöydän ääressä
+names:
+  - lang: en
+    role: translation
+    text: Two Women at a Coffee Table
+creator: ernst-josephson
+dimensions: [35.5, 20.9]
+institution: finnish-national-gallery
+inventory_number: A II 888:6
+web_url: http://kokoelmat.fng.fi/app?si=A+II+888:6
+wikidata_id: Q18689636
+metadata:
+  sources: [Wikidata Q18689636 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/32/Ernst_Josephson_-_Two_Women_at_a_Coffee_Table_-_A_II_888_6_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ernst_Josephson_-_Two_Women_at_a_Coffee_Table_-_A_II_888_6_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Ernst Josephson
+sources:
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18689636
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18689636
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18689636
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18689636

@@ -1,0 +1,23 @@
+public_id: 144381
+name: Jacob Pietersz Olycan
+given_name: Jacob Pietersz
+family_name: Olycan
+kind: person
+birth: 1596
+death: 1638
+wikidata_id: Q16859798
+metadata:
+  sources: [Wikidata Q16859798 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q16859798
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q16859798
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q16859798

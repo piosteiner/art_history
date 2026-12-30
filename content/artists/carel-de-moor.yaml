@@ -1,0 +1,18 @@
+public_id: 145264
+name: Carel de Moor
+given_name: Carel
+family_name: de Moor
+birth: 1655-02-25
+death: 1738-02-16
+wikidata_id: Q874936
+metadata:
+  sources: [Wikidata Q874936 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q874936
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q874936

@@ -1,0 +1,62 @@
+public_id: 144423
+title_lang: nl
+title: Meergezicht met zeilschepen
+names:
+  - lang: en
+    role: original
+    text: View of Sailing Boats on a Lake
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276230
+  - lang: en
+    role: original
+    text: View of a lake with sailing ships
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276230
+  - lang: ja
+    role: translation
+    text: 帆船の浮かぶ湖
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276230
+creator: salomon-van-ruysdael
+created: 1650
+materials: [oil paint, panel]
+dimensions: [36.4, 31.7]
+institution: mauritshuis
+inventory_number: "1044"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/meergezicht-met-zeilschepen-1044/
+wikidata_id: Q17276230
+metadata:
+  sources: [Wikidata Q17276230 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/View_of_Sailing_Boats_on_a_Lake_by_Salomon_van_Ruysdael_1044.jpg/1280px-View_of_Sailing_Boats_on_a_Lake_by_Salomon_van_Ruysdael_1044.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:View_of_Sailing_Boats_on_a_Lake_by_Salomon_van_Ruysdael_1044.jpg
+    license: Public domain
+    credit: Salomon van Ruysdael
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276230
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276230
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276230
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276230
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276230
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276230

@@ -166,6 +166,10 @@ provenance:
         note: "Footnote: Sitzungsprotokoll der Sammlungskommission, wie oben Fussnote 11."
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-03
+attributions:
+  - artist: geertgen-tot-sint-jans
+    status: former
+    qualifier: attributed_to
 sources:
   kind:
     - url: https://collection.kunsthaus.ch/de/collection/item/2139/

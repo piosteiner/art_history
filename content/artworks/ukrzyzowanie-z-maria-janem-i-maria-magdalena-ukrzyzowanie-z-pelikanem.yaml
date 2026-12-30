@@ -1,0 +1,95 @@
+public_id: 144756
+title_lang: pl
+title: Ukrzyżowanie z Marią, Janem i Marią Magdaleną (Ukrzyżowanie z pelikanem)
+names:
+  - lang: en
+    role: original
+    text: Crucifixion with Mary, John and Mary Magdalene (Crucifixion with the pelican)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21401830
+  - lang: en
+    role: original
+    text: The Crucifixion with a Pelican
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21401830
+  - lang: fr
+    role: translation
+    text: La Crucifixion avec un pélican
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21401830
+  - lang: de
+    role: translation
+    text: Die Kreuzigung mit Pelikan
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21401830
+creator: master-of-the-dominican-effigies
+created: 1328/1350
+created_label: c. 14th century
+created_span: uncertain
+materials: [tempera, gold leaf, panel]
+dimensions: [52, 26]
+institution: national-museum-in-warsaw
+inventory_number: M.Ob.618
+web_url: https://cyfrowe.mnw.art.pl/pl/katalog/506872
+wikidata_id: Q21401830
+metadata:
+  sources: [Wikidata Q21401830 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21401830
+  - type: depicts_person
+    to: person/john-the-evangelist
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21401830
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21401830
+  - type: depicts_person
+    to: person/mary-magdalene
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21401830
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/66/Master_of_the_Dominican_Effigies_Crucifixion.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Master_of_the_Dominican_Effigies_Crucifixion.JPG
+    license: Public domain
+    credit: Master of the Dominican Effigies
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21401830
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21401830
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21401830
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21401830
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21401830
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21401830

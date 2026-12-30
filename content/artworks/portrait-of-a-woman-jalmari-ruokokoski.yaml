@@ -1,0 +1,48 @@
+public_id: 144615
+title_lang: fi
+title: Naisen muotokuva (Elviira Ruokokoski)
+names:
+  - lang: fr
+    role: translation
+    text: Portrait de femme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11883918
+  - lang: en
+    role: translation
+    text: Portrait of a Woman
+creator: jalmari-ruokokoski
+created: 1913
+dimensions: [25, 17]
+institution: finnish-national-gallery
+inventory_number: A-1999-65
+web_url: http://kokoelmat.fng.fi/app?si=A-1999-65
+wikidata_id: Q11883918
+metadata:
+  sources: [Wikidata Q11883918 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/78/Jalmari_Ruokokoski_-_Portrait_of_a_Woman_-_A-1999-65_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jalmari_Ruokokoski_-_Portrait_of_a_Woman_-_A-1999-65_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Jalmari Ruokokoski
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11883918
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11883918
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11883918
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11883918
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11883918

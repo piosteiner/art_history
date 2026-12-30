@@ -1,0 +1,58 @@
+public_id: 145081
+title_lang: de
+title: Bildnis des Simon George of Cornwall
+names:
+  - lang: en
+    role: original
+    text: Portrait of Simon George of Cornwall
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64788427
+  - lang: nl
+    role: translation
+    text: Portret van Simon George van Cornwall
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64788427
+creator: hans-holbein-the-younger
+created: 1535/1540
+created_label: c. 16th century
+created_span: uncertain
+materials: [mixed technique, oak panel]
+dimensions: [38.8, 38.8]
+institution: stadelsches-kunstinstitut
+inventory_number: "1065"
+web_url: http://staedelmuseum.de/go/ds/1065
+wikidata_id: Q64788427
+metadata:
+  sources: [Wikidata Q64788427 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Portrait_of_Simon_George_of_Cornwall_%28SM_1065%29.png/1280px-Portrait_of_Simon_George_of_Cornwall_%28SM_1065%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_Simon_George_of_Cornwall_(SM_1065).png
+    license: PDM-owner
+    credit: Holbein the Younger, Hans
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64788427
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64788427
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64788427
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64788427
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64788427
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64788427

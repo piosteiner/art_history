@@ -1,0 +1,89 @@
+public_id: 144493
+title_lang: fi
+title: Raatajat rahanalaiset
+names:
+  - text: Under the Yoke
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11889613
+  - text: Wage Slaves
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11889613
+  - text: Toiling for Money
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11889613
+  - text: Burn-Beating
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11889613
+  - text: Burning the Forest Clearing
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11889613
+  - lang: en
+    role: translation
+    text: Burning the Brushwood
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11889613
+  - lang: de
+    role: translation
+    text: Unter dem Joch
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11889613
+  - lang: ru
+    role: translation
+    text: Сжигание сухой травы (картина)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11889613
+creator: eero-jarnefelt
+created: 1893
+materials: [canvas, oil paint]
+dimensions: [131, 164]
+institution: finnish-national-gallery
+inventory_number: A I 514
+web_url: http://kokoelmat.fng.fi/app?si=A+I+514
+wikidata_id: Q11889613
+metadata:
+  sources: [Wikidata Q11889613 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/french-realism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q11889613
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Eero_J%C3%A4rnefelt_-_Under_the_Yoke_%28Burning_the_Brushwood%29_-_Google_Art_Project.jpg/1280px-Eero_J%C3%A4rnefelt_-_Under_the_Yoke_%28Burning_the_Brushwood%29_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Eero_J%C3%A4rnefelt_-_Under_the_Yoke_(Burning_the_Brushwood)_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Eero Järnefelt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11889613
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11889613
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11889613
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11889613
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11889613
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11889613

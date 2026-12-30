@@ -1,0 +1,23 @@
+public_id: 144664
+name: Sigismund Korybut
+given_name: Sigismund
+family_name: Korybut
+kind: person
+birth: c. 1395
+death: 1435
+wikidata_id: Q2464985
+metadata:
+  sources: [Wikidata Q2464985 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2464985
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2464985
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2464985

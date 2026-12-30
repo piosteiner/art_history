@@ -1,0 +1,91 @@
+public_id: 144062
+title_lang: da
+title: Tempelskatten. Peter finder mønten i fiskens gab. Også kaldet "Færgebåden til Antwerpen"
+names:
+  - text: The Ferry Boat to Antwerp
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20354752
+  - text: Peter Finding the Silver Coin in the Mouth of the Fish
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20354752
+  - text: Peter finds a piece of money in the mouth of a fish and pays the temple tribute
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20354752
+  - lang: nl
+    role: translation
+    text: De tempelbelasting
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20354752
+  - lang: fr
+    role: translation
+    text: Le statère dans la bouche du poisson. (Ev. Matthieu, chap. 17, verset 27)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20354752
+  - lang: de
+    role: translation
+    text: Das Wunder mit dem Geld im Maul des Fisches (Matt. 17,27)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20354752
+  - lang: en
+    role: translation
+    text: The Tribute Money. Peter Finding the Silver Coin in the Mouth of the Fish. Also called "The Ferry Boat to Antwerp"
+creator: jacob-jordaens
+created: 1620s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [279.5, 467]
+institution: statens-museum-for-kunst
+inventory_number: KMS3198
+web_url: https://collection.smk.dk/#/en/detail/KMS3198
+wikidata_id: Q20354752
+metadata:
+  sources: [Wikidata Q20354752 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/abraham-grapheus
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20354752
+  - type: depicts_person
+    to: person/saint-peter
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20354752
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Jacob_Jordaens_-_The_Tribute_Money._Peter_Finding_the_Silver_Coin_in_the_Mouth_of_the_Fish._Also_called_%22The_Ferry_Bo..._-_Google_Art_Project.jpg/1280px-Jacob_Jordaens_-_The_Tribute_Money._Peter_Finding_the_Silver_Coin_in_the_Mouth_of_the_Fish._Also_called_%22The_Ferry_Bo..._-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_The_Tribute_Money._Peter_Finding_the_Silver_Coin_in_the_Mouth_of_the_Fish._Also_called_%22The_Ferry_Bo..._-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Jacob Jordaens
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20354752
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20354752
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20354752
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20354752
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20354752
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20354752

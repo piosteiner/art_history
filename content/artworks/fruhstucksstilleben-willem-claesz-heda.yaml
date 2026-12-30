@@ -1,0 +1,70 @@
+public_id: 145256
+title_lang: de
+title: Frühstücksstilleben
+names:
+  - lang: en
+    role: translation
+    text: Still life with tobacco, rummer and oysters
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646580
+  - lang: nl
+    role: translation
+    text: Stilleven
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646580
+  - lang: de
+    role: original
+    text: Frühstücksstillleben
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646580
+creator: willem-claesz-heda
+created: c. 1635
+created_span: uncertain
+materials: [oil paint, oak panel]
+dimensions: [44.5, 64]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "356"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Willem-Claesz--Heda/Frühstücksstilleben/30F8EA10423FDAED35600BB52621604D/
+wikidata_id: Q60646580
+metadata:
+  sources: [Wikidata Q60646580 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: artwork/yayoi-pitcher-nara
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q60646580
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/2b/Willem_Heda_-_Breakfast_piece_with_tobacco_and_pitcher_kunstobjekt_00046.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Willem_Heda_-_Breakfast_piece_with_tobacco_and_pitcher_kunstobjekt_00046.jpg
+    license: Public domain
+    credit: Willem Claesz. Heda
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60646580
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60646580
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60646580
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60646580
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60646580
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60646580

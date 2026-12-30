@@ -1,0 +1,60 @@
+public_id: 144240
+title_lang: da
+title: Johannes Døberen
+names:
+  - lang: de
+    role: translation
+    text: Johannes der Täufer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20382178
+  - lang: en
+    role: translation
+    text: St. John the Baptist
+creator: ambrogio-lorenzetti
+created: 1337
+materials: [tempera, panel]
+dimensions: [52.3, 47]
+institution: statens-museum-for-kunst
+inventory_number: KMS8314
+web_url: https://collection.smk.dk/#/en/detail/KMS8314
+wikidata_id: Q20382178
+metadata:
+  sources: [Wikidata Q20382178 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/john-the-baptist
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20382178
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Ambrogio_Lorenzetti_-_St._John_the_Baptist_-_Google_Art_Project.jpg/1280px-Ambrogio_Lorenzetti_-_St._John_the_Baptist_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_-_St._John_the_Baptist_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Ambrogio Lorenzetti
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20382178
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20382178
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20382178
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20382178
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20382178
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20382178

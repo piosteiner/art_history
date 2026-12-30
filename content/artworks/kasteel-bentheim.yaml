@@ -1,0 +1,82 @@
+public_id: 143705
+title_lang: nl
+title: Kasteel Bentheim
+names:
+  - lang: en
+    role: original
+    text: Bentheim Castle
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320342
+  - lang: fr
+    role: translation
+    text: Château Bentheim
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320342
+  - lang: de
+    role: translation
+    text: Burg Bentheim
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320342
+  - lang: es
+    role: translation
+    text: Castillo Bentheim
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320342
+creator: jacob-van-ruisdael
+created: 1650s
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [68, 54]
+institution: rijksmuseum
+inventory_number: SK-A-347
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-347
+wikidata_id: Q17320342
+metadata:
+  sources: [Wikidata Q17320342 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17320342
+  - type: depicts
+    to: place/burg-bentheim
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17320342
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Kasteel_Bentheim_Rijksmuseum_SK-A-347.jpeg/1280px-Kasteel_Bentheim_Rijksmuseum_SK-A-347.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Kasteel_Bentheim_Rijksmuseum_SK-A-347.jpeg
+    license: Public domain
+    credit: Jacob van Ruisdael
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17320342
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17320342
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17320342
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17320342
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17320342
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17320342

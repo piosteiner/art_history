@@ -1,0 +1,62 @@
+public_id: 143670
+title_lang: nl
+title: Kinderen der zee
+names:
+  - lang: en
+    role: original
+    text: Children of the Sea
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17328685
+  - lang: fr
+    role: translation
+    text: Enfant de la mer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17328685
+  - lang: de
+    role: translation
+    text: Kinder der See
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17328685
+creator: jozef-israels
+created: 1872
+materials: [canvas, oil paint]
+dimensions: [48.5, 93.5]
+institution: rijksmuseum
+inventory_number: SK-A-2382
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2382
+wikidata_id: Q17328685
+metadata:
+  sources: [Wikidata Q17328685 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Jozef_Isra%C3%ABls_-_Kinderen_der_zee_1872.jpg/1280px-Jozef_Isra%C3%ABls_-_Kinderen_der_zee_1872.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jozef_Isra%C3%ABls_-_Kinderen_der_zee_1872.jpg
+    license: Public domain
+    credit: Jozef Israëls
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17328685
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17328685
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17328685
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17328685
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17328685
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17328685

@@ -1,0 +1,54 @@
+public_id: 144094
+title_lang: da
+title: Dronning Sophie Amalies død
+names:
+  - lang: en
+    role: translation
+    text: The Death of Queen Sophie Amalie
+creator: kristian-zahrtmann
+created: 1882
+materials: [oil paint, canvas]
+dimensions: [92.5, 86.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS1231
+web_url: https://collection.smk.dk/#/en/detail/KMS1231
+wikidata_id: Q20425907
+metadata:
+  sources: [Wikidata Q20425907 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/sophie-amalie-of-brunswick-luneburg
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20425907
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Kristian_Zahrtmann_-_The_Death_of_Queen_Sophie_Amalie_-_Google_Art_Project.jpg/1280px-Kristian_Zahrtmann_-_The_Death_of_Queen_Sophie_Amalie_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Kristian_Zahrtmann_-_The_Death_of_Queen_Sophie_Amalie_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Kristian Zahrtmann
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20425907
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20425907
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20425907
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20425907
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20425907
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20425907

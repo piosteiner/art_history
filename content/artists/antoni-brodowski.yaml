@@ -1,0 +1,18 @@
+public_id: 144695
+name: Antoni Brodowski
+given_name: Antoni
+family_name: Brodowski
+birth: 1784-12-26
+death: 1832-03-31
+wikidata_id: Q597207
+metadata:
+  sources: [Wikidata Q597207 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q597207
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q597207

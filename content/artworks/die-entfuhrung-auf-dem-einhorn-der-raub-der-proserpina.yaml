@@ -1,0 +1,87 @@
+public_id: 145267
+title_lang: de
+title: Die Entführung auf dem Einhorn (Der Raub der Proserpina)
+names:
+  - lang: fr
+    role: original
+    text: L'Enlèvement sur la licorne
+  - lang: en
+    role: original
+    text: Rape of Persephone
+  - lang: en
+    role: original
+    text: The Abduction on a Unicorn
+  - Abduction of Proserpine
+  - Abduction of Proserpine on a unicorn
+  - The Rape of Proserpine
+  - lang: nl
+    role: translation
+    text: Roof van Proserpina
+  - lang: de
+    role: original
+    text: Die Entführung auf dem Einhorn
+  - lang: it
+    role: translation
+    text: Ratto di Proserpina su un unicorno
+  - lang: es
+    role: translation
+    text: El rapto de Proserpina
+  - lang: ru
+    role: translation
+    text: Похищение Прозерпины
+  - lang: en
+    role: translation
+    text: Abduction on a Unicorn
+creator: albrecht-durer
+created: 1516
+materials: [laid paper]
+dimensions: [30.5, 21.1]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: I 846
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Albrecht-D%C3%BCrer/Die-Entf%C3%BChrung-auf-dem-Einhorn-Der-Raub-der-Proserpina/22FD5A2E42D159F2764EC9A2A850F352/
+wikidata_id: Q64952672
+metadata:
+  sources: [Wikidata Q64952672 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/nuremberg
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q64952672
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Albrecht_D%C3%BCrer%2C_Abduction_on_a_Unicorn%2C_1516%2C_NGA_6652.jpg/1280px-Albrecht_D%C3%BCrer%2C_Abduction_on_a_Unicorn%2C_1516%2C_NGA_6652.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Abduction_on_a_Unicorn,_1516,_NGA_6652.jpg
+    license: CC0
+    credit: Albrecht Dürer
+numbers:
+  - number: 1943.3.3534
+    institution: national-gallery-of-art
+    label: inventory number
+identifiers:
+  gnd: "1060466538"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64952672
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64952672
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64952672
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64952672
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64952672
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64952672

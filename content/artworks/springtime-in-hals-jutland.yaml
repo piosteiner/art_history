@@ -1,0 +1,47 @@
+public_id: 144176
+title_lang: da
+title: Forår i Hals
+names:
+  - lang: en
+    role: translation
+    text: Springtime in Hals, Jutland
+creator: laurits-andersen-ring
+created: 1892
+materials: [oil paint, canvas]
+dimensions: [89.8, 116.1]
+institution: statens-museum-for-kunst
+inventory_number: KMS3742
+web_url: https://collection.smk.dk/#/en/detail/KMS3742
+wikidata_id: Q20268661
+metadata:
+  sources: [Wikidata Q20268661 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/For%C3%A5r_i_Hals.jpg/1280px-For%C3%A5r_i_Hals.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:For%C3%A5r_i_Hals.jpg
+    license: Public domain
+    credit: Laurits Andersen Ring
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20268661
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20268661
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20268661
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20268661
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20268661
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20268661

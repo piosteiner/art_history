@@ -1,0 +1,64 @@
+public_id: 144717
+title_lang: pl
+title: Portret Katarzyny z Lubomirskich Ostrogskiej (post 1580-ca 1611)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Katarzyna Ostrogska née Lubomirska (after 1580–ca. 1611)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21998717
+  - lang: en
+    role: original
+    text: Portrait of Katarzyna Ostrogska nee Lubomirska
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21998717
+  - lang: fr
+    role: translation
+    text: Portrait de Katarzyna Ostrogska née Lubomirska
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21998717
+created: 1597
+materials: [oil paint, canvas]
+dimensions: [200, 121.5]
+institution: national-museum-in-warsaw
+inventory_number: "157500"
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=35735
+wikidata_id: Q21998717
+metadata:
+  sources: [Wikidata Q21998717 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/katarzyna-lubomirska
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21998717
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/0d/Anonymous_Katarzyna_Ostrogska.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Anonymous_Katarzyna_Ostrogska.jpg
+    license: Public domain
+    credit: Anonymous (Kraków)
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21998717
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21998717
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21998717
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21998717
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21998717

@@ -1,0 +1,62 @@
+public_id: 145254
+title_lang: de
+title: Frühstücksstilleben mit Silberpokal
+names:
+  - lang: en
+    role: translation
+    text: Still life with a silver tazza, rummer and oysters
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646566
+  - lang: nl
+    role: translation
+    text: Stilleven met een zilveren tazza, roemer en oesters, jaren 1630
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646566
+  - lang: de
+    role: original
+    text: Frühstücksstillleben mit Silberpokal
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646566
+creator: willem-claesz-heda
+created: 1635
+materials: [oil paint, oak panel]
+dimensions: [44, 63.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "357"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Pieter-Claesz/Frühstücksstilleben-mit-Silberpokal/ADA90B8E42CDE86A420F1BB59E7B0170/
+wikidata_id: Q60646566
+metadata:
+  sources: [Wikidata Q60646566 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f4/Willem_Heda_-_Breakfast_piece_with_Oysters_and_Tazza_kunstobjekt_00045.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Willem_Heda_-_Breakfast_piece_with_Oysters_and_Tazza_kunstobjekt_00045.jpg
+    license: Public domain
+    credit: Willem Claesz. Heda
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60646566
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60646566
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60646566
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60646566
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60646566
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60646566

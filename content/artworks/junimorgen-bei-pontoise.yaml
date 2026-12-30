@@ -1,0 +1,62 @@
+public_id: 145208
+title_lang: de
+title: Junimorgen bei Pontoise
+names:
+  - lang: en
+    role: translation
+    text: Morning in June, Saint-Ouen-l'Aumône
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21498152
+  - lang: fr
+    role: translation
+    text: Une Matinée du mois de juin
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21498152
+  - lang: ja
+    role: translation
+    text: ポントワーズの6月の朝
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21498152
+creator: camille-pissarro
+created: 1873
+materials: [canvas, oil paint]
+dimensions: [55, 91]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2539"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Camille-Pissarro/Junimorgen-bei-Pontoise/08DAD906486576A04F532B904ABDFE41/
+wikidata_id: Q21498152
+metadata:
+  sources: [Wikidata Q21498152 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/June_Morning_at_Pontoise_-_Camille_Pissarro_-_Google_Cultural_Institute.jpg/1280px-June_Morning_at_Pontoise_-_Camille_Pissarro_-_Google_Cultural_Institute.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:June_Morning_at_Pontoise_-_Camille_Pissarro_-_Google_Cultural_Institute.jpg
+    license: Public domain
+    credit: Camille Pissarro
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21498152
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21498152
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21498152
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21498152
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21498152
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21498152

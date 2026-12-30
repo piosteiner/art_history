@@ -1,0 +1,56 @@
+public_id: 144597
+title_lang: fi
+title: Borélyn puistossa
+names:
+  - lang: en
+    role: original
+    text: In the Borély Park
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11854539
+  - lang: sv
+    role: original
+    text: I Borély-parken
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11854539
+creator: verner-thome
+created: 1909
+materials: [oil paint, canvas]
+dimensions: [110, 140]
+institution: finnish-national-gallery
+inventory_number: A II 884
+web_url: http://kokoelmat.fng.fi/app?si=A+II+884
+wikidata_id: Q11854539
+metadata:
+  sources: [Wikidata Q11854539 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Verner_Thom%C3%A9_-_Bor%C3%A9lyn_puistossa_-_A_II_884_-_Finnish_National_Gallery.jpg/1280px-Verner_Thom%C3%A9_-_Bor%C3%A9lyn_puistossa_-_A_II_884_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Verner_Thom%C3%A9_-_Bor%C3%A9lyn_puistossa_-_A_II_884_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Verner Thomé
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11854539
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11854539
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11854539
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11854539
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11854539
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11854539

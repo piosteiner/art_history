@@ -1,0 +1,69 @@
+public_id: 144508
+title_lang: fi
+title: Maailmalle
+names:
+  - lang: en
+    role: translation
+    text: Out into the World
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11880306
+  - lang: fr
+    role: translation
+    text: Sortie dans le monde
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11880306
+  - lang: es
+    role: translation
+    text: Salida al mundo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11880306
+creator: maria-wiik
+created: 1889
+materials: [oil paint, canvas]
+dimensions: [69, 61]
+institution: finnish-national-gallery
+inventory_number: A I 493
+web_url: http://kokoelmat.fng.fi/app?si=A+I+493
+wikidata_id: Q11880306
+metadata:
+  sources: [Wikidata Q11880306 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/naturalism-2
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q11880306
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Maria_Wiik-Salida_al_mundo.jpg/1280px-Maria_Wiik-Salida_al_mundo.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Maria_Wiik-Salida_al_mundo.jpg
+    license: Public domain
+    credit: Maria Wiik
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11880306
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11880306
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11880306
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11880306
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11880306
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11880306

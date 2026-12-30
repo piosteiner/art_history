@@ -1,0 +1,18 @@
+public_id: 144039
+name: Elisabeth Baumann
+given_name: Elisabeth
+family_name: Baumann
+birth: 1818-11-27
+death: 1881-07-11
+wikidata_id: Q463423
+metadata:
+  sources: [Wikidata Q463423 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q463423
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q463423

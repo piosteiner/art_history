@@ -1,0 +1,18 @@
+public_id: 143814
+name: Carlo Ceresa
+given_name: Carlo
+family_name: Ceresa
+birth: 1609-01-20
+death: 1679-01-29
+wikidata_id: Q1144354
+metadata:
+  sources: [Wikidata Q1144354 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1144354
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1144354

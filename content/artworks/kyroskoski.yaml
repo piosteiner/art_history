@@ -1,0 +1,43 @@
+public_id: 144582
+title_lang: fi
+title: Kyröskoski
+creator: werner-holmberg
+created: 1857
+materials: [marker pen, watercolor paint, paper]
+dimensions: [49.5, 71]
+institution: finnish-national-gallery
+inventory_number: A I 470:95
+web_url: http://kokoelmat.fng.fi/app?si=A+I+470:95
+wikidata_id: Q5413670
+metadata:
+  sources: [Wikidata Q5413670 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Werner_Holmberg_-_Kyr%C3%B6skoski_-_A%2BI%2B470_95_-_Finnish_National_Gallery.jpg/1280px-Werner_Holmberg_-_Kyr%C3%B6skoski_-_A%2BI%2B470_95_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Werner_Holmberg_-_Kyr%C3%B6skoski_-_A%2BI%2B470_95_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Werner Holmberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q5413670
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q5413670
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q5413670
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q5413670
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q5413670
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q5413670

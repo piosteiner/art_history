@@ -1,0 +1,61 @@
+public_id: 145218
+title_lang: de
+title: Lockere Gesellschaft
+names:
+  - text: Loose company in a brothel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104522165
+  - lang: en
+    role: translation
+    text: Immoral company in a brothel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104522165
+  - lang: nl
+    role: translation
+    text: Losbandig gezelschap in een bordeel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104522165
+creator: jan-van-hemessen
+created: c. 1540
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [83, 111.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "152"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Jan-van-Hemessen/Lockere-Gesellschaft/F89E75D645149E3B2802E7B7FE79755C/
+wikidata_id: Q104522165
+metadata:
+  sources: [Wikidata Q104522165 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Jan_Sanders_van_Hemessen_002.jpg/1280px-Jan_Sanders_van_Hemessen_002.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Sanders_van_Hemessen_002.jpg
+    license: Public domain
+    credit: Jan van Hemessen / Master of Paulus and Barnabas
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104522165
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104522165
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104522165
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104522165
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104522165
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104522165

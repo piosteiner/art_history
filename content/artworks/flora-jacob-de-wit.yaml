@@ -1,0 +1,57 @@
+public_id: 145131
+title_lang: nl
+title: Flora
+names:
+  - lang: en
+    role: original
+    text: Flora with two putti
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q111962561
+  - lang: de
+    role: translation
+    text: Flora mit zwei Genien
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q111962561
+creator: jacob-de-wit
+created: c. 1750
+created_span: uncertain
+materials: [chalk, paper]
+dimensions: [28.8, 28.8]
+institution: stadelsches-kunstinstitut
+inventory_number: 2019 Z
+web_url: https://sammlung.staedelmuseum.de/de/werk/flora-mit-zwei-genien
+wikidata_id: Q111962561
+metadata:
+  sources: [Wikidata Q111962561 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Flora_with_two_genii_%28SM_2019z%29.png/1280px-Flora_with_two_genii_%28SM_2019z%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Flora_with_two_genii_(SM_2019z).png
+    license: PDM-owner
+    credit: Jacob de Wit
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q111962561
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q111962561
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q111962561
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q111962561
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q111962561
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q111962561

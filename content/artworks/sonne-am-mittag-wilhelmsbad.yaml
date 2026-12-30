@@ -1,0 +1,50 @@
+public_id: 145093
+title_lang: de
+title: Sonne am Mittag (Wilhelmsbad)
+names:
+  - lang: en
+    role: original
+    text: Sun at Noon (Wilhelmsbad)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q130367247
+creator: eugenie-bandell
+created: 1913
+materials: [oil paint, canvas]
+dimensions: [64.5, 70.5]
+institution: stadelsches-kunstinstitut
+inventory_number: SG 301
+web_url: https://sammlung.staedelmuseum.de/de/werk/sonne-am-mittag-wilhelmsbad
+wikidata_id: Q130367247
+metadata:
+  sources: [Wikidata Q130367247 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Eugenie_Bandell%2C_Sun_at_Noon_%28Wilhelmsbad%29%2C_1913.jpg/1280px-Eugenie_Bandell%2C_Sun_at_Noon_%28Wilhelmsbad%29%2C_1913.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Eugenie_Bandell,_Sun_at_Noon_(Wilhelmsbad),_1913.jpg
+    license: Public domain
+    credit: Eugenie Bandell
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q130367247
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q130367247
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q130367247
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q130367247
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q130367247
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q130367247

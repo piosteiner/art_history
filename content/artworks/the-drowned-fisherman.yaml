@@ -1,0 +1,53 @@
+public_id: 144085
+title_lang: da
+title: Den druknede
+names:
+  - lang: fr
+    role: translation
+    text: Le Pêcheur noyé
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20355597
+  - lang: en
+    role: translation
+    text: The Drowned Fisherman
+creator: michael-ancher
+created: 1896
+materials: [oil paint, canvas]
+dimensions: [212.5, 189]
+institution: statens-museum-for-kunst
+inventory_number: KMS1516
+web_url: https://collection.smk.dk/#/en/detail/KMS1516
+wikidata_id: Q20355597
+metadata:
+  sources: [Wikidata Q20355597 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Den_druknede.jpg/1280px-Den_druknede.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Den_druknede.jpg
+    license: Public domain
+    credit: Michael Ancher
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20355597
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20355597
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20355597
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20355597
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20355597
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20355597

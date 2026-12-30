@@ -1,0 +1,18 @@
+public_id: 143776
+name: Willem Pieterszoon Buytewech
+given_name: Willem Pieterszoon
+family_name: Buytewech
+birth: 1591-02
+death: 1624-09-23
+wikidata_id: Q767225
+metadata:
+  sources: [Wikidata Q767225 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q767225
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q767225

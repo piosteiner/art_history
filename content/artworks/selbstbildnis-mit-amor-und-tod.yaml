@@ -1,0 +1,69 @@
+public_id: 145167
+title_lang: de
+title: Selbstbildnis mit Amor und Tod
+names:
+  - lang: en
+    role: translation
+    text: Self-Portrait with Cupid and Death
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104523917
+  - lang: fr
+    role: translation
+    text: Autoportrait avec la Mort et l'Amour
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104523917
+  - lang: ru
+    role: translation
+    text: Автопортрет с Амуром и Смерть
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104523917
+creator: hans-thoma
+created: 1875
+materials: [oil paint, canvas]
+dimensions: [72.5, 58.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "1287"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Hans-Thoma/Selbstbildnis-mit-Amor-und-Tod/5079FE9344D73F3A1707C0A57FCC8DDC/
+wikidata_id: Q104523917
+metadata:
+  sources: [Wikidata Q104523917 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/hans-thoma
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q104523917
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Hans_Thoma_-_Selbstbildnis_mit_Amor_und_Tod_%281875%29.jpg/1280px-Hans_Thoma_-_Selbstbildnis_mit_Amor_und_Tod_%281875%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hans_Thoma_-_Selbstbildnis_mit_Amor_und_Tod_(1875).jpg
+    license: Public domain
+    credit: Hans Thoma
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104523917
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104523917
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104523917
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104523917
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104523917
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104523917

@@ -1,0 +1,94 @@
+public_id: 144009
+title_lang: da
+title: Udsigt fra kunstnerens vindue
+names:
+  - lang: en
+    role: original
+    text: View from the Artist's Window
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18359104
+  - lang: nl
+    role: translation
+    text: Uitzicht vanuit het raam van de kunstenaar
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18359104
+  - lang: fr
+    role: translation
+    text: Vue depuis la fenêtre du peintre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18359104
+  - lang: it
+    role: translation
+    text: Veduta dalla finestra dell'artista
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18359104
+  - lang: es
+    role: translation
+    text: Vista desde la ventana del artista
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18359104
+  - lang: ru
+    role: translation
+    text: Вид из окна художника
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18359104
+creator: martinus-rorbye
+created: c. 1825
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [38, 29.8]
+institution: statens-museum-for-kunst
+inventory_number: KMS7452
+web_url: http://www.smk.dk/udforsk-kunsten/soeg-i-smk/#/detail/KMS7452
+wikidata_id: Q18359104
+metadata:
+  sources: [Wikidata Q18359104 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/naval-station-copenhagen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18359104
+  - type: associated_with
+    to: movement/danish-golden-age
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18359104
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Udsigt_fra_kunstnerens_vindue.jpg/1280px-Udsigt_fra_kunstnerens_vindue.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Udsigt_fra_kunstnerens_vindue.jpg
+    license: Public domain
+    credit: Martinus Rørbye
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18359104
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18359104
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18359104
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18359104
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18359104
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18359104

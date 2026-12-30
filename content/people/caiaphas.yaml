@@ -1,0 +1,21 @@
+public_id: 143797
+name: Caiaphas
+kind: person
+birth: 1/100
+death: 1/100
+wikidata_id: Q211246
+metadata:
+  sources: [Wikidata Q211246 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q211246
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q211246
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q211246

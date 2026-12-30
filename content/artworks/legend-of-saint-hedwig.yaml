@@ -1,0 +1,62 @@
+public_id: 144712
+title_lang: pl
+title: Legenda św. Jadwigi, skrzydła tryptyku
+names:
+  - lang: fr
+    role: translation
+    text: Légende de Sainte Hedwige, ailes du triptyque.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28482171
+  - lang: de
+    role: translation
+    text: Hedwigstafel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28482171
+  - lang: en
+    role: translation
+    text: Legend of Saint Hedwig
+created: c. 1430
+created_span: uncertain
+materials: [tempera, lime panel]
+dimensions: [252.5, 93]
+institution: national-museum-in-warsaw
+inventory_number: Śr.28/1-2
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=3339&show_nav=true
+wikidata_id: Q28482171
+metadata:
+  sources: [Wikidata Q28482171 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/hedwig-of-silesia
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q28482171
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Anonymous_-_Legend_of_Saint_Hedwig_-_Google_Art_Project.jpg/1280px-Anonymous_-_Legend_of_Saint_Hedwig_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Anonymous_-_Legend_of_Saint_Hedwig_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Anonymous (Silesia)
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q28482171
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q28482171
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q28482171
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q28482171
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q28482171

@@ -1,0 +1,23 @@
+public_id: 144779
+name: Maciej Radziwiłł
+given_name: Maciej
+family_name: Radziwiłł
+kind: person
+birth: 1749-11-10
+death: 1800-09-02
+wikidata_id: Q3492647
+metadata:
+  sources: [Wikidata Q3492647 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q3492647
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q3492647
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q3492647

@@ -1,0 +1,18 @@
+public_id: 145032
+name: Altobello Melone
+given_name: Altobello
+family_name: Melone
+birth: c. 1485
+death: 1501/1600
+wikidata_id: Q443639
+metadata:
+  sources: [Wikidata Q443639 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q443639
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q443639

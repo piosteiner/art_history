@@ -1,0 +1,89 @@
+public_id: 143651
+title_lang: nl
+title: Gezicht op Haarlem uit het noordwesten, met de blekerijen op de voorgrond
+names:
+  - lang: en
+    role: original
+    text: View of Haarlem from the Northwest, with the Bleaching Fields in the Foreground
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320346
+  - lang: fr
+    role: translation
+    text: Vue de Haarlem du Nord-Ouest, avec les champs de blanchiment
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320346
+  - lang: de
+    role: translation
+    text: Ansicht von Haarlem von Nordwesten, mit den Bleichfeldern im Vordergrund
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320346
+  - lang: es
+    role: translation
+    text: Vista de Haarlem desde el noroeste, con campos blancos el primer plano
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320346
+  - lang: ja
+    role: translation
+    text: 前景に漂白場のある、北西からのハールレムの眺め
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320346
+creator: jacob-van-ruisdael
+created: 1650/1682
+created_label: c. 17th century
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [43, 38]
+institution: rijksmuseum
+inventory_number: SK-A-351
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-351
+wikidata_id: Q17320346
+metadata:
+  sources: [Wikidata Q17320346 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/grote-kerk
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17320346
+  - type: depicts
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17320346
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Gezicht_op_Haarlem_uit_het_noordwesten%2C_met_de_blekerijen_op_de_voorgrond_Rijksmuseum_SK-A-351.jpeg/1280px-Gezicht_op_Haarlem_uit_het_noordwesten%2C_met_de_blekerijen_op_de_voorgrond_Rijksmuseum_SK-A-351.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Gezicht_op_Haarlem_uit_het_noordwesten,_met_de_blekerijen_op_de_voorgrond_Rijksmuseum_SK-A-351.jpeg
+    license: Public domain
+    credit: Jacob van Ruisdael
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17320346
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17320346
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17320346
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17320346
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17320346
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17320346

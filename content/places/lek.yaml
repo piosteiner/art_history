@@ -1,0 +1,16 @@
+public_id: 143554
+name: Lek
+kind: natural
+location: [4.63156, 51.89034]
+wikidata_id: Q1143852
+metadata:
+  sources: [Wikidata Q1143852 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1143852
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1143852

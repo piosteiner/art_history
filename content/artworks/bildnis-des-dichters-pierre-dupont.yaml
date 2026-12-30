@@ -1,0 +1,57 @@
+public_id: 145200
+title_lang: de
+title: Bildnis des Dichters Pierre Dupont
+names:
+  - lang: fr
+    role: translation
+    text: Portrait de Pierre Dupont
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q93162163
+creator: gustave-courbet
+created: 1868
+materials: [oil paint, canvas]
+dimensions: [52, 40]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "1494"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Gustave-Courbet/Bildnis-des-Dichters-Pierre-Dupont/7F0510D7DD194A798FA479022101A120/
+wikidata_id: Q93162163
+metadata:
+  sources: [Wikidata Q93162163 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/pierre-dupont
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q93162163
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e1/Portrait_de_Pierre_Dupont_%281868%29_by_Gustave_Courbet.png
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_de_Pierre_Dupont_(1868)_by_Gustave_Courbet.png
+    license: Public domain
+    credit: Gustave Courbet
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q93162163
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q93162163
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q93162163
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q93162163
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q93162163
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q93162163

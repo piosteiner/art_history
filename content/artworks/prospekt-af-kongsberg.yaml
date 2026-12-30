@@ -1,0 +1,45 @@
+public_id: 144266
+title_lang: da
+title: Prospekt af Kongsberg
+creator: johan-christian-dahl
+materials: [pencil, pen, ink, paper]
+dimensions: [34.9, 53.2]
+institution: statens-museum-for-kunst
+inventory_number: KKSgb8853
+web_url: https://collection.smk.dk/#/detail/KKSgb8853
+wikidata_id: Q64833818
+metadata:
+  sources: [Wikidata Q64833818 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/kongsberg-2
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64833818
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Johan_Christian_Dahl_-_Prospekt_af_Kongsberg_-_Statens_Museum_for_Kunst_-_2020903_KKSgb8853.jpg/1280px-Johan_Christian_Dahl_-_Prospekt_af_Kongsberg_-_Statens_Museum_for_Kunst_-_2020903_KKSgb8853.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Prospekt_af_Kongsberg_-_Statens_Museum_for_Kunst_-_2020903_KKSgb8853.jpg
+    license: CC0
+    credit: Johan Christian Dahl
+sources:
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64833818
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64833818
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64833818
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64833818
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64833818

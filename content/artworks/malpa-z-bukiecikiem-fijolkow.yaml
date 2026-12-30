@@ -1,0 +1,73 @@
+public_id: 144723
+title_lang: pl
+title: Małpa z bukiecikiem fijołków
+names:
+  - lang: en
+    role: original
+    text: Monkey with a bouquet of violets
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q26651576
+  - text: Monkey with violets
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q26651576
+  - lang: en
+    role: original
+    text: Monkey with violets.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q26651576
+  - lang: fr
+    role: translation
+    text: Singe avec bouquet de violettes.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q26651576
+  - lang: de
+    role: translation
+    text: Affe mit Veilchen.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q26651576
+creator: gabriel-von-max
+created: 1880s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [24, 15.5]
+institution: national-museum-in-warsaw
+inventory_number: "188562"
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=21986&show_nav=true
+wikidata_id: Q26651576
+metadata:
+  sources: [Wikidata Q26651576 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Max_Monkey_with_violets.jpg/1280px-Max_Monkey_with_violets.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Max_Monkey_with_violets.jpg
+    license: Public domain
+    credit: Gabriel von Max
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q26651576
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q26651576
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q26651576
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q26651576
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q26651576
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q26651576

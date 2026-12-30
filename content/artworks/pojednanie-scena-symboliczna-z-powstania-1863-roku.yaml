@@ -1,0 +1,75 @@
+public_id: 144754
+title_lang: pl
+title: Pojednanie (Scena symboliczna z powstania 1863 roku)
+names:
+  - lang: en
+    role: original
+    text: Reconciliation (Symbolic scene from the insurrection in 1863)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q29117166
+  - lang: en
+    role: original
+    text: Reconciliation by Jacek Malczewski
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q29117166
+  - lang: fr
+    role: translation
+    text: Réconciliation (Scène symbolique de l'Insurrection de 1863).
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q29117166
+creator: jacek-malczewski
+created: 1904
+materials: [oil paint, cardboard]
+dimensions: [40.5, 32.5]
+institution: national-museum-in-warsaw
+inventory_number: MP 1206
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=4956
+wikidata_id: Q29117166
+metadata:
+  sources: [Wikidata Q29117166 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q29117166
+  - type: associated_with
+    to: movement/symbolism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q29117166
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Malczewski_Reconciliation.jpg/1280px-Malczewski_Reconciliation.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Malczewski_Reconciliation.jpg
+    license: Public domain
+    credit: Jacek Malczewski
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q29117166
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q29117166
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q29117166
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q29117166
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q29117166
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q29117166

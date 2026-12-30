@@ -1,0 +1,83 @@
+public_id: 143635
+title_lang: nl
+title: Boerendorp in de avond
+names:
+  - text: Peasant Village at Dusk
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7930704
+  - text: Village at Sunset
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7930704
+  - lang: en
+    role: translation
+    text: Farming Village at Twilight
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7930704
+  - lang: de
+    role: translation
+    text: Dorf bei Sonnenuntergang
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7930704
+  - lang: ko
+    role: translation
+    text: 해질녘 마을
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7930704
+creator: vincent-van-gogh
+created: 1884
+materials: [oil paint, canvas]
+dimensions: [57, 82]
+institution: rijksmuseum
+inventory_number: SK-A-3307
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3307
+wikidata_id: Q7930704
+metadata:
+  sources: [Wikidata Q7930704 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/nuenen
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q7930704
+  - type: associated_with
+    to: movement/realism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q7930704
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Boerendorp_in_de_avond_Rijksmuseum_SK-A-3307.jpeg/1280px-Boerendorp_in_de_avond_Rijksmuseum_SK-A-3307.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Boerendorp_in_de_avond_Rijksmuseum_SK-A-3307.jpeg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q7930704
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q7930704
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q7930704
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q7930704
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q7930704
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q7930704

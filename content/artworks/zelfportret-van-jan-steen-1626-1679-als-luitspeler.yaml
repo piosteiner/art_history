@@ -1,0 +1,83 @@
+public_id: 144889
+title_lang: nl
+title: Zelfportret van Jan Steen (1626-1679) als luitspeler
+names:
+  - lang: en
+    role: original
+    text: Selfportrait of Jan Steen (1626-1679) as lute player
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711429
+  - lang: en
+    role: original
+    text: Self-Portrait playing the Lute
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711429
+  - lang: nl
+    role: original
+    text: Jan Steen als luitspelende paljas
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711429
+  - lang: es
+    role: translation
+    text: Autorretrato con laúd
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711429
+  - lang: ja
+    role: translation
+    text: リュートを弾く自画像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711429
+creator: jan-steen
+created: 1660/1663
+created_label: c. 1660s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [55, 44]
+institution: thyssen-bornemisza-museum
+inventory_number: 373 (1930.110)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/110
+wikidata_id: Q21711429
+metadata:
+  sources: [Wikidata Q21711429 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/jan-steen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21711429
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Jan_Steen_010.jpg/1280px-Jan_Steen_010.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Steen_010.jpg
+    license: Public domain
+    credit: Jan Steen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711429
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711429
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711429
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711429
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711429
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711429

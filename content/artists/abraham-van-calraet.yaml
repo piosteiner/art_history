@@ -1,0 +1,18 @@
+public_id: 144391
+name: Abraham van Calraet
+given_name: Abraham
+family_name: van Calraet
+birth: 1642-10-12
+death: 1722-06-11
+wikidata_id: Q1942240
+metadata:
+  sources: [Wikidata Q1942240 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1942240
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1942240

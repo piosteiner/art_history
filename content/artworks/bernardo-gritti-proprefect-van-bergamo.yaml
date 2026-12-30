@@ -1,0 +1,72 @@
+public_id: 143815
+title_lang: nl
+title: Bernardo Gritti. Proprefect van Bergamo
+names:
+  - lang: en
+    role: original
+    text: Bernardo Gritti, Proprefect of Bergamo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17337991
+  - lang: it
+    role: original
+    text: Ritratto di Bernardo Gritti
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17337991
+  - text: Bernardo Gritti
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17337991
+  - lang: fr
+    role: translation
+    text: Bernardo Gritti, propréfet de Bergame
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17337991
+  - lang: es
+    role: translation
+    text: Bernardo Gritti. Proprefecto de Bergamo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17337991
+creator: carlo-ceresa
+created: 1646
+materials: [canvas, oil paint]
+dimensions: [114.2, 100.5]
+institution: rijksmuseum
+inventory_number: SK-A-4103
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4103
+wikidata_id: Q17337991
+metadata:
+  sources: [Wikidata Q17337991 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Carlo_Ceresa_Retrato_de_Bernardo_Gritti_Rijksmuseum.jpg/1280px-Carlo_Ceresa_Retrato_de_Bernardo_Gritti_Rijksmuseum.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Carlo_Ceresa_Retrato_de_Bernardo_Gritti_Rijksmuseum.jpg
+    license: Public domain
+    credit: Carlo Ceresa
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17337991
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17337991
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17337991
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17337991
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17337991
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17337991

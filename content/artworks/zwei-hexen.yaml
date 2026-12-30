@@ -1,0 +1,62 @@
+public_id: 145108
+title_lang: de
+title: Zwei Hexen
+names:
+  - lang: en
+    role: original
+    text: Two Witches
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790767
+  - lang: nl
+    role: translation
+    text: Twee heksen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790767
+  - lang: fr
+    role: translation
+    text: Deux sorcières
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790767
+creator: hans-baldung-grien
+created: 1523
+materials: [mixed technique, lime panel]
+dimensions: [65.4, 46]
+institution: stadelsches-kunstinstitut
+inventory_number: "1123"
+web_url: https://www.staedelmuseum.de/go/ds/1123
+wikidata_id: Q64790767
+metadata:
+  sources: [Wikidata Q64790767 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Two_Witches_%28SM_1123%29.png/1280px-Two_Witches_%28SM_1123%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Two_Witches_(SM_1123).png
+    license: PDM-owner
+    credit: Hans Baldung Grien
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64790767
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64790767
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64790767
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64790767
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64790767
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64790767

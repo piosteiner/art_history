@@ -1,0 +1,57 @@
+public_id: 143854
+title_lang: nl
+title: Festoen van vruchten en bloemen
+names:
+  - lang: en
+    role: original
+    text: Festoon of Fruit and Flowers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319840
+  - lang: de
+    role: translation
+    text: Feston aus Früchten und Blumen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319840
+creator: jan-davidsz-de-heem
+created: c. 1660
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [74, 60]
+institution: rijksmuseum
+inventory_number: SK-A-138
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-138
+wikidata_id: Q17319840
+metadata:
+  sources: [Wikidata Q17319840 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Festoen_van_vruchten_en_bloemen_Rijksmuseum_SK-A-138.jpeg/1280px-Festoen_van_vruchten_en_bloemen_Rijksmuseum_SK-A-138.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Festoen_van_vruchten_en_bloemen_Rijksmuseum_SK-A-138.jpeg
+    license: Public domain
+    credit: Jan Davidsz. de Heem
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319840
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319840
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319840
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319840
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319840
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319840

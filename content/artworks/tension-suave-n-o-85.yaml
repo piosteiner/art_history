@@ -1,0 +1,52 @@
+public_id: 144900
+title_lang: es
+title: Tensión suave n.º 85
+names:
+  - lang: en
+    role: translation
+    text: Delicate Tension
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18709533
+  - lang: fr
+    role: translation
+    text: Légère Tension
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18709533
+  - lang: ru
+    role: translation
+    text: Мягкое натяжение, №85
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18709533
+creator: wassily-kandinsky
+created: 1923
+institution: thyssen-bornemisza-museum
+inventory_number: 610 (1977.77)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/728
+wikidata_id: Q18709533
+metadata:
+  sources: [Wikidata Q18709533 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ec/Vassily_Kandinsky%2C_1923_-_Delicate_Tension.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1923_-_Delicate_Tension.jpg
+    license: Public domain
+    credit: Wassily Kandinsky
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18709533
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18709533
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18709533
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18709533

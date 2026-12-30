@@ -1,0 +1,62 @@
+public_id: 144134
+title_lang: da
+title: Latinus giver Æneas sin datter Lavinia til ægte
+names:
+  - lang: it
+    role: translation
+    text: Latino offre in matrimonio Lavinia a Enea
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20268263
+  - lang: en
+    role: translation
+    text: Latinus Offering his Daughter Lavinia to Aeneas in Matrimony
+creator: giovanni-battista-tiepolo
+created: 1753/1754
+created_label: c. 1750s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [140.5, 109.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS4201
+web_url: https://collection.smk.dk/#/en/detail/KMS4201
+wikidata_id: Q20268263
+metadata:
+  sources: [Wikidata Q20268263 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/rococo
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q20268263
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/75/Giovanni_Battista_Tiepolo_-_Latinus_Offering_his_Daughter_Lavinia_to_Aeneas_in_Matrimony_-_KMS4201_-_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Tiepolo_-_Latinus_Offering_his_Daughter_Lavinia_to_Aeneas_in_Matrimony_-_KMS4201_-_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Giovanni Battista Tiepolo
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20268263
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20268263
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20268263
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20268263
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20268263
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20268263

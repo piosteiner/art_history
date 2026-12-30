@@ -1,0 +1,84 @@
+public_id: 144893
+title_lang: es
+title: Retrato de un hombre joven.
+names:
+  - lang: nl
+    role: translation
+    text: Portret van een jonge man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3399403
+  - lang: fr
+    role: translation
+    text: Portrait d'un jeune homme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3399403
+  - lang: de
+    role: translation
+    text: Porträt eines jungen Mannes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3399403
+  - lang: it
+    role: translation
+    text: Ritratto di un giovane uomo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3399403
+  - lang: ru
+    role: translation
+    text: Портрет молодого человека
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3399403
+  - lang: en
+    role: translation
+    text: Portrait of a Young Man
+creator: raphael
+created: 1515
+materials: [oil paint]
+dimensions: [43.8, 29]
+institution: thyssen-bornemisza-museum
+inventory_number: 330 (1930.94)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/153
+wikidata_id: Q3399403
+metadata:
+  sources: [Wikidata Q3399403 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q3399403
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Raffaello_Sanzio_-_Ritratto_di_un_giovane_uomo_%281518-19%29.jpg/1280px-Raffaello_Sanzio_-_Ritratto_di_un_giovane_uomo_%281518-19%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio_-_Ritratto_di_un_giovane_uomo_(1518-19).jpg
+    license: Public domain
+    credit: Raphael and workshop / Formerly attributed to Giulio Romano
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3399403
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3399403
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3399403
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3399403
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3399403
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3399403

@@ -1,0 +1,53 @@
+public_id: 144197
+title_lang: da
+title: Et bondegilde på Hedeboegnen
+names:
+  - lang: nl
+    role: translation
+    text: Interieur met dansende boeren uit de regio Hedebo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20276009
+  - lang: en
+    role: translation
+    text: A Country Dance in the Hedebo District, Zealand
+creator: julius-exner
+created: 1855
+materials: [oil paint, canvas]
+dimensions: [95.5, 137.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS737
+web_url: https://collection.smk.dk/#/en/detail/KMS737
+wikidata_id: Q20276009
+metadata:
+  sources: [Wikidata Q20276009 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Julius_Exner%2C_Et_bondegilde_p%C3%A5_Hedeboegnen%2C_1855%2C_KMS737%2C_Statens_Museum_for_Kunst.jpg/1280px-Julius_Exner%2C_Et_bondegilde_p%C3%A5_Hedeboegnen%2C_1855%2C_KMS737%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Julius_Exner,_Et_bondegilde_p%C3%A5_Hedeboegnen,_1855,_KMS737,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Julius Exner
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20276009
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20276009
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20276009
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20276009
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20276009
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20276009

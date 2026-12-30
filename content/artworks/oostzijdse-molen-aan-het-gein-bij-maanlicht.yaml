@@ -1,0 +1,75 @@
+public_id: 143827
+title_lang: nl
+title: Oostzijdse molen aan het Gein bij maanlicht
+names:
+  - lang: en
+    role: original
+    text: Oostzijdse Mill along the River Gein by Moonlight
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18608141
+  - lang: de
+    role: translation
+    text: Östliche Mühle am Gein bei Mondlicht
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18608141
+creator: piet-mondrian
+created: 1903
+materials: [oil paint, canvas]
+dimensions: [63, 75.4]
+institution: rijksmuseum
+inventory_number: SK-A-4987
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4987
+wikidata_id: Q18608141
+metadata:
+  sources: [Wikidata Q18608141 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/netherlands
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q18608141
+  - type: depicts
+    to: place/gein
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18608141
+  - type: depicts
+    to: place/oostzijdse-molen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18608141
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Oostzijdse_molen_aan_het_Gein_bij_maanlicht.jpg/1280px-Oostzijdse_molen_aan_het_Gein_bij_maanlicht.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Oostzijdse_molen_aan_het_Gein_bij_maanlicht.jpg
+    license: Public domain
+    credit: Piet Mondrian
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18608141
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18608141
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18608141
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18608141
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18608141
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18608141

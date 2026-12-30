@@ -1,0 +1,18 @@
+public_id: 144801
+name: Bartholomeus Spranger
+given_name: Bartholomeus
+family_name: Spranger
+birth: 1546-03-21
+death: 1611-08
+wikidata_id: Q447682
+metadata:
+  sources: [Wikidata Q447682 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q447682
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q447682

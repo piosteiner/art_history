@@ -1,0 +1,70 @@
+public_id: 144851
+title_lang: it
+title: La Bella
+names:
+  - lang: en
+    role: translation
+    text: Portrait of a young woman known as "La Bella"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711570
+  - lang: fr
+    role: translation
+    text: Portrait d'une jeune femme nommée « La Bella »
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711570
+  - lang: es
+    role: translation
+    text: Retrato de una mujer joven llamada "La Bella"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711570
+  - lang: ja
+    role: translation
+    text: ラ・ベッラ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711570
+creator: palma-vecchio
+created: 1518/1520
+created_label: c. 16th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [95, 80]
+institution: thyssen-bornemisza-museum
+inventory_number: 310 (1959.2)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/245
+wikidata_id: Q21711570
+metadata:
+  sources: [Wikidata Q21711570 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Retrato_de_una_mujer_joven_llamada_%22la_Bella%22%2C_por_Palma_el_Viejo.jpg/1280px-Retrato_de_una_mujer_joven_llamada_%22la_Bella%22%2C_por_Palma_el_Viejo.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Retrato_de_una_mujer_joven_llamada_%22la_Bella%22,_por_Palma_el_Viejo.jpg
+    license: Public domain
+    credit: Unknown author
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711570
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711570
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711570
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711570
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711570
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711570

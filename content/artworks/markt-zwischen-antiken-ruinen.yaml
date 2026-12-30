@@ -1,0 +1,62 @@
+public_id: 145238
+title_lang: de
+title: Markt zwischen antiken Ruinen
+names:
+  - lang: en
+    role: translation
+    text: market between ancient ruins
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104523054
+  - lang: nl
+    role: translation
+    text: markt tussen antieke ruïnen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104523054
+  - lang: fr
+    role: translation
+    text: marché au milieu de ruines antiques
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104523054
+creator: anton-goubau
+created: 1658
+materials: [oil paint, canvas]
+dimensions: [106, 114]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "792"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Anton-Goubau/Markt-zwischen-antiken-Ruinen/08C8C83740F7B074DCB122A17E2E9E37/
+wikidata_id: Q104523054
+metadata:
+  sources: [Wikidata Q104523054 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/78/Anton_Goubau_%281616%29_-_Markt_zwischen_antiken_Ruinen_-_792_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Anton_Goubau_(1616)_-_Markt_zwischen_antiken_Ruinen_-_792_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Anton Goubau
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104523054
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104523054
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104523054
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104523054
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104523054
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104523054

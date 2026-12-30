@@ -1,0 +1,46 @@
+public_id: 145070
+title_lang: de
+title: Bacchanal
+names:
+  - lang: en
+    role: original
+    text: A Bacchanal
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64799334
+creator: giulio-carpioni
+created: c. 1665
+created_span: uncertain
+dimensions: [119, 92.8]
+institution: stadelsches-kunstinstitut
+inventory_number: "1490"
+web_url: https://www.staedelmuseum.de/go/ds/1490
+wikidata_id: Q64799334
+metadata:
+  sources: [Wikidata Q64799334 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/A_Bacchanal_%28SM_1490%29.png/1280px-A_Bacchanal_%28SM_1490%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:A_Bacchanal_(SM_1490).png
+    license: PDM-owner
+    credit: Giulio Carpioni
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64799334
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64799334
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64799334
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64799334
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64799334

@@ -1,0 +1,68 @@
+public_id: 144772
+title_lang: pl
+title: Kapela dziecięca
+names:
+  - lang: en
+    role: original
+    text: Children’s band
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25707076
+  - lang: en
+    role: original
+    text: Children's band.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25707076
+  - lang: fr
+    role: translation
+    text: Concert d'enfants
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25707076
+  - lang: de
+    role: translation
+    text: Kinderband
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25707076
+creator: tadeusz-makowski
+created: 1922
+materials: [oil paint, canvas]
+dimensions: [114, 146]
+institution: national-museum-in-warsaw
+inventory_number: MPW 437
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=7235&show_nav=true
+wikidata_id: Q25707076
+metadata:
+  sources: [Wikidata Q25707076 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Makowski_Children%27s_band.jpg/1280px-Makowski_Children%27s_band.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Makowski_Children%27s_band.jpg
+    license: Public domain
+    credit: Tadeusz Makowski
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q25707076
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q25707076
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q25707076
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q25707076
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q25707076
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q25707076

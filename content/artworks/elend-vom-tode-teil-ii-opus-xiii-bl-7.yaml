@@ -1,0 +1,36 @@
+public_id: 145269
+title: Elend, Vom Tode, Teil II, Opus XIII, Bl. 7
+creator: max-klinger
+created: 1898
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: 1951-1078
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Max-Klinger/Elend-Vom-Tode-Zweiter-Theil-Opus-XI-Blatt/52421D6841432DB7C6AA408B96326303/
+wikidata_id: Q47534884
+metadata:
+  sources: [Wikidata Q47534884 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Elend%2C_from_the_series_Vom_Tode_Zweiter_Teil_MET_DP824008.jpg/1280px-Elend%2C_from_the_series_Vom_Tode_Zweiter_Teil_MET_DP824008.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Elend,_from_the_series_Vom_Tode_Zweiter_Teil_MET_DP824008.jpg
+    license: CC0
+    credit: Max Klinger
+numbers:
+  - number: DN 2969/41 (PK)
+    institution: museum-boijmans-van-beuningen
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q47534884
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q47534884
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q47534884
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q47534884

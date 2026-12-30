@@ -1,0 +1,56 @@
+public_id: 145240
+title_lang: de
+title: Gebirgslandschaft mit Blick in ein weites Flußtal
+names:
+  - lang: en
+    role: translation
+    text: Mountain landscape overlooking a wide river valley
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104523060
+  - lang: nl
+    role: translation
+    text: Berglandschap met uitzicht op een brede vallei
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104523060
+creator: herman-saftleven
+created: 1679
+materials: [oil paint, copper]
+dimensions: [36, 44]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "799"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Herman-Saftleven/Gebirgslandschaft-mit-Blick-in-ein-weites-Flußtal/EC648EC047B626602715FDA8DAA22DA0/
+wikidata_id: Q104523060
+metadata:
+  sources: [Wikidata Q104523060 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e1/Herman_Saftleven_%281609%29_-_Gebirgslandschaft_mit_Blick_in_ein_weites_Flu%C3%9Ftal_-_799_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Herman_Saftleven_(1609)_-_Gebirgslandschaft_mit_Blick_in_ein_weites_Flu%C3%9Ftal_-_799_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Herman Saftleven
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104523060
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104523060
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104523060
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104523060
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104523060
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104523060

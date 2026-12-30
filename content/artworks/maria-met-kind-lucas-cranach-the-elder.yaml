@@ -1,0 +1,99 @@
+public_id: 144442
+title_lang: nl
+title: Maria met kind
+names:
+  - lang: en
+    role: original
+    text: Virgin and Child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276194
+  - lang: de
+    role: original
+    text: Madonna mit Kind und Trauben, Zwei Engel halten einen Vorhang
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276194
+  - text: Madonna and Child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276194
+  - lang: fr
+    role: translation
+    text: Vierge à l'Enfant
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276194
+  - lang: de
+    role: original
+    text: Maria mit Kind
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276194
+  - lang: it
+    role: translation
+    text: Madonna con Bambino
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276194
+  - lang: ru
+    role: translation
+    text: Мадонна с младенцем (Мадонна в винограднике)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276194
+creator: lucas-cranach-the-elder
+created: 1515/1520
+created_label: c. 1510s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [62.7, 42]
+institution: mauritshuis
+inventory_number: "917"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/maria-met-kind-917/
+wikidata_id: Q17276194
+metadata:
+  sources: [Wikidata Q17276194 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17276194
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17276194
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Lucas_Cranach_d.%C3%84._-_Madonna_mit_Kind%2C_Mauritshuis.jpg/1280px-Lucas_Cranach_d.%C3%84._-_Madonna_mit_Kind%2C_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Madonna_mit_Kind,_Mauritshuis.jpg
+    license: Public domain
+    credit: Lucas Cranach the Elder
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276194
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276194
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276194
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276194
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276194
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276194

@@ -1,0 +1,76 @@
+public_id: 143792
+title_lang: nl
+title: De aanbidding van de koningen
+names:
+  - lang: en
+    role: original
+    text: The Adoration of the Magi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17322022
+  - lang: fr
+    role: translation
+    text: L'Adoration des Mages
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17322022
+  - lang: de
+    role: translation
+    text: Anbetung der Könige
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17322022
+creator: jan-mostaert
+created: c. 1525
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [51, 36.5]
+institution: rijksmuseum
+inventory_number: SK-A-671
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-671
+wikidata_id: Q17322022
+metadata:
+  sources: [Wikidata Q17322022 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17322022
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17322022
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/De_aanbidding_van_de_koningen_Rijksmuseum_SK-A-671.jpeg/1280px-De_aanbidding_van_de_koningen_Rijksmuseum_SK-A-671.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:De_aanbidding_van_de_koningen_Rijksmuseum_SK-A-671.jpeg
+    license: Public domain
+    credit: Jan Mostaert
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17322022
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17322022
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17322022
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17322022
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17322022
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17322022

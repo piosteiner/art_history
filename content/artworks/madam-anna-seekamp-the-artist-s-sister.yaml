@@ -1,0 +1,47 @@
+public_id: 144194
+title_lang: da
+title: Anna Seekamp. Kunstnerens søster
+names:
+  - lang: en
+    role: translation
+    text: Madam Anna Seekamp, the Artist's Sister
+creator: bertha-wegmann
+created: 1882
+materials: [oil paint, canvas]
+dimensions: [109, 100.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS3390
+web_url: https://collection.smk.dk/#/detail/KMS3390
+wikidata_id: Q20440581
+metadata:
+  sources: [Wikidata Q20440581 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Bertha_Wegmann%2C_Anna_Seekamp_Kunstnerens_s%C3%B8ster%2C_1882%2C_KMS3390%2C_Statens_Museum_for_Kunst.jpg/1280px-Bertha_Wegmann%2C_Anna_Seekamp_Kunstnerens_s%C3%B8ster%2C_1882%2C_KMS3390%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bertha_Wegmann,_Anna_Seekamp_Kunstnerens_s%C3%B8ster,_1882,_KMS3390,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Bertha Wegmann
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20440581
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20440581
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20440581
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20440581
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20440581
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20440581

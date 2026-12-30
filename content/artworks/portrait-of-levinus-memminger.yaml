@@ -1,0 +1,60 @@
+public_id: 144935
+title_lang: es
+title: Retrato de Levinus Memminger
+names:
+  - lang: de
+    role: translation
+    text: Bildnis des Levinus Memminger
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711365
+  - lang: ru
+    role: translation
+    text: Портрет Левинус Меммингер
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711365
+  - lang: en
+    role: translation
+    text: Portrait of Levinus Memminger
+creator: michael-wolgemut
+created: c. 1485
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [34, 23]
+institution: thyssen-bornemisza-museum
+inventory_number: 440 (1934.33)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/59
+wikidata_id: Q21711365
+metadata:
+  sources: [Wikidata Q21711365 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Michael_Wolgemut_-_Portrait_of_Levinus_Memminger_-_WGA25862.jpg/1280px-Michael_Wolgemut_-_Portrait_of_Levinus_Memminger_-_WGA25862.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Michael_Wolgemut_-_Portrait_of_Levinus_Memminger_-_WGA25862.jpg
+    license: Public domain
+    credit: Michael Wolgemut
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711365
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711365
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711365
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711365
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711365
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711365

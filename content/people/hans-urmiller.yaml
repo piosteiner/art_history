@@ -1,0 +1,18 @@
+public_id: 145041
+name: Hans Urmiller
+given_name: Hans
+family_name: Urmiller
+kind: person
+death: 1572
+wikidata_id: Q66744772
+metadata:
+  sources: [Wikidata Q66744772 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q66744772
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q66744772

@@ -1,0 +1,66 @@
+public_id: 145114
+title_lang: de
+title: Gewitterlandschaft mit Pyramus und Thisbe
+names:
+  - lang: fr
+    role: translation
+    text: Paysage orageux avec Pyrame et Thisbé
+  - lang: de
+    role: original
+    text: Landschaft mit Pyramos und Thisbe
+  - lang: en
+    role: translation
+    text: Landscape during a Thunderstorm with Pyramus and Thisbe
+creator: nicolas-poussin
+created: 1651
+materials: [oil paint, canvas]
+dimensions: [191, 274]
+institution: stadelsches-kunstinstitut
+inventory_number: "1849"
+web_url: http://www.staedelmuseum.de/go/ds/1849
+wikidata_id: Q14508085
+metadata:
+  sources: [Wikidata Q14508085 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/thisbe
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q14508085
+  - type: associated_with
+    to: movement/classicism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q14508085
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Landscape_during_a_Thunderstorm_with_Pyramus_and_Thisbe_%28SM_1849%29.png/1280px-Landscape_during_a_Thunderstorm_with_Pyramus_and_Thisbe_%28SM_1849%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Landscape_during_a_Thunderstorm_with_Pyramus_and_Thisbe_(SM_1849).png
+    license: PDM-owner
+    credit: Nicolas Poussin
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q14508085
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q14508085
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q14508085
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q14508085
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q14508085
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q14508085

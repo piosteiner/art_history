@@ -1,0 +1,16 @@
+public_id: 143894
+name: Ponte Milvio
+kind: site
+location: [12.46694, 41.93556]
+wikidata_id: Q1127325
+metadata:
+  sources: [Wikidata Q1127325 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1127325
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1127325

@@ -1,0 +1,95 @@
+public_id: 144341
+title_lang: nl
+title: Vaas met bloemen in een venster
+names:
+  - lang: en
+    role: original
+    text: Vase of Flowers in a Window
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q886317
+  - lang: nl
+    role: original
+    text: Bloemstilleven in een vensternis met landschap op de achtergrond
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q886317
+  - lang: en
+    role: original
+    text: Bouquet in an Arched Window.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q886317
+  - lang: pl
+    role: original
+    text: Wazon z kwiatami
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q886317
+  - text: Vase with flowers in a window
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q886317
+  - text: Bouquet in an Arched Window
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q886317
+  - lang: en
+    role: original
+    text: Vase of Flowers in a Window Niche
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q886317
+  - lang: fr
+    role: translation
+    text: Vase de fleurs dans une fenêtre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q886317
+  - lang: de
+    role: translation
+    text: Blumenvase in einer Fensternische
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q886317
+creator: ambrosius-bosschaert
+created: c. 1618
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [64, 46]
+institution: mauritshuis
+inventory_number: "679"
+web_url: https://www.mauritshuis.nl/en/our-collection/artworks/679-vase-of-flowers-in-a-window/
+wikidata_id: Q886317
+metadata:
+  sources: [Wikidata Q886317 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ambrosius_Bosschaert_de_Oude_-_Vase_of_Flowers_in_a_Window_-_679_-_Mauritshuis.jpg/1280px-Ambrosius_Bosschaert_de_Oude_-_Vase_of_Flowers_in_a_Window_-_679_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ambrosius_Bosschaert_de_Oude_-_Vase_of_Flowers_in_a_Window_-_679_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Ambrosius Bosschaert
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q886317
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q886317
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q886317
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q886317
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q886317
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q886317

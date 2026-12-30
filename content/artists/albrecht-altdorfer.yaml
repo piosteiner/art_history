@@ -1,0 +1,18 @@
+public_id: 145066
+name: Albrecht Altdorfer
+given_name: Albrecht
+family_name: Altdorfer
+birth: 1480
+death: 1538-02-12
+wikidata_id: Q153746
+metadata:
+  sources: [Wikidata Q153746 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q153746
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q153746

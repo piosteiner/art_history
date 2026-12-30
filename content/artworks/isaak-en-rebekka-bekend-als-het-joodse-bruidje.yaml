@@ -1,0 +1,130 @@
+public_id: 143543
+title_lang: nl
+title: Isaak en Rebekka, bekend als ‘Het Joodse bruidje’
+names:
+  - lang: en
+    role: original
+    text: Isaac and Rebecca, Known as ‘The Jewish Bride’
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q766782
+  - lang: en
+    role: original
+    text: The Jewish Bride
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q766782
+  - text: Joodse Bruidje
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q766782
+  - text: Het Joodse Bruidje
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q766782
+  - lang: fr
+    role: translation
+    text: La Fiancée juive
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q766782
+  - lang: de
+    role: translation
+    text: Die Judenbraut
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q766782
+  - lang: it
+    role: translation
+    text: Sposa ebrea
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q766782
+  - lang: es
+    role: translation
+    text: La novia judía
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q766782
+  - lang: ja
+    role: translation
+    text: ユダヤの花嫁
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q766782
+  - lang: zh
+    role: translation
+    text: 犹太新娘
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q766782
+  - lang: ko
+    role: translation
+    text: 유대인 신부
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q766782
+  - lang: ru
+    role: translation
+    text: Еврейская невеста
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q766782
+creator: rembrandt
+created: 1665/1669
+created_label: c. 1660s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [121.5, 166.5]
+institution: rijksmuseum
+inventory_number: SK-C-216
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-216
+wikidata_id: Q766782
+metadata:
+  sources: [Wikidata Q766782 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/baroque-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q766782
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q766782
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Rembrandt_Harmensz._van_Rijn_-_Portret_van_een_paar_als_oudtestamentische_figuren%2C_genaamd_%27Het_Joodse_bruidje%27_-_Google_Art_Project.jpg/1280px-Rembrandt_Harmensz._van_Rijn_-_Portret_van_een_paar_als_oudtestamentische_figuren%2C_genaamd_%27Het_Joodse_bruidje%27_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Portret_van_een_paar_als_oudtestamentische_figuren,_genaamd_%27Het_Joodse_bruidje%27_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Rembrandt
+identifiers:
+  gnd: 4119978-9
+  viaf: "178565084"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q766782
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q766782
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q766782
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q766782
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q766782
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q766782

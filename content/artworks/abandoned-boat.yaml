@@ -1,0 +1,59 @@
+public_id: 144903
+title_lang: es
+title: Bote abandonado
+names:
+  - lang: fr
+    role: translation
+    text: Bateau abandonné
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20199319
+  - lang: de
+    role: translation
+    text: Verlassenes Boot
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20199319
+  - lang: en
+    role: translation
+    text: Abandoned boat
+creator: frederic-edwin-church
+created: 1850
+materials: [oil paint, canvas]
+dimensions: [28, 43.2]
+institution: thyssen-bornemisza-museum
+inventory_number: 509 (1982.40)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/342
+wikidata_id: Q20199319
+metadata:
+  sources: [Wikidata Q20199319 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Frederic_Edwin_Church%2C_Abandoned_boat.jpg/1280px-Frederic_Edwin_Church%2C_Abandoned_boat.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church,_Abandoned_boat.jpg
+    license: Public domain
+    credit: Frederic Edwin Church
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20199319
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20199319
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20199319
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20199319
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20199319
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20199319

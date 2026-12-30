@@ -1,0 +1,82 @@
+public_id: 143917
+title_lang: nl
+title: Ontwerp voor een titelblad met ornamentale lijst en wapen van Willibald Pirckheimer
+names:
+  - lang: fr
+    role: translation
+    text: Frontière avec putti tenant les bras Pirckheimer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18339751
+  - lang: de
+    role: translation
+    text: Titeleinfassung für Pirckheimer mit dem von zwei Putten gehaltenen Wappenschild
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18339751
+  - lang: it
+    role: translation
+    text: Cornice con putti reggenti lo stemma Pirckheimer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18339751
+  - lang: en
+    role: translation
+    text: Title-Border with Putti Holding the Pirckheimer Arms
+creator: albrecht-durer
+created: 1513
+materials: [laid paper]
+dimensions: [19.7, 12.6]
+institution: rijksmuseum
+inventory_number: RP-P-1965-322
+web_url: https://www.rijksmuseum.nl/nl/collectie/RP-P-1965-322
+wikidata_id: Q18339751
+metadata:
+  sources: [Wikidata Q18339751 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/nuremberg
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q18339751
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18339751
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Albrecht_D%C3%BCrer%2C_Title-Border_with_Putti_Holding_the_Pirckheimer_Arms%2C_probably_1513%2C_NGA_63219.jpg/1280px-Albrecht_D%C3%BCrer%2C_Title-Border_with_Putti_Holding_the_Pirckheimer_Arms%2C_probably_1513%2C_NGA_63219.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Title-Border_with_Putti_Holding_the_Pirckheimer_Arms,_probably_1513,_NGA_63219.jpg
+    license: CC0
+    credit: Albrecht Dürer
+numbers:
+  - number: 1984.20.1
+    institution: national-gallery-of-art
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18339751
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18339751
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18339751
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18339751
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18339751
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18339751

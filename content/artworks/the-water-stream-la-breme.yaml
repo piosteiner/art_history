@@ -1,0 +1,47 @@
+public_id: 144908
+title_lang: es
+title: El arroyo de Brème
+names:
+  - lang: en
+    role: translation
+    text: The Water Stream, La Brème
+creator: gustave-courbet
+created: 1866
+materials: [oil paint, canvas]
+dimensions: [114, 89]
+institution: thyssen-bornemisza-museum
+inventory_number: 495 (1986.2)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/11
+wikidata_id: Q21711299
+metadata:
+  sources: [Wikidata Q21711299 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Gustave_Courbet%2C_Le_ruisseau_de_la_Br%C3%AAme_%281866%29.jpg/1280px-Gustave_Courbet%2C_Le_ruisseau_de_la_Br%C3%AAme_%281866%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gustave_Courbet,_Le_ruisseau_de_la_Br%C3%AAme_(1866).jpg
+    license: Public domain
+    credit: Gustave Courbet
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711299
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711299
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711299
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711299
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711299
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711299

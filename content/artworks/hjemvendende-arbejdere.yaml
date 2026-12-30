@@ -1,0 +1,63 @@
+public_id: 144159
+title_lang: da
+title: Hjemvendende arbejdere
+names:
+  - lang: en
+    role: translation
+    text: Workers on their Way Home
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18891504
+  - lang: fr
+    role: translation
+    text: Ouvriers sur le chemin du retour
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18891504
+creator: edvard-munch
+created: 1914
+materials: [oil paint, canvas]
+dimensions: [130.7, 160.8]
+institution: statens-museum-for-kunst
+inventory_number: KMS3823
+web_url: https://collection.smk.dk/#/en/detail/KMS3823
+wikidata_id: Q18891504
+metadata:
+  sources: [Wikidata Q18891504 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18891504
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Munch_-_Workers_returning_home.jpg/1280px-Munch_-_Workers_returning_home.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Munch_-_Workers_returning_home.jpg
+    license: Public domain
+    credit: Gleb Simonov
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18891504
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18891504
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18891504
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18891504
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18891504
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18891504

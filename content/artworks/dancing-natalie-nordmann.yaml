@@ -1,0 +1,56 @@
+public_id: 144627
+title_lang: fi
+title: Tanssiva Natalia Nordmann
+names:
+  - lang: en
+    role: translation
+    text: Dancing Natalie Nordmann
+creator: ilya-repin
+created: 1900/1909
+created_label: 1900s
+created_span: uncertain
+materials: [red chalk, chalk]
+dimensions: [37, 26.5]
+institution: finnish-national-gallery
+inventory_number: A III 1754:44
+web_url: http://kokoelmat.fng.fi/app?si=A+III+1754:44
+wikidata_id: Q18689738
+metadata:
+  sources: [Wikidata Q18689738 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/natalia-nordman
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18689738
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/64/Ilya_Yefimovich_Repin_-_Dancing_Natalie_Nordmann_-_A_II_1754_44_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ilya_Yefimovich_Repin_-_Dancing_Natalie_Nordmann_-_A_II_1754_44_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Ilya Repin
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18689738
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18689738
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18689738
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18689738
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18689738
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18689738

@@ -1,0 +1,18 @@
+public_id: 143669
+name: Jozef Israëls
+given_name: Jozef
+family_name: Israëls
+birth: 1824-01-27
+death: 1911-08-12
+wikidata_id: Q528460
+metadata:
+  sources: [Wikidata Q528460 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q528460
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q528460

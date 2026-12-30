@@ -1,0 +1,16 @@
+public_id: 144142
+name: Iselingen
+kind: site
+location: [11.9262, 55.0149]
+wikidata_id: Q12318611
+metadata:
+  sources: [Wikidata Q12318611 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q12318611
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q12318611

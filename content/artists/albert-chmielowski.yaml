@@ -1,0 +1,18 @@
+public_id: 144747
+name: Albert Chmielowski
+given_name: Albert
+family_name: Chmielowski
+birth: 1846-08-20
+death: 1916-12-25
+wikidata_id: Q924770
+metadata:
+  sources: [Wikidata Q924770 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q924770
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q924770

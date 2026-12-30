@@ -1,0 +1,23 @@
+public_id: 145165
+name: Gabrielle Renard
+given_name: Gabrielle
+family_name: Renard
+kind: person
+birth: 1878-08-01
+death: 1959-02-26
+wikidata_id: Q4393216
+metadata:
+  sources: [Wikidata Q4393216 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q4393216
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q4393216
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q4393216

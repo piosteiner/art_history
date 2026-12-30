@@ -1,0 +1,99 @@
+public_id: 144966
+title_lang: de
+title: Bildnis einer jungen Frau mit offenem Haar
+names:
+  - lang: en
+    role: original
+    text: Portrait of a Young Woman with Her Hair Down
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1112111
+  - lang: en
+    role: original
+    text: Portrait of a Young Fürleger with Loose Hair
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1112111
+  - lang: fr
+    role: translation
+    text: Jeune femme, les cheveux flottants
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1112111
+  - lang: de
+    role: original
+    text: Porträt der jungen Fürlegerin mit offenen Haaren
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1112111
+  - lang: it
+    role: translation
+    text: Fürlegerin con i capelli sciolti
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1112111
+  - lang: es
+    role: translation
+    text: Fürleger con el cabello suelto
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1112111
+creator: albrecht-durer
+created: 1497
+materials: [watercolor paint, canvas]
+dimensions: [56, 43]
+institution: stadelsches-kunstinstitut
+inventory_number: "937"
+web_url: http://blog.staedelmuseum.de/bilder-des-monats-durers-ratselhafte-junge-frauen/
+wikidata_id: Q1112111
+metadata:
+  sources: [Wikidata Q1112111 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/nuremberg
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q1112111
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q1112111
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q1112111
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Portrait_of_a_Young_Woman_with_Her_Hair_Down_%28SM_937%29.png/1280px-Portrait_of_a_Young_Woman_with_Her_Hair_Down_%28SM_937%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_a_Young_Woman_with_Her_Hair_Down_(SM_937).png
+    license: PDM-owner
+    credit: Albrecht Dürer
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q1112111
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q1112111
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q1112111
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q1112111
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q1112111
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q1112111

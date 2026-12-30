@@ -1,0 +1,65 @@
+public_id: 143905
+title_lang: nl
+title: Portret van Mme Bouër
+names:
+  - lang: fr
+    role: translation
+    text: Portrait de Mme Bouër
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319963
+  - lang: de
+    role: translation
+    text: Porträt Mme Bouër
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319963
+  - lang: it
+    role: translation
+    text: Ritratto di Mme Bouër
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319963
+  - lang: en
+    role: translation
+    text: Portrait of Mme Bouër
+creator: jean-etienne-liotard
+created: 1746
+materials: [pastel crayon, parchment]
+dimensions: [62.8, 49]
+institution: rijksmuseum
+inventory_number: SK-A-233
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-233
+wikidata_id: Q17319963
+metadata:
+  sources: [Wikidata Q17319963 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Portret_van_Catherine_B%C3%A9gon_Portret_van_Catherine_B%C3%A9gon%2C_echgenote_van_Joseph_Bou%C3%ABr%2C_SK-A-233.jpg/1280px-Portret_van_Catherine_B%C3%A9gon_Portret_van_Catherine_B%C3%A9gon%2C_echgenote_van_Joseph_Bou%C3%ABr%2C_SK-A-233.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portret_van_Catherine_B%C3%A9gon_Portret_van_Catherine_B%C3%A9gon,_echgenote_van_Joseph_Bou%C3%ABr,_SK-A-233.jpg
+    license: CC0
+    credit: Jean-Étienne Liotard
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319963
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319963
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319963
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319963
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319963
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319963

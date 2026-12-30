@@ -1,0 +1,21 @@
+public_id: 143661
+name: Arthur Wellesley, 1st Duke of Wellington
+kind: person
+birth: 1769-05-01
+death: 1852-09-14
+wikidata_id: Q131691
+metadata:
+  sources: [Wikidata Q131691 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q131691
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q131691
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q131691

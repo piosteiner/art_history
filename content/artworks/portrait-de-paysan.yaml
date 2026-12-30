@@ -1,0 +1,83 @@
+public_id: 144926
+title_lang: fr
+title: Portrait de paysan
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Peasant
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18688305
+  - lang: fr
+    role: original
+    text: Homme  assis
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18688305
+  - lang: de
+    role: translation
+    text: Porträt eines Bauern
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18688305
+  - lang: es
+    role: translation
+    text: Retrato de un campesino
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18688305
+  - lang: ru
+    role: translation
+    text: Портрет крестьянина
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18688305
+creator: paul-cezanne
+created: 1905/1906
+created_label: c. 1900s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [64.8, 54.6]
+institution: thyssen-bornemisza-museum
+inventory_number: 488 (1976.68)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/444
+wikidata_id: Q18688305
+metadata:
+  sources: [Wikidata Q18688305 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/unidentified-man
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18688305
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Paul_C%C3%A9zanne_-_Portrait_de_paysan_-_Google_Art_Project.jpg/1280px-Paul_C%C3%A9zanne_-_Portrait_de_paysan_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Portrait_de_paysan_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18688305
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18688305
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18688305
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18688305
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18688305
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18688305

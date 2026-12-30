@@ -1,0 +1,69 @@
+public_id: 145046
+title_lang: de
+title: Windstille See
+names:
+  - lang: en
+    role: original
+    text: Calm Sea
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q59309610
+  - lang: en
+    role: original
+    text: A Warship Among Fishing Boats
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q59309610
+  - lang: nl
+    role: translation
+    text: Boten en schepen op zee
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q59309610
+  - lang: de
+    role: original
+    text: Windstille
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q59309610
+creator: willem-van-de-velde-ii
+created: c. 1670
+created_span: uncertain
+materials: [oil paint]
+dimensions: [33.2, 36.8]
+institution: stadelsches-kunstinstitut
+inventory_number: "1139"
+web_url: https://sammlung.staedelmuseum.de/en/work/calm-sea
+wikidata_id: Q59309610
+metadata:
+  sources: [Wikidata Q59309610 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/52/En_atelier_van_Willem_van_de_Velde_%28II%29_-_Boten_en_schepen_op_zee_-_1139_-_St%C3%A4del_Museum.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:En_atelier_van_Willem_van_de_Velde_(II)_-_Boten_en_schepen_op_zee_-_1139_-_St%C3%A4del_Museum.jpg
+    license: Public domain
+    credit: Willem van de Velde the Younger
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q59309610
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q59309610
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q59309610
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q59309610
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q59309610
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q59309610

@@ -1,0 +1,53 @@
+public_id: 144866
+title_lang: es
+title: La pelirroja con blusa blanca
+names:
+  - lang: fr
+    role: translation
+    text: La Rousse au chemisier blanc
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5967779
+  - lang: en
+    role: translation
+    text: La Rousse in a White Blouse
+creator: henri-de-toulouse-lautrec
+created: 1889
+materials: [oil paint, canvas]
+dimensions: [60.5, 50.3]
+institution: thyssen-bornemisza-museum
+inventory_number: 774 (1978.50)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/976
+wikidata_id: Q5967779
+metadata:
+  sources: [Wikidata Q5967779 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Henri_de_Toulouse-Lautrec_-_La_rousse_avec_chemisier_blanc.jpg/1280px-Henri_de_Toulouse-Lautrec_-_La_rousse_avec_chemisier_blanc.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_-_La_rousse_avec_chemisier_blanc.jpg
+    license: Public domain
+    credit: Henri de Toulouse-Lautrec
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q5967779
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q5967779
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q5967779
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q5967779
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q5967779
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q5967779

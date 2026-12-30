@@ -1,0 +1,16 @@
+public_id: 144737
+name: Brzozowa Street
+kind: street
+location: [21.0129, 52.2504]
+wikidata_id: Q9365013
+metadata:
+  sources: [Wikidata Q9365013 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q9365013
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q9365013

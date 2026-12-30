@@ -1,0 +1,71 @@
+public_id: 144918
+title_lang: fr
+title: David avec la tête de Goliath et deux soldats
+names:
+  - lang: en
+    role: translation
+    text: David With the Head of Goliath and two Soldiers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711467
+  - lang: de
+    role: translation
+    text: David mit dem Haupt Goliaths und zwei Soldaten
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711467
+  - lang: es
+    role: translation
+    text: David con la cabeza de Goliat y dos soldados
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711467
+creator: valentin-de-boulogne
+created: 1620/1622
+created_label: c. 1620s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [99, 134]
+institution: thyssen-bornemisza-museum
+inventory_number: 415 (1930.119)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/143
+wikidata_id: Q21711467
+metadata:
+  sources: [Wikidata Q21711467 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/david
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21711467
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Valentin_de_Boulogne_-_David_with_the_Head_of_Goliath_and_Two_Soldiers_-_WGA24236.jpg/1280px-Valentin_de_Boulogne_-_David_with_the_Head_of_Goliath_and_Two_Soldiers_-_WGA24236.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Valentin_de_Boulogne_-_David_with_the_Head_of_Goliath_and_Two_Soldiers_-_WGA24236.jpg
+    license: Public domain
+    credit: Valentin de Boulogne
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711467
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711467
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711467
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711467
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711467
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711467

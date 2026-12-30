@@ -1,0 +1,18 @@
+public_id: 143691
+name: Bartholomeus van der Helst
+given_name: Bartholomeus
+family_name: van der Helst
+birth: 1613
+death: 1670-12-16
+wikidata_id: Q380704
+metadata:
+  sources: [Wikidata Q380704 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q380704
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q380704

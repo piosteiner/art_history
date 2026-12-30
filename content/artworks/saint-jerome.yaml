@@ -1,0 +1,60 @@
+public_id: 143916
+title: Saint Jerome
+names:
+  - lang: fr
+    role: translation
+    text: Saint Jérôme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18339699
+  - lang: de
+    role: translation
+    text: Der Heilige Hieronymus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18339699
+creator: hans-springinklee
+created: 1500/1515
+created_label: c. 16th century
+created_span: uncertain
+institution: rijksmuseum
+inventory_number: RP-P-OB-1561
+web_url: https://www.rijksmuseum.nl/en/collection/RP-P-OB-1561
+wikidata_id: Q18339699
+metadata:
+  sources: [Wikidata Q18339699 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jerome
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18339699
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18339699
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/De_Heilige_Hi%C3%ABronymus_in_de_wildernis%2C_RP-P-OB-1561_%28cropped%29.jpg/1280px-De_Heilige_Hi%C3%ABronymus_in_de_wildernis%2C_RP-P-OB-1561_%28cropped%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:De_Heilige_Hi%C3%ABronymus_in_de_wildernis,_RP-P-OB-1561_(cropped).jpg
+    license: CC0
+    credit: Rijksmuseum
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18339699
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18339699
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18339699
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18339699

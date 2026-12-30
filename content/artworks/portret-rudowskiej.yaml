@@ -1,0 +1,62 @@
+public_id: 144753
+title_lang: pl
+title: Portret Rudowskiej
+names:
+  - lang: en
+    role: original
+    text: Portrait of Mrs. Rudowska
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q30095633
+  - lang: en
+    role: original
+    text: Portrait of Mrs. Rudowska.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q30095633
+  - lang: fr
+    role: translation
+    text: Portrait de Mme Rudowska.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q30095633
+creator: feliks-peczarski
+created: 1848
+materials: [oil paint, canvas]
+dimensions: [73, 57]
+institution: national-museum-in-warsaw
+inventory_number: MP 4184
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=24147&show_nav=true
+wikidata_id: Q30095633
+metadata:
+  sources: [Wikidata Q30095633 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/P%C4%99czarski_Portrait_of_Mrs._Rudowska.jpg/1280px-P%C4%99czarski_Portrait_of_Mrs._Rudowska.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:P%C4%99czarski_Portrait_of_Mrs._Rudowska.jpg
+    license: Public domain
+    credit: Feliks Pęczarski
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q30095633
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q30095633
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q30095633
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q30095633
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q30095633
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q30095633

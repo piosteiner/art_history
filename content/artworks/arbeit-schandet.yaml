@@ -1,0 +1,43 @@
+public_id: 145280
+title_lang: de
+title: Arbeit schändet
+creator: georg-scholz
+created: 1921
+materials: [watercolor paint, paper]
+dimensions: [30.9, 49]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: VIII 2386
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Georg-Scholz/Arbeit-sch%C3%A4ndet/80AD77444506A22F2EF436A88DAFCAF7/19
+wikidata_id: Q110975825
+metadata:
+  sources: [Wikidata Q110975825 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Arbeit_sch%C3%A4ndet_-_Georg_Scholz.jpg/1280px-Arbeit_sch%C3%A4ndet_-_Georg_Scholz.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Arbeit_sch%C3%A4ndet_-_Georg_Scholz.jpg
+    license: Public domain
+    credit: Georg Scholz
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q110975825
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q110975825
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q110975825
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q110975825
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q110975825
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q110975825

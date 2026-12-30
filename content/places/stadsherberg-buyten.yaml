@@ -1,0 +1,16 @@
+public_id: 144308
+name: Stadsherberg Buyten
+kind: site
+location: [4.36114, 52.00447]
+wikidata_id: Q130534426
+metadata:
+  sources: [Wikidata Q130534426 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q130534426
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q130534426

@@ -1,0 +1,47 @@
+public_id: 144256
+title_lang: da
+title: Vildgæs
+names:
+  - lang: en
+    role: translation
+    text: Wild Geese
+creator: bruno-liljefors
+created: 1898
+materials: [oil paint, canvas]
+dimensions: [161, 411.3]
+institution: statens-museum-for-kunst
+inventory_number: KMS1575
+web_url: https://collection.smk.dk/#/en/detail/KMS1575
+wikidata_id: Q20354178
+metadata:
+  sources: [Wikidata Q20354178 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bruno_Liljefors%2C_Vildg%C3%A6s%2C_1898%2C_KMS1575%2C_Statens_Museum_for_Kunst.jpg/1280px-Bruno_Liljefors%2C_Vildg%C3%A6s%2C_1898%2C_KMS1575%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bruno_Liljefors,_Vildg%C3%A6s,_1898,_KMS1575,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Bruno Liljefors
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20354178
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20354178
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20354178
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20354178
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20354178
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20354178

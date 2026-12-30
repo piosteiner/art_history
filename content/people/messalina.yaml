@@ -1,0 +1,21 @@
+public_id: 144220
+name: Messalina
+kind: person
+birth: 20
+death: 48
+wikidata_id: Q229871
+metadata:
+  sources: [Wikidata Q229871 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q229871
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q229871
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q229871

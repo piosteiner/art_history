@@ -1,0 +1,18 @@
+public_id: 144771
+name: Tadeusz Makowski
+given_name: Tadeusz
+family_name: Makowski
+birth: 1882-01-29
+death: 1932-11-01
+wikidata_id: Q1394353
+metadata:
+  sources: [Wikidata Q1394353 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1394353
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1394353

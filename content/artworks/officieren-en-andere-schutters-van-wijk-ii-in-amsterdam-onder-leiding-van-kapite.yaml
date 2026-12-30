@@ -1,0 +1,168 @@
+public_id: 143539
+title_lang: nl
+title: Officieren en andere schutters van wijk II in Amsterdam, onder leiding van kapitein Frans Banninck Cocq en luitenant Willem van Ruytenburch, bekend als ‘De Nachtwacht’
+names:
+  - lang: en
+    role: original
+    text: Militia Company of District II under the Command of Captain Frans Banninck Cocq, Known as the ‘Night Watch’
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - lang: en
+    role: original
+    text: The Night Watch
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - text: De Nachtwacht
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - text: Nachtwacht
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - text: Night Watch
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - text: Militia Company of District II under the Command of Captain Frans Banninck Cocq
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - text: The Shooting Company of Frans Banning Cocq and Willem van Ruytenburch
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - text: The Nightwatch
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - text: The Company of Frans Banning Cocq and Willem van Ruytenburgh, known as The Night Watch
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - text: The Militia Company of Captain Frans Banning Cocq
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - text: The Company of Captain Franz Banning Cocq
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - lang: fr
+    role: translation
+    text: La Ronde de nuit
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - lang: de
+    role: translation
+    text: Die Nachtwache
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - lang: it
+    role: translation
+    text: Ronda di notte
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - lang: es
+    role: translation
+    text: La ronda de noche
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - lang: ja
+    role: translation
+    text: 夜警
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - lang: zh
+    role: translation
+    text: 夜巡
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - lang: ko
+    role: translation
+    text: 야경
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+  - lang: ru
+    role: translation
+    text: Ночной дозор
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q219831
+creator: rembrandt
+created: 1642
+materials: [canvas, oil paint]
+dimensions: [363, 437]
+institution: rijksmuseum
+inventory_number: SK-C-5
+web_url: https://www.rijksmuseum.nl/nl/collectie/object/De-Nachtwacht--3137deb45cd7765f9a76084a16c99544
+wikidata_id: Q219831
+metadata:
+  sources: [Wikidata Q219831 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q219831
+  - type: depicts_person
+    to: person/frans-banning-cocq
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q219831
+  - type: depicts_person
+    to: person/willem-van-ruytenburch
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q219831
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q219831
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/1280px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg
+    license: Public domain
+    credit: Rembrandt
+identifiers:
+  gnd: 4445488-0
+  viaf: "177124540"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q219831
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q219831
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q219831
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q219831
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q219831
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q219831

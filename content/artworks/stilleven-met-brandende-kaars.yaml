@@ -1,0 +1,87 @@
+public_id: 144460
+title_lang: nl
+title: Stilleven met brandende kaars
+names:
+  - lang: en
+    role: original
+    text: Still Life with Lighted Candle
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276209
+  - lang: en
+    role: original
+    text: Still life with a lighted candle
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276209
+  - lang: nl
+    role: original
+    text: Stilleven met een brandende kaars
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276209
+  - lang: fr
+    role: translation
+    text: Nature morte à la chandelle allumée
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276209
+  - lang: de
+    role: translation
+    text: Stilleben mit brennender Kerze.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276209
+  - lang: ja
+    role: translation
+    text: 燃えるロウソクのある静物
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276209
+creator: pieter-claesz
+created: 1627
+materials: [oil paint, panel]
+dimensions: [26.1, 37.3]
+institution: mauritshuis
+inventory_number: "947"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/stilleven-met-brandende-kaars-947/
+wikidata_id: Q17276209
+metadata:
+  sources: [Wikidata Q17276209 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17276209
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Pieter_Claesz_-_Still_Life_with_Lighted_Candle_-_947_-_Mauritshuis.jpg/1280px-Pieter_Claesz_-_Still_Life_with_Lighted_Candle_-_947_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pieter_Claesz_-_Still_Life_with_Lighted_Candle_-_947_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Pieter Claesz
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276209
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276209
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276209
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276209
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276209
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276209

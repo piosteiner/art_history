@@ -1,0 +1,63 @@
+public_id: 145161
+title_lang: de
+title: Akt als Bacchus
+names:
+  - lang: en
+    role: translation
+    text: Bacchus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60668241
+  - lang: fr
+    role: translation
+    text: Le repos de Bacchus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60668241
+  - lang: de
+    role: original
+    text: Sitzender männlicher Akt als Bacchus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60668241
+creator: jean-baptiste-marie-pierre
+created: c. 1738
+created_span: uncertain
+materials: [oil paint]
+dimensions: [146, 101]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "481"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Jean-Baptiste-Marie-Pierre/Akt-als-Bacchus/68C8638841E79C53BAB343AB538715C2/
+wikidata_id: Q60668241
+metadata:
+  sources: [Wikidata Q60668241 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/7e/Jean-Baptiste_Marie_Pierre_-_Akt_als_Bacchus_-_481_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Marie_Pierre_-_Akt_als_Bacchus_-_481_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Jean-Baptiste Marie Pierre
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60668241
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60668241
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60668241
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60668241
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60668241
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60668241

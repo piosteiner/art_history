@@ -1,0 +1,62 @@
+public_id: 144599
+title_lang: fi
+title: Bretagnelaistyttö ruukku kädessä
+names:
+  - lang: en
+    role: original
+    text: Breton Girl Holding a Jar
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11854606
+  - lang: sv
+    role: original
+    text: Bretagnsk flicka med kruka i handen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11854606
+  - lang: fr
+    role: translation
+    text: Portrait d'une Bretonne
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11854606
+creator: amelie-lundahl
+created: 1884
+materials: [oil paint, canvas]
+dimensions: [90, 69]
+institution: finnish-national-gallery
+inventory_number: A-1996-119
+web_url: http://kokoelmat.fng.fi/app?si=A-1996-119
+wikidata_id: Q11854606
+metadata:
+  sources: [Wikidata Q11854606 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Am%C3%A9lie_Lundahl_-_Breton_Girl_Holding_a_Jar.jpg/1280px-Am%C3%A9lie_Lundahl_-_Breton_Girl_Holding_a_Jar.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Am%C3%A9lie_Lundahl_-_Breton_Girl_Holding_a_Jar.jpg
+    license: Public domain
+    credit: Amélie Lundahl
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11854606
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11854606
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11854606
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11854606
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11854606
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11854606

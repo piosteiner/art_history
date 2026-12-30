@@ -1,0 +1,68 @@
+public_id: 144750
+title_lang: pl
+title: Popiersie mężczyzny w renesansowym stroju (Wenecjanin)
+names:
+  - lang: en
+    role: original
+    text: Bust of a man in Renaissance costume (Venetian)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23688694
+  - lang: de
+    role: original
+    text: Büste eines Mannes im Renaissancekostüm
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23688694
+  - lang: en
+    role: original
+    text: A bust of a man in Renaissance costume.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23688694
+  - lang: fr
+    role: translation
+    text: Buste d'un homme en costume renaissance.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23688694
+creator: aleksander-gierymski
+created: 1882
+materials: [oil paint, panel]
+dimensions: [35, 26.7]
+institution: national-museum-in-warsaw
+inventory_number: MP 5547
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=23453&show_nav=true
+wikidata_id: Q23688694
+metadata:
+  sources: [Wikidata Q23688694 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Aleksander_Gierymski_-_Bust_of_a_man_in_Renaissance_costume_%28Venetian%29_-_MP_5547_-_National_Museum_in_Warsaw.jpg/1280px-Aleksander_Gierymski_-_Bust_of_a_man_in_Renaissance_costume_%28Venetian%29_-_MP_5547_-_National_Museum_in_Warsaw.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Aleksander_Gierymski_-_Bust_of_a_man_in_Renaissance_costume_(Venetian)_-_MP_5547_-_National_Museum_in_Warsaw.jpg
+    license: Public domain
+    credit: Aleksander Gierymski
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q23688694
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q23688694
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q23688694
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q23688694
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q23688694
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q23688694

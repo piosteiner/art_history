@@ -1,0 +1,18 @@
+public_id: 145029
+name: Giovanni Battista Salvi da Sassoferrato
+given_name: Giovanni Battista Salvi
+family_name: da Sassoferrato
+birth: 1609-08-25
+death: 1685-08-08
+wikidata_id: Q1345289
+metadata:
+  sources: [Wikidata Q1345289 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1345289
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1345289

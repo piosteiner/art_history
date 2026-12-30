@@ -1,0 +1,13 @@
+public_id: 144927
+name: unidentified man
+given_name: unidentified
+family_name: man
+kind: person
+wikidata_id: Q123598100
+metadata:
+  sources: [Wikidata Q123598100 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q123598100

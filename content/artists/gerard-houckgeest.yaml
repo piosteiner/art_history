@@ -1,0 +1,18 @@
+public_id: 143843
+name: Gerard Houckgeest
+given_name: Gerard
+family_name: Houckgeest
+birth: c. 1600
+death: 1661-08
+wikidata_id: Q1935857
+metadata:
+  sources: [Wikidata Q1935857 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1935857
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1935857

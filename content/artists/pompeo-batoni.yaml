@@ -1,0 +1,18 @@
+public_id: 145053
+name: Pompeo Batoni
+given_name: Pompeo
+family_name: Batoni
+birth: 1708-01-25
+death: 1787-02-04
+wikidata_id: Q505613
+metadata:
+  sources: [Wikidata Q505613 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q505613
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q505613

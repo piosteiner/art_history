@@ -1,0 +1,23 @@
+public_id: 144628
+name: Natalia Nordman
+given_name: Natalia
+family_name: Nordman
+kind: person
+birth: 1863-12-14
+death: 1914-06-30
+wikidata_id: Q1966129
+metadata:
+  sources: [Wikidata Q1966129 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1966129
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1966129
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1966129

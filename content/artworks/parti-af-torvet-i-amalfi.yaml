@@ -1,0 +1,75 @@
+public_id: 144124
+title_lang: da
+title: Parti af torvet i Amalfi
+names:
+  - lang: en
+    role: translation
+    text: View of the Square in Amalfi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q141447614
+  - lang: fr
+    role: translation
+    text: Vue de la place d'Amalfi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q141447614
+creator: martinus-rorbye
+created: 1835
+materials: [oil paint, paper]
+dimensions: [44, 63]
+institution: statens-museum-for-kunst
+inventory_number: KMS8884
+web_url: https://open.smk.dk/artwork/image/KMS8884
+wikidata_id: Q141447614
+metadata:
+  sources: [Wikidata Q141447614 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/amalfi
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q141447614
+  - type: depicts
+    to: place/amalfi-cathedral
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q141447614
+  - type: associated_with
+    to: movement/danish-golden-age
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q141447614
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Martinus_R%C3%B8rbye%2C_Parti_af_torvet_i_Amalfi%2C_1835%2C_KMS8884%2C_Statens_Museum_for_Kunst_%28different_photo%29.png/1280px-Martinus_R%C3%B8rbye%2C_Parti_af_torvet_i_Amalfi%2C_1835%2C_KMS8884%2C_Statens_Museum_for_Kunst_%28different_photo%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Martinus_R%C3%B8rbye,_Parti_af_torvet_i_Amalfi,_1835,_KMS8884,_Statens_Museum_for_Kunst_(different_photo).png
+    license: Public domain
+    credit: Martinus Rørbye
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q141447614
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q141447614
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q141447614
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q141447614
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q141447614
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q141447614

@@ -1,0 +1,76 @@
+public_id: 144863
+title_lang: de
+title: Quellnymphe
+names:
+  - lang: en
+    role: translation
+    text: The Nymph at the Fountain
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21036112
+  - lang: fr
+    role: translation
+    text: La Nymphe à la source
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21036112
+  - lang: it
+    role: translation
+    text: Ninfa alla fonte
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21036112
+  - lang: es
+    role: translation
+    text: La ninfa de la fuente
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21036112
+  - lang: ja
+    role: translation
+    text: 泉のニンフ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21036112
+creator: lucas-cranach-the-elder
+created: 1530/1539
+created_label: c. 1530s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [75, 120]
+institution: thyssen-bornemisza-museum
+inventory_number: 115 (1986.13)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/505
+wikidata_id: Q21036112
+metadata:
+  sources: [Wikidata Q21036112 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Lucas_Cranach_d._%C3%84._-_Quellnymphe_%28Museo_Thyssen-Bornemisza%29.jpg/1280px-Lucas_Cranach_d._%C3%84._-_Quellnymphe_%28Museo_Thyssen-Bornemisza%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d._%C3%84._-_Quellnymphe_(Museo_Thyssen-Bornemisza).jpg
+    license: Public domain
+    credit: Lucas Cranach the Elder
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21036112
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21036112
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21036112
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21036112
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21036112
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21036112

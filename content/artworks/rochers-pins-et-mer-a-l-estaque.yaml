@@ -1,0 +1,59 @@
+public_id: 145163
+title_lang: fr
+title: Rochers, pins et mer à l'Estaque
+names:
+  - lang: de
+    role: translation
+    text: Blick auf das Meer bei L'Estaque
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64157283
+creator: paul-cezanne
+created: 1883/1885
+created_label: c. 1880s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [100, 81]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2450"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Paul-Cézanne/Blick-auf-das-Meer-bei-L'Estaque/662299E04C2A03FEAC450DB1CD0D0BD1/
+wikidata_id: Q64157283
+metadata:
+  sources: [Wikidata Q64157283 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/l-estaque
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64157283
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Vue_sur_la_mer_%C3%A0_l%27Estaque%2C_par_Paul_C%C3%A9zanne%2C_Google_Art_Project.jpg/1280px-Vue_sur_la_mer_%C3%A0_l%27Estaque%2C_par_Paul_C%C3%A9zanne%2C_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vue_sur_la_mer_%C3%A0_l%27Estaque,_par_Paul_C%C3%A9zanne,_Google_Art_Project.jpg
+    license: Public domain
+    credit: Paul Cézanne
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64157283
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64157283
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64157283
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64157283
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64157283
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64157283

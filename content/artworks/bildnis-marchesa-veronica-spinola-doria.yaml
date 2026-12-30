@@ -1,0 +1,52 @@
+public_id: 145224
+title_lang: de
+title: Bildnis Marchesa Veronica Spinola Doria
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Marchesa Veronica Spinola Doria
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104522258
+creator: peter-paul-rubens
+created: 1606/1607
+created_label: c. 1600s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [225.5, 138.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2505"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Peter-Paul-Rubens/Bildnis-Marchesa-Veronica-Spinola-Doria/54FA302B49605863CF2EBA97AAA2383A/
+wikidata_id: Q104522258
+metadata:
+  sources: [Wikidata Q104522258 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/56/Peter_Paul_Rubens_-_Bildnis_Marchesa_Veronica_Spinola_Doria_-_2505_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Bildnis_Marchesa_Veronica_Spinola_Doria_-_2505_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Peter Paul Rubens
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104522258
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104522258
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104522258
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104522258
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104522258
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104522258

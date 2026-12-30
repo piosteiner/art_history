@@ -1,0 +1,23 @@
+public_id: 144143
+name: Martin Hammerich
+given_name: Martin
+family_name: Hammerich
+kind: person
+birth: 1811-12-04
+death: 1881-09-20
+wikidata_id: Q1903967
+metadata:
+  sources: [Wikidata Q1903967 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1903967
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1903967
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1903967

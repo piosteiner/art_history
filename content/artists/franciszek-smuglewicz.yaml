@@ -1,0 +1,18 @@
+public_id: 144699
+name: Franciszek Smuglewicz
+given_name: Franciszek
+family_name: Smuglewicz
+birth: 1745-10-06
+death: 1807-09-18
+wikidata_id: Q594517
+metadata:
+  sources: [Wikidata Q594517 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q594517
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q594517

@@ -1,0 +1,58 @@
+public_id: 144297
+title_lang: da
+title: Relationen mellem hunde, horer og kroværter
+names:
+  - lang: nl
+    role: translation
+    text: Herberg tafereel met een man en rechts twee prostituees
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q47535204
+  - lang: de
+    role: translation
+    text: Herberge mit einem Mann und rechts zwei Prostituierten
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q47535204
+  - lang: en
+    role: translation
+    text: The alliance of dogs, whores and innkeepers
+creator: gillis-van-breen
+created: 1597
+dimensions: [13.2, 19.2]
+institution: statens-museum-for-kunst
+inventory_number: KKSgb9307
+web_url: https://open.smk.dk/en/artwork/image/KKSgb9307
+wikidata_id: Q47535204
+metadata:
+  sources: [Wikidata Q47535204 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Gillis_van_Breen%2C_Relationen_mellem_hunde%2C_horer_og_krov%C3%A6rter%2C_1597%2C_KKSgb9307%2C_Statens_Museum_for_Kunst.jpg/1280px-Gillis_van_Breen%2C_Relationen_mellem_hunde%2C_horer_og_krov%C3%A6rter%2C_1597%2C_KKSgb9307%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gillis_van_Breen,_Relationen_mellem_hunde,_horer_og_krov%C3%A6rter,_1597,_KKSgb9307,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Gillis van Breen / After Karel van Mander the Elder
+numbers:
+  - number: L 2012/3 314 (PK)
+    institution: museum-boijmans-van-beuningen
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q47535204
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q47535204
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q47535204
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q47535204
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q47535204

@@ -1,0 +1,78 @@
+public_id: 144495
+title_lang: fi
+title: Toipilas
+names:
+  - lang: en
+    role: original
+    text: The Convalescent
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5478273
+  - lang: sv
+    role: original
+    text: Konvalescenten
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5478273
+  - text: Convalescent
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5478273
+  - lang: de
+    role: translation
+    text: Die Genesende
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5478273
+  - lang: ja
+    role: translation
+    text: 快復期
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5478273
+  - lang: zh
+    role: translation
+    text: 康复者
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5478273
+creator: helene-schjerfbeck
+created: 1888
+materials: [oil paint]
+dimensions: [92, 107]
+institution: finnish-national-gallery
+inventory_number: A I 223
+web_url: http://kokoelmat.fng.fi/app?si=A+I+223
+wikidata_id: Q5478273
+metadata:
+  sources: [Wikidata Q5478273 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Helene_Schjerfbeck_%281862-1946%29-_The_Convalescent_-_Toipilas_-_Konvalescenten_%2832721924996%29.jpg/1280px-Helene_Schjerfbeck_%281862-1946%29-_The_Convalescent_-_Toipilas_-_Konvalescenten_%2832721924996%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Helene_Schjerfbeck_(1862-1946)-_The_Convalescent_-_Toipilas_-_Konvalescenten_(32721924996).jpg
+    license: CC0
+    credit: Helene Schjerfbeck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q5478273
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q5478273
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q5478273
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q5478273
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q5478273
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q5478273

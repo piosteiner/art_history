@@ -1,0 +1,81 @@
+public_id: 143637
+title_lang: nl
+title: Stilleven met kalkoenpastei
+names:
+  - lang: en
+    role: original
+    text: Still Life with a Turkey Pie
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17340485
+  - lang: de
+    role: translation
+    text: Stillleben mit einer Truthahnpastete
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17340485
+  - lang: ja
+    role: translation
+    text: ターキーパイのある静物
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17340485
+  - lang: ru
+    role: translation
+    text: Натюрморт с пирогом из индейки
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17340485
+creator: pieter-claesz
+created: 1627
+materials: [oil paint, panel]
+dimensions: [75, 132]
+institution: rijksmuseum
+inventory_number: SK-A-4646
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4646
+wikidata_id: Q17340485
+metadata:
+  sources: [Wikidata Q17340485 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17340485
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17340485
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Pieter_Claesz._-_Stilleven_met_kalkoenpastei_%281627%29.jpg/1280px-Pieter_Claesz._-_Stilleven_met_kalkoenpastei_%281627%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pieter_Claesz._-_Stilleven_met_kalkoenpastei_(1627).jpg
+    license: Public domain
+    credit: Pieter Claesz
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17340485
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17340485
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17340485
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17340485
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17340485
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17340485

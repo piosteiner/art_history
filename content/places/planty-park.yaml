@@ -1,0 +1,16 @@
+public_id: 144811
+name: Planty Park
+kind: site
+location: [19.94, 50.06556]
+wikidata_id: Q1945780
+metadata:
+  sources: [Wikidata Q1945780 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1945780
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1945780

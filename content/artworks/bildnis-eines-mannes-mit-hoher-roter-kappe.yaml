@@ -1,0 +1,68 @@
+public_id: 144965
+title_lang: de
+title: Bildnis eines Mannes mit hoher roter Kappe
+names:
+  - Portrait of a man with a red cap,
+  - Bust-Length Portrait of a Man with a Tall Cap and Landscape Background
+  - lang: en
+    role: original
+    text: Portrait of a Man in a Red Hat
+  - lang: nl
+    role: translation
+    text: Portret van een man met een rode muts
+  - lang: fr
+    role: translation
+    text: Portrait de l'homme au bonnet rouge
+  - lang: es
+    role: translation
+    text: Retrato de hombre con gorro rojo
+  - lang: en
+    role: translation
+    text: Portrait of a Man Wearing a High Red Cap
+creator: hans-memling
+created: 1465
+materials: [oil paint, panel]
+dimensions: [41, 30]
+institution: stadelsches-kunstinstitut
+inventory_number: "945"
+web_url: https://sammlung.staedelmuseum.de/en/work/portrait-of-a-man-wearing-a-high-red-cap
+wikidata_id: Q15880878
+metadata:
+  sources: [Wikidata Q15880878 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q15880878
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Memling-Home-amb-barretvermell.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Memling-Home-amb-barretvermell.JPG
+    license: Public domain
+    credit: Hans Memling
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q15880878
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q15880878
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q15880878
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q15880878
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q15880878
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q15880878

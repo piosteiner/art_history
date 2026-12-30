@@ -1,0 +1,70 @@
+public_id: 144891
+title_lang: nl
+title: Portret van een onbekende jongen
+names:
+  - lang: en
+    role: original
+    text: Portrait of an unknown boy
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711439
+  - lang: en
+    role: original
+    text: Boy in a Turban holding a Nosegay
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711439
+  - lang: fr
+    role: translation
+    text: Garçon en turban tenant un bouquet
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711439
+  - lang: es
+    role: translation
+    text: Muchacho con turbante y un ramillete de flores
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711439
+creator: michiel-sweerts
+created: 1658/1661
+created_label: c. 17th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [76.4, 61.8]
+institution: thyssen-bornemisza-museum
+inventory_number: 385 (1981.19)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/117
+wikidata_id: Q21711439
+metadata:
+  sources: [Wikidata Q21711439 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Boy_in_a_turban_holding_a_nosegay%2C_by_Michiel_Sweerts.jpg/1280px-Boy_in_a_turban_holding_a_nosegay%2C_by_Michiel_Sweerts.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Boy_in_a_turban_holding_a_nosegay,_by_Michiel_Sweerts.jpg
+    license: Public domain
+    credit: Michiel Sweerts
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711439
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711439
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711439
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711439
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711439
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711439

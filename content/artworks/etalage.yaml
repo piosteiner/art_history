@@ -1,0 +1,69 @@
+public_id: 143711
+title_lang: nl
+title: Etalage
+names:
+  - lang: en
+    role: original
+    text: Shop Window
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q14545693
+  - lang: fr
+    role: translation
+    text: Vitrine de magasin
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q14545693
+  - lang: de
+    role: translation
+    text: Schaufenster
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q14545693
+creator: isaac-israels
+created: 1894
+materials: [oil paint, canvas]
+dimensions: [59, 64]
+institution: rijksmuseum
+inventory_number: SK-A-3592
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3592
+wikidata_id: Q14545693
+metadata:
+  sources: [Wikidata Q14545693 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q14545693
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Etalage_Linkeretalage_met_verdiept_ingangsportiek_van_modemagazijn_Bahlmann_%26_Co%2C_Nieuwendijk_202%2C_Amsterdam%2C_bij_avond%2C_SK-A-3592.jpg/1280px-Etalage_Linkeretalage_met_verdiept_ingangsportiek_van_modemagazijn_Bahlmann_%26_Co%2C_Nieuwendijk_202%2C_Amsterdam%2C_bij_avond%2C_SK-A-3592.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Etalage_Linkeretalage_met_verdiept_ingangsportiek_van_modemagazijn_Bahlmann_%26_Co,_Nieuwendijk_202,_Amsterdam,_bij_avond,_SK-A-3592.jpg
+    license: Public domain
+    credit: Isaac Israëls
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q14545693
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q14545693
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q14545693
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q14545693
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q14545693
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q14545693

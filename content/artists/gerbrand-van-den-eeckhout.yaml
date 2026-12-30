@@ -1,0 +1,18 @@
+public_id: 143817
+name: Gerbrand van den Eeckhout
+given_name: Gerbrand
+family_name: van den Eeckhout
+birth: 1621-08-19
+death: 1674-09-29
+wikidata_id: Q550146
+metadata:
+  sources: [Wikidata Q550146 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q550146
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q550146

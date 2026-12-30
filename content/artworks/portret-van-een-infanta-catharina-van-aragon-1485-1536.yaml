@@ -1,0 +1,100 @@
+public_id: 144914
+title_lang: nl
+title: Portret van een infanta (Catharina van Aragon (1485-1536)?)
+names:
+  - lang: en
+    role: original
+    text: Portrait of an infant (Catherine of Aragon (1485-1536)?)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16329722
+  - lang: en
+    role: original
+    text: Portrait of an Infanta. Catherine of Aragon (?)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16329722
+  - lang: nl
+    role: original
+    text: Portret van een meisje
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16329722
+  - lang: fr
+    role: translation
+    text: Portrait d'une jeune fille
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16329722
+  - lang: de
+    role: translation
+    text: Porträt eines Mädchens
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16329722
+  - lang: it
+    role: translation
+    text: Ritratto di bambina
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16329722
+  - lang: es
+    role: translation
+    text: Retrato de una infanta. Catalina de Aragón (?)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16329722
+  - lang: ru
+    role: translation
+    text: Портрет девушки
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16329722
+creator: juan-de-flandes
+created: c. 1496
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [32, 22]
+institution: thyssen-bornemisza-museum
+inventory_number: 141 (1930.36)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/323
+wikidata_id: Q16329722
+metadata:
+  sources: [Wikidata Q16329722 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/catherine-of-aragon
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q16329722
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/An_Infanta_%28Catherine_of_Aragon%3F%29_by_Juan_de_Flandes.jpg/1280px-An_Infanta_%28Catherine_of_Aragon%3F%29_by_Juan_de_Flandes.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:An_Infanta_(Catherine_of_Aragon%3F)_by_Juan_de_Flandes.jpg
+    license: Public domain
+    credit: Juan de Flandes
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q16329722
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q16329722
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q16329722
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q16329722
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q16329722
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q16329722

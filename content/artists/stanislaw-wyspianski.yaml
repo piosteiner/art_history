@@ -1,0 +1,18 @@
+public_id: 144809
+name: Stanisław Wyspiański
+given_name: Stanisław
+family_name: Wyspiański
+birth: 1869-01-15
+death: 1907-11-28
+wikidata_id: Q312627
+metadata:
+  sources: [Wikidata Q312627 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q312627
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q312627

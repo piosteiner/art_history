@@ -1,0 +1,64 @@
+public_id: 145222
+title_lang: de
+title: Der Heilige Martin mit Bettler und dem Stifter Gottfried Werner von Zimmern
+names:
+  - lang: en
+    role: translation
+    text: Saint Martin with the beggar and the donor Gottfried Werner of Zimmern
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104522220
+creator: master-of-messkirch
+created: c. 1538
+created_span: uncertain
+materials: [softwood, mixed technique]
+dimensions: [166, 40]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2972"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Meister-von-Messkirch/Der-Heilige-Martin-mit-Bettler-und-dem-Stifter-Gottfried-Werner-von-Zimmern/1C4BC48A74D847E382E21CA63D503812/
+wikidata_id: Q104522220
+metadata:
+  sources: [Wikidata Q104522220 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/gottfried-werner-von-zimmern
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q104522220
+  - type: depicts_person
+    to: person/martin-of-tours
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q104522220
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/b2/Meister_von_Messkirch_-_Der_Heilige_Martin_mit_Bettler_und_dem_Stifter_Gottfried_Werner_von_Zimmern_-_2972_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Meister_von_Messkirch_-_Der_Heilige_Martin_mit_Bettler_und_dem_Stifter_Gottfried_Werner_von_Zimmern_-_2972_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Master of Messkirch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104522220
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104522220
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104522220
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104522220
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104522220
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104522220

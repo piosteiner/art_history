@@ -1,0 +1,16 @@
+public_id: 144576
+name: Kallavesi
+kind: natural
+location: [27.78333, 62.81667]
+wikidata_id: Q890532
+metadata:
+  sources: [Wikidata Q890532 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q890532
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q890532

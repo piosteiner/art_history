@@ -1,0 +1,97 @@
+public_id: 144841
+title_lang: nl
+title: De Raadskamer van het stadhuis in Amsterdam
+names:
+  - lang: en
+    role: original
+    text: The Council Chamber of the Amsterdam town hall
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5968050
+  - text: The Mayors' room in Amsterdam Town Hall
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5968050
+  - lang: en
+    role: original
+    text: The Council Chamber in Amsterdam Town Hall
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5968050
+  - lang: nl
+    role: original
+    text: Raadskamer in het stadhuis van Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5968050
+  - lang: fr
+    role: translation
+    text: La Chambre du conseil à l'hôtel de ville d'Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5968050
+  - lang: de
+    role: translation
+    text: Ratskammer im Amsterdamer Rathaus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5968050
+  - lang: es
+    role: translation
+    text: La sala del concejo del ayuntamiento de Ámsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5968050
+  - lang: ja
+    role: translation
+    text: アムステルダム市庁舎の評議会室
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5968050
+creator: pieter-de-hooch
+created: 1664
+materials: [oil paint, canvas]
+dimensions: [112.5, 99]
+institution: thyssen-bornemisza-museum
+inventory_number: 196 (1960.3)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/316
+wikidata_id: Q5968050
+metadata:
+  sources: [Wikidata Q5968050 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/royal-palace-of-amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q5968050
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Pieter_de_Hooch_-_The_Council_Chamber_in_Amsterdam_Town_Hall_-_WGA11710.jpg/1280px-Pieter_de_Hooch_-_The_Council_Chamber_in_Amsterdam_Town_Hall_-_WGA11710.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pieter_de_Hooch_-_The_Council_Chamber_in_Amsterdam_Town_Hall_-_WGA11710.jpg
+    license: Public domain
+    credit: Pieter de Hooch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q5968050
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q5968050
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q5968050
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q5968050
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q5968050
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q5968050

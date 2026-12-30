@@ -1,0 +1,18 @@
+public_id: 143811
+name: Rachel Ruysch
+given_name: Rachel
+family_name: Ruysch
+birth: 1664-06-03
+death: 1750-08-12
+wikidata_id: Q234385
+metadata:
+  sources: [Wikidata Q234385 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q234385
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q234385

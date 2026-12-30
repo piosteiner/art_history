@@ -1,0 +1,112 @@
+public_id: 143765
+title_lang: nl
+title: Maria met Jezus en vier heilige maagden
+names:
+  - lang: en
+    role: original
+    text: The Virgin and Child with Four Holy Virgines
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320997
+  - lang: en
+    role: original
+    text: The Virgin and Child with Four Holy Virgins
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320997
+  - lang: fr
+    role: translation
+    text: La Vierge et l'Enfant avec Quatre Saintes Vierges
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320997
+  - lang: de
+    role: translation
+    text: Madonna zwischen vier heiligen Frauen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320997
+  - lang: it
+    role: translation
+    text: Madonna tra le sante vergini
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320997
+creator: master-of-the-virgo-inter-virgines
+created: 1490s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [123.1, 101.1]
+institution: rijksmuseum
+inventory_number: SK-A-501
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-501
+wikidata_id: Q17320997
+metadata:
+  sources: [Wikidata Q17320997 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/northern-low-countries
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17320997
+  - type: depicts_person
+    to: person/catherine-of-alexandria
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17320997
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17320997
+  - type: depicts_person
+    to: person/saint-barbara
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17320997
+  - type: depicts_person
+    to: person/saint-cecilia
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17320997
+  - type: depicts_person
+    to: person/saint-ursula
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17320997
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Maria_met_Jezus_en_vier_heilige_maagden_Rijksmuseum_SK-A-501.jpeg/1280px-Maria_met_Jezus_en_vier_heilige_maagden_Rijksmuseum_SK-A-501.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Maria_met_Jezus_en_vier_heilige_maagden_Rijksmuseum_SK-A-501.jpeg
+    license: Public domain
+    credit: Master of the Virgo inter Virgines
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17320997
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17320997
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17320997
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17320997
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17320997
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17320997

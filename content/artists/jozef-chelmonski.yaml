@@ -1,0 +1,18 @@
+public_id: 144670
+name: Józef Chełmoński
+given_name: Józef
+family_name: Chełmoński
+birth: 1849-11-07
+death: 1914-04-06
+wikidata_id: Q983949
+metadata:
+  sources: [Wikidata Q983949 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q983949
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q983949

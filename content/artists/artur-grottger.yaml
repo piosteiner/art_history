@@ -1,0 +1,18 @@
+public_id: 144684
+name: Artur Grottger
+given_name: Artur
+family_name: Grottger
+birth: 1837-11-11
+death: 1867-12-13
+wikidata_id: Q714401
+metadata:
+  sources: [Wikidata Q714401 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q714401
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q714401

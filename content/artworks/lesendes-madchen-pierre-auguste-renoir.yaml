@@ -1,0 +1,62 @@
+public_id: 145063
+title_lang: de
+title: Lesendes Mädchen
+names:
+  - lang: en
+    role: original
+    text: Reading Girl
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19820269
+  - lang: en
+    role: original
+    text: Young Girl Reading
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19820269
+  - lang: fr
+    role: translation
+    text: Jeune Fille lisant
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19820269
+creator: pierre-auguste-renoir
+created: 1886
+materials: [oil paint, canvas]
+dimensions: [55.5, 46.5]
+institution: stadelsches-kunstinstitut
+inventory_number: SG 177
+web_url: https://www.staedelmuseum.de/go/ds/sg177
+wikidata_id: Q19820269
+metadata:
+  sources: [Wikidata Q19820269 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Renoir_Lesendes_M%C3%A4dchen%40St%C3%A4del_Museum_Frankfurt20170818.jpg/1280px-Renoir_Lesendes_M%C3%A4dchen%40St%C3%A4del_Museum_Frankfurt20170818.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Renoir_Lesendes_M%C3%A4dchen@St%C3%A4del_Museum_Frankfurt20170818.jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19820269
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19820269
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19820269
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19820269
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19820269
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19820269

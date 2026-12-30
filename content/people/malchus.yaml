@@ -1,0 +1,16 @@
+public_id: 143796
+name: Malchus
+kind: person
+death: 1/100
+wikidata_id: Q726674
+metadata:
+  sources: [Wikidata Q726674 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q726674
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q726674

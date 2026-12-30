@@ -1,0 +1,56 @@
+public_id: 144928
+title_lang: nl
+title: New York City 3 (unfinished)
+names:
+  - lang: en
+    role: original
+    text: New York City, 3 (unfinished)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713089
+  - lang: es
+    role: translation
+    text: New York City, 3 (inacabado)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713089
+creator: piet-mondrian
+created: 1941
+materials: [oil paint, pencil, chalk stick, canvas]
+dimensions: [116.8, 110.5]
+institution: thyssen-bornemisza-museum
+inventory_number: 679 (1983.17)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/908
+wikidata_id: Q21713089
+metadata:
+  sources: [Wikidata Q21713089 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Mondrian_-_New_York_City%2C_3_%28unfinished%29%2C_1941.jpg/1280px-Mondrian_-_New_York_City%2C_3_%28unfinished%29%2C_1941.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Mondrian_-_New_York_City,_3_(unfinished),_1941.jpg
+    license: Public domain
+    credit: Piet Mondrian
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21713089
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21713089
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21713089
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21713089
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21713089
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21713089

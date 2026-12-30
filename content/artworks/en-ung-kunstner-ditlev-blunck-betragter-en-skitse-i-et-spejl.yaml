@@ -1,0 +1,93 @@
+public_id: 144032
+title_lang: da
+title: En ung kunstner (Ditlev Blunck) betragter en skitse i et spejl
+names:
+  - lang: en
+    role: original
+    text: A Young Artist (Ditlev Blunck) Examining a Sketch in a Mirror
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278308
+  - lang: nl
+    role: translation
+    text: Een jonge kunstenaar (Ditlev Blunck) bekijkt een schets in een spiegel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278308
+  - lang: fr
+    role: translation
+    text: Un jeune artiste (Ditlev Blunck) examinant un dessin dans un miroir
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278308
+  - lang: de
+    role: translation
+    text: Ein junger Künstler (Ditlev Blunck)  püft seine Skizze im Spiegel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278308
+  - lang: it
+    role: translation
+    text: Un giovane artista (Ditlev Blunck) esamina uno schizzo allo specchio
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278308
+  - lang: es
+    role: translation
+    text: Un joven artista (Ditlev Blunck) observa un boceto en un espejo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278308
+  - lang: ru
+    role: translation
+    text: Молодой художник (Детлеф Блунк) смотрит на эскиз через зеркало
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278308
+creator: wilhelm-bendz
+created: 1826
+materials: [oil paint, canvas]
+dimensions: [98, 85]
+institution: statens-museum-for-kunst
+inventory_number: KMS280
+web_url: https://collection.smk.dk/#/detail/KMS280
+wikidata_id: Q20278308
+metadata:
+  sources: [Wikidata Q20278308 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/ditlev-blunck
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20278308
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Wilhelm_Bendz_-_Ung_kunstner_%28Ditlev_Blunck_betragter_en_skitse_i_et_spejl%29.jpg/1280px-Wilhelm_Bendz_-_Ung_kunstner_%28Ditlev_Blunck_betragter_en_skitse_i_et_spejl%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Wilhelm_Bendz_-_Ung_kunstner_(Ditlev_Blunck_betragter_en_skitse_i_et_spejl).jpg
+    license: Public domain
+    credit: Wilhelm Bendz
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20278308
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20278308
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20278308
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20278308
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20278308
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20278308

@@ -1,0 +1,57 @@
+public_id: 143999
+title_lang: en
+title: Alice
+names:
+  - lang: ko
+    role: translation
+    text: 앨리스 (그림)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4062416
+  - lang: ru
+    role: translation
+    text: Алиса
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4062416
+creator: amedeo-modigliani
+created: c. 1918
+created_span: uncertain
+materials: [oil paint]
+dimensions: [78.5, 39]
+institution: statens-museum-for-kunst
+inventory_number: KMSr145
+web_url: http://www.smk.dk/udforsk-kunsten/soeg-i-smk/#/detail/KMSr145
+wikidata_id: Q4062416
+metadata:
+  sources: [Wikidata Q4062416 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Alice_%28Amedeo_Modigliani%29.jpg/1280px-Alice_%28Amedeo_Modigliani%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Alice_(Amedeo_Modigliani).jpg
+    license: Public domain
+    credit: Amedeo Modigliani
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q4062416
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q4062416
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q4062416
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q4062416
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q4062416
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q4062416

@@ -1,0 +1,16 @@
+public_id: 143876
+name: Dam Square
+kind: street
+location: [4.89278, 52.37306]
+wikidata_id: Q839050
+metadata:
+  sources: [Wikidata Q839050 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q839050
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q839050

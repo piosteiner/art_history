@@ -1,0 +1,81 @@
+public_id: 144496
+title_lang: fi
+title: Kaarle-herttua herjaa Klaus Flemingin ruumista
+names:
+  - lang: en
+    role: original
+    text: Duke Karl Insulting the Corpse of Klaus Fleming
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q10522764
+  - lang: sv
+    role: original
+    text: Hertig Karl, skymfande Klas Flemings lik
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q10522764
+  - lang: de
+    role: translation
+    text: Herzog Karl schmäht den Leichnam von Klas Fleming
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q10522764
+creator: albert-edelfelt
+created: 1878
+materials: [oil paint, canvas]
+dimensions: [157, 202]
+institution: finnish-national-gallery
+inventory_number: A I 212
+web_url: http://kokoelmat.fng.fi/app?si=A+I+212
+wikidata_id: Q10522764
+metadata:
+  sources: [Wikidata Q10522764 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/charles-ix-of-sweden
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q10522764
+  - type: depicts_person
+    to: person/ebba-stenbock
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q10522764
+  - type: depicts_person
+    to: person/klaus-fleming
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q10522764
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Albert_Edelfelt_-_Duke_Karl_Insulting_the_Corpse_of_Klas_Fleming.jpg/1280px-Albert_Edelfelt_-_Duke_Karl_Insulting_the_Corpse_of_Klas_Fleming.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Duke_Karl_Insulting_the_Corpse_of_Klas_Fleming.jpg
+    license: Public domain
+    credit: Albert Edelfelt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q10522764
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q10522764
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q10522764
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q10522764
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q10522764
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q10522764

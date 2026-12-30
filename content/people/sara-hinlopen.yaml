@@ -1,0 +1,23 @@
+public_id: 143989
+name: Sara Hinlopen
+given_name: Sara
+family_name: Hinlopen
+kind: person
+birth: 1689
+death: 1775
+wikidata_id: Q116046760
+metadata:
+  sources: [Wikidata Q116046760 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q116046760
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q116046760
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q116046760

@@ -1,0 +1,63 @@
+public_id: 144392
+title_lang: nl
+title: Stilleven met perziken en druiven
+names:
+  - lang: en
+    role: original
+    text: Still Life with Peaches and Grapes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276060
+  - lang: fr
+    role: translation
+    text: Nature morte aux pêches et aux raisins
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276060
+creator: abraham-van-calraet
+created: 1680
+materials: [oil paint, canvas]
+dimensions: [89, 73]
+institution: mauritshuis
+inventory_number: "754"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/stilleven-met-perziken-en-druiven-754/
+wikidata_id: Q17276060
+metadata:
+  sources: [Wikidata Q17276060 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17276060
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Abraham_van_Calraet_-_Still_Life_with_Peaches_and_Grapes_-_754_-_Mauritshuis.jpg/1280px-Abraham_van_Calraet_-_Still_Life_with_Peaches_and_Grapes_-_754_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Abraham_van_Calraet_-_Still_Life_with_Peaches_and_Grapes_-_754_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Abraham van Calraet
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276060
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276060
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276060
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276060
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276060
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276060

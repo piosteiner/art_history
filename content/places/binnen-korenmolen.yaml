@@ -1,0 +1,16 @@
+public_id: 143555
+name: Binnen korenmolen
+kind: site
+location: [5.34713, 51.96987]
+wikidata_id: Q50348747
+metadata:
+  sources: [Wikidata Q50348747 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q50348747
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q50348747

@@ -1,0 +1,82 @@
+public_id: 144731
+title_lang: pl
+title: Portret Jana III Sobieskiego (1629-1696), króla Polski
+names:
+  - lang: en
+    role: original
+    text: Portrait of John III Sobieski (1629–1696), King of Poland
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22340921
+  - lang: en
+    role: original
+    text: Portrait of John III Sobieski in Roman costume.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22340921
+  - lang: nl
+    role: translation
+    text: Portret van Jan III Sobieski (1629-1696)  in Romeins kostuum
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22340921
+  - lang: fr
+    role: translation
+    text: Portrait de Jean III Sobieski en costume romain.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22340921
+  - lang: de
+    role: translation
+    text: Porträt von Johann III. Sobieski in römischer Tracht.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22340921
+creator: daniel-schultz
+created: 1680s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [139.5, 113]
+institution: national-museum-in-warsaw
+inventory_number: MP 4377
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=24847
+wikidata_id: Q22340921
+metadata:
+  sources: [Wikidata Q22340921 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/john-iii-sobieski
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q22340921
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Schultz_John_III_Sobieski.jpg/1280px-Schultz_John_III_Sobieski.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Schultz_John_III_Sobieski.jpg
+    license: Public domain
+    credit: Attributed to Daniel Schultz / Possibly Andreas Stech
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q22340921
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q22340921
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q22340921
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q22340921
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q22340921
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q22340921

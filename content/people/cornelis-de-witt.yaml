@@ -1,0 +1,23 @@
+public_id: 143647
+name: Cornelis de Witt
+given_name: Cornelis
+family_name: de Witt
+kind: person
+birth: 1623-06-15
+death: 1672-08-20
+wikidata_id: Q249292
+metadata:
+  sources: [Wikidata Q249292 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q249292
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q249292
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q249292

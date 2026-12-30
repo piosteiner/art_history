@@ -1,0 +1,45 @@
+public_id: 144622
+title_lang: fi
+title: Maria Hagelstam (Marie von Heiroth, o.s. Djakoffsky)
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Marie Hagelstam (von Heiroth)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18346887
+creator: albert-edelfelt
+created: 1899
+dimensions: [14.8, 19.3]
+institution: finnish-national-gallery
+inventory_number: A II 771:10
+web_url: http://kokoelmat.fng.fi/app?si=A+II+771%3A10
+wikidata_id: Q18346887
+metadata:
+  sources: [Wikidata Q18346887 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/6b/Mascha_Djakoffsky.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Mascha_Djakoffsky.jpg
+    license: Public domain
+    credit: Albert Edelfelt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18346887
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18346887
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18346887
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18346887
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18346887

@@ -1,0 +1,57 @@
+public_id: 144373
+title_lang: nl
+title: Achilles wordt ontdekt tussen de dochters van Lycomedes
+names:
+  - lang: en
+    role: original
+    text: Achilles Discovered among the Daughters of Lycomedes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275778
+  - lang: fr
+    role: translation
+    text: Achille reconnu parmi les filles de Lycomède
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275778
+creator: gerard-de-lairesse
+created: c. 1685
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [138, 190]
+institution: mauritshuis
+inventory_number: "82"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/achilles-wordt-ontdekt-tussen-de-dochters-van-lycomedes-82/
+wikidata_id: Q17275778
+metadata:
+  sources: [Wikidata Q17275778 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Gerard_de_Lairesse_-_Achilles_Discovered_among_the_Daughters_of_Lycomedes_-_82_-_Mauritshuis.jpg/1280px-Gerard_de_Lairesse_-_Achilles_Discovered_among_the_Daughters_of_Lycomedes_-_82_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gerard_de_Lairesse_-_Achilles_Discovered_among_the_Daughters_of_Lycomedes_-_82_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Gerard de Lairesse
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275778
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275778
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275778
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275778
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275778
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275778

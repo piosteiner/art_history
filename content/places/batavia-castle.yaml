@@ -1,0 +1,16 @@
+public_id: 143650
+name: Batavia Castle
+kind: site
+location: [106.81139, -6.1275]
+wikidata_id: Q2586938
+metadata:
+  sources: [Wikidata Q2586938 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2586938
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q2586938

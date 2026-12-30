@@ -1,0 +1,18 @@
+public_id: 145241
+name: Bartholomeus Breenbergh
+given_name: Bartholomeus
+family_name: Breenbergh
+birth: 1598-11
+death: 1657-10
+wikidata_id: Q809318
+metadata:
+  sources: [Wikidata Q809318 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q809318
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q809318

@@ -1,0 +1,62 @@
+public_id: 143934
+title_lang: nl
+title: Portret van Willem George Frederik van Oranje-Nassau (1774-1799)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Willem George Frederik van Oranje-Nassau (1774-1799)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320887
+  - lang: en
+    role: original
+    text: Willem George Frederik (Frederik; 1774-99), prince of Oranje-Nassau. Son of prince Willem V
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320887
+  - lang: nl
+    role: original
+    text: Willem George Frederik (Frederik; 1774-99), prins van Oranje-Nassau. Zoon van prins Willem V
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320887
+creator: johann-friedrich-august-tischbein
+created: 1788
+materials: [pastel crayon, parchment]
+dimensions: [60.5, 49]
+institution: rijksmuseum
+inventory_number: SK-A-414
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-414
+wikidata_id: Q17320887
+metadata:
+  sources: [Wikidata Q17320887 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Willem_George_Frederik_%28Frederik_1774-99%29%2C_prins_van_Oranje-Nassau._Zoon_van_prins_Willem_V%2C_SK-A-414.jpg/1280px-Willem_George_Frederik_%28Frederik_1774-99%29%2C_prins_van_Oranje-Nassau._Zoon_van_prins_Willem_V%2C_SK-A-414.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Willem_George_Frederik_(Frederik_1774-99),_prins_van_Oranje-Nassau._Zoon_van_prins_Willem_V,_SK-A-414.jpg
+    license: CC0
+    credit: Johann Friedrich August Tischbein
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17320887
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17320887
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17320887
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17320887
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17320887
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17320887

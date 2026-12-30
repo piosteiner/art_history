@@ -1,0 +1,23 @@
+public_id: 144662
+name: Heinrich von Plauen
+given_name: Heinrich
+family_name: von Plauen
+kind: person
+birth: c. 1370
+death: 1429-11-18
+wikidata_id: Q221559
+metadata:
+  sources: [Wikidata Q221559 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q221559
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q221559
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q221559

@@ -1,0 +1,18 @@
+public_id: 143787
+name: Maud Franklin
+given_name: Maud
+family_name: Franklin
+birth: 1857-01-09
+death: 1939-11-18
+wikidata_id: Q6792221
+metadata:
+  sources: [Wikidata Q6792221 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q6792221
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q6792221

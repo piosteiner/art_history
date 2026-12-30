@@ -1,0 +1,62 @@
+public_id: 144559
+title_lang: fi
+title: Lumisia männyntaimia
+names:
+  - lang: en
+    role: original
+    text: Snow-Covered Pine Saplings
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11883750
+  - lang: sv
+    role: original
+    text: Snötäckta tallplantor
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11883750
+  - lang: fr
+    role: translation
+    text: Jeunes pins couverts
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11883750
+creator: pekka-halonen
+created: 1899
+materials: [tempera, canvas]
+dimensions: [44.5, 29.5]
+institution: finnish-national-gallery
+inventory_number: A V 4439
+web_url: http://kokoelmat.fng.fi/app?si=A+V+4439
+wikidata_id: Q11883750
+metadata:
+  sources: [Wikidata Q11883750 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Pekka_Halonen_-_Snow-Covered_Pine_Saplings_-_Google_Art_Project.jpg/1280px-Pekka_Halonen_-_Snow-Covered_Pine_Saplings_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pekka_Halonen_-_Snow-Covered_Pine_Saplings_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Pekka Halonen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11883750
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11883750
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11883750
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11883750
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11883750
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11883750

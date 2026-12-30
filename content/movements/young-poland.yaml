@@ -1,0 +1,16 @@
+public_id: 144669
+name: Young Poland
+kind: movement
+period: 1890
+wikidata_id: Q1133329
+metadata:
+  sources: [Wikidata Q1133329 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1133329
+  period:
+    - accessed: 2026-12-29
+      property: P580
+      wikidata: Q1133329

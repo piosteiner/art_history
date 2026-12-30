@@ -1,0 +1,23 @@
+public_id: 144398
+name: Floris van Egmont
+given_name: Floris
+family_name: van Egmont
+kind: person
+birth: 1470
+death: 1539-10-25
+wikidata_id: Q560758
+metadata:
+  sources: [Wikidata Q560758 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q560758
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q560758
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q560758

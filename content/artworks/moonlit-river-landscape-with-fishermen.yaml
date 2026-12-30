@@ -1,0 +1,51 @@
+public_id: 143960
+title_lang: en
+title: Moonlit River Landscape with Fishermen
+names:
+  - lang: es
+    role: original
+    text: Paisaje fluvial a la luz de la luna con pescadores
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q107482955
+creator: hendrick-avercamp
+created: c. 1625
+created_span: uncertain
+materials: [ink, paper]
+dimensions: [14.4, 19.5]
+institution: rijksmuseum
+inventory_number: RP-T-1948-397
+web_url: https://www.rijksmuseum.nl/en/collection/RP-T-1948-397
+wikidata_id: Q107482955
+metadata:
+  sources: [Wikidata Q107482955 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Vissers_bij_maanlicht%2C_RP-T-1948-397.jpg/1280px-Vissers_bij_maanlicht%2C_RP-T-1948-397.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vissers_bij_maanlicht,_RP-T-1948-397.jpg
+    license: CC0
+    credit: Hendrick Avercamp
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q107482955
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q107482955
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q107482955
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q107482955
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q107482955
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q107482955

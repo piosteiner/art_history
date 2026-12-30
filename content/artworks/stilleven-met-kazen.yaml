@@ -1,0 +1,76 @@
+public_id: 143799
+title_lang: nl
+title: Stilleven met kazen
+names:
+  - lang: en
+    role: original
+    text: Still Life with Cheese
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2349645
+  - lang: fr
+    role: translation
+    text: Nature morte aux fromages
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2349645
+  - lang: de
+    role: translation
+    text: Stillleben mit Käse
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2349645
+  - lang: it
+    role: translation
+    text: Natura morta con formaggi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2349645
+creator: floris-van-dyck
+created: c. 1615
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [82.2, 111.2]
+institution: rijksmuseum
+inventory_number: SK-A-4821
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4821
+wikidata_id: Q2349645
+metadata:
+  sources: [Wikidata Q2349645 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: artwork/yablonska-bread
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2349645
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Floris_Claesz._van_Dijck_-_Stilleven_met_kazen_-_SK-A-4821_-_Rijksmuseum.jpg/1280px-Floris_Claesz._van_Dijck_-_Stilleven_met_kazen_-_SK-A-4821_-_Rijksmuseum.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Floris_Claesz._van_Dijck_-_Stilleven_met_kazen_-_SK-A-4821_-_Rijksmuseum.jpg
+    license: Public domain
+    credit: Floris van Dyck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q2349645
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q2349645
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q2349645
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q2349645
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q2349645
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q2349645

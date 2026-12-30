@@ -1,0 +1,68 @@
+public_id: 143812
+title_lang: nl
+title: Stilleven met bloemen op een marmeren tafelblad
+names:
+  - lang: en
+    role: original
+    text: Still Life with Flowers on a Marble Tabletop
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17328421
+  - lang: en
+    role: original
+    text: Still Life with Flowers on a Marble Slab
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17328421
+  - lang: fr
+    role: translation
+    text: Nature morte avec fleurs sur une table de marbre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17328421
+  - lang: ja
+    role: translation
+    text: 大理石板上の花の静物
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17328421
+creator: rachel-ruysch
+created: 1716
+materials: [canvas, oil paint]
+dimensions: [48.5, 39.5]
+institution: rijksmuseum
+inventory_number: SK-A-2338
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2338
+wikidata_id: Q17328421
+metadata:
+  sources: [Wikidata Q17328421 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rachel_Ruysch_-_Still_life_with_flowers_on_a_marble_tabletop.jpg/1280px-Rachel_Ruysch_-_Still_life_with_flowers_on_a_marble_tabletop.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rachel_Ruysch_-_Still_life_with_flowers_on_a_marble_tabletop.jpg
+    license: Public domain
+    credit: Rachel Ruysch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17328421
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17328421
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17328421
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17328421
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17328421
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17328421

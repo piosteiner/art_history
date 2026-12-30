@@ -1,0 +1,18 @@
+public_id: 144360
+name: Willem van Haecht
+given_name: Willem
+family_name: van Haecht
+birth: 1593-11-07
+death: 1637-07-12
+wikidata_id: Q2313990
+metadata:
+  sources: [Wikidata Q2313990 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2313990
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2313990

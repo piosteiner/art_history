@@ -1,0 +1,42 @@
+public_id: 144819
+title: Krajobraz z tęczą
+creator: jozef-janowski
+created: 1901
+materials: [pastel crayon, paper]
+dimensions: [43, 62.5]
+institution: national-museum-in-warsaw
+inventory_number: "807"
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=28965
+wikidata_id: Q29545293
+metadata:
+  sources: [Wikidata Q29545293 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/J%C3%B3zef_Janowski_-_Krajobraz_z_t%C4%99cz%C4%85.jpg/1280px-J%C3%B3zef_Janowski_-_Krajobraz_z_t%C4%99cz%C4%85.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:J%C3%B3zef_Janowski_-_Krajobraz_z_t%C4%99cz%C4%85.jpg
+    license: Public domain
+    credit: Creator:Józef Janowski
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q29545293
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q29545293
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q29545293
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q29545293
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q29545293
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q29545293

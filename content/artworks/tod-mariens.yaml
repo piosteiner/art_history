@@ -1,0 +1,45 @@
+public_id: 145189
+title_lang: de
+title: Tod Mariens
+creator: meister-von-sigmaringen
+created: 1510/1520
+created_label: c. 16th century
+created_span: uncertain
+materials: [mixed technique, fir panel]
+dimensions: [36.5, 69.8]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "56"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Meister-von-Sigmaringen/Tod-Mariens/4AE9F13742956C483E25E09ED1B608CD/
+wikidata_id: Q104529413
+metadata:
+  sources: [Wikidata Q104529413 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/cf/Meister_von_Sigmaringen_-_Tod_Mariens_-_56_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Meister_von_Sigmaringen_-_Tod_Mariens_-_56_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Hans Strüb / Meister von Sigmaringen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104529413
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104529413
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104529413
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104529413
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104529413
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104529413

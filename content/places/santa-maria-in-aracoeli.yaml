@@ -1,0 +1,16 @@
+public_id: 144065
+name: Santa Maria in Aracoeli
+kind: building
+location: [12.48333, 41.89389]
+wikidata_id: Q318660
+metadata:
+  sources: [Wikidata Q318660 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q318660
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q318660

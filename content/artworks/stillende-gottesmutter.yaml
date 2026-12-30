@@ -1,0 +1,87 @@
+public_id: 145119
+title_lang: de
+title: Stillende Gottesmutter
+names:
+  - lang: en
+    role: original
+    text: Madonna and Child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508793
+  - lang: fr
+    role: original
+    text: Vierge à l'Enfant
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508793
+  - text: "The Flémalle Panel: Madonna and Child"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508793
+  - lang: nl
+    role: translation
+    text: "Maria met kind aan de borst (op de achterzijde: Mater Dolorosa, daterend uit de 17de eeuw)"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508793
+  - lang: fr
+    role: original
+    text: "Panneaux de Flémalle : Vierge debout"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508793
+creator: robert-campin
+created: 1428/1430
+created_label: c. 15th century
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [160, 68]
+institution: stadelsches-kunstinstitut
+inventory_number: "939"
+web_url: https://sammlung.staedelmuseum.de/en/work/madonna-and-child
+wikidata_id: Q18508793
+metadata:
+  sources: [Wikidata Q18508793 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18508793
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18508793
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e2/Madonna-and-child-1823.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Madonna-and-child-1823.jpg
+    license: Public domain
+    credit: Robert Campin
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18508793
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18508793
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18508793
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18508793
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18508793
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18508793

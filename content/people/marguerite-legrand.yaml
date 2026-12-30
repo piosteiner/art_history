@@ -1,0 +1,23 @@
+public_id: 144973
+name: Marguerite Legrand
+given_name: Marguerite
+family_name: Legrand
+kind: person
+birth: 1856
+death: 1879
+wikidata_id: Q118396158
+metadata:
+  sources: [Wikidata Q118396158 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q118396158
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q118396158
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q118396158

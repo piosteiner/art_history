@@ -1,0 +1,75 @@
+public_id: 145192
+title_lang: de
+title: Kreuztragung Christi
+names:
+  - lang: en
+    role: original
+    text: Carrying the cross
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104529524
+  - text: Christ Bearing the Cross
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104529524
+  - lang: en
+    role: original
+    text: "Tauberbischofsheim altarpiece: Christ Carrying the Cross"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104529524
+  - lang: de
+    role: original
+    text: "Tauberbischofsheimer Altar: Kreuztragung Christi"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104529524
+creator: matthias-grunewald
+created: 1523/1524
+created_label: c. 1520s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [195.5, 152.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "993"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Matthias-Grünewald/Kreuztragung-Christi/B5671BFA442BBD3147C3118CEF1AB0BD/
+wikidata_id: Q104529524
+metadata:
+  sources: [Wikidata Q104529524 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q104529524
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mathis_Gothart_Gr%C3%BCnewald_060.jpg/1280px-Mathis_Gothart_Gr%C3%BCnewald_060.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Mathis_Gothart_Gr%C3%BCnewald_060.jpg
+    license: Public domain
+    credit: Matthias Grünewald
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104529524
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104529524
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104529524
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104529524
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104529524
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104529524

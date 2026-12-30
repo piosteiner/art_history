@@ -1,0 +1,91 @@
+public_id: 143614
+title_lang: nl
+title: Interieur van de Sint-Odulphuskerk in Assendelft
+names:
+  - lang: en
+    role: original
+    text: Interior of the Sint-Odulphuskerk in Assendelft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q10303119
+  - text: Interior of the St. Odulphuskerk in Assendelft seen from the choir
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q10303119
+  - lang: fr
+    role: translation
+    text: Intérieur de la Sint-Odulphuskerk Assendelft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q10303119
+  - lang: de
+    role: translation
+    text: Das Innere der Sint Odulphuskerk zu Assendelft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q10303119
+  - lang: it
+    role: translation
+    text: L’interno della chiesa di Sant’Odolfo a Assendelft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q10303119
+  - lang: ja
+    role: translation
+    text: アッセンデルフトの聖オドゥルフス教会の内部
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q10303119
+  - lang: ru
+    role: translation
+    text: Интерьер церкви Св. Одульфа в Ассенделфте
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q10303119
+creator: pieter-jansz-saenredam
+created: 1649
+materials: [oil paint, panel]
+dimensions: [49.6, 75]
+institution: rijksmuseum
+inventory_number: SK-C-217
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-217
+wikidata_id: Q10303119
+metadata:
+  sources: [Wikidata Q10303119 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/sint-odulphuskerk
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q10303119
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Interieur_van_de_Sint-Odulphuskerk_in_Assendelft_Rijksmuseum_SK-C-217.jpeg/1280px-Interieur_van_de_Sint-Odulphuskerk_in_Assendelft_Rijksmuseum_SK-C-217.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Interieur_van_de_Sint-Odulphuskerk_in_Assendelft_Rijksmuseum_SK-C-217.jpeg
+    license: Public domain
+    credit: Pieter Jansz. Saenredam
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q10303119
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q10303119
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q10303119
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q10303119
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q10303119
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q10303119

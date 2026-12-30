@@ -1,0 +1,18 @@
+public_id: 143976
+name: Madeleine Françoise Basseporte
+given_name: Madeleine Françoise
+family_name: Basseporte
+birth: 1701-04-28
+death: 1780-09-06
+wikidata_id: Q452289
+metadata:
+  sources: [Wikidata Q452289 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q452289
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q452289

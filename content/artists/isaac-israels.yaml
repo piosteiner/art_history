@@ -1,0 +1,18 @@
+public_id: 143594
+name: Isaac Israëls
+given_name: Isaac
+family_name: Israëls
+birth: 1865-02-03
+death: 1934-10-07
+wikidata_id: Q979534
+metadata:
+  sources: [Wikidata Q979534 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q979534
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q979534

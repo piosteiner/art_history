@@ -1,0 +1,47 @@
+public_id: 144131
+title_lang: da
+title: '"Koncert". Kunstnerens børn og deres legekammerater'
+names:
+  - lang: en
+    role: translation
+    text: "A Concert: The Artist's Children and their Playmates"
+creator: otto-carl-bentzon-haslund
+created: 1887
+materials: [oil paint, canvas]
+dimensions: [126.5, 153]
+institution: statens-museum-for-kunst
+inventory_number: KMS1306
+web_url: https://collection.smk.dk/#/en/detail/KMS1306
+wikidata_id: Q20268546
+metadata:
+  sources: [Wikidata Q20268546 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Otto_Haslund_-_A_Concert%2C_The_Artist%27s_Children_and_their_Playmates_-_KMS1306_-_Statens_Museum_for_Kunst.jpg/1280px-Otto_Haslund_-_A_Concert%2C_The_Artist%27s_Children_and_their_Playmates_-_KMS1306_-_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Otto_Haslund_-_A_Concert,_The_Artist%27s_Children_and_their_Playmates_-_KMS1306_-_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Otto Carl Bentzon Haslund
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20268546
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20268546
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20268546
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20268546
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20268546
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20268546

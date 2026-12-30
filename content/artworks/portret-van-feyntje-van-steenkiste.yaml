@@ -1,0 +1,81 @@
+public_id: 143724
+title_lang: nl
+title: Portret van Feyntje van Steenkiste
+names:
+  - lang: en
+    role: original
+    text: Portrait of Feyntje van Steenkiste
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342917
+  - lang: fr
+    role: translation
+    text: Portrait de Feyna van Steenkiste (....-1640)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342917
+  - lang: de
+    role: translation
+    text: Porträt von Feyntje van Steenkiste
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342917
+  - lang: ja
+    role: translation
+    text: フェインチェ・ファン・ステーンキステの肖像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342917
+  - lang: ru
+    role: translation
+    text: Портрет Фейнтье ван Стенкисте
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342917
+creator: frans-hals
+created: 1635
+materials: [canvas, oil paint]
+dimensions: [123, 93]
+institution: rijksmuseum
+inventory_number: SK-C-557
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-557
+wikidata_id: Q17342917
+metadata:
+  sources: [Wikidata Q17342917 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17342917
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/31/Frans_Hals_-_Feyntje_van_Steenkiste_-_WGA11127.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Feyntje_van_Steenkiste_-_WGA11127.jpg
+    license: Public domain
+    credit: Frans Hals
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17342917
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17342917
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17342917
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17342917
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17342917
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17342917

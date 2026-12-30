@@ -1,0 +1,18 @@
+public_id: 144487
+name: Werner Holmberg
+given_name: Werner
+family_name: Holmberg
+birth: 1830-11-01
+death: 1860-09-24
+wikidata_id: Q432296
+metadata:
+  sources: [Wikidata Q432296 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q432296
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q432296

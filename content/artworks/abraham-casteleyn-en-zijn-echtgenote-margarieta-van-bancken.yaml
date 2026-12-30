@@ -1,0 +1,81 @@
+public_id: 143739
+title_lang: nl
+title: Abraham Casteleyn en zijn echtgenote Margarieta van Bancken
+names:
+  - lang: en
+    role: original
+    text: Abraham Casteleyn and his Wife, Margarieta van Bancken
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334134
+  - lang: ja
+    role: translation
+    text: ハールレムの印刷業者アブラハム・カステレインとその妻マルガリエータ・ファン・バンケン
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334134
+creator: jan-de-bray
+created: 1663
+materials: [canvas, oil paint]
+dimensions: [83, 106.5]
+institution: rijksmuseum
+inventory_number: SK-A-3280
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3280
+wikidata_id: Q17334134
+metadata:
+  sources: [Wikidata Q17334134 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17334134
+  - type: depicts_person
+    to: artist/abraham-casteleyn
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17334134
+  - type: depicts_person
+    to: person/laurens-jansz-coster
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17334134
+  - type: depicts_person
+    to: person/margaretha-van-bancken
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17334134
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Abraham_Casteleyn_en_zijn_echtgenote_Margarieta_van_Bancken_Rijksmuseum_SK-A-3280.jpeg/1280px-Abraham_Casteleyn_en_zijn_echtgenote_Margarieta_van_Bancken_Rijksmuseum_SK-A-3280.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Abraham_Casteleyn_en_zijn_echtgenote_Margarieta_van_Bancken_Rijksmuseum_SK-A-3280.jpeg
+    license: Public domain
+    credit: Jan de Bray
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17334134
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17334134
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17334134
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17334134
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17334134
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17334134

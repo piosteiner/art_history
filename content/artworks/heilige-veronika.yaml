@@ -1,0 +1,86 @@
+public_id: 145118
+title_lang: de
+title: Heilige Veronika
+names:
+  - lang: en
+    role: original
+    text: Saint Veronica
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508790
+  - lang: fr
+    role: original
+    text: Sainte Véronique
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508790
+  - text: "The Flémalle Panel: Saint Veronica"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508790
+  - text: St. Veronica
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508790
+  - lang: nl
+    role: translation
+    text: De H. Veronica met de zweetdoek
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508790
+  - lang: fr
+    role: original
+    text: "Panneaux de Flémalle : Sainte Véronique"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508790
+created: 1428/1430
+created_label: c. 15th century
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [151.5, 61]
+institution: stadelsches-kunstinstitut
+inventory_number: 939A
+web_url: https://sammlung.staedelmuseum.de/en/work/saint-veronica
+wikidata_id: Q18508790
+metadata:
+  sources: [Wikidata Q18508790 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/saint-veronica
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18508790
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18508790
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Master_of_Fl%C3%A9malle_%28Workshop_of_Robert_Campin%29_-_The_Fl%C3%A9malle_Panels_-_Google_Art_Project_%28cwF5YRuJkBMAXQ%29.jpg/1280px-Master_of_Fl%C3%A9malle_%28Workshop_of_Robert_Campin%29_-_The_Fl%C3%A9malle_Panels_-_Google_Art_Project_%28cwF5YRuJkBMAXQ%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Master_of_Fl%C3%A9malle_(Workshop_of_Robert_Campin)_-_The_Fl%C3%A9malle_Panels_-_Google_Art_Project_(cwF5YRuJkBMAXQ).jpg
+    license: Public domain
+    credit: Master of Flémalle (Workshop of Robert Campin)
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18508790
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18508790
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18508790
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18508790
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18508790

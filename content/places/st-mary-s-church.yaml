@@ -1,0 +1,16 @@
+public_id: 144422
+name: St. Mary's Church
+kind: site
+location: [5.11667, 52.08917]
+wikidata_id: Q1896594
+metadata:
+  sources: [Wikidata Q1896594 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1896594
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1896594

@@ -1,0 +1,23 @@
+public_id: 143804
+name: Elisabeth Bas
+given_name: Elisabeth
+family_name: Bas
+kind: person
+birth: 1571
+death: 1649-08-02
+wikidata_id: Q5361424
+metadata:
+  sources: [Wikidata Q5361424 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q5361424
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q5361424
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q5361424

@@ -1,0 +1,66 @@
+public_id: 144828
+title_lang: es
+title: Muchacha cosiendo a máquina
+names:
+  - lang: fr
+    role: translation
+    text: Jeune fille à la machine à coudre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5564463
+  - lang: it
+    role: translation
+    text: Ragazza alla macchina da cucire
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5564463
+  - lang: ru
+    role: translation
+    text: Девушка за швейной машиной
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5564463
+  - lang: en
+    role: translation
+    text: Girl at Sewing Machine
+creator: edward-hopper
+created: c. 1921
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [48.3, 46]
+institution: thyssen-bornemisza-museum
+inventory_number: 595 (1977.49)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/1059
+wikidata_id: Q5564463
+metadata:
+  sources: [Wikidata Q5564463 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Girl_at_a_Sewing_Machine_-_1921_-_Hopper.jpg/1280px-Girl_at_a_Sewing_Machine_-_1921_-_Hopper.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Girl_at_a_Sewing_Machine_-_1921_-_Hopper.jpg
+    license: Public domain
+    credit: Edward Hopper
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q5564463
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q5564463
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q5564463
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q5564463
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q5564463
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q5564463

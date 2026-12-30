@@ -1,0 +1,18 @@
+public_id: 143895
+name: Richard Brakenburgh
+given_name: Richard
+family_name: Brakenburgh
+birth: 1650-05-22
+death: 1702-12-28
+wikidata_id: Q576178
+metadata:
+  sources: [Wikidata Q576178 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q576178
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q576178

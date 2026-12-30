@@ -1,0 +1,55 @@
+public_id: 143982
+title_lang: nl
+title: Mr Johan Herman de Lange van Wijngaarden (1759-1818). Schepen van Haarlem
+names:
+  - text: portrait of Jacob Carel Abbema (1749-1835), general-major and War office and Navy
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17329972
+  - lang: en
+    role: translation
+    text: Mr Johan Herman de Lange van Wijngaarden (1759-1818). Magistrate of Haarlem
+creator: charles-howard-hodges
+created: 1800/1820
+created_label: c. 19th century
+created_span: uncertain
+materials: [pastel crayon, parchment]
+institution: rijksmuseum
+inventory_number: SK-A-2542
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2542
+wikidata_id: Q17329972
+metadata:
+  sources: [Wikidata Q17329972 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/johan-herman-de-lange
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17329972
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Mr_Johan_Herman_de_Lange_van_Wijngaarden_%281759-1818%29._Schepen_van_Haarlem%2C_SK-A-2542.jpg/1280px-Mr_Johan_Herman_de_Lange_van_Wijngaarden_%281759-1818%29._Schepen_van_Haarlem%2C_SK-A-2542.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Mr_Johan_Herman_de_Lange_van_Wijngaarden_(1759-1818)._Schepen_van_Haarlem,_SK-A-2542.jpg
+    license: CC0
+    credit: Rijksmuseum
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17329972
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17329972
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17329972
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17329972
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17329972

@@ -1,0 +1,54 @@
+public_id: 144620
+title_lang: fi
+title: Meren rannalla
+names:
+  - lang: ja
+    role: translation
+    text: すだれ貝（フィンランド国立美術館）
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18346866
+  - lang: en
+    role: translation
+    text: By the Sea
+parent: series-of-shells
+creator: suzuki-harunobu
+created: 1760s
+created_span: uncertain
+dimensions: [29, 22]
+institution: finnish-national-gallery
+inventory_number: A II 841:380
+web_url: http://kokoelmat.fng.fi/app?si=A+II+841:380
+wikidata_id: Q18346866
+metadata:
+  sources: [Wikidata Q18346866 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/8a/Suzuki_Harunobu_-_By_the_Sea_-_A_II_841_380_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Suzuki_Harunobu_-_By_the_Sea_-_A_II_841_380_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Suzuki Harunobu
+sources:
+  parent:
+    - accessed: 2026-12-29
+      property: P179
+      wikidata: Q18346866
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18346866
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18346866
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18346866
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18346866
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18346866

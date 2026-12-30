@@ -1,0 +1,50 @@
+public_id: 144634
+title_lang: fi
+title: Pyhimys kultakruunu käsissään
+names:
+  - lang: sv
+    role: original
+    text: Helgon med guldkrona i händerna
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20796275
+  - lang: en
+    role: translation
+    text: Saint Holding Golden Crown
+creator: ester-helenius
+created: 1920/1925
+created_label: c. 1920
+created_span: uncertain
+dimensions: [18.9, 13]
+institution: finnish-national-gallery
+inventory_number: A II 1648:62
+web_url: https://www.kansallisgalleria.fi/en/object/396579
+wikidata_id: Q20796275
+metadata:
+  sources: [Wikidata Q20796275 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ester_Helenius_-_Saint_Holding_Golden_Crown_-_A_II_1648-62_-_Finnish_National_Gallery.jpg/1280px-Ester_Helenius_-_Saint_Holding_Golden_Crown_-_A_II_1648-62_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ester_Helenius_-_Saint_Holding_Golden_Crown_-_A_II_1648-62_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Ester Helenius
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20796275
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20796275
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20796275
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20796275
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20796275

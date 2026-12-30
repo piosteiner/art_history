@@ -1,0 +1,18 @@
+public_id: 144513
+name: Ilmari Aalto
+given_name: Ilmari
+family_name: Aalto
+birth: 1891-08-07
+death: 1934-09-29
+wikidata_id: Q4021419
+metadata:
+  sources: [Wikidata Q4021419 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q4021419
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q4021419

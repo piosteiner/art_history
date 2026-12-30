@@ -1,0 +1,47 @@
+public_id: 144167
+title_lang: da
+title: En kurv med frugter i et landskab
+names:
+  - lang: en
+    role: translation
+    text: A Basket of Fruit in a Landscape
+creator: christine-lovmand
+created: 1832
+materials: [oil paint, canvas]
+dimensions: [111, 95]
+institution: statens-museum-for-kunst
+inventory_number: KMS227
+web_url: https://collection.smk.dk/#/en/detail/KMS227
+wikidata_id: Q20354893
+metadata:
+  sources: [Wikidata Q20354893 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Christine_L%C3%B8vmand%2C_En_kurv_med_frugter_i_et_landskab%2C_1832%2C_KMS227%2C_Statens_Museum_for_Kunst.jpg/1280px-Christine_L%C3%B8vmand%2C_En_kurv_med_frugter_i_et_landskab%2C_1832%2C_KMS227%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Christine_L%C3%B8vmand,_En_kurv_med_frugter_i_et_landskab,_1832,_KMS227,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Christine Løvmand
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20354893
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20354893
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20354893
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20354893
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20354893
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20354893

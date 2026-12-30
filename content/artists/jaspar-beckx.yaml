@@ -1,0 +1,18 @@
+public_id: 144086
+name: Jaspar Beckx
+given_name: Jaspar
+family_name: Beckx
+birth: 1595
+death: 1647
+wikidata_id: Q18607968
+metadata:
+  sources: [Wikidata Q18607968 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q18607968
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q18607968

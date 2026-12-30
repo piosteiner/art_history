@@ -1,0 +1,18 @@
+public_id: 145268
+name: Max Klinger
+given_name: Max
+family_name: Klinger
+birth: 1857-02-18
+death: 1920-07-05
+wikidata_id: Q44252
+metadata:
+  sources: [Wikidata Q44252 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q44252
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q44252

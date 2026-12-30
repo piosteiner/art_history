@@ -1,0 +1,79 @@
+public_id: 143869
+title_lang: nl
+title: Portret van Aertje Witsen (1599-1652)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Aertje Witsen  (1599-1652)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319664
+  - text: Portrait of Maria van Reigersbergen, wife of Hugo de Groot
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319664
+  - lang: en
+    role: original
+    text: Portrait of Aertje Witsen (1599-1652)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319664
+  - lang: de
+    role: translation
+    text: Porträt von Aertje Witsen (1599-1652)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319664
+creator: david-bailly
+created: 1626
+materials: [oil paint, copper]
+dimensions: [18.5, 14.8]
+institution: rijksmuseum
+inventory_number: SK-A-16
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-16
+wikidata_id: Q17319664
+metadata:
+  sources: [Wikidata Q17319664 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/leiden
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17319664
+  - type: depicts_person
+    to: person/aertge-witsen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319664
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/David_Bailly_001.jpg/1280px-David_Bailly_001.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:David_Bailly_001.jpg
+    license: Public domain
+    credit: David Bailly
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319664
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319664
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319664
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319664
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319664
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319664

@@ -1,0 +1,81 @@
+public_id: 144351
+title_lang: nl
+title: Vioolspeler
+names:
+  - lang: en
+    role: original
+    text: The Fiddler
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275811
+  - lang: nl
+    role: original
+    text: De vioolspeler
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275811
+  - lang: fr
+    role: translation
+    text: Le Violoneux
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275811
+  - lang: de
+    role: translation
+    text: Der Violinspieler
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275811
+  - lang: ja
+    role: translation
+    text: ヴァイオリン弾き (オスターデの絵画)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275811
+creator: adriaen-van-ostade
+created: 1673
+materials: [oil paint, panel]
+dimensions: [45, 42]
+institution: mauritshuis
+inventory_number: "129"
+web_url: https://www.mauritshuis.nl/ontdek-collectie/kunstwerken/129-vioolspeler/
+wikidata_id: Q17275811
+metadata:
+  sources: [Wikidata Q17275811 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17275811
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Adriaen_van_Ostade_-_The_Fiddler_-_129_-_Mauritshuis.jpg/1280px-Adriaen_van_Ostade_-_The_Fiddler_-_129_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Adriaen_van_Ostade_-_The_Fiddler_-_129_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Adriaen van Ostade
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275811
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275811
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275811
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275811
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275811
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275811

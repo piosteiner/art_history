@@ -1,0 +1,95 @@
+public_id: 144932
+title_lang: es
+title: Adán y Eva
+names:
+  - lang: nl
+    role: translation
+    text: Adam en Eva
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713117
+  - lang: fr
+    role: translation
+    text: Adam et Ève.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713117
+  - lang: de
+    role: translation
+    text: Adam und Eva
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713117
+  - lang: it
+    role: translation
+    text: Adamo ed Eva
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713117
+  - lang: ja
+    role: translation
+    text: アダムとイヴ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713117
+  - lang: zh
+    role: translation
+    text: 亚当和夏娃
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713117
+  - lang: ko
+    role: translation
+    text: 아담과 하와
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713117
+  - lang: ru
+    role: translation
+    text: Адам и Ева
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713117
+  - lang: en
+    role: translation
+    text: Adam and Eve
+creator: hans-baldung-grien
+created: 1531
+materials: [oil paint, panel]
+dimensions: [147.5, 67.3]
+institution: thyssen-bornemisza-museum
+inventory_number: 27 (1929.17)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/935
+wikidata_id: Q21713117
+metadata:
+  sources: [Wikidata Q21713117 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Hans_Baldung_Grien_-_Adam_und_Eva_%28Museo_Thyssen-Bornemisza%29.jpg/1280px-Hans_Baldung_Grien_-_Adam_und_Eva_%28Museo_Thyssen-Bornemisza%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hans_Baldung_Grien_-_Adam_und_Eva_(Museo_Thyssen-Bornemisza).jpg
+    license: Public domain
+    credit: Hans Baldung Grien
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21713117
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21713117
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21713117
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21713117
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21713117
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21713117

@@ -1,0 +1,18 @@
+public_id: 143846
+name: Adriaen Thomasz. Key
+given_name: Adriaen Thomasz.
+family_name: Key
+birth: 1544
+death: 1589
+wikidata_id: Q1165940
+metadata:
+  sources: [Wikidata Q1165940 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1165940
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1165940

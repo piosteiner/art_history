@@ -1,0 +1,48 @@
+public_id: 144929
+title_lang: es
+title: Paisaje con castaño
+names:
+  - lang: de
+    role: translation
+    text: Landschaft mit Kastanienbaum
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21713107
+  - lang: en
+    role: translation
+    text: Landscape with Chestnut Tree
+creator: ernst-ludwig-kirchner
+created: 1913
+materials: [oil paint, canvas]
+institution: thyssen-bornemisza-museum
+inventory_number: (CTB.1996.40)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/925
+wikidata_id: Q21713107
+metadata:
+  sources: [Wikidata Q21713107 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Ernst_Ludwig_Kirchner_-_Paisaje_con_casta%C3%B1o.jpg/1280px-Ernst_Ludwig_Kirchner_-_Paisaje_con_casta%C3%B1o.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner_-_Paisaje_con_casta%C3%B1o.jpg
+    license: Public domain
+    credit: Ernst Ludwig Kirchner
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21713107
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21713107
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21713107
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21713107
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21713107

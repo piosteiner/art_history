@@ -1,0 +1,56 @@
+public_id: 143810
+title_lang: nl
+title: Drie regentessen en de binnenmoeder van het leprozenhuis te Amsterdam
+names:
+  - lang: en
+    role: original
+    text: Three Regentesses and the ‘House Mother’ of the Amsterdam Lepers’ Asylum
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342608
+  - lang: fr
+    role: translation
+    text: Trois Régentes et la «Maison Mère» de l'asile de lépreux Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342608
+creator: werner-van-den-valckert
+created: 1624
+materials: [oil paint, panel]
+dimensions: [132, 189.5]
+institution: rijksmuseum
+inventory_number: SK-C-419
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-419
+wikidata_id: Q17342608
+metadata:
+  sources: [Wikidata Q17342608 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Werner_van_den_Valckert_-_Drie_regentessen_en_de_binnenmoeder_van_het_leprozenhuis_te_Amsterdam_-_SA_7419_-_Amsterdam_Museum.jpg/1280px-Werner_van_den_Valckert_-_Drie_regentessen_en_de_binnenmoeder_van_het_leprozenhuis_te_Amsterdam_-_SA_7419_-_Amsterdam_Museum.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Werner_van_den_Valckert_-_Drie_regentessen_en_de_binnenmoeder_van_het_leprozenhuis_te_Amsterdam_-_SA_7419_-_Amsterdam_Museum.jpg
+    license: Public domain
+    credit: Werner van den Valckert
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17342608
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17342608
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17342608
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17342608
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17342608
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17342608

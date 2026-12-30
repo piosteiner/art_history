@@ -1,0 +1,84 @@
+public_id: 144910
+title_lang: es
+title: Molino de agua en Gennep
+names:
+  - lang: nl
+    role: translation
+    text: Watermolen in Gennep
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712190
+  - lang: fr
+    role: translation
+    text: Moulin à eau à Gennep
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712190
+  - lang: de
+    role: translation
+    text: Wassermühle von Gennep
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21712190
+  - lang: en
+    role: translation
+    text: Watermill at Gennep
+creator: vincent-van-gogh
+created: 1884-11
+materials: [oil paint, canvas]
+dimensions: [85, 151]
+institution: thyssen-bornemisza-museum
+inventory_number: (CTB.1996.32)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/711
+wikidata_id: Q21712190
+metadata:
+  sources: [Wikidata Q21712190 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/nuenen
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q21712190
+  - type: depicts
+    to: place/genneper-watermolen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q21712190
+  - type: associated_with
+    to: movement/french-realism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q21712190
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Vincent_van_Gogh_-_Watermolen_in_Gennep.jpg/1280px-Vincent_van_Gogh_-_Watermolen_in_Gennep.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Watermolen_in_Gennep.jpg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21712190
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21712190
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21712190
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21712190
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21712190
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21712190

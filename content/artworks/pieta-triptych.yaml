@@ -1,0 +1,54 @@
+public_id: 145283
+title_lang: es
+title: Tríptico de la Piedad
+names:
+  - lang: fr
+    role: translation
+    text: Triptyque de la Déposition
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711376
+  - lang: en
+    role: translation
+    text: Pietà Triptych
+creator: master-of-the-legend-of-saint-lucy
+created: c. 1475
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [75, 61]
+institution: thyssen-bornemisza-museum
+inventory_number: 252.a-c (1930.67.1-3.a)
+web_url: https://www.museothyssen.org/en/collection/artists/master-saint-lucy-legend/pieta-triptych
+wikidata_id: Q21711376
+metadata:
+  sources: [Wikidata Q21711376 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Ma%C3%AEtre_de_la_L%C3%A9gende_de_Sainte-Lucie_-_Triptyque_de_la_D%C3%A9position.jpg/1280px-Ma%C3%AEtre_de_la_L%C3%A9gende_de_Sainte-Lucie_-_Triptyque_de_la_D%C3%A9position.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ma%C3%AEtre_de_la_L%C3%A9gende_de_Sainte-Lucie_-_Triptyque_de_la_D%C3%A9position.jpg
+    license: Public domain
+    credit: Master of the Legend of Saint Lucy / After Dieric Bouts
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711376
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711376
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21711376
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711376
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711376
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711376

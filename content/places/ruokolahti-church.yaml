@@ -1,0 +1,16 @@
+public_id: 144526
+name: Ruokolahti Church
+kind: building
+location: [28.82996, 61.28434]
+wikidata_id: Q686982
+metadata:
+  sources: [Wikidata Q686982 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q686982
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q686982

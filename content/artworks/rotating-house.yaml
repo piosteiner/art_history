@@ -1,0 +1,48 @@
+public_id: 144865
+title_lang: es
+title: Casa giratoria
+names:
+  - lang: ru
+    role: translation
+    text: Вращающийся дом, 1921, 183
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21711782
+  - lang: en
+    role: translation
+    text: Rotating House
+creator: paul-klee
+created: 1921
+dimensions: [37.7, 52.2]
+institution: thyssen-bornemisza-museum
+inventory_number: 624 (1982.22)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/409
+wikidata_id: Q21711782
+metadata:
+  sources: [Wikidata Q21711782 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Revolving_House_by_Paul_Klee%2C_1921_AD%2C_gouache_on_cheesecloth_on_paper_-_Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa_-_DSC08792.JPG/1280px-Revolving_House_by_Paul_Klee%2C_1921_AD%2C_gouache_on_cheesecloth_on_paper_-_Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa_-_DSC08792.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:Revolving_House_by_Paul_Klee,_1921_AD,_gouache_on_cheesecloth_on_paper_-_Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa_-_DSC08792.JPG
+    license: Public domain
+    credit: Paul Klee
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21711782
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21711782
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21711782
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21711782
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21711782

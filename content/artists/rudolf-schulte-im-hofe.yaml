@@ -1,0 +1,18 @@
+public_id: 145228
+name: Rudolf Schulte im Hofe
+given_name: Rudolf Schulte im
+family_name: Hofe
+birth: 1865-01-09
+death: 1928-02-18
+wikidata_id: Q2173769
+metadata:
+  sources: [Wikidata Q2173769 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2173769
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2173769

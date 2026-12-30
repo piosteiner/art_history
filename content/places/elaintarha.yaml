@@ -1,0 +1,16 @@
+public_id: 144468
+name: Eläintarha
+kind: site
+location: [24.92972, 60.19028]
+wikidata_id: Q3070506
+metadata:
+  sources: [Wikidata Q3070506 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q3070506
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q3070506

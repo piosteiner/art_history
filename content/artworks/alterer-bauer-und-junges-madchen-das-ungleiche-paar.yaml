@@ -1,0 +1,59 @@
+public_id: 145113
+title_lang: de
+title: Älterer Bauer und junges Mädchen; Das ungleiche Paar
+names:
+  - lang: en
+    role: original
+    text: Elderly Farmer and Young Girl ("The Unequal Couple")
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64800169
+creator: wilhelm-leibl
+created: 1876/1877
+created_label: c. 1870s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [75.5, 61.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "1340"
+web_url: https://www.staedelmuseum.de/go/ds/1340
+wikidata_id: Q64800169
+metadata:
+  sources: [Wikidata Q64800169 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/realism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q64800169
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Leibl_Das_ungleiche_Paar.jpg/1280px-Leibl_Das_ungleiche_Paar.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Leibl_Das_ungleiche_Paar.jpg
+    license: Public domain
+    credit: Wilhelm Leibl
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64800169
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64800169
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64800169
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64800169
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64800169
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64800169

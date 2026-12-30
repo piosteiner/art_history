@@ -1,0 +1,51 @@
+public_id: 145120
+title_lang: de
+title: Jakobs Traum von der Himmelsleiter
+names:
+  - lang: en
+    role: translation
+    text: Jacob’s Dream
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787107
+creator: adam-elsheimer
+created: c. 1600
+created_span: uncertain
+materials: [copper, oil paint]
+dimensions: [19.5, 26.1]
+institution: stadelsches-kunstinstitut
+inventory_number: "2136"
+web_url: https://staedelmuseum.de/go/ds/2136
+wikidata_id: Q64787107
+metadata:
+  sources: [Wikidata Q64787107 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Jacob%E2%80%99s_Dream_%28SM_2136%29.png/1280px-Jacob%E2%80%99s_Dream_%28SM_2136%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Jacob%E2%80%99s_Dream_(SM_2136).png
+    license: PDM-owner
+    credit: Adam Elsheimer
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64787107
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64787107
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64787107
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64787107
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64787107
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64787107

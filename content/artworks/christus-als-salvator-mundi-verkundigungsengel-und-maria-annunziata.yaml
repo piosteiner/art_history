@@ -1,0 +1,42 @@
+public_id: 145288
+title_lang: de
+title: Christus als Salvator Mundi, Verkündigungsengel und Maria Annunziata
+names:
+  - lang: en
+    role: original
+    text: Salvator Mundi, The Angel of the Annunciation and the Virgin Annunciate
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64788648
+creator: gherardo-starnina
+created: 1404/1407
+created_label: c. 1400s
+created_span: uncertain
+institution: stadelsches-kunstinstitut
+inventory_number: 1177; ALH 1; ALH 2
+web_url: https://sammlung.staedelmuseum.de/en/work/salvator-mundi-the-angel-of-the-annunciation-and-the-virgin
+wikidata_id: Q64788648
+metadata:
+  sources: [Wikidata Q64788648 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Gherardo_Starnina_-_Salvator_Mundi%2C_The_Angel_of_the_Annunciation_and_the_Virgin_Annunciate%2C_1404_%E2%80%93_1407%2C_1177%3B_ALH_1%3B_ALH_2.png/1280px-Gherardo_Starnina_-_Salvator_Mundi%2C_The_Angel_of_the_Annunciation_and_the_Virgin_Annunciate%2C_1404_%E2%80%93_1407%2C_1177%3B_ALH_1%3B_ALH_2.png
+    source_url: https://commons.wikimedia.org/wiki/File:Gherardo_Starnina_-_Salvator_Mundi,_The_Angel_of_the_Annunciation_and_the_Virgin_Annunciate,_1404_%E2%80%93_1407,_1177;_ALH_1;_ALH_2.png
+    license: Public domain
+    credit: Gherardo Starnina
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64788648
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64788648
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64788648
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64788648

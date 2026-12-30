@@ -1,0 +1,102 @@
+public_id: 143781
+title_lang: nl
+title: Willem II en zijn bruid Maria Stuart
+names:
+  - lang: de
+    role: original
+    text: Porträt des Wilhelm von Oranien als Prinz mit seiner zukünftigen Braut Maria Stuart
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937558
+  - lang: en
+    role: original
+    text: William II, Prince of Orange, and his Bride, Mary Stuart
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937558
+  - lang: fr
+    role: translation
+    text: Portrait du prince Guillaume II d'Orange et de son épouse Marie-Henriette Stuart
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937558
+  - lang: de
+    role: original
+    text: Wilhelm II. von Oranien und seine Braut Prinzessin Maria Henrietta Stuart
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937558
+  - lang: it
+    role: translation
+    text: Ritratto di Guglielmo II di Nassau-Orange e la principessa Maria
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937558
+  - lang: en
+    role: translation
+    text: William II and his bride Mary Stuart
+creator: anthony-van-dyck
+created: 1641
+materials: [oil paint, canvas]
+dimensions: [182.5, 142]
+institution: rijksmuseum
+inventory_number: SK-A-102
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-102
+wikidata_id: Q3937558
+metadata:
+  sources: [Wikidata Q3937558 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/london
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q3937558
+  - type: depicts_person
+    to: person/mary-henrietta-princess-royal
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3937558
+  - type: depicts_person
+    to: person/william-ii-prince-of-orange
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3937558
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q3937558
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Willem_II_en_zijn_bruid_Maria_Stuart_Rijksmuseum_SK-A-102.jpeg/1280px-Willem_II_en_zijn_bruid_Maria_Stuart_Rijksmuseum_SK-A-102.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Willem_II_en_zijn_bruid_Maria_Stuart_Rijksmuseum_SK-A-102.jpeg
+    license: Public domain
+    credit: Anthony van Dyck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3937558
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3937558
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3937558
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3937558
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3937558
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3937558

@@ -1,0 +1,63 @@
+public_id: 144102
+title_lang: da
+title: I høst
+names:
+  - lang: da
+    role: original
+    text: I Høst
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20355494
+  - lang: de
+    role: translation
+    text: Ernte
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20355494
+  - lang: en
+    role: translation
+    text: Harvest
+creator: laurits-andersen-ring
+created: 1885
+materials: [oil paint, canvas]
+dimensions: [190.2, 154.2]
+institution: statens-museum-for-kunst
+inventory_number: DEP289
+web_url: http://www.smk.dk/en/explore-the-art/search-smk/#/detail/DEP289
+wikidata_id: Q20355494
+metadata:
+  sources: [Wikidata Q20355494 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/I_h%C3%B8st.jpg/1280px-I_h%C3%B8st.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:I_h%C3%B8st.jpg
+    license: CC0
+    credit: Laurits Andersen Ring
+numbers:
+  - number: OPC 4
+    institution: ministry-of-the-state-of-denmark
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20355494
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20355494
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20355494
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20355494
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20355494
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20355494

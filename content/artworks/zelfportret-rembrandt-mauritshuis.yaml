@@ -1,0 +1,105 @@
+public_id: 145292
+title_lang: nl
+title: Zelfportret
+names:
+  - lang: en
+    role: original
+    text: Self-Portrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276109
+  - lang: de
+    role: original
+    text: Selbstbildnis mit Turban
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276109
+  - lang: fr
+    role: translation
+    text: Autoportrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276109
+  - lang: de
+    role: original
+    text: Selbstporträt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276109
+  - lang: it
+    role: translation
+    text: autoritratto
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276109
+  - lang: es
+    role: translation
+    text: Autorretrato
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276109
+  - lang: ja
+    role: translation
+    text: 自画像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276109
+  - lang: ru
+    role: translation
+    text: Автопортрет
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276109
+creator: rembrandt
+created: 1669
+materials: [oil paint, canvas]
+dimensions: [65.4, 60.2]
+institution: mauritshuis
+inventory_number: "840"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/zelfportret-840/
+wikidata_id: Q17276109
+metadata:
+  sources: [Wikidata Q17276109 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/rembrandt
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17276109
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17276109
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Rembrandt_van_Rijn_-_Self-Portrait_-_840_-_Rijksmuseum.jpg/1280px-Rembrandt_van_Rijn_-_Self-Portrait_-_840_-_Rijksmuseum.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_840_-_Rijksmuseum.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276109
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276109
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276109
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276109
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276109
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276109

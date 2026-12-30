@@ -1,0 +1,81 @@
+public_id: 143883
+title_lang: nl
+title: De Waag en de kraan aan het Spaarne te Haarlem
+names:
+  - lang: en
+    role: original
+    text: De Waag (Weighing House) and Crane on the Spaarne, Haarlem
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319689
+  - text: The Waag and the Crane on the Spaarne in Haarlem
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319689
+  - lang: en
+    role: original
+    text: The Waag (weigh-house) and Crane on the Spaarne, Haarlem
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319689
+  - lang: de
+    role: translation
+    text: Waage und Kran an der Spaarne, Haarlem
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319689
+creator: gerrit-adriaenszoon-berckheyde
+created: 1660/1698
+created_label: c. 1670s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [35, 45.5]
+institution: rijksmuseum
+inventory_number: SK-A-35
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-35
+wikidata_id: Q17319689
+metadata:
+  sources: [Wikidata Q17319689 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/spaarne
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319689
+  - type: depicts
+    to: place/waag
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319689
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/De_Waag_en_de_kraan_aan_het_Spaarne_te_Haarlem_Rijksmuseum_SK-A-35.jpeg/1280px-De_Waag_en_de_kraan_aan_het_Spaarne_te_Haarlem_Rijksmuseum_SK-A-35.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:De_Waag_en_de_kraan_aan_het_Spaarne_te_Haarlem_Rijksmuseum_SK-A-35.jpeg
+    license: Public domain
+    credit: Gerrit Adriaenszoon Berckheyde
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319689
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319689
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319689
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319689
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319689
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319689

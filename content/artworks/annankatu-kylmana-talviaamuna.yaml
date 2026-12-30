@@ -1,0 +1,56 @@
+public_id: 144594
+title_lang: fi
+title: Annankatu kylmänä talviaamuna
+names:
+  - lang: en
+    role: original
+    text: Annankatu on a Cold Winter Morning
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11851646
+  - lang: sv
+    role: original
+    text: Kall vintermorgen,  "utsigt från mitt fönster" (Annegatan)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11851646
+creator: magnus-von-wright
+created: 1868
+materials: [oil paint, canvas]
+dimensions: [36, 54]
+institution: finnish-national-gallery
+inventory_number: A I 30
+web_url: http://kokoelmat.fng.fi/app?si=A+I+30
+wikidata_id: Q11851646
+metadata:
+  sources: [Wikidata Q11851646 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Magnus_von_Wright_-_Annankatu_on_a_Cold_Winter_Morning_-_Google_Art_Project.jpg/1280px-Magnus_von_Wright_-_Annankatu_on_a_Cold_Winter_Morning_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Magnus_von_Wright_-_Annankatu_on_a_Cold_Winter_Morning_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Magnus von Wright
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11851646
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11851646
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11851646
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11851646
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11851646
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11851646

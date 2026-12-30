@@ -1,0 +1,78 @@
+public_id: 144838
+title_lang: de
+title: Die Wippe
+names:
+  - text: The See-saw
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12859945
+  - text: the swing
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12859945
+  - lang: fr
+    role: translation
+    text: La Balançoire
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12859945
+  - lang: es
+    role: translation
+    text: El columpio
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12859945
+  - lang: ja
+    role: translation
+    text: シーソー (フラゴナール、マドリード)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12859945
+  - lang: ko
+    role: translation
+    text: 시소
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12859945
+creator: jean-honore-fragonard
+created: 1750/1755
+created_label: c. 1750s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [120, 95]
+institution: thyssen-bornemisza-museum
+inventory_number: 148 (1956.13)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/1114
+wikidata_id: Q12859945
+metadata:
+  sources: [Wikidata Q12859945 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Fragonard%2C_The_See-Saw.jpg/1280px-Fragonard%2C_The_See-Saw.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Fragonard,_The_See-Saw.jpg
+    license: Public domain
+    credit: Jean-Honoré Fragonard
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q12859945
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q12859945
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q12859945
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q12859945
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q12859945
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q12859945

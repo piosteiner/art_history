@@ -1,0 +1,64 @@
+public_id: 143801
+title_lang: nl
+title: De vismarkt
+names:
+  - lang: en
+    role: original
+    text: Fish Market
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342243
+  - lang: de
+    role: translation
+    text: Fischmarkt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342243
+  - lang: ru
+    role: translation
+    text: Рыбный рынок (картина Сорга)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342243
+creator: hendrik-martenszoon-sorgh
+created: 1650/1670
+created_label: c. 17th century
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [47.5, 65]
+institution: rijksmuseum
+inventory_number: SK-C-227
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-227
+wikidata_id: Q17342243
+metadata:
+  sources: [Wikidata Q17342243 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/De_vismarkt_Rijksmuseum_SK-C-227.jpeg/1280px-De_vismarkt_Rijksmuseum_SK-C-227.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:De_vismarkt_Rijksmuseum_SK-C-227.jpeg
+    license: Public domain
+    credit: Hendrik Martenszoon Sorgh
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17342243
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17342243
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17342243
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17342243
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17342243
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17342243

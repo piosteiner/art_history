@@ -1,0 +1,83 @@
+public_id: 145127
+title_lang: de
+title: Der verlorene Sohn
+names:
+  - text: Prodigal Son amid the swine
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18338496
+  - lang: nl
+    role: translation
+    text: De verloren zoon bij de zwijnen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18338496
+  - lang: fr
+    role: translation
+    text: L'Enfant prodigue
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18338496
+  - lang: en
+    role: translation
+    text: The Prodigal Son
+creator: albrecht-durer
+created: c. 1496
+created_span: uncertain
+materials: [paper]
+dimensions: [24.9, 19]
+institution: stadelsches-kunstinstitut
+inventory_number: "33378"
+web_url: https://sammlung.staedelmuseum.de/en/work/the-prodigal-son-amind-the-swine
+wikidata_id: Q18338496
+metadata:
+  sources: [Wikidata Q18338496 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/nuremberg
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q18338496
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18338496
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/10_The_Prodigal_Son.jpg/1280px-10_The_Prodigal_Son.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:10_The_Prodigal_Son.jpg
+    license: Public domain
+    credit: Albrecht Dürer
+numbers:
+  - number: WEp 0008
+    institution: chester-beatty-library
+    label: inventory number
+identifiers:
+  gnd: "1060469081"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18338496
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18338496
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18338496
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18338496
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18338496
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18338496

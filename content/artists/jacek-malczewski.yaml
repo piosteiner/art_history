@@ -1,0 +1,18 @@
+public_id: 144667
+name: Jacek Malczewski
+given_name: Jacek
+family_name: Malczewski
+birth: 1854-07-15
+death: 1929-10-08
+wikidata_id: Q448189
+metadata:
+  sources: [Wikidata Q448189 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q448189
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q448189

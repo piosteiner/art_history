@@ -1,0 +1,75 @@
+public_id: 145116
+title_lang: de
+title: Bildnis eines Mannes
+names:
+  - lang: en
+    role: original
+    text: Portrait of a man aged 34
+  - lang: nl
+    role: translation
+    text: Portret van een onbekende man
+  - lang: fr
+    role: translation
+    text: portrait d'un homme inconnu
+  - lang: it
+    role: translation
+    text: Ritratto di gentiluomo
+  - lang: es
+    role: translation
+    text: Retrato de un hombre
+  - lang: ja
+    role: translation
+    text: 男の肖像
+  - lang: ru
+    role: translation
+    text: Мужской портрет
+  - lang: en
+    role: translation
+    text: Portrait of a Man
+creator: frans-hals
+created: 1638
+materials: [oil paint, panel]
+dimensions: [94.4, 70.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "77"
+web_url: https://sammlung.staedelmuseum.de/en/work/portrait-of-a-man
+wikidata_id: Q17905552
+metadata:
+  sources: [Wikidata Q17905552 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17905552
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Frans_Hals_053.jpg/1280px-Frans_Hals_053.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frans_Hals_053.jpg
+    license: Public domain
+    credit: Frans Hals
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17905552
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17905552
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17905552
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17905552
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17905552
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17905552

@@ -1,0 +1,75 @@
+public_id: 143700
+title_lang: nl
+title: Margarita Trip die als Minerva haar zuster Anna Maria Trip onderwijst
+names:
+  - lang: en
+    role: original
+    text: Margarita Trip as Minerva, Instructing her Sister Anna Maria Trip
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319703
+  - lang: de
+    role: translation
+    text: Margarita Trip als Minerva, die ihre Schwester Anna Maria Trip unterrichtet
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319703
+  - lang: ja
+    role: translation
+    text: トリップ姉妹の肖像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319703
+creator: ferdinand-bol
+created: 1663
+materials: [canvas, oil paint]
+dimensions: [208, 179]
+institution: rijksmuseum
+inventory_number: SK-A-46
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-46
+wikidata_id: Q17319703
+metadata:
+  sources: [Wikidata Q17319703 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/anna-maria-trip
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319703
+  - type: depicts_person
+    to: person/margaretha-trip
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319703
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Margarita_Trip_die_als_Minerva_haar_zuster_Anna_Maria_Trip_onderwijst_Rijksmuseum_SK-A-46.jpeg/1280px-Margarita_Trip_die_als_Minerva_haar_zuster_Anna_Maria_Trip_onderwijst_Rijksmuseum_SK-A-46.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Margarita_Trip_die_als_Minerva_haar_zuster_Anna_Maria_Trip_onderwijst_Rijksmuseum_SK-A-46.jpeg
+    license: Public domain
+    credit: Ferdinand Bol
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319703
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319703
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319703
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319703
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319703
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319703

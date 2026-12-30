@@ -1,0 +1,58 @@
+public_id: 143889
+title_lang: nl
+title: Landschap met herder en vee.
+names:
+  - lang: en
+    role: original
+    text: Landscape with Herdsman and Cattle
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319693
+  - lang: en
+    role: original
+    text: Landscape with herdsmen and cattle
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319693
+creator: dirck-van-der-bergen
+created: 1675/1685
+created_label: c. 17th century
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [35, 48]
+institution: rijksmuseum
+inventory_number: SK-A-38
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-38
+wikidata_id: Q17319693
+metadata:
+  sources: [Wikidata Q17319693 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Landscape_with_Herdsman_and_Cattle_by_Dirck_van_Bergen_Rijksmuseum_Amsterdam_SK-A-38.jpg/1280px-Landscape_with_Herdsman_and_Cattle_by_Dirck_van_Bergen_Rijksmuseum_Amsterdam_SK-A-38.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Landscape_with_Herdsman_and_Cattle_by_Dirck_van_Bergen_Rijksmuseum_Amsterdam_SK-A-38.jpg
+    license: Public domain
+    credit: Dirck van der Bergen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319693
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319693
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319693
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319693
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319693
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319693

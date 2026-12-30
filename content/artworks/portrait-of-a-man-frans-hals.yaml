@@ -1,0 +1,103 @@
+public_id: 144156
+title_lang: da
+title: Portræt af en mand,
+names:
+  - lang: da
+    role: original
+    text: Portræt af en mand
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18056716
+  - lang: nl
+    role: translation
+    text: Portret van een man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18056716
+  - lang: fr
+    role: translation
+    text: Portrait d'homme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18056716
+  - lang: de
+    role: translation
+    text: Porträt eines Mannes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18056716
+  - lang: it
+    role: translation
+    text: Ritratto d'un uomo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18056716
+  - lang: ja
+    role: translation
+    text: 男の肖像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18056716
+  - lang: ru
+    role: translation
+    text: Мужской портрет
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18056716
+  - lang: en
+    role: translation
+    text: Portrait of a Man
+creator: frans-hals
+created: 1650s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [104, 84.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS3847
+web_url: https://collection.smk.dk/#/en/detail/KMS3847
+wikidata_id: Q18056716
+metadata:
+  sources: [Wikidata Q18056716 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q18056716
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18056716
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Frans_Hals_I_-_Portrait_of_a_Man_-_Google_Art_Project.jpg/1280px-Frans_Hals_I_-_Portrait_of_a_Man_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frans_Hals_I_-_Portrait_of_a_Man_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Frans Hals
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18056716
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18056716
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18056716
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18056716
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18056716
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18056716

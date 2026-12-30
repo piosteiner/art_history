@@ -1,0 +1,108 @@
+public_id: 144829
+title_lang: es
+title: Anunciación
+names:
+  - text: Diptych of The Annunciation
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2516599
+  - lang: en
+    role: original
+    text: Annunciation
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2516599
+  - lang: nl
+    role: translation
+    text: Annunciatie
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2516599
+  - lang: fr
+    role: translation
+    text: L'Annonciation
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2516599
+  - lang: de
+    role: translation
+    text: Verkündigung
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2516599
+  - lang: it
+    role: translation
+    text: Annunciazione
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2516599
+  - lang: ja
+    role: translation
+    text: 受胎告知 (ファン・エイク、マドリード)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2516599
+  - lang: ru
+    role: translation
+    text: Благовещение
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2516599
+  - lang: en
+    role: translation
+    text: The Annunciation Diptych
+creator: jan-van-eyck
+created: 1433/1435
+created_label: c. 1430s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [39, 24]
+institution: thyssen-bornemisza-museum
+inventory_number: 137.a-b (1933.11.1-2)
+web_url: https://www.museothyssen.org/en/collection/artists/eyck-jan-van/annunciation-diptych
+wikidata_id: Q2516599
+metadata:
+  sources: [Wikidata Q2516599 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2516599
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q2516599
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Jan_van_Eyck%2C_Around_1390-1441_-_The_Annuciation_Diptych_-_Google_Art_Project.jpg/1280px-Jan_van_Eyck%2C_Around_1390-1441_-_The_Annuciation_Diptych_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_van_Eyck,_Around_1390-1441_-_The_Annuciation_Diptych_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Jan van Eyck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q2516599
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q2516599
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q2516599
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q2516599
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q2516599
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q2516599

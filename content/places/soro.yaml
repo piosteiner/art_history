@@ -1,0 +1,16 @@
+public_id: 144273
+name: Sorø
+kind: settlement
+location: [11.5592, 55.4366]
+wikidata_id: Q27858
+metadata:
+  sources: [Wikidata Q27858 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q27858
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q27858

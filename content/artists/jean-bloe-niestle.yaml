@@ -1,0 +1,18 @@
+public_id: 145096
+name: Jean-Bloé Niestlé
+given_name: Jean-Bloé
+family_name: Niestlé
+birth: 1884-08-16
+death: 1942-02-02
+wikidata_id: Q1648422
+metadata:
+  sources: [Wikidata Q1648422 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1648422
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1648422

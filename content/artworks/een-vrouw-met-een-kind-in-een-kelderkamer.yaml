@@ -1,0 +1,90 @@
+public_id: 143569
+title_lang: nl
+title: Een vrouw met een kind in een kelderkamer
+names:
+  - lang: en
+    role: original
+    text: Woman with a Child in a Pantry
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319893
+  - lang: fr
+    role: translation
+    text: Femme avec un enfant dans un garde-manger
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319893
+  - lang: de
+    role: translation
+    text: Frau mit Kind in einer Vorratskammer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319893
+  - lang: it
+    role: translation
+    text: Donna e bambina in dispensa
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319893
+  - lang: es
+    role: translation
+    text: Mujer con una niña en la despensa
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319893
+  - lang: ja
+    role: translation
+    text: 食料貯蔵室の召使と子供
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319893
+  - lang: ru
+    role: translation
+    text: Женщина с ребёнком у кладовки
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319893
+creator: pieter-de-hooch
+created: 1656/1660
+created_label: c. 17th century
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [65, 60.5]
+institution: rijksmuseum
+inventory_number: SK-A-182
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-182
+wikidata_id: Q17319893
+metadata:
+  sources: [Wikidata Q17319893 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pieter_de_Hooch_007.jpg/1280px-Pieter_de_Hooch_007.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pieter_de_Hooch_007.jpg
+    license: Public domain
+    credit: Pieter de Hooch
+identifiers:
+  gnd: "1193095360"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319893
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319893
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319893
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319893
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319893
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319893

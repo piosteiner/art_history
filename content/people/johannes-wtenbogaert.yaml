@@ -1,0 +1,23 @@
+public_id: 143684
+name: Johannes Wtenbogaert
+given_name: Johannes
+family_name: Wtenbogaert
+kind: person
+birth: 1557-02-11
+death: 1644-09-04
+wikidata_id: Q2542932
+metadata:
+  sources: [Wikidata Q2542932 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2542932
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2542932
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2542932

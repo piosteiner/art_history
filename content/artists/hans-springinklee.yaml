@@ -1,0 +1,18 @@
+public_id: 143909
+name: Hans Springinklee
+given_name: Hans
+family_name: Springinklee
+birth: 1495
+death: 1540
+wikidata_id: Q269079
+metadata:
+  sources: [Wikidata Q269079 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q269079
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q269079

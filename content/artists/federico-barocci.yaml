@@ -1,0 +1,18 @@
+public_id: 144184
+name: Federico Barocci
+given_name: Federico
+family_name: Barocci
+birth: c. 1535
+death: 1612-09-30
+wikidata_id: Q316731
+metadata:
+  sources: [Wikidata Q316731 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q316731
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q316731

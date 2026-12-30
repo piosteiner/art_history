@@ -1,0 +1,103 @@
+public_id: 144042
+title_lang: da
+title: Portræt af den venezianske maler Giovanni Bellini (ca. 1431/36 - 1516)?
+names:
+  - lang: en
+    role: original
+    text: Portrait of the Venetian Painter Giovanni Bellini (?)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937402
+  - text: Portrait of a Man (Giovanni Bellini?)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937402
+  - text: Portrait of a Man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937402
+  - lang: nl
+    role: translation
+    text: Portret van de Venetiaanse schilder Giovanni Bellini (?)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937402
+  - lang: fr
+    role: translation
+    text: Portrait d'homme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937402
+  - lang: de
+    role: translation
+    text: Porträt Giovanni Bellini (?)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937402
+  - lang: it
+    role: translation
+    text: Ritratto d'uomo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3937402
+creator: titian
+created: 1511/1512
+created_label: c. 1510s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [80, 66]
+institution: statens-museum-for-kunst
+inventory_number: DEP15
+web_url: http://www.smk.dk/udforsk-kunsten/soeg-i-smk/#/detail/DEP15
+wikidata_id: Q3937402
+metadata:
+  sources: [Wikidata Q3937402 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/giovanni-bellini
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3937402
+  - type: associated_with
+    to: movement/high-renaissance
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q3937402
+  - type: associated_with
+    to: movement/venetian-school
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q3937402
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Portr%C3%A6t_af_den_venezianske_maler_Giovanni_Bellini.jpg/1280px-Portr%C3%A6t_af_den_venezianske_maler_Giovanni_Bellini.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portr%C3%A6t_af_den_venezianske_maler_Giovanni_Bellini.jpg
+    license: Public domain
+    credit: Titian
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3937402
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3937402
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3937402
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3937402
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3937402
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3937402

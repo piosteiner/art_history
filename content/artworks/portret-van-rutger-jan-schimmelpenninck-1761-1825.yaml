@@ -1,0 +1,65 @@
+public_id: 143995
+title_lang: nl
+title: Portret van Rutger Jan Schimmelpenninck (1761-1825)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Rutger Jan Schimmelpenninck (1761-1825)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338778
+  - lang: nl
+    role: original
+    text: Rutger Jan Schimmelpenninck (1761-1825). Raadpensionaris van de Bataafse Republiek
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338778
+creator: charles-howard-hodges
+created: 1800/1810
+created_label: c. 19th century
+created_span: uncertain
+materials: [pastel crayon, parchment]
+dimensions: [50.5, 39.3]
+institution: rijksmuseum
+inventory_number: SK-A-4227
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4227
+wikidata_id: Q17338778
+metadata:
+  sources: [Wikidata Q17338778 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/rutger-jan-schimmelpenninck
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17338778
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Rutger_Jan_Schimmelpenninck_%281761-1825%29._Raadpensionaris_van_de_Bataafse_Republiek_Rijksmuseum_SK-A-4227.jpeg/1280px-Rutger_Jan_Schimmelpenninck_%281761-1825%29._Raadpensionaris_van_de_Bataafse_Republiek_Rijksmuseum_SK-A-4227.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Rutger_Jan_Schimmelpenninck_(1761-1825)._Raadpensionaris_van_de_Bataafse_Republiek_Rijksmuseum_SK-A-4227.jpeg
+    license: Public domain
+    credit: Charles Howard Hodges
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17338778
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17338778
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17338778
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17338778
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17338778
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17338778

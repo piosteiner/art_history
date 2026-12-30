@@ -1,0 +1,58 @@
+public_id: 145079
+title_lang: de
+title: Christus segnet die Kinder
+names:
+  - lang: en
+    role: original
+    text: Christ Blessing the Children
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64799859
+  - lang: nl
+    role: translation
+    text: "Christus zegent de kinderen: Laat de kinderen tot mij komen"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64799859
+creator: lucas-cranach-the-elder
+created: 1535/1540
+created_label: c. 16th century
+created_span: uncertain
+materials: [mixed technique, beech wood]
+dimensions: [83.8, 121.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "1723"
+web_url: https://sammlung.staedelmuseum.de/en/work/christ-blessing-the-children
+wikidata_id: Q64799859
+metadata:
+  sources: [Wikidata Q64799859 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Lucas_Cranach_%28I%29_-_Christus_zegent_de_kinderen%2C_Laat_de_kinderen_tot_mij_komen_-_1723_-_St%C3%A4del_Museum.jpg/1280px-Lucas_Cranach_%28I%29_-_Christus_zegent_de_kinderen%2C_Laat_de_kinderen_tot_mij_komen_-_1723_-_St%C3%A4del_Museum.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lucas_Cranach_(I)_-_Christus_zegent_de_kinderen,_Laat_de_kinderen_tot_mij_komen_-_1723_-_St%C3%A4del_Museum.jpg
+    license: Public domain
+    credit: Lucas Cranach the Elder
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64799859
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64799859
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64799859
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64799859
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64799859
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64799859

@@ -1,0 +1,18 @@
+public_id: 144214
+name: Peder Severin Krøyer
+given_name: Peder Severin
+family_name: Krøyer
+birth: 1851-07-23
+death: 1909-11-21
+wikidata_id: Q365068
+metadata:
+  sources: [Wikidata Q365068 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q365068
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q365068

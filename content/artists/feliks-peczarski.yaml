@@ -1,0 +1,18 @@
+public_id: 144752
+name: Feliks Pęczarski
+given_name: Feliks
+family_name: Pęczarski
+birth: 1804
+death: 1862
+wikidata_id: Q11697843
+metadata:
+  sources: [Wikidata Q11697843 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q11697843
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q11697843

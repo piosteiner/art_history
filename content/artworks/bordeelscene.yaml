@@ -1,0 +1,80 @@
+public_id: 144331
+title_lang: nl
+title: Bordeelscène
+names:
+  - lang: en
+    role: translation
+    text: Brothel Scene
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17189254
+  - lang: fr
+    role: translation
+    text: Scène de bordel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17189254
+  - lang: de
+    role: translation
+    text: Bordellszene
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17189254
+  - lang: es
+    role: translation
+    text: Escena de burdel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17189254
+  - lang: ja
+    role: translation
+    text: 売春宿の場面
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17189254
+  - lang: ru
+    role: translation
+    text: Сцена в борделе
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17189254
+creator: frans-van-mieris-the-elder
+created: 1659
+materials: [oil paint, panel]
+dimensions: [42, 33]
+institution: mauritshuis
+inventory_number: "860"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/bordeelscne-860/
+wikidata_id: Q17189254
+metadata:
+  sources: [Wikidata Q17189254 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Frans_van_Mieris_de_Oude_-_Brothel_Scene_-_860_-_Mauritshuis.jpg/1280px-Frans_van_Mieris_de_Oude_-_Brothel_Scene_-_860_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frans_van_Mieris_de_Oude_-_Brothel_Scene_-_860_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Frans van Mieris the Elder
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17189254
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17189254
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17189254
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17189254
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17189254
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17189254

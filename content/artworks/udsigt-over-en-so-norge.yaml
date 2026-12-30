@@ -1,0 +1,45 @@
+public_id: 144299
+title_lang: da
+title: Udsigt over en sø, Norge
+names:
+  - lang: en
+    role: translation
+    text: View of a Lake, Norway
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64841003
+creator: johan-christian-dahl
+materials: [pencil, pen, ink, paper]
+dimensions: [36.5, 53.1]
+institution: statens-museum-for-kunst
+inventory_number: KKSgb8854
+web_url: https://collection.smk.dk/#/detail/KKSgb8854
+wikidata_id: Q64841003
+metadata:
+  sources: [Wikidata Q64841003 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Johan_Christian_Dahl_-_View_of_a_Lake%2C_Norway_-_Udsigt_over_en_s%C3%B8%2C_Norge_-_Statens_Museum_for_Kunst_-_2020903_KKSgb8854.jpg/1280px-Johan_Christian_Dahl_-_View_of_a_Lake%2C_Norway_-_Udsigt_over_en_s%C3%B8%2C_Norge_-_Statens_Museum_for_Kunst_-_2020903_KKSgb8854.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_a_Lake,_Norway_-_Udsigt_over_en_s%C3%B8,_Norge_-_Statens_Museum_for_Kunst_-_2020903_KKSgb8854.jpg
+    license: CC0
+    credit: Johan Christian Dahl
+sources:
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64841003
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64841003
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64841003
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64841003
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64841003

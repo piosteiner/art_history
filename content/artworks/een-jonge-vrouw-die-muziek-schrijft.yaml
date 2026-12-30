@@ -1,0 +1,74 @@
+public_id: 144348
+title_lang: nl
+title: Een jonge vrouw die muziek schrijft
+names:
+  - lang: en
+    role: original
+    text: A Young Woman Composing a Piece of Music
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275787
+  - lang: en
+    role: original
+    text: A young Woman Writing Music
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275787
+  - lang: fr
+    role: translation
+    text: Jeune Femme composant
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275787
+  - lang: de
+    role: translation
+    text: Junge Frau beim Komponieren
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275787
+  - lang: ja
+    role: translation
+    text: 作曲をする若い女性
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275787
+creator: gabriel-metsu
+created: 1663
+materials: [oil paint, panel]
+dimensions: [57.8, 43.3]
+institution: mauritshuis
+inventory_number: "94"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/een-jonge-vrouw-die-muziek-schrijft-94/
+wikidata_id: Q17275787
+metadata:
+  sources: [Wikidata Q17275787 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Gabri%C3%ABl_Metsu_-_A_Young_Woman_Composing_a_Piece_of_Music_-_94_-_Mauritshuis.jpg/1280px-Gabri%C3%ABl_Metsu_-_A_Young_Woman_Composing_a_Piece_of_Music_-_94_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gabri%C3%ABl_Metsu_-_A_Young_Woman_Composing_a_Piece_of_Music_-_94_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Gabriel Metsu
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275787
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275787
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275787
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275787
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275787
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275787

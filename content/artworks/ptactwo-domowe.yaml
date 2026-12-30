@@ -1,0 +1,57 @@
+public_id: 144783
+title_lang: pl
+title: Ptactwo domowe
+names:
+  - lang: en
+    role: original
+    text: Domestic fowls
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q41252540
+  - lang: en
+    role: original
+    text: Domestic fowl
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q41252540
+creator: philibert-leon-couturier
+created: 19th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [50, 61]
+institution: national-museum-in-warsaw
+inventory_number: M.Ob.1229
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=21478&show_nav=true
+wikidata_id: Q41252540
+metadata:
+  sources: [Wikidata Q41252540 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Philibert_L%C3%A9on_Couturier_Domestic_fowl.jpg/1280px-Philibert_L%C3%A9on_Couturier_Domestic_fowl.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Philibert_L%C3%A9on_Couturier_Domestic_fowl.jpg
+    license: Public domain
+    credit: Philibert Leon Couturier
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q41252540
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q41252540
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q41252540
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q41252540
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q41252540
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q41252540

@@ -1,0 +1,78 @@
+public_id: 144087
+title_lang: da
+title: Don Miguel de Castro, Congolesisk gesandt
+names:
+  - lang: da
+    role: original
+    text: Don Miguel de Castro, Kongolesisk gesandt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20380797
+  - lang: en
+    role: original
+    text: Don Miguel de Castro, Emissary of Congo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20380797
+  - lang: nl
+    role: translation
+    text: Portret van Don Miguel de Castro, gezant van Congo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20380797
+  - lang: de
+    role: translation
+    text: Don Miguel de Castro, Gesandter von Kongo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20380797
+  - lang: es
+    role: translation
+    text: Retrato de Don Miguel de Castro, emisario del Congo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20380797
+  - lang: en
+    role: translation
+    text: Don Miguel de Castro, Emissary of Kongo
+creator: jaspar-beckx
+created: c. 1643
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [72, 62]
+institution: statens-museum-for-kunst
+inventory_number: KMS7
+web_url: https://collection.smk.dk/#/en/detail/KMS7
+wikidata_id: Q20380797
+metadata:
+  sources: [Wikidata Q20380797 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d0/Jaspar_Beckx_%28tidl._tilskrevet%29_-_Don_Miguel_de_Castro%2C_Emissary_of_Kongo_-_KMS7_-_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jaspar_Beckx_(tidl._tilskrevet)_-_Don_Miguel_de_Castro,_Emissary_of_Kongo_-_KMS7_-_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Jaspar Beckx
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20380797
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20380797
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20380797
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20380797
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20380797
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20380797

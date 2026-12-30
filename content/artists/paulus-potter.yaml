@@ -1,0 +1,18 @@
+public_id: 144318
+name: Paulus Potter
+given_name: Paulus
+family_name: Potter
+birth: 1625-11-20
+death: 1654-01-17
+wikidata_id: Q355406
+metadata:
+  sources: [Wikidata Q355406 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q355406
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q355406

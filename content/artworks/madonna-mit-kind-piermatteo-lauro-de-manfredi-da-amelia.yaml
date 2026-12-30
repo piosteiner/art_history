@@ -1,0 +1,59 @@
+public_id: 145005
+title_lang: de
+title: Madonna mit Kind
+names:
+  - lang: en
+    role: original
+    text: Virgin and Child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790966
+creator: piermatteo-lauro-de-manfredi-da-amelia
+created: 1475/1480
+created_label: c. 15th century
+created_span: uncertain
+materials: [panel]
+dimensions: [84.7, 64.6, 2.2]
+institution: stadelsches-kunstinstitut
+inventory_number: "702"
+web_url: https://sammlung.staedelmuseum.de/en/work/virgin-and-child-2
+wikidata_id: Q64790966
+metadata:
+  sources: [Wikidata Q64790966 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64790966
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Virgin_and_Child_%28SM_702%29.png/1280px-Virgin_and_Child_%28SM_702%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Virgin_and_Child_(SM_702).png
+    license: PDM-owner
+    credit: Piermatteo Lauro de' Manfredi da Amelia
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64790966
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64790966
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64790966
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64790966
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64790966
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64790966

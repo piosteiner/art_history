@@ -1,0 +1,21 @@
+public_id: 144647
+name: Zyndram of Maszkowice
+kind: person
+birth: 1355
+death: 1414
+wikidata_id: Q381374
+metadata:
+  sources: [Wikidata Q381374 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q381374
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q381374
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q381374

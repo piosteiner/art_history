@@ -1,0 +1,75 @@
+public_id: 143737
+title_lang: nl
+title: Italiaans landschap met tekenaar
+names:
+  - lang: en
+    role: original
+    text: Italian Landscape with a Draughtsman
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341816
+  - lang: fr
+    role: translation
+    text: Paysage italien avec un dessinateur
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341816
+  - lang: de
+    role: translation
+    text: italienische Landschaft mit Zeichner
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341816
+  - lang: it
+    role: translation
+    text: Paesaggio italiano con disegnatore
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341816
+  - lang: ja
+    role: translation
+    text: 写生する人のいるイタリアの風景
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341816
+creator: jan-both
+created: c. 1650
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [187, 240]
+institution: rijksmuseum
+inventory_number: SK-C-109
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-109
+wikidata_id: Q17341816
+metadata:
+  sources: [Wikidata Q17341816 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Italiaans_landschap_met_tekenaar%2C_SK-C-109.jpg/1280px-Italiaans_landschap_met_tekenaar%2C_SK-C-109.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Italiaans_landschap_met_tekenaar,_SK-C-109.jpg
+    license: CC0
+    credit: Jan Both
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17341816
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17341816
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17341816
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17341816
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17341816
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17341816

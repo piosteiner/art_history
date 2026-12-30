@@ -1,0 +1,65 @@
+public_id: 145074
+title_lang: de
+title: Varieté; Englisches Tanzpaar
+names:
+  - lang: en
+    role: original
+    text: Vaudeville Theater (English Dancing Couple)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64212284
+  - lang: en
+    role: original
+    text: Varieté
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64212284
+creator: ernst-ludwig-kirchner
+created: 1900/1909
+created_label: 1900s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [151, 120]
+institution: stadelsches-kunstinstitut
+inventory_number: "2151"
+web_url: https://www.staedelmuseum.de/go/ds/2151
+wikidata_id: Q64212284
+metadata:
+  sources: [Wikidata Q64212284 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/expressionism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q64212284
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Kirchner_-_Variet%C3%A9%3B_Englisches_Tanzpaar%2C_ca._1909_%281926%29%2C_2151.png/1280px-Kirchner_-_Variet%C3%A9%3B_Englisches_Tanzpaar%2C_ca._1909_%281926%29%2C_2151.png
+    source_url: https://commons.wikimedia.org/wiki/File:Kirchner_-_Variet%C3%A9;_Englisches_Tanzpaar,_ca._1909_(1926),_2151.png
+    license: Public domain
+    credit: Ernst Ludwig Kirchner
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64212284
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64212284
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64212284
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64212284
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64212284
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64212284

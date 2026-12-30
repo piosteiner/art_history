@@ -1,0 +1,77 @@
+public_id: 145016
+title_lang: de
+title: Bauernhaus in Nuenen
+names:
+  - lang: en
+    role: original
+    text: Farmhouse in Nuenen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q26220120
+  - lang: en
+    role: original
+    text: Cottage and Woman with Goat
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q26220120
+  - lang: fr
+    role: translation
+    text: La Chaumière
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q26220120
+  - lang: de
+    role: original
+    text: Bauernhaus in Nuenen (La Chaumiére)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q26220120
+creator: vincent-van-gogh
+created: 1885-06/1885-07
+created_label: c. 1885
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [60, 85]
+institution: stadelsches-kunstinstitut
+inventory_number: "1436"
+web_url: https://sammlung.staedelmuseum.de/en/work/farmhouse-in-nuenen
+wikidata_id: Q26220120
+metadata:
+  sources: [Wikidata Q26220120 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/nuenen
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q26220120
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Vincent_van_Gogh_-_Farmhouse_in_Nuenen_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_Farmhouse_in_Nuenen_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Farmhouse_in_Nuenen_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q26220120
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q26220120
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q26220120
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q26220120
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q26220120
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q26220120

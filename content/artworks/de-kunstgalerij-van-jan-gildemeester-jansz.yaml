@@ -1,0 +1,137 @@
+public_id: 143674
+title_lang: nl
+title: De kunstgalerij van Jan Gildemeester Jansz
+names:
+  - lang: en
+    role: original
+    text: The Art Gallery of Jan Gildemeester Jansz
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17337965
+  - lang: nl
+    role: original
+    text: De kunstgalerij van Jan Gildemeester Jansz.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17337965
+  - lang: fr
+    role: translation
+    text: La galerie de peinture de Jan Gildemeester Jansz
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17337965
+  - lang: de
+    role: translation
+    text: Die Gemäldegalerie von Jan Gildemeester Jansz
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17337965
+  - lang: it
+    role: translation
+    text: La galleria d'arte di Jan Gildemeester Jansz
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17337965
+  - lang: es
+    role: translation
+    text: La galería de arte de Jan Gildemeester Jansz
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17337965
+creator: adriaan-de-lelie
+created: 1794/1795
+created_label: c. 1790s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [63.7, 85.7]
+institution: rijksmuseum
+inventory_number: SK-A-4100
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4100
+wikidata_id: Q17337965
+metadata:
+  sources: [Wikidata Q17337965 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: artwork/die-backgammon-spieler
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17337965
+  - type: depicts
+    to: place/huis-de-neufville
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17337965
+  - type: depicts_person
+    to: artist/adriaan-de-lelie
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17337965
+  - type: depicts_person
+    to: person/bernardus-de-bosch
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17337965
+  - type: depicts_person
+    to: artist/cornelis-rudolphus-theodorus-krayenhoff
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17337965
+  - type: depicts_person
+    to: person/jan-gildemeester-jansz
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17337965
+  - type: depicts_person
+    to: artist/jurriaen-andriessen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17337965
+  - type: depicts_person
+    to: person/marianne-dull-dohrman
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17337965
+  - type: depicts_person
+    to: person/pieter-fouquet
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17337965
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/De_kunstgalerij_van_Jan_Gildemeester_Jansz_Rijksmuseum_SK-A-4100.jpeg/1280px-De_kunstgalerij_van_Jan_Gildemeester_Jansz_Rijksmuseum_SK-A-4100.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:De_kunstgalerij_van_Jan_Gildemeester_Jansz_Rijksmuseum_SK-A-4100.jpeg
+    license: Public domain
+    credit: Adriaan de Lelie
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17337965
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17337965
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17337965
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17337965
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17337965
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17337965

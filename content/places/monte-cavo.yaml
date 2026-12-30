@@ -1,0 +1,16 @@
+public_id: 144949
+name: Monte Cavo
+kind: natural
+location: [12.71, 41.75167]
+wikidata_id: Q1729630
+metadata:
+  sources: [Wikidata Q1729630 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1729630
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1729630

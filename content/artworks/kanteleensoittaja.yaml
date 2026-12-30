@@ -1,0 +1,69 @@
+public_id: 144567
+title_lang: fi
+title: Kanteleensoittaja
+names:
+  - lang: en
+    role: original
+    text: The Kantele Player
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20795675
+  - lang: sv
+    role: original
+    text: Kantelespelare
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20795675
+  - lang: fr
+    role: translation
+    text: Le Joueur de kantele
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20795675
+creator: pekka-halonen
+created: 1892
+materials: [oil paint, canvas]
+dimensions: [54, 52]
+institution: finnish-national-gallery
+inventory_number: A-2011-123
+web_url: http://kokoelmat.fng.fi/app?si=A-2011-123
+wikidata_id: Q20795675
+metadata:
+  sources: [Wikidata Q20795675 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/karelia
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q20795675
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Le_Joueur_de_kantele%2C_par_Pekka_Halonen.jpg/1280px-Le_Joueur_de_kantele%2C_par_Pekka_Halonen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Le_Joueur_de_kantele,_par_Pekka_Halonen.jpg
+    license: Public domain
+    credit: Pekka Halonen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20795675
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20795675
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20795675
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20795675
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20795675
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20795675

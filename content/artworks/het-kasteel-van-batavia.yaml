@@ -1,0 +1,86 @@
+public_id: 143649
+title_lang: nl
+title: Het kasteel van Batavia
+names:
+  - lang: en
+    role: original
+    text: The Castle of Batavia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319667
+  - text: The market of Batavia; in the background the fort built in 1619 by Jan Pietersz. Coen, etwa 1656
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319667
+  - text: The Castle of Batavia, Seen from Kali Besar West
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319667
+  - lang: fr
+    role: translation
+    text: Le Château de Batavia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319667
+  - lang: de
+    role: translation
+    text: Das Kastell von Batavia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319667
+  - lang: it
+    role: translation
+    text: Il castello di Batavia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319667
+creator: andries-beeckman
+created: c. 1662
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [108, 151.5]
+institution: rijksmuseum
+inventory_number: SK-A-19
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-19
+wikidata_id: Q17319667
+metadata:
+  sources: [Wikidata Q17319667 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/batavia-castle
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319667
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Andries_Beeckman_-_The_Castle_of_Batavia.jpg/1280px-Andries_Beeckman_-_The_Castle_of_Batavia.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Andries_Beeckman_-_The_Castle_of_Batavia.jpg
+    license: Public domain
+    credit: Andries Beeckman
+identifiers:
+  gnd: "1222201143"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319667
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319667
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319667
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319667
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319667
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319667

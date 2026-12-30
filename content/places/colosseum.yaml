@@ -1,0 +1,16 @@
+public_id: 144016
+name: Colosseum
+kind: archaeological
+location: [12.49222, 41.89028]
+wikidata_id: Q10285
+metadata:
+  sources: [Wikidata Q10285 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q10285
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q10285

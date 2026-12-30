@@ -1,0 +1,70 @@
+public_id: 145109
+title_lang: de
+title: Villa am Meer
+names:
+  - lang: en
+    role: original
+    text: Villa by the Sea
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790945
+  - lang: en
+    role: original
+    text: Villa by the Sea III
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790945
+  - lang: de
+    role: original
+    text: Villa am Meer III
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790945
+  - lang: ru
+    role: translation
+    text: Вилла у моря III
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790945
+creator: arnold-bocklin
+created: 1871/1874
+created_label: c. 1870s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [108, 154]
+institution: stadelsches-kunstinstitut
+inventory_number: "1260"
+web_url: https://staedelmuseum.de/go/ds/1260
+wikidata_id: Q64790945
+metadata:
+  sources: [Wikidata Q64790945 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Villa_by_the_Sea_%28SM_1260%29.png/1280px-Villa_by_the_Sea_%28SM_1260%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Villa_by_the_Sea_(SM_1260).png
+    license: PDM-owner
+    credit: Arnold Böcklin
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64790945
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64790945
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64790945
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64790945
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64790945
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64790945

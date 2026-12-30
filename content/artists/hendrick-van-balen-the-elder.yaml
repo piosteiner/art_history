@@ -1,0 +1,18 @@
+public_id: 143871
+name: Hendrick van Balen the Elder
+given_name: Hendrick, the Elder
+family_name: van Balen
+birth: 1575
+death: 1632-07-17
+wikidata_id: Q642071
+metadata:
+  sources: [Wikidata Q642071 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q642071
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q642071

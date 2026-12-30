@@ -1,0 +1,16 @@
+public_id: 143630
+name: Museum De Lakenhal
+kind: museum
+founded: 1874
+wikidata_id: Q2098586
+metadata:
+  sources: [Wikidata Q2098586 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2098586
+  founded:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q2098586

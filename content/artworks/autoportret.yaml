@@ -1,0 +1,63 @@
+public_id: 144770
+title_lang: pl
+title: Autoportret
+names:
+  - lang: en
+    role: original
+    text: Self-portrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25415196
+  - lang: fr
+    role: translation
+    text: Autoportrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25415196
+creator: czeslaw-tanski
+created: 1927
+materials: [oil paint, canvas]
+dimensions: [171, 97]
+institution: national-museum-in-warsaw
+inventory_number: MP 4590
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=24163&show_nav=true&full_screen=true#
+wikidata_id: Q25415196
+metadata:
+  sources: [Wikidata Q25415196 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/czeslaw-tanski
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q25415196
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Czes%C5%82aw_Ta%C5%84ski_-_Autoportret.jpg/1280px-Czes%C5%82aw_Ta%C5%84ski_-_Autoportret.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Czes%C5%82aw_Ta%C5%84ski_-_Autoportret.jpg
+    license: Public domain
+    credit: Czesław Tański
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q25415196
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q25415196
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q25415196
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q25415196
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q25415196
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q25415196

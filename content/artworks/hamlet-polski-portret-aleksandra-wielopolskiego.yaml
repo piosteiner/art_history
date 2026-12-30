@@ -1,0 +1,115 @@
+public_id: 144668
+title_lang: pl
+title: Hamlet polski - Portret Aleksandra Wielopolskiego
+names:
+  - lang: en
+    role: original
+    text: Polish Hamlet – Portrait of Aleksander Wielopolski
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9285794
+  - text: Hamlet Polski. Portret Aleksandra Wielopolskiego
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9285794
+  - lang: en
+    role: original
+    text: Polish Hamlet. Portrait of Aleksander Wielopolski
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9285794
+  - lang: nl
+    role: translation
+    text: Poolse Hamlet. Portret van Aleksander Wielopolski
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9285794
+  - lang: fr
+    role: translation
+    text: Hamlet polonais. Portrait d'Aleksander Wielopolski
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9285794
+  - lang: de
+    role: translation
+    text: Polnischer Hamlet. Portrait des Aleksander Wielopolski
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9285794
+  - lang: it
+    role: translation
+    text: L'Amleto polacco. Ritratto di Aleksander Wielopolski
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9285794
+  - lang: es
+    role: translation
+    text: Aldea polaca. Retrato de Aleksander Wielopolski
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9285794
+  - lang: ja
+    role: translation
+    text: ポーランドのハムレットアレクサンデル・ヴィエロポルスキの肖像画
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9285794
+  - lang: ru
+    role: translation
+    text: Польский Гамлет. Портрет Александра Велёпольского
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9285794
+creator: jacek-malczewski
+created: 1903
+materials: [oil paint, canvas]
+dimensions: [100, 149]
+institution: national-museum-in-warsaw
+inventory_number: MP 369
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=4752&show_nav=true
+wikidata_id: Q9285794
+metadata:
+  sources: [Wikidata Q9285794 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/symbolism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q9285794
+  - type: associated_with
+    to: movement/young-poland
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q9285794
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Jacek_Malczewski%2C_Hamlet_Polski_-_Portret_Aleksandra_Wielopolskiego.jpg/1280px-Jacek_Malczewski%2C_Hamlet_Polski_-_Portret_Aleksandra_Wielopolskiego.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jacek_Malczewski,_Hamlet_Polski_-_Portret_Aleksandra_Wielopolskiego.jpg
+    license: Public domain
+    credit: Jacek Malczewski
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q9285794
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q9285794
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q9285794
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q9285794
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q9285794
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q9285794

@@ -1,0 +1,18 @@
+public_id: 144492
+name: Eero Järnefelt
+given_name: Eero
+family_name: Järnefelt
+birth: 1863-11-08
+death: 1937-11-15
+wikidata_id: Q1390614
+metadata:
+  sources: [Wikidata Q1390614 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1390614
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1390614

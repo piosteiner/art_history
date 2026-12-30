@@ -1,0 +1,47 @@
+public_id: 144930
+title_lang: es
+title: La Ludwigskirche en Munich
+names:
+  - lang: en
+    role: translation
+    text: The Ludwigskirche in Munich
+creator: wassily-kandinsky
+created: 1908
+materials: [oil paint, cardboard]
+dimensions: [67.3, 96]
+institution: thyssen-bornemisza-museum
+inventory_number: (CTB.1977.101)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/934
+wikidata_id: Q21713116
+metadata:
+  sources: [Wikidata Q21713116 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/The_Ludwigskirche_in_Munich%2C_by_Wassily_Kandinsky%2C_1908_AD%2C_oil_on_cardboard_-_Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa_-_DSC08734.JPG/1280px-The_Ludwigskirche_in_Munich%2C_by_Wassily_Kandinsky%2C_1908_AD%2C_oil_on_cardboard_-_Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa_-_DSC08734.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:The_Ludwigskirche_in_Munich,_by_Wassily_Kandinsky,_1908_AD,_oil_on_cardboard_-_Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa_-_DSC08734.JPG
+    license: Public domain
+    credit: Wassily Kandinsky
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21713116
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21713116
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21713116
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21713116
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21713116
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21713116

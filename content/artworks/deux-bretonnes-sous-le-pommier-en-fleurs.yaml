@@ -1,0 +1,63 @@
+public_id: 144864
+title_lang: fr
+title: Deux Bretonnes sous le pommier en fleurs
+names:
+  - lang: en
+    role: translation
+    text: Two Breton Women under an Apple Tree in Flower
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21152916
+  - lang: es
+    role: translation
+    text: Dos bretonas bajo un manzano en flor
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q21152916
+creator: paul-serusier
+created: 1892
+materials: [oil paint, canvas]
+dimensions: [73.5, 60.5]
+institution: thyssen-bornemisza-museum
+inventory_number: (CTB.1998.45)
+web_url: https://www.museothyssen.org/coleccion/artistas/serusier-paul/dos-bretonas-bajo-manzano-flor
+wikidata_id: Q21152916
+metadata:
+  sources: [Wikidata Q21152916 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/les-nabis
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q21152916
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Deux_Bretonnes_sous_le_pommier_en_fleurs%2C_par_Paul_S%C3%A9rusier.jpg/1280px-Deux_Bretonnes_sous_le_pommier_en_fleurs%2C_par_Paul_S%C3%A9rusier.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Deux_Bretonnes_sous_le_pommier_en_fleurs,_par_Paul_S%C3%A9rusier.jpg
+    license: Public domain
+    credit: Paul Sérusier
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q21152916
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q21152916
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q21152916
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q21152916
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q21152916
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q21152916

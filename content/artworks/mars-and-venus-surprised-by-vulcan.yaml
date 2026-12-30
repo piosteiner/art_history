@@ -1,0 +1,59 @@
+public_id: 144334
+title_lang: nl
+title: Mars en Venus betrapt door Vulcanus
+names:
+  - lang: en
+    role: original
+    text: Mars and Venus Surprised by Vulcan.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9092966
+  - lang: es
+    role: translation
+    text: Venus y Marte
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9092966
+  - lang: en
+    role: translation
+    text: Mars and Venus Surprised by Vulcan
+creator: joachim-wtewael
+created: 1601
+materials: [oil paint, copper]
+dimensions: [20.8, 15.7]
+institution: mauritshuis
+inventory_number: "223"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/mars-en-venus-betrapt-door-vulcanus-223/
+wikidata_id: Q9092966
+metadata:
+  sources: [Wikidata Q9092966 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Joachem_Wtewael_-_Venus_en_Mars_verrast_door_Vulcanus.jpg/1280px-Joachem_Wtewael_-_Venus_en_Mars_verrast_door_Vulcanus.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Joachem_Wtewael_-_Venus_en_Mars_verrast_door_Vulcanus.jpg
+    license: Public domain
+    credit: Joachim Wtewael
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q9092966
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q9092966
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q9092966
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q9092966
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q9092966
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q9092966

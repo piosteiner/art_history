@@ -1,0 +1,69 @@
+public_id: 143726
+title_lang: nl
+title: Portret van Albert Verwey
+names:
+  - lang: en
+    role: original
+    text: Portrait of Albert Verwey
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17347433
+  - lang: en
+    role: original
+    text: Albert Verwey
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17347433
+  - lang: fr
+    role: translation
+    text: Portrait d'Albert Verwey
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17347433
+creator: jan-veth
+created: 1885
+materials: [oil paint, canvas]
+dimensions: [112, 80]
+institution: rijksmuseum
+inventory_number: SK-C-1680
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-1680
+wikidata_id: Q17347433
+metadata:
+  sources: [Wikidata Q17347433 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/albert-verwey
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17347433
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Portret_van_Albert_Verwey_Rijksmuseum_SK-C-1680.jpeg/1280px-Portret_van_Albert_Verwey_Rijksmuseum_SK-C-1680.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Portret_van_Albert_Verwey_Rijksmuseum_SK-C-1680.jpeg
+    license: Public domain
+    credit: Jan Veth
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17347433
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17347433
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17347433
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17347433
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17347433
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17347433

@@ -1,0 +1,57 @@
+public_id: 143719
+title_lang: nl
+title: De aanbidding der koningen
+names:
+  - lang: en
+    role: original
+    text: The Adoration of the Magi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319806
+  - lang: en
+    role: original
+    text: Adoration of the Magi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319806
+creator: benvenuto-tisi
+created: 1530s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [79, 58]
+institution: rijksmuseum
+inventory_number: SK-A-114
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-114
+wikidata_id: Q17319806
+metadata:
+  sources: [Wikidata Q17319806 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/De_aanbidding_der_koningen_Rijksmuseum_SK-A-114.jpeg/1280px-De_aanbidding_der_koningen_Rijksmuseum_SK-A-114.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:De_aanbidding_der_koningen_Rijksmuseum_SK-A-114.jpeg
+    license: Public domain
+    credit: Benvenuto Tisi da Garofalo
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319806
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319806
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319806
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319806
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319806
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319806

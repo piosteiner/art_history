@@ -1,0 +1,56 @@
+public_id: 144540
+title_lang: fi
+title: Kaarle Knuutinpoika Bonde lähdössä Viipurin linnasta Tukholmaan kuninkaanvaaliin 1448
+names:
+  - lang: en
+    role: original
+    text: Karl Knutson Bonde Leaving Vyborg Castle for the Royal Election in Stockholm 1448
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20772829
+  - lang: sv
+    role: original
+    text: Karl Knutson Bonde begifvande sig från Wiborgs slott till kungavalet i Stockholm 1448
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20772829
+creator: severin-falkman
+created: 1886
+materials: [oil paint, canvas]
+dimensions: [118.5, 177]
+institution: finnish-national-gallery
+inventory_number: A I 100
+web_url: http://kokoelmat.fng.fi/app?si=A+I+100
+wikidata_id: Q20772829
+metadata:
+  sources: [Wikidata Q20772829 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Severin_Falkman_-_Karl_Knutson_Bonde_Leaving_Vyborg_Castle_for_the_Royal_Election_in_Stockholm_1448.jpg/1280px-Severin_Falkman_-_Karl_Knutson_Bonde_Leaving_Vyborg_Castle_for_the_Royal_Election_in_Stockholm_1448.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Severin_Falkman_-_Karl_Knutson_Bonde_Leaving_Vyborg_Castle_for_the_Royal_Election_in_Stockholm_1448.jpg
+    license: Public domain
+    credit: Severin Falkman
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20772829
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20772829
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20772829
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20772829
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20772829
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20772829

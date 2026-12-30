@@ -1,0 +1,63 @@
+public_id: 143789
+title_lang: nl
+title: Portret van Lodewijk Napoleon, koning van Holland
+names:
+  - lang: en
+    role: original
+    text: Portrait of Louis Napoleon, King of Holland
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17321860
+  - lang: fr
+    role: translation
+    text: Portrait de Louis Bonaparte roi de Hollande
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17321860
+creator: charles-howard-hodges
+created: 1809
+materials: [canvas, oil paint]
+dimensions: [223, 147]
+institution: rijksmuseum
+inventory_number: SK-A-653
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-653
+wikidata_id: Q17321860
+metadata:
+  sources: [Wikidata Q17321860 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/louis-bonaparte
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17321860
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/LouisBonaparte_Holland.jpg/1280px-LouisBonaparte_Holland.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:LouisBonaparte_Holland.jpg
+    license: Public domain
+    credit: Charles Howard Hodges
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17321860
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17321860
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17321860
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17321860
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17321860
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17321860

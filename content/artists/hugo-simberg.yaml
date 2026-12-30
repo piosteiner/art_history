@@ -1,0 +1,18 @@
+public_id: 144464
+name: Hugo Simberg
+given_name: Hugo
+family_name: Simberg
+birth: 1873-06-24
+death: 1917-07-12
+wikidata_id: Q263080
+metadata:
+  sources: [Wikidata Q263080 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q263080
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q263080

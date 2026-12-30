@@ -1,0 +1,18 @@
+public_id: 144902
+name: Frederic Edwin Church
+given_name: Frederic Edwin
+family_name: Church
+birth: 1826-05-04
+death: 1900-04-07
+wikidata_id: Q366212
+metadata:
+  sources: [Wikidata Q366212 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q366212
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q366212

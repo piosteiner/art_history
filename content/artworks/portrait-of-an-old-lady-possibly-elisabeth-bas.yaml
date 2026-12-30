@@ -1,0 +1,61 @@
+public_id: 143803
+title_lang: nl
+title: Portret van een oude dame, mogelijk Elisabeth Bas
+names:
+  - lang: de
+    role: translation
+    text: Porträt einer älteren Dame, möglicherweise Elisabeth Bas
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17322369
+  - lang: en
+    role: translation
+    text: Portrait of an Old Lady, Possibly Elisabeth Bas
+creator: ferdinand-bol
+created: 1640s
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [118, 91.5]
+institution: rijksmuseum
+inventory_number: SK-A-714
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-714
+wikidata_id: Q17322369
+metadata:
+  sources: [Wikidata Q17322369 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/elisabeth-bas
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17322369
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Portret_van_een_oude_dame%2C_mogelijk_Elisabeth_Bas_Rijksmuseum_SK-A-714.jpeg/1280px-Portret_van_een_oude_dame%2C_mogelijk_Elisabeth_Bas_Rijksmuseum_SK-A-714.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Portret_van_een_oude_dame,_mogelijk_Elisabeth_Bas_Rijksmuseum_SK-A-714.jpeg
+    license: Public domain
+    credit: Attributed to Ferdinand Bol
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17322369
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17322369
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17322369
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17322369
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17322369
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17322369

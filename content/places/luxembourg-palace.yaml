@@ -1,0 +1,16 @@
+public_id: 144475
+name: Luxembourg Palace
+kind: building
+location: [2.3375, 48.84833]
+wikidata_id: Q329852
+metadata:
+  sources: [Wikidata Q329852 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q329852
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q329852

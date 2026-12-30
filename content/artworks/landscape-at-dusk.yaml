@@ -1,0 +1,78 @@
+public_id: 144884
+title_lang: es
+title: Paisaje al atardecer
+names:
+  - lang: nl
+    role: translation
+    text: Avond landschap / Landschap in de schemering
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11815446
+  - lang: fr
+    role: translation
+    text: Paysage au coucher du soleil
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11815446
+  - lang: de
+    role: translation
+    text: Abendlandschaft / Landschaft in der Abenddämmerung
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11815446
+  - lang: it
+    role: translation
+    text: Paesaggio al tramonto
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11815446
+  - lang: en
+    role: translation
+    text: Landscape at Dusk
+creator: vincent-van-gogh
+created: 1885-04
+materials: [oil paint, canvas, cardboard]
+dimensions: [35, 43]
+institution: thyssen-bornemisza-museum
+inventory_number: 788 (1966.8)
+web_url: http://www.museothyssen.org/thyssen/zoom_obra/99
+wikidata_id: Q11815446
+metadata:
+  sources: [Wikidata Q11815446 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/nuenen
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q11815446
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/EveningLandscape.jpg/1280px-EveningLandscape.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:EveningLandscape.jpg
+    license: Public domain
+    credit: Vincent van Gogh
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11815446
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11815446
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11815446
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11815446
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11815446
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11815446

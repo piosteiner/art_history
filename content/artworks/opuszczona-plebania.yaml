@@ -1,0 +1,60 @@
+public_id: 144748
+title_lang: pl
+title: Opuszczona plebania
+names:
+  - text: Abandoned presbytery
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23465167
+  - lang: en
+    role: translation
+    text: Abandoned clergy house.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23465167
+  - lang: fr
+    role: translation
+    text: Le Presbytère abandonné.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23465167
+creator: albert-chmielowski
+created: 1888
+materials: [oil paint, canvas]
+dimensions: [71, 56.8]
+institution: national-museum-in-warsaw
+inventory_number: MP 5221 MNW
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=2879
+wikidata_id: Q23465167
+metadata:
+  sources: [Wikidata Q23465167 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Adam_Chmielowski_-_Opuszczona_plebania.jpg/1280px-Adam_Chmielowski_-_Opuszczona_plebania.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Adam_Chmielowski_-_Opuszczona_plebania.jpg
+    license: Public domain
+    credit: Albert Chmielowski
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q23465167
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q23465167
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q23465167
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q23465167
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q23465167
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q23465167

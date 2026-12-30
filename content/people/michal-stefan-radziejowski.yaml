@@ -1,0 +1,23 @@
+public_id: 144798
+name: Michał Stefan Radziejowski
+given_name: Michał Stefan
+family_name: Radziejowski
+kind: person
+birth: 1645-12-03
+death: 1705-10-13
+wikidata_id: Q1929502
+metadata:
+  sources: [Wikidata Q1929502 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1929502
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1929502
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1929502

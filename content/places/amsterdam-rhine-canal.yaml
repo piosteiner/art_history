@@ -1,0 +1,16 @@
+public_id: 143553
+name: Amsterdam–Rhine Canal
+kind: site
+location: [5.00639, 52.15222]
+wikidata_id: Q478348
+metadata:
+  sources: [Wikidata Q478348 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q478348
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q478348

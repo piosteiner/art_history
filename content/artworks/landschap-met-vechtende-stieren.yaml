@@ -1,0 +1,58 @@
+public_id: 143887
+title_lang: nl
+title: Landschap met vechtende stieren
+names:
+  - lang: en
+    role: original
+    text: Landscape with Fighting Bulls
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319694
+  - lang: nl
+    role: original
+    text: Landschap met vechtende stieren.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319694
+creator: dirck-van-der-bergen
+created: 1660/1690
+created_label: c. 17th century
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [37, 48]
+institution: rijksmuseum
+inventory_number: SK-A-39
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-39
+wikidata_id: Q17319694
+metadata:
+  sources: [Wikidata Q17319694 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/85/Landscape_with_Fighting_Bulls_by_Dirck_van_Bergen_Rijksmuseum_Amsterdam_SK-A-39.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Landscape_with_Fighting_Bulls_by_Dirck_van_Bergen_Rijksmuseum_Amsterdam_SK-A-39.jpg
+    license: Public domain
+    credit: Dirck van der Bergen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319694
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319694
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319694
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319694
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319694
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319694

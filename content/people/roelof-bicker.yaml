@@ -1,0 +1,23 @@
+public_id: 143806
+name: Roelof Bicker
+given_name: Roelof
+family_name: Bicker
+kind: person
+birth: 1611
+death: 1656
+wikidata_id: Q17386808
+metadata:
+  sources: [Wikidata Q17386808 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q17386808
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q17386808
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q17386808

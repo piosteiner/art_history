@@ -1,0 +1,16 @@
+public_id: 144099
+name: Øresund
+kind: site
+location: [12.75, 55.75]
+wikidata_id: Q104662
+metadata:
+  sources: [Wikidata Q104662 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q104662
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q104662

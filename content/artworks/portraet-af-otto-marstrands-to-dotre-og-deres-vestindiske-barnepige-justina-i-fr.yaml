@@ -1,0 +1,69 @@
+public_id: 144113
+title_lang: da
+title: Portræt af Otto Marstrands to døtre og deres vestindiske barnepige, Justina, i Frederiksberg Have
+names:
+  - lang: da
+    role: original
+    text: En Negerpige med to Børn
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q31214586
+  - lang: en
+    role: original
+    text: Portrait of Otto Marstrand's two daughters and their nanny
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q31214586
+  - lang: nl
+    role: translation
+    text: Portret van de twee dochters van Otto Marstrand en hun West-Indische kindermeisje, Justina, in de tuinen van Frederiksberg
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q31214586
+creator: wilhelm-marstrand
+created: 1857
+materials: [oil paint, canvas]
+dimensions: [89, 67]
+institution: statens-museum-for-kunst
+inventory_number: KMS8833
+web_url: https://collection.smk.dk/#/en/detail/KMS8833
+wikidata_id: Q31214586
+metadata:
+  sources: [Wikidata Q31214586 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/frederiksberg-park
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q31214586
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Wilhelm_Marstrand%2C_Portr%C3%A6t_af_Otto_Marstrands_to_d%C3%B8tre_og_deres_vestindiske_barnepige%2C_Justina%2C_i_Frederiksberg_Have%2C_1857%2C_KMS8833%2C_Statens_Museum_for_Kunst.jpg/1280px-thumbnail.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Wilhelm_Marstrand,_Portr%C3%A6t_af_Otto_Marstrands_to_d%C3%B8tre_og_deres_vestindiske_barnepige,_Justina,_i_Frederiksberg_Have,_1857,_KMS8833,_Statens_Museum_for_Kunst.jpg
+    license: CC0
+    credit: Wilhelm Marstrand
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q31214586
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q31214586
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q31214586
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q31214586
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q31214586
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q31214586

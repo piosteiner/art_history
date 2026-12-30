@@ -1,0 +1,44 @@
+public_id: 143902
+title_lang: nl
+title: Vogelvluchtkaart van Amsterdam
+names:
+  - lang: de
+    role: translation
+    text: Ansicht von Amsterdam aus der Vogelperspektive
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q52062987
+  - lang: en
+    role: translation
+    text: Bird's eye view of Amsterdam
+creator: cornelis-anthonisz
+created: 1540s
+created_span: uncertain
+dimensions: [107, 109]
+institution: rijksmuseum
+web_url: https://www.rijksmuseum.nl/en/search/objects?p=1&ps=12&involvedMaker=Jan+Jansz.+(werkzaam+ca.+1557)&st=Objects&ii=0#/RP-P-AO-20-15,0
+wikidata_id: Q52062987
+metadata:
+  sources: [Wikidata Q52062987 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Map_of_Amsterdam%2C_1544_by_Cornelis_Anthonisz._Universiteit_van_Amsterdam_OTM_HB-KZL_W.X._015.jpg/1280px-Map_of_Amsterdam%2C_1544_by_Cornelis_Anthonisz._Universiteit_van_Amsterdam_OTM_HB-KZL_W.X._015.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Map_of_Amsterdam,_1544_by_Cornelis_Anthonisz._Universiteit_van_Amsterdam_OTM_HB-KZL_W.X._015.jpg
+    license: Public domain
+    credit: Unknown author
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q52062987
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q52062987
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q52062987
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q52062987

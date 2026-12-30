@@ -1,0 +1,16 @@
+public_id: 143652
+name: Grote Kerk
+kind: building
+location: [4.63639, 52.38083]
+wikidata_id: Q1545193
+metadata:
+  sources: [Wikidata Q1545193 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1545193
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1545193

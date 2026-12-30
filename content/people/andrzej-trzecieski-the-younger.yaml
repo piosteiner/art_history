@@ -1,0 +1,23 @@
+public_id: 144681
+name: Andrzej Trzecieski the Younger
+given_name: Andrzej, the Younger
+family_name: Trzecieski
+kind: person
+birth: c. 1525
+death: 1584
+wikidata_id: Q515725
+metadata:
+  sources: [Wikidata Q515725 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q515725
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q515725
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q515725

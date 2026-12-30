@@ -1,0 +1,193 @@
+public_id: 145285
+title_lang: de
+title: Kreuzaltar
+names:
+  - lang: en
+    role: original
+    text: The Altarpiece of the Holy Cross
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64798848
+  - text: The Frankfurt Altarpiece of the Exaltation of the True Cross
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64798848
+  - text: The Altarpiece of the Exaltation of the True Cross
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64798848
+creator: adam-elsheimer
+created: 1603/1605
+created_label: c. 1600s
+created_span: uncertain
+materials: [oil paint, copper]
+dimensions: [134, 107]
+institution: stadelsches-kunstinstitut
+inventory_number: 2024; 2054; 2118; 2119; 2131; 2140; 2142
+web_url: https://www.staedelmuseum.de/go/ds/2024+2054+2118+2119+2131+2140+2142
+wikidata_id: Q64798848
+metadata:
+  sources: [Wikidata Q64798848 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/ambrose
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/augustine-of-hippo
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/benedict-of-nursia
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/catherine-of-alexandria
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/daniel
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/david
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/francis-of-assisi
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/helena-augusta
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/heraclius
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/jerome
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/jonah
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/lawrence-of-rome
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: artist/luke-the-evangelist
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/macarius-of-jerusalem
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/mark-the-evangelist
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/mary-magdalene
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/moses
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/saint-dominic
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/saint-joseph
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/saint-sebastian
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+  - type: depicts_person
+    to: person/saint-stephen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64798848
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Adam_Elsheimer_-_The_Altarpiece_Of_The_Exaltation_Of_The_True_Cross_-_Google_Art_Project.png/1280px-Adam_Elsheimer_-_The_Altarpiece_Of_The_Exaltation_Of_The_True_Cross_-_Google_Art_Project.png
+    source_url: https://commons.wikimedia.org/wiki/File:Adam_Elsheimer_-_The_Altarpiece_Of_The_Exaltation_Of_The_True_Cross_-_Google_Art_Project.png
+    license: Public domain
+    credit: Adam Elsheimer
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64798848
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64798848
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64798848
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64798848
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64798848
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64798848

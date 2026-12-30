@@ -1,0 +1,59 @@
+public_id: 145272
+title_lang: de
+title: Jugendliches Selbstbildnis
+names:
+  - text: Self portrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q116844057
+  - text: Self-portrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q116844057
+  - text: Youthful self-portrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q116844057
+  - lang: en
+    role: translation
+    text: Selfportrait
+creator: hans-thoma
+created: 1859-12-09
+materials: [pencil, paper]
+dimensions: [16.2, 12.6]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: VIII 2948
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Hans-Thoma/Jugendliches-Selbstbildnis/C45F0B5142CBBBCFF547D5894E09C6D5/
+wikidata_id: Q116844057
+metadata:
+  sources: [Wikidata Q116844057 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Hans_Thoma_-_Selbstbildnis%2C_1859.jpg/1280px-Hans_Thoma_-_Selbstbildnis%2C_1859.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hans_Thoma_-_Selbstbildnis,_1859.jpg
+    license: Public domain
+    credit: Hans Thoma
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q116844057
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q116844057
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q116844057
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q116844057
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q116844057
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q116844057

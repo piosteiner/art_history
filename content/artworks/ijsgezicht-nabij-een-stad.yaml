@@ -1,0 +1,62 @@
+public_id: 143879
+title_lang: nl
+title: IJsgezicht nabij een stad
+names:
+  - lang: en
+    role: original
+    text: On the Ice near a Town
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319681
+  - lang: fr
+    role: translation
+    text: Sur la glace près d'une ville
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319681
+  - lang: de
+    role: translation
+    text: Auf dem Eis nahe der Stadt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319681
+creator: nicolaes-berchem
+created: 1647
+materials: [oil paint, panel]
+dimensions: [39.5, 48.5]
+institution: rijksmuseum
+inventory_number: SK-A-28
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-28
+wikidata_id: Q17319681
+metadata:
+  sources: [Wikidata Q17319681 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/IJsgezicht_nabij_een_stad_Rijksmuseum_SK-A-28.jpeg/1280px-IJsgezicht_nabij_een_stad_Rijksmuseum_SK-A-28.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:IJsgezicht_nabij_een_stad_Rijksmuseum_SK-A-28.jpeg
+    license: Public domain
+    credit: Nicolaes Pieterszoon Berchem
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319681
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319681
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319681
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319681
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319681
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319681

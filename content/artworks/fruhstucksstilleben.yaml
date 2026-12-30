@@ -1,0 +1,63 @@
+public_id: 145245
+title_lang: de
+title: Frühstücksstilleben
+names:
+  - lang: en
+    role: translation
+    text: Breakfast piece with oysters and an orange
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60645310
+  - lang: nl
+    role: translation
+    text: Ontbijtje met oesters en sinsaasappel, ca. 1665/70
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60645310
+  - lang: de
+    role: original
+    text: Frühstücksstillleben
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60645310
+creator: jan-davidsz-de-heem
+created: c. 1668
+created_span: uncertain
+materials: [oil paint, oak panel]
+dimensions: [37, 47.3]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "363"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Jan-Davidsz--de-Heem/Frühstücksstilleben/968645964D26BA708DE8B7848515F4AA/
+wikidata_id: Q60645310
+metadata:
+  sources: [Wikidata Q60645310 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/66/Jan_Davidsz_de_Heem_-_Breakfast_piece_with_oysters_and_an_orange_kunstobjekt_00048.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Davidsz_de_Heem_-_Breakfast_piece_with_oysters_and_an_orange_kunstobjekt_00048.jpg
+    license: Public domain
+    credit: Jan Davidsz. de Heem
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60645310
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60645310
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60645310
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60645310
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60645310
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60645310

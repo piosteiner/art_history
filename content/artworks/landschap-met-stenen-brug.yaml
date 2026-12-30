@@ -1,0 +1,100 @@
+public_id: 143563
+title_lang: nl
+title: Landschap met stenen brug
+names:
+  - lang: en
+    role: original
+    text: Landscape with a Stone Bridge
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4211284
+  - lang: en
+    role: original
+    text: The Stone Bridge
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4211284
+  - lang: fr
+    role: translation
+    text: Paysage avec un pont de pierre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4211284
+  - lang: de
+    role: translation
+    text: Landschaft mit Steinbrücke
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4211284
+  - lang: it
+    role: translation
+    text: Paesaggio con ponte di pietra
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4211284
+  - lang: es
+    role: translation
+    text: El puente de piedra
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4211284
+  - lang: ja
+    role: translation
+    text: 石橋のある風景
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4211284
+  - lang: ru
+    role: translation
+    text: Каменный мост
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4211284
+creator: rembrandt
+created: c. 1638
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [29.5, 42.5]
+institution: rijksmuseum
+inventory_number: SK-A-1935
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-1935
+wikidata_id: Q4211284
+metadata:
+  sources: [Wikidata Q4211284 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q4211284
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Rembrandt_Harmensz._van_Rijn_-_De_stenen_brug_-_Google_Art_Project.jpg/1280px-Rembrandt_Harmensz._van_Rijn_-_De_stenen_brug_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_De_stenen_brug_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q4211284
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q4211284
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q4211284
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q4211284
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q4211284
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q4211284

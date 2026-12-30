@@ -1,0 +1,18 @@
+public_id: 143922
+name: Willem Witsen
+given_name: Willem
+family_name: Witsen
+birth: 1860-08-13
+death: 1923-04-13
+wikidata_id: Q2614892
+metadata:
+  sources: [Wikidata Q2614892 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2614892
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2614892

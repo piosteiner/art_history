@@ -1,0 +1,48 @@
+public_id: 144873
+title_lang: es
+title: Expulsión. Luna y luz de fuego
+names:
+  - lang: en
+    role: translation
+    text: "Expulsion: Moon and Firelight"
+creator: thomas-cole
+created: c. 1828
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [91.4, 122]
+institution: thyssen-bornemisza-museum
+inventory_number: 95 (1980.14)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/346
+wikidata_id: Q18924199
+metadata:
+  sources: [Wikidata Q18924199 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Thomas_Cole_-_Expulsion._Moon_and_Firelight.jpg/1280px-Thomas_Cole_-_Expulsion._Moon_and_Firelight.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_Expulsion._Moon_and_Firelight.jpg
+    license: Public domain
+    credit: Thomas Cole
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18924199
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18924199
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18924199
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18924199
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18924199
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18924199

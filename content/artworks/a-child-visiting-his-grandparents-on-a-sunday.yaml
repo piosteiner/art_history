@@ -1,0 +1,47 @@
+public_id: 144145
+title_lang: da
+title: Bedsteforældrenes søndag
+names:
+  - lang: en
+    role: translation
+    text: A Child Visiting his Grandparents on a Sunday
+creator: laurits-andersen-ring
+created: 1898
+materials: [oil paint, canvas]
+dimensions: [63, 52.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS1564
+web_url: https://collection.smk.dk/#/en/detail/KMS1564
+wikidata_id: Q20268974
+metadata:
+  sources: [Wikidata Q20268974 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/LA_Ring%2C_Bedstefor%C3%A6ldrenes_s%C3%B8ndag%2C_1898%2C_KMS1564%2C_Statens_Museum_for_Kunst.jpg/1280px-LA_Ring%2C_Bedstefor%C3%A6ldrenes_s%C3%B8ndag%2C_1898%2C_KMS1564%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:LA_Ring,_Bedstefor%C3%A6ldrenes_s%C3%B8ndag,_1898,_KMS1564,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Laurits Andersen Ring
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20268974
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20268974
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20268974
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20268974
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20268974
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20268974

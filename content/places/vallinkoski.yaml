@@ -1,0 +1,16 @@
+public_id: 144585
+name: Vallinkoski
+kind: site
+location: [28.79534, 61.1366]
+wikidata_id: Q18691483
+metadata:
+  sources: [Wikidata Q18691483 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q18691483
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q18691483

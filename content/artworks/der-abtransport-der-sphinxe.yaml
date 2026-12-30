@@ -1,0 +1,57 @@
+public_id: 145211
+title_lang: de
+title: Der Abtransport der Sphinxe
+names:
+  - lang: en
+    role: translation
+    text: The removal of the sphinxes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104521960
+creator: max-beckmann
+created: 1945
+materials: [oil paint, canvas]
+dimensions: [130.5, 140.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2606"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Max-Beckmann/Der-Abtransport-der-Sphinxe/6455B8614BB411926A2838A32060C28F/
+wikidata_id: Q104521960
+metadata:
+  sources: [Wikidata Q104521960 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q104521960
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/a/af/Beckmann_-_Tiedemann%2C_0702.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Beckmann_-_Tiedemann,_0702.jpg
+    license: Public domain
+    credit: Max Beckmann
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104521960
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104521960
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104521960
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104521960
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104521960
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104521960

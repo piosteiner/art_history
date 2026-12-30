@@ -1,0 +1,47 @@
+public_id: 144239
+title_lang: da
+title: Efter solnedgang. "Nu skrider Dagen under, og Natten vælder ud"
+names:
+  - lang: en
+    role: translation
+    text: After Sunset
+creator: laurits-andersen-ring
+created: 1899
+materials: [oil paint, canvas]
+dimensions: [158, 235]
+institution: statens-museum-for-kunst
+inventory_number: KMS8484
+web_url: https://collection.smk.dk/#/en/detail/KMS8484
+wikidata_id: Q20380701
+metadata:
+  sources: [Wikidata Q20380701 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/LA_Ring%2C_Efter_solnedgang_Nu_skrider_Dagen_under%2C_og_Natten_v%C3%A6lder_ud_%2C_1899%2C_KMS8484%2C_Statens_Museum_for_Kunst.jpg/1280px-LA_Ring%2C_Efter_solnedgang_Nu_skrider_Dagen_under%2C_og_Natten_v%C3%A6lder_ud_%2C_1899%2C_KMS8484%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:LA_Ring,_Efter_solnedgang_Nu_skrider_Dagen_under,_og_Natten_v%C3%A6lder_ud_,_1899,_KMS8484,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Laurits Andersen Ring
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20380701
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20380701
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20380701
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20380701
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20380701
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20380701

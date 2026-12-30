@@ -1,0 +1,69 @@
+public_id: 145216
+title_lang: de
+title: Selbstbildnis des Künstlers mit Bruder
+names:
+  - lang: en
+    role: translation
+    text: Self-portrait of the artist with his brother
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104522137
+creator: franz-xaver-winterhalter
+created: 1840
+materials: [oil paint, canvas]
+dimensions: [84.5, 71.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2461"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Franz-Xaver-Winterhalter/Selbstbildnis-des-Künstlers-mit-Bruder/B39AACD74A49BCADDB9A398521EC2452/
+wikidata_id: Q104522137
+metadata:
+  sources: [Wikidata Q104522137 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q104522137
+  - type: depicts_person
+    to: artist/franz-xaver-winterhalter
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q104522137
+  - type: depicts_person
+    to: artist/hermann-winterhalter
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q104522137
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/1e/Franz_Xaver_Winterhalter_-_Selbstbildnis_des_K%C3%BCnstlers_mit_Bruder_-_2461_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Franz_Xaver_Winterhalter_-_Selbstbildnis_des_K%C3%BCnstlers_mit_Bruder_-_2461_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Franz Xaver Winterhalter
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104522137
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104522137
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104522137
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104522137
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104522137
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104522137

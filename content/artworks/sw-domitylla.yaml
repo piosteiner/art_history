@@ -1,0 +1,58 @@
+public_id: 144777
+title_lang: pl
+title: Św. Domitylla
+names:
+  - lang: en
+    role: original
+    text: St. Domitilla
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28833054
+  - lang: en
+    role: original
+    text: Saint Domitilla
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28833054
+  - lang: fr
+    role: translation
+    text: Sainte Domitille.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q28833054
+created: 15th century
+created_span: uncertain
+materials: [tempera, gold leaf, panel]
+dimensions: [29, 20]
+institution: national-museum-in-warsaw
+inventory_number: "231989"
+web_url: https://cyfrowe.mnw.art.pl/pl/katalog?id=21999
+wikidata_id: Q28833054
+metadata:
+  sources: [Wikidata Q28833054 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Umbria_Saint_Domitilla.jpg/1280px-Umbria_Saint_Domitilla.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Umbria_Saint_Domitilla.jpg
+    license: Public domain
+    credit: Anonymous (Umbria)
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q28833054
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q28833054
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q28833054
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q28833054
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q28833054

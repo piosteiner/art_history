@@ -1,0 +1,16 @@
+public_id: 144674
+name: Nubia
+kind: region
+location: [32.2558, 18.9508]
+wikidata_id: Q135028
+metadata:
+  sources: [Wikidata Q135028 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q135028
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q135028

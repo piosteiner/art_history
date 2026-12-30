@@ -1,0 +1,90 @@
+public_id: 144975
+title_lang: de
+title: "Der Schächer zur Linken Christi, ehemalige Flügelaußenseite: Johannes der Täufer (Fragment)"
+names:
+  - lang: en
+    role: original
+    text: "The Bad Thief to the Left of Christ; former exterior wing of the triptych: Saint John the Baptist (fragment)"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508794
+  - text: The Crucified Thief, fragment from a lost alter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508794
+  - lang: en
+    role: original
+    text: The Bad Thief to the Left of Christ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508794
+  - lang: nl
+    role: translation
+    text: De slechte moordenaar aan het kruis met toeschouwers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508794
+  - lang: fr
+    role: translation
+    text: Le Mauvais Larron
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508794
+  - lang: de
+    role: original
+    text: Der Schächer zur Linken Christi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508794
+created: c. 1430
+created_span: uncertain
+materials: [mixed technique, oak panel]
+dimensions: [134.2, 92.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "886"
+web_url: https://sammlung.staedelmuseum.de/en/work/the-bad-thief-to-the-left-of-christ
+wikidata_id: Q18508794
+metadata:
+  sources: [Wikidata Q18508794 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/tournai
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q18508794
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18508794
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/The_Bad_Thief_to_the_Left_of_Christ%3B_former_exterior_wing_of_the_triptych-_Saint_John_the_Baptist_%28fragment%29_%28SM_886%29.png/1280px-The_Bad_Thief_to_the_Left_of_Christ%3B_former_exterior_wing_of_the_triptych-_Saint_John_the_Baptist_%28fragment%29_%28SM_886%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:The_Bad_Thief_to_the_Left_of_Christ;_former_exterior_wing_of_the_triptych-_Saint_John_the_Baptist_(fragment)_(SM_886).png
+    license: PDM-owner
+    credit: Robert Campin
+identifiers:
+  gnd: "1148444904"
+  viaf: "2592151353521452720007"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18508794
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18508794
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18508794
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18508794
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18508794

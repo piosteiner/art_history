@@ -1,0 +1,55 @@
+public_id: 144981
+title_lang: de
+title: Carmencita
+names:
+  - text: Carmencita (Wife of the Artist)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1043744
+creator: lovis-corinth
+created: 1924
+materials: [oil paint, canvas]
+dimensions: [130, 90]
+institution: stadelsches-kunstinstitut
+inventory_number: "2064"
+web_url: https://sammlung.staedelmuseum.de/en/work/carmencita-portrait-of-charlotte-berend-corinth-in-spanish-d
+wikidata_id: Q1043744
+metadata:
+  sources: [Wikidata Q1043744 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/charlotte-berend-corinth
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q1043744
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Lovis_Corinth_Carmencita_1924.jpg/1280px-Lovis_Corinth_Carmencita_1924.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lovis_Corinth_Carmencita_1924.jpg
+    license: Public domain
+    credit: Lovis Corinth
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q1043744
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q1043744
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q1043744
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q1043744
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q1043744
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q1043744

@@ -1,0 +1,23 @@
+public_id: 143646
+name: Johan de Witt
+given_name: Johan
+family_name: de Witt
+kind: person
+birth: 1625-09-24
+death: 1672-08-20
+wikidata_id: Q318362
+metadata:
+  sources: [Wikidata Q318362 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q318362
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q318362
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q318362

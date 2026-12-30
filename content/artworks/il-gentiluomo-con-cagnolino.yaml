@@ -146,6 +146,10 @@ provenance:
         note: "Footnote: ZKG/KHZ, Inventarbuch Slg."
         source: kunsthaus-zurich-sammlung-online
         accessed: 2026-11-03
+attributions:
+  - maker: Titian and Giovanni Battista Moroni
+    status: former
+    qualifier: attributed_to
 sources:
   kind:
     - url: https://collection.kunsthaus.ch/de/collection/item/3228/

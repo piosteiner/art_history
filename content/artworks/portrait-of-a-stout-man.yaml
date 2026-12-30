@@ -1,0 +1,91 @@
+public_id: 144842
+title_lang: es
+title: Retrato de un hombre robusto
+names:
+  - text: Portrait of a Fat Man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508785
+  - lang: nl
+    role: translation
+    text: Portret van een man.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508785
+  - lang: fr
+    role: translation
+    text: Portrait d'un homme gros
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508785
+  - lang: de
+    role: translation
+    text: Bildnis eines feisten Mannes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508785
+  - lang: it
+    role: translation
+    text: Ritratto di un uomo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508785
+  - lang: ja
+    role: translation
+    text: 男の肖像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508785
+  - lang: ru
+    role: translation
+    text: Мужской портрет
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18508785
+  - lang: en
+    role: translation
+    text: Portrait of a Stout Man
+created: 1425
+materials: [oil paint, panel]
+dimensions: [35.4, 23.7]
+institution: thyssen-bornemisza-museum
+inventory_number: 74 (1960.1)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/265
+wikidata_id: Q18508785
+metadata:
+  sources: [Wikidata Q18508785 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18508785
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Robert_Campin_Bildnis_eines_feisten_Mannes_ca._1425.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Robert_Campin_Bildnis_eines_feisten_Mannes_ca._1425.jpg
+    license: Public domain
+    credit: Robert Campin
+identifiers:
+  gnd: 7682499-8
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18508785
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18508785
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18508785
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18508785
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18508785

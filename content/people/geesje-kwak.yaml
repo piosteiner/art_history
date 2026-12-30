@@ -1,0 +1,23 @@
+public_id: 143593
+name: Geesje Kwak
+given_name: Geesje
+family_name: Kwak
+kind: person
+birth: 1877-04-17
+death: 1899
+wikidata_id: Q3060864
+metadata:
+  sources: [Wikidata Q3060864 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q3060864
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q3060864
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q3060864

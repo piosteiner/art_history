@@ -1,0 +1,52 @@
+public_id: 145227
+title_lang: de
+title: Lichtung im Tannenwald
+names:
+  - lang: en
+    role: translation
+    text: Clearing in the fir forest
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104522369
+creator: johann-wilhelm-schirmer
+created: 1854/1863
+created_label: c. 19th century
+created_span: uncertain
+materials: [oil paint, paperboard]
+dimensions: [68.1, 51.1]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: Lg 62
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Johann-Wilhelm-Schirmer/Lichtung-im-Tannenwald/5FDE056A4AAA33D3C38E8FAE67148A9B/
+wikidata_id: Q104522369
+metadata:
+  sources: [Wikidata Q104522369 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/5/56/Johann_Wilhelm_Schirmer_-_Lichtung_im_Tannenwald_-_Lg_62_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johann_Wilhelm_Schirmer_-_Lichtung_im_Tannenwald_-_Lg_62_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Johann Wilhelm Schirmer
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104522369
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104522369
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104522369
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104522369
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104522369
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104522369

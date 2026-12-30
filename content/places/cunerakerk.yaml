@@ -1,0 +1,16 @@
+public_id: 144437
+name: Cunerakerk
+kind: building
+location: [5.56417, 51.95694]
+wikidata_id: Q2127620
+metadata:
+  sources: [Wikidata Q2127620 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2127620
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q2127620

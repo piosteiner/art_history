@@ -1,0 +1,50 @@
+public_id: 144899
+title: Houses in Murnau on Obermarkt
+names:
+  - lang: fr
+    role: translation
+    text: Maisons à Murnau sur Obermarkt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18709508
+  - lang: ru
+    role: translation
+    text: Мурнау, дом на Обермаркт
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18709508
+creator: wassily-kandinsky
+created: 1908
+materials: [oil paint, cardboard]
+institution: thyssen-bornemisza-museum
+inventory_number: (CTB.1977.68)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/933
+wikidata_id: Q18709508
+metadata:
+  sources: [Wikidata Q18709508 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e6/Vassily_Kandinsky%2C_1908_-_Houses_in_Murnau_on_Obermarkt.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1908_-_Houses_in_Murnau_on_Obermarkt.jpg
+    license: Public domain
+    credit: Wassily Kandinsky
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18709508
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18709508
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18709508
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18709508
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18709508

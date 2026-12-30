@@ -1,0 +1,75 @@
+public_id: 144358
+title_lang: nl
+title: Maria met kind
+names:
+  - lang: en
+    role: original
+    text: Madonna and Child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6728395
+  - lang: en
+    role: original
+    text: Madonna and Child Playing With the Veil
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6728395
+  - lang: fr
+    role: translation
+    text: La Vierge au voile
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6728395
+  - lang: ja
+    role: translation
+    text: ベールで遊ぶ聖母子
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6728395
+creator: jan-gossaert
+created: 1520
+materials: [oil paint, panel]
+dimensions: [25.4, 19.3]
+institution: mauritshuis
+inventory_number: "830"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/maria-met-kind-830/
+wikidata_id: Q6728395
+metadata:
+  sources: [Wikidata Q6728395 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q6728395
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Jan_Gossaert_-_Madonna_and_Child_-_830_-_Mauritshuis.jpg/1280px-Jan_Gossaert_-_Madonna_and_Child_-_830_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Gossaert_-_Madonna_and_Child_-_830_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Jan Gossaert
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q6728395
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q6728395
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q6728395
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q6728395
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q6728395
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q6728395

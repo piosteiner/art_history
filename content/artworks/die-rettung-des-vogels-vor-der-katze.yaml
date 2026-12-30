@@ -1,0 +1,57 @@
+public_id: 145251
+title_lang: de
+title: Die Rettung des Vogels vor der Katze
+names:
+  - lang: en
+    role: translation
+    text: Rescuing the Birds from the Cat
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646393
+  - lang: nl
+    role: translation
+    text: Redding van de vogels voor de kat
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646393
+creator: louis-de-moni
+created: c. 1750
+created_span: uncertain
+materials: [oil paint, oak panel]
+dimensions: [36, 30]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "286"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Louis-de-Moni/Die-Rettung-des-Vogels-vor-der-Katze/DFBE2A144BE543967AB0A1A5A7070D9C/
+wikidata_id: Q60646393
+metadata:
+  sources: [Wikidata Q60646393 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/7f/Louis_de_Moni_-_Rescuing_the_Birds_from_the_Cat_kunstobjekt_00079.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Louis_de_Moni_-_Rescuing_the_Birds_from_the_Cat_kunstobjekt_00079.jpg
+    license: Public domain
+    credit: Louis de Moni
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60646393
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60646393
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60646393
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60646393
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60646393
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60646393

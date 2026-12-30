@@ -1,0 +1,111 @@
+public_id: 144006
+title_lang: de
+title: Christus als Schmerzensmann bzw. Engelpietà
+names:
+  - lang: en
+    role: original
+    text: Christ as the Suffering Redeemer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3221348
+  - lang: da
+    role: original
+    text: Kristus som den lidende frelser
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3221348
+  - text: Christ as the Man of Sorrows
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3221348
+  - lang: nl
+    role: translation
+    text: Christus als de lijdende verlosser
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3221348
+  - lang: fr
+    role: translation
+    text: Le Christ mort soutenu par deux anges
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3221348
+  - lang: de
+    role: original
+    text: Engelspietà
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3221348
+  - lang: it
+    role: translation
+    text: Cristo in pietà sorretto da due angeli
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3221348
+  - lang: es
+    role: translation
+    text: Cristo como Redentor Sufriente
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3221348
+  - lang: ja
+    role: translation
+    text: 贖い主としてのキリスト
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3221348
+  - lang: ru
+    role: translation
+    text: Христос, поддерживаемый двумя ангелами
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3221348
+creator: andrea-mantegna
+created: 1485/1495
+created_label: c. 15th century
+created_span: uncertain
+materials: [tempera, wood]
+dimensions: [78, 48]
+institution: statens-museum-for-kunst
+inventory_number: KMSsp69
+web_url: https://collection.smk.dk/#/en/detail/KMSsp69
+wikidata_id: Q3221348
+metadata:
+  sources: [Wikidata Q3221348 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3221348
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Kristus_som_den_lidende_frelser.jpg/1280px-Kristus_som_den_lidende_frelser.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Kristus_som_den_lidende_frelser.jpg
+    license: Public domain
+    credit: Andrea Mantegna
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3221348
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3221348
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3221348
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3221348
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3221348
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3221348

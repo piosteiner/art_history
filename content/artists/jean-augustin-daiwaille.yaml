@@ -1,0 +1,18 @@
+public_id: 143940
+name: Jean Augustin Daiwaille
+given_name: Jean Augustin
+family_name: Daiwaille
+birth: 1786-08-06
+death: 1850-04-11
+wikidata_id: Q2330453
+metadata:
+  sources: [Wikidata Q2330453 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2330453
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2330453

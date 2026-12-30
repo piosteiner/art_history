@@ -1,0 +1,87 @@
+public_id: 144343
+title_lang: nl
+title: Zelfportret
+names:
+  - lang: en
+    role: original
+    text: Self-Portrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11907348
+  - lang: fr
+    role: translation
+    text: Autoportrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11907348
+  - lang: de
+    role: translation
+    text: Selbstporträt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11907348
+  - lang: it
+    role: translation
+    text: Autoritratto
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11907348
+  - lang: ja
+    role: translation
+    text: 自画像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11907348
+  - lang: ru
+    role: translation
+    text: Автопортрет
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11907348
+creator: gerard-ter-borch
+created: 1668
+materials: [oil paint, canvas]
+dimensions: [62.7, 43.7]
+institution: mauritshuis
+inventory_number: "177"
+web_url: https://www.mauritshuis.nl/ontdek-collectie/kunstwerken/177-zelfportret/
+wikidata_id: Q11907348
+metadata:
+  sources: [Wikidata Q11907348 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/gerard-ter-borch
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11907348
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Gerard_ter_Borch_-_Self-Portrait_-_177_-_Mauritshuis.jpg/1280px-Gerard_ter_Borch_-_Self-Portrait_-_177_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch_-_Self-Portrait_-_177_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Gerard ter Borch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11907348
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11907348
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11907348
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11907348
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11907348
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11907348

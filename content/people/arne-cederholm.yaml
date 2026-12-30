@@ -1,0 +1,23 @@
+public_id: 144596
+name: Arne Cederholm
+given_name: Arne
+family_name: Cederholm
+kind: person
+birth: 1870-09-24
+death: 1931-12-29
+wikidata_id: Q30174332
+metadata:
+  sources: [Wikidata Q30174332 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q30174332
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q30174332
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q30174332

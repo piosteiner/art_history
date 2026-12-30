@@ -1,0 +1,101 @@
+public_id: 144314
+title_lang: nl
+title: Diana en haar nimfen
+names:
+  - lang: en
+    role: original
+    text: Diana and her Nymphs
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q32234
+  - lang: fr
+    role: translation
+    text: Diane et ses compagnes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q32234
+  - lang: de
+    role: translation
+    text: Diana und ihre Nymphen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q32234
+  - lang: it
+    role: translation
+    text: Diana e le ninfe
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q32234
+  - lang: es
+    role: translation
+    text: Diana y sus compañeras
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q32234
+  - lang: ja
+    role: translation
+    text: ディアナとニンフたち
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q32234
+  - lang: ko
+    role: translation
+    text: 디아나와 요정들
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q32234
+  - lang: ru
+    role: translation
+    text: Диана со спутницами
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q32234
+creator: johannes-vermeer
+created: 1655/1656
+created_label: c. 1650s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [97.8, 104.6]
+institution: mauritshuis
+inventory_number: "406"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/diana-en-haar-nimfen-406/
+wikidata_id: Q32234
+metadata:
+  sources: [Wikidata Q32234 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q32234
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Johannes_Vermeer_-_Diana_and_her_Nymphs_-_406_-_Mauritshuis.jpg/1280px-Johannes_Vermeer_-_Diana_and_her_Nymphs_-_406_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Diana_and_her_Nymphs_-_406_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Johannes Vermeer
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q32234
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q32234
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q32234
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q32234
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q32234
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q32234

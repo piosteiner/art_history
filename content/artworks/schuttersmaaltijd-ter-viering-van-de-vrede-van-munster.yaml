@@ -1,0 +1,103 @@
+public_id: 143692
+title_lang: nl
+title: Schuttersmaaltijd ter viering van de Vrede van Munster
+names:
+  - lang: en
+    role: original
+    text: Banquet at the Crossbowmen’s Guild in Celebration of the Treaty of Münster
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341692
+  - lang: nl
+    role: original
+    text: De schuttersmaaltijd in de Voetboog-(St. Joris) doelen te Amsterdam ter viering van het sluiten van de vrede van Munster, 18 juni 1648
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341692
+  - text: Banquet of the Amsterdam Civic Guard in Celebration of the Peace of Münster
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341692
+  - lang: fr
+    role: translation
+    text: Banquet à la Guilde des Arbalétriers de Célébration du traité de Münster
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341692
+  - lang: de
+    role: translation
+    text: Schützenmahlzeit zur Feier des Friedens von Münster
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341692
+  - lang: ja
+    role: translation
+    text: ミュンスターの平和条約を祝うアムステルダム市民警備隊の宴会
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341692
+  - lang: ru
+    role: translation
+    text: Банкет офицеров гражданской гвардии в помещении роты св. Георгия в Амстердаме по поводу Мюнстерского мирного договора
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341692
+creator: bartholomeus-van-der-helst
+created: 1648
+materials: [canvas, oil paint]
+dimensions: [232, 547]
+institution: rijksmuseum
+inventory_number: SK-C-2
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-2
+wikidata_id: Q17341692
+metadata:
+  sources: [Wikidata Q17341692 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/cornelis-jan-witsen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17341692
+  - type: depicts_person
+    to: person/joan-van-waveren
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17341692
+  - type: depicts_person
+    to: person/thomas-hartog
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17341692
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Schuttersmaaltijd_ter_viering_van_de_Vrede_van_Munster_Rijksmuseum_SK-C-2.jpeg/1280px-Schuttersmaaltijd_ter_viering_van_de_Vrede_van_Munster_Rijksmuseum_SK-C-2.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Schuttersmaaltijd_ter_viering_van_de_Vrede_van_Munster_Rijksmuseum_SK-C-2.jpeg
+    license: Public domain
+    credit: Bartholomeus van der Helst
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17341692
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17341692
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17341692
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17341692
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17341692
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17341692

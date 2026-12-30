@@ -1,0 +1,18 @@
+public_id: 144735
+name: Franciszek Wastkowski
+given_name: Franciszek
+family_name: Wastkowski
+birth: 1843
+death: 1900
+wikidata_id: Q22915262
+metadata:
+  sources: [Wikidata Q22915262 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q22915262
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q22915262

@@ -1,0 +1,18 @@
+public_id: 143636
+name: Pieter Claesz
+given_name: Pieter
+family_name: Claesz
+birth: 1596
+death: 1660-12/1661-01-01
+wikidata_id: Q354832
+metadata:
+  sources: [Wikidata Q354832 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q354832
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q354832

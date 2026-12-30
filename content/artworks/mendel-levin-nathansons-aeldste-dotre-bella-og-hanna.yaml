@@ -1,0 +1,93 @@
+public_id: 144019
+title_lang: da
+title: Mendel Levin Nathansons ældste døtre, Bella og Hanna
+names:
+  - lang: en
+    role: translation
+    text: Bella and Hanna. The Eldest Daughters of M. L. Nathanson
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4883392
+  - lang: nl
+    role: translation
+    text: Bella en Hanna, de oudste dochters van M. L. Nathanson
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4883392
+  - lang: fr
+    role: translation
+    text: Bella et Hanna, les filles aînées de Mendel Levin Nathanson
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4883392
+  - lang: de
+    role: translation
+    text: Bella und Hanna. Die ältesten Töchter von M. L. Nathanson
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4883392
+  - lang: it
+    role: translation
+    text: Bella e Hanna
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4883392
+  - lang: es
+    role: translation
+    text: Bella y Hanna. Las hijas mayores de M.L. Nathanson
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4883392
+  - lang: ru
+    role: translation
+    text: Портрет старших дочерей Менделя Натансона Беллы и Ханны
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4883392
+creator: christoffer-wilhelm-eckersberg
+created: 1820
+materials: [oil paint, canvas]
+dimensions: [125, 85.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS3498
+web_url: https://collection.smk.dk/#/en/detail/KMS3498
+wikidata_id: Q4883392
+metadata:
+  sources: [Wikidata Q4883392 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/danish-golden-age
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q4883392
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Eckersberg_-_Bella_og_Hanna_M.L._Nathansons_%C3%A6ldste_d%C3%B8tre.jpg/1280px-Eckersberg_-_Bella_og_Hanna_M.L._Nathansons_%C3%A6ldste_d%C3%B8tre.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Eckersberg_-_Bella_og_Hanna_M.L._Nathansons_%C3%A6ldste_d%C3%B8tre.jpg
+    license: CC0
+    credit: Christoffer Wilhelm Eckersberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q4883392
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q4883392
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q4883392
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q4883392
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q4883392
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q4883392

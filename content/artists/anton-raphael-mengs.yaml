@@ -1,0 +1,18 @@
+public_id: 143993
+name: Anton Raphael Mengs
+given_name: Anton Raphael
+family_name: Mengs
+birth: 1728-03-22
+death: 1779-06-29
+wikidata_id: Q76718
+metadata:
+  sources: [Wikidata Q76718 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q76718
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q76718

@@ -1,0 +1,89 @@
+public_id: 143632
+title_lang: nl
+title: De heilige maagschap
+names:
+  - lang: en
+    role: original
+    text: The Holy Kinship
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11765907
+  - lang: fr
+    role: translation
+    text: La Sainte Parenté
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11765907
+  - lang: de
+    role: translation
+    text: Die Heilige Sippe
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11765907
+  - lang: it
+    role: translation
+    text: Sacra Parentela
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11765907
+created: c. 1495
+created_span: uncertain
+materials: [oil paint, oak panel]
+dimensions: [137.2, 105.8]
+institution: rijksmuseum
+inventory_number: SK-A-500
+web_url: https://www.rijksmuseum.nl/en/collection/SK-A-500
+wikidata_id: Q11765907
+metadata:
+  sources: [Wikidata Q11765907 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q11765907
+  - type: depicts_person
+    to: person/joachim
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11765907
+  - type: depicts_person
+    to: person/saint-anne
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11765907
+  - type: depicts_person
+    to: person/saint-joseph
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11765907
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/De_heilige_maagschap_Rijksmuseum_SK-A-500.jpeg/1280px-De_heilige_maagschap_Rijksmuseum_SK-A-500.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:De_heilige_maagschap_Rijksmuseum_SK-A-500.jpeg
+    license: Public domain
+    credit: Workshop of Geertgen tot Sint Jans
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11765907
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11765907
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11765907
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11765907
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11765907

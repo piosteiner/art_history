@@ -1,0 +1,85 @@
+public_id: 143707
+title_lang: nl
+title: Portret van Ottavio Strada
+names:
+  - lang: en
+    role: original
+    text: Portrait of Ottavio Strada
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17335357
+  - lang: de
+    role: original
+    text: Mythologische Darstellung, Porträt des Ottavio de Strada
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17335357
+  - text: portrat of the ,,,,,,,,, Strada siehe auch Karteikarte (unleserlich )
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17335357
+  - lang: fr
+    role: translation
+    text: Portrait de Ottavio Strada
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17335357
+  - lang: de
+    role: original
+    text: Porträt des Ottavio Strada
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17335357
+  - lang: it
+    role: translation
+    text: Ritratto di Ottavio Strada
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17335357
+creator: jacopo-tintoretto
+created: 1567
+materials: [canvas, oil paint]
+dimensions: [128, 101]
+institution: rijksmuseum
+inventory_number: SK-A-3902
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3902
+wikidata_id: Q17335357
+metadata:
+  sources: [Wikidata Q17335357 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/ottavio-strada
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17335357
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Portret_van_Ottavio_Strada%2C_SK-A-3902.jpg/1280px-Portret_van_Ottavio_Strada%2C_SK-A-3902.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portret_van_Ottavio_Strada,_SK-A-3902.jpg
+    license: CC0
+    credit: Jacopo Tintoretto
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17335357
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17335357
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17335357
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17335357
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17335357
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17335357

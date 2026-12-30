@@ -1,0 +1,23 @@
+public_id: 144680
+name: Mikołaj Rej
+given_name: Mikołaj
+family_name: Rej
+kind: person
+birth: 1505-02-04
+death: 1569-10-04
+wikidata_id: Q458235
+metadata:
+  sources: [Wikidata Q458235 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q458235
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q458235
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q458235

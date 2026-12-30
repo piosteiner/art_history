@@ -1,0 +1,18 @@
+public_id: 144070
+name: Abraham Bloemaert
+given_name: Abraham
+family_name: Bloemaert
+birth: 1565-01-04
+death: 1651-01-27
+wikidata_id: Q329811
+metadata:
+  sources: [Wikidata Q329811 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q329811
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q329811

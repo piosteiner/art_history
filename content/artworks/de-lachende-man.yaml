@@ -1,0 +1,81 @@
+public_id: 144365
+title_lang: nl
+title: De lachende man
+names:
+  - lang: en
+    role: original
+    text: The Laughing Man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275997
+  - lang: nl
+    role: original
+    text: Lachende man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275997
+  - lang: fr
+    role: translation
+    text: Homme riant
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275997
+  - lang: de
+    role: translation
+    text: Lachender Mann
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275997
+  - lang: ja
+    role: translation
+    text: 笑う男 (レンブラントの絵画)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275997
+creator: rembrandt
+created: 1629
+materials: [oil paint, copper, gold]
+dimensions: [15.3, 12.2]
+institution: mauritshuis
+inventory_number: "598"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/de-lachende-man-598/
+wikidata_id: Q17275997
+metadata:
+  sources: [Wikidata Q17275997 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17275997
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Rembrandt_-_The_laughing_man.jpg/1280px-Rembrandt_-_The_laughing_man.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_laughing_man.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275997
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275997
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275997
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275997
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275997
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275997

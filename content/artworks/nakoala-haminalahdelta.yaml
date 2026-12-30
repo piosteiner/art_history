@@ -1,0 +1,75 @@
+public_id: 144574
+title_lang: fi
+title: Näköala Haminalahdelta
+names:
+  - lang: en
+    role: original
+    text: View from Haminalahti
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5401810
+  - lang: sv
+    role: original
+    text: Utsikt från Haminanlaks
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5401810
+creator: ferdinand-von-wright
+created: 1853
+materials: [oil paint, canvas]
+dimensions: [88, 131]
+institution: finnish-national-gallery
+inventory_number: A I 57
+web_url: http://kokoelmat.fng.fi/app?si=A+I+57
+wikidata_id: Q5401810
+metadata:
+  sources: [Wikidata Q5401810 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haminalahti
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q5401810
+  - type: created_in
+    to: place/lugnet
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q5401810
+  - type: depicts
+    to: place/kallavesi
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q5401810
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Ferdinand_von_Wright_-_N%C3%A4k%C3%B6ala_Haminalahdelta_%281853%29.jpg/1280px-Ferdinand_von_Wright_-_N%C3%A4k%C3%B6ala_Haminalahdelta_%281853%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ferdinand_von_Wright_-_N%C3%A4k%C3%B6ala_Haminalahdelta_(1853).jpg
+    license: Public domain
+    credit: Ferdinand von Wright
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q5401810
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q5401810
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q5401810
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q5401810
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q5401810
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q5401810

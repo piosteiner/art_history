@@ -103,6 +103,10 @@ numbers:
     institution: foundation-e-g-buhrle-collection
   - number: "143"
     label: Die Sammlung Emil Bührle (SIK-ISEA 2021), catalogue no.
+attributions:
+  - artist: rembrandt
+    status: former
+    qualifier: attributed_to
 sources:
   kind:
     - url: https://collection.kunsthaus.ch/de/collection/item/882958/

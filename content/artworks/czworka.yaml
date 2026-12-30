@@ -1,0 +1,69 @@
+public_id: 144702
+title_lang: pl
+title: Czwórka
+names:
+  - lang: en
+    role: translation
+    text: Four abreast
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23409549
+  - lang: nl
+    role: translation
+    text: de Quadriga
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23409549
+  - lang: fr
+    role: translation
+    text: Le Quadrige
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q23409549
+creator: jozef-chelmonski
+created: 1880
+materials: [oil paint, canvas]
+dimensions: [52.3, 109]
+institution: national-museum-in-warsaw
+inventory_number: MP 1927
+web_url: https://cyfrowe.mnw.art.pl/pl/zbiory/444990
+wikidata_id: Q23409549
+metadata:
+  sources: [Wikidata Q23409549 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q23409549
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/J%C3%B3zef_Che%C5%82mo%C5%84ski_-_Four-in-hand_-_MP_1927_-_National_Museum_in_Warsaw.jpg/1280px-J%C3%B3zef_Che%C5%82mo%C5%84ski_-_Four-in-hand_-_MP_1927_-_National_Museum_in_Warsaw.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:J%C3%B3zef_Che%C5%82mo%C5%84ski_-_Four-in-hand_-_MP_1927_-_National_Museum_in_Warsaw.jpg
+    license: Public domain
+    credit: Józef Chełmoński
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q23409549
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q23409549
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q23409549
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q23409549
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q23409549
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q23409549

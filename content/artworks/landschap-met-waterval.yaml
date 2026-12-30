@@ -1,0 +1,75 @@
+public_id: 143616
+title_lang: nl
+title: Landschap met waterval
+names:
+  - lang: en
+    role: original
+    text: Landscape with Waterfall
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11747757
+  - lang: fr
+    role: translation
+    text: Paysage avec une cascade
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11747757
+  - lang: de
+    role: translation
+    text: Landschaft mit Wasserfall
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11747757
+  - lang: es
+    role: translation
+    text: Paisaje con cascada
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11747757
+  - lang: ja
+    role: translation
+    text: 滝のある風景
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11747757
+creator: jacob-van-ruisdael
+created: c. 1668
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [142.5, 196]
+institution: rijksmuseum
+inventory_number: SK-C-210
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-210
+wikidata_id: Q11747757
+metadata:
+  sources: [Wikidata Q11747757 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Jacob_Isaacksz._van_Ruisdael_-_Landschap_met_waterval_-_Google_Art_Project.jpg/1280px-Jacob_Isaacksz._van_Ruisdael_-_Landschap_met_waterval_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jacob_Isaacksz._van_Ruisdael_-_Landschap_met_waterval_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Jacob van Ruisdael
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11747757
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11747757
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11747757
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11747757
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11747757
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11747757

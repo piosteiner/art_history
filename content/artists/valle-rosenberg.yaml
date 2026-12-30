@@ -1,0 +1,18 @@
+public_id: 144570
+name: Valle Rosenberg
+given_name: Valle
+family_name: Rosenberg
+birth: 1891-11-15
+death: 1919-12-18
+wikidata_id: Q6079608
+metadata:
+  sources: [Wikidata Q6079608 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q6079608
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q6079608

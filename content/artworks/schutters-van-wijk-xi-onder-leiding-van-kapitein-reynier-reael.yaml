@@ -1,0 +1,137 @@
+public_id: 143566
+title_lang: nl
+title: Schutters van wijk XI onder leiding van kapitein Reynier Reael
+names:
+  - lang: en
+    role: original
+    text: Militia Company of District XI under the Command of Captain Reynier Reael
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5779800
+  - lang: nl
+    role: original
+    text: Schutters van de compagnie van kapitein Reinier Reael en luitenant Cornelis Michielsz. Blaeuw, 'De magere compagnie'
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5779800
+  - lang: en
+    role: original
+    text: The Meagre Company
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5779800
+  - text: Magere Compagnie
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5779800
+  - text: The company of Captain Reinier Reael and Lieutenant Cornelis Michielsz. Blaeuw
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5779800
+  - text: The Militia Company of Captain Reinier Reael known as the ‘Meagre Company’
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5779800
+  - lang: nl
+    role: original
+    text: Schutters van wijk XI onder leiding van kapitein Reynier Reael, bekend als ‘De magere compagnie’
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5779800
+  - lang: fr
+    role: translation
+    text: La Compagnie du capitaine Reinier Reael, dite ‘La Maigre Compagnie’
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5779800
+  - lang: de
+    role: translation
+    text: Schützen XI. Bezirks unter Leitung Kapitän Reynier Reael gen. ‘Magere compagnie’
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5779800
+  - lang: it
+    role: translation
+    text: Magra compagnia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5779800
+  - lang: es
+    role: translation
+    text: La compañía del capitán Reijnier Reael y el teniente Cornelis Michielsz Blaeuw
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5779800
+  - lang: ko
+    role: translation
+    text: 마른 부대
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5779800
+  - lang: ru
+    role: translation
+    text: Тощая рота
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5779800
+creator: frans-hals
+created: 1633/1637
+created_label: c. 1630s
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [209, 429]
+institution: rijksmuseum
+inventory_number: SK-C-374
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-374
+wikidata_id: Q5779800
+metadata:
+  sources: [Wikidata Q5779800 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q5779800
+  - type: depicts_person
+    to: person/nicolaes-van-bambeeck
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q5779800
+  - type: co_creator
+    to: artist/pieter-codde
+    sources:
+      - accessed: 2026-12-29
+        property: P170
+        wikidata: Q5779800
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Frans_Hals%2C_De_magere_compagnie.jpg/1280px-Frans_Hals%2C_De_magere_compagnie.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frans_Hals,_De_magere_compagnie.jpg
+    license: Public domain
+    credit: Frans Hals / Pieter Codde
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q5779800
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q5779800
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q5779800
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q5779800
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q5779800
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q5779800

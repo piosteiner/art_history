@@ -1,0 +1,18 @@
+public_id: 144008
+name: Martinus Rørbye
+given_name: Martinus
+family_name: Rørbye
+birth: 1803-05-17
+death: 1848-08-29
+wikidata_id: Q979541
+metadata:
+  sources: [Wikidata Q979541 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q979541
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q979541

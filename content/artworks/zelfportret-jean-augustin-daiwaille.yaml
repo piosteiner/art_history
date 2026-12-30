@@ -1,0 +1,94 @@
+public_id: 143942
+title_lang: nl
+title: Zelfportret
+names:
+  - lang: en
+    role: translation
+    text: Self-portrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324398
+  - lang: fr
+    role: translation
+    text: Autoportrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324398
+  - lang: de
+    role: translation
+    text: Selbstporträt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324398
+  - lang: it
+    role: translation
+    text: Autoritratto
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324398
+  - lang: es
+    role: translation
+    text: Autorretrato
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324398
+  - lang: ja
+    role: translation
+    text: 自画像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324398
+  - lang: ru
+    role: translation
+    text: Автопортрет
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17324398
+creator: jean-augustin-daiwaille
+created: 19th century
+created_span: uncertain
+materials: [pastel crayon, parchment]
+dimensions: [38.5, 31]
+institution: rijksmuseum
+inventory_number: SK-A-1618
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-1618
+wikidata_id: Q17324398
+metadata:
+  sources: [Wikidata Q17324398 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/jean-augustin-daiwaille
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17324398
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Zelfportret_Rijksmuseum_SK-A-1618.jpeg/1280px-Zelfportret_Rijksmuseum_SK-A-1618.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Zelfportret_Rijksmuseum_SK-A-1618.jpeg
+    license: Public domain
+    credit: Jean Augustin Daiwaille
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17324398
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17324398
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17324398
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17324398
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17324398
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17324398

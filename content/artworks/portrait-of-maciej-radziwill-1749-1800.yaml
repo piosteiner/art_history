@@ -1,0 +1,62 @@
+public_id: 144778
+title_lang: pl
+title: Portret Macieja Radziwiłła
+names:
+  - lang: pl
+    role: original
+    text: Portret Macieja Radziwiłła (1749-1800)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q30349412
+  - lang: en
+    role: original
+    text: Portrait of Matei Radziwill
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q30349412
+  - lang: en
+    role: translation
+    text: Portrait of Maciej Radziwiłł (1749–1800)
+created: 19th century
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [104, 75]
+institution: national-museum-in-warsaw
+inventory_number: MP 4473
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=26327&show_nav=true
+wikidata_id: Q30349412
+metadata:
+  sources: [Wikidata Q30349412 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/maciej-radziwill
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q30349412
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Maciej_Radzivi%C5%82._%D0%9C%D0%B0%D1%86%D0%B5%D0%B9_%D0%A0%D0%B0%D0%B4%D0%B7%D1%96%D0%B2%D1%96%D0%BB_%281800%29_%282%29.jpg/1280px-Maciej_Radzivi%C5%82._%D0%9C%D0%B0%D1%86%D0%B5%D0%B9_%D0%A0%D0%B0%D0%B4%D0%B7%D1%96%D0%B2%D1%96%D0%BB_%281800%29_%282%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Maciej_Radzivi%C5%82._%D0%9C%D0%B0%D1%86%D0%B5%D0%B9_%D0%A0%D0%B0%D0%B4%D0%B7%D1%96%D0%B2%D1%96%D0%BB_(1800)_(2).jpg
+    license: Public domain
+    credit: Unknown author
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q30349412
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q30349412
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q30349412
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q30349412
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q30349412

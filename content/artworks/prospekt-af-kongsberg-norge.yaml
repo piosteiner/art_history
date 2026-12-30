@@ -1,0 +1,59 @@
+public_id: 144298
+title_lang: da
+title: Prospekt af Kongsberg, Norge
+names:
+  - lang: en
+    role: translation
+    text: View of Kongsberg, Norway
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64833354
+creator: johan-christian-dahl
+created: 1825/1857
+created_label: c. 1800s
+created_span: uncertain
+materials: [pencil, pen, ink, paper]
+dimensions: [36.9, 53.7]
+institution: statens-museum-for-kunst
+inventory_number: KKSgb8852
+web_url: https://collection.smk.dk/#/detail/KKSgb8852
+wikidata_id: Q64833354
+metadata:
+  sources: [Wikidata Q64833354 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/kongsberg-2
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64833354
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Johan_Christian_Dahl_-_View_of_Kongsberg%2C_Norway_-_Prospekt_af_Kongsberg%2C_Norge_-_Statens_Museum_for_Kunst_-_2020903_KKSgb8852.jpg/1280px-Johan_Christian_Dahl_-_View_of_Kongsberg%2C_Norway_-_Prospekt_af_Kongsberg%2C_Norge_-_Statens_Museum_for_Kunst_-_2020903_KKSgb8852.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_Kongsberg,_Norway_-_Prospekt_af_Kongsberg,_Norge_-_Statens_Museum_for_Kunst_-_2020903_KKSgb8852.jpg
+    license: CC0
+    credit: Johan Christian Dahl
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64833354
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64833354
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64833354
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64833354
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64833354
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64833354

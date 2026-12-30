@@ -1,0 +1,18 @@
+public_id: 143602
+name: Pieter Aertsen
+given_name: Pieter
+family_name: Aertsen
+birth: 1508
+death: 1575-06-03
+wikidata_id: Q326548
+metadata:
+  sources: [Wikidata Q326548 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q326548
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q326548

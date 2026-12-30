@@ -1,0 +1,18 @@
+public_id: 143770
+name: Hendrick ten Oever
+given_name: Hendrick
+family_name: ten Oever
+birth: 1639
+death: 1716
+wikidata_id: Q12064654
+metadata:
+  sources: [Wikidata Q12064654 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q12064654
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q12064654

@@ -1,0 +1,50 @@
+public_id: 145178
+title_lang: de
+title: In der Wüste Araba
+names:
+  - lang: en
+    role: translation
+    text: In the Araba desert
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104526696
+creator: eugen-bracht
+created: 1882
+materials: [oil paint, canvas]
+dimensions: [121.5, 200]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2852"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Eugen-Bracht/In-der-Wüste-Araba/9187AC054024980EFE1D779C80FC3A63/
+wikidata_id: Q104526696
+metadata:
+  sources: [Wikidata Q104526696 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Eugen_Bracht_-_In_der_W%C3%BCste_Araba_%281882%29.jpg/1280px-Eugen_Bracht_-_In_der_W%C3%BCste_Araba_%281882%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Eugen_Bracht_-_In_der_W%C3%BCste_Araba_(1882).jpg
+    license: Public domain
+    credit: Eugen Bracht
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104526696
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104526696
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104526696
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104526696
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104526696
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104526696

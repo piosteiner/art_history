@@ -1,0 +1,48 @@
+public_id: 144149
+title_lang: da
+title: Dreng med en hund. (Allegori på "Smagen")
+names:
+  - lang: en
+    role: translation
+    text: A Boy with a Dog (Allegory of "Taste")
+creator: bernhard-keil
+created: 1650s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [63.5, 47.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS6788
+web_url: https://collection.smk.dk/#/en/detail/KMS6788
+wikidata_id: Q20267571
+metadata:
+  sources: [Wikidata Q20267571 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/17/Bernardo_Eberhart_Keilhau%2C_A_Boy_with_a_Dog_%28Allegory_of_%22Taste%22%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bernardo_Eberhart_Keilhau,_A_Boy_with_a_Dog_(Allegory_of_%22Taste%22).jpg
+    license: Public domain
+    credit: Bernhard Keil
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20267571
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20267571
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20267571
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20267571
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20267571
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20267571

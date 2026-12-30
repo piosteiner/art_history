@@ -1,0 +1,16 @@
+public_id: 144992
+name: Rusticus
+kind: person
+death: 258
+wikidata_id: Q40325612
+metadata:
+  sources: [Wikidata Q40325612 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q40325612
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q40325612

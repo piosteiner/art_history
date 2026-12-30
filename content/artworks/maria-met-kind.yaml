@@ -1,0 +1,99 @@
+public_id: 143653
+title_lang: nl
+title: Maria met kind
+names:
+  - lang: en
+    role: original
+    text: Virgin and Child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276111
+  - lang: en
+    role: original
+    text: The Virgin and Child
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276111
+  - lang: nl
+    role: original
+    text: Madonna en kind
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276111
+  - lang: fr
+    role: translation
+    text: La Vierge aux cerises
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276111
+  - lang: de
+    role: translation
+    text: Madonna mit den Kirschen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276111
+  - lang: it
+    role: translation
+    text: Vergine e il Bambino.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276111
+  - lang: es
+    role: translation
+    text: La Santísima Virgen besando al niño
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276111
+  - lang: ja
+    role: translation
+    text: 聖母子
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276111
+created: 1520s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [75.4, 62.9]
+institution: rijksmuseum
+inventory_number: SK-A-247
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-247
+wikidata_id: Q17276111
+metadata:
+  sources: [Wikidata Q17276111 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17276111
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Maria_met_kind_Rijksmuseum_SK-A-247.jpeg/1280px-Maria_met_kind_Rijksmuseum_SK-A-247.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Maria_met_kind_Rijksmuseum_SK-A-247.jpeg
+    license: Public domain
+    credit: Quinten Massijs
+numbers:
+  - number: "842"
+    institution: mauritshuis
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276111
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276111
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276111
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276111
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276111

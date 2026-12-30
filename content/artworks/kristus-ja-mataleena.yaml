@@ -1,0 +1,81 @@
+public_id: 144558
+title_lang: fi
+title: Kristus ja Mataleena
+names:
+  - lang: en
+    role: original
+    text: Christ and Mary Magdalene, a Finnish Legend
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11873095
+  - lang: sv
+    role: original
+    text: Kristus och Magdalena
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11873095
+  - lang: fr
+    role: translation
+    text: Christus et Marie Madeleine (peinture à l'huile)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11873095
+  - lang: de
+    role: translation
+    text: Christ und Maria Magdalena (Ölgemälde)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11873095
+  - lang: es
+    role: translation
+    text: Cristo y María Magdalena
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11873095
+creator: albert-edelfelt
+created: 1890
+materials: [oil paint, canvas]
+dimensions: [216, 152]
+institution: finnish-national-gallery
+inventory_number: A I 501
+web_url: http://kokoelmat.fng.fi/app?si=A+I+501
+wikidata_id: Q11873095
+metadata:
+  sources: [Wikidata Q11873095 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary-magdalene
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11873095
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Albert_Edelfelt_-_Christ_and_Mary_Magdalene%2C_a_Finnish_Legend_-_Google_Art_Project.jpg/1280px-Albert_Edelfelt_-_Christ_and_Mary_Magdalene%2C_a_Finnish_Legend_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Christ_and_Mary_Magdalene,_a_Finnish_Legend_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Albert Edelfelt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11873095
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11873095
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11873095
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11873095
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11873095
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11873095

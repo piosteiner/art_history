@@ -1,0 +1,61 @@
+public_id: 144223
+title_lang: da
+title: Blinde Kristian uden for sit hus
+names:
+  - lang: en
+    role: translation
+    text: A Blind Man Outside his House
+creator: michael-ancher
+created: c. 1883
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [28.7, 38.3]
+institution: statens-museum-for-kunst
+inventory_number: KMS3459
+web_url: https://collection.smk.dk/#/en/detail/KMS3459
+wikidata_id: Q20441058
+metadata:
+  sources: [Wikidata Q20441058 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/skagen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20441058
+  - type: depicts_person
+    to: person/blind-kristian
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20441058
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Blinde_Kristian_uden_for_sit_hus.jpg/1280px-Blinde_Kristian_uden_for_sit_hus.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Blinde_Kristian_uden_for_sit_hus.jpg
+    license: Public domain
+    credit: Michael Ancher
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20441058
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20441058
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20441058
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20441058
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20441058
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20441058

@@ -1,0 +1,55 @@
+public_id: 144072
+title_lang: da
+title: En ægyptisk pottesælgerske ved Gizeh
+names:
+  - lang: es
+    role: translation
+    text: Una vendedora egipcia de alfarería en Guiza
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q48452709
+  - lang: en
+    role: translation
+    text: An Egyptian Pot Seller at Gizeh
+creator: elisabeth-baumann
+created: 1876/1878
+created_label: c. 1870s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [92, 114]
+institution: statens-museum-for-kunst
+inventory_number: KMS8791
+web_url: https://collection.smk.dk/#/en/detail/KMS8791
+wikidata_id: Q48452709
+metadata:
+  sources: [Wikidata Q48452709 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Elisabeth_Jerichau_Baumann_-_An_Egyptian_Pot_Seller_at_Gizeh_-_KMS8791_-_Statens_Museum_for_Kunst.jpg/1280px-Elisabeth_Jerichau_Baumann_-_An_Egyptian_Pot_Seller_at_Gizeh_-_KMS8791_-_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Elisabeth_Jerichau_Baumann_-_An_Egyptian_Pot_Seller_at_Gizeh_-_KMS8791_-_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Elisabeth Baumann
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q48452709
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q48452709
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q48452709
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q48452709
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q48452709
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q48452709

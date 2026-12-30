@@ -1,0 +1,21 @@
+public_id: 144645
+name: Vytautas
+kind: person
+birth: c. 1350
+death: 1430-11-05
+wikidata_id: Q218186
+metadata:
+  sources: [Wikidata Q218186 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q218186
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q218186
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q218186

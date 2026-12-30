@@ -1,0 +1,75 @@
+public_id: 144049
+title_lang: da
+title: Arrestbygningen ved råd- og domhuset
+names:
+  - lang: en
+    role: original
+    text: The Prison of Copenhagen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q14951231
+  - lang: da
+    role: original
+    text: Passagen ved Raadhuset
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q14951231
+  - lang: fr
+    role: translation
+    text: La Prison de Copenhague
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q14951231
+creator: martinus-rorbye
+created: 1831
+materials: [oil paint, canvas]
+dimensions: [47.5, 63]
+institution: statens-museum-for-kunst
+inventory_number: KMS206
+web_url: https://collection.smk.dk/#/en/detail/KMS206
+wikidata_id: Q14951231
+metadata:
+  sources: [Wikidata Q14951231 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/copenhagen-court-house
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q14951231
+  - type: associated_with
+    to: movement/danish-golden-age
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q14951231
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Arrestbygningen_ved_r%C3%A5d-_og_domhuset.jpg/1280px-Arrestbygningen_ved_r%C3%A5d-_og_domhuset.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Arrestbygningen_ved_r%C3%A5d-_og_domhuset.jpg
+    license: Public domain
+    credit: Martinus Rørbye
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q14951231
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q14951231
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q14951231
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q14951231
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q14951231
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q14951231

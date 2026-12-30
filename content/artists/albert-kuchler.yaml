@@ -1,0 +1,18 @@
+public_id: 144025
+name: Albert Küchler
+given_name: Albert
+family_name: Küchler
+birth: 1803-05-02
+death: 1886-02-16
+wikidata_id: Q2086023
+metadata:
+  sources: [Wikidata Q2086023 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2086023
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2086023

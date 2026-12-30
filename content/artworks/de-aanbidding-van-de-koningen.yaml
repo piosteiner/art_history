@@ -1,0 +1,89 @@
+public_id: 143599
+title_lang: nl
+title: De aanbidding van de koningen
+names:
+  - lang: en
+    role: original
+    text: The Adoration of the Magi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11821336
+  - lang: fr
+    role: translation
+    text: L'Adoration des mages
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11821336
+  - lang: de
+    role: translation
+    text: Anbetung der Könige
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11821336
+  - lang: it
+    role: translation
+    text: Adorazione dei Magi (Geertgen tot Sint Jans Amsterdam)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11821336
+  - lang: ja
+    role: translation
+    text: 東方三博士の礼拝 (トット・シント・ヤンス)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11821336
+creator: geertgen-tot-sint-jans
+created: 1480/1485
+created_label: c. 1480s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [89.2, 69.2]
+institution: rijksmuseum
+inventory_number: SK-A-2150
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2150
+wikidata_id: Q11821336
+metadata:
+  sources: [Wikidata Q11821336 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q11821336
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11821336
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Geertgen_tot_St._Jans_-_De_aanbidding_van_de_koningen_-_Rijksmuseum_SK-A-2150.jpg/1280px-Geertgen_tot_St._Jans_-_De_aanbidding_van_de_koningen_-_Rijksmuseum_SK-A-2150.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Geertgen_tot_St._Jans_-_De_aanbidding_van_de_koningen_-_Rijksmuseum_SK-A-2150.jpg
+    license: Public domain
+    credit: Geertgen tot Sint Jans
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11821336
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11821336
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11821336
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11821336
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11821336
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11821336

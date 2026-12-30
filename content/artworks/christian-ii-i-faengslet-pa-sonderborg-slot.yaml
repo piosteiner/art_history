@@ -1,0 +1,69 @@
+public_id: 144127
+title_lang: da
+title: Christian II i fængslet på Sønderborg Slot
+names:
+  - lang: nl
+    role: translation
+    text: Koning Christian II in de gevangenis van Sønderborg
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20537509
+  - lang: fr
+    role: translation
+    text: Christian II en prison au château de Sønderborg
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20537509
+creator: carl-bloch
+created: 1871
+materials: [oil paint, canvas]
+dimensions: [294.5, 234.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS985
+web_url: https://collection.smk.dk/#/en/detail/KMS985
+wikidata_id: Q20537509
+metadata:
+  sources: [Wikidata Q20537509 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/sonderborg-castle
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20537509
+  - type: depicts_person
+    to: person/christian-ii-of-denmark
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20537509
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Carl_Bloch%2C_Christian_II_i_f%C3%A6ngslet_p%C3%A5_S%C3%B8nderborg_Slot%2C_1871%2C_KMS985%2C_Statens_Museum_for_Kunst.jpg/1280px-Carl_Bloch%2C_Christian_II_i_f%C3%A6ngslet_p%C3%A5_S%C3%B8nderborg_Slot%2C_1871%2C_KMS985%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Carl_Bloch,_Christian_II_i_f%C3%A6ngslet_p%C3%A5_S%C3%B8nderborg_Slot,_1871,_KMS985,_Statens_Museum_for_Kunst.jpg
+    license: CC0
+    credit: Carl Bloch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20537509
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20537509
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20537509
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20537509
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20537509
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20537509

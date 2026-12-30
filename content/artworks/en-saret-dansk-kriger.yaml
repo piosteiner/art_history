@@ -1,0 +1,50 @@
+public_id: 144118
+title_lang: da
+title: En såret dansk kriger
+names:
+  - lang: en
+    role: translation
+    text: A Wounded Danish Soldier
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20475469
+creator: elisabeth-baumann
+created: 1865
+materials: [oil paint, canvas]
+dimensions: [107, 142.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS852
+web_url: https://collection.smk.dk/#/en/detail/KMS852
+wikidata_id: Q20475469
+metadata:
+  sources: [Wikidata Q20475469 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/En_s%C3%A5ret_dansk_kriger_%281865_painting%29.jpg/1280px-En_s%C3%A5ret_dansk_kriger_%281865_painting%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:En_s%C3%A5ret_dansk_kriger_(1865_painting).jpg
+    license: Public domain
+    credit: Elisabeth Baumann
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20475469
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20475469
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20475469
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20475469
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20475469
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20475469

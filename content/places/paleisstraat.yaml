@@ -1,0 +1,16 @@
+public_id: 143627
+name: Paleisstraat
+kind: street
+location: [4.89, 52.37244]
+wikidata_id: Q13990597
+metadata:
+  sources: [Wikidata Q13990597 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q13990597
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q13990597

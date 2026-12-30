@@ -1,0 +1,53 @@
+public_id: 145181
+title_lang: de
+title: Christus am Ölberg
+names:
+  - lang: en
+    role: translation
+    text: Prayer on the Mount of Olives
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104527802
+parent: the-karlsruhe-passion
+creator: master-of-the-karlsruhe-passion
+created: 1450/1455
+created_label: c. 1450s
+created_span: uncertain
+materials: [oil paint, tempera, walnut panel]
+dimensions: [66.5, 46]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2436"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Meister-der-Karlsruher-Passion/Christus-am-Ölberg/383524664745D1054C193C8921BDE821/
+wikidata_id: Q104527802
+metadata:
+  sources: [Wikidata Q104527802 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Meister_der_Karlsruher_Passion_-_Christus_am_%C3%96lberg_-_2436_-_Staatliche_Kunsthalle_Karlsruhe.jpg/1280px-Meister_der_Karlsruher_Passion_-_Christus_am_%C3%96lberg_-_2436_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Meister_der_Karlsruher_Passion_-_Christus_am_%C3%96lberg_-_2436_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Master of the Karlsruhe Passion
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104527802
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104527802
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104527802
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104527802
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104527802
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104527802

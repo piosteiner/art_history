@@ -1,0 +1,18 @@
+public_id: 143836
+name: Jacobus van Looy
+given_name: Jacobus
+family_name: van Looy
+birth: 1855-09-12
+death: 1930-02-24
+wikidata_id: Q806616
+metadata:
+  sources: [Wikidata Q806616 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q806616
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q806616

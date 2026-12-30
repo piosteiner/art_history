@@ -1,0 +1,63 @@
+public_id: 144781
+title_lang: pl
+title: Ananas na talerzu
+names:
+  - lang: en
+    role: original
+    text: Pineapple on a plate
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q31202613
+  - lang: en
+    role: original
+    text: Pineapple on a plate.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q31202613
+  - lang: fr
+    role: translation
+    text: Ananas sur une assiette.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q31202613
+creator: tadeusz-makowski
+created: c. 1920
+created_span: uncertain
+materials: [oil paint, plywood]
+dimensions: [24, 33]
+institution: national-museum-in-warsaw
+inventory_number: MPW 2707
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=7659&show_nav=true&full_screen=true#
+wikidata_id: Q31202613
+metadata:
+  sources: [Wikidata Q31202613 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Makowski_Pineapple_on_a_plate.jpg/1280px-Makowski_Pineapple_on_a_plate.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Makowski_Pineapple_on_a_plate.jpg
+    license: Public domain
+    credit: Tadeusz Makowski
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q31202613
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q31202613
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q31202613
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q31202613
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q31202613
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q31202613

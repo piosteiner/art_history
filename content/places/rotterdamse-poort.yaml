@@ -1,0 +1,16 @@
+public_id: 144310
+name: Rotterdamse Poort
+kind: site
+location: [4.36111, 52.00556]
+wikidata_id: Q2294019
+metadata:
+  sources: [Wikidata Q2294019 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2294019
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q2294019

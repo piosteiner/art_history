@@ -1,0 +1,47 @@
+public_id: 145056
+title_lang: de
+title: Die Einführung der Künste in Deutschland durch das Christentum
+names:
+  - lang: en
+    role: original
+    text: The Arts Being Introduced to Germany by Christianity
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64799207
+creator: philipp-veit
+created: 1834/1836
+created_label: c. 1830s
+created_span: uncertain
+dimensions: [284, 611.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "1114"
+web_url: https://sammlung.staedelmuseum.de/en/work/the-arts-being-introduced-to-germany-by-christianity
+wikidata_id: Q64799207
+metadata:
+  sources: [Wikidata Q64799207 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Philipp_Veit_007.jpg/1280px-Philipp_Veit_007.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Philipp_Veit_007.jpg
+    license: Public domain
+    credit: Philipp Veit
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64799207
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64799207
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64799207
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64799207
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64799207

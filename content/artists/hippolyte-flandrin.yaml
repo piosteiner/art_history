@@ -1,0 +1,18 @@
+public_id: 144630
+name: Hippolyte Flandrin
+given_name: Hippolyte
+family_name: Flandrin
+birth: 1809-03-23
+death: 1864-03-21
+wikidata_id: Q472235
+metadata:
+  sources: [Wikidata Q472235 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q472235
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q472235

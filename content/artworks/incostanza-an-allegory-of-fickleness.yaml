@@ -1,0 +1,54 @@
+public_id: 144236
+title_lang: da
+title: Incostanza. Allegori på "Vægelsindet"
+names:
+  - lang: fr
+    role: translation
+    text: L'Inconstance
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20468345
+  - lang: en
+    role: translation
+    text: Incostanza. An Allegory of Fickleness
+creator: abraham-janssens-i
+created: c. 1617
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [127.5, 105.4]
+institution: statens-museum-for-kunst
+inventory_number: KMSst387
+web_url: https://collection.smk.dk/#/en/detail/KMSst387
+wikidata_id: Q20468345
+metadata:
+  sources: [Wikidata Q20468345 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lune_Grand_Palais_-_L%27Inconstance_-_Janssens_-_without_border.jpg/1280px-Lune_Grand_Palais_-_L%27Inconstance_-_Janssens_-_without_border.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lune_Grand_Palais_-_L%27Inconstance_-_Janssens_-_without_border.jpg
+    license: CC BY-SA 4.0
+    credit: Sukkoria
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20468345
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20468345
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20468345
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20468345
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20468345
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20468345

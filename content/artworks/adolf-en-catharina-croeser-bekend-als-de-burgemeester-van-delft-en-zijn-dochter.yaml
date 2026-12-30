@@ -1,0 +1,111 @@
+public_id: 143572
+title_lang: nl
+title: Adolf en Catharina Croeser, bekend als ‘De burgemeester van Delft en zijn dochter’
+names:
+  - lang: en
+    role: original
+    text: Adolf and Catharina Croeser, Known as ‘The Burgomaster of Delft and his Daughter’
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4028318
+  - lang: en
+    role: original
+    text: Double portrait of Adolf Croeser and his daughter Catharina Croeser
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4028318
+  - lang: en
+    role: original
+    text: A Mayor of Delft and his Daughter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4028318
+  - lang: nl
+    role: original
+    text: Adolf en Catharina Croeser aan de Oude Delft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4028318
+  - lang: fr
+    role: translation
+    text: Portrait d'Adolf et Catharina Croeser
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4028318
+  - lang: de
+    role: translation
+    text: Der Bürgermeister von Delft und seine Tochter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4028318
+  - lang: it
+    role: translation
+    text: Il borgomastro di Delft e sua figlia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4028318
+  - lang: es
+    role: translation
+    text: Retrato doble de Adolf y Catharina Croeser
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4028318
+  - lang: ja
+    role: translation
+    text: アドルフ・クルーゼルとその娘カタリナ・クルーゼル
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4028318
+  - lang: ru
+    role: translation
+    text: Жители Делфта
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q4028318
+creator: jan-steen
+created: 1655
+materials: [canvas, oil paint]
+dimensions: [82.5, 68.7]
+institution: rijksmuseum
+inventory_number: SK-A-4981
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4981
+wikidata_id: Q4028318
+metadata:
+  sources: [Wikidata Q4028318 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/oude-delft
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q4028318
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Adolf_en_Catharina_Croeser%2C_bekend_als_%E2%80%98De_burgemeester_van_Delft_en_zijn_dochter%E2%80%99_Rijksmuseum_SK-A-4981.jpeg/1280px-Adolf_en_Catharina_Croeser%2C_bekend_als_%E2%80%98De_burgemeester_van_Delft_en_zijn_dochter%E2%80%99_Rijksmuseum_SK-A-4981.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Adolf_en_Catharina_Croeser,_bekend_als_%E2%80%98De_burgemeester_van_Delft_en_zijn_dochter%E2%80%99_Rijksmuseum_SK-A-4981.jpeg
+    license: Public domain
+    credit: Jan Steen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q4028318
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q4028318
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q4028318
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q4028318
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q4028318
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q4028318

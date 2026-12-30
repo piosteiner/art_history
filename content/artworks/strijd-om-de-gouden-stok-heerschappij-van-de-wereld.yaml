@@ -1,0 +1,86 @@
+public_id: 143577
+title_lang: nl
+title: Strijd om de gouden stok (heerschappij van de wereld)
+names:
+  - lang: en
+    role: original
+    text: Battle for the Gold Staff (Dominion of the World)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338051
+  - text: Allegory of the Dutch Defeat of the Spanish Fleet in Gibraltar
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338051
+  - lang: en
+    role: original
+    text: Allegory of the Dutch victory over the Spanish fleet at Gibraltar, 25 April 1607
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338051
+  - lang: nl
+    role: original
+    text: Allegorie op de overwinning van de Hollandse op de Spaanse vloot bij Gibraltar, 25 april 1607
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338051
+  - lang: it
+    role: translation
+    text: Allegoria della vittoria olandese sulla flotta spagnola a Gibilterra, 25 aprile 1607
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338051
+  - lang: es
+    role: translation
+    text: Alegoría de la victoria de los holandeses sobre la flota española en Gibraltar, 25 de abril de 1607
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338051
+  - lang: ru
+    role: translation
+    text: Аллегория победы голландцев над испанским флотом в Гибралтаре 25 апреля 1607 года
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338051
+creator: adam-willaerts
+created: 1615/1630
+created_label: c. 17th century
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [38.4, 55.9]
+institution: rijksmuseum
+inventory_number: SK-A-4116
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4116
+wikidata_id: Q17338051
+metadata:
+  sources: [Wikidata Q17338051 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Allegorie_op_de_overwinning_van_de_Hollandse_op_de_Spaanse_vloot_bij_Gibraltar%2C_25_april_1607_Rijksmuseum_SK-A-4116.jpeg/1280px-Allegorie_op_de_overwinning_van_de_Hollandse_op_de_Spaanse_vloot_bij_Gibraltar%2C_25_april_1607_Rijksmuseum_SK-A-4116.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Allegorie_op_de_overwinning_van_de_Hollandse_op_de_Spaanse_vloot_bij_Gibraltar,_25_april_1607_Rijksmuseum_SK-A-4116.jpeg
+    license: Public domain
+    credit: Adam Willaerts
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17338051
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17338051
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17338051
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17338051
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17338051
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17338051

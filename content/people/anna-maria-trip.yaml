@@ -1,0 +1,23 @@
+public_id: 143701
+name: Anna Maria Trip
+given_name: Anna Maria
+family_name: Trip
+kind: person
+birth: 1652-09-07
+death: 1681-03-17
+wikidata_id: Q69860493
+metadata:
+  sources: [Wikidata Q69860493 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q69860493
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q69860493
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q69860493

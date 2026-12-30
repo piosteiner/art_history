@@ -1,0 +1,38 @@
+public_id: 145204
+title_lang: de
+title: '"Der Maler" (Selbstbildnis)'
+creator: ernst-ludwig-kirchner
+created: 1920
+dimensions: [90.8, 80.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2340"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Ernst-Ludwig-Kirchner/Der-Maler---Selbstbildnis/AC8692F0449B23BBC5920AB23EA3D603/
+wikidata_id: Q104522058
+metadata:
+  sources: [Wikidata Q104522058 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Der_Maler_%28Selbstbildnis%29_%28Ernst_Ludwig_Kirchner%29-WUS00645_%28cropped%29.jpg/1280px-Der_Maler_%28Selbstbildnis%29_%28Ernst_Ludwig_Kirchner%29-WUS00645_%28cropped%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Der_Maler_(Selbstbildnis)_(Ernst_Ludwig_Kirchner)-WUS00645_(cropped).jpg
+    license: Public domain
+    credit: Ernst Ludwig Kirchner
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104522058
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104522058
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104522058
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104522058
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104522058

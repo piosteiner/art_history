@@ -1,0 +1,18 @@
+public_id: 145249
+name: Louis de Moni
+given_name: Louis
+family_name: de Moni
+birth: 1698
+death: 1771-09-14
+wikidata_id: Q6688457
+metadata:
+  sources: [Wikidata Q6688457 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q6688457
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q6688457

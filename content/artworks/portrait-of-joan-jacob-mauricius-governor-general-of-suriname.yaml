@@ -1,0 +1,54 @@
+public_id: 143990
+title_lang: nl
+title: Portret van Joan Jacob Mauricius, gouverneur-generaal van Suriname
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Joan Jacob Mauricius, Governor-General of Suriname
+creator: cornelis-troost
+created: 1741
+materials: [pastel crayon, gouache paint, paper]
+dimensions: [73, 58]
+institution: rijksmuseum
+inventory_number: SK-A-4060
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4060
+wikidata_id: Q17336133
+metadata:
+  sources: [Wikidata Q17336133 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jan-jacob-mauricius
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17336133
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Portret_van_Joan_Jacob_Mauricius%2C_gouverneur-generaal_van_Suriname_Rijksmuseum_SK-A-4060.jpeg/1280px-Portret_van_Joan_Jacob_Mauricius%2C_gouverneur-generaal_van_Suriname_Rijksmuseum_SK-A-4060.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Portret_van_Joan_Jacob_Mauricius,_gouverneur-generaal_van_Suriname_Rijksmuseum_SK-A-4060.jpeg
+    license: Public domain
+    credit: Cornelis Troost
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17336133
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17336133
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17336133
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17336133
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17336133
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17336133

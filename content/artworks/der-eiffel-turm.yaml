@@ -1,0 +1,76 @@
+public_id: 145171
+title_lang: de
+title: Der Eiffel-Turm
+names:
+  - lang: en
+    role: translation
+    text: The Eiffel Tower
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19018512
+  - lang: fr
+    role: translation
+    text: La Tour Eiffel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19018512
+  - lang: de
+    role: original
+    text: Der Eiffelturm
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19018512
+  - lang: es
+    role: translation
+    text: La Torre Eiffel
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19018512
+creator: robert-delaunay
+created: 1910s
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [116, 81]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2698"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Robert-Delaunay/Der-Eiffel-Turm/368C36DB48FAC5A29447A883E00FA597/
+wikidata_id: Q19018512
+metadata:
+  sources: [Wikidata Q19018512 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: artwork/eiffel-tower
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q19018512
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/ba/Robert_Delaunay%2C_Der_Eiffelturm%2C_1910.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Robert_Delaunay,_Der_Eiffelturm,_1910.jpg
+    license: Public domain
+    credit: Robert Delaunay
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19018512
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19018512
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19018512
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19018512
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19018512
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19018512

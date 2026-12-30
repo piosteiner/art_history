@@ -1,0 +1,86 @@
+public_id: 144471
+title_lang: fi
+title: Lemminkäisen äiti
+names:
+  - lang: en
+    role: original
+    text: Lemminkäinen's Mother
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3541051
+  - lang: sv
+    role: original
+    text: Lemminkäinens moder
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3541051
+  - lang: fr
+    role: translation
+    text: La Mère de Lemminkäinen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3541051
+  - lang: de
+    role: translation
+    text: Die Mutter von Lemminkäinen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3541051
+  - lang: it
+    role: translation
+    text: La madre di Lemminkäinen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3541051
+  - lang: es
+    role: translation
+    text: La madre de Lemminkäinen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3541051
+  - lang: ru
+    role: translation
+    text: Мать Лемминкяйнена
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3541051
+creator: akseli-gallen-kallela
+created: 1897
+materials: [tempera, canvas]
+dimensions: [85.5, 108.5]
+institution: finnish-national-gallery
+inventory_number: A I 640
+web_url: http://kokoelmat.fng.fi/app?si=A+I+640
+wikidata_id: Q3541051
+metadata:
+  sources: [Wikidata Q3541051 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Akseli_Gallen-Kallela_-_Lemmink%C3%A4inen%27s_Mother_-_Google_Art_Project.jpg/1280px-Akseli_Gallen-Kallela_-_Lemmink%C3%A4inen%27s_Mother_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-_Lemmink%C3%A4inen%27s_Mother_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Akseli Gallen-Kallela
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3541051
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3541051
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3541051
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3541051
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3541051
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3541051

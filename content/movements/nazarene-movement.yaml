@@ -1,0 +1,16 @@
+public_id: 145106
+name: Nazarene movement
+kind: movement
+period: 1809-07-10
+wikidata_id: Q422681
+metadata:
+  sources: [Wikidata Q422681 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q422681
+  period:
+    - accessed: 2026-12-29
+      property: P580
+      wikidata: Q422681

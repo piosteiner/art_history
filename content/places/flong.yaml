@@ -1,0 +1,16 @@
+public_id: 144170
+name: Fløng
+kind: settlement
+location: [12.1844, 55.6586]
+wikidata_id: Q5463763
+metadata:
+  sources: [Wikidata Q5463763 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q5463763
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q5463763

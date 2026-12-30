@@ -1,0 +1,62 @@
+public_id: 143936
+title_lang: nl
+title: Portret van koning Willem I (1772-1843) als erfprins
+names:
+  - lang: en
+    role: original
+    text: Portrait of King Willem I (1772-1843) as hereditary prince
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320885
+  - lang: en
+    role: original
+    text: William Frederick, Prince of Orange
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320885
+  - lang: nl
+    role: original
+    text: Willem Frederik (1772-1843), prins van Oranje-Nassau. Oudste zoon van prins Willem V, later Willem I, koning der Nederlanden
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320885
+creator: johann-friedrich-august-tischbein
+created: 1788
+materials: [pastel crayon, parchment]
+dimensions: [61.6, 50]
+institution: rijksmuseum
+inventory_number: SK-A-412
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-412
+wikidata_id: Q17320885
+metadata:
+  sources: [Wikidata Q17320885 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Willem_Frederik_%281772-1843%29%2C_prins_van_Oranje-Nassau._Oudste_zoon_van_prins_Willem_V%2C_later_Willem_I%2C_koning_der_Nederlanden%2C_SK-A-412.jpg/1280px-Willem_Frederik_%281772-1843%29%2C_prins_van_Oranje-Nassau._Oudste_zoon_van_prins_Willem_V%2C_later_Willem_I%2C_koning_der_Nederlanden%2C_SK-A-412.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Willem_Frederik_(1772-1843),_prins_van_Oranje-Nassau._Oudste_zoon_van_prins_Willem_V,_later_Willem_I,_koning_der_Nederlanden,_SK-A-412.jpg
+    license: CC0
+    credit: Johann Friedrich August Tischbein
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17320885
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17320885
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17320885
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17320885
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17320885
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17320885

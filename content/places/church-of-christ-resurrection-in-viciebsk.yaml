@@ -1,0 +1,16 @@
+public_id: 144853
+name: Church of Christ Resurrection in Viciebsk
+kind: building
+location: [30.206, 55.1953]
+wikidata_id: Q2227281
+metadata:
+  sources: [Wikidata Q2227281 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2227281
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q2227281

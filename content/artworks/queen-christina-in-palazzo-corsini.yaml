@@ -1,0 +1,60 @@
+public_id: 144248
+title_lang: da
+title: Dronning Kristina i Palazzo Corsini
+names:
+  - lang: nl
+    role: translation
+    text: Koningin Christina in Palazzo Corsini
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20278604
+  - lang: en
+    role: translation
+    text: Queen Christina in Palazzo Corsini
+creator: kristian-zahrtmann
+created: 1908
+materials: [oil paint, canvas]
+dimensions: [105, 150]
+institution: statens-museum-for-kunst
+inventory_number: KMS7961
+web_url: https://collection.smk.dk/#/en/detail/KMS7961
+wikidata_id: Q20278604
+metadata:
+  sources: [Wikidata Q20278604 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/christina-of-sweden
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20278604
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Kristian_Zahrtmann_-_Queen_Christina_in_Palazzo_Corsini_-_KMS7961_-_Statens_Museum_for_Kunst.jpg/1280px-Kristian_Zahrtmann_-_Queen_Christina_in_Palazzo_Corsini_-_KMS7961_-_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Kristian_Zahrtmann_-_Queen_Christina_in_Palazzo_Corsini_-_KMS7961_-_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Kristian Zahrtmann
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20278604
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20278604
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20278604
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20278604
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20278604
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20278604

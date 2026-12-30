@@ -1,0 +1,104 @@
+public_id: 143915
+title_lang: nl
+title: Christus als Man van Smarten, bespot door een soldaat
+names:
+  - lang: en
+    role: original
+    text: "The Great Passion:  Title Page - Christ,  Man of Sorrows"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18338548
+  - text: Frontispice
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18338548
+  - text: Frontispice to the Great Passion
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18338548
+  - lang: de
+    role: translation
+    text: Der Schmerzensmann, verspottet von einem Soldaten
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18338548
+  - lang: it
+    role: translation
+    text: Uomo dei dolori
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18338548
+  - lang: en
+    role: translation
+    text: The Man of Sorrows Mocked by a Soldier
+parent: great-passion
+part_number: "00"
+creator: albrecht-durer
+created: 1511
+materials: [paper]
+dimensions: [38.5, 26.4]
+institution: rijksmuseum
+inventory_number: RP-P-OB-1293
+web_url: https://www.rijksmuseum.nl/nl/collectie/RP-P-OB-1293
+wikidata_id: Q18338548
+metadata:
+  sources: [Wikidata Q18338548 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/nuremberg
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q18338548
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18338548
+  - type: associated_with
+    to: movement/german-renaissance
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18338548
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Christus_als_Man_van_Smarten%2C_bespot_door_een_soldaat_Passio_domini_nostri_Jesu_%28..%29_%28titel_op_object%29_De_grote_Passie_%28serietitel%29%2C_RP-P-OB-1293.jpg/1280px-Christus_als_Man_van_Smarten%2C_bespot_door_een_soldaat_Passio_domini_nostri_Jesu_%28..%29_%28titel_op_object%29_De_grote_Passie_%28serietitel%29%2C_RP-P-OB-1293.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Christus_als_Man_van_Smarten,_bespot_door_een_soldaat_Passio_domini_nostri_Jesu_(..)_(titel_op_object)_De_grote_Passie_(serietitel),_RP-P-OB-1293.jpg
+    license: CC0
+    credit: Albrecht Dürer
+numbers:
+  - number: 1941.1.22
+    institution: metropolitan-museum-of-art
+    label: inventory number
+identifiers:
+  gnd: "1068781718"
+sources:
+  parent:
+    - accessed: 2026-12-29
+      property: P179
+      wikidata: Q18338548
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18338548
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18338548
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18338548
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18338548
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18338548
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18338548

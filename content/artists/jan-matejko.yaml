@@ -1,0 +1,18 @@
+public_id: 144641
+name: Jan Matejko
+given_name: Jan
+family_name: Matejko
+birth: 1838-06-24
+death: 1893-11-01
+wikidata_id: Q189117
+metadata:
+  sources: [Wikidata Q189117 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q189117
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q189117

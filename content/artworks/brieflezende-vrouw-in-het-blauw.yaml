@@ -1,0 +1,101 @@
+public_id: 143546
+title_lang: nl
+title: Brieflezende vrouw in het blauw
+names:
+  - lang: en
+    role: original
+    text: Woman in Blue Reading a Letter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q166937
+  - lang: fr
+    role: translation
+    text: La Femme en bleu lisant une lettre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q166937
+  - lang: de
+    role: translation
+    text: Briefleserin in Blau
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q166937
+  - lang: it
+    role: translation
+    text: Donna in azzurro che legge una lettera
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q166937
+  - lang: es
+    role: translation
+    text: Mujer leyendo una carta
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q166937
+  - lang: ja
+    role: translation
+    text: 青衣の女
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q166937
+  - lang: ko
+    role: translation
+    text: 편지를 읽는 여인 (페르메이르)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q166937
+  - lang: ru
+    role: translation
+    text: Женщина, читающая письмо
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q166937
+creator: johannes-vermeer
+created: 1664
+materials: [oil paint, canvas]
+dimensions: [46.6, 39.1]
+institution: rijksmuseum
+inventory_number: SK-C-251
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-251
+wikidata_id: Q166937
+metadata:
+  sources: [Wikidata Q166937 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q166937
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Vermeer%2C_Johannes_-_Woman_reading_a_letter_-_ca._1662-1663.jpg/1280px-Vermeer%2C_Johannes_-_Woman_reading_a_letter_-_ca._1662-1663.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vermeer,_Johannes_-_Woman_reading_a_letter_-_ca._1662-1663.jpg
+    license: Public domain
+    credit: Johannes Vermeer
+identifiers:
+  gnd: "1037085280"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q166937
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q166937
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q166937
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q166937
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q166937
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q166937

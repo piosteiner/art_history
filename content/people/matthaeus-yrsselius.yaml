@@ -1,0 +1,23 @@
+public_id: 144083
+name: Matthæus Yrsselius
+given_name: Matthæus
+family_name: Yrsselius
+kind: person
+birth: 1541
+death: 1629
+wikidata_id: Q23621923
+metadata:
+  sources: [Wikidata Q23621923 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q23621923
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q23621923
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q23621923

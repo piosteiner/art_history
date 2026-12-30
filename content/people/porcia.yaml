@@ -1,0 +1,16 @@
+public_id: 144188
+name: Porcia
+kind: person
+death: c. 43
+wikidata_id: Q255448
+metadata:
+  sources: [Wikidata Q255448 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q255448
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q255448

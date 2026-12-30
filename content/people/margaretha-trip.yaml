@@ -1,0 +1,23 @@
+public_id: 143702
+name: Margaretha Trip
+given_name: Margaretha
+family_name: Trip
+kind: person
+birth: 1640
+death: 1714-07-28
+wikidata_id: Q69861389
+metadata:
+  sources: [Wikidata Q69861389 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q69861389
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q69861389
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q69861389

@@ -1,0 +1,56 @@
+public_id: 143987
+title_lang: nl
+title: Dirck Dalens III met zijn tweede echtgenote, dochter en twee zoontjes
+names:
+  - lang: en
+    role: translation
+    text: Dirck Dalens III with his second wife, daughter and two sons
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334820
+  - lang: nl
+    role: original
+    text: De landschapschilder Dirk Dalens III (1688-1753) met zijn tweede echtgenote Maria Schaack (gest 1766) en de kinderen Anna (geb 1725), Willem (1737-60) en Jacobus (1741-63)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334820
+creator: cornelis-troost
+created: 1746
+materials: [pastel crayon, parchment]
+dimensions: [73, 59]
+institution: rijksmuseum
+inventory_number: SK-A-3745
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3745
+wikidata_id: Q17334820
+metadata:
+  sources: [Wikidata Q17334820 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/De_landschapschilder_Dirk_Dalens_III_%281688-1753%29_met_zijn_tweede_echtgenote_Maria_Schaack_%28gest_1766%29_en_de_kinderen_Anna_%28geb_1725%29%2C_Willem_%281737-60%29_en_Jacobus_%281741-63%29_Rijksmuseum_SK-A-3745.jpeg/1280px-thumbnail.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:De_landschapschilder_Dirk_Dalens_III_(1688-1753)_met_zijn_tweede_echtgenote_Maria_Schaack_(gest_1766)_en_de_kinderen_Anna_(geb_1725),_Willem_(1737-60)_en_Jacobus_(1741-63)_Rijksmuseum_SK-A-3745.jpeg
+    license: Public domain
+    credit: Cornelis Troost
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17334820
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17334820
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17334820
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17334820
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17334820
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17334820

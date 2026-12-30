@@ -1,0 +1,79 @@
+public_id: 143830
+title_lang: nl
+title: De heuvel van Montmartre met steengroeve
+names:
+  - lang: en
+    role: original
+    text: The Hill of Montmartre with a Stone Quarry
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689444
+  - text: "Montmartre: Quarry, the Mills"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689444
+  - lang: en
+    role: original
+    text: The Hill of Montmartre with Stone Quarry
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689444
+  - lang: de
+    role: translation
+    text: Blick auf Montmartre mit Steinbruch und Mühlen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689444
+creator: vincent-van-gogh
+created: 1886-06/1886-07
+created_label: c. 1886
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [32, 41]
+institution: rijksmuseum
+inventory_number: SK-C-1783
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-1783
+wikidata_id: Q18689444
+metadata:
+  sources: [Wikidata Q18689444 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/paris
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q18689444
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Vincent_van_Gogh_-_De_heuvel_van_Montmartre_met_steengroeve_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_De_heuvel_van_Montmartre_met_steengroeve_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_heuvel_van_Montmartre_met_steengroeve_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Vincent van Gogh
+numbers:
+  - number: s0064V1962
+    institution: van-gogh-museum
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18689444
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18689444
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18689444
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18689444
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18689444
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18689444

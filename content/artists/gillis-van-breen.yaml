@@ -1,0 +1,18 @@
+public_id: 144296
+name: Gillis van Breen
+given_name: Gillis
+family_name: van Breen
+birth: 1560
+death: 1602
+wikidata_id: Q18511665
+metadata:
+  sources: [Wikidata Q18511665 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q18511665
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q18511665

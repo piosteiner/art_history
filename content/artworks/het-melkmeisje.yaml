@@ -1,0 +1,153 @@
+public_id: 143542
+title_lang: nl
+title: Het melkmeisje
+names:
+  - lang: en
+    role: original
+    text: The Milkmaid
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q167605
+  - lang: fr
+    role: original
+    text: La Laitière
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q167605
+  - lang: ja
+    role: original
+    text: 牛乳を注ぐ女
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q167605
+  - lang: ar
+    role: original
+    text: ساقية الحليب
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q167605
+  - text: The Yellow Kitchen Maid
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q167605
+  - text: The Kitchen Maid
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q167605
+  - text: Yellow Milkmaid
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q167605
+  - text: The Milk Maid
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q167605
+  - text: Milkmaid
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q167605
+  - lang: de
+    role: translation
+    text: Dienstmagd mit Milchkrug
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q167605
+  - lang: it
+    role: translation
+    text: Lattaia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q167605
+  - lang: es
+    role: translation
+    text: La lechera
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q167605
+  - lang: zh
+    role: translation
+    text: 倒牛奶的女僕
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q167605
+  - lang: ko
+    role: translation
+    text: 우유 짜는 여인
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q167605
+  - lang: ru
+    role: translation
+    text: Молочница
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q167605
+creator: johannes-vermeer
+created: c. 1660
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [45.5, 41]
+institution: rijksmuseum
+inventory_number: SK-A-2344
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2344
+wikidata_id: Q167605
+metadata:
+  sources: [Wikidata Q167605 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/delft
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q167605
+  - type: depicts
+    to: artwork/yablonska-bread
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q167605
+  - type: depicts
+    to: artwork/yayoi-pitcher-nara
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q167605
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q167605
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg/1280px-Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Johannes Vermeer
+identifiers:
+  gnd: 7618765-2
+  viaf: "175564520"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q167605
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q167605
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q167605
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q167605
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q167605
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q167605

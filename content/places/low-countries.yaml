@@ -1,0 +1,16 @@
+public_id: 143607
+name: Low Countries
+kind: region
+location: [5, 52]
+wikidata_id: Q476033
+metadata:
+  sources: [Wikidata Q476033 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q476033
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q476033

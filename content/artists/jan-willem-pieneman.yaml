@@ -1,0 +1,18 @@
+public_id: 143658
+name: Jan Willem Pieneman
+given_name: Jan Willem
+family_name: Pieneman
+birth: 1779-11-04
+death: 1853-04-08
+wikidata_id: Q512948
+metadata:
+  sources: [Wikidata Q512948 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q512948
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q512948

@@ -1,0 +1,62 @@
+public_id: 144454
+title_lang: nl
+title: Bellenblazende jongen
+names:
+  - lang: en
+    role: original
+    text: A Boy Blowing Bubbles
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275791
+  - lang: nl
+    role: original
+    text: Een bellenblazende jongen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275791
+  - lang: fr
+    role: translation
+    text: Garçon faisant des bulles de savon
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275791
+creator: frans-van-mieris-the-elder
+created: 1663
+materials: [oil paint, panel]
+dimensions: [25.2, 18.3]
+institution: mauritshuis
+inventory_number: "106"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/bellenblazende-jongen-106/
+wikidata_id: Q17275791
+metadata:
+  sources: [Wikidata Q17275791 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Frans_van_Mieris_de_Oude_-_A_Boy_Blowing_Bubbles_-_106_-_Mauritshuis.jpg/1280px-Frans_van_Mieris_de_Oude_-_A_Boy_Blowing_Bubbles_-_106_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frans_van_Mieris_de_Oude_-_A_Boy_Blowing_Bubbles_-_106_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Frans van Mieris the Elder
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275791
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275791
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275791
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275791
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275791
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275791

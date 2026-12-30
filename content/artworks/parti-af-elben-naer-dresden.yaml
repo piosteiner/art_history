@@ -1,0 +1,57 @@
+public_id: 144301
+title_lang: da
+title: Parti af Elben nær Dresden
+names:
+  - lang: en
+    role: translation
+    text: View of the Elbe near Dresden
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64842275
+creator: johan-christian-dahl
+created: 1824
+materials: [pen, ink, watercolor paint, paper]
+dimensions: [21.5, 34.3]
+institution: statens-museum-for-kunst
+inventory_number: KKSgb4950
+web_url: https://collection.smk.dk/#/detail/KKSgb4950
+wikidata_id: Q64842275
+metadata:
+  sources: [Wikidata Q64842275 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/elbe
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q64842275
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/32/Johan_Christian_Dahl_-_View_of_the_Elbe_near_Dresden_-_Parti_af_Elben_n%C3%A6r_Dresden_-_Statens_Museum_for_Kunst_-_2020903_KKSgb4950.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_the_Elbe_near_Dresden_-_Parti_af_Elben_n%C3%A6r_Dresden_-_Statens_Museum_for_Kunst_-_2020903_KKSgb4950.jpg
+    license: CC0
+    credit: Johan Christian Dahl
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64842275
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64842275
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64842275
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64842275
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64842275
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64842275

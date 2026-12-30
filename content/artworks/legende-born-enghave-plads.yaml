@@ -1,0 +1,57 @@
+public_id: 144108
+title_lang: da
+title: Legende børn. Enghave Plads
+names:
+  - lang: en
+    role: original
+    text: Playing Children, Enghave Square
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20440962
+creator: peter-hansen
+created: 1907
+materials: [oil paint, canvas]
+dimensions: [109.5, 151.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS2075
+web_url: https://collection.smk.dk/#/detail/KMS2075
+wikidata_id: Q20440962
+metadata:
+  sources: [Wikidata Q20440962 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/enghave-plads
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20440962
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Legende_b%C3%B8rn._Enghave_Plads.jpg/1280px-Legende_b%C3%B8rn._Enghave_Plads.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Legende_b%C3%B8rn._Enghave_Plads.jpg
+    license: Public domain
+    credit: Peter Hansen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20440962
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20440962
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20440962
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20440962
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20440962
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20440962

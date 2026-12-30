@@ -1,0 +1,53 @@
+public_id: 144243
+title_lang: da
+title: En landsby plyndres om natten
+names:
+  - lang: de
+    role: translation
+    text: Nächtliche Plünderung eines Dorfes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20388667
+  - lang: en
+    role: translation
+    text: A Village Looted at Night
+creator: esaias-van-de-velde
+created: 1620
+materials: [oil paint]
+dimensions: [35, 39.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS3923
+web_url: https://collection.smk.dk/#/en/detail/KMS3923
+wikidata_id: Q20388667
+metadata:
+  sources: [Wikidata Q20388667 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c8/Esaias_van_de_Velde_-_A_Village_Looted_at_Night_-_KMS3923_-_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Esaias_van_de_Velde_-_A_Village_Looted_at_Night_-_KMS3923_-_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Esaias van de Velde
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20388667
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20388667
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20388667
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20388667
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20388667
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20388667

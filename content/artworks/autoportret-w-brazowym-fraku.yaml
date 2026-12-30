@@ -1,0 +1,81 @@
+public_id: 144780
+title_lang: pl
+title: Autoportret w brązowym fraku
+names:
+  - lang: en
+    role: original
+    text: Self-portrait in a tailcoat
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q30349485
+  - lang: en
+    role: original
+    text: Self-portrait in brown frock coat.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q30349485
+  - lang: nl
+    role: translation
+    text: Zelfportret van Marcello Bacciarelli (1731-1818)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q30349485
+  - lang: fr
+    role: translation
+    text: Autoportrait à la redingote marron.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q30349485
+  - lang: de
+    role: translation
+    text: Selbstbildnis im braunen Gehrock.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q30349485
+creator: marcello-bacciarelli
+created: 1793
+materials: [oil paint, canvas]
+dimensions: [68.5, 57]
+institution: national-museum-in-warsaw
+inventory_number: MP 313
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=4713
+wikidata_id: Q30349485
+metadata:
+  sources: [Wikidata Q30349485 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/marcello-bacciarelli
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q30349485
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Bacciarelli_Self-portrait_in_brown_frock_coat.jpg/1280px-Bacciarelli_Self-portrait_in_brown_frock_coat.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Bacciarelli_Self-portrait_in_brown_frock_coat.jpg
+    license: Public domain
+    credit: Marcello Bacciarelli
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q30349485
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q30349485
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q30349485
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q30349485
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q30349485
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q30349485

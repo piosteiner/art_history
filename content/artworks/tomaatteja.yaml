@@ -1,0 +1,69 @@
+public_id: 144530
+title_lang: fi
+title: Tomaatteja
+names:
+  - lang: en
+    role: original
+    text: Tomatoes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11898003
+  - lang: sv
+    role: original
+    text: Tomater
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11898003
+  - lang: fr
+    role: translation
+    text: Tomates
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11898003
+creator: pekka-halonen
+created: 1913
+materials: [oil paint, cardboard]
+dimensions: [51, 42]
+institution: finnish-national-gallery
+inventory_number: A II 1090
+web_url: http://kokoelmat.fng.fi/app?si=A+II+1090
+wikidata_id: Q11898003
+metadata:
+  sources: [Wikidata Q11898003 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/halosenniemi
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q11898003
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Tomates%2C_par_Pekka_Halonen.jpg/1280px-Tomates%2C_par_Pekka_Halonen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Tomates,_par_Pekka_Halonen.jpg
+    license: Public domain
+    credit: Pekka Halonen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11898003
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11898003
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11898003
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11898003
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11898003
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11898003

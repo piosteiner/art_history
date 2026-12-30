@@ -1,0 +1,87 @@
+public_id: 144743
+title_lang: nl
+title: Portret van een onbekende man
+names:
+  - lang: en
+    role: original
+    text: Portrait of an unknown man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22443428
+  - lang: en
+    role: original
+    text: Self-portrait against landscape background
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22443428
+  - lang: fr
+    role: translation
+    text: Autoportrait devant un paysage de Jan van Goyen.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22443428
+  - lang: de
+    role: translation
+    text: Selbstporträt vor einer Landschaft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22443428
+creator: pieter-nason
+created: 1648
+materials: [oil paint, canvas]
+dimensions: [94, 77.5]
+institution: national-museum-in-warsaw
+inventory_number: Nieb.A.806
+web_url: https://cyfrowe.mnw.art.pl/en/catalog/515415
+wikidata_id: Q22443428
+metadata:
+  sources: [Wikidata Q22443428 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/jan-van-goyen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q22443428
+  - type: depicts_person
+    to: artist/pieter-nason
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q22443428
+  - type: co_creator
+    to: artist/jan-van-goyen
+    sources:
+      - accessed: 2026-12-29
+        property: P170
+        wikidata: Q22443428
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Nason_Self-portrait.jpg/1280px-Nason_Self-portrait.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nason_Self-portrait.jpg
+    license: Public domain
+    credit: Pieter Nason
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q22443428
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q22443428
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q22443428
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q22443428
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q22443428
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q22443428

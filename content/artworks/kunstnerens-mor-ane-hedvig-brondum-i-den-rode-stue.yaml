@@ -1,0 +1,87 @@
+public_id: 144029
+title_lang: da
+title: Kunstnerens mor Ane Hedvig Brøndum i den røde stue
+names:
+  - lang: en
+    role: original
+    text: The Artist's Mother Ane Hedvig Brøndum in the Red Room
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20438955
+  - lang: nl
+    role: translation
+    text: De moeder van de kunstenaar, Ane Hedvig Brøndum, in de rode kamer
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20438955
+  - lang: fr
+    role: translation
+    text: La Mère de l'artiste Ane Hedvig Brøndum dans la chambre rouge
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20438955
+  - lang: it
+    role: translation
+    text: La madre dell'artista Ane Hedvig Brøndum nella stanza rossa
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20438955
+  - lang: es
+    role: translation
+    text: Ane Hedvig Brøndum en la habitación azul, madre de la artista
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20438955
+  - lang: ru
+    role: translation
+    text: Мать художницы Ане Хедвиг Брённум в красной комнате
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20438955
+creator: anna-ancher
+created: 1909
+materials: [oil paint, canvas]
+dimensions: [38.8, 56.8]
+institution: statens-museum-for-kunst
+inventory_number: KMS8654
+web_url: https://collection.smk.dk/#/detail/KMS8654
+wikidata_id: Q20438955
+metadata:
+  sources: [Wikidata Q20438955 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/ane-hedvig-brondum
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20438955
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Anna_Ancher%2C_Kunstnerens_mor_Ane_Hedvig_Br%C3%B8ndum_i_den_r%C3%B8de_stue%2C_1909%2C_KMS8654%2C_Statens_Museum_for_Kunst.jpg/1280px-Anna_Ancher%2C_Kunstnerens_mor_Ane_Hedvig_Br%C3%B8ndum_i_den_r%C3%B8de_stue%2C_1909%2C_KMS8654%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Anna_Ancher,_Kunstnerens_mor_Ane_Hedvig_Br%C3%B8ndum_i_den_r%C3%B8de_stue,_1909,_KMS8654,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Anna Ancher
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20438955
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20438955
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20438955
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20438955
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20438955
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20438955

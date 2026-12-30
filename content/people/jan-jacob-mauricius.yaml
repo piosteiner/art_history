@@ -1,0 +1,23 @@
+public_id: 143991
+name: Jan Jacob Mauricius
+given_name: Jan Jacob
+family_name: Mauricius
+kind: person
+birth: 1692-05-03
+death: 1768-03-21
+wikidata_id: Q2448922
+metadata:
+  sources: [Wikidata Q2448922 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2448922
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2448922
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2448922

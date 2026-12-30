@@ -1,0 +1,69 @@
+public_id: 144354
+title_lang: nl
+title: Berglandschap met de heilige Hieronymus
+names:
+  - lang: en
+    role: original
+    text: Mountainous Landscape with Saint Jerome
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341029
+  - lang: fr
+    role: translation
+    text: Paysage montagneux avec saint Jérôme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341029
+  - lang: de
+    role: translation
+    text: Berglandschaft mit dem heiligen Hieronymus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341029
+creator: paul-bril
+created: 1592
+materials: [oil paint, panel]
+dimensions: [25.7, 32.8]
+institution: mauritshuis
+inventory_number: "1204"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/berglandschap-met-de-heilige-hieronymus-1204/
+wikidata_id: Q17341029
+metadata:
+  sources: [Wikidata Q17341029 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jerome
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17341029
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Paul_Bril_-_Mountainous_Landscape_with_Saint_Jerome_-_1204_-_Mauritshuis.jpg/1280px-Paul_Bril_-_Mountainous_Landscape_with_Saint_Jerome_-_1204_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_Bril_-_Mountainous_Landscape_with_Saint_Jerome_-_1204_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Paul Bril
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17341029
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17341029
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17341029
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17341029
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17341029
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17341029

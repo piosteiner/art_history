@@ -1,0 +1,62 @@
+public_id: 144332
+title_lang: nl
+title: Oude vrouw en jongen met kaarsen
+names:
+  - lang: en
+    role: original
+    text: Old Woman and Boy with Candles
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20991792
+  - lang: fr
+    role: translation
+    text: Scène de nuit
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20991792
+  - lang: es
+    role: translation
+    text: Anciana y muchacho con velas
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20991792
+creator: peter-paul-rubens
+created: 1616
+materials: [oil paint, wood]
+dimensions: [79, 64]
+institution: mauritshuis
+inventory_number: "1150"
+web_url: https://www.mauritshuis.nl/en/explore/the-collection/artworks/old-woman-and-boy-with-candles-1150/
+wikidata_id: Q20991792
+metadata:
+  sources: [Wikidata Q20991792 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Peter_Paul_Rubens_-_Night_Scene_-_WGA20423.jpg/1280px-Peter_Paul_Rubens_-_Night_Scene_-_WGA20423.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Night_Scene_-_WGA20423.jpg
+    license: Public domain
+    credit: Peter Paul Rubens
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20991792
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20991792
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20991792
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20991792
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20991792
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20991792

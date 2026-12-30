@@ -1,0 +1,47 @@
+public_id: 144222
+title_lang: da
+title: Foræringen
+names:
+  - lang: en
+    role: translation
+    text: The Present
+creator: louis-leopold-boilly
+created: 1776/1845
+materials: [oil paint, canvas]
+dimensions: [55, 46]
+institution: statens-museum-for-kunst
+inventory_number: KMS1725
+web_url: https://collection.smk.dk/#/en/detail/KMS1725
+wikidata_id: Q20380543
+metadata:
+  sources: [Wikidata Q20380543 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Louis-L%C3%A9opold_Boilly_-_The_Present_-_KMS1725_-_Statens_Museum_for_Kunst.jpg/1280px-Louis-L%C3%A9opold_Boilly_-_The_Present_-_KMS1725_-_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Louis-L%C3%A9opold_Boilly_-_The_Present_-_KMS1725_-_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Louis-Léopold Boilly
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20380543
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20380543
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20380543
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20380543
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20380543
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20380543

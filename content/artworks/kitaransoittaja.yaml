@@ -1,0 +1,51 @@
+public_id: 144612
+title_lang: fi
+title: Kitaransoittaja
+names:
+  - lang: en
+    role: original
+    text: Guitarist
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11871827
+  - lang: ja
+    role: translation
+    text: ギタリスト
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11871827
+creator: albert-gebhard
+created: 1902
+dimensions: [27.8, 18]
+institution: finnish-national-gallery
+inventory_number: A-2002-241
+web_url: http://kokoelmat.fng.fi/app?si=A-2002-241
+wikidata_id: Q11871827
+metadata:
+  sources: [Wikidata Q11871827 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c6/Albert_Gebhard_-_Guitarist_-_A-2002-241_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Albert_Gebhard_-_Guitarist_-_A-2002-241_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Albert Gebhard
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11871827
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11871827
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11871827
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11871827
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11871827

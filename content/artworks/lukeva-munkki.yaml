@@ -1,0 +1,62 @@
+public_id: 144572
+title_lang: fi
+title: Lukeva munkki
+names:
+  - lang: en
+    role: original
+    text: Monk Reading
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20787872
+  - lang: sv
+    role: original
+    text: Läsande munk
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20787872
+  - lang: nl
+    role: translation
+    text: Lezende monnik
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20787872
+creator: rembrandt
+created: 1661
+materials: [oil paint, canvas]
+dimensions: [82, 66]
+institution: finnish-national-gallery
+inventory_number: A II 1410
+web_url: http://kokoelmat.fng.fi/app?si=A+II+1410
+wikidata_id: Q20787872
+metadata:
+  sources: [Wikidata Q20787872 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Rembrandt_Harmensz._van_Rijn_%281606%E2%88%921669%29-_Monk_Reading_-_Lukeva_munkki_-_L%C3%A4sande_munk_%2829433036826%29.jpg/1280px-Rembrandt_Harmensz._van_Rijn_%281606%E2%88%921669%29-_Monk_Reading_-_Lukeva_munkki_-_L%C3%A4sande_munk_%2829433036826%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_(1606%E2%88%921669)-_Monk_Reading_-_Lukeva_munkki_-_L%C3%A4sande_munk_(29433036826).jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20787872
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20787872
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20787872
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20787872
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20787872
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20787872

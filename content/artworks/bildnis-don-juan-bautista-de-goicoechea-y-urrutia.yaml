@@ -1,0 +1,46 @@
+public_id: 145212
+title_lang: de
+title: Bildnis Don Juan Bautista de Goicoechea y Urrutia
+names:
+  - lang: en
+    role: translation
+    text: Don Juan Bautista de Goicoechea y Urrutia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104522002
+creator: francisco-goya
+created: c. 1815
+created_span: uncertain
+dimensions: [111.5, 80]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2515"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Francisco-de-Goya/Bildnis-Don-Juan-Bautista-de-Goicoechea-y-Urrutia/4D9598524E5A76E9AEAEF2A6129EA8B3/
+wikidata_id: Q104522002
+metadata:
+  sources: [Wikidata Q104522002 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/34/Francisco_de_Goya_-_Bildnis_Don_Juan_Bautista_de_Goicoechea_y_Urrutia_-_2515_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_-_Bildnis_Don_Juan_Bautista_de_Goicoechea_y_Urrutia_-_2515_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Francisco Goya
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104522002
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104522002
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104522002
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104522002
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104522002

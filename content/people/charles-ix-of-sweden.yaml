@@ -1,0 +1,21 @@
+public_id: 144497
+name: Charles IX of Sweden
+kind: person
+birth: 1550-10-04
+death: 1611-10-30
+wikidata_id: Q52939
+metadata:
+  sources: [Wikidata Q52939 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q52939
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q52939
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q52939

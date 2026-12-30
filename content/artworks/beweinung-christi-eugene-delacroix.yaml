@@ -1,0 +1,57 @@
+public_id: 145199
+title_lang: de
+title: Beweinung Christi
+names:
+  - lang: fr
+    role: translation
+    text: La Déploration du Christ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q93162105
+creator: eugene-delacroix
+created: 1857
+materials: [oil paint, canvas]
+dimensions: [38, 46]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2661"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Eug%C3%A8ne-Delacroix/Beweinung-Christi/A2D099084FF981C5B22C609F15AB5BB7/
+wikidata_id: Q93162105
+metadata:
+  sources: [Wikidata Q93162105 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q93162105
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ed/Delacroix_-_Lamentation_sur_le_corps_du_Christ%2C_1857.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Delacroix_-_Lamentation_sur_le_corps_du_Christ,_1857.jpg
+    license: CC BY-SA 4.0
+    credit: Eugène Delacroix
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q93162105
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q93162105
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q93162105
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q93162105
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q93162105
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q93162105

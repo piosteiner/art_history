@@ -1,0 +1,81 @@
+public_id: 143743
+title_lang: nl
+title: Portret van Andries Bicker
+names:
+  - lang: en
+    role: original
+    text: Portrait of Andries Bicker
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319852
+  - lang: fr
+    role: translation
+    text: Portrait d' Andries Bicker
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319852
+  - lang: de
+    role: translation
+    text: Porträt von Andries Bicker
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319852
+  - lang: it
+    role: translation
+    text: Ritratto di Andries Bicker
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319852
+  - lang: ru
+    role: translation
+    text: Портрет Андриса Биккера
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319852
+creator: bartholomeus-van-der-helst
+created: 1642
+materials: [oil paint, panel]
+dimensions: [93.5, 70.5]
+institution: rijksmuseum
+inventory_number: SK-A-146
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-146
+wikidata_id: Q17319852
+metadata:
+  sources: [Wikidata Q17319852 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/andries-bicker
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319852
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Portret_van_Andries_Bicker_Rijksmuseum_SK-A-146.jpeg/1280px-Portret_van_Andries_Bicker_Rijksmuseum_SK-A-146.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Portret_van_Andries_Bicker_Rijksmuseum_SK-A-146.jpeg
+    license: Public domain
+    credit: Bartholomeus van der Helst
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319852
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319852
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319852
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319852
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319852
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319852

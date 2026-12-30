@@ -1,0 +1,23 @@
+public_id: 144789
+name: Stephen Báthory
+given_name: Stephen
+family_name: Báthory
+kind: person
+birth: 1533-10-07
+death: 1586-12-12
+wikidata_id: Q54030
+metadata:
+  sources: [Wikidata Q54030 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q54030
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q54030
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q54030

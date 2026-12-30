@@ -1,0 +1,63 @@
+public_id: 145164
+title_lang: fr
+title: Gabrielle lisant
+names:
+  - lang: en
+    role: translation
+    text: Gabrielle reading
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q66443493
+  - lang: de
+    role: translation
+    text: Gabrielle bei der Lektüre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q66443493
+creator: pierre-auguste-renoir
+created: 1906
+materials: [oil paint, canvas]
+dimensions: [55, 46]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2550"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/auguste-renoir/gabrielle-bei-der-lektuere/D95BD7CC489AA336B4500DB8973BE5ED/
+wikidata_id: Q66443493
+metadata:
+  sources: [Wikidata Q66443493 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/gabrielle-renard
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q66443493
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Pierre-Auguste_Renoir_-_Gabrielle_lisant.jpg/1280px-Pierre-Auguste_Renoir_-_Gabrielle_lisant.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Gabrielle_lisant.jpg
+    license: Public domain
+    credit: Pierre-Auguste Renoir
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q66443493
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q66443493
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q66443493
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q66443493
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q66443493
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q66443493

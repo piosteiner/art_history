@@ -1,0 +1,50 @@
+public_id: 144898
+title: Painting with Three Spots
+names:
+  - lang: fr
+    role: translation
+    text: Tableau avec trois taches
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18709502
+  - lang: ru
+    role: translation
+    text: Картина с тремя пятнами, №196
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18709502
+creator: wassily-kandinsky
+created: 1914
+materials: [oil paint, canvas]
+institution: thyssen-bornemisza-museum
+inventory_number: 609 (1975.36)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/539
+wikidata_id: Q18709502
+metadata:
+  sources: [Wikidata Q18709502 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/b/be/Vassily_Kandinsky%2C_1914_-_Painting_with_Three_Spots.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1914_-_Painting_with_Three_Spots.jpg
+    license: Public domain
+    credit: Wassily Kandinsky
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18709502
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18709502
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18709502
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18709502
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18709502

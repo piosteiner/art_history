@@ -1,0 +1,59 @@
+public_id: 145183
+title_lang: de
+title: Der Erzengel Michael als Seelenwäger
+names:
+  - lang: en
+    role: translation
+    text: Archangel Michael as weigher of souls
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104527898
+creator: master-of-messkirch
+created: 1535/1540
+created_label: c. 16th century
+created_span: uncertain
+materials: [softwood]
+dimensions: [64, 23.1]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "99"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Meister-von-Messkirch/Der-Erzengel-Michael-als-Seelenwäger/36648E0A4106BAEAE844F3A0187F4FAD/
+wikidata_id: Q104527898
+metadata:
+  sources: [Wikidata Q104527898 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/michael
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q104527898
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/eb/Meister_von_Messkirch_-_Der_Erzengel_Michael_als_Seelenw%C3%A4ger_-_99_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Meister_von_Messkirch_-_Der_Erzengel_Michael_als_Seelenw%C3%A4ger_-_99_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Master of Messkirch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104527898
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104527898
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104527898
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104527898
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104527898
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104527898

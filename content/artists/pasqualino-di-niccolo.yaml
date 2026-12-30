@@ -1,0 +1,18 @@
+public_id: 144759
+name: Pasqualino di Niccolò
+given_name: Pasqualino
+family_name: di Niccolò
+birth: 1463
+death: 1504
+wikidata_id: Q3897177
+metadata:
+  sources: [Wikidata Q3897177 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q3897177
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q3897177

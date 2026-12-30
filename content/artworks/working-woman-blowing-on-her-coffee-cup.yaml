@@ -1,0 +1,49 @@
+public_id: 143914
+title: Working woman blowing on her coffee cup
+names:
+  - text: Botteresse soufflant sur sa tasse de café
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q136084064
+creator: adrien-de-witte
+created: 1889/1891
+created_label: c. 1889
+created_span: uncertain
+materials: [ink, paper]
+dimensions: [29.5, 21.6]
+institution: rijksmuseum
+inventory_number: RP-P-1913-4369
+web_url: https://id.rijksmuseum.nl/200276215
+wikidata_id: Q136084064
+metadata:
+  sources: [Wikidata Q136084064 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Adrien_de_Witte_-_Boteresse_soufflant_sur_sa_tasse_de_caf%C3%A9.jpg/1280px-Adrien_de_Witte_-_Boteresse_soufflant_sur_sa_tasse_de_caf%C3%A9.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Adrien_de_Witte_-_Boteresse_soufflant_sur_sa_tasse_de_caf%C3%A9.jpg
+    license: Public domain
+    credit: Adrien de Witte
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q136084064
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q136084064
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q136084064
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q136084064
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q136084064
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q136084064

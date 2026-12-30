@@ -1,0 +1,56 @@
+public_id: 144537
+title_lang: fi
+title: Talvimaisema Kinahmista
+names:
+  - lang: en
+    role: original
+    text: Winter Landscape, Kinahmi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5491163
+  - lang: sv
+    role: original
+    text: Vinterlandskap
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q5491163
+creator: pekka-halonen
+created: 1923
+materials: [oil paint, canvas]
+dimensions: [95.5, 65.5]
+institution: finnish-national-gallery
+inventory_number: A II 1546
+web_url: http://kokoelmat.fng.fi/app?si=A+II+1546
+wikidata_id: Q5491163
+metadata:
+  sources: [Wikidata Q5491163 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/3/31/Pekka_Halonen_-Talvimaisema_Kinahmista_%281923%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pekka_Halonen_-Talvimaisema_Kinahmista_(1923).jpg
+    license: Public domain
+    credit: Pekka Halonen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q5491163
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q5491163
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q5491163
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q5491163
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q5491163
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q5491163

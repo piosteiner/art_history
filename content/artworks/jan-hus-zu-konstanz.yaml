@@ -1,0 +1,50 @@
+public_id: 145020
+title_lang: de
+title: Jan Hus zu Konstanz
+names:
+  - lang: en
+    role: original
+    text: Jan Hus at Constance
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787109
+creator: karl-friedrich-lessing
+created: 1842
+materials: [oil paint, canvas]
+dimensions: [308, 455]
+institution: stadelsches-kunstinstitut
+inventory_number: "901"
+web_url: https://sammlung.staedelmuseum.de/en/work/jan-hus-at-constance
+wikidata_id: Q64787109
+metadata:
+  sources: [Wikidata Q64787109 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Carl_Friedrich_Lessing_-_Jan_Hus_at_Constance_%28SM_901%29.png/1280px-Carl_Friedrich_Lessing_-_Jan_Hus_at_Constance_%28SM_901%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Lessing_-_Jan_Hus_at_Constance_(SM_901).png
+    license: PDM-owner
+    credit: Lessing, Carl Friedrich Karl Friedrich Lessing
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64787109
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64787109
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64787109
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64787109
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64787109
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64787109

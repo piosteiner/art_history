@@ -1,0 +1,69 @@
+public_id: 144997
+title_lang: de
+title: Der heilige Hieronymus
+names:
+  - lang: en
+    role: original
+    text: Saint Jerome
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19820276
+  - lang: fr
+    role: translation
+    text: Saint Jérôme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19820276
+creator: jean-leon-gerome
+created: 1874
+materials: [oil paint, canvas]
+dimensions: [69, 93]
+institution: stadelsches-kunstinstitut
+inventory_number: "2316"
+web_url: https://www.staedelmuseum.de/go/ds/2316
+wikidata_id: Q19820276
+metadata:
+  sources: [Wikidata Q19820276 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jerome
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q19820276
+  - type: associated_with
+    to: movement/academic-art
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q19820276
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Saint_Jerome_%28SM_2316%29.png/1280px-Saint_Jerome_%28SM_2316%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Saint_Jerome_(SM_2316).png
+    license: PDM-owner
+    credit: Jean-Léon Gérôme
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19820276
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19820276
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19820276
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19820276
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19820276
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19820276

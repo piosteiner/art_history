@@ -1,0 +1,99 @@
+public_id: 144693
+title_lang: pl
+title: Wystawa Sztuk Pięknych w Warszawie w 1828 roku
+names:
+  - lang: en
+    role: original
+    text: Exhibition of Fine Arts in Warsaw in 1828
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9380394
+  - lang: en
+    role: original
+    text: Fine Arts Exhibition in Warsaw in 1828
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9380394
+  - lang: fr
+    role: translation
+    text: Exposition des beaux-arts à Varsovie en 1828
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9380394
+creator: wincenty-kasprzycki
+created: 1828
+materials: [oil paint, canvas]
+dimensions: [94.5, 111]
+institution: national-museum-in-warsaw
+inventory_number: MP 298
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=4701
+wikidata_id: Q9380394
+metadata:
+  sources: [Wikidata Q9380394 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/aleksander-kokular
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q9380394
+  - type: depicts_person
+    to: artist/antoni-brodowski
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q9380394
+  - type: depicts_person
+    to: artist/jan-antoni-blank
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q9380394
+  - type: depicts_person
+    to: artist/marcin-zaleski
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q9380394
+  - type: depicts_person
+    to: artist/rafal-hadziewicz
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q9380394
+  - type: depicts_person
+    to: artist/wincenty-kasprzycki
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q9380394
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Wincenty_Kasprzycki%2C_Wystawa_Sztuk_Pi%C4%99knych_w_Warszawie_w_1828_roku.jpg/1280px-Wincenty_Kasprzycki%2C_Wystawa_Sztuk_Pi%C4%99knych_w_Warszawie_w_1828_roku.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Wincenty_Kasprzycki,_Wystawa_Sztuk_Pi%C4%99knych_w_Warszawie_w_1828_roku.jpg
+    license: Public domain
+    credit: Wincenty Kasprzycki
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q9380394
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q9380394
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q9380394
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q9380394
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q9380394
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q9380394

@@ -1,0 +1,76 @@
+public_id: 143672
+title_lang: nl
+title: Stilleven met boeken
+names:
+  - lang: en
+    role: original
+    text: Still Life with Books
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17337916
+  - lang: fr
+    role: original
+    text: Nature morte au luth, aux livres et à la cruche en étain
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17337916
+  - lang: es
+    role: original
+    text: Bodegón con libros
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17337916
+  - lang: de
+    role: translation
+    text: Stilleben mit Büchern
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17337916
+creator: jan-lievens
+created: 1620s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [91, 120]
+institution: rijksmuseum
+inventory_number: SK-A-4090
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4090
+wikidata_id: Q17337916
+metadata:
+  sources: [Wikidata Q17337916 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: artwork/yablonska-bread
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17337916
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Stilleven_met_boeken_Rijksmuseum_SK-A-4090.jpeg/1280px-Stilleven_met_boeken_Rijksmuseum_SK-A-4090.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Stilleven_met_boeken_Rijksmuseum_SK-A-4090.jpeg
+    license: Public domain
+    credit: Jan Lievens
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17337916
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17337916
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17337916
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17337916
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17337916
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17337916

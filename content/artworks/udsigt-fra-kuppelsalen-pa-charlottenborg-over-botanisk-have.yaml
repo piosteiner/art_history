@@ -1,0 +1,52 @@
+public_id: 144293
+title_lang: da
+title: Udsigt fra Kuppelsalen på Charlottenborg over botanisk have
+names:
+  - lang: en
+    role: original
+    text: View from the Domed Hall at Charlottenborg in Copenhagen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q27334854
+creator: christoffer-wilhelm-eckersberg
+created: 1845
+materials: [ink]
+institution: statens-museum-for-kunst
+inventory_number: KKS4742
+web_url: https://collection.smk.dk/#/detail/KKS4742
+wikidata_id: Q27334854
+metadata:
+  sources: [Wikidata Q27334854 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/charlottenborg-palace
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q27334854
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f7/Udsigt_fra_Kuppelsalen_p%C3%A5_Charlottenborg_over_botanisk_have.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Udsigt_fra_Kuppelsalen_p%C3%A5_Charlottenborg_over_botanisk_have.jpg
+    license: Public domain
+    credit: Christoffer Wilhelm Eckersberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q27334854
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q27334854
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q27334854
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q27334854
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q27334854

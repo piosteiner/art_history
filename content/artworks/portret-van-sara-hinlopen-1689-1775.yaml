@@ -1,0 +1,75 @@
+public_id: 143988
+title_lang: nl
+title: Portret van Sara Hinlopen (1689-1775)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Sara Hinlopen (1689-1775)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334824
+  - lang: en
+    role: original
+    text: Sara Hinloopen (1689-1775). wife of Arent van der Waeyen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334824
+  - lang: nl
+    role: original
+    text: Sara Hinloopen (1689-1775). Echtgenote van Arent van der Waeyen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334824
+  - lang: de
+    role: translation
+    text: Sara Hinloopen (1689-1775), Frau von Arent van der Waeyen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334824
+creator: jean-baptiste-perronneau
+created: 1763
+materials: [pastel crayon, parchment]
+dimensions: [58.5, 45.5]
+institution: rijksmuseum
+inventory_number: SK-A-3748
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3748
+wikidata_id: Q17334824
+metadata:
+  sources: [Wikidata Q17334824 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/sara-hinlopen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17334824
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c3/Jean-Baptiste_Perronneau_002.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Perronneau_002.jpg
+    license: Public domain
+    credit: Jean-Baptiste Perronneau
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17334824
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17334824
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17334824
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17334824
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17334824
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17334824

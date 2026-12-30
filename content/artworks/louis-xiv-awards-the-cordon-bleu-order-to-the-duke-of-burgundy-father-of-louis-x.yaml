@@ -1,0 +1,91 @@
+public_id: 144744
+title_lang: pl
+title: Nadanie orderu następcy tronu francuskiego
+names:
+  - lang: pl
+    role: original
+    text: Ludwik XIV dekoruje orderem cordon bleu księcia Burgundii, ojca przyszłego Ludwika XV.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22999564
+  - lang: en
+    role: original
+    text: French Dauphin presented with an order
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22999564
+  - lang: fr
+    role: translation
+    text: Louis XIV mettant le cordon bleu à Monsieur le duc de Bourgogne.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22999564
+  - lang: de
+    role: translation
+    text: Ludwig XIV. verleiht dem Herzog von Burgund das blaue Ordensband
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22999564
+  - lang: ru
+    role: translation
+    text: Вручение ордена Святого Духа Людовику, герцогу Бургундскому
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q22999564
+  - lang: en
+    role: translation
+    text: Louis XIV awards the Cordon Bleu Order to the Duke of Burgundy, father of Louis XV.
+creator: jean-antoine-watteau
+created: c. 1710
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [64, 91]
+institution: national-museum-in-warsaw
+inventory_number: M.Ob.1310
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=19752&show_nav=true
+wikidata_id: Q22999564
+metadata:
+  sources: [Wikidata Q22999564 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/louis-dauphin-of-france-duke-of-burgundy
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q22999564
+  - type: depicts_person
+    to: person/louis-xiv-of-france
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q22999564
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Watteau_French_Dauphin.jpg/1280px-Watteau_French_Dauphin.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Watteau_French_Dauphin.jpg
+    license: Public domain
+    credit: Jean-Antoine Watteau
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q22999564
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q22999564
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q22999564
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q22999564
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q22999564
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q22999564

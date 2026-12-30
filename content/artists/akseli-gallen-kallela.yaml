@@ -1,0 +1,18 @@
+public_id: 144470
+name: Akseli Gallen-Kallela
+given_name: Akseli
+family_name: Gallen-Kallela
+birth: 1865-04-26
+death: 1931-03-07
+wikidata_id: Q170068
+metadata:
+  sources: [Wikidata Q170068 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q170068
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q170068

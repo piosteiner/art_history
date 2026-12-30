@@ -1,0 +1,18 @@
+public_id: 145086
+name: Conrad Faber von Kreuznach
+given_name: Conrad Faber
+family_name: von Kreuznach
+birth: 1490
+death: 1552-09-10
+wikidata_id: Q1126773
+metadata:
+  sources: [Wikidata Q1126773 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1126773
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1126773

@@ -1,0 +1,38 @@
+public_id: 145203
+title_lang: de
+title: Olevano
+creator: alexander-kanoldt
+created: 1927
+dimensions: [91, 71]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2921"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Alexander-Kanoldt/Olevano/63BCA4A4444EF414987752835372AEF6/
+wikidata_id: Q104521882
+metadata:
+  sources: [Wikidata Q104521882 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/2d/Alexander_Kanoldt_Olevano.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Alexander_Kanoldt_Olevano.jpg
+    license: Public domain
+    credit: Alexander Kanoldt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104521882
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104521882
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104521882
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104521882
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104521882

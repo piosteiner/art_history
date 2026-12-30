@@ -1,0 +1,46 @@
+public_id: 144288
+title_lang: da
+title: Hyacinthus orientalis (almindelig hyacint)
+names:
+  - lang: de
+    role: translation
+    text: Hyacinthus orientalis
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q133305529
+creator: hans-simon-holtzbecker
+created: 17th century
+created_span: uncertain
+dimensions: [50.5, 38.5]
+institution: statens-museum-for-kunst
+inventory_number: KKSgb2947/29
+web_url: https://open.smk.dk/en/artwork/image/KKSgb2947/29
+wikidata_id: Q133305529
+metadata:
+  sources: [Wikidata Q133305529 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/d9/Hans_Simon_Holtzbecker%2C_Hyacinthus_orientalis_almindelig_hyacint_%2C_%2C_KKSgb2947-29%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hans_Simon_Holtzbecker,_Hyacinthus_orientalis_almindelig_hyacint_,_,_KKSgb2947-29,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Hans Simon Holtzbecker
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q133305529
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q133305529
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q133305529
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q133305529
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q133305529

@@ -1,0 +1,16 @@
+public_id: 144109
+name: Enghave Plads
+kind: street
+location: [12.5451, 55.6671]
+wikidata_id: Q11967560
+metadata:
+  sources: [Wikidata Q11967560 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q11967560
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q11967560

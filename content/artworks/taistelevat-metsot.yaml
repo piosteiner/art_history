@@ -1,0 +1,75 @@
+public_id: 144528
+title_lang: fi
+title: Taistelevat metsot
+names:
+  - lang: en
+    role: original
+    text: The Fighting Capercaillies
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11896030
+  - lang: sv
+    role: original
+    text: Stridande tjädertuppar
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11896030
+  - lang: ja
+    role: translation
+    text: 闘うライチョウ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11896030
+creator: ferdinand-von-wright
+created: 1886
+materials: [oil paint, canvas]
+dimensions: [124, 188.5]
+institution: finnish-national-gallery
+inventory_number: A I 67
+web_url: https://www.kansallisgalleria.fi/fi/object/389906
+wikidata_id: Q11896030
+metadata:
+  sources: [Wikidata Q11896030 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haminalahti
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q11896030
+  - type: associated_with
+    to: movement/biedermeier
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q11896030
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Ferdinand_von_Wright_-_The_Fighting_Capercaillies.jpg/1280px-Ferdinand_von_Wright_-_The_Fighting_Capercaillies.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Ferdinand_von_Wright_-_The_Fighting_Capercaillies.jpg
+    license: Public domain
+    credit: Ferdinand von Wright
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11896030
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11896030
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11896030
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11896030
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11896030
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11896030

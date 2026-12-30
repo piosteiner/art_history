@@ -1,0 +1,54 @@
+public_id: 143955
+title_lang: nl
+title: Herderin te midden van geiten en schapen
+names:
+  - lang: de
+    role: translation
+    text: Hirtin zwischen Ziegen und Schafen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q106180280
+  - lang: en
+    role: translation
+    text: Sheperdess among goats and sheep
+parent: different-animals
+part_number: "5"
+creator: pieter-van-laer
+created: 1636
+dimensions: [12.5, 17.9]
+institution: rijksmuseum
+inventory_number: RP-P-OB-46.823
+web_url: https://www.rijksmuseum.nl/nl/collectie/RP-P-OB-46.823
+wikidata_id: Q106180280
+metadata:
+  sources: [Wikidata Q106180280 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Herderin_te_midden_van_geiten_en_schapen_Verschillende_dieren_%28serietitel%29%2C_RP-P-H-R-69.jpg/1280px-Herderin_te_midden_van_geiten_en_schapen_Verschillende_dieren_%28serietitel%29%2C_RP-P-H-R-69.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Herderin_te_midden_van_geiten_en_schapen_Verschillende_dieren_(serietitel),_RP-P-H-R-69.jpg
+    license: CC0
+    credit: Pieter van Laer
+sources:
+  parent:
+    - accessed: 2026-12-29
+      property: P179
+      wikidata: Q106180280
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q106180280
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q106180280
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q106180280
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q106180280
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q106180280

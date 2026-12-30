@@ -1,0 +1,67 @@
+public_id: 145040
+title_lang: de
+title: Bildnis des Hans Urmiller mit seinem Sohn
+names:
+  - lang: en
+    role: original
+    text: Hans Urmiller and his son
+  - lang: nl
+    role: translation
+    text: Portret van Hans Urmiller met zijn zoon
+  - lang: fr
+    role: translation
+    text: Portrait de Hans Urmiller avec son fils
+  - lang: de
+    role: original
+    text: Hans Urmiller mit seinem Sohn
+  - lang: en
+    role: translation
+    text: Portrait of Hans Urmiller and his Son
+creator: barthel-beham
+created: c. 1525
+created_span: uncertain
+materials: [mixed media, spruce]
+dimensions: [64.8, 47.2]
+institution: stadelsches-kunstinstitut
+inventory_number: "919"
+web_url: https://sammlung.staedelmuseum.de/en/work/portrait-of-hans-urmiller-and-his-son
+wikidata_id: Q57060549
+metadata:
+  sources: [Wikidata Q57060549 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/hans-urmiller
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q57060549
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/B_Beham_-_Hans_Urmiller_und_Sohn.jpg/1280px-B_Beham_-_Hans_Urmiller_und_Sohn.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:B_Beham_-_Hans_Urmiller_und_Sohn.jpg
+    license: Public domain
+    credit: Flickr user HEN-Magonza
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q57060549
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q57060549
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q57060549
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q57060549
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q57060549
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q57060549

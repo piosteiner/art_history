@@ -1,0 +1,21 @@
+public_id: 144129
+name: Christian II of Denmark
+kind: person
+birth: 1481-07-10
+death: 1559-02-04
+wikidata_id: Q154460
+metadata:
+  sources: [Wikidata Q154460 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q154460
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q154460
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q154460

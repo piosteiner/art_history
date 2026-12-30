@@ -1,0 +1,16 @@
+public_id: 144112
+name: Willy Lott's Cottage
+kind: site
+location: [1.02194, 51.9583]
+wikidata_id: Q8022575
+metadata:
+  sources: [Wikidata Q8022575 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q8022575
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q8022575

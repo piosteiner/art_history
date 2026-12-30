@@ -1,0 +1,56 @@
+public_id: 143878
+title_lang: nl
+title: De ossendrift
+names:
+  - lang: en
+    role: original
+    text: The Cattle Herd
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319683
+  - lang: de
+    role: translation
+    text: Die Viehherde
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319683
+creator: nicolaes-berchem
+created: 1656
+materials: [oil paint, panel]
+dimensions: [38, 62.5]
+institution: rijksmuseum
+inventory_number: SK-A-30
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-30
+wikidata_id: Q17319683
+metadata:
+  sources: [Wikidata Q17319683 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/De_ossendrift_Rijksmuseum_SK-A-30.jpeg/1280px-De_ossendrift_Rijksmuseum_SK-A-30.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:De_ossendrift_Rijksmuseum_SK-A-30.jpeg
+    license: Public domain
+    credit: Nicolaes Pieterszoon Berchem
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319683
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319683
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319683
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319683
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319683
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319683

@@ -1,0 +1,58 @@
+public_id: 143957
+title_lang: nl
+title: Jager met zeven honden.
+names:
+  - lang: de
+    role: translation
+    text: Jäger mit sieben Hunden
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q106466176
+  - lang: en
+    role: translation
+    text: Hunter with seven dogs
+parent: different-animals
+part_number: "6"
+creator: pieter-van-laer
+created: 1636
+dimensions: [129, 180]
+institution: rijksmuseum
+inventory_number: RP-P-H-R-70
+web_url: https://www.rijksmuseum.nl/nl/collectie/RP-P-OB-46.824
+wikidata_id: Q106466176
+metadata:
+  sources: [Wikidata Q106466176 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Jager_met_zeven_honden_Verschillende_dieren_%28serietitel%29%2C_RP-P-OB-46.824.jpg/1280px-Jager_met_zeven_honden_Verschillende_dieren_%28serietitel%29%2C_RP-P-OB-46.824.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jager_met_zeven_honden_Verschillende_dieren_(serietitel),_RP-P-OB-46.824.jpg
+    license: Public domain
+    credit: Pieter van Laer
+numbers:
+  - number: NL-HlmNHA_1477_53009539
+    institution: collection-voorhelm-schneevoogt
+    label: inventory number
+sources:
+  parent:
+    - accessed: 2026-12-29
+      property: P179
+      wikidata: Q106466176
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q106466176
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q106466176
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q106466176
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q106466176
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q106466176

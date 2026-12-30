@@ -1,0 +1,45 @@
+public_id: 145173
+title_lang: de
+title: Nebel zwischen Tannen
+names:
+  - lang: en
+    role: translation
+    text: Fog between firs
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104525700
+creator: franz-marc
+created: 1905
+dimensions: [14.8, 24.3]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2497"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Franz-Marc/Nebel-zwischen-Tannen/644EE9B24ACD7272953B3A94C1494FC2/
+wikidata_id: Q104525700
+metadata:
+  sources: [Wikidata Q104525700 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Franz_Marc_-_Nebel_zwischen_Tannen_-_2497_-_Staatliche_Kunsthalle_Karlsruhe.jpg/1280px-Franz_Marc_-_Nebel_zwischen_Tannen_-_2497_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Nebel_zwischen_Tannen_-_2497_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Franz Marc
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104525700
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104525700
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104525700
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104525700
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104525700

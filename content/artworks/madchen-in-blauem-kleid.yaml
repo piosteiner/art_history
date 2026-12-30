@@ -1,0 +1,74 @@
+public_id: 143586
+title_lang: de
+title: Mädchen in blauem Kleid
+names:
+  - lang: nl
+    role: original
+    text: Portret van een meisje in het blauw
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11695673
+  - lang: en
+    role: translation
+    text: Portrait of a Girl Dressed in Blue
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11695673
+  - lang: fr
+    role: translation
+    text: Portrait d'une petite fille en bleu
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11695673
+  - lang: ja
+    role: translation
+    text: 青いドレスの少女
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11695673
+  - lang: ru
+    role: translation
+    text: Портрет девочки в голубом платье
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11695673
+creator: johannes-cornelisz-verspronck
+created: 1641
+materials: [canvas, oil paint]
+dimensions: [82, 66.7]
+institution: rijksmuseum
+inventory_number: SK-A-3064
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3064
+wikidata_id: Q11695673
+metadata:
+  sources: [Wikidata Q11695673 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Portret_van_een_meisje_in_het_blauw_Rijksmuseum_SK-A-3064.jpeg/1280px-Portret_van_een_meisje_in_het_blauw_Rijksmuseum_SK-A-3064.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Portret_van_een_meisje_in_het_blauw_Rijksmuseum_SK-A-3064.jpeg
+    license: Public domain
+    credit: Johannes Cornelisz. Verspronck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11695673
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11695673
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11695673
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11695673
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11695673
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11695673

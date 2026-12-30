@@ -1,0 +1,18 @@
+public_id: 144984
+name: Robert Campin
+given_name: Robert
+family_name: Campin
+birth: 1375
+death: 1444-05-05
+wikidata_id: Q80442
+metadata:
+  sources: [Wikidata Q80442 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q80442
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q80442

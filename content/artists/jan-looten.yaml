@@ -1,0 +1,18 @@
+public_id: 143890
+name: Jan Looten
+given_name: Jan
+family_name: Looten
+birth: 1617/1618
+death: c. 1681
+wikidata_id: Q16853714
+metadata:
+  sources: [Wikidata Q16853714 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q16853714
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q16853714

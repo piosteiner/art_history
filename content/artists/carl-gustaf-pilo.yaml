@@ -1,0 +1,18 @@
+public_id: 144227
+name: Carl Gustaf Pilo
+given_name: Carl Gustaf
+family_name: Pilo
+birth: 1711-03-05
+death: 1793-03-02
+wikidata_id: Q649390
+metadata:
+  sources: [Wikidata Q649390 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q649390
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q649390

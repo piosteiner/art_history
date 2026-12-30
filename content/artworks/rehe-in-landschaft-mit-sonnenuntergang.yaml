@@ -1,0 +1,50 @@
+public_id: 145025
+title_lang: de
+title: Rehe in Landschaft mit Sonnenuntergang
+names:
+  - lang: en
+    role: original
+    text: Landscape with Deer at Sunset
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64787203
+creator: anton-zwengauer
+created: 1847
+materials: [oil paint, canvas]
+dimensions: [83, 110]
+institution: stadelsches-kunstinstitut
+inventory_number: "2349"
+web_url: https://sammlung.staedelmuseum.de/en/work/landscape-with-deer-at-sunset
+wikidata_id: Q64787203
+metadata:
+  sources: [Wikidata Q64787203 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Zwengauer_Rehe_m_Sonnenuntergang%40St%C3%A4del_Museum_Frankfurt20170818.jpg/1280px-Zwengauer_Rehe_m_Sonnenuntergang%40St%C3%A4del_Museum_Frankfurt20170818.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Zwengauer_Rehe_m_Sonnenuntergang@St%C3%A4del_Museum_Frankfurt20170818.jpg
+    license: Public domain
+    credit: Anton Zwengauer
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64787203
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64787203
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64787203
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64787203
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64787203
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64787203

@@ -1,0 +1,49 @@
+public_id: 143994
+title_lang: nl
+title: Portret van een jong meisje, waarschijnlijk Julie Carlotta Mengs, zuster van de kunstenaar
+names:
+  - lang: en
+    role: translation
+    text: Portrait of Julie Carlotty Mengsové
+creator: anton-raphael-mengs
+created: 1742/1744
+created_label: c. 1740s
+created_span: uncertain
+materials: [pastel crayon, paper]
+dimensions: [43.7, 33.2]
+institution: rijksmuseum
+inventory_number: SK-A-4199
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4199
+wikidata_id: Q17338598
+metadata:
+  sources: [Wikidata Q17338598 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/62/Portret_van_een_jong_meisje%2C_waarschijnlijk_Julie_Carlotta_Mengs%2C_zuster_van_de_kunstenaar_Rijksmuseum_SK-A-4199.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Portret_van_een_jong_meisje,_waarschijnlijk_Julie_Carlotta_Mengs,_zuster_van_de_kunstenaar_Rijksmuseum_SK-A-4199.jpeg
+    license: Public domain
+    credit: Anton Raphaël Mengs
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17338598
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17338598
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17338598
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17338598
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17338598
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17338598

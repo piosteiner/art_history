@@ -1,0 +1,81 @@
+public_id: 144602
+title_lang: fi
+title: Sammon taonta
+names:
+  - lang: sv
+    role: original
+    text: Sampo smides
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17383758
+  - lang: en
+    role: translation
+    text: The Forging of the Sampo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17383758
+  - lang: fr
+    role: translation
+    text: La Forge du Sampo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17383758
+  - lang: de
+    role: translation
+    text: Das Schmieden des Sampo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17383758
+  - lang: ru
+    role: translation
+    text: Создание Сампо
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17383758
+creator: akseli-gallen-kallela
+created: 1893
+materials: [oil paint, canvas]
+dimensions: [200, 152]
+institution: finnish-national-gallery
+inventory_number: A I 513
+web_url: http://kokoelmat.fng.fi/app?si=A+I+513
+wikidata_id: Q17383758
+metadata:
+  sources: [Wikidata Q17383758 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/vehmersalmi
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17383758
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Akseli_Gallen-Kallela_-_Sammon_taonta_-_A_I_513_-_Finnish_National_Gallery.jpg/1280px-Akseli_Gallen-Kallela_-_Sammon_taonta_-_A_I_513_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-_Sammon_taonta_-_A_I_513_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Akseli Gallen-Kallela
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17383758
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17383758
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17383758
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17383758
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17383758
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17383758

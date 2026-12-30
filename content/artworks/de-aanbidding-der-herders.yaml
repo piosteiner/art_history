@@ -1,0 +1,69 @@
+public_id: 144459
+title_lang: nl
+title: De aanbidding der herders
+names:
+  - lang: en
+    role: original
+    text: The Adoration of the Shepherds
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276205
+  - lang: en
+    role: original
+    text: Adoration of the Shepherds
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276205
+  - lang: nl
+    role: original
+    text: De aanbidding van de herders
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276205
+  - lang: de
+    role: translation
+    text: Anbetung der Hirten
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17276205
+creator: jacob-jordaens
+created: c. 1617
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [125, 95.7]
+institution: mauritshuis
+inventory_number: "937"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/de-aanbidding-der-herders-937/
+wikidata_id: Q17276205
+metadata:
+  sources: [Wikidata Q17276205 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Jacob_Jordaens_-_The_Adoration_of_the_Shepherds_-_937_-_Mauritshuis.jpg/1280px-Jacob_Jordaens_-_The_Adoration_of_the_Shepherds_-_937_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_The_Adoration_of_the_Shepherds_-_937_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Jacob Jordaens
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17276205
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17276205
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17276205
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17276205
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17276205
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17276205

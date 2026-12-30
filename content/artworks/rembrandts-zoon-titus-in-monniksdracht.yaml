@@ -1,0 +1,117 @@
+public_id: 143558
+title_lang: nl
+title: Rembrandts zoon Titus in monniksdracht
+names:
+  - lang: en
+    role: original
+    text: Rembrandt’s Son Titus in a Monk’s Habit
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q768333
+  - lang: en
+    role: original
+    text: Titus as a Monk
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q768333
+  - lang: nl
+    role: original
+    text: Titus in een habijt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q768333
+  - lang: fr
+    role: translation
+    text: Titus en moine
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q768333
+  - lang: de
+    role: translation
+    text: Rembrandts Sohn Titus in Mönchstracht
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q768333
+  - lang: it
+    role: translation
+    text: Titus in veste di san Francesco
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q768333
+  - lang: es
+    role: translation
+    text: Titus como un monje
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q768333
+  - lang: ja
+    role: translation
+    text: 僧としてのレンブラントの息子ティトゥス
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q768333
+  - lang: ru
+    role: translation
+    text: Титус в монашеском одеянии
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q768333
+creator: rembrandt
+created: 1660
+materials: [canvas, oil paint]
+dimensions: [79.5, 67.7]
+institution: rijksmuseum
+inventory_number: SK-A-3138
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3138
+wikidata_id: Q768333
+metadata:
+  sources: [Wikidata Q768333 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/amsterdam
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q768333
+  - type: depicts_person
+    to: artist/titus-van-rijn
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q768333
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q768333
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Rembrandt_Harmensz._van_Rijn_103.jpg/1280px-Rembrandt_Harmensz._van_Rijn_103.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_103.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q768333
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q768333
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q768333
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q768333
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q768333
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q768333

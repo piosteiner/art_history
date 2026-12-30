@@ -1,0 +1,115 @@
+public_id: 143560
+title_lang: nl
+title: Portret van een stel, waarschijnlijk Isaac Abrahamsz Massa en Beatrix van der Laen
+names:
+  - lang: en
+    role: original
+    text: Portrait of a Couple, Probably Isaac Abrahamsz Massa and Beatrix van der Laen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2311238
+  - text: Marriage Portrait of Isaac Massa and Beatrix van der Laen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2311238
+  - lang: en
+    role: original
+    text: Portrait of a Couple probably Isaac Massa and Beatrix van der Laen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2311238
+  - lang: fr
+    role: translation
+    text: Portrait de mariage probablement d'Isaac Massa et Beatrix van der Laen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2311238
+  - lang: de
+    role: translation
+    text: Porträt eines Paares, wahrscheinlich Isaac Massa und Beatrix van der Laen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2311238
+  - lang: it
+    role: translation
+    text: Ritratto di coppia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2311238
+  - lang: es
+    role: translation
+    text: Retrato de boda de Isaac Massa y Beatrix van der Laen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2311238
+  - lang: ja
+    role: translation
+    text: イサーク・マッサとベアトリクス・ファン・デル・ラーンの結婚肖像画
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2311238
+  - lang: ru
+    role: translation
+    text: Свадебный портрет Исаака Массы и Беатрикс ван дер Лан
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2311238
+creator: frans-hals
+created: 1622
+materials: [canvas, oil paint]
+dimensions: [140, 166.5]
+institution: rijksmuseum
+inventory_number: SK-A-133
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-133
+wikidata_id: Q2311238
+metadata:
+  sources: [Wikidata Q2311238 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q2311238
+  - type: depicts_person
+    to: person/beatrix-van-der-laen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2311238
+  - type: depicts_person
+    to: person/isaac-massa
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2311238
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Frans_Hals_-_Portret_van_een_stel_in_een_landschap_-_Google_Art_Project.jpg/1280px-Frans_Hals_-_Portret_van_een_stel_in_een_landschap_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_een_stel_in_een_landschap_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Frans Hals
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q2311238
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q2311238
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q2311238
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q2311238
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q2311238
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q2311238

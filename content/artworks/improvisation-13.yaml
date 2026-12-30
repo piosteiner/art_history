@@ -1,0 +1,38 @@
+public_id: 145291
+title_lang: de
+title: Improvisation 13
+creator: wassily-kandinsky
+created: 1910
+dimensions: [120, 140]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2596"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Wassily-Kandinsky/Improvisation/DA9E7B4549A91BF2C2488BB8E4D24A71/
+wikidata_id: Q104521953
+metadata:
+  sources: [Wikidata Q104521953 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/d/de/Kandinsky_-_Improvisation_13%2C_1910.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Kandinsky_-_Improvisation_13,_1910.jpg
+    license: Public domain
+    credit: Wassily Kandinsky
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104521953
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104521953
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104521953
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104521953
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104521953

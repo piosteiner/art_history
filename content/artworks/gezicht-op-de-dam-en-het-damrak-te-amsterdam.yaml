@@ -1,0 +1,106 @@
+public_id: 144370
+title_lang: nl
+title: Gezicht op de Dam en het Damrak te Amsterdam
+names:
+  - text: View of the Dam and Damrak at Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17737613
+  - text: View of the Dam and the Damrak in Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17737613
+  - lang: en
+    role: translation
+    text: View of the Damrak in Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17737613
+  - lang: nl
+    role: original
+    text: Het Damrak
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17737613
+  - lang: fr
+    role: translation
+    text: Vue de la Damrak à Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17737613
+  - lang: de
+    role: translation
+    text: Mit Blick auf das Damrak in Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17737613
+  - lang: es
+    role: translation
+    text: Vista de la calle Damrak en Amsterdam
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17737613
+  - lang: ja
+    role: translation
+    text: アムステルダムのダムとダムラックの眺め (マウリッツハイス美術館)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17737613
+creator: jacob-van-ruisdael
+created: 1670s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [46.8, 43]
+institution: mauritshuis
+inventory_number: "803"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/gezicht-op-de-dam-en-het-damrak-te-amsterdam-803/
+wikidata_id: Q17737613
+metadata:
+  sources: [Wikidata Q17737613 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/dam-square
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17737613
+  - type: depicts
+    to: place/damrak
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17737613
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/40/SB_6330-Het_Damrak-Het_Damrak_naar_het_noorden_gezien.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:SB_6330-Het_Damrak-Het_Damrak_naar_het_noorden_gezien.jpg
+    license: Public domain
+    credit: Jacob van Ruisdael
+numbers:
+  - number: SB 6330
+    institution: amsterdam-museum
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17737613
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17737613
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17737613
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17737613
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17737613
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17737613

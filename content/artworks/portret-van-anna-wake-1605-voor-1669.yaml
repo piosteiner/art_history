@@ -1,0 +1,81 @@
+public_id: 144377
+title_lang: nl
+title: Portret van Anna Wake (1605-voor 1669)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Anna Wake (1605-before 1669)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275899
+  - lang: en
+    role: original
+    text: Portrait of Anna Wake
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275899
+  - lang: fr
+    role: translation
+    text: Portrait de Anna Wake (1605-1669)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275899
+  - lang: de
+    role: translation
+    text: Portrait von Anna Wake (1605-1669)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275899
+  - lang: ja
+    role: translation
+    text: アンナ・ウェイクの肖像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275899
+creator: anthony-van-dyck
+created: 1628
+materials: [oil paint, canvas]
+dimensions: [112.5, 99.3]
+institution: mauritshuis
+inventory_number: "240"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/portret-van-anna-wake-1605voor-1669-240/
+wikidata_id: Q17275899
+metadata:
+  sources: [Wikidata Q17275899 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/baroque
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q17275899
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Anthony_van_Dyck_-_Portrait_of_Anna_Wake_%281605-before_1669%29_-_240_-_Mauritshuis.jpg/1280px-Anthony_van_Dyck_-_Portrait_of_Anna_Wake_%281605-before_1669%29_-_240_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Anthony_van_Dyck_-_Portrait_of_Anna_Wake_(1605-before_1669)_-_240_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Anthony van Dyck
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275899
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275899
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275899
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275899
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275899
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275899

@@ -1,0 +1,18 @@
+public_id: 144874
+name: Jasper Francis Cropsey
+given_name: Jasper Francis
+family_name: Cropsey
+birth: 1823-02-18
+death: 1900-06-22
+wikidata_id: Q1451318
+metadata:
+  sources: [Wikidata Q1451318 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1451318
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1451318

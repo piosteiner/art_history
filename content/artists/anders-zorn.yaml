@@ -1,0 +1,18 @@
+public_id: 144541
+name: Anders Zorn
+given_name: Anders
+family_name: Zorn
+birth: 1860-02-18
+death: 1920-08-22
+wikidata_id: Q206820
+metadata:
+  sources: [Wikidata Q206820 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q206820
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q206820

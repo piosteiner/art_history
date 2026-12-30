@@ -1,0 +1,16 @@
+public_id: 144136
+name: Dansebakken
+kind: site
+location: [12.4932, 55.7781]
+wikidata_id: Q16323354
+metadata:
+  sources: [Wikidata Q16323354 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q16323354
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q16323354

@@ -1,0 +1,87 @@
+public_id: 144501
+title_lang: fi
+title: Kreeta Haapasalo soittaa kannelta talonpoikaistuvassa
+names:
+  - lang: en
+    role: translation
+    text: Kreeta Haapasalo Playing the Kantele in a Peasant Cottage
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11872962
+  - lang: nl
+    role: translation
+    text: Kreeta Haapasalo speelt kantele
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11872962
+  - lang: fr
+    role: translation
+    text: Kreeta Haapasalo jouant du Kantele
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11872962
+  - lang: de
+    role: translation
+    text: Kreeta Haapasalo spielt die Kantele in einem Bauerhaus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11872962
+  - lang: es
+    role: translation
+    text: Kreeta Haapasalo juega al kantele en una cabaña
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11872962
+creator: robert-wilhelm-ekman
+created: 1868
+materials: [oil paint, canvas]
+dimensions: [75, 105]
+institution: finnish-national-gallery
+inventory_number: A I 42
+web_url: http://kokoelmat.fng.fi/app?si=A+I+42
+wikidata_id: Q11872962
+metadata:
+  sources: [Wikidata Q11872962 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/kreeta-haapasalo
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11872962
+  - type: associated_with
+    to: movement/romanticism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q11872962
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Robert_Wilhelm_Ekman_-_Kreeta_Haapasalo_Playing_the_Kantele_in_a_Peasant_Cottage.jpg/1280px-Robert_Wilhelm_Ekman_-_Kreeta_Haapasalo_Playing_the_Kantele_in_a_Peasant_Cottage.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Robert_Wilhelm_Ekman_-_Kreeta_Haapasalo_Playing_the_Kantele_in_a_Peasant_Cottage.jpg
+    license: Public domain
+    credit: Robert Wilhelm Ekman
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11872962
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11872962
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11872962
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11872962
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11872962
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11872962

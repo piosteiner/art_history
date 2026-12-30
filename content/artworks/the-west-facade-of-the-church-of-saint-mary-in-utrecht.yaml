@@ -1,0 +1,72 @@
+public_id: 144861
+title_lang: es
+title: La fachada occidental de la iglesia de Santa María de Utrecht
+names:
+  - lang: nl
+    role: translation
+    text: De westgevel van de Mariakerk te Utrecht
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18688400
+  - lang: ru
+    role: translation
+    text: Западный фасад церкви Святой Марии в Утрехте
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18688400
+  - lang: en
+    role: translation
+    text: The West Façade of the Church of Saint Mary in Utrecht
+creator: pieter-jansz-saenredam
+created: 1662
+materials: [oil paint, panel]
+dimensions: [65.1, 51.2]
+institution: thyssen-bornemisza-museum
+inventory_number: 362 (1979.27)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/202
+wikidata_id: Q18688400
+metadata:
+  sources: [Wikidata Q18688400 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/st-mary-s-church
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18688400
+  - type: depicts
+    to: place/utrecht
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18688400
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Pieter_Jansz._Saenredam_-_The_West_Fa%C3%A7ade_of_the_Church_of_Saint_Mary_in_Utrecht_-_Google_Art_Project.jpg/1280px-Pieter_Jansz._Saenredam_-_The_West_Fa%C3%A7ade_of_the_Church_of_Saint_Mary_in_Utrecht_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Pieter_Jansz._Saenredam_-_The_West_Fa%C3%A7ade_of_the_Church_of_Saint_Mary_in_Utrecht_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Pieter Jansz. Saenredam
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18688400
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18688400
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18688400
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18688400
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18688400
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18688400

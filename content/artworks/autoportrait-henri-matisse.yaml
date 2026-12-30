@@ -1,0 +1,87 @@
+public_id: 144046
+title_lang: fr
+title: Autoportrait
+names:
+  - lang: en
+    role: original
+    text: Self-Portrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7447987
+  - lang: da
+    role: original
+    text: Selvportræt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7447987
+  - lang: pl
+    role: original
+    text: Autoportret
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7447987
+  - lang: en
+    role: original
+    text: Self-Portrait in a Striped T-shirt
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7447987
+  - lang: it
+    role: translation
+    text: Autoritratto
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7447987
+creator: henri-matisse
+created: 1906
+materials: [oil paint, canvas]
+dimensions: [55, 46]
+institution: statens-museum-for-kunst
+inventory_number: KMSr78
+web_url: https://open.smk.dk/en/artwork/image/KMSr78
+wikidata_id: Q7447987
+metadata:
+  sources: [Wikidata Q7447987 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/henri-matisse
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q7447987
+  - type: associated_with
+    to: movement/fauvism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q7447987
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Autoportrait%2C_par_Henri_Matisse.jpg/1280px-Autoportrait%2C_par_Henri_Matisse.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Autoportrait,_par_Henri_Matisse.jpg
+    license: Public domain
+    credit: Henri Matisse
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q7447987
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q7447987
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q7447987
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q7447987
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q7447987
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q7447987

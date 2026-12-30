@@ -1,0 +1,62 @@
+public_id: 145253
+title_lang: de
+title: Stilleben mit Rothuhn, Fasan und Pfirsichen
+names:
+  - lang: en
+    role: translation
+    text: Still-life with Poultry
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646477
+  - lang: nl
+    role: translation
+    text: Stilleven met gevogelte
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646477
+  - lang: de
+    role: original
+    text: Stillleben mit Rothuhn, Fasan und Pfirsichen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60646477
+creator: alexandre-francois-desportes
+created: 1715
+materials: [oil paint]
+dimensions: [63, 81.5]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "492"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Alexandre-Desportes---Kopie/Stilleben-mit-Rothuhn--Fasan-und-Pfirsichen/8B65C39C4178D901778ED98A7337B5B8/
+wikidata_id: Q60646477
+metadata:
+  sources: [Wikidata Q60646477 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Nature_morte_avec_perdrix_rouge%2C_faisan_et_p%C3%AAches_-_Fran%C3%A7ois_Desportes_-_SKK_492.jpg/1280px-Nature_morte_avec_perdrix_rouge%2C_faisan_et_p%C3%AAches_-_Fran%C3%A7ois_Desportes_-_SKK_492.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Nature_morte_avec_perdrix_rouge,_faisan_et_p%C3%AAches_-_Fran%C3%A7ois_Desportes_-_SKK_492.jpg
+    license: Public domain
+    credit: Desportes, Alexandre-François
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60646477
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60646477
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60646477
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60646477
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60646477
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60646477

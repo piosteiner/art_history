@@ -1,0 +1,18 @@
+public_id: 145125
+name: Luca Giordano
+given_name: Luca
+family_name: Giordano
+birth: 1634-10-18
+death: 1705-01-03
+wikidata_id: Q332494
+metadata:
+  sources: [Wikidata Q332494 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q332494
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q332494

@@ -1,0 +1,49 @@
+public_id: 143906
+title_lang: nl
+title: Meisje met een bloempot met hyacinten (mogelijk een portret van Lady Caroline Russell, de latere hertogin van Marlborough)
+names:
+  - lang: en
+    role: translation
+    text: Meisje met een bloempot met hyacinten
+creator: jean-etienne-liotard
+created: 1750/1760
+created_label: c. 18th century
+created_span: uncertain
+materials: [pastel crayon, parchment]
+dimensions: [59.2, 46.2]
+institution: rijksmuseum
+inventory_number: SK-A-241
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-241
+wikidata_id: Q17319983
+metadata:
+  sources: [Wikidata Q17319983 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/ec/Meisje_met_een_bloempot_met_hyacinten_%28mogelijk_een_portret_van_Lady_Caroline_Russell%2C_de_latere_hertogin_van_Marlborough%29_Rijksmuseum_SK-A-241.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Meisje_met_een_bloempot_met_hyacinten_(mogelijk_een_portret_van_Lady_Caroline_Russell,_de_latere_hertogin_van_Marlborough)_Rijksmuseum_SK-A-241.jpeg
+    license: Public domain
+    credit: Jean-Etienne Liotard
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319983
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319983
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319983
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319983
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319983
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319983

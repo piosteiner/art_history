@@ -1,0 +1,72 @@
+public_id: 144122
+title_lang: da
+title: Joakim og Annas gensyn uden for Jerusalems Gyldne Port
+names:
+  - lang: fr
+    role: translation
+    text: La Rencontre d'Anne et Joachim à la Porte Dorée
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20354373
+  - lang: de
+    role: translation
+    text: Begegnung von Joachim und Anna an der Goldenen Pforte
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20354373
+  - lang: en
+    role: translation
+    text: The Meeting of Joachim and Anne outside the Golden Gate of Jerusalem
+creator: filippino-lippi
+created: 1497
+materials: [tempera, panel]
+dimensions: [112.5, 124]
+institution: statens-museum-for-kunst
+inventory_number: KMSsp40
+web_url: https://collection.smk.dk/#/en/detail/KMSsp40
+wikidata_id: Q20354373
+metadata:
+  sources: [Wikidata Q20354373 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/joachim
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20354373
+  - type: depicts_person
+    to: person/saint-anne
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20354373
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Joakim_og_Annas_gensyn_uden_for_Jerusalems_Gyldne_Port.jpg/1280px-Joakim_og_Annas_gensyn_uden_for_Jerusalems_Gyldne_Port.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Joakim_og_Annas_gensyn_uden_for_Jerusalems_Gyldne_Port.jpg
+    license: Public domain
+    credit: Filippino Lippi
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20354373
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20354373
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20354373
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20354373
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20354373
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20354373

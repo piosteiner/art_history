@@ -1,0 +1,18 @@
+public_id: 143978
+name: Jean-Baptiste Perronneau
+given_name: Jean-Baptiste
+family_name: Perronneau
+birth: 1715
+death: 1783-11-19
+wikidata_id: Q2518370
+metadata:
+  sources: [Wikidata Q2518370 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2518370
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2518370

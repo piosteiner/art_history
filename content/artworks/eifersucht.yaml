@@ -1,0 +1,67 @@
+public_id: 144993
+title_lang: de
+title: Eifersucht
+names:
+  - lang: en
+    role: original
+    text: Jealousy
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18890288
+  - text: (1913 - 3)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18890288
+  - lang: fr
+    role: translation
+    text: Jalousie
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18890288
+creator: edvard-munch
+created: 1913
+materials: [oil paint, canvas]
+dimensions: [85, 130]
+institution: stadelsches-kunstinstitut
+inventory_number: LG 19
+web_url: https://www.staedelmuseum.de/go/ds/lg19
+wikidata_id: Q18890288
+metadata:
+  sources: [Wikidata Q18890288 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/symbolism
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q18890288
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Jealousy_%28SM_lg19%29.png/1280px-Jealousy_%28SM_lg19%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Jealousy_(SM_lg19).png
+    license: PDM-owner
+    credit: Edvard Munch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18890288
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18890288
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18890288
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18890288
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18890288
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18890288

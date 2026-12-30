@@ -1,0 +1,78 @@
+public_id: 144069
+title_lang: da
+title: Herkules fordriver Faunus fra Omfales leje
+names:
+  - lang: nl
+    role: translation
+    text: Hercules trapt Pan uit Omphales bed
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9291475
+  - lang: fr
+    role: translation
+    text: Hercule, Pan et Omphale
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9291475
+  - lang: de
+    role: translation
+    text: Herkules stößt Faun aus Omphales Bett hinaus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9291475
+  - lang: it
+    role: translation
+    text: Ercole e Onfale
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9291475
+  - lang: en
+    role: translation
+    text: Hercules Kicking Faunus out of Omfale's Bed
+creator: abraham-janssens-i
+created: 1607
+materials: [oil paint, canvas]
+dimensions: [149, 189]
+institution: statens-museum-for-kunst
+inventory_number: KMSsp344
+web_url: https://collection.smk.dk/#/en/detail/KMSsp344
+wikidata_id: Q9291475
+metadata:
+  sources: [Wikidata Q9291475 (retrieved 2026-12-29)]
+relationships:
+  - type: co_creator
+    to: artist/abraham-bloemaert
+    sources:
+      - accessed: 2026-12-29
+        property: P170
+        wikidata: Q9291475
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Janssen_and_Haracles.jpg/1280px-Janssen_and_Haracles.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Janssen_and_Haracles.jpg
+    license: Public domain
+    credit: Abraham Janssens I
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q9291475
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q9291475
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q9291475
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q9291475
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q9291475
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q9291475

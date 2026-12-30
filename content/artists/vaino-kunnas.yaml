@@ -1,0 +1,18 @@
+public_id: 144510
+name: Väinö Kunnas
+given_name: Väinö
+family_name: Kunnas
+birth: 1896-04-12
+death: 1929-02-10
+wikidata_id: Q5403315
+metadata:
+  sources: [Wikidata Q5403315 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q5403315
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q5403315

@@ -1,0 +1,66 @@
+public_id: 144875
+title_lang: es
+title: El lago de Greenwood
+names:
+  - lang: en
+    role: original
+    text: Greenwood Lake
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20670819
+  - lang: en
+    role: translation
+    text: Greenwood Lake, 1870
+creator: jasper-francis-cropsey
+created: 1870
+materials: [oil paint, canvas]
+dimensions: [97, 174]
+institution: thyssen-bornemisza-museum
+inventory_number: 496 (1983.39)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/351
+wikidata_id: Q20670819
+metadata:
+  sources: [Wikidata Q20670819 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/greenwood-lake
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20670819
+  - type: associated_with
+    to: movement/hudson-river-school
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q20670819
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Jasper_Francis_Cropsey_-_Greenwood_Lake.jpg/1280px-Jasper_Francis_Cropsey_-_Greenwood_Lake.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jasper_Francis_Cropsey_-_Greenwood_Lake.jpg
+    license: Public domain
+    credit: Jasper Francis Cropsey
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20670819
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20670819
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20670819
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20670819
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20670819
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20670819

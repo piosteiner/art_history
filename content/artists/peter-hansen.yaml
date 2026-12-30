@@ -1,0 +1,18 @@
+public_id: 144107
+name: Peter Hansen
+given_name: Peter
+family_name: Hansen
+birth: 1868-05-13
+death: 1928-10-06
+wikidata_id: Q4992705
+metadata:
+  sources: [Wikidata Q4992705 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q4992705
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q4992705

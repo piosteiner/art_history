@@ -1,0 +1,69 @@
+public_id: 144359
+title_lang: nl
+title: De bevrijding van Petrus
+names:
+  - lang: en
+    role: original
+    text: The Liberation of Peter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9367602
+  - lang: en
+    role: original
+    text: The Liberation of Saint Peter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9367602
+  - lang: de
+    role: translation
+    text: Die Befreiung von Petrus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9367602
+creator: hendrick-ter-brugghen
+created: 1624
+materials: [oil paint, canvas]
+dimensions: [104.5, 86.5]
+institution: mauritshuis
+inventory_number: "966"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/de-bevrijding-van-petrus-966/
+wikidata_id: Q9367602
+metadata:
+  sources: [Wikidata Q9367602 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/saint-peter
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q9367602
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Hendrick_ter_Brugghen_-_The_Liberation_of_Peter_-_966_-_Mauritshuis.jpg/1280px-Hendrick_ter_Brugghen_-_The_Liberation_of_Peter_-_966_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hendrick_ter_Brugghen_-_The_Liberation_of_Peter_-_966_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Hendrick ter Brugghen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q9367602
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q9367602
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q9367602
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q9367602
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q9367602
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q9367602

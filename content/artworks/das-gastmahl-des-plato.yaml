@@ -1,0 +1,82 @@
+public_id: 145138
+title_lang: de
+title: Das Gastmahl des Plato
+names:
+  - text: Symposium
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12899451
+  - text: Das Gastmahl des Platon
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12899451
+  - lang: en
+    role: translation
+    text: Plato's Symposium
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12899451
+  - lang: fr
+    role: translation
+    text: Le Banquet de Platon
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12899451
+  - lang: it
+    role: translation
+    text: Simposio
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12899451
+  - lang: ja
+    role: translation
+    text: プラトンの饗宴
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12899451
+  - lang: zh
+    role: translation
+    text: 柏拉图的会饮
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q12899451
+creator: anselm-feuerbach
+created: 1869
+materials: [oil paint, canvas]
+dimensions: [295, 598]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "813"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Anselm-Feuerbach/Das-Gastmahl-des-Plato/364DB1734E6F3CAFBF8667934AE87CB6/
+wikidata_id: Q12899451
+metadata:
+  sources: [Wikidata Q12899451 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Plato%27s_Symposium_-_Anselm_Feuerbach_-_Google_Cultural_Institute.jpg/1280px-Plato%27s_Symposium_-_Anselm_Feuerbach_-_Google_Cultural_Institute.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Plato%27s_Symposium_-_Anselm_Feuerbach_-_Google_Cultural_Institute.jpg
+    license: Public domain
+    credit: Anselm Feuerbach
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q12899451
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q12899451
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q12899451
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q12899451
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q12899451
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q12899451

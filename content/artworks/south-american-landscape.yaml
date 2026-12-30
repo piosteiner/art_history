@@ -1,0 +1,59 @@
+public_id: 144906
+title_lang: es
+title: Paisaje sudamericano
+names:
+  - lang: fr
+    role: translation
+    text: Paysage sud-américain
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20202092
+  - lang: de
+    role: translation
+    text: Südamerikanische Landschaft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20202092
+  - lang: en
+    role: translation
+    text: South American Landscape
+creator: frederic-edwin-church
+created: 1856
+materials: [oil paint, canvas]
+dimensions: [59.5, 92]
+institution: thyssen-bornemisza-museum
+inventory_number: (CTB.1983.15)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/979
+wikidata_id: Q20202092
+metadata:
+  sources: [Wikidata Q20202092 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Frederic_Edwin_Church_-_South_American_landscape.jpg/1280px-Frederic_Edwin_Church_-_South_American_landscape.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_South_American_landscape.jpg
+    license: Public domain
+    credit: Frederic Edwin Church
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20202092
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20202092
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20202092
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20202092
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20202092
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20202092

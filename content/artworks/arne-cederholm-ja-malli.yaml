@@ -1,0 +1,58 @@
+public_id: 144595
+title_lang: fi
+title: Arne Cederholm ja malli
+names:
+  - lang: en
+    role: original
+    text: Arne Cederholm with a Model
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11852688
+  - lang: sv
+    role: original
+    text: Arne Cederholm med modellen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11852688
+creator: magnus-enckell
+created: 1905
+dimensions: [93.5, 68]
+institution: finnish-national-gallery
+inventory_number: A-2002-193
+web_url: http://kokoelmat.fng.fi/app?si=A-2002-193
+wikidata_id: Q11852688
+metadata:
+  sources: [Wikidata Q11852688 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/arne-cederholm
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11852688
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/e/e5/Magnus_Enckell_-_Arne_Cederholm_ja_malli_%281905%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Magnus_Enckell_-_Arne_Cederholm_ja_malli_(1905).jpg
+    license: Public domain
+    credit: Magnus Enckell
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11852688
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11852688
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11852688
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11852688
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11852688

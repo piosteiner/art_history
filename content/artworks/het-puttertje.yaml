@@ -1,0 +1,115 @@
+public_id: 144313
+title_lang: nl
+title: Het puttertje
+names:
+  - lang: en
+    role: original
+    text: The Goldfinch
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13726073
+  - lang: ar
+    role: original
+    text: الحسُّون
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13726073
+  - text: Goldfinch
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13726073
+  - lang: fr
+    role: translation
+    text: Le Chardonneret
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13726073
+  - lang: de
+    role: translation
+    text: Der Distelfink
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13726073
+  - lang: it
+    role: translation
+    text: Il cardellino
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13726073
+  - lang: es
+    role: translation
+    text: El jilguero
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13726073
+  - lang: ja
+    role: translation
+    text: ゴシキヒワ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13726073
+  - lang: zh
+    role: translation
+    text: 金翅雀 (畫作)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13726073
+  - lang: ko
+    role: translation
+    text: 황금방울새
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13726073
+  - lang: ru
+    role: translation
+    text: Щегол
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13726073
+creator: carel-fabritius
+created: 1654
+materials: [oil paint, panel]
+dimensions: [33.5, 22.8]
+institution: mauritshuis
+inventory_number: "605"
+web_url: https://www.mauritshuis.nl/en/explore/the-collection/artworks/the-goldfinch-605/
+wikidata_id: Q13726073
+metadata:
+  sources: [Wikidata Q13726073 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q13726073
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg/1280px-Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Carel Fabritius
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q13726073
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q13726073
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q13726073
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q13726073
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q13726073
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q13726073

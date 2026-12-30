@@ -1,0 +1,62 @@
+public_id: 144970
+title_lang: de
+title: Venus
+names:
+  - lang: fr
+    role: translation
+    text: Vénus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790926
+  - lang: ja
+    role: translation
+    text: ヴィーナス
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790926
+  - lang: ru
+    role: translation
+    text: Венера
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64790926
+creator: lucas-cranach-the-elder
+created: 1532
+materials: [mixed technique, beech wood]
+dimensions: [37.7, 24.5, 0.5]
+institution: stadelsches-kunstinstitut
+inventory_number: "1125"
+web_url: https://www.staedelmuseum.de/go/ds/1125
+wikidata_id: Q64790926
+metadata:
+  sources: [Wikidata Q64790926 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Venus_%28SM_1125%29.png/1280px-Venus_%28SM_1125%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Venus_(SM_1125).png
+    license: PDM-owner
+    credit: Lucas Cranach the Elder
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64790926
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64790926
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64790926
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64790926
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64790926
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64790926

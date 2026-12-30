@@ -1,0 +1,62 @@
+public_id: 144544
+title_lang: fi
+title: Leikkiviä poikia
+names:
+  - lang: en
+    role: original
+    text: Boys Playing
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689669
+  - lang: sv
+    role: original
+    text: Lekande pojkar
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689669
+  - lang: ru
+    role: translation
+    text: Играющие мальчики
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18689669
+creator: verner-thome
+created: 1903
+materials: [oil paint, canvas]
+dimensions: [111, 140.5]
+institution: finnish-national-gallery
+inventory_number: A II 774
+web_url: http://kokoelmat.fng.fi/app?si=A+II+774
+wikidata_id: Q18689669
+metadata:
+  sources: [Wikidata Q18689669 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Verner_Thom%C3%A9_-_Leikkivi%C3%A4_poikia_-_A_II_774_-_Finnish_National_Gallery.jpg/1280px-Verner_Thom%C3%A9_-_Leikkivi%C3%A4_poikia_-_A_II_774_-_Finnish_National_Gallery.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Verner_Thom%C3%A9_-_Leikkivi%C3%A4_poikia_-_A_II_774_-_Finnish_National_Gallery.jpg
+    license: Public domain
+    credit: Verner Thomé
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18689669
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18689669
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18689669
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18689669
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18689669
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18689669

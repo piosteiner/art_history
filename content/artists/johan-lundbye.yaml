@@ -1,0 +1,18 @@
+public_id: 144056
+name: Johan Lundbye
+given_name: Johan
+family_name: Lundbye
+birth: 1818-09-01
+death: 1848-04-26
+wikidata_id: Q921230
+metadata:
+  sources: [Wikidata Q921230 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q921230
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q921230

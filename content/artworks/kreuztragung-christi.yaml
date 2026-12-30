@@ -1,0 +1,96 @@
+public_id: 145174
+title_lang: de
+title: Kreuztragung Christi
+names:
+  - lang: en
+    role: translation
+    text: Christ Carrying the Cross
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104525911
+  - lang: nl
+    role: translation
+    text: De kruisdraging
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104525911
+  - lang: fr
+    role: translation
+    text: Le portement de croix
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104525911
+  - lang: it
+    role: translation
+    text: cristo portacroce
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104525911
+  - lang: es
+    role: translation
+    text: Cristo con la Cruz a cuestas
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104525911
+  - lang: ja
+    role: translation
+    text: 十字架を担うキリスト
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104525911
+  - lang: ru
+    role: translation
+    text: Несение креста
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q104525911
+parent: the-karlsruhe-passion
+creator: master-of-the-karlsruhe-passion
+created: 1450/1455
+created_label: c. 1450s
+created_span: uncertain
+materials: [oil paint, tempera, walnut panel]
+dimensions: [66.5, 46.6]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "2180"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Meister-der-Karlsruher-Passion/Kreuztragung-Christi/6520E7454742DB0C1273019AE209B173/
+wikidata_id: Q104525911
+metadata:
+  sources: [Wikidata Q104525911 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q104525911
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Meister_der_Karlsruher_Passion_-_Kreuztragung_Christi_-_2180_-_Staatliche_Kunsthalle_Karlsruhe.jpg/1280px-Meister_der_Karlsruher_Passion_-_Kreuztragung_Christi_-_2180_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Meister_der_Karlsruher_Passion_-_Kreuztragung_Christi_-_2180_-_Staatliche_Kunsthalle_Karlsruhe.jpg
+    license: Public domain
+    credit: Master of the Karlsruhe Passion
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q104525911
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q104525911
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q104525911
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q104525911
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q104525911
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q104525911

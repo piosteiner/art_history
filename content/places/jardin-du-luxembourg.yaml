@@ -1,0 +1,16 @@
+public_id: 144474
+name: Jardin du Luxembourg
+kind: site
+location: [2.33722, 48.84694]
+wikidata_id: Q309458
+metadata:
+  sources: [Wikidata Q309458 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q309458
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q309458

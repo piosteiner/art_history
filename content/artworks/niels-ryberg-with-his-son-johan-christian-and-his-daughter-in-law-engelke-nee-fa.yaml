@@ -1,0 +1,72 @@
+public_id: 144091
+title_lang: da
+title: Niels Ryberg med sin søn Johan Christian og svigerdatter Engelke, f. Falbe
+names:
+  - lang: nl
+    role: translation
+    text: Niels Ryberg met zijn zoon Johan Christian en zijn schoondochter Engelke, geboren Falbe
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19818843
+  - lang: fr
+    role: translation
+    text: Niels Ryberg avec son fils Johan Christian et sa belle-fille Engelke, née Falbe
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19818843
+  - lang: de
+    role: translation
+    text: Niels Ryberg mit seinem Sohn Johan Christian und seiner Schwiegertochter Engelke, geb. Falbe
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19818843
+  - lang: en
+    role: translation
+    text: Niels Ryberg with his Son Johan Christian and his Daughter-in-Law Engelke, née Falbe
+creator: jens-juel
+created: 1797
+materials: [oil paint, canvas]
+dimensions: [253, 336.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS6251
+web_url: https://collection.smk.dk/#/en/detail/KMS6251
+wikidata_id: Q19818843
+metadata:
+  sources: [Wikidata Q19818843 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/niels-ryberg
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q19818843
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Niels_Ryberg_med_sin_s%C3%B8n_Johan_Christian_og_svigerdatter_Engelke%2C_f._Falbe_%28Det_Rybergske_familiebillede%29.jpg/1280px-Niels_Ryberg_med_sin_s%C3%B8n_Johan_Christian_og_svigerdatter_Engelke%2C_f._Falbe_%28Det_Rybergske_familiebillede%29.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Niels_Ryberg_med_sin_s%C3%B8n_Johan_Christian_og_svigerdatter_Engelke,_f._Falbe_(Det_Rybergske_familiebillede).jpg
+    license: Public domain
+    credit: Jens Juel
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19818843
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19818843
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19818843
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19818843
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19818843
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19818843

@@ -1,0 +1,111 @@
+public_id: 143665
+title_lang: nl
+title: Portretten van Giuliano en Francesco Giamberti da Sangallo
+names:
+  - lang: en
+    role: original
+    text: Portraits of Giuliano and Francesco Giamberti da Sangallo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6106757
+  - text: Posthumous Portrait of Francesco Giamberti (1405-c.1482), Father of Giuliano da Sangallo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6106757
+  - lang: en
+    role: original
+    text: Portrait of Francesco Giamberti da Sangallo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6106757
+  - lang: nl
+    role: original
+    text: Portret van Francesco Giamberti da Sangallo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6106757
+  - lang: fr
+    role: translation
+    text: Portrait de Francesco Giamberti da Sangallo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6106757
+  - lang: de
+    role: translation
+    text: Porträt des Francesco Giamberti da Sangallo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6106757
+  - lang: it
+    role: translation
+    text: Ritratto di Francesco Giamberti da Sangallo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6106757
+  - lang: es
+    role: translation
+    text: Retrato de Francesco Giamberti da Sangallo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6106757
+  - lang: ja
+    role: translation
+    text: フランチェスコ・ジャンベルティの肖像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q6106757
+creator: piero-di-cosimo
+created: 1482/1485
+created_label: c. 1483
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [47.5, 33.5]
+institution: rijksmuseum
+inventory_number: SK-C-1367
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-1367
+wikidata_id: Q6106757
+metadata:
+  sources: [Wikidata Q6106757 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/florence
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q6106757
+  - type: depicts_person
+    to: person/francesco-giamberti
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q6106757
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Piero_di_Cosimo_-_Portrait_de_Francesco_Giamberti.jpg/1280px-Piero_di_Cosimo_-_Portrait_de_Francesco_Giamberti.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Piero_di_Cosimo_-_Portrait_de_Francesco_Giamberti.jpg
+    license: Public domain
+    credit: Piero di Cosimo
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q6106757
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q6106757
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q6106757
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q6106757
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q6106757
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q6106757

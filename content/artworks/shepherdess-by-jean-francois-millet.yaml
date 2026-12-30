@@ -1,0 +1,48 @@
+public_id: 144808
+title_lang: pl
+title: Pastuszka
+names:
+  - lang: en
+    role: translation
+    text: Shepherdess by Jean-François Millet
+creator: jean-francois-millet
+created: 1860s
+created_span: uncertain
+materials: [pastel crayon, plywood]
+dimensions: [31.5, 44.3]
+institution: national-museum-in-warsaw
+inventory_number: Rys.Pol.8358
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=27965&show_nav=true
+wikidata_id: Q29549570
+metadata:
+  sources: [Wikidata Q29549570 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Millet_Shepherdess.jpg/1280px-Millet_Shepherdess.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Millet_Shepherdess.jpg
+    license: Public domain
+    credit: Jean-François Millet / Formerly attributed to Artur Grottger
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q29549570
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q29549570
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q29549570
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q29549570
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q29549570
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q29549570

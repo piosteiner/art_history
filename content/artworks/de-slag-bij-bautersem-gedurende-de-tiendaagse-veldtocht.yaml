@@ -1,0 +1,57 @@
+public_id: 143762
+title_lang: nl
+title: De Slag bij Bautersem, gedurende de Tiendaagse Veldtocht
+names:
+  - lang: en
+    role: original
+    text: The Battle of Bautersem during the Ten Days’ Campaign
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17335416
+creator: nicolaas-pieneman
+created: 1833
+materials: [canvas, oil paint]
+dimensions: [46, 60.5]
+institution: rijksmuseum
+inventory_number: SK-A-3913
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3913
+wikidata_id: Q17335416
+metadata:
+  sources: [Wikidata Q17335416 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: event/battle-of-leuven
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17335416
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/De_Slag_bij_Bautersem%2C_gedurende_de_Tiendaagse_Veldtocht_De_slag_bij_Bautersem%2C_SK-A-3913.jpg/1280px-De_Slag_bij_Bautersem%2C_gedurende_de_Tiendaagse_Veldtocht_De_slag_bij_Bautersem%2C_SK-A-3913.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:De_Slag_bij_Bautersem,_gedurende_de_Tiendaagse_Veldtocht_De_slag_bij_Bautersem,_SK-A-3913.jpg
+    license: CC0
+    credit: Nicolaas Pieneman
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17335416
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17335416
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17335416
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17335416
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17335416
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17335416

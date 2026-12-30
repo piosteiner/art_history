@@ -1,0 +1,18 @@
+public_id: 143984
+name: Bramine Hubrecht
+given_name: Bramine
+family_name: Hubrecht
+birth: 1855-07-21
+death: 1913-11-05
+wikidata_id: Q17430319
+metadata:
+  sources: [Wikidata Q17430319 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q17430319
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q17430319

@@ -1,0 +1,83 @@
+public_id: 144844
+title_lang: es
+title: Virgen con el Niño entronizados
+names:
+  - text: Thyssen Madonna
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16170276
+  - lang: fr
+    role: translation
+    text: La Sainte Vierge avec l'Enfant Jésus.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16170276
+  - lang: de
+    role: translation
+    text: Thronende Maria mit Kind
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16170276
+  - lang: it
+    role: translation
+    text: Madonna col Bambino in una nicchia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16170276
+  - lang: en
+    role: translation
+    text: Virgin and Child Enthroned
+creator: rogier-van-der-weyden
+created: 1430s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [15.8, 11.4]
+institution: thyssen-bornemisza-museum
+inventory_number: 435 (1930.125)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/55
+wikidata_id: Q16170276
+metadata:
+  sources: [Wikidata Q16170276 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q16170276
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q16170276
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Rogier_van_der_Weyden_-_Virgin_and_Child_Enthroned_-_Museo_Thyssen-Bornemisza_435.jpg/1280px-Rogier_van_der_Weyden_-_Virgin_and_Child_Enthroned_-_Museo_Thyssen-Bornemisza_435.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rogier_van_der_Weyden_-_Virgin_and_Child_Enthroned_-_Museo_Thyssen-Bornemisza_435.jpg
+    license: Public domain
+    credit: Rogier van der Weyden
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q16170276
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q16170276
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q16170276
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q16170276
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q16170276
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q16170276

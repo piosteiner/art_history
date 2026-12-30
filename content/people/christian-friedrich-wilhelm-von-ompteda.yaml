@@ -1,0 +1,23 @@
+public_id: 143662
+name: Christian Friedrich Wilhelm von Ompteda
+given_name: Christian Friedrich Wilhelm
+family_name: von Ompteda
+kind: person
+birth: 1765-11-26
+death: 1815-06-18
+wikidata_id: Q91907
+metadata:
+  sources: [Wikidata Q91907 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q91907
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q91907
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q91907

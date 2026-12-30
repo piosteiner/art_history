@@ -1,0 +1,103 @@
+public_id: 143548
+title_lang: nl
+title: Een schutter die een berkenmeier vasthoudt, bekend als ‘De vrolijke drinker’
+names:
+  - lang: en
+    role: original
+    text: A Militiaman Holding a Berkemeyer, Known as the ‘Merry Drinker’
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q650635
+  - text: The Jolly Toper
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q650635
+  - text: The Merry Drinker
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q650635
+  - lang: fr
+    role: translation
+    text: Le Joyeux Buveur
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q650635
+  - lang: de
+    role: translation
+    text: Ein Schütze einen Berkemeyer haltend, bekannt als „Der fröhliche Trinker"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q650635
+  - lang: it
+    role: translation
+    text: Bevitore allegro
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q650635
+  - lang: es
+    role: translation
+    text: El alegre bebedor
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q650635
+  - lang: ja
+    role: translation
+    text: 陽気な酒飲み
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q650635
+  - lang: ru
+    role: translation
+    text: Весёлый собутыльник
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q650635
+creator: frans-hals
+created: 1628/1630
+created_label: c. 1620s
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [81, 66.5]
+institution: rijksmuseum
+inventory_number: SK-A-135
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-135
+wikidata_id: Q650635
+metadata:
+  sources: [Wikidata Q650635 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q650635
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Frans_Hals_002.jpg/1280px-Frans_Hals_002.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frans_Hals_002.jpg
+    license: Public domain
+    credit: Frans Hals
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q650635
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q650635
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q650635
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q650635
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q650635
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q650635

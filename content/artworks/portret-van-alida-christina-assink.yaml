@@ -1,0 +1,50 @@
+public_id: 143821
+title_lang: nl
+title: Portret van Alida Christina Assink
+names:
+  - lang: en
+    role: original
+    text: Portrait of Alida Christina Assink
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17347398
+creator: jan-adam-kruseman
+created: 1833
+materials: [canvas, oil paint]
+dimensions: [206, 149]
+institution: rijksmuseum
+inventory_number: SK-C-1672
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-1672
+wikidata_id: Q17347398
+metadata:
+  sources: [Wikidata Q17347398 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alida_Christina_Assink_door_Jan_Adam_Kruseman.jpg/1280px-Alida_Christina_Assink_door_Jan_Adam_Kruseman.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Alida_Christina_Assink_door_Jan_Adam_Kruseman.jpg
+    license: Public domain
+    credit: Jan Adam Kruseman
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17347398
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17347398
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17347398
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17347398
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17347398
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17347398

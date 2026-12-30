@@ -1,0 +1,69 @@
+public_id: 145244
+title_lang: de
+title: Taufe Christi
+names:
+  - lang: en
+    role: translation
+    text: Baptism of Christ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60644929
+  - lang: nl
+    role: translation
+    text: De doop van Christus
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q60644929
+creator: cornelis-van-haarlem
+created: 1623
+materials: [oil paint, canvas]
+dimensions: [86.5, 134]
+institution: staatliche-kunsthalle-karlsruhe
+inventory_number: "220"
+web_url: https://www.kunsthalle-karlsruhe.de/kunstwerke/Cornelis-Cornelisz--van-Haarlem/Taufe-Christi/95AFEE274CA3830356C5949B66B37131/
+wikidata_id: Q60644929
+metadata:
+  sources: [Wikidata Q60644929 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q60644929
+  - type: depicts_person
+    to: person/john-the-baptist
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q60644929
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Cornelis_van_Haarlem_-_Baptism_of_Christ_kunstobjekt_00030.jpg/1280px-Cornelis_van_Haarlem_-_Baptism_of_Christ_kunstobjekt_00030.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Cornelis_van_Haarlem_-_Baptism_of_Christ_kunstobjekt_00030.jpg
+    license: Public domain
+    credit: Cornelis van Haarlem
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q60644929
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q60644929
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q60644929
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q60644929
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q60644929
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q60644929

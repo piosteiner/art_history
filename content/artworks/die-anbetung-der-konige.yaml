@@ -1,0 +1,63 @@
+public_id: 145067
+title_lang: de
+title: Die Anbetung der Könige
+names:
+  - lang: en
+    role: original
+    text: The Adoration of the Magi
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19897672
+  - lang: nl
+    role: translation
+    text: Aanbidding der wijzen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19897672
+  - lang: fr
+    role: translation
+    text: L'Adoration des Mages
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q19897672
+creator: albrecht-altdorfer
+created: 1530s
+created_span: uncertain
+materials: [oil paint, lime]
+dimensions: [108.5, 78]
+institution: stadelsches-kunstinstitut
+inventory_number: SG 452
+web_url: https://sammlung.staedelmuseum.de/en/work/the-adoration-of-the-magi-1
+wikidata_id: Q19897672
+metadata:
+  sources: [Wikidata Q19897672 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Altdorfer%2C_Albrecht_-_Adoration_Magi_Sg_452-albrecht_altdorfer-adoration_magi-1530.jpg/1280px-Altdorfer%2C_Albrecht_-_Adoration_Magi_Sg_452-albrecht_altdorfer-adoration_magi-1530.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Altdorfer,_Albrecht_-_Adoration_Magi_Sg_452-albrecht_altdorfer-adoration_magi-1530.jpg
+    license: PDM-owner
+    credit: Albrecht Altdorfer
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q19897672
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q19897672
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q19897672
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q19897672
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q19897672
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q19897672

@@ -1,0 +1,18 @@
+public_id: 144589
+name: Gustaf Wilhelm Finnberg
+given_name: Gustaf Wilhelm
+family_name: Finnberg
+birth: 1784-11-24
+death: 1833-06-28
+wikidata_id: Q5731022
+metadata:
+  sources: [Wikidata Q5731022 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q5731022
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q5731022

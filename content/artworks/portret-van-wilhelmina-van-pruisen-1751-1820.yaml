@@ -1,0 +1,71 @@
+public_id: 143931
+title_lang: nl
+title: Portret van Wilhelmina van Pruisen (1751-1820)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Wilhelmina of Prussia (1751-1820)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320879
+  - lang: en
+    role: original
+    text: Frederika Sophia Wilhelmina, Princess of Prussia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320879
+  - lang: nl
+    role: original
+    text: Frederika Sophia Wilhelmina (Wilhelmina; 1751-1820), prinses van Pruisen. Echtgenote van prins Willem V
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17320879
+creator: johann-friedrich-august-tischbein
+created: 1785/1795
+created_label: c. 18th century
+created_span: uncertain
+materials: [pastel crayon, parchment]
+dimensions: [63, 52.4]
+institution: rijksmuseum
+inventory_number: SK-A-409
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-409
+wikidata_id: Q17320879
+metadata:
+  sources: [Wikidata Q17320879 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/wilhelmina-of-prussia-princess-of-orange
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17320879
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Frederika_Sophia_Wilhelmina_%28Wilhelmina%3B_1751-1820%29%2C_prinses_van_Pruisen._Echtgenote_van_prins_Willem_V_Rijksmuseum_SK-A-409.jpeg/1280px-Frederika_Sophia_Wilhelmina_%28Wilhelmina%3B_1751-1820%29%2C_prinses_van_Pruisen._Echtgenote_van_prins_Willem_V_Rijksmuseum_SK-A-409.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Frederika_Sophia_Wilhelmina_(Wilhelmina;_1751-1820),_prinses_van_Pruisen._Echtgenote_van_prins_Willem_V_Rijksmuseum_SK-A-409.jpeg
+    license: Public domain
+    credit: Johann Friedrich August Tischbein
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17320879
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17320879
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17320879
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17320879
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17320879
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17320879

@@ -1,0 +1,83 @@
+public_id: 143738
+title_lang: nl
+title: Judith met het hoofd van Holofernes
+names:
+  - lang: en
+    role: original
+    text: Judit with the Head of Holofernes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334272
+  - lang: fr
+    role: translation
+    text: Judith avec la tête d'Holopherne
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334272
+  - lang: de
+    role: translation
+    text: Judith mit dem Kopf von Holofernes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334272
+  - lang: it
+    role: translation
+    text: Giuditta con la testa di Oloferne
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334272
+  - lang: ru
+    role: translation
+    text: Юдифь с головой Олоферна
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17334272
+creator: sandro-botticelli
+created: 1497/1500
+created_label: c. 1490s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [36.5, 20]
+institution: rijksmuseum
+inventory_number: SK-A-3381
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3381
+wikidata_id: Q17334272
+metadata:
+  sources: [Wikidata Q17334272 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/judith
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17334272
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Judith_met_het_hoofd_van_Holofernes_Rijksmuseum_SK-A-3381.jpeg/1280px-Judith_met_het_hoofd_van_Holofernes_Rijksmuseum_SK-A-3381.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Judith_met_het_hoofd_van_Holofernes_Rijksmuseum_SK-A-3381.jpeg
+    license: Public domain
+    credit: Sandro Botticelli
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17334272
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17334272
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17334272
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17334272
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17334272
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17334272

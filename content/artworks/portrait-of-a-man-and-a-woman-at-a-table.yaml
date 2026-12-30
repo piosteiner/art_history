@@ -1,0 +1,43 @@
+public_id: 143965
+title_lang: nl
+title: Portret van een aan tafel zittende man en vrouw
+names:
+  - lang: en
+    role: translation
+    text: Portrait of a man and a woman at a table
+creator: lorenzo-lotto
+created: c. 1525
+created_span: uncertain
+materials: [paper]
+institution: rijksmuseum
+inventory_number: RP-T-1949-551
+web_url: https://www.rijksmuseum.nl/nl/collectie/RP-T-1949-551
+wikidata_id: Q110115231
+metadata:
+  sources: [Wikidata Q110115231 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/0/04/Lotto_-_Portret_van_een_aan_tafel_zittende_man_en_vrouw%2C_1524_-_1525.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lotto_-_Portret_van_een_aan_tafel_zittende_man_en_vrouw,_1524_-_1525.jpg
+    license: CC BY-SA 4.0
+    credit: Lorenzo Lotto
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q110115231
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q110115231
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q110115231
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q110115231
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q110115231

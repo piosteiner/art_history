@@ -1,0 +1,50 @@
+public_id: 145054
+title_lang: de
+title: Allegorie der Künste
+names:
+  - lang: en
+    role: original
+    text: Allegory of the Arts
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q64798767
+creator: pompeo-batoni
+created: 1740
+materials: [oil paint, canvas]
+dimensions: [175.4, 138]
+institution: stadelsches-kunstinstitut
+inventory_number: "731"
+web_url: https://www.staedelmuseum.de/go/ds/731
+wikidata_id: Q64798767
+metadata:
+  sources: [Wikidata Q64798767 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/1740_Batoni_Allegorie_der_K%C3%BCnste_anagoria.JPG/1280px-1740_Batoni_Allegorie_der_K%C3%BCnste_anagoria.JPG
+    source_url: https://commons.wikimedia.org/wiki/File:1740_Batoni_Allegorie_der_K%C3%BCnste_anagoria.JPG
+    license: Public domain
+    credit: Pompeo Batoni
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q64798767
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q64798767
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q64798767
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q64798767
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q64798767
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q64798767

@@ -1,0 +1,69 @@
+public_id: 144954
+title_lang: de
+title: Die Orchestermusiker
+names:
+  - lang: en
+    role: original
+    text: Orchestra Musicians
+  - lang: nl
+    role: translation
+    text: Muzikanten van het orkest
+  - lang: it
+    role: translation
+    text: Gli orchestrali
+  - lang: ko
+    role: translation
+    text: 오케스트라의 음악가들
+  - lang: ru
+    role: translation
+    text: Музыканты в оркестре
+  - lang: fr
+    role: translation
+    text: Musiciens à l'orchestre
+creator: edgar-degas
+created: 1872
+materials: [oil paint, canvas]
+dimensions: [63.6, 49]
+institution: stadelsches-kunstinstitut
+inventory_number: SG 237
+web_url: https://staedelmuseum.de/go/ds/sg237
+wikidata_id: Q3772156
+metadata:
+  sources: [Wikidata Q3772156 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/desire-dihau
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3772156
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Orchestra_Musicians_%28SM_sg237%29.png/1280px-Orchestra_Musicians_%28SM_sg237%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:Orchestra_Musicians_(SM_sg237).png
+    license: PDM-owner
+    credit: Edgar Degas
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3772156
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3772156
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3772156
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3772156
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3772156
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3772156

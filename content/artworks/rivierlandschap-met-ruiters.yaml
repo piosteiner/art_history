@@ -1,0 +1,76 @@
+public_id: 143618
+title_lang: nl
+title: Rivierlandschap met ruiters
+names:
+  - lang: en
+    role: original
+    text: River Landscape with Riders
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338070
+  - lang: fr
+    role: translation
+    text: Paysage fluvial avec cavaliers
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338070
+  - lang: de
+    role: translation
+    text: Flusslandschaft mit Reitern
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338070
+  - lang: ja
+    role: translation
+    text: 馬に乗った人のいる川景色
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338070
+  - lang: ru
+    role: translation
+    text: Речной пейзаж с всадниками
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17338070
+creator: aelbert-cuyp
+created: 1653/1657
+created_label: c. 1650s
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [128.7, 227.8]
+institution: rijksmuseum
+inventory_number: SK-A-4118
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4118
+wikidata_id: Q17338070
+metadata:
+  sources: [Wikidata Q17338070 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Rivierlandschap_met_ruiters_Rijksmuseum_SK-A-4118.jpeg/1280px-Rivierlandschap_met_ruiters_Rijksmuseum_SK-A-4118.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Rivierlandschap_met_ruiters_Rijksmuseum_SK-A-4118.jpeg
+    license: Public domain
+    credit: Aelbert Cuyp
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17338070
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17338070
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17338070
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17338070
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17338070
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17338070

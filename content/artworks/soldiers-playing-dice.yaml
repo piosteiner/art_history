@@ -1,0 +1,50 @@
+public_id: 144912
+title: Soldiers Playing Dice
+names:
+  - lang: fr
+    role: translation
+    text: Soldats jouant aux dés
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q16038723
+creator: michiel-sweerts
+created: c. 1655
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [76, 62]
+institution: thyssen-bornemisza-museum
+inventory_number: 384 (1930.108)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/118
+wikidata_id: Q16038723
+metadata:
+  sources: [Wikidata Q16038723 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/SWEERTS%2C_Michiel_Soldados_jugando_a_los_dados_384_%281930.108%29_HUM_-F18-3.jpg/1280px-SWEERTS%2C_Michiel_Soldados_jugando_a_los_dados_384_%281930.108%29_HUM_-F18-3.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:SWEERTS,_Michiel_Soldados_jugando_a_los_dados_384_(1930.108)_HUM_-F18-3.jpg
+    license: Public domain
+    credit: Michiel Sweerts
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q16038723
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q16038723
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q16038723
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q16038723
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q16038723
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q16038723

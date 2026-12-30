@@ -1,0 +1,70 @@
+public_id: 143619
+title_lang: nl
+title: Kinderen leren een poes dansen, bekend als ‘De dansles’
+names:
+  - lang: en
+    role: original
+    text: Children Teaching a Cat to Dance, Known as ‘The Dancing Lesson’
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17322404
+  - lang: fr
+    role: translation
+    text: Enfants apprenant à un chat à danser
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17322404
+  - lang: de
+    role: translation
+    text: Kinder bringen der Katze Tanzen bei, „Tanzstunde"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17322404
+  - lang: es
+    role: translation
+    text: Niños haciendo bailar a un gato
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17322404
+creator: jan-steen
+created: 1660/1679
+created_label: c. 17th century
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [68.5, 59]
+institution: rijksmuseum
+inventory_number: SK-A-718
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-718
+wikidata_id: Q17322404
+metadata:
+  sources: [Wikidata Q17322404 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Kinderen_leren_een_poes_dansen%2C_bekend_als_%E2%80%98De_dansles%E2%80%99_Rijksmuseum_SK-A-718.jpeg/1280px-Kinderen_leren_een_poes_dansen%2C_bekend_als_%E2%80%98De_dansles%E2%80%99_Rijksmuseum_SK-A-718.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Kinderen_leren_een_poes_dansen,_bekend_als_%E2%80%98De_dansles%E2%80%99_Rijksmuseum_SK-A-718.jpeg
+    license: Public domain
+    credit: Jan Steen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17322404
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17322404
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17322404
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17322404
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17322404
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17322404

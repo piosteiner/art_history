@@ -1,0 +1,62 @@
+public_id: 144519
+title_lang: fi
+title: Avannolla
+names:
+  - lang: en
+    role: original
+    text: Washing on the Ice
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11853630
+  - lang: sv
+    role: original
+    text: Vid vaken
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11853630
+  - lang: fr
+    role: translation
+    text: La Lessive sur la glace
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11853630
+creator: pekka-halonen
+created: 1900
+materials: [oil paint, canvas]
+dimensions: [125, 176]
+institution: finnish-national-gallery
+inventory_number: A II 782:11
+web_url: http://kokoelmat.fng.fi/app?si=A+II+782%3A11
+wikidata_id: Q11853630
+metadata:
+  sources: [Wikidata Q11853630 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/La_Lessive_sur_la_glace%2C_par_Pekka_Halonen.jpg/1280px-La_Lessive_sur_la_glace%2C_par_Pekka_Halonen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:La_Lessive_sur_la_glace,_par_Pekka_Halonen.jpg
+    license: Public domain
+    credit: Pekka Halonen
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11853630
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11853630
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11853630
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11853630
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11853630
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11853630

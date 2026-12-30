@@ -1,0 +1,18 @@
+public_id: 144178
+name: Nils Kreuger
+given_name: Nils
+family_name: Kreuger
+birth: 1858-10-11
+death: 1930-05-11
+wikidata_id: Q1915758
+metadata:
+  sources: [Wikidata Q1915758 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q1915758
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q1915758

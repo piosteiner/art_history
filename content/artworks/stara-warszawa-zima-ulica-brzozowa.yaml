@@ -1,0 +1,57 @@
+public_id: 144736
+title_lang: pl
+title: Stara Warszawa zimą - ulica Brzozowa
+names:
+  - lang: en
+    role: original
+    text: Old Warsaw in winter – Brzozowa Street
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18434507
+creator: franciszek-wastkowski
+created: 1878
+materials: [oil paint, canvas]
+dimensions: [19.5, 16.5]
+institution: national-museum-in-warsaw
+inventory_number: MP 2601
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=5080&show_nav=true
+wikidata_id: Q18434507
+metadata:
+  sources: [Wikidata Q18434507 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/brzozowa-street
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18434507
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/60/Wastkowski_Ulica_Brzozowa_w_Warszawie.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Wastkowski_Ulica_Brzozowa_w_Warszawie.jpg
+    license: Public domain
+    credit: Franciszek Wastkowski
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18434507
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18434507
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18434507
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18434507
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18434507
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18434507

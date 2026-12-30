@@ -1,0 +1,86 @@
+public_id: 143704
+title_lang: nl
+title: Portret van een man
+names:
+  - lang: en
+    role: original
+    text: Portrait of a Man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319700
+  - lang: fr
+    role: translation
+    text: Portrait d’homme
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319700
+  - lang: de
+    role: translation
+    text: Porträt eines Herrn
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319700
+  - lang: it
+    role: translation
+    text: Ritratto di un uomo.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319700
+  - lang: es
+    role: translation
+    text: Retrato de un hombre.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319700
+  - lang: ja
+    role: translation
+    text: 男の肖像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319700
+  - lang: ru
+    role: translation
+    text: Мужской портрет
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319700
+creator: ferdinand-bol
+created: 1663
+materials: [canvas, oil paint]
+dimensions: [124, 100]
+institution: rijksmuseum
+inventory_number: SK-A-43
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-43
+wikidata_id: Q17319700
+metadata:
+  sources: [Wikidata Q17319700 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Portret_van_een_man_Rijksmuseum_SK-A-43.jpeg/1280px-Portret_van_een_man_Rijksmuseum_SK-A-43.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Portret_van_een_man_Rijksmuseum_SK-A-43.jpeg
+    license: Public domain
+    credit: Ferdinand Bol
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319700
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319700
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319700
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319700
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319700
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319700

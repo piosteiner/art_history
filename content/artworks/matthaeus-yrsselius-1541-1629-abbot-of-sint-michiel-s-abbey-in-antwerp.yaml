@@ -1,0 +1,66 @@
+public_id: 144082
+title_lang: da
+title: Matthæus Yrsselius (1541-1629), abbed ved Sint-Michiels kloster i Antwerpen
+names:
+  - lang: en
+    role: original
+    text: Portrait of Matthaeus Yrsselius (1541-1629), Abbot of Sint-Michiel's Abbey in Antwerp
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20277173
+  - lang: nl
+    role: translation
+    text: Portret van Matthaeus Yrsselius
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20277173
+  - lang: en
+    role: translation
+    text: Matthaeus Yrsselius (1541-1629), Abbot of Sint-Michiel's Abbey in Antwerp
+creator: peter-paul-rubens
+created: 1624
+materials: [oil paint, oak panel]
+dimensions: [120, 102.5]
+institution: statens-museum-for-kunst
+inventory_number: KMSsp191
+web_url: https://collection.smk.dk/#/en/detail/KMSsp191
+wikidata_id: Q20277173
+metadata:
+  sources: [Wikidata Q20277173 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/matthaeus-yrsselius
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20277173
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Peter_Paul_Rubens_-_Matthaeus_Yrsselius_%281541-1629%29%2C_Abbot_of_Sint-Michiel%27s_Abbey_in_Antwerp_-_Google_Art_Project.jpg/1280px-Peter_Paul_Rubens_-_Matthaeus_Yrsselius_%281541-1629%29%2C_Abbot_of_Sint-Michiel%27s_Abbey_in_Antwerp_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Matthaeus_Yrsselius_(1541-1629),_Abbot_of_Sint-Michiel%27s_Abbey_in_Antwerp_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Peter Paul Rubens
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20277173
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20277173
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20277173
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20277173
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20277173
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20277173

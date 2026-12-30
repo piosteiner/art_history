@@ -1,0 +1,67 @@
+public_id: 144716
+title_lang: pl
+title: Autoportret
+names:
+  - lang: fr
+    role: translation
+    text: Autoportrait au konfederatka rouge.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q38056067
+  - lang: de
+    role: translation
+    text: Selbstbildnis im roten konfederatka Hut.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q38056067
+  - lang: en
+    role: translation
+    text: Self-portrait
+creator: marcello-bacciarelli
+created: c. 1790
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [70.5, 57.5]
+institution: national-museum-in-warsaw
+inventory_number: MP 4249
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=5209&show_nav=true
+wikidata_id: Q38056067
+metadata:
+  sources: [Wikidata Q38056067 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/marcello-bacciarelli
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q38056067
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Marcello_Bacciarelli_-_Self-portrait_-_MP_4249_-_National_Museum_in_Warsaw.jpg/1280px-Marcello_Bacciarelli_-_Self-portrait_-_MP_4249_-_National_Museum_in_Warsaw.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Marcello_Bacciarelli_-_Self-portrait_-_MP_4249_-_National_Museum_in_Warsaw.jpg
+    license: Public domain
+    credit: Marcello Bacciarelli
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q38056067
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q38056067
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q38056067
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q38056067
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q38056067
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q38056067

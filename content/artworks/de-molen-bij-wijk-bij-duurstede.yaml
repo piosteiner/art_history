@@ -1,0 +1,113 @@
+public_id: 143551
+title_lang: nl
+title: De molen bij Wijk bij Duurstede
+names:
+  - lang: en
+    role: translation
+    text: The Windmill at Wijk bij Duurstede
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2881603
+  - lang: fr
+    role: translation
+    text: Le Moulin près de Wijk bij Duurstede
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2881603
+  - lang: de
+    role: translation
+    text: Die Mühle von Wijk
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2881603
+  - lang: it
+    role: translation
+    text: Mulino a vento a Wijk-bij-Duurstede
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2881603
+  - lang: es
+    role: translation
+    text: El molino de Wijk bij Duurstede
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2881603
+  - lang: ja
+    role: translation
+    text: ウェイク・ベイ・ドゥールステーデの風車
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2881603
+  - lang: ru
+    role: translation
+    text: Мельница около Дюрстеде
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2881603
+creator: jacob-van-ruisdael
+created: 1670
+materials: [oil paint, canvas]
+dimensions: [83, 101]
+institution: rijksmuseum
+inventory_number: SK-C-211
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-211
+wikidata_id: Q2881603
+metadata:
+  sources: [Wikidata Q2881603 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/amsterdam-rhine-canal
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2881603
+  - type: depicts
+    to: place/binnen-korenmolen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2881603
+  - type: depicts
+    to: place/lek
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2881603
+  - type: depicts
+    to: place/wijk-bij-duurstede
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2881603
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/De_molen_bij_Wijk_bij_Duurstede_Rijksmuseum_SK-C-211.jpeg/1280px-De_molen_bij_Wijk_bij_Duurstede_Rijksmuseum_SK-C-211.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:De_molen_bij_Wijk_bij_Duurstede_Rijksmuseum_SK-C-211.jpeg
+    license: Public domain
+    credit: Jacob Isaacksz. van Ruisdael
+identifiers:
+  viaf: "196912408"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q2881603
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q2881603
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q2881603
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q2881603
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q2881603
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q2881603

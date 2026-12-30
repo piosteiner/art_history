@@ -1,0 +1,55 @@
+public_id: 143929
+title_lang: nl
+title: Portret van Marie Fargues, echtgenote van de kunstenaar, in Turks kostuum
+names:
+  - lang: fr
+    role: translation
+    text: Portrait de Marie Fargues, femme de l'artiste
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319982
+  - lang: en
+    role: translation
+    text: Portrait of the artist’s wife, Marie Fargues, in Turkish dress, formerly identified as Maria, Countess of Coventry
+creator: jean-etienne-liotard
+created: 1756/1758
+created_label: c. 1750s
+created_span: uncertain
+materials: [pastel crayon, parchment]
+dimensions: [103.8, 79.8]
+institution: rijksmuseum
+inventory_number: SK-A-240
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-240
+wikidata_id: Q17319982
+metadata:
+  sources: [Wikidata Q17319982 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Jean-%C3%89tienne_Liotard_-_Portret_van_Marie_Fargues%2C_echtgenote_van_de_kunstenaar%2C_in_Turks_kostuum.jpg/1280px-Jean-%C3%89tienne_Liotard_-_Portret_van_Marie_Fargues%2C_echtgenote_van_de_kunstenaar%2C_in_Turks_kostuum.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jean-%C3%89tienne_Liotard_-_Portret_van_Marie_Fargues,_echtgenote_van_de_kunstenaar,_in_Turks_kostuum.jpg
+    license: Public domain
+    credit: Jean-Étienne Liotard
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319982
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319982
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319982
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319982
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319982
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319982

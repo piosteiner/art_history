@@ -1,0 +1,16 @@
+public_id: 144529
+name: Haminalahti
+kind: settlement
+location: [27.52127, 62.84994]
+wikidata_id: Q13735867
+metadata:
+  sources: [Wikidata Q13735867 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q13735867
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q13735867

@@ -1,0 +1,53 @@
+public_id: 144246
+title_lang: da
+title: Stue i Strandgade med solskin på gulvet
+names:
+  - lang: nl
+    role: translation
+    text: Kamer van het huis van de kunstenaar te Strandgade
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20386297
+  - lang: en
+    role: translation
+    text: Interior in Strandgade, Sunlight on the Floor
+creator: vilhelm-hammershoi
+created: 1901
+materials: [oil paint, canvas]
+dimensions: [46.5, 52]
+institution: statens-museum-for-kunst
+inventory_number: KMS3696
+web_url: https://collection.smk.dk/#/en/detail/KMS3696
+wikidata_id: Q20386297
+metadata:
+  sources: [Wikidata Q20386297 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Vilhelm_Hammersh%C3%B8i_-_A_Room_in_the_Artist%27s_Home_in_Strandgade%2C_Copenhagen%2C_with_the_Artist%27s_Wife_-_Google_Art_Project.jpg/1280px-Vilhelm_Hammersh%C3%B8i_-_A_Room_in_the_Artist%27s_Home_in_Strandgade%2C_Copenhagen%2C_with_the_Artist%27s_Wife_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i_-_A_Room_in_the_Artist%27s_Home_in_Strandgade,_Copenhagen,_with_the_Artist%27s_Wife_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Vilhelm Hammershøi
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20386297
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20386297
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20386297
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20386297
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20386297
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20386297

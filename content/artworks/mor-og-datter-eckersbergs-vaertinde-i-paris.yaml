@@ -1,0 +1,45 @@
+public_id: 144292
+title_lang: da
+title: Mor og datter - Eckersbergs værtinde i Paris (?)
+names:
+  - lang: en
+    role: translation
+    text: Mother and daughter. Eckersberg's Parisian concierge
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q27315847
+creator: christoffer-wilhelm-eckersberg
+created: 1811
+materials: [paper]
+institution: statens-museum-for-kunst
+inventory_number: KKS1195
+web_url: https://collection.smk.dk/#/detail/KKS1195
+wikidata_id: Q27315847
+metadata:
+  sources: [Wikidata Q27315847 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/f/f2/Mor_og_datter_-_Eckersbergs_v%C3%A6rtinde_i_Paris.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Mor_og_datter_-_Eckersbergs_v%C3%A6rtinde_i_Paris.jpg
+    license: Public domain
+    credit: Christoffer Wilhelm Eckersberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q27315847
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q27315847
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q27315847
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q27315847
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q27315847

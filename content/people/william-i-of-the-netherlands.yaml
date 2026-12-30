@@ -1,0 +1,21 @@
+public_id: 143723
+name: William I of the Netherlands
+kind: person
+birth: 1772-08-24
+death: 1843-12-12
+wikidata_id: Q2079957
+metadata:
+  sources: [Wikidata Q2079957 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2079957
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2079957
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2079957

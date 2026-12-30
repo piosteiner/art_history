@@ -1,0 +1,16 @@
+public_id: 144652
+name: Marcin of Wrocimowice
+kind: person
+death: 1441-10-25/1442-03-16
+wikidata_id: Q5289324
+metadata:
+  sources: [Wikidata Q5289324 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q5289324
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q5289324

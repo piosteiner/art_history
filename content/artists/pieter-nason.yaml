@@ -1,0 +1,18 @@
+public_id: 144742
+name: Pieter Nason
+given_name: Pieter
+family_name: Nason
+birth: 1612-02-16
+death: 1688
+wikidata_id: Q445825
+metadata:
+  sources: [Wikidata Q445825 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q445825
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q445825

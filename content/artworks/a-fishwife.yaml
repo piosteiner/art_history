@@ -1,0 +1,53 @@
+public_id: 144133
+title_lang: da
+title: En kone, der sælger fisk
+names:
+  - lang: nl
+    role: translation
+    text: Een marktkoopvrouw met  vis
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20268219
+  - lang: en
+    role: translation
+    text: A Fishwife
+creator: carl-bloch
+created: 1875
+materials: [oil paint, panel]
+dimensions: [36, 24.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS1085
+web_url: https://collection.smk.dk/#/en/detail/KMS1085
+wikidata_id: Q20268219
+metadata:
+  sources: [Wikidata Q20268219 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Carl_Bloch%2C_En_kone%2C_der_s%C3%A6lger_fisk%2C_1875%2C_KMS1085%2C_Statens_Museum_for_Kunst.jpg/1280px-Carl_Bloch%2C_En_kone%2C_der_s%C3%A6lger_fisk%2C_1875%2C_KMS1085%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Carl_Bloch,_En_kone,_der_s%C3%A6lger_fisk,_1875,_KMS1085,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Carl Bloch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20268219
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20268219
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20268219
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20268219
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20268219
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20268219

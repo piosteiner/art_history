@@ -1,0 +1,18 @@
+public_id: 144209
+name: Jacob van Loo
+given_name: Jacob
+family_name: van Loo
+birth: 1614
+death: 1670-11-26
+wikidata_id: Q2576955
+metadata:
+  sources: [Wikidata Q2576955 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q2576955
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q2576955

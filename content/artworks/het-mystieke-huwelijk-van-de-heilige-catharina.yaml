@@ -1,0 +1,101 @@
+public_id: 143898
+title_lang: nl
+title: Het mystieke huwelijk van de heilige Catharina
+names:
+  - lang: en
+    role: original
+    text: The Mystic Marriage of St Catherine
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319712
+  - lang: fr
+    role: translation
+    text: Le Mariage mystique de Sainte Catherine
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319712
+  - lang: de
+    role: translation
+    text: Die Mystische Hochzeit der Hl. Katharina
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319712
+  - lang: it
+    role: translation
+    text: Sposalizio mistico di santa Caterina
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319712
+  - lang: es
+    role: translation
+    text: Desposorios místicos de Santa Catalina
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319712
+creator: sebastien-bourdon
+created: 1650/1720
+created_label: c. 17th century
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [86.5, 103.5]
+institution: rijksmuseum
+inventory_number: SK-A-53
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-53
+wikidata_id: Q17319712
+metadata:
+  sources: [Wikidata Q17319712 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/catherine-of-alexandria
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319712
+  - type: depicts_person
+    to: person/john-the-baptist
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319712
+  - type: depicts_person
+    to: person/mary
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319712
+  - type: depicts_person
+    to: person/saint-joseph
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17319712
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Het_mystieke_huwelijk_van_de_heilige_Catharina_Rijksmuseum_SK-A-53.jpeg/1280px-Het_mystieke_huwelijk_van_de_heilige_Catharina_Rijksmuseum_SK-A-53.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Het_mystieke_huwelijk_van_de_heilige_Catharina_Rijksmuseum_SK-A-53.jpeg
+    license: Public domain
+    credit: Follower of Sébastien Bourdon
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319712
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319712
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319712
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319712
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319712
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319712

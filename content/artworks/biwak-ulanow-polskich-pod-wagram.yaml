@@ -1,0 +1,68 @@
+public_id: 144751
+title_lang: pl
+title: Biwak ułanów polskich pod Wagram
+names:
+  - lang: en
+    role: original
+    text: Camp of Polish uhlans at Wagram
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q24292610
+  - lang: en
+    role: original
+    text: A bivouac of Polish Uhlans at Wagram.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q24292610
+  - lang: fr
+    role: translation
+    text: Bivouac de Uhlans polonais près de Wagram.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q24292610
+  - lang: de
+    role: translation
+    text: Biwak der polnischen Ulanen bei Wagram.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q24292610
+creator: january-suchodolski
+created: 1859
+materials: [oil paint, canvas]
+dimensions: [82, 109]
+institution: national-museum-in-warsaw
+inventory_number: "35521"
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=32701&show_nav=true
+wikidata_id: Q24292610
+metadata:
+  sources: [Wikidata Q24292610 (retrieved 2026-12-29)]
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/8/89/Suchodolski_-_Biwak_ulanow_polskich_pod_Wagram.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Suchodolski_-_Biwak_ulanow_polskich_pod_Wagram.jpg
+    license: Public domain
+    credit: January Suchodolski
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q24292610
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q24292610
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q24292610
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q24292610
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q24292610
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q24292610

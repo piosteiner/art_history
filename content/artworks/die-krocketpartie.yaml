@@ -1,0 +1,78 @@
+public_id: 144951
+title_lang: de
+title: Die Krocketpartie
+names:
+  - lang: en
+    role: original
+    text: The Croquet Game
+  - lang: fr
+    role: translation
+    text: La Partie de croquet
+  - lang: it
+    role: translation
+    text: La partita di croquet
+  - lang: es
+    role: translation
+    text: El juego de croquet
+  - lang: ko
+    role: translation
+    text: 크로케 경기
+  - lang: ru
+    role: translation
+    text: Игра в крокет
+  - lang: en
+    role: translation
+    text: A Game of Croquet
+creator: edouard-manet
+created: 1873
+materials: [oil paint, canvas]
+dimensions: [72, 106]
+institution: stadelsches-kunstinstitut
+inventory_number: "1476"
+web_url: https://staedelmuseum.de/go/ds/1476
+wikidata_id: Q957664
+metadata:
+  sources: [Wikidata Q957664 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/alfred-stevens
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q957664
+  - type: depicts_person
+    to: artist/victorine-meurent
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q957664
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/A_Game_of_Croquet_%28SM_1476%29.png/1280px-A_Game_of_Croquet_%28SM_1476%29.png
+    source_url: https://commons.wikimedia.org/wiki/File:A_Game_of_Croquet_(SM_1476).png
+    license: PDM-owner
+    credit: Édouard Manet
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q957664
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q957664
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q957664
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q957664
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q957664
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q957664

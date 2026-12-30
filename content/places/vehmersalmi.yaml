@@ -1,0 +1,16 @@
+public_id: 144603
+name: Vehmersalmi
+kind: site
+location: [28.02917, 62.76111]
+wikidata_id: Q2787288
+metadata:
+  sources: [Wikidata Q2787288 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2787288
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q2787288

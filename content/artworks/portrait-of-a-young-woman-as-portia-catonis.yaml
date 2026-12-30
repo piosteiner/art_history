@@ -1,0 +1,60 @@
+public_id: 144187
+title_lang: da
+title: Ung kvinde portrætteret som Portia Catonis
+names:
+  - lang: en
+    role: translation
+    text: Portrait of a Young Woman as Portia Catonis
+creator: santi-di-tito
+created: 1551/1603
+materials: [oil paint, panel]
+dimensions: [100, 77]
+institution: statens-museum-for-kunst
+inventory_number: KMS3623
+web_url: https://collection.smk.dk/#/en/detail/KMS3623
+wikidata_id: Q20540516
+metadata:
+  sources: [Wikidata Q20540516 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/porcia
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20540516
+  - type: depicts_person
+    to: person/unidentified-woman
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20540516
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Santi_di_Tito%2C_Ung_kvinde_portr%C3%A6tteret_som_Portia_Catonis%2C_%2C_kms3623%2C_Statens_Museum_for_Kunst.jpg/1280px-Santi_di_Tito%2C_Ung_kvinde_portr%C3%A6tteret_som_Portia_Catonis%2C_%2C_kms3623%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Santi_di_Tito,_Ung_kvinde_portr%C3%A6tteret_som_Portia_Catonis,_,_kms3623,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Santi di Tito
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20540516
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20540516
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20540516
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20540516
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20540516
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20540516

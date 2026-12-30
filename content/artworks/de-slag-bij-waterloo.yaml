@@ -1,0 +1,99 @@
+public_id: 143659
+title_lang: nl
+title: De Slag bij Waterloo
+names:
+  - lang: en
+    role: original
+    text: The Battle of Waterloo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11688247
+  - lang: fr
+    role: translation
+    text: La bataille de Waterloo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11688247
+  - lang: de
+    role: translation
+    text: Die Schlacht bei Waterloo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11688247
+  - lang: it
+    role: translation
+    text: La Battaglia di Waterloo
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q11688247
+creator: jan-willem-pieneman
+created: 1824
+materials: [canvas, oil paint]
+dimensions: [567, 823]
+institution: rijksmuseum
+inventory_number: SK-A-1115
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-1115
+wikidata_id: Q11688247
+metadata:
+  sources: [Wikidata Q11688247 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: event/battle-of-waterloo
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11688247
+  - type: depicts_person
+    to: person/arthur-wellesley-1st-duke-of-wellington
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11688247
+  - type: depicts_person
+    to: person/christian-friedrich-wilhelm-von-ompteda
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11688247
+  - type: depicts_person
+    to: person/sir-george-cooke
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11688247
+  - type: depicts_person
+    to: person/william-ii-of-the-netherlands
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q11688247
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/De_Slag_bij_Waterloo_Rijksmuseum_SK-A-1115.jpeg/1280px-De_Slag_bij_Waterloo_Rijksmuseum_SK-A-1115.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:De_Slag_bij_Waterloo_Rijksmuseum_SK-A-1115.jpeg
+    license: Public domain
+    credit: Jan Willem Pieneman
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q11688247
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q11688247
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q11688247
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q11688247
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q11688247
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q11688247

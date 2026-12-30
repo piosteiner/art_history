@@ -1,0 +1,18 @@
+public_id: 144424
+name: Hans Bol
+given_name: Hans
+family_name: Bol
+birth: 1534-12-26
+death: 1593-11-20
+wikidata_id: Q999233
+metadata:
+  sources: [Wikidata Q999233 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q999233
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q999233

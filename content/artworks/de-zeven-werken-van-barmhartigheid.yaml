@@ -1,0 +1,90 @@
+public_id: 145282
+title_lang: nl
+title: De zeven werken van barmhartigheid
+names:
+  - lang: en
+    role: original
+    text: The Seven Works of Mercy
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17330902
+  - text: The seven Acts of Mercy
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17330902
+  - lang: en
+    role: original
+    text: The Seven Works of Charity
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17330902
+  - lang: fr
+    role: translation
+    text: Les sept œuvres de miséricorde
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17330902
+  - lang: de
+    role: translation
+    text: Die sieben Werke der Barmherzigkeit
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17330902
+  - lang: it
+    role: translation
+    text: Le sette opere di misericordia
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17330902
+  - lang: es
+    role: translation
+    text: Las Siete Obras de Misericordia (Maestro de Alkmaar)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17330902
+  - lang: ru
+    role: translation
+    text: Семь деяний милосердия
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17330902
+creator: master-of-alkmaar
+created: 1504
+materials: [oil paint, panel]
+dimensions: [101, 55.5]
+institution: rijksmuseum
+inventory_number: SK-A-2815
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2815
+wikidata_id: Q17330902
+metadata:
+  sources: [Wikidata Q17330902 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/De_zeven_werken_van_barmhartigheid_Rijksmuseum_SK-A-2815.jpeg/1280px-De_zeven_werken_van_barmhartigheid_Rijksmuseum_SK-A-2815.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:De_zeven_werken_van_barmhartigheid_Rijksmuseum_SK-A-2815.jpeg
+    license: Public domain
+    credit: Master of Alkmaar
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17330902
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17330902
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17330902
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17330902
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17330902
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17330902

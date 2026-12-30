@@ -1,0 +1,53 @@
+public_id: 144158
+title_lang: da
+title: Sortklædt dame
+names:
+  - lang: en
+    role: original
+    text: Olga Buhre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18890631
+  - lang: en
+    role: translation
+    text: Lady in Black
+creator: edvard-munch
+created: 1891
+materials: [oil paint, canvas]
+dimensions: [73.4, 59.4]
+institution: statens-museum-for-kunst
+inventory_number: KMS2096
+web_url: https://collection.smk.dk/#/en/detail/KMS2096
+wikidata_id: Q18890631
+metadata:
+  sources: [Wikidata Q18890631 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Edvard_Munch%2C_Sortkl%C3%A6dt_dame%2C_1891%2C_KMS2096%2C_Statens_Museum_for_Kunst.jpg/1280px-Edvard_Munch%2C_Sortkl%C3%A6dt_dame%2C_1891%2C_KMS2096%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Edvard_Munch,_Sortkl%C3%A6dt_dame,_1891,_KMS2096,_Statens_Museum_for_Kunst.jpg
+    license: CC0
+    credit: Edvard Munch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18890631
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18890631
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18890631
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18890631
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18890631
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18890631

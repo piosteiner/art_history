@@ -1,0 +1,73 @@
+public_id: 143698
+title_lang: nl
+title: "Caritas: Joanna de Geer (1629-91) met haar kinderen Cecilia Trip (1660-1728) en Laurens Trip (geb.1662)."
+names:
+  - lang: nl
+    role: original
+    text: "Caritas: Joanna de Geer (1629-1691) met haar kinderen Cecilia Trip (1660-1728) en Laurens Trip (geb. 1662)"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319702
+  - lang: en
+    role: original
+    text: "Caritas: Johanna de Geer (1629-91) with her children Cecilia Trip (1660-1728) and Laurens Trip (b 1662)"
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319702
+  - lang: ja
+    role: translation
+    text: 慈愛としてのヨハナ・デ・ヘールと子供たちの肖像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17319702
+  - lang: en
+    role: translation
+    text: "Caritas: Joanna de Geer (1629-1691) with her Children Cecilia Trip (1660-1728) and Laurens Trip (b. 1662)"
+creator: ferdinand-bol
+created: c. 1664
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [167, 152.5]
+institution: rijksmuseum
+inventory_number: SK-A-45
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-45
+wikidata_id: Q17319702
+metadata:
+  sources: [Wikidata Q17319702 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/amsterdam-2
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17319702
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Portrait_of_Johanna_de_Geer_with_Her_Two_Children_Cecilia_and_Laurens_Trip_as_Caritas_by_Ferdinand_Bol.jpg/1280px-Portrait_of_Johanna_de_Geer_with_Her_Two_Children_Cecilia_and_Laurens_Trip_as_Caritas_by_Ferdinand_Bol.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_Johanna_de_Geer_with_Her_Two_Children_Cecilia_and_Laurens_Trip_as_Caritas_by_Ferdinand_Bol.jpg
+    license: Public domain
+    credit: Ferdinand Bol
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17319702
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17319702
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17319702
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17319702
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17319702
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17319702

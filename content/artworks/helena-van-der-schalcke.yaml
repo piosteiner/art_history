@@ -1,0 +1,87 @@
+public_id: 143582
+title_lang: nl
+title: Helena van der Schalcke
+names:
+  - lang: en
+    role: original
+    text: Portrait of Helena van der Schalcke
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2410044
+  - lang: nl
+    role: original
+    text: Portret van Helena van der Schalcke
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2410044
+  - lang: fr
+    role: translation
+    text: Portrait de Helena van der Schalcke
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2410044
+  - lang: de
+    role: translation
+    text: Porträt von Helena van der Schalcke
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2410044
+  - lang: es
+    role: translation
+    text: Retrato de Helena van der Schalcke
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2410044
+  - lang: ja
+    role: translation
+    text: ヘレナ・ファン・デル・スハルケの肖像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2410044
+  - lang: ru
+    role: translation
+    text: Портрет Елены ван дер Схалкке
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2410044
+creator: gerard-ter-borch
+created: 1640s
+created_span: uncertain
+materials: [oil paint, panel]
+dimensions: [34, 28.5]
+institution: rijksmuseum
+inventory_number: SK-A-1786
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-1786
+wikidata_id: Q2410044
+metadata:
+  sources: [Wikidata Q2410044 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Helena_van_der_Schalcke_Rijksmuseum_SK-A-1786.jpeg/1280px-Helena_van_der_Schalcke_Rijksmuseum_SK-A-1786.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Helena_van_der_Schalcke_Rijksmuseum_SK-A-1786.jpeg
+    license: Public domain
+    credit: Gerard ter Borch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q2410044
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q2410044
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q2410044
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q2410044
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q2410044
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q2410044

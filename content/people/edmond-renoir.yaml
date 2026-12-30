@@ -1,0 +1,23 @@
+public_id: 144974
+name: Edmond Renoir
+given_name: Edmond
+family_name: Renoir
+kind: person
+birth: 1849-05-12
+death: 1944-03-19
+wikidata_id: Q34370817
+metadata:
+  sources: [Wikidata Q34370817 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q34370817
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q34370817
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q34370817

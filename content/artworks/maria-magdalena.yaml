@@ -1,0 +1,94 @@
+public_id: 143597
+title_lang: nl
+title: Maria Magdalena
+names:
+  - lang: en
+    role: original
+    text: Mary Magdalene
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3949115
+  - lang: en
+    role: original
+    text: Mary Magdalen
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3949115
+  - lang: fr
+    role: translation
+    text: Sainte Marie Madeleine
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3949115
+  - lang: de
+    role: translation
+    text: Hl. Maria Magdalena
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3949115
+  - lang: it
+    role: translation
+    text: Santa Maria Maddalena
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3949115
+  - lang: es
+    role: translation
+    text: Santa María Magdalena
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3949115
+  - lang: ja
+    role: translation
+    text: マグダラのマリア (クリヴェッリ)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q3949115
+creator: carlo-crivelli
+created: c. 1480
+created_span: uncertain
+materials: [panel, tempera]
+dimensions: [152, 49]
+institution: rijksmuseum
+inventory_number: SK-A-3989
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3989
+wikidata_id: Q3949115
+metadata:
+  sources: [Wikidata Q3949115 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/mary-magdalene
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q3949115
+images:
+  - url: https://upload.wikimedia.org/wikipedia/commons/9/9f/Carlo_Crivelli_-_Maria_Magdalena_-_NK3122_-_Rijksmuseum.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Carlo_Crivelli_-_Maria_Magdalena_-_NK3122_-_Rijksmuseum.jpg
+    license: Public domain
+    credit: Carlo Crivelli
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q3949115
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q3949115
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q3949115
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q3949115
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q3949115
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q3949115

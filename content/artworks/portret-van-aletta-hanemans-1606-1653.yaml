@@ -1,0 +1,93 @@
+public_id: 144355
+title_lang: nl
+title: Portret van Aletta Hanemans (1606-1653)
+names:
+  - lang: en
+    role: original
+    text: Portrait of Aletta Hanemans (1606-1653)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275957
+  - lang: en
+    role: original
+    text: Portrait of Aletta Hanemans (1606–1653)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275957
+  - lang: fr
+    role: translation
+    text: Portrait de Aletta Hanemans (1606-1653)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275957
+  - lang: de
+    role: translation
+    text: Porträt der Aletta Hanemans (1606–1653)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275957
+  - lang: it
+    role: translation
+    text: Ritratto di Aletta Hanemans (1606–1653)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275957
+  - lang: ja
+    role: translation
+    text: アレッタ・ハーネマンスの肖像
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17275957
+creator: frans-hals
+created: 1625
+materials: [oil paint, canvas]
+dimensions: [123.8, 98.3]
+institution: mauritshuis
+inventory_number: "460"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/portret-van-aletta-hanemans-16061653-460/
+wikidata_id: Q17275957
+metadata:
+  sources: [Wikidata Q17275957 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/haarlem
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q17275957
+  - type: depicts_person
+    to: person/aletta-hannemans
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17275957
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Frans_Hals_-_Portrait_of_Aletta_Hanemans_%281606-1653%29_-_460_-_Mauritshuis.jpg/1280px-Frans_Hals_-_Portrait_of_Aletta_Hanemans_%281606-1653%29_-_460_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portrait_of_Aletta_Hanemans_(1606-1653)_-_460_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Frans Hals
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17275957
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17275957
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17275957
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17275957
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17275957
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17275957

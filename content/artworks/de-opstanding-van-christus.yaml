@@ -1,0 +1,89 @@
+public_id: 144396
+title_lang: nl
+title: De opstanding van Christus
+names:
+  - lang: en
+    role: original
+    text: The Resurrection of Christ
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9391482
+  - lang: en
+    role: original
+    text: The Resurrection
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9391482
+  - lang: fr
+    role: translation
+    text: La Résurrection.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9391482
+  - lang: de
+    role: translation
+    text: Die Auferstehung.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9391482
+  - lang: it
+    role: translation
+    text: Resurrezione
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9391482
+  - lang: es
+    role: translation
+    text: La Resurrección.
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q9391482
+created: 1480s
+created_span: uncertain
+materials: [tempera]
+dimensions: [28.5, 23.5]
+institution: mauritshuis
+inventory_number: "762"
+web_url: https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/de-opstanding-van-christus-762/
+wikidata_id: Q9391482
+metadata:
+  sources: [Wikidata Q9391482 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: person/jesus-christ
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q9391482
+  - type: associated_with
+    to: movement/early-netherlandish-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q9391482
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Omgeving_van_Dirk_Bouts_-_The_Resurrection_of_Christ_-_762_-_Mauritshuis.jpg/1280px-Omgeving_van_Dirk_Bouts_-_The_Resurrection_of_Christ_-_762_-_Mauritshuis.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Omgeving_van_Dirk_Bouts_-_The_Resurrection_of_Christ_-_762_-_Mauritshuis.jpg
+    license: Public domain
+    credit: Circle of Dieric Bouts
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q9391482
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q9391482
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q9391482
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q9391482
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q9391482

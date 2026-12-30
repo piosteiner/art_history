@@ -1,0 +1,16 @@
+public_id: 144401
+name: Hochelten
+kind: site
+location: [6.17226, 51.8659]
+wikidata_id: Q1918845
+metadata:
+  sources: [Wikidata Q1918845 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q1918845
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q1918845

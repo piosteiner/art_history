@@ -1,0 +1,21 @@
+public_id: 144095
+name: Sophie Amalie of Brunswick-Lüneburg
+kind: person
+birth: 1628-03-24
+death: 1685-02-20
+wikidata_id: Q231764
+metadata:
+  sources: [Wikidata Q231764 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q231764
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q231764
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q231764

@@ -1,0 +1,18 @@
+public_id: 144773
+name: Edward Okuń
+given_name: Edward
+family_name: Okuń
+birth: 1872-09-21
+death: 1945-01-17
+wikidata_id: Q510539
+metadata:
+  sources: [Wikidata Q510539 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q510539
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q510539

@@ -1,0 +1,23 @@
+public_id: 144105
+name: Maren Brems
+given_name: Maren
+family_name: Brems
+kind: person
+birth: 1875
+death: 1967
+wikidata_id: Q118242477
+metadata:
+  sources: [Wikidata Q118242477 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q118242477
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q118242477
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q118242477

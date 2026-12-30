@@ -1,0 +1,237 @@
+public_id: 144643
+title_lang: pl
+title: Bitwa pod Grunwaldem
+names:
+  - lang: en
+    role: original
+    text: Battle of Grunwald
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2636368
+  - lang: nl
+    role: translation
+    text: De Slag bij Grunwald
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2636368
+  - lang: fr
+    role: translation
+    text: La Bataille de Grunwald
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2636368
+  - lang: de
+    role: translation
+    text: Schlacht bei Grunwald
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2636368
+  - lang: it
+    role: translation
+    text: Battaglia di Tannenberg
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2636368
+  - lang: es
+    role: translation
+    text: La batalla de Grunwald
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2636368
+  - lang: ja
+    role: translation
+    text: グリュンヴァルトの戦い
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2636368
+  - lang: zh
+    role: translation
+    text: 格伦瓦尔德战役
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2636368
+  - lang: ru
+    role: translation
+    text: Грюнвальдская битва
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q2636368
+creator: jan-matejko
+created: 1878
+materials: [oil paint, canvas]
+dimensions: [426, 987]
+institution: national-museum-in-warsaw
+inventory_number: MP 443
+web_url: http://cyfrowe.mnw.art.pl/dmuseion/docmetadata?id=4799&show_nav=true
+wikidata_id: Q2636368
+metadata:
+  sources: [Wikidata Q2636368 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: event/battle-of-grunwald
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/casimir-v-duke-of-pomerania
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/domarat-kobylanski
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/heinrich-von-plauen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/heinrich-von-schwelborn
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/jakub-skarbek-z-gory
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/jan-dlugosz-z-niedzielska
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/jan-zizka
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/konrad-vii-the-white
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/kuno-von-lichtenstein
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/marcin-of-wrocimowice
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/marquard-von-salzbach
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/mikolaj-traba
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/siemowit-iv
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/sigismund-korybut
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/stanislaus-of-szczepanow
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/ulrich-von-jungingen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/vytautas
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/werner-von-tettingen
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/wladyslaw-ii-jagiello
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/zawisza-the-black
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/zbigniew-olesnicki
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+  - type: depicts_person
+    to: person/zyndram-of-maszkowice
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q2636368
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Jan_Matejko%2C_Bitwa_pod_Grunwaldem.jpg/1280px-Jan_Matejko%2C_Bitwa_pod_Grunwaldem.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jan_Matejko,_Bitwa_pod_Grunwaldem.jpg
+    license: Public domain
+    credit: Jan Matejko
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q2636368
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q2636368
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q2636368
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q2636368
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q2636368
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q2636368

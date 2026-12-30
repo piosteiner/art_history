@@ -1,0 +1,75 @@
+public_id: 143612
+title_lang: nl
+title: Morgenrit langs het strand
+names:
+  - lang: en
+    role: original
+    text: Morning Ride along the Beach
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13099109
+  - lang: en
+    role: original
+    text: Morning Ride on the Beach
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13099109
+  - lang: fr
+    role: translation
+    text: Chevauchée matinale sur la plage
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13099109
+  - lang: de
+    role: translation
+    text: Morgenausritt am Strand
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q13099109
+creator: anton-mauve
+created: 1876
+materials: [canvas, oil paint]
+dimensions: [43.7, 68.6]
+institution: rijksmuseum
+inventory_number: SK-A-3602
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-3602
+wikidata_id: Q13099109
+metadata:
+  sources: [Wikidata Q13099109 (retrieved 2026-12-29)]
+relationships:
+  - type: created_in
+    to: place/netherlands
+    sources:
+      - accessed: 2026-12-29
+        property: P1071
+        wikidata: Q13099109
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Anton_Mauve_-_Morgenrit_langs_het_strand.jpg/1280px-Anton_Mauve_-_Morgenrit_langs_het_strand.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Anton_Mauve_-_Morgenrit_langs_het_strand.jpg
+    license: Public domain
+    credit: Anton Mauve
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q13099109
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q13099109
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q13099109
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q13099109
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q13099109
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q13099109

@@ -1,0 +1,60 @@
+public_id: 144907
+title_lang: es
+title: Paisaje tropical
+names:
+  - lang: fr
+    role: translation
+    text: Paysage tropical
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20202154
+  - lang: de
+    role: translation
+    text: Tropische Landschaft
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20202154
+  - lang: en
+    role: translation
+    text: Tropical Landscape
+creator: frederic-edwin-church
+created: 1850s
+created_span: uncertain
+materials: [oil paint, canvas]
+dimensions: [28, 41.3]
+institution: thyssen-bornemisza-museum
+inventory_number: (CTB.1990.5)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/978
+wikidata_id: Q20202154
+metadata:
+  sources: [Wikidata Q20202154 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Frederic_Edwin_Church_-_Tropical_Landscape.jpg/1280px-Frederic_Edwin_Church_-_Tropical_Landscape.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Tropical_Landscape.jpg
+    license: Public domain
+    credit: Frederic Edwin Church
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20202154
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20202154
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20202154
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20202154
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20202154
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20202154

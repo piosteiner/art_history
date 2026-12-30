@@ -1,0 +1,80 @@
+public_id: 143642
+title_lang: nl
+title: Portret van een Afrikaanse man (Christophle le More?)
+names:
+  - lang: en
+    role: original
+    text: Portrait of an African Man (Christophle le More?)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341588
+  - text: Christophle le More
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341588
+  - text: Christofle le More
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341588
+  - lang: fr
+    role: translation
+    text: Portrait d'un homme africain
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341588
+  - lang: de
+    role: translation
+    text: Porträt eines afrikanischen Mannes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341588
+  - lang: es
+    role: translation
+    text: Retrato de un africano
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341588
+creator: jan-mostaert
+created: 1525/1530
+created_label: c. 1520s
+created_span: uncertain
+materials: [oil paint, oak panel]
+dimensions: [30.8, 21.2]
+institution: rijksmuseum
+inventory_number: SK-A-4986
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-4986
+wikidata_id: Q17341588
+metadata:
+  sources: [Wikidata Q17341588 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/African_man_portrait_Mostaert.jpg/1280px-African_man_portrait_Mostaert.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:African_man_portrait_Mostaert.jpg
+    license: Public domain
+    credit: Jan Mostaert
+identifiers:
+  gnd: 7550633-6
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17341588
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17341588
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17341588
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17341588
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17341588
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17341588

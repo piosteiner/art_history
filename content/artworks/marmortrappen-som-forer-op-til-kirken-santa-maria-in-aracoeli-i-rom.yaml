@@ -1,0 +1,81 @@
+public_id: 144064
+title_lang: da
+title: Marmortrappen, som fører op til kirken Santa Maria in Aracoeli i Rom
+names:
+  - lang: en
+    role: original
+    text: The Marble Steps leading up to the Church of Santa Maria in Aracoeli in Rome
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7750274
+  - lang: en
+    role: original
+    text: The Marble Steps Leading to the Church of Santa Maria in Aracoeli in Rome
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7750274
+  - lang: nl
+    role: translation
+    text: Marmeren trappen die naar de kerk Santa Maria in Aracoeli in Rome voeren
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7750274
+  - lang: fr
+    role: translation
+    text: L'église Santa Maria in Aracoeli à Rome
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7750274
+  - lang: it
+    role: translation
+    text: Gradini in marmo che conducono alla Basilica di Santa Maria in Aracoeli a Roma
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q7750274
+creator: christoffer-wilhelm-eckersberg
+created: 1814
+materials: [oil paint, canvas]
+dimensions: [32.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS1621
+web_url: https://collection.smk.dk/#/en/detail/KMS1621
+wikidata_id: Q7750274
+metadata:
+  sources: [Wikidata Q7750274 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/santa-maria-in-aracoeli
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q7750274
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Eckersberg_Marmortrappen_som_f%C3%B8rer_op_til_S._Maria_in_Aracoeli_1816.jpg/1280px-Eckersberg_Marmortrappen_som_f%C3%B8rer_op_til_S._Maria_in_Aracoeli_1816.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Eckersberg_Marmortrappen_som_f%C3%B8rer_op_til_S._Maria_in_Aracoeli_1816.jpg
+    license: Public domain
+    credit: Christoffer Wilhelm Eckersberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q7750274
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q7750274
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q7750274
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q7750274
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q7750274
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q7750274

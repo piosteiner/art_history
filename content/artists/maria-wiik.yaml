@@ -1,0 +1,18 @@
+public_id: 144507
+name: Maria Wiik
+given_name: Maria
+family_name: Wiik
+birth: 1853-08-03
+death: 1928-06-19
+wikidata_id: Q4110933
+metadata:
+  sources: [Wikidata Q4110933 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q4110933
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q4110933

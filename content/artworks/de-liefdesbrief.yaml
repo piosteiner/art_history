@@ -1,0 +1,101 @@
+public_id: 143549
+title_lang: nl
+title: De liefdesbrief
+names:
+  - lang: en
+    role: original
+    text: The Love Letter
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q735061
+  - lang: fr
+    role: translation
+    text: La Lettre d'amour
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q735061
+  - lang: de
+    role: translation
+    text: Der Liebesbrief
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q735061
+  - lang: it
+    role: translation
+    text: Lettera d'amore
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q735061
+  - lang: es
+    role: translation
+    text: La carta
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q735061
+  - lang: ja
+    role: translation
+    text: 恋文
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q735061
+  - lang: zh
+    role: translation
+    text: 情书 (维米尔)
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q735061
+  - lang: ru
+    role: translation
+    text: Любовное письмо
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q735061
+creator: johannes-vermeer
+created: 1668
+materials: [oil paint, canvas]
+dimensions: [44, 38.5]
+institution: rijksmuseum
+inventory_number: SK-A-1595
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-1595
+wikidata_id: Q735061
+metadata:
+  sources: [Wikidata Q735061 (retrieved 2026-12-29)]
+relationships:
+  - type: associated_with
+    to: movement/dutch-golden-age-painting
+    sources:
+      - accessed: 2026-12-29
+        property: P135
+        wikidata: Q735061
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Johannes_Vermeer_-_%27De_liefdesbrief%27_-_Google_Art_Project.jpg/1280px-Johannes_Vermeer_-_%27De_liefdesbrief%27_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_%27De_liefdesbrief%27_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Johannes Vermeer
+identifiers:
+  viaf: "281629076"
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q735061
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q735061
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q735061
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q735061
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q735061
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q735061

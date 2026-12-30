@@ -1,0 +1,90 @@
+public_id: 144924
+title_lang: es
+title: Vista de Naarden
+names:
+  - lang: en
+    role: original
+    text: View of Naarden and the church of Muiderberg
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18686202
+  - lang: nl
+    role: translation
+    text: Gezicht op Naarden en de kerk te Muiderberg
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18686202
+  - lang: fr
+    role: translation
+    text: Vue de Naarden et l'église de Muiderberg
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18686202
+  - lang: de
+    role: translation
+    text: Ansicht von Naarden und die Kirche von Muiderberg
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18686202
+  - lang: ru
+    role: translation
+    text: Вид на Нарден
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q18686202
+  - lang: en
+    role: translation
+    text: View of Naarden
+creator: jacob-van-ruisdael
+created: 1647
+materials: [oil paint, panel]
+dimensions: [34.8, 67]
+institution: thyssen-bornemisza-museum
+inventory_number: 354 (1930.99)
+web_url: http://www.museothyssen.org/en/thyssen/ficha_obra/198
+wikidata_id: Q18686202
+metadata:
+  sources: [Wikidata Q18686202 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/kerk-aan-zee
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18686202
+  - type: depicts
+    to: place/naarden
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q18686202
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Jacob_Isaacksz._van_Ruisdael_-_View_of_Naarden_-_Google_Art_Project.jpg/1280px-Jacob_Isaacksz._van_Ruisdael_-_View_of_Naarden_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Jacob_Isaacksz._van_Ruisdael_-_View_of_Naarden_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Jacob van Ruisdael
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q18686202
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q18686202
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q18686202
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q18686202
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q18686202
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q18686202

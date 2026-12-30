@@ -1,0 +1,33 @@
+public_id: 143954
+title_lang: en
+title: Saint Jerome
+created: c. 1510
+created_span: uncertain
+institution: rijksmuseum
+inventory_number: RP-P-OB-1517
+web_url: https://www.rijksmuseum.nl/nl/collectie/RP-P-OB-1517
+wikidata_id: Q102947611
+metadata:
+  sources: [Wikidata Q102947611 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Boetvaardige_Heilige_Hi%C3%ABronymus%2C_RP-P-OB-1517.jpg/1280px-Boetvaardige_Heilige_Hi%C3%ABronymus%2C_RP-P-OB-1517.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Boetvaardige_Heilige_Hi%C3%ABronymus,_RP-P-OB-1517.jpg
+    license: CC0
+    credit: School of Albrecht Dürer
+numbers:
+  - number: 1949,0411.4975
+    institution: british-museum
+    label: inventory number
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q102947611
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q102947611
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q102947611

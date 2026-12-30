@@ -1,0 +1,21 @@
+public_id: 144946
+name: Oswald of Northumbria
+kind: person
+birth: c. 604
+death: 642-08-08
+wikidata_id: Q336016
+metadata:
+  sources: [Wikidata Q336016 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q336016
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q336016
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q336016

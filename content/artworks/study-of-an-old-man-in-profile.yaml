@@ -1,0 +1,53 @@
+public_id: 144250
+title_lang: da
+title: Studie af et oldingehoved i profil
+names:
+  - lang: nl
+    role: translation
+    text: Tronie van een oude man
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20397433
+  - lang: en
+    role: translation
+    text: Study of an Old Man in Profile
+creator: rembrandt
+created: 1630
+materials: [oil paint, panel]
+dimensions: [19.5, 16]
+institution: statens-museum-for-kunst
+inventory_number: KMS1636
+web_url: https://collection.smk.dk/#/en/detail/KMS1636
+wikidata_id: Q20397433
+metadata:
+  sources: [Wikidata Q20397433 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Rembrandt_van_Rijn_-_Study_of_an_Old_Man_in_Profile_-_Google_Art_Project.jpg/1280px-Rembrandt_van_Rijn_-_Study_of_an_Old_Man_in_Profile_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Study_of_an_Old_Man_in_Profile_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Rembrandt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20397433
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20397433
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20397433
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20397433
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20397433
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20397433

@@ -1,0 +1,18 @@
+public_id: 144839
+name: Thomas Cole
+given_name: Thomas
+family_name: Cole
+birth: 1801-02-01
+death: 1848-02-11
+wikidata_id: Q334001
+metadata:
+  sources: [Wikidata Q334001 (retrieved 2026-12-29)]
+sources:
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q334001
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q334001

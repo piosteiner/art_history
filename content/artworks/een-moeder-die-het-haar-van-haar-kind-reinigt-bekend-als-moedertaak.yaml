@@ -1,0 +1,84 @@
+public_id: 143623
+title_lang: nl
+title: Een moeder die het haar van haar kind reinigt, bekend als ‘Moedertaak’
+names:
+  - lang: en
+    role: original
+    text: A Mother Delousing her Child’s Hair, Known as ‘A Mother’s Duty’
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341997
+  - text: Mother Combing her Child's Hair
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341997
+  - text: Woman delousing a child's hair
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341997
+  - lang: en
+    role: original
+    text: A Mother's Duty
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341997
+  - lang: fr
+    role: translation
+    text: Le Devoir d'une mère
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341997
+  - lang: de
+    role: translation
+    text: Mutterpflichten
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341997
+  - lang: es
+    role: translation
+    text: Madre despiojando a su hija, conocido como El deber de una madre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17341997
+creator: pieter-de-hooch
+created: 1660/1661
+created_label: c. 1660s
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [52.5, 61]
+institution: rijksmuseum
+inventory_number: SK-C-149
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-149
+wikidata_id: Q17341997
+metadata:
+  sources: [Wikidata Q17341997 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Een_moeder_die_het_haar_van_haar_kind_reinigt%2C_bekend_als_%E2%80%98Moedertaak%E2%80%99_Rijksmuseum_SK-C-149.jpeg/1280px-Een_moeder_die_het_haar_van_haar_kind_reinigt%2C_bekend_als_%E2%80%98Moedertaak%E2%80%99_Rijksmuseum_SK-C-149.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Een_moeder_die_het_haar_van_haar_kind_reinigt,_bekend_als_%E2%80%98Moedertaak%E2%80%99_Rijksmuseum_SK-C-149.jpeg
+    license: Public domain
+    credit: Pieter de Hooch
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17341997
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17341997
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17341997
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17341997
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17341997
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17341997

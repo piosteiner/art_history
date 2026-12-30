@@ -1,0 +1,21 @@
+public_id: 144061
+name: Saint Bavo
+kind: person
+birth: 589
+death: 654-10-01
+wikidata_id: Q457903
+metadata:
+  sources: [Wikidata Q457903 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q457903
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q457903
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q457903

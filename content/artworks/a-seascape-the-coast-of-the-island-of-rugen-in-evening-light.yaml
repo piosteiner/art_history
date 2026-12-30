@@ -1,0 +1,60 @@
+public_id: 144071
+title_lang: da
+title: Et søstykke. Kysterne af Rügen set i aftenrøden efter en stormfuld dag
+names:
+  - lang: de
+    role: translation
+    text: Seestück. Die Küste der Inel Rügen im Abendlicht
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q20428378
+  - lang: en
+    role: translation
+    text: A Seascape. The coast of the Island of Rügen in Evening Light
+creator: johan-christian-dahl
+created: 1818
+materials: [oil paint, canvas]
+dimensions: [37, 58.5]
+institution: statens-museum-for-kunst
+inventory_number: KMS6852
+web_url: https://collection.smk.dk/#/en/detail/KMS6852
+wikidata_id: Q20428378
+metadata:
+  sources: [Wikidata Q20428378 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/baltic-sea
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q20428378
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/JC_Dahl%2C_Et_s%C3%B8stykke_Kysterne_af_R%C3%BCgen_set_i_aftenr%C3%B8den_efter_en_stormfuld_dag%2C_1818%2C_KMS6852%2C_Statens_Museum_for_Kunst.jpg/1280px-JC_Dahl%2C_Et_s%C3%B8stykke_Kysterne_af_R%C3%BCgen_set_i_aftenr%C3%B8den_efter_en_stormfuld_dag%2C_1818%2C_KMS6852%2C_Statens_Museum_for_Kunst.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:JC_Dahl,_Et_s%C3%B8stykke_Kysterne_af_R%C3%BCgen_set_i_aftenr%C3%B8den_efter_en_stormfuld_dag,_1818,_KMS6852,_Statens_Museum_for_Kunst.jpg
+    license: Public domain
+    credit: Johan Christian Dahl
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q20428378
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q20428378
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q20428378
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q20428378
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q20428378
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q20428378

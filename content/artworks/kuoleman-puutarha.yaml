@@ -1,0 +1,92 @@
+public_id: 144469
+title_lang: fi
+title: Kuoleman puutarha
+names:
+  - lang: en
+    role: original
+    text: The Garden of Death
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1659383
+  - lang: sv
+    role: original
+    text: Dödens trädgård
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1659383
+  - lang: fr
+    role: translation
+    text: Le Jardin de la mort
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1659383
+  - lang: de
+    role: translation
+    text: Im Garten des Todes
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1659383
+  - lang: it
+    role: translation
+    text: Il giardino della morte
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1659383
+  - lang: es
+    role: translation
+    text: El jardín de la muerte
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1659383
+  - lang: zh
+    role: translation
+    text: 死神花园
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1659383
+  - lang: ru
+    role: translation
+    text: Сад смерти
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q1659383
+creator: hugo-simberg
+created: 1896
+materials: [oil paint, canvas]
+dimensions: [15.8, 17.5]
+institution: finnish-national-gallery
+inventory_number: A II 968:16
+web_url: http://kokoelmat.fng.fi/app?si=A+II+968%3A16
+wikidata_id: Q1659383
+metadata:
+  sources: [Wikidata Q1659383 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Hugo_Simberg_-_The_Garden_of_Death_-_Google_Art_Project.jpg/1280px-Hugo_Simberg_-_The_Garden_of_Death_-_Google_Art_Project.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Hugo_Simberg_-_The_Garden_of_Death_-_Google_Art_Project.jpg
+    license: Public domain
+    credit: Hugo Simberg
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q1659383
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q1659383
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q1659383
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q1659383
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q1659383
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q1659383

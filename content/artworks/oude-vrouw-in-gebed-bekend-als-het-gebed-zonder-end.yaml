@@ -1,0 +1,79 @@
+public_id: 143816
+title_lang: nl
+title: Oude vrouw in gebed, bekend als ‘Het gebed zonder end’
+names:
+  - lang: en
+    role: original
+    text: Old Woman Saying Grace, Known as ‘The Prayer without End’
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342882
+  - text: The Prayer without End
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342882
+  - lang: fr
+    role: translation
+    text: Vieille Femme en prière, connu sous le nom «La Prière sans fin»
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342882
+  - lang: es
+    role: translation
+    text: El benedícite
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342882
+  - lang: ru
+    role: translation
+    text: Бесконечная молитва
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17342882
+creator: nicolaes-maes
+created: 1656
+materials: [canvas, oil paint]
+dimensions: [134, 113]
+institution: rijksmuseum
+inventory_number: SK-C-535
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-C-535
+wikidata_id: Q17342882
+metadata:
+  sources: [Wikidata Q17342882 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: artwork/yablonska-bread
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17342882
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Oude_vrouw_in_gebed%2C_bekend_als_%E2%80%98Het_gebed_zonder_end%E2%80%99_Rijksmuseum_SK-C-535.jpeg/1280px-Oude_vrouw_in_gebed%2C_bekend_als_%E2%80%98Het_gebed_zonder_end%E2%80%99_Rijksmuseum_SK-C-535.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Oude_vrouw_in_gebed,_bekend_als_%E2%80%98Het_gebed_zonder_end%E2%80%99_Rijksmuseum_SK-C-535.jpeg
+    license: Public domain
+    credit: Nicolaes Maes
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17342882
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q17342882
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17342882
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17342882
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17342882
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17342882

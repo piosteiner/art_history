@@ -1,0 +1,59 @@
+public_id: 143772
+title_lang: nl
+title: Gezicht op Ankara
+names:
+  - lang: en
+    role: original
+    text: View of Ankara
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17327177
+  - lang: tr
+    role: original
+    text: Ankara Manzarası
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q17327177
+created: 18th century
+created_span: uncertain
+materials: [canvas, oil paint]
+dimensions: [117, 198]
+institution: rijksmuseum
+inventory_number: SK-A-2055
+web_url: https://www.rijksmuseum.nl/nl/collectie/SK-A-2055
+wikidata_id: Q17327177
+metadata:
+  sources: [Wikidata Q17327177 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts
+    to: place/ankara
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q17327177
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Gezicht_op_Ankara_Rijksmuseum_SK-A-2055.jpeg/1280px-Gezicht_op_Ankara_Rijksmuseum_SK-A-2055.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Gezicht_op_Ankara_Rijksmuseum_SK-A-2055.jpeg
+    license: Public domain
+    credit: Anonymous
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q17327177
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q17327177
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q17327177
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q17327177
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q17327177

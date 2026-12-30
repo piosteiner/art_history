@@ -1,0 +1,57 @@
+public_id: 145095
+title_lang: de
+title: Selbstbildnis
+names:
+  - lang: en
+    role: original
+    text: Self-Portrait
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q130379719
+creator: eugenie-bandell
+created: 1894
+materials: [oil paint, cardboard]
+dimensions: [46.5, 38.7]
+institution: stadelsches-kunstinstitut
+inventory_number: "2057"
+web_url: https://sammlung.staedelmuseum.de/de/werk/selbstbildnis-40
+wikidata_id: Q130379719
+metadata:
+  sources: [Wikidata Q130379719 (retrieved 2026-12-29)]
+relationships:
+  - type: depicts_person
+    to: artist/eugenie-bandell
+    sources:
+      - accessed: 2026-12-29
+        property: P180
+        wikidata: Q130379719
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Eugenie_Bandell%2C_Selbstbildnis%2C_1894%2C_St%C3%A4del.png/1280px-Eugenie_Bandell%2C_Selbstbildnis%2C_1894%2C_St%C3%A4del.png
+    source_url: https://commons.wikimedia.org/wiki/File:Eugenie_Bandell,_Selbstbildnis,_1894,_St%C3%A4del.png
+    license: Public domain
+    credit: Eugenie Bandell
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q130379719
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q130379719
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q130379719
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q130379719
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q130379719
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q130379719

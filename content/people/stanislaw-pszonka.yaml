@@ -1,0 +1,23 @@
+public_id: 144682
+name: Stanisław Pszonka
+given_name: Stanisław
+family_name: Pszonka
+kind: person
+birth: c. 1511
+death: 1580
+wikidata_id: Q9342885
+metadata:
+  sources: [Wikidata Q9342885 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q9342885
+  birth:
+    - accessed: 2026-12-29
+      property: P569
+      wikidata: Q9342885
+  death:
+    - accessed: 2026-12-29
+      property: P570
+      wikidata: Q9342885

@@ -1,0 +1,67 @@
+public_id: 145015
+title_lang: de
+title: Paulus und Barnabas werden in Lystra als Götter verehrt
+names:
+  - lang: en
+    role: original
+    text: Sts. Paul and Barnabas in Lystra
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25415640
+  - text: Paul and Barnabas at Lystra
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25415640
+  - lang: en
+    role: original
+    text: Paul and Barnabas are worshiped as gods in Lystra
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25415640
+  - lang: fr
+    role: translation
+    text: Paul et Barnabé à Lystre
+    sources:
+      - accessed: 2026-12-29
+        wikidata: Q25415640
+creator: adriaen-van-stalbemt
+created: 17th century
+created_span: uncertain
+materials: [oil paint, copper]
+dimensions: [33, 45]
+institution: stadelsches-kunstinstitut
+inventory_number: "884"
+web_url: https://sammlung.staedelmuseum.de/en/work/sts-paul-and-barnabas-in-lystra
+wikidata_id: Q25415640
+metadata:
+  sources: [Wikidata Q25415640 (retrieved 2026-12-29)]
+images:
+  - url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Paul_and_Barnabas_at_Lystra_Adriaen_van_Stalbemt.jpeg/1280px-Paul_and_Barnabas_at_Lystra_Adriaen_van_Stalbemt.jpeg
+    source_url: https://commons.wikimedia.org/wiki/File:Paul_and_Barnabas_at_Lystra_Adriaen_van_Stalbemt.jpeg
+    license: Public domain
+    credit: Adriaen van Stalbemt
+sources:
+  created:
+    - accessed: 2026-12-29
+      property: P571
+      wikidata: Q25415640
+  creator:
+    - accessed: 2026-12-29
+      property: P170
+      wikidata: Q25415640
+  materials:
+    - accessed: 2026-12-29
+      property: P186
+      wikidata: Q25415640
+  dimensions:
+    - accessed: 2026-12-29
+      property: P2048
+      wikidata: Q25415640
+  institution:
+    - accessed: 2026-12-29
+      property: P195
+      wikidata: Q25415640
+  inventory_number:
+    - accessed: 2026-12-29
+      property: P217
+      wikidata: Q25415640

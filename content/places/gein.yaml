@@ -1,0 +1,16 @@
+public_id: 143829
+name: Gein
+kind: natural
+location: [5.00778, 52.29361]
+wikidata_id: Q2188006
+metadata:
+  sources: [Wikidata Q2188006 (retrieved 2026-12-29)]
+sources:
+  kind:
+    - accessed: 2026-12-29
+      property: P31
+      wikidata: Q2188006
+  location:
+    - accessed: 2026-12-29
+      property: P625
+      wikidata: Q2188006
