@@ -4,6 +4,15 @@ Format: date — what — why — how to revert.
 
 ## 2026-12-30
 
+### Lists only where they are needed (step 2, site)
+- **What:** the start map loads the seven whole lists only when a picker shows everything or "by chosen artists", or
+  when a picker is opened; otherwise only the chosen entries' rows from `/v1/rows` (pickers show "N of total" from its
+  `totals`; opening one loads the lists and reopens it). The network view no longer loads the whole artwork list for
+  the works' creators — it asks `/v1/rows` for the works it shows (`frontend/src/views/explore.ts`, `picker.ts`,
+  `views/graph.ts`, `api.ts` `getRows`).
+- **Why:** a curated start view cost ≈ 37 requests and 3 MB, thousands of times a day by the scraper.
+- **Revert:** revert the commit (the site then loads every list again; `/v1/rows` can stay).
+
 ### Lists only where they are needed: API `GET /v1/rows` (step 1, backend)
 - **What:** `GET /v1/rows?refs=type/slug,…` (≤ 300) — the stored list rows of just those entries, by plural, and every
   list's length (`src/routes/entities.js`; `backend/docs/api.md`; e2e in `incremental.spec.js`). Step 2 = the site using

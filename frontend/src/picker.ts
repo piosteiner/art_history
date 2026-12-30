@@ -13,6 +13,9 @@ export interface PickerGroup {
   entries: Entry[];
   /** Layers: what "Auto" picks, in words ("linked to the map") — the button's title and the summary. */
   autoLabel?: string;
+  /** `entries` are only the chosen ones (the page loads whole lists only when needed, 2026-12-30): the list's real
+   *  length, and for a layer how many "Auto" picks. Opening a panel asks for the whole lists (`onNeedLists`). */
+  partial?: { total: number; autoCount?: () => number };
 }
 
 interface View {
@@ -33,7 +36,10 @@ export function mountPickers(
   onChange: (sel: Selection) => void,
   /** Layers in "Auto": whether the page has picked this entry (asked again on refresh()). */
   auto: (layer: Key, slug: string) => boolean = () => false,
+  /** Groups with `partial` entries: a panel was opened — load the whole lists (the page mounts the pickers again). */
+  onNeedLists?: (group: Key) => void,
 ) {
+  const partial = groups.some((g) => g.partial);
   let sel: Selection = structuredClone(initial);
   const byGroup = new Map(groups.map((g) => [g.group, g]));
   const views = new Map<Key, View>(groups.map((g) => {
@@ -142,7 +148,8 @@ export function mountPickers(
     for (const g of groups) {
       const d = detailsOf(g.group);
       const p = sel[g.group];
-      d.querySelector('.pick-count')!.textContent = countLabel(p, g.entries.length, p.mode === 'auto' ? g.entries.filter((e) => auto(g.group, e.slug)).length : 0);
+      const autoCount = p.mode !== 'auto' ? 0 : g.partial?.autoCount ? g.partial.autoCount() : g.entries.filter((e) => auto(g.group, e.slug)).length;
+      d.querySelector('.pick-count')!.textContent = countLabel(p, g.partial?.total ?? g.entries.length, autoCount);
       d.classList.toggle('pick-filtered', p.mode !== 'all' && p.mode !== 'auto');
       d.querySelector<HTMLElement>('.pick-auto')?.toggleAttribute('hidden', p.mode !== 'auto');
     }
@@ -154,6 +161,7 @@ export function mountPickers(
   function normalize(g: Key, p: Pick): Pick {
     if (p.mode !== 'some') return p;
     if (!p.slugs.length) return { mode: 'none' };
+    if (byGroup.get(g)!.partial) return p; // only the chosen entries are known: every one of them ticked is not "all"
     const all = byGroup.get(g)!.entries;
     return all.length && all.every((e) => p.slugs.includes(e.slug)) ? { mode: 'all' } : p;
   }
@@ -273,6 +281,12 @@ export function mountPickers(
     const opened = e.target as HTMLDetailsElement;
     if (!opened.open) return;
     root.querySelectorAll<HTMLDetailsElement>('details.pick[open]').forEach((d) => d !== opened && (d.open = false));
+    if (partial && onNeedLists) {
+      // the whole lists first: the page mounts the pickers again with them and opens this panel
+      opened.querySelector('.pick-info')!.textContent = 'Loading the list…';
+      onNeedLists(opened.dataset.group as Key);
+      return;
+    }
     renderList(opened.dataset.group as Key);
     opened.querySelector<HTMLInputElement>('.pick-search')!.focus({ preventScroll: true });
   }, true);
@@ -288,6 +302,11 @@ export function mountPickers(
   if (JSON.stringify(sel) !== before) queueMicrotask(() => onChange(sel));
   return {
     destroy: () => document.removeEventListener('click', outside),
+    /** Open a group's panel (after the pickers were mounted again with the whole lists). */
+    open(g: Key) {
+      const d = byGroup.has(g) ? detailsOf(g) : null;
+      if (d) d.open = true;
+    },
     /** What "Auto" picks has changed (other picks, the time window): ticks and counts again. */
     refresh() {
       syncSummaries();

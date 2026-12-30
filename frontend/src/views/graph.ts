@@ -10,7 +10,7 @@ import { forceCollide, forceLink, forceManyBody, forceSimulation, forceX, forceY
 import { select } from 'd3-selection';
 import { reducedMotion } from '../theme';
 import { zoom, zoomIdentity, type ZoomBehavior } from 'd3-zoom';
-import { getArrangement, getGraph, getVocabulary, listAll, PLURAL, saveArrangement, type ArrangementState } from '../api';
+import { getArrangement, getGraph, getRows, getVocabulary, PLURAL, saveArrangement, type ArrangementState } from '../api';
 import { escape, href, html, impliedEnd, link, previewImg, render, TYPE_LABEL } from '../html';
 import type { Category, GraphEdge, GraphNode, Plural } from '../types';
 import { bundle, familyKind, mergeEdges, provenanceChains, pruneProvenance, sharedParentSiblings } from '../graph-group';
@@ -111,12 +111,13 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
     .then(async (vocab) => {
       const cats = chosenCats ?? defaultCats;
       const types = cats.length !== GRAPH_CATEGORIES.length ? vocab.filter((v) => cats.includes(v.category)).map((v) => v.code) : undefined;
-      // each work's artist, for bundling works whose artist the network doesn't reach (the list the search uses too)
+      // each work's artist, for bundling works whose artist the network doesn't reach — asked for the works in the
+      // network only (2026-12-30: it was every artwork's list row on each network page)
       // the whole family tree, whatever the steps (owner 2026-11-23: "the family tree is always good to show") — the
       // family links alone, four generations out, around a person or an artist
       const familyTypes = vocab.filter((v) => v.category === 'family').map((v) => v.code);
       const withFamily = cats.includes('family') && ['people', 'artists'].includes(plural) && familyTypes.length > 0;
-      const [g, works, fam, arrangement] = await Promise.all([getGraph(plural, slug, depth, types), listAll('artworks').catch(() => null),
+      const [g, fam, arrangement] = await Promise.all([getGraph(plural, slug, depth, types),
         withFamily ? getGraph(plural, slug, 4, familyTypes).catch(() => null) : null,
         arrCode ? getArrangement(arrCode).catch(() => null) : null,
         ...expanded.map((id) => stepOf(id, types).catch(() => null))]);
@@ -125,7 +126,8 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
       if (arrangement && arrangement.root === g.root) shared = arrangement.state;
       else sharedMissing = !!arrCode;
       creators.clear();
-      for (const w of works?.data ?? []) if (w.creator) creators.set(`artwork/${w.slug}`, { id: `artist/${w.creator.slug}`, name: w.creator.name });
+      await addCreators([...g.nodes, ...(fam?.nodes ?? []), ...[...steps.values()].flatMap((st) => st.nodes)]);
+      if (!current()) return;
       const redraw = () => {
         stop?.();
         stop = draw(g.root, g.nodes, g.edges, g.truncated, depth, cats, redraw, fam, types);
@@ -135,11 +137,20 @@ export function graph(main: HTMLElement, plural: Plural | undefined, slug: strin
     .catch((err) => current() && showError(main, err));
 
   /** one entry's own next step: its links one step out (as if it were the centre — a collector's works too) */
+  /** The main creators of the network's works not known yet (list rows of those works only, ≤ 300 a request). */
+  async function addCreators(nodes: { id: string }[]) {
+    const refs = [...new Set(nodes.map((n) => n.id))].filter((id) => id.startsWith('artwork/') && !creators.has(id));
+    for (let k = 0; k < refs.length; k += 300) {
+      const r = await getRows(refs.slice(k, k + 300)).catch(() => null);
+      for (const w of r?.data.artworks ?? []) if (w.creator) creators.set(`artwork/${w.slug}`, { id: `artist/${w.creator.slug}`, name: w.creator.name });
+    }
+  }
   async function stepOf(id: string, types: string[] | undefined) {
     const i = id.indexOf('/');
     const type = id.slice(0, i) as keyof typeof PLURAL;
     if (!PLURAL[type]) return;
     const s = await getGraph(PLURAL[type], id.slice(i + 1), 1, types);
+    await addCreators(s.nodes);
     const w = pruneProvenance(s.root, s.nodes, s.edges.filter((e) => s.nodes.some((n) => n.id === e.source) && s.nodes.some((n) => n.id === e.target)), 1);
     steps.set(id, { ...w, truncated: s.truncated });
   }

@@ -10,7 +10,7 @@
 // The home page (/) shows curated views (/v1/featured, edited in the admin panel): the first one, others at
 // /?featured=<slug>, everything at /?all. A view is a saved URL query; changing the picks or the window makes it your own.
 import { ask } from '../dialog';
-import { createSetWith, deleteMyView, getClusters, getGraph, getEntityMap, getEventsMap, getFeatured, getMyViews, getPlacesMap, getPresence, getPreviews, getProvenances, getSet, getSites, getView, listAll, PLURAL, previewDescription, saveMyView, updateMyView, type MyView, type StudyItem, type StudySet } from '../api';
+import { createSetWith, deleteMyView, getClusters, getGraph, getEntityMap, getEventsMap, getFeatured, getMyViews, getPlacesMap, getPresence, getPreviews, getProvenances, getRows, getSet, getSites, getView, listAll, PLURAL, previewDescription, saveMyView, updateMyView, type MyView, type StudyItem, type StudySet } from '../api';
 import { account } from '../account';
 import { wireTextLinks } from '../glossary';
 import { entries } from '../catalog';
@@ -26,7 +26,7 @@ import {
 import { fit, overlaps } from '../map-core';
 import { mountPickers, type PickerGroup } from '../picker';
 import { replaceQuery } from '../router';
-import { ALL, chosen, GROUPS, includes, isGroup, LAYERS, layerIncludes, parseSelection, writeSelection, type Selection } from '../selection';
+import { ALL, chosen, GROUPS, includes, isGroup, LAYERS, layerIncludes, parseSelection, writeSelection, type Key, type Selection } from '../selection';
 import { navigate } from '../router';
 import { reducedMotion } from '../theme';
 import { renderTimeline, type TimelineRow } from '../timeline';
@@ -858,14 +858,42 @@ function start(main: HTMLElement, params: URLSearchParams, curated: Curated | nu
   const fates = new Map<string, string>();
   const gone = (type: EntityType, slug: string) => type === 'artwork' && !!fates.get(slug) && fates.get(slug) !== 'partly_destroyed';
 
-  function loadLists() {
-    return Promise.all([
-      listAll('artists'), listAll('artworks'), listAll('movements'), listAll('polities'), listAll('people'),
-      listAll('institutions'), listAll('events'),
-    ]).then(([artists, artworks, movements, polities, people, institutions, events]) => ({
-      artists: artists.data, artworks: artworks.data, movements: movements.data, polities: polities.data, people: people.data,
-      institutions: institutions.data, events: events.data,
-    }));
+  // The whole lists only where they are needed (2026-12-30 — every view loaded all seven, ≈ 37 requests and 3 MB, and a
+  // scraper loading the start map thousands of times a day made that the server's main load): a picker showing
+  // everything or "by chosen artists" needs them, and so does choosing (a picker opened). Otherwise every use filters by
+  // the selection, so the chosen entries' own rows give the same timeline, museums, events and crossed paths.
+  const needsAll = (s: Selection) => GROUPS.some((g) => s[g].mode === 'all' || s[g].mode === 'by-artists');
+  const chosenRefs = (s: Selection) =>
+    [...GROUPS, ...LAYERS].flatMap((k) => { const p = s[k]; return p.mode === 'some' ? p.slugs.map((slug) => `${k}/${slug}`) : []; });
+  let full = false;        // `lists` hold every entry (else only the chosen ones)
+  let totals: Partial<Record<Plural, number>> = {};
+  function loadLists(all: boolean) {
+    const refs = all ? [] : chosenRefs(sel);
+    if (all || refs.length > 300) {
+      return Promise.all([
+        listAll('artists'), listAll('artworks'), listAll('movements'), listAll('polities'), listAll('people'),
+        listAll('institutions'), listAll('events'),
+      ]).then(([artists, artworks, movements, polities, people, institutions, events]) => ({
+        full: true, artists: artists.data, artworks: artworks.data, movements: movements.data, polities: polities.data, people: people.data,
+        institutions: institutions.data, events: events.data,
+      }));
+    }
+    return getRows(refs).then(({ data: d, totals: t }) => {
+      totals = t;
+      return {
+        full: false, artists: d.artists ?? [], artworks: d.artworks ?? [], movements: d.movements ?? [], polities: d.polities ?? [],
+        people: d.people ?? [], institutions: d.institutions ?? [], events: d.events ?? [],
+      };
+    });
+  }
+  /** The whole lists, once (a picker opened, or the selection now shows everything); then `open` that picker. */
+  let loadingAll: Promise<void> | null = null;
+  function loadAll(open?: Key) {
+    loadingAll ??= loadLists(true).then(useLists).catch((err) => {
+      loadingAll = null;
+      showError(pickersEl, err);
+    });
+    void loadingAll.then(() => { if (open) pickers?.open(open); });
   }
 
   /** The chosen entries' rows on the timeline (and their span, for the events' "auto"). */
@@ -908,41 +936,51 @@ function start(main: HTMLElement, params: URLSearchParams, curated: Curated | nu
   }
 
   let pickers: ReturnType<typeof mountPickers> | undefined;
-  loadLists()
-    .then((l) => {
-      if (!main.contains(timelineEl)) return;
-      lists = l;
-      l.artworks.forEach((a) => {
-        artists.set(a.slug, creatorsOf(a).map((c) => c.slug));
-        if (a.fate) fates.set(a.slug, a.fate);
-      });
-      const redraw = !win && chosen(sel).some((c) => gone(c.type, c.slug)); // drawn before the fates were known
-      artistsReady();
-      if (redraw && sel.artwork.mode !== 'by-artists') updateMap();
-      const groups: PickerGroup[] = [
-        { group: 'artist', plural: 'artists', label: 'Artists', entries: entries('artists', l.artists) },
-        { group: 'artwork', plural: 'artworks', label: 'Artworks', entries: entries('artworks', l.artworks) },
-        { group: 'movement', plural: 'movements', label: 'Movements', entries: entries('movements', l.movements) },
-        { group: 'polity', plural: 'polities', label: 'Polities', entries: entries('polities', l.polities) },
-        { group: 'person', plural: 'people', label: 'People', entries: entries('people', l.people) },
-        // only museums with a place of their own on the map (the sites layer); events with a position
-        { group: 'institution', plural: 'institutions', label: 'Museums', autoLabel: 'the museums linked to what the map shows — holding or having held the works, or where the people stayed — and in a time window only those that existed then',
-          entries: entries('institutions', l.institutions.filter((i) => !sites || sites.features.some((f) => f.properties.type === 'institution' && f.properties.slug === i.slug))) },
-        { group: 'event', plural: 'events', label: 'Events', autoLabel: 'the events that matter to what is chosen — linked to it (concerning it, taken part in, depicted, a step of a work’s provenance; the museums shown) or within the chosen artists’ and people’s lives, movements’ periods and works’ making — and in a time window only those then',
-          entries: entries('events', l.events.filter((e) => !events || events.features.some((f) => f.properties.slug === e.slug))) },
-      ];
-      pickers = mountPickers(pickersEl, groups, sel, (next) => {
-        const entitiesChanged = GROUPS.some((g) => JSON.stringify(next[g]) !== JSON.stringify(sel[g]));
-        sel = next;
-        persist();
-        drawTimeline();
-        if (!entitiesChanged) return drawLayers(); // only museums or events: the map's routes stay
-        colorOf.reset();
-        updateMap();
-      }, (layer, slug) => (layer === 'institution' || layer === 'event') && autoNow[layer].has(slug));
+  /** Lists in (the chosen entries' rows or every entry): the works' artists and fates, the pickers, timeline, layers. */
+  function useLists(l: Awaited<ReturnType<typeof loadLists>>) {
+    if (!main.contains(timelineEl)) return;
+    if (full && !l.full) return; // the whole lists came first
+    lists = l;
+    full = l.full;
+    const partialOf = (plural: Plural, layer?: 'institution' | 'event') => (full ? undefined
+      : { total: totals[plural] ?? 0, autoCount: layer ? () => autoNow[layer].size : undefined });
+    l.artworks.forEach((a) => {
+      artists.set(a.slug, creatorsOf(a).map((c) => c.slug));
+      if (a.fate) fates.set(a.slug, a.fate);
+    });
+    const redraw = !win && chosen(sel).some((c) => gone(c.type, c.slug)); // drawn before the fates were known
+    artistsReady();
+    if (redraw && sel.artwork.mode !== 'by-artists') updateMap();
+    const groups: PickerGroup[] = [
+      { group: 'artist', plural: 'artists', label: 'Artists', entries: entries('artists', l.artists), partial: partialOf('artists') },
+      { group: 'artwork', plural: 'artworks', label: 'Artworks', entries: entries('artworks', l.artworks), partial: partialOf('artworks') },
+      { group: 'movement', plural: 'movements', label: 'Movements', entries: entries('movements', l.movements), partial: partialOf('movements') },
+      { group: 'polity', plural: 'polities', label: 'Polities', entries: entries('polities', l.polities), partial: partialOf('polities') },
+      { group: 'person', plural: 'people', label: 'People', entries: entries('people', l.people), partial: partialOf('people') },
+      // only museums with a place of their own on the map (the sites layer); events with a position
+      { group: 'institution', plural: 'institutions', label: 'Museums', autoLabel: 'the museums linked to what the map shows — holding or having held the works, or where the people stayed — and in a time window only those that existed then',
+        entries: entries('institutions', l.institutions.filter((i) => !sites || sites.features.some((f) => f.properties.type === 'institution' && f.properties.slug === i.slug))),
+        partial: partialOf('institutions', 'institution') },
+      { group: 'event', plural: 'events', label: 'Events', autoLabel: 'the events that matter to what is chosen — linked to it (concerning it, taken part in, depicted, a step of a work’s provenance; the museums shown) or within the chosen artists’ and people’s lives, movements’ periods and works’ making — and in a time window only those then',
+        entries: entries('events', l.events.filter((e) => !events || events.features.some((f) => f.properties.slug === e.slug))),
+        partial: partialOf('events', 'event') },
+    ];
+    pickers?.destroy();
+    pickers = mountPickers(pickersEl, groups, sel, (next) => {
+      const entitiesChanged = GROUPS.some((g) => JSON.stringify(next[g]) !== JSON.stringify(sel[g]));
+      sel = next;
+      persist();
+      if (!full && needsAll(sel)) loadAll(); // "Show everything" before a picker was opened
       drawTimeline();
-      drawLayers(); // the lists know the works' holders and the selection's span
-    })
+      if (!entitiesChanged) return drawLayers(); // only museums or events: the map's routes stay
+      colorOf.reset();
+      updateMap();
+    }, (layer, slug) => (layer === 'institution' || layer === 'event') && autoNow[layer].has(slug), (group) => loadAll(group));
+    drawTimeline();
+    drawLayers(); // the lists know the works' holders and the selection's span
+  }
+  loadLists(needsAll(sel))
+    .then(useLists)
     .catch((err) => {
       showError(pickersEl, err);
       showError(timelineEl, err);
