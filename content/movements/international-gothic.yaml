@@ -12,6 +12,8 @@ relationships:
     to: place/europe
     period: mid 14th century–c. 1425
     sources: ["Getty Art & Architecture Thesaurus, “International Gothic” (AAT 300020786): “developed in the French and Burgundian courts in the mid-14th century and spread widely over western Europe by about 1425”"]
+identifiers:
+  aat: "300020786"
 sources:
   kind:
     - accessed: 2026-10-18

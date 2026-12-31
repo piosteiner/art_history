@@ -17,6 +17,8 @@ relationships:
   - type: active_in
     to: place/japan
     period: 15th century–1868
+identifiers:
+  aat: "300018653"
 sources:
   kind:
     - accessed: 2026-10-28

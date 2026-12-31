@@ -11,6 +11,8 @@ relationships:
     to: place/europe
     period: late 14th century–16th century
     sources: ["Getty Art & Architecture Thesaurus, “Renaissance” (AAT 300021140): “originated in Italy in the late 14th century, spread throughout Europe, and culminated in the 16th century”"]
+identifiers:
+  aat: "300021140"
 sources:
   kind:
     - accessed: 2026-10-18

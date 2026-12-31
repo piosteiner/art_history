@@ -17,6 +17,8 @@ relationships:
   - type: active_in
     to: place/japan
     period: late 11th century–13th century
+identifiers:
+  aat: "300440781"
 sources:
   kind:
     - accessed: 2026-10-28

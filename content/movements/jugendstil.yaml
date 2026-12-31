@@ -16,6 +16,8 @@ relationships:
     to: place/germany
     period: 1896–c. 1910
     sources: ['Getty Art & Architecture Thesaurus, “Jugendstil (German, Austrian Art Nouveau)” (AAT 300021313): “the German and Austrian variation of Art Nouveau, named after the magazine "Jugend" that had been published in Munich since 1896”', "Getty Art & Architecture Thesaurus, “Art Nouveau” (AAT 300021430): “from about 1890 to 1910”"]
+identifiers:
+  aat: "300021313"
 sources:
   kind:
     - accessed: 2026-10-18

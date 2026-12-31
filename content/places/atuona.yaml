@@ -4,3 +4,5 @@ kind: settlement
 parent: french-polynesia
 country_code: PF
 location: [-139.042, -9.803]
+identifiers:
+  tgn: "1098718"

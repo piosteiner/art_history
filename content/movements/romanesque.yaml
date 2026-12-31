@@ -11,6 +11,8 @@ relationships:
     to: place/europe
     period: 11th–12th century
     sources: ["Getty Art & Architecture Thesaurus, “Romanesque” (AAT 300020768): “the style and period most evident during the 11th and 12th centuries in western Europe”"]
+identifiers:
+  aat: "300020768"
 sources:
   kind:
     - accessed: 2026-10-18

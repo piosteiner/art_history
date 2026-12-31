@@ -27,6 +27,8 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Codex_Bruchsal_1_01v_cropped.jpg
     license: Public domain
     credit: medieval
+identifiers:
+  iconclass: 22C312
 sources:
   definition:
     - source: wikipedia-en-mandorla

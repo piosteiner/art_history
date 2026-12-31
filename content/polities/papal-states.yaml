@@ -9,6 +9,8 @@ relationships:
   - type: succeeded_by
     to: polity/roman-republic-1798
     period: 1798-02-15
+identifiers:
+  tgn: "7009981"
 sources:
   period:
     - accessed: 2026-10-28

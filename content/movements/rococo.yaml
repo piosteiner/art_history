@@ -15,6 +15,8 @@ relationships:
     to: place/europe
     period: c. 1730–c. 1780
     sources: ["Wikidata, Rococo (Q122960): start time 1730s, end time 1780s"]
+identifiers:
+  aat: "300021155"
 sources:
   kind:
     - accessed: 2026-10-15

@@ -9,6 +9,8 @@ relationships:
   - type: succeeded_by
     to: polity/japan
     period: 1947-05-03
+identifiers:
+  tgn: "8711771"
 sources:
   period:
     - accessed: 2026-10-28

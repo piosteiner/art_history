@@ -69,6 +69,10 @@ images:
     source_url: https://commons.wikimedia.org/wiki/File:Anime_video_frame.png
     license: CC BY 3.0
     credit: HoneyWorks OFFICIAL
+identifiers:
+  aat:
+    value: "300264830"
+    match: close
 sources:
   definition:
     - accessed: 2026-11-06
