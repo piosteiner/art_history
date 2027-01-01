@@ -7,6 +7,24 @@ biography_md: Anonymous Italian painter, active about 1290–1320, one of the ea
 wikidata_id: Q4284300
 metadata:
   sources: [Wikidata Q4284300 (retrieved 2026-11-23)]
+relationships:
+  - type: born_in
+    to: place/siena
+    sources:
+      - accessed: 2026-12-31
+        property: P19
+        wikidata: Q4284300
+  - type: worked_in
+    to: place/siena
+    period: 1320/1350
+    sources:
+      - accessed: 2026-12-31
+        property: P937
+        wikidata: Q4284300
+identifiers:
+  rkd: "54606"
+  ulan: "500012538"
+  viaf: "95757587"
 sources:
   birth:
     - accessed: 2026-11-23
