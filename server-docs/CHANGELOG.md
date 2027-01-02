@@ -2,6 +2,32 @@
 
 Format: date — what — why — how to revert.
 
+## 2027-01-02
+
+### Ontology step 3: Linked Art export (`/v1/linked-art/…`, no migration)
+- **What:** every entry as a [Linked Art](https://linked.art/) JSON-LD document at
+  `/v1/linked-art/<endpoint>/<public number>` — object, set (groups of works), visual (what a work shows), person, group
+  (artists' groups, institutions, polities), place, concept (terms, movements), event, text (literary works, sources).
+  `src/linked-art.js` builds it from the entry's API detail (`detailOf()` in `src/routes/entities.js`), so it says no
+  more than the site: names, identifiers, equivalents (Wikidata + exact authority/AAT/TGN/Iconclass numbers), plain
+  texts, makers with attribution qualifiers, materials, sizes, the holder and its number, the recorded changes of title,
+  depicted entries, a place's point, broader terms. Site: "This entry as Linked Art (JSON-LD)" under Reference records,
+  `<link rel="alternate" type="application/ld+json">` on entry pages, a "Linked Art" section on `/ontology`. Test:
+  `test/e2e/linked-art.spec.js` checks each kind of document against Linked Art's own JSON schemas and its context
+  (copies in `backend/test/fixtures/linked-art-schema/`); `ajv` added as a dev dependency for it. The AAT numbers the
+  code uses (name types, dimensions, acquisition methods, attribution qualifiers, languages) were each checked at
+  data.getty.edu.
+- **Why:** owner — step 2 of the ontology's next steps: data museums can read in the format they exchange collections in.
+- **Revert:** remove the route at the end of `src/routes/entities.js`, `src/linked-art.js`, the site's `linkedArtUrl` /
+  `linkedArtHead` (views/detail.ts, main.ts) and the `/ontology` section; redeploy.
+
+### Site tests: two that the new year broke
+- **What:** the full-page password form doesn't zoom in like a popup (`animation: none` — a test measured its width
+  mid-animation); the sets test's invitation ends in 2099, not on 31 December 2026 (past, so the link was hidden).
+- **Why:** the nightly GitHub Action failed on 31 December, 1 and 2 January. The rest of those failures were random
+  timeouts of tests that load the live API's data on slow runners — next: the site tests on fixed data.
+- **Revert:** `git revert 89b53806`.
+
 ## 2026-12-30
 
 ### Ontology step 2: vocabulary numbers — AAT, TGN, Iconclass (migrations 280, 281)

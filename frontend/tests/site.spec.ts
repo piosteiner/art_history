@@ -4018,7 +4018,7 @@ test('a literary work\'s text: the original with furigana, the romanization and 
 // Reference records (owner 2026-11-10): Wikidata and the authority files' numbers, linked, folded under one line
 test('reference records: folded, Wikidata first, each number linked to its record', async ({ page }) => {
   await page.route(/\/v1\/glossary\/test-ref-term$/, (r) => r.fulfill({ json: {
-    type: 'term', slug: 'test-ref-term', name: 'Test Term', category: 'other', definition: 'a test',
+    type: 'term', slug: 'test-ref-term', public_id: 100123, name: 'Test Term', category: 'other', definition: 'a test',
     alt_names: [], description_html: null, images: [], image_url: null, wikidata_id: 'Q42', metadata: {}, updated_at: '', glossary: {}, used_in: [], relationships: [], names: [],
     identifiers: [
       { authority: 'gnd', name: 'GND (Deutsche Nationalbibliothek)', value: '118540416', url: 'https://d-nb.info/gnd/118540416' },
@@ -4037,6 +4037,14 @@ test('reference records: folded, Wikidata first, each number linked to its recor
   // a vocabulary's concept that is not the same (280): said beside the number; exact ones say nothing
   await expect(box.locator('li', { hasText: 'Getty AAT' })).toContainText('(a broader concept)');
   await expect(box.locator('li', { hasText: 'GND' }).locator('.muted')).toHaveCount(0);
+  // the entry as Linked Art (2027-01-02): linked below the numbers and in the page head, gone on the next page
+  await expect(box.locator('.linked-art a').first()).toHaveAttribute('href', /\/v1\/linked-art\/concept\/100123$/);
+  await expect(page.locator('head link#linked-art-link')).toHaveAttribute('type', 'application/ld+json');
+  await page.route(/\/v1\/ontology$/, (r) => r.fulfill({ json: { schemes: [], elements: [], counts: {}, unmapped: [], vocabularies: [] } }));
+  await page.goto('/ontology');
+  await expect(page.locator('#linked-art h2')).toHaveText('Linked Art');
+  await expect(page.locator('#linked-art code').first()).toContainText('/v1/linked-art/object/');
+  await expect(page.locator('head link#linked-art-link')).toHaveCount(0);
 });
 
 test('open cases (API 248): "Being checked" under the title with each public note and its days; none without cases', async ({ page }) => {

@@ -2,7 +2,7 @@
 // asked for a clear and reliable ontology): for every entry type, relationship, provenance option and field, the
 // concept of CIDOC CRM / LRMoo / SKOS / Linked Art / the BAK categories it corresponds to, and how closely — or that
 // it is our own, with the reason. Nothing is computed here; the page lays the API's list out by kind.
-import { getOntology, type OntologyElement, type OntologyMatch, type OntologyVocabulary } from '../api';
+import { BASE, getOntology, type OntologyElement, type OntologyMatch, type OntologyVocabulary } from '../api';
 import { html, render, TYPE_LABEL, type Html } from '../html';
 import type { EntityType } from '../types';
 import { showError } from './common';
@@ -52,6 +52,22 @@ function vocabularies(rows: OntologyVocabulary[]): Html {
     </tbody></table></section>`;
 }
 
+// Linked Art (API /v1/linked-art/…): every entry as a JSON-LD document built on this model
+const linkedArt = (): Html => html`<section class="onto-kind" id="linked-art"><h2>Linked Art</h2>
+  <p class="muted">Every entry can also be read as a <a href="https://linked.art/" rel="noopener" target="_blank">Linked Art</a>
+    document: JSON-LD after CIDOC CRM, the format museums such as the Getty, the Rijksmuseum and Yale exchange their
+    collections in. It is built from the same record as the entry's page and says no more than the page: names, makers and
+    dates, materials and sizes, the holder and its number, the recorded changes of ownership, what a work shows, a place's
+    position, a term's broader terms. Other entries are linked by their own documents, terms with an exact AAT number by
+    the AAT, equivalents by Wikidata and the authority files. Each entry's page links its document under “Reference records”.</p>
+  <table class="onto-table"><thead><tr><th>Entries</th><th>Linked Art</th><th>Address</th></tr></thead><tbody>
+    ${[['Artworks', 'HumanMadeObject (a group of works: Set; what it shows: VisualItem)', 'object/…, set/…, visual/…'],
+      ['Artists and people', 'Person (a group of artists: Group)', 'person/…, group/…'], ['Institutions, states', 'Group', 'group/…'],
+      ['Places', 'Place', 'place/…'], ['Glossary terms, periods and movements', 'Type (materials: Material)', 'concept/…'],
+      ['Events', 'Activity', 'event/…'], ['Literary works, sources', 'LinguisticObject', 'text/…']]
+      .map(([a, b, c]) => html`<tr><td>${a}</td><td>${b}</td><td><code>${BASE}/linked-art/${c}</code></td></tr>`)}
+  </tbody></table></section>`;
+
 export function ontologyPage(main: HTMLElement) {
   document.title = 'Data model and ontology · Art History';
   render(main, html`<section class="page ontology"><h1>Data model and ontology</h1><p class="muted">Loading…</p></section>`);
@@ -88,9 +104,10 @@ export function ontologyPage(main: HTMLElement) {
         <ul class="onto-legend">${order.map((m) => html`<li>${badge(m)} ${MATCH[m].text}</li>`)}</ul>
       </div>
       ${o.unmapped.length ? html`<p class="onto-unmapped">Not mapped yet: ${o.unmapped.map((u) => `${u.element} (${u.kind.replace(/_/g, ' ')})`).join(', ')}</p>` : ''}
-      <nav class="onto-toc">${KINDS.filter(([k]) => o.elements.some((e) => e.kind === k)).map(([k, t]) => html`<a href="#${k.replace(/_/g, '-')}">${t}</a>`)}${o.vocabularies?.length ? html`<a href="#vocabularies">Vocabularies</a>` : ''}</nav>
+      <nav class="onto-toc">${KINDS.filter(([k]) => o.elements.some((e) => e.kind === k)).map(([k, t]) => html`<a href="#${k.replace(/_/g, '-')}">${t}</a>`)}${o.vocabularies?.length ? html`<a href="#vocabularies">Vocabularies</a>` : ''}<a href="#linked-art">Linked Art</a></nav>
       ${KINDS.map(section)}
       ${vocabularies(o.vocabularies ?? [])}
+      ${linkedArt()}
       <section class="onto-kind" id="standards"><h2>The standards</h2><dl class="onto-schemes">
         ${o.schemes.map((s) => html`<dt><a href="${s.url}" rel="noopener" target="_blank">${s.name}</a>${s.version ? ` ${s.version}` : ''}</dt><dd>${s.note ?? ''}</dd>`)}
       </dl></section>

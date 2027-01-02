@@ -974,4 +974,8 @@ acquisition method, holder role, movement kind and 1933–45 status without a ro
 **a migration adding one of these adds its mapping too**; `test/e2e/ontology.spec.js` fails otherwise. Fields are
 mapped by name (`field` rows, not checked). API `/v1/ontology`, site `/ontology`. Step 2 (280): the vocabularies' numbers for
 terms, movements, places and polities with their match (→ Authority files); `/v1/ontology` `vocabularies` counts them.
+Step 3 (2027-01-02, no migration): the Linked Art export — every entry as a JSON-LD document at
+`/v1/linked-art/<endpoint>/<number>` (`src/linked-art.js`, built from the API detail; api.md → Linked Art). The mappings
+above are the reasoning behind it, the code its one implementation: a new field shown on the site reaches the export only
+when `src/linked-art.js` is told how to say it.
 

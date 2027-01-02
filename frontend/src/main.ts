@@ -173,6 +173,7 @@ function onRoute(route: Route) {
   if (typeof cleanup === 'function') cleanup();
   cleanup = undefined;
   document.title = 'Art History';
+  document.getElementById('linked-art-link')?.remove();   // an entry's Linked Art link (views/detail.ts)
   const section = route.name === 'list' || route.name === 'detail' ? route.plural : route.name === 'explore' ? '' : route.name === 'graph' ? 'graph' : route.name === 'periods' ? 'periods' : route.name === 'quiz' ? 'quiz' : route.name === 'sets' ? 'sets' : route.name === 'boards' ? 'boards' : route.name === 'exhibitions' ? 'exhibitions' : route.name === 'space' ? 'space' : null;
   nav.querySelectorAll('a').forEach((a) => a.classList.toggle('current', (a.dataset.section ? `/${a.dataset.section}` : a.getAttribute('href')) === `/${section ?? '-'}`));
   nav.querySelectorAll('.nav-group').forEach((g) => g.classList.toggle('current', !!g.querySelector('a.current')));

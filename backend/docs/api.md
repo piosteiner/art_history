@@ -583,6 +583,20 @@ top-level headings, the text before the first is the introduction:
   one, e.g. an AAT concept); `own` = no standard has it, `note` says why. `vocabularies: [{authority, name, type,
   category, entries, numbered, exact}]` (280): how many entries of a kind (the glossary by category) have an AAT, TGN or
   Iconclass number, and how many of those are exact. Site: `/ontology`.
+- `GET /v1/linked-art/<endpoint>/<public number>` → the entry as a [Linked Art](https://linked.art/) document (JSON-LD,
+  `Content-Type: application/ld+json;profile="https://linked.art/ns/v1/linked-art.json"`; `src/linked-art.js`, 2027-01-02).
+  Endpoints: `object` (artworks), `set` (a group of works), `visual` (what a work shows — 404 when nothing is recorded),
+  `person` (artists, people), `group` (artists' groups, institutions, polities), `place`, `concept` (terms — `Material` for
+  the category material —, movements), `event` (`Activity`), `text` (literary works, sources). A wrong endpoint or a moved
+  number → 301 to the current one. Built from the entry's detail (`detailOf()` in `routes/entities.js`), so it never says
+  more than `/v1/<plural>/<number>`: names with languages, identifiers, equivalents (Wikidata + exact authority/vocabulary
+  numbers), texts as plain text without footnotes, production with the current attributions (qualified: a part with the
+  AAT qualifier), materials, dimensions, holder (`current_owner`, on loan `current_custodian`) with its number,
+  `changed_ownership_through` = the recorded changes of title in the chain (implied steps, custody and possession left out),
+  places' points and `part_of`, terms' broader terms. Other entries are referred to by their own documents, a term with an
+  exact AAT number by the AAT. Ids use `LINKED_ART_BASE` (default `https://api.arthistory.piogino.ch/v1/linked-art`).
+  Years before 1 as in the API (no year 0: `-0004` = 4 BCE). Checked against Linked Art's schemas and context by
+  `test/e2e/linked-art.spec.js`. Site: "This entry as Linked Art" under Reference records, `<link rel="alternate">`.
 - `GET /v1/pages/<slug>/search?q=…` → `{q, terms, total, hits: [{chapter: {id, title, index} | null, heading: {id, text} | null, passage_html, matches}]}` —
   paragraphs in which every query word begins a word (accents and case alike), in text order, at most 100; `passage_html` with `<mark>`s.
   (`chars`: characters with spaces as the text reads — no Markdown, images or line breaks)

@@ -1,6 +1,6 @@
 // Detail page for every entity type: facts, images with credits, long text, relationships by category, map.
 import { addToSetButton } from '../sets-button';
-import { getEntity, getEntityMap, PLURAL } from '../api';
+import { BASE, getEntity, getEntityMap, PLURAL } from '../api';
 import { navigate, replaceUrl } from '../router';
 import { asOfView } from './asof';
 import { keepInView, markWords, wordsToMark } from '../highlight';
@@ -56,6 +56,7 @@ export function detail(main: HTMLElement, plural: Plural, key: string) {
       resetCitations();
       const v = factsFor(e);
       document.title = `${v.title} · Art History`;
+      linkedArtHead(linkedArtUrl(e));
       const facts = withSources(e, v.facts.filter(([, value]) => value));
       const summary = sourceSummary(e, v.facts.filter(([, value]) => value));
       // a holder (collector, dealer, museum): what it held, one line per work, instead of every provenance link
@@ -307,16 +308,38 @@ const MATCH_TEXT: Record<MatchKind, string> = {
   exact: '', close: 'close match', broader: 'a broader concept', narrower: 'a narrower concept', related: 'a related concept',
 };
 
-function referenceRecords(e: { wikidata_id: string | null; identifiers?: { authority: string; name: string; value: string; url: string | null; match?: MatchKind }[] }) {
+// the entry as a Linked Art document (linked.art, API /v1/linked-art/…): the endpoint by its kind — the API moves a
+// wrong one on, so a guess costs a redirect at most
+const LINKED_ART: Record<string, string> = { artwork: 'object', artist: 'person', person: 'person', institution: 'group', polity: 'group',
+  place: 'place', term: 'concept', movement: 'concept', event: 'event', literature: 'text', source: 'text' };
+export function linkedArtUrl(e: { type: string; public_id?: number; is_group?: boolean; group_kind?: string | null }): string | null {
+  if (!e.public_id || !LINKED_ART[e.type]) return null;
+  const endpoint = e.type === 'artwork' && e.is_group ? 'set' : e.type === 'artist' && e.group_kind ? 'group' : LINKED_ART[e.type];
+  return `${BASE}/linked-art/${endpoint}/${String(e.public_id)}`;
+}
+/** <link rel="alternate"> to the entry's Linked Art document in the page head (removed on the next navigation, main.ts). */
+function linkedArtHead(url: string | null) {
+  document.getElementById('linked-art-link')?.remove();
+  if (!url) return;
+  const link = Object.assign(document.createElement('link'), { id: 'linked-art-link', rel: 'alternate', type: 'application/ld+json', href: url });
+  link.setAttribute('title', 'Linked Art (JSON-LD)');
+  document.head.append(link);
+}
+
+function referenceRecords(e: { type: string; public_id?: number; is_group?: boolean; group_kind?: string | null; wikidata_id: string | null;
+  identifiers?: { authority: string; name: string; value: string; url: string | null; match?: MatchKind }[] }) {
   const rows = [
     ...(e.wikidata_id ? [{ name: 'Wikidata', value: e.wikidata_id, url: `https://www.wikidata.org/wiki/${e.wikidata_id}`, match: '' }] : []),
     ...(e.identifiers ?? []).map((i) => ({ name: i.name, value: i.value, url: i.url && /^https:\/\//.test(i.url) ? i.url : null, match: MATCH_TEXT[i.match ?? 'exact'] ?? '' })),
   ];
-  if (!rows.length) return '';
+  const la = linkedArtUrl(e);
+  if (!rows.length && !la) return '';
   return html`<details class="ref-records">
     <summary>Reference records <span class="muted">(${String(rows.length)})</span></summary>
-    <p class="muted small">This entry's numbers in Wikidata and in authority files — they say exactly who or what is meant and lead to curated records.</p>
+    ${rows.length ? html`<p class="muted small">This entry's numbers in Wikidata and in authority files — they say exactly who or what is meant and lead to curated records.</p>
     <ul>${rows.map((r) => html`<li><strong>${r.name}</strong>: ${r.url
-      ? html`<a href="${r.url}" target="_blank" rel="noopener">${r.value} ↗</a>` : r.value}${r.match ? html` <span class="muted small">(${r.match})</span>` : ''}</li>`)}</ul>
+      ? html`<a href="${r.url}" target="_blank" rel="noopener">${r.value} ↗</a>` : r.value}${r.match ? html` <span class="muted small">(${r.match})</span>` : ''}</li>`)}</ul>` : ''}
+    ${la ? html`<p class="small linked-art"><a href="${la}" target="_blank" rel="noopener">This entry as Linked Art (JSON-LD) ↗</a>
+      <span class="muted">— for museum and library software; <a href="/ontology#linked-art">what that is</a></span></p>` : ''}
   </details>`;
 }

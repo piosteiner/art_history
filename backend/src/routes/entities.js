@@ -794,6 +794,7 @@ router.get('/rows', async (req, res) => {
   res.json({ data, totals });
 });
 
+const DETAILS = {};   // plural → the detail handler, for detailOf()
 for (const [plural, e] of Object.entries(ENTITIES)) {
   router.get(`/${plural}`, async (req, res) => {
     const limit = intParam(req.query, 'limit', { min: 1, max: 500, fallback: 100 });
@@ -1028,8 +1029,39 @@ for (const [plural, e] of Object.entries(ENTITIES)) {
       .map(({ url_template: t, ...r }) => ({ ...r, url: t.replace('{id}', encodeURIComponent(r.value).replace(/%2F/gi, '/')) }));
     res.json({ type: e.type, ...body, ...extras, relationships, glossary, bibliography: cited, entries });
   };
+  DETAILS[plural] = detail;
   router.get(`/${plural}/:slug`, detail);
   router.get(`/${plural}/:slug/:name`, (req, res, next) => (/^\d+$/.test(req.params.slug) ? detail(req, res) : next()));
 }
 
-module.exports = { router, ENTITIES, edgeCategory, listRows };
+// an entry's detail as /v1/<plural>/<slug> answers it, without HTTP — for the Linked Art documents below
+async function detailOf(plural, slug) {
+  let body = null;
+  let redirect = null;
+  const res = { json: (b) => { body = b; return res; }, redirect: (_s, u) => { redirect = u; return res; }, set: () => res, status: () => res };
+  await DETAILS[plural]({ params: { slug: String(slug) }, query: {}, baseUrl: '', originalUrl: '' }, res);
+  return { body, redirect };
+}
+
+// Linked Art (linked.art, 2027-01-02): every entry as a JSON-LD document built from its detail — src/linked-art.js.
+// /v1/linked-art/<endpoint>/<public number>; a moved number or another endpoint → 301 to the current address.
+const linkedArt = require('../linked-art');
+const LD_TYPE = `application/ld+json;profile="${linkedArt.CONTEXT}"`;
+router.get('/linked-art/:endpoint/:number', async (req, res) => {
+  const { endpoint, number } = req.params;
+  if (!/^\d{1,15}$/.test(number) || !Object.values(linkedArt.ENDPOINT).concat(['set', 'group', 'visual']).includes(endpoint)) {
+    throw notFound(`no Linked Art document "${endpoint}/${number}"`);
+  }
+  const { rows: [hit] } = await apiPool.query('SELECT type::text AS type, slug, public_id, moved FROM entry_by_public_id($1)', [number]);
+  if (!hit || !hit.type) throw notFound(`no entry ${number}`);
+  const plural = Object.keys(ENTITIES).find((k) => ENTITIES[k].type === hit.type);
+  const { body } = await detailOf(plural, hit.slug);
+  if (!body) throw notFound(`no entry ${number}`);
+  const doc = await linkedArt.documentOf(body, { visual: endpoint === 'visual' });
+  if (!doc) throw notFound(`no Linked Art document "${endpoint}/${number}"`);
+  const [, want, current] = /\/([a-z]+)\/(\d+)$/.exec(doc.id);
+  if (want !== endpoint || current !== number) return res.redirect(301, `${req.baseUrl}/linked-art/${want}/${current}`);
+  res.type(LD_TYPE).send(JSON.stringify(doc));
+});
+
+module.exports = { router, ENTITIES, edgeCategory, listRows, detailOf };
