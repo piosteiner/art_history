@@ -520,13 +520,13 @@ test('members: the owner\'s panel — rights changed, a link with rights, a memb
   await page.goto('/sets/9#sets-sharing');
   await panel.locator('.sets-link-form select').selectOption('approval');
   // optional limits (230): a last day and at most how many join
-  await panel.locator('.sets-link-form input[name=expires_on]').fill('2026-12-31');
+  await panel.locator('.sets-link-form input[name=expires_on]').fill('2099-12-31');
   await panel.locator('.sets-link-form input[name=max_joins]').fill('3');
   await panel.locator('.sets-link-form button').click();
   await expect(panel.locator('.sets-links input')).toHaveValue(/\/sets\/join\/InviteLink123456$/);
   await expect(panel.locator('.sets-links .tag')).toHaveText('Editor with approval');
-  await expect(panel.locator('.sets-links')).toContainText('0 of 3 joined · works until 31 December 2026');
-  expect(account.posts).toContain('limits:2026-12-31:3');
+  await expect(panel.locator('.sets-links')).toContainText('0 of 3 joined · works until 31 December 2099');
+  expect(account.posts).toContain('limits:2099-12-31:3');
   await panel.locator('[data-end]').click();
   await expect(panel.locator('.sets-links')).toHaveCount(0);
   await expect(panel).toContainText('No longer open (1)');
